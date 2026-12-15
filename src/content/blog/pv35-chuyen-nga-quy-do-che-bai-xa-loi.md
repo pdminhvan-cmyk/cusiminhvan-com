@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Chắc chắn rằng chính tôi đây, sau khi đi khỏi nơi này, sau khi đạt được sự xuất thân thuộc loài người, sẽ thực hiện việc đảnh lễ ngôi bảo tháp, không bị xao lãng, lần này đến lần khác.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Do Chê Bai Xá-Lợi là thứ mười.</p>
 <p class="viet">Tiểu Phẩm là thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv35/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv35/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv35/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv35/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -75,7 +75,7 @@ Bài mở Nhóm Năm. Pali kết bằng <span class="pali">"Aññatarā therī"<
 <p class="viet">Trí biết được tâm của người khác, và nhĩ giới đã được trong sạch. Thần thông cũng đã được tôi chứng ngộ, sự cạn kiệt của các lậu hoặc đã được tôi đạt đến, sáu Thắng Trí đã được chứng ngộ, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Một trưởng lão ni nào đó đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của một trưởng lão ni nào đó.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -35,12 +35,12 @@ Rồi bước chân lang thang ấy đến [Xá-vệ](/tra-cuu/savatthi/). Nàng
     <p class="han">雖多誦經，不解何益？<br/>解一法句，行可得道。</p>
     <p class="viet">Dầu nói trăm câu kệ<br/>Nhưng không gì lợi ích,<br/>Tốt hơn một câu pháp,<br/>Nghe xong, được tịnh lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Kuṇḍalakesītherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kuṇḍalakesītherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngàn 述千品 (T04 no210, T 0564b22).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy đa tụng kinh, bất giải hà ích? Giải nhất pháp cú, hành khả đắc đạo.</em><br/>
 <strong>Nghĩa từ:</strong> 雖 <em>tuy</em> = dù, dẫu · 多誦經 <em>đa tụng kinh</em> = tụng đọc nhiều kinh · 不解 <em>bất giải</em> = không hiểu · 何益 <em>hà ích</em> = ích lợi gì · 解 <em>giải</em> = hiểu thấu · 一法句 <em>nhất pháp cú</em> = một câu Pháp cú · 行 <em>hành</em> = thực hành · 可得道 <em>khả đắc đạo</em> = có thể đắc đạo.</p>
@@ -74,6 +74,6 @@ Kệ 102 đi liền ngay trước kệ 103 trong cùng duyên khởi Kuṇḍala
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Ngàn 述千品: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngàn 述千品: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp102/en/sujato](https://suttacentral.net/dhp102/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng Kuṇḍalakesī; "Tích Truyện Pháp Cú" (Tạp chí Nghiên cứu Phật học, dịch theo *Buddhist Legends* của E. W. Burlingame) và tiểu sử Tỳ-khưu-ni Bhaddā Kuṇḍalakesā (Minh Đức Triều Tâm Ảnh).

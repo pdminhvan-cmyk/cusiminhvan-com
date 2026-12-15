@@ -83,7 +83,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Ở thế gian này hay là ở đời kế tiếp đi nữa, người đã đi đến trạng thái nên được hiến cúng, xứng đáng với sự hiến cúng tối thượng, (đã đi đến) sự tồn tại ở quả báo to lớn đối với những người mong mỏi phước báu, người là bậc tốt hơn hay tương đương với đức Phật không được biết đến.”</p>
 <p class="viet">Thiên Cung Cỗ Xe Lớn.</p>
 <p class="viet">Phẩm Cỗ Xe Lớn là thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv64/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv64/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv64/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv64/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv64/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv64/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

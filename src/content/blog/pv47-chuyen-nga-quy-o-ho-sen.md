@@ -50,7 +50,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“(Vật thí gồm có) xoài chín, nước, cháo; nhờ vào vật thí đã được dâng cúng ấy của người con gái, ở nơi này tôi đã đạt được bóng râm mát mẻ, làm thích ý.”</p>
 <p class="viet">“Quý vị hãy nhìn xem nghiệp được thấy rõ ràng như thế này, quả thành tựu của sự bố thí, của sự rèn luyện, của sự thu thúc: sau khi là nữ tỳ trong các gia đình của ông chủ, tôi trở thành con dâu và là nữ chủ nhân của gia đình.”</p>
 <p class="viet">Chuyện Ngạ Quỷ ở Hồ Sen là thứ mười hai.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv47/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv47/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv47/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv47/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv47/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv47/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

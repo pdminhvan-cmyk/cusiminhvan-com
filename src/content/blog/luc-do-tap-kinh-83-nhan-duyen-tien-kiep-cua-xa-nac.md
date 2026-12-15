@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 83 Lục Độ Tập Kinh: Nhân duyên tiền ki�
 faq:
   - { q: "Chuyện 83 Lục Độ Tập Kinh kể gì?", a: "Xá-lợi-phất hỏi vì sao Xa-nặc có công giúp thái tử xuất gia." }
   - { q: "Chuyện 83 thuộc ba-la-mật nào?", a: "Thuộc chương Minh độ vô cực (chuyện 83–91), minh họa hạnh trí tuệ của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ, với một ngàn hai trăm vị Tỳ-kheo, một vạn vị Bồ-tát cùng an tọa. Đệ tử thứ nhất là Thu Lộ Tử, đến trước Đức Phật cúi đầu quỳ gốì, bạch:</p>
 <p class="viet">-Xa-nặc từ kiếp xưa có công sức gì mà khi Bồ-tát ở nhà sẽ làm Phi hành hoàng đế, lại khuyên bỏ nước vào núi học đạo, tự chứng đắc quả vị Phật, cứu vớt chúng sinh, công đức vòi vọi, đến cõi diệt độ? Nguyện xin Đức Thế Tôn nói rõ nguồn gốc.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 83 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Bồ-tát nhiều đời đem lòng Từ với bốn tâm rộng lớn, cùng sáu hạnh Độ vô cực để cứu độ chúng sinh, khó mà tính kể xiết. Đức Phật thuyết giảng xong, các vị Bồ-tát, bốn chúng đệ tử, các vị Trời, Rồng, Quỷ, Thần và thần Chất lượng, không ai là không hoan hỷ, làm lễ lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Mở đầu chương Minh độ, truyện giải thích các mối duyên quanh 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_008).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 8).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
+- Việt: Kinh Lục Độ Tập. (quyển 8).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -81,7 +81,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Sunīta.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Hai vị trưởng lão Sīlava và Sunīta ấy có đại thần lực, ở nhóm mười hai có hai mươi bốn câu kệ.”</p>
 <p class="viet">Nhóm Mười Hai được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag12.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag12.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag12.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag12.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag12.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag12.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai là đời trước khi gặp Phật: sanh ở gia đình thấp kém, nghèo, ít ăn, làm người đổ rác hoa; bị nhờm gớm, xem thường, phải hạ tâm xuống lễ bái nhiều người.

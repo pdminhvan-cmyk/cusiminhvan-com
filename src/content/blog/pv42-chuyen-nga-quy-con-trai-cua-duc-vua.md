@@ -59,7 +59,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Sau khi biết được điều bất lợi ấy có nguồn sanh khởi là sự say đắm quyền lực, sau khi dứt bỏ sự say đắm quyền lực, nên hành xử theo lối nhún nhường.</p>
 <p class="viet">Người nào có sự tôn kính đối với chư Phật được sự ngợi khen ngay trong hiện tại; do sự tan rã của thân xác, người có trí tuệ ấy được sanh lên cõi Trời.</p>
 <p class="viet">Chuyện Ngạ Quỷ Con Trai của Đức Vua là thứ bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv42/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv42/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv42/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv42/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv42/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv42/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -37,12 +37,12 @@ Thầy thuật lại đầu đuôi, xin đừng trở lại đó nữa. Đức P
     <p class="han">輕躁難持，唯欲是從，<br/>制意為善，自調則寧。</p>
     <p class="viet">Khó nắm giữ, khinh động,<br/>Theo các dục quay cuồng.<br/>Lành thay, điều phục tâm;<br/>Tâm điều, an lạc đến.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khinh táo nan trì, duy dục thị tùng; chế ý vi thiện, tự điều tắc ninh.</em><br/>
 <strong>Nghĩa từ:</strong> 輕 <em>khinh</em> = nhẹ (dạ), hời hợt · 躁 <em>táo</em> = nóng nảy, chao động · 難 <em>nan</em> = khó · 持 <em>trì</em> = nắm giữ, cầm giữ · 唯 <em>duy</em> = chỉ, duy có · 欲 <em>dục</em> = ham muốn, dục lạc · 從 <em>tùng</em> = theo, chạy theo · 制 <em>chế</em> = chế ngự, kìm giữ · 善 <em>thiện</em> = tốt lành · 調 <em>điều</em> = điều phục, điều hoà · 寧 <em>ninh</em> = an, yên ổn.</p>
@@ -74,6 +74,6 @@ Câu chuyện là phép thử gọn gàng cho bài kệ. Nỗi sợ của vị t
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp35/en/sujato](https://suttacentral.net/dhp35/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Một tỳ-kheo" (Aññatarabhikkhuvatthu); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame) và *Thi Kệ Pháp Cú Kinh* (Tịnh Minh).

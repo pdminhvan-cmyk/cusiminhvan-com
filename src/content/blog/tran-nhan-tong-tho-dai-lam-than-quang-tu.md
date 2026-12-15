@@ -32,7 +32,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">松不知年僧白頭。</p>
 <p class="viet">除卻炷香參佛事，</p>
 <p class="viet">些餘念了總休休。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_L%C3%A3m_Th%E1%BA%A7n_Quang_t%E1%BB%B1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_L%C3%A3m_Th%E1%BA%A7n_Quang_t%E1%BB%B1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đại Lãm Thần Quang tự, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Thần quang tự diểu hứng thiên u.</p>
@@ -43,7 +43,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Tung bất tri niên tăng bạch đầu.</p>
 <p class="viet">Trừ khước chú hương tham Phật sự,</p>
 <p class="viet">Tá dư niệm liễu tổng hưu hưu.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_L%C3%A3m_Th%E1%BA%A7n_Quang_t%E1%BB%B1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_L%C3%A3m_Th%E1%BA%A7n_Quang_t%E1%BB%B1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đại Lãm Thần Quang tự, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Chùa thần quang vắng lặng, hứng thú có nét u nhã riêng,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Cây thông chẳng biết đến năm tháng, nhà sư đầu đã bạc.</p>
 <p class="viet">Ngoài việc thấp hương tham thiền ra,</p>
 <p class="viet">Mọi điều suy nghĩ đều cho qua đi hết.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_L%C3%A3m_Th%E1%BA%A7n_Quang_t%E1%BB%B1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_L%C3%A3m_Th%E1%BA%A7n_Quang_t%E1%BB%B1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -72,5 +72,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

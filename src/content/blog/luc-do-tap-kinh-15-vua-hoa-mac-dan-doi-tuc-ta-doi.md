@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 15 Lục Độ Tập Kinh: Vua Hòa Mặc: dân đ
 faq:
   - { q: "Chuyện 15 Lục Độ Tập Kinh kể gì?", a: "Vua Hòa Mặc trị nước bằng chánh pháp, thương dân như con." }
   - { q: "Chuyện 15 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc, thuộc nước Xá-vệ. Đức Phật bảo các vị Tỳ-kheo:</p>
 <p class="viet">-Thuở xưa có vị quốc vương hiệu là Hòa Mặc. Nhà vua thi hành chính sách nhân từ, bình đẳng, thương dân như con, theo đúng pháp trị nước, nên dân chúng không hờn oán.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 15 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Vua Hòa Mặc thời đó là thân Ta. Các vị Sa-môn nghe kinh xong đều rất hoan hỷ, lễ Phật và luira.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Một câu nói ngắn gói trọn lý tưởng vua nhân từ của Lục Độ
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,9 +23,9 @@ Bản 1975 hiện ít lưu hành; thông tin về số tập, số trang theo th
 
 Theo Tổng tập tập 1, phần Khương Tăng Hội gồm lời dẫn (cuộc đời ở Việt Nam, ở Trung Quốc, sự nghiệp phiên dịch và trước tác), nghiên cứu về Lục Độ Tập Kinh, bản dịch tiếng Việt và nguyên bản Hán. Theo lời tựa Tổng tập tập 2, phần tiếp theo công bố nghiên cứu và bản dịch Cựu tạp thí dụ kinh, Pháp Kính kinh tự, An Ban Thủ Ý kinh chú giải, kèm bản dịch Pháp Kính kinh của An Huyền và phụ lục Tạp thí dụ kinh.
 
-<div class="kinh"><div class="kinh-head">Lời tựa Tổng tập tập 2 - Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa (chuabuuminh.vn)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa Tổng tập tập 2 - Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa</div><div class="kinh-body">
 <p class="viet">Về những tác dịch phẩm còn lại của Khương Tăng Hội, thì trong tập 2 này chúng tôi cho công bố các nghiên cứu và bản dịch của Cựu tạp thí dụ kinh, Pháp kính kinh tự và An ban thủ ý kinh chú giải.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa (chuabuuminh.vn) (<a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">chuabuuminh.vn</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa (<a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Đọc trên cusiminhvan.com
 
@@ -45,7 +45,7 @@ Xem [Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện](/blog/khuong-tang
 
 ## Nguồn tham khảo
 
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa (chuabuuminh.vn): <a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">chuabuuminh.vn</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa: <a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

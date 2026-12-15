@@ -12,7 +12,7 @@ heroAlt: "Hòn đá trên vách núi và làn khói tan - Kinh Nỗ Lực, Kinh 
 faq:
   - { q: "Ai thuật lại Kinh Nỗ Lực (Snp 3.2)?", a: "Chú thích của Ngài Tỳ khưu Indacanda ở kệ 427 ghi đây là lời thuật lại của đức Phật về thời kỳ thực hành khổ hạnh (SnA. ii, 386). Kệ 448-450 là lời của Ma Vương." }
   - { q: "Mười đạo binh của Ma Vương là gì?", a: "Theo kệ 438-440: các dục, sự không hứng thú, đói và khát, tham ái, dã dượi và buồn ngủ, sợ sệt, hoài nghi, gièm pha và bướng bỉnh, lợi lộc danh tiếng đạt được sai trái, và việc đề cao bản thân khi dễ người khác." }
-  - { q: "Vì sao bài đánh số hai kệ là 447?", a: "Trong bản Việt trên tamtangpaliviet.net, kệ thứ hai mươi hai (Pāḷi số 448, lời Ma Vương về bảy năm theo dõi) được in số 447. Bài giữ nguyên văn bản nguồn và ghi chú ở đây." }
+  - { q: "Vì sao bài đánh số hai kệ là 447?", a: "Trong bản Việt, kệ thứ hai mươi hai (Pāḷi số 448, lời Ma Vương về bảy năm theo dõi) được in số 447. Bài giữ nguyên văn bản nguồn và ghi chú ở đây." }
   - { q: "Snp 3.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Mahāvastu 55 và Lalitavistara 18 (Phạn) tương đương toàn kinh; kệ 450-451 tương đương SN 4.24; kệ 439-442 được nhắc trong Niddesa (Mnd 4, 8, 13; Cnd 11). Chưa có bài nào trên site." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.2"
 draft: false
@@ -43,7 +43,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 
 Kinh gồm hai mươi lăm kệ (427-451). Chú thích trong bản Việt cho biết kệ đầu là "Lời thuật lại của đức Phật về thời kỳ thực hành khổ hạnh", còn kệ 448 trở đi là lời của [Ma Vương](/tra-cuu/ma-vuong/). Kinh nối tiếp [Snp 3.1 - Kinh Xuất Gia](/blog/snp3-1-kinh-xuat-gia/), vốn khép lại bằng ý nguyện ra đi để nỗ lực.
 
-**Ghi chú nguồn:** bản Việt trên tamtangpaliviet.net in số "447." cho cả hai kệ liền nhau; kệ thứ hai tương ứng Pāḷi số 448. Bài giữ nguyên văn, không sửa số.
+**Ghi chú nguồn:** bản Việt in số "447." cho cả hai kệ liền nhau; kệ thứ hai tương ứng Pāḷi số 448. Bài giữ nguyên văn, không sửa số.
 
 ## Nguyên văn
 
@@ -75,7 +75,7 @@ Kinh gồm hai mươi lăm kệ (427-451). Chú thích trong bản Việt cho bi
 <p class="viet">450. Không đạt được miếng ăn ngọt ngào ở nơi ấy, con quạ đã lìa bỏ nơi ấy. Tựa như con quạ với hòn đá, chúng ta đã đến với Gotama, đã chán nản và đã bỏ đi.’</p>
 <p class="viet">451. Khi ấy, cây đàn vīṇā đã rơi xuống từ nách của kẻ bị sầu muộn tác động ấy. Sau đó, với tâm trí buồn bã, gã Dạ Xoa ấy đã biến mất ngay tại chỗ ấy.</p>
 <p class="viet">Dứt Kinh Nỗ Lực.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#02" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.2/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

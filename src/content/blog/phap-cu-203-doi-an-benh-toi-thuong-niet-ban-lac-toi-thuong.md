@@ -38,12 +38,12 @@ Trên đường về, các Tỳ-kheo xì xào chuyện chưa từng thấy ấy.
     <p class="han">飢為大病，行為最苦；<br/>已諦知此，泥洹最樂。</p>
     <p class="viet">Đói ăn, bệnh tối thượng,<br/>Các hành, khổ tối thượng,<br/>Hiểu như thực là vậy,<br/>Niết Bàn, lạc tối thượng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Ekaupāsakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ekaupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Nê Hoàn 泥洹品 (T04 no210, T 0573a28).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Cơ vi đại bệnh, hành vi tối khổ; dĩ đế tri thử, nê hoàn tối lạc.</em><br/>
 <strong>Nghĩa từ:</strong> 飢 <em>cơ</em> = đói · 大病 <em>đại bệnh</em> = bệnh lớn · 行 <em>hành</em> = các hành (pháp hữu vi) · 最苦 <em>tối khổ</em> = khổ nhất · 諦知 <em>đế tri</em> = biết đúng như thật · 泥洹 <em>nê hoàn</em> = Niết-bàn (phiên âm cổ của nibbāna) · 最樂 <em>tối lạc</em> = vui nhất.</p>
@@ -75,6 +75,6 @@ Hai vế sau là lối ra: <span class="pali">etaṁ ñatvā yathābhūtaṁ</sp
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210, phẩm Nê Hoàn 泥洹品: [suttacentral.net/t210.36/lzh/taisho](https://suttacentral.net/t210.36/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Nê Hoàn 泥洹品: [suttacentral.net/t210.36/lzh/taisho](https://suttacentral.net/t210.36/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp203/en/sujato](https://suttacentral.net/dhp203/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ekaupāsakavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

@@ -14,7 +14,7 @@ faq:
   - { q: "Suppabuddha tái sanh về đâu?", a: "Đức Phật dạy ông là bậc hiền trí, đã đoạn ba kiết sử, chứng quả Dự lưu, không còn bị đọa; sau khi chết sanh lên cõi trời Ba mươi ba, chói sáng hơn các vị trời khác về dung sắc và danh xưng." }
   - { q: "Vì sao ông nghèo khổ và mắc bệnh hủi?", a: "Theo lời Đức Phật trong kinh, thuở xưa ông là con nhà triệu phú ở Rājagaha, đã khinh miệt và nhổ nước miếng khi thấy Phật Độc Giác Tagarasikhī đi khất thực; quả của nghiệp ấy là đọa địa ngục rồi làm người hủi nghèo khổ." }
   - { q: "Ud 5.3 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 28; bài kệ có ý tương tự Pháp Cú 123 về tránh điều ác như tránh đường hiểm (đây là nhận xét của người biên soạn, SuttaCentral không ghi)." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.3"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Thuở xưa, này các Tỷ-kheo, người hủi Suppabuddha là con một nhà triệu phú ở Ràjagaha khi đi ngang qua một khu vườn, vị ấy thấy đức Phật Ðộc giác Tagarasikhi đang đi vào thành khất thực. Thấy vậy, vị ấy suy nghĩ: "Ai là người hủi này lại đi dạo chơi " và vị ấy nhổ nước miếng và xây lưng phía trái rồi bỏ đi. Do hành động này của vị ấy được thuần thục, nhiều năm, nhiều trăm năm, nhiều ngàn năm, nhiều trăm ngàn năm, vị ấy bị nấu trong địa ngục. Do sự thanh thục thêm nữa của nghiệp ấy, chính tại Ràjagala này, vị ấy là một người nghèo đói, là người ăn xin, là người khốn cùng! Nay vị ấy do y cứ vào pháp luật được Như Lai thuyết giảng, vị ấy được lòng tin, vị ấy được giới, vị ấy được nghe pháp, vị ấy được từ bỏ, vị ấy được trí tuệ, sau khi thân hoại mạng chung, vị ấy được sanh thiện thú, thiên giới, đời này, được cộng trú với chư Thiên ở cõi Ba mươi ba. Tại đấy, vị ấy chói sáng hơn các chư Thiên khác về dung sắc và danh xưng.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>3. Như người có mắt nhìn,<br/>Cố gắng tránh lồi lõm,<br/>Cũng vậy kẻ trí tránh,<br/>Ðiều ác giữa đời này.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

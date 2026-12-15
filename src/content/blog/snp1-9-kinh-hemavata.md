@@ -76,7 +76,7 @@ Kinh toàn bằng kệ (153-182), không có văn xuôi dẫn truyện. Hai nhâ
 <p class="viet">180. Quả thật hôm nay chúng ta đã nhìn thấy rõ ràng, bình minh rạng rỡ đã mọc lên tốt đẹp, nhờ thế chúng ta đã nhìn thấy đấng Toàn Giác, bậc đã vượt qua (bốn) dòng nước lũ, không còn lậu hoặc.</p>
 <p class="viet">181. Một ngàn Dạ-xoa này, có thần thông, có danh tiếng, tất cả đi đến nương nhờ Ngài. Ngài là bậc Đạo Sư vô thượng của chúng tôi.</p>
 <p class="viet">182. Chúng tôi đây sẽ du hành từ làng này đến làng nọ, từ núi này đến núi khác, kính lễ đấng Toàn Giác và tính chất thánh thiện của Giáo Pháp.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#09" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.9/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

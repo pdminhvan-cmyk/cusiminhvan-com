@@ -13,7 +13,7 @@ faq:
   - { q: "Câu kệ được giải trong bài là gì?", a: "Câu kệ \"Mưa rơi nhiều ở vật đã được che đậy, mưa không rơi nhiều ở vật đã được mở ra; vì thế, hãy mở ra vật đã được che đậy…\" (bản Việt dẫn đầy đủ ở phần trước). Câu kệ này có trong Ud 5.5 Kinh Ngày Trai Giới; việc nhận ra nguồn là của bài này." }
   - { q: "Theo sách, \"vật đã được che đậy\" là gì?", a: "Là lỗi lầm bị che giấu: người không thu thúc che giấu lỗi thì các pháp bất thiện làm hư hỏng tâm; người ngay thẳng tự bày mình đúng như thật thì tâm không bị hư hỏng. Câu kệ là nền tảng của việc thú tội." }
   - { q: "Bậc Hữu Học có che giấu lỗi không?", a: "Sách dẫn câu kệ Kinh Châu Báu: dù vị ấy có lỡ làm điều ác bằng thân, khẩu hay ý, vị ấy không thể che giấu điều ấy; vì vậy câu \"mưa rơi nhiều ở vật che đậy\" cần được phân tích, không đúng một chiều." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba pháp giữ tâm · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yato ca kusalehi dhammehi na virodhati, na vaḍḍhati, imaṁ ādīnavaṁ bhagavā deseti, tasmā channaṁ vivareyya, vivaṭaṁ nātivassati, tato ādīnavato vivareyyāti taṁ tīhi dhammehi nābhidhaṁsitāti asubhasaññāya rāgena nābhidhaṁsiyati. Mettāya dosena nābhidhaṁsiyati. Vipassanāya mohena nābhidhaṁsiyati.</p>
 <p class="viet">"Nhờ vào tưởng bất tịnh mà không bị tổn hại bởi luyến ái, nhờ vào từ tâm mà không bị tổn hại bởi sân hận, nhờ vào minh sát mà không bị tổn hại bởi si mê."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách giải thứ nhất: mỗi bất thiện căn có một pháp đối trị; pháp đối nghịch được làm viên mãn thì pháp bất thiện bị chế ngự.
@@ -56,7 +56,7 @@ Cách giải thứ nhất: mỗi bất thiện căn có một pháp đối trị
 <div class="kinh"><div class="kinh-head">Như sen, như trăng thượng huyền · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Channamativassatīti tehi vitakkaṁ yena ca sakkā puna desitaṁ cittaṁ vibhāvetuṁ pariyodāpetuṁ vivekaninnassa vivekapoṇassa vivekapabbhārassa vuddhiṁ virūḷhiṁ vepullataṁ āpajjati kusalesu dhammesu, seyyathāpi nāma uppalaṁ vā kumudaṁ vā padumaṁ vā udake sukkapakkhe cando yāvaratti yāvadivaso āgacchati, tassa vuddhiyeva pāṭikaṅkhitabbā, na parihāni, evaṁvidhaṁ taṁ cittaṁ nābhidhaṁsiyati.</p>
 <p class="viet">"Cũng giống như sen xanh hoặc sen hồng hoặc sen trắng ở trong nước, mặt trăng ở giai đoạn thượng huyền đi đến vào ban đêm, vào ban ngày, chính sự phát triển của nó là được mong đợi, không phải là sự khuyết dần;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tâm đã hướng về viễn ly thì chỉ có tăng trưởng trong các thiện pháp, không suy giảm.
@@ -66,7 +66,7 @@ Tâm đã hướng về viễn ly thì chỉ có tăng trưởng trong các thi�
 <div class="kinh"><div class="kinh-head">Người ngay thẳng tự bày mình · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Channamativassatīti yo pana hoti asaṭho akūṭo amāyāvī uju puriso yathābhūtaṁ attānaṁ āvikaroti. Tassa cittaṁ akusalehi dhammehi na viddhaṁsiyati, ayaṁ suttattho.</p>
 <p class="viet">"hơn nữa, người nào không lừa gạt, không gian lận, không xảo trá, ngay thẳng, thể hiện rõ bản thân đúng theo bản thể, thì tâm của người ấy không bị hư hỏng bởi các pháp bất thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách giải thứ ba: "mở ra" là không che giấu mình, tức tinh thần của [sám hối](/tra-cuu/sam-hoi/).
@@ -76,7 +76,7 @@ Cách giải thứ ba: "mở ra" là không che giấu mình, tức tinh thần 
 <div class="kinh"><div class="kinh-head">Mưa nhiều và mưa không nhiều · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Idha desitā dasa akusalakammapathā adhivassanatāya dasa kusalakammapathā anadhivassanatāya akusalehi na visujjhati.</p>
 <p class="viet">"Ở đây, mười đường lối hành động bất thiện được chỉ bảo về tình trạng mưa nhiều, mười đường lối hành động thiện được chỉ bảo về tình trạng mưa không nhiều."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự chỉ bảo: "mưa" là hậu quả của mười bất thiện nghiệp đạo, đối lại [mười thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/).
@@ -86,7 +86,7 @@ Cách truyền đạt bằng sự chỉ bảo: "mưa" là hậu quả của mư�
 <div class="kinh"><div class="kinh-head">Nền tảng của việc thú tội · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Padaṭṭhānanti channamativassatīti channaṁ asaṁvarānaṁ padaṭṭhānaṁ, vivaṭaṁ nātivassatīti achannaṁ saṁvaraṇānaṁ. Tasmā channaṁ vivareyya vivaṭaṁ nātivassatīti desanāya padaṭṭhānaṁ.</p>
 <p class="viet">"“Mưa rơi nhiều ở vật đã được che đậy”: che giấu là nền tảng của những người không thu thúc (về giới); … là nền tảng của việc thú tội."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng nền tảng: vế sau của câu kệ ("hãy mở ra vật đã được che đậy") là nền tảng của việc thú tội.
@@ -96,7 +96,7 @@ Cách truyền đạt bằng nền tảng: vế sau của câu kệ ("hãy mở 
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Imamhi sutte bhagavato ko adhippāyo? Yesaṁ kesañci cittaṁ akusalā dhammā adhipaṭidesitā te yathādhammaṁ paṭikarissantīti ayaṁ tattha bhagavato adhippāyo.</p>
 <p class="viet">"‘Bất cứ những vị nào có tâm, có các pháp bất thiện được thú nhận, những vị ấy sẽ sửa đổi đúng theo Pháp;’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận: lời dạy nhắm đến việc thú nhận để sửa đổi.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng bốn sự dàn trận: lời dạy nhắm đến v
 <div class="kinh"><div class="kinh-head">Bậc Hữu Học không che giấu · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">“Kiñcāpi sekkho pakareyya pāpaṁ, Kāyena vācāya uda cetasā vā; Abhabbo hi tassa pariguhanāya, Abhabbatā diṭṭhapadassa hotī”ti.</p>
 <p class="viet">"“Ngay cả khi vị ấy tạo nên bất cứ nghiệp gì ác xấu, bằng thân, bằng khẩu, hoặc bằng ý, vị ấy không thể nào che giấu điều ấy, tính chất không thể của vị chứng đạt Niết Bàn đã được nói đến.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích dẫn câu kệ Kinh Châu Báu (theo chú thích bản Việt): với bậc đã thấy đạo, việc che giấu là không thể.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng sự phân tích dẫn câu kệ Kinh Châu Báu (t
 <div class="kinh"><div class="kinh-head">Các tên gọi của "che đậy" · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Channanti āvutaṁ nivutaṁ pihitaṁ paṭikujjitaṁ sañchannaṁ parodhaṁ, vivaṭaṁ nātivassatīti yassa te dhammā pabbajjitā vinodaṁ nādhivassitā vantikatāti, ayaṁ vevacano hāro.</p>
 <p class="viet">"Được che lấp: là được bao bọc, được bao trùm, được che lại, được đậy kín, được che phủ, được ngăn chặn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng từ đồng nghĩa.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời của đức Thế Tôn · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘pañceva dāni, ānanda, vassasatāni saddhammo ṭhassatī’ti. Puna ca parinibbānasamaye subhaddena paribbājakena pañhaṁ puṭṭhena bhagavatā bhaṇitaṁ— ‘ime ca, subhadda, bhikkhū sammā vihareyyuṁ, asuñño loko arahantehi assā’ti, asesavacanametaṁ, nissesavacanametaṁ, nippariyāyavacanametaṁ.</p>
 <p class="viet">“Này Ānanda, giờ đây Chánh Pháp sẽ tồn tại chỉ còn năm trăm năm.’ Và thêm nữa, vào thời điểm viên tịch Niết Bàn, được hỏi bởi du sĩ ngoại đạo Subhadda, đức Thế Tôn đã nói rằng: ‘Này Subhadda, nếu các tỳ khưu này sống chân chánh, thế gian sẽ không thiếu vắng các vị A-la-hán.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đặt hai lời Phật cạnh nhau: một lời hạn định thời gian, một lời mở ra khả năng không giới hạn.
@@ -60,7 +60,7 @@ Vua đặt hai lời Phật cạnh nhau: một lời hạn định thời gian, 
 <div class="kinh"><div class="kinh-head">Giới hạn và sự thực hành · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
 <p class="pali">Tañca pana, mahārāja, bhagavato vacanaṁ nānatthañceva hoti nānābyañjanañca, ayaṁ sāsanaparicchedo, ayaṁ paṭipatti paridīpanāti dūraṁ vivajjitā te ubho aññamaññaṁ.</p>
 <p class="viet">“Tâu đại vương, hơn nữa lời nói ấy của đức Thế Tôn là có ý nghĩa khác nhau và có văn tự khác nhau. Điều này là giới hạn của Giáo Pháp, điều kia là sự làm sáng tỏ về việc thực hành. Cả hai điều ấy là cách biệt xa vời với nhau.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ý chính của lời đáp: hai câu nói về hai việc khác nhau, như bầu trời với mặt đất.
@@ -70,7 +70,7 @@ Vua đặt hai lời Phật cạnh nhau: một lời hạn định thời gian, 
 <div class="kinh"><div class="kinh-head">Một ngàn năm và năm trăm năm · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
 <p class="pali">Api ca, mahārāja, mā te pucchā moghā assa, rasato te saṁsanditvā kathayissāmi ‘pañceva dāni, ānanda, vassasatāni saddhammo ṭhassatī’ti yaṁ bhagavā āha, taṁ khayaṁ paridīpayanto sesakaṁ paricchindi, ‘vassasahassaṁ, ānanda, saddhammo tiṭṭheyya, sace bhikkhuniyo na pabbājeyyuṁ. Pañceva dāni, ānanda, vassasatāni saddhammo ṭhassatī’ti.</p>
 <p class="viet">“trong khi làm sáng tỏ sự hoại diệt ấy Ngài đã xác định phần còn lại rằng: ‘Này Ānanda, Chánh Pháp có thể tồn tại một ngàn năm nếu các tỳ khưu ni không xuất gia. Này Ānanda, giờ đây Chánh Pháp sẽ tồn tại chỉ còn năm trăm năm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời “năm trăm năm” là lời xác định phần còn lại sau một sự hao hụt, không phải lời bác bỏ khả năng chứng ngộ.
@@ -80,7 +80,7 @@ Lời “năm trăm năm” là lời xác định phần còn lại sau một s
 <div class="kinh"><div class="kinh-head">Người bị phá sản · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, puriso naṭṭhāyiko sabbasesakaṁ gahetvā janassa paridīpeyya ‘ettakaṁ me bhaṇḍaṁ naṭṭhaṁ, idaṁ sesakan’ti.</p>
 <p class="viet">“Tâu đại vương, giống như người bị phá sản, sau khi nắm chắc phần còn lại, có thể làm sáng tỏ đối với dân chúng rằng: ‘Phần hàng hóa của tôi bị mất mát là chừng này, đây là phần còn lại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người mất hàng hóa kể ra phần đã mất và phần còn lại; đức Phật cũng vậy.
@@ -90,7 +90,7 @@ Người mất hàng hóa kể ra phần đã mất và phần còn lại; đứ
 <div class="kinh"><div class="kinh-head">Hồ nước Chánh Pháp · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
 <p class="pali">Yadi tattha buddhaputtā ācārasīlaguṇavattapaṭipattimeghavassaṁ aparāparaṁ anuppabandhāpeyyuṁ abhivassāpeyyuṁ. Evamidaṁ jinasāsanavarasaddhammataḷāko ciraṁ dīghamaddhānaṁ tiṭṭheyya, arahantehi loko asuñño bhaveyya, imamatthaṁ bhagavatā sandhāya bhāsitaṁ ‘ime ca, subhadda, bhikkhū sammā vihareyyuṁ, asuñño loko arahantehi assā’ti.</p>
 <p class="viet">“Nếu những người con trai của đức Phật trong Giáo Pháp này có thể liên lục, có thể đổ xuống tuần tự cơn mưa từ đám mây tánh hạnh, giới đức, phận sự, và sự thực hành, như thế hồ nước Chánh Pháp cao quý trong Giáo Pháp của đấng Chiến Thắng có thể tồn tại thời gian lâu dài, và thế gian sẽ không thiếu vắng các vị A-la-hán.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hồ nước không cạn khi mây mưa liên tục; Chánh Pháp không cạn khi người tu liên tục giữ giới và thực hành. Xem [giới](/tra-cuu/tam-hoc/).
@@ -100,7 +100,7 @@ Hồ nước không cạn khi mây mưa liên tục; Chánh Pháp không cạn k
 <div class="kinh"><div class="kinh-head">Căn bản là sự thực hành · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
 <p class="pali">Paṭipattimūlakaṁ, mahārāja, satthusāsanaṁ paṭipattikāraṇaṁ paṭipattiyā anantarahitāya tiṭṭhatī”ti.</p>
 <p class="viet">“Tâu đại vương, Giáo Pháp của bậc Đạo Sư có căn bản là sự thực hành, có cốt lõi là sự thực hành, còn tồn tại khi nào sự thực hành chưa bị biến mất.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu then chốt của bài: Giáo Pháp còn khi sự thực hành còn.
@@ -110,7 +110,7 @@ Câu then chốt của bài: Giáo Pháp còn khi sự thực hành còn.
 <div class="kinh"><div class="kinh-head">Ba sự biến mất · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
 <p class="pali">Adhigamantaradhānaṁ paṭipattantaradhānaṁ liṅgantaradhānaṁ, adhigame, mahārāja, antarahite suppaṭipannassāpi dhammābhisamayo na hoti, paṭipattiyā antarahitāya sikkhāpadapaññatti antaradhāyati, liṅgaṁyeva tiṭṭhati, liṅge antarahite paveṇupacchedo hoti, imāni kho, mahārāja, tīṇi antaradhānānī”ti.</p>
 <p class="viet">“Sự biến mất của việc chứng đắc, sự biến mất của việc thực hành, sự biến mất của tướng mạo. Tâu đại vương, khi việc chứng đắc bị biến mất, thì ngay cả đối với những người thực hành tốt đẹp cũng không có sự lãnh hội Giáo Pháp. Khi việc thực hành bị biến mất, thì điều học và sự quy định bị biến mất, chỉ còn tướng mạo tồn tại. Khi tướng mạo bị biến mất, thì có sự đứt đoạn của truyền thống.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chứng đắc mất trước, rồi thực hành, cuối cùng là tướng mạo bên ngoài. Thứ tự này thường được các bản chú giải về sau nhắc lại.

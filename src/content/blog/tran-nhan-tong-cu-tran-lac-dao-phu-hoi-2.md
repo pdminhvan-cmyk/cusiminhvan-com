@@ -30,7 +30,7 @@ Cư Trần Lạc Đạo Phú gồm mười hội (đoạn) viết bằng chữ N
 <p class="viet">廛性瞆性買侯安</p>
 <p class="viet">裵念妄念停庄錯</p>
 <p class="viet">悉除人我時歯相實金剛</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đệ nhị hội, quốc ngữ - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Biết vậy!</p>
@@ -39,7 +39,7 @@ Cư Trần Lạc Đạo Phú gồm mười hội (đoạn) viết bằng chữ N
 <p class="viet">Gìn tính sáng tính mới hầu an;</p>
 <p class="viet">Nén niềm vọng niềm dừng chẳng thác.</p>
 <p class="viet">Dứt trừ nhân ngã thời ra tướng báu kim cương;</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết hội
 
@@ -48,7 +48,7 @@ Cư Trần Lạc Đạo Phú gồm mười hội (đoạn) viết bằng chữ N
 <p class="viet">Vận giấy vận sồi, thân căn có ngại chi đen bạc.</p>
 <p class="viet">Nhược chỉn vui bề đạo đức, nửa gian lều quý nửa thiên cung;</p>
 <p class="viet">Dầu năng miễn thửa nhân nghì, ba phiến ngói yêu hơn lầu gác.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc hội này thế nào
 
@@ -67,5 +67,5 @@ Bài phú dùng nhiều điển Thiền tông và thuật ngữ Phật học Há
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

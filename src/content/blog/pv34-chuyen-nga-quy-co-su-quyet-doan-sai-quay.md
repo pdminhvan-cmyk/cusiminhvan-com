@@ -54,7 +54,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Như thế, kẻ nào là người nói xấu sau lưng, kẻ ấy ngấu nghiến bản thân, giống như tôi hôm nay ngấu nghiến các miếng thịt lưng của mình.</p>
 <p class="viet">Thưa ngài Nārada, việc này đây đã được ngài đích thân nhìn thấy. Những người có lòng thương xót, tốt lành có thể nói rằng: ‘Chớ nói đâm thọc và chớ nói lời dối trá, đúng vậy ngươi chớ là kẻ nói xấu sau lưng.’”</p>
 <p class="viet">Chuyện Ngạ Quỷ có sự Quyết Đoán Sái Quấy là thứ chín.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv34/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv34/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv34/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv34/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv34/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv34/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">桃笙竹簞穩龍床。</p>
 <p class="viet">一天如水月如晝，</p>
 <p class="viet">花影滿窗春夢長。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Nh%E1%BB%8B_nguy%E1%BB%87t_th%E1%BA%ADp_nh%E1%BA%A5t_nh%E1%BA%ADt_d%E1%BA%A1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Nh%E1%BB%8B_nguy%E1%BB%87t_th%E1%BA%ADp_nh%E1%BA%A5t_nh%E1%BA%ADt_d%E1%BA%A1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Nhị nguyệt thập nhất nhật dạ, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Hoan bá kiêu sầu phong vị trường,</p>
 <p class="viet">Đào sinh, trúc đạm ổn long sàng.</p>
 <p class="viet">Nhất thiên như thủy, nguyệt như trú,</p>
 <p class="viet">Hoa ảnh mãn song, xuân mộng trường.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Nh%E1%BB%8B_nguy%E1%BB%87t_th%E1%BA%ADp_nh%E1%BA%A5t_nh%E1%BA%ADt_d%E1%BA%A1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Nh%E1%BB%8B_nguy%E1%BB%87t_th%E1%BA%ADp_nh%E1%BA%A5t_nh%E1%BA%ADt_d%E1%BA%A1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Nhị nguyệt thập nhất nhật dạ, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Chén rượu rửa sầu có phong vị đậm đà,</p>
 <p class="viet">Chiếc chiếu đào sinh yên ổn trên giường rồng.</p>
 <p class="viet">Trời trong như nước, trăng sáng như ban ngày,</p>
 <p class="viet">Bóng hoa tràn ngập cửa sổ, giấc mộng đêm xuân triền miên.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Nh%E1%BB%8B_nguy%E1%BB%87t_th%E1%BA%ADp_nh%E1%BA%A5t_nh%E1%BA%ADt_d%E1%BA%A1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Nh%E1%BB%8B_nguy%E1%BB%87t_th%E1%BA%ADp_nh%E1%BA%A5t_nh%E1%BA%ADt_d%E1%BA%A1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

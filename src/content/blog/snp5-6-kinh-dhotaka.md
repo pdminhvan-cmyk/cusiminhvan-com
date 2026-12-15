@@ -55,7 +55,7 @@ Câu hỏi thứ năm của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 <p class="viet">1070. (Đức Thế Tôn nói: “Này Dhotaka,) Ta sẽ giải bày cho ngươi về sự an tịnh, tự mình chứng ngộ, không phải do nghe nói lại. Sau khi hiểu pháp ấy, vị có niệm, trong khi sống, có thể vượt qua sự vướng mắc này ở thế gian.”</p>
 <p class="viet">1071. (Tôn giả Dhotaka nói:) “Thưa bậc đại ẩn sĩ, con thích thú sự an tịnh tối thượng ấy. Sau khi hiểu pháp ấy, có niệm, trong khi sống, con có thể vượt qua sự vướng mắc này ở thế gian.”</p>
 <p class="viet">1072. (Đức Thế Tôn nói: “Này Dhotaka,) bất cứ điều gì mà ngươi tự mình nhận biết, ở bên trên, bên dưới, luôn cả chiều ngang và khoảng giữa, sau khi hiểu điều này là ‘sự quyến luyến’ ở thế gian, ngươi chớ tạo ra tham ái ở hữu và phi hữu.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#05" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.6/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

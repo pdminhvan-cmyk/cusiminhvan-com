@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Long Vương Varuṇa · Tha-ap 4 Mahāmoggallānattherāpadāna</div><div class="kinh-body">
 <p class="pali">Varuṇo nāma nāmena, / nāgarājā ahaṁ tadā; / Kāmarūpī vikubbāmi, / mahodadhinivāsahaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi là Long Vương có tên là Varuṇa. Tôi biến hóa thành dáng vóc theo như ước muốn. Tôi đã cư ngụ ở đại dương."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:2</a></span>
 </div></div>
 
 Ngay ở tiền thân, "biến hóa theo ý muốn" đã báo trước vị thần thông đệ nhất về sau.
@@ -56,7 +56,7 @@ Ngay ở tiền thân, "biến hóa theo ý muốn" đã báo trước vị th�
 <div class="kinh"><div class="kinh-head">Lời đức Phật Anomadassī · Tha-ap 4 Mahāmoggallānattherāpadāna</div><div class="kinh-body">
 <p class="pali">Yo so saṅghaṁ apūjesi, / buddhañca lokanāyakaṁ; / Tena cittappasādena, / devalokaṁ gamissati.</p>
 <p class="viet">"“Người nào đã cúng dường đến đức Phật đấng Lãnh Đạo Thế Gian và Hội Chúng, với sự tịnh tín ấy ở trong tâm, người ấy sẽ đi đến thế giới chư Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:9</a></span>
 </div></div>
 
 Đối tượng cúng dường là cả đức Phật lẫn Tăng chúng, [phước điền](/tra-cuu/phuoc-dien/) cao nhất; quả được nói là do "sự tịnh tín ấy ở trong tâm".
@@ -66,7 +66,7 @@ Ngay ở tiền thân, "biến hóa theo ý muốn" đã báo trước vị th�
 <div class="kinh"><div class="kinh-head">Thọ ký: Kolita, vị Thinh Văn thứ nhì · Tha-ap 4 Mahāmoggallānattherāpadāna</div><div class="kinh-body">
 <p class="pali">Nirayā so cavitvāna, / manussataṁ gamissati; / Kolito nāma nāmena, / brahmabandhu bhavissati. // So pacchā pabbajitvāna, / kusalamūlena codito; / Gotamassa bhagavato, / dutiyo hessati sāvako.</p>
 <p class="viet">"Sau khi mệnh chung từ địa ngục, người ấy sẽ đi đến bản thể nhân loại, sẽ trở thành thân quyến của Phạm Thiên (dòng dõi Bà-la-môn) với tên là Kolita. … Về sau, được thúc đẩy bởi nhân tố trong sạch, người ấy sẽ xuất gia và sẽ trở thành vị Thinh Văn thứ nhì của đức Thế Tôn Gotama."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:13-14</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:13-14</a></span>
 </div></div>
 
 Lời thọ ký đã nói trước cả chuyện "từ địa ngục": ác nghiệp kể ở các kệ sau nằm ngay trong lời tiên báo. "Thinh Văn thứ nhì" là vị đệ tử tối thắng thứ hai, sau Tôn giả [Sāriputta](/tra-cuu/sariputta/).
@@ -76,7 +76,7 @@ Lời thọ ký đã nói trước cả chuyện "từ địa ngục": ác nghi�
 <div class="kinh"><div class="kinh-head">Ác nghiệp giết cha mẹ · Tha-ap 4 Mahāmoggallānattherāpadāna</div><div class="kinh-body">
 <p class="pali">Pāpamittopanissāya, / kāmarāgavasaṁ gato; / Mātaraṁ pitarañcāpi, / ghātayiṁ duṭṭhamānaso. // Yaṁ yaṁ yonupapajjāmi, / nirayaṁ atha mānusaṁ; / Pāpakammasamaṅgitā, / bhinnasīso marāmahaṁ.</p>
 <p class="viet">"Lệ thuộc vào bạn ác xấu, tôi đã chịu sự khống chế của ái dục. Với tâm ý tồi bại, tôi đã giết chết người mẹ và cả người cha nữa. … Nơi chốn nào tôi đi tái sanh dầu là địa ngục hay nhân loại, do bị liên đới đến ác nghiệp tôi chết với đầu bị vỡ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:16-17</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:16-17</a></span>
 </div></div>
 
 Hiếm có ký sự nào tự nhận một tội nặng như vậy. Kệ kế tiếp nói ở kiếp cuối cùng việc ấy cũng sẽ xảy ra vào lúc lâm chung. Bài học nằm ở chữ đầu: "lệ thuộc vào bạn ác". Quả của [nghiệp](/tra-cuu/nghiep/) vẫn đến ngay cả với một vị A-la-hán, như Milinda Vấn Đạo bàn ở câu hỏi 5.4.1.
@@ -86,7 +86,7 @@ Hiếm có ký sự nào tự nhận một tội nặng như vậy. Kệ kế ti
 <div class="kinh"><div class="kinh-head">Lay động trái đất bằng ngón chân · Tha-ap 4 Mahāmoggallānattherāpadāna</div><div class="kinh-body">
 <p class="pali">Dharaṇimpi sugambhīraṁ, / bahalaṁ duppadhaṁsiyaṁ; / Vāmaṅguṭṭhena khobheyyaṁ, / iddhiyā pāramiṁ gato.</p>
 <p class="viet">"Đã đạt đến sự toàn hảo về thần thông, (chỉ) bằng ngón chân cái tôi có thể làm lay động ngay cả trái đất vô cùng sâu thẳm, dày đặc, khó thể hủy hoại."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:20</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:20</a></span>
 </div></div>
 
 Thần túc là thông thứ nhất trong [lục thông](/tra-cuu/luc-thong/). Trung Bộ kinh 37 kể Ngài dùng ngón chân làm rung chuyển lâu đài Vejayanta của Sakka để vị trời bớt phóng dật.
@@ -96,7 +96,7 @@ Thần túc là thông thứ nhất trong [lục thông](/tra-cuu/luc-thong/). T
 <div class="kinh"><div class="kinh-head">Không ngã mạn · Tha-ap 4 Mahāmoggallānattherāpadāna</div><div class="kinh-body">
 <p class="pali">Asmimānaṁ na passāmi, / māno mayhaṁ na vijjati; / Sāmaṇere upādāya, / garucittaṁ karomahaṁ.</p>
 <p class="viet">"Tôi không nhìn thấy bản ngã, sự ngã mạn của tôi không được biết đến, tôi thể hiện tâm tôn trọng đến các vị sa-di."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:21</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap4/pli/ms" target="_blank" rel="noopener">tha-ap4:21</a></span>
 </div></div>
 
 Ngay sau kệ thần thông là kệ khiêm cung: bậc có thể lay động trái đất vẫn kính trọng các vị [sa-di](/tra-cuu/sa-di/) nhỏ tuổi.
@@ -120,5 +120,5 @@ Ký sự đặt cạnh nhau hai mặt của một đời tu: phước lớn (cú
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap4/vi/indacanda](https://suttacentral.net/tha-ap4/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap4/vi/indacanda](https://suttacentral.net/tha-ap4/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/tha-ap4/pli/ms](https://suttacentral.net/tha-ap4/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

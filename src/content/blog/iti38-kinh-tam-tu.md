@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi thiền trước hang đá trên sườn núi, xa xa l�
 faq:
   - { q: "Iti 38 nói hai tầm tứ nào thường khởi nơi Như Lai?", a: "An ổn (không làm hại một ai, dù loài động vật hay không động vật) và ẩn dật (bất thiện gì đều được đoạn tận)." }
   - { q: "Iti 38 có kinh tương đương trên site không?", a: "Có. SuttaCentral xếp Trung Bộ 26 và Trung Bộ 85 làm tương đương, với cùng đoạn kệ đứng trên đỉnh núi nhìn quần sanh." }
-  - { q: "Iti 38 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti38"
+  - { q: "Iti 38 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti38"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Như Lai, bậc Giác ngộ,<br/>Bậc có thể nhẫn nại,<br/>Những gì mà người khác,<br/>Không có thể nhẫn nại,<br/>Hai tầm tứ, vị ấy<br/>Hành trì và thực hiện,<br/>Trước hết được nói đến,<br/>Là an ổn tầm tứ,<br/>Thứ đến là ẩn dật,<br/>Thứ hai được trình bày,<br/>Phá tan màn hắc ám,<br/>Ðã đến bờ bên kia,<br/>Bậc Ðại sĩ đạt được,<br/>Quyền lực không lậu hoặc,<br/>Ðạt thân mạng tối hậu<br/>Trong ái diệt, giải thoát.<br/>Vị ẩn sĩ như vậy,<br/>Chắc mang thân tối hậu,<br/>Ta nói rằng vị ấy<br/>Từ bỏ được kiêu mạn,<br/>Thoát khỏi được già lão,<br/>Ðạt được bờ bên kia.<br/>Như đứng trên tảng đá,<br/>Trên đỉnh núi đầu non,<br/>Ðưa mắt nhìn xung quanh,<br/>Quần chúng dưới chân mình,<br/>Cũng vậy bậc Thiện tuệ,<br/>Leo lên lầu Chánh pháp<br/>Biến nhãn không sầu muộn,<br/>Nhìn xuống đám quần sanh,<br/>Bị ưu tư sầu khổ,<br/>Bị sanh già áp bức.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti38/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti38/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti38/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

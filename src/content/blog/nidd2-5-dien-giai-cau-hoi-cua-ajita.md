@@ -13,7 +13,7 @@ faq:
   - { q: "Ajita hỏi đức Phật điều gì?", a: "Thế giới bị bao trùm bởi cái gì, vì sao không chói sáng, cái gì làm uế nhiễm và đâu là nguy hiểm lớn của thế giới; rồi hỏi cái gì ngăn các dòng chảy." }
   - { q: "Đức Phật trả lời về các dòng chảy thế nào?", a: "Niệm là sự ngăn cản các dòng chảy, và chúng được chặn đứng bởi tuệ." }
   - { q: "Danh và sắc diệt ở đâu?", a: "Do sự diệt tận của thức, ở đây danh và sắc được hoại diệt không dư sót." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd5"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Thế giới bị bao trùm bởi vô minh · Nidd 2.5 Ajitamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Avijjāya nivuto loko, (ajitāti bhagavā) Vevicchā pamādā nappakāsati; Jappābhilepanaṁ brūmi, Dukkhamassa mahabbhayan”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Ajita,) thế giới bị bao trùm bởi vô minh, không chói sáng bởi keo kiệt, bởi xao lãng. Ta nói tham muốn là vật làm uế nhiễm, khổ là sự nguy hiểm lớn lao của nó (thế giới)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Vô minh](/tra-cuu/vo-minh/) che phủ, keo kiệt và xao lãng làm thế giới không sáng; tham muốn là vết nhơ, [khổ](/tra-cuu/kho/) là nguy hiểm lớn.
@@ -57,7 +57,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Niệm ngăn các dòng chảy · Nidd 2.5 Ajitamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yāni sotāni lokasmiṁ, (ajitāti bhagavā) Sati tesaṁ nivāraṇaṁ; Sotānaṁ saṁvaraṁ brūmi, Paññāyete pidhiyyare”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Ajita,) những dòng chảy nào hiện diện ở thế gian, niệm là sự ngăn cản chúng. Ta nói về sự chế ngự các dòng chảy, chúng được chặn đứng bởi tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dòng chảy là tham ái, tà kiến, phiền não, vô minh; [chánh niệm](/tra-cuu/chanh-niem/) ngăn lại, [tuệ](/tra-cuu/tue-panna/) chặn đứng hẳn.
@@ -67,7 +67,7 @@ Dòng chảy là tham ái, tà kiến, phiền não, vô minh; [chánh niệm](/
 <div class="kinh"><div class="kinh-head">Danh sắc diệt do thức diệt · Nidd 2.5 Ajitamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yametaṁ pañhaṁ apucchi, ajita taṁ vadāmi te; Yattha nāmañca rūpañca, asesaṁ uparujjhati; Viññāṇassa nirodhena, etthetaṁ uparujjhatī”ti.</p>
 <p class="viet">"Ngươi đã hỏi câu hỏi về điều nào, này Ajita, Ta (sẽ) trả lời cho ngươi về điều ấy, về việc danh và sắc được hoại diệt không dư sót. Do sự diệt tận của thức, ở đây, điều này (danh và sắc) được hoại diệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Với sự diệt tận của [thức](/tra-cuu/thuc-vinnana/), [danh sắc](/tra-cuu/danh-sac/) không còn chỗ sanh khởi: đây là chỗ đến của niệm và tuệ.
@@ -77,7 +77,7 @@ Với sự diệt tận của [thức](/tra-cuu/thuc-vinnana/), [danh sắc](/tr
 <div class="kinh"><div class="kinh-head">Không khát khao ở các dục · Nidd 2.5 Ajitamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Kāmesu nābhigijjheyya, manasānāvilo siyā; Kusalo sabbadhammānaṁ, sato bhikkhu paribbaje”ti.</p>
 <p class="viet">"Không nên khát khao ở các dục, không nên bị khuấy động bởi tâm, thiện xảo đối với tất cả các pháp, có niệm, vị tỳ khưu ra đi du phương."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu cuối dành cho người còn đang học: không khát khao dục, tâm không khuấy động, có niệm mà du phương.

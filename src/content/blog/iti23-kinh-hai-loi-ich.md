@@ -12,8 +12,8 @@ heroAlt: "Một người áo dài ngồi thiền trên tảng đá dưới gốc
 faq:
   - { q: "Iti 23 nói một pháp nào đem lại hai lợi ích?", a: "Không phóng dật trong các thiện pháp. Pháp ấy đem lại lợi ích ngay đời này và lợi ích cho tương lai." }
   - { q: "Iti 23 có kinh tương đương không?", a: "Theo SuttaCentral có Tương Ưng Bộ 3.17, 3.18, Tăng Chi Bộ 5.43 và Bản Sự Kinh T765; trên site chưa có các bài này." }
-  - { q: "Iti 23 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti23"
+  - { q: "Iti 23 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti23"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên lợi ích này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Bậc Hiền trí tán thán,<br/>Không phóng dật hành thiện,<br/>Bậc Hiền không phóng dật,<br/>Ðem lại hai lợi ích,<br/>Lợi ích ngay đời này,<br/>Và lợi ích tương lai<br/>Bậc trí do thắng trí,<br/>Chứng đắc được lợi ích,<br/>Nên được gọi bậc trí.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti23/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

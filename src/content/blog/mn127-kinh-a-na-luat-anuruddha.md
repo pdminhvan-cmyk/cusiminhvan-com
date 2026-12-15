@@ -290,5 +290,5 @@ Một lưu ý về **tên người hỏi**: bản Pāḷi ghi vị Tỷ-kheo đ�
 - English — Bhikkhu Sujato, *With Anuruddha*: [suttacentral.net/mn127/en/sujato](https://suttacentral.net/mn127/en/sujato)
 - Bài song tạng (Hán): [MA79 - Kinh Hữu Thắng Thiên (Trung A-hàm 79)](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/)
 - Danh mục kinh tương đương: [suttacentral.net/mn127](https://suttacentral.net/mn127)
-- Chú giải (Papañcasūdanī, <span class="deva" lang="pi-Deva">अनुरुद्धसुत्तवण्णना</span> *Anuruddhasuttavaṇṇanā*), bản Thái–Việt: [Chú giải Kinh A-na-luật (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-127-giai-thich-kinh-anuruddha.html) — dẫn phần giải nghĩa "vô lượng/đại hành" và hai trục hào quang; bản web không có số trang nên các chỗ dẫn ghi "theo Chú giải".
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có MN1–50; phần MN127 chưa đối chiếu bản có số trang).
+- Chú giải (Papañcasūdanī, <span class="deva" lang="pi-Deva">अनुरुद्धसुत्तवण्णना</span> *Anuruddhasuttavaṇṇanā*), bản Thái–Việt: [Chú giải Kinh A-na-luật](https://sudhamma.net/chu-giai-thai-viet/kinh-so-127-giai-thich-kinh-anuruddha.html) — dẫn phần giải nghĩa "vô lượng/đại hành" và hai trục hào quang; bản web không có số trang nên các chỗ dẫn ghi "theo Chú giải".
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có MN1–50; phần MN127 chưa đối chiếu bản có số trang).

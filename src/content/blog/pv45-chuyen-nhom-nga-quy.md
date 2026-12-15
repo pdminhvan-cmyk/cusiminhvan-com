@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Và thưa ngài, chúng tôi xứng đáng với việc này và việc khác tồi tệ hơn thế ấy. Trong khi các vật bố thí đang hiện hữu, chúng tôi đã không tạo lập hòn đảo (nương nhờ) cho bản thân.</p>
 <p class="viet">Chắc chắn rằng chúng tôi đây, sau khi đi khỏi nơi này, sau khi đạt được sự xuất thân thuộc loài người, sẽ là những người nhân từ, đầy đủ giới hạnh, sẽ thực hiện nhiều điều tốt đẹp.”</p>
 <p class="viet">Chuyện Nhóm Ngạ Quỷ là thứ mười.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv45/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv45/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv45/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv45/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv45/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv45/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

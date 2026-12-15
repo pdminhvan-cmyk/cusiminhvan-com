@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Các pháp đồng sanh · Mil 3.3.8 Phassalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Āma, mahārāja, yattha manoviññāṇaṁ uppajjati, phassopi tattha uppajjati, vedanāpi tattha uppajjati, saññāpi tattha uppajjati, cetanāpi tattha uppajjati, vitakkopi tattha uppajjati, vicāropi tattha uppajjati, sabbepi phassappamukhā dhammā tattha uppajjantī”ti.</p>
 <p class="viet">“Tâu đại vương, đúng vậy. Ý thức sanh lên ở nơi nào thì xúc cũng sanh lên ở nơi ấy, thọ cũng sanh lên ở nơi ấy, tưởng cũng sanh lên ở nơi ấy, tư cũng sanh lên ở nơi ấy, tầm cũng sanh lên ở nơi ấy, tứ cũng sanh lên ở nơi ấy, tất cả các pháp có thọ đứng đầu cũng sanh lên ở nơi ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là danh sách các tâm sở được giải lần lượt trong phần còn lại của phẩm. Xem [tâm sở](/tra-cuu/tam-so-52/).
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai con cừu húc nhau · Mil 3.3.8 Phassalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Phusanalakkhaṇo, mahārāja, phasso”ti. “Opammaṁ karohī”ti. “Yathā, mahārāja, dve meṇḍā yujjheyyuṁ, tesu yathā eko meṇḍo, evaṁ cakkhu daṭṭhabbaṁ. Yathā dutiyo meṇḍo, evaṁ rūpaṁ daṭṭhabbaṁ. Yathā tesaṁ sannipāto, evaṁ phasso daṭṭhabbo”ti.</p>
 <p class="viet">“Tâu đại vương, xúc có sự chạm vào là hành tướng. … Tâu đại vương, giống như hai con cừu húc nhau. Trong hai con cừu ấy, một con cừu được xem như là mắt, con cừu thứ hai được xem như là cảnh sắc. Sự va chạm nhau của chúng được xem như là xúc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai ví dụ tiếp: hai bàn tay vỗ nhau, hai chập chõa đập nhau. Xem [xúc](/tra-cuu/xuc/).
@@ -70,7 +70,7 @@ Hai ví dụ tiếp: hai bàn tay vỗ nhau, hai chập chõa đập nhau. Xem [
 <div class="kinh"><div class="kinh-head">Người được vua ban thưởng · Mil 3.3.9 Vedanālakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Vedayitalakkhaṇā, mahārāja, vedanā anubhavanalakkhaṇā cā”ti. Yathā vā pana, mahārāja, kocideva puriso kusalaṁ kammaṁ katvā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjeyya, so ca tattha dibbehi pañcahi kāmaguṇehi samappito samaṅgibhūto paricareyya, tassa evamassa ‘svāhaṁ kho pubbe kusalaṁ kammaṁ akāsiṁ, sohaṁ tatonidānaṁ imaṁ evarūpaṁ vedanaṁ vedayāmī’ti.</p>
 <p class="viet">“Tâu đại vương, thọ có sự cảm nhận là hành tướng và sự kinh nghiệm là hành tướng. … Người ấy khởi ý như sau: ‘Trước đây, quả là ta đã làm việc thiện. Do nhân ấy, ta đây nhận biết thọ này có hình thức như vầy.’”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thọ là sự nếm trải quả: người phục vụ vua được thưởng, người làm thiện sanh cõi trời. Xem [thọ](/tra-cuu/tho-vedana/).
@@ -80,7 +80,7 @@ Thọ là sự nếm trải quả: người phục vụ vua được thưởng, 
 <div class="kinh"><div class="kinh-head">Viên quan giữ kho nhận màu · Mil 3.3.10 Saññālakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Sañjānanalakkhaṇā, mahārāja, saññā. Kiṁ sañjānāti? Nīlampi sañjānāti, pītampi sañjānāti, lohitampi sañjānāti, odātampi sañjānāti, mañjiṭṭhampi sañjānāti.</p>
 <p class="viet">“Tâu đại vương, tưởng có sự tự nhận biết là hành tướng. Tự nhận biết điều gì? Tự nhận biết màu xanh, tự nhận biết màu vàng, tự nhận biết màu đỏ, tự nhận biết màu trắng, tự nhận biết màu tím.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như viên quan giữ kho vào kho nhận ra đồ vật theo màu sắc: tưởng ghi nhận và đánh dấu đối tượng.
@@ -90,7 +90,7 @@ Như viên quan giữ kho vào kho nhận ra đồ vật theo màu sắc: tưở
 <div class="kinh"><div class="kinh-head">Thuốc độc và thức uống ngon · Mil 3.3.11 Cetanālakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Cetayitalakkhaṇā, mahārāja, cetanā abhisaṅkharaṇalakkhaṇā cā”ti. “Yathā, mahārāja, kocideva puriso visaṁ abhisaṅkharitvā attanā ca piveyya, pare ca pāyeyya, so attanāpi dukkhito bhaveyya, parepi dukkhitā bhaveyyuṁ;</p>
 <p class="viet">“Tâu đại vương, tư có sự quyết định là hành tướng và có sự tạo tác là hành tướng. … Tâu đại vương, giống như người nào đó tạo ra thuốc độc rồi tự mình uống, và cho các người khác uống. Bản thân người ấy bị khổ sở, những người khác cũng bị khổ sở.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tư (<span class="pali">cetanā</span>) là gốc của [nghiệp](/tra-cuu/nghiep/): quyết định điều bất thiện thì mình và người học theo cùng khổ; quyết định điều thiện thì cùng vui.
@@ -100,7 +100,7 @@ Tư (<span class="pali">cetanā</span>) là gốc của [nghiệp](/tra-cuu/nghi
 <div class="kinh"><div class="kinh-head">Người giữ thành ở ngã tư · Mil 3.3.12 Viññāṇalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Vijānanalakkhaṇaṁ, mahārāja, viññāṇan”ti. “Yathā, mahārāja, nagaraguttiko majjhe nagarasiṅghāṭake nisinno passeyya puratthimadisato purisaṁ āgacchantaṁ, passeyya dakkhiṇadisato purisaṁ āgacchantaṁ, passeyya pacchimadisato purisaṁ āgacchantaṁ, passeyya uttaradisato purisaṁ āgacchantaṁ;</p>
 <p class="viet">“Tâu đại vương, thức có sự nhận biết là hành tướng. … Tâu đại vương, giống như người giữ thành, ngồi ở ngã tư giữa thành phố, có thể nhìn thấy người đang đi đến từ hướng đông”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thức nhận biết đối tượng đến từ sáu cửa, như người giữ thành thấy người đến từ bốn hướng. Xem [sáu thức](/tra-cuu/luc-thuc/).
@@ -110,7 +110,7 @@ Thức nhận biết đối tượng đến từ sáu cửa, như người giữ
 <div class="kinh"><div class="kinh-head">Thợ mộc ráp gỗ · Mil 3.3.13 Vitakkalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Appanālakkhaṇo, mahārāja, vitakko”ti. “Opammaṁ karohī”ti. “Yathā, mahārāja, vaḍḍhakī suparikammakataṁ dāruṁ sandhismiṁ appeti;</p>
 <p class="viet">“Tâu đại vương, tầm có sự áp vào là hành tướng. … Tâu đại vương, giống như người thợ mộc áp thanh gỗ đã khéo được chuẩn bị trước vào chỗ ráp nối.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tầm (<span class="pali">vitakka</span>) đặt tâm vào đối tượng.
@@ -120,7 +120,7 @@ Tầm (<span class="pali">vitakka</span>) đặt tâm vào đối tượng.
 <div class="kinh"><div class="kinh-head">Tiếng cồng vang dội · Mil 3.3.14 Vicāralakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Anumajjanalakkhaṇo, mahārāja, vicāro”ti. “Yathā, mahārāja, kaṁsathālaṁ ākoṭitaṁ pacchā anuravati anusandahati, yathā, mahārāja, ākoṭanā, evaṁ vitakko daṭṭhabbo. Yathā anuravanā, evaṁ vicāro daṭṭhabbo”ti.</p>
 <p class="viet">“Tâu đại vương, tứ có sự áp sát là hành tướng. … Tâu đại vương, giống như cái cồng được vỗ vào sau đó vang lên và dội lại. Tâu đại vương, sự vỗ vào là như thế nào thì tầm nên được xem như vậy, sự dội lại là như thế nào thì tứ nên được xem như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tứ (<span class="pali">vicāra</span>) giữ tâm ở lại với đối tượng, như âm vang kéo dài sau cú gõ. Phẩm lấy tên từ câu hỏi cuối này.

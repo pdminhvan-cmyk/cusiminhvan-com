@@ -49,7 +49,7 @@ Bản Việt trên SuttaCentral của [HT. Thích Minh Châu](/tra-cuu/thich-min
 <p class="viet">Đệ tử thực hành giới tránh cơ hội đeo vòng hoa và trang điểm với hương liệu, dầu xoa.</p>
 <p class="viet">Đệ tử thực hành giới tránh dùng giường cao và rộng.</p>
 <p class="viet">Đệ tử thực hành giới tránh nhận vàng bạc.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp2/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp2/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp2/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp2/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp2/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng giới

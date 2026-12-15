@@ -247,4 +247,4 @@ Trong tạng Pāḷi, MN71 đứng đầu một cụm kinh về Vacchagotta: ti�
 - Nguyên văn Pāḷi: [MN 71 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn71/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn71/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn71/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản Việt tham khảo trên sudhamma.net.
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản Việt tham khảo.

@@ -210,5 +210,5 @@ Bài này có bản Hán tương đương **đầy đủ** là **[Trung A-hàm 1
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn2/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn2/en/sujato)
 - Bài song tạng (Hán): [MA10 - Kinh Lậu Tận (Trung A-hàm 10)](/blog/ma10-kinh-lau-tan-lau-tan-kinh/)
-- Chú giải: [Chú giải Kinh Trung Bộ (Papañcasūdanī), bản Việt — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (tr. 69–98)
+- Chú giải: [Chú giải Kinh Trung Bộ (Papañcasūdanī), bản Việt —](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (tr. 69–98)
  69–98)

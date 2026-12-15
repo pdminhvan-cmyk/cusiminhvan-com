@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi và câu đáp · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, ‘nibbānaṁ nibbānan’ti yaṁ vadesi, sakkā pana tassa nibbānassa rūpaṁ vā saṇṭhānaṁ vā vayaṁ vā pamāṇaṁ vā opammena vā kāraṇena vā hetunā vā nayena vā upadassayitun”ti? “Appaṭibhāgaṁ, mahārāja, nibbānaṁ, na sakkā nibbānassa rūpaṁ vā saṇṭhānaṁ vā vayaṁ vā pamāṇaṁ vā opammena vā kāraṇena vā hetunā vā nayena vā upadassayitun”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, điều mà ngài nói là: ‘Niết Bàn, Niết Bàn,’ vậy thì có thể bằng ví dụ, hoặc bằng lý lẽ, hoặc bằng nguyên nhân, hoặc bằng suy luận để chỉ ra hình thể, hay vị trí, hay tuổi thọ, hay kích thước của Niết Bàn ấy không? … Tâu đại vương, Niết Bàn là không có vật đối chiếu. Không thể bằng ví dụ, hoặc bằng lý lẽ, hoặc bằng nguyên nhân, hoặc bằng suy luận để chỉ ra hình thể, hay vị trí, hay tuổi thọ, hay kích thước của Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Không có vật đối chiếu" (<span class="pali">appaṭibhāga</span>): không có gì cùng loại để so.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Vua không chấp nhận · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Etampāhaṁ, bhante nāgasena, na sampaṭicchāmi, yaṁ atthidhammassa nibbānassa rūpaṁ vā saṇṭhānaṁ vā vayaṁ vā pamāṇaṁ vā opammena vā kāraṇena vā hetunā vā nayena vā apaññāpanaṁ, kāraṇena maṁ saññāpehī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, trẫm không chấp nhận điều ấy, là việc không có được sự xác định bằng ví dụ, hoặc bằng lý lẽ, hoặc bằng nguyên nhân, hoặc bằng suy luận về hình thể, hay vị trí, hay tuổi thọ, hay kích thước của Niết Bàn là pháp có thật. Vậy ngài hãy giúp cho trẫm hiểu bằng lý lẽ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua cho rằng pháp có thật thì phải mô tả được.
@@ -70,7 +70,7 @@ Vua cho rằng pháp có thật thì phải mô tả được.
 <div class="kinh"><div class="kinh-head">Ví dụ đại dương · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, atthidhammeyeva mahāsamudde na sakkā udakaṁ parigaṇetuṁ sattā vā ye tattha vāsamupagatā; evameva kho, mahārāja, atthidhammasseva nibbānassa na sakkā rūpaṁ vā saṇṭhānaṁ vā vayaṁ vā pamāṇaṁ vā opammena vā kāraṇena vā hetunā vā nayena vā upadassayituṁ, vigaṇeyya, mahārāja, iddhimā cetovasippatto mahāsamudde udakaṁ tatrāsaye ca satte, na tveva so iddhimā cetovasippatto sakkuṇeyya nibbānassa rūpaṁ vā saṇṭhānaṁ vā vayaṁ vā pamāṇaṁ vā opammena vā kāraṇena vā hetunā vā nayena vā upadassayituṁ.</p>
 <p class="viet">“Tâu đại vương, giống như đại dương đúng là pháp có thật còn không thể tính toán lượng nước hoặc các chúng sanh đã đi đến cư ngụ ở nơi ấy. Tâu đại vương, tương tợ y như thế đối với Niết Bàn đúng là pháp có thật, cũng không thể bằng ví dụ, hoặc bằng lý lẽ, hoặc bằng nguyên nhân, hoặc bằng suy luận để chỉ ra hình thể, hay vị trí, hay tuổi thọ, hay kích thước. Tâu đại vương, người có thần thông, đã đạt đến năng lực của ý, có thể tính toán nước ở đại dương, và chúng sanh có chỗ ở tại nơi ấy. Nhưng vị ấy, có thần thông, đã đạt đến năng lực của ý, vẫn không thể bằng ví dụ, hoặc bằng lý lẽ, hoặc bằng nguyên nhân, hoặc bằng suy luận để chỉ ra hình thể, hay vị trí, hay tuổi thọ, hay kích thước của Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Có thật mà không đo được không có nghĩa là không có.
@@ -80,7 +80,7 @@ Có thật mà không đo được không có nghĩa là không có.
 <div class="kinh"><div class="kinh-head">Ví dụ chư Thiên vô sắc · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, atthisattānaṁyeva arūpakāyikānaṁ devānaṁ na sakkā rūpaṁ vā saṇṭhānaṁ vā vayaṁ vā pamāṇaṁ vā opammena vā kāraṇena vā hetunā vā nayena vā upadassayituṁ; evameva kho, mahārāja, atthidhammasseva nibbānassa na sakkā rūpaṁ vā saṇṭhānaṁ vā vayaṁ vā pamāṇaṁ vā opammena vā kāraṇena vā hetunā vā nayena vā upadassayitun”ti.</p>
 <p class="viet">“Tâu đại vương, giống như không thể bằng ví dụ, hoặc bằng lý lẽ, hoặc bằng nguyên nhân, hoặc bằng suy luận để chỉ ra hình thể, hay vị trí, hay tuổi thọ, hay kích thước của chư Thiên thuộc tập thể vô sắc, đúng là các chúng sanh có thật. Tâu đại vương, tương tợ y như thế không thể bằng ví dụ, hoặc bằng lý lẽ, hoặc bằng nguyên nhân, hoặc bằng suy luận để chỉ ra hình thể, hay vị trí, hay tuổi thọ, hay kích thước của Niết Bàn, đúng là pháp có thật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lần này là một chúng sanh có thật mà không có hình thể để chỉ.
@@ -90,7 +90,7 @@ Lần này là một chúng sanh có thật mà không có hình thể để ch�
 <div class="kinh"><div class="kinh-head">Chuyển sang đức tính · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Sarūpato, mahārāja, natthi, guṇato pana sakkā kiñci opammanidassanamattaṁ upadassayitun”ti.</p>
 <p class="viet">“Tâu đại vương, về phương diện hình thể thì không có. Tuy nhiên, có thể có cái gì đó về phương diện đức tính để chỉ ra làm ví dụ so sánh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bước ngoặt của bài: không nói hình thể, chỉ nói đức tính.
@@ -100,7 +100,7 @@ Bước ngoặt của bài: không nói hình thể, chỉ nói đức tính.
 <div class="kinh"><div class="kinh-head">Mười vật có đức tính tương tự · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Padumassa, mahārāja, eko guṇo nibbānaṁ anupaviṭṭho, udakassa dve guṇā, agadassa tayo guṇā, mahāsamuddassa cattāro guṇā, bhojanassa pañca guṇā, ākāsassa dasa guṇā, maṇiratanassa tayo guṇā, lohitacandanassa tayo guṇā, sappimaṇḍassa tayo guṇā, girisikharassa pañca guṇā nibbānaṁ anupaviṭṭhā”ti.</p>
 <p class="viet">“Tâu đại vương, cây sen có một đức tính được liên quan đến Niết Bàn, nước có hai đức tính, thuốc giải độc có ba đức tính, đại dương có bốn đức tính, vật thực có năm đức tính, bầu trời có mười đức tính, ngọc báu ma-ni có ba đức tính, trầm hương đỏ có ba đức tính, nước trong của bơ lỏng có ba đức tính, đỉnh núi có năm đức tính được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảng mục lục cho cả hai phần.
@@ -110,7 +110,7 @@ Bảng mục lục cho cả hai phần.
 <div class="kinh"><div class="kinh-head">Sen và nước · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, padumaṁ anupalittaṁ udakena; evameva kho, mahārāja, nibbānaṁ sabbakilesehi anupalittaṁ. Ayaṁ, mahārāja, padumassa eko guṇo nibbānaṁ anupaviṭṭho”ti. “Yathā, mahārāja, udakaṁ sītalaṁ pariḷāhanibbāpanaṁ; evameva kho, mahārāja, nibbānaṁ sītalaṁ sabbakilesapariḷāhanibbāpanaṁ. Ayaṁ, mahārāja, udakassa paṭhamo guṇo nibbānaṁ anupaviṭṭho.</p>
 <p class="viet">“Tâu đại vương, giống như loài sen không bị lấm lem bởi nước. Tâu đại vương, tương tợ y như thế Niết Bàn không bị lấm lem bởi tất cả các phiền não. Tâu đại vương, loài sen có một đức tính này được liên quan đến Niết Bàn. … Tâu đại vương, giống như nước mát lạnh có sự làm tắt ngấm sự nóng nực. Tâu đại vương, tương tợ y như thế Niết Bàn mát lạnh có sự làm tắt ngấm sự nóng nực của tất cả các phiền não. Tâu đại vương, nước có đức tính thứ nhất này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sen không bị nước làm lấm; nước mát làm tắt sự nóng nực, như Niết Bàn làm tắt nóng nảy phiền não.
@@ -120,7 +120,7 @@ Sen không bị nước làm lấm; nước mát làm tắt sự nóng nực, nh
 <div class="kinh"><div class="kinh-head">Thuốc giải độc · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, agado visapīḷitānaṁ sattānaṁ paṭisaraṇaṁ; evameva kho, mahārāja, nibbānaṁ kilesavisapīḷitānaṁ sattānaṁ paṭisaraṇaṁ. Ayaṁ, mahārāja, agadassa paṭhamo guṇo nibbānaṁ anupaviṭṭho. Puna caparaṁ, mahārāja, agado amataṁ; evameva kho, mahārāja, nibbānaṁ amataṁ. Ayaṁ, mahārāja, agadassa tatiyo guṇo nibbānaṁ anupaviṭṭho. Ime kho, mahārāja, agadassa tayo guṇā nibbānaṁ anupaviṭṭhā”ti.</p>
 <p class="viet">“Tâu đại vương, giống như thuốc giải độc là nơi nương tựa của các chúng sanh bị hành hạ bởi thuốc độc. Tâu đại vương, tương tợ y như thế Niết Bàn là nơi nương tựa của các chúng sanh bị hành hạ bởi thuốc độc phiền não. Tâu đại vương, thuốc giải độc có đức tính thứ nhất này được liên quan đến Niết Bàn. … Tâu đại vương, còn có điều khác nữa, thuốc giải độc (đem lại) sự bất tử. Tâu đại vương, tương tợ y như thế Niết Bàn (đem lại) sự bất tử. Tâu đại vương, thuốc giải độc có đức tính thứ ba này được liên quan đến Niết Bàn. Tâu đại vương, thuốc giải độc có ba đức tính này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Bất tử" (<span class="pali">amata</span>) là một tên gọi quen thuộc của Niết Bàn.

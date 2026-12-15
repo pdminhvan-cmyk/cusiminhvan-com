@@ -36,12 +36,12 @@ Về tới sân tịnh xá thì trời đổ mưa. Các thầy đứng lại, nh
     <p class="han">萬物如泡，　意如野馬，<br/>居世若幻，　奈何樂此？</p>
     <p class="viet">Hãy nhìn như bọt nước,<br/>Hãy nhìn như cảnh huyễn!<br/>Quán nhìn đời như vậy,<br/>Thần chết không bắt gặp.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Pañcasatavipassakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcasatavipassakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210, T 0566a26, SC Verse 348).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Vạn vật như bào, ý như dã mã; cư thế nhược huyễn, nại hà lạc thử?</em><br/>
 <strong>Nghĩa từ:</strong> 萬物 <em>vạn vật</em> = muôn vật · 泡 <em>bào</em> = bọt nước · 意 <em>ý</em> = tâm ý · 野馬 <em>dã mã</em> = (nghĩa đen "ngựa hoang") thuật ngữ cổ chỉ quáng nắng, ảo ảnh — hơi nóng bốc dập dờn như đàn ngựa phi · 居世 <em>cư thế</em> = sống ở đời · 幻 <em>huyễn</em> = ảo hóa, không thật · 奈何 <em>nại hà</em> = cớ sao, làm sao · 樂此 <em>lạc thử</em> = ham vui nơi cái này.</p>
@@ -74,6 +74,6 @@ Chính vì thế tích truyện mới để các thầy khai mở tuệ giác *t
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp170/en/sujato](https://suttacentral.net/dhp170/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện chư tỳ-kheo tu thiền quán (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu daotrangtuphat.com, kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện chư tỳ-kheo tu thiền quán (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

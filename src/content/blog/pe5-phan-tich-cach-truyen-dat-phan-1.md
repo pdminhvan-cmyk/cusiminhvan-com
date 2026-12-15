@@ -13,7 +13,7 @@ faq:
   - { q: "Lãnh Vực Thứ Năm bàn về gì?", a: "Phân tích mười sáu cách truyền đạt (hāra) đã nêu trong Cẩm Nang Học Phật. Phần 1 gồm cách thứ nhất (sự chỉ bảo) và cách thứ hai (sự tìm hiểu)." }
   - { q: "Bốn loại câu hỏi là gì?", a: "Câu hỏi nên giải đáp dứt khoát, nên giải đáp sau khi phân tích, nên giải đáp bằng câu hỏi ngược lại, và nên đình chỉ (không trả lời)." }
   - { q: "Bốn câu hỏi của Ajita hỏi về điều gì?", a: "Theo sách: câu thứ nhất hỏi về phiền não, câu thứ hai về sự thanh lọc, câu thứ ba về Niết Bàn còn dư sót, câu thứ tư về Niết Bàn không còn dư sót." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Mười sáu cách truyền đạt · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha katamo hāravibhaṅgo? Yattha soḷasa hārā akkharaso bhedaṁ gacchanti. Tattha ādimhi desanāhāro.</p>
 <p class="viet">"Ở đấy, phân tích cách truyền đạt là gì? Ở đâu mười sáu cách truyền đạt đi đến sự chia chẻ theo âm tố, ở đấy, cách truyền đạt bằng sự chỉ bảo là ở phần đầu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mở đầu Lãnh Vực Thứ Năm.
@@ -56,7 +56,7 @@ Mở đầu Lãnh Vực Thứ Năm.
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng sự chỉ bảo · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha ayaṁ gāthā kusalā vā akusalā vā saccāni vā saccekadeso vā. Kiṁ desitanti? Sutte vīmaṁsā desanāhāro.</p>
 <p class="viet">"‘Các thiện hoặc các bất thiện, các Chân Lý hoặc một phần của các Chân Lý, điều gì đã được chỉ bảo?’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi đầu tiên khi đọc kinh: kinh này chỉ bảo pháp thiện, bất thiện, hay Chân Lý nào.
@@ -66,7 +66,7 @@ Câu hỏi đầu tiên khi đọc kinh: kinh này chỉ bảo pháp thiện, b�
 <div class="kinh"><div class="kinh-head">Ba tướng hữu vi và ba khổ tính · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha tīṇi saṅkhatalakkhaṇāni tisso dukkhatā uppādo saṅkhatalakkhaṇaṁ, saṅkhāradukkhatāya dukkhatā ca saṅkhatalakkhaṇaṁ, vipariṇāmadukkhatāya dukkhatāti aññathattaṁ ca saṅkhatalakkhaṇaṁ, dukkhadukkhatāya ca dukkhatā, imesaṁ tiṇṇaṁ saṅkhatalakkhaṇānaṁ tīsu vedanābhūmīsu adukkhamasukhā vedanā uppādo saṅkhatalakkhaṇaṁ, saṅkhāradukkhatāya ca dukkhatā tayo saṅkhatalakkhaṇaṁ, sukhā vedanāya ca vipariṇāmadukkhatāya ca dukkhatāti aññathattaṁ saṅkhatalakkhaṇaṁ, dukkhāvedanā dukkhadukkhatā ca dukkhatā imamhi imesu navapadesu paṭhamakesu sattasu padesu soḷasasu padesu dukkhā pariyesitabbā, ekādasa dukkhatāya ca lakkhaṇaṁ niddese niddiṭṭhaṁ.</p>
 <p class="viet">"sanh là hữu vi tướng có trạng thái khổ do hành khổ, diệt là hữu vi tướng có trạng thái khổ do hoại khổ, và sự đổi khác là hữu vi tướng có trạng thái khổ do khổ khổ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách ghép ba tướng hữu vi (sanh, diệt, đổi khác) với ba khổ tính và ba loại thọ: thọ xả với hành khổ, thọ lạc với hoại khổ, thọ khổ với khổ khổ (xem [khổ](/tra-cuu/kho/)).
@@ -76,7 +76,7 @@ Sách ghép ba tướng hữu vi (sanh, diệt, đổi khác) với ba khổ tí
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng sự tìm hiểu · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha katamo vicayo hāro? “Padaṁ pañhā ca pucchā ca, kiṁ pubbaṁ kiñca pacchimaṁ; Anugīti sā ca vicayo, hāro vicayoti niddiṭṭho”.</p>
 <p class="viet">"Đoạn kệ, câu hỏi, và câu chất vấn, cái gì trước và cái gì sau, câu kệ tóm lược và sự tìm hiểu, cách truyền đạt đã được diễn giải là ‘sự tìm hiểu’."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sáu điểm cần xét trong một đoạn hỏi đáp.
@@ -86,7 +86,7 @@ Sáu điểm cần xét trong một đoạn hỏi đáp.
 <div class="kinh"><div class="kinh-head">Bốn loại câu hỏi · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Evaṁ atthānuparivatti byañjanaṁ eko pañho hoti, so pañho catubbidho ekaṁsabyākaraṇīyo vibhajjabyākaraṇīyo paṭipucchābyākaraṇīyo ṭhapaniyoti. Tattha cakkhu aniccanti ekaṁsabyākaraṇīyo, yaṁ aniccaṁ taṁ dukkhanti vibhajjabyākaraṇīyo, siyā aniccaṁ na cakkhu, yānipi āyatanāni ca na cakkhu, tānipi aniccanti na cakkhuyeva, ayaṁ vibhajjabyākaraṇīyo, yaṁ cakkhu taṁ cakkhundriyaṁ neti paṭipucchābyākaraṇīyo, taṁ cakkhu tathāgatoti ṭhapaniyo. Aññatra cakkhunāti ṭhapaniyo pañho.</p>
 <p class="viet">"Câu hỏi ấy có bốn loại: nên được giải đáp dứt khoát, nên được giải đáp sau khi phân tích, nên được giải đáp bằng câu hỏi ngược lại, nên được đình chỉ. … Ở đấy, “Mắt là vô thường?” là nên được giải đáp dứt khoát;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ câu nên đình chỉ trong sách: "Mắt ấy là đức Như Lai?".
@@ -96,7 +96,7 @@ Ví dụ câu nên đình chỉ trong sách: "Mắt ấy là đức Như Lai?".
 <div class="kinh"><div class="kinh-head">Dòng chảy và niệm · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Yāni sotāni lokasmiṁ, sati tesaṁ nivāraṇaṁ; Sotānaṁ saṁvaraṁ brūmi, paññāyete pidhīyare”. Tattha bhagavā chasu dvāresu satiyā deseti, yo hi sampajāno viharati satidovārikena ca tassa indriyāni guttāni sambhavanti.</p>
 <p class="viet">"Các dòng chảy nào hiện diện ở thế gian, niệm là sự ngăn cản chúng. Ta nói về sự chế ngự các dòng chảy, chúng được chặn đứng bởi tuệ. … Ở đấy, đức Thế Tôn chỉ bảo việc chế ngự bằng niệm ở sáu cửa;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đáp của đức Phật cho Ajita (bản Việt chú là câu kệ 1039, theo đánh số của Kinh Tập TTPV 29). Niệm canh sáu cửa giác quan, tuệ diệt tận gốc.
@@ -106,7 +106,7 @@ Câu đáp của đức Phật cho Ajita (bản Việt chú là câu kệ 1039, 
 <div class="kinh"><div class="kinh-head">Bốn câu hỏi, bốn chủ đề · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha paṭhamena pañhena saṅkilesaṁ pucchati. Dutiyena pañhena vodānaṁ pucchati. Tatiyena pañhena sopādisesanibbānadhātuṁ pucchati. Catutthena pañhena anupādisesanibbānadhātuṁ paṭipucchati tato uttari paṭipucchati.</p>
 <p class="viet">"Ở đấy, vị ấy hỏi về phiền não với câu hỏi thứ nhất, hỏi về sự thanh lọc với câu hỏi thứ hai, hỏi về Niết Bàn Giới còn dư sót với câu hỏi thứ ba, hỏi về Niết Bàn Giới không còn dư sót với câu hỏi thứ tư."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một chuỗi bốn câu hỏi được đọc thành lộ trình: ô nhiễm, thanh lọc, [Niết Bàn](/tra-cuu/niet-ban/) hữu dư y, Niết Bàn vô dư y.
@@ -116,7 +116,7 @@ Một chuỗi bốn câu hỏi được đọc thành lộ trình: ô nhiễm, t
 <div class="kinh"><div class="kinh-head">Mối rối bên trong, bên ngoài · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha cittabhāvanāya samathā, paññābhāvanāya vipassanā. Tattha evaṁ anumīyati, ye dhammā samathena ca vipassanāya ca pahīyanti, te ime antojaṭā bahijaṭā. Tattha visajjanaṁ samathena rāgo pahīyati, vipassanāya avijjā.</p>
 <p class="viet">"Ở đấy, câu trả lời là: luyến ái được dứt bỏ nhờ vào chỉ tịnh, vô minh nhờ vào minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỉ tịnh (tu tập tâm) dứt luyến ái; minh sát (tu tập tuệ) dứt [vô minh](/tra-cuu/vo-minh/).
@@ -126,7 +126,7 @@ Chỉ tịnh (tu tập tâm) dứt luyến ái; minh sát (tu tập tuệ) dứt
 <div class="kinh"><div class="kinh-head">Kệ tóm lược: vị đáng làm sứ giả · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Aṭṭhahi, bhikkhave, aṅgehi samannāgato bhikkhu dūteyyaṁ gantumarahati. Imāni aṭṭha padāni nikkhittāni. Chahi padehi bhagavā anugāyati. “Yo ve na byathati patvā, parisaṁ uggavādiniṁ; Na ca hāpeti vacanaṁ, na ca chādeti sāsanaṁ.</p>
 <p class="viet">"Này các tỳ khưu, vị tỳ khưu thành tựu tám yếu tố xứng đáng để đi làm sứ giả.” Tám thuật ngữ này đã được trình bày. Đức Thế Tôn đọc kệ tóm lược với sáu thuật ngữ. … Nếu vị nào không run sợ sau khi đi đến nơi hội chúng có sự tranh cãi ồn ào, là vị không bỏ dở lời nói, và không che giấu lời giảng dạy,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ cho "câu kệ tóm lược": số thuật ngữ trong kệ không nhất thiết bằng số thuật ngữ trong phần văn xuôi.

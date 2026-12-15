@@ -32,7 +32,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="viet">Phật đã từng gần gũi trăm nghìn muôn ức, vô số các Đức Phật, trọn tu vô lượng đạo pháp của các Đức Phật, dõng mãnh tinh tấn, danh tốt đồn khắp, trọn nên pháp rất sâu chưa từng có, theo thời nghi mà nói pháp ý thú khó hiểu.</p>
 <p class="viet">Xá Lợi Phất! Từ ta thành Phật đến nay, các món nhân duyên, các món thí dụ, rộng nói ngôn giáo, dùng vô số phương tiện dìu dắt chúng sanh, làm cho xa lìa lòng chấp. Vì sao?</p>
 <p class="viet">Đức Như Lai đã đầy đủ phương tiện, tri kiến và Ba la mật.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 5b25–c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 5b25–c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Hai ý được đặt cạnh nhau: trí tuệ Phật "khó hiểu khó vào", và Phật đã dùng "các món nhân duyên, các món thí dụ" để **dìu dắt chúng sinh xa lìa lòng chấp**. Phương tiện (<span class="han">方便</span>, *upāya*) vì thế không phải một mánh khóe, mà là cách nói vừa với người nghe để họ buông được chỗ đang bám.
@@ -46,7 +46,7 @@ Kinh Pāḷi cũng mô tả Đức Phật nói pháp theo cách ấy. Trong [Kin
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chỉ, Xá-lợi-phất! Bất tu phục thuyết. Sở dĩ giả hà? Phật sở thành tựu đệ nhất hy hữu nan giải chi pháp. Duy Phật dữ Phật nãi năng cứu tận chư pháp thật tướng, sở vị chư pháp như thị tướng, như thị tính, như thị thể, như thị lực, như thị tác, như thị nhân, như thị duyên, như thị quả, như thị báo, như thị bản mạt cứu cánh đẳng.</p>
 <p class="viet">Thôi Xá Lợi Phất! Chẳng cần nói nữa. Vì sao?</p>
 <p class="viet">Vì pháp khó hiểu ít có thứ nhất mà Phật trọn nên đó, chỉ có Phật cùng Phật mới có thể thấu tột tướng chân thật của các pháp, nghĩa là các pháp: tướng như vậy, tánh như vậy, thể như vậy, lực như vậy, tác như vậy, nhân như vậy, duyên như vậy, quả như vậy, báo như vậy, trước sau rốt ráo như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 5c09–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 5c09–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn "mười như thị" (tướng, tánh, thể, lực, tác, nhân, duyên, quả, báo, bổn mạt cứu cánh) chỉ có trong bản dịch của Ngài Cưu-ma-la-thập; các bản Phạn và bản dịch khác không liệt kê đúng như vậy. Về sau, tông Thiên Thai lấy đoạn này làm nền cho học thuyết của mình.
@@ -63,7 +63,7 @@ Không cần đi vào hệ thống triết học ấy, ta vẫn có thể thấy
 <p class="viet">Bấy giờ, Đức Phật bảo ngài Xá Lợi Phất:</p>
 <p class="viet">Trong chúng ta đây không còn cành lá, rặt có hạt chắc.</p>
 <p class="viet">Xá Lợi Phất! Những gã tăng thượng mạn như vậy lui về cũng là tốt. Ông nay nên khéo nghe, ta sẽ vì ông mà nói.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 7a07–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 7a07–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh nói rõ lỗi của năm nghìn người: **"chưa được mà nói đã được, chưa chứng mà cho là chứng"**. Đó là tăng thượng mạn (<span class="han">增上慢</span>) — một dạng [kiêu mạn](/tra-cuu/kieu-man/) tinh vi của người tu, tự cho mình đã xong việc nên không còn muốn nghe. Đức Phật "yên lặng không ngăn cản" và nói: còn lại là hạt chắc, không còn cành lá.
@@ -79,7 +79,7 @@ Kinh nói rõ lỗi của năm nghìn người: **"chưa được mà nói đã 
 <p class="viet">Xá Lợi Phất! Sao nói rằng các Đức Phật Thế Tôn chỉ do một sự nhân duyên lớn mà hiện ra đời?</p>
 <p class="viet">Các Đức Phật Thế Tôn vì muốn cho chúng sanh khai tri kiến Phật để được thanh tịnh mà hiện ra nơi đời; vì muốn chỉ tri kiến Phật cho chúng sanh mà hiện ra nơi đời; vì muốn cho chúng sanh tỏ ngộ tri kiến Phật mà hiện ra nơi đời; vì muốn cho chúng sanh chứng vào đạo tri kiến Phật mà hiện ra nơi đời.</p>
 <p class="viet">Xá Lợi Phất! Đó là các Đức Phật do vì một sự nhân duyên lớn mà hiện ra nơi đời.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 7a21–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 7a21–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn động từ **khai, thị, ngộ, nhập** (<span class="han">開示悟入</span>) mô tả một tiến trình: mở ra, chỉ cho thấy, tự mình hiểu, rồi bước vào. Hai bước đầu là việc của người dạy; hai bước sau người học phải tự làm. Cụm từ đáng chú ý là "tri kiến Phật" — cái thấy biết của bậc giác ngộ — được nói là chúng sinh có thể "khai" ra để "được thanh tịnh".
@@ -93,7 +93,7 @@ Trong giáo lý nền tảng, cái thấy ấy bắt đầu từ [chánh kiến]
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Xá-lợi-phất: Chư Phật Như Lai đãn giáo hóa Bồ-tát, chư hữu sở tác, thường vi nhất sự, duy dĩ Phật chi tri kiến thị ngộ chúng sinh. Xá-lợi-phất! Như Lai đãn dĩ nhất Phật thừa cố, vi chúng sinh thuyết pháp, vô hữu dư thừa, nhược nhị, nhược tam.</p>
 <p class="viet">Các Đức Phật Như Lai chỉ giáo hóa Bồ tát, những điều làm ra thường vì một việc: chỉ đem tri kiến Phật chỉ cho chúng sanh tỏ ngộ thôi.</p>
 <p class="viet">Xá Lợi Phất! Đức Như Lai chỉ dùng một Phật thừa mà vì chúng sanh nói pháp không có các thừa hoặc hai hoặc ba khác.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 7a29–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 7a29–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ở phẩm 1, Phật Nhật Nguyệt Đăng Minh dạy ba thừa theo căn cơ. Ở đây Đức Phật nói: thật ra chỉ có **một Phật thừa** (<span class="han">一佛乘</span>); hai hay ba thừa là cách chia để dẫn dắt. Đây là luận điểm trung tâm của Pháp Hoa, và các phẩm sau (Thí Dụ, Tín Giải, Hóa Thành Dụ) sẽ minh họa nó bằng những câu chuyện.
@@ -155,5 +155,5 @@ Cách hiểu cân bằng là: con đường của Thanh văn không bị xem nh�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 姚秦 鳩摩羅什譯, quyển 1, phẩm 2 — <a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 2 — trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 姚秦 鳩摩羅什譯, quyển 1, phẩm 2 — <a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 2 — trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.

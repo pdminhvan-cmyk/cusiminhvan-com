@@ -125,4 +125,4 @@ Tám điều giống hệt [MA35 Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-k
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma37/vi/tue_sy](https://suttacentral.net/ma37/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma37](https://suttacentral.net/ma37)
 - Pāḷi tương đương: AN8.20, [suttacentral.net/an8.20](https://suttacentral.net/an8.20)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

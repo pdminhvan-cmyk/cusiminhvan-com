@@ -38,12 +38,12 @@ Từ hương thất [Kỳ Viên](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/du
     <p class="han">若人壽百歲，不知大道義，<br/>不如生一日，學推佛法要。</p>
     <p class="viet">Ai sống một trăm năm,<br/>Không thấy pháp tối thượng,<br/>Tốt hơn sống một ngày,<br/>Thấy được pháp tối thượng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Bahuputtikattherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bahuputtikattherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Thiên 述千品 (T04 no210, T 0564c17).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, bất tri đại đạo nghĩa; bất như sinh nhất nhật, học suy Phật pháp yếu.</em><br/>
 <strong>Nghĩa từ:</strong> 若 <em>nhược</em> = nếu, ví như · 壽 <em>thọ</em> = sống lâu · 百歲 <em>bách tuế</em> = trăm tuổi · 不知 <em>bất tri</em> = không biết, không rõ · 大道義 <em>đại đạo nghĩa</em> = nghĩa lý của đại đạo (chánh pháp tối thượng) · 不如 <em>bất như</em> = không bằng · 一日 <em>nhất nhật</em> = một ngày · 學 <em>học</em> = học, tu học · 推 <em>suy</em> = suy xét, tìm cầu · 佛法要 <em>Phật pháp yếu</em> = chỗ cốt yếu của Phật pháp.</p>
@@ -75,6 +75,6 @@ Chính bà lão Bahuputtikā là phép thử sống động cho câu kệ. Cả 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp115/en/sujato](https://suttacentral.net/dhp115/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ni cô Bahuputtikā" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

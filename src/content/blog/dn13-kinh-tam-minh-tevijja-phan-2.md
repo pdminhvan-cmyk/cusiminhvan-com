@@ -249,5 +249,5 @@ Tâm từ là mong mọi người được an vui, bi là thương xót người
 
 ## Nguồn tham khảo
 
-- **Pāli DN 13:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn13/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn13</a>.
-- **Bản Việt DN 13:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn13/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn13/vi/minh_chau</a>.
+- **Pāli DN 13:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn13/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 13:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn13/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

@@ -14,7 +14,7 @@ faq:
   - { q: "Chuyện gì xảy ra với người du sĩ?", a: "Về nhà, ông không mửa ra được cũng không tiêu xuống được, chịu cảm thọ khổ đau khốc liệt, lăn lộn qua lại. Đức Phật đi khất thực thấy cảnh ấy và nói lời cảm hứng." }
   - { q: "Lời cảm hứng của Ud 2.6 nói gì?", a: "An lạc thay là người không có gì sở hữu, người hiểu biết không có gì sở hữu; hãy xem kẻ có sở hữu bị não hại, người này bị trói buộc vào người khác." }
   - { q: "Ud 2.6 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (bản Phạn). Trên site chưa có bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.6"
 draft: false
 index: false
 ---
@@ -62,7 +62,7 @@ Lời người vợ, kế hoạch của người chồng, cảnh Đức Phật t
 <p class="viet">Lúc bấy giờ, tại một kho của vua Pasenadi nước Kosala, một Sa-môn hay Bà-la-môn có thể uống bơ hay dầu cho đến thỏa thích, nhưng không được mang đi. Người du sĩ ấy suy nghĩ: "Tại một kho của vua Pasenadi nước Kosala... không được mang đi. Vậy ta hãy đi đến nhà kho của vua Pasnadi nước Kosala, uống dầu cho đến thỏa thích, sau khi về đến nhà, mửa dầu ấy ra và ta cho nữ du sĩ dùng khi sanh con ". Rồi du sĩ ấy đi đến nhà kho của vua Pasenadi nước Kosala, uống dầu cho đến thỏa thích, sau khi về nhà không có thể mửa lên hay mửa xuống; có cảm thọ khổ đau, nhói đau, đau khốc liệt thống khổ, lăn lộn qua lại.</p>
 <p class="viet">Thế Tôn vào buổi sáng đắp y, cầm y bát, đi vào Sàvatthi để khất thực. Thế Tôn thấy người du sĩ ấy cảm thọ khổ đau, nhói đau khốc liệt, thống khổ, lăn lộn qua lại. Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy nói lên lời cảm hứng này:</p>
 <p class="viet"><em>6. An lạc thay là người<br/>Không có gì sở hữu,<br/>Người chánh tri hiểu biết,<br/>Không có gì sở hữu.<br/>Hãy xem não hại thay,<br/>Những ai có sở hữu,<br/>Khiến cho con người này,<br/>Bị trói buộc người khác.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

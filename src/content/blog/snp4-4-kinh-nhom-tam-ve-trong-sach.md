@@ -56,7 +56,7 @@ Kinh không có văn xuôi; gồm kệ 792-799 theo TTPV. Kệ 792 có lỗi gõ
 <p class="viet">798. Các vị ấy không sắp đặt, không chú trọng, không nói về ‘sự trong sạch tột cùng.’ Sau khi tháo gỡ sự trói buộc vào chấp thủ đã bị buộc trói, các vị không tạo lập sự mong mỏi ở bất cứ đâu ở thế gian.</p>
 <p class="viet">799. Vị Bà-la-môn, có sự vượt quá ranh giới, đối với vị ấy không có điều gì được ôm giữ sau khi đã biết và sau khi đã thấy, không có sự luyến ái với ái dục, không bị luyến ái ở pháp ly ái dục; đối với vị ấy, điều tối thắng được ôm giữ là không có ở nơi đây.</p>
 <p class="viet">Dứt Kinh Nhóm Tám về Trong Sạch.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#04" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.4/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#04" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

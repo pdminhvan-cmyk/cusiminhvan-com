@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: con ngựa phi nước đại trên nền đất kh�
 faq:
   - { q: "Kuruṅga là con vật gì?", a: "Bản Việt của Tỳ khưu Indacanda dịch kuruṅga là \"sơn dương\"; tên Pāḷi của chuyện là Kuruṅgamigajātaka (miga là loài nai, thú rừng)." }
   - { q: "Bài kệ Nandivisāla dạy điều gì?", a: "Nên luôn nói lời hòa nhã: con bò đã kéo gánh nặng và đem tài sản lại cho người nói lời hòa nhã với nó (Ja 28)." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja21 đến ja30). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja21 đến ja30). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja21 đến ja30 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Sơn Dương (<span class="pali">Kuruṅgavagga</span>) là phẩm thứ ba của Nhóm Một Kệ Ngôn. Tên phẩm lấy theo chuyện đầu, Bổn sanh Nai Sơn Dương (<span class="pali">Kuruṅgamigajātaka</span>). Bản Việt của Tỳ khưu Indacanda dịch <span class="pali">kuruṅga</span> là "sơn dương".
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Sơn Dương trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Sơn Dương](http://budsas.net/uni/u-kinh-tieubo4/tb4-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Sơn Dương
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 21 · Kuruṅgamigajātaka</div><div class="kinh-body">
 <p class="pali">“Ñātametaṁ kuruṅgassa, / yaṁ tvaṁ sepaṇṇi siyyasi; / Aññaṁ sepaṇṇi gacchāmi, / na me te ruccate phalan”ti.</p>
 <p class="viet">"Đối với loài sơn dương, điều này đã được biết, là việc (trái cây của) ngươi bị bầm dập, này cây Sepaṇṇi. Ta sẽ đi đến cây Sepaṇṇi khác; trái cây của ngươi không được ta ưa thích."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja21/pli/ms" target="_blank" rel="noopener">ja21:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja21/pli/ms" target="_blank" rel="noopener">ja21:1.1-1.4</a></span>
 </div></div>
 
 Lời kệ của con sơn dương nói với một cây Sepaṇṇi: nó đã biết có điều bất thường nơi trái cây rơi từ cây này, nên tìm cây khác. Bài học là sự tỉnh táo trước điều khác thường.
@@ -55,7 +55,7 @@ Lời kệ của con sơn dương nói với một cây Sepaṇṇi: nó đã bi
 <div class="kinh"><div class="kinh-head">Ja 22 · Kukkurajātaka</div><div class="kinh-body">
 <p class="pali">“Ye kukkurā rājakulamhi vaddhā, / Koleyyakā vaṇṇabalūpapannā; / Teme na vajjhā mayamasma vajjhā, / Nāyaṁ saghaccā dubbalaghātikāyan”ti.</p>
 <p class="viet">"Những con chó được nuôi dưỡng ở hoàng cung, thuộc gia tộc giàu có, đạt được vóc dáng và sức mạnh, chúng sẽ không bị giết chết; còn chúng tôi sẽ bị giết chết. Việc này không phải là sẽ bức tử chung chung, việc này là sự bức tử những kẻ yếu đuối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja22/pli/ms" target="_blank" rel="noopener">ja22:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja22/pli/ms" target="_blank" rel="noopener">ja22:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ là lời phản đối một sự bất công: chó trong hoàng cung được tha, chó yếu thế bên ngoài thì bị giết. Câu kết nói thẳng: đó không phải là trừng phạt chung mà là đè nén kẻ yếu.
@@ -65,7 +65,7 @@ Bài kệ là lời phản đối một sự bất công: chó trong hoàng cung
 <div class="kinh"><div class="kinh-head">Ja 23 · Bhojājānīyajātaka</div><div class="kinh-body">
 <p class="pali">“Api passena semāno, / sallebhi sallalīkato; / Seyyova vaḷavā bhojjo, / yuñja maññeva sārathī”ti.</p>
 <p class="viet">"Mặc dầu đang nằm nghiêng một bên hông, do đã bị những mũi tên bắn trúng, nhưng ta là ngựa thuần chủng hạng nhất, này người kỵ mã, hãy thắng yên cương cho ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja23/pli/ms" target="_blank" rel="noopener">ja23:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja23/pli/ms" target="_blank" rel="noopener">ja23:1.1-1.4</a></span>
 </div></div>
 
 Lời của con ngựa thuần chủng (<span class="pali">bhojājānīya</span>) dù bị tên bắn vẫn xin được thắng yên ra trận. Hình ảnh này là biểu tượng của [tinh tấn](/tra-cuu/tinh-tan/) không thối lui.
@@ -75,7 +75,7 @@ Lời của con ngựa thuần chủng (<span class="pali">bhojājānīya</span>
 <div class="kinh"><div class="kinh-head">Ja 24 · Ājaññajātaka</div><div class="kinh-body">
 <p class="pali">“Yadā yadā yattha yadā, / yattha yattha yadā yadā; / Ājañño kurute vegaṁ, / hāyanti tattha vāḷavā”ti.</p>
 <p class="viet">"Vào bất cứ lúc nào, ở nơi nào, vào giây phút nào; ở bất cứ nơi đâu, vào bất cứ thời gian nào, khi con ngựa nòi ra sức, các con ngựa tầm thường bị bỏ lại tại nơi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja24/pli/ms" target="_blank" rel="noopener">ja24:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja24/pli/ms" target="_blank" rel="noopener">ja24:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ tiếp nối Ja 23: ở bất cứ đâu, lúc nào, khi ngựa nòi (<span class="pali">ājañña</span>) ra sức thì ngựa thường bị bỏ lại phía sau. Ý nhấn mạnh là phẩm chất bền bỉ, không tùy hoàn cảnh.
@@ -85,7 +85,7 @@ Bài kệ tiếp nối Ja 23: ở bất cứ đâu, lúc nào, khi ngựa nòi (
 <div class="kinh"><div class="kinh-head">Ja 25 · Titthajātaka</div><div class="kinh-body">
 <p class="pali">“Aññamaññehi titthehi, / assaṁ pāyehi sārathi; / Accāsanassa puriso, / pāyāsassapi tappatī”ti.</p>
 <p class="viet">"Này xa phu, ngươi hãy cho con ngựa uống nước ở những bến tắm nơi này nơi khác. Đối với việc ăn quá nhiều, dầu là cơm sữa, con người cũng còn chán ngấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja25/pli/ms" target="_blank" rel="noopener">ja25:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja25/pli/ms" target="_blank" rel="noopener">ja25:1.1-1.4</a></span>
 </div></div>
 
 Lời khuyên người xa phu đổi bến tắm cho ngựa, kèm một nhận xét rất đời thường: món ngon như cơm sữa ăn mãi cũng chán. Bài kệ nói về việc biết thay đổi cách làm khi cách cũ không còn hiệu quả.
@@ -95,7 +95,7 @@ Lời khuyên người xa phu đổi bến tắm cho ngựa, kèm một nhận x
 <div class="kinh"><div class="kinh-head">Ja 26 · Mahiḷāmukhajātaka</div><div class="kinh-body">
 <p class="pali">“Purāṇacorāna vaco nisamma, / Mahiḷāmukho pothayamanvacārī; / Susaññatānañhi vaco nisamma, / Gajuttamo sabbaguṇesu aṭṭhā”ti.</p>
 <p class="viet">"Sau khi nghe theo lời nói của những kẻ trộm trước kia, con voi Mahilāmukha đã thực hành việc giết hại. Sau khi nghe theo lời nói của chính các vị có giới hạnh tốt đẹp, con voi tối thượng đã trú vào tất cả các đức tánh tốt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja26/pli/ms" target="_blank" rel="noopener">ja26:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja26/pli/ms" target="_blank" rel="noopener">ja26:1.1-1.4</a></span>
 </div></div>
 
 Lời kệ đặt hai giai đoạn của cùng một con voi: nghe lời kẻ trộm thì giết hại, nghe lời người có giới hạnh thì trú vào mọi đức tánh tốt. Bài học: những gì ta thường nghe sẽ uốn nắn ta, vì thế cần gần [thiện tri thức](/tra-cuu/thien-tri-thuc/).
@@ -105,7 +105,7 @@ Lời kệ đặt hai giai đoạn của cùng một con voi: nghe lời kẻ tr
 <div class="kinh"><div class="kinh-head">Ja 27 · Abhiṇhajātaka</div><div class="kinh-body">
 <p class="pali">“Nālaṁ kabaḷaṁ padātave, / Na ca piṇḍaṁ na kuse na ghaṁsituṁ; / Maññāmi abhiṇhadassanā, / Nāgo snehamakāsi kukkure”ti.</p>
 <p class="viet">"Không còn hứng thú để nhận lấy vắt cơm, và không (còn hứng thú) với đồ ăn, không (còn hứng thú) với các bó cỏ, không còn hứng thú để kỳ cọ (khi tắm); ta nghĩ rằng con voi, do việc gặp gỡ thường xuyên, đã có lòng yêu mến con chó."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja27/pli/ms" target="_blank" rel="noopener">ja27:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja27/pli/ms" target="_blank" rel="noopener">ja27:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ là lời đoán nguyên nhân: con voi bỏ ăn, bỏ tắm vì nhớ một con chó đã quen thân do gặp gỡ thường xuyên (<span class="pali">abhiṇha</span>). Sự gần gũi lâu ngày tạo nên lòng thương mến, kể cả giữa hai loài khác nhau.
@@ -115,7 +115,7 @@ Bài kệ là lời đoán nguyên nhân: con voi bỏ ăn, bỏ tắm vì nhớ
 <div class="kinh"><div class="kinh-head">Ja 28 · Nandivisālajātaka</div><div class="kinh-body">
 <p class="pali">“Manuññameva bhāseyya, / nāmanuññaṁ kudācanaṁ; / Manuññaṁ bhāsamānassa, / garuṁ bhāraṁ udaddhari; / Dhanañca naṁ alābhesi, / tena cattamano ahū”ti.</p>
 <p class="viet">"Nên nói chỉ toàn lời hòa nhã, không nói lời không hòa nhã vào bất cứ lúc nào. (Con bò) đã lôi đi gánh hàng nặng cho người nói lời hòa nhã, và đã đạt được tài sản cho người ấy; và nhờ thế nó đã được hoan hỷ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja28/pli/ms" target="_blank" rel="noopener">ja28:1.1-1.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja28/pli/ms" target="_blank" rel="noopener">ja28:1.1-1.6</a></span>
 </div></div>
 
 Bài kệ là một lời dạy về [chánh ngữ](/tra-cuu/chanh-ngu/) thật cụ thể: con bò kéo được gánh nặng cho người nói lời hòa nhã (<span class="pali">manuñña</span>) và đem lại tài sản cho người ấy. Lời nói dễ nghe có sức mạnh hơn lời nặng nề.
@@ -125,7 +125,7 @@ Bài kệ là một lời dạy về [chánh ngữ](/tra-cuu/chanh-ngu/) thật 
 <div class="kinh"><div class="kinh-head">Ja 29 · Kaṇhajātaka</div><div class="kinh-body">
 <p class="pali">“Yato yato garu dhuraṁ, / yato gambhīravattanī; / Tadāssu kaṇhaṁ yuñjanti, / svāssu taṁ vahate dhuran”ti.</p>
 <p class="viet">"Ở bất cứ nơi nào có khối hàng nặng nề, ở nơi nào có bãi lầy sâu, khi ấy hãy buộc ách vào con bò đen, nó sẽ vận chuyển khối hàng ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja29/pli/ms" target="_blank" rel="noopener">ja29:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja29/pli/ms" target="_blank" rel="noopener">ja29:1.1-1.4</a></span>
 </div></div>
 
 Con bò đen (<span class="pali">kaṇha</span>) là hình ảnh của kẻ đáng tin cậy khi việc khó: ở chỗ hàng nặng, bãi lầy sâu, cứ buộc ách vào nó thì hàng sẽ được chở đi.
@@ -135,7 +135,7 @@ Con bò đen (<span class="pali">kaṇha</span>) là hình ảnh của kẻ đá
 <div class="kinh"><div class="kinh-head">Ja 30 · Munikajātaka</div><div class="kinh-body">
 <p class="pali">“Mā munikassa pihayi, / āturannāni bhuñjati; / Appossukko bhusaṁ khāda, / etaṁ dīghāyulakkhaṇan”ti.</p>
 <p class="viet">"Chớ mong cầu (thức ăn) dành cho heo Munika. Nó ăn các thức ăn của tử tù. Hãy ít ham muốn, hãy nhai cám trấu; điều ấy là đặc điểm của cuộc sống trường thọ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja30/pli/ms" target="_blank" rel="noopener">ja30:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja30/pli/ms" target="_blank" rel="noopener">ja30:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ khuyên đừng ganh tị với con heo được vỗ béo: thức ăn của nó là "thức ăn của tử tù". Ăn cám trấu mà [ít muốn](/tra-cuu/thieu-duc-tri-tuc/) mới là con đường sống lâu.

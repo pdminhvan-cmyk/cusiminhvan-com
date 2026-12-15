@@ -146,4 +146,4 @@ Hai bản giống nhau về năm hạng người và năm ví dụ, chỉ khác 
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma25/vi/tue_sy](https://suttacentral.net/ma25/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma25](https://suttacentral.net/ma25)
 - Pāḷi tương đương: AN5.162, [suttacentral.net/an5.162](https://suttacentral.net/an5.162)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -138,4 +138,4 @@ Hai ví dụ sau lặp khung của ví dụ muối, chỉ đổi hình ảnh. T�
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma11/vi/tue_sy](https://suttacentral.net/ma11/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma11](https://suttacentral.net/ma11)
 - Pāḷi tương đương: AN3.100, [suttacentral.net/an3.100](https://suttacentral.net/an3.100)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

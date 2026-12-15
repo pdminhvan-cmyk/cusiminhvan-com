@@ -65,7 +65,7 @@ Kinh không có văn xuôi; gồm kệ 882-898 theo TTPV (số SuttaCentral 878-
 <p class="viet">897. Và trong khi nói một cách khẳng khái về đường lối của họ,<br/>người nào khác ở đây mà kẻ ấy có thể xem là ‘ngu si’?<br/>Kẻ ấy tự chính mình đem lại sự gây gỗ,<br/>trong khi nói kẻ khác là ngu si, là có pháp không trong sạch.</p>
 <p class="viet">898. Sau khi đứng vững ở sự phán đoán, sau khi ước lượng bản thân,<br/>kẻ ấy đi đến sự tranh cãi ở thế gian nhiều hơn.<br/>Sau khi từ bỏ tất cả các sự phán đoán,<br/>con người không tạo ra sự gây gỗ ở thế gian.”</p>
 <p class="viet">Dứt Kinh Sự Dàn Trận Nhỏ.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#12" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.12/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

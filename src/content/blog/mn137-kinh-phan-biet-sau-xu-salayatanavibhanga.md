@@ -331,4 +331,4 @@ Theo dữ liệu đối chiếu của SuttaCentral, bản song hành chính củ
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn137/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn137/en/sujato)
 - Bài song tạng trên cusiminhvan.com: [MA163 — Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/)
-- Chú giải: [Papañcasūdanī — Giải thích Kinh Phân biệt sáu xứ (bản Thái–Việt, sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-137-giai-thich-kinh-phan-biet-sau-xu.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Papañcasūdanī — Giải thích Kinh Phân biệt sáu xứ (bản Thái–Việt)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-137-giai-thich-kinh-phan-biet-sau-xu.html) · [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

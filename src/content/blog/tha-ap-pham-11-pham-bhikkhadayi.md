@@ -59,7 +59,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Một muỗng thức ăn · Tha-ap 103 Bhikkhādāyaka</div><div class="kinh-body">
 <p class="pali">Kaṭacchubhikkhaṁ pādāsiṁ, / siddhatthassa mahesino; / Paññāya upasantassa, / mahāvīrassa tādino.</p>
 <p class="viet">"Tôi đã dâng lên một muỗng thức ăn đến bậc Đại Ẩn Sĩ Siddhattha, đấng Đại Hùng, bậc Trí Tuệ đã được an tịnh như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap103/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap103/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap103/pli/ms" target="_blank" rel="noopener">tha-ap103:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap103/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap103/pli/ms" target="_blank" rel="noopener">tha-ap103:2</a></span>
 </div></div>
 
 Pāḷi "kaṭacchubhikkhaṁ" là một vá (muỗng lớn) thức ăn, đúng phần một người có thể sớt vào bát. Tên phẩm lấy từ ký sự này.
@@ -69,7 +69,7 @@ Pāḷi "kaṭacchubhikkhaṁ" là một vá (muỗng lớn) thức ăn, đúng 
 <div class="kinh"><div class="kinh-head">Thấy đức Phật trên đường · Tha-ap 104 Ñāṇasaññaka</div><div class="kinh-body">
 <p class="pali">Obhāsentaṁ disā sabbā, / uḷurājaṁva pūritaṁ; / Rathiyaṁ paṭipajjantaṁ, / lokajeṭṭhaṁ apassahaṁ.</p>
 <p class="viet">"Tôi đã nhìn thấy bậc Trưởng Thượng của thế gian đang bước đi ở trên đường, đang chiếu sáng tất cả các phương tợ như mặt trăng đã được tròn đầy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap104/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap104/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap104/pli/ms" target="_blank" rel="noopener">tha-ap104:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap104/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap104/pli/ms" target="_blank" rel="noopener">tha-ap104:2</a></span>
 </div></div>
 
 Người kể không dâng vật gì: chỉ chắp tay, làm cho tâm tịnh tín ở trí tuệ của đức Phật. Ký sự gọi quả báu là "quả báu của việc suy tưởng về trí tuệ".
@@ -79,7 +79,7 @@ Người kể không dâng vật gì: chỉ chắp tay, làm cho tâm tịnh tí
 <div class="kinh"><div class="kinh-head">Người làm tràng hoa ở Tivarā · Tha-ap 105 Uppalahatthi</div><div class="kinh-body">
 <p class="pali">“Tivarāyaṁ nivāsīhaṁ, / ahosiṁ māliko tadā; / Addasaṁ virajaṁ buddhaṁ, / siddhatthaṁ lokapūjitaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là người làm tràng hoa cư ngụ ở (thành phố) Tivarā. Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm, đấng Lãnh Đạo Thế Gian Siddhattha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap105/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap105/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap105/pli/ms" target="_blank" rel="noopener">tha-ap105:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap105/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap105/pli/ms" target="_blank" rel="noopener">tha-ap105:1</a></span>
 </div></div>
 
 Người làm tràng hoa dâng bó hoa với tâm tịnh tín. Tên Uppalahatthi nghĩa là "người cầm hoa súng (uppala) trên tay".
@@ -89,7 +89,7 @@ Người làm tràng hoa dâng bó hoa với tâm tịnh tín. Tên Uppalahatthi
 <div class="kinh"><div class="kinh-head">Một nắm hoa nhài, được Thiên nhãn · Tha-ap 107 Muṭṭhipupphiya</div><div class="kinh-body">
 <p class="pali">Jātipupphaṁ gahetvāna, / pūjayiṁ padumuttaraṁ; / Visuddhacakkhu sumano, / dibbacakkhuṁ samajjhagaṁ.</p>
 <p class="viet">"Tôi đã cầm lấy bông hoa nhài và đã cúng dường đến (đức Phật) Padumuttara. Có nhãn quan trong sạch, có thiện ý, tôi đã chứng đắc Thiên nhãn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap107/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap107/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap107/pli/ms" target="_blank" rel="noopener">tha-ap107:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap107/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap107/pli/ms" target="_blank" rel="noopener">tha-ap107:2</a></span>
 </div></div>
 
 Người làm tràng hoa tên Sudassana ("người đẹp mắt"); quả báu cũng nói theo lối tương ứng: mắt trong sạch, chứng Thiên nhãn.
@@ -99,7 +99,7 @@ Người làm tràng hoa tên Sudassana ("người đẹp mắt"); quả báu c�
 <div class="kinh"><div class="kinh-head">Nắm nước hắt lên không trung · Tha-ap 108 Udakapūjaka</div><div class="kinh-body">
 <p class="pali">Pāṇinā udakaṁ gayha, / ākāse ukkhipiṁ ahaṁ; / Sampaṭicchi mahāvīro, / buddho kāruṇiko isi.</p>
 <p class="viet">"Tôi đã dùng bàn tay múc nước và đã hắt lên không trung. Đấng Đại Hùng, đức Phật, đấng Bi Mẫn, bậc Ẩn Sĩ đã tiếp nhận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap108/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap108/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap108/pli/ms" target="_blank" rel="noopener">tha-ap108:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap108/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap108/pli/ms" target="_blank" rel="noopener">tha-ap108:2</a></span>
 </div></div>
 
 Lễ vật có lẽ là thứ ít giá trị nhất trong cả phẩm: một vốc nước. Đức Phật Padumuttara đứng trên không trung nói lời kệ: "Do sự dâng cúng nước này và do sự sanh khởi niềm phỉ lạc", người ấy không bị sanh vào khổ cảnh trong một trăm ngàn kiếp.
@@ -109,7 +109,7 @@ Lễ vật có lẽ là thứ ít giá trị nhất trong cả phẩm: một v�
 <div class="kinh"><div class="kinh-head">Chiếc quạt sậy và ba loại lửa · Tha-ap 109 Naḷamāliya</div><div class="kinh-body">
 <p class="pali">‘Yathā me kāyo nibbāti, / pariḷāho na vijjati; / Tatheva tividhaggīhi, / cittaṁ tava vimuccatu’.</p>
 <p class="viet">"“Giống như thân thể của Ta được mát mẻ, sự bực bội không được biết đến, tương tợ y như thế mong rằng tâm ngươi được giải thoát khỏi ba loại lửa.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap109/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap109/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap109/pli/ms" target="_blank" rel="noopener">tha-ap109:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap109/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap109/pli/ms" target="_blank" rel="noopener">tha-ap109:4</a></span>
 </div></div>
 
 Người kể buộc tràng hoa sậy thành quạt dâng đức Phật Padumuttara đang ngồi trên thảm cỏ. Lời chú nguyện chuyển từ cái mát của thân sang sự tắt lửa của tâm; chư Thiên trong rừng cùng nghe.
@@ -119,7 +119,7 @@ Người kể buộc tràng hoa sậy thành quạt dâng đức Phật Padumutt
 <div class="kinh"><div class="kinh-head">Bảo tọa giữa rừng sâu · Tha-ap 110 Āsanūpaṭṭhāpaka</div><div class="kinh-body">
 <p class="pali">“Kānanaṁ vanamogayha, / appasaddaṁ nirākulaṁ; / Sīhāsanaṁ mayā dinnaṁ, / atthadassissa tādino.</p>
 <p class="viet">"Sau khi đã đi sâu vào khu rừng rậm ít tiếng động, không bị náo loạn, tôi đã dâng cúng bảo tọa sư tử đến (đức Phật) Atthadassī như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap110/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap110/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap110/pli/ms" target="_blank" rel="noopener">tha-ap110:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap110/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap110/pli/ms" target="_blank" rel="noopener">tha-ap110:1</a></span>
 </div></div>
 
 Người kể đi nhiễu quanh đức Phật với một nắm tràng hoa rồi ra đi "mặt hướng phía bắc", một chi tiết lặp lại nhiều lần trong các phẩm này.
@@ -129,7 +129,7 @@ Người kể đi nhiễu quanh đức Phật với một nắm tràng hoa rồi
 <div class="kinh"><div class="kinh-head">Củ biḷālī trong bình bát · Tha-ap 111 Biḷālidāyaka</div><div class="kinh-body">
 <p class="pali">Upāgataṁ mahānāgaṁ, / devadevaṁ narāsabhaṁ; / Biḷāliṁ paggahetvāna, / pattamhi okiriṁ ahaṁ.</p>
 <p class="viet">"Khi bậc Long Tượng, vị Trời của chư Thiên, đấng Nhân Ngưu đi đến, tôi đã dâng lên củ biḷālī và đã đặt vào trong bình bát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap111/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap111/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap111/pli/ms" target="_blank" rel="noopener">tha-ap111:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap111/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap111/pli/ms" target="_blank" rel="noopener">tha-ap111:4</a></span>
 </div></div>
 
 Người kể là ẩn sĩ sống trên thảm lá gần núi Hi-mã-lạp, ăn rễ củ. Đức Phật Padumuttara biết ý, tự đi đến và thọ dụng ngay để người ấy hoan hỷ.
@@ -154,5 +154,5 @@ Phẩm Bhikkhādāyī tiếp tục chủ đề của các phẩm ngắn: lễ v�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap103](https://suttacentral.net/tha-ap103/vi/indacanda), [tha-ap104](https://suttacentral.net/tha-ap104/vi/indacanda), [tha-ap105](https://suttacentral.net/tha-ap105/vi/indacanda), [tha-ap106](https://suttacentral.net/tha-ap106/vi/indacanda), [tha-ap107](https://suttacentral.net/tha-ap107/vi/indacanda), [tha-ap108](https://suttacentral.net/tha-ap108/vi/indacanda), [tha-ap109](https://suttacentral.net/tha-ap109/vi/indacanda), [tha-ap110](https://suttacentral.net/tha-ap110/vi/indacanda), [tha-ap111](https://suttacentral.net/tha-ap111/vi/indacanda), [tha-ap112](https://suttacentral.net/tha-ap112/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap103](https://suttacentral.net/tha-ap103/vi/indacanda), [tha-ap104](https://suttacentral.net/tha-ap104/vi/indacanda), [tha-ap105](https://suttacentral.net/tha-ap105/vi/indacanda), [tha-ap106](https://suttacentral.net/tha-ap106/vi/indacanda), [tha-ap107](https://suttacentral.net/tha-ap107/vi/indacanda), [tha-ap108](https://suttacentral.net/tha-ap108/vi/indacanda), [tha-ap109](https://suttacentral.net/tha-ap109/vi/indacanda), [tha-ap110](https://suttacentral.net/tha-ap110/vi/indacanda), [tha-ap111](https://suttacentral.net/tha-ap111/vi/indacanda), [tha-ap112](https://suttacentral.net/tha-ap112/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap103](https://suttacentral.net/tha-ap103/pli/ms), [tha-ap104](https://suttacentral.net/tha-ap104/pli/ms), [tha-ap105](https://suttacentral.net/tha-ap105/pli/ms), [tha-ap106](https://suttacentral.net/tha-ap106/pli/ms), [tha-ap107](https://suttacentral.net/tha-ap107/pli/ms), [tha-ap108](https://suttacentral.net/tha-ap108/pli/ms), [tha-ap109](https://suttacentral.net/tha-ap109/pli/ms), [tha-ap110](https://suttacentral.net/tha-ap110/pli/ms), [tha-ap111](https://suttacentral.net/tha-ap111/pli/ms), [tha-ap112](https://suttacentral.net/tha-ap112/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

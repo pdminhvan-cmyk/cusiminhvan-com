@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: bốn vị sư ngồi thiền trên nền đất dư
 faq:
   - { q: "Bốn vị vua trong Ja 408 đã thấy gì mà xuất gia?", a: "Theo kệ: cây xoài trĩu quả bị phá vì trái, cặp vòng tay phát tiếng khi đeo hai chiếc, bầy chim tranh miếng thịt, và con bò mộng bị húc ngã vì dục vọng. Kệ 1080 kể tên: Karaṇḍu, Naggaji, Nimi và Dummukha." }
   - { q: "Thiên Chủ Sakka khuyên gì vị ẩn sĩ khóc con voi (Ja 410)?", a: "Sầu muộn về kẻ đã chết là không tốt với người xuất gia; nếu than khóc làm người chết sống lại thì mọi người đã cùng khóc. Các bậc thiện nhân nói khóc lóc là vô ích." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja406 đến ja410). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja406 đến ja410). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja406 đến ja410 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Gandhāra (<span class="pali">Gandhāravagga</span>) là phẩm thứ hai, phẩm cuối của Nhóm Bảy Kệ Ngôn, gồm Ja 406-416; bài này là phần đầu, Ja 406-410. Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 1062-1099 ở phần 32-07. Bản kể của Giáo sư Trần Phương Lan: Ja 406 ở [tb7-01](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm), Ja 407-410 ở [tb7-02](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Gandhāra trên budsas.net](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Gandhāra](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Gandhāra
 
@@ -51,7 +51,7 @@ Dưới đây là đủ ba mươi tám bài kệ của Ja 406-410 (7 + 7 + 8 + 7
 <p class="viet">(1066) "Rất có thể người nghe bị bực bội hoặc không bị bực bội, tựa như vỏ trấu được bắn ra tung tóe. Trong khi ta nói đúng pháp, tội lỗi không vấy bẩn đến ta."</p>
 <p class="viet">(1067) "Nếu không có sự hiểu biết của bản thân, hoặc luật lệ không được học tập kỹ lưỡng, nhiều người sẽ thực hành tựa như con trâu bị mù mò mẫm ở trong khu rừng."</p>
 <p class="viet">(1068) "Và ngược lại, bởi vì một số người ở đây được học tập kỹ lưỡng về hạnh kiểm, vì thế, với luật lệ đã được huấn luyện, họ thực hành, có tâm khéo được định tĩnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja406/pli/ms" target="_blank" rel="noopener">ja406:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja406/pli/ms" target="_blank" rel="noopener">ja406:1.1-7.4</a></span>
 </div></div>
 
 Vị kia trách: đã bỏ mười sáu ngàn ngôi làng, bỏ xứ Gandhāra giàu có, sao nay lại tích trữ và giáo huấn. Vị được trách đáp: ta nói đúng pháp thì tội lỗi không vấy bẩn, dầu người nghe bực bội. Hai kệ cuối: không học kỹ luật lệ thì như trâu mù trong rừng; học kỹ hạnh kiểm thì sống có tâm định tĩnh.
@@ -67,7 +67,7 @@ Vị kia trách: đã bỏ mười sáu ngàn ngôi làng, bỏ xứ Gandhāra g
 <p class="viet">(1073) "Trong khi thần đây được kéo thẳng ra ở giữa cành cây và sợi dây leo, các con khỉ đã đặt các bàn chân lên rồi lần lượt bước qua, và đã đi đến sự an toàn."</p>
 <p class="viet">(1074) "Việc bị trói buộc không làm cho thần đây bực bội, sự chết sẽ không làm thần nóng nảy, bởi vì thần đã thể hiện quyền cai trị đến những ai thì đã đem lại sự an lạc đến cho họ."</p>
 <p class="viet">(1075) "Tâu bệ hạ, tâu bậc nhìn thấy sự lợi ích, các việc ấy là tương tự các việc đã được làm bởi bệ hạ, bởi một vị vua đối với vương quốc, đối với trách nhiệm, đối với quân đội, và đối với phố thị. Vị Sát-đế -lỵ đầy đủ trí tuệ nên tìm tòi sự hạnh phúc cho tất cả (thần dân của mình)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja407/pli/ms" target="_blank" rel="noopener">ja407:1.1-7.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja407/pli/ms" target="_blank" rel="noopener">ja407:1.1-7.6</a></span>
 </div></div>
 
 Vua hỏi khỉ chúa vì sao lấy thân làm cầu cho bầy khỉ. Khỉ chúa kể đã buộc dây leo vào mình, nhảy xa trăm tầm cung, bám cành xoài cho bầy khỉ bước qua; bị trói buộc không bực bội, sự chết không làm nóng nảy, vì đã đem an lạc cho những ai mình cai trị. Kệ cuối khuyên vị vua tìm hạnh phúc cho tất cả thần dân.
@@ -84,7 +84,7 @@ Vua hỏi khỉ chúa vì sao lấy thân làm cầu cho bầy khỉ. Khỉ chú
 <p class="viet">(1081) "Toàn bộ tất cả các vị này, được sánh bằng chư Thiên, đã tụ hội lại. Ngọn lửa chiếu sáng như thế nào thì các vị này là tương tự y như thế ấy. Này nàng Bhaggavī, ta cũng sẽ sống chỉ một mình, sau khi từ bỏ các dục tùy theo mức giới hạn (của chúng)."</p>
 <p class="viet">(1082) "Chính là thời điểm này, bởi vì không có thời điểm nào khác. Người chỉ dạy cho thiếp không có thể có được về sau này. Này chàng Bhaggava, thiếp cũng sẽ sống chỉ một mình, tựa như con chim được thoát khỏi bàn tay của loài người."</p>
 <p class="viet">(1083) "Các con biết được cơm còn sống và đã chín, rồi mặn hoặc thiếu muối. Sau khi nhìn thấy điều ấy, ta đã xuất gia. Nàng hãy thực hành hạnh khất thực, ta cũng sẽ thực hành."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja408/pli/ms" target="_blank" rel="noopener">ja408:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja408/pli/ms" target="_blank" rel="noopener">ja408:1.1-8.4</a></span>
 </div></div>
 
 Bốn kệ đầu, mỗi kệ kể một điều đã thấy rồi "thực hành hạnh khất thực": cây xoài trĩu quả bị phá tan, cặp vòng tay chạm nhau phát tiếng, bầy chim tranh miếng thịt, con bò mộng bị húc ngã vì dục vọng. Người chồng kể tên bốn vị vua đã bỏ vương quốc xuất gia và muốn sống một mình; người vợ cũng xin đi, như chim thoát khỏi bàn tay người.
@@ -100,7 +100,7 @@ Bốn kệ đầu, mỗi kệ kể một điều đã thấy rồi "thực hành
 <p class="viet">(1088) "Người nào trước đây có điều tốt đẹp đã được người khác làm cho mình, có việc lợi ích đã được người khác tạo cho mình, mà không ghi nhớ, thì các điều lợi ích mà người ấy mong cầu sẽ bị tiêu hoại đối với người ấy."</p>
 <p class="viet">(1089) "Người nào trước đây có điều tốt đẹp đã được người khác làm cho mình, có việc lợi ích đã được người khác tạo cho mình, mà luôn ghi nhớ, thì các điều lợi ích đã được người ấy mong cầu sẽ tăng trưởng cho người ấy."</p>
 <p class="viet">(1090) "Thưa các vị đã đến tụ hội ở nơi này, tôi nói với các vị điều ấy. Tất cả các vị hãy là những người biết tri ân, các vị sẽ an trú ở cõi trời thời gian dài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja409/pli/ms" target="_blank" rel="noopener">ja409:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja409/pli/ms" target="_blank" rel="noopener">ja409:1.1-7.4</a></span>
 </div></div>
 
 Con vật từng xông pha chiến trường, đưa tin cho vua Daḷhadhamma nay bị giao cho người thợ gốm để chở phân, than không còn chỗ nương tựa. Các kệ sau: người ta chỉ thân cận khi còn mong mỏi; ai không ghi nhớ điều tốt người khác làm cho mình thì lợi ích tiêu hoại. Kệ cuối khuyên hãy là người biết tri ân.
@@ -118,7 +118,7 @@ Con vật từng xông pha chiến trường, đưa tin cho vua Daḷhadhamma na
 <p class="viet">(1097) "Quả thật, trong khi ta đang bị thiêu đốt tựa như ngọn lửa được rưới bơ lỏng, ngài có thể dập tắt tất cả nỗi buồn bực như là đang rưới nước xuống."</p>
 <p class="viet">(1098) "Khi ta bị sầu muộn chế ngự, người nào đã xua đi nỗi sầu muộn về con trai của ta, người ấy quả thật đã rút ra mũi tên sầu muộn đã cắm vào trái tim của ta."</p>
 <p class="viet">(1099) "Ta đây, có mũi tên đã được rút ra, có sự sầu muộn đã được xa lìa, không bị vẩn đục. Thưa Thiên Chủ, sau khi lắng nghe ngài, ta không sầu muộn, không khóc lóc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja410/pli/ms" target="_blank" rel="noopener">ja410:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja410/pli/ms" target="_blank" rel="noopener">ja410:1.1-9.4</a></span>
 </div></div>
 
 Vị ẩn sĩ khóc con voi Somadatta đã chết. Thiên Chủ Sakka nói: sầu muộn kẻ đã chết là không tốt với vị Sa-môn; nếu than khóc làm người chết sống lại thì mọi người cùng khóc. Vị ẩn sĩ nói ngài đã dập tắt nỗi buồn như rưới nước vào lửa, rút ra mũi tên sầu muộn, nay không sầu, không khóc.

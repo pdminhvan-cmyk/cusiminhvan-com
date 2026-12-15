@@ -60,7 +60,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Giống như loài sư tử, có khu vực kiếm ăn là đồi núi cao nguyên, sau khi hùng cứ ở ngọn núi là vật nâng đỡ trái đất, sau khi chế ngự rồi giết chết các loài bốn chân khác; có vật thực là thịt sống, nó ăn các loài thú nhỏ.</p>
 <p class="viet">Tương tự y như thế, ở đây các nữ đệ tử của bậc Thánh, có đức tin, sau khi nương tựa chồng, chung thủy với chồng, sau khi đã tiêu diệt sự phẫn nộ và chế ngự sự bỏn xẻn, người nữ ấy, có thực hành Giáo Pháp, vui sướng ở cõi Trời.”</p>
 <p class="viet">Thiên Cung của Latā.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv32/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv32/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv32/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv32/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv32/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv32/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

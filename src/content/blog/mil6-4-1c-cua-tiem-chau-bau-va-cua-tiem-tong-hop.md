@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Cửa tiệm châu báu · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katamaṁ buddhassa bhagavato ratanāpaṇan”ti? “Ratanāni kho, mahārāja, bhagavatā akkhātāni, yehi ratanehi vibhūsitā bhagavato puttā sadevakaṁ lokaṁ virocanti obhāsenti pabhāsenti jalanti pajjalanti uddhaṁ adho tiriyaṁ ālokaṁ dassenti.</p>
 <p class="viet">“Thưa ngài Nāgasena, cửa tiệm châu báu của đức Phật Thế Tôn là cái nào? … Tâu đại vương, các châu báu đã được đức Thế Tôn nói đến. Được trang điểm với các châu báu này, những người con trai của đức Thế Tôn chiếu sáng, soi sáng, tỏa sáng, rực sáng, phát sáng”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Châu báu không để cất mà để đeo: người tu "chưng diện" bằng phẩm hạnh.
@@ -60,7 +60,7 @@ Châu báu không để cất mà để đeo: người tu "chưng diện" bằng
 <div class="kinh"><div class="kinh-head">Giới báu · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Katamaṁ, mahārāja, bhagavato sīlaratanaṁ? Pātimokkhasaṁvarasīlaṁ indriyasaṁvarasīlaṁ ājīvapārisuddhisīlaṁ paccayasannissitasīlaṁ cūḷasīlaṁ majjhimasīlaṁ mahāsīlaṁ maggasīlaṁ phalasīlaṁ.</p>
 <p class="viet">“Tâu đại vương, giới báu của đức Thế Tôn là cái nào? Giới của sự thu thúc theo giới bổn Pātimokkha, giới của sự thu thúc ở các quyền, giới của sự trong sạch về nuôi mạng”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn loại giới thanh tịnh của tỳ khưu đứng đầu danh sách.
@@ -70,7 +70,7 @@ Bốn loại giới thanh tịnh của tỳ khưu đứng đầu danh sách.
 <div class="kinh"><div class="kinh-head">Định báu · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Katamaṁ, mahārāja, bhagavato samādhiratanaṁ? Savitakkasavicāro samādhi, avitakkavicāramatto samādhi, avitakkaavicāro samādhi, suññato samādhi, animitto samādhi, appaṇihito samādhi.</p>
 <p class="viet">“Tâu đại vương, định báu của đức Thế Tôn là cái nào? Tâu đại vương, định có tầm có tứ, định không tầm chỉ có tứ, định không tầm không tứ, định không tánh, định vô tướng, định vô nguyện”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các tầng [thiền](/tra-cuu/thien-jhana/) phân theo tầm và tứ.
@@ -80,7 +80,7 @@ Các tầng [thiền](/tra-cuu/thien-jhana/) phân theo tầm và tứ.
 <div class="kinh"><div class="kinh-head">Kệ định báu · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">‘Samādhiratanamālassa, kuvitakkā na jāyare; Na ca vikkhipate cittaṁ, etaṁ tumhe piḷandhathā’ti.</p>
 <p class="viet">“Đối với vị có tràng hoa là định báu, các suy nghĩ xấu xa không sanh lên, và tâm không bị tán loạn, các ngươi hãy chưng diện vật ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định giữ tâm không tán loạn.
@@ -90,7 +90,7 @@ Các tầng [thiền](/tra-cuu/thien-jhana/) phân theo tầm và tứ.
 <div class="kinh"><div class="kinh-head">Giải thoát báu · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Katamaṁ, mahārāja, bhagavato vimuttiratanaṁ? Vimuttiratanaṁ kho, mahārāja, arahattaṁ vuccati, arahattaṁ patto kho, mahārāja, bhikkhu ‘vimuttiratanaṁ piḷandho’ti vuccati.</p>
 <p class="viet">“Tâu đại vương, giải thoát báu của đức Thế Tôn là cái nào? Tâu đại vương, ‘giải thoát báu’ được gọi là phẩm vị A-la-hán. Tâu đại vương, vị tỳ khưu đã đạt đến phẩm vị A-la-hán được gọi là ‘chưng diện giải thoát báu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giải thoát báu chính là quả [A-la-hán](/tra-cuu/a-la-han/).
@@ -100,7 +100,7 @@ Giải thoát báu chính là quả [A-la-hán](/tra-cuu/a-la-han/).
 <div class="kinh"><div class="kinh-head">Giác chi báu · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Katamaṁ, mahārāja, bhagavato bojjhaṅgaratanaṁ? Sattime, mahārāja, bojjhaṅgā, satisambojjhaṅgo dhammavicayasambojjhaṅgo vīriyasambojjhaṅgo pītisambojjhaṅgo passaddhisambojjhaṅgo samādhisambojjhaṅgo upekkhāsambojjhaṅgo.</p>
 <p class="viet">“Tâu đại vương, giác chi báu của đức Thế Tôn là cái nào? Tâu đại vương, có bảy giác chi này là: ‘Niệm giác chi, trạch pháp giác chi, cần giác chi, hỷ giác chi, tịnh giác chi, định giác chi, xả giác chi”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảy món này là [Thất giác chi](/tra-cuu/that-giac-chi/).
@@ -110,7 +110,7 @@ Bảy món này là [Thất giác chi](/tra-cuu/that-giac-chi/).
 <div class="kinh"><div class="kinh-head">Cửa tiệm tổng hợp · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katamaṁ buddhassa bhagavato sabbāpaṇan”ti? “Sabbāpaṇaṁ kho, mahārāja, bhagavato navaṅgaṁ buddhavacanaṁ sārīrikāni pāribhogikāni cetiyāni saṅgharatanañca. ‘Āyu arogatā vaṇṇaṁ, saggaṁ uccākulīnatā; Asaṅkhatañca amataṁ, atthi sabbāpaṇe jine.</p>
 <p class="viet">“Tâu đại vương, cửa tiệm tổng hợp của đức Thế Tôn có lời dạy của đức Phật gồm chín thể loại, các xá-lợi, các vật dụng, các bảo tháp, và Hội Chúng báu … Tuổi thọ, sự không bệnh, sắc đẹp, cõi trời, việc có được gia tộc cao sang, và sự không tạo tác, sự Bất Tử là có ở của hàng tổng hợp, ở đấng Chiến Thắng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ở đây có cả [xá-lợi](/tra-cuu/xa-loi/), bảo tháp và [Tăng](/tra-cuu/tang-gia/).

@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sự ngã mạn quá lố và sự khinh miệt đã được dứt bỏ, đã khéo được xóa sạch, bản ngã ‘tôi là’ đã được trừ tuyệt, tất cả ngã mạn các loại đã được tiêu diệt.”</p>
 <p class="viet">Đại đức trưởng lão Jenta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Jenta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba câu đầu là lời tự thú: say sưa vì dòng dõi, của cải, uy quyền, màu da và dáng vóc; bị mạn quá lố hủy hoại, như người dương cao ngọn cờ, nghĩ không ai bằng mình; không đảnh lễ cả mẹ, cha và những bậc đáng kính.

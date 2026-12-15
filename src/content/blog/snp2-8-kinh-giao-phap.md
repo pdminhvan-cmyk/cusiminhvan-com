@@ -55,7 +55,7 @@ Kinh toàn bằng kệ (318-325), không có văn xuôi dẫn truyện. Tên tro
 <p class="viet">324. Cũng như vậy, vị nào đã đạt được tri kiến, có bản thân đã được tu tập, là vị nghe nhiều, có bản tánh không bị dao động, quả thật vị ấy, trong khi nhận biết, có thể giúp cho những người khác lĩnh hội, những người có sự lắng tai nghe và có được điều kiện căn bản (của sự chứng ngộ).</p>
 <p class="viet">325. Vì thế, thật vậy nên thân cận với bậc chân nhân, vị có sự thông minh và có sự nghe nhiều. Sau khi hiểu được ý nghĩa, trong khi thực hành, với Giáo Pháp đã được nhận thức, người ấy có thể đạt được sự an lạc.</p>
 <p class="viet">Dứt Kinh Giáo Pháp.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.8/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Soṇā therī"</span> ([thig5.8/pli/ms](h
 <p class="viet">Năm uẩn đã được biết toàn diện, chúng tồn tại với gốc rễ đã được chặt đứt. Này bà già đáng thương, thật xấu hổ cho ngươi! Giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Trưởng lão ni Soṇā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Soṇā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.8/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.8/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.8/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

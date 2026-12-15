@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Một kiếp hoặc hơn một kiếp · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘tathāgatassa kho, ānanda, cattāro iddhipādā bhāvitā bahulīkatā yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhā, so ākaṅkhamāno, ānanda, tathāgato kappaṁ vā tiṭṭheyya kappāvasesaṁ vā’ti.</p>
 <p class="viet">“Này Ānanda, bốn nền tảng về thần thông của Như Lai đã được tu tập, được thực hành thường xuyên, được tạo thành phương tiện, được tạo thành nền tảng, được thiết lập, được tích lũy, được khởi đầu tốt đẹp. Này Ānanda, Như Lai trong khi mong muốn có thể tồn tại một kiếp hoặc hơn một kiếp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn nền tảng thần thông là [bốn như ý túc](/tra-cuu/tu-nhu-y-tuc/): dục, tinh tấn, tâm, thẩm sát.
@@ -60,7 +60,7 @@ Bốn nền tảng thần thông là [bốn như ý túc](/tra-cuu/tu-nhu-y-tuc/
 <div class="kinh"><div class="kinh-head">Ba tháng nữa viên tịch · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
 <p class="pali">Puna ca bhaṇitaṁ— ‘ito tiṇṇaṁ māsānaṁ accayena tathāgato parinibbāyissatī’ti.</p>
 <p class="viet">“Từ nay cho đến hết ba tháng, Như Lai sẽ viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời báo trước việc nhập [Niết Bàn](/tra-cuu/niet-ban/).
@@ -70,7 +70,7 @@ Lời báo trước việc nhập [Niết Bàn](/tra-cuu/niet-ban/).
 <div class="kinh"><div class="kinh-head">Kiếp của tuổi thọ · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
 <p class="pali">“Bhāsitampetaṁ, mahārāja, bhagavatā ‘tathāgatassa kho, ānanda, cattāro iddhipādā bhāvitā …pe… kappāvasesaṁ vā’ti, temāsaparicchedo ca bhaṇito, so ca pana kappo āyukappo vuccati.</p>
 <p class="viet">“Và hơn nữa, kiếp ấy được gọi là kiếp của tuổi thọ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena giới hạn nghĩa chữ “kiếp” (<span class="pali">kappa</span>): không phải đại kiếp của thế giới mà là trọn tuổi thọ của loài người thời ấy. Xem [kiếp](/tra-cuu/kiep/).
@@ -80,7 +80,7 @@ Nāgasena giới hạn nghĩa chữ “kiếp” (<span class="pali">kappa</span
 <div class="kinh"><div class="kinh-head">Con ngựa thuần chủng · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, rañño assājānīyo bhaveyya sīghagati anilajavo, tassa rājā javabalaṁ parikittayanto sanegamajānapadabhaṭabalabrāhmaṇagahapatikaamaccajanamajjhe evaṁ vadeyya ‘ākaṅkhamāno me, bho, ayaṁ hayavaro sāgarajalapariyantaṁ mahiṁ anuvicaritvā khaṇena idhāgaccheyyā’ti, na ca taṁ javagatiṁ tassaṁ parisāyaṁ dasseyya, vijjati ca so javo tassa, samattho ca so khaṇena sāgarajalapariyantaṁ mahiṁ anuvicarituṁ.</p>
 <p class="viet">“Tâu đại vương, giống như con ngựa thuần chủng của đức vua có sự di chuyển nhanh với tốc độ của gió. Đức vua trong khi tán dương năng lực về tốc độ của con ngựa có thể nói ở giữa dân chúng gồm có thị dân, dân chúng, nhân công, binh lính, Bà-la-môn, gia chủ, và các quan đại thần như vầy: ‘Này các khanh, con ngựa quý giá này của trẫm trong khi mong muốn có thể đi dọc theo trái đất được bao quanh bởi nước của biển cả rồi đi về đây trong giây lát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khả năng có thật dù không được phô bày.
@@ -90,7 +90,7 @@ Khả năng có thật dù không được phô bày.
 <div class="kinh"><div class="kinh-head">Phân bò dù chút ít · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
 <p class="pali">Bhāsitampetaṁ, mahārāja, bhagavatā— ‘seyyathāpi, bhikkhave, appamattakopi gūtho duggandho hoti; evameva kho ahaṁ, bhikkhave, appamattakampi bhavaṁ na vaṇṇemi antamaso accharāsaṅghātamattampī’ti api nu kho, mahārāja, bhagavā sabbabhavagatiyoniyo gūthasamaṁ disvā iddhibalaṁ nissāya bhavesu chandarāgaṁ kareyyā”ti?</p>
 <p class="viet">“Này các tỳ khưu, cũng như phân bò dầu chỉ chút ít cũng có mùi thối, này các tỳ khưu, tương tợ y như thế Ta không ca ngợi về sự hiện hữu dầu chỉ chút ít, thậm chí chỉ là thời gian của một khảy móng tay.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời Phật trong Tăng Chi Bộ, được dẫn để cho thấy Ngài không ham sống thêm.
@@ -100,7 +100,7 @@ Lời Phật trong Tăng Chi Bộ, được dẫn để cho thấy Ngài không 
 <div class="kinh"><div class="kinh-head">Tiếng rống sư tử · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
 <p class="pali">“Tena hi, mahārāja, bhagavā iddhibalaṁ parikittayamāno evarūpaṁ buddhasīhanādamabhinadī”ti.</p>
 <p class="viet">“Tâu đại vương, chính vì điều ấy trong khi tán dương năng lực của thần thông đức Thế Tôn đã gầm lên tiếng rống sư tử của bậc Giác Ngộ có hình thức như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời về một kiếp là tiếng rống sư tử tán dương năng lực thần thông, không phải lời hứa sẽ ở lại. Xem [lục thông](/tra-cuu/luc-thong/).

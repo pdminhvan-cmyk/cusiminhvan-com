@@ -14,7 +14,7 @@ faq:
   - { q: "Ba tụ tịnh giới là gì?", a: "Là ba nhóm giới của Bồ-tát theo phẩm Giới của Bồ-tát địa: luật nghi giới (bảy chúng biệt giải thoát), nhiếp thiện pháp giới (gom mọi điều thiện vì đại Bồ-đề) và nhiêu ích hữu tình giới (làm lợi ích chúng sinh)." }
   - { q: "Luật nghi giới của Bồ-tát gồm những giới nào?", a: "Bảy chúng biệt giải thoát: tỳ-kheo, tỳ-kheo-ni, chánh học, sa-di, sa-di-ni, cận sự nam, cận sự nữ, chia theo hai phần tại gia và xuất gia." }
   - { q: "Bồ-tát địa có được lưu hành riêng không?", a: "Có. Bồ-tát địa (Bodhisattvabhūmi) được lưu hành như một bộ riêng; có bản dịch tiếng Anh của Artemus Engle." }
-source: "CBETA, T30, no. 1579, q.36, q.40 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch (kinh.viengiac.info); học thuật: Wikipedia"
+source: "CBETA, T30, no. 1579, q.36, q.40 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch; học thuật: Wikipedia"
 draft: false
 index: false
 ---

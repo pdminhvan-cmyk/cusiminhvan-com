@@ -110,7 +110,7 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 | Số nhân duyên đất động | ba | tám, *aṭṭha hetū* (14.1) |
 | Người đối đáp | A-nan | Ānanda (1.3) |
 
-- **Phật Tự Thuyết:** [Ud 6.1 - Kinh Xả Bỏ Thọ Hành](/blog/ud6-1-kinh-xa-bo-tho-hanh/): bản Pāli kể việc Đức Phật xả bỏ thọ hành tại điện Cāpāla ở Vesālī và đại địa chấn động (Pāli: [UD 6.1 (suttacentral.net)](https://suttacentral.net/ud6.1)).
+- **Phật Tự Thuyết:** [Ud 6.1 - Kinh Xả Bỏ Thọ Hành](/blog/ud6-1-kinh-xa-bo-tho-hanh/): bản Pāli kể việc Đức Phật xả bỏ thọ hành tại điện Cāpāla ở Vesālī và đại địa chấn động (Pāli: [UD 6.1](https://suttacentral.net/ud6.1)).
 
 ## Tra cứu trong bài
 
@@ -129,4 +129,4 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma36/vi/tue_sy](https://suttacentral.net/ma36/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma36]([MA 36 (suttacentral.net)](https://suttacentral.net/ma36))
 - Pāḷi tương đương: AN8.70, [suttacentral.net/an8.70]([AN 8.70 (suttacentral.net)](https://suttacentral.net/an8.70))
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

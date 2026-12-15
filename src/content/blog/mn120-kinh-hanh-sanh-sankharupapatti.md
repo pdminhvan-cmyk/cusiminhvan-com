@@ -221,5 +221,5 @@ Trong nội bộ Trung Bộ, cấu trúc "năm pháp + lời nguyện dẫn tái
 - Nguyên văn Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn120/pli/ms](https://suttacentral.net/mn120/pli/ms)
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn120/vi/minh_chau](https://suttacentral.net/mn120/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *Rebirth by Choice*: [suttacentral.net/mn120/en/sujato](https://suttacentral.net/mn120/en/sujato)
-- Chú giải (Papañcasūdanī) — bản Thái–Việt, sudhamma.net: [Giải thích Kinh Hành Sanh](https://sudhamma.net/chu-giai-thai-viet/kinh-so-120-giai-thich-kinh-hanh-sanh.html)
-- Chú Giải Trung Bộ Kinh, bản Việt (tham khảo chung): [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Hành Sanh](https://sudhamma.net/chu-giai-thai-viet/kinh-so-120-giai-thich-kinh-hanh-sanh.html)
+- Chú Giải Trung Bộ Kinh, bản Việt (tham khảo chung): [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

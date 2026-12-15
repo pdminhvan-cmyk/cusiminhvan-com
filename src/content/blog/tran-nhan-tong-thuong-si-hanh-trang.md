@@ -23,30 +23,30 @@ Tuệ Trung Thượng Sĩ là anh ruột Hoàng thái hậu Nguyên Thánh Thiê
 
 ## Xuất thân
 
-<div class="kinh"><div class="kinh-head">Mở đầu Hành Trạng - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu Hành Trạng - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Thượng Sĩ là con đầu của Khâm Minh Từ Thiện Thái Vương (Trần Liễu), là anh cả của Hoàng thái hậu Nguyên Thánh Thiên Cảm.</p>
-<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org) (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">www.dieungu.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Phật là Phật, anh là anh
 
-<div class="kinh"><div class="kinh-head">Đối đáp với Thái hậu - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đối đáp với Thái hậu - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Thái hậu lấy làm lạ hỏi: “Anh tu thiền mà ăn thịt, đâu được thành Phật?”</p>
 <p class="viet">Thượng Sĩ cười đáp: “Phật là Phật, anh là anh. Anh chẳng cần làm Phật, Phật chẳng cần làm anh.</p>
-<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org) (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">www.dieungu.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Soi sáng lại chính mình
 
-<div class="kinh"><div class="kinh-head">Bổn phận tông chỉ - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bổn phận tông chỉ - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Một hôm tôi xin hỏi Ngài về “bổn phận tông chỉ”, Thượng Sĩ đáp: “Soi sáng lại chính mình là phận sự gốc, chẳng từ nơi khác mà được.”</p>
-<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org) (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">www.dieungu.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Người kể xưng "tôi" ở đây là Trần Nhân Tông. Câu "phản quan tự kỷ bổn phận sự, bất tùng tha đắc" thường được xem là tâm yếu mà Thiền Trúc Lâm thừa hưởng từ Tuệ Trung.
 
 ## Thị tịch
 
-<div class="kinh"><div class="kinh-head">Thị tịch - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Thị tịch - Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">“Sống chết là lẽ thường, đâu nên buồn thảm luyến tiếc, làm nhiễu động chân tánh ta.” Nói xong, Ngài an nhiên thị tịch, thọ sáu mươi hai tuổi.</p>
-<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (dieungu.org) (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">www.dieungu.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (<a href="https://www.dieungu.org/images/file/MW4J3LpT0QgQACgw/tuetrungthuongsi.pdf" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -64,5 +64,5 @@ Hành Trạng vừa là tiểu sử vừa là lời tri ân của học trò v�
 
 ## Nguồn tham khảo
 
-- Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (bản PDF đăng tại dieungu.org), trích một phần.
+- Việt: Tuệ Trung Thượng Sĩ Ngữ Lục giảng giải, HT. Thích Thanh Từ dịch (bản PDF đăng), trích một phần.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

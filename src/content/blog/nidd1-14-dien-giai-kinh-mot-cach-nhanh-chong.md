@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh Một Cách Nhanh Chóng hỏi điều gì?", a: "Hỏi bậc đại ẩn sĩ về sự viễn ly và vị thế an tịnh: thấy thế nào thì vị tỳ khưu được tịch diệt, không chấp thủ điều gì ở thế gian." }
   - { q: "Vì sao không nên tìm an tịnh bằng đạo lộ khác?", a: "Vì sự an tịnh phải làm ngay ở nội tâm; với vị đã an tịnh ở nội tâm thì không có gì được nắm bắt, cũng không có gì để buông." }
   - { q: "Vị tỳ khưu nên đối xử với thức ăn, y phục thế nào?", a: "Nhận được thì không cất giữ, không nhận được thì không hoảng sợ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd14). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd14). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd14"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Làm yên tịnh ngay ở nội tâm · Nidd 1.14 Tuvaṭakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Ajjhattamevupasame, Na aññato bhikkhu santimeseyya; Ajjhattaṁ upasantassa, Natthi attā kuto nirattā vā.</p>
 <p class="viet">"Nên làm yên tịnh ngay ở nội tâm, vị tỳ khưu không nên tìm kiếm sự an tịnh bằng (đạo lộ) khác. Đối với vị đã được an tịnh ở nội tâm, điều được nắm bắt là không có, từ đâu có điều được buông lơi?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự an tịnh không nằm ở một con đường bên ngoài; đã an ở trong thì không còn chuyện nắm hay buông.
@@ -57,7 +57,7 @@ Sự an tịnh không nằm ở một con đường bên ngoài; đã an ở tro
 <div class="kinh"><div class="kinh-head">Như giữa biển cả không sóng · Nidd 1.14 Tuvaṭakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Majjhe yathā samuddassa, Ūmi no jāyatī ṭhito hoti; Evaṁ ṭhito anejassa, Ussadaṁ bhikkhu na kareyya kuhiñci.</p>
 <p class="viet">"Giống như ở giữa biển cả là đứng yên, sóng biển không được sanh ra, tương tự như vậy, nên trầm tĩnh, không dục vọng, vị tỳ khưu không nên tạo ra (thái độ) kiêu ngạo ở bất cứ đâu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh lòng biển sâu đứng yên: bề mặt có thể động, nhưng chỗ sâu thì không gợn.
@@ -67,7 +67,7 @@ Hình ảnh lòng biển sâu đứng yên: bề mặt có thể động, nhưng
 <div class="kinh"><div class="kinh-head">Phòng hộ mắt, tai, lưỡi · Nidd 1.14 Tuvaṭakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Cakkhūhi neva lolassa, Gāmakathāya āvaraye sotaṁ; Rase ca nānugijjheyya, Na ca mamāyetha kiñci lokasmiṁ.</p>
 <p class="viet">"Không nên buông thả với đôi mắt, nên che đậy lỗ tai đối với chuyện làng xóm, không nên thèm muốn ở các vị nếm, và không nên chấp là của tôi về bất cứ thứ gì ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba căn được nêu cụ thể; câu cuối gom lại: không chấp "của tôi" về bất cứ thứ gì, tức không [thủ](/tra-cuu/thu-upadana/).
@@ -77,7 +77,7 @@ Ba căn được nêu cụ thể; câu cuối gom lại: không chấp "của t�
 <div class="kinh"><div class="kinh-head">Khi bị xúc chạm bởi khổ · Nidd 1.14 Tuvaṭakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Phassena yadā phuṭṭhassa, Paridevaṁ bhikkhu na kareyya kuhiñci; Bhavañca nābhijappeyya, Bheravesu ca na sampavedheyya.</p>
 <p class="viet">"Khi nào bị xúc chạm bởi xúc (bất hạnh), vị tỳ khưu không nên thể hiện sự than vãn về bất cứ điều gì, không nên tham đắm sự hiện hữu, và không nên rúng động vì các sự khiếp đảm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Gặp [xúc](/tra-cuu/xuc/) bất hạnh thì không than vãn, không bám vào sự hiện hữu, không rúng động.
@@ -87,7 +87,7 @@ Gặp [xúc](/tra-cuu/xuc/) bất hạnh thì không than vãn, không bám vào
 <div class="kinh"><div class="kinh-head">Không cất giữ vật dụng · Nidd 1.14 Tuvaṭakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Annānamatho pānānaṁ, Khādanīyānamathopi vatthānaṁ; Laddhā na sannidhiṁ kayirā, Na ca parittase tāni alabhamāno.</p>
 <p class="viet">"Đối với các thức ăn, rồi đối với các thức uống, đối với các vật thực cứng, rồi đối với các loại vải vóc, sau khi nhận được, không nên tạo ra sự cất giữ, và không nên hoảng sợ trong khi không nhận được chúng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dạy rất cụ thể về bốn vật dụng: có thì không tích trữ, không có thì không lo sợ.

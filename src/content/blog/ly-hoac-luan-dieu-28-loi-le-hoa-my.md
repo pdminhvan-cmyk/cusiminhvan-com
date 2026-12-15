@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 28 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Ông dùng lời lẽ kinh truyền, thuyết khoa trương hoa lệ để khen ngợi hạnh Phật, ca tụng đức Phật. Cao thì vượt tầng mây trong, rộng thì hơn bờ cõi đất, chẳng hay có vượt quá cái gốc, quá cái thực của nó sao? Còn tôi chê bai trách cứ, lại khá trúng vào căn bệnh của nó vậy.”</p>
 <p class="viet">Mâu Tử đáp: “Ôi! Sự ca tụng của tôi như đem hạt bụi dính vào núi Tung núi Thái, gom giọt sương mai đổ vào sông biển. Sự báng bổ của ông như cầm bầu múc nước muốn làm giảm sông biển; dắt cày cuốc muốn làm mòn núi Côn Lôn; nghiêng một bàn tay muốn che ánh mặt trời; hốt cục đất muốn lấp dòng sông lớn.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

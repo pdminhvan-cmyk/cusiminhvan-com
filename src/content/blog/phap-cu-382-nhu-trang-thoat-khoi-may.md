@@ -35,12 +35,12 @@ Ngài bảo Tôn giả [A-nan](/tra-cuu/ananda/) đưa bình cho các sa-di đi 
     <p class="viet">Tỳ-kheo tuy tuổi nhỏ<br/>Siêng tu giáo pháp Phật,<br/>Soi sáng thế gian này,<br/>Như trăng thoát khỏi mây.</p>
     <p class="han">儻有少行，應佛教戒，<br/>此照世間，如日無曀。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Sumanasāmaṇeravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sumanasāmaṇeravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.22 (T 0572b02-03; SC Verse 617).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thảng hữu thiểu hành, ưng Phật giáo giới, thử chiếu thế gian, như nhật vô ế.</em><br/>
 <strong>Nghĩa từ:</strong> 少行 <em>thiểu hành</em> = người trẻ tu hành · 應 <em>ưng</em> = thuận theo · 佛教戒 <em>Phật giáo giới</em> = lời dạy và giới của Phật · 照世間 <em>chiếu thế gian</em> = soi sáng thế gian · 如日 <em>như nhật</em> = như mặt trời · 無曀 <em>vô ế</em> = không bị mây mù che</p>
@@ -74,6 +74,6 @@ Hình ảnh mặt trăng thoát khỏi mây (<span class="pali">abbhā muttova c
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp360-382/pli/ms](https://suttacentral.net/dhp360-382/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tỳ-kheo: [suttacentral.net/dhp360-382/vi/phantuananh](https://suttacentral.net/dhp360-382/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp382/en/sujato](https://suttacentral.net/dhp382/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sumanasāmaṇeravatthu" (chuyện Sa-di Sumana); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sumanasāmaṇeravatthu" (chuyện Sa-di Sumana); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)

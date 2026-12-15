@@ -36,7 +36,7 @@ Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh**, dịch t
 <p class="viet">Quán Thế Âm Bồ tát tức thì xem xét tiếng tăm kia, đều được giải thoát.</p>
 <p class="viet">Nếu có người trì danh hiệu Quán Thế Âm Bồ tát này, dầu vào trong lửa lớn, lửa chẳng cháy được, vì do sức uy thần của Bồ tát này được như vậy.</p>
 <p class="viet">Nếu bị nước lớn làm trôi, xưng danh hiệu Bồ tát này liền được chỗ cạn.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c03–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c03–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Tên <span class="han">觀世音</span> gồm ba chữ: *quán* (nhìn sâu, lắng nghe), *thế* (cõi đời), *âm* (âm thanh). Câu trả lời của Phật giải thích tên ấy trực tiếp: chúng sinh khổ não **xưng danh**, Bồ-tát **quán âm thanh** ấy, họ được **giải thoát**. Điều đáng để ý là động từ "quán" được dùng cho âm thanh — người ta thường "nghe" tiếng, còn ở đây tiếng kêu khổ được "nhìn thấu". Nhiều nhà chú giải đọc đó là sự lắng nghe trọn vẹn, không chỉ bằng tai.
@@ -53,7 +53,7 @@ Phần đầu phẩm kể ra nhiều nạn: lửa lớn, nước cuốn, gió đ
 <p class="viet">Các người buôn nghe rồi, đều lên tiếng xưng rằng:</p>
 <p class="viet">Nam Mô Quán Thế Âm Bồ Tát!</p>
 <p class="viet">Vì xưng danh hiệu Bồ tát nên liền được thoát khỏi.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c22–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c22–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này có một chi tiết hay bị bỏ qua: người đứng ra trấn an cả đoàn là **một người trong đoàn**, không phải Bồ-tát hiện ra. Người ấy nói hai điều — "chớ sợ" và "hãy một lòng xưng danh" — và cả đoàn cùng cất tiếng. Câu chuyện vì vậy cũng là hình ảnh một cộng đồng giữ được bình tĩnh nhờ một người vững tâm.
@@ -69,7 +69,7 @@ Chữ quan trọng nhất ở đây là **vô úy thí** (<span class="han">無�
 <p class="viet">Nếu có chúng sanh nào nhiều lòng dâm dục, thường cung kính niệm Quán Thế Âm Bồ tát, liền được ly dục.</p>
 <p class="viet">Nếu người nhiều giận hờn, thường cung kính niệm Quán Thế Âm Bồ tát, liền được lìa lòng giận.</p>
 <p class="viet">Nếu người nhiều ngu si, thường cung kính niệm Quán Thế Âm Bồ tát, liền được lìa ngu si.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c29–57a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c29–57a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Sau các nạn bên ngoài, kinh chuyển vào trong: dâm dục (tham), sân hận, ngu si — ba gốc rễ bất thiện mà kinh điển mọi truyền thống đều nói đến. Chữ dùng ở đây là "thường niệm cung kính" (<span class="han">常念恭敬</span>): không phải xưng danh một lần lúc nguy cấp, mà là một sự nhớ nghĩ đều đặn, kèm lòng kính.
@@ -88,7 +88,7 @@ Có thể hiểu cơ chế này một cách giản dị: khi tâm thường hư�
 <p class="viet">Thiện nam tử! Nếu có chúng sanh trong quốc độ nào đáng dùng thân Phật được độ thoát thời Quán Thế Âm Bồ tát liền hiện thân Phật vì đó nói pháp.</p>
 <p class="viet">Người đáng dùng thân Duyên giác được độ thoát, liền hiện thân Duyên giác mà vì đó nói pháp.</p>
 <p class="viet">Người đáng dùng thân Thanh văn được độ thoát, liền hiện thân Thanh văn mà vì đó nói pháp.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 57a20–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép; trích đến thân Thanh văn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>) — bản đăng tại nguồn này không có câu tương ứng với vế Hán <span class="han">云何而為眾生說法</span> ("vì chúng sinh nói pháp như thế nào"); giữ nguyên theo nguồn, chưa đối chiếu được ấn bản in.</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 57a20–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép; trích đến thân Thanh văn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">bản gốc</a>) — bản đăng tại nguồn này không có câu tương ứng với vế Hán <span class="han">云何而為眾生說法</span> ("vì chúng sinh nói pháp như thế nào"); giữ nguyên theo nguồn, chưa đối chiếu được ấn bản in.</span>
 </div></div>
 
 Đây là đoạn cho phẩm kinh cái tên "Phổ Môn": cửa mở khắp. Kinh liệt kê ba mươi ba thân (theo cách đếm phổ biến) mà Quán Thế Âm ứng hiện — từ thân Phật, Duyên giác (Bích-chi Phật), Thanh văn, đến Phạm vương, Đế Thích, tướng quân, trưởng giả, cư sĩ, quan chức, Bà-la-môn, Tỳ-kheo, Tỳ-kheo-ni, phụ nữ, đồng nam, đồng nữ, và cả các loài trời, rồng, dạ-xoa…
@@ -105,7 +105,7 @@ Có thể hiểu cơ chế này một cách giản dị: khi tâm thường hư�
 <p class="han">觀世音淨聖，於苦惱死厄，能為作依怙，具一切功德，慈眼視眾生，福聚海無量，是故應頂禮。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quán Thế Âm tịnh thánh, ư khổ não tử ách, năng vi tác y hỗ, cụ nhất thiết công đức, từ nhãn thị chúng sinh, phúc tụ hải vô lượng, thị cố ưng đảnh lễ.</p>
 <p class="viet">Quán Âm bậc tịnh thánh<br>Nơi khổ não nạn chết<br>Hay vì làm nương cậy.<br>Đủ tất cả công đức<br>Mắt lành trông chúng sanh<br>Biển phước lớn không lường<br>Cho nên phải đảnh lễ.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58a28–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) — kệ do Xà-na-quật-đa dịch, bổ sung vào bản Ngài Cưu-ma-la-thập · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58a28–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) — kệ do Xà-na-quật-đa dịch, bổ sung vào bản Ngài Cưu-ma-la-thập · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn câu cuối — *cụ nhất thiết công đức, từ nhãn thị chúng sinh, phúc tụ hải vô lượng, thị cố ưng đảnh lễ* — là bài kệ quen thuộc trong các khóa lễ cầu an. Hình ảnh trung tâm là **"từ nhãn"** (<span class="han">慈眼</span>): đôi mắt từ bi nhìn chúng sinh. Nó khép lại phẩm kinh bằng chính chữ "quán" ở tên Bồ-tát: nhìn đời bằng lòng thương.
@@ -143,8 +143,8 @@ Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh ng
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經 卷7, 觀世音菩薩普門品第二十五, 姚秦 鳩摩羅什譯 (kệ: 隋 闍那崛多譯), p. 56c–58b — <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_007</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 25 — trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988); đối chiếu cùng câu chữ và tên dịch giả tại <a href="https://namo84000.wordpress.com/2012/05/27/kinh-dieu-phap-lien-hoa-pham-quan-the-am-bo-tat-pho-mon-thu-25/" target="_blank" rel="noopener">namo84000</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經 卷7, 觀世音菩薩普門品第二十五, 姚秦 鳩摩羅什譯 (kệ: 隋 闍那崛多譯), p. 56c–58b — <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 25 — trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988); đối chiếu cùng câu chữ và tên dịch giả tại <a href="https://namo84000.wordpress.com/2012/05/27/kinh-dieu-phap-lien-hoa-pham-quan-the-am-bo-tat-pho-mon-thu-25/" target="_blank" rel="noopener">namo84000</a>. Chính tả giữ theo nguồn.
 - **Phạn văn:** không dẫn (bài mẫu chỉ dùng Hán – Việt).
 
 ## Đọc tiếp

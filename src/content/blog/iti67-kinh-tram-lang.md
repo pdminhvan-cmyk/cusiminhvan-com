@@ -12,8 +12,8 @@ heroAlt: "Một người chống gậy đi một mình trên lối mòn giữa r
 faq:
   - { q: "Ba trầm lặng trong Iti 67 là gì?", a: "Thân trầm lặng, lời trầm lặng và ý trầm lặng." }
   - { q: "Trầm lặng trong Iti 67 có phải chỉ là im lặng không nói?", a: "Không. Chữ Pāḷi moneyya là phẩm chất của bậc mâu-ni, lặng nơi cả thân, lời và ý, không còn lậu hoặc." }
-  - { q: "Iti 67 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti67"
+  - { q: "Iti 67 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti67"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Thân và lời trầm lặng<br/>Và ý cũng trầm lặng,<br/>Không có các lậu hoặc,<br/>Ðầy đủ với trầm lặng<br/>Của các bậc chân ẩn sĩ,<br/>Ðuợc tên gọi là vị<br/>Ðã tắm sạch điều ác.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti67/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti67/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti67/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

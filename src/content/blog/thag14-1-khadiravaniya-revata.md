@@ -81,7 +81,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Quý vị hãy nỗ lực với sự không xao lãng, điều này là lời chỉ dạy của tôi. Tốt lắm, tôi sẽ viên tịch Niết Bàn, tôi đã được giải thoát về mọi mặt.”</p>
 <p class="viet">Đại đức trưởng lão Khadiravaniya Revata đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Khadiravaniyarevata.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag14.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag14.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag14.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag14.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag14.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag14.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai: từ khi [Xuất gia](/tra-cuu/xuat-gia/), trong suốt thời gian dài Ngài không biết đến suy tư bất thiện gắn với sân hận, mong chúng sanh bị giết, bị hành hạ. Câu ba, bốn, năm: Ngài biết [Tâm từ](/tra-cuu/tu-metta/) vô lượng đã khéo tu, tích lũy theo thứ lớp như lời Phật dạy; là bạn của tất cả, thương tưởng mọi loài, vui với tâm không loạn động, tu sự an trú của Phạm Thiên ([Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/)).

@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Tôn giả Ānanda từ chối hai lần?", a: "Tôn giả biết giếng đã bị dân Thūṇa lấp miệng nên thưa lại với Đức Phật. Chỉ đến lần thứ ba, Tôn giả mới vâng lời cầm bát đi." }
   - { q: "Bài kệ Ud 7.9 nói gì?", a: "Nếu nước có ở khắp mọi lúc thì cần gì đến giếng; người đã cắt đứt ái từ gốc rễ thì còn đi tìm cầu điều gì nữa." }
   - { q: "Ud 7.9 có kinh tương đương không?", a: "SuttaCentral ghi các bản tương đương trong Udānavarga phẩm 17 (Nước) và các bản Hán T212, T213. Trên site chưa có bài tương đương." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.9"
 draft: false
 index: false
 ---
@@ -72,7 +72,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Thật vi diệu thay! Thật hy hữu thay là đại thần lực... như là tràn ra ngoài! Bạch Thế Tôn hãy uống nước. Bạch Thiện Thệ, hãy uống nước!.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>9. Cần làm gì với giếng,<br/>Khi nước có cùng khắp,<br/>Chắt đứt ái từ gốc,<br/>Cần hành tầm cầu gì?</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

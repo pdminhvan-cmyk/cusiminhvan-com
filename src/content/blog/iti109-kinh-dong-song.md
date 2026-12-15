@@ -12,8 +12,8 @@ heroAlt: "Dòng nước lũ cuồn cuộn chảy xiết qua thung lũng giữa n
 faq:
   - { q: "Dòng sông trong Iti 109 tượng trưng cho gì?", a: "Dòng sông là ái; cảnh đẹp đẽ dễ thương là sáu nội xứ; cái hồ phía dưới là năm hạ phần kiết sử." }
   - { q: "Người có mắt đứng trên bờ trong Iti 109 là ai?", a: "Là Như Lai, bậc A-la-hán, Chánh Đẳng Giác; bơi ngược dòng là xuất ly." }
-  - { q: "Iti 109 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti109"
+  - { q: "Iti 109 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti109"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, ví như có người bị dòng sông cuốn trôi, dòng sông đẹp đẽ, dễ thương. Có người có mắt, đứng trên bờ thấy người ấy, nói rằng: "Này người kia, tuy người bị cuốn trôi bởi dòng sông đẹp đẽ dễ thương nhưng ở dưới kia có một cái hồ, đầy sóng và nước xoáy, đầy cá sấu và quỷ Dạ-xoa; nếu Ông đến chỗ ấy, Ông sẽ bị chết, hay đau khổ gần như chết. Rồi người ấy, sau khi nghe tiếng của người kia, liền với tay và với chân, bơi ngược dòng".</p>
 <p class="viet">Này các Tỷ-kheo, Ta ví dụ này là để giải thích ý nghĩa. Ở đây, ý nghĩa là như sau: "Dòng sông, này các Tỷ-kheo, là đồng nghĩa với ái. Sắc khả ái dễ thương, này các Tỷ-kheo, là đồng nghĩa với sáu nội xứ. Cái hồ ở dưới, này các Tỷ-kheo, là đồng nghĩa với năm hạ phần kiết sử. Sóng, này các Tỷ-kheo, là đồng nghĩa với phẫn nộ, ưu não. Nước xoáy, này các Tỷ-kheo, là đồng nghĩa với năm dục tăng trưởng. Cá sấu, với quỷ Dạ-xoa, này các Tỷ-kheo, là đồng nghĩa với đàn bà; ngược dòng, này các Tỷ-kheo, là đồng nghĩa xuất ly. Tinh tấn với tay với chân là đồng nghĩa với tinh cần tinh tấn. Người có mắt đứng trên bờ, này các Tỷ-kheo, là Như Lai, bậc A-la-hán, Chánh Ðẳng Giác".</p>
 <p class="viet"><em>Cùng với sự đau khổ,<br/>Hãy từ bỏ các dục,<br/>Mong cầu trong tương lai,<br/>An ổn khỏi khổ ách,<br/>Chơn chánh hiểu biết rõ,<br/>Tâm khéo được giải thoát,<br/>Tại đấy, ở tại đấy,<br/>Cảm xúc được giải thoát,<br/>Vị ấy đạt hiểu biết,<br/>Phạm hạnh được thành tựu,<br/>Ðến tận cùng thế giới,<br/>Ðến được bờ bên kia.<br/>Vị ấy được gọi vậy.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti109/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti109/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti109/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

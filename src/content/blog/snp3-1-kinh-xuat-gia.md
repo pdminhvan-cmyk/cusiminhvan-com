@@ -68,7 +68,7 @@ Kinh gồm hai mươi kệ (407-426). Chú thích trong bản Việt ghi ngườ
 <p class="viet">425. Với dòng họ có tên là Mặt Trời, với dòng dõi có tên là Sākiya (Thích Ca), tâu đức vua, trong khi không mong mỏi các dục, từ gia tộc ấy tôi đã xuất gia.</p>
 <p class="viet">426. Sau khi nhìn thấy sự tai hại ở các dục, sau khi nhìn thấy sự xuất ly là an toàn, tôi sẽ ra đi nhằm (mục đích) ra sức nỗ lực, trong việc này tâm ý của tôi được vui thích.’</p>
 <p class="viet">Dứt Kinh Xuất Gia.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#01" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.1/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

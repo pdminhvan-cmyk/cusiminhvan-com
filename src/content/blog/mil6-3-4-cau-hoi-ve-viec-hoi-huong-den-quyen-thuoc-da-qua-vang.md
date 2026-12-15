@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, ime dāyakā dānaṁ datvā pubbapetānaṁ ādisanti ‘idaṁ tesaṁ pāpuṇātū’ti, api nu te kiñci tatonidānaṁ vipākaṁ paṭilabhantī”ti? “Keci, mahārāja, paṭilabhanti, keci nappaṭilabhantī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, các thí chủ này sau khi bố thí vật thí, hồi hướng đến các quyến thuộc đã quá vãng rằng: ‘Việc này hãy thành tựu cho những người ấy.’ Phải chăng những người ấy do nhân ấy nhận được quả thành tựu nào đó? … Tâu đại vương, một số nhận được, một số không nhận được.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời không phải có hay không, mà là "tùy người nhận".
@@ -60,7 +60,7 @@ Câu trả lời không phải có hay không, mà là "tùy người nhận".
 <div class="kinh"><div class="kinh-head">Ai nhận được, ai không · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
 <p class="pali">“Nirayūpapannā, mahārāja, nappaṭilabhanti, saggagatā nappaṭilabhanti, tiracchānayonigatā nappaṭilabhanti, catunnaṁ petānaṁ tayo petā nappaṭilabhanti vantāsikā khuppipāsino nijjhāmataṇhikā, labhanti petā paradattūpajīvino, tepi saramānāyeva labhantī”ti.</p>
 <p class="viet">“Tâu đại vương, những người đã sanh vào địa ngục không nhận được, những người đã đi đến cõi trời không nhận được, những người đã đi đến bản thể loài thú không nhận được, trong số bốn hạng người đã quá vãng, ba hạng người đã quá vãng không nhận được—là hạng chỉ ăn đồ được mửa ra, hạng bị hành hạ bởi sự đói khát, hạng luôn bị dằn vặt bởi sự khao khát. Hạng người đã quá vãng nhận được là hạng sống nhờ vào sự bố thí của người khác, thậm chí những người ấy ngay trong khi nhớ đến cũng nhận được.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người đã sanh vào [địa ngục](/tra-cuu/dia-nguc/), cõi trời hay loài thú đều đã có cảnh giới riêng; chỉ hạng ngạ quỷ sống nhờ người khác mới đón nhận được.
@@ -70,7 +70,7 @@ Người đã sanh vào [địa ngục](/tra-cuu/dia-nguc/), cõi trời hay lo�
 <div class="kinh"><div class="kinh-head">Vật thí không uổng · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
 <p class="pali">“Na hi taṁ, mahārāja, dānaṁ aphalaṁ hoti avipākaṁ, dāyakāyeva tassa phalaṁ anubhavantī”ti.</p>
 <p class="viet">“Tâu đại vương, việc bố thí ấy không hẳn là không có kết quả, là không có quả thành tựu. Chính các thí chủ thọ hưởng kết quả của việc ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người hồi hướng không mất gì: phước của việc [bố thí](/tra-cuu/bo-thi/) vẫn là của họ.
@@ -80,7 +80,7 @@ Người hồi hướng không mất gì: phước của việc [bố thí](/tra
 <div class="kinh"><div class="kinh-head">Ác không san sẻ được · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
 <p class="pali">“Na sakkā, mahārāja, saha akatena ananumatena saha pāpaṁ kammaṁ saṁvibhajituṁ.</p>
 <p class="viet">“Tâu đại vương, không thể san sẻ nghiệp ác với người đã không làm, với người không tùy hỷ theo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điều kiện là "không làm, không tùy hỷ"; ai tùy hỷ việc ác thì đã tự dự phần.
@@ -90,7 +90,7 @@ Người hồi hướng không mất gì: phước của việc [bố thí](/tra
 <div class="kinh"><div class="kinh-head">Ít ỏi và dồi dào · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
 <p class="pali">“Akusalaṁ, mahārāja, thokaṁ, kusalaṁ bahukaṁ, thokattā akusalaṁ kattāraṁyeva pariyādiyati, bahukattā kusalaṁ sadevakaṁ lokaṁ ajjhottharatī”ti.</p>
 <p class="viet">“Tâu đại vương, bất thiện là ít ỏi, thiện thì dồi dào. Do tính chất ít ỏi, bất thiện tác động chỉ riêng người tạo tác. Bởi tính chất dồi dào, thiện bao phủ thế gian luôn cả cõi Trời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sau đó Nagasena dùng hai ví dụ: giọt nước rơi chỗ nào thấm chỗ ấy, mây lớn thì phủ khắp.
@@ -100,7 +100,7 @@ Sau đó Nagasena dùng hai ví dụ: giọt nước rơi chỗ nào thấm ch�
 <div class="kinh"><div class="kinh-head">Vì sao thiện dồi dào · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
 <p class="pali">“Idha, mahārāja, yo koci dānaṁ deti, sīlaṁ samādiyati, uposathakammaṁ karoti, so haṭṭho pahaṭṭho hasito pamudito pasannamānaso vedajāto hoti, tassa aparāparaṁ pīti uppajjati, pītimanassa bhiyyo bhiyyo kusalaṁ pavaḍḍhati.</p>
 <p class="viet">“Tâu đại vương, ở đây có ai đó dâng cúng vật thí, thọ trì giới, thực hành việc trai giới, người ấy vui mừng, mừng rỡ, vừa lòng, hài lòng, hoan hỷ, có tâm tịnh tín, hân hoan sanh khởi, đối với vị ấy hỷ sanh lên liên tục, đối với người có tâm hỷ thiện phát triển nhiều thêm hơn nữa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thiện lớn lên nhờ tâm hoan hỷ lặp đi lặp lại; còn người làm ác thì ân hận, tâm co rút lại.

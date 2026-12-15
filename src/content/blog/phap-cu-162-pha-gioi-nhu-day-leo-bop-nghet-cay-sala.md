@@ -36,12 +36,12 @@ Rồi Ngài kết lại bằng một hình ảnh của núi rừng: *"Này các 
     <p class="han">人不持戒，滋蔓如藤；<br/>逞情極欲，惡行日增。</p>
     <p class="viet">Phá giới quá trầm trọng,<br/>Như dây leo bám cây,<br/>Gieo hại cho tự thân,<br/>Như kẻ thù mong ước.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Devadattavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Devadattavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0566a05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhân bất trì giới, tư mạn như đằng; sính tình cực dục, ác hạnh nhật tăng.</em><br/>
 <strong>Nghĩa từ:</strong> 持戒 <em>trì giới</em> = giữ gìn giới luật · 滋 <em>tư</em> = sinh sôi, nảy nở · 蔓 <em>mạn</em> = dây bò lan quấn quanh · 藤 <em>đằng</em> = dây leo (loài dây mây) · 逞情 <em>sính tình</em> = buông thả tình dục · 極欲 <em>cực dục</em> = ham muốn đến cùng cực · 惡行 <em>ác hạnh</em> = hành vi xấu ác · 日增 <em>nhật tăng</em> = mỗi ngày một tăng.</p>
@@ -72,6 +72,6 @@ Chữ khoá là <span class="pali">accantadussīlya</span> — phá giới đế
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp162/en/sujato](https://suttacentral.net/dhp162/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Đề-bà-đạt-đa (Devadattavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu — đối chiếu kinhphapcu.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Đề-bà-đạt-đa (Devadattavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu — đối chiếu .

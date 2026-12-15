@@ -87,7 +87,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Môn đồ của vị ấy có thần lực vĩ đại, có sự giảng giải Giáo Pháp huy hoàng, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đấng Toàn Giác Koṇāgamana đã Niết Bàn tại tu viện Pabbata. Đã có sự phân tán xá-lợi từ xứ sở ấy đến khắp các nơi.</p>
 <p class="viet">Lịch sử đức Phật Koṇāgamana là phần thứ hai mươi ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv25/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv25/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv25/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

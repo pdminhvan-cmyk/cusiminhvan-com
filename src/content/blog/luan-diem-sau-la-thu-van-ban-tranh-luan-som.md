@@ -26,17 +26,17 @@ Sáu lá thư được Tăng Hựu chép trong Hoằng minh tập. Tác giả d�
 
 Lý Miễu nêu nghi vấn: nếu Phật có thật, sao không hiện thân cho người đời thấy. Hai pháp sư trả lời bằng lý luận về pháp thân và về niềm tin.
 
-<div class="kinh"><div class="kinh-head">Chương 8 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 8 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Đây là đề tài bàn cãi của Sáu lá thư trao đổi giữa hai pháp sư tên Đạo Cao, Pháp Minh và một "Sứ quân" tên Lý Miễu.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn8.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn8.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Nhân vật
 
 Tác giả thừa nhận ngoài Sáu lá thư, ta hầu như không biết gì về ba nhân vật này; ông dựa vào nội dung thư để suy ra bối cảnh.
 
-<div class="kinh"><div class="kinh-head">Chương 8 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 8 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Nếu không tin việc sau, thì chẳng nhọc lòng nghi chuyện trước.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn8.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn8.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
@@ -55,6 +55,6 @@ Tác giả thừa nhận ngoài Sáu lá thư, ta hầu như không biết gì v
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn8.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn10.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn8.htm" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn10.htm" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

@@ -32,7 +32,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">眼底江山少駐驂。</p>
 <p class="viet">明日瀘江煙水闊，</p>
 <p class="viet">葡萄嫩綠洗心惔。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/H%E1%BB%8Da_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng_v%E1%BA%ADn" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/H%E1%BB%8Da_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng_v%E1%BA%ADn" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Họa Kiều Nguyên Lãng vận, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Phiêu phiêu hành lý lĩnh vân nam,</p>
@@ -43,7 +43,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Nhãn để giang san thiểu trụ tham.</p>
 <p class="viet">Minh nhật Lô giang yên thủy khoát,</p>
 <p class="viet">Bồ đào nộn lục tẩy tâm đàm.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/H%E1%BB%8Da_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng_v%E1%BA%ADn" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/H%E1%BB%8Da_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng_v%E1%BA%ADn" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Họa Kiều Nguyên Lãng vận, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Bước chân sứ giả phơi phới như áng mây ngàn bay về phương Nam,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Non sông đầy trong đáy mắt, hãy dừng ngựa lại chốc lát.</p>
 <p class="viet">Ngày mai đã qua sông Lô mênh mông khói nước,</p>
 <p class="viet">Xin cạn chén rượu bồ đào non tươi để rưới mát tấm lòng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/H%E1%BB%8Da_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng_v%E1%BA%ADn" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/H%E1%BB%8Da_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng_v%E1%BA%ADn" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -72,5 +72,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

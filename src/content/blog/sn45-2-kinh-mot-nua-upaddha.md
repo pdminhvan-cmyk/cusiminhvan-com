@@ -78,5 +78,5 @@ Bản Pali theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích 
 
 ## Nguồn tham khảo
 
-- **Pali SN 45.2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn45.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn45.2</a>.
-- **Bản Việt SN 45.2:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn45.2/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn45.2/vi/minh_chau</a>.
+- **Pali SN 45.2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn45.2/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 45.2:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn45.2/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: con nai đứng trước người đàn ông đang r
 faq:
   - { q: "Vì sao phẩm này tên là Phẩm Giới?", a: "Tên phẩm lấy ý từ bài kệ đầu Ja 11: \"Sự hưng thịnh là dành cho những người có giới\". Theo lệ thường, phẩm được đặt tên theo chuyện hoặc chữ nổi bật đầu phẩm." }
   - { q: "Bổn Sanh nói gì về việc giết vật cúng tế?", a: "Hai bài kệ Ja 18 và Ja 19 nói rõ: người giết hại mạng sống sẽ sầu muộn, và giết vật để trả lễ cầu khấn là tự trói buộc mình chứ không phải được thoát." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja11 đến ja20). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja11 đến ja20). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja11 đến ja20 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Giới (<span class="pali">Sīlavagga</span>) là phẩm thứ hai của Nhóm Một Kệ Ngôn (<span class="pali">Ekakanipāta</span>). Tên phẩm lấy ý từ bài kệ đầu, Ja 11, mở bằng câu "sự hưng thịnh là dành cho những người có giới" (<span class="pali">hoti sīlavataṁ attho</span>). Sáu trong mười chuyện có tên loài nai (<span class="pali">miga</span>) trong tên Pāḷi.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Giới trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Giới](http://budsas.net/uni/u-kinh-tieubo4/tb4-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Giới
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 11 · Lakkhaṇamigajātaka</div><div class="kinh-body">
 <p class="pali">“Hoti sīlavataṁ attho, / paṭisanthāravuttinaṁ; / Lakkhaṇaṁ passa āyantaṁ, / ñātisaṅghapurakkhataṁ; / Atha passasimaṁ kāḷaṁ, / suvihīnaṁva ñātibhī”ti.</p>
 <p class="viet">"Sự hưng thịnh là dành cho những người có giới, có lối cư xử tiếp đãi ân cần. Hãy nhìn xem nai Lakkhaṇa dẫn đầu đoàn thân quyến đang trở về, rồi hãy nhìn xem nai Kāḷa này bị mất mát trầm trọng về quyến thuộc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja11/pli/ms" target="_blank" rel="noopener">ja11:1.1-1.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja11/pli/ms" target="_blank" rel="noopener">ja11:1.1-1.6</a></span>
 </div></div>
 
 Bài kệ so sánh hai con nai đầu đàn: Lakkhaṇa đưa cả đoàn thân quyến trở về, Kāḷa mất quyến thuộc. Điều làm nên khác biệt, theo lời kệ, là [giới](/tra-cuu/tri-gioi/) (<span class="pali">sīla</span>) và lối cư xử ân cần (<span class="pali">paṭisanthāra</span>).
@@ -55,7 +55,7 @@ Bài kệ so sánh hai con nai đầu đàn: Lakkhaṇa đưa cả đoàn thân 
 <div class="kinh"><div class="kinh-head">Ja 12 · Nigrodhamigajātaka</div><div class="kinh-body">
 <p class="pali">“Nigrodhameva seveyya, / na sākhamupasaṁvase; / Nigrodhasmiṁ mataṁ seyyo, / yañce sākhasmi jīvitan”ti.</p>
 <p class="viet">"Nên thân cận với Nigrodha mà thôi, không nên sống gần Sākha. Việc bị chết ở chổ Nigrodha còn tốt hơn là việc có được sự sống còn ở nơi Sākha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja12/pli/ms" target="_blank" rel="noopener">ja12:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja12/pli/ms" target="_blank" rel="noopener">ja12:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ là lời khuyên chọn chỗ nương tựa: thà chết bên người tốt còn hơn sống bên người không tốt. Nigrodha và Sākha là tên hai con nai đầu đàn; ý chọn bạn lành này gần với khái niệm [thiện tri thức](/tra-cuu/thien-tri-thuc/).
@@ -65,7 +65,7 @@ Bài kệ là lời khuyên chọn chỗ nương tựa: thà chết bên ngườ
 <div class="kinh"><div class="kinh-head">Ja 13 · Kaṇḍijātaka</div><div class="kinh-body">
 <p class="pali">“Dhiratthu kaṇḍinaṁ sallaṁ, / purisaṁ gāḷhavedhinaṁ; / Dhiratthu taṁ janapadaṁ, / yatthitthī pariṇāyikā; / Te cāpi dhikkitā sattā, / ye itthīnaṁ vasaṅgatā”ti.</p>
 <p class="viet">"Thật xấu hổ thay cây tên có mũi nhọn xuyên sâu vào người. Thật xấu hổ thay xứ sở ấy, nơi có vị lãnh đạo là người nữ. Và luôn cả những kẻ chịu ở dưới quyền lực của các nữ nhân, các chúng sanh ấy bị quở trách."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja13/pli/ms" target="_blank" rel="noopener">ja13:1.1-1.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja13/pli/ms" target="_blank" rel="noopener">ja13:1.1-1.6</a></span>
 </div></div>
 
 Bài kệ là ba lời chê trách liên tiếp (<span class="pali">dhiratthu</span>, "thật đáng xấu hổ"). Đây là một trong những bài kệ Bổn Sanh mang quan niệm về nữ giới của xã hội cổ đại; bài trích nguyên văn để đối chiếu, không xem đó là giáo lý cốt lõi.
@@ -75,7 +75,7 @@ Bài kệ là ba lời chê trách liên tiếp (<span class="pali">dhiratthu</s
 <div class="kinh"><div class="kinh-head">Ja 14 · Vātamigajātaka</div><div class="kinh-body">
 <p class="pali">“Na kiratthi rasehi pāpiyo, / Āvāsehi va santhavehi vā; / Vātamigaṁ gahananissitaṁ, / Vasamānesi rasehi sañjayo”ti.</p>
 <p class="viet">"Nghe nói rằng không có gì tệ hại hơn các vị nếm, hoặc các chỗ ngụ, hoặc các sự giao thiệp bạn bè. (Người giữ vườn) Sañjaya đưa con nai gió sống ở rừng sâu vào sự khống chế bằng các vị nếm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja14/pli/ms" target="_blank" rel="noopener">ja14:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja14/pli/ms" target="_blank" rel="noopener">ja14:1.1-1.4</a></span>
 </div></div>
 
 Lời kệ tự kể đủ ý: một con nai quen sống ở rừng sâu bị người giữ vườn Sañjaya dắt vào vòng khống chế chỉ bằng vị nếm. Bài học là sự nguy hiểm của lòng ham vị (<span class="pali">rasa</span>), một dạng của [dục tham](/tra-cuu/duc-tham/).
@@ -85,7 +85,7 @@ Lời kệ tự kể đủ ý: một con nai quen sống ở rừng sâu bị ng
 <div class="kinh"><div class="kinh-head">Ja 15 · Kharādiyajātaka</div><div class="kinh-body">
 <p class="pali">“Aṭṭhakkhuraṁ kharādiye, / migaṁ vaṅkātivaṅkinaṁ; / Sattahi kālātikkantaṁ, / na naṁ ovaditussahe”ti.</p>
 <p class="viet">"Này Kharādiyā, đối với con nai, loài có tám móng chân, có sừng cong quẹo ở gốc và ngọn, là kẻ bỏ lỡ bảy buổi học, không nên ra sức để giáo huấn nó."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja15/pli/ms" target="_blank" rel="noopener">ja15:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja15/pli/ms" target="_blank" rel="noopener">ja15:1.1-1.4</a></span>
 </div></div>
 
 Lời kệ nói với Kharādiyā về một con nai đã bỏ lỡ bảy buổi học: không nên cố dạy kẻ không chịu học. Bản Việt có chú thích của dịch giả theo Chú giải (JaA. i, 160): mỗi bàn chân có hai móng, bốn chân là tám móng.
@@ -95,7 +95,7 @@ Lời kệ nói với Kharādiyā về một con nai đã bỏ lỡ bảy buổi
 <div class="kinh"><div class="kinh-head">Ja 16 · Tipallatthamigajātaka</div><div class="kinh-body">
 <p class="pali">“Migaṁ tipallatthamanekamāyaṁ, / Aṭṭhakkhuraṁ aḍḍharattāpapāyiṁ; / Ekena sotena chamāssasanto, / Chahi kalāhitibhoti bhāgineyyo”ti.</p>
 <p class="viet">"Con nai có tư thế nằm theo ba kiểu, có nhiều mưu mẹo, có tám móng chân, có việc uống nước vào lúc nửa đêm. Trong khi thở bằng một lỗ mũi ở trên mặt đất, con nai cháu vượt qua (hiểm nạn) nhờ sáu mưu chước."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja16/pli/ms" target="_blank" rel="noopener">ja16:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja16/pli/ms" target="_blank" rel="noopener">ja16:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ này nối với Ja 15: lần này là con nai chịu học, nhờ các mưu chước đã học (nằm ba kiểu, uống nước lúc nửa đêm, thở bằng một lỗ mũi sát đất) mà thoát nạn. Hai bài kệ đặt cạnh nhau thành bài học về giá trị của việc học.
@@ -105,7 +105,7 @@ Bài kệ này nối với Ja 15: lần này là con nai chịu học, nhờ cá
 <div class="kinh"><div class="kinh-head">Ja 17 · Mālutajātaka</div><div class="kinh-body">
 <p class="pali">“Kāḷe vā yadi vā juṇhe, / yadā vāyati māluto; / Vātajāni hi sītāni, / ubhotthamaparājitā”ti.</p>
 <p class="viet">"Dẫu ở vào hạ huyền hay ở vào thượng huyền, vào lúc gió thổi, bởi vì khi nổi lên các cơn gió thì lạnh; cả hai không ai thua ở vấn đề này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja17/pli/ms" target="_blank" rel="noopener">ja17:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja17/pli/ms" target="_blank" rel="noopener">ja17:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ giải một cuộc tranh cãi xem trời lạnh vào kỳ trăng tối (<span class="pali">kāḷa</span>) hay kỳ trăng sáng (<span class="pali">juṇha</span>): cái lạnh đến từ gió, không do kỳ trăng, nên cả hai bên đều không thua. Đây là lời phân xử công bằng, chỉ ra nguyên nhân thật.
@@ -115,7 +115,7 @@ Bài kệ giải một cuộc tranh cãi xem trời lạnh vào kỳ trăng tố
 <div class="kinh"><div class="kinh-head">Ja 18 · Matakabhattajātaka</div><div class="kinh-body">
 <p class="pali">“Evañce sattā jāneyyuṁ, / dukkhāyaṁ jātisambhavo; / Na pāṇo pāṇinaṁ haññe, / pāṇaghātī hi socatī”ti.</p>
 <p class="viet">"Và chúng sanh nên biết rằng khổ này có sanh là nguồn sanh khởi, người có mạng sống không nên giết hại mạng sống (kẻ khác), bởi vì kẻ giết hại mạng sống sẽ sầu muộn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja18/pli/ms" target="_blank" rel="noopener">ja18:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja18/pli/ms" target="_blank" rel="noopener">ja18:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ nối hai ý: khổ có nguồn gốc từ sự sanh, và người giết hại mạng sống sẽ phải sầu muộn. Đây là lời dạy trực tiếp về [không sát sanh](/tra-cuu/bat-sat-sanh/), đặt trong bối cảnh lễ cúng cho người đã khuất (tên Pāḷi <span class="pali">Matakabhatta</span>).
@@ -125,7 +125,7 @@ Bài kệ nối hai ý: khổ có nguồn gốc từ sự sanh, và người gi�
 <div class="kinh"><div class="kinh-head">Ja 19 · Āyācitabhattajātaka</div><div class="kinh-body">
 <p class="pali">“Sace mucce pecca mucce, / Muccamāno hi bajjhati; / Na hevaṁ dhīrā muccanti, / Mutti bālassa bandhanan”ti.</p>
 <p class="viet">"Nếu muốn được thoát khỏi (lời cầu khấn), và sau khi chết cũng được thoát khỏi, bởi vì trong khi được thoát khỏi (lời cầu khấn) thì bị trói buộc (vào nghiệp sát sinh ở lễ tế). Chính vì sự thoát ra của kẻ ngu là sự trói buộc, các bậc sáng trí không thoát ra như thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja19/pli/ms" target="_blank" rel="noopener">ja19:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja19/pli/ms" target="_blank" rel="noopener">ja19:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ chơi chữ "thoát" (<span class="pali">mucce</span>) và "trói" (<span class="pali">bandhana</span>): giết vật để trả lễ cầu khấn tưởng là thoát nợ, thật ra là tự trói mình vào [nghiệp](/tra-cuu/nghiep/) sát sinh. Phần trong ngoặc là chú thích của dịch giả.
@@ -135,7 +135,7 @@ Bài kệ chơi chữ "thoát" (<span class="pali">mucce</span>) và "trói" (<s
 <div class="kinh"><div class="kinh-head">Ja 20 · Naḷapānajātaka</div><div class="kinh-body">
 <p class="pali">“Disvā padamanuttiṇṇaṁ, / Disvānotaritaṁ padaṁ; / Naḷena vāriṁ pissāma, / Neva maṁ tvaṁ vadhissasī”ti.</p>
 <p class="viet">"Sau khi nhìn thấy không có dấu chân đi lên, và nhìn thấy dấu chân đi xuống, bọn ta sẽ uống nước bằng ống sậy, ngươi sẽ không bao giờ giết được ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja20/pli/ms" target="_blank" rel="noopener">ja20:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja20/pli/ms" target="_blank" rel="noopener">ja20:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ là lời của kẻ biết quan sát: thấy dấu chân đi xuống mà không có dấu chân đi lên thì biết có nguy hiểm, nên uống nước bằng ống sậy từ xa. Sự cẩn trọng dựa trên quan sát giúp tránh nạn.

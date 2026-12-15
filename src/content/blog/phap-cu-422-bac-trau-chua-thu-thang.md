@@ -31,12 +31,12 @@ Các Tỳ-kheo hỏi Aṅgulimāla khi thấy con voi dữ đứng trước mặ
     <p class="viet">Bậc trâu chúa, thù thắng<br/>Bậc anh hùng, đại sĩ,<br/>Bậc chiến thắng, không nhiễm,<br/>Bậc tẩy sạch, giác ngộ,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">最雄、最勇，能自解度，<br/>覺意不動，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Aṅgulimālattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aṅgulimālattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.39 (T 0573a18-19; SC Verse 666).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tối hùng, tối dũng, năng tự giải độ, giác ý bất động, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 最雄 <em>tối hùng</em> = hùng mạnh bậc nhất · 最勇 <em>tối dũng</em> = dũng mãnh bậc nhất · 自解度 <em>tự giải độ</em> = tự giải thoát, tự vượt qua · 覺意 <em>giác ý</em> = tâm giác ngộ · 不動 <em>bất động</em> = không lay động</p>
@@ -65,7 +65,7 @@ Chữ <span class="pali">aneja</span> (không dao động) có lẽ là chìa kh
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
-- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [budsas.org](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp422/en/sujato](https://suttacentral.net/dhp422/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aṅgulimālattheravatthu" (chuyện Trưởng lão Aṅgulimāla); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aṅgulimālattheravatthu" (chuyện Trưởng lão Aṅgulimāla); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

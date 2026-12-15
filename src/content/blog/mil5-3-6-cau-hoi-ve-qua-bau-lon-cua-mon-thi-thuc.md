@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu kệ của các vị kết tập · Mil 5.3.6 Piṇḍapātamahapphalapañha</div><div class="kinh-body">
 <p class="pali">‘Cundassa bhattaṁ bhuñjitvā, Kammārassāti me sutaṁ; Ābādhaṁ samphusī dhīro, Pabāḷhaṁ māraṇantikan’ti.</p>
 <p class="viet">“Sau khi thọ dụng bữa ăn của người thợ rèn Cunda, bậc Sáng Trí đã mắc phải cơn bệnh khốc liệt, kề cận cái chết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất: bệnh nặng sau bữa ăn của Cunda.
@@ -60,7 +60,7 @@ Vế thứ nhất: bệnh nặng sau bữa ăn của Cunda.
 <div class="kinh"><div class="kinh-head">Hai phần thí thực như nhau · Mil 5.3.6 Piṇḍapātamahapphalapañha</div><div class="kinh-body">
 <p class="pali">‘dveme, ānanda, piṇḍapātā samasamaphalā samavipākā ativiya aññehi piṇḍapātehi mahapphalatarā ca mahānisaṁsatarā ca. Katame dve? Yañca piṇḍapātaṁ paribhuñjitvā tathāgato anuttaraṁ sammāsambodhiṁ abhisambujjhi, yañca piṇḍapātaṁ paribhuñjitvā tathāgato anupādisesāya nibbānadhātuyā parinibbāyati.</p>
 <p class="viet">“Này Ānanda, hai phần thí thực này là như nhau, có quả báu như nhau, có quả thành tựu như nhau, có quả báu lớn hơn và phước báu lớn hơn rất nhiều so với các món thí thực khác. Hai phần thí thực nào? Phần thí thực mà sau khi thọ dụng đức Như Lai đã giác ngộ phẩm vị Chánh Đẳng Giác tối thượng, và phần thí thực sau khi thọ dụng đức Như Lai đã Viên Tịch Niết Bàn ở cảnh giới Niết Bàn không còn dư sót.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai: lời Phật dặn Ānanda để Cunda khỏi bị trách.
@@ -70,7 +70,7 @@ Vế thứ hai: lời Phật dặn Ānanda để Cunda khỏi bị trách.
 <div class="kinh"><div class="kinh-head">Quả báu lớn vì gây bệnh? · Mil 5.3.6 Piṇḍapātamahapphalapañha</div><div class="kinh-body">
 <p class="pali">Kiṁ nu kho, bhante nāgasena, so piṇḍapāto visagatatāya mahapphalo, roguppādakatāya mahapphalo, āyuvināsakatāya mahapphalo, bhagavato jīvitaharaṇatāya mahapphalo?</p>
 <p class="viet">“Thưa ngài Nāgasena, không lẽ phần thí thực ấy có quả báu lớn do tình trạng đã bị nhiễm độc, có quả báu lớn do việc đã làm sanh lên cơn bệnh, có quả báu lớn do việc đã làm hoại đi tuổi thọ, có quả báu lớn do việc đã lấy đi mạng sống của đức Thế Tôn?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đẩy câu hỏi đến chỗ gay gắt nhất.
@@ -80,7 +80,7 @@ Vua đẩy câu hỏi đến chỗ gay gắt nhất.
 <div class="kinh"><div class="kinh-head">Dưỡng chất cõi trời · Mil 5.3.6 Piṇḍapātamahapphalapañha</div><div class="kinh-body">
 <p class="pali">Devatā, mahārāja, haṭṭhā pasannamānasā ‘ayaṁ bhagavato pacchimo piṇḍapāto’ti dibbaṁ ojaṁ sūkaramaddave ākiriṁsu. Tañca pana sammāpākaṁ lahupākaṁ manuññaṁ bahurasaṁ jaṭṭharaggitejassa hitaṁ.</p>
 <p class="viet">“Tâu đại vương, chư Thiên đã mừng rỡ, có tâm ý tịnh tín (nghĩ rằng): ‘Đây là lần thọ thực cuối cùng của đức Thế Tôn’ nên đã rắc dưỡng chất thuộc cõi trời ở món thịt lợn rừng. Hơn nữa, món ấy đã được nấu đúng cách, đã được nấu nhuần nhuyễn, theo ý thích, có nhiều chất bổ, có lợi cho sức nóng của ngọn lửa (tiêu hóa) ở bao tử.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt ghi món ăn là “thịt lợn rừng”; các truyền thống hiểu món ăn này khác nhau.
@@ -90,7 +90,7 @@ Bản Việt ghi món ăn là “thịt lợn rừng”; các truyền thống h
 <div class="kinh"><div class="kinh-head">Bệnh không do món ăn · Mil 5.3.6 Piṇḍapātamahapphalapañha</div><div class="kinh-body">
 <p class="pali">Na, mahārāja, tatonidānaṁ bhagavato koci anuppanno rogo uppanno, api ca, mahārāja, bhagavato pakatidubbale sarīre khīṇe āyusaṅkhāre uppanno rogo bhiyyo abhivaḍḍhi.</p>
 <p class="viet">“Tâu đại vương, không phải do duyên cớ ấy khiến cơn bệnh nào đó chưa khởi lên đã khởi lên cho đức Thế Tôn. Tâu đại vương, hơn nữa khi cơ thể của đức Thế Tôn vốn đã suy yếu, tuổi thọ đã hết, thì cơn bệnh đã khởi lên càng gia tăng thêm nữa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thân đã suy và tuổi thọ đã hết là nguyên nhân chính.
@@ -100,7 +100,7 @@ Thân đã suy và tuổi thọ đã hết là nguyên nhân chính.
 <div class="kinh"><div class="kinh-head">Lửa gặp thêm củi · Mil 5.3.6 Piṇḍapātamahapphalapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, pakatiyā jalamāno aggi aññasmiṁ upādāne dinne bhiyyo pajjalati;</p>
 <p class="viet">“Tâu đại vương, giống như ngọn lửa đang cháy một cách bình thường, khi có nhiên liệu khác được cho vào thì bùng cháy hơn nữa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ cho thấy món ăn chỉ là điều kiện phụ.
@@ -110,7 +110,7 @@ Ví dụ cho thấy món ăn chỉ là điều kiện phụ.
 <div class="kinh"><div class="kinh-head">Chín tầng thiền thứ lớp · Mil 5.3.6 Piṇḍapātamahapphalapañha</div><div class="kinh-body">
 <p class="pali">“Navannaṁ, mahārāja, anupubbavihārasamāpattīnaṁ anulomappaṭilomasamāpajjanavasena te dve piṇḍapātā samasamaphalā samavipākā ativiya aññehi piṇḍapātehi mahapphalatarā ca mahānisaṁsatarā cā”ti.</p>
 <p class="viet">“Tâu đại vương, do năng lực của sự thể nhập theo chiều thuận và chiều nghịch đối với chín sự chứng đạt và an trú theo tuần tự mà hai phần thí thực ấy là như nhau, có quả báu như nhau, có quả thành tựu như nhau, có quả báu lớn hơn và phước báu lớn hơn rất nhiều so với các món thí thực khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [cửu thứ đệ định](/tra-cuu/cuu-thu-de-dinh/).

@@ -67,7 +67,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Tôi đi đến nương nhờ đức Phật, luôn cả Giáo Pháp vô thượng, và tôi đi đến nương nhờ Hội Chúng thuộc về vị Trời của nhân loại.</p>
 <p class="viet">Tôi lập tức kiêng chừa việc giết hại mạng sống, tôi xa lánh vật chưa được cho (việc trộm cắp) ở trên đời, không có việc uống chất say, và tôi không nói lời dối trá, và tôi vui thích (chỉ) với người vợ của mình.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Maṭṭakuṇḍalī là thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv17/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

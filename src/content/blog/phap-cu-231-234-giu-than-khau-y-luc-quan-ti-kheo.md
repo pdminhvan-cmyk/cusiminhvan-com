@@ -42,12 +42,12 @@ Câu chuyện ngắn, không có ai bị phạt nặng nề. Chỉ một tiếng
     <p class="viet">Giữ ý đừng phẫn nộ,<br/>Phòng ý, khéo bảo vệ,<br/>Từ bỏ ý nghĩ ác,<br/>Với ý, nghĩ hạnh lành.</p>
     <p class="viet">Bậc trí bảo vệ thân,<br/>Bảo vệ luôn lời nói,<br/>Bảo vệ cả tâm tư,<br/>Ba nghiệp khéo bảo vệ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Chabbaggiyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Chabbaggiyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a21-26).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thường thủ thận thân, dĩ hộ sân khuể; trừ thân ác hành, tiến tu đức hạnh. Thường thủ thận ngôn, dĩ hộ sân khuể; trừ khẩu ác ngôn, tụng tập pháp ngôn. Thường thủ thận tâm, dĩ hộ sân khuể; trừ tâm ác niệm, tư duy niệm đạo. Tiết thân thận ngôn, thủ nhiếp kỳ tâm, xả khuể hành đạo, nhẫn nhục tối cường.</em><br/>
 <strong>Nghĩa từ:</strong> 慎身 <em>thận thân</em> = cẩn trọng nơi thân · 瞋恚 <em>sân khuể</em> = giận dữ · 惡行 <em>ác hành</em> = việc làm xấu · 德行 <em>đức hạnh</em> = hạnh lành · 法言 <em>pháp ngôn</em> = lời đúng pháp · 惡念 <em>ác niệm</em> = ý nghĩ xấu · 守攝 <em>thủ nhiếp</em> = giữ gìn, thu nhiếp · 忍辱 <em>nhẫn nhục</em> = nhẫn chịu</p>
@@ -79,6 +79,6 @@ Với người đọc hôm nay, ba bài kệ là một bảng tự kiểm tra g�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ.
-- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp231/en/sujato](https://suttacentral.net/dhp231/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Chabbaggiyavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Chabbaggiyavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).

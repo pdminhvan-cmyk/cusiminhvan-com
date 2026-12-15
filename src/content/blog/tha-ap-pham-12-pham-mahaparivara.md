@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Quả đất rúng động · Tha-ap 113 Mahāparivāra</div><div class="kinh-body">
 <p class="pali">Aho buddhā aho dhammā, / aho no satthu sampadā; / Buddhassa ānubhāvena, / vasudhāyaṁ pakampatha.</p>
 <p class="viet">"“Ôi đức Phật! Ôi Giáo Pháp! Ôi sự thành tựu của bậc Đạo Sư của chúng ta! Do nhờ năng lực của đức Phật, quả đất này đã rúng động.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap113/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap113/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap113/pli/ms" target="_blank" rel="noopener">tha-ap113:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap113/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap113/pli/ms" target="_blank" rel="noopener">tha-ap113:5</a></span>
 </div></div>
 
 Người kể có tám mươi bốn ngàn Dạ-xoa phục vụ, rời cung điện dâng tấm vải lên đức Phật Vipassī ở một bảo tháp trên đảo. Thấy quả đất rúng động, người ấy cùng quan lại và tùy tùng đi đến nương nhờ đức Phật. Câu cảm thán này lặp lại nguyên văn ở Tha-ap 119.
@@ -71,7 +71,7 @@ Người kể có tám mươi bốn ngàn Dạ-xoa phục vụ, rời cung đi�
 <div class="kinh"><div class="kinh-head">Vỗ tay mừng khi thấy đức Phật · Tha-ap 114 Sumaṅgala</div><div class="kinh-body">
 <p class="pali">Bhavane upaviṭṭhohaṁ, / addasaṁ lokanāyakaṁ; / Haṭṭho haṭṭhena cittena, / apphoṭesiṁ ahaṁ tadā.</p>
 <p class="viet">"Tôi đã đi vào cung điện và đã nhìn thấy đấng Lãnh Đạo Thế Gian. Tôi đã trở nên mừng rỡ, với tâm mừng rỡ khi ấy tôi đã vỗ tay."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap114/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap114/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap114/pli/ms" target="_blank" rel="noopener">tha-ap114:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap114/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap114/pli/ms" target="_blank" rel="noopener">tha-ap114:3</a></span>
 </div></div>
 
 Đức Phật Atthadassī vừa tắm ở hồ nước, khoác y, đứng nhìn khắp các phương. Người kể (có lẽ là một vị trời, vì sau đó sanh lên cõi Đẩu Suất) dâng điệu vũ, lời ca và năm loại nhạc khí.
@@ -81,7 +81,7 @@ Người kể có tám mươi bốn ngàn Dạ-xoa phục vụ, rời cung đi�
 <div class="kinh"><div class="kinh-head">Chư Thiên buông vũ khí · Tha-ap 115 Saraṇagamaniya</div><div class="kinh-body">
 <p class="pali">Paduṭṭhacitto manujo, / ekapāṇaṁ viheṭhayaṁ; / Tena cittappadosena, / apāyaṁ upapajjati. // Saṅgāmasīse nāgova, / bahū pāṇe viheṭhayaṁ; / Nibbāpetha sakaṁ cittaṁ, / mā haññittho punappunaṁ.</p>
 <p class="viet">"“Người có tâm sân hận hãm hại một mạng sống, do sự sân hận ấy của tâm (người này) sanh vào địa ngục. … Ví như con voi đối đầu trong chiến trận hãm hại nhiều mạng người, các ngươi hãy làm tâm của mình được tịnh lặng, chớ có giết hại lần này lần khác.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap115/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap115/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap115/pli/ms" target="_blank" rel="noopener">tha-ap115:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap115/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap115/pli/ms" target="_blank" rel="noopener">tha-ap115:5-6</a></span>
 </div></div>
 
 Đây là lời đức Phật Padumuttara nói giữa trận chiến của hai vị Thiên Vương. Người kể đi đến nương nhờ đức Phật lần đầu tiên tại đó; tên ký sự Saraṇagamaniya nghĩa là "người quy y". Xem [Tam quy y](/tra-cuu/tam-quy-y/).
@@ -91,7 +91,7 @@ Người kể có tám mươi bốn ngàn Dạ-xoa phục vụ, rời cung đi�
 <div class="kinh"><div class="kinh-head">Nhạc dâng cội Bồ Đề · Tha-ap 116 Ekāsaniya</div><div class="kinh-body">
 <p class="pali">Vāditena ca naccena, / sammatāḷasamāhito; / Sammukhā viya sambuddhaṁ, / upaṭṭhiṁ bodhimuttamaṁ.</p>
 <p class="viet">"Tôi đã phối hợp (âm thanh của) chũm chọe vào lời ca và điệu vũ, tôi đã phục vụ cội Bồ Đề tối thượng tợ như (phục vụ) bậc Toàn Giác đang ở trước mặt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap116/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap116/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap116/pli/ms" target="_blank" rel="noopener">tha-ap116:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap116/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap116/pli/ms" target="_blank" rel="noopener">tha-ap116:3</a></span>
 </div></div>
 
 Người kể là Thiên Vương Varuṇa; sau khi đức Phật Atthadassī Niết Bàn, vị ấy mang nhạc cụ đến cội Bồ Đề, rồi ngồi kiết già và mệnh chung tại đó. Cội Bồ Đề là biểu tượng thay cho đức Phật đã nhập diệt.
@@ -101,7 +101,7 @@ Người kể là Thiên Vương Varuṇa; sau khi đức Phật Atthadassī Ni�
 <div class="kinh"><div class="kinh-head">Thiên Vương Vessavaṇa trấn an dân chúng · Tha-ap 119 Buddhasaññaka</div><div class="kinh-body">
 <p class="pali">Vessavaṇo idhāgamma, / nibbāpesi mahājanaṁ; / Pāṇabhūte bhayaṁ natthi, / ekaggā hotha saṁvutā.</p>
 <p class="viet">"(Thiên Vương) Vessavaṇa đã đi đến nơi ấy và đã trấn an đám đông dân chúng rằng: “Không có điều lo ngại cho sanh mạng, các người hãy có sự chăm chú, bình tĩnh.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap119/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap119/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap119/pli/ms" target="_blank" rel="noopener">tha-ap119:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap119/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap119/pli/ms" target="_blank" rel="noopener">tha-ap119:4</a></span>
 </div></div>
 
 Đức Phật Vipassī buông bỏ sự duy trì tuổi thọ, quả đất rúng động, chỗ ở của người kể cũng rung chuyển. Nỗi sợ được trấn an và chuyển thành sự tán dương năng lực của đức Phật.
@@ -111,7 +111,7 @@ Người kể là Thiên Vương Varuṇa; sau khi đức Phật Atthadassī Ni�
 <div class="kinh"><div class="kinh-head">Chỉ đường cho các vị tỳ khưu lạc lối · Tha-ap 120 Maggasaññaka</div><div class="kinh-body">
 <p class="pali">Bhavanā oruhitvāna, / agamiṁ bhikkhusantikaṁ; / Tesaṁ maggañca ācikkhiṁ, / bhojanañca adāsahaṁ. // Tena kammena dvipadinda, / lokajeṭṭha narāsabha; / Jātiyā sattavassohaṁ, / arahattamapāpuṇiṁ.</p>
 <p class="viet">"Từ chỗ ngụ, tôi đã bước xuống và đã đi đến bên các vị tỳ khưu. Tôi đã chỉ đường và đã dâng cúng thức ăn đến các vị ấy. … Do việc làm ấy ở nơi đấng Chúa Tể của loài người, bậc Trưởng Thượng của thế gian, đấng Nhân Ngưu, vào lúc bảy tuổi tính từ khi sanh, tôi đã thành tựu phẩm vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap120/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap120/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap120/pli/ms" target="_blank" rel="noopener">tha-ap120:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap120/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap120/pli/ms" target="_blank" rel="noopener">tha-ap120:3-4</a></span>
 </div></div>
 
 Các vị Thinh Văn sống ở rừng của đức Phật Padumuttara đi lạc "tợ như những người mù". Việc chỉ đường đem lại quả báu tương ứng: đời cuối người kể tìm ra con đường rất sớm, bảy tuổi đã đắc quả A-la-hán.
@@ -121,7 +121,7 @@ Các vị Thinh Văn sống ở rừng của đức Phật Padumuttara đi lạc
 <div class="kinh"><div class="kinh-head">Lời khuyên của vị Thinh Văn Sāgara · Tha-ap 121 Paccupaṭṭhānasaññaka</div><div class="kinh-body">
 <p class="pali">Kiṁ nu socasi mā bhāyi, / cara dhammaṁ sumedhasa; / Anuppadinnā buddhena, / sabbesaṁ bījasampadā.</p>
 <p class="viet">"“Điều gì khiến ngươi sầu muộn? Này người khôn ngoan, chớ lo ngại, ngươi hãy thực hành Giáo Pháp. Sự thành tựu về hạt giống (giác ngộ) đã được đức Phật ban phát cho tất cả."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap121/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap121/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap121/pli/ms" target="_blank" rel="noopener">tha-ap121:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap121/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap121/pli/ms" target="_blank" rel="noopener">tha-ap121:4</a></span>
 </div></div>
 
 Người kể sanh vào dòng Dạ-xoa ngay sau khi đức Phật Atthadassī tịch diệt và tiếc vì đã lỡ gặp Ngài. Sāgara khuyên xây bảo tháp, vì khi niềm tịnh tín là tương đương thì phước báu cúng dường xá-lợi cũng tương đương. Người ấy phục vụ bảo tháp năm năm.
@@ -131,7 +131,7 @@ Người kể sanh vào dòng Dạ-xoa ngay sau khi đức Phật Atthadassī t�
 <div class="kinh"><div class="kinh-head">Lễ đản sanh của đức Phật Vipassī · Tha-ap 122 Jātipūjaka</div><div class="kinh-body">
 <p class="pali">Nemittānaṁ suṇitvāna, / jātipūjamakāsahaṁ; / Edisā pūjanā natthi, / yādisā jātipūjanā.</p>
 <p class="viet">"Sau khi nghe lời nói của các nhà tiên tri, tôi đã thực hiện việc cúng dường đản sanh. Không có sự cúng dường nào như là sự cúng dường đản sanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap122/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap122/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap122/pli/ms" target="_blank" rel="noopener">tha-ap122:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap122/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap122/pli/ms" target="_blank" rel="noopener">tha-ap122:3</a></span>
 </div></div>
 
 Khi đức Phật Vipassī đản sanh, ánh sáng xuất hiện, quả đất rúng động, các nhà tiên tri nói Ngài sẽ thành Phật. Quả báu được kể rất đời thường: những người vú nuôi chăm sóc theo ý, "không thể nào làm tôi nổi giận".
@@ -156,5 +156,5 @@ Phẩm Mahāparivāra rộng hơn các phẩm trước: người kể có khi l�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap113](https://suttacentral.net/tha-ap113/vi/indacanda), [tha-ap114](https://suttacentral.net/tha-ap114/vi/indacanda), [tha-ap115](https://suttacentral.net/tha-ap115/vi/indacanda), [tha-ap116](https://suttacentral.net/tha-ap116/vi/indacanda), [tha-ap117](https://suttacentral.net/tha-ap117/vi/indacanda), [tha-ap118](https://suttacentral.net/tha-ap118/vi/indacanda), [tha-ap119](https://suttacentral.net/tha-ap119/vi/indacanda), [tha-ap120](https://suttacentral.net/tha-ap120/vi/indacanda), [tha-ap121](https://suttacentral.net/tha-ap121/vi/indacanda), [tha-ap122](https://suttacentral.net/tha-ap122/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap113](https://suttacentral.net/tha-ap113/vi/indacanda), [tha-ap114](https://suttacentral.net/tha-ap114/vi/indacanda), [tha-ap115](https://suttacentral.net/tha-ap115/vi/indacanda), [tha-ap116](https://suttacentral.net/tha-ap116/vi/indacanda), [tha-ap117](https://suttacentral.net/tha-ap117/vi/indacanda), [tha-ap118](https://suttacentral.net/tha-ap118/vi/indacanda), [tha-ap119](https://suttacentral.net/tha-ap119/vi/indacanda), [tha-ap120](https://suttacentral.net/tha-ap120/vi/indacanda), [tha-ap121](https://suttacentral.net/tha-ap121/vi/indacanda), [tha-ap122](https://suttacentral.net/tha-ap122/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap113](https://suttacentral.net/tha-ap113/pli/ms), [tha-ap114](https://suttacentral.net/tha-ap114/pli/ms), [tha-ap115](https://suttacentral.net/tha-ap115/pli/ms), [tha-ap116](https://suttacentral.net/tha-ap116/pli/ms), [tha-ap117](https://suttacentral.net/tha-ap117/pli/ms), [tha-ap118](https://suttacentral.net/tha-ap118/pli/ms), [tha-ap119](https://suttacentral.net/tha-ap119/pli/ms), [tha-ap120](https://suttacentral.net/tha-ap120/pli/ms), [tha-ap121](https://suttacentral.net/tha-ap121/pli/ms), [tha-ap122](https://suttacentral.net/tha-ap122/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

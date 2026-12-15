@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Bhaddā kuṇḍalakesā therī"</span> ([
 <p class="viet">Quả thật, ông ta đã tạo được nhiều phước báu! Quả thật, nam cư sĩ này có trí tuệ! Ông ta đã bố thí y đến Bhaddā, vị ni đã được giải thoát khỏi các sự cột trói.”</p>
 <p class="viet">Trưởng lão ni Bhaddākuṇḍalakesā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Bhaddākuṇḍalakesā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.9/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.9/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -35,12 +35,12 @@ Vua cùng hoàng hậu đến tinh xá. Đức Phật cho biết bốn âm thanh
     <p class="han">不寐夜長，　　疲惓道長，<br/>愚生死長，　　莫知正法。</p>
     <p class="viet">Đêm dài cho kẻ thức,<br/>Đường dài cho kẻ mệt,<br/>Luân hồi dài, kẻ ngu,<br/>Không biết chơn diệu pháp.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Aññatarapurisavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarapurisavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563b20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất mị dạ trường, bì quyện đạo trường; ngu sinh tử trường, mạc tri chánh pháp.</em><br/>
 <strong>Nghĩa từ:</strong> 不寐 <em>bất mị</em> = không ngủ, thức · 夜長 <em>dạ trường</em> = đêm dài · 疲惓 <em>bì quyện</em> = mệt mỏi · 道長 <em>đạo trường</em> = đường dài · 愚 <em>ngu</em> = kẻ ngu · 生死 <em>sinh tử</em> = vòng sinh tử, luân hồi · 長 <em>trường</em> = dài · 莫知 <em>mạc tri</em> = chẳng biết · 正法 <em>chánh pháp</em> = Chánh pháp.</p>
@@ -70,8 +70,8 @@ Vế thứ ba mới là chỗ Đức Phật muốn chỉ: với kẻ ngu — <sp
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám 愚闇品: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám 愚闇品: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp60/en/sujato](https://suttacentral.net/dhp60/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Aññatarapurisavatthu ("Trai nghèo có vợ đẹp"); bản Việt tham khảo daotrangtuphat.com và kinhphapcu.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Aññatarapurisavatthu ("Trai nghèo có vợ đẹp"); bản Việt tham khảo .
 </content>
 </invoke>

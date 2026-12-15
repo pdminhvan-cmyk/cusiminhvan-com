@@ -88,7 +88,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Đức Phật, với việc lấy đi sự tác hại của chất độc, đã cởi bỏ cho tôi mối buộc thắt đã được tiềm ẩn thời gian dài, đã được tồn tại thời gian lâu.”</p>
 <p class="viet">Đại đức trưởng lão Telakāni đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Telakāni.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến năm là thời tìm kiếm: lâu năm tinh cần, hỏi các Sa-môn, Bà-la-môn mà không được tâm bình lặng; ai đã qua bờ kia, đã thể nhập Bất Tử; tôi mắc câu bên trong như cá ăn mồi, như A-tu-la Vepacitti mắc bẫy của Inda; ai sẽ cởi trói, chỉ cho tôi sự giác ngộ, Pháp xua đi già chết.

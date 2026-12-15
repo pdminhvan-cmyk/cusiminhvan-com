@@ -66,7 +66,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Đức vua đã yêu cầu thứ lỗi về việc ấy và đã trao vương quốc rộng lớn lại cho ta. Ta đây, sau khi phá tan sự mê muội, đã xuất gia theo hạnh không nhà.</p>
 <p class="viet">Vương quốc rộng lớn không có bị ta ghét bỏ, sự hưởng thụ các dục không có bị ta ghét bỏ, đối với ta quả vị Toàn Giác là yêu quý; vì thế ta đã từ bỏ vương quốc.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Somanassa là phần thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp22/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một vị sư ngồi thiền trên sàn gỗ bên c
 faq:
   - { q: "Sáu cánh cửa đưa đến tấn hóa trong Ja 84 là gì?", a: "Theo bản Việt Tỳ khưu Indacanda: sự không bệnh, giới hạnh, sự tùy thuận bậc trưởng thượng, sự lắng nghe, sự hành theo Giáo Pháp, và trạng thái không lui sụt." }
   - { q: "Ja 87 nói gì về điềm lành?", a: "Người đã nhổ bỏ việc tin điềm lành, sao băng, chiêm bao và dấu hiệu báo trước thì vượt qua cả điềm lành lẫn điềm xấu, chế ngự các ách và ràng buộc, không còn tái sanh." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja81 đến ja90). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja81 đến ja90). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja81 đến ja90 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Chúng Tôi Đã Uống (<span class="pali">Apāyimhavagga</span>) là phẩm thứ chín của Nhóm Một Kệ Ngôn, lấy tên theo chữ mở đầu bài kệ Ja 81 (<span class="pali">apāyimha</span>, "chúng tôi đã uống"). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm trong phần 32-01b. Mười bài kệ đi từ chuyện say rượu đến lòng biết ơn, phần lớn là những lời răn ngắn gọn về cách sống ở đời.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Chúng Tôi Đã Uống trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-09.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Chúng Tôi Đã Uống](http://budsas.net/uni/u-kinh-tieubo4/tb4-09.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Chúng Tôi Đã Uống
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 81 · Surāpānajātaka</div><div class="kinh-body">
 <p class="pali">“Apāyimha anaccimha, / agāyimha rudimha ca; / Visaññikaraṇiṁ pitvā, / diṭṭhā nāhumha vānarā”ti.</p>
 <p class="viet">"Chúng tôi đã uống (rượu), chúng tôi đã múa, chúng tôi đã hát, và chúng tôi đã khóc. Sau khi uống chất làm cho không còn tỉnh táo (rượu), chúng tôi được nhìn thấy còn chưa hóa thành những con khỉ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja81/pli/ms" target="_blank" rel="noopener">ja81:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja81/pli/ms" target="_blank" rel="noopener">ja81:1.1-1.4</a></span>
 </div></div>
 
 Lời tự thuật của người say: uống, múa, hát, rồi khóc, và may là còn chưa hóa khỉ. Bài kệ tả rượu bằng chính hậu quả của nó (làm mất tỉnh táo), gần với giới thứ năm trong [năm giới](/tra-cuu/ngu-gioi/).
@@ -55,7 +55,7 @@ Lời tự thuật của người say: uống, múa, hát, rồi khóc, và may 
 <div class="kinh"><div class="kinh-head">Ja 82 · Mittavindakajātaka</div><div class="kinh-body">
 <p class="pali">“Atikkamma ramaṇakaṁ, / sadāmattañca dūbhakaṁ; / Svāsi pāsāṇamāsīno, / yasmā jīvaṁ na mokkhasī”ti.</p>
 <p class="viet">"Sau khi đã đi qua tòa lâu đài bằng pha-lê, bằng bạc, và bằng ngọc ma-ni, ngươi đây đã ngồi vào tảng đá; vì thế ngươi sẽ không thoát khỏi cuộc sống (khổ hình cho đến khi nào nghiệp ác được chấm dứt)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja82/pli/ms" target="_blank" rel="noopener">ja82:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja82/pli/ms" target="_blank" rel="noopener">ja82:1.1-1.4</a></span>
 </div></div>
 
 Kẻ đã đi qua những lâu đài pha-lê, bạc, ngọc mà vẫn chưa dừng, cuối cùng ngồi vào chỗ khổ. Lời kệ cho thấy cái giá của lòng tham không biết đủ; Ja 104 (cùng tên Mittavinda) ở phẩm Hơn Một Trăm Người có hình ảnh bánh xe quay trên đầu kẻ tham.
@@ -65,7 +65,7 @@ Kẻ đã đi qua những lâu đài pha-lê, bạc, ngọc mà vẫn chưa dừ
 <div class="kinh"><div class="kinh-head">Ja 83 · Kāḷakaṇṇijātaka</div><div class="kinh-body">
 <p class="pali">“Mitto have sattapadena hoti, / Sahāyo pana dvādasakena hoti; / Māsaḍḍhamāsena ca ñāti hoti, / Tatuttariṁ attasamopi hoti; / Sohaṁ kathaṁ attasukhassa hetu, / Cirasanthutaṁ kāḷakaṇṇiṁ jaheyyan”ti.</p>
 <p class="viet">"Thật vậy, với bảy bước chân đi (cạnh nhau) là bạn bè, hơn nữa, với mười hai ngày (cộng sự) là thân hữu, và với một tháng (hay) nửa tháng (sống chung) là bà con, hơn thế nữa thì được xem như là bản thân mình vậy. Làm sao ta đây vì nguyên nhân của sự sung sướng cho bản thân mà có thể từ bỏ Kālakaṇṇī đã được thân thiết lâu nay?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja83/pli/ms" target="_blank" rel="noopener">ja83:1.1-1.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja83/pli/ms" target="_blank" rel="noopener">ja83:1.1-1.6</a></span>
 </div></div>
 
 Bài kệ đo tình thân bằng thời gian: bảy bước là bạn, mười hai ngày là thân hữu, nửa tháng một tháng là bà con, lâu hơn thì như chính mình. Người nói không chịu bỏ bạn cũ chỉ vì cái tên Kālakaṇṇī ("xui xẻo") của bạn hay vì lợi riêng.
@@ -75,7 +75,7 @@ Bài kệ đo tình thân bằng thời gian: bảy bước là bạn, mười h
 <div class="kinh"><div class="kinh-head">Ja 84 · Atthassadvārajātaka</div><div class="kinh-body">
 <p class="pali">“Ārogyamicche paramañca lābhaṁ, / Sīlañca vuddhānumataṁ sutañca; / Dhammānuvattī ca alīnatā ca, / Atthassa dvārā pamukhā chaḷete”ti.</p>
 <p class="viet">"Nên ước muốn sự không bệnh–là sự đạt được tối thắng, và giới hạnh, sự tùy thuận đối với các bậc trưởng thượng, và sự lắng nghe, sự hành theo Giáo Pháp, và trạng thái không lui sụt, sáu điều này những cánh cửa chính yếu đưa đến sự tấn hóa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja84/pli/ms" target="_blank" rel="noopener">ja84:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja84/pli/ms" target="_blank" rel="noopener">ja84:1.1-1.4</a></span>
 </div></div>
 
 Sáu cửa đưa đến tấn hóa: không bệnh, giới, tùy thuận bậc trưởng thượng, lắng nghe, hành theo Pháp, không lui sụt. Câu "không bệnh là lợi tối thắng" cũng là ý của [Pháp Cú 204](/blog/phap-cu-204-khong-benh-loi-toi-thuong-biet-du-tien-toi-thuong/).
@@ -85,7 +85,7 @@ Sáu cửa đưa đến tấn hóa: không bệnh, giới, tùy thuận bậc tr
 <div class="kinh"><div class="kinh-head">Ja 85 · Kiṁpakkajātaka</div><div class="kinh-body">
 <p class="pali">“Āyatiṁ dosaṁ nāññāya, / yo kāme paṭisevati; / Vipākante hananti naṁ, / kiṁpakkamiva bhakkhitan”ti.</p>
 <p class="viet">"Sau khi không biết sự tai hại ở tương lai, kẻ nào theo đuổi các dục, các dục giết chết kẻ ấy vào giai đoạn cuối của sự thành tựu quả báo, tựa như trái cây kiṃpakka đã được ăn vào (sẽ giết chết kẻ đã ăn trái cây ấy)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja85/pli/ms" target="_blank" rel="noopener">ja85:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja85/pli/ms" target="_blank" rel="noopener">ja85:1.1-1.4</a></span>
 </div></div>
 
 Các dục được ví với trái kiṃpakka: ăn thì ngon, đến lúc quả báo chín thì chết. Điểm mấu chốt nằm ở chữ "không biết sự tai hại ở tương lai": cái hại của [dục tham](/tra-cuu/duc-tham/) không lộ ra lúc đang hưởng.
@@ -95,7 +95,7 @@ Các dục được ví với trái kiṃpakka: ăn thì ngon, đến lúc quả
 <div class="kinh"><div class="kinh-head">Ja 86 · Sīlavīmaṁsakajātaka</div><div class="kinh-body">
 <p class="pali">“Sīlaṁ kireva kalyāṇaṁ, / sīlaṁ loke anuttaraṁ; / Passa ghoraviso nāgo, / sīlavāti na haññatī”ti.</p>
 <p class="viet">"Nghe rằng giới quả thật là tốt đẹp, giới là vô thượng ở thế gian. Ngươi hãy nhìn xem, con rắn có chất độc dữ dội (không cắn người) được khen là 'có giới,' nó không bị giết chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja86/pli/ms" target="_blank" rel="noopener">ja86:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja86/pli/ms" target="_blank" rel="noopener">ja86:1.1-1.4</a></span>
 </div></div>
 
 Ngay cả con rắn độc, nếu không cắn người, cũng được gọi là "có giới" và được để yên. Bài kệ dùng một hình ảnh đời thường để nói giới là vô thượng ở thế gian: giới bảo vệ chính người giữ nó.
@@ -105,7 +105,7 @@ Ngay cả con rắn độc, nếu không cắn người, cũng được gọi l�
 <div class="kinh"><div class="kinh-head">Ja 87 · Maṅgalajātaka</div><div class="kinh-body">
 <p class="pali">“Yassa maṅgalā samūhatāse, / Uppātā supinā ca lakkhaṇā ca; / So maṅgaladosavītivatto, / Yugayogādhigato na jātumetī”ti.</p>
 <p class="viet">"Đối với vị nào, các điềm lành, các (hiện tượng) sao băng, các giấc chiêm bao, và các dấu hiệu (báo trước) đã được nhổ lên, vị ấy đã vượt qua các điềm lành và điềm xấu, đã ngự trị các ách (ô nhiễm) và các sự ràng buộc, không đi đến tái sanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja87/pli/ms" target="_blank" rel="noopener">ja87:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja87/pli/ms" target="_blank" rel="noopener">ja87:1.1-1.4</a></span>
 </div></div>
 
 Người đã nhổ bỏ tin vào điềm lành, sao băng, chiêm bao, tướng số thì vượt qua cả lành lẫn dữ. Bài kệ đặt việc bỏ mê tín cạnh việc vượt các ách và [kiết sử](/tra-cuu/kiet-su/), tức là một phần của con đường giải thoát.
@@ -115,7 +115,7 @@ Người đã nhổ bỏ tin vào điềm lành, sao băng, chiêm bao, tướng
 <div class="kinh"><div class="kinh-head">Ja 88 · Sārambhajātaka</div><div class="kinh-body">
 <p class="pali">“Kalyāṇimeva muñceyya, / na hi muñceyya pāpikaṁ; / Mokkho kalyāṇiyā sādhu, / mutvā tappati pāpikan”ti.</p>
 <p class="viet">"Nên thốt ra lời tốt lành thôi, không nên thốt ra lời ác độc. Việc thốt ra lời tốt lành là tốt đẹp, sau khi thốt ra lời ác độc thì bị nóng nảy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja88/pli/ms" target="_blank" rel="noopener">ja88:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja88/pli/ms" target="_blank" rel="noopener">ja88:1.1-1.4</a></span>
 </div></div>
 
 Lời tốt lành đem lại điều tốt, lời ác độc làm chính người nói bị nóng nảy về sau. Đây là một bài kệ ngắn về [chánh ngữ](/tra-cuu/chanh-ngu/).
@@ -125,7 +125,7 @@ Lời tốt lành đem lại điều tốt, lời ác độc làm chính ngườ
 <div class="kinh"><div class="kinh-head">Ja 89 · Kuhakajātaka</div><div class="kinh-body">
 <p class="pali">“Vācāva kira te āsi, / saṇhā sakhilabhāṇino; / Tiṇamatte asajjittho, / no ca nikkhasataṁ haran”ti.</p>
 <p class="viet">"Nghe rằng lời nói của ngươi–của người có lời nói tử tế–quả là mềm mỏng. Ông đã vương vấn vào vật nhỏ nhoi như là cọng cỏ, nhưng không (vương vấn) trong khi lấy trộm trăm đồng tiền vàng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja89/pli/ms" target="_blank" rel="noopener">ja89:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja89/pli/ms" target="_blank" rel="noopener">ja89:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ mỉa kẻ đạo đức giả: áy náy vì một cọng cỏ, nhưng lấy trăm đồng vàng thì không chút ngại. Lời nói mềm mỏng không chứng minh được giới hạnh.
@@ -135,7 +135,7 @@ Bài kệ mỉa kẻ đạo đức giả: áy náy vì một cọng cỏ, nhưng
 <div class="kinh"><div class="kinh-head">Ja 90 · Akataññujātaka</div><div class="kinh-body">
 <p class="pali">“Yo pubbe katakalyāṇo, / katattho nāvabujjhati; / Pacchā kicce samuppanne, / kattāraṁ nādhigacchatī”ti.</p>
 <p class="viet">"Người nào trước đây đã được (người khác) làm việc tốt lành, đã được (người khác) làm điều lợi ích, mà không ghi nhận (công ơn), sau này khi công việc phát sanh, thì (sẽ) không có được người giúp sức."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja90/pli/ms" target="_blank" rel="noopener">ja90:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja90/pli/ms" target="_blank" rel="noopener">ja90:1.1-1.4</a></span>
 </div></div>
 
 Kẻ không ghi nhận ơn người thì đến lúc cần sẽ không ai giúp. Bài kệ khép phẩm cùng chủ đề với Ja 72 và Ja 73 ở phẩm trước: lòng biết ơn là nền của mọi quan hệ.

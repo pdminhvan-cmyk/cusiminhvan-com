@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Thân thấp bé và giọng nói ngọt ngào · Tha-ap 543 Lakuṇṭakabhaddiya</div><div class="kinh-body">
 <p class="pali">Cetiyassa pamāṇaṁ yaṁ, / akariṁ tena kammunā; / Lakuṇḍakasarīrohaṁ, / jāto paribhavāraho. // Sarena madhurenāhaṁ, / pūjitvā isisattamaṁ; / Mañjussarānaṁ bhikkhūnaṁ, / aggattamanupāpuṇiṁ.</p>
 <p class="viet">"Do hành động tôi đã làm về kích thước của ngôi bảo tháp, tôi đã được sanh ra có thân hình thấp bé, đáng bị khinh thường. … Sau khi cúng dường bậc Ẩn Sĩ tối thượng với giọng hót ngọt ngào, tôi đã thành tựu bản thể hàng đầu trong số các vị tỳ khưu có giọng nói ngọt ngào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap543/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap543/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap543/pli/ms" target="_blank" rel="noopener">tha-ap543:28-29</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap543/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap543/pli/ms" target="_blank" rel="noopener">tha-ap543:28-29</a></span>
 </div></div>
 
 Pāḷi "Cetiyassa pamāṇaṁ yaṁ, akariṁ tena kammunā; Lakuṇḍakasarīrohaṁ, jāto paribhavāraho // Sarena madhurenāhaṁ, pūjitvā isisattamaṁ; Mañjussarānaṁ bhikkhūnaṁ, aggattamanupāpuṇiṁ". Hai kệ đứng cạnh nhau giải thích hai đặc điểm của cùng một người: lời đề nghị giảm bảo tháp của đức Phật Kassapa từ bảy do-tuần xuống một do-tuần, và tiếng hót của con chim dâng xoài lên đức Phật Phussa.
@@ -71,7 +71,7 @@ Pāḷi "Cetiyassa pamāṇaṁ yaṁ, akariṁ tena kammunā; Lakuṇḍakasar�
 <div class="kinh"><div class="kinh-head">Con của bà Suppavāsā · Tha-ap 545 Sīvali</div><div class="kinh-body">
 <p class="pali">Pacchime ca bhave dāni, / jātohaṁ koliye pure; / Suppavāsā ca me mātā, / mahāli licchavī pitā.</p>
 <p class="viet">"Và trong kiếp sống cuối cùng hiện nay, tôi đã được sanh ra ở thành Koliya. Và mẹ của tôi là Suppavāsā, cha là Mahāli người xứ Licchavī."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap545/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap545/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap545/pli/ms" target="_blank" rel="noopener">tha-ap545:28</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap545/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap545/pli/ms" target="_blank" rel="noopener">tha-ap545:28</a></span>
 </div></div>
 
 Pāḷi "Pacchime ca bhave dāni, jātohaṁ koliye pure; Suppavāsā ca me mātā, mahāli licchavī pitā": trong kiếp sau cùng, tôi sanh ở thành Koliya; mẹ là Suppavāsā, cha là Mahāli người Licchavī. Ký sự kết bằng lời đức Phật: "Lābhīnaṁ sīvali aggo" (Sīvali đứng đầu các vị có lợi lộc).
@@ -81,7 +81,7 @@ Pāḷi "Pacchime ca bhave dāni, jātohaṁ koliye pure; Suppavāsā ca me māt
 <div class="kinh"><div class="kinh-head">"Chúa tể về lời nói" · Tha-ap 546 Vaṅgīsa</div><div class="kinh-body">
 <p class="pali">Vaṅge jātoti vaṅgīso, / vacane issaroti vā; / Vaṅgīso iti me nāmaṁ, / abhavī lokasammataṁ.</p>
 <p class="viet">"Vaṅgīsa nghĩa là “Được sanh ra ở xứ Vaṅga” hoặc là “Vị chúa tể về lời nói.” Được đồng tình bởi thế gian, tên của tôi đã là Vaṅgīsa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap546/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap546/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap546/pli/ms" target="_blank" rel="noopener">tha-ap546:27</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap546/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap546/pli/ms" target="_blank" rel="noopener">tha-ap546:27</a></span>
 </div></div>
 
 Pāḷi "Vaṅge jātoti vaṅgīso, vacane issaroti vā; Vaṅgīso iti me nāmaṁ, abhavī lokasammataṁ". Ký sự còn kể đức Phật hỏi "Này Vaṅgīsa, ngươi có biết…", và vị này thưa rằng mình không phải người thạo nghề thơ, lời kệ chỉ đến với mình tùy theo từng lúc (Pāḷi "Na kabbavittohaṁ vīra, ṭhānaso paṭibhanti maṁ").
@@ -91,7 +91,7 @@ Pāḷi "Vaṅge jātoti vaṅgīso, vacane issaroti vā; Vaṅgīso iti me nām
 <div class="kinh"><div class="kinh-head">Sứ giả của vua Suddhodana · Tha-ap 548 Kāḷudāyī</div><div class="kinh-body">
 <p class="pali">Tadā suddhodanenāhaṁ, / bhūmipālena pesito; / Gantvā disvā dasabalaṁ, / pabbajitvārahā ahuṁ.</p>
 <p class="viet">"Khi ấy, được phái đi bởi vị lãnh chúa Suddhodana, tôi đã đi đến, đã gặp đấng Thập Lực, đã xuất gia, và đã trở thành vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap548/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap548/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap548/pli/ms" target="_blank" rel="noopener">tha-ap548:25</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap548/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap548/pli/ms" target="_blank" rel="noopener">tha-ap548:25</a></span>
 </div></div>
 
 Pāḷi "Tadā suddhodanenāhaṁ, bhūmipālena pesito; Gantvā disvā dasabalaṁ, pabbajitvārahā ahuṁ": khi ấy được vua Suddhodana sai đi, tôi đến gặp đấng Thập Lực, xuất gia và thành A-la-hán. Về sau vị này được tuyên bố đứng đầu các vị làm cho các gia đình tịnh tín (Pāḷi "Kulappasādakānaggaṁ").
@@ -101,7 +101,7 @@ Pāḷi "Tadā suddhodanenāhaṁ, bhūmipālena pesito; Gantvā disvā dasabala
 <div class="kinh"><div class="kinh-head">Hai người bạn thời đức Phật Kassapa · Tha-ap 550 Lomasakaṅgiya</div><div class="kinh-body">
 <p class="pali">Tadāhaṁ candano ceva, / pabbajitvāna sāsane; / Āpāṇakoṭikaṁ dhammaṁ, / pūrayitvāna sāsane.</p>
 <p class="viet">"Lúc bấy giờ, tôi và luôn cả Candana đã xuất gia trong Giáo Pháp và đã làm tròn đầy bổn phận trong Giáo Pháp cho đến phút cuối của cuộc đời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap550/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap550/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap550/pli/ms" target="_blank" rel="noopener">tha-ap550:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap550/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap550/pli/ms" target="_blank" rel="noopener">tha-ap550:2</a></span>
 </div></div>
 
 Pāḷi "Tadāhaṁ candano ceva, pabbajitvāna sāsane; Āpāṇakoṭikaṁ dhammaṁ, pūrayitvāna sāsane": khi ấy tôi và Candana xuất gia trong giáo pháp và hành trì đến trọn đời. Đời này Candana là thiên tử, đến hỏi về ý nghĩa vắn tắt và chi tiết của bài kinh Bhaddekaratta; được thúc đẩy, vị trưởng lão đến gặp đức Phật để nghe (Pāḷi kệ 15-16).
@@ -111,7 +111,7 @@ Pāḷi "Tadāhaṁ candano ceva, pabbajitvāna sāsane; Āpāṇakoṭikaṁ dh
 <div class="kinh"><div class="kinh-head">Người bạn thân của Thái tử · Tha-ap 551 Vanavaccha</div><div class="kinh-body">
 <p class="pali">Tato kumāro siddhattho, / jāto sakyakuladdhajo; / Tassa mitto piyo āsiṁ, / saṁvisaṭṭho sumāniyo.</p>
 <p class="viet">"Sau đó, vương tử Siddhattha biểu tượng của gia tộc Sakya đã được sanh ra. Tôi đã trở thành người bạn yêu quý của vị ấy, được tin tưởng, vô cùng tự hào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap551/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap551/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap551/pli/ms" target="_blank" rel="noopener">tha-ap551:14</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap551/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap551/pli/ms" target="_blank" rel="noopener">tha-ap551:14</a></span>
 </div></div>
 
 Pāḷi "Tato kumāro siddhattho, jāto sakyakuladdhajo; Tassa mitto piyo āsiṁ, saṁvisaṭṭho sumāniyo": rồi vương tử Siddhattha, ngọn cờ của dòng Sakya, ra đời; tôi là bạn thân của Ngài. Ký sự kể khi Thái tử xuất gia, vị này cũng xuất gia, lên núi Hi-mã-lạp sống trong rừng.
@@ -136,5 +136,5 @@ Phẩm Bhaddiya có nhiều vị gắn với đời sống của chính đức P
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap543](https://suttacentral.net/tha-ap543/vi/indacanda), [tha-ap544](https://suttacentral.net/tha-ap544/vi/indacanda), [tha-ap545](https://suttacentral.net/tha-ap545/vi/indacanda), [tha-ap546](https://suttacentral.net/tha-ap546/vi/indacanda), [tha-ap547](https://suttacentral.net/tha-ap547/vi/indacanda), [tha-ap548](https://suttacentral.net/tha-ap548/vi/indacanda), [tha-ap549](https://suttacentral.net/tha-ap549/vi/indacanda), [tha-ap550](https://suttacentral.net/tha-ap550/vi/indacanda), [tha-ap551](https://suttacentral.net/tha-ap551/vi/indacanda), [tha-ap552](https://suttacentral.net/tha-ap552/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap543](https://suttacentral.net/tha-ap543/vi/indacanda), [tha-ap544](https://suttacentral.net/tha-ap544/vi/indacanda), [tha-ap545](https://suttacentral.net/tha-ap545/vi/indacanda), [tha-ap546](https://suttacentral.net/tha-ap546/vi/indacanda), [tha-ap547](https://suttacentral.net/tha-ap547/vi/indacanda), [tha-ap548](https://suttacentral.net/tha-ap548/vi/indacanda), [tha-ap549](https://suttacentral.net/tha-ap549/vi/indacanda), [tha-ap550](https://suttacentral.net/tha-ap550/vi/indacanda), [tha-ap551](https://suttacentral.net/tha-ap551/vi/indacanda), [tha-ap552](https://suttacentral.net/tha-ap552/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap543](https://suttacentral.net/tha-ap543/pli/ms), [tha-ap544](https://suttacentral.net/tha-ap544/pli/ms), [tha-ap545](https://suttacentral.net/tha-ap545/pli/ms), [tha-ap546](https://suttacentral.net/tha-ap546/pli/ms), [tha-ap547](https://suttacentral.net/tha-ap547/pli/ms), [tha-ap548](https://suttacentral.net/tha-ap548/pli/ms), [tha-ap549](https://suttacentral.net/tha-ap549/pli/ms), [tha-ap550](https://suttacentral.net/tha-ap550/pli/ms), [tha-ap551](https://suttacentral.net/tha-ap551/pli/ms), [tha-ap552](https://suttacentral.net/tha-ap552/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

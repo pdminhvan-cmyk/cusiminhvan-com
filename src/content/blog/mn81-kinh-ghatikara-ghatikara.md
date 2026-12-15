@@ -298,6 +298,6 @@ Chàng Jotipāla ngạo mạn — người từng gọi Phật là "Sa-môn tr�
 - Nguyên văn Pāḷi: [MN 81 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn81/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [SuttaCentral](https://suttacentral.net/mn81/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn81/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 81](https://sudhamma.net/chu-giai-thai-viet/kinh-so-81-giai-thich-kinh-gha%e1%b9%adikara.html)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*: [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [ — Kinh số 81](https://sudhamma.net/chu-giai-thai-viet/kinh-so-81-giai-thich-kinh-gha%e1%b9%adikara.html)
 - Bản song tạng Hán: [MA63 - Kinh Tì-bà-lăng-kỳ (Trung A-hàm 63)](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/)
 - Trang kinh: [suttacentral.net/mn81](https://suttacentral.net/mn81)

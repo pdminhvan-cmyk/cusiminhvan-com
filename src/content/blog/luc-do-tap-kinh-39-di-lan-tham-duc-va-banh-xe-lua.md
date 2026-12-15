@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 39 Lục Độ Tập Kinh: Di-lan tham dục và b
 faq:
   - { q: "Chuyện 39 Lục Độ Tập Kinh kể gì?", a: "Thuyền trưởng Di-lan đắm thuyền, dạt vào đất lạ, qua thành bạc rồi nhiều thành khác có mỹ nhân, ở mỗi nơi cả ngàn năm mà vẫn bỏ đi tìm nơi vui hơn." }
   - { q: "Chuyện 39 thuộc ba-la-mật nào?", a: "Thuộc chương Giới độ vô cực (chuyện 27–41), minh họa hạnh trì giới của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Kinh Di-lan.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ. Bấy giờ, các vị Sa-môn ở nơi vắng lặng, suy nghĩ sâu xa nhận thấy: người đời quen theo nẻo tà, ưa thích dục lạc từ đầu đến cuối, không hề biết chán năm dục. Năm dục là gì? -Đó là mắt ưa sắc, tai thích tiếng, mũi ưa mùi hương, miệng thích mùi ngon, thân ưa êm ái.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 39 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Cái hạnh của người phàm tục, bất hiếu với cha mẹ, không tôn thờ thầy tổ, ta thấy họ về sau tự chuốc lấy tội nặng cùng một tội như Di-lan mà thôi. Phàm làm ác thì họa đuổi theo như bóng theo hình, còn dứt tuyệt tà ngụy, sùng tôn chân chánh thì các tai họa tự nhiên tiêu hết. Đức Phật nói kinh xong, các vị Sa-môn đều hoan hỷ làm lễ.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Một trong ít truyện Đức Phật nhận mình từng làm điều sai; nă
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_004).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 4).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
+- Việt: Kinh Lục Độ Tập. (quyển 4).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

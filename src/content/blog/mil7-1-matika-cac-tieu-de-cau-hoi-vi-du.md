@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của đức vua · Mil 7.1 Mātikā</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katihaṅgehi samannāgato bhikkhu arahattaṁ sacchikarotī”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, hội đủ bao nhiêu tính chất thì vị tỳ khưu chứng ngộ phẩm vị A-la-hán?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi hướng thẳng vào quả [A-la-hán](/tra-cuu/a-la-han/), mục tiêu cuối của người xuất gia.
@@ -60,7 +60,7 @@ Câu hỏi hướng thẳng vào quả [A-la-hán](/tra-cuu/a-la-han/), mục ti
 <div class="kinh"><div class="kinh-head">Lời mở của Nagasena · Mil 7.1 Mātikā</div><div class="kinh-body">
 <p class="pali">“Idha, mahārāja, arahattaṁ sacchikātukāmena bhikkhunā—</p>
 <p class="viet">“Tâu đại vương, ở đây với vị tỳ khưu có ước muốn chứng ngộ phẩm vị A-la-hán thì:”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các mục bên dưới là điều kiện cho người "có ước muốn chứng ngộ", không phải mô tả người đã chứng.
@@ -70,7 +70,7 @@ Các mục bên dưới là điều kiện cho người "có ước muốn chứ
 <div class="kinh"><div class="kinh-head">Mục đầu tiên: con lừa · Mil 7.1 Mātikā</div><div class="kinh-body">
 <p class="pali">Gadrabhassa ekaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Một tính chất của con vật có tiếng kêu ghê rợn nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảng mở đầu bằng con vật bị xem là thấp kém nhất: bài học có thể đến từ bất cứ đâu.
@@ -80,7 +80,7 @@ Bảng mở đầu bằng con vật bị xem là thấp kém nhất: bài học 
 <div class="kinh"><div class="kinh-head">Năm tính chất của đất · Mil 7.1 Mātikā</div><div class="kinh-body">
 <p class="pali">Pathaviyā pañca aṅgāni gahetabbāni.</p>
 <p class="viet">“Năm tính chất của đất nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nhóm ví dụ thiên nhiên (đất, nước, lửa, gió, núi) được giảng ở Phẩm Đất.
@@ -90,7 +90,7 @@ Nhóm ví dụ thiên nhiên (đất, nước, lửa, gió, núi) được giả
 <div class="kinh"><div class="kinh-head">Bảy tính chất của sư tử · Mil 7.1 Mātikā</div><div class="kinh-body">
 <p class="pali">Sīhassa satta aṅgāni gahetabbāni.</p>
 <p class="viet">“Bảy tính chất của loài sư tử nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sư tử có số tính chất nhiều nhất cùng với mặt trời: bảy.
@@ -100,7 +100,7 @@ Sư tử có số tính chất nhiều nhất cùng với mặt trời: bảy.
 <div class="kinh"><div class="kinh-head">Mục cuối: loài ong · Mil 7.1 Mātikā</div><div class="kinh-body">
 <p class="pali">Bhamarassa dve aṅgāni gahetabbānī”ti. Mātikā niṭṭhitā.</p>
 <p class="viet">“Hai tính chất của loài ong nên được hành trì. … Các Tiêu Đề được đầy đủ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảng khép lại bằng loài ong, gợi nhớ hình ảnh vị [tỳ khưu](/tra-cuu/ty-kheo/) đi [khất thực](/tra-cuu/khat-thuc/) như ong hút mật mà không làm hại hoa.

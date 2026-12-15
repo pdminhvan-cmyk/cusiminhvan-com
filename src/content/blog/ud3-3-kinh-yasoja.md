@@ -14,7 +14,7 @@ faq:
   - { q: "Các Tỳ-kheo phản ứng thế nào?", a: "Tôn giả Yasoja nói Thế Tôn đuổi là vì lợi ích và lòng thương. Họ an cư bên sông Vaggumudā, sống viễn ly, tinh cần, và trong mùa an cư tất cả đều chứng ba minh." }
   - { q: "Vì sao Đức Phật im lặng khi Tôn giả Ānanda ba lần thỉnh?", a: "Vì Ngài và năm trăm Tỳ-kheo đều đang nhập định bất động. Lời chào đón không cần lời: thầy và trò gặp nhau trong cùng một an trú." }
   - { q: "Ud 3.3 có kinh tương đương không?", a: "Có. Kinh Cātumā (Trung Bộ 67) trên site cũng kể chuyện Đức Phật đuổi một nhóm Tỳ-kheo mới đến vì ồn ào. Ngoài ra có Mi Tiên Vấn Đáp và Udānavarga 32." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.3"
 draft: false
 index: false
 ---
@@ -67,7 +67,7 @@ Tiếng ồn, lệnh đuổi, mùa an cư bên sông Vaggumudā, đêm định b
 <p class="viet">- Nếu Thầy có hiểu biết, này Ananda, Thầy sẽ không nói như vậy. Này Ananda, Ta và năm trăm Tỷ-kheo này tất cả đang nhập định bất động.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>3. Ai đã thắng gai dục,<br/>Nắng, gia hại, trói buộc,<br/>Vị ấy đứng bất động,<br/>Như núi vững an trú,<br/>Vị Tỷ-kheo như vầy,<br/>Lạc khổ không dao động.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

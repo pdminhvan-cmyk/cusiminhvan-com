@@ -35,12 +35,12 @@ Một hôm Đức Phật quán thấy người đánh cá này có khả năng c
     <p class="viet">Còn sát hại sinh linh,<br/>Đâu được gọi Hiền thánh.<br/>Không hại mọi hữu tình,<br/>Mới được gọi Hiền thánh.</p>
     <p class="han">所謂有道，非救一物，<br/>普濟天下，無害為道。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Bālisikavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bālisikavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.15 (T 0569a11-12; SC Verse 465).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị hữu đạo, phi cứu nhất vật, phổ tế thiên hạ, vô hại vi đạo.</em><br/>
 <strong>Nghĩa từ:</strong> 有道 <em>hữu đạo</em> = người có đạo (tương ứng <em>ariya</em>) · 救 <em>cứu</em> = cứu giúp · 一物 <em>nhất vật</em> = một vật, một loài · 普濟 <em>phổ tế</em> = cứu độ khắp · 天下 <em>thiên hạ</em> = khắp thế gian · 無害 <em>vô hại</em> = không làm hại</p>
@@ -72,6 +72,6 @@ Danh xưng có thể nhận từ cha mẹ. Còn sự cao quý thì phải tự l
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp270/en/sujato](https://suttacentral.net/dhp270/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bālisikavatthu" (người đánh cá); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bālisikavatthu" (người đánh cá); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

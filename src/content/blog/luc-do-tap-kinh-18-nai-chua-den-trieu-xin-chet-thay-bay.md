@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 18 Lục Độ Tập Kinh: Nai chúa đến triề
 faq:
   - { q: "Chuyện 18 Lục Độ Tập Kinh kể gì?", a: "Vua săn làm bầy nai tan tác, chết bị thương rất nhiều." }
   - { q: "Chuyện 18 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 18 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, Bồ-tát làm thân nai chúa, thân hình cao lớn, lông có năm màu, móng sừng đẹp lạ, hàng ngàn nai khác phục tùng đi theo từng bầy.</p>
 <p class="viet">Một hôm, quốc vương nước ấy đi săn, bầy nai bị phân tán, con thì lao vào hang núi, con thì rớt xuống vực sâu, húc vào cây, đâm vào gai, da nát xương gãy, tử thương và bị giết không ít. Nai chúa thây thế, nghẹn ngào nghĩ: “Ta là trưởng đàn, đáng lẽ phải sáng suốt chọn đường đất mà đi kiếm ăn.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 18 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Nai chúa thời đó chính là thân Ta, còn quốc vương là Xá-lợi-phất. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưthế.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Người dẫn đầu nhận trách nhiệm trước tiên; lòng thương của
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -77,7 +77,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Tôi là người con trai của đức Phật, vị Aṅgīrasa, bậc có sự chịu đựng việc không thể chịu đựng, bậc không người đối xứng như thế ấy. Bạch Ngài Sakka, Ngài là người cha của cha con. Bạch Ngài Gotama, theo nguyên tắc Ngài là ông nội của Con.”</p>
 <p class="viet">Đại đức trưởng lão Kāḷudāyi đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kāḷudāyi.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag10.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag10.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba câu đầu là lời thỉnh: cây cối đỏ thẫm như có lửa, rũ lá để kết trái; hoa nở, hương tỏa mọi hướng; thời tiết dễ chịu, hợp đi xa. Mong dân Sākiya và Koḷiya được thấy đức Phật mặt hướng tây băng qua sông Rohiṇī.

@@ -11,7 +11,7 @@ heroAlt: "Minh họa bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội"
 faq:
   - { q: "Ai viết bài tựa An Ban Thủ Ý Kinh?", a: "Khương Tăng Hội, thế kỷ 3." }
   - { q: "Bài tựa có ở đâu?", a: "Đầu kinh T602 và Xuất Tam Tạng Ký Tập quyển 6 (T2145)." }
-source: "CBETA T602, T2145 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, buddhamountain.ca)"
+source: "CBETA T602, T2145 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -28,9 +28,9 @@ Bài tựa được chép ở đầu [An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-k
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phu an ban giả, chư Phật chi đại thừa, dĩ tể chúng sanh chi phiêu lưu dã. Kỳ sự hữu lục, dĩ trị lục tình.</p>
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 163a06-a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu bài tựa - Linh Sơn Pháp Bảo Đại Tạng Kinh (buddhamountain.ca)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu bài tựa - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Phàm An ban là Đại thừa của các Đức Phật, dùng cứu tế sự trôi dạt của chúng sinh. Việc ấy có sáu để trị sáu tình.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (buddhamountain.ca) (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">www.buddhamountain.ca</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Mở đầu bài tựa (bản Xuất Tam Tạng Ký Tập) - Xuất Tam Tạng Ký Tập (T2145)</div><div class="kinh-body">
 <p class="han">夫安般者。諸佛之大乘。以濟眾生之漂流也。</p>
@@ -64,5 +64,5 @@ Bài tựa cho thấy một quan niệm thiền thống nhất: thiền hơi th�
 ## Nguồn tham khảo
 
 - Hán: T15 no. 602 (bài tựa đầu quyển thượng); T55 no. 2145, Xuất Tam Tạng Ký Tập quyển 6, bản CBETA.
-- Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại buddhamountain.ca.
+- Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -36,12 +36,12 @@ Vua nghe theo, sai sứ đến bạch Phật, xin cử người đến hoàng cu
     <p class="han">如可意華，色好無香，<br/>工語如是，不行無得；<br/><br/>如可意華，色美且香，<br/>工語有行，必得其福。</p>
     <p class="viet">Như bông hoa tươi đẹp,<br/>Có sắc nhưng không hương.<br/>Cũng vậy, lời khéo nói,<br/>Không làm, không kết quả.<br/><br/>Như bông hoa tươi đẹp,<br/>Có sắc lại thêm hương;<br/>Cũng vậy, lời khéo nói,<br/>Có làm, có kết quả.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Chattapāṇiupāsakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Chattapāṇiupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như khả ý hoa, sắc hảo vô hương; công ngữ như thị, bất hành vô đắc. Như khả ý hoa, sắc mỹ thả hương; công ngữ hữu hành, tất đắc kỳ phúc.</em><br/>
 <strong>Nghĩa từ:</strong> 可意華 <em>khả ý hoa</em> = đóa hoa đáng ưa, hoa đẹp · 色 <em>sắc</em> = màu sắc · 好 <em>hảo</em> = đẹp, tốt · 無香 <em>vô hương</em> = không mùi thơm · 工語 <em>công ngữ</em> = lời nói khéo, lời hay (ứng với <span class="pali">subhāsitā vācā</span>) · 不行 <em>bất hành</em> = không thực hành · 無得 <em>vô đắc</em> = không được gì (không kết quả) · 美且香 <em>mỹ thả hương</em> = đẹp lại thêm thơm · 有行 <em>hữu hành</em> = có thực hành · 必得其福 <em>tất đắc kỳ phúc</em> = ắt được phước quả ấy.</p>
@@ -71,7 +71,7 @@ Câu chuyện là phép thử rất rõ. Hai bà vương phi nghe cùng một th
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa.
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp52/en/sujato](https://suttacentral.net/dhp52/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện cư sĩ Chattapāṇi (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu Chú giải Pháp Cú, phẩm Hoa Hương).
 </content>

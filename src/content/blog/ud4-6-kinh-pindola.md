@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 4.6 nói gì?", a: "Không mắng, không hại, chế ngự trong giới bổn, tiết độ trong ăn uống, nằm ngồi một mình, chú tâm vào tăng thượng tâm: đó là lời dạy của chư Phật." }
   - { q: "Bài kệ này có trong Pháp Cú không?", a: "Có. Theo SuttaCentral, bài kệ tương đương Pháp Cú 185 trong phẩm Phật Đà, và còn có trong Trường Bộ 14 (Kinh Đại Bổn)." }
   - { q: "Ud 4.6 có kinh tương đương không?", a: "Theo SuttaCentral: Pháp Cú 185 (phẩm Phật Đà, Dhp 179-196), Trường Bộ 14, bản Hán T210, T212, T213 và Udānavarga 31. Trên site có bài Pháp Cú 184-185." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.6"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ Tôn giả Pindolabhàradvàja ngồi không xa Thế Tôn bao nhiêu, ngồi kiết-già lưng thẳng, sống ở rừng, đi khất thực, mặc y lượm từ đống rác, chỉ mang ba y, ít dục, biết đủ, viễn ly, không ưa thích hội họp, tinh cần tinh tấn, nói hạnh đầu đà, chú tâm vào tăng thượng tâm. Thế Tôn thấy Tôn giả Pindolabhàradvàja ngồi không xa bao nhiêu, ngồi kiết già lưng thẳng... chú tâm vào tăng thượng tâm.</p>
 <p class="viet">Rồi Thế Tôn sau khi rõ biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>6. Không mắng, không gia hại,<br/>Chế ngự trong giới bổn,<br/>Tiết độ trong ăn uống,<br/>Nằm ngồi chỉ một mình,<br/>Chú tâm vào tăng thượng,<br/>Chính lời chư Phật dạy.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Kuṇḍalakesā: yêu một kẻ trộm · Thi-ap 21 Kuṇḍalakesā</div><div class="kinh-body">
 <p class="pali">Coraṁ vadhatthaṁ nīyantaṁ, / disvā rattā tahiṁ ahaṁ; / Pitā me taṁ sahassena, / mocayitvā vadhā tato.</p>
 <p class="viet">"Sau khi nhìn thấy kẻ trộm đang bị dẫn đi để xử tử, tôi đã bị luyến ái với gã. Do đó, cha của tôi đã giải cứu gã ấy khỏi cái chết bằng ngàn đồng tiền."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap21/pli/ms" target="_blank" rel="noopener">thi-ap21:23</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap21/pli/ms" target="_blank" rel="noopener">thi-ap21:23</a></span>
 </div></div>
 
 Con gái nhà triệu phú ở Giribbaja (Rājagaha) yêu một tử tù, cha bà bỏ ngàn đồng chuộc gã. Chính gã về sau dụ bà lên vực núi để giết lấy đồ trang sức.
@@ -71,7 +71,7 @@ Con gái nhà triệu phú ở Giribbaja (Rājagaha) yêu một tử tù, cha b�
 <div class="kinh"><div class="kinh-head">Người nữ cũng là người khôn ngoan · Thi-ap 21 Kuṇḍalakesā</div><div class="kinh-body">
 <p class="pali">Na hi sabbesu ṭhānesu, / puriso hoti paṇḍito; / Itthīpi paṇḍitā hoti, / lahuṁ atthavicintikā’.</p>
 <p class="viet">"Không hẳn trong mọi trường hợp người nam là khôn ngoan. Người nữ cân nhắc điều lợi ích một cách mau chóng cũng là khôn ngoan."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap21/pli/ms" target="_blank" rel="noopener">thi-ap21:32</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap21/pli/ms" target="_blank" rel="noopener">thi-ap21:32</a></span>
 </div></div>
 
 Bà xin ôm và đi nhiễu quanh chồng lần cuối, rồi đẩy gã xuống vực. Câu kệ là một trong những lời khẳng định trí khôn của người nữ hiếm thấy trong văn học Pāḷi.
@@ -81,7 +81,7 @@ Bà xin ôm và đi nhiễu quanh chồng lần cuối, rồi đẩy gã xuống
 <div class="kinh"><div class="kinh-head">Thấy vô thường trong nước rửa chân · Thi-ap 21 Kuṇḍalakesā</div><div class="kinh-body">
 <p class="pali">Pādapakkhālanenāhaṁ, / ñatvā saudayabbayaṁ; / Tathā sabbepi saṅkhāre, / īdisaṁ cintayiṁ tadā.</p>
 <p class="viet">"Với sự rửa sạch bàn chân, tôi đã biết được là có sự tiêu hoại với nước. Khi ấy, tôi đã tự suy xét rằng: “Tất cả các hành cũng là tương tợ như thế.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap21/pli/ms" target="_blank" rel="noopener">thi-ap21:45</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap21/pli/ms" target="_blank" rel="noopener">thi-ap21:45</a></span>
 </div></div>
 
 Sau thời gian theo ngoại đạo mặc áo trắng (bị nhổ tóc bằng nhíp; theo truyền thống, tóc mọc lại quăn nên có tên Kuṇḍalakesā, "tóc quăn"), bà gặp đức Phật, được thọ giới bằng lời "Hãy đến, này Bhaddā". Bà thấy nước rửa chân thấm mất và chứng ngộ. Theo chú giải Pháp Cú, câu chuyện gặp đức Phật gắn với kệ Pháp Cú 102.
@@ -91,7 +91,7 @@ Sau thời gian theo ngoại đạo mặc áo trắng (bị nhổ tóc bằng nh
 <div class="kinh"><div class="kinh-head">Dhammadinnā trả lời người chồng cũ · Thi-ap 23 Dhammadinnā</div><div class="kinh-body">
 <p class="pali">Tadā upāsako so maṁ, / upagantvā apucchatha; / Gambhīre nipuṇe pañhe, / te sabbe byākariṁ ahaṁ.</p>
 <p class="viet">"Khi ấy, vị nam cư sĩ ấy đã đi đến tôi và đã hỏi về các tuệ thâm sâu và khôn khéo. Tôi đã giảng giải về tất cả các điều ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap23/pli/ms" target="_blank" rel="noopener">thi-ap23:28</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap23/pli/ms" target="_blank" rel="noopener">thi-ap23:28</a></span>
 </div></div>
 
 Người chồng (cư sĩ Visākha, đã chứng Bất Lai) đến hỏi bà những câu hỏi sâu xa; cuộc vấn đáp ấy chính là Kinh Tiểu Phương Quảng (MN 44). Ký sự kể ngắn gọn, nhưng khớp với [Thánh ni Dhammadinnā](/tra-cuu/dhammadinna/) trong Trung Bộ.
@@ -101,7 +101,7 @@ Người chồng (cư sĩ Visākha, đã chứng Bất Lai) đến hỏi bà nh�
 <div class="kinh"><div class="kinh-head">Vị ni thuyết Pháp đứng đầu · Thi-ap 23 Dhammadinnā</div><div class="kinh-body">
 <p class="pali">Jino tasmiṁ guṇe tuṭṭho, / etadagge ṭhapesi maṁ; / ‘Bhikkhuniṁ dhammakathikaṁ, / nāññaṁ passāmi edisiṁ.</p>
 <p class="viet">"Hoan hỷ về đức hạnh ấy, đấng Chiến Thắng đã thiết lập tôi vào vị thế tối thắng: “Ta không nhìn thấy vị tỳ khưu ni nào khác là vị thuyết giảng Giáo Pháp như là vị ni này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap23/pli/ms" target="_blank" rel="noopener">thi-ap23:29</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap23/pli/ms" target="_blank" rel="noopener">thi-ap23:29</a></span>
 </div></div>
 
 Ở đời quá khứ, bà là người nữ làm thuê, dâng bánh lên Tôn giả Sujāta, Thinh Văn hàng đầu của đức Phật Padumuttara; nghe đức Phật tán dương vị ni thuyết Pháp đứng đầu thì phát nguyện vị thế ấy.
@@ -111,7 +111,7 @@ Người chồng (cư sĩ Visākha, đã chứng Bất Lai) đến hỏi bà nh�
 <div class="kinh"><div class="kinh-head">Sakulā: ngọn đèn thắp suốt đêm · Thi-ap 24 Sakulā</div><div class="kinh-body">
 <p class="pali">Paribbājakinī āsiṁ, / tadāhaṁ ekacārinī; / Bhikkhāya vicaritvāna, / alabhiṁ telamattakaṁ. // Tena dīpaṁ padīpetvā, / upaṭṭhiṁ sabbasaṁvariṁ; / Cetiyaṁ dvipadaggassa, / vippasannena cetasā.</p>
 <p class="viet">"Khi ấy, tôi đã là nữ du sĩ ngoại đạo có hạnh độc hành. Sau khi đi lang thang để khất thực tôi đã nhận được một số lượng dầu thắp. … Sau khi thắp sáng ngọn đèn với số (dầu) đó, với tâm ý trong sạch tôi đã phục vụ ngôi bảo tháp của đấng Tối Thượng Nhân trọn cả đêm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap24/pli/ms" target="_blank" rel="noopener">thi-ap24:18-19</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap24/pli/ms" target="_blank" rel="noopener">thi-ap24:18-19</a></span>
 </div></div>
 
 Bà là nữ du sĩ ngoại đạo thời đức Phật Kassapa, dùng chút dầu xin được để thắp đèn ở bảo tháp. Quả báu tương ứng: đời đời có đèn sáng nơi bà đến, và đời cuối bà là vị ni đứng đầu về thiên nhãn.
@@ -121,7 +121,7 @@ Bà là nữ du sĩ ngoại đạo thời đức Phật Kassapa, dùng chút d�
 <div class="kinh"><div class="kinh-head">Nandā: thân này như thế nào, xác kia như vậy · Thi-ap 25 Nandā</div><div class="kinh-body">
 <p class="pali">‘Āturaṁ kuṇapaṁ pūtiṁ, / passa nande samussayaṁ; / Asubhāya cittaṁ bhāvehi, / ekaggaṁ susamāhitaṁ. // Yathā idaṁ tathā etaṁ, / yathā etaṁ tathā idaṁ; / Duggandhaṁ pūtikaṁ vāti, / bālānaṁ abhinanditaṁ.</p>
 <p class="viet">"“Này Nandā, hãy nhìn thân thể bệnh hoạn, bất tịnh, hôi thối. Em hãy tu tập tâm về đề mục bất mỹ (tử thi) trở thành chuyên nhất, khéo được tập trung. … Thân này như thế nào thì xác kia như vậy, xác kia như thế nào thì thân này như vậy, (là vật) có mùi khó chịu hoặc hôi thối lại được hứng thú đối với những kẻ ngu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap25/pli/ms" target="_blank" rel="noopener">thi-ap25:47-48</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap25/pli/ms" target="_blank" rel="noopener">thi-ap25:47-48</a></span>
 </div></div>
 
 Nandā, em gái cùng cha khác mẹ của đức Phật, xuất gia "bằng thân chứ không phải bằng tâm" vì còn say mê sắc đẹp. Đức Phật hóa hiện một thiếu nữ đẹp hơn bà rồi cho bà thấy người ấy già, bệnh, chết trước mắt. Bài kệ này gần với Thig 5.4 và tinh thần Pháp Cú 150.
@@ -131,7 +131,7 @@ Nandā, em gái cùng cha khác mẹ của đức Phật, xuất gia "bằng th�
 <div class="kinh"><div class="kinh-head">Soṇā đun nước bằng lửa của thiền định · Thi-ap 26 Soṇā</div><div class="kinh-body">
 <p class="pali">Tadāgantvā bhikkhuniyo, / uṇhodakamapucchisuṁ; / Tejodhātumadhiṭṭhāya, / khippaṁ santāpayiṁ jalaṁ.</p>
 <p class="viet">"Khi ấy, các vị tỳ khưu ni đã quay lại và đã hỏi về nước nóng. Sau khi chú nguyện vào bản thể của lửa, tôi đã đun nóng nước một cách mau chóng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap26/pli/ms" target="_blank" rel="noopener">thi-ap26:18</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap26/pli/ms" target="_blank" rel="noopener">thi-ap26:18</a></span>
 </div></div>
 
 Bà mẹ già có mười người con trai, bị chồng con bỏ lại, xuất gia và được giao việc đun nước. Ngồi bên bếp, bà thấy các uẩn vô thường, khổ, vô ngã và chứng A-la-hán; rồi dùng hỏa đại để đun nước cho kịp.
@@ -141,7 +141,7 @@ Bà mẹ già có mười người con trai, bị chồng con bỏ lại, xuất
 <div class="kinh"><div class="kinh-head">Một ngày tinh tấn · Thi-ap 26 Soṇā</div><div class="kinh-body">
 <p class="pali">‘Yo ca vassasataṁ jīve, / kusīto hīnavīriyo; / Ekāhaṁ jīvitaṁ seyyo, / vīriyamārabhato daḷhaṁ’.</p>
 <p class="viet">"“Và người nào đã sống trăm năm, lười biếng, có sự tinh tấn thấp thỏi, cuộc sống một ngày của người đang ra sức tinh tấn một cách bền bĩ là tốt hơn.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap26/pli/ms" target="_blank" rel="noopener">thi-ap26:20</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap26/pli/ms" target="_blank" rel="noopener">thi-ap26:20</a></span>
 </div></div>
 
 Đức Phật nói câu này khi nghe chuyện Soṇā; câu gần như trùng với Pháp Cú 112. Soṇā được xếp đứng đầu các vị ni ra sức tinh tấn.
@@ -151,7 +151,7 @@ Bà mẹ già có mười người con trai, bị chồng con bỏ lại, xuất
 <div class="kinh"><div class="kinh-head">Bát cơm đổi thành bát bùn · Thi-ap 27 Bhaddā Kāpilānī</div><div class="kinh-body">
 <p class="pali">Tadannaṁ chaḍḍayitvāna, / duṭṭhā buddhassahaṁ tadā; / Pattaṁ kalalapuṇṇaṁ taṁ, / adāsiṁ tassa tādino. // Dāne ca gahaṇe ceva, / apace padusepi ca; / Samacittamukhaṁ disvā, / tadāhaṁ saṁvijiṁ bhusaṁ.</p>
 <p class="viet">"Khi ấy, tôi đã quăng bỏ đi phần cơm ấy và đã độc ác đối với đức Phật. Tôi đã dâng bình bát ấy chứa đầy bùn đến vị Phật như thế ấy. … Về vật cho cũng như việc nhận giống như là vật không trong sạch và đóa hoa sen, khi ấy tôi đã nhìn khuôn mặt có tâm bình thản và đã vô cùng chấn động."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap27/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap27/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap27/pli/ms" target="_blank" rel="noopener">thi-ap27:39-40</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap27/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap27/pli/ms" target="_blank" rel="noopener">thi-ap27:39-40</a></span>
 </div></div>
 
 Hiếm có vị Thánh nào tự kể một lỗi nặng như vậy: đổ cơm, đổ bùn vào bát của vị Phật Độc Giác. Thấy khuôn mặt bình thản của Ngài, bà hối hận, rửa bát bằng hương thơm và dâng đầy bơ lỏng. Quả báu: đời đời đẹp nhờ bố thí nhưng thân có mùi hôi vì thái độ bất kính, cho đến khi dâng phiến ngói vàng tẩm hương ở bảo tháp đức Phật Kassapa. Đời cuối bà là vợ của Pipphali, tức [Tôn giả Mahākassapa](/tra-cuu/mahakassapa/).
@@ -161,7 +161,7 @@ Hiếm có vị Thánh nào tự kể một lỗi nặng như vậy: đổ cơm,
 <div class="kinh"><div class="kinh-head">Những người vợ của Bồ Tát · Thi-ap 30 mười tám ngàn vị ni</div><div class="kinh-body">
 <p class="pali">Nekakoṭisahassāni, / bhariyatthāyadāsi no; / Na tattha vimanā homa, / tuyhatthāya mahāmune.</p>
 <p class="viet">"Bạch đấng Đại Hiền Trí, Ngài đã bố thí chúng con nhằm mục đích làm vợ (kẻ khác) nhiều ngàn koṭi lần. Chúng con không có bất bình về điều ấy là nhằm mục đích về Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap30/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap30/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap30/pli/ms" target="_blank" rel="noopener">thi-ap30:23</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap30/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap30/pli/ms" target="_blank" rel="noopener">thi-ap30:23</a></span>
 </div></div>
 
 Các vị ni dòng Sakya, từng là phụ nữ trong cung của Thái tử, nhắc lại những đời Bồ Tát bố thí cả vợ mình (như trong truyện Vessantara). Ký sự cho họ tiếng nói: không bất bình, vì mục đích giác ngộ của Ngài. Ký sự riêng của Yasodharā: [Thi-ap 28](/blog/thi-ap28-ky-su-ve-yasodhara/).
@@ -187,5 +187,5 @@ Phẩm Kuṇḍalakesī tập hợp những người nữ rất khác nhau: mộ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [thi-ap21](https://suttacentral.net/thi-ap21/vi/indacanda), [thi-ap22](https://suttacentral.net/thi-ap22/vi/indacanda), [thi-ap23](https://suttacentral.net/thi-ap23/vi/indacanda), [thi-ap24](https://suttacentral.net/thi-ap24/vi/indacanda), [thi-ap25](https://suttacentral.net/thi-ap25/vi/indacanda), [thi-ap26](https://suttacentral.net/thi-ap26/vi/indacanda), [thi-ap27](https://suttacentral.net/thi-ap27/vi/indacanda), [thi-ap28](https://suttacentral.net/thi-ap28/vi/indacanda), [thi-ap29](https://suttacentral.net/thi-ap29/vi/indacanda), [thi-ap30](https://suttacentral.net/thi-ap30/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [thi-ap21](https://suttacentral.net/thi-ap21/vi/indacanda), [thi-ap22](https://suttacentral.net/thi-ap22/vi/indacanda), [thi-ap23](https://suttacentral.net/thi-ap23/vi/indacanda), [thi-ap24](https://suttacentral.net/thi-ap24/vi/indacanda), [thi-ap25](https://suttacentral.net/thi-ap25/vi/indacanda), [thi-ap26](https://suttacentral.net/thi-ap26/vi/indacanda), [thi-ap27](https://suttacentral.net/thi-ap27/vi/indacanda), [thi-ap28](https://suttacentral.net/thi-ap28/vi/indacanda), [thi-ap29](https://suttacentral.net/thi-ap29/vi/indacanda), [thi-ap30](https://suttacentral.net/thi-ap30/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [thi-ap21](https://suttacentral.net/thi-ap21/pli/ms), [thi-ap22](https://suttacentral.net/thi-ap22/pli/ms), [thi-ap23](https://suttacentral.net/thi-ap23/pli/ms), [thi-ap24](https://suttacentral.net/thi-ap24/pli/ms), [thi-ap25](https://suttacentral.net/thi-ap25/pli/ms), [thi-ap26](https://suttacentral.net/thi-ap26/pli/ms), [thi-ap27](https://suttacentral.net/thi-ap27/pli/ms), [thi-ap28](https://suttacentral.net/thi-ap28/pli/ms), [thi-ap29](https://suttacentral.net/thi-ap29/pli/ms), [thi-ap30](https://suttacentral.net/thi-ap30/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

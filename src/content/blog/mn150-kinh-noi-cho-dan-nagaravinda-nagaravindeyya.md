@@ -156,6 +156,6 @@ Mảnh Sanskrit (theo Anālayo) còn giữ được phần công thức danh hi�
 - Nguyên văn Pāḷi: [MN 150 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn150/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn150/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn150/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Nagaravindeyyasuttavaṇṇanā (bản Thái–Việt, sudhamma.net)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Nagaravindeyyasuttavaṇṇanā (bản Thái–Việt)
 - Đối chiếu: Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 843–846.
 - Bài song tạng Hán tương đương: [SA280 - Kinh Tần-đầu Thành (Tạp A-hàm)](/blog/sa280-kinh-tan-dau-thanh/)

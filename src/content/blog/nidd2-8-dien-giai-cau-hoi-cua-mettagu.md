@@ -13,7 +13,7 @@ faq:
   - { q: "Mettagū hỏi điều gì?", a: "Các khổ nhiều hình thức ở thế gian từ đâu sanh khởi; rồi hỏi bậc trí vượt dòng lũ sanh, già, sầu muộn và than vãn như thế nào." }
   - { q: "Khổ bắt nguồn từ đâu?", a: "Các khổ phát khởi đều có căn nguyên là mầm tái sanh (upadhi); kẻ không biết mà tạo ra mầm tái sanh thì đi đến khổ lần này rồi lần khác." }
   - { q: "Làm sao không trụ lại ở hữu?", a: "Với mọi điều tự mình nhận biết, bên trên, bên dưới, bề ngang và khoảng giữa, hãy xua đi sự vui thích, sự chấp chặt và tâm thức liên quan." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd8"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Khổ có căn nguyên là mầm tái sanh · Nidd 2.8 Mettagūmāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Dukkhassa ve maṁ pabhavaṁ apucchasi, (mettagūti bhagavā) Taṁ te pavakkhāmi yathā pajānaṁ; Upadhinidānā pabhavanti dukkhā, Ye keci lokasmimanekarūpā”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Mettagū,) quả thật ngươi đã hỏi Ta về nguồn sanh khởi của khổ. Ta sẽ tuyên thuyết về điều ấy cho ngươi theo như điều Ta nhận biết. Các khổ phát khởi đều có căn nguyên là mầm tái sanh, bất kể loại nào ở thế gian, với nhiều hình thức."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Mầm tái sanh" dịch chữ upadhi: những gì con người gom góp và bám vào, làm nền cho đời sống kế tiếp.
@@ -57,7 +57,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Kẻ ngu tạo mầm tái sanh · Nidd 2.8 Mettagūmāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yo ve avidvā upadhiṁ karoti, Punappunaṁ dukkhamupeti mando; Tasmā pajānaṁ upadhiṁ na kayirā, Dukkhassa jātippabhavānupassī”ti.</p>
 <p class="viet">"Thật vậy, kẻ nào, (do) không biết, rồi tạo ra mầm tái sanh, là kẻ ngu, (sẽ) đi đến khổ lần này rồi lần khác. Vì thế, người có sự quán xét về sự sanh ra và phát khởi của khổ, trong khi biết, không nên tạo ra mầm tái sanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu này nối khổ với vô minh: không biết mà tạo upadhi thì [khổ](/tra-cuu/kho/) lặp lại; người thấy nguồn khổ thì không tạo nữa.
@@ -67,7 +67,7 @@ Câu này nối khổ với vô minh: không biết mà tạo upadhi thì [khổ
 <div class="kinh"><div class="kinh-head">Không trụ lại ở hữu · Nidd 2.8 Mettagūmāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yaṁ kiñci sampajānāsi, (mettagūti bhagavā) Uddhaṁ adho tiriyañcāpi majjhe; Etesu nandiñca nivesanañca, Panujja viññāṇaṁ bhave na tiṭṭhe”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Mettagū,) bất cứ điều gì mà ngươi tự mình nhận biết, bên trên, bên dưới, luôn cả bề ngang và khoảng giữa, ngươi hãy xua đi sự vui thích, sự chấp chặt, và tâm thức liên quan đến các pháp ấy; không nên trụ lại ở hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sáu hướng là toàn bộ kinh nghiệm; buông vui thích, chấp chặt và [thức](/tra-cuu/thuc-vinnana/) bám vào đó thì không còn trụ ở [hữu](/tra-cuu/huu-bhava/).
@@ -77,7 +77,7 @@ Sáu hướng là toàn bộ kinh nghiệm; buông vui thích, chấp chặt và
 <div class="kinh"><div class="kinh-head">An trú có niệm, dứt bỏ khổ ngay tại đây · Nidd 2.8 Mettagūmāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Evaṁvihārī sato appamatto, Bhikkhu caraṁ hitvā mamāyitāni; Jātiṁ jaraṁ sokapariddavañca, Idheva vidvā pajaheyya dukkhan”ti.</p>
 <p class="viet">"An trú như vậy, có niệm, không xao lãng, vị tỳ khưu, trong khi sống, sau khi từ bỏ các vật đã được chấp là của ta, là vị hiểu biết, ngay tại nơi này, có thể dứt bỏ khổ đau, sanh, già, sầu muộn và than vãn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không phải chờ đời sau: vị tỳ khưu bỏ các vật chấp là của ta thì dứt khổ ngay tại nơi này.
@@ -87,7 +87,7 @@ Không phải chờ đời sau: vị tỳ khưu bỏ các vật chấp là của
 <div class="kinh"><div class="kinh-head">Người hiểu biết vượt qua sanh già · Nidd 2.8 Mettagūmāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Vidvā ca yo vedagū naro idha, Bhavābhave saṅgamimaṁ visajja; So vītataṇho anīgho nirāso, Atāri so jātijaranti brūmī”ti.</p>
 <p class="viet">"Và người nào ở nơi này, có sự hiểu biết, là bậc đã đạt được sự hiểu biết, sau khi tháo gỡ sự quyến luyến này ở hữu và phi hữu, người ấy có tham ái đã được xa lìa, không còn phiền muộn, không có mong cầu, Ta nói rằng, người ấy đã vượt qua sanh và già."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết lặp công thức của bài Puṇṇaka: không còn tham ái, không phiền muộn, không mong cầu, đã vượt qua sanh và già.

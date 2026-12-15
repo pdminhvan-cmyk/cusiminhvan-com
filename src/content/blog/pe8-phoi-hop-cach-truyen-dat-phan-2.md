@@ -13,7 +13,7 @@ faq:
   - { q: "Năm pháp che lấp trong bài là gì?", a: "Là năm triền cái: tham đắm (mong muốn về dục), oán hận, dã dượi và buồn ngủ, phóng dật và hối hận, hoài nghi. Sách xếp tham đắm, oán hận, phóng dật vào tham ái; dã dượi và buồn ngủ, hối hận, hoài nghi vào tà kiến." }
   - { q: "Vì sao buồn ngủ ở vị A-la-hán không phải là pháp che lấp?", a: "Theo sách, sự buồn ngủ có thể là ô nhiễm của thân (mệt mỏi), xâm nhập cả vị A-la-hán, nhưng không phải ô nhiễm từ bản chất; vì thế với vị ấy, dã dượi và buồn ngủ không hẳn là pháp che lấp." }
   - { q: "Cái gì đối trị năm pháp che lấp?", a: "Ba sự suy tầm: suy tầm về xuất ly đối trị luyến ái về dục, về không oán hận đối trị oán hận, về không hãm hại đối trị ba pháp còn lại; Thánh Đạo tám chi phần đưa đến dứt bỏ chúng, và sự dứt bỏ ấy là Diệt." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Năm pháp che lấp là tham ái và tà kiến · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yā ca abhijjhā yo ca byāpādo yañca uddhaccaṁ, ayaṁ taṇhā. Yañca thinamiddhaṁ, yañca kukkuccaṁ yā ca vicikicchā, ayaṁ diṭṭhi.</p>
 <p class="viet">"Tham đắm, oán hận, và phóng dật là tham ái; dã dượi và buồn ngủ, hối hận, và hoài nghi là tà kiến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự chỉ bảo: quy [năm triền cái](/tra-cuu/nam-trien-cai/) về hai gốc lớn mà Pe dùng xuyên suốt, tham ái và tà kiến (vô minh).
@@ -56,7 +56,7 @@ Cách truyền đạt bằng sự chỉ bảo: quy [năm triền cái](/tra-cuu/
 <div class="kinh"><div class="kinh-head">Nói một là nói tất cả · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kāmarāgapariyuṭṭhāne vutte sabbāni pariyuṭṭhānāni vuttāni hontīti. Saṁyojanesu vuttesu sabbasaṁyojanāni vuttāni honti.</p>
 <p class="viet">"Khi sự thâm nhập của luyến ái về dục được nói đến thì tất cả các sự thâm nhập được nói đến; khi các sự ràng buộc được nói đến thì tất cả các sự ràng buộc được nói đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng tướng trạng: các pháp cùng tướng thì nêu một là gồm cả nhóm. "Sự ràng buộc" ở đây là [kiết sử](/tra-cuu/kiet-su/).
@@ -66,7 +66,7 @@ Cách truyền đạt bằng tướng trạng: các pháp cùng tướng thì n�
 <div class="kinh"><div class="kinh-head">Ba sự suy tầm đối trị · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha kāmacchandassa nekkhammavitakko paṭipakkho; byāpādassa abyāpādavitakko paṭipakkho; tiṇṇaṁ nīvaraṇānaṁ avihiṁsāvitakko paṭipakkho.</p>
 <p class="viet">"Ở đấy, sự suy tầm về xuất ly là phần đối nghịch của sự luyến ái về dục; sự suy tầm về không oán hận là phần đối nghịch của oán hận; sự suy tầm về không hãm hại là phần đối nghịch của ba pháp che lấp (còn lại)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba thiện [suy tầm](/tra-cuu/suy-tam/) (ly dục, vô sân, vô hại) như trong MN 19; câu kế tiếp ghép ba suy tầm với ba uẩn định, giới, tuệ.
@@ -76,7 +76,7 @@ Ba thiện [suy tầm](/tra-cuu/suy-tam/) (ly dục, vô sân, vô hại) như t
 <div class="kinh"><div class="kinh-head">Bốn Chân Lý trong năm pháp che lấp · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ariyo aṭṭhaṅgiko maggo nīvaraṇappahānāya saṁvattati. Yaṁ nīvaraṇappahānaṁ, ayaṁ nirodho.</p>
 <p class="viet">"Thánh Đạo tám chi phần vận hành đưa đến sự dứt bỏ các pháp che lấp; sự dứt bỏ các pháp che lấp là Diệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận: năm pháp che lấp là nhân sanh Khổ, quả của chúng là Khổ, Đạo dứt bỏ chúng, sự dứt bỏ là Diệt.
@@ -86,7 +86,7 @@ Cách truyền đạt bằng bốn sự dàn trận: năm pháp che lấp là nh
 <div class="kinh"><div class="kinh-head">Trong và ngoài · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha ahanti ajjhattaṁ, mamanti bahiddhā.</p>
 <p class="viet">"Ở đấy, ‘tôi’ là thuộc nội phần, ‘của tôi’ là thuộc ngoại phần."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự xoay vần: năm pháp che lấp thành mười (trong và ngoài); "tôi" và "của tôi" là hai sự ràng buộc nội phần và ngoại phần, giống câu đã gặp ở Pe 8 phần 1.
@@ -96,7 +96,7 @@ Cách truyền đạt bằng sự xoay vần: năm pháp che lấp thành mườ
 <div class="kinh"><div class="kinh-head">Buồn ngủ ở vị A-la-hán · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Atthi pana arahato kāyakilesamiddhañca okkamati na ca taṁ nīvaraṇaṁ tassa thinamiddhaṁ nīvaraṇanti.</p>
 <p class="viet">"Hơn nữa, có sự buồn ngủ, … xâm nhập vị A-la-hán, và điều ấy không phải là pháp che lấp; đối với vị ấy, sự dã dượi và buồn ngủ không hẳn là ‘pháp che lấp.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích: không phải mọi trạng thái buồn ngủ đều là triền cái. Bản Việt chen giữa câu một chú giải ngắn "là ô nhiễm của thân", tức sự mệt mỏi thân, không phải phiền não. Bậc [A-la-hán](/tra-cuu/a-la-han/) vẫn có thân mệt.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng sự phân tích: không phải mọi trạng thái
 <div class="kinh"><div class="kinh-head">Thiền đối trị năm pháp che lấp · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Parivattanoti pañca nīvaraṇā pañcaṅgikena jhānena pahānaṁ gacchanti. Ayaṁ tesaṁ paṭipakkho nīvaraṇo asukassa pahīnāti na aññānuminitabbaṁ, paramatthamajjhattaṁ, ayaṁ parivattanā.</p>
 <p class="viet">"Năm pháp che lấp đi đến sự dứt bỏ nhờ vào thiền có năm chi phần, đây là phần đối nghịch của chúng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự đảo ngược: năm chi thiền (tầm, tứ, hỷ, lạc, nhất tâm) là mặt đối nghịch của năm pháp che lấp.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng sự đảo ngược: năm chi thiền (tầm, tứ
 <div class="kinh"><div class="kinh-head">Nhân và duyên của tham đắm · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kāmacchandassa ayoniso manasikāro subhārammaṇapaccayo; subhanimittañca hetu.</p>
 <p class="viet">"Sự mong muốn về dục có tác ý không đúng đường lối và đối tượng đẹp là duyên, hiện tướng đẹp là nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự thiết yếu: mỗi pháp che lấp đều có nhân và duyên riêng; với oán hận, duyên là tác ý không đúng đường lối và các sự việc xung đột, nhân là [tùy miên](/tra-cuu/tuy-mien/) bất bình.

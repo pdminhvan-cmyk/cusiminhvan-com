@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 65 Lục Độ Tập Kinh: Ba việc khiến Đứ
 faq:
   - { q: "Chuyện 65 Lục Độ Tập Kinh kể gì?", a: "Đức Phật mỉm cười khi thấy ông lão bán cá khóc đứa con đã chết, rồi thấy con heo lấm phân trên đường, cùng một việc nữa." }
   - { q: "Chuyện 65 thuộc ba-la-mật nào?", a: "Thuộc chương Tinh tấn độ vô cực (chuyện 55–73), minh họa hạnh tinh tấn của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 65 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh Đức Phật Lấy Ba Việc Để Cười.</p>
 <p class="viet">Thuở xưa, Bồ-tát làm Thanh tín sĩ, quy mạng ba ngôi báu, nhân từ rộng khắp, quên mình cứu giúp quần sinh, giữ trong sạch không trộm cắp, bố thí đến cùng, trinh thuận không dâm dật, quán xét từ bỏ lòng dâm, đức tin giống bốn mùa, nặng như Tu-di, tuyệt không uống rượu, tôn trọng hiếu đạo, khuyến dụ người thân, tháng giêng giữ vẹn chay sáu ngày, tinh tấn không mệt mỏi.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 65 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Trong nhiều kiếp thọ trì kinh điển, thâu thái nghĩa lý, thân cận Sa-môn, nên đạt được công đức như thế. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Nụ cười của Đức Phật trong kinh luôn đi kèm một bài học về
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_006).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 6).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
+- Việt: Kinh Lục Độ Tập. (quyển 6).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

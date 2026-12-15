@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "t278", "t293", "gandavyuha"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), bản 80 quyển, đối chiếu bản 60 quyển, 40 quyển, Phạn và Tạng"
 heroImage: "/images/posts/hoa-nghiem-tong-quan-hero-v1.webp"
 heroAlt: "Kinh Hoa Nghiêm tổng quan - chữ Hán 大方廣佛華嚴經"
-source: "CBETA T278, T279, T293 (Hán) · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net; phẩm 40: tuvienquangduc.com.au) · GRETIL Gaṇḍavyūha, Daśabhūmika (ed. Vaidya) · Derge Kangyur Phal chen (Esukhia, Public Domain) · 84000 Toh 44"
+source: "CBETA T278, T279, T293 (Hán) · Bản Việt HT. Thích Trí Tịnh (phẩm 40:) · GRETIL Gaṇḍavyūha, Daśabhūmika (ed. Vaidya) · Derge Kangyur Phal chen (Esukhia, Public Domain) · 84000 Toh 44"
 draft: false
 index: false
 ---
@@ -38,7 +38,7 @@ Bản 80 quyển (dịch khoảng năm 695-699), câu tương ứng, kèm bản 
 <p class="han">一時，佛在摩竭提國阿蘭若法菩提場中，始成正覺。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật tại ma kiệt đề quốc a lan nhược pháp bồ đề tràng trung, thủy thành chánh giáo.</p>
 <p class="viet">Như vậy tôi nghe, một lúc Phật ở nước Ma Kiệt Ðề, trong đạo tràng bồ đề, ban đầu thành Vô thượng Chánh giác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1b26–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1b26–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai bản khác chữ (<span class="han">寂滅道場</span> và <span class="han">阿蘭若法菩提場</span>) nhưng cùng một nội dung. Bản 40 quyển (T293, dịch khoảng 795-798) thì khác hẳn: nó không bắt đầu ở cội bồ-đề mà ở **rừng Thệ-đa**, vì nó chỉ là phần Nhập Pháp Giới được dịch lại, rộng hơn, và kết thúc bằng phẩm **Phổ Hiền Hạnh Nguyện**.
@@ -63,7 +63,7 @@ Không còn bản Phạn trọn bộ. Hai kinh còn lại đều mở bằng cô
 <p class="han">爾時，世尊在他化自在天王宮摩尼寶藏殿，與大菩薩眾俱。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại tha hoa tự tại thiên vương cung ma ni bảo tạng điện, dữ đại bồ tát chúng câu.</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ngự ở điện Ma Ni Bửu Tạng trong cung của Tha Hoá Tự Tại Thiên Vương câu hội với chư đại Bồ Tát từ phương khác đến.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn có thêm một chi tiết mà câu Hán trên không có: Phật vừa thành đạo chưa lâu, vào **tuần lễ thứ hai** (*dvitīye saptāhe*). Tên cung điện *maṇiratnagarbha* khớp với <span class="han">摩尼寶藏殿</span> (điện Ma-ni Bửu Tạng).
@@ -72,14 +72,14 @@ Bản Tạng (*Sangs rgyas phal po che*, Toh 44) được dịch khoảng thế 
 
 <div class="kinh"><div class="kinh-head">Nhan đề kinh trong bản Tạng Derge - Derge Kangyur, Phal chen, tập ka, tờ 1b.1</div><div class="kinh-body">
 <p class="bo">རྒྱ་གར་སྐད་དུ། བུདྡྷ་ཨ་བ་ཏང་ས་ཀ་ནཱ་མ་མ་ཧཱ་བཻ་པུ་ལྱཾ་སཱུ་ཏྲ། བོད་སྐད་དུ། སངས་རྒྱས་ཕལ་པོ་ཆེ་ཞེས་བྱ་བ་ཤིན་ཏུ་རྒྱས་པ་ཆེན་པོའི་མདོ།</p>
-<span class="kinh-cite">Tạng: Sangs rgyas phal po che (Toh 44), Derge Kangyur tập ka, tờ 1b.1; trích một phần dòng (bản số hoá Esukhia, Public Domain: <a href="https://github.com/Esukhia/derge-kangyur/blob/master/text/035_%E0%BD%95%E0%BD%A3%E0%BC%8B%E0%BD%86%E0%BD%BA%E0%BD%93%E0%BC%8D_%E0%BD%80.txt" target="_blank" rel="noopener">github.com/Esukhia/derge-kangyur</a>)</span>
+<span class="kinh-cite">Tạng: Sangs rgyas phal po che (Toh 44), Derge Kangyur tập ka, tờ 1b.1; trích một phần dòng (bản số hoá Esukhia, Public Domain: <a href="https://github.com/Esukhia/derge-kangyur/blob/master/text/035_%E0%BD%95%E0%BD%A3%E0%BC%8B%E0%BD%86%E0%BD%BA%E0%BD%93%E0%BC%8D_%E0%BD%80.txt" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Tên Phạn ghi ở đây là *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra*, tức kinh Đại Phương Quảng tên là **Phật Hoa Nghiêm**. Phần ghi chú cuối bản Derge đếm tổng cộng **45 chương**:
 
 <div class="kinh"><div class="kinh-head">Ghi chú cuối bản Tạng: tổng số 45 chương - Derge Kangyur, Phal chen, tập a, tờ 362b.1</div><div class="kinh-body">
 <p class="bo">སྡོང་པོས་བརྒྱན་པའི་ལེའུ་སྟེ་བདུན་ལ་སོ་སོའི་ནང་གསེས་ཀྱི་དབྱེ་བས་ལེའུ་བཞི་བཅུ་རྩ་ལྔ།</p>
-<span class="kinh-cite">Tạng: Sangs rgyas phal po che (Toh 44), Derge Kangyur tập a, tờ 362b.1; trích một phần dòng (bản số hoá Esukhia, Public Domain: <a href="https://github.com/Esukhia/derge-kangyur/blob/master/text/038_%E0%BD%95%E0%BD%A3%E0%BC%8B%E0%BD%86%E0%BD%BA%E0%BD%93%E0%BC%8D_%E0%BD%A8.txt" target="_blank" rel="noopener">github.com/Esukhia/derge-kangyur</a>)</span>
+<span class="kinh-cite">Tạng: Sangs rgyas phal po che (Toh 44), Derge Kangyur tập a, tờ 362b.1; trích một phần dòng (bản số hoá Esukhia, Public Domain: <a href="https://github.com/Esukhia/derge-kangyur/blob/master/text/038_%E0%BD%95%E0%BD%A3%E0%BC%8B%E0%BD%86%E0%BD%BA%E0%BD%93%E0%BC%8D_%E0%BD%A8.txt" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Tạng chia chương khác bản Hán (45 so với 39). Ví dụ chương 31 bản Tạng tương ứng phẩm 26 Thập Địa, chương 45 tương ứng phẩm 39 Nhập Pháp Giới. Dự án 84000 đã dịch sang tiếng Anh và công bố một số chương (31, 37, 38, 45); bài này chỉ trích những chương đó.
@@ -98,7 +98,7 @@ Phẩm Nhập Pháp Giới là chỗ hiếm hoi có thể đặt cạnh nhau c�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại thất la phiệt quốc thệ đa lâm Cấp Cô Độc viên đại trang nghiêm trùng các, dữ bồ tát ma ha tát ngũ bách nhân câu, phổ hiền bồ tát, văn thù sư lợi bồ tát nhi vi thướng thủ</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ở nước Thất La Phiệt, trong trùng các Ðại Trang Nghiêm, tại rừng Thệ Ða, vườn Cấp Cô Ðộc.</p>
 <p class="viet">Câu hội với năm trăm đại Bồ Tát, Phổ Hiền Bồ Tát và Văn Thù Sư Lợi Bồ Tát làm thượng thủ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 319a06–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 319a06–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bản 40 quyển (T293): cùng năm nghìn Bồ-tát - T0293</div><div class="kinh-body">
@@ -156,7 +156,7 @@ Bản Việt Hoa Nghiêm của HT. Thích Trí Tịnh in thêm một phẩm th�
 <p class="viet">Tám là thường học tập theo Phật.</p>
 <p class="viet">Chín là hằng thuận lợi chúng sanh.</p>
 <p class="viet">Mười là hồi hướng khắp tất cả.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 844b20–b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>) · Bản dịch HT. Thích Trí Tịnh (phẩm 40 Phổ Hiền Hạnh Nguyện, in kèm bản Việt Hoa Nghiêm; tương ứng T293 quyển 40) (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 844b20–b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>) · Bản dịch HT. Thích Trí Tịnh (phẩm 40 Phổ Hiền Hạnh Nguyện, in kèm bản Việt Hoa Nghiêm; tương ứng T293 quyển 40) (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mười điều này rất cụ thể: kính trọng, khen ngợi điều tốt, chia sẻ, nhận lỗi, vui với điều thiện của người khác, học hỏi, giúp ích mọi người, và hướng mọi điều tốt về lợi ích chung. Bản Phạn tương ứng là bài kệ *Bhadracarī* ở cuối kinh *Gaṇḍavyūha*.
@@ -169,7 +169,7 @@ Người đọc lần đầu dễ choáng trước những con số như **số 
 <p class="han">譬如虛空具含眾像，於諸境界無所分別；又如虛空普遍一切，於諸國土平等隨入。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như hư không cụ hàm chúng tượng, ư chư cảnh giới vô sở phân biệt; hựu như hư không phổ biến nhất thiết, ư chư quốc thổ bình đẳng tùy nhập.</p>
 <p class="viet">Ví như hư không bao gồm các sắc tướng, đối với các cảnh giới không chỗ phân biệt. Lại như hư không khắp cùng tất cả, bình đẳng vào trong tất cả quốc độ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1c25–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1c25–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hư không không phải một vật để chỉ tay vào; nó là cái **cho phép** mọi vật hiện ra. Theo cách đọc ấy:
@@ -198,9 +198,9 @@ Nói ngắn gọn: Hoa Nghiêm dùng hình ảnh khổng lồ để nói một �
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 278 (Phật-đà-bạt-đà-la dịch); T10, no. 279 (Thật-xoa-nan-đà dịch); T10, no. 293 (Bát-nhã dịch) - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Kinh Đại Phương Quảng Phật Hoa Nghiêm" - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>; phẩm 40 Phổ Hiền Hạnh Nguyện - <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 278 (Phật-đà-bạt-đà-la dịch); T10, no. 279 (Thật-xoa-nan-đà dịch); T10, no. 293 (Bát-nhã dịch) - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Kinh Đại Phương Quảng Phật Hoa Nghiêm" - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>; phẩm 40 Phổ Hiền Hạnh Nguyện - <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Phạn:** Gaṇḍavyūhasūtra và Daśabhūmikasūtra, ed. P. L. Vaidya, nhập liệu DSBC - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL Gaṇḍavyūha</a> · <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dazabhUmikasUtra.txt" target="_blank" rel="noopener">GRETIL Daśabhūmika</a>.
-- **Tạng:** Sangs rgyas phal po che (Toh 44), Derge Kangyur, bản số hóa Esukhia (Public Domain) - <a href="https://github.com/Esukhia/derge-kangyur" target="_blank" rel="noopener">github.com/Esukhia/derge-kangyur</a>.
+- **Tạng:** Sangs rgyas phal po che (Toh 44), Derge Kangyur, bản số hóa Esukhia (Public Domain) - <a href="https://github.com/Esukhia/derge-kangyur" target="_blank" rel="noopener">bản gốc</a>.
 - **Anh:** 84000, *A Multitude of Buddhas* (Toh 44), Chapter 45: The Stem Array - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co/translation/toh44-45</a> (CC BY-NC-ND 4.0).
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -35,12 +35,12 @@ Nói xong lời ấy, Đức Phật đọc hai câu kệ.
     <p class="han">能常安群生，不加諸楚毒，<br/>現世不逢害，後世長安隱。</p>
     <p class="viet">Chúng sanh cầu an lạc,<br/>Ai dùng trượng hại người,<br/>Để tìm lạc cho mình,<br/>Đời sau không được lạc.<br/><br/>Chúng sanh cầu an lạc,<br/>Không dùng trượng hại người,<br/>Để tìm lạc cho mình,<br/>Đời sau hưởng được lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Sambahulakumārakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sambahulakumārakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Năng thường an quần sinh, bất gia chư sở độc; hiện thế bất phùng hại, hậu thế trường an ẩn.</em><br/>
 <strong>Nghĩa từ:</strong> 安 <em>an</em> = làm cho yên · 群生 <em>quần sinh</em> = chúng sinh, các loài · 加 <em>gia</em> = giáng xuống, gây thêm · 楚毒 <em>sở độc</em> = đòn đau, khổ độc · 現世 <em>hiện thế</em> = đời này · 逢害 <em>phùng hại</em> = gặp tai hại · 後世 <em>hậu thế</em> = đời sau · 長 <em>trường</em> = lâu dài · 安隱 <em>an ẩn</em> = yên ổn.</p>
@@ -72,7 +72,7 @@ Bầy trẻ trong truyện chính là phép thử gần gũi nhất. Cái gậy 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hình Phạt: [budsas.org/uni/u-kinh-phapcu-ev/dhp_ev10.htm](https://www.budsas.org/uni/u-kinh-phapcu-ev/dhp_ev10.htm)
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp132/en/sujato](https://suttacentral.net/dhp132/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Một bầy trẻ" (Sambahulakumārakavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu: [budsas.org/uni/u-kinh-phapcu-ev/ttpc10.htm](https://www.budsas.org/uni/u-kinh-phapcu-ev/ttpc10.htm)
 </content>

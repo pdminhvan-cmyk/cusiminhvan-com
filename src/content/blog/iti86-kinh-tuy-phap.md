@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ ngồi thiền trên tọa cụ dưới gốc tùng, núi 
 faq:
   - { q: "Theo Iti 86, thế nào là thực hành tùy pháp đúng pháp?", a: "Nói đúng pháp, suy tư đúng pháp, hoặc từ bỏ cả hai mà trú xả, chánh niệm tỉnh giác." }
   - { q: "Bài kệ Iti 86 có ở đâu khác không?", a: "Có. Bài kệ đầu tương đương Pháp Cú 364 trong Phẩm Tỷ-kheo, và Trưởng Lão Tăng Kệ 17.3." }
-  - { q: "Iti 86 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti86"
+  - { q: "Iti 86 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti86"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Dhammānudhammapaṭipannassa bhikkhuno ayamanudhammo hoti veyyākaraṇāya— dhammānudhammapaṭipannoyanti bhāsamāno dhammaññeva bhāsati no adhammaṁ, vitakkayamāno vā dhammavitakkaññeva vitakketi no adhammavitakkaṁ, tadubhayaṁ vā pana abhinivejjetvā upekkhako viharati sato sampajāno”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Dhammārāmo dhammarato, dhammaṁ anuvicintayaṁ;<br/>Dhammaṁ anussaraṁ bhikkhu, saddhammā na parihāyati.<br/>Caraṁ vā yadi vā tiṭṭhaṁ, nisinno uda vā sayaṁ;<br/>Ajjhattaṁ samayaṁ cittaṁ, santimevādhigacchatī”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Sattamaṁ.</p>
 <p class="viet">Với vị Tỷ-kheo hành trì tùy pháp đúng pháp, đây là cách thức đúng đắn để giải thoát những chữ: "Thực hành tùy pháp đúng pháp". Khi vị ấy nói vị ấy nói đúng pháp không phải phi pháp; khi vị ấy suy tư, vị ấy suy tư với suy tư đúng pháp, không phải suy tư phi pháp. Do từ bỏ hai điều ấy, vị ấy trú xả, chánh niệm tỉnh giác.</p>
 <p class="viet"><em>Thích pháp, hân hoan pháp,<br/>Suy tư trên Chánh pháp,<br/>Tỷ-kheo tùy niệm pháp,<br/>Chánh pháp không tổn giảm,<br/>Khi đi hoặc khi đứng,<br/>Khi ngồi hoặc khi nằm,<br/>Nội tâm được chế ngự<br/>Vị ấy đạt an tịnh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti86/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti86/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti86/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 5 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Phát ngôn chân thực nhất thì không hoa mỹ, lời lẽ chí lý nhất thì không trang sức. Lời tóm lược mà đạt ý là đẹp, sự việc ít ỏi mà thông suốt là sáng suốt. Cho nên châu ngọc ít thì quý, ngói sỏi nhiều thì rẻ. Thánh nhân chế định cái gốc của Thất Kinh không quá ba vạn lời, mà muôn việc đều đầy đủ ở trong. Nay kinh Phật quyển tính bằng hàng vạn, lời tính bằng hàng ức, không phải sức một người có thể kham nổi.</p>
 <p class="viet">Mâu Tử đáp: “Sông biển sở dĩ khác với nước vũng rãnh là vì nó sâu rộng; năm núi lớn sở sở dĩ khác với gò đồi là vì nó cao lớn. Nếu núi cao không vượt hơn gò đống, cừu què cũng leo lên đỉnh; vực sâu không tách rời dòng nước nhỏ, trẻ con cũng tắm ở trong đầm. Ngựa kỳ ký không ở trong vườn thú, cá nuốt thuyền không bơi ở khe nước sâu vài thước.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

@@ -162,4 +162,4 @@ Chỗ đáng chú ý: SC xếp AN9.13 là tương đương đầy đủ, nhưng 
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma29/vi/tue_sy](https://suttacentral.net/ma29/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma29](https://suttacentral.net/ma29)
 - Pāḷi tương đương: MN9, [suttacentral.net/mn9](https://suttacentral.net/mn9) · AN9.13, [suttacentral.net/an9.13](https://suttacentral.net/an9.13)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

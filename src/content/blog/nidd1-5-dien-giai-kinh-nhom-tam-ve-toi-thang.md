@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao coi quan điểm mình là tối thắng lại sai?", a: "Vì khi ấy người ta coi mọi cái khác là thấp thỏi, nên không vượt lên trên các sự tranh luận." }
   - { q: "Vị tỳ khưu nên nương tựa vào đâu?", a: "Kinh dạy không nên nương tựa vào điều đã thấy, đã nghe, đã cảm giác, hay vào giới và phận sự, vì các bậc thiện xảo gọi điều ấy là sự trói buộc." }
   - { q: "Bậc không theo phe nhóm là người thế nào?", a: "Là người đã dứt bỏ điều đã chấp giữ, không nương tựa cả vào trí, không theo phe nào giữa những người chia rẽ, không trở lại tà kiến nào." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd5"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Coi quan điểm mình là tối thắng · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Paramanti diṭṭhīsu paribbasāno, Yaduttariṁ kurute jantu loke; Hīnāti aññe tato sabbamāha, Tasmā vivādāni avītivatto.</p>
 <p class="viet">"Trong khi sống trong các tà kiến (nghĩ là) ‘tối thắng,’ con người làm cho điều ấy nổi trội ở thế gian. Kẻ đã nói so với điều ấy tất cả những cái khác là ‘thấp thỏi,’ vì thế không vượt lên trên các sự tranh luận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mở đầu: tự cho là tối thắng thì mặc nhiên coi người khác thấp kém, và cuộc tranh luận không bao giờ dứt.
@@ -57,7 +57,7 @@ Câu kệ mở đầu: tự cho là tối thắng thì mặc nhiên coi người
 <div class="kinh"><div class="kinh-head">Sự trói buộc · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Taṁ vāpi ganthaṁ kusalā vadanti, Yaṁ nissito passati hīnamaññaṁ; Tasmā hi diṭṭhaṁ va sutaṁ mutaṁ vā, Sīlabbataṁ bhikkhu na nissayeyya.</p>
 <p class="viet">"Hơn nữa, điều ấy các bậc thiện xảo gọi là sự trói buộc, người bị nương tựa vào điều ấy nhìn thấy cái khác là thấp hèn. Chính vì thế, vị tỳ khưu không nên nương tựa vào điều đã được thấy, điều đã được nghe, điều đã được cảm giác, hoặc vào giới và phận sự."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nương tựa vào cái thấy, cái nghe, giới và phận sự như chỗ dựa thanh tịnh là [giới cấm thủ](/tra-cuu/gioi-cam-thu/); kinh gọi đó là trói buộc.
@@ -67,7 +67,7 @@ Nương tựa vào cái thấy, cái nghe, giới và phận sự như chỗ d�
 <div class="kinh"><div class="kinh-head">Không theo phe nhóm · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Attaṁ pahāya anupādiyāno, Ñāṇenapi so nissayaṁ no karoti; Sa ve viyattesu na vaggasārī, Diṭṭhimpi so na pacceti kiñci.</p>
 <p class="viet">"Sau khi dứt bỏ điều đã được chấp giữ, không còn chấp thủ, vị ấy không tiến hành sự nương tựa dầu là ở trí. Quả vậy, giữa những người đã bị phân ly, vị ấy không theo phe nhóm, vị ấy không trở lại bất cứ tà kiến nào nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không [chấp thủ](/tra-cuu/thu-upadana/), kể cả chấp vào trí của mình; nhờ vậy không đứng về phe nào giữa những người chia rẽ.
@@ -77,7 +77,7 @@ Không [chấp thủ](/tra-cuu/thu-upadana/), kể cả chấp vào trí của m
 <div class="kinh"><div class="kinh-head">Không ước vọng hai thái cực · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yassūbhayante paṇidhīdha natthi, Bhavābhavāya idha vā huraṁ vā; Nivesanā tassa na santi keci, Dhammesu niccheyya samuggahītaṁ.</p>
 <p class="viet">"Đối với vị nào, ở đây, không có ước vọng về cả hai thái cực, về hữu và phi hữu, về đời này hay đời sau, đối với vị ấy, không có bất cứ các sự chấp chặt nào sau khi đã suy xét điều đã được ôm giữ trong số các pháp (tà kiến)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai thái cực ở đây là [hữu](/tra-cuu/huu-bhava/) và phi hữu, đời này và đời sau.
@@ -87,7 +87,7 @@ Hai thái cực ở đây là [hữu](/tra-cuu/huu-bhava/) và phi hữu, đời
 <div class="kinh"><div class="kinh-head">Không chấp nhận pháp tà kiến nào · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Na kappayanti na purekkharonti, Dhammāpi tesaṁ na paṭicchitāse; Na brāhmaṇo sīlavatena neyyo, Pāraṅgato na pacceti tādī.</p>
 <p class="viet">"(Các bậc A-la-hán) không sắp xếp, không chú trọng luôn cả các pháp (tà kiến), đối với các vị ấy, đều không được chấp nhận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết nói về các bậc A-la-hán: không sắp xếp, không đề cao quan điểm nào.

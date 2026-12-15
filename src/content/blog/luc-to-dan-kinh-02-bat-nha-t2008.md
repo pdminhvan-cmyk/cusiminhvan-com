@@ -9,7 +9,7 @@ tags: ["lục tổ đàn kinh", "kinh pháp bảo đàn", "bát-nhã", "vô ni�
 work: "Lục Tổ Đại Sư Pháp Bảo Đàn Kinh (T2008), phẩm Bát-nhã"
 heroImage: "/images/posts/luc-to-dan-kinh-02-bat-nha-hero-v1.webp"
 heroAlt: "Lục Tổ Đàn Kinh phẩm Bát-nhã - bầu trời rộng mở trên mặt nước lặng"
-source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch, trên rongmotamhon.net"
+source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch"
 draft: false
 index: false
 ---
@@ -27,7 +27,7 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 <p class="viet">Ngày khác, Vi Sử quân thưa thỉnh, Tổ đăng tòa bảo đại chúng: “Tất cả nên tịnh tâm niệm Ma-ha Bát-nhã Ba-la-mật-đa.” Lại bảo: “Này Thiện tri thức, trí Bát-nhã Bồ-đề, người đời vốn tự có, chỉ nhân vì tâm mê không thể tự ngộ, phải nhờ đến Đại thiện tri thức chỉ đường mới thấy được tánh. Phải biết người ngu, người trí Phật tánh vốn không có khác, chỉ duyên mê ngộ không đồng, nên có ngu có trí. Nay tôi vì nói pháp Ma-ha Bát-nhã Ba-la-mật, khiến cho các ông, mỗi người được trí tuệ, nên chí tâm lắng nghe, tôi vì các ông mà nói. Này Thiện tri thức, người đời trọn ngày miệng tụng Bát-nhã nhưng không biết tự tánh Bát-nhã ví như nói ăn mà không no, miệng chỉ nói Không, muôn kiếp chẳng được thấy tánh, trọn không có ích. Này Thiện tri thức, Ma-ha Bát-nhã Ba-la-mật là tiếng Phạn, Trung Hoa dịch là Đại Trí Tuệ Đến Bờ Kia, nó phải là hành nơi tâm, không phải tụng ở miệng. Miệng tụng mà tâm chẳng hành như huyễn như hóa, như sương, như điện. Miệng niệm mà tâm hành ắt tâm và miệng hợp nhau, bản tánh là Phật, lìa tánh không riêng có Phật.</p>
 <p class="viet">Sao gọi là Ma-ha? Ma-ha là lớn, tâm lượng rộng lớn ví như hư không, không có bờ mé, cũng không có vuông tròn lớn nhỏ, cũng không phải xanh vàng đỏ trắng, cũng không có trên dưới dài ngắn, cũng không sân không hỉ, không phải không quấy, không thiện không ác, không có đầu đuôi, cõi nước chư Phật trọn đồng với hư không; diệu tánh của người đời vốn không, không có một pháp có thể được, tự tánh chân không cũng lại như thế. Này Thiện tri thức, chớ nghe tôi nói Không liền chấp không, thứ nhất là không nên chấp không, nếu để tâm không mà ngồi tĩnh tọa, đó tức là chấp vô ký không. Này Thiện tri thức, thế giới hư không hay bao hàm vạn vật sắc tượng, mặt trời, mặt trăng, sao, núi, sông, đất liền, suối khe, cỏ cây rừng rậm, người lành người dữ, pháp lành pháp dữ, thiên đường địa ngục, tất cả biển lớn, các núi Tu-di, thảy ở trong hư không. Tánh không của người đời cũng lại như thế. Này Thiện tri thức, tự tánh hay bao hàm muôn pháp ấy là Đại. Muôn pháp ở trong tự tánh của mọi người, nếu thấy tất cả người ác cùng với lành, trọn đều không chấp, không bỏ, cũng không nhiễm trước, tâm cũng như hư không, gọi đó là Đại, nên nói là Ma-ha.</p>
 <p class="viet">Này Thiện tri thức, người mê miệng nói, người trí tâm hành. Lại có người mê, để tâm rỗng không ngồi tĩnh tọa, trăm việc không cho nghĩ tự gọi là đại, một bọn người này không nên cùng họ nói chuyện vì là tà kiến. Này Thiện tri thức, tâm lượng rộng lớn khắp giáp cả pháp giới, dụng tức rõ ràng, phân minh ứng dụng liền biết tất cả, tất cả tức một, một tức tất cả, đi lại tự do, tâm thể không bị ngăn ngại tức là Bát-nhã. Này Thiện tri thức, tất cả trí Bát-nhã đều từ tự tánh sanh, chẳng từ bên ngoài vào, chớ lầm dụng ý nên gọi là chân tánh tự dụng. Một chân thì tất cả chân, tâm lượng rộng lớn không đi theo con đường nhỏ, miệng chớ trọn ngày nói không mà trong tâm chẳng tu hạnh này, giống như người phàm tự xưng là quốc vương trọn không thể được, không phải là đệ tử của ta.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 350a10–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 350a10–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Bát-nhã và Ba-la-mật
@@ -38,7 +38,7 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 <p class="viet">Sao gọi là Ba-la-mật? Đây là lời nói của Ấn Độ, Trung Hoa dịch là đến bờ kia, giải nghĩa là lìa sanh diệt; chấp cảnh thì sanh diệt khởi như nước có sóng mòi, tức gọi là bờ này, lìa cảnh thì không sanh diệt như nước thường thông lưu, ấy gọi là bờ kia, nên gọi là Ba-la-mật.</p>
 <p class="viet">Này Thiện tri thức, người mê miệng tụng, chính khi đang tụng mà có vọng, có quấy; niệm niệm nếu hành Bát-nhã, ấy gọi là chân tánh. Người ngộ được pháp này, ấy là pháp Bát-nhã, người tu hạnh này, ấy là hạnh Bát-nhã. Không tu tức là phàm, một niệm tu hành, tự thân đồng với Phật.</p>
 <p class="viet">Này Thiện tri thức, phàm phu tức Phật, phiền não tức Bồ-đề. Niệm trước mê tức phàm phu, niệm sau ngộ tức Phật; niệm trước chấp cảnh tức phiền não, niệm sau lìa cảnh tức Bồ-đề.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 350b15–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 350b15–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Vô niệm
@@ -50,7 +50,7 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 <p class="viet">Này Thiện tri thức, xưa ta ở nơi Ngũ tổ Nhẫn, một phen nghe liền được ngộ, chóng thấy chân như bản tánh, nên đem giáo pháp này lưu hành khiến cho người học đạo chóng ngộ được Bồ-đề. Mỗi người tự quán nơi tâm, tự thấy bản tánh, nếu tự chẳng ngộ phải tìm những bậc Đại thiện tri thức, người hiểu được giáo pháp Tối thượng thừa, chỉ thẳng con đường chánh, ấy là Thiện tri thức có nhân duyên lớn, gọi là hóa đạo khiến được thấy tánh. Tất cả pháp lành nhân nơi Thiện tri thức mà hay phát khởi. Ba đời chư Phật, mười hai bộ kinh, ở trong tánh của người vốn tự có đủ, không có thể tự ngộ thì phải cầu Thiện tri thức chỉ dạy mới thấy. Nếu tự mình ngộ thì không nhờ cầu bên ngoài, nếu một bề chấp, bảo rằng phải nhờ Thiện tri thức khác mong được giải thoát thì không có lẽ phải. Vì cớ sao ? Trong tự tâm có tri thức tự ngộ, nếu khởi tà mê vọng niệm điên đảo thì Thiện tri thức bên ngoài tuy có giáo hóa chỉ dạy, cứu cũng không thể được. Nếu khởi chánh chân Bát-nhã quán chiếu thì trong khoảng một sát-na vọng niệm đều diệt, nếu biết tự tánh một phen ngộ tức đến quả vị Phật.</p>
 <p class="viet">Này Thiện tri thức, trí tuệ quán chiếu, trong ngoài sáng suốt, biết bản tâm mình, nếu biết bản tâm tức là gốc của sự giải thoát. Nếu được giải thoát tức là Bát-nhã tam-muội, tức là vô niệm. Sao gọi là vô niệm? Nếu thấy tất cả pháp mà tâm không nhiễm trước ấy là vô niệm, dụng tức khắp tất cả chỗ, cũng không dính mắc tất cả chỗ, chỉ thanh tịnh nơi bản tâm khiến sáu thức ra sáu cửa đối trong sáu trần không nhiễm không tạp, đi lại tự do, thông dụng không kẹt, tức là Bát-nhã tam-muội, tự tại giải thoát gọi là vô niệm hạnh. Nếu trăm vật chẳng nghĩ, chính khi đó khiến cho niệm bặt đi, ấy là pháp phược, ấy gọi là biên kiến.</p>
 <p class="viet">Này Thiện tri thức, người ngộ được pháp vô niệm thì muôn pháp đều thông, người ngộ được pháp vô niệm thì thấy cảnh giới của chư Phật, người ngộ được pháp vô niệm thì đến địa vị Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351a03–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351a03–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Bài tụng Vô tướng
@@ -68,7 +68,7 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 <p class="viet">Tất cả trọn chẳng ngại,</p>
 <p class="viet">Thường tự thấy lỗi mình,</p>
 <p class="viet">Cùng đạo tức tương đương.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351b24–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351b24–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tụng Vô tướng: không thấy lỗi thế gian - T2008</div><div class="kinh-body">
@@ -108,7 +108,7 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 <p class="viet">Phá trừ các phiền não,</p>
 <p class="viet">Yêu ghét chẳng bận lòng,</p>
 <p class="viet">Duỗi thẳng hai chân ngủ.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351c01–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351c01–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tụng Vô tướng: Phật pháp nơi thế gian - T2008</div><div class="kinh-body">
@@ -124,7 +124,7 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 <p class="viet">Không lìa thế gian giác,</p>
 <p class="viet">Lìa thế tìm Bồ-đề,</p>
 <p class="viet">Giống như tìm sừng thỏ.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351c09–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 351c09–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa
@@ -146,6 +146,6 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 
 ## Nguồn tham khảo
 
-- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/T2008</a>.
-- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>.
+- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>.
 - **Phiên âm Hán Việt** trong các khối trích: do máy sinh, chỉ để tham khảo.

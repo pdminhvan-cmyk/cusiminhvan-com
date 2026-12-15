@@ -33,12 +33,12 @@ Một lần, sau khi du hành khắp xứ, Đức Phật trở về [Xá-vệ](/
     <p class="viet">Tám chánh, đường thù thắng,<br/>Bốn câu, lý thù thắng,<br/>Ly tham, pháp thù thắng,<br/>Giữa các loài hai chân, Pháp nhãn, người thù thắng.<br/><br/>Đường này, không đường khác<br/>Đưa đến kiến thanh tịnh.<br/>Nếu ngươi theo đường này,<br/>Ma quân sẽ mê loạn.<br/><br/>Nếu ngươi theo đường này,<br/>Đau khổ được đoạn tận.<br/>Ta dạy ngươi con đường.<br/>Với trí, gai chướng diệt.<br/><br/>Ngươi hãy nhiệt tình làm,<br/>Như Lai chỉ thuyết dạy.<br/>Người hành trì thiền địn<br/>Thoát trói buộc ác Ma.</p>
     <p class="han">八直最上道，四諦為法迹，<br/>不婬行之尊，施燈必得眼。<br/><br/>是道無復畏，見淨乃度世，<br/>此能壞魔兵，力行滅邪苦。<br/><br/>我已開正道，為大現異明，<br/>已聞當自行，行乃解邪縛。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Đạo Hành 道行品, b. 28.1-28.3 (T 0569a18-24; SC Verse 468-470).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bát trực tối thượng đạo, tứ đế vi pháp tích, bất dâm hành chi tôn, thí đăng tất đắc nhãn. Thị đạo vô phục úy, kiến tịnh nãi độ thế, thử năng hoại ma binh, lực hành diệt tà khổ. Ngã dĩ khai chánh đạo, vị đại hiện dị minh, dĩ văn đương tự hành, hành nãi giải tà phược.</em><br/>
 <strong>Nghĩa từ:</strong> 八直 <em>bát trực</em> = tám đường ngay (Bát chánh đạo) · 四諦 <em>tứ đế</em> = bốn sự thật · 法迹 <em>pháp tích</em> = dấu vết của pháp · 見淨 <em>kiến tịnh</em> = thấy biết thanh tịnh · 度世 <em>độ thế</em> = vượt qua đời · 魔兵 <em>ma binh</em> = quân Ma · 正道 <em>chánh đạo</em> = đường chánh · 邪縛 <em>tà phược</em> = trói buộc tà vạy</p>
@@ -70,6 +70,6 @@ Kệ 276 là câu nhiều người thuộc nhất: <span class="pali">tumhehi ki
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp273-289/pli/ms](https://suttacentral.net/dhp273-289/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Đạo: [suttacentral.net/dhp273-289/vi/phantuananh](https://suttacentral.net/dhp273-289/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: [suttacentral.net/t210.28/lzh](https://suttacentral.net/t210.28/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: [suttacentral.net/t210.28/lzh](https://suttacentral.net/t210.28/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp273/en/sujato](https://suttacentral.net/dhp273/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcasatabhikkhuvatthu" (năm trăm tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [tapchinghiencuuphathoc.vn](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcasatabhikkhuvatthu" (năm trăm tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)

@@ -12,8 +12,8 @@ heroAlt: "Con rồng đen cuộn mình trên đỉnh núi giữa mây khói, m�
 faq:
   - { q: "Iti 30 nói hai pháp nào làm cho nung nấu?", a: "Theo Pāḷi là hai ý nghĩ: điều lành ta chưa làm, và điều ác ta đã làm. Người không làm lành, làm ác thì bị nung nấu bởi hai ý nghĩ ấy." }
   - { q: "Iti 30 có kinh tương đương trên site không?", a: "Có. SuttaCentral xếp tương đương với Pháp Cú 129-145, trong đó có Pháp Cú 136 trên site; ngoài ra có AN 6.45, Udānavarga 28 và Iti 64." }
-  - { q: "Iti 30 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti30"
+  - { q: "Iti 30 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti30"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Làm xong thân ác hạnh,<br/>Hay nói các lời ác,<br/>Làm xong ý ác hạnh,<br/>Hay bất cứ gì khác<br/>Có liên hệ lỗi lầm.<br/>Không làm các nghiệp lành,<br/>Làm các điều bất thiện,<br/>Khi thân hoại mạng chung,<br/>Người có ác trí tuệ<br/>Bị sanh vào địa ngục.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti30/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti30/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti30/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

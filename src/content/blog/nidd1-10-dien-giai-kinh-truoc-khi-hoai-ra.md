@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh Trước Khi Hoại Rã hỏi điều gì?", a: "Hỏi người có cái thấy thế nào, có giới thế nào thì được gọi là bậc an tịnh; đức Phật đáp bằng một chuỗi phẩm chất của bậc hiền trí." }
   - { q: "Bậc hiền trí thu thúc về khẩu là người thế nào?", a: "Là người không giận dữ, không xao động, không phô trương, không hối hận, nói lời khôn khéo và không phóng túng." }
   - { q: "Vì sao vị ấy không có kiêu ngạo?", a: "Vì vị ấy hành xả, luôn có niệm, không nghĩ mình ngang bằng, ưu việt hay thấp hèn so với người khác." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd10"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bậc hiền trí thu thúc về khẩu · Nidd 1.10 Purābhedasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Akkodhano asantāsī, avikatthī akukkuco; Mantabhāṇī anuddhato, sa ve vācāyato muni.</p>
 <p class="viet">"Không có sự giận dữ, không có sự xao động, không có sự phô trương, không có sự hối hận, có lời nói khôn khéo, không bị phóng túng, vị ấy quả thật là bậc hiền trí đã thu thúc về khẩu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ nêu phẩm chất trước hết ở lời nói: không [sân](/tra-cuu/san/), không khoe, nói đúng lúc.
@@ -57,7 +57,7 @@ Câu kệ nêu phẩm chất trước hết ở lời nói: không [sân](/tra-c
 <div class="kinh"><div class="kinh-head">Không dính mắc tương lai, không sầu quá khứ · Nidd 1.10 Purābhedasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Nirāsatti anāgate, atītaṁ nānusocati; Vivekadassī phassesu, diṭṭhīsu ca na nīyati.</p>
 <p class="viet">"Vị không có sự dính mắc ở tương lai, không sầu muộn về quá khứ, nhìn thấy sự viễn ly ở các xúc, và không bị dẫn đi bởi các tà kiến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thấy sự viễn ly ở các [xúc](/tra-cuu/xuc/) nghĩa là không để cảm xúc từ căn trần cuốn đi.
@@ -67,7 +67,7 @@ Thấy sự viễn ly ở các [xúc](/tra-cuu/xuc/) nghĩa là không để c�
 <div class="kinh"><div class="kinh-head">Không có kiêu ngạo · Nidd 1.10 Purābhedasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Upekkhako sadā sato, na loke maññate samaṁ; Na visesī na nīceyyo, tassa no santi ussadā.</p>
 <p class="viet">"Vị hành xả, luôn luôn có niệm, ở thế gian không nghĩ (bản thân) là ngang bằng, không (nghĩ) là có sự ưu việt, không (nghĩ) là thấp hèn, đối với vị ấy, không có các sự kiêu ngạo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lại là ba kiểu so sánh bằng, hơn, kém như ở Kinh Māgandiya; vị hành xả buông cả ba.
@@ -77,7 +77,7 @@ Lại là ba kiểu so sánh bằng, hơn, kém như ở Kinh Māgandiya; vị h
 <div class="kinh"><div class="kinh-head">Không còn nương tựa · Nidd 1.10 Purābhedasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yassa nissayatā natthi, ñatvā dhammaṁ anissito; Bhavāya vibhavāya vā, taṇhā yassa na vijjati.</p>
 <p class="viet">"Đối với vị nào không có sự nương tựa, – sau khi hiểu được Giáo Pháp (vị ấy) không còn nương tựa, – đối với vị ấy tham ái ở hữu và phi hữu không tìm thấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hiểu Pháp rồi thì không cần chỗ dựa nào nữa; [ái](/tra-cuu/ai-tanha/) đối với [hữu](/tra-cuu/huu-bhava/) và phi hữu không còn.
@@ -87,7 +87,7 @@ Hiểu Pháp rồi thì không cần chỗ dựa nào nữa; [ái](/tra-cuu/ai-t
 <div class="kinh"><div class="kinh-head">Được gọi là bậc an tịnh · Nidd 1.10 Purābhedasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yassa loke sakaṁ natthi, asatā ca na socati; Dhammesu ca na gacchati, sa ve santoti vuccati.</p>
 <p class="viet">"Đối với vị nào ở thế gian, vật sở hữu là không có, (là vị) không sầu muộn do tình trạng không có, và không đi đến (sự lầm lẫn) trong mọi pháp; thật vậy, vị ấy được gọi là ‘bậc an tịnh.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-10.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết trả lời đúng câu hỏi mở đầu: không có gì là của mình và không sầu vì không có, đó là bậc an tịnh.

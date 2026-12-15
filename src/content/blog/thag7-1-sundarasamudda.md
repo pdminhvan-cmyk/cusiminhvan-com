@@ -74,7 +74,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Do đó, tâm của tôi đã được giải thoát; hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Sundarasamudda đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sundarasamudda.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu dựng cảnh: cô kỹ nữ trang sức, mang vòng hoa, bàn chân nhuộm đỏ, mang dép; rồi tháo dép, đứng trước mặt, chắp tay, mỉm cười nói lời mềm mỏng.

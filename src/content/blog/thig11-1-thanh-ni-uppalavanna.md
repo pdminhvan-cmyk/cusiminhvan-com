@@ -77,7 +77,7 @@ Dưới đây trích kệ 1, 3, 5, 7, 8, 11 và 12; toàn văn xem ở link ngu�
 <p class="viet">‘Cho dầu một trăm ngàn kẻ vô lại như ngươi có thể tụ tập lại, ta vẫn không nhúc nhích sợi lông, cũng không run rẩy. Này Ma Vương, một mình ngươi thì sẽ làm gì ta?</p>
 <p class="viet">Các dục như là gươm giáo, các uẩn như là cái thớt của chúng. Điều ngươi gọi là sự thích thú trong các dục, điều ấy giờ đây là sự không thích thú đối với ta.</p>
 <p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig11.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig11.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig11.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig11.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig11.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig11.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

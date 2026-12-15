@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 86 Lục Độ Tập Kinh: Nho Đồng trải tóc
 faq:
   - { q: "Chuyện 86 Lục Độ Tập Kinh kể gì?", a: "Phạm chí trẻ Nho Đồng thắng tranh luận được năm trăm đồng bạc, mua hoa của cô gái bán hoa dâng Phật Định Quang và trải tóc trên bùn cho Phật đi qua." }
   - { q: "Chuyện 86 thuộc ba-la-mật nào?", a: "Thuộc chương Minh độ vô cực (chuyện 83–91), minh họa hạnh trí tuệ của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Kinh Nho Đồng Thọ Ký.</p>
 <p class="viet">Thuở xưa, Bồ-tát sinh ở nước Bát-ma, làm Phạm chí tên là Nho Đồng, tự tìm thầy học hỏi, ngửa xem thiên văn, các sách về mưu lược, sấm ký, hễ nghe thấy là liền hiểu, giữ chân, chuộng hiếu. Nho sĩ trong nước đều khen ngợi. Một hôm, thầy hỏi:</p>
 <p class="viet">-Ngươi nay đạo đầy, nghề đủ, sao không dốc chí ra đi giáo hóa kẻ mới học?</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 86 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết giảng kinh xong, bốn chúng đệ tử, trời, người, rồng, quỷ… không ai là không hoan hỷ, làm lễ và lui. Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Tương đương truyện Sumedha; điểm khởi đầu của hành trình Bồ
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_008).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 8).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
+- Việt: Kinh Lục Độ Tập. (quyển 8).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

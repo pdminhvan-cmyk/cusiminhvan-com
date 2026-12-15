@@ -35,12 +35,12 @@ Một lần cũng vào ngày Bố-tát, hai vị Tỳ-kheo thông Tam tạng d�
     <p class="viet">Không phải vì nói nhiều,<br/>Mới xứng danh trì pháp,<br/>Những ai tuy nghe ít,<br/>Nhưng thân hành đúng pháp,<br/>Không phóng túng chánh pháp,<br/>Mới xứng danh trì pháp.</p>
     <p class="han">奉持法者，不以多言，<br/>雖素少聞，身依法行，<br/>守道不忘，可謂奉法。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Ekudānakhīṇāsavavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ekudānakhīṇāsavavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.4 (T 0568c24-25; SC Verse 454).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phụng trì pháp giả, bất dĩ đa ngôn, tuy tố thiểu văn, thân y pháp hành, thủ đạo bất vong, khả vị phụng pháp.</em><br/>
 <strong>Nghĩa từ:</strong> 奉持 <em>phụng trì</em> = vâng giữ · 多言 <em>đa ngôn</em> = nói nhiều · 少聞 <em>thiểu văn</em> = nghe ít · 身依法行 <em>thân y pháp hành</em> = thân làm theo pháp · 守道 <em>thủ đạo</em> = giữ đạo · 不忘 <em>bất vong</em> = không quên · 奉法 <em>phụng pháp</em> = người vâng giữ pháp</p>
@@ -70,6 +70,6 @@ Câu chuyện đặt hai cảnh cạnh nhau. Một bên là hai vị thầy thu�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp259/en/sujato](https://suttacentral.net/dhp259/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ekudānakhīṇāsavavatthu" (Tôn giả Nhất Cú); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ekudānakhīṇāsavavatthu" (Tôn giả Nhất Cú); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

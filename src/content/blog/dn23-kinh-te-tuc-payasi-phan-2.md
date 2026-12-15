@@ -221,5 +221,5 @@ Phần kết dùng hình ảnh cõi trời theo vũ trụ quan cổ để chuy�
 
 ## Nguồn tham khảo
 
-- **Pāli DN 23:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn23/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn23</a>.
-- **Bản Việt DN 23:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn23/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn23/vi/minh_chau</a>.
+- **Pāli DN 23:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn23/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 23:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn23/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

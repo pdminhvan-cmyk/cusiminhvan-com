@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">不凡何必覓神仙。</p>
 <p class="viet">猿閑馬倦人應老，</p>
 <p class="viet">依舊雲庄一榻禪。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Thùy phược cánh tương cầu giải thoát,</p>
 <p class="viet">Bất phàm, hà tất mịch thần tiên.</p>
 <p class="viet">Viên nhàn mã quyện nhân ưng lão,</p>
 <p class="viet">Y cựu vân trang nhất tháp thiền.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Ai trói buộc mà phải tìm phương giải thoát,</p>
 <p class="viet">[Phẩm cách] chẳng phàm tục cần gì tìm thần tiên.</p>
 <p class="viet">Vượn nhàn, ngựa mỏi, người cũng đã già,</p>
 <p class="viet">Vẫn một chiếc giường thiền ở am mây cũ.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

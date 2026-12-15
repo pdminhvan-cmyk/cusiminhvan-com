@@ -33,12 +33,12 @@ Các Tỳ-kheo đem chuyện bạch Phật. Ngài dạy: người không biết 
     <p class="viet">Dễ thay, sống không hổ<br/>Sống lỗ mãng như quạ,<br/>Sống công kích huyênh hoang,<br/>Sống liều lĩnh, nhiễm ô.<br/><br/>Khó thay, sống xấu hổ,<br/>Thường thường cầu thanh tịnh,<br/>Sống vô tư, khiêm tốn,<br/>Trong sạch và sáng suốt.</p>
     <p class="han">苟生無恥，如鳥長喙，<br/>強顏耐辱，名曰穢生；<br/><br/>廉恥雖苦，義取清白，<br/>避辱不妄，名曰潔生。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Cūḷasāribhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cūḷasāribhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Trần Cấu 塵垢品, b. 26.8-26.9 (T 0568b28-c01; SC Verse 439-440).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Cẩu sinh vô sỉ, như điểu trường uế, cường nhan nại nhục, danh viết uế sinh; / liêm sỉ tuy khổ, nghĩa thủ thanh bạch, tị nhục bất vọng, danh viết khiết sinh.</em><br/>
 <strong>Nghĩa từ:</strong> 苟生 <em>cẩu sinh</em> = sống tạm bợ, cẩu thả · 無恥 <em>vô sỉ</em> = không biết hổ · 長喙 <em>trường uế</em> = mỏ dài (loài chim, như quạ) · 強顏 <em>cường nhan</em> = mặt dày · 穢生 <em>uế sinh</em> = đời sống nhơ · 廉恥 <em>liêm sỉ</em> = biết liêm, biết thẹn · 潔生 <em>khiết sinh</em> = đời sống trong sạch</p>
@@ -68,6 +68,6 @@ Chuyện của Culla Sāri cho thấy cái khó ấy cụ thể ra sao. Lấy th
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế: [suttacentral.net/dhp235-255/vi/phantuananh](https://suttacentral.net/dhp235-255/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp244/en/sujato](https://suttacentral.net/dhp244/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cūḷasāribhikkhuvatthu" (Tỳ-kheo Culla Sāri theo tà mạng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cūḷasāribhikkhuvatthu" (Tỳ-kheo Culla Sāri theo tà mạng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

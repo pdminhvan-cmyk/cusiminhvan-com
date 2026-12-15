@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn cách truyền đạt cuối là gì?", a: "Sự làm rõ (chỉ diễn giải khi đã nghe đủ các câu kệ liên quan), sự xác định (tính đồng nhất và tính khác biệt), sự thiết yếu (tìm nhân và duyên của phiền não và thanh lọc) và sự xếp loại (nói chi tiết điều đã nói ngắn gọn)." }
   - { q: "Sách phân biệt nhân và duyên thế nào?", a: "Nhân có tính chất tự thân, duyên từ cái khác; nhân làm sanh ra, duyên trợ giúp; nhân là chủ, duyên là khách; nhân không phổ biến và chỉ có một, duyên phổ biến và có nhiều." }
   - { q: "Vô minh làm duyên cho các hành bằng những cách nào?", a: "Theo sách có bốn cách: đồng sanh, không gián đoạn, thẩm thấu (như nước làm sen tươi tốt) và nâng đỡ (như đất cho sen bám rễ)." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Một câu kệ chưa nên giải riêng · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā kiṁ appamādo amataṁ padanti gāthā ayamekā gāthā niddisitabbā.</p>
 <p class="viet">"Câu kệ là: ‘Sự không xao lãng là đạo lộ Bất Tử (Niết Bàn).’ Một câu kệ này không nên được diễn giải."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ của sự làm rõ: câu kệ mở đầu ([Pháp Cú 21](/blog/phap-cu-21-khong-phong-dat-duong-bat-tu/)) còn phần chưa được nói.
@@ -56,7 +56,7 @@ Ví dụ của sự làm rõ: câu kệ mở đầu ([Pháp Cú 21](/blog/phap-c
 <div class="kinh"><div class="kinh-head">Câu kệ tiếp theo · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Evaṁ visesato ñatvā, Appamādamhi paṇḍitā; Appamāde pamodanti, Ariyānaṁ gocare ratāti”.</p>
 <p class="viet">"Sau khi biết rõ điều ấy ở sự không xao lãng, các bậc sáng suốt vui thích ở sự không xao lãng, thích thú trong hành xứ của các bậc Thánh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 22](/blog/phap-cu-22-23-nguoi-tri-khong-phong-dat/). Sách nói chỉ khi các câu kệ (đến câu "các vị ấy, có thiền chứng, kiên trì") được trình bày đủ thì mới giải nghĩa.
@@ -66,7 +66,7 @@ Ví dụ của sự làm rõ: câu kệ mở đầu ([Pháp Cú 21](/blog/phap-c
 <div class="kinh"><div class="kinh-head">Nước nóng, nước lạnh · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Saṅkhepena maggā kā vatthu avikopanatāya ekattā, yathā uṇhena saṁsaṭṭhaṁ uṇhodakaṁ, sītena saṁsaṭṭhaṁ sītodakaṁ khārodakaṁ guḷhodakanti, idaṁ ekattatā vemattatā ca.</p>
 <p class="viet">"Giống như (nước) được gắn bó với nóng là nước nóng, được gắn bó với lạnh là nước lạnh, nước buốt, nước băng; đây là tính trạng đồng nhất và tính trạng khác biệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ của sự xác định: vẫn là nước (đồng nhất), tên gọi khác nhau theo cái gắn với nó (khác biệt).
@@ -76,7 +76,7 @@ Ví dụ của sự xác định: vẫn là nước (đồng nhất), tên gọi
 <div class="kinh"><div class="kinh-head">Nguyên tố đất · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yaṁ kiñci kakkhaḷalakkhaṇaṁ, sabbaṁ taṁ pathavīdhātūti ekattatā. Kesā lomā nakhā dantā chavi cammanti vemattatā.</p>
 <p class="viet">"‘Bất cứ cái gì có tướng trạng thô cứng, mọi thứ ấy là nguyên tố đất’ là có tính trạng đồng nhất; ‘tóc, lông, móng, răng, da ngoài, da trong’ là có tính trạng khác biệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng cách phân tích [tứ đại](/tra-cuu/tu-dai/) như trong kinh: một tướng trạng, nhiều biểu hiện.
@@ -86,7 +86,7 @@ Cùng cách phân tích [tứ đại](/tra-cuu/tu-dai/) như trong kinh: một t
 <div class="kinh"><div class="kinh-head">Ba luyến ái của tham ái · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Iti yo koci ñāṇapacāro sabbaso paññāya gocaro paññā, ayaṁ vemattatā, yathā kāmarāgo bhavarāgo diṭṭhirāgoti vemattatā taṇhāya.</p>
 <p class="viet">"giống như ‘sự luyến ái về dục, sự luyến ái về hữu, sự luyến ái về tà kiến’ là tính trạng khác biệt của tham ái."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một [ái](/tra-cuu/ai-tanha/) với ba đối tượng.
@@ -96,7 +96,7 @@ Một [ái](/tra-cuu/ai-tanha/) với ba đối tượng.
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng sự thiết yếu · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sahetu sappaccayaṁ vodānañca saṅkileso ca, yaṁ tadubhayaṁ pariyeṭṭhi, saparikkhāro hāro. Iti dhammānaṁ sahetukānaṁ hetu pariyesitabbo, sappaccayānaṁ paccayo pariyesitabbo.</p>
 <p class="viet">"Sự thanh lọc và phiền não là có nhân, có duyên; việc tìm kiếm cả hai điều ấy là cách truyền đạt bằng sự thiết yếu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Thiết yếu" (parikkhāra) ở đây là các điều kiện cần cho một pháp sanh khởi.
@@ -106,7 +106,7 @@ Một [ái](/tra-cuu/ai-tanha/) với ba đối tượng.
 <div class="kinh"><div class="kinh-head">Nhân là chủ, duyên là khách · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Nibbattako hetu, paṭiggāhako paccayo. Nevāsiko hetu, āgantuko paccayo. Asādhāraṇo hetu, sādhāraṇo paccayo. Ekoyeva hetu, aparāparo paccayo.</p>
 <p class="viet">"Liên quan việc sanh ra là nhân, liên quan việc trợ giúp là duyên. Nhân là chủ, duyên là khách. Không phổ biến là nhân, phổ biến là duyên. Nhân chỉ có một, duyên có cái này cái khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảng phân biệt [nhân và duyên](/tra-cuu/duyen-khoi/) gọn nhất trong sách.
@@ -116,7 +116,7 @@ Bảng phân biệt [nhân và duyên](/tra-cuu/duyen-khoi/) gọn nhất trong 
 <div class="kinh"><div class="kinh-head">Vô minh thấm đẫm các hành · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sā avijjā te saṅkhāre abhisanneti parippharati. Seyyathāpi nāma uppalaṁ vā padumaṁ vā taṁ udake vaḍḍhaṁ assa, sītena vārinā abhisannaṁ parisandanaṁ vuddhiṁ virūḷhiṁ vepullataṁ āpajjati.</p>
 <p class="viet">"Vô minh ấy làm thấm ướt, thấm đẫm các hành ấy. Cũng giống như loài sen xanh, hoặc sen trắng, có thể lớn mạnh ở hồ nước, được thấm ướt bởi nước lạnh, chúng đạt đến sự ướt đẫm, sự tăng trưởng, sự phát triển, sự lớn mạnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách thứ ba trong bốn cách [vô minh](/tra-cuu/vo-minh/) làm duyên cho các hành; cách thứ tư dùng hình ảnh sen bám đất.
@@ -126,7 +126,7 @@ Cách thứ ba trong bốn cách [vô minh](/tra-cuu/vo-minh/) làm duyên cho c
 <div class="kinh"><div class="kinh-head">Hạt giống của thức · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yaṁ bījaṁ so hetu na samucchijjati, asamucchijjanto paṭisandehati. Paṭisandahanto na samugghātaṁ gacchati. Asamugghātaṁ cittaṁ pariyonahati, pariyonaddhacitto yathābhūtaṁ nappajānāti, iti saññāṇassa sāsavattho, avijjattho, hetuattho, avacchedattho, anivattiattho, phalattho paṭisandhiattho, punabbhavattho, asamugghātattho, anusayattho, pariyuṭṭhānattho, apaṭivedhanattho.</p>
 <p class="viet">"Cái gì là hạt giống, cái ấy là nhân; nó không bị trừ tuyệt. Trong khi không bị trừ tuyệt nó kết nối lại. Trong khi đang kết nối lại, nó không đi đến sự thủ tiêu. Không bị thủ tiêu, nó che khuất tâm. Tâm bị che khuất không nhận biết đúng theo thực thể."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vô minh như hạt giống chưa bị diệt: cứ kết nối lại và che tâm. Chữ "tiềm ẩn" ở đoạn này là [tùy miên](/tra-cuu/tuy-mien/).
@@ -136,7 +136,7 @@ Vô minh như hạt giống chưa bị diệt: cứ kết nối lại và che t�
 <div class="kinh"><div class="kinh-head">Niết Bàn giới không còn dư sót · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tassa upapattissa āgatigatiyā asantiyā nevidha na huraṁ na ubhayamantarena. Esevanto dukkhassāti anupādisesā nibbānadhātu.</p>
 <p class="viet">"“khi không có đến và đi thì không là ở đây, không là ở kia, không ở khoảng giữa của cả hai. Chính điều này là sự chấm dứt của khổ,” như thế là Niết Bàn giới không còn dư sót."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ của sự xếp loại: câu kinh ngắn "không nương tựa thì không dao động" ([Ud 8.4](/blog/ud8-4-kinh-niet-ban-thu-tu/)) được nói chi tiết đến [Niết-bàn](/tra-cuu/niet-ban/).

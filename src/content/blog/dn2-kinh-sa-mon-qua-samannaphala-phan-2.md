@@ -184,5 +184,5 @@ Hình ảnh đẹp nhất của phần này: người tu đi đâu cũng chỉ m
 
 ## Nguồn tham khảo
 
-- **Pāli DN 2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn2/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn2</a>.
-- **Bản Việt DN 2:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn2/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn2/vi/minh_chau</a>.
+- **Pāli DN 2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn2/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 2:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn2/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

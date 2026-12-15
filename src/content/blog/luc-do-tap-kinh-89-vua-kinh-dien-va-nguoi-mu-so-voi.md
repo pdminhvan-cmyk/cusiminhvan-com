@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 89 Lục Độ Tập Kinh: Vua Kính Diện và ng
 faq:
   - { q: "Chuyện 89 Lục Độ Tập Kinh kể gì?", a: "Các Tỳ-kheo thấy Phạm chí tranh cãi về kinh điển." }
   - { q: "Chuyện 89 thuộc ba-la-mật nào?", a: "Thuộc chương Minh độ vô cực (chuyện 83–91), minh họa hạnh trí tuệ của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Kinh Vua Kính Diện.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong khu lâm viên Kỳ-đà Cấp cô độc thuộc nước Xá-vệ. Đến giờ ăn, chúng Tỳ-kheo mang bình bát vào thành khất thực, mà trời chưa đứng bóng nên lòng đều nghĩ nói: “Vào thành sớm quá, chúng ta nên đến giảng đường của Phạm chí đạo khác ngồi nghỉ chốc lát”. Mọi người đều nói: “Được”. Rồi họ liền kéo đến chỗ đó, cùng các Phạm chí hỏi thăm nhau, rồi ngồi vào chỗ.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 89 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Dốc giữ giới, chưa phải tuệ Vượt bờ chẳng lại qua mau.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Tương đương Ud6.4; bản Hán có thêm kệ với câu chỉ giữ giới 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_008).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 8).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
+- Việt: Kinh Lục Độ Tập. (quyển 8).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

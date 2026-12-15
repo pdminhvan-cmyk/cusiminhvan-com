@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai câu kệ · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
 <p class="pali">‘ahiṁsāya cara loke, piyo hohisi maṁmivā’ti. Puna ca bhaṇitaṁ— ‘niggaṇhe niggahārahaṁ, paggaṇhe paggahārahan’ti.</p>
 <p class="viet">“Trong khi không hãm hại người khác ở trên đời, ngươi sẽ trở thành người được yêu mến, được thân cận.’ Và thêm nữa, Ngài đã nói rằng: ‘Hãy trấn áp kẻ xứng đáng với sự trấn áp, hãy nâng đỡ kẻ xứng đáng với sự nâng đỡ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đặt cạnh nhau nghe như mâu thuẫn trực tiếp.
@@ -60,7 +60,7 @@ Hai câu đặt cạnh nhau nghe như mâu thuẫn trực tiếp.
 <div class="kinh"><div class="kinh-head">Vua hiểu “trấn áp” · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
 <p class="pali">Niggaho nāma, bhante nāgasena, hatthacchedo pādacchedo vadho bandhanaṁ kāraṇā māraṇaṁ santativikopanaṁ, na etaṁ vacanaṁ bhagavato yuttaṁ, na ca bhagavā arahati etaṁ vacanaṁ vattuṁ.</p>
 <p class="viet">“Thưa ngài Nāgasena, trấn áp nghĩa là chặt tay, chặt chân, trừng phạt, giam cầm, hành hạ, giết chết, làm tổn thương sự tiếp nối (mạng sống). Lời nói này đối với đức Thế Tôn là không được đúng đắn. Và đức Thế Tôn không thể nào nói lời nói này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Với một vị vua, “trấn áp” là các hình phạt thân thể.
@@ -70,7 +70,7 @@ Với một vị vua, “trấn áp” là các hình phạt thân thể.
 <div class="kinh"><div class="kinh-head">Không hãm hại là tướng của Pháp · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
 <p class="pali">‘Ahiṁsāya cara loke, piyo hohisi maṁmivā’ti sabbesaṁ, mahārāja, tathāgatānaṁ anumataṁ etaṁ, esā anusiṭṭhi, esā dhammadesanā, dhammo hi, mahārāja, ahiṁsālakkhaṇo, sabhāvavacanaṁ etaṁ.</p>
 <p class="viet">“Tâu đại vương, điều nói là: ‘Trong khi không hãm hại người khác ở trên đời, ngươi sẽ trở thành người được yêu mến, được thân cận,’ đối với tất cả các đức Như Lai thì điều này được chấp thuận, điều này là sự chỉ dạy, điều này là sự giảng giải Giáo Pháp. Tâu đại vương, bởi vì Giáo Pháp có sự không hãm hại là tướng trạng. Điều này là lời nói về bản thể.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời thứ nhất là giáo lý chung của mọi đức Phật.
@@ -80,7 +80,7 @@ Lời thứ nhất là giáo lý chung của mọi đức Phật.
 <div class="kinh"><div class="kinh-head">Trấn áp trong tâm · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
 <p class="pali">‘niggaṇhe niggahārahaṁ, paggaṇhe paggahārahan’ti, bhāsā esā, uddhataṁ, mahārāja, cittaṁ niggahetabbaṁ, līnaṁ cittaṁ paggahetabbaṁ. Akusalaṁ cittaṁ niggahetabbaṁ, kusalaṁ cittaṁ paggahetabbaṁ. Ayoniso manasikāro niggahetabbo, yoniso manasikāro paggahetabbo. Micchāpaṭipanno niggahetabbo, sammāpaṭipanno paggahetabbo. Anariyo niggahetabbo ariyo paggahetabbo. Coro niggahetabbo, acoro paggahetabbo”ti.</p>
 <p class="viet">“Tâu đại vương, tâm bị kích động là cần được trấn áp, tâm trì trệ là cần được nâng đỡ. Tâm bất thiện là cần được trấn áp, tâm thiện là cần được nâng đỡ. Tác ý không đúng đường lối là cần được trấn áp, tác ý đúng đường lối là cần được nâng đỡ. Sự thực hành sai trái là cần được trấn áp, sự thực hành đúng đắn là cần được nâng đỡ. Người không thánh thiện là cần được trấn áp, người thánh thiện là cần được nâng đỡ. Kẻ trộm cướp là cần được trấn áp, kẻ không là trộm cướp là cần được nâng đỡ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena chuyển chữ “trấn áp” vào nội tâm trước khi nói đến xã hội. Xem [trạo cử](/tra-cuu/trao-cu/).
@@ -90,7 +90,7 @@ Nāgasena chuyển chữ “trấn áp” vào nội tâm trước khi nói đ�
 <div class="kinh"><div class="kinh-head">Trấn áp kẻ trộm · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
 <p class="pali">“Coro, mahārāja, niggaṇhantena evaṁ niggahetabbo, paribhāsanīyo paribhāsitabbo, daṇḍanīyo daṇḍetabbo, pabbājanīyo pabbājetabbo, bandhanīyo bandhitabbo, ghātanīyo ghātetabbo”ti.</p>
 <p class="viet">“Tâu đại vương, trong khi trấn áp kẻ trộm cướp thì nên trấn áp như vầy: Kẻ đáng quở trách thì nên quở trách, kẻ đáng trừng phạt thì nên trừng phạt, kẻ đáng lưu đày thì nên lưu đày, kẻ đáng giam cầm thì nên giam cầm, kẻ đáng tử hình thì nên tử hình.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình phạt theo mức độ: quở trách, phạt, lưu đày, giam, tử hình.
@@ -100,7 +100,7 @@ Hình phạt theo mức độ: quở trách, phạt, lưu đày, giam, tử hìn
 <div class="kinh"><div class="kinh-head">Do việc làm của chính bản thân · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
 <p class="pali">“Yo so, mahārāja, ghātīyati, na so tathāgatānaṁ anumatiyā ghātīyati, sayaṅkatena so ghātīyati, api ca dhammānusiṭṭhiyā anusāsīyati, sakkā pana, mahārāja, tayā purisaṁ akārakaṁ anaparādhaṁ vīthiyaṁ carantaṁ gahetvā ghātayitun”ti?</p>
 <p class="viet">“Tâu đại vương, kẻ nào bị tử hình, không phải do sự chấp thuận của các đức Như Lai mà kẻ ấy bị tử hình. Kẻ ấy bị tử hình bởi việc đã làm của chính bản thân. Thêm nữa, kẻ ấy được chỉ dạy theo sự chỉ dạy về Giáo Pháp. Tâu đại vương, phải chăng bậc trí có thể bắt giữ người không gây án không phạm tội đang đi trên đường rồi giết chết không?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phân biệt giữa lời dạy đúng pháp và hậu quả do việc ác tự gây ra.
@@ -110,7 +110,7 @@ Phân biệt giữa lời dạy đúng pháp và hậu quả do việc ác tự 
 <div class="kinh"><div class="kinh-head">Người chỉ dạy không có lỗi · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, na coro tathāgatānaṁ anumatiyā haññati, sayaṅkatena so haññati, kiṁ panettha anusāsako kiñci dosaṁ āpajjatī”ti?</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế kẻ trộm cướp sẽ bị giết chết không phải do sự chấp thuận của các đức Như Lai. Kẻ ấy sẽ bị giết chết bởi việc đã làm của chính bản thân. Như thế, phải chăng trong trường hợp này người chỉ dạy phạm vào lỗi lầm nào đó?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [nghiệp](/tra-cuu/nghiep/).

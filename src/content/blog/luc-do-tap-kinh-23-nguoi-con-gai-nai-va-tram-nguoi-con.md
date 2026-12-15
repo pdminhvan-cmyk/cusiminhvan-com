@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 23 Lục Độ Tập Kinh: Người con gái nai v
 faq:
   - { q: "Chuyện 23 Lục Độ Tập Kinh kể gì?", a: "Một bà mẹ góa cúng phần cơm của mình cho Sa-môn và nguyện sau này có trăm người con như thế." }
   - { q: "Chuyện 23 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 23 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Xưa, có một người mẹ góa làm thuê cho Lý gia coi giữ ruộng vườn. Chủ nhân không được rảnh rỗi, thường cho ăn quá giờ. Đến lúc sắp được ăn thì vị Sa-môn đến xin. Lòng bà nghĩ: “Người ấy dứt dục, bỏ tà, ắt đức hạnh thanh cao chân chánh. Cứu giúp cho người đói trong bốn biển không bằng cúng dường chút ít cho bậc chân hiền giới hạnh thanh tịnh”.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 23 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Người con ở lại làm vua đó là bản thân Ta. Vua cha nay làvua Bạch Tịnh, người mẹ nay là Xá Diệu. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Học giả Việt Nam thường so sánh truyện này với truyền thuyết 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

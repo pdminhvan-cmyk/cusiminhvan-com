@@ -64,7 +64,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Bởi vì, nếu quý vị sẽ làm hoặc đang làm nghiệp ác, đối với quý vị sẽ không có sự thoát khỏi khổ đau, cho dầu quý vị bay lên trời chạy trốn.</p>
 <p class="viet">Quý vị hãy thể hiện sự phục vụ mẹ, sự phục vụ cha, sự tôn kính các bậc trưởng thượng trong gia tộc, hãy thể hiện sự tôn kính các Sa-môn, các Bà-la-môn, như vậy quý vị sẽ đi đến cõi Trời.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Dhanapāla là thứ bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv19/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mái che là giới · Mil 7.5.1 Upacikaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Sīlasaṁvarachadanaṁ, yogī katvāna mānasaṁ; Anupalitto lokena, bhayā ca parimuccatī’”ti.</p>
 <p class="viet">“Vị hành giả, sau khi làm cho tâm có mái che là sự thu thúc về giới, không bị lấm lem bởi thế gian, và hoàn toàn thoát khỏi sự sợ hãi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ của Trưởng lão Upasena Vaṅgantaputta: giới là mái che, giữ cho hành giả không lấm bụi thế gian.
@@ -60,7 +60,7 @@ Kệ của Trưởng lão Upasena Vaṅgantaputta: giới là mái che, giữ ch
 <div class="kinh"><div class="kinh-head">Mèo tìm mồi ở gần · Mil 7.5.2 Biḷāraṅgapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, biḷāro āsanneyeva gocaraṁ pariyesati; evameva kho, mahārāja, yoginā yogāvacarena imesuyeva pañcasu upādānakkhandhesu udayabbayānupassinā viharitabbaṁ ‘iti rūpaṁ iti rūpassa samudayo iti rūpassa atthaṅgamo, iti vedanā iti vedanāya samudayo iti vedanāya atthaṅgamo, iti saññā iti saññāya samudayo iti saññāya atthaṅgamo, iti saṅkhārā iti saṅkhārānaṁ samudayo iti saṅkhārānaṁ atthaṅgamo, iti viññāṇaṁ iti viññāṇassa samudayo iti viññāṇassa atthaṅgamo’ti. Idaṁ, mahārāja, biḷārassa dutiyaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, loài mèo tìm kiếm thức ăn chỉ ở khu vực lân cận. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên sống có sự quan sát trạng thái sanh và diệt ở chính năm thủ uẩn này: ‘Thế này là sắc, thế này là sự sanh lên của sắc, thế này là sự biến mất của sắc. Thế này là thọ, thế này là sự sanh lên của thọ, thế này là sự biến mất của thọ. Thế này là tưởng, thế này là sự sanh lên của tưởng, thế này là sự biến mất của tưởng. Thế này là các hành, thế này là sự sanh lên của các hành, thế này là sự biến mất của các hành. Thế này là thức, thế này là sự sanh lên của thức, thế này là sự biến mất của thức.’ Tâu đại vương, điều này là tính chất thứ nhì của loài mèo nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đối tượng quán gần nhất là chính [năm uẩn](/tra-cuu/ngu-uan/) của mình: thấy sự sanh lên và biến mất của sắc, thọ, tưởng, hành, thức.
@@ -70,7 +70,7 @@ Kệ của Trưởng lão Upasena Vaṅgantaputta: giới là mái che, giữ ch
 <div class="kinh"><div class="kinh-head">Chồn bôi thuốc trước khi gặp rắn · Mil 7.5.5 Nakulaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, nakulo uragamupagacchanto bhesajjena kāyaṁ paribhāvetvā uragamupagacchati gahetuṁ; evameva kho, mahārāja, yoginā yogāvacarena kodhāghātabahulaṁ kalahaviggahavivādavirodhābhibhūtaṁ lokamupagacchantena mettābhesajjena mānasaṁ anulimpitabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như loài chồn, trong khi tiến đến gần con rắn, thì nó phủ lên thân thể bằng một loại thuốc men rồi tiến đến gần để bắt con rắn. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên bôi thoa tâm ý bằng loại thuốc từ ái trong khi tiến đến gần thế gian có nhiều sự giận dữ và va chạm, đã bị ngự trị bởi các cuộc cãi cọ, tranh luận, tranh cãi, chống đối.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thuốc ở đây là [tâm từ](/tra-cuu/tu-metta/): chuẩn bị tâm trước khi bước vào chỗ đông người.
@@ -80,7 +80,7 @@ Thuốc ở đây là [tâm từ](/tra-cuu/tu-metta/): chuẩn bị tâm trướ
 <div class="kinh"><div class="kinh-head">Vắt cơm của người cùi · Mil 7.5.6 Jarasiṅgālaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Senāsanamhā oruyha, gāmaṁ piṇḍāya pāvisiṁ; Bhuñjantaṁ purisaṁ kuṭṭhiṁ, sakkacca naṁ upaṭṭhahiṁ. So me pakkena hatthena, ālopaṁ upanāmayi; Ālopaṁ pakkhipantassa, aṅgulipettha chijjatha. Kuṭṭamūlañca nissāya, ālopaṁ taṁ abhuñjisaṁ; Bhuñjamāne vā bhutte vā, jegucchaṁ me na vijjatī’ti.</p>
 <p class="viet">“Sau khi từ chỗ trú ngụ đi xuống, ta đã đi vào làng để khất thực. Có người đàn ông bị cùi đang ăn, một cách nghiêm chỉnh ta đã đứng gần gã ấy. … Người ấy với bàn tay bị lở loét đã dâng vắt cơm cho ta. Trong khi người ấy để vắt cơm vào, ngón tay của gã đã bị rụng xuống ở nơi ấy. … Và ta đã dựa vào chân của vách tường, rồi thọ dụng vắt cơm ấy. Ngay trong khi đang ăn, hoặc đã ăn xong, sự ghê tởm không có ở nơi ta.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là kệ của Trưởng lão [Mahā Kassapa](/tra-cuu/mahakassapa/) trong Trưởng Lão Kệ, minh họa tính chất ăn mà không ghê tởm của chó rừng già.
@@ -90,7 +90,7 @@ Thuốc ở đây là [tâm từ](/tra-cuu/tu-metta/): chuẩn bị tâm trướ
 <div class="kinh"><div class="kinh-head">Bò cúi đầu nhận việc · Mil 7.5.8 Gorūpaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Tadahu pabbajito santo, jātiyā sattavassiko; Sopi maṁ anusāseyya, sampaṭicchāmi matthake. Tibbaṁ chandañca pemañca, tasmiṁ disvā upaṭṭhape; Ṭhapeyyācariyaṭṭhāne, sakkacca naṁ punappunan’”ti.</p>
 <p class="viet">“Vị bảy tuổi tính từ lúc sanh, đang được xuất gia vào ngày ấy, nếu vị ấy chỉ dạy tôi, tôi (sẽ) tiếp nhận bằng đầu óc. … Sau khi nhìn thấy, tôi có thể thiết lập sự mong muốn sắc bén và lòng yêu mến ở vị ấy. Tôi có thể đặt vị ấy ở vị thế thầy dạy học một cách nghiêm chỉnh lần này lần khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.5.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.5.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả [Sāriputta](/tra-cuu/sariputta/), bậc trí tuệ bậc nhất, vẫn sẵn lòng nhận lời dạy của một sa-di bảy tuổi.
@@ -100,7 +100,7 @@ Tôn giả [Sāriputta](/tra-cuu/sariputta/), bậc trí tuệ bậc nhất, v�
 <div class="kinh"><div class="kinh-head">Voi đặt chân có niệm · Mil 7.5.10 Hatthiṅgapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, hatthī sato pādaṁ uddharati, sato pādaṁ nikkhipati; evameva kho, mahārāja, yoginā yogāvacarena satena sampajānena pādaṁ uddharitabbaṁ, satena sampajānena pādaṁ nikkhipitabbaṁ, abhikkamapaṭikkame samiñjanapasāraṇe sabbattha satena sampajānena bhavitabbaṁ. Idaṁ, mahārāja, hatthissa pañcamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, loài voi dở bàn chân lên có niệm, đặt bàn chân xuống có niệm. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên dở bàn chân lên có niệm có sự nhận biết rõ, đặt bàn chân xuống có niệm có sự nhận biết rõ, trong việc đi tới đi lui, trong việc co tay duỗi tay, nên có niệm có sự nhận biết rõ ở mọi nơi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.5.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.5.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.5.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.5.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Gần với lời dạy về [chánh niệm](/tra-cuu/chanh-niem/) và tỉnh giác trong mọi oai nghi.

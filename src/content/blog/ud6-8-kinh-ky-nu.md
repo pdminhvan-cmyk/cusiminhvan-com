@@ -14,7 +14,7 @@ faq:
   - { q: "Hai cực đoan trong bài kệ là gì?", a: "Một bên coi học giới, giới cấm, đời sống phạm hạnh và sự phụng sự là cốt lõi; bên kia nói rằng trong các dục không có lỗi. Theo Pāli, hai cực đoan này làm tăng mộ phần, và mộ phần làm tăng tà kiến." }
   - { q: "Người không rơi vào hai cực đoan thì sao?", a: "Người thắng tri hai cực đoan không đứng ở đó, không tự cho mình theo đó, nên không có vòng luân chuyển nào để nói về họ." }
   - { q: "Ud 6.8 có kinh tương đương không?", a: "Theo SuttaCentral: Nettipakaraṇa 37 và các bài tương tự trong bản Hán T212, T213, Udānavarga 27." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.8"
 draft: false
 index: false
 ---
@@ -60,7 +60,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Bạch Thế Tôn, ở Vương Xá có hai nhóm say đắm một người kỷ nữ... họ đi đến chết, đi đến đâu khổ gần như chết.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>8. Phàm cái gì đạt được,<br/>Cái gì cần phải đạt,<br/>Cả hai vướng bụi trần,<br/>Với kẻ bị bệnh hoạn,<br/>Học tập chưa thuần thục,<br/>Kẻ tinh chuyên học tập,<br/>Sống giữ gìn giới cấm,<br/>Tinh chuyên chú Phạm hạnh,<br/>Ðây là một cực đoan,<br/>Ðây là một chủ thuyết,<br/>Trong dục không lỗi lầm,<br/>Là cực đoan thứ hai,<br/>Cả hai cực đoan này,<br/>Làm mộ phần tăng trưởng,<br/>Chính do các tà kiến,<br/>Làm tăng trưởng mộ phần.<br/>Những ai không thắng tri,<br/>Cả hai cực đoan này,<br/>Có kẻ bị chìm đắm,<br/>Có kẻ chạy quá mau,<br/>Những ai thắng tri chúng,<br/>Không có suy tư vậy,<br/>Không có tự quá mạn,<br/>Họ không có luân chuyển,<br/>Ðể được tuyên bố lên.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -12,8 +12,8 @@ heroAlt: "Vị ni cao tuổi ngồi trên phiến đá trong vườn cây, một
 faq:
   - { q: "Ba hạng con trai trong Iti 74 là gì?", a: "Ưu sanh: con giữ giới hơn cha mẹ; tùy sanh: con giống cha mẹ cùng giữ giới; liệt sanh: cha mẹ giữ giới mà con thì không." }
   - { q: "Iti 74 lấy gì làm thước đo?", a: "Việc quy y Phật, Pháp, Tăng và giữ năm giới: không sát sanh, không trộm, không tà hạnh, không nói láo, không say rượu." }
-  - { q: "Iti 74 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti74"
+  - { q: "Iti 74 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti74"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Bậc Hiền trí ước muốn,<br/>Con trai ưu, tùy sanh,<br/>Không ước muốn liệt sanh,<br/>Một gánh nặng gia đình,<br/>Ðời có những con này,<br/>Trở thành nam cư sĩ,<br/>Sống đầy đủ tín giới,<br/>Biết nghe lời người khác,<br/>Xa lìa sự xan tham.<br/>Những người con như vậy,<br/>Như trăng thoát đám mây,<br/>Chói sáng giữa hội chúng.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti74/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti74/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti74/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

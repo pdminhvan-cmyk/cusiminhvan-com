@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "lăng già", "t670", "ăn chay", "đoạn thực n
 work: "Lăng-già A-bạt-đa-la Bảo Kinh (楞伽阿跋多羅寶經)"
 heroImage: "/images/posts/lang-gia-04-hero-v1.webp"
 heroAlt: "Kinh Lăng Già bài 4 — chữ Hán 慈心, không ăn thịt"
-source: "CBETA, T16, no. 670 (Cầu-na-bạt-đà-la dịch, đời Lưu Tống) · Bản Việt: Thích Duy Lực dịch, trên rongmotamhon.net · Pāli AN 5.177: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T16, no. 670 (Cầu-na-bạt-đà-la dịch, đời Lưu Tống) · Bản Việt: Thích Duy Lực dịch · Pāli AN 5.177: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -20,7 +20,7 @@ index: false
 
 T670 do Ngài **Cầu-na-bạt-đà-la** (Guṇabhadra) dịch đời Lưu Tống (thế kỷ V); đây là bản Lăng Già được Thiền tông Trung Hoa sơ kỳ coi trọng. Phần về ăn thịt nằm ở cuối quyển 4. Giới nghiên cứu cho rằng phần này có thể được thêm vào trong quá trình kinh lưu truyền; bài chỉ đọc văn bản như CBETA lưu.
 
-Bản Việt trích là của **Thích Duy Lực** (rongmotamhon.net). Bản dịch này có chỗ diễn ý và chú thêm trong ngoặc; bài giữ nguyên lời dịch giả và đặt cạnh nguyên văn Hán để người đọc tự đối chiếu.
+Bản Việt trích là của **Thích Duy Lực**. Bản dịch này có chỗ diễn ý và chú thêm trong ngoặc; bài giữ nguyên lời dịch giả và đặt cạnh nguyên văn Hán để người đọc tự đối chiếu.
 
 Ăn chay là chủ đề mà các truyền thống Phật giáo thực hành khác nhau. Bài trình bày điều **Kinh Lăng Già nói**, kèm đối chiếu với kinh Nikāya, không nhằm phán xét ai.
 
@@ -30,7 +30,7 @@ Bản Việt trích là của **Thích Duy Lực** (rongmotamhon.net). Bản d�
 <p class="han">大慧菩薩說偈問已，復白佛言：「惟願世尊，為我等說食不食肉功德過惡。我及諸菩薩於現在未來，當為種種悕望食肉眾生，分別說法，令彼眾生慈心相向。得慈心已，各於住地清淨明了，疾得究竟無上菩提。聲聞、緣覺自地止息已，亦復逮成無上菩提。惡邪論法，諸外道輩，邪見斷常，顛倒計著，尚有遮法，不聽食肉。況復如來，世間救護，正法成就，而食肉耶？」</p>
 <p class="viet">Đại Huệ Bồ Tát thuyết kệ xong, lại bạch Phật rằng :</p>
 <p class="viet">- Cúi xin Thế Tôn vì chúng con nói công đức và tội lỗi của người ăn thịt và không ăn thịt. Con và các Bồ Tát nơi hiện tại vị lai sẽ vì những chúng sanh ham thích ăn thịt phân biệt thuyết pháp, khiến họ hướng về từ tâm. Đắc Từ Tâm rồi, đối với các Trụ Địa phiền não, thanh tịnh thấu hiểu, chóng đắc Cứu Cánh Vô Thượng Bồ Đề. Thanh Văn, Duyên Giác nơi Địa tự chứng ngưng nghĩ đã rồi, cũng được tiến lên mau thành Vô Thượng Bồ Đề. Bọn ngoại đạo tác ác lập luận, chấp kiến đoạn thường, điên đảo so đo, còn có Pháp Giá ( như Giá Giới của Phật ) không cho ăn thịt, huống là Như Lai thành tựu chánh pháp, cứu hộ thế gian mà ăn thịt ư?</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 513c01–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 513c01–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mục đích câu hỏi được nói ngay: để giảng cho người ham ăn thịt, "khiến họ hướng về từ tâm". Trọng tâm của đoạn kinh là **lòng từ**, không phải bản thân miếng ăn.
@@ -45,7 +45,7 @@ Mục đích câu hỏi được nói ngay: để giảng cho người ham ăn t
 <p class="viet">- Vì khiến người tu hành chẳng sanh khởi từ tâm, do đó không nên ăn thịt. Phàm phu ham thích hôi thúi bất tịnh, có tiếng tăm xấu xa, do đó không nên ăn thịt. Vì khiến người trì chú chẳng thành tựu, do đó không nên ăn thịt.</p>
 <p class="viet">- Vì người sát sanh thấy hình súc sinh khởi thức phân biệt, ham đắm mùi vị, do đó không nên ăn thịt. Kẻ ăn thịt bị chư Thiên chê bỏ, do đó không nên ăn thịt. Vì khiến miệng hôi hám, do đó không nên ăn thịt. Vì khiến người có nhiều ác mộng, do đó không nên ăn thịt.</p>
 <p class="viet">- Vì đến chỗ rừng hoang vắng lặng, cọp sói ngửi được mùi hương gây sự nguy hiểm, do đó không nên ăn thịt. Vì làm cho ăn uống thất thường, do đó không nên ăn thịt. Vì khiến người tu hành chẳng sanh chán lìa, do đó không nên ăn thịt. Ta thường nói rằng : Khi muốn ăn uống, nên nghĩ đây là thịt của con mình hoặc nghĩ là thuốc độc, do đó không nên ăn thịt. Cho Phật tử ăn thịt là không có chỗ đúng.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 513c11–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 513c11–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các lý do có thể chia thành mấy nhóm:
@@ -64,7 +64,7 @@ Câu "thịt của con mình hoặc nghĩ là thuốc độc" trong bản Việt
 <p class="viet">- Lại nữa, Đại Huệ! Những người sát sanh vì ham tài lợi mà sát sanh buôn bán cá thịt, bọn ngu si ăn thịt chúng sanh, dùng tiền làm lưới mà bắt lấy các thứ thịt. Người sát sanh ăn thịt, hoặc dùng tài vật, hoặc dùng câu lưới bắt lấy những chúng sanh bay trên trời, lội dưới nước và đi trên bờ, đủ thứ giết hại, mua bán cầu lợi, gieo nhân chịu quả, sẽ thọ ác báo. Đại Huệ! Ta dạy Phật tử nên dùng Pháp thực, không dạy ăn thịt, cho đến không mong cầu, không nghĩ tưởng đến những cá thịt, do nghĩa này không nên ăn thịt.</p>
 <p class="viet">- Đại Huệ! Ta có khi phương tiện nói Giá Pháp, cho ăn năm thứ tịnh nhục (1) hoặc là mười thứ, nay ở Kinh này xóa bỏ tất cả phương tiện, bất cứ lúc nào, chủng loại nào, phàm thuộc loài thịt chúng sanh, thảy đều đoạn đứt. Đại Huệ! Như Lai Ứng Cúng Đẳng Chánh Giác còn chẳng ăn phi thời và tạp thực, huống là ăn cá thịt ư? Tự không ăn cũng chẳng bảo người khác ăn. Dùng tâm Đại bi dẫn đầu, xem tất cả chúng sanh như con một của mình, do đó chẳng ăn thịt con.</p>
 <p class="viet">(1) 5 THỨ TỊNH NHỤC : Tự chết, chẳng nghe, chẳng thấy, chẳng vì mình giết, cầm thú ăn dư.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 514a03–a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 514a03–a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai ý đáng chú ý:
@@ -116,7 +116,7 @@ So sánh:
 
 ## Nguồn tham khảo
 
-- **Hán văn T670:** CBETA, T16, no. 670, 楞伽阿跋多羅寶經, 劉宋 求那跋陀羅譯, quyển 4 — <a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0670_004</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T670:** Thích Duy Lực dịch, "Lăng Già A Bạt Đa La Bảo Kinh" — <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
-- **Pāli AN 5.177:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/an5.177/pli/ms" target="_blank" rel="noopener">suttacentral.net/an5.177</a>; bản Việt HT. Thích Minh Châu, Kinh Tăng Chi.
+- **Hán văn T670:** CBETA, T16, no. 670, 楞伽阿跋多羅寶經, 劉宋 求那跋陀羅譯, quyển 4 — <a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T670:** Thích Duy Lực dịch, "Lăng Già A Bạt Đa La Bảo Kinh" — <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
+- **Pāli AN 5.177:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/an5.177/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tăng Chi.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

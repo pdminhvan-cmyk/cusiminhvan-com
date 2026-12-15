@@ -38,12 +38,12 @@ Nghe xong, người Bà-la-môn chứng Sơ quả (Dự lưu). Suốt bảy ngà
     <p class="han"><em>(Đối chiếu Hán: đang bổ sung — bản 法句經 T210, phẩm Thuật Phật 述佛品, không có kệ tương đương với cặp kệ này.)</em></p>
     <p class="viet">Cúng dường bậc đáng cúng,<br/>Chư Phật hoặc đệ tử,<br/>Các bậc vượt hý luận,<br/>Đoạn diệt mọi sầu bi.<br/><br/>Cúng dường bậc như vậy,<br/>Tịch tịnh, không sợ hãi,<br/>Các công đức như vậy,<br/>Không ai ước lường được.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Kassapadasabalassasuvaṇṇacetiyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kassapadasabalassasuvaṇṇacetiyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210) — không có câu đối ứng.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Bản Hán 法句經 (T210) sắp xếp kệ khác với tạng Pāḷi: phẩm Thuật Phật <span class="han">述佛品</span> dừng ở câu tương ứng Pháp Cú 194 (<span class="han">諸佛興快</span>) mà không có kệ đối ứng cho cặp 195-196. Vì vậy phần đối chiếu Hán để trống (đang bổ sung) thay vì ghép sai. Thay cho phiên âm Hán-Việt, dưới đây giải nghĩa các từ Pāḷi then chốt.</p>
 
@@ -73,6 +73,6 @@ Tích truyện làm rõ điều đó bằng một phép thử nhẹ nhàng. Ngư
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Phật Đà.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp196/en/sujato](https://suttacentral.net/dhp196/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện bảo tháp vàng của Phật Ca-diếp (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu daotrangtuphat.com).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện bảo tháp vàng của Phật Ca-diếp (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

@@ -61,7 +61,7 @@ Kinh không có văn xuôi; gồm kệ 839-851 theo TTPV (số SuttaCentral 835-
 <p class="viet">850. Bậc hiểu biết sâu sắc không do tà kiến, không do cảm giác mà vị ấy đi đến ngã mạn, bởi vì vị ấy không có điều ấy là bản tính. Không do hành động, cũng không do điều đã được nghe mà vị ấy có thể bị dẫn đi, vị ấy không bị dẫn dắt vào trong các sự chấp chặt.</p>
 <p class="viet">851. Đối với vị đã xa lìa tưởng, các trói buộc không hiện hữu,<br/>đối với vị đã được giải thoát do tuệ, các si mê không hiện hữu.<br/>Và những người nào đã nắm giữ tưởng và tà kiến,<br/>những người ấy sống, gây va chạm, ở thế gian.</p>
 <p class="viet">Dứt Kinh Māgandiya.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#09" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.9/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

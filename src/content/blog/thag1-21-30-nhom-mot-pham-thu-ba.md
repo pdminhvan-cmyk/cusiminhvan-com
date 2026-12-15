@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Đối với sợ hãi, tôi không hãi sợ. Bậc Đạo Sư của chúng ta là vị biết rõ về Bất Tử. Nơi nào sợ hãi không tồn tại, các vị tỳ khưu tiến đến nơi ấy bằng Đạo Lộ.”</p>
 <p class="viet">Đại đức trưởng lão Nigrodha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nigrodha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.21/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nigrodha không hãi sợ trước điều đáng sợ, vì bậc Đạo Sư biết rõ con đường đến Bất Tử, nơi sợ hãi không còn. Câu kệ ngắn mà chứa cả niềm tin vào thầy và vào con đường.
@@ -80,7 +80,7 @@ Tôn giả Nigrodha không hãi sợ trước điều đáng sợ, vì bậc Đ�
 <p class="viet">“Những con chim công, màu xanh, có cần cổ đẹp, có mào, làm náo động khu rừng Kāraṁvī. Bị kêu réo, bị thúc giục bởi làn gió lạnh, chúng đánh thức vị đang hành thiền bị ngủ gục.”</p>
 <p class="viet">Đại đức trưởng lão Cittaka đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Cittaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.22/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Cittaka kể tiếng chim công trong rừng Kāraṁvī, bị gió lạnh thúc giục, đánh thức vị hành thiền đang ngủ gục. Thiên nhiên ở đây làm người nhắc nhở.
@@ -92,7 +92,7 @@ Tôn giả Cittaka kể tiếng chim công trong rừng Kāraṁvī, bị gió l
 <p class="viet">“Sau khi thọ thực món cơm sữa và mật ong ở nơi lùm tre, trong khi suy xét sự sanh và diệt của các uẩn một cách nghiêm túc, trong khi đeo đuổi việc ẩn cư, tôi sẽ quay trở lại ngọn đồi.”</p>
 <p class="viet">Đại đức trưởng lão Gosāla đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Gosāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.23/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Gosāla kể bữa cơm sữa mật ong nơi lùm tre, rồi quán sinh diệt các uẩn và trở về đồi để sống ẩn cư.
@@ -104,7 +104,7 @@ Tôn giả Gosāla kể bữa cơm sữa mật ong nơi lùm tre, rồi quán si
 <p class="viet">“Tôi đã trải qua mùa mưa, và đã được xuất gia; hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Sugandha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sugandha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.24/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sugandha chỉ mới qua một mùa mưa từ khi xuất gia mà đã thành tựu [Tam minh](/tra-cuu/tam-minh/); Ngài mời người nghe nhìn vào bản chất tốt đẹp của Giáo Pháp.
@@ -116,7 +116,7 @@ Tôn giả Sugandha chỉ mới qua một mùa mưa từ khi xuất gia mà đã
 <p class="viet">“Đối với vị nào có tâm thường xuyên phát sanh ánh sáng, đã thành tựu Quả vị, này kẻ (Ác Ma) đen tối, sau khi công kích vị tỳ khưu như thế ấy, ngươi sẽ đọa vào khổ đau.”</p>
 <p class="viet">Đại đức trưởng lão Nandiya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nandiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.25/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.25/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.25/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nandiya nói thẳng với Ác Ma: công kích một vị tỳ khưu đã đạt quả, tâm luôn sáng, thì chính kẻ ấy sẽ chuốc khổ.
@@ -128,7 +128,7 @@ Tôn giả Nandiya nói thẳng với Ác Ma: công kích một vị tỳ khưu 
 <p class="viet">“Sau khi lắng nghe lời nói khéo thuyết của đức Phật, vị thân quyến của mặt trời, quả nhiên tôi đã thấu triệt điều vi tế, giống như đã xuyên thủng đầu cọng tóc bằng mũi tên.”</p>
 <p class="viet">Đại đức trưởng lão Ubhaya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ubhaya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.26/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.26/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.26/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nghe lời khéo thuyết của Đức Phật, vị thân quyến của mặt trời, Tôn giả thấu triệt điều vi tế như dùng mũi tên bắn xuyên đầu sợi tóc. Bản Việt ghi tên vị này là Ubhaya, còn tên bài Pāḷi là Abhaya.
@@ -140,7 +140,7 @@ Nghe lời khéo thuyết của Đức Phật, vị thân quyến của mặt tr
 <p class="viet">“Trong khi đeo đuổi việc ẩn cư, bằng lồng ngực tôi sẽ đẩy dạt ra các loại cỏ dabba, cỏ kusa, cỏ poṭakila, cỏ usīra, cỏ muñja, và cỏ babbaja.”</p>
 <p class="viet">Đại đức trưởng lão Lomasakaṅgiya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Lomasakaṅgiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.27/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.27/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.27/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.27/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.27/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.27/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả [Lomasakaṅgiya](/tra-cuu/lomasakangiya/) muốn sống ẩn cư, dùng ngực rẽ các loại cỏ mà đi. Ngài là nhân vật của [MN134 - Kinh Lomasakaṅgiya Nhất Dạ Hiền Giả](/blog/mn134-kinh-lomasakangiya-nhat-da-hien-gia-lomasakangiyabhaddekaratta/), nơi Ngài hỏi Đức Phật về bài kệ Nhất Dạ Hiền Giả.
@@ -152,7 +152,7 @@ Tôn giả [Lomasakaṅgiya](/tra-cuu/lomasakangiya/) muốn sống ẩn cư, d�
 <p class="viet">“Có thật là con không bị vướng bận về vải vóc? Có thật là con không thích thú với đồ trang sức? Có phải là con tỏa ra hương thơm giới đức, chứ không phải là người khác?”</p>
 <p class="viet">Đại đức trưởng lão Jambugāmikaputta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Jambugāmikaputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.28/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.28/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.28/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Jambugāmikaputta có dạng ba câu hỏi gửi đến người được gọi là con: có thật con không vướng y phục, không thích trang sức, và tỏa hương giới đức chứ không ai khác?
@@ -164,7 +164,7 @@ Câu kệ của Tôn giả Jambugāmikaputta có dạng ba câu hỏi gửi đ�
 <p class="viet">“Trong khi tự hướng thượng bản thân, hãy làm cho tâm ngay thẳng, tựa như người làm tên uốn thẳng cây tên. Này Hārita, hãy phá vỡ vô minh.”</p>
 <p class="viet">Đại đức trưởng lão Hārita đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Hārita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.29/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.29/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.29/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.29/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.29/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.29/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Hārita tự nhắc mình: làm tâm ngay thẳng như người làm tên uốn thẳng cây tên, rồi phá vỡ [vô minh](/tra-cuu/vo-minh/).
@@ -178,7 +178,7 @@ Tôn giả Hārita tự nhắc mình: làm tâm ngay thẳng như người làm 
 <p class="viet">Kệ ngôn của trưởng lão Uttiya.</p>
 <p class="viet">Phẩm thứ ba.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Nigrodha, trưởng lão Cittaka, trưởng lão Gosāla, vị Sugandha, vị Nandiya, trưởng lão Ubhaya, trưởng lão Lomasakaṅgiya, và vị Jambugāmikaputta, vị Hārita, vị ẩn sĩ Uttiya.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.30/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.30/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.30/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.30/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.30/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.30/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Uttiya biến cơn bệnh thành thời điểm để không xao lãng: bệnh vừa khởi thì niệm cũng khởi. Sau câu kệ là bài tóm lược của phẩm thứ ba.

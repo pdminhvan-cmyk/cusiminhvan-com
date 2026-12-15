@@ -58,7 +58,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Và thêm nữa, việc cúng dường này được dâng cúng, được khéo thiết lập ở Hội Chúng, thì lập tức thành tựu lợi ích dài lâu cho ngạ quỷ ấy.</p>
 <p class="viet">Việc ấy là bổn phận đối với thân quyến, và điều này đã được chỉ bảo. Việc cúng dường cao quý đến các ngạ quỷ đã được làm. Và sức lực đã được trao đến các vị tỳ khưu. Phước báu được tạo ra bởi quý vị không phải là ít.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Ở Bên Kia Vách Tường là thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

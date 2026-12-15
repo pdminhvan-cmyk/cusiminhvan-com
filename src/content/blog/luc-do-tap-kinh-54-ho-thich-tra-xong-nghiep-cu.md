@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 54 Lục Độ Tập Kinh: Họ Thích trả xong 
 faq:
   - { q: "Chuyện 54 Lục Độ Tập Kinh kể gì?", a: "Truyện dài kể về việc dòng họ Thích bị tàn sát, được giải thích bằng nghiệp cũ từ đời xa xưa, cùng các âm mưu của ngoại đạo nhằm bôi nhọ Đức Phật." }
   - { q: "Chuyện 54 thuộc ba-la-mật nào?", a: "Thuộc chương Nhẫn nhục độ vô cực (chuyện 42–54), minh họa hạnh nhẫn nhục của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 54 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh Nhà Họ Thích Hết Tội.</p>
 <p class="viet">Thuở xưa có Bồ-tát giữ giới hạnh thanh tịnh, tích lũy công đức, nên mới chứng được đạo quả Như Lai Vô Sở Trước Chánh Chân Giác Đạo Tối Chánh Giác. Khi đi du hóa ở nước Xá-vệ, trời, rồng, quỷ thần, vua chúa, thần dân, không ai là không theo về với ngài. Đạo tà, thuật quấy gặp thời Phật hưng thịnh, giống như trước ánh mặt trời thì lửa đom đóm phải tàn lụi.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 54 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Làm thiện phước theo, làm ác họa tìm, như vang đáp tiếng, như bóng đuổi hình. Thấy những biến hóa như thế, nên thận trọng chớ có trái với lòng nhân từ của trời đất mà chuộng thói hung tàn của loài lang sói. Đức Phật nói kinh xong, bốn chúng đệ tử, Trời, Rồng, Quỷ, Thần, muôn loài đều rất vui mừng, cúi đầu đảnh lễ và lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Truyện khó và nặng nề; đọc như cách kinh lý giải bi kịch lịc
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_005).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 5).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
+- Việt: Kinh Lục Độ Tập. (quyển 5).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

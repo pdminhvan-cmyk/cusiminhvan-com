@@ -20,15 +20,15 @@ index: false
 
 ## Bối cảnh
 
-Sách do Tu thư Đại học Vạn Hạnh ấn hành năm 1972 (thư mục Quảng Đức ghi 368 trang; bản trên thuvienphatgiao.com ghi 457 trang). Bài dựa vào lời nói đầu và mục lục còn lưu trên thuvienphatgiao.com.
+Sách do Tu thư Đại học Vạn Hạnh ấn hành năm 1972 (thư mục Quảng Đức ghi 368 trang; bản ghi 457 trang).
 
 ## Câu hỏi xuất phát
 
 Tác giả nhận thấy tranh luận về truyền thuyết Hồng Bàng thường chỉ xoay quanh việc khẳng định hay phủ định, mà ít ai hỏi truyền thuyết xuất hiện từ bao giờ và do đâu. Ông đề nghị tìm thời điểm ra đời của tình tiết trăm trứng, lần đầu thấy trong truyện 23 của Lục Độ Tập Kinh.
 
-<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Trong bản nghiên cứu này, chúng tôi đề nghị tìm hiểu thời điểm ra đời của tình tiết một trăm trứng của truyện Hồng Bàng, lần đầu phát hiện trong truyện 23 của Lục độ tập kinh.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Năm chương và phụ lục
 
@@ -55,7 +55,7 @@ Theo lời nói đầu, tác giả cho rằng: hệ truyền thừa họ Hồng 
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
+- Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

@@ -12,8 +12,8 @@ heroAlt: "Cây khô bị dây leo quấn chặt giữa khu rừng âm u - Phật
 faq:
   - { q: "Ba căn bản bất thiện trong Iti 50 là gì?", a: "Tham, sân và si. Kệ nói ba pháp này sanh ra từ chính mình và làm hại người có tâm ác." }
   - { q: "Iti 50 nằm ở đâu trong Phật Thuyết Như Vậy?", a: "Iti 50 là kinh đầu tiên của Chương Ba Pháp, Phẩm I; Chương Hai Pháp kết thúc ở Iti 49." }
-  - { q: "Iti 50 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti50"
+  - { q: "Iti 50 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti50"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Tham, sân, si làm hại,<br/>Người có tâm ác độc,<br/>Họ tự mình hiện hữu,<br/>Như giả từ lõi, vỏ.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti50/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti50/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti50/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

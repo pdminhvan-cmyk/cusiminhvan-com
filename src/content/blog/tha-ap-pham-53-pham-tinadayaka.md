@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nắm cỏ làm chỗ ngồi cho đức Phật · Tha-ap 523 Tiṇamuṭṭhidāyaka</div><div class="kinh-body">
 <p class="pali">Migaluddo pure āsiṁ, / araññe kānane ahaṁ; / Disvāna taṁ devadevaṁ, / tiṇamuṭṭhimadāsahaṁ. // Nisīdanatthaṁ buddhassa, / datvā cittaṁ pasādayiṁ; / Sambuddhaṁ abhivādetvā, / pakkāmiṁ uttarāmukho.</p>
 <p class="viet">"Trong thời quá khứ, tôi đã là thợ săn thú rừng ở khu rừng hoang rậm. Sau khi nhìn thấy vị Trời của Chư Thiên ấy, tôi đã dâng cúng nắm cỏ. … Sau khi dâng cúng vật để lót ngồi đến đức Phật, tôi đã làm cho tâm được tịnh tín. Sau khi đảnh lễ bậc Toàn Giác, tôi đã ra đi mặt hướng về phía bắc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap523/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap523/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap523/pli/ms" target="_blank" rel="noopener">tha-ap523:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap523/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap523/pli/ms" target="_blank" rel="noopener">tha-ap523:2-3</a></span>
 </div></div>
 
 Pāḷi "Disvāna taṁ devadevaṁ, tiṇamuṭṭhimadāsahaṁ; Nisīdanatthaṁ buddhassa, datvā cittaṁ pasādayiṁ": thấy vị Trời của chư Thiên ấy, tôi dâng nắm cỏ; dâng để đức Phật ngồi, tôi làm cho tâm tịnh tín. Người thợ săn không có gì khác ngoài nắm cỏ trong rừng.
@@ -71,7 +71,7 @@ Pāḷi "Disvāna taṁ devadevaṁ, tiṇamuṭṭhimadāsahaṁ; Nisīdanattha
 <div class="kinh"><div class="kinh-head">Lời quy y khi thuyền đang vỡ · Tha-ap 525 Saraṇagamaniya</div><div class="kinh-body">
 <p class="pali">“Āruhimha tadā nāvaṁ, / bhikkhu cājīviko cahaṁ; / Nāvāya bhijjamānāya, / bhikkhu me saraṇaṁ adā.</p>
 <p class="viet">"Vào lúc bấy giờ, có vị tỳ khưu và tôi là đạo sĩ lõa thể đã bước lên chiếc thuyền. Trong khi chiếc thuyền đang bị vỡ tan, vị tỳ khưu đã ban cho tôi sự nương nhờ (quy y)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap525/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap525/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap525/pli/ms" target="_blank" rel="noopener">tha-ap525:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap525/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap525/pli/ms" target="_blank" rel="noopener">tha-ap525:1</a></span>
 </div></div>
 
 Pāḷi "Āruhimha tadā nāvaṁ, bhikkhu cājīviko cahaṁ; Nāvāya bhijjamānāya, bhikkhu me saraṇaṁ adā": khi ấy vị tỳ khưu và tôi, một người ājīvaka, cùng lên thuyền; khi thuyền đang vỡ, vị tỳ khưu trao cho tôi sự quy y.
@@ -81,7 +81,7 @@ Pāḷi "Āruhimha tadā nāvaṁ, bhikkhu cājīviko cahaṁ; Nāvāya bhijjam�
 <div class="kinh"><div class="kinh-head">Cây gậy tre dâng Hội Chúng · Tha-ap 528 Daṇḍadāyaka</div><div class="kinh-body">
 <p class="pali">Tena cittappasādena, / subbate abhivādiya; / Ālambadaṇḍaṁ datvāna, / pakkāmiṁ uttarāmukho.</p>
 <p class="viet">"Do sự tịnh tín ấy ở trong tâm, tôi đã đảnh lễ các vị có sự hành trì tốt đẹp. Sau khi dâng cúng cây gậy chống, tôi đã ra đi mặt hướng về phía bắc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap528/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap528/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap528/pli/ms" target="_blank" rel="noopener">tha-ap528:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap528/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap528/pli/ms" target="_blank" rel="noopener">tha-ap528:2</a></span>
 </div></div>
 
 Pāḷi "Tena cittappasādena, subbate abhivādiya; Ālambadaṇḍaṁ datvāna, pakkāmiṁ uttarāmukho": với tâm tịnh tín ấy, tôi đảnh lễ các vị khéo hành trì, dâng cây gậy để vịn rồi ra đi về hướng bắc. Người nhận ở đây là Hội Chúng, không phải một vị Phật.
@@ -91,7 +91,7 @@ Pāḷi "Tena cittappasādena, subbate abhivādiya; Ālambadaṇḍaṁ datvāna
 <div class="kinh"><div class="kinh-head">Hốt lá Bồ Đề ở sân bảo tháp · Tha-ap 530 Bodhisammajjaka</div><div class="kinh-body">
 <p class="pali">“Ahaṁ pure bodhipattaṁ, / ujjhitaṁ cetiyaṅgaṇe; / Taṁ gahetvāna chaḍḍesiṁ, / alabhiṁ vīsatīguṇe.</p>
 <p class="viet">"Trong thời quá khứ, tôi đã hốt lá cây Bồ Đề bị rơi rụng ở sân của ngôi bảo tháp và đã đem đi đổ. Tôi đã thọ lãnh hai mươi phần công đức:"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap530/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap530/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap530/pli/ms" target="_blank" rel="noopener">tha-ap530:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap530/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap530/pli/ms" target="_blank" rel="noopener">tha-ap530:1</a></span>
 </div></div>
 
 Pāḷi "Ahaṁ pure bodhipattaṁ, ujjhitaṁ cetiyaṅgaṇe; Taṁ gahetvāna chaḍḍesiṁ, alabhiṁ vīsatīguṇe": thuở trước, tôi nhặt lá Bồ Đề rơi ở sân bảo tháp đem đi đổ, và được hai mươi đức tính. Phần sau của ký sự kể từng điều trong hai mươi điều ấy.
@@ -101,7 +101,7 @@ Pāḷi "Ahaṁ pure bodhipattaṁ, ujjhitaṁ cetiyaṅgaṇe; Taṁ gahetvāna
 <div class="kinh"><div class="kinh-head">Trái āmaṇḍa dâng đức Phật đang kinh hành · Tha-ap 531 Āmaṇḍaphaladāyaka</div><div class="kinh-body">
 <p class="pali">Pasannacitto sumano, / sire katvāna añjaliṁ; / Sambuddhaṁ abhivādetvā, / āmaṇḍamadadiṁ phalaṁ.</p>
 <p class="viet">"Với tâm tịnh tín, với ý vui mừng, tôi đã chắp tay lên ở đầu. Sau khi đảnh lễ bậc Toàn Giác, tôi đã dâng cúng trái cây āmaṇḍa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap531/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap531/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap531/pli/ms" target="_blank" rel="noopener">tha-ap531:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap531/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap531/pli/ms" target="_blank" rel="noopener">tha-ap531:3</a></span>
 </div></div>
 
 Pāḷi "Pasannacitto sumano, sire katvāna añjaliṁ; Sambuddhaṁ abhivādetvā, āmaṇḍamadadiṁ phalaṁ": với tâm tịnh tín hoan hỷ, chắp tay trên đầu, đảnh lễ bậc Toàn Giác, tôi dâng trái āmaṇḍa. Đức Padumuttara khi ấy vừa xuất định và đang đi kinh hành.
@@ -111,7 +111,7 @@ Pāḷi "Pasannacitto sumano, sire katvāna añjaliṁ; Sambuddhaṁ abhivādetv
 <div class="kinh"><div class="kinh-head">Niềm tịnh tín đưa đến Bất Tử · Tha-ap 532 Sugandha</div><div class="kinh-body">
 <p class="pali">Sattasāravare tasmiṁ, / Pasādo amatāvaho; / Tasmā buddhe ca dhamme ca, / Saṅghe saddhā mahatthikā’.</p>
 <p class="viet">"Niềm tịnh tín ở con người có phẩm chất cao quý ấy đưa đến Bất Tử. Vì thế, niềm tin ở đức Phật, ở Giáo Pháp, và ở Hội Chúng là có sự thành tựu lớn lao.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap532/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap532/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap532/pli/ms" target="_blank" rel="noopener">tha-ap532:24</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap532/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap532/pli/ms" target="_blank" rel="noopener">tha-ap532:24</a></span>
 </div></div>
 
 Pāḷi "Sattasāravare tasmiṁ, pasādo amatāvaho; Tasmā buddhe ca dhamme ca, saṅghe saddhā mahatthikā": niềm tịnh tín nơi bậc có cốt lõi cao quý ấy đưa đến Bất Tử; vì thế niềm tin nơi Phật, Pháp, Tăng có lợi ích lớn. Đây là câu kết bài tán dương đức Phật Kassapa mà vị Sugandha đọc trước đám đông ở Vườn Nai.
@@ -136,5 +136,5 @@ Phẩm Tiṇadāyaka gom những việc thiện nhỏ nhất: nắm cỏ, cây g
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap523](https://suttacentral.net/tha-ap523/vi/indacanda), [tha-ap524](https://suttacentral.net/tha-ap524/vi/indacanda), [tha-ap525](https://suttacentral.net/tha-ap525/vi/indacanda), [tha-ap526](https://suttacentral.net/tha-ap526/vi/indacanda), [tha-ap527](https://suttacentral.net/tha-ap527/vi/indacanda), [tha-ap528](https://suttacentral.net/tha-ap528/vi/indacanda), [tha-ap529](https://suttacentral.net/tha-ap529/vi/indacanda), [tha-ap530](https://suttacentral.net/tha-ap530/vi/indacanda), [tha-ap531](https://suttacentral.net/tha-ap531/vi/indacanda), [tha-ap532](https://suttacentral.net/tha-ap532/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap523](https://suttacentral.net/tha-ap523/vi/indacanda), [tha-ap524](https://suttacentral.net/tha-ap524/vi/indacanda), [tha-ap525](https://suttacentral.net/tha-ap525/vi/indacanda), [tha-ap526](https://suttacentral.net/tha-ap526/vi/indacanda), [tha-ap527](https://suttacentral.net/tha-ap527/vi/indacanda), [tha-ap528](https://suttacentral.net/tha-ap528/vi/indacanda), [tha-ap529](https://suttacentral.net/tha-ap529/vi/indacanda), [tha-ap530](https://suttacentral.net/tha-ap530/vi/indacanda), [tha-ap531](https://suttacentral.net/tha-ap531/vi/indacanda), [tha-ap532](https://suttacentral.net/tha-ap532/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap523](https://suttacentral.net/tha-ap523/pli/ms), [tha-ap524](https://suttacentral.net/tha-ap524/pli/ms), [tha-ap525](https://suttacentral.net/tha-ap525/pli/ms), [tha-ap526](https://suttacentral.net/tha-ap526/pli/ms), [tha-ap527](https://suttacentral.net/tha-ap527/pli/ms), [tha-ap528](https://suttacentral.net/tha-ap528/pli/ms), [tha-ap529](https://suttacentral.net/tha-ap529/pli/ms), [tha-ap530](https://suttacentral.net/tha-ap530/pli/ms), [tha-ap531](https://suttacentral.net/tha-ap531/pli/ms), [tha-ap532](https://suttacentral.net/tha-ap532/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

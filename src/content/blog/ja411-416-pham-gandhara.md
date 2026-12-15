@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một cỗ xe vua chạm trổ đã cũ, phủ mạn
 faq:
   - { q: "Trong Ja 414, \"ngủ giữa những người đang thức\" nghĩa là gì?", a: "Theo kệ, những vị đã dứt trừ luyến ái, sân hận và vô minh là người đang thức; so với các vị ấy, người đáp tự nhận mình như đang ngủ. Còn với người không biết giáo pháp, sự chế ngự và sự rèn luyện, người đáp là người thức." }
   - { q: "Ja 415 kể về quả báu của việc gì?", a: "Của việc dâng phần cháo đặc khô, không dầu không muối, đến bốn vị Sa-môn không còn lậu hoặc với tâm tịnh tín; người làm thuê ấy về sau được làm vua. Hoàng hậu cũng kể việc dâng phần ăn đến vị tỳ khưu khất thực." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja411 đến ja416). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja411 đến ja416). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja411 đến ja416 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Phẩm Gandhāra (<span class="pali">Gandhāravagga</span>), phẩm cuối của Nhóm Bảy Kệ Ngôn, gồm Ja 411-416 (phần đầu: [Ja 406-410, Phẩm Gandhāra](/blog/ja406-410-pham-gandhara/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 1100-1146 ở phần 32-07; trang nguồn kết bằng "Nhóm Bảy Kệ Ngôn được chấm dứt". Bản kể của Giáo sư Trần Phương Lan: [tb7-02](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Gandhāra trên budsas.net](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Gandhāra](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Gandhāra
 
@@ -51,7 +51,7 @@ Dưới đây là đủ bốn mươi bảy bài kệ của Ja 411-416 (7 + 7 + 7
 <p class="viet">(1104) "Trẫm nhìn ngắm nàng ấy vào thời điểm khác, vào độ tuổi tám mươi, hoặc chín mươi, nàng cầm lấy cây gậy, run lẩy bẩy, lưng còng xuống giống như sừng bò, đang bước đi."</p>
 <p class="viet">(1105) "Trẫm đây, trong lúc suy gẫm về chính điều ấy, một mình, trẫm nằm ở giữa chiếc giường, cũng như vậy, trong lúc trẫm xem xét như thế trẫm không thích thú ở gia đình; nay là thời điểm của Phạm hạnh."</p>
 <p class="viet">(1106) "Sự vui thích của người sống ở gia đình có sự lòng thòng tựa như sợi dây thừng. Sau khi cắt đứt luôn cả việc này, các bậc sáng trí ra đi, không có mong cầu, sau khi đã dứt bỏ khoái lạc của các dục."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja411/pli/ms" target="_blank" rel="noopener">ja411:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja411/pli/ms" target="_blank" rel="noopener">ja411:1.1-7.4</a></span>
 </div></div>
 
 Hoàng hậu báo có tóc bạc, nay là lúc thực hành Phạm hạnh; rồi thú nhận sợi tóc bạc là của bà, xin vua ở lại trị nước. Vua kể đã thấy người thiếu nữ duyên dáng, rồi lúc tám chín mươi tuổi chống gậy, lưng còng; suy xét như thế, không còn thích sống ở gia đình. Kệ cuối: bậc sáng trí cắt đứt dây ràng buộc ấy mà ra đi.
@@ -67,7 +67,7 @@ Hoàng hậu báo có tóc bạc, nay là lúc thực hành Phạm hạnh; rồi
 <p class="viet">(1111) "Cũng có những cây cối khác là những loài thảo mộc có rễ và thân gỗ bị hủy hoại bởi loài cây đã được sanh lên do con chim mang lại hạt giống."</p>
 <p class="viet">(1112) "Những cây ấy vươn lên nhanh, phát triển vượt trội luôn cả cây rừng to lớn; vì thế, thưa điểu vương, tôi run rẩy trong khi nhìn thấy nỗi nguy hiểm ở tương lai."</p>
 <p class="viet">(1113) "Nên lo ngại về những điều đáng lo ngại, nên phòng ngừa nỗi nguy hiểm ở tương lai. Vì sự nguy hiểm trong tương lai, bậc sáng trí xem xét cả hai đời (đời này và đời sau)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja412/pli/ms" target="_blank" rel="noopener">ja412:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja412/pli/ms" target="_blank" rel="noopener">ja412:1.1-7.4</a></span>
 </div></div>
 
 Điểu vương hỏi: mang con rắn lớn đến thì cây không run, sao con chim nhỏ lại làm thần cây run sợ? Thần cây đáp: chim ăn trái sẽ thải hạt đa, sung, vả lên thân cây; các cây ấy lớn lên sẽ bao trùm, khiến tôi không còn là cây. Kệ cuối: bậc sáng trí lo phòng nguy hiểm ở tương lai.
@@ -83,7 +83,7 @@ Hoàng hậu báo có tóc bạc, nay là lúc thực hành Phạm hạnh; rồi
 <p class="viet">(1118) "Và vào mùa thu, khi muỗi ở trong rừng được giảm thiểu, các con nai rừng đã đi vào các khe núi hiểm trở và các suối đầu nguồn của các dòng sông."</p>
 <p class="viet">(1119) "Sau khi nhìn thấy các con nai đã ra đi và các con dê đã đi đến sự tiêu diệt, vị Bà-la-môn đã trở nên gầy ốm, xuống sắc, và bị bệnh vàng da."</p>
 <p class="viet">(1120) "Như vậy, kẻ nào lơ là đối với người của mình và tỏ ra quý mến khách mới đến, kẻ ấy một mình sầu muộn về nhiều việc, tựa như vị Bà-la-môn Dhūmakārī."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja413/pli/ms" target="_blank" rel="noopener">ja413:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja413/pli/ms" target="_blank" rel="noopener">ja413:1.1-7.4</a></span>
 </div></div>
 
 Vua Yudhiṭṭhila hỏi Vidhura: ai một mình sầu muộn về nhiều việc? Câu trả lời là Bà-la-môn Dhūmakārī: xông khói nuôi dê, nai rừng kéo đến, ông mải lo cho nai mà bỏ bầy dê; mùa thu nai đi, dê cũng mất. Kệ cuối: kẻ lơ là người của mình, quý khách mới đến thì sầu muộn như vậy.
@@ -99,7 +99,7 @@ Vua Yudhiṭṭhila hỏi Vidhura: ai một mình sầu muộn về nhiều vi�
 <p class="viet">(1125) "Đối với những vị nào có sự luyến ái, sân hận, và vô minh đã được dứt trừ, thưa Thiên nhân, tôi là ngủ khi những người ấy đang thức."</p>
 <p class="viet">(1126) "Tôi ngủ giữa những người đang thức là như vậy. Tôi thức giữa những người ngủ là như vậy. Tôi hiểu câu hỏi ấy là như vậy. Tôi giải thích cho ngài như vậy."</p>
 <p class="viet">(1127) "Tốt đẹp thay ông ngủ giữa những người đang thức! Tốt đẹp thay ông thức giữa những người ngủ! Tốt đẹp thay ông hiểu câu hỏi ấy của ta! Tốt đẹp thay ông giải thích cho ta!"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja414/pli/ms" target="_blank" rel="noopener">ja414:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja414/pli/ms" target="_blank" rel="noopener">ja414:1.1-7.4</a></span>
 </div></div>
 
 Câu đố: ai ngủ giữa những người đang thức, ai thức giữa những người ngủ? Người đáp: ai không biết giáo pháp, sự chế ngự và rèn luyện thì đang ngủ, còn tôi thức; ai đã dứt luyến ái, sân hận, vô minh thì đang thức, còn tôi như ngủ so với họ. Kệ cuối là lời khen bốn lần "tốt đẹp thay".
@@ -120,7 +120,7 @@ Câu đố: ai ngủ giữa những người đang thức, ai thức giữa nh�
 <p class="viet">(1137) "Hoàng hậu giống như cô tiên nữ, nàng rực rỡ ở giữa đám phụ nữ. Này ái nữ xinh đẹp của đức vua xứ Kosala, nàng đã làm nghiệp gì tốt đẹp, nhờ vậy, nàng có sắc đẹp?"</p>
 <p class="viet">(1138) "Tâu vị Sát-đế-lỵ, thiếp đã là nữ nô lệ của gia tộc Ambaṭṭha, là nữ tỳ hầu hạ người khác. Thiếp đã tự kiềm chế (thân khẩu), có sự nuôi mạng đúng pháp, là người nữ có giới hạnh, và có dáng vẻ tốt đẹp."</p>
 <p class="viet">(1139) "Khi ấy, thiếp đã dâng cúng phần ăn được nhận lãnh đến vị tỳ khưu đang đi khất thực. Thiếp đã vui mừng, có tâm ý hoan hỷ tự bản thân. Quả báu của nghiệp ấy đã có cho thiếp là như thế này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja415/pli/ms" target="_blank" rel="noopener">ja415:1.1-12.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja415/pli/ms" target="_blank" rel="noopener">ja415:1.1-12.4</a></span>
 </div></div>
 
 Đức vua kể: xưa là người làm thuê, đã dâng cháo đặc khô không dầu không muối đến bốn vị Sa-môn không còn lậu hoặc, nay được vương quốc giàu có. Hoàng hậu khuyên bố thí rồi mới ăn, hộ trì công lý. Bà cũng kể: xưa là nữ tỳ, đã dâng phần ăn đến vị tỳ khưu khất thực, nay có sắc đẹp.
@@ -136,7 +136,7 @@ Câu đố: ai ngủ giữa những người đang thức, ai thức giữa nh�
 <p class="viet">(1144) "Thật vậy, tiếng động ấy đã đi đến. Thật vậy, nó đã tiết lộ cho hoàng tử. Thật vậy, kẻ nào đã làm lay động cành cây ấy, kẻ ấy đã kế lại cho hoàng tử."</p>
 <p class="viet">(1145) "'Việc này đã sáng tỏ cho hoàng tử' là điều suy nghĩ của kẻ ngu dốt như ta, bởi vì vào lúc ấy, cành cây đã bị lay động bởi loài người hoặc con thú."</p>
 <p class="viet">(1146) "Ngươi đã biết rõ y như thế ấy. Ngươi đã lừa gạt cha của ta. Sau khi giết chết cha ta và che phủ với những cành cây, (ngươi đã nghĩ rằng): 'Sự sợ hãi sẽ đến cho ta.'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja416/pli/ms" target="_blank" rel="noopener">ja416:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja416/pli/ms" target="_blank" rel="noopener">ja416:1.1-7.4</a></span>
 </div></div>
 
 Có kẻ hoảng sợ vì cành cây bị lay động. Hoàng tử nói nỗi nhớ người vợ Bhīrū sẽ làm mình gầy ốm như cành cây ấy làm cho Parantapa. Kẻ kia tưởng việc mình đã bị lộ. Kệ cuối: hoàng tử nói đã biết rõ: ngươi đã lừa gạt, giết cha ta rồi che phủ bằng cành cây.

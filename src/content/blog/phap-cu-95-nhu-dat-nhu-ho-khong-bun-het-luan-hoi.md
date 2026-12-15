@@ -37,12 +37,12 @@ Chúng Tăng tán thán lòng độ lượng hiếm có. Đức Phật nghe vậ
     <p class="han">不怒如地、不動如山，<br/>真人無垢，生死世絕。</p>
     <p class="viet">Như đất, không hiềm hận,<br/>Như cột trụ, kiên trì,<br/>Như hồ, không bùn nhơ,<br/>Không luân hồi, vị ấy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Sāriputtattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sāriputtattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm A-la-hán 羅漢品 (T04 no210, T 0564b09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất nộ như địa, bất động như sơn; chân nhân vô cấu, sinh tử thế tuyệt.</em><br/>
 <strong>Nghĩa từ:</strong> 不怒 <em>bất nộ</em> = không giận · 如地 <em>như địa</em> = như mặt đất · 不動 <em>bất động</em> = không lay động · 如山 <em>như sơn</em> = như núi · 真人 <em>chân nhân</em> = bậc chân nhân (chỉ vị A-la-hán) · 無垢 <em>vô cấu</em> = không cấu nhiễm, không bùn nhơ · 生死 <em>sinh tử</em> = sanh và tử, tức luân hồi · 世絕 <em>thế tuyệt</em> = dứt hẳn với cõi đời.</p>
@@ -74,6 +74,6 @@ Vế hai, <span class="pali">indakhilupamo tādi subbato</span> — vững như 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm A-la-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm A-la-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp95/en/sujato](https://suttacentral.net/dhp95/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Xá-lợi-phất bị cáo gian" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; Thi Kệ Pháp Cú Kinh, Tịnh Minh).

@@ -60,7 +60,7 @@ Kinh toàn bằng kệ (241-254). Người hỏi là một đạo sĩ khổ hạ
 <p class="viet">252. Vị đã bảo vệ ở các dòng chảy (giác quan), có (sáu) căn đã được nhận biết, nên sống vững vàng ở Giáo Pháp, thích thú ở sự ngay thẳng và mềm mỏng, đã vượt qua sự quyến luyến, đã dứt bỏ tất cả khổ đau, bậc sáng trí không bị lấm lem bởi các điều đã được thấy hoặc đã được nghe.”</p>
 <p class="viet">253. Đức Thế Tôn đã nói lập đi lập lại ý nghĩa này như thế, vị tinh thông chú thuật đã hiểu được điều ấy. Bậc Hiền Trí, không có mùi tanh hôi, không bị lệ thuộc, khó bị lôi kéo, đã giảng giải bằng các kệ ngôn đa dạng.</p>
 <p class="viet">254. Sau khi lắng nghe lời nói không có mùi tanh hôi, có sự xua đi tất cả sự khổ đau, đã khéo được nói lên của đức Phật, (vị đạo sĩ khổ hạnh) với tâm ý khiêm nhượng đã đảnh lễ đấng Như Lai, rồi ngay tại nơi ấy đã tuyên bố việc xuất gia.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#02" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.2/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -355,4 +355,4 @@ Phật hỏi: nếu Tôn giả Ānanda thọ trì sáu pháp khả niệm ấy, 
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn104/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn104/en/sujato)
 - Bài song tạng (Hán): [MA196 - Kinh Châu-na (Trung A-hàm 196)](/blog/ma196-kinh-chau-na-chu-na-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 104](https://sudhamma.net/chu-giai-thai-viet/kinh-so-104-giai-thich-kinh-lang-sama.html)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [ — Kinh số 104](https://sudhamma.net/chu-giai-thai-viet/kinh-so-104-giai-thich-kinh-lang-sama.html)

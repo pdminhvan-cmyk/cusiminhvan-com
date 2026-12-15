@@ -14,7 +14,7 @@ faq:
   - { q: "Tôn giả Moggallāna làm gì trong kinh?", a: "Một cư sĩ hộ trì Tôn giả Mahā Moggallāna đã thỉnh trai Tăng trước. Tôn giả thuyết phục ông nhường lượt, bảo đảm cho ông về tài sản và thọ mạng, còn lòng tin thì ông phải tự bảo đảm." }
   - { q: "Lời cảm hứng của Ud 2.8 nói gì?", a: "Cái không vui mang dáng vui, cái không đáng yêu mang dáng đáng yêu, khổ mang dáng lạc, và chúng chế ngự người phóng dật." }
   - { q: "Ud 2.8 có kinh tương đương không?", a: "Theo SuttaCentral: Jātaka 100 (Asātarūpa), Udānavarga 5 và các bản Hán. Bài kệ Ja 100 có trên site: [Bổn Sanh Ja 91-100, Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/); Udānavarga và các bản Hán chưa có." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.8"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng t�
 <p class="viet">- Bạch Thế Tôn, con muốn có bảy người con trai như vậy!</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này,ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>8. Không vui, giả dạng vui,<br/>Không ái, giả dạng ái,<br/>Khổ đau, giả dạng lạc,<br/>Nhiếp phục kẻ phóng dật.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

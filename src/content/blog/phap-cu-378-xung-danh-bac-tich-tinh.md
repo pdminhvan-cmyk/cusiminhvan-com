@@ -31,12 +31,12 @@ Tư cách ấy khiến các tỳ-kheo chú ý, đến bạch Phật rằng chưa
     <p class="viet">Thân tịnh, lời an tịnh,<br/>An tịnh, khéo thiền tịnh.<br/>Tỳ-kheo bỏ thế vật,<br/>Xứng danh bậc tịch tịnh.</p>
     <p class="han">止身、止言，心守玄默，<br/>比丘棄世，是為受寂。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Santakāyattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Santakāyattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.18 (T 0572a26-27; SC Verse 613).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chỉ thân, chỉ ngôn, tâm thủ huyền mặc, tỳ-kheo khí thế, thị vi thọ tịch.</em><br/>
 <strong>Nghĩa từ:</strong> 止身 <em>chỉ thân</em> = thân lắng dừng · 止言 <em>chỉ ngôn</em> = lời lắng dừng · 守 <em>thủ</em> = giữ · 玄默 <em>huyền mặc</em> = lặng sâu · 棄世 <em>khí thế</em> = bỏ thế gian · 受寂 <em>thọ tịch</em> = được sự tịch tĩnh</p>
@@ -66,6 +66,6 @@ Câu ba có một hình ảnh mạnh: người đã nhổ bỏ mồi nhử của
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp360-382/pli/ms](https://suttacentral.net/dhp360-382/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tỳ-kheo: [suttacentral.net/dhp360-382/vi/phantuananh](https://suttacentral.net/dhp360-382/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp378/en/sujato](https://suttacentral.net/dhp378/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Santakāyattheravatthu" (chuyện Trưởng lão Santakāya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Santakāyattheravatthu" (chuyện Trưởng lão Santakāya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)

@@ -83,7 +83,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Vì mục đích nào mà tôi đã xuất gia, rời nhà sống không nhà, mục đích ấy của tôi đã được thành tựu, tôi còn việc gì với việc sống chung?”</p>
 <p class="viet">Đại đức trưởng lão Aññākoṇḍañña đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Aññākoṇḍañña.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag15.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag15.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag15.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag15.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag15.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag15.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai, ba: nghe Pháp cao cả mà thêm tịnh tín; sự xa lìa luyến ái là pháp không chấp thủ; ở đời nhiều hình ảnh đẹp khuấy động suy tư; như cơn mưa làm lắng bụi gió bốc lên, suy tư lắng dịu khi nhìn bằng [Tuệ](/tra-cuu/tue-panna/).

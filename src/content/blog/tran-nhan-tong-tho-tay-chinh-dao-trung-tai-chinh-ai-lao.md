@@ -32,7 +32,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">撩亂閒愁到酒杯。</p>
 <p class="viet">漢武藩招窮黷謗，</p>
 <p class="viet">男兒得得若為哉。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A2y_chinh_%C4%91%E1%BA%A1o_trung_%28t%C3%A1i_chinh_Ai_Lao%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A2y_chinh_%C4%91%E1%BA%A1o_trung_%28t%C3%A1i_chinh_Ai_Lao%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tây chinh đạo trung (tái chinh Ai Lao), Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Cẩm phàm khinh sấn lãng hoa khai,</p>
@@ -43,7 +43,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Liêu loạn nhàn sầu đáo tửu bôi.</p>
 <p class="viet">Hán Vũ phiên chiêu cùng độc báng,</p>
 <p class="viet">Nam nhi đắc đắc nhược vi tai!</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A2y_chinh_%C4%91%E1%BA%A1o_trung_%28t%C3%A1i_chinh_Ai_Lao%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A2y_chinh_%C4%91%E1%BA%A1o_trung_%28t%C3%A1i_chinh_Ai_Lao%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tây chinh đạo trung (tái chinh Ai Lao), Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Buồm gấm (thuyền chiến) nhẹ nhàng đuổi theo nhau làm tung lên những hoa sóng,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Lòng ngổn ngang trăm mối (vì việc nước) đã đến cùng chén rượu.</p>
 <p class="viet">Hán Vũ Đế đánh dẹp phiên bang nhiều lần mang tiếng hiếu chiến,</p>
 <p class="viet">Nam nhi tuy làm được như vậy cũng không phải là chuyện đáng khen đâu!</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A2y_chinh_%C4%91%E1%BA%A1o_trung_%28t%C3%A1i_chinh_Ai_Lao%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A2y_chinh_%C4%91%E1%BA%A1o_trung_%28t%C3%A1i_chinh_Ai_Lao%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -72,5 +72,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

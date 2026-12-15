@@ -17,15 +17,15 @@ index: false
 
 ## Bối cảnh
 
-Bản tiếng Anh in năm 2003 (Nxb TP. Hồ Chí Minh, 436 trang); bản Việt Triết học Thế Thân (Nxb Tổng hợp TP. Hồ Chí Minh, khoảng 506-508 trang). Lời tựa và mục lục còn lưu trên thuvienphatgiao.com.
+Bản tiếng Anh in năm 2003 (Nxb TP. Hồ Chí Minh, 436 trang); bản Việt Triết học Thế Thân (Nxb Tổng hợp TP. Hồ Chí Minh, khoảng 506-508 trang).
 
 ## Luận điểm
 
 Phần lớn sách lịch sử triết học Ấn Độ xếp Thế Thân vào Du-già duy tâm luận. Tác giả cho rằng nghiên cứu của ông dẫn tới điều ngược lại: từ câu hỏi đối tượng của thức có phải chỉ là giả danh, Thế Thân đi đến kết luận thức chỉ là một cơ cấu qua đó thông tin được xử lý; mô tả ông là triết gia duy tâm vì thế không đúng.
 
-<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Triết học Thế Thân (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Triết học Thế Thân (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Tác phẩm này là bản dịch luận án tiến sĩ tôi đã đệ trình lên Viện Nghiên Cứu thuộc Đại học Wisconsin ở Madison năm 1974.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Triết học Thế Thân (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-190/Triet-Hoc-The-Than.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Triết học Thế Thân (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-190/Triet-Hoc-The-Than.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Tám chương
 
@@ -44,7 +44,7 @@ Phần lớn sách lịch sử triết học Ấn Độ xếp Thế Thân vào D
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Triết học Thế Thân (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-190/Triet-Hoc-The-Than.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
+- Lê Mạnh Thát, Triết học Thế Thân (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-190/Triet-Hoc-The-Than.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

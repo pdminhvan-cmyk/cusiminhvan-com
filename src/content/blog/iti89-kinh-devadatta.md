@@ -12,8 +12,8 @@ heroAlt: "Một người đàn ông hung hăng ném bụi về phía vị tu sĩ
 faq:
   - { q: "Ba phi diệu pháp trong Iti 89 là gì?", a: "Ác dục, ác bằng hữu, và dừng lại giữa đường sau khi đạt được chút chứng đắc tầm thường." }
   - { q: "Iti 89 ví Như Lai như gì?", a: "Như đại dương: người dùng ghè thuốc độc không thể làm ô nhiễm biển cả, cũng vậy lời công kích không làm hại được Như Lai." }
-  - { q: "Iti 89 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti89"
+  - { q: "Iti 89 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti89"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Người khởi lên ác dục,<br/>Không được sanh đời này,<br/>Hãy biết nhờ điểm này,<br/>Sanh thú người ác dục.<br/>Ta được nghe như sau<br/>Về Ðề-va-đát-ta:<br/>Ðược biết là Hiền trí,<br/>Ðược nhận có tự ngã,<br/>Ðã đứng, được chói sáng,<br/>Chói sáng với danh vọng.<br/>Tự xem mình bằng Ngài<br/>Ðã chống lại Như Lai,<br/>Do vậy, bị rơi vào,<br/>Cõi địa ngục A-tỳ,<br/>Với bốn cửa đóng chặt,<br/>Ðầy đủ những sợ hãi.<br/>Chắc chắn ai xâm phạm,<br/>Vị không có ác tâm,<br/>Vị không làm điều ác,<br/>Phải cảm xúc ác ấy,<br/>Vì tâm bị uế nhiễm,<br/>Không có biết tôn trọng.<br/>Ai nghĩ làm ô nhiễm,<br/>Toàn cả bể đại dương,<br/>Với các ghè đựng đầy,<br/>Ðầy cả với thuốc độc.<br/>Không thể ô nhiễm được,<br/>Vì đại dương quá lớn.<br/>Cũng vậy đối với Như Lai,<br/>Ai lấy lời làm hại,<br/>Vị đường đi chơn chánh,<br/>Vị có tâm an tịnh,<br/>Lời nói không dùng tới,<br/>Bậc chứng ngộ như vậy.<br/>Bậc trí cần làm bạn<br/>Với một người như vậy,<br/>Cần phải gần thân cận,<br/>Với người được như vậy,<br/>Tỷ-kheo cùng đi theo,<br/>Một tuyến đường người ấy,<br/>Vị ấy sẽ đạt đến,<br/>Sự đoạn diệt khổ đau.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti89/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti89/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti89/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

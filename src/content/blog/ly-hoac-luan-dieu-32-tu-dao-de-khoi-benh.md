@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 32 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Người tu đạo nói có thể đẩy lùi tật bệnh không đau, không dùng châm thuốc mà khỏi. Có chuyện đó không? Sao nhà Phật có bệnh lại dùng châm thuốc?”</p>
 <p class="viet">Mâu Tử đáp: “Lão Tử nói: ‘Vật tráng thì già, gọi là không hợp đạo’. Không hợp đạo thì sớm hết, chỉ có người đắc đạo là không sinh. Không sinh thì không tráng, không tráng thì không già, không già thì không bệnh, không bệnh thì không mục nát. Thế nên Lão Tử lấy thân làm nỗi lo lớn vậy. Vũ Vương nằm bệnh, Chu Công cầu mệnh; Trọng Ni có bệnh, Tử Lộ xin cầu đảo.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

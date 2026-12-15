@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.1.8 Dussīlapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, gihidussīlassa ca samaṇadussīlassa ca ko viseso, kiṁ nānākaraṇaṁ, ubhopete samasamagatikā, ubhinnampi samasamo vipāko hoti, udāhu kiñci nānākāraṇaṁ atthī”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, cái gì là sự phân biệt giữa người tại gia phá giới và của Sa-môn phá giới? Cái gì là sự khác biệt? Có phải cả hai hạng này đều có cảnh giới tái sanh giống nhau? Có phải cả hai đều có quả thành tựu giống nhau? Hay là có cái gì đó khác nhau?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua hỏi thẳng vào chỗ nhạy cảm: người tu phá giới có hơn gì người đời phá giới?
@@ -60,7 +60,7 @@ Vua hỏi thẳng vào chỗ nhạy cảm: người tu phá giới có hơn gì 
 <div class="kinh"><div class="kinh-head">Mười đức tính dư thừa · Mil 6.1.8 Dussīlapañha</div><div class="kinh-body">
 <p class="pali">Idha, mahārāja, samaṇadussīlo buddhe sagāravo hoti, dhamme sagāravo hoti, saṅghe sagāravo hoti, sabrahmacārīsu sagāravo hoti, uddesaparipucchāya vāyamati, savanabahulo hoti, bhinnasīlopi, mahārāja, dussīlo parisagato ākappaṁ upaṭṭhapeti, garahabhayā kāyikaṁ vācasikaṁ rakkhati, padhānābhimukhañcassa hoti cittaṁ, bhikkhusāmaññaṁ upagato hoti.</p>
 <p class="viet">“Tâu đại vương, ở đây vị Sa-môn phá giới có sự tôn kính đức Phật; có sự tôn kính Giáo Pháp; có sự tôn kính Hội Chúng; có sự tôn kính những vị hành Phạm hạnh; ra sức trong việc đọc tụng và học hỏi; có nhiều sự lắng nghe (đa văn); tâu đại vương, vị có giới bị hỏng, có giới tồi, đi đến tập thể cũng thể hiện tư cách; gìn giữ thân khẩu vì sợ sự chê trách; tâm của vị này có sự hướng đến việc nỗ lực; đã đến gần bản thể Sa-môn của vị tỳ khưu;”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dù giới đã hỏng, vị ấy vẫn ở trong môi trường [Tam Bảo](/tra-cuu/tam-bao/), vẫn còn những hạt giống thiện.
@@ -70,7 +70,7 @@ Dù giới đã hỏng, vị ấy vẫn ở trong môi trường [Tam Bảo](/tr
 <div class="kinh"><div class="kinh-head">Sự cúng dường được trong sạch · Mil 6.1.8 Dussīlapañha</div><div class="kinh-body">
 <p class="pali">Anavajjakavacadhāraṇatāyapi dakkhiṇaṁ visodheti, isisāmaññabhaṇḍuliṅgadhāraṇatopi dakkhiṇaṁ visodheti, saṅghasamayamanuppaviṭṭhatāyapi dakkhiṇaṁ visodheti, buddhadhammasaṅghasaraṇagatatāyapi dakkhiṇaṁ visodheti, padhānāsayaniketavāsitāyapi dakkhiṇaṁ visodheti, jinasāsanadharapariyesanatopi dakkhiṇaṁ visodheti, pavaradhammadesanatopi dakkhiṇaṁ visodheti, dhammadīpagatiparāyaṇatāyapi dakkhiṇaṁ visodheti, ‘aggo buddho’ti ekantaujudiṭṭhitāyapi dakkhiṇaṁ visodheti, uposathasamādānatopi dakkhiṇaṁ visodheti.</p>
 <p class="viet">“Sự cúng dường được trong sạch do việc mang lớp vỏ bọc không tội lỗi; sự cúng dường được trong sạch do việc mang đặc điểm đầu cạo tóc, là biểu hiện Sa-môn của ẩn sĩ; sự cúng dường được trong sạch do việc đã tham gia vào cuộc hội họp của Hội Chúng; sự cúng dường được trong sạch do việc đi đến nương nhờ đức Phật, Giáo Pháp, và Hội Chúng; sự cúng dường được trong sạch do việc đã cư ngụ ở tập thể có khuynh hướng nỗ lực; sự cúng dường được trong sạch do việc tầm cầu tài sản Giáo Pháp của đấng Chiến Thắng;”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Những lý do gắn với hình tướng và sinh hoạt của Hội Chúng: y, đầu cạo, quy y, ngày [Uposatha](/tra-cuu/uposatha/).
@@ -80,7 +80,7 @@ Những lý do gắn với hình tướng và sinh hoạt của Hội Chúng: y,
 <div class="kinh"><div class="kinh-head">Như nước đục vẫn rửa được bùn · Mil 6.1.8 Dussīlapañha</div><div class="kinh-body">
 <p class="pali">Suvipannopi hi, mahārāja, samaṇadussīlo dāyakānaṁ dakkhiṇaṁ visodheti. Yathā, mahārāja, udakaṁ subahalampi kalalakaddamarajojallaṁ apaneti; evameva kho, mahārāja, suvipannopi samaṇadussīlo dāyakānaṁ dakkhiṇaṁ visodheti.</p>
 <p class="viet">“Tâu đại vương, vị Sa-môn phá giới, mặc dầu bị phạm tội rõ ràng, cũng làm trong sạch sự cúng dường của các thí chủ. Tâu đại vương, giống như nước, mặc dầu sền sệt, cũng tẩy sạch bùn, lầy, bụi bặm, vết dơ. Tâu đại vương, tương tợ y như thế vị Sa-môn phá giới, mặc dầu bị phạm tội rõ ràng, cũng làm trong sạch sự cúng dường của các thí chủ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người cúng dường với tâm trong sạch không bị thiệt vì giới của người nhận.
@@ -90,7 +90,7 @@ Người cúng dường với tâm trong sạch không bị thiệt vì giới c
 <div class="kinh"><div class="kinh-head">Câu kệ trong Trung Bộ · Mil 6.1.8 Dussīlapañha</div><div class="kinh-body">
 <p class="pali">‘Yo sīlavā dussīlesu dadāti dānaṁ, Dhammena laddhaṁ supasannacitto; Abhisaddahaṁ kammaphalaṁ uḷāraṁ, Sā dakkhiṇā dāyakato visujjhatī’”ti.</p>
 <p class="viet">“Người nào có giới hạnh dâng cúng vật thí (do của cải) đã đạt được hợp pháp đến những kẻ có giới hạnh tồi với tâm khéo tịnh tín, trong khi có đức tin thì quả của nghiệp là tột bực; sự cúng dường ấy được trong sạch về phía người thí chủ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là một trong bốn trường hợp thanh tịnh của sự cúng dường trong MN 142: trong sạch về phía người thí chủ.

@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời chư Thiên tiễn bạn tái sanh · Tha-ap 189 Ekacintika</div><div class="kinh-body">
 <p class="pali">“Yadā devo devakāyā, / cavate āyusaṅkhayā; / Tayo saddā niccharanti, / devānaṁ anumodataṁ. // ‘Ito bho sugatiṁ gaccha, / manussānaṁ sahabyataṁ; / Manussabhūto saddhamme, / labha saddhaṁ anuttaraṁ. // Sā te saddhā niviṭṭhāssa, / mūlajātā patiṭṭhitā; / Yāvajīvaṁ asaṁhīrā, / saddhamme suppavedite.</p>
 <p class="viet">"Khi vị Thiên nhân mệnh chung từ tập thể chư Thiên do sự chấm dứt của tuổi thọ, chư Thiên đang tùy hỷ thường thốt lên ba lời nói rằng: … “Này bạn, từ nơi đây bạn hãy đi đến nhàn cảnh có sự cộng trú với loài người. Có bản thể nhân loại, bạn hãy đạt được niềm tin tối thượng vào Chánh Pháp. … Mong rằng niềm tin ấy của bạn được tạo lập, được sanh khởi cội rễ, được vững vàng trong Chánh Pháp đã khéo được công bố, và không bị dao động cho đến hết cuộc đời.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap189/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap189/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap189/pli/ms" target="_blank" rel="noopener">tha-ap189:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap189/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap189/pli/ms" target="_blank" rel="noopener">tha-ap189:1-3</a></span>
 </div></div>
 
 Đây là đoạn được trích nhiều trong văn học Phật giáo về lời "tiễn đưa" của chư Thiên: đi về cõi người không phải là bị đày mà là cơ hội (Pāḷi "sugatiṁ gaccha", cõi tốt đẹp) để có niềm tin vào Chánh Pháp. Niềm tin được mong là "sanh khởi cội rễ, được vững vàng" (mūlajātā patiṭṭhitā).
@@ -71,7 +71,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Làm thiện bằng thân, khẩu, ý · Tha-ap 189 Ekacintika</div><div class="kinh-body">
 <p class="pali">Kāyena kusalaṁ katvā, / vācāya kusalaṁ bahuṁ; / Manasā kusalaṁ katvā, / abyāpajjaṁ nirūpadhiṁ.</p>
 <p class="viet">"“Bạn hãy làm việc thiện bằng thân, nhiều việc thiện bằng khẩu. Bạn hãy làm việc thiện bằng ý, (là việc) không có khổ đau, không có mầm tái sanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap189/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap189/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap189/pli/ms" target="_blank" rel="noopener">tha-ap189:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap189/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap189/pli/ms" target="_blank" rel="noopener">tha-ap189:4</a></span>
 </div></div>
 
 Lời dặn tiếp theo gom đủ ba nghiệp: thân, khẩu, ý. Pāḷi "abyāpajjaṁ nirūpadhiṁ" được bản Việt dịch "không có khổ đau, không có mầm tái sanh".
@@ -81,7 +81,7 @@ Lời dặn tiếp theo gom đủ ba nghiệp: thân, khẩu, ý. Pāḷi "abyā
 <div class="kinh"><div class="kinh-head">Vị Thinh Văn Sumana đến giúp · Tha-ap 189 Ekacintika</div><div class="kinh-body">
 <p class="pali">Sumano nāma nāmena, / padumuttarasāvako; / Atthadhammānusāsitvā, / saṁvejesi mamaṁ tadā. // Tassāhaṁ vacanaṁ sutvā, / buddhe cittaṁ pasādayiṁ; / Taṁ dhīraṁ abhivādetvā, / tattha kālaṅkato ahaṁ.</p>
 <p class="viet">"Vị Thinh Văn của (đức Phật) Padumuttara tên là Sumana. Khi ấy, vị ấy đã chỉ dạy ý nghĩa và Giáo Pháp, và đã làm cho tôi chấn động. … Sau khi lắng nghe lời nói của vị ấy, tôi đã làm cho tâm được tịnh tín ở đức Phật. Sau khi đảnh lễ bậc trí tuệ ấy, tôi đã qua đời ở tại nơi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap189/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap189/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap189/pli/ms" target="_blank" rel="noopener">tha-ap189:9-10</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap189/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap189/pli/ms" target="_blank" rel="noopener">tha-ap189:9-10</a></span>
 </div></div>
 
 Khi vị Thiên nhân dao động, vị Thinh Văn Sumana của đức Phật Padumuttara đến chỉ dạy "ý nghĩa và Giáo Pháp" (atthadhamma) và làm cho chấn động (saṁvejesi). Tên Ekacintika ("một ý nghĩ") gợi rằng chỉ một tâm tịnh tín lúc lâm chung đã thành nhân lành.
@@ -91,7 +91,7 @@ Khi vị Thiên nhân dao động, vị Thinh Văn Sumana của đức Phật Pa
 <div class="kinh"><div class="kinh-head">Hoa mandārava lúc đức Phật Niết Bàn · Tha-ap 191 Ekacāriya</div><div class="kinh-body">
 <p class="pali">“Tāvatiṁsesu devesu, / mahāghoso tadā ahu; / Buddho ca loke nibbāti, / mayañcamha sarāgino. // Tesaṁ saṁvegajātānaṁ, / sokasallasamaṅginaṁ; / Sabalena upatthaddho, / agamaṁ buddhasantikaṁ. // Mandāravaṁ gahetvāna, / saṅgīti abhinimmitaṁ; / Parinibbutakālamhi, / buddhassa abhiropayiṁ.</p>
 <p class="viet">"Lúc bấy giờ, đã xảy âm thanh ầm ĩ ở chư Thiên ở cõi trời Đạo Lợi rằng: “Đức Phật Niết Bàn ở thế gian, và chúng ta vẫn còn tham ái.” … Chư Thiên ấy đã bị khơi dậy bởi nỗi niềm chấn động, đã bị chiếm hữu bởi mũi tên sầu muộn. Được hỗ trợ bằng năng lực của chính mình, tôi đã đi đến gần bên đức Phật. … Tôi đã cầm lấy bông hoa mandārava mềm mại đã được hóa hiện ra, tôi đã dâng lên đức Phật vào thời điểm viên tịch Niết Bàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap191/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap191/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap191/pli/ms" target="_blank" rel="noopener">tha-ap191:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap191/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap191/pli/ms" target="_blank" rel="noopener">tha-ap191:1-3</a></span>
 </div></div>
 
 Chư Thiên cõi Đạo Lợi xúc động vì "chúng ta vẫn còn tham ái" (mayañcamha sarāgino) khi đức Phật Niết Bàn. Bản Việt không nêu tên vị Phật trong ký sự này.
@@ -101,7 +101,7 @@ Chư Thiên cõi Đạo Lợi xúc động vì "chúng ta vẫn còn tham ái" (
 <div class="kinh"><div class="kinh-head">Người đánh trống hầu cội Bồ Đề · Tha-ap 188 Bodhi-upaṭṭhāka</div><div class="kinh-body">
 <p class="pali">“Nagare rammavatiyā, / āsiṁ murajavādako; / Niccupaṭṭhānayuttomhi, / gatohaṁ bodhimuttamaṁ. // Sāyaṁ pātaṁ upaṭṭhitvā, / sukkamūlena codito; / Aṭṭhārasakappasate, / duggatiṁ nupapajjahaṁ.</p>
 <p class="viet">"Tôi đã là người sử dụng chiếc trống con ở thành phố Rammavatī. Thường xuyên bận rộn với công việc phục vụ, tôi đã đi đến cội Bồ Đề tối thượng. … Được thúc đẩy bởi nhân tố trong sạch, tôi đã phục vụ sáng chiều, tôi đã không bị đọa vào khổ cảnh trong một ngàn tám trăm kiếp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap188/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap188/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap188/pli/ms" target="_blank" rel="noopener">tha-ap188:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap188/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap188/pli/ms" target="_blank" rel="noopener">tha-ap188:1-2</a></span>
 </div></div>
 
 Pāḷi "murajavādako" là người đánh trống muraja (trống nhỏ hai mặt). Người ấy đi đến cội Bồ Đề và phục vụ "sáng chiều"; cội Bồ Đề được tôn kính như biểu tượng của đức Phật.
@@ -111,7 +111,7 @@ Pāḷi "murajavādako" là người đánh trống muraja (trống nhỏ hai m�
 <div class="kinh"><div class="kinh-head">Đậu tây nghiền với mật · Tha-ap 187 Isimuggadāyaka</div><div class="kinh-body">
 <p class="pali">Isimuggāni pisitvā, / madhukhudde anīḷake; / Pāsādeva ṭhito santo, / adāsiṁ lokabandhuno. // Aṭṭhasatasahassāni, / ahesuṁ buddhasāvakā; / Sabbesaṁ pattapūrentaṁ, / tato cāpi bahuttaraṁ.</p>
 <p class="viet">"Tôi đã nghiền các hạt đậu tây ở trong mật viên tinh khiết. Trong khi đứng ở ngay tại tòa lâu đài, tôi đã dâng cúng đến đấng quyến thuộc của thế gian … Đã hiện diện tám trăm ngàn vị Thinh Văn của đức Phật. Món ấy dầu được tràn đầy bình bát của tất cả các vị, mà vẫn còn nhiều hơn thế nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap187/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap187/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap187/pli/ms" target="_blank" rel="noopener">tha-ap187:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap187/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap187/pli/ms" target="_blank" rel="noopener">tha-ap187:2-3</a></span>
 </div></div>
 
 Pāḷi "isimuggāni pisitvā, madhukhudde anīḷake": nghiền đậu isimugga trong mật ong tinh khiết. Món ấy đủ đầy bát cho tám trăm ngàn vị Thinh Văn "mà vẫn còn nhiều hơn thế nữa", chi tiết thần kỳ quen thuộc của Apadāna.
@@ -134,5 +134,5 @@ Phẩm Kuṭajapupphiya có một đoạn đáng đọc kỹ: lời chư Thiên 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap183](https://suttacentral.net/tha-ap183/vi/indacanda), [tha-ap184](https://suttacentral.net/tha-ap184/vi/indacanda), [tha-ap185](https://suttacentral.net/tha-ap185/vi/indacanda), [tha-ap186](https://suttacentral.net/tha-ap186/vi/indacanda), [tha-ap187](https://suttacentral.net/tha-ap187/vi/indacanda), [tha-ap188](https://suttacentral.net/tha-ap188/vi/indacanda), [tha-ap189](https://suttacentral.net/tha-ap189/vi/indacanda), [tha-ap190](https://suttacentral.net/tha-ap190/vi/indacanda), [tha-ap191](https://suttacentral.net/tha-ap191/vi/indacanda), [tha-ap192](https://suttacentral.net/tha-ap192/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap183](https://suttacentral.net/tha-ap183/vi/indacanda), [tha-ap184](https://suttacentral.net/tha-ap184/vi/indacanda), [tha-ap185](https://suttacentral.net/tha-ap185/vi/indacanda), [tha-ap186](https://suttacentral.net/tha-ap186/vi/indacanda), [tha-ap187](https://suttacentral.net/tha-ap187/vi/indacanda), [tha-ap188](https://suttacentral.net/tha-ap188/vi/indacanda), [tha-ap189](https://suttacentral.net/tha-ap189/vi/indacanda), [tha-ap190](https://suttacentral.net/tha-ap190/vi/indacanda), [tha-ap191](https://suttacentral.net/tha-ap191/vi/indacanda), [tha-ap192](https://suttacentral.net/tha-ap192/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap183](https://suttacentral.net/tha-ap183/pli/ms), [tha-ap184](https://suttacentral.net/tha-ap184/pli/ms), [tha-ap185](https://suttacentral.net/tha-ap185/pli/ms), [tha-ap186](https://suttacentral.net/tha-ap186/pli/ms), [tha-ap187](https://suttacentral.net/tha-ap187/pli/ms), [tha-ap188](https://suttacentral.net/tha-ap188/pli/ms), [tha-ap189](https://suttacentral.net/tha-ap189/pli/ms), [tha-ap190](https://suttacentral.net/tha-ap190/pli/ms), [tha-ap191](https://suttacentral.net/tha-ap191/pli/ms), [tha-ap192](https://suttacentral.net/tha-ap192/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

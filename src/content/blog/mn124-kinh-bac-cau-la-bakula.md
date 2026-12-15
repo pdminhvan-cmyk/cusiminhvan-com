@@ -201,4 +201,4 @@ Ngoài ra, nhân vật trung tâm Bakkula còn được nhắc trong Tăng Chi B
 - Bản Anh — Bhikkhu Sujato, *With Bakkula*: [SuttaCentral](https://suttacentral.net/mn124/en/sujato)
 - Hán tạng tương đương — [MA34 — Kinh Bạc-câu-la](/blog/ma34-kinh-bac-cau-la-bac-cau-la-kinh/) (Trung A-hàm 34, <span class="han">薄拘羅</span>, T 26.34, bản Việt HT. Tuệ Sỹ): [SuttaCentral](https://suttacentral.net/ma34)
 - Danh mục kinh tương đương: [SuttaCentral — parallels MN 124](https://suttacentral.net/mn124) (tra ngày 26/10/2026)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (dùng cho phần Giải thích/Bối cảnh; không trích vào khối chánh tạng)
+- Chú giải Trung Bộ (Papañcasūdanī), bản Việt: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (dùng cho phần Giải thích/Bối cảnh; không trích vào khối chánh tạng)

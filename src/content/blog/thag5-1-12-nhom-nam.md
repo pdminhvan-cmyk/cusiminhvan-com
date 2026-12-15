@@ -72,7 +72,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Do đó, tâm của tôi đã được giải thoát; hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Rājadatta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Rājadatta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Rājadatta đến bãi tha ma thấy thây người nữ bị dòi gặm, vậy mà dục vọng vẫn khởi. Nhanh hơn nấu chín nồi cơm, Ngài rời chỗ ấy, ngồi xuống với chánh niệm, rồi với tác ý đúng mà giải thoát.
@@ -88,7 +88,7 @@ Tôn giả Rājadatta đến bãi tha ma thấy thây người nữ bị dòi g�
 <p class="viet">Cũng giống như bông hoa xinh đẹp có sắc có hương, tương tự như thể lời nói được khéo nói của người có thực hành là có kết quả.”</p>
 <p class="viet">Đại đức trưởng lão Subhūta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Subhūta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Subhūta nói về sai lầm hành xác và buông lơi; rồi lặp lại câu làm được mới nói. Hai câu cuối ví lời hay mà không làm như hoa đẹp không hương, trùng ý [Pháp Cú 51-52](/blog/phap-cu-51-52-loi-hay-khong-hanh-nhu-hoa-khong-huong/).
@@ -104,7 +104,7 @@ Tôn giả Subhūta nói về sai lầm hành xác và buông lơi; rồi lặp 
 <p class="viet">Trời mưa giống như (đang hát) bài hát hay, cái cốc nhỏ của tôi đã được lợp, thoải mái, kín gió. Tôi sống ở trong ấy, có sự si mê được xa lìa. Như vậy, này ông Trời, nếu ông muốn, ông hãy đổ mưa.”</p>
 <p class="viet">Đại đức trưởng lão Girimānanda đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Girimānanda.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Girimānanda năm lần nói với trời mưa: cốc nhỏ đã lợp, kín gió, Ngài sống trong đó yên tĩnh, an tịnh, đã lìa tham, sân, si; nếu muốn thì cứ mưa. Một bài kệ rất nhẹ và vui.
@@ -120,7 +120,7 @@ Tôn giả Girimānanda năm lần nói với trời mưa: cốc nhỏ đã lợ
 <p class="viet">Thầy đã chỉ dạy cho con sự hành trì của bậc Thánh, có lòng thương tưởng, đã hỗ trợ con. Lời giáo huấn của thầy không phải rỗng không, con là người học trò đã được học tập.”</p>
 <p class="viet">Đại đức trưởng lão Sumana đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sumana.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sumana thưa với thầy tế độ: điều thầy mong đã được làm xong, Pháp đã tự chứng chứ không phải nghe nói, có thiên nhãn, biết đời trước, các [Lậu hoặc](/tra-cuu/lau-hoac/) đã cạn. Lời giáo huấn của thầy không rỗng không.
@@ -136,7 +136,7 @@ Tôn giả Sumana thưa với thầy tế độ: điều thầy mong đã đư�
 <p class="viet">Khổ đau đã được làm cho chấm dứt; đây là xác thân sau chót có sự luân hồi sanh tử, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Vaḍḍha đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vaḍḍha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vaḍḍha cảm ơn người mẹ đã giơ roi nhắc nhở (mẹ Ngài là Trưởng lão ni Vaḍḍhamātā). Ngài thành [A-la-hán](/tra-cuu/a-la-han/), thắng đạo binh Namuci, và nhắc lời của người chị (theo bản Việt) về sự không còn tham ái.
@@ -152,7 +152,7 @@ Tôn giả Vaḍḍha cảm ơn người mẹ đã giơ roi nhắc nhở (mẹ N
 <p class="viet">Tất cả si mê của tôi đã được dứt bỏ, sự tham ái về hiện hữu đã được phá tan, việc luân hồi tái sanh đã được triệt tiêu, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Nadīkassapa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nadīkassapa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nadīkassapa kể đức Phật đến sông Nerañjarā vì lợi ích của Ngài. Trước kia mù quáng cúng tế lửa, lao vào bụi rậm tà kiến; nay thờ ngọn lửa đáng cúng dường là đức Như Lai.
@@ -168,7 +168,7 @@ Tôn giả Nadīkassapa kể đức Phật đến sông Nerañjarā vì lợi í
 <p class="viet">Sau khi đã lặn sâu vào dòng nước tám ngành, tôi đã gột sạch mọi điều xấu xa, tôi đã chứng đắc ba Minh; lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Gayākassapa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Gayākassapa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Gayākassapa từng mỗi ngày ba lần lội nước ở Gayā, mong gột ác nghiệp đời trước. Nghe Pháp, Ngài thật sự được gột sạch, lặn vào dòng nước tám ngành (Bát Chánh Đạo) và chứng ba Minh.
@@ -184,7 +184,7 @@ Tôn giả Gayākassapa từng mỗi ngày ba lần lội nước ở Gayā, mon
 <p class="viet">Ngày và đêm không biếng nhác, trong khi tưởng niệm về đấng Toàn Giác, bậc Cao Cả, đã được rèn luyện, đã được định tĩnh, con sẽ sống ở cánh rừng rộng lớn.”</p>
 <p class="viet">Đại đức trưởng lão Vakkali đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vakkali.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Có người hỏi Tôn giả Vakkali sống trong rừng lớn, khất thực khó khăn thì làm sao. Ngài đáp sẽ thấm nhuần thân bằng hỷ lạc, tu niệm xứ, các quyền, các lực, chi phần giác ngộ, tưởng niệm đức Phật ngày đêm.
@@ -200,7 +200,7 @@ Có người hỏi Tôn giả Vakkali sống trong rừng lớn, khất thực k
 <p class="viet">Ta sẽ trói buộc ngươi bằng niệm. Có bản thể trong sạch, ta sẽ làm cho ngươi sạch sẽ. Này tâm, bị khống chế bởi cái ách tinh tấn, bị kiềm chế, ngươi sẽ không đi xa.”</p>
 <p class="viet">Đại đức trưởng lão Vijitasena đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vijitasena.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vijitasena nói với tâm: sẽ buộc ngươi như voi ở chốt cửa, dùng móc câu xoay voi mới bắt, như người đánh xe giỏi luyện ngựa; trói bằng niệm, khống chế bằng ách tinh tấn.
@@ -216,7 +216,7 @@ Tôn giả Vijitasena nói với tâm: sẽ buộc ngươi như voi ở chốt c
 <p class="viet">Và người nào lắng nghe Giáo Pháp của đấng Chiến Thắng với tâm hân hoan, sau khi tiêu trừ tất cả các lậu hoặc, sau khi chứng ngộ trạng thái không bị chuyển dịch, sau khi đạt được sự an tịnh tuyệt đối, (vị ấy) Niết Bàn, không còn lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Yasadatta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Yasadatta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Yasadatta bốn lần nói kẻ nghe Pháp với tâm thù nghịch thì cách xa Chánh Pháp như đất với trời, suy giảm như trăng hạ huyền, hao mòn như cá ít nước, không tiến như hạt giống thối. Người nghe với tâm hân hoan thì đạt [Niết-bàn](/tra-cuu/niet-ban/).
@@ -232,7 +232,7 @@ Tôn giả Yasadatta bốn lần nói kẻ nghe Pháp với tâm thù nghịch t
 <p class="viet">Sau khi đã biết toàn diện về năm uẩn, sau khi đã tu tập về Đạo Lộ, sau khi đạt được sự an tịnh tuyệt đối, vị ấy Niết Bàn, không còn lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Soṇakuṭikaṇṇa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Soṇakuṭikaṇṇa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Soṇa Kuṭikaṇṇa kể được ngụ chung trú xá với đức Thế Tôn; đức Gotama nằm như sư tử trong hang đá. Rồi Soṇa nói Pháp trước mặt đức Phật. Chuyện có trong [Kinh Soṇa (Ud 5.6)](/blog/ud5-6-kinh-sona/).
@@ -250,7 +250,7 @@ Tôn giả Soṇa Kuṭikaṇṇa kể được ngụ chung trú xá với đứ
 <p class="viet">Kệ ngôn của trưởng lão Kosiya.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị Rājadatta, và vị Subhūta, vị Girimānanda, và vị Sumana, vị Vaḍḍha và trưởng lão Kassapa, vị Gayākassapa, và vị Vakkali.<br/>Vị Vijita, và vị Yasadatta, vị Soṇa, vị có tên Kosiyasa. Có sáu mươi lăm câu kệ và ở đây là mười hai vị trưởng lão.”</p>
 <p class="viet">Nhóm Năm được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag5.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag5.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag5.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag5.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kosiya nói bốn phẩm chất của người trí: tôn sùng lời thầy, không dao động trước bất hạnh, vững như biển cả, hiểu nghĩa và làm theo; sau khi hiểu các pháp thì có thể chứng đắc.

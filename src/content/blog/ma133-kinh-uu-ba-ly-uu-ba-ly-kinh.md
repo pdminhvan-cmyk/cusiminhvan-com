@@ -402,4 +402,4 @@ Ngay khi Ưu-ba-ly nói pháp ấy, ông **xa lìa trần cấu, con mắt pháp
 - Bản Việt — HT. Tuệ Sỹ: [SuttaCentral](https://suttacentral.net/ma133/vi/tue_sy)
 - Bản Pāḷi tương đương: [MN 56 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn56/pli/ms)
 - Bài song tạng trên cusiminhvan.com: [MN56 - Kinh Ưu-ba-ly (Upāli Sutta)](/blog/mn56-kinh-uu-ba-ly-upali/)
-- Chú giải — *Chú Giải Trung Bộ Kinh*: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải; phần tích truyện các khu rừng hoang (thuộc Chú giải) **chưa đối chiếu**.
+- Chú giải — *Chú Giải Trung Bộ Kinh*: [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải; phần tích truyện các khu rừng hoang (thuộc Chú giải) **chưa đối chiếu**.

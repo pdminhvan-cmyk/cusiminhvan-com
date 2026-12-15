@@ -427,6 +427,6 @@ Không chịu nổi khi nghe lời tán thán Thế Tôn ngay trong nhà ngườ
 - Nguyên văn Pāḷi: [MN 56 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn56/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [SuttaCentral](https://suttacentral.net/mn56/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn56/en/sujato)
-- Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Việt *Chú Giải Trung Bộ Kinh*: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Việt *Chú Giải Trung Bộ Kinh*: [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [MN 56 — SuttaCentral](https://suttacentral.net/mn56)
 - Bài song tạng trên cusiminhvan.com: [MA133 - Kinh Ưu-ba-ly (Trung A-hàm 133)](/blog/ma133-kinh-uu-ba-ly-uu-ba-ly-kinh/)

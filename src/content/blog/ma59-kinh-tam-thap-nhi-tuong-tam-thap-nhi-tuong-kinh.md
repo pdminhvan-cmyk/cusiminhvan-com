@@ -124,4 +124,4 @@ Kinh kết bằng việc nhắc lại hai đường của bậc Đại nhân th�
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma59/vi/tue_sy](https://suttacentral.net/ma59/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma59](https://suttacentral.net/ma59)
 - Pāḷi tương đương: [suttacentral.net/dn30](https://suttacentral.net/dn30)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

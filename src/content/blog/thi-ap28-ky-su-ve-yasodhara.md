@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bảy mươi tám tuổi · Thi-ap 28 Yasodharātherīapadāna</div><div class="kinh-body">
 <p class="pali">“Aṭṭhasattativassāhaṁ, / pacchimo vattate vayo; / Pabbhāramhi anuppattā, / ārocemi mahāmuni.</p>
 <p class="viet">"“Bạch đấng Đại Hiền Trí, con đã bảy mươi tám tuổi. Giai đoạn cuối cùng của tuổi tác đang tiến đến. Con đã đạt đến ngay ở sườn dốc, con xin thưa rõ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:8</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:8</a></span>
 </div></div>
 
 Bà đến xin phép viên tịch, dẫn theo một trăm ngàn vị tỳ khưu ni.
@@ -56,7 +56,7 @@ Bà đến xin phép viên tịch, dẫn theo một trăm ngàn vị tỳ khưu 
 <div class="kinh"><div class="kinh-head">Người vợ thời tại gia · Thi-ap 28 Yasodharātherīapadāna</div><div class="kinh-body">
 <p class="pali">“Yasodharā ahaṁ vīra, / agāre te pajāpati; / Sākiyamhi kule jātā, / itthiaṅge patiṭṭhitā.</p>
 <p class="viet">"“Bạch đấng Anh Hùng, con là Yasodharā, ở tại gia là người vợ của Ngài. Được sanh ra trong gia tộc Sakya, con đã duy trì phận sự của người nữ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:17</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:17</a></span>
 </div></div>
 
 Pāḷi dùng chữ "pajāpati" (người vợ). Bà nói thẳng mối quan hệ cũ trước hội chúng, như một sự thật đã qua.
@@ -66,7 +66,7 @@ Pāḷi dùng chữ "pajāpati" (người vợ). Bà nói thẳng mối quan h�
 <div class="kinh"><div class="kinh-head">Không bất bình · Thi-ap 28 Yasodharātherīapadāna</div><div class="kinh-body">
 <p class="pali">Nekakoṭisahassāni, / bhariyatthāyadāsi maṁ; / Na tattha vimanā homi, / tuyhatthāya mahāmuni.</p>
 <p class="viet">"Bạch đấng Đại Hiền Trí, Ngài đã bố thí con nhằm mục đích làm vợ (kẻ khác) nhiều ngàn koṭi lần. Con không có bất bình về điều ấy là nhằm mục đích về Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:35</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:35</a></span>
 </div></div>
 
 Ẩn ý đến các kiếp Bồ Tát hành [bố thí](/tra-cuu/bo-thi/) cùng cực, như tích Vessantara. Ký sự trao tiếng nói cho người vợ: bà chấp nhận vì cùng hướng đến giác ngộ.
@@ -76,7 +76,7 @@ Pāḷi dùng chữ "pajāpati" (người vợ). Bà nói thẳng mối quan h�
 <div class="kinh"><div class="kinh-head">Nàng Sumittā và tám nắm hoa sen · Thi-ap 28 Yasodharātherīapadāna</div><div class="kinh-body">
 <p class="pali">Tena kālenahaṁ āsiṁ, / kaññā brāhmaṇasambhavā; / Sumittā nāma nāmena, / upagacchiṁ samāgamaṁ. // Aṭṭha uppalahatthāni, / pūjanatthāya satthuno; / Ādāya janasammajjhe, / addasaṁ isimuggataṁ.</p>
 <p class="viet">"Vào thời điểm ấy, con đã là người thiếu nữ xuất thân Bà-la-môn tên Sumittā. Con đã đi đến cuộc tụ hội. … Con đã cầm tám nắm hoa sen nhằm mục đích cúng dường đến bậc Đạo Sư. Con đã nhìn thấy vị ẩn sĩ được nổi bậc ở giữa đám người."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:51-52</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:51-52</a></span>
 </div></div>
 
 Vị ẩn sĩ là Sumedha, tiền thân của đức Phật Gotama, theo Phật Sử là người nằm trải mình trên bùn cho đức Phật Dīpaṅkara đi qua.
@@ -86,7 +86,7 @@ Vị ẩn sĩ là Sumedha, tiền thân của đức Phật Gotama, theo Phật 
 <div class="kinh"><div class="kinh-head">Năm nắm và ba nắm · Thi-ap 28 Yasodharātherīapadāna</div><div class="kinh-body">
 <p class="pali">‘Pañca hatthā tava hontu, / tayo hontu mamaṁ ise; / Tena saddhiṁ samā hontu, / bodhatthāya tavaṁ ise’.</p>
 <p class="viet">"Này vị ẩn sĩ, hãy là của ông năm nắm, hãy là của tôi ba nắm. Này vị ẩn sĩ, như thế sự thành tựu hãy là bằng nhau đối với mục đích giác ngộ của Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:56</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:56</a></span>
 </div></div>
 
 Một cử chỉ nhỏ: chia hoa để cùng cúng dường, và nguyện cùng chung con đường.
@@ -96,7 +96,7 @@ Một cử chỉ nhỏ: chia hoa để cùng cúng dường, và nguyện cùng 
 <div class="kinh"><div class="kinh-head">Lời thọ ký của đức Phật Dīpaṅkara · Thi-ap 28 Yasodharātherīapadāna</div><div class="kinh-body">
 <p class="pali">‘Samacittā samakammā, / samakārī bhavissati; / Piyā hessati kammena, / tuyhatthāya mahāisi.</p>
 <p class="viet">"‘Này vị đại ẩn sĩ, (người nữ này) sẽ có tâm tương đương, có nghiệp tương đương, có hành động tương đương, sẽ trở thành người vợ do nghiệp báu đối với mục đích của ngươi.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:61</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:61</a></span>
 </div></div>
 
 Đức Phật Dīpaṅkara thọ ký cho cả hai: Sumedha thành Phật, Sumittā là người bạn đời đồng hành và sẽ làm tròn các [pháp toàn hảo](/tra-cuu/ba-la-mat/).
@@ -106,7 +106,7 @@ Một cử chỉ nhỏ: chia hoa để cùng cúng dường, và nguyện cùng 
 <div class="kinh"><div class="kinh-head">Chứng ngộ trong nửa tháng · Thi-ap 28 Yasodharātherīapadāna</div><div class="kinh-body">
 <p class="pali">Agāraṁ vijahitvāna, / pabbajiṁ anagāriyaṁ; / Aḍḍhamāse asampatte, / catusaccamapāpuṇiṁ.</p>
 <p class="viet">"Sau khi từ bỏ gia đình, con đã xuất gia vào đời sống không gia đình. Khi chưa đạt đến nửa tháng, con đã đạt được bốn Sự Thật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:91</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap28/pli/ms" target="_blank" rel="noopener">thi-ap28:91</a></span>
 </div></div>
 
 Quả chứng đời cuối: xuất gia cùng một ngàn người hầu cận, chưa đầy nửa tháng đã thấy bốn Sự Thật, thành vị [A-la-hán](/tra-cuu/a-la-han/).
@@ -129,5 +129,5 @@ Ký sự Yasodharā trao tiếng nói cho một nhân vật thường chỉ đư
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap28/vi/indacanda](https://suttacentral.net/thi-ap28/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap28/vi/indacanda](https://suttacentral.net/thi-ap28/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/thi-ap28/pli/ms](https://suttacentral.net/thi-ap28/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

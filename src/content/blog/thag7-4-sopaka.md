@@ -74,7 +74,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Được bảy tuổi kể từ lúc sanh, sau khi đạt được việc tu lên bậc trên, tôi duy trì thân mạng cuối cùng, ôi bản chất tốt đẹp của Giáo Pháp!”</p>
 <p class="viet">Đại đức trưởng lão Sopāka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sopāka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag7.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag7.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu là một cảnh rất đời thường của Tăng đoàn: đức Phật kinh hành ở bóng râm tòa lâu đài, vị trẻ đến đảnh lễ, đắp y một bên vai, chắp tay kinh hành theo sau bậc Vô Nhiễm.

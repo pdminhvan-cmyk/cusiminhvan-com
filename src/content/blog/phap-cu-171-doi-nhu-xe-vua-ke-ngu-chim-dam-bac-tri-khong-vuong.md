@@ -36,12 +36,12 @@ Hoàng tử chết lặng trong nỗi buồn. Giữa lúc ấy, một ý nghĩ l
     <p class="han">(đối chiếu Hán 法句經: đang bổ sung)</p>
     <p class="viet">Hãy đến nhìn đời này,<br/>Như xe vua lộng lẫy,<br/>Người ngu mới tham đắm,<br/>Kẻ trí nào đắm say.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Abhayarājakumāravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Abhayarājakumāravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210) — chưa xác định câu đối ứng.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Nghĩa từ (Pāḷi):</strong> <em>etha</em> = hãy đến · <em>passatha</em> = hãy nhìn · <em>imaṁ lokaṁ</em> = thế gian này · <em>cittaṁ</em> = được tô vẽ, trang hoàng lộng lẫy · <em>rājaratha-ūpamaṁ</em> = ví như (<em>upama</em>) cỗ xe (<em>ratha</em>) của vua (<em>rāja</em>) · <em>yattha bālā visīdanti</em> = nơi những kẻ ngu (<em>bālā</em>) chìm đắm, lún xuống (<em>visīdanti</em>) · <em>natthi saṅgo vijānataṁ</em> = với người thấu hiểu (<em>vijānataṁ</em>) thì không (<em>natthi</em>) có sự vướng mắc, ràng buộc (<em>saṅga</em>).<br/>
 <em>(Ghi chú: bản Hán 法句經 T210 phẩm Thế Tục không có câu đối ứng được SuttaCentral xác lập cho kệ này, nên phần đối chiếu Hán tạm để trống chờ bổ sung — tránh gán sai một câu Hán khác chủ đề.)</em></p>
@@ -71,6 +71,6 @@ Câu chuyện hoàng tử Vô Úy là phép thử sống động. Bảy ngày tr
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp171/en/sujato](https://suttacentral.net/dhp171/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hoàng tử Vô Úy (Abhaya) mất hầu thiếp" (bản Việt tại thienlam.org & kinhphapcu.vn; nguyên tác *Buddhist Legends* của E. W. Burlingame, "Prince Abhaya Loses His Nautch-Girl").
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hoàng tử Vô Úy (Abhaya) mất hầu thiếp" (bản Việt &; nguyên tác *Buddhist Legends* của E. W. Burlingame, "Prince Abhaya Loses His Nautch-Girl").

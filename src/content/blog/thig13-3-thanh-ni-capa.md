@@ -79,7 +79,7 @@ Dưới đây trích kệ 1, 3, 9, 11, 15, 16, 19, 20 và 21; toàn văn xem ở
 <p class="viet">Ngay sau đó, Kāḷa ra đi về phía dòng sông Nerañjarā. Vị ấy đã nhìn thấy đấng Toàn Giác đang thuyết giảng về vị thế Bất Tử, …</p>
 <p class="viet">… về Khổ, về sự sanh lên của Khổ, về sự vượt qua Khổ, và về Thánh Đạo tám chi phần đưa đến sự yên lặng của Khổ.</p>
 <p class="viet">Sau khi đảnh lễ hai bàn chân của Ngài, sau khi hướng bên phải nhiễu quanh Ngài, sau khi trình lên (vật cúng dường) của Cāpā, vị ấy đã xuất gia sống đời không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig13.3/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig13.3/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.3/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

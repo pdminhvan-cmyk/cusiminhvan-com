@@ -312,8 +312,8 @@ Theo truyền thống, nội dung "mười lăm pháp + ba minh" của MN53 trù
 
 ## Nguồn tham khảo
 
-- Pāḷi (Mahāsaṅgīti): [MN 53 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn53/pli/ms)
-- Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn53/vi/minh_chau (suttacentral.net)](https://suttacentral.net/mn53/vi/minh_chau)
-- English — Bhikkhu Sujato, *A Trainee*: [mn53/en/sujato (suttacentral.net)](https://suttacentral.net/mn53/en/sujato)
-- Danh mục kinh tương đương: [suttacentral.net/mn53 (suttacentral.net)](https://suttacentral.net/mn53) — không có bản Trung A-hàm tương đương trong chỉ mục của site (tra ngày 24/10/2026).
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī — Sekhasuttavaṇṇanā), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này có trích ý Chú giải (bản Thái–Việt, sudhamma.net) cho phần bối cảnh, lý do giao Tôn giả Ānanda và ảnh dụ con gà.
+- Pāḷi (Mahāsaṅgīti): [MN 53 — SuttaCentral](https://suttacentral.net/mn53/pli/ms)
+- Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn53/vi/minh_chau](https://suttacentral.net/mn53/vi/minh_chau)
+- English — Bhikkhu Sujato, *A Trainee*: [mn53/en/sujato](https://suttacentral.net/mn53/en/sujato)
+- Danh mục kinh tương đương: [suttacentral.net/mn53](https://suttacentral.net/mn53) — không có bản Trung A-hàm tương đương trong chỉ mục của site (tra ngày 24/10/2026).
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī — Sekhasuttavaṇṇanā), bản Việt: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này có trích ý Chú giải (bản Thái–Việt) cho phần bối cảnh, lý do giao Tôn giả Ānanda và ảnh dụ con gà.

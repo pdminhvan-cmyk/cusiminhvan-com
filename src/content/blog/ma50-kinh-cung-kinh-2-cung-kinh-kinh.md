@@ -106,4 +106,4 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma50/vi/tue_sy](https://suttacentral.net/ma50/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma50](https://suttacentral.net/ma50)
 - Pāḷi tương đương: [suttacentral.net/an5.21](https://suttacentral.net/an5.21) · [suttacentral.net/an5.22](https://suttacentral.net/an5.22)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

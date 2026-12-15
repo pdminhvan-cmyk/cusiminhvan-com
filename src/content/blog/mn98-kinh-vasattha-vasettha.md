@@ -307,4 +307,4 @@ Nghe trọn bài kệ, hai thanh niên thốt lên lời tán thán quen thuộc
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn98/en/sujato)
 - Bản Pāḷi trùng (Kinh Tập): [Snp 3.9 Vāseṭṭhasutta — SuttaCentral](https://suttacentral.net/snp3.9/pli/ms)
 - Phẩm Bà-la-môn (Pháp Cú): [Dhp 383–423 — SuttaCentral](https://suttacentral.net/dhp383-423/pli/ms)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài có dẫn ý Chú giải (Papañcasūdanī) ở phần Bối cảnh và Giải thích.
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài có dẫn ý Chú giải (Papañcasūdanī) ở phần Bối cảnh và Giải thích.

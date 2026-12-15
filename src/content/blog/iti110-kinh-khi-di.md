@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ ngồi kiết già nhắm mắt dưới gốc cây bồ-đ
 faq:
   - { q: "Ba loại tầm ác trong Iti 110 là gì?", a: "Dục tầm, sân tầm và hại tầm." }
   - { q: "Theo Iti 110, thế nào là Tỷ-kheo tinh cần?", a: "Là người khi đi, đứng, ngồi hay nằm thức, không chấp nhận ba tầm ác mà từ bỏ, tẩy sạch, chấm dứt chúng." }
-  - { q: "Iti 110 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti110"
+  - { q: "Iti 110 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti110"
 draft: false
 index: false
 ---
@@ -67,7 +67,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, nếu Tỷ-kheo khi đang đứng.... khi đang ngồi... khi đang nằm thức khởi lên dục tầm, hay sân tầm, hay hại tầm. Nếu Tỷ-kheo chấp nhận, không có từ bỏ, không có tẩy sạch, không có chấm dứt, không đi đến, không hiện hữu, này các Tỷ-kheo, nếu Tỷ-kheo khi đang nằm thức có sở hành như vậy, vị ấy được gọi là vị không có nhiệt tình, không có sợ hãi, liên tục thường hằng biếng nhác, tinh tấn hạ liệt.</p>
 <p class="viet">Này các Tỷ-kheo, nếu Tỷ-kheo khi đang đi khởi lên dục tầm, sân tầm hay hại tầm; nếu Tỷ-kheo không chấp nhận, từ bỏ, tẩy sạch, chấm dứt, đi đến không hiện hữu; thì này các Tỷ-kheo, nếu Tỷ-kheo khi đang đi có sở hành như vậy, vị ấy là có nhiệt tình, có sợ hãi, liên tục thường hằng tinh cần tinh tấn, siêng năng. Này các Tỷ-kheo, nếu Tỷ-kheo khi đang ngồi. Này các Tỷ-kheo, nếu Tỷ-kheo khi đang nằm thức khởi lên dục tầm, sân tầm hay hại tầm, nếu Tỷ-kheo không chấp nhận, từ bỏ, tẩy sạch, chấm dứt, đi đến không hiện hữu... thì này các Tỷ-kheo, nếu Tỷ-kheo khi đang nằm thức có sở hành như vậy, vị ấy được gọi là vị có nhiệt tình, có sợ hãi, liên tục thường hằng tinh cần tinh tấn, siêng năng.</p>
 <p class="viet"><em>Khi đi hoặc khi đứng,<br/>Khi ngồi hay khi nằm,<br/>Khởi lên ác tâm tư,<br/>Liên hệ đến gia đình,<br/>Thực hành theo ác đạo,<br/>Mờ ám bởi si mê,<br/>Vị Tỷ-kheo như vậy,<br/>Không chứng Vô thượng giác.<br/>Ai khi đi, khi đứng,<br/>Khi ngồi hay khi nằm,<br/>Tập trung được tâm tư,<br/>Ưa thích tầm chỉ tịnh,<br/>Vị Tỷ-kheo như vậy,<br/>Chứng được Vô thượng giác.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti110/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti110/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti110/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

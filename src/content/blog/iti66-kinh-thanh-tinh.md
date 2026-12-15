@@ -12,8 +12,8 @@ heroAlt: "Một người cao tuổi quỳ lạy trước Đức Phật ngồi th
 faq:
   - { q: "Ba thanh tịnh trong Iti 66 là gì?", a: "Thân thanh tịnh, lời thanh tịnh và ý thanh tịnh." }
   - { q: "Người như thế nào được gọi là đã từ bỏ tất cả theo Iti 66?", a: "Người thân, lời, ý đều thanh tịnh, không có lậu hoặc, đầy đủ sự thanh tịnh." }
-  - { q: "Iti 66 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti66"
+  - { q: "Iti 66 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti66"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Thân và lời thanh tịnh<br/>Và ý cũng thanh tịnh,<br/>Không có các lậu hoặc,<br/>Ðầy đủ sự thanh tịnh,<br/>Vị như vậy được gọi<br/>Ðã từ bỏ tất cả.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti66/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti66/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti66/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

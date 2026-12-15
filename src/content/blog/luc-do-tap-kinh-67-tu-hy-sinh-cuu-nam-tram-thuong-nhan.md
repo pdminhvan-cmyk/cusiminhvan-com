@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 67 Lục Độ Tập Kinh: Tự hy sinh cứu năm
 faq:
   - { q: "Chuyện 67 Lục Độ Tập Kinh kể gì?", a: "Thuyền năm trăm thương nhân gặp bão." }
   - { q: "Chuyện 67 thuộc ba-la-mật nào?", a: "Thuộc chương Tinh tấn độ vô cực (chuyện 55–73), minh họa hạnh tinh tấn của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 67 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh Giết Mình Cứu Người Đi Buôn.</p>
 <p class="viet">Thuở xưa, có Bồ-tát cùng năm trăm thương nhân đi vào biển cả để tìm các của báu. Họ vào biển mấy tháng, kiếm được nhiều châu báu, chở nặng đầy thuyền. Lúc sắp quay về quê cũ, thì gặp gió bão, sấm chớp chấn động đất trời, thần nước tụ lại vây kín như thành lũy, mắt họ như tóe lửa, sóng vỗ ướt núi, mọi người than khóc:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 67 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Người tự giết mạng mình để cứu mọi người là thân Ta, trời Đế Thích là Đức Di-lặc, năm trăm thương nhân ấy nay là năm trăm vị ứng chân đang ngồi trong pháp hội này. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Biểu tượng của việc không tiếc thân vì người khác.
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_006).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 6).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
+- Việt: Kinh Lục Độ Tập. (quyển 6).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

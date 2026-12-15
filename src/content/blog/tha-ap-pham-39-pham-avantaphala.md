@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Trái cây dâng lên bậc đứng giữa hư không · Tha-ap 384 Labujadāyaka</div><div class="kinh-body">
 <p class="pali">“Nagare bandhumatiyā, / āsiṁ ārāmiko tadā; / Addasaṁ virajaṁ buddhaṁ, / gacchantaṁ anilañjase. // Labujassa phalaṁ gayha, / buddhaseṭṭhassadāsahaṁ; / Ākāse ṭhitako santo, / paṭigaṇhi mahāyaso.</p>
 <p class="viet">"Tôi đã là người phụ việc chùa ở thành phố Bandhumatī. Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm, đang di chuyển ở trên không trung. … Tôi đã cầm lấy trái cây bánh mì và đã dâng cúng đến đức Phật tối thượng. Bậc có danh vọng lớn lao đã thọ nhận, trong khi đang đứng ở hư không."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap384/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap384/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap384/pli/ms" target="_blank" rel="noopener">tha-ap384:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap384/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap384/pli/ms" target="_blank" rel="noopener">tha-ap384:1-2</a></span>
 </div></div>
 
 Pāḷi "Ākāse ṭhitako santo, paṭigaṇhi mahāyaso": đang đứng ở hư không, bậc có danh vọng lớn lao đã thọ nhận. Người dâng là người phụ việc chùa (ārāmika) ở thành Bandhumatī.
@@ -71,7 +71,7 @@ Pāḷi "Ākāse ṭhitako santo, paṭigaṇhi mahāyaso": đang đứng ở h�
 <div class="kinh"><div class="kinh-head">Người con của hai mươi koṭi · Tha-ap 391 Soṇakoṭivīsa</div><div class="kinh-body">
 <p class="pali">Tato kammāvasesena, / idha pacchimake bhave; / Campāyaṁ aggaseṭṭhissa, / jātomhi ekaputtako. // Jātamattassa me sutvā, / pitu chando ayaṁ ahu; / Dadāmahaṁ kumārassa, / vīsakoṭī anūnakā. // Caturaṅgulā ca me lomā, / jātā pādatale ubho; / Sukhumā mudusamphassā, / tūlāpicusamā subhā.</p>
 <p class="viet">"Sau đó, nhờ vào phần dư sót của nghiệp, tại đây trong kiếp sống cuối cùng, tôi đã được sanh làm người con trai độc nhất của nhà bá hộ cao cả ở tại Campā. … Ngay khi tôi vừa được sanh ra, nghe tin người cha đã khởi ước muốn này: “Ta ban cho công tử hai chục koṭi (hai trăm triệu) tiền, không thiếu đồng nào.” … Các sợi lông của tôi, dài bốn ngón tay, được mọc lên ở cả hai lòng bàn chân. Chúng là mảnh mai, có sự xúc chạm mềm mại, xinh xắn như là bông vải."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap391/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap391/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap391/pli/ms" target="_blank" rel="noopener">tha-ap391:5-7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap391/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap391/pli/ms" target="_blank" rel="noopener">tha-ap391:5-7</a></span>
 </div></div>
 
 Pāḷi "Dadāmahaṁ kumārassa, vīsakoṭī anūnakā": ta ban cho công tử hai mươi koṭi, không thiếu. Tên "Koṭivīsa" (hai mươi koṭi) và chi tiết lông mọc ở lòng bàn chân khớp với truyền thống về Tôn giả Soṇa Koḷivisa ở Thag 13.1 và Luật tạng.
@@ -81,7 +81,7 @@ Pāḷi "Dadāmahaṁ kumārassa, vīsakoṭī anūnakā": ta ban cho công tử
 <div class="kinh"><div class="kinh-head">Nghiệp vụn vặt chín muồi cả khi đã thành Phật · Tha-ap 392 Pubbakammapilotika</div><div class="kinh-body">
 <p class="pali">“Suṇātha bhikkhavo mayhaṁ, / yaṁ kammaṁ pakataṁ mayā; / Pilotikassa kammassa, / buddhattepi vipaccati. // 10.1 / Munāḷi nāmahaṁ dhutto, / pubbe aññāsu jātisu; / Paccekabuddhaṁ surabhiṁ, / abbhācikkhiṁ adūsakaṁ.</p>
 <p class="viet">"“Này các tỳ khưu, hãy lắng nghe Ta. Nghiệp nào đã được tạo ra bởi Ta, nếu là nghiệp vụn vặt thì cũng sẽ chín muồi cho dầu ở vào bản thể của vị Phật. … Trong những đời sống khác trước đây, Ta đã là kẻ vô lại tên Munāḷī. Ta đã vu cáo đức Phật Độc Giác Sarabhū, (Ngài là) vị không làm điều sái quấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap392/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap392/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap392/pli/ms" target="_blank" rel="noopener">tha-ap392:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap392/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap392/pli/ms" target="_blank" rel="noopener">tha-ap392:3-4</a></span>
 </div></div>
 
 Pāḷi "Pilotikassa kammassa, buddhattepi vipaccati": nghiệp như mảnh vải vụn (pilotika) cũng chín muồi ngay cả khi đã thành Phật. Bản Việt ghi tên vị Phật Độc Giác là Sarabhū, Pāḷi Mahāsaṅgīti "surabhiṁ".
@@ -91,7 +91,7 @@ Pāḷi "Pilotikassa kammassa, buddhattepi vipaccati": nghiệp như mảnh vả
 <div class="kinh"><div class="kinh-head">Tảng đá của Devadatta · Tha-ap 392 Pubbakammapilotika</div><div class="kinh-body">
 <p class="pali">Tena kammavipākena, / devadatto silaṁ khipi; / Aṅguṭṭhaṁ piṁsayī pāde, / mama pāsāṇasakkharā.</p>
 <p class="viet">"Do quả thành tựu của nghiệp ấy, Devadatta đã ném tảng đá và đã làm dập ngón cái ở bàn chân của Ta do mảnh vỡ của tảng đá."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap392/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap392/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap392/pli/ms" target="_blank" rel="noopener">tha-ap392:16</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap392/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap392/pli/ms" target="_blank" rel="noopener">tha-ap392:16</a></span>
 </div></div>
 
 Pāḷi "Devadatto silaṁ khipi; aṅguṭṭhaṁ piṁsayī pāde": Devadatta ném đá, làm dập ngón chân. Câu kệ trước nói đời quá khứ đức Phật đã vì của cải giết người anh em khác mẹ, xô xuống hẻm núi và đè bằng đá. Câu chuyện Devadatta lăn đá ở núi Gijjhakūṭa cũng được kể trong Luật tạng (Cv 7).
@@ -101,7 +101,7 @@ Pāḷi "Devadatto silaṁ khipi; aṅguṭṭhaṁ piṁsayī pāde": Devadatta
 <div class="kinh"><div class="kinh-head">Một lời khinh suất và sáu năm khổ hạnh · Tha-ap 392 Pubbakammapilotika</div><div class="kinh-body">
 <p class="pali">10.12 / Avacāhaṁ jotipālo, / sugataṁ kassapaṁ tadā; / Kuto nu bodhi muṇḍassa, / bodhi paramadullabhā. // Tena kammavipākena, / acariṁ dukkaraṁ bahuṁ; / Chabbassānuruvelāyaṁ, / tato bodhimapāpuṇiṁ.</p>
 <p class="viet">"Lúc bấy giờ, Ta đã là Jotipāla. Ta đã nói với đấng Thiện Thệ Kassapa rằng: ‘Giác Ngộ là sự đạt được vô cùng khó khăn, do đâu sự Giác Ngộ lại có cho kẻ cạo đầu?’ … Do quả thành tựu của nghiệp ấy, Ta đã thực hành nhiều việc làm khó khăn trong sáu năm ở Uruvelā, sau đó Ta đã đạt được quả vị Giác Ngộ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap392/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap392/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap392/pli/ms" target="_blank" rel="noopener">tha-ap392:29-30</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap392/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap392/pli/ms" target="_blank" rel="noopener">tha-ap392:29-30</a></span>
 </div></div>
 
 Pāḷi "Kuto nu bodhi muṇḍassa, bodhi paramadullabhā": do đâu giác ngộ cho kẻ cạo đầu, giác ngộ vô cùng khó đạt. Chuyện thanh niên Jotipāla và đức Phật Kassapa có trong MN 81 (Ghaṭīkāra); Apadāna nối lời nói ấy với sáu năm khổ hạnh ở Uruvelā.
@@ -126,5 +126,5 @@ Phẩm Avaṇṭaphala đi từ những trái cây dâng đức Phật đến m�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap383](https://suttacentral.net/tha-ap383/vi/indacanda), [tha-ap384](https://suttacentral.net/tha-ap384/vi/indacanda), [tha-ap385](https://suttacentral.net/tha-ap385/vi/indacanda), [tha-ap386](https://suttacentral.net/tha-ap386/vi/indacanda), [tha-ap387](https://suttacentral.net/tha-ap387/vi/indacanda), [tha-ap388](https://suttacentral.net/tha-ap388/vi/indacanda), [tha-ap389](https://suttacentral.net/tha-ap389/vi/indacanda), [tha-ap390](https://suttacentral.net/tha-ap390/vi/indacanda), [tha-ap391](https://suttacentral.net/tha-ap391/vi/indacanda), [tha-ap392](https://suttacentral.net/tha-ap392/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap383](https://suttacentral.net/tha-ap383/vi/indacanda), [tha-ap384](https://suttacentral.net/tha-ap384/vi/indacanda), [tha-ap385](https://suttacentral.net/tha-ap385/vi/indacanda), [tha-ap386](https://suttacentral.net/tha-ap386/vi/indacanda), [tha-ap387](https://suttacentral.net/tha-ap387/vi/indacanda), [tha-ap388](https://suttacentral.net/tha-ap388/vi/indacanda), [tha-ap389](https://suttacentral.net/tha-ap389/vi/indacanda), [tha-ap390](https://suttacentral.net/tha-ap390/vi/indacanda), [tha-ap391](https://suttacentral.net/tha-ap391/vi/indacanda), [tha-ap392](https://suttacentral.net/tha-ap392/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap383](https://suttacentral.net/tha-ap383/pli/ms), [tha-ap384](https://suttacentral.net/tha-ap384/pli/ms), [tha-ap385](https://suttacentral.net/tha-ap385/pli/ms), [tha-ap386](https://suttacentral.net/tha-ap386/pli/ms), [tha-ap387](https://suttacentral.net/tha-ap387/pli/ms), [tha-ap388](https://suttacentral.net/tha-ap388/pli/ms), [tha-ap389](https://suttacentral.net/tha-ap389/pli/ms), [tha-ap390](https://suttacentral.net/tha-ap390/pli/ms), [tha-ap391](https://suttacentral.net/tha-ap391/pli/ms), [tha-ap392](https://suttacentral.net/tha-ap392/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

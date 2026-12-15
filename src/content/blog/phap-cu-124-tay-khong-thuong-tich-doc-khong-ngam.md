@@ -37,12 +37,12 @@ Về sau, trong Pháp đường, chư Tăng bàn với nhau: người vợ đã 
     <p class="han">如毒摩瘡，船入洄澓，<br/>惡行流衍，靡不傷尅。</p>
     <p class="viet">Bàn tay không thương tích,<br/>Có thể cầm thuốc độc.<br/>Không thương tích, tránh độc,<br/>Không làm, không có ác.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Kukkuṭamittanesādavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kukkuṭamittanesādavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác hạnh 惡行品 (T04 no210, T 0565a15).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như độc ma sang, thuyền nhập hồi phục; ác hạnh lưu diễn, mĩ bất thương khắc.</em><br/>
 <strong>Nghĩa từ:</strong> 毒 <em>độc</em> = chất độc · 摩 <em>ma</em> = xoa, chạm vào · 瘡 <em>sang</em> = vết lở, vết thương · 船 <em>thuyền</em> = chiếc thuyền · 洄澓 <em>hồi phục</em> = dòng nước xoáy · 惡行 <em>ác hạnh</em> = việc làm ác · 流衍 <em>lưu diễn</em> = tràn lan ra · 靡不 <em>mĩ bất</em> = không gì là không · 傷尅 <em>thương khắc</em> = làm tổn thương, gây hại.</p>
@@ -74,6 +74,6 @@ Người vợ trong truyện là phép thử sống. Bà đã là Thánh Dự l�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp124/en/sujato](https://suttacentral.net/dhp124/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện thợ săn Kukkuṭamitta (bản Việt "Tích Truyện Pháp Cú", theo *Buddhist Legends* của E. W. Burlingame).

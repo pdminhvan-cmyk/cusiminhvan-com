@@ -63,7 +63,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Ta thực hành (Phạm hạnh) không có nhiệt tình, chỉ qua ngày. Do lời nói chân thật này, hãy có được sự tốt lành, chất độc hãy được tiêu trừ, và Yaññadatta hãy sống.”</p>
 <p class="viet">Với sự chân thật của ta đã được thể hiện, đứa bé Bà-la-môn bị run rẩy bởi sức mạnh của nọc độc đã được tỉnh lại, đã đứng lên, không tật bệnh. Không có ai bằng (ta) về sự chân thật, điều này là sự toàn hảo về chân thật của ta.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Kaṇhadīpāyana là phần thứ mười một.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp31/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp31/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp31/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp31/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp31/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp31/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

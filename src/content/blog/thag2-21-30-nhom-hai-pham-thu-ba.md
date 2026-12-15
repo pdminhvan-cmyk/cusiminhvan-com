@@ -69,7 +69,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Tôi đây, sau khi biết toàn diện về các uẩn, sau khi đã nhổ lên kẻ có màng lưới (tham ái), sau khi tu tập các chi phần giác ngộ, tôi sẽ Niết Bàn, không còn lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Uttara đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Uttara.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.21/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Uttara (vị thứ hai, khác vị ở Thag 2.1) đã biết toàn diện các uẩn, xóa sạch tham ái, tu các chi phần giác ngộ và đạt sự cạn kiệt các [Lậu hoặc](/tra-cuu/lau-hoac/); Ngài sẽ [Niết-bàn](/tra-cuu/niet-ban/) không còn lậu hoặc.
@@ -82,7 +82,7 @@ Tôn giả Uttara (vị thứ hai, khác vị ở Thag 2.1) đã biết toàn di
 <p class="viet">Có một ngàn bậc cấp, với một trăm quả cầu trang trí, được trang hoàng với những lá cờ, được làm bằng vàng. Nơi ấy, các vũ công đã nhảy múa (với số lượng) là bảy lần của sáu ngàn.”</p>
 <p class="viet">Đại đức trưởng lão Bhaddaji đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bhaddaji.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.22/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bhaddaji tả tòa lâu đài vàng của vua Panāda: rộng mười sáu tầm tên, cao gấp ngàn, ngàn bậc cấp, trăm quả cầu, cờ phướn và vũ công. Hai câu kệ chỉ kể lại cảnh giàu sang; sự xa hoa ấy đặt cạnh đời sống của vị tỳ khưu mà không cần bình thêm.
@@ -95,7 +95,7 @@ Tôn giả Bhaddaji tả tòa lâu đài vàng của vua Panāda: rộng mười
 <p class="viet">Trong khi tu tập bốn sự thiết lập niệm, bảy (chi phần giác ngộ) và tám (Thánh Đạo), tôi đã nhớ lại trong một đêm được năm trăm kiếp.”</p>
 <p class="viet">Đại đức trưởng lão Sobhita đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sobhita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.23/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sobhita có niệm, có tuệ, tinh tấn, tu bốn niệm xứ, bảy giác chi, tám Thánh Đạo, và trong một đêm nhớ lại năm trăm kiếp.
@@ -108,7 +108,7 @@ Tôn giả Sobhita có niệm, có tuệ, tinh tấn, tu bốn niệm xứ, bả
 <p class="viet">Và xin ngài hãy nói cho tôi con đường trực chỉ thể nhập vào Bất Tử, tôi sẽ thấu hiểu bằng tư cách của vị hiền trí, tựa như dòng sông Gaṅgā sẽ nhập vào biển cả.”</p>
 <p class="viet">Đại đức trưởng lão Valliya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Valliya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.24/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Valliya (vị thứ hai, khác vị ở Thag 2.3) quyết làm việc cần làm bằng tinh tấn vững chãi, xin được chỉ con đường thẳng vào Bất Tử, để thấu hiểu như sông Gaṅgā chảy vào biển.
@@ -121,7 +121,7 @@ Tôn giả Valliya (vị thứ hai, khác vị ở Thag 2.3) quyết làm việc
 <p class="viet">Thân thể đã được thấy là rỗng không, đêm đen bóng tối đã xa lìa, tất cả phiền não đã được trừ tuyệt, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Vītasoka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vītasoka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.25/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.25/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.25/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vītasoka kể lúc người thợ cạo đến cạo tóc, Ngài cầm gương soi quán thân, thấy thân rỗng không, bóng tối tan, phiền não dứt, không còn tái sanh.
@@ -134,7 +134,7 @@ Tôn giả Vītasoka kể lúc người thợ cạo đến cạo tóc, Ngài c�
 <p class="viet">… tôi đã quán xét cái thân thể này, toàn bộ bên trong lẫn bên ngoài, của bản thân và của người khác; thân đã được thấy là rỗng không.”</p>
 <p class="viet">Đại đức trưởng lão Puṇṇamāsa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Puṇṇamāsa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.26/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.26/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.26/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Puṇṇamāsa bỏ năm [triền cái](/tra-cuu/nam-trien-cai/), cầm lấy tấm gương Giáo Pháp, quán thân trong lẫn ngoài, của mình và của người, thấy thân là rỗng không. Tấm gương ở đây là gương Pháp, không phải gương thật như Tôn giả Vītasoka.
@@ -147,7 +147,7 @@ Tôn giả Puṇṇamāsa bỏ năm [triền cái](/tra-cuu/nam-trien-cai/), c�
 <p class="viet">Tương tự như thế, xin các ngài hãy ghi nhận tôi là thuần chủng, là người con trai chính thống của đức Phật, đã đạt được sự nhận thức, là đệ tử của đấng Chánh Đẳng Giác.”</p>
 <p class="viet">Đại đức trưởng lão Nandaka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nandaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.27/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.27/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.27/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.27/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.27/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.27/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nandaka ví mình như con bò giống tốt sẩy chân rồi đứng lên, kéo gánh nặng không biếng nhác; xin được ghi nhận là người con chính thống của Đức Phật.
@@ -160,7 +160,7 @@ Tôn giả Nandaka ví mình như con bò giống tốt sẩy chân rồi đứn
 <p class="viet">Bởi vì (mục đích) nào mà bậc Hiền Trí, do lòng thương tưởng đến chúng ta, đã cho chúng ta xuất gia, mục đích ấy, sự cạn kiệt tất cả các sự ràng buộc, đã được chúng ta thành tựu.”</p>
 <p class="viet">Đại đức trưởng lão Bharata đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bharata.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.28/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.28/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.28/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bharata gọi Nandaka cùng đến gặp vị thầy tế độ, rống tiếng rống sư tử trước Đức Phật, vì mục đích xuất gia (cạn kiệt mọi ràng buộc) đã thành tựu.
@@ -173,7 +173,7 @@ Tôn giả Bharata gọi Nandaka cùng đến gặp vị thầy tế độ, rố
 <p class="viet">Bậc Đạo Sư đã được tôi phục vụ, Giáo Pháp và Hội chúng đã được tôi tôn vinh, và tôi được hoan hỷ, có tâm ý vui mừng, sau khi nhìn thấy người con trai là bậc không còn lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Bhāradvāja đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bhāradvāja.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.29/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.29/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.29/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.29/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.29/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.29/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bhāradvāja thấy các bậc trí rống như sư tử trong hang núi sau khi thắng [Ma Vương](/tra-cuu/ma-vuong/) và quân binh. Ngài hoan hỷ khi thấy người con trai của mình đã thành bậc không còn lậu hoặc.
@@ -188,7 +188,7 @@ Tôn giả Bhāradvāja thấy các bậc trí rống như sư tử trong hang n
 <p class="viet">Kệ ngôn của trưởng lão Kaṇhadinna.</p>
 <p class="viet">Phẩm thứ ba.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Uttara, vị trưởng lão Bhaddaji, vị Sobhita, vị ẩn sĩ Valliya, và Vītasoka là vị trưởng lão nào, vị Puṇṇamāsa, và vị Nandaka, vị Bharata, và vị Bhāradvāja, vị hiền trí vĩ đại Kaṇhadinna.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.30/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.30/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.30/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.30/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.30/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.30/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kaṇhadinna gần bậc thiện nhân, nghe Pháp và thực hành con đường vào Bất Tử. Luyến ái về hiện hữu đã diệt: trước kia không, sau này không, hiện tại cũng không.

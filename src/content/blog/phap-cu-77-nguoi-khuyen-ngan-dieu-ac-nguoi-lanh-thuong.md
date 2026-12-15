@@ -38,12 +38,12 @@ Kết cục chia làm ba ngả: một số nghe lời mà bỏ được tật x�
     <p class="han"><em>(Đối chiếu Hán 法句經 T210: đang bổ sung — bản Hán phẩm Minh Triết 明哲品 không có kệ tương ứng trực tiếp.)</em></p>
     <p class="viet">Những người hay khuyên dạy,<br/>Ngăn người khác làm ác,<br/>Được người hiền kính yêu,<br/>Bị người ác không thích.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Assajipunabbasukavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Assajipunabbasukavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210) — đối chiếu đang bổ sung.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Chú thích từ Pāḷi</strong> (vì bản Hán 法句經 không có kệ đối ứng trực tiếp, xin giải nghĩa thẳng từ nguyên văn Pāḷi):<br/>
 <span class="pali">ovadeyya</span> <em>(ô-va-đê-dà)</em> = khuyên bảo, giáo giới · <span class="pali">anusāseyya</span> <em>(a-nu-sa-sê-dà)</em> = dạy dỗ, nhắc đi nhắc lại · <span class="pali">asabbhā</span> <em>(a-sáp-bha)</em> = điều thô ác, bất thiện · <span class="pali">nivāraye</span> <em>(ni-va-ra-dê)</em> = ngăn lại, cản ngừa · <span class="pali">sataṁ</span> <em>(sa-tăng)</em> = của những bậc chân chính (người lành) · <span class="pali">piyo</span> <em>(pi-dô)</em> = thương mến, khả ái · <span class="pali">asataṁ</span> <em>(a-sa-tăng)</em> = của những kẻ bất chính · <span class="pali">appiyo</span> <em>(áp-pi-dô)</em> = không được thương, bị ghét.</p>
@@ -73,6 +73,6 @@ Hai vế sau mới là chỗ sắc bén. Đức Phật không hứa rằng ngư�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hiền Trí (Paṇḍitavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210) (đối chiếu kệ 77 đang bổ sung)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210) (đối chiếu kệ 77 đang bổ sung)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp77/en/sujato](https://suttacentral.net/dhp77/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nhóm tỳ-kheo Assaji-Punabbasuka ("Những tỳ-kheo ương ngạnh" / "Ác Tăng"; bản Việt HT Pháp Minh và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

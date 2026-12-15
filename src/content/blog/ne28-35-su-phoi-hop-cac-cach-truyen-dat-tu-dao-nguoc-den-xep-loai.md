@@ -13,7 +13,7 @@ faq:
   - { q: "Chánh kiến có những từ đồng nghĩa nào trong Cẩm Nang?", a: "Vũ khí tuệ, thanh gươm tuệ, báu vật tuệ, cây đèn tuệ, gậy nhọn tuệ, lâu đài tuệ." }
   - { q: "\"Khổ cảnh\" trong kệ được hiểu thế nào?", a: "So với chư Thiên và loài người thì các đọa xứ là khổ cảnh; so với Niết Bàn thì tất cả các sự tái sanh đều là khổ cảnh." }
   - { q: "Phần Sự Phối Hợp kết thúc thế nào?", a: "Bằng kệ của Tôn giả Mahākaccāna: sau khi xem xét mười sáu cách truyền đạt trước tiên, rồi các phương hướng, gom lại bằng móc câu, hãy diễn giải bài Kinh theo ba phương pháp." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne28, ne29, ne30, ne31, ne32, ne33, ne34, ne35). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne28, ne29, ne30, ne31, ne32, ne33, ne34, ne35). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne28, ne29, ne30, ne31, ne32, ne33, ne34, ne35"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đảo ngược · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">Samathavipassanāya bhāvitāya nirodho phalaṁ, pariññātaṁ dukkhaṁ, samudayo pahīno, maggo bhāvito paṭipakkhena.</p>
 <p class="viet">"Khi chỉ tịnh và minh sát được tu tập thì Diệt là kết quả, Khổ được biết rõ, Tập được dứt bỏ, Đạo được tu tập, là theo cách đối nghịch."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne28/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne28/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne28/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đảo ngược kệ "Do tâm không được phòng hộ" thành phía tu tập; xem [Tứ diệu đế](/tra-cuu/tu-dieu-de/).
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Từ đồng nghĩa của tâm và chánh kiến · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassā”ti cittaṁ mano viññāṇaṁ manindriyaṁ manāyatanaṁ vijānanā vijānitattaṁ, idaṁ vevacanaṁ. “Sammādiṭṭhipurekkhāro”ti sammādiṭṭhi nāma paññāsatthaṁ paññākhaggo paññāratanaṁ paññāpajjoto paññāpatodo paññāpāsādo, idaṁ vevacanaṁ.</p>
 <p class="viet">"‘Vì thế, nên là người có tâm đã được phòng hộ’: Tâm, ý, thức, ý quyền, ý xứ, sự nhận biết, trạng thái đã nhận biết, đây là từ đồng nghĩa. … ‘Có chánh kiến đặt ở hàng đầu’: gọi là chánh kiến (nói đến) vũ khí tuệ, thanh gươm tuệ, báu vật tuệ, cây đèn tuệ, gậy nhọn tuệ, lâu đài tuệ, đây là từ đồng nghĩa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne29/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne29/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne29/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh "thanh gươm tuệ" gợi [Pháp Cú 40](/blog/phap-cu-40-than-nhu-do-gom-lap-tam-nhu-thanh-tri/): giữ tâm như thành trì, chiến đấu với Ma bằng vũ khí trí tuệ. Xem [chánh kiến](/tra-cuu/chanh-kien/).
@@ -66,7 +66,7 @@ Hình ảnh "thanh gươm tuệ" gợi [Pháp Cú 40](/blog/phap-cu-40-than-nhu-
 <div class="kinh"><div class="kinh-head">Mô tả · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassā”ti padaṭṭhānapaññatti satiyā. “Sammāsaṅkappagocaro”ti bhāvanāpaññatti samathassa. “Sammādiṭṭhipurekkhāro, ñatvāna udayabbayan”ti dassanabhūmiyā nikkhepapaññatti. “Thinamiddhābhibhū bhikkhū”ti samudayassa anavasesappahānapaññatti, “sabbā duggatiyo jahe”ti bhāvanāpaññatti maggassa.</p>
 <p class="viet">"‘Vì thế, nên là người có tâm đã được phòng hộ’: là sự mô tả về nền tảng của niệm; ‘có chánh tư duy là hành xứ’: là sự mô tả về việc tu tập chỉ tịnh; ‘có chánh kiến đặt ở hàng đầu, sau khi biết được pháp sanh diệt’: là sự mô tả việc trình bày về phạm vi nhìn thấy; ‘là người ngự trị dã dượi và buồn ngủ, vị tỳ khưu’: là sự mô tả về việc dứt bỏ hoàn toàn đối với Tập; ‘từ bỏ mọi khổ cảnh’: là sự mô tả về việc tu tập Đạo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne30/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne30/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne30/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Phạm vi nhìn thấy" (dassanabhūmi) là tầng thấy Pháp lần đầu, tức Nhập Lưu.
@@ -76,7 +76,7 @@ Hình ảnh "thanh gươm tuệ" gợi [Pháp Cú 40](/blog/phap-cu-40-than-nhu-
 <div class="kinh"><div class="kinh-head">Liệt kê theo quyền, duyên khởi, uẩn · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">Tāniyeva indriyāni vijjā, vijjuppādā avijjānirodho, avijjānirodhā saṅkhāranirodho, saṅkhāranirodhā viññāṇanirodho, evaṁ sabbaṁ, ayaṁ paṭiccasamuppādena otaraṇā. Tāniyeva pañcindriyāni tīhi khandhehi saṅgahitāni— sīlakkhandhena samādhikkhandhena paññākkhandhena. Ayaṁ khandhehi otaraṇā.</p>
 <p class="viet">"Chính các quyền ấy là minh. Do sự sanh khởi của minh, có sự diệt tận của vô minh; do sự diệt tận của vô minh, có sự diệt tận của các hành; do sự diệt tận của các hành, có sự diệt tận của thức; (toàn bộ là tương tự như vậy); đây là sự liệt kê theo sự tùy thuận sanh khởi. Chính năm quyền ấy được gom lại theo ba uẩn: theo giới uẩn, theo định uẩn, theo tuệ uẩn; đây là sự liệt kê theo các uẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne31/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne31/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne31/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Tùy thuận sanh khởi" là [duyên khởi](/tra-cuu/duyen-khoi/), ở đây theo chiều diệt; năm quyền là [ngũ căn](/tra-cuu/ngu-can/).
@@ -86,7 +86,7 @@ Hình ảnh "thanh gươm tuệ" gợi [Pháp Cú 40](/blog/phap-cu-40-than-nhu-
 <div class="kinh"><div class="kinh-head">Làm rõ · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">Yattha ārambho suddho, so pañho visajjito bhavati. Yattha pana ārambho na suddho, na tāva so pañho visajjito bhavati.</p>
 <p class="viet">"Ở đâu phần mở đầu được rõ ràng thì câu hỏi ấy được trả lời. Trái lại, ở đâu phần mở đầu không được rõ ràng, thì câu hỏi ấy còn chưa được trả lời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne32/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne32/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne32/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách làm rõ đã được trình bày ở [Ne 16](/blog/ne16-cach-truyen-dat-bang-su-lam-ro/) qua các câu hỏi của Ajita.
@@ -96,7 +96,7 @@ Cách làm rõ đã được trình bày ở [Ne 16](/blog/ne16-cach-truyen-dat-
 <div class="kinh"><div class="kinh-head">Xác định: đồng nhất và khác biệt · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">Thinamiddhābhibhū bhikkhūti ekattatā, thinaṁ nāma yā cittassa akallatā akammaniyatā, middhaṁ nāma yaṁ kāyassa līnattaṁ, ayaṁ vemattatā. Sabbā duggatiyo jaheti ekattatā, devamanusse vā upanidhāya apāyā duggati, nibbānaṁ vā upanidhāya sabbā upapattiyo duggati, ayaṁ vemattatā.</p>
 <p class="viet">"‘Là người ngự trị dã dượi và buồn ngủ, vị tỳ khưu’: là tính trạng đồng nhất; gọi là ‘dã dượi’ (nói đến) trạng thái không có thể sử dụng của tâm, gọi là ‘buồn ngủ’ (nói đến) trạng thái lười biếng của thân; đây là tính trạng khác biệt. ‘Từ bỏ mọi khổ cảnh’: là tính trạng đồng nhất; so sánh với chư Thiên và nhân loại thì các đọa xứ là khổ cảnh, hoặc là so sánh với Niết Bàn thì tất cả các sự tái sanh là khổ cảnh; đây là tính trạng khác biệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne33/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne33/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne33/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định nghĩa [hôn trầm thụy miên](/tra-cuu/hon-tram-thuy-mien/) trùng với chương chỉ bảo; "khổ cảnh" được mở rộng đến mọi tái sanh so với [Niết Bàn](/tra-cuu/niet-ban/).
@@ -106,7 +106,7 @@ Cách làm rõ đã được trình bày ở [Ne 16](/blog/ne16-cach-truyen-dat-
 <div class="kinh"><div class="kinh-head">Thiết yếu · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">Ayaṁ samathavipassanāya parikkhāro.</p>
 <p class="viet">"đây là sự thiết yếu của chỉ tịnh và minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne34/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne34/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne34/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cả câu kệ được xem là điều kiện cần (parikkhāra) cho [chỉ và quán](/tra-cuu/chi-quan/).
@@ -116,7 +116,7 @@ Cả câu kệ được xem là điều kiện cần (parikkhāra) cho [chỉ v�
 <div class="kinh"><div class="kinh-head">Xếp loại: con người không còn dư sót · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassā”ti tiṇṇaṁ sucaritānaṁ padaṭṭhānaṁ, citte rakkhite taṁ rakkhitaṁ bhavati kāyakammaṁ vacīkammaṁ manokammaṁ. Sammādiṭṭhito hi sammāsaṅkappo pabhavati, sammāsaṅkappato sammāvācā pabhavati, sammāvācāto sammākammanto pabhavati, sammākammantato sammāājīvo pabhavati, sammāājīvato sammāvāyāmo pabhavati, sammāvāyāmato sammāsati pabhavati, sammāsatito sammāsamādhi pabhavati, sammāsamādhito sammāvimutti pabhavati, sammāvimuttito sammāvimuttiñāṇadassanaṁ pabhavati. Ayaṁ anupādiseso puggalo anupādisesā ca nibbānadhātu.</p>
 <p class="viet">"‘Vì thế, nên là người có tâm đã được phòng hộ’: là nền tảng của ba thiện hạnh; khi tâm được phòng hộ thì thân nghiệp, khẩu nghiệp, ý nghiệp ấy được phòng hộ. … từ chánh giải thoát, sự thấy và biết đúng đắn về giải thoát phát khởi; đây là con người không còn dư sót và Niết Bàn giới không còn dư sót."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne35/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi mười chi từ chánh kiến đến chánh giải thoát và giải thoát tri kiến; xem [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
@@ -126,7 +126,7 @@ Chuỗi mười chi từ chánh kiến đến chánh giải thoát và giải th
 <div class="kinh"><div class="kinh-head">Kệ khép phần phối hợp · Ne 28-35 Parivattana - Samāropanahārasampāta</div><div class="kinh-body">
 <p class="pali">“Soḷasa hārā paṭhamaṁ, Disalocanato disā viloketvā; Saṅkhipiya aṅkusena hi, Nayehi tīhi niddise suttan”ti.</p>
 <p class="viet">"Sau khi xem xét mười sáu cách truyền đạt trước tiên, rồi các phương hướng từ việc xem hướng, và sau khi gom lại bằng móc câu, hãy diễn giải bài Kinh theo ba phương pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne35/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ mở ở [Ne 20](/blog/ne20-su-phoi-hop-cach-truyen-dat-bang-su-chi-bao/) nay được lặp lại để đóng phần Sự Phối Hợp; "các phương hướng" và "móc câu" là đề tài của chương kế (Ne 36).

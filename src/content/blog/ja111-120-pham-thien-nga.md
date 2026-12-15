@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một con chim nhỏ bay ra khỏi tấm lưới rá
 faq:
   - { q: "Vì sao Ja 111 và Ja 112 không gọi là \"Bổn sanh\"?", a: "Bản Việt Tỳ khưu Indacanda ghi theo tên Pāḷi Gadrabhapañho và Amarādevīpañho, tức \"câu hỏi\" (pañha): Câu hỏi về Con Lừa và Câu hỏi của Hoàng Hậu Amarā." }
   - { q: "Con cá suy nghĩ chừng mực ở Ja 114 dạy điều gì?", a: "Hai con cá Suy Nghĩ Nhiều và Suy Nghĩ Ít đều sa lưới; con cá Suy Nghĩ Chừng Mực cứu thoát cả hai. Bài kệ đề cao sự suy nghĩ vừa đủ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja111 đến ja120). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja111 đến ja120). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja111 đến ja120 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Thiên Nga (bản Việt Tỳ khưu Indacanda ghi <span class="pali">Haṃsavagga</span>; SuttaCentral ghi <span class="pali">Haṁcivagga</span>) là phẩm thứ mười hai của Nhóm Một Kệ Ngôn. Hai chuyện đầu là "câu hỏi" (<span class="pali">pañha</span>), nên bản Việt ghi tên là "Câu hỏi về..." thay vì "Bổn sanh...". Cuối phẩm là ba bài kệ về lời nói và suy nghĩ: lời quá mức giết kẻ ngu (Ja 117), suy nghĩ cứu mạng (Ja 118), lời người trí cởi trói (Ja 120).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Thiên Nga trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Thiên Nga](http://budsas.net/uni/u-kinh-tieubo4/tb4-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Thiên Nga
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 111 · Gadrabhapañhajātaka</div><div class="kinh-body">
 <p class="pali">“Haṁci tuvaṁ evamaññasi seyyo, / Puttena pitāti rājaseṭṭha; / Handassatarassa te ayaṁ, / Assatarassa hi gadrabho pitā”ti.</p>
 <p class="viet">"Tâu đấng chí tôn, nếu ngài nghĩ rằng: 'Người cha là tốt hơn so với người con,' vậy thì con lừa này, đối với ngài, phải cao giá hơn con la, bởi vì con lừa là cha của con la."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja111/pli/ms" target="_blank" rel="noopener">ja111:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja111/pli/ms" target="_blank" rel="noopener">ja111:1.1-1.4</a></span>
 </div></div>
 
 Một câu đố dùng lý lẽ của người nghe để bác lại chính họ: nếu cha luôn hơn con, thì con lừa phải quý hơn con la. Bài kệ cho thấy giá trị không đến từ dòng dõi.
@@ -55,7 +55,7 @@ Một câu đố dùng lý lẽ của người nghe để bác lại chính họ
 <div class="kinh"><div class="kinh-head">Ja 112 · Amarādevīpañhajātaka</div><div class="kinh-body">
 <p class="pali">“Yena sattubilaṅgā ca, / Diguṇapalāso ca pupphito; / Yena dadāmi tena vadāmi, / Yena na dadāmi na tena vadāmi; / Esa maggo yavamajjhakassa, / Etaṁ channapathaṁ vijānāhī”ti.</p>
 <p class="viet">"Theo hướng đi có tiệm bánh và tiệm cháo, rồi có cây song diệp đã được trổ hoa; thiếp cho bằng tay nào thì thiếp nói về hướng đó, thiếp không nói về hướng phía bên tay mà thiếp không cho; con đường ấy dẫn đến ngôi làng Yavamajjhaka, chàng hãy nhận biết lối đi đã được che giấu ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja112/pli/ms" target="_blank" rel="noopener">ja112:1.1-1.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja112/pli/ms" target="_blank" rel="noopener">ja112:1.1-1.6</a></span>
 </div></div>
 
 Lời chỉ đường bằng ẩn ngữ: tiệm bánh, tiệm cháo, cây song diệp trổ hoa, tay cho là hướng đi. Người nghe phải tự giải mới tìm ra "lối đi đã được che giấu".
@@ -65,7 +65,7 @@ Lời chỉ đường bằng ẩn ngữ: tiệm bánh, tiệm cháo, cây song d
 <div class="kinh"><div class="kinh-head">Ja 113 · Siṅgālajātaka</div><div class="kinh-body">
 <p class="pali">“Saddahāsi siṅgālassa, / surāpītassa brāhmaṇa; / Sippikānaṁ sataṁ natthi, / kuto kaṁsasatā duve”ti.</p>
 <p class="viet">"Này Bà-la-môn, chớ tin vào con chó rừng đã uống rượu. Một trăm tiền vỏ sò còn không có, từ đâu mà có hai trăm đồng tiền vàng?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja113/pli/ms" target="_blank" rel="noopener">ja113:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja113/pli/ms" target="_blank" rel="noopener">ja113:1.1-1.4</a></span>
 </div></div>
 
 Đừng tin lời hứa của kẻ say: chưa có nổi trăm vỏ sò thì lấy đâu hai trăm đồng vàng. Bài kệ nhắc lại chủ đề rượu của Ja 81.
@@ -75,7 +75,7 @@ Lời chỉ đường bằng ẩn ngữ: tiệm bánh, tiệm cháo, cây song d
 <div class="kinh"><div class="kinh-head">Ja 114 · Mitacintijātaka</div><div class="kinh-body">
 <p class="pali">“Bahucintī appacintī, / ubho jāle abajjhare; / Mitacintī pamocesī, / ubho tattha samāgatā”ti.</p>
 <p class="viet">"Cả hai (con cá tên) Suy Nghĩ Nhiều và Suy Nghĩ Ít đã bị sa vào lưới. Con cá Suy Nghĩ Chừng Mực đã cứu thoát chúng; cả hai đã gặp nhau tại nơi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja114/pli/ms" target="_blank" rel="noopener">ja114:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja114/pli/ms" target="_blank" rel="noopener">ja114:1.1-1.4</a></span>
 </div></div>
 
 Nghĩ nhiều quá và nghĩ ít quá đều sa lưới; nghĩ vừa đủ thì cứu được cả hai. Bài kệ là một ngụ ngôn gọn về con đường giữa.
@@ -85,7 +85,7 @@ Nghĩ nhiều quá và nghĩ ít quá đều sa lưới; nghĩ vừa đủ thì 
 <div class="kinh"><div class="kinh-head">Ja 115 · Anusāsikajātaka</div><div class="kinh-body">
 <p class="pali">“Yāyañña manusāsati, / sayaṁ loluppacārinī; / Sāyaṁ vipakkhikā seti, / hatā cakkena sāsikāti.</p>
 <p class="viet">"Con chim cái nào chỉ dạy kẻ khác, còn bản thân có hành vi tham lam, chính con chim cái này, với cặp cánh bị tổn thương, nằm dài, bị bánh xe cán chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja115/pli/ms" target="_blank" rel="noopener">ja115:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja115/pli/ms" target="_blank" rel="noopener">ja115:1.1-1.4</a></span>
 </div></div>
 
 Kẻ dạy người mà bản thân tham lam thì tự chuốc họa. Cùng ý với [Pháp Cú 158](/blog/phap-cu-158-truoc-tu-sua-minh-roi-moi-day-nguoi/): trước tự sửa mình rồi mới dạy người.
@@ -95,7 +95,7 @@ Kẻ dạy người mà bản thân tham lam thì tự chuốc họa. Cùng ý v
 <div class="kinh"><div class="kinh-head">Ja 116 · Dubbacajātaka</div><div class="kinh-body">
 <p class="pali">Atikaramakarācariya, / Mayhampetaṁ na ruccati; / Catutthe laṅghayitvāna, / Pañcamāyasi āvuto”ti.</p>
 <p class="viet">"Thưa thầy, thầy đã làm công việc vượt quá khả năng; việc này không làm cho con thích thú. Sau khi vượt qua ngọn giáo thứ tư, người thầy đã bị đâm dính ở ngọn giáo thứ năm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja116/pli/ms" target="_blank" rel="noopener">ja116:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja116/pli/ms" target="_blank" rel="noopener">ja116:1.1-1.4</a></span>
 </div></div>
 
 Lời người học trò sau khi thầy liều làm việc quá sức: qua được bốn ngọn giáo, đến ngọn thứ năm thì bị đâm. Bài kệ nói cái giá của việc không biết giới hạn mình.
@@ -105,7 +105,7 @@ Lời người học trò sau khi thầy liều làm việc quá sức: qua đư
 <div class="kinh"><div class="kinh-head">Ja 117 · Tittirajātaka</div><div class="kinh-body">
 <p class="pali">“Accuggatātilapatā, / ativelaṁ pabhāsitā; / Vācā hanati dummedhaṁ, / tittiraṁvātivassitan”ti.</p>
 <p class="viet">"Lời nói được thốt lên vang xa quá mức, có năng lực quá lớn, chiếm quá nhiều thời gian, giết chết kẻ ngu muội, tựa như tiếng kêu quá lớn giết chết con chim đa đa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja117/pli/ms" target="_blank" rel="noopener">ja117:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja117/pli/ms" target="_blank" rel="noopener">ja117:1.1-1.4</a></span>
 </div></div>
 
 Lời nói quá mức, quá to, quá lâu giết chính người nói, như tiếng kêu to làm lộ chỗ con chim đa đa. Đây là một bài kệ nữa về [chánh ngữ](/tra-cuu/chanh-ngu/), tiếp ý Ja 88.
@@ -115,7 +115,7 @@ Lời nói quá mức, quá to, quá lâu giết chính người nói, như ti�
 <div class="kinh"><div class="kinh-head">Ja 118 · Vaṭṭakajātaka</div><div class="kinh-body">
 <p class="pali">“Nācintayanto puriso, / visesamadhigacchati; / Cintitassa phalaṁ passa, / muttosmi vadhabandhanā”ti.</p>
 <p class="viet">"Con người không suy nghĩ, không đạt đến mục đích. Hãy nhìn xem kết quả của việc suy nghĩ, ta đã được thoát khỏi sự chết chóc và giam cầm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja118/pli/ms" target="_blank" rel="noopener">ja118:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja118/pli/ms" target="_blank" rel="noopener">ja118:1.1-1.4</a></span>
 </div></div>
 
 Lời của kẻ đã thoát chết và giam cầm nhờ suy nghĩ: không suy nghĩ thì không đạt mục đích. SuttaCentral ghi Ja 118 có bản tương đương tiếng Sanskrit, chưa có trên site.
@@ -125,7 +125,7 @@ Lời của kẻ đã thoát chết và giam cầm nhờ suy nghĩ: không suy n
 <div class="kinh"><div class="kinh-head">Ja 119 · Akālarāvijātaka</div><div class="kinh-body">
 <p class="pali">“Amātāpitarasaṁvaddho, / anācerakule vasaṁ; / Nāyaṁ kālaṁ akālaṁ vā, / abhijānāti kukkuṭo”ti.</p>
 <p class="viet">"Lớn lên không có mẹ và cha, không sống ở nhà của thầy dạy học, con gà trống này không biết rõ thời điểm hay không phải là thời điểm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja119/pli/ms" target="_blank" rel="noopener">ja119:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja119/pli/ms" target="_blank" rel="noopener">ja119:1.1-1.4</a></span>
 </div></div>
 
 Con gà gáy sai giờ vì không được cha mẹ và thầy dạy. Bài kệ nói về giá trị của sự dạy dỗ: biết lúc nào nên, lúc nào không nên là điều phải học.
@@ -135,7 +135,7 @@ Con gà gáy sai giờ vì không được cha mẹ và thầy dạy. Bài kệ 
 <div class="kinh"><div class="kinh-head">Ja 120 · Bandhanamokkhajātaka</div><div class="kinh-body">
 <p class="pali">“Abaddhā tattha bajjhanti, / yattha bālā pabhāsare; / Baddhāpi tattha muccanti, / yattha dhīrā pabhāsare”ti.</p>
 <p class="viet">"Nơi nào những kẻ ngu phát biểu, nơi ấy những người không bị trói buộc (sẽ) bị trói buộc. Nơi nào các bậc sáng trí phát biểu, nơi ấy ngay cả những người đã bị trói buộc cũng được tự do."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja120/pli/ms" target="_blank" rel="noopener">ja120:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja120/pli/ms" target="_blank" rel="noopener">ja120:1.1-1.4</a></span>
 </div></div>
 
 Lời kẻ ngu trói người vô tội, lời người trí cởi trói cho người bị oan. Bài kệ khép phẩm bằng sức nặng của lời nói, cùng ý với Ja 117.

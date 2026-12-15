@@ -35,12 +35,12 @@ Vua nói người ấy có gia tài lớn, ở gần tinh xá mà chẳng dùng 
     <p class="viet">Tài sản hại người ngu.<br/>Không người tìm bờ kia<br/>Kẻ ngu vì tham giàu,<br/>Hại mình và hại người.</p>
     <p class="han">愚以貪自縛，不求度彼岸，<br/>貪為敗處故，害人亦自害。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Aputtakaseṭṭhivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aputtakaseṭṭhivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.25 (T 0571b11-12; SC Verse 568).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu dĩ tham tự phược, bất cầu độ bỉ ngạn, tham vi bại xứ cố, hại nhân diệc tự hại.</em><br/>
 <strong>Nghĩa từ:</strong> 愚 <em>ngu</em> = kẻ ngu · 貪 <em>tham</em> = lòng tham · 自縛 <em>tự phược</em> = tự trói mình · 度 <em>độ</em> = vượt qua · 彼岸 <em>bỉ ngạn</em> = bờ kia · 敗處 <em>bại xứ</em> = chỗ đổ nát · 害人 <em>hại nhân</em> = hại người · 自害 <em>tự hại</em> = hại mình</p>
@@ -70,6 +70,6 @@ Câu cuối nói gọn hậu quả: vì ái của cải (<span class="pali">bhog
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp355/en/sujato](https://suttacentral.net/dhp355/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aputtakaseṭṭhivatthu" (chuyện trưởng giả không con); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aputtakaseṭṭhivatthu" (chuyện trưởng giả không con); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

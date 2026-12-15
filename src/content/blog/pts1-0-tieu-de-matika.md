@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Trí đầu tiên: điều đã được nghe · Pts 1.0</div><div class="kinh-body">
 <p class="pali">Sotāvadhāne paññā sutamaye ñāṇaṁ.</p>
 <p class="viet">“Tuệ (paññā) về sự ghi nhận ở tai là trí (ñāṇaṁ) về yếu tố tạo thành điều đã được nghe.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.0/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.0/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảng bắt đầu từ việc lắng tai nghe Pháp. Ba câu đầu nối nhau thành một chuỗi: nghe, rồi thu thúc (giới), rồi tập trung (định); đó là khung [giới, định, tuệ](/tra-cuu/tam-hoc/) đặt ngay ở cửa vào của bộ luận.
@@ -58,7 +58,7 @@ Bảng bắt đầu từ việc lắng tai nghe Pháp. Ba câu đầu nối nhau
 <div class="kinh"><div class="kinh-head">Nghe, giữ giới, tu định · Pts 1.0</div><div class="kinh-body">
 <p class="pali">Sutvāna saṁvare paññā sīlamaye ñāṇaṁ. … Saṁvaritvā samādahane paññā samādhibhāvanāmaye ñāṇaṁ.</p>
 <p class="viet">“Sau khi đã nghe, tuệ về sự thu thúc là trí về yếu tố tạo thành giới. … Sau khi đã thu thúc, tuệ về sự tập trung là trí về yếu tố tạo thành việc tu tập định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.0/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.0/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ sau khi (Pāḷi <span class="pali">sutvāna</span>, <span class="pali">saṁvaritvā</span>) cho thấy các trí được xếp theo thứ tự phát sinh, không phải một danh sách rời.
@@ -68,7 +68,7 @@ Chữ sau khi (Pāḷi <span class="pali">sutvāna</span>, <span class="pali">sa
 <div class="kinh"><div class="kinh-head">Trí về Đạo · Pts 1.0</div><div class="kinh-body">
 <p class="pali">Dubhato vuṭṭhānavivaṭṭane paññā magge ñāṇaṁ.</p>
 <p class="viet">“Tuệ về sự thoát ra và ly khai cả hai (nội ngoại phần) là trí về Đạo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.0/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.0/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sau các trí minh sát (sanh diệt, tan rã, tai hại, xả đối với các hành) và trí chuyển tộc, bảng đến khoảnh khắc Đạo. Bài [Pts 1.1 phần 1](/blog/pts1-1a-giang-ve-tri-phan-1/) giải câu này bằng tám chi Thánh đạo.
@@ -78,7 +78,7 @@ Sau các trí minh sát (sanh diệt, tan rã, tai hại, xả đối với các
 <div class="kinh"><div class="kinh-head">Bốn trí về chân lý · Pts 1.0</div><div class="kinh-body">
 <p class="pali">Pariññaṭṭhe paññā dukkhe ñāṇaṁ. … Pahānaṭṭhe paññā samudaye ñāṇaṁ. … Sacchikiriyaṭṭhe paññā nirodhe ñāṇaṁ. … Bhāvanaṭṭhe paññā magge ñāṇaṁ.</p>
 <p class="viet">“Tuệ về ý nghĩa biết toàn diện là trí về Khổ. … Tuệ về ý nghĩa dứt bỏ là trí về nhân sanh (Khổ). … Tuệ về ý nghĩa tác chứng là trí về sự diệt tận (Khổ). … Tuệ về ý nghĩa tu tập là trí về Đạo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.0/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.0/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn câu này ghép [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) với bốn phận sự: biết toàn diện Khổ, dứt bỏ nhân sanh, tác chứng diệt tận, tu tập Đạo.
@@ -88,7 +88,7 @@ Bốn câu này ghép [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) với bốn ph�
 <div class="kinh"><div class="kinh-head">Sáu trí riêng của Như Lai · Pts 1.0</div><div class="kinh-body">
 <p class="pali">Mahākaruṇāsamāpattiyā ñāṇaṁ. … Sabbaññutaññāṇaṁ. … Anāvaraṇañāṇaṁ.</p>
 <p class="viet">“Trí về sự thể nhập đại bi. … Trí Toàn Giác. … Trí không bị ngăn che.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.0/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.0/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba câu cuối bảng chỉ còn tên gọi, không theo khuôn tuệ về điều này nữa.
@@ -98,7 +98,7 @@ Ba câu cuối bảng chỉ còn tên gọi, không theo khuôn tuệ về đi�
 <div class="kinh"><div class="kinh-head">Câu kết · Pts 1.0</div><div class="kinh-body">
 <p class="pali">Imāni tesattati ñāṇāni. Imesaṁ tesattatiyā ñāṇānaṁ sattasaṭṭhi ñāṇāni sāvakasādhāraṇāni; cha ñāṇāni asādhāraṇāni sāvakehi.</p>
 <p class="viet">“Đây là bảy mươi ba loại trí. Trong số bảy mươi ba loại trí này, sáu mươi bảy loại trí là phổ thông đến các vị Thinh Văn, sáu loại trí (68–73) là không phổ thông đến các vị Thinh Văn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.0/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.0/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.0/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.0/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con số trong ngoặc (68–73) là phần dịch giả thêm cho người đọc dễ theo dõi; Pāḷi chỉ nói sáu loại trí.

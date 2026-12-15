@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao phẩm này gọi là Đường Đến Bờ Kia?", a: "Vì nếu hiểu thông ý nghĩa và Giáo Pháp của từng câu hỏi rồi thực hành đúng pháp và thuận pháp thì có thể đi đến bờ kia của sự già và sự chết." }
   - { q: "Bờ kia và con đường được Diễn Giải giải thích là gì?", a: "Bờ kia được gọi là Bất Tử, Niết Bàn; con đường (ayana) là Thánh Đạo tám chi phần, từ chánh kiến đến chánh định." }
   - { q: "Đức Phật giảng phẩm này ở đâu?", a: "Ở xứ Magadha, tại bảo điện Pāsāṇaka, khi được mười sáu vị Bà-la-môn tùy tùng thỉnh cầu và hỏi từng câu." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd21). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd21). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd21"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ngài đã giải đáp câu hỏi mỗi khi được hỏi · Nidd 2.21 Pārāyanatthutigāthāniddesa</div><div class="kinh-body">
 <p class="pali">Idamavoca bhagavā magadhesu viharanto pāsāṇake cetiye, paricārakasoḷasānaṁ brāhmaṇānaṁ ajjhiṭṭho puṭṭho puṭṭho pañhaṁ byākāsi.</p>
 <p class="viet">"Đức Thế Tôn đã nói điều này trong lúc cư ngụ ở xứ sở Magadha tại bảo điện Pāsāṇaka. Được yêu cầu bởi mười sáu vị Bà-la-môn tùy tùng, Ngài đã giải đáp câu hỏi mỗi khi được hỏi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở đầu đặt cả phẩm vào bối cảnh: bảo điện Pāsāṇaka ở xứ Magadha, mười sáu người hỏi, và đức Phật trả lời từng người.
@@ -57,7 +57,7 @@ Câu mở đầu đặt cả phẩm vào bối cảnh: bảo điện Pāsāṇak
 <div class="kinh"><div class="kinh-head">Tên gọi Đường Đi Đến Bờ Kia · Nidd 2.21 Pārāyanatthutigāthāniddesa</div><div class="kinh-body">
 <p class="pali">Ekamekassa cepi pañhassa atthamaññāya dhammamaññāya dhammānudhammaṁ paṭipajjeyya, gaccheyyeva jarāmaraṇassa pāraṁ. Pāraṅgamanīyā ime dhammāti. Tasmā imassa dhammapariyāyassa “pārāyanan”teva adhivacanaṁ.</p>
 <p class="viet">"Nếu đối với từng câu hỏi một, sau khi hiểu thông ý nghĩa, sau khi hiểu thông Giáo Pháp, thì có thể thực hành đúng pháp và thuận pháp, và còn có thể đi đến bờ kia của sự già và sự chết. Các pháp này là sẽ đi đến bờ kia, vì thế, tên gọi của bài giảng pháp này là Đường Đi Đến Bờ Kia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "bờ kia" là Bất Tử, [Niết Bàn](/tra-cuu/niet-ban/), sự diệt tận ái; chỉ một câu hỏi được thực hành đúng cũng đủ đưa đến đó.
@@ -67,7 +67,7 @@ Diễn Giải giải "bờ kia" là Bất Tử, [Niết Bàn](/tra-cuu/niet-ban/
 <div class="kinh"><div class="kinh-head">Những vị này đã đi đến gặp đức Phật · Nidd 2.21 Pārāyanatthutigāthāniddesa</div><div class="kinh-body">
 <p class="pali">Ete buddhaṁ upāgacchuṁ, Sampannacaraṇaṁ isiṁ; Pucchantā nipuṇe pañhe, Buddhaseṭṭhaṁ upāgamuṁ.</p>
 <p class="viet">"Những vị này đã đi đến gặp đức Phật, bậc ẩn sĩ có đức hạnh đầy đủ. Trong khi hỏi các câu hỏi vi tế, họ đã đến gần đức Phật tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ liệt kê tên mười sáu thanh niên, từ Ajita đến Piṅgiya, rồi nói họ cùng đến hỏi những câu hỏi vi tế.
@@ -77,7 +77,7 @@ Kệ liệt kê tên mười sáu thanh niên, từ Ajita đến Piṅgiya, rồ
 <div class="kinh"><div class="kinh-head">Bậc Hiền Trí đã làm hài lòng các vị Bà-la-môn · Nidd 2.21 Pārāyanatthutigāthāniddesa</div><div class="kinh-body">
 <p class="pali">Tesaṁ buddho pabyākāsi, Pañhaṁ puṭṭho yathātathaṁ; Pañhānaṁ veyyākaraṇena, Tosesi brāhmaṇe muni.</p>
 <p class="viet">"Được hỏi những câu hỏi, đức Phật đã giải đáp cho các vị ấy đúng theo sự thật. Với việc giải đáp các câu hỏi, bậc Hiền Trí đã làm hài lòng các vị Bà-la-môn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời đáp "đúng theo sự thật" là điểm Diễn Giải nhấn mạnh: các câu trả lời làm người hỏi hài lòng vì chúng thật, không vì chúng dễ nghe.
@@ -87,7 +87,7 @@ Lời đáp "đúng theo sự thật" là điểm Diễn Giải nhấn mạnh: c
 <div class="kinh"><div class="kinh-head">Đạo lộ ấy đưa đến bờ kia · Nidd 2.21 Pārāyanatthutigāthāniddesa</div><div class="kinh-body">
 <p class="pali">Apārā pāraṁ gaccheyya, bhāvento maggamuttamaṁ; Maggo so pāraṁ gamanāya, tasmā pārāyanaṁ iti.</p>
 <p class="viet">"Người tu tập đạo lộ tối thượng có thể từ bờ bên này đi đến bờ kia. Đạo lộ ấy đưa đến việc đi đến bờ kia, vì thế gọi là Đường Đi Đến Bờ Kia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bờ bên này là phiền não, các uẩn và các hành; đạo lộ tối thượng là [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/). Tên "Pārāyana" được giải thành pāra (bờ kia) cộng ayana (con đường).

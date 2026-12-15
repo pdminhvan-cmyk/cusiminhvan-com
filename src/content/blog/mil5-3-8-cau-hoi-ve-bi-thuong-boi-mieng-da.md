@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘bhagavato gacchantassa ayaṁ acetanā mahāpathavī ninnaṁ unnamati, unnataṁ onamatī’ti, puna ca bhaṇatha— ‘bhagavato pādo sakalikāya khato’ti. Yā sā sakalikā bhagavato pāde patitā, kissa pana sā sakalikā bhagavato pādā na nivattā.</p>
 <p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Trong khi đức Thế Tôn đang đi, đại địa cầu không có suy tư này nâng cao lên những chỗ bị lõm xuống và hạ thấp xuống những chỗ bị nhô lên.’ Và thêm nữa, ngài còn nói rằng: ‘Bàn chân của đức Thế Tôn đã bị cắt đứt bởi miểng đá.’ Về miểng đá đã rơi ở bàn chân của đức Thế Tôn, tại sao miểng đá ấy đã không né tránh bàn chân (của đức Thế Tôn).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đại địa vô tri còn biết cung kính, vậy sao miểng đá thì không?
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Tảng đá của Devadatta · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
 <p class="pali">“Saccaṁ, mahārāja, atthetaṁ bhagavato gacchantassa ayaṁ acetanā mahāpathavī ninnaṁ unnamati unnataṁ onamati, bhagavato ca pādo sakalikāya khato, na ca pana sā sakalikā attano dhammatāya patitā, devadattassa upakkamena patitā. Devadatto, mahārāja, bahūni jātisatasahassāni bhagavati āghātaṁ bandhi, so tena āghātena ‘mahantaṁ kūṭāgārappamāṇaṁ pāsāṇaṁ bhagavato upari pātessāmī’ti muñci. Atha dve selā pathavito uṭṭhahitvā taṁ pāsāṇaṁ sampaṭicchiṁsu, atha nesaṁ sampahārena pāsāṇato papaṭikā bhijjitvā yena vā tena vā patantī bhagavato pāde patitā”ti.</p>
 <p class="viet">“Tuy nhiên, miểng đá ấy đã không rơi theo bản thể tự nhiên của nó, mà đã rơi do mưu mô của Devadatta. Tâu đại vương, Devadatta đã buộc oan trái với đức Thế Tôn nhiều trăm ngàn kiếp sống. Do sự oan trái ấy, kẻ ấy đã buông ra tảng đá lớn có kích thước bằng ngôi nhà mái nhọn (nghĩ rằng): ‘Ta sẽ làm cho rơi ở phía trên của đức Thế Tôn.’ Khi ấy, có hai khối đá đã trồi lên từ trái đất và đã hứng chịu tảng đá ấy. Rồi do sự va chạm của chúng, có mảnh đá đã bị vỡ ra khỏi tảng đá, trong khi lăn lóc rơi xuống đã rơi ở bàn chân của đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mối oan trái kéo dài nhiều trăm ngàn kiếp.
@@ -70,7 +70,7 @@ Mối oan trái kéo dài nhiều trăm ngàn kiếp.
 <div class="kinh"><div class="kinh-head">Nước vuột qua kẽ tay · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
 <p class="pali">“Sampaṭicchitampi, mahārāja, idhekaccaṁ paggharati pasavati na ṭhānamupagacchati, yathā, mahārāja, udakaṁ pāṇinā gahitaṁ aṅgulantarikāhi paggharati pasavati na ṭhānamupagacchati, khīraṁ takkaṁ madhuṁ sappi telaṁ maccharasaṁ maṁsarasaṁ pāṇinā gahitaṁ aṅgulantarikāhi paggharati pasavati na ṭhānamupagacchati;</p>
 <p class="viet">“Tâu đại vương, giống như nước được giữ lại bởi bàn tay, thì vuột qua các khe hở của ngón tay, trôi đi, rồi mất dạng;”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hứng được phần lớn, vẫn có phần vuột qua.
@@ -80,7 +80,7 @@ Hứng được phần lớn, vẫn có phần vuột qua.
 <div class="kinh"><div class="kinh-head">Mười hai hạng không cung kính · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
 <p class="pali">“Dvādasime, mahārāja, apacitiṁ na karonti. Katame dvādasa? Ratto rāgavasena apacitiṁ na karoti, duṭṭho dosavasena, mūḷho mohavasena, unnato mānavasena, nigguṇo avisesatāya, atithaddho anisedhanatāya, hīno hīnasabhāvatāya, vacanakaro anissaratāya, pāpo kadariyatāya, dukkhāpito paṭidukkhāpanatāya, luddho lobhābhibhūtatāya, āyūhito atthasādhanatāya apacitiṁ na karoti.</p>
 <p class="viet">“Tâu đại vương, có mười hai hạng này không thể hiện sự cung kính. Mười hai hạng nào? Hạng luyến ái do tác động của sự luyến ái không thể hiện sự cung kính, hạng xấu xa do tác động của sân, hạng mê mờ do tác động của si, hạng cao ngạo do tác động của ngã mạn, hạng thiếu tánh tốt do không có ưu điểm, hạng quá bướng bỉnh do thiếu sự răn đe, hạng hạ liệt do bản tánh hạ liệt, hạng làm theo lời sai bảo do thiếu bản lãnh, hạng ác xấu do tánh bỏn xẻn, hạng bị chịu khổ do tánh tự làm cho khổ, hạng tham lam do bị ngự trị bởi tham, hạng bị bận rộn do chuyên chú vào của cải không thể hiện sự cung kính.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách này giống một tấm gương soi các lý do khiến người ta không biết kính trọng: tham, sân, si, [kiêu mạn](/tra-cuu/kieu-man/), bỏn xẻn…
@@ -90,7 +90,7 @@ Danh sách này giống một tấm gương soi các lý do khiến người ta 
 <div class="kinh"><div class="kinh-head">Chiếc lá úa trong gió lốc · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, vātamaṇḍalikāya ukkhittaṁ purāṇapaṇṇaṁ animittakatadisaṁ yena vā tena vā patati;</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như chiếc lá úa bị cuốn lên bởi cơn gió lốc thì lăn lóc rơi xuống không theo hướng quy định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mảnh đá không có ý chí, chỉ rơi theo lực va chạm.
@@ -100,7 +100,7 @@ Mảnh đá không có ý chí, chỉ rơi theo lực va chạm.
 <div class="kinh"><div class="kinh-head">Khổ đau của Devadatta · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
 <p class="pali">Api ca, mahārāja, akataññussa kadariyassa devadattassa dukkhānubhavanāya papaṭikā bhagavato pāde patitā”ti.</p>
 <p class="viet">“Tâu đại vương, hơn nữa do tiến trình gánh lấy khổ đau của Devadatta vô ơn, bỏn xẻn mà mảnh đá ấy đã rơi ở bàn chân của đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết chuyển trọng tâm từ vết thương của Phật sang [nghiệp](/tra-cuu/nghiep/) của Devadatta.

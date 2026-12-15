@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 24 Lục Độ Tập Kinh: Đồng tử thắp đ�
 faq:
   - { q: "Chuyện 24 Lục Độ Tập Kinh kể gì?", a: "Một vị Phạm chí thầy của năm trăm đệ tử thỉnh Phật về nhà cúng dường bảy ngày." }
   - { q: "Chuyện 24 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 24 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, Bồ-tát có thời làm Phạm chí, thông tỏ kinh luật, được người cả nước tôn làm thầy. Phạm chí có năm trăm người đệ tử, đều là những kẻ đức độ, nho nhã, ưa bố thí như tự giữ gìn bản thân mình.</p>
 <p class="viet">Đời bây giờ có Đức Phật hiệu là Tiệp Như Lai Vô Sở Trước Chánh Chân Tôn Tối Chánh Giác dẫn đường cho ba cõi, thần trở về nơi gốc không. Bồ-tát gặp Đức Phật, mừng rỡ tự quy y, thỉnh Phật và chúng Tăng lưu lại nhà bảy ngày, dùng lễ cúng dường. Các đệ tử của Phạm chí tranh nhau làm chủ từng việc.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 24 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Đồng tử là Đức Phật Định Quang, còn Phạm chí là thân Ta. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Việc không ai nhận có khi là việc quý nhất; truyện cũng nối v�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

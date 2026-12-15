@@ -311,5 +311,5 @@ Một chi tiết đáng chú ý ở lời tùy hỷ (§26): Thế Tôn mượn �
 - Pāḷi: [suttacentral.net/mn92/pli/ms](https://suttacentral.net/mn92/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn92/vi/minh_chau](https://suttacentral.net/mn92/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn92/en/sujato](https://suttacentral.net/mn92/en/sujato)
-- Chú giải (Papañcasūdanī): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt *Chú Giải Kinh Sela* (Selasuttavaṇṇanā): [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-92-giai-thich-kinh-sela-selasuttava%e1%b9%87%e1%b9%87ana.html)
+- Chú giải (Papañcasūdanī): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt *Chú Giải Kinh Sela* (Selasuttavaṇṇanā): [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-92-giai-thich-kinh-sela-selasuttava%e1%b9%87%e1%b9%87ana.html)
 - Trang kinh: [suttacentral.net/mn92](https://suttacentral.net/mn92)

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: vị sư già ngồi thiền một mình dưới g�
 faq:
   - { q: "Bài kệ nào trong phẩm nói về ước muốn?", a: "Ja 244 (Bổn sanh Xa Lìa Ước Muốn): theo bản Việt của Tỳ khưu Indacanda, \"ước muốn có hành xứ là không giới hạn\", và lời kính lễ dành cho các vị đã xa lìa ước muốn." }
   - { q: "Ja 243 liên quan gì đến Chuyện Thiên Cung?", a: "SuttaCentral ghi Vv 33 (Thiên Cung của Guttila) có nhắc đến Ja 243: hai bài kệ thầy đàn cầu Kosiya giúp khi bị học trò thách đấu." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja241 đến ja250). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja241 đến ja250). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja241 đến ja250 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Chó Rừng (<span class="pali">Sigālavagga</span>; SuttaCentral ghi <span class="pali">Siṅgālavagga</span>) là phẩm thứ mười, phẩm cuối của Nhóm Hai Kệ Ngôn, lấy tên theo Ja 241 (con chó rừng làm vua các loài thú có nanh). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở cuối phần 32-02b, bài kệ số 338-357.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Chó Rừng trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-13.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Chó Rừng](http://budsas.net/uni/u-kinh-tieubo5/tb5-13.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Chó Rừng
 
@@ -46,7 +46,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn có hai bài kệ. Dưới đây là �
 <p class="pali">“Siṅgālo mānathaddho ca, / parivārena atthiko; / Pāpuṇi mahatiṁ bhūmiṁ, / rājāsi sabbadāṭhinaṁ. / Evameva manussesu, / yo hoti parivāravā; / So hi tattha mahā hoti, / siṅgālo viya dāṭhinan”ti.</p>
 <p class="viet">(338) "Con chó rừng, kẻ tầm cầu về đồ chúng, ương ngạnh vì ngã mạn, đã chiếm được vùng đất rộng lớn, đã trở thành vị vua của tất cả các loài thú có răng nanh."</p>
 <p class="viet">(339) "Tương tự như vậy, người nào có đồ chúng trong số loài người, chính người ấy là vĩ đại ở nơi ấy, ví như con chó rừng đối với các loài thú có nanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja241/pli/ms" target="_blank" rel="noopener">ja241:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja241/pli/ms" target="_blank" rel="noopener">ja241:1.1-2.4</a></span>
 </div></div>
 
 Kệ đầu kể con chó rừng ương ngạnh vì ngã mạn, tầm cầu đồ chúng, chiếm vùng đất rộng và làm vua các loài thú có nanh. Kệ sau rút ra điều chung: trong loài người, ai có đồ chúng thì người ấy thành lớn ở nơi ấy. Bài kệ chỉ nêu sự việc, không khen; chuyện đầy đủ theo Chú giải xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-13.htm).
@@ -57,7 +57,7 @@ Kệ đầu kể con chó rừng ương ngạnh vì ngã mạn, tầm cầu đ�
 <p class="pali">“Bālo vatāyaṁ sunakho, / yo varattaṁ na khādati; / Bandhanā ca pamuñceyya, / asito ca gharaṁ vaje”. / “Aṭṭhitaṁ me manasmiṁ me, / atho me hadaye kataṁ; / Kālañca paṭikaṅkhāmi, / yāva passupatū jano”ti.</p>
 <p class="viet">(340) "Quả thật con chó này ngu thật, nó không nhai đứt sợi dây da! Nó có thể thoát khỏi sự trói buộc, và không bị giữ lại, nó có thể chạy về nhà."</p>
 <p class="viet">(341) "Điều đã được tôi quyết định ở ý của tôi, rồi đã được thực hiện ở tâm của tôi, và tôi chờ đợi thời điểm cho đến khi mọi người đã đi ngủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja242/pli/ms" target="_blank" rel="noopener">ja242:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja242/pli/ms" target="_blank" rel="noopener">ja242:1.1-2.4</a></span>
 </div></div>
 
 Một bên chê con chó ngu vì không nhai đứt sợi dây da để chạy về nhà. Bên kia đáp: điều ấy đã quyết trong ý, đã làm xong trong tâm, chỉ chờ lúc mọi người ngủ. Hai bài kệ đối nhau giữa vẻ ngoài và dự định bên trong.
@@ -68,7 +68,7 @@ Một bên chê con chó ngu vì không nhai đứt sợi dây da để chạy v
 <p class="pali">“Sattatantiṁ sumadhuraṁ, / rāmaṇeyyaṁ avācayiṁ; / So maṁ raṅgamhi avheti, / saraṇaṁ me hohi kosiya”. / “Ahaṁ taṁ saraṇaṁ samma, / Ahamācariyapūjako; / Na taṁ jayissati sisso, / Sissamācariya jessasī”ti.</p>
 <p class="viet">(342) "Tôi đã dạy về đàn bảy dây vô cùng du dương, làm cho vui thích. Gã (học trò) ấy thách thức tôi về việc trình diễn. Này Kosiya, ngài hãy là nơi nương nhờ của tôi."</p>
 <p class="viet">(343) "Này bạn, ta là nơi nương nhờ của bạn, ta là người phụng sự vị thầy. Gã học trò sẽ không thắng bạn. Này vị thầy, bạn sẽ thắng gã học trò."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja243/pli/ms" target="_blank" rel="noopener">ja243:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja243/pli/ms" target="_blank" rel="noopener">ja243:1.1-2.4</a></span>
 </div></div>
 
 Người thầy dạy đàn bảy dây bị chính học trò thách đấu, cầu Kosiya làm nơi nương nhờ. Kosiya (tên gọi của Sakka) hứa che chở người biết kính thầy và nói thầy sẽ thắng trò. Hai bài kệ này cũng được nhắc lại ở [Vv 33](/blog/vv33-thien-cung-cua-guttila/).
@@ -79,7 +79,7 @@ Người thầy dạy đàn bảy dây bị chính học trò thách đấu, c�
 <p class="pali">“Yaṁ passati na taṁ icchati, / Yañca na passati taṁ kiricchati; / Maññāmi ciraṁ carissati, / Na hi taṁ lacchati yaṁ sa icchati. / Yaṁ labhati na tena tussati, / Yañca pattheti laddhaṁ hīḷeti; / Icchā hi anantagocarā, / Vigaticchāna namo karomase”ti.</p>
 <p class="viet">(344) "Cái mà gã nhìn thấy thì gã không ước muốn cái ấy, và cái mà gã không nhìn thấy, nghe nói gã ước muốn cái ấy. Ta nghĩ rằng gã sẽ du hành dài lâu, bởi vì gã sẽ không đạt được cái mà gã ước muốn."</p>
 <p class="viet">(345) "Cái mà nó đạt được, thì sẽ không được nó vui thích, cái mà nó ước nguyện, khi đã đạt được thì nó lại khinh bỉ, bởi vì ước muốn có hành xứ là không giới hạn. Tôi xin bày tỏ sự kính lễ đến các vị đã xa lìa sự ước muốn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja244/pli/ms" target="_blank" rel="noopener">ja244:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja244/pli/ms" target="_blank" rel="noopener">ja244:1.1-2.4</a></span>
 </div></div>
 
 Hai bài kệ nói thẳng về ước muốn: thấy thì không muốn, không thấy lại muốn; được rồi không vui, mong rồi được lại khinh. Kết bằng câu "ước muốn có hành xứ là không giới hạn" và lời kính lễ các vị đã xa lìa ước muốn.
@@ -90,7 +90,7 @@ Hai bài kệ nói thẳng về ước muốn: thấy thì không muốn, không
 <p class="pali">“Kālo ghasati bhūtāni, / sabbāneva sahattanā; / Yo ca kālaghaso bhūto, / sa bhūtapacaniṁ paci”. / “Bahūni narasīsāni, / lomasāni brahāni ca; / Gīvāsu paṭimukkāni, / kocidevettha kaṇṇavā”ti.</p>
 <p class="viet">(346) "Thời gian gặm nhấm các chúng sanh, toàn bộ tất cả cùng với bản thân. Và kẻ nào có sự gặm nhấm thời gian là bản thể, kẻ ấy đã nung nấu sự nung nấu chúng sanh."</p>
 <p class="viet">(347) "Nhiều cái đầu của loài người là có tóc mọc và to lớn, được gắn vào ở những cái cổ, ở đây, ai là người có lỗ tai (trí tuệ)?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja245/pli/ms" target="_blank" rel="noopener">ja245:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja245/pli/ms" target="_blank" rel="noopener">ja245:1.1-2.4</a></span>
 </div></div>
 
 Kệ đầu là câu đố: thời gian gặm nhấm mọi chúng sanh cùng với bản thân, và ai gặm nhấm được thời gian thì đã nung nấu cái nung nấu chúng sanh. Kệ sau than: nhiều đầu người có tóc, to lớn, gắn trên cổ, nhưng ai là người "có lỗ tai" (trí tuệ)? Tên chuyện trùng tên Kinh Pháp Môn Căn Bản ([MN 1](/blog/mn1-kinh-phap-mon-can-ban/)).
@@ -101,7 +101,7 @@ Kệ đầu là câu đố: thời gian gặm nhấm mọi chúng sanh cùng v�
 <p class="pali">“Hantvā chetvā vadhitvā ca, / deti dānaṁ asaññato; / Edisaṁ bhattaṁ bhuñjamāno, / sa pāpena upalippati”. / “Puttadārampi ce hantvā, / Deti dānaṁ asaññato; / Bhuñjamānopi sappañño, / Na pāpena upalippatī”ti.</p>
 <p class="viet">(348) "Kẻ không tự chế ngự (không giữ giới) đánh đập, đốt cháy, giết chết (sinh mạng), rồi bố thí vật thí (bữa ăn). (Người nào) trong lúc thọ dụng thức ăn như thế này, người ấy bị uế nhiễm bởi tội ác."</p>
 <p class="viet">(349) "Nếu kẻ không tự chế ngự (không giữ giới) giết chết thậm chí vợ và con, rồi bố thí vật thí (bữa ăn). Bậc có trí tuệ, mặc dầu thọ dụng thức ăn, cũng không bị uế nhiễm bởi tội ác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja246/pli/ms" target="_blank" rel="noopener">ja246:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja246/pli/ms" target="_blank" rel="noopener">ja246:1.1-2.4</a></span>
 </div></div>
 
 Kệ đầu nói người thọ dụng bữa ăn do kẻ không giữ giới giết hại rồi đem bố thí thì bị tội ác làm uế nhiễm. Kệ sau đáp: dù kẻ ấy giết cả vợ con rồi bố thí, bậc có trí tuệ thọ dụng cũng không bị tội ác làm uế nhiễm. Hai bài kệ đặt lỗi ở người giết, không ở người nhận.
@@ -112,7 +112,7 @@ Kệ đầu nói người thọ dụng bữa ăn do kẻ không giữ giới gi�
 <p class="pali">“Addhā pādañjalī sabbe, / paññāya atirocati; / Tathā hi oṭṭhaṁ bhañjati, / uttariṁ nūna passati”. / “Nāyaṁ dhammaṁ adhammaṁ vā, / Atthānatthañca bujjhati; / Aññatra oṭṭhanibbhogā, / Nāyaṁ jānāti kiñcanan”ti.</p>
 <p class="viet">(350) "Chắc chắn hoàng tử Pādañjali chói sáng hơn tất cả về trí tuệ, bởi vì theo như cách ngài bĩu môi, phải chăng ngài nhìn thấy nhiều hơn?"</p>
 <p class="viet">(351) "Người này không nhận chân là đúng pháp hay là phi pháp, luôn cả việc có lợi ích hay không có lợi ích, ngoại trừ việc bĩu môi; người này không biết bất cứ điều gì!"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja247/pli/ms" target="_blank" rel="noopener">ja247:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja247/pli/ms" target="_blank" rel="noopener">ja247:1.1-2.4</a></span>
 </div></div>
 
 Kệ đầu khen hoàng tử Pādañjali sáng hơn mọi người về trí tuệ vì cách ngài bĩu môi. Kệ sau vạch ra: ngoài việc bĩu môi, người này không phân biệt được pháp hay phi pháp, lợi ích hay không lợi ích. Vẻ ngoài trầm ngâm không phải là trí tuệ.
@@ -123,7 +123,7 @@ Kệ đầu khen hoàng tử Pādañjali sáng hơn mọi người về trí tu�
 <p class="pali">“Sabbehi kiṁsuko diṭṭho, / kinnvettha vicikicchatha; / Na hi sabbesu ṭhānesu, / sārathī paripucchito”. / “Evaṁ sabbehi ñāṇehi, / yesaṁ dhammā ajānitā; / Te ve dhammesu kaṅkhanti, / kiṁsukasmiṁva bhātaro”ti.</p>
 <p class="viet">(352) "Cây kiṃsuka đã được nhìn thấy bởi tất cả các con, các con hoài nghi gì ở đây? Chính vì người đánh xe đã không được hỏi rõ về mọi trường hợp."</p>
 <p class="viet">(353) "Tương tự như vậy với tất cả các trí, đối với những người nào các pháp không được nhận biết, đương nhiên, họ nghi hoặc về các pháp, tựa như các anh em trai nghi hoặc về cây kiṃsuka."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja248/pli/ms" target="_blank" rel="noopener">ja248:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja248/pli/ms" target="_blank" rel="noopener">ja248:1.1-2.4</a></span>
 </div></div>
 
 Các anh em đều đã thấy cây kiṃsuka mà vẫn hoài nghi, vì không hỏi người đánh xe về mọi thời điểm của cây. Kệ sau áp vào giáo pháp: ai chưa biết các pháp bằng mọi trí thì nghi hoặc về pháp như các anh em nghi về cây kiṃsuka.
@@ -134,7 +134,7 @@ Các anh em đều đã thấy cây kiṃsuka mà vẫn hoài nghi, vì không h
 <p class="pali">“Ekaputtako bhavissasi, / Tvañca no hessasi issaro kule; / Oroha dumasmā sālaka, / Ehi dāni gharakaṁ vajemase”. / “Nanu maṁ suhadayoti maññasi, / Yañca maṁ hanasi veḷuyaṭṭhiyā; / Pakkambavane ramāmase, / Gaccha tvaṁ gharakaṁ yathāsukhan”ti.</p>
 <p class="viet">(354) "Con sẽ là con trai độc nhất, và con sẽ trở thành chủ nhân ở gia đình chúng ta. Này Sālaka, từ trên cây con hãy leo xuống, hãy đến, giờ đây chúng ta nên đi về nhà."</p>
 <p class="viet">(355) "Hiển nhiên là ông khi dễ tôi về tâm tánh, và thêm việc ông đánh tôi bằng cây gậy tre? Chúng tôi sẽ vui thích ở khu rừng xoài chín, còn ông hãy đi về nhà một cách thoải mái."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja249/pli/ms" target="_blank" rel="noopener">ja249:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja249/pli/ms" target="_blank" rel="noopener">ja249:1.1-2.4</a></span>
 </div></div>
 
 Người dụ con khỉ Sālaka xuống cây, hứa cho làm con trai độc nhất, làm chủ nhà. Con khỉ đáp: ông đã đánh tôi bằng gậy tre, tôi sẽ vui ở rừng xoài chín, ông cứ về nhà. Lời ngọt không xóa được việc đã làm.
@@ -145,7 +145,7 @@ Người dụ con khỉ Sālaka xuống cây, hứa cho làm con trai độc nh�
 <p class="pali">“Ayaṁ isī upasamasaṁyame rato, / Sa tiṭṭhati sisirabhayena aṭṭito; / Handa ayaṁ pavisatumaṁ agārakaṁ, / Vinetu sītaṁ darathañca kevalaṁ”. / “Nāyaṁ isī upasamasaṁyame rato, / Kapī ayaṁ dumavarasākhagocaro; / So dūsako rosako cāpi jammo, / Sacevajemampi dūseyyagāran”ti.</p>
 <p class="viet">(356) "Vị ẩn sĩ này thích thú sự an tịnh và thu thúc, ông ta đứng yên, bị phiền muộn do nỗi sợ hãi mùa đông. Nào, hãy cho ông này đi vào nhà, hãy giúp ông ta xua đi sự lạnh lẽo và mọi nỗi khổ nhọc."</p>
 <p class="viet">(357) "Gã này không phải là ẩn sĩ thích thú sự an tịnh và thu thúc, gã này là con khỉ, có hành xứ là các cành cây. Nó là kẻ tồi bại, khuấy rối, và đáng khinh bỉ, nếu nó đi vào, nó cũng sẽ làm nhơ bẩn căn nhà này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja250/pli/ms" target="_blank" rel="noopener">ja250:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja250/pli/ms" target="_blank" rel="noopener">ja250:1.1-2.4</a></span>
 </div></div>
 
 Kệ đầu mời một "vị ẩn sĩ" đang run rẩy vì lạnh vào nhà sưởi ấm. Kệ sau chỉ ra đó không phải ẩn sĩ thích an tịnh mà là con khỉ sống trên cành cây, tồi bại và hay khuấy rối, vào nhà sẽ làm nhơ nhà. Dáng vẻ tu hành không thay được phẩm hạnh.

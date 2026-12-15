@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia ngồi thiền trên tảng đá giữa rừng c
 faq:
   - { q: "Iti 8 nói gì về mạn?", a: "Ai không thắng tri, liễu tri mạn thì tâm không ly tham, không thể diệt khổ; người bị mạn trói buộc hoan hỷ trong hữu và đi đến tái sanh." }
   - { q: "Iti 8 có kinh tương đương không?", a: "SuttaCentral chỉ ghi Bản Sự Kinh (T765) bản Hán; trên site chưa có bản này." }
-  - { q: "Iti 8 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti8"
+  - { q: "Iti 8 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti8"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Người bị mạn chi phối,<br/>Do bị mạn trói buộc,<br/>Nên hoan hỷ sanh hữu,<br/>Do không liễu tri mạn,<br/>Nên đi đến tái sanh.<br/>Những ai đoạn diệt mạn,<br/>Giải thoát, mạn hoại diệt,<br/>Họ thắng mạn trói buộc,<br/>Họ vượt qua nhiếp phục,<br/>Tất cả mọi đau khổ.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti8/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

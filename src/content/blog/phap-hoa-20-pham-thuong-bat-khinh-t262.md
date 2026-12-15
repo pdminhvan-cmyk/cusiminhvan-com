@@ -22,7 +22,7 @@ index: false
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-Lời của Thường Bất Khinh trong Hán văn là hai mươi bốn chữ: <span class="han">我深敬汝等，不敢輕慢。所以者何？汝等皆行菩薩道，當得作佛。</span> - "Tôi rất kính quý vị, chẳng dám khinh mạn. Vì sao? Quý vị đều tu hành đạo Bồ-tát, sẽ được làm Phật" (bản dịch HT. Thích Trí Tịnh, <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>).
+Lời của Thường Bất Khinh trong Hán văn là hai mươi bốn chữ: <span class="han">我深敬汝等，不敢輕慢。所以者何？汝等皆行菩薩道，當得作佛。</span> - "Tôi rất kính quý vị, chẳng dám khinh mạn. Vì sao? Quý vị đều tu hành đạo Bồ-tát, sẽ được làm Phật" (bản dịch HT. Thích Trí Tịnh, <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">bản gốc</a>).
 
 ## Thời tượng pháp
 
@@ -31,7 +31,7 @@ Lời của Thường Bất Khinh trong Hán văn là hai mươi bốn chữ: <s
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tối sơ uy âm vương Như Lai ký dĩ diệt độ, chính pháp diệt hậu, ư tượng pháp trung, tăng thượng mạn Tỳ-kheo hữu đại thế lực. Nhĩ thời hữu nhất Bồ-tát Tỳ-kheo danh thường bất khinh.</p>
 <p class="viet">Đức Oai Âm Vương Như Lai, đầu hết diệt độ rồi, sau lúc Chánh pháp đã diệt trong đời tượng pháp những Tỳ kheo tăng thượng mạn có thế lực lớn.</p>
 <p class="viet">Bấy giờ, có vị Bồ tát Tỳ kheo tên là Thường Bất Khinh.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 50c14-c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 50c14-c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Bối cảnh đáng để ý: không phải thời Phật còn tại thế, mà thời chánh pháp đã suy, người tu "tăng thượng mạn" - tự cho mình đã chứng - lại có thế lực. Kinh Pali cũng có những bài nói về sự suy thoái của Chánh pháp khi người ta không còn tôn kính Phật, Pháp, Tăng, giới học và định. Thường Bất Khinh không tranh luận với ai; ngài chọn một hạnh duy nhất là kính trọng, và chính hạnh ấy làm lộ ra tâm mạn của người đối diện.
@@ -44,7 +44,7 @@ Bối cảnh đáng để ý: không phải thời Phật còn tại thế, mà 
 <p class="viet">Bởi ông thường nói lời đó, nên hàng tăng thượng mạn Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di gọi ông là Thường Bất Khinh.</p>
 <p class="viet">Vị Tỳ kheo đó lúc sắp chết, nơi giữa hư không nghe trọn hai mươi nghìn muôn ức bài kệ kinh Pháp Hoa của Đức Oai Âm Vương Phật đã nói thuở trước, nghe xong đều có thể thọ trì, liền được Nhãn căn thanh tịnh, nhĩ, tỹ, thiệt, thân cùng Ý căn thanh tịnh như trên. Được Lục căn thanh tịnh đó rồi lại sống thêm hai trăm muôn ức na do tha tuổi, rộng vì người nói kinh Pháp Hoa đó.</p>
 <p class="viet">Lúc đó hàng tăng thượng mạn Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di khinh tiện vị đó đặt cho tên Bất Khinh nay, thấy vị đó được sức thần thông lớn, đức nhạo thuyết biện, sức đại thiện tịch nghe vị đó nói pháp đều tin phục tùy tùng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51a01-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51a01-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh nói ngài "thường bị mắng nhiếc chẳng sanh lòng giận hờn", bị ném đá thì chạy tránh xa rồi vẫn nói. Không đứng yên chịu đòn, cũng không đánh trả - một kiểu nhẫn rất tỉnh táo. Kinh Ví dụ cái cưa ([MN 21](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/)) dạy: dù bị kẻ cướp cưa tay chân, ai khởi tâm hận là chưa làm theo lời Phật; hãy giữ tâm từ trùm khắp. Đáng chú ý: sáu căn thanh tịnh ở [phẩm 19](/blog/phap-hoa-19-pham-phap-su-cong-duc-t262/) đến với ngài sau cả một đời nhẫn nhục, không phải trước.
@@ -58,7 +58,7 @@ Kinh nói ngài "thường bị mắng nhiếc chẳng sanh lòng giận hờn",
 <p class="viet">Do ta ở chổ các Đức Phật thuở trước thọ trì đọc tụng kinh này vì người khác nói, nên mau được Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">Đắc Đại Thế! Thuở đó bốn chúng Tỳ kheo, Tỳ kheo ni, Ưu ba tắc, Ưu bà di, do lòng giận hờn khinh tiện ta, nên trong hai trăm ức kiếp thường chẳng gặp Phật, chẳng nghe pháp, chẳng thấy Tăng, nghìn kiếp ở địa ngục A Tỳ chịu khổ não lớn. Hết tội đó rồi lại gặp Thường Bất Khinh Bồ tát giáo hoá đạo Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">Đắc Đại Thế! Ý ông nghĩ sao? Bốn chúng thường khinh vị Bồ tát thuở đó đâu phải người nào lạ chính là nay trong hội này bọn ông Bạt Bà Bà La năm trăm vị Bồ tát, bọn ông Sư Tử Nguyệt năm trăm vị Tỳ kheo, bọn ông Ni Tư Phật năm trăm Ưu bà tắc, đều bất thối chuyển ở nơi đạo Vô thượng Chánh đẳng Chánh giác.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51a21-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51a21-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Những người khinh ngài phải chịu khổ lâu dài - kinh nói theo luật nhân quả quen thuộc: tâm sân và khinh mạn tự đóng cửa với Phật, Pháp, Tăng. Nhưng câu chuyện không dừng ở trừng phạt: chính những người ấy về sau được ngài giáo hóa, và nay đang ngồi trong hội. Lòng tin "ai cũng sẽ thành Phật" không phải lời khen xã giao, mà là cách nhìn con người theo khả năng chuyển hóa của họ - [vô ngã](/tra-cuu/vo-nga/) nên không ai bị đóng khung mãi trong lỗi lầm hiện tại.
@@ -116,6 +116,6 @@ Những người khinh ngài phải chịu khổ lâu dài - kinh nói theo lu�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 常不輕菩薩品, quyển 6, phẩm 20 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_006</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 20 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 常不輕菩薩品, quyển 6, phẩm 20 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 20 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
 - **Đối chiếu:** MN 21 Kakacūpama (Ví dụ cái cưa).

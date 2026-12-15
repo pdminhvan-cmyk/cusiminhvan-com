@@ -199,4 +199,4 @@ Phần cuối kinh ghép lại từng cặp. Dưới đây trích ba cặp: vọ
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma3/vi/tue_sy](https://suttacentral.net/ma3/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma3](https://suttacentral.net/ma3)
 - Pāḷi tương đương: AN7.67, [suttacentral.net/an7.67](https://suttacentral.net/an7.67)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

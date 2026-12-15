@@ -14,7 +14,7 @@ faq:
   - { q: "Bồ-tát chưa hết phiền não sao thấy được thật tướng?", a: "Luận ví như người vào biển: người mới vào và người đến tận đáy đều gọi là vào. Lại như ngọn đèn nhỏ dù còn chung với bóng tối vẫn soi được đồ vật; ngọn đèn lớn sau càng sáng rõ hơn." }
   - { q: "Thật tướng các pháp là gì?", a: "Là cái không thể phá hoại, thường trụ không khác, không ai tạo ra; bỏ mọi quán, dứt ngôn ngữ, lìa tâm hành, xưa nay không sinh không diệt như tướng Niết-bàn." }
   - { q: "Vì sao kệ nói thấy Bát-nhã cũng bị trói, không thấy cũng được giải thoát?", a: "Kệ khen Bát-nhã dùng nghịch ngữ: thấy Bát-nhã như một đối tượng để nắm giữ thì bị trói; không thấy nó như một vật thì được giải thoát. Luận gọi đó là việc hy hữu, như vật huyễn hóa thấy mà không thể thấy." }
-source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
+source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF , Tập 1)"
 draft: false
 index: false
 ---

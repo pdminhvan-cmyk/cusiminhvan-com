@@ -14,7 +14,7 @@ faq:
   - { q: "Mũi tên trong bài kệ là gì?", a: "Là ý nghĩ cho rằng chính ta làm, hay người khác làm. Người không thấy đó là mũi tên thì bị nó cắm vào; người nhìn thấy rõ thì không còn nghĩ ta làm hay người khác làm." }
   - { q: "Kiêu mạn liên quan thế nào?", a: "Bài kệ nói chúng sinh bị mạn trói buộc, tranh cãi trong các quan điểm nên không vượt qua luân hồi." }
   - { q: "Ud 6.6 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 27." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.6"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Bản Việt (rút gọn) và phần cuối bản Pāli, từ lời Đức Phậ
 <p class="viet"><em>(Giống như kinh VI, 5, tức là kinh trước, với đoạn kết luận khác nhau như sau:)</em></p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>6. Có người ở đời này,<br/>Chấp người làm là ta,<br/>Trói buộc với tư tưởng,<br/>Người làm là người khác,<br/>Họ không biết sự này,<br/>Họ thấy là mũi tên,<br/>Ai nhìn mũi tên này,<br/>Với thận trọng cần thiết,<br/>Người ấy không còn chấp,<br/>"Người làm chính là ta",<br/>Người ấy cũng không chấp,<br/>"Người làm là người khác",<br/>Loài người ở đời này,<br/>Bị kiêu nạn khiếp phục,<br/>Bị cột bởi kiêu mạn,<br/>Bị trói bởi kiêu mạn,<br/>Trong các loài chủ thuyết,<br/>Họ cạnh tranh, luận tranh,<br/>Họ không thể vượt qua,<br/>Luân chuyển trong sanh tử.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

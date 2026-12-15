@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Vì mục đích nào mà tôi đã xuất gia, rời nhà sống không nhà, mục đích ấy của tôi, sự cạn kiệt tất cả các điều ràng buộc, đã được thành tựu.”</p>
 <p class="viet">Đại đức trưởng lão Uruvelakassapa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Uruvelakassapa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu là lời tự thú hiếm thấy: thấy các điều kỳ diệu của đức Gotama mà vì ganh tị và ngã mạn, Ngài không chịu cúi đầu. Bậc Điều Ngự Trượng Phu biết ý ấy và quở trách, Ngài chấn động, nổi da gà.

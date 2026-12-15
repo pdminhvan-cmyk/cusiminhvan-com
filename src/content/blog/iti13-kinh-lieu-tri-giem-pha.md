@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia ngồi thiền bên bờ hồ phẳng lặng dư
 faq:
   - { q: "Iti 13 dạy gì?", a: "Ai không thắng tri, liễu tri gièm pha thì không thể diệt khổ; ai thắng tri, liễu tri gièm pha thì tâm ly tham, từ bỏ và có thể diệt được khổ đau." }
   - { q: "Loạt liễu tri trong Phật Thuyết Như Vậy gồm những kinh nào?", a: "Bảy kinh Iti 7 đến Iti 13: liễu tri tất cả, mạn, tham, sân, si, phẫn nộ và gièm pha." }
-  - { q: "Iti 13 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti13"
+  - { q: "Iti 13 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti13"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Với gièm pha gièm người,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ, gièm pha ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti13/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -142,4 +142,4 @@ Phần còn lại lặp nguyên khung trên cho tâm bi, hỷ, xả, rồi kết
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma15/vi/tue_sy](https://suttacentral.net/ma15/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma15](https://suttacentral.net/ma15)
 - Pāḷi tương đương: AN10.217, [suttacentral.net/an10.217](https://suttacentral.net/an10.217)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

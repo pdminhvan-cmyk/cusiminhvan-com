@@ -86,7 +86,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Tương tợ như đám mây (biến mất) bởi làn gió, như là làn sương (biến mất) bởi mặt trời, như là bóng tối (biến mất) bởi ngọn đèn, vị ấy cùng với các Thinh Văn đã Niết Bàn.</p>
 <p class="viet">Đức Phật, đấng Chiến Thắng cao quý Tissa đã Niết Bàn tại tu viện Nanda. Ngôi bảo tháp của đấng Chiến Thắng dành cho vị ấy đã được dựng lên cao ba do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Tissa là phần thứ mười bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv19/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

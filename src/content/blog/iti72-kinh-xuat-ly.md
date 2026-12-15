@@ -12,8 +12,8 @@ heroAlt: "Vị ni trẻ đắp y đứng trên lối đi đất giữa vườn c
 faq:
   - { q: "Ba xuất ly giới trong Iti 72 là gì?", a: "Xuất ly khỏi các dục là viễn ly; xuất ly khỏi các sắc là vô sắc; xuất ly khỏi những gì hiện hữu, được làm ra, được duyên khởi là sự đoạn diệt." }
   - { q: "Theo Iti 72, ai được gọi là ẩn sĩ đã vượt khỏi các ách?", a: "Tỷ-kheo thấy chánh, được giải thoát, thắng trí viên thành, sống an tịnh." }
-  - { q: "Iti 72 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti72"
+  - { q: "Iti 72 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti72"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Biết được xuất ly dục,<br/>Vượt qua được các sắc,<br/>Tịnh chỉ tất cả hành,<br/>Luôn luôn cảm nhiệt tình,<br/>Tỷ-kheo ấy thấy chánh,<br/>Từ đấy, chính ở đây,<br/>Vị ấy được giải thoát,<br/>Thắng trí được viên thành,<br/>Sống nếp sống an tịnh<br/>Vị ấy sống như vậy,<br/>Thật sự là ẩn sĩ,<br/>Ðã vượt khỏi các ách.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti72/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti72/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti72/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

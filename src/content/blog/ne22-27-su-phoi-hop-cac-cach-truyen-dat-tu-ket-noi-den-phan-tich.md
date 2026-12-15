@@ -13,7 +13,7 @@ faq:
   - { q: "Câu kệ dùng cho các chương phối hợp 22-35 là câu nào?", a: "Câu kệ thứ hai của Phật Tự Thuyết 4.2: \"Vì thế, nên là người có tâm đã được phòng hộ, có chánh tư duy là hành xứ, có chánh kiến đặt ở hàng đầu, sau khi biết được pháp sanh diệt, là người ngự trị dã dượi và buồn ngủ, vị tỳ khưu từ bỏ mọi khổ cảnh.\"" }
   - { q: "Theo cách nền tảng, mỗi vế kệ là nền tảng của gì?", a: "Tâm được phòng hộ là nền tảng của ba thiện hạnh, chánh tư duy của chỉ tịnh, chánh kiến của minh sát, biết sanh diệt của phạm vi nhìn thấy, ngự trị dã dượi của tinh tấn, từ bỏ khổ cảnh của sự tu tập." }
   - { q: "Vì sao Kokālika được nhắc trong chương này?", a: "Để minh họa tâm không được phòng hộ: Kokālika khởi tâm xấu xa với hai trưởng lão Sāriputta và Moggallāna nên sanh vào đại địa ngục Paduma; ngược lại đức Thế Tôn có tâm được bảo vệ bởi niệm." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne22, ne23, ne24, ne25, ne26, ne27). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne22, ne23, ne24, ne25, ne26, ne27). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne22, ne23, ne24, ne25, ne26, ne27"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Câu kệ được phối hợp · Ne 22-27 Yutti - Vibhattihārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassa, sammāsaṅkappagocaro; Sammādiṭṭhipurekkhāro, ñatvāna udayabbayaṁ; Thinamiddhābhibhū bhikkhu, sabbā duggatiyo jahe”ti.</p>
 <p class="viet">"“Vì thế, nên là người có tâm đã được phòng hộ, có chánh tư duy là hành xứ, có chánh kiến đặt ở hàng đầu, sau khi biết được pháp sanh diệt, là người ngự trị dã dượi và buồn ngủ, vị tỳ khưu từ bỏ mọi khổ cảnh.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne22/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ Phật Tự Thuyết 4.2, nối tiếp câu kệ đã dùng ở [Ne 20](/blog/ne20-su-phoi-hop-cach-truyen-dat-bang-su-chi-bao/). "Dã dượi và buồn ngủ" là [hôn trầm thụy miên](/tra-cuu/hon-tram-thuy-mien/).
@@ -56,7 +56,7 @@ Kệ Phật Tự Thuyết 4.2, nối tiếp câu kệ đã dùng ở [Ne 20](/bl
 <div class="kinh"><div class="kinh-head">Kết nối: chuỗi nhân quả trong kệ · Ne 22-27 Yutti - Vibhattihārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassa, sammāsaṅkappagocaro”ti rakkhitacittassa sammāsaṅkappagocaro bhavissatīti yujjati, sammāsaṅkappagocaro sammādiṭṭhi bhavissatīti yujjati, sammādiṭṭhipurekkhāro viharanto udayabbayaṁ paṭivijjhissatīti yujjati, udayabbayaṁ paṭivijjhanto sabbā duggatiyo jahissatīti yujjati. Sabbā duggatiyo jahanto sabbāni duggativinipātabhayāni samatikkamissatīti yujjatīti.</p>
 <p class="viet">"được kết nối với ‘người có chánh tư duy là hành xứ thì sẽ trở thành người có chánh kiến,’ được kết nối với ‘trong khi sống có chánh kiến đặt ở hàng đầu thì sẽ thấu triệt pháp sanh diệt,’ … được kết nối với ‘trong khi từ bỏ mọi khổ cảnh thì sẽ vượt qua khỏi các nỗi sợ hãi ở khổ cảnh và các nơi trừng phạt.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne22/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách kết nối kiểm tra các vế có khớp với nhau không: mỗi vế dẫn đến vế sau. [Chánh tư duy](/tra-cuu/chanh-tu-duy/) dẫn đến [chánh kiến](/tra-cuu/chanh-kien/).
@@ -66,7 +66,7 @@ Cách kết nối kiểm tra các vế có khớp với nhau không: mỗi vế 
 <div class="kinh"><div class="kinh-head">Nền tảng của từng vế · Ne 22-27 Yutti - Vibhattihārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassā”ti tiṇṇaṁ sucaritānaṁ padaṭṭhānaṁ. “Sammāsaṅkappagocaro”ti samathassa padaṭṭhānaṁ. “Sammādiṭṭhipurekkhāro”ti vipassanāya padaṭṭhānaṁ. “Ñatvāna udayabbayan”ti dassanabhūmiyā padaṭṭhānaṁ. “Thinamiddhābhibhū bhikkhū”ti vīriyassa padaṭṭhānaṁ. “Sabbā duggatiyo jahe”ti bhāvanāya padaṭṭhānaṁ.</p>
 <p class="viet">"‘Vì thế, nên là người có tâm đã được phòng hộ’ là nền tảng của ba thiện hạnh, ‘có chánh tư duy là hành xứ’ là nền tảng của chỉ tịnh, ‘có chánh kiến đặt ở hàng đầu’ là nền tảng của minh sát, ‘sau khi biết được pháp sanh diệt’ là nền tảng của phạm vi nhìn thấy, ‘là người ngự trị dã dượi và buồn ngủ, vị tỳ khưu’ là nền tảng của sự tinh tấn, ‘từ bỏ mọi khổ cảnh’ là nền tảng của sự tu tập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne23/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba thiện hạnh là thân, khẩu, ý thiện ([tam nghiệp](/tra-cuu/tam-nghiep/)); chỉ tịnh và minh sát là [chỉ và quán](/tra-cuu/chi-quan/).
@@ -76,7 +76,7 @@ Ba thiện hạnh là thân, khẩu, ý thiện ([tam nghiệp](/tra-cuu/tam-ngh
 <div class="kinh"><div class="kinh-head">Tướng trạng: giữ một là giữ cả nhóm · Ne 22-27 Yutti - Vibhattihārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassa, sammāsaṅkappagocaro”ti idaṁ satindriyaṁ, satindriye gahite gahitāni bhavanti pañcindriyāni. “Sammādiṭṭhipurekkhāro”ti sammādiṭṭhiyā gahitāya gahito bhavati ariyo aṭṭhaṅgiko maggo.</p>
 <p class="viet">"đây là niệm quyền; khi niệm quyền được gìn giữ thì năm quyền được gìn giữ. ‘Có chánh kiến đặt ở hàng đầu’: khi chánh kiến được gìn giữ thì Thánh Đạo tám chi phần được gìn giữ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne24/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Niệm là một trong [ngũ căn](/tra-cuu/ngu-can/); chánh kiến dẫn đầu [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
@@ -86,7 +86,7 @@ Niệm là một trong [ngũ căn](/tra-cuu/ngu-can/); chánh kiến dẫn đầ
 <div class="kinh"><div class="kinh-head">Bốn sự dàn trận: ý định và chuyện Kokālika · Ne 22-27 Yutti - Vibhattihārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassā”ti rakkhitaṁ paripālīyatīti esā nirutti. Idha bhagavato ko adhippāyo? Ye duggatīhi parimuccitukāmā bhavissanti, te dhammacārino bhavissantīti ayaṁ ettha bhagavato adhippāyo. Kokāliko hi sāriputtamoggallānesu theresu cittaṁ padosayitvā mahāpadumaniraye upapanno. Bhagavā ca satiārakkhena cetasā samannāgato, suttamhi vuttaṁ— “satiyā cittaṁ rakkhitabban”ti.</p>
 <p class="viet">"‘Được phòng hộ nghĩa là được bảo hộ hoàn toàn,’ điều ấy là ngôn ngữ. Ở đây, ý định của đức Thế Tôn là gì? ‘Những người nào sẽ có ước muốn thoát khỏi các khổ cảnh, những người ấy sẽ là những người hành Pháp.’ Ở đây, điều này là ý định của đức Thế Tôn. … Và đức Thế Tôn đã thành tựu tâm có sự bảo vệ bởi niệm. Điều đã được nói ở Kinh là: “Tâm nên được phòng hộ bởi niệm.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne25/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne25/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne25/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giữa hai câu là chuyện Kokālika khởi tâm xấu xa với hai trưởng lão nên sanh vào đại địa ngục Paduma ([Snp 3.10](/blog/snp3-10-kinh-kokalika/)). Phòng hộ tâm bằng [chánh niệm](/tra-cuu/chanh-niem/).
@@ -96,7 +96,7 @@ Giữa hai câu là chuyện Kokālika khởi tâm xấu xa với hai trưởng 
 <div class="kinh"><div class="kinh-head">Xoay vần: kệ quy về bốn Chân Lý · Ne 22-27 Yutti - Vibhattihārasampāta</div><div class="kinh-body">
 <p class="pali">“Tasmā rakkhitacittassa, sammāsaṅkappagocaro”ti samatho. “Sammādiṭṭhipurekkhāro”ti vipassanā. “Ñatvāna udayabbayan”ti dukkhapariññā. “Thinamiddhābhibhū bhikkhū”ti samudayapahānaṁ. “Sabbā duggatiyo jahe”ti nirodho. Imāni cattāri saccāni.</p>
 <p class="viet">"‘Vì thế, nên là người có tâm đã được phòng hộ, có chánh tư duy là hành xứ’: đây là chỉ tịnh; ‘có chánh kiến đặt ở hàng đầu’: là minh sát; ‘sau khi biết được pháp sanh diệt’: là biết rõ về Khổ; ‘là người ngự trị dã dượi và buồn ngủ, vị tỳ khưu’: là sự dứt bỏ Tập; ‘từ bỏ mọi khổ cảnh’: đây là Diệt. Đây là bốn Chân Lý."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne26/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne26/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne26/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỉ tịnh và minh sát ở đây đóng vai Đạo; xem [Tứ diệu đế](/tra-cuu/tu-dieu-de/).
@@ -106,7 +106,7 @@ Chỉ tịnh và minh sát ở đây đóng vai Đạo; xem [Tứ diệu đế](
 <div class="kinh"><div class="kinh-head">Phân tích · Ne 22-27 Yutti - Vibhattihārasampāta</div><div class="kinh-body">
 <p class="pali">Kusalapakkho kusalapakkhena niddisitabbo. Akusalapakkho akusalapakkhena niddisitabbo.</p>
 <p class="viet">"Nhóm thiện nên được diễn giải với nhóm thiện, nhóm bất thiện nên được diễn giải với nhóm bất thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne27/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne27/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne27/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chương ngắn nhất: kệ này thuộc phía thiện nên được phân tích theo phía thiện.

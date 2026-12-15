@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mười sáu cách trí nhớ sanh lên · Mil 3.7.1 Satiuppajjanapañha</div><div class="kinh-body">
 <p class="pali">“Sattarasahākārehi, mahārāja, sati uppajjatī”ti. Kathaṁ bhāvanāto sati uppajjati? Idha bhikkhu anekavihitaṁ pubbenivāsaṁ anussarati, seyyathidaṁ—</p>
 <p class="viet">“Tâu đại vương, trí nhớ sanh lên với mười sáu hình thức. Với mười sáu hình thức gì? Tâu đại vương, … Trí nhớ sanh lên do việc tu tập nghĩa là thế nào? Ở đây, vị tỳ khưu nhớ lại nhiều kiếp sống trước”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách gồm cả việc thường (dấu sắt nung trên bò, chữ viết, tính toán, sổ sách) lẫn việc tu (nhớ kiếp trước). Pāḷi ghi mười bảy hình thức (<span class="pali">sattarasahākārehi</span>).
@@ -60,7 +60,7 @@ Danh sách gồm cả việc thường (dấu sắt nung trên bò, chữ viết
 <div class="kinh"><div class="kinh-head">Hòn đá và chiếc thuyền · Mil 3.7.2 Buddhaguṇasatipaṭilābhapañha</div><div class="kinh-body">
 <p class="pali">“Taṁ kiṁ maññasi, mahārāja, khuddakopi pāsāṇo vinā nāvāya udake uppilaveyyā”ti. “Na hi, bhante”ti. “Kiṁ nu kho, mahārāja, vāhasatampi pāsāṇānaṁ nāvāya āropitaṁ udake uppilaveyyā”ti? “Āma, bhante”ti. “Yathā, mahārāja, nāvā, evaṁ kusalāni kammāni daṭṭhabbānī”ti.</p>
 <p class="viet">“Tâu đại vương, phải chăng một trăm xe đá được chất lên thuyền thì có thể nổi ở nước? … Tâu đại vương, chiếc thuyền là như thế nào thì các nghiệp thiện nên được xem xét như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua không tin làm ác trăm năm mà niệm Phật lúc lâm chung được sanh thiên. Nāgasena không nói nghiệp ác mất đi, mà nói nghiệp thiện như chiếc thuyền nâng nó lên. Xem [niệm Phật](/tra-cuu/niem-phat/).
@@ -70,7 +70,7 @@ Vua không tin làm ác trăm năm mà niệm Phật lúc lâm chung được sa
 <div class="kinh"><div class="kinh-head">Chuẩn bị trước cho điều chưa đến · Mil 3.7.3 Dukkhappahānavāyamapañha</div><div class="kinh-body">
 <p class="pali">Thero āha— “‘kinti, mahārāja, idañca dukkhaṁ nirujjheyya, aññañca dukkhaṁ nuppajjeyyā’ti etadatthāya vāyamāmā”ti.</p>
 <p class="viet">“Vị trưởng lão đã nói rằng: “Tâu đại vương, làm cách nào để cho khổ này diệt, và khổ khác không thể sanh lên? Chúng tôi tinh tấn nhằm mục đích này. … Tâu đại vương, đại vương quả là quá sáng trí khi ngài chuẩn bị nhằm mục đích ngăn chặn các nỗi lo sợ thuộc vị lai!”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua chê tinh tấn để ngăn khổ chưa có; Nāgasena chỉ ra vua cũng đào hào, luyện quân trước khi có giặc. Xem [tinh tấn](/tra-cuu/tinh-tan/).
@@ -80,7 +80,7 @@ Vua chê tinh tấn để ngăn khổ chưa có; Nāgasena chỉ ra vua cũng đ
 <div class="kinh"><div class="kinh-head">Từ Alasandā đến đây · Mil 3.7.4 Brahmalokapañha</div><div class="kinh-body">
 <p class="pali">“Atthi, bhante, alasando nāma dīpo, tatthāhaṁ jāto”ti. “Kīva dūro, mahārāja, ito alasando hotī”ti? “Dvimattāni, bhante, yojanasatānī”ti. “Abhijānāsi nu tvaṁ, mahārāja, tattha kiñcideva karaṇīyaṁ karitvā saritā”ti? “Āma, bhante, sarāmī”ti. “Lahuṁ kho tvaṁ, mahārāja, gatosi dvimattāni yojanasatānī”ti.</p>
 <p class="viet">“Thưa ngài, có hòn đảo tên là Alasandā. Trẫm sanh ra tại nơi ấy. … Tâu đại vương, quả là ngài đã di chuyển khoảng cách hai trăm do-tuần một cách nhẹ nhàng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cõi Phạm Thiên xa vô cùng, nhưng vị có thần thông đến đó nhanh như duỗi tay. Vua nhớ lại việc đã làm ở quê nhà cách hai trăm do-tuần: tâm đến đó ngay tức khắc. Xem [Phạm Thiên](/tra-cuu/pham-thien/).
@@ -90,7 +90,7 @@ Cõi Phạm Thiên xa vô cùng, nhưng vị có thần thông đến đó nhanh
 <div class="kinh"><div class="kinh-head">Hai người tái sanh cùng lúc · Mil 3.7.5 Dvinnaṁlokuppannānaṁsamakabhāvapañha</div><div class="kinh-body">
 <p class="pali">“Taṁ kiṁ maññasi, mahārāja, dve sakuṇā ākāsena gaccheyyuṁ, tesu eko ucce rukkhe nisīdeyya, eko nīce rukkhe nisīdeyya, tesaṁ samakaṁ patiṭṭhitānaṁ katamassa chāyā paṭhamataraṁ pathaviyaṁ patiṭṭhaheyya, katamassa chāyā cirena pathaviyaṁ patiṭṭhaheyyā”ti? “Samakaṁ, bhante”ti. “Evameva kho, mahārāja, yo idha kālaṅkato brahmaloke uppajjeyya, yo ca idha kālaṅkato kasmīre uppajjeyya, samakaṁyeva uppajjantī”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế người từ trần ở đây rồi sanh vào cõi Phạm Thiên, và người từ trần ở đây rồi sanh vào xứ Kasmīra, họ sanh lên đều bằng nhau.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai con chim đậu trên cây cao và cây thấp cùng lúc thì bóng cùng chạm đất. Khoảng cách không làm tái sanh chậm hay nhanh. Xem [luân hồi](/tra-cuu/luan-hoi/).
@@ -100,7 +100,7 @@ Hai con chim đậu trên cây cao và cây thấp cùng lúc thì bóng cùng c
 <div class="kinh"><div class="kinh-head">Gươm còn trong vỏ · Mil 3.7.6 Bojjhaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Ekena kho, mahārāja, bojjhaṅgena bujjhati dhammavicayasambojjhaṅgenā”ti. “Atha kissa nu kho, bhante, vuccanti ‘satta bojjhaṅgā’”ti? “Taṁ kiṁ maññasi, mahārāja, asi kosiyā pakkhitto aggahito hatthena ussahati chejjaṁ chinditun”ti. “Na hi, bhante”ti. “Evameva kho, mahārāja, dhammavicayasambojjhaṅgena vinā chahi bojjhaṅgehi na bujjhatī”ti.</p>
 <p class="viet">“Tâu đại vương, được giác ngộ với một giác chi là với trạch pháp giác chi. … Tâu đại vương, tương tợ y như thế thiếu đi trạch pháp giác chi thì không được giác ngộ bằng sáu chi phần (còn lại).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảy giác chi cùng có mặt nhưng giác ngộ nhờ trí tuệ phân biệt pháp, như gươm chỉ cắt khi được rút ra. Xem [trạch pháp giác chi](/tra-cuu/trach-phap-giac-chi/), [thất giác chi](/tra-cuu/that-giac-chi/).
@@ -110,7 +110,7 @@ Bảy giác chi cùng có mặt nhưng giác ngộ nhờ trí tuệ phân biệt
 <div class="kinh"><div class="kinh-head">Phước nhiều hơn tội · Mil 3.7.7 Pāpapuññānaṁ appānappabhāvapañha</div><div class="kinh-body">
 <p class="pali">“Puññaṁ kho, mahārāja, bahutaraṁ, apuññaṁ thokan”ti. “Kena kāraṇenā”ti? “Apuññaṁ kho, mahārāja, karonto vippaṭisārī hoti ‘pāpakammaṁ mayā katan’ti, tena pāpaṁ na vaḍḍhati. Puññaṁ kho, mahārāja, karonto avippaṭisārī hoti, avippaṭisārino pāmojjaṁ jāyati, pamuditassa pīti jāyati, pītimanassa kāyo passambhati, passaddhakāyo sukhaṁ vedeti, sukhino cittaṁ samādhiyati, samāhito yathābhūtaṁ pajānāti, tena kāraṇena puññaṁ vaḍḍhati.</p>
 <p class="viet">“Tâu đại vương, phước thì nhiều hơn, tội thì ít. … Tâu đại vương, trong khi làm tội thì có sự ân hận rằng: ‘Nghiệp ác được ta làm,’ do đó ác không tăng trưởng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Làm phước không ân hận nên hân hoan, hỷ, tịnh, lạc, định nối nhau sanh; vì thế phước tăng trưởng. Xem [công đức](/tra-cuu/cong-duc/).
@@ -120,7 +120,7 @@ Làm phước không ân hận nên hân hoan, hỷ, tịnh, lạc, định nố
 <div class="kinh"><div class="kinh-head">Cục sắt nung · Mil 3.7.8 Jānantājānantapāpakaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Taṁ kiṁ maññasi, mahārāja, tattaṁ ayoguḷaṁ ādittaṁ sampajjalitaṁ sajotibhūtaṁ eko jānanto gaṇheyya, eko ajānanto gaṇheyya, katamo balavataraṁ ḍayheyyā”ti. “Yo kho, bhante, ajānanto gaṇheyya, so balavataraṁ ḍayheyyā”ti. “Evameva kho, mahārāja, yo ajānanto pāpakammaṁ karoti, tassa bahutaraṁ apuññan”ti.</p>
 <p class="viet">“Tâu đại vương, đại vương nghĩ gì về điều này? Một người cầm lấy cục sắt được nung nóng, đốt nóng, cháy rực, có ngọn lửa mà không biết, một người cầm lấy mà biết, người nào bị phỏng với mức độ trầm trọng hơn? … Tâu đại vương, tương tợ y như thế người nào làm nghiệp ác mà không biết, người ấy có tội nhiều hơn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời ngược với lẽ thường của luật pháp vua chúa. Người biết là ác thì còn dè dặt; người không biết thì nắm chặt như nắm cục sắt nung mà không hay.

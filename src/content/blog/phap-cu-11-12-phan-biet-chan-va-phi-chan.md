@@ -37,12 +37,12 @@ Hai người ra đi, và phân nửa môn đồ của Sañjaya cũng bỏ đi th
     <p class="han">以真為偽、以偽為真，<br/>是為邪計，不得真利；<br/>知真為真、見偽知偽，<br/>是為正計，必得真利。</p>
     <p class="viet">Không chân, tưởng chân thật,<br/>Chân thật, thấy không chân:<br/>Chúng không đạt chân thật,<br/>Do tà tư, tà hạnh.<br/><br/>Chân thật, biết chân thật,<br/>Không chân, biết không chân:<br/>Chúng đạt được chân thật,<br/>Do chánh tư, chánh hạnh.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Sāriputtattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sāriputtattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562a29–b02).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ chân vi nguỵ, dĩ nguỵ vi chân, thị vi tà kế, bất đắc chân lợi; Tri chân vi chân, kiến nguỵ tri nguỵ, thị vi chánh kế, tất đắc chân lợi.</em><br/>
 <strong>Nghĩa từ:</strong> 真 <em>chân</em> = chân thật, cái lõi (sāra) · 偽 <em>nguỵ</em> = giả, phi-chân (asāra) · 以 <em>dĩ</em> = lấy, đem (… làm …) · 邪計 <em>tà kế</em> = tính toán sai, tà tư duy (micchāsaṅkappa) · 正計 <em>chánh kế</em> = tính toán đúng, chánh tư duy (sammāsaṅkappa) · 真利 <em>chân lợi</em> = lợi ích chân thật (đạt cái lõi).</p>
@@ -74,6 +74,6 @@ Tích truyện là phép thử rất sắc cho điều này. Sañjaya không thi
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp11/en/sujato](https://suttacentral.net/dhp11/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Xá-lợi-phất" / du sĩ Sañjaya (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản tóm lược Khemārāma).

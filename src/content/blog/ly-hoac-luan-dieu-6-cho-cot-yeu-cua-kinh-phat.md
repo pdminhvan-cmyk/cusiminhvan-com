@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 6 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Kinh Phật nhiều như vậy, nay muốn lấy chỗ cốt lõi mà bỏ phần còn lại, chỉ nói thẳng cái chân thực mà bỏ đi cái hoa mỹ, được chăng?”</p>
 <p class="viet">Mâu Tử đáp: “Không được. Mặt trời mặt trăng đều sáng, mỗi bên soi chiếu một nơi; hai mươi tám vì sao, mỗi sao chủ quản một việc; trăm phương thuốc cùng sinh, mỗi vị chữa lành một bệnh. Áo lông cáo để chống rét, áo vải thưa để ngồi mát; thuyền và xe đi đường khác nhau, đều đưa hành khách đến nơi.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

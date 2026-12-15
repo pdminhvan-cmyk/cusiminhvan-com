@@ -54,7 +54,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Ta đây, với mũi tên đã được rút ra, có được trạng thái mát mẻ, được an tịnh. Này chàng thanh niên, sau khi lắng nghe con, ta không sầu muộn, ta không khóc than.</p>
 <p class="viet">Những người có trí tuệ, những người có lòng thương tưởng hành động như thế. Họ giúp cho thoát khỏi cơn sầu muộn giống như Sujāta đối với người cha vậy.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Bò Đực là thứ tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

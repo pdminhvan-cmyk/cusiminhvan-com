@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một người phụ nữ áo dài đứng trên m�
 faq:
   - { q: "Trong Ja 422, vua Cetiya bị gì vì nói dối?", a: "Theo kệ, kẻ cố tình trả lời sai sự thật thì mất vị thế ở không trung và lún dần vào đất; kệ 1204 kể vua Cetiya \"trước kia có sự di chuyển ở không trung, rồi đã bị hút vào trái đất\"." }
   - { q: "Ja 424 so sánh bố thí với gì?", a: "Với vật mang ra khỏi ngôi nhà đang cháy: thế gian bị già và chết đốt cháy, cái đã bố thí là cái \"đã được mang ra tốt đẹp\". Kệ 1218 còn so bố thí với chiến đấu: ít người có niềm tin cũng thắng được nhiều." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja422 đến ja426). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja422 đến ja426). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-08.htm; Pāḷi Mahāsaṅgīti ja422 đến ja426 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Phẩm Bà Kaccāni (<span class="pali">Kaccānivagga</span>), phẩm duy nhất của Nhóm Tám Kệ Ngôn, gồm Ja 422-426 (phần đầu: [Ja 417-421, Phẩm Bà Kaccāni](/blog/ja417-421-pham-ba-kaccani/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 1191-1241 ở phần 32-08; trang nguồn kết bằng "Nhóm Tám Kệ Ngôn được chấm dứt". Bản kể của Giáo sư Trần Phương Lan: [tb7-04](http://budsas.net/uni/u-kinh-tieubo7/tb7-04.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Bà Kaccāni trên budsas.net](http://budsas.net/uni/u-kinh-tieubo7/tb7-04.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Bà Kaccāni](http://budsas.net/uni/u-kinh-tieubo7/tb7-04.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Bà Kaccāni
 
@@ -59,7 +59,7 @@ Dưới đây là đủ năm mươi mốt bài kệ của Ja 422-426 (15 + 9 + 8
 <p class="viet">(1203) "Tâu bệ hạ, bởi vì nếu bệ hạ nói sự thật, bệ hạ sẽ là như trước đây. Tâu bệ hạ, nếu bệ hạ nói lời dối trá, bệ hạ sẽ lún sâu thêm nữa vào trái đất, tâu Cetiya."</p>
 <p class="viet">(1204) "Đức vua Cetiya ấy, bị nguyền rủa bởi vị ẩn sĩ, trước kia có sự di chuyển ở không trung, rồi đã bị hút vào trái đất, có tình trạng tồi tệ trong cuộc hành trình của bản thân."</p>
 <p class="viet">(1205) "Chính vì thế, các bậc sáng suốt không khen ngợi việc đi theo sự mong muốn. Người không có tâm xấu xa nên nói lời nói liên hệ đến sự thật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja422/pli/ms" target="_blank" rel="noopener">ja422:1.1-15.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja422/pli/ms" target="_blank" rel="noopener">ja422:1.1-15.4</a></span>
 </div></div>
 
 Mười ba kệ đầu là lời răn một vị vua tên Cetiya: kẻ cố tình trả lời sai sự thật thì chư Thiên bỏ đi, miệng hôi, mất vị thế ở không trung; trời mưa trái mùa, lưỡi chẻ đôi như rắn, không lưỡi như cá, chỉ sanh con gái, con cái bỏ đi. Sau mỗi điều là điệp khúc: nói thật thì vua sẽ như trước, nói dối thì lún sâu thêm vào đất. Hai kệ cuối: vua bị hút vào trái đất; người không có tâm xấu nên nói lời liên hệ đến sự thật.
@@ -77,7 +77,7 @@ Mười ba kệ đầu là lời răn một vị vua tên Cetiya: kẻ cố tìn
 <p class="viet">(1212) "Tâu đức vua Siva, bệ hạ gánh chịu sự mất mát của cải vào trong tay các kẻ thù, tương tự như trường hợp của tôi về nghề nghiệp, kiến thức, tài năng, hôn nhân, giới hạnh, và sự lễ độ."</p>
 <p class="viet">(1213) "Sau khi đánh mất những tiếng tăm này, tôi bị thay đổi bởi các hành động của chính mình. Tôi đây giống như người bị thất bại một ngàn lần, không còn thân quyến, không nơi nương tựa. Trong khi lệch ra khỏi đạo lý cao thượng, tôi giống y như người đã chết."</p>
 <p class="viet">(1214) "Sau khi gây khổ não cho mình ở sự mong mỏi hạnh phúc, tôi đã bị rơi vào trạng thái này. Tựa như bị vây quay bởi ngọn lửa, tôi đây không đạt đến hạnh phúc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja423/pli/ms" target="_blank" rel="noopener">ja423:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja423/pli/ms" target="_blank" rel="noopener">ja423:1.1-9.4</a></span>
 </div></div>
 
 Lời khuyên Nārada: ai đi theo quyền lực của các giác quan vì dục thì héo hon ngay khi đang sống; khổ theo sau vui, vui theo sau khổ; ai chịu đựng được lúc khó khăn thì đạt hạnh phúc. Một kệ nhắc vị Devala ngăm đen. Ba kệ cuối là lời một người nói với vua Siva: tôi đã mất nghề nghiệp, kiến thức, hôn nhân, giới hạnh, như người đã chết, như bị lửa vây quanh.
@@ -94,7 +94,7 @@ Lời khuyên Nārada: ai đi theo quyền lực của các giác quan vì dục
 <p class="viet">(1220) "Người nào sống không gây tổn hại các chúng sanh có mạng sống, người ấy do (sợ hãi) sự phỉ báng của người khác mà không làm điều ác. Trong trường hợp ấy, các bậc trí ca ngợi sự khiếp sợ, nhưng không ca ngợi sự anh hùng, bởi vì do sự sợ hãi mà những người tốt không làm điều ác."</p>
 <p class="viet">(1221) "Với Phạm hạnh bậc thấp thì được sanh vào dòng dõi Sát- đế- lỵ, với bậc trung thì trạng thái chư Thiên, với bậc tối thượng thì được thanh tịnh."</p>
 <p class="viet">(1222) "Đương nhiên, sự bố thí là được ca ngợi theo nhiều cách, và chỉ một câu Pháp vẫn là tốt hơn sự bố thí. Bởi vì, ngay trước đây và trước hơn thế nữa, những người tốt, có trí tuệ, đã chứng đạt luôn cả Niết Bàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja424/pli/ms" target="_blank" rel="noopener">ja424:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja424/pli/ms" target="_blank" rel="noopener">ja424:1.1-8.4</a></span>
 </div></div>
 
 Nhà cháy thì vật mang ra được mới là của mình; thế gian bị già và chết đốt cháy, cái đã bố thí là cái đã được mang ra. Các kệ sau: bố thí như chiến đấu, ít người có niềm tin cũng thắng nhiều; bố thí có suy xét như hạt giống gieo ruộng tốt; Phạm hạnh bậc thấp, trung, tối thượng dẫn đến ba nơi khác nhau. Kệ cuối: bố thí được ca ngợi, nhưng "chỉ một câu Pháp vẫn là tốt hơn sự bố thí".
@@ -114,7 +114,7 @@ Nhà cháy thì vật mang ra được mới là của mình; thế gian bị gi
 <p class="viet">(1231) "Khi nào cây dù làm bằng củ và lá sen có thể bền vững hơn sự vùi dập của cơn mưa, có lẽ khi ấy ta sẽ ra đi cùng nàng."</p>
 <p class="viet">(1232) "Khi nào con chim nhỏ có thể ngậm lấy ngọn núi Gandhamādana bằng cái mỏ và bay đi, có lẽ khi ấy ta sẽ ra đi cùng nàng."</p>
 <p class="viet">(1233) "Khi nào đứa trẻ trai có thể điều khiển chiếc tàu vượt biển có đủ máy móc và dây thừng, rồi khởi hành, có lẽ khi ấy ta sẽ ra đi cùng nàng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja425/pli/ms" target="_blank" rel="noopener">ja425:1.1-11.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja425/pli/ms" target="_blank" rel="noopener">ja425:1.1-11.4</a></span>
 </div></div>
 
 Mười một kệ cùng một khuôn: khi sông Gaṅgā yên như hồ sen, khi có áo lông rùa, tháp răng muỗi, thang sừng thỏ, chuột gặm mặt trăng, lừa múa hát giỏi, quạ và cú tỏ tình, chim nhỏ ngậm núi Gandhamādana bay đi, đứa trẻ lái tàu vượt biển, "có lẽ khi ấy ta sẽ ra đi cùng nàng". Tức là không bao giờ.
@@ -131,7 +131,7 @@ Mười một kệ cùng một khuôn: khi sông Gaṅgā yên như hồ sen, kh
 <p class="viet">(1239) "Này cô dê, sau khi nhìn thấy cô đang đi đến ở trên hư không, bầy nai đã chạy trốn; thức ăn của ta bị tiêu mất bởi vì cô."</p>
 <p class="viet">(1240) "Trong khi con dê cái đang than vãn như thế ấy, con báo đã cắn đứt cái cổ của nó; không có lời nói tốt ở kẻ xấu."</p>
 <p class="viet">(1241) "Không có lý lẽ, không có bản chất, không có lời nói tốt ở kẻ xấu. Nên chứng tỏ sức mạnh với kẻ xấu, và kẻ xấu không có thiện cảm với người đức hạnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja426/pli/ms" target="_blank" rel="noopener">ja426:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja426/pli/ms" target="_blank" rel="noopener">ja426:1.1-8.4</a></span>
 </div></div>
 
 Con dê cái chào con báo là "cậu", hỏi thăm sức khỏe. Báo bảo dê đã đạp lên đuôi nó; dê nói mình đi phía trước mặt; báo nói đuôi nó trùm cả bốn hòn đảo và biển cả; dê nói vì biết thế nên đã đi trên không trung; báo lại trách dê làm bầy nai sợ chạy mất. Rồi báo cắn cổ dê. Kệ cuối: không có lời nói tốt ở kẻ xấu, nên chứng tỏ sức mạnh với kẻ xấu.

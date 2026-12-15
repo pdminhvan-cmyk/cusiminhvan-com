@@ -36,12 +36,12 @@ Chính nếp sống ấy — phụng dưỡng cha mẹ, kính bậc trưởng th
     <p class="han"><em>(Đối chiếu Hán — 法句經 T210: đang bổ sung; xem chú thích bên dưới.)</em></p>
     <p class="viet">Đế Thích không phóng dật,<br/>Đạt ngôi vị Thiên chủ.<br/>Không phóng dật, được khen;<br/>Phóng dật, thường bị trách.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Maghavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Maghavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210) — không có kệ đối ứng trực tiếp.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Về bản Hán:</strong> SuttaCentral không liệt kê kệ 法句經 T210 nào song hành trực tiếp với Pháp Cú 30 (kệ nói riêng về Maghavā/Đế Thích vốn thuộc truyền bản Pāḷi). Dưới đây là một <em>câu gần nghĩa trong cùng phẩm Phóng Dật</em> (SC Verse 170, không phải bản đối chiếu từng chữ), kèm phiên âm để bạn đọc tham khảo:</p>
 
@@ -74,6 +74,6 @@ Hai dòng cuối mở rộng bài học ra khỏi câu chuyện: <span class="pa
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms) (Maghavatthu, Appamādavagga)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp30/en/sujato](https://suttacentral.net/dhp30/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Magha trở thành Trời Đế Thích" (bản Việt; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

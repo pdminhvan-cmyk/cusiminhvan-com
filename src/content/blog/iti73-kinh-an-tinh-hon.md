@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ cao tuổi ngồi thiền trên thềm đá trước hiên
 faq:
   - { q: "Iti 73 so sánh những gì?", a: "Vô sắc an tịnh hơn sắc; đoạn diệt an tịnh hơn vô sắc." }
   - { q: "Iti 73 có kinh tương đương nào trên site?", a: "Kinh Quán Xét Hai Khía Cạnh (Snp 3.12) trong Kinh Tập, có các câu kệ Pāḷi về sắc, vô sắc và đoạn diệt giống bài kệ Iti 73." }
-  - { q: "Iti 73 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti73"
+  - { q: "Iti 73 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti73"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Chúng sanh đi đến sắc,<br/>Có chúng trú vô sắc,<br/>Không quán tri đoạn diệt,<br/>Họ đi đến tái sanh.<br/>Những ai liễu tri sắc,<br/>Không an trú vô sắc,<br/>Chính trong sự đoạn diệt,<br/>Họ đạt được giải thoát,<br/>Các hạng người như vậy,<br/>Họ bỏ rơi thần chết.<br/>Với thân cảm xúc được,<br/>Bất tử không sanh y,<br/>Sanh y được xả ly,<br/>Chứng được, không lậu hoặc,<br/>Vị Chánh đẳng Chánh giác,<br/>Thuyết giảng về con đường<br/>Con đường không sầu muộn<br/>Con đường không cấu uế.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe:</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti73/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti73/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti73/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

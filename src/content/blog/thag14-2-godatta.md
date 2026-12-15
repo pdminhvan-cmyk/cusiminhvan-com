@@ -82,7 +82,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Godatta.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Hai vị trưởng lão Revata và luôn cả Godatta ấy có đại thần lực, ở nhóm mười bốn có hai mươi tám câu kệ.”</p>
 <p class="viet">Nhóm Mười Bốn được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag14.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag14.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag14.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag14.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag14.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag14.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai: như con bò kéo thuần chủng bị đè bởi gánh quá nặng vẫn không vượt khỏi ách, những người no đủ [Tuệ](/tra-cuu/tue-panna/) như biển no nước thì không khinh chê người khác. Câu ba, bốn: con người theo sức đẩy của thời gian, của hữu và phi hữu mà lâm khổ; kẻ ngu bị khích động bởi vui, ủ dột bởi khổ, tổn thương cả hai đường vì không thấy đúng như thật.

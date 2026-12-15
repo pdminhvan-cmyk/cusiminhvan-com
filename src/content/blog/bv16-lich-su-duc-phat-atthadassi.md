@@ -84,7 +84,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi thị hiện hào quang vô song và đã chiếu sáng thế gian luôn cả chư thiên, vị ấy cũng đạt đến hiện trạng vô thường tương tợ như ngọn lửa cạn nguồn nhiên liệu.</p>
 <p class="viet">Đấng Chiến Thắng cao quý Atthadassī đã Niết Bàn tại tu viện Anoma. Đã có sự phân tán xá-lợi từ xứ sở ấy đến khắp các nơi.</p>
 <p class="viet">Lịch sử đức Phật Atthadassī là phần thứ mười bốn.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv16/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

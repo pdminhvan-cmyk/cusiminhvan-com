@@ -90,7 +90,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi đã chỉ cho thế gian luôn cả chư thiên thấy được bản chất cơ bản của các hành, (vị ấy) đã phát cháy như là khối lửa, tương tợ như mặt trời đã lặn.</p>
 <p class="viet">Đức Phật Maṅgala đã Niết Bàn tại công viên tên là Vessara. Ngôi bảo tháp của đấng Chiến Thắng dành cho vị ấy đã được dựng lên cao ba mươi do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Maṅgala là phần thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv5/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

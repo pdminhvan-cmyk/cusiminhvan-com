@@ -32,7 +32,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">八千香剎動春潮。</p>
 <p class="viet">普明風景渾如昨，</p>
 <p class="viet">彷彿羹墻入夢饒。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_ph%E1%BB%A7" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_ph%E1%BB%A7" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên Trường phủ, Phiên âm Hán Việt - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Lục ám hồng hi bội tịch liêu</p>
@@ -43,7 +43,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Bát thiên hương sát động xuân triều.</p>
 <p class="viet">Phổ Minh phong cảnh hồn như tạc,</p>
 <p class="viet">Phảng phất canh tường nhập mộng nhiêu.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_ph%E1%BB%A7" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_ph%E1%BB%A7" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên Trường phủ, Dịch thơ của Ngô Tất Tố - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Lục rậm, hồng thưa cảnh quạnh hiu,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Tám nghìn bóng tháp, nước triều reo,</p>
 <p class="viet">Phổ Ninh phong cảnh, chùa như cũ,</p>
 <p class="viet">Trong giấc mơ màng Thuấn thấy Nghiêu.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_ph%E1%BB%A7" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_ph%E1%BB%A7" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -72,5 +72,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

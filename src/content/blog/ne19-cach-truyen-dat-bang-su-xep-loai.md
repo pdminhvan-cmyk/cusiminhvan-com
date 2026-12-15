@@ -13,7 +13,7 @@ faq:
   - { q: "Sự xếp loại (samāropana) có mấy cách?", a: "Bốn cách: theo nền tảng, theo từ đồng nghĩa, theo sự tu tập, và theo sự dứt bỏ." }
   - { q: "Theo Cẩm Nang, rừng và lùm bụi là gì?", a: "Rừng là năm loại dục, lùm bụi là tham ái; hoặc rừng là sự tiềm ẩn, lùm bụi là sự xâm nhập của phiền não." }
   - { q: "Quán thân trên thân dứt bỏ điều trái khuấy nào?", a: "Dứt bỏ điều trái khuấy nghĩ là \"tịnh\" ở bất tịnh, và đoàn thực của vị ấy đi đến sự biết toàn diện." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne19). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne19). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne19"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bốn cách xếp loại · Ne 19 Samāropanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Ekasmiṁ padaṭṭhāne yattakāni padaṭṭhānāni otaranti, sabbāni tāni samāropayitabbāni. Yathā āvaṭṭe hāre bahukāni padaṭṭhānāni otarantīti. Tattha samāropanā catubbidhā padaṭṭhānaṁ, vevacanaṁ, bhāvanā, pahānamiti.</p>
 <p class="viet">"Các nền tảng mà người ta liệt kê dẫu nhiều bao nhiêu, tất cả các nền tảng ấy nên được xếp loại theo một nền tảng. Giống như người ta liệt kê nhiều nền tảng trong cách truyền đạt bằng sự xoay vần. Ở đấy, sự xếp loại có bốn cách: “Nền tảng, từ đồng nghĩa, sự tu tập, sự dứt bỏ.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba cách đầu dùng lại công cụ đã học: [nền tảng](/blog/ne7-cach-truyen-dat-bang-nen-tang/), [từ đồng nghĩa](/blog/ne13-cach-truyen-dat-bang-tu-dong-nghia/), và lối gom pháp của [sự xoay vần](/blog/ne10-cach-truyen-dat-bang-su-xoay-van/).
@@ -56,7 +56,7 @@ Ba cách đầu dùng lại công cụ đã học: [nền tảng](/blog/ne7-cach
 <div class="kinh"><div class="kinh-head">Nền tảng của kệ "Không làm mọi điều ác" · Ne 19 Samāropanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tassa kiṁ padaṭṭhānaṁ? Tīṇi sucaritāni— kāyasucaritaṁ vacīsucaritaṁ manosucaritaṁ— idaṁ padaṭṭhānaṁ; tattha yaṁ kāyikañca vācasikañca sucaritaṁ, ayaṁ sīlakkhandho. Manosucarite yā anabhijjhā abyāpādo ca, ayaṁ samādhikkhandho. Yā sammādiṭṭhi, ayaṁ paññākkhandho.</p>
 <p class="viet">"Nền tảng của điều ấy là gì? Là ba thiện hạnh: Thiện hạnh về thân, thiện hạnh về khẩu, thiện hạnh về ý. Đây là nền tảng. Ở đấy, thiện hạnh thuộc về thân và thuộc về khẩu là giới uẩn. Không tham đắm và không sân hận ở thiện hạnh về ý là định uẩn. Chánh kiến là tuệ uẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ Pháp Cú 183 được quy về ba thiện hạnh, rồi về [giới, định, tuệ](/tra-cuu/tam-hoc/), rồi về [chỉ và quán](/tra-cuu/chi-quan/): mỗi tầng là nền tảng của tầng kế.
@@ -66,7 +66,7 @@ Kệ Pháp Cú 183 được quy về ba thiện hạnh, rồi về [giới, đ�
 <div class="kinh"><div class="kinh-head">Rừng và lùm bụi · Ne 19 Samāropanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Vanaṁ nāma pañca kāmaguṇā, taṇhā vanatho. Idaṁ padaṭṭhānaṁ. Vanaṁ nāma anusayo. Vanatho nāma pariyuṭṭhānaṁ. Idaṁ padaṭṭhānaṁ.</p>
 <p class="viet">"Gọi là rừng (nói đến) năm loại dục, tham ái là lùm bụi. Đây là nền tảng. … Gọi là rừng (nói đến) sự tiềm ẩn; gọi là lùm bụi (nói đến) sự xâm nhập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang giải chữ "rừng" (vana) và "lùm bụi" (vanatha) trong kệ Pháp Cú 283 theo bốn lớp: dục và [tham ái](/tra-cuu/ai-tanha/), hình tướng và chi tiết, sáu xứ và kiết sử, [tùy miên](/tra-cuu/tuy-mien/) và phiền não xâm nhập.
@@ -76,7 +76,7 @@ Cẩm Nang giải chữ "rừng" (vana) và "lùm bụi" (vanatha) trong kệ Ph
 <div class="kinh"><div class="kinh-head">Tâm giải thoát và tuệ giải thoát · Ne 19 Samāropanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Rāgavirāgā cetovimutti anāgāmiphalaṁ; avijjāvirāgā paññāvimutti aggaphalaṁ arahattaṁ. Idaṁ vevacanaṁ. Rāgavirāgā cetovimutti kāmadhātusamatikkamanaṁ; avijjāvirāgā paññāvimutti tedhātusamatikkamanaṁ. Idaṁ vevacanaṁ.</p>
 <p class="viet">"Sự giải thoát của tâm do xa lìa luyến ái là quả Bất Lai, sự giải thoát của tuệ do xa lìa vô minh là quả vị cao nhất, là phẩm vị A-la-hán. Đây là từ đồng nghĩa. Sự giải thoát của tâm do xa lìa luyến ái là sự vượt qua hẳn dục giới, sự giải thoát của tuệ do xa lìa vô minh là sự vượt qua hẳn tam giới. Đây là từ đồng nghĩa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một cặp [giải thoát](/tra-cuu/giai-thoat/) được gọi bằng nhiều tên tùy góc nhìn: quả hữu học và vô học, quả Bất Lai và A-la-hán, vượt dục giới và vượt tam giới.
@@ -86,7 +86,7 @@ Cùng một cặp [giải thoát](/tra-cuu/giai-thoat/) được gọi bằng nh
 <div class="kinh"><div class="kinh-head">Một niệm xứ kéo theo các pháp giác ngộ · Ne 19 Samāropanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathāha bhagavā “tasmātiha tvaṁ bhikkhu kāye kāyānupassī viharāhi, ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ”. Ātāpīti vīriyindriyaṁ. Sampajānoti paññindriyaṁ. Satimāti satindriyaṁ. Vineyya loke abhijjhādomanassanti samādhindriyaṁ.</p>
 <p class="viet">"“Vì thế, ở đây này tỳ khưu, ngươi hãy sống có sự quan sát thân trên thân, có nhiệt tâm, có sự nhận biết rõ rệt, có niệm, sau khi đã loại trừ tham đắm và ưu phiền ở thế gian.” ‘Có nhiệt tâm’ là tấn quyền; ‘có sự nhận biết rõ rệt’ là tuệ quyền; ‘có niệm’ là niệm quyền; ‘sau khi đã loại trừ tham đắm và ưu phiền ở thế gian’ là định quyền."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vì bốn quyền có chung tướng trạng, tu một [niệm xứ](/tra-cuu/tu-niem-xu/) thì bốn niệm xứ đầy đủ, rồi bốn [chánh cần](/tra-cuu/tu-chanh-can/), bốn như ý túc, [năm căn](/tra-cuu/ngu-can/)... đều đi đến sự đầy đủ nhờ tu tập.
@@ -96,7 +96,7 @@ Vì bốn quyền có chung tướng trạng, tu một [niệm xứ](/tra-cuu/tu
 <div class="kinh"><div class="kinh-head">Quán thân dứt điên đảo "tịnh" · Ne 19 Samāropanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Kāye kāyānupassī viharanto “asubhe subhan”ti vipallāsaṁ pajahati, kabaḷīkāro cassa āhāro pariññaṁ gacchati, kāmupādānena ca anupādāno bhavati, kāmayogena ca visaṁyutto bhavati, abhijjhākāyaganthena ca vippayujjati, kāmāsavena ca anāsavo bhavati, kāmoghañca uttiṇṇo bhavati, rāgasallena ca visallo bhavati, rūpūpikā cassa viññāṇaṭṭhiti pariññaṁ gacchati, rūpadhātuyaṁ cassa rāgo pahīno bhavati, na ca chandāgatiṁ gacchati.</p>
 <p class="viet">"Trong khi sống có sự quan sát thân trên thân, hành giả dứt bỏ điều trái khuấy (nghĩ là) ‘tịnh’ ở bất tịnh, và đoàn thực của vị này đi đến sự biết toàn diện, … (vị ấy) không đi đến sự sai trái vì mong muốn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi niệm xứ đối trị một [điên đảo](/tra-cuu/dien-dao/) và hiểu rõ một [loại vật thực](/tra-cuu/tu-thuc/): thân với đoàn thực, thọ với xúc thực, tâm với thức thực, pháp với tư niệm thực; kèm theo là các thủ, phược, [lậu hoặc](/tra-cuu/lau-hoac/), bộc lưu tương ứng được vượt qua.
@@ -106,7 +106,7 @@ Mỗi niệm xứ đối trị một [điên đảo](/tra-cuu/dien-dao/) và hi�
 <div class="kinh"><div class="kinh-head">Quán pháp dứt điên đảo "ngã" · Ne 19 Samāropanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Dhammesu dhammānupassī viharanto “anattani attā”ti vipallāsaṁ pajahati, manosañcetanā cassa āhāro pariññaṁ gacchati, attavādupādānena ca anupādāno bhavati, avijjāyogena ca visaṁyutto bhavati, idaṁsaccābhinivesakāyaganthena ca vippayujjati, avijjāsavena ca anāsavo bhavati, avijjoghañca uttiṇṇo bhavati, mohasallena ca visallo bhavati, saṅkhārūpikā cassa viññāṇaṭṭhiti pariññaṁ gacchati, saṅkhāradhātuyaṁ cassa rāgo pahīno bhavati, na ca mohāgatiṁ gacchati.</p>
 <p class="viet">"Trong khi sống có sự quan sát pháp trên các pháp, hành giả dứt bỏ điều trái khuấy (nghĩ là) ‘ngã’ ở vô ngã, và tư niệm thực của vị này đi đến sự biết toàn diện,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoạn cuối của sự xếp loại theo dứt bỏ, cũng là đoạn cuối của phần phân tích mười sáu cách truyền đạt.

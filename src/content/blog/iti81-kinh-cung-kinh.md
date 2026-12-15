@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ đứng chắp tay trong sân chùa, phía sau vài ngư�
 faq:
   - { q: "Theo Iti 81, điều gì đưa chúng sanh vào cõi dữ?", a: "Tâm bị cung kính chinh phục, bị không cung kính chinh phục, hoặc bị cả hai xâm chiếm." }
   - { q: "Iti 81 gọi ai là bậc chân nhân?", a: "Người được hay không được cung kính mà tâm định không lay chuyển, sống không phóng dật, thiền định, ưa sự diệt chấp thủ." }
-  - { q: "Iti 81 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti81"
+  - { q: "Iti 81 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti81"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, Ta đã thấy các chúng sanh khi bị chinh phục, tâm bị xâm chiếm bởi cả hai cung kính và không cung kính, sau khi thân hoại mạng chung, bị sanh vào cõi dữ, ác thú, đọa xứ, địa ngục".</p>
 <p class="viet">Và này các Tỷ-kheo, vì rằng Ta tự mình biết, tự mình thấy, tự mình tìm ra nên Ta tuyên bố rằng: "Này các Tỷ-kheo, ta đã thấy các chúng sanh, khi bị cung kính chinh phục, tâm bị cung kính xâm chiếm, sau khi thân hoại mạng chung, bị sanh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các Tỷ-kheo, Ta đã thấy các chúng sanh, khi bị không cung kính chinh phục, tâm bị không cung kính xâm chiếm, sau khi thân hoại mạng chung bị sanh vào cõi dữ, ác thú, đoạ xứ, địa ngục. Này các Tỷ-kheo, Ta đã thấy các chúng sanh, khi bị chinh phục, tâm bị xâm chiếm bởi cả hai cung kính và không cung kính, sau khi thân hoại mạng chung bị sanh vào cõi dữ, ác thú, đọa xứ, địa ngục".</p>
 <p class="viet"><em>Ai khi được cung kính,<br/>Khi không được cung kính,<br/>Trong cả hai trường hợp,<br/>Tâm định không lay chuyển.<br/>Sống hạnh không phóng dật,<br/>Tâm thường nhập thiền tư,<br/>Với tâm tưởng tế nhị,<br/>Chánh quán các sở kiến,<br/>Ưa thích chấp thủ diệt,<br/>Ðược gọi bậc chân nhân.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti81/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti81/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti81/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

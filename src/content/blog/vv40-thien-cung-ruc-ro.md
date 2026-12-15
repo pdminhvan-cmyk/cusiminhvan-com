@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Những vị (Thiên tử) nào có được niềm tin ở ba Ngôi Báu: Đức Phật, Giáo Pháp, và Hội Chúng, những vị ấy chói sáng hơn con đây về tuổi thọ, về danh tiếng, và về sự vinh quang.</p>
 <p class="viet">So sánh với con thì chư Thiên khác vượt trội về oai lực và sắc đẹp, hơn hẳn về đại thần lực.”</p>
 <p class="viet">Thiên Cung Rực Rỡ.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv40/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv40/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv40/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv40/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv40/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv40/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

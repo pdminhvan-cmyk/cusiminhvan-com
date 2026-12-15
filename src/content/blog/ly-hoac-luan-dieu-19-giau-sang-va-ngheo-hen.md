@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 19 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Con người ở đời, không ai không thích phú quý mà ghét nghèo hèn, vui sướng an dật mà sợ lao nhọc mỏi mệt. Hoàng Đế nuôi tính, lấy năm món ăn làm trọng. Khổng Tử nói: ‘Cơm không chê tinh, gỏi không chê thái nhỏ’. Nay Sa-môn khoác vải đỏ, ngày ăn một bữa, đóng sáu tình, tự khép mình ở đời. Như thế thì có gì là vui sống?”</p>
 <p class="viet">Mâu Tử đáp: “Giàu và sang là điều người ta muốn, nhưng không dùng đạo mà được thì không ở vậy. Nghèo và hèn là điều người ta ghét, nhưng không dùng đạo mà được thì không bỏ vậy. Lão Tử nói: ‘Năm màu khiến người ta mù mắt, năm âm khiến người ta điếc tai, năm vị khiến người ta tê lưỡi. Ruổi ngựa săn bắn khiến lòng người phát cuồng, của cải khó được khiến hành vi bị tổn hại. Cho nên thánh nhân vì bụng không vì mắt’.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

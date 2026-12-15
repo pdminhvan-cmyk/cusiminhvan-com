@@ -12,8 +12,8 @@ heroAlt: "Một thiếu nữ ngồi lặng lẽ bên khung cửi trong căn nhà
 faq:
   - { q: "Iti 11 thuộc phẩm nào?", a: "Iti 11 mở Phẩm II của Chương Một Pháp (Iti 11-20), nối tiếp loạt liễu tri tham, sân của Iti 9 và Iti 10." }
   - { q: "Iti 11 và Iti 3 khác nhau thế nào?", a: "Cùng đề tài si và cùng bài kệ. Iti 3 dạy từ bỏ si, hứa không tái sanh; Iti 11 dạy thắng tri, liễu tri si để diệt khổ." }
-  - { q: "Iti 11 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti11"
+  - { q: "Iti 11 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti11"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Với si, bị si mê,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ si mê ấy,<br/>Từ bỏ không bao giờ,<br/>Trở lại tại đời này.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti11/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

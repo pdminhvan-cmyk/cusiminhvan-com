@@ -51,7 +51,7 @@ Câu hỏi thứ chín của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1]
 <p class="viet">1094. (Đức Thế Tôn nói: “Này Todeyya,) ở người nào các dục không sinh tồn, đối với người nào tham ái không tìm thấy, và người nào đã vượt qua các sự nghi ngờ, đối với người ấy không có sự giải thoát khác nữa.”</p>
 <p class="viet">1095. “Vị ấy có sự không mong ước, hay có sự mong ước? Vị ấy có tuệ hay có sự sắp đặt về tuệ? Thưa vị dòng Sakya, để cho tôi có thể nhận biết về vị hiền trí, thưa bậc Toàn Nhãn, xin ngài hãy nói rõ điều ấy cho tôi.”</p>
 <p class="viet">1096. “Vị ấy có sự không mong ước, vị ấy không có sự mong ước. Vị ấy có tuệ và không có sự sắp đặt về tuệ. Này Todeyya, ngươi hãy nhận biết về vị hiền trí là như vậy, là vị không sở hữu gì, không bị dính mắc ở dục và hữu.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#09" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.10/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

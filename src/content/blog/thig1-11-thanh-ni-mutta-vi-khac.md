@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Muttā đã nói lời kệ như thế" ([t
 <p class="viet">“Lành thay tôi đã được giải thoát, đã khéo được giải thoát với sự giải thoát ba điều tệ hại là cái cối, cái chày, và ông chồng lưng còng. Tôi đã được giải thoát khỏi sanh tử, lối dẫn đi tái sanh đã được xóa sạch.”</p>
 <p class="viet">Trưởng lão ni Muttā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Muttā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.11/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.11/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.11/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

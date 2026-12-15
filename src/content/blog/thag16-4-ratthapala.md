@@ -91,7 +91,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Và vì mục đích nào mà tôi đã xuất gia, rời nhà sống không nhà, mục đích ấy của tôi, sự cạn kiệt tất cả các điều ràng buộc, đã được thành tựu.”</p>
 <p class="viet">Đại đức trưởng lão Raṭṭhapāla đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Raṭṭhapāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến năm: hãy nhìn thân được vẽ màu, khối vết thương được dựng lên, bệnh hoạn, nhiều suy tư, không bền vững; đeo ngọc, bông tai, chỉ là xương bọc da, sáng nhờ quần áo; chân sơn đỏ, mặt bôi phấn, tóc tám lớp, mắt kẻ thuốc: đủ làm kẻ ngu mê, không đủ với người tìm bờ kia. Câu sáu, bảy: bẫy đã đứt, con nai không vào lưới; ăn mồi xong ta đi, mặc thợ săn than khóc.

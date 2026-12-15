@@ -76,7 +76,7 @@ Dưới đây trích kệ 1, 3, 5, 7, 12 và 15; toàn văn xem ở link nguồn
 <p class="viet">Thân nghiệp của các vị ấy là thanh tịnh, và khẩu nghiệp là tương tự như thế, ý nghiệp của các vị ấy là thanh tịnh; vì thế các vị Sa-môn được con quý mến.</p>
 <p class="viet">Khi các vị rời khỏi ngôi làng nào, các vị không nhìn ngắm bất cứ vật gì; các vị ra đi hiển nhiên không có sự trông ngóng; vì thế các vị Sa-môn được con quý mến.</p>
 <p class="viet">Đã được xuất gia từ các gia tộc khác nhau, từ các xứ sở khác nhau, các vị quý mến lẫn nhau; vì thế các vị Sa-môn được con quý mến.’</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig13.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig13.2/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

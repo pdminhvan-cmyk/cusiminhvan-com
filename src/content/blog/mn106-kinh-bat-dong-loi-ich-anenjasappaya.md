@@ -266,4 +266,4 @@ Theo dữ liệu đối chiếu của SuttaCentral, MN106 có một bản Hán t
 - Nguyên văn Pāḷi: [MN 106 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn106/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn106/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn106/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Việt tham khảo [Giải thích Kinh số 106 (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-106-giai-thich-kinh-su-thuan-loi-cho-bat-dong.html)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Việt tham khảo [Giải thích Kinh số 106](https://sudhamma.net/chu-giai-thai-viet/kinh-so-106-giai-thich-kinh-su-thuan-loi-cho-bat-dong.html)

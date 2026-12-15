@@ -153,5 +153,5 @@ Sau đó, theo kinh, ba người con gái lần lượt hóa thành nhiều dạ
 
 ## Nguồn tham khảo
 
-- **Pāli SN 4.25:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn4.25</a>.
-- **Bản Việt SN 4.25:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn4.25/vi/minh_chau</a>.
+- **Pāli SN 4.25:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 4.25:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

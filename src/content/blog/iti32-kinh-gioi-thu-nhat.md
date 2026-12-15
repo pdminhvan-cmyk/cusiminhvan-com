@@ -12,8 +12,8 @@ heroAlt: "Thân cây lớn bị dây leo quấn chặt từ gốc đến ngọn 
 faq:
   - { q: "Iti 32 nói hai pháp nào đưa đến địa ngục?", a: "Ác giới và ác kiến. Người đầy đủ hai pháp này, như vậy tương xứng bị rơi vào địa ngục." }
   - { q: "Iti 32 có kinh tương đương không?", a: "Theo SuttaCentral chỉ có Bản Sự Kinh T765 bản Hán; trên site chưa có bài này. Kinh kế tiếp, Iti 33, là mặt ngược: giới hiền thiện và kiến hiền thiện." }
-  - { q: "Iti 32 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti32"
+  - { q: "Iti 32 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti32"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Người nào được thành tựu,<br/>Ðầy đủ hai pháp này,<br/>Ðầy đủ với ác giới,<br/>Và đầy đủ ác kiến,<br/>Khi thân hoại mạng chung,<br/>Người có ác trí tuệ,<br/>Người ấy phải bị sanh,<br/>Vào cảnh giới địa ngục.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti32/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti32/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti32/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

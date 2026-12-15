@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ Ud 7.3 nói gì?", a: "Chúng sanh dính mắc trong các dục không thấy lỗi lầm của kiết sử; người bị kiết sử trói buộc thì không thể vượt qua dòng nước rộng lớn." }
   - { q: "Tên kinh nghĩa là gì?", a: "Satta ở đây là dính mắc, đắm trước (từ chữ sajjati), không phải chúng sanh. Tên Việt Kinh Đắm Trước được đặt theo nghĩa ấy; Ud 7.4 là kinh thứ hai cùng tên." }
   - { q: "Ud 7.3 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213, Udānavarga 27, Peṭakopadesa. Chưa có bài tương đương trên site." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.3"
 draft: false
 index: false
 ---
@@ -60,7 +60,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Ở đây, bạch Thế Tôn, những người ở Sàvatthi,... bị mê say trong các dục.</p>
 <p class="viet">Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>3. Chúng sanh bị tham đắm,<br/>Trong các loại ái dục,<br/>Họ không thấy lỗi lầm,<br/>Trong phiền não kiết sử,<br/>Chắc chắn các chúng sanh,<br/>Tham đắm trong ái dục,<br/>Họ không vượt qua được,<br/>Thác nước rộng và lớn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

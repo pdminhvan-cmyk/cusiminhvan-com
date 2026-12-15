@@ -85,7 +85,7 @@ Bài kệ dài 48 kệ. Dưới đây trích kệ 1-5, 14, 17, 27, 32-36, 38 và
 <p class="viet">Ở thành phố Erakaccha, tôi đã là người thợ vàng, có nhiều tài sản. Bị đắm đuối với sự say mê của tuổi trẻ, tôi đây đã gần gũi với vợ của kẻ khác.</p>
 <p class="viet">Khi tôi được bảy ngày tuổi, con khỉ đực khổng lồ chúa bầy đã thiến tôi. Việc ấy là quả của nghiệp của tôi đây, bởi vì đã đi đến với vợ của kẻ khác.</p>
 <p class="viet">Việc ấy là quả của nghiệp của tôi đây, là việc họ đã ruồng rẫy tôi rồi ra đi, trong khi tôi phục vụ tựa như nữ tỳ. Dầu vậy, đối với điều ấy, tôi đã thực hiện sự chấm dứt.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig15.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig15.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig15.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig15.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig15.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig15.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

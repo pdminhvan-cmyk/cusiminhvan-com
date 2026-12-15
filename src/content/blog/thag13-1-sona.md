@@ -81,7 +81,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Soṇa.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Trưởng lão Soṇa Koḷivisa, chỉ một vị, có đại thần lực, và trường hợp này có mười ba câu kệ ở nhóm mười ba.”</p>
 <p class="viet">Nhóm Mười Ba được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag13.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag13.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag13.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag13.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag13.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag13.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một: người từng nổi bật ở vương quốc, hầu cận vua Aṅga, nay nổi bật về các pháp siêu thế, đã qua bờ kia của khổ. Câu hai: cắt đứt năm, từ bỏ năm, tu tập năm; vượt năm sự bám víu thì gọi là đã vượt qua cơn lũ.

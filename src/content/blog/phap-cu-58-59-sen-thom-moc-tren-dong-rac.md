@@ -37,12 +37,12 @@ Hôm sau Đức Phật đến cùng năm trăm vị Tỳ-kheo. Garahadinna mời
     <p class="han">如作田溝，近于大道，<br/>中生蓮華，香潔可意。<br/><br/>有生死然，凡夫處邊，<br/>慧者樂出，為佛弟子。</p>
     <p class="viet">Như giữa đống rác nhớp,<br/>Quăng bỏ trên đường lớn,<br/>Chỗ ấy hoa sen nở,<br/>Thơm sạch, đẹp ý người.<br/><br/>Cũng vậy giữa quần sanh,<br/>Uế nhiễm, mù, phàm tục,<br/>Đệ tử bậc Chánh Giác,<br/>Sáng ngời với Tuệ Trí.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Garahadinnavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Garahadinnavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b14).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như tác điền câu, cận vu đại đạo; trung sinh liên hoa, hương khiết khả ý. Hữu sinh tử nhiên, phàm phu xứ biên; tuệ giả lạc xuất, vi Phật đệ tử.</em><br/>
 <strong>Nghĩa từ:</strong> 田溝 <em>điền câu</em> = rãnh nước bên ruộng · 近 <em>cận</em> = gần · 大道 <em>đại đạo</em> = đường lớn · 蓮華 <em>liên hoa</em> = hoa sen · 香潔 <em>hương khiết</em> = thơm sạch · 可意 <em>khả ý</em> = vừa/đẹp ý · 凡夫 <em>phàm phu</em> = kẻ phàm tục · 處邊 <em>xứ biên</em> = ở nơi bên lề · 慧者 <em>tuệ giả</em> = người có trí tuệ · 樂出 <em>lạc xuất</em> = ưa thoát ra · 為佛弟子 <em>vi Phật đệ tử</em> = là đệ tử của Phật.</p>
@@ -73,6 +73,6 @@ Tích truyện là phép thử rất đắt cho câu kệ. Garahadinna khởi đ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa.
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp58/en/sujato](https://suttacentral.net/dhp58/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sirigutta và Garahadinna" (bản Việt Thiền viện Viên Chiếu, dịch theo "Buddhist Legends" của E. W. Burlingame).

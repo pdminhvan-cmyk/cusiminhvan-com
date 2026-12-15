@@ -121,4 +121,4 @@ Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên Sut
 - Hán: Trung A-hàm, T26, quyển 60, kinh số 218: [CBETA T0026_060](https://cbetaonline.dila.edu.tw/zh/T0026_060)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma218/vi/tue_sy](https://suttacentral.net/ma218/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma218](https://suttacentral.net/ma218)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

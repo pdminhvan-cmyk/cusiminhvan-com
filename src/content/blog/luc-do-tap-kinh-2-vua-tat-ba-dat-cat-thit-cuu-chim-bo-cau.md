@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 2 Lục Độ Tập Kinh: Vua Tát-ba-đạt cắt
 faq:
   - { q: "Chuyện 2 Lục Độ Tập Kinh kể gì?", a: "Đế Thích sai Biên vương hóa làm bồ câu, còn mình hóa làm chim ưng, để thử vua Tát-ba-đạt." }
   - { q: "Chuyện 2 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org) · Lê Mạnh Thát dịch (thuvienphatviet.com)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt) · Lê Mạnh Thát dịch"
 index: false
 ---
 
@@ -39,13 +39,13 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Xưa có vị Bồ-tát tên hiệu Tát-ba-đạt, là vua một nước lớn, bố thí cho chúng sinh thỏa theo đòi hỏi của họ, cứu giúp ách nạn, luôn có lòng thương xót. Trời Đế Thích thấy đức từ bi thi ân của nhà vua trùm khắp mười phương. Trời, Thần, Quỷ, Rồng đều cho rằng:</p>
 <p class="viet">-Ngôi vua trời cao quý xưa nay thường không phải của một người. Bậc nào giới đủ, hạnh cao, đức từ, phước lớn, sau khi mạng chung nhất định sẽ làm vua trời.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 2 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xưa có Bồ tát là vua nước lớn, hiệu Tát Ba Đạt, bố thí chúng sinh, xin gì đều cho, thương giúp người nạn, lòng thương xót xa.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -58,7 +58,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Từ đó về sau, nhà vua lại bố thí hơn trước. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -79,6 +79,6 @@ Một lời hứa che chở được giữ trọn bằng chính thân mình; đi
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 1). Lê Mạnh Thát dịch, quyển 1, đăng tại thuvienphatviet.com.
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
+- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

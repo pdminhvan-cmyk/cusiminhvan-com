@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Vật thực tinh khiết có một trăm hương vị không được nghĩ đến như là vật đã được tôi thọ hưởng ngày hôm nay: Giáo Pháp đã được thuyết giảng bởi đức Phật Gotama, bậc có sự nhận thức vô lượng.”</p>
 <p class="viet">Đại đức trưởng lão Paripuṇṇaka đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Paripuṇṇaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.91/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.91/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.91/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.91/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.91/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.91/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Paripuṇṇaka nói món ăn trăm vị không sánh được với điều Ngài thọ hưởng hôm nay: Giáo Pháp do Đức Phật Gotama thuyết giảng.
@@ -80,7 +80,7 @@ Tôn giả Paripuṇṇaka nói món ăn trăm vị không sánh được với 
 <p class="viet">“Vị nào có các lậu hoặc đã được đoạn tận, không bị lệ thuộc vào vật thực, vị nào có hành xứ là không tánh, vô tướng, và (vô nguyện) giải thoát, vết chân của vị ấy là khó lần theo, tựa như dấu vết của các con chim ở không trung.”</p>
 <p class="viet">Đại đức trưởng lão Vijaya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vijaya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.92/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.92/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.92/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.92/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.92/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.92/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Vijaya trùng [Pháp Cú 93](/blog/phap-cu-93-nguoi-lau-tan-dau-chan-nhu-chim-giua-troi/): vị lậu tận, không lệ thuộc vật thực, lấy không, vô tướng, giải thoát làm hành xứ, thì dấu chân khó tìm như dấu chim giữa hư không. Xem thêm [Pháp Cú 92](/blog/phap-cu-92-nguoi-khong-tich-chua-dau-nhu-chim-giua-troi/).
@@ -92,7 +92,7 @@ Câu kệ của Tôn giả Vijaya trùng [Pháp Cú 93](/blog/phap-cu-93-nguoi-l
 <p class="viet">“Này Eraka, các dục là khổ đau. Này Eraka, các dục là không an lạc. Này Eraka, người nào ham muốn các dục, người ấy ham muốn khổ đau. Này Eraka, người nào không ham muốn các dục, này Eraka, người ấy không ham muốn khổ đau.”</p>
 <p class="viet">Đại đức trưởng lão Eraka đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Eraka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.93/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.93/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.93/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.93/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.93/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.93/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Eraka tự gọi tên mình năm lần: các dục là khổ, ai muốn dục là muốn khổ, ai không muốn dục là không muốn khổ.
@@ -104,7 +104,7 @@ Tôn giả Eraka tự gọi tên mình năm lần: các dục là khổ, ai mu�
 <p class="viet">“Kính lễ Ngài, đức Thế Tôn, người con trai dòng Sakya, đấng Vinh Quang, Giáo Pháp cao cả này đã khéo được thuyết giảng bởi Ngài, khi Ngài đã đạt đến vị thế cao cả.”</p>
 <p class="viet">Đại đức trưởng lão Mettajī đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mettajī.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.94/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.94/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.94/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.94/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.94/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.94/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Mettajī là lời đảnh lễ Đức Thế Tôn, người con dòng Sakya, đã khéo thuyết Giáo Pháp cao cả.
@@ -116,7 +116,7 @@ Câu kệ của Tôn giả Mettajī là lời đảnh lễ Đức Thế Tôn, ng
 <p class="viet">“Tôi bị mù, có mắt bị hoại, đang đi đường xa ở nơi hoang vu. Thậm chí trong khi đang bò lê, tôi cũng sẽ đi, (nhưng) không (cùng đi) với kẻ đồng hành ác xấu.”</p>
 <p class="viet">Đại đức trưởng lão Cakkhupāla đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Cakkhupāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.95/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.95/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.95/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.95/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.95/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.95/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Cakkhupāla đã mù, đi đường xa nơi hoang vu; dù phải bò cũng đi, nhưng không đi với bạn xấu. Tích Ngài tinh tấn đến mù mắt mà đắc [A-la-hán](/tra-cuu/a-la-han/) được kể trong [Pháp Cú 1](/blog/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac/).
@@ -128,7 +128,7 @@ Tôn giả Cakkhupāla đã mù, đi đường xa nơi hoang vu; dù phải bò 
 <p class="viet">“Sau khi để lại một bông hoa (cúng ở bảo tháp đức Phật), tôi đã hưởng thụ ở các cõi trời tám mươi koṭi (800 triệu) năm, với phần còn lại, tôi chứng Niết Bàn.”</p>
 <p class="viet">Đại đức trưởng lão Khaṇḍasumana đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Khaṇḍasumana.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.96/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.96/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.96/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.96/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.96/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.96/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Khaṇḍasumana kể chỉ một bông hoa cúng dường mà hưởng phước cõi trời rất lâu, phần còn lại đưa đến Niết-bàn.
@@ -140,7 +140,7 @@ Tôn giả Khaṇḍasumana kể chỉ một bông hoa cúng dường mà hưở
 <p class="viet">“Sau khi từ bỏ chiếc đĩa cân nặng một trăm pala bằng vàng có khắc nhiều hình ảnh, tôi đã cầm lấy cái bình bát bằng đất sét; đây là lễ phong vương thứ nhì.”</p>
 <p class="viet">Đại đức trưởng lão Tissa đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Tissa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.97/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.97/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.97/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.97/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.97/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.97/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Tissa bỏ chiếc đĩa vàng trăm pala để cầm bình bát đất, và gọi đó là lễ phong vương lần thứ hai.
@@ -152,7 +152,7 @@ Tôn giả Tissa bỏ chiếc đĩa vàng trăm pala để cầm bình bát đ�
 <p class="viet">“Sau khi nhìn cảnh sắc, người chú tâm ở biểu hiện đáng yêu có niệm bị quên lãng. Vị có tâm bị luyến ái nhận biết, bám víu, và duy trì điều ấy. Đối với vị ấy, các lậu hoặc, gốc rễ của tái sanh, dẫn đến sự tái sanh, tăng trưởng.”</p>
 <p class="viet">Đại đức trưởng lão Abhaya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Abhaya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.98/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.98/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.98/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.98/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.98/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.98/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Abhaya nói người thấy sắc mà chú tâm vào tướng đáng yêu thì mất niệm, tâm luyến ái bám giữ, và lậu hoặc, gốc của tái sanh, tăng trưởng.
@@ -164,7 +164,7 @@ Tôn giả Abhaya nói người thấy sắc mà chú tâm vào tướng đáng 
 <p class="viet">“Sau khi nghe âm thanh, người chú tâm ở biểu hiện đáng yêu có niệm bị quên lãng. Vị có tâm bị luyến ái nhận biết, bám víu, và duy trì điều ấy. Đối với vị ấy, các lậu hoặc, gốc rễ của tái sanh, dẫn đến sự tái sanh, tăng trưởng.”</p>
 <p class="viet">Đại đức trưởng lão Uttiya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Uttiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.99/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.99/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.99/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.99/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.99/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.99/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Uttiya song đôi với câu trên, đổi sắc thành tiếng. Hai câu đọc liền nhau như một bài học [hộ trì các căn](/tra-cuu/ho-tri-cac-can/).
@@ -178,7 +178,7 @@ Câu kệ của Tôn giả Uttiya song đôi với câu trên, đổi sắc thà
 <p class="viet">Kệ ngôn của trưởng lão Devasabha.</p>
 <p class="viet">Phẩm thứ mười.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Paripuṇṇaka, và vị Vijaya, vị Eraka, vị hiền trí Mettajī, vị Cakkhupāla, vị Khaṇḍasumaṇa, vị Tissa, và vị Abhaya là tương tự, vị Uttiya có đại trí tuệ, và luôn cả vị trưởng lão Devasabha.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.100/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.100/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.100/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.100/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.100/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.100/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Devasabha (vị thứ hai) nói người đã tinh cần đúng đắn, lấy niệm xứ làm hành xứ, được phủ hoa giải thoát, sẽ Niết-bàn không còn lậu hoặc. Sau câu kệ là bài tóm lược của phẩm.

@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 10 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Trong các phúc không gì hơn có người nối dõi, trong các tội bất hiếu không gì lớn bằng vô hậu. Sa-môn từ bỏ vợ con, hiến bỏ tài sản, có người suốt đời không lấy vợ, sao lại trái với hành vi hưởng phúc và hành hiếu như vậy! Tự làm khổ mình mà chẳng có gì kỳ lạ, tự đẩy mình đến cùng cực mà chẳng có gì khác biệt.”</p>
 <p class="viet">Mâu Tử đáp: “Kẻ dài bên trái ắt ngắn bên phải, lớn phía trước ắt hẹp phía sau. Mạnh Công Chước làm tổng quản họ Triệu, họ Ngụy thì dư sức, nhưng không thể làm đại phu nước Đằng, nước Tiết. Vợ con, tài vật là vật thừa của cõi đời; trong sạch bản thân, vô vi là cái diệu của đạo. Lão Tử nói: ‘Danh vọng với thân mình, cái nào thân hơn? Thân mình với của cải, cái nào quý hơn?’.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

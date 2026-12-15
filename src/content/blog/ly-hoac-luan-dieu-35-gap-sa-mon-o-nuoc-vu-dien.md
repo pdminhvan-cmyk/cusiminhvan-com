@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 35 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Tôi từng đi chơi nước Vu Điền, nhiều lần gặp các Sa-môn đạo nhân, lấy việc của tôi để chất vấn họ, họ đều không đối đáp được mà cáo lui. Nhiều người đổi chí dời ý, sao một mình ông khó cải cách vậy?"</p>
 <p class="viet">Mâu Tử đáp: "Lông nhẹ ở trên cao gặp gió liền bay; đá nhỏ dưới khe gặp dòng liền chuyển. Chỉ có núi Thái Sơn không vì gió lốc mà lay động, đá tảng không vì dòng nước xiết mà dời đi. Cây mai cây lý gặp sương thì rụng lá, chỉ có tùng bách là khó héo úa vậy. Những đạo nhân ông gặp hẳn là học chưa thấu, thấy chưa rộng, nên mới chịu khuất mà lui thôi.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

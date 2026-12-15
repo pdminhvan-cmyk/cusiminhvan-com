@@ -72,7 +72,7 @@ Tập kệ mở bằng lời kính lễ: "Kính lễ đức Thế Tôn, bậc A-
 <p class="viet">“Này vị ni bé nhỏ, được trùm lên bằng mảnh vải đã tự làm, cô hãy ngủ an lạc, bởi vì sự luyến ái của cô đã lặng yên, ví như rau xanh (đã được nấu đến lúc) ráo nước ở trong nồi.”</p>
 <p class="viet">Một vị tỳ khưu ni trưởng lão nào đó không rõ đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của một trưởng lão ni nào đó.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

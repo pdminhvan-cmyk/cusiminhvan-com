@@ -133,5 +133,5 @@ Bản Pāli có thêm một đoạn nói quân lính cũng noi theo nhà vua (11
 
 ## Nguồn tham khảo
 
-- **Pāli SN 3.18:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn3.18/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn3.18</a>.
-- **Bản Việt SN 3.18:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn3.18/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn3.18/vi/minh_chau</a>.
+- **Pāli SN 3.18:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn3.18/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 3.18:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn3.18/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

@@ -38,7 +38,7 @@ Người được Phật gọi tên suốt kinh là **Tôn giả Xá-lợi-phấ
 <p class="viet">Bấy giờ đức Phật bảo ngài Trưởng lão Xá-Lợi-Phất rằng: “Từ đây qua phương Tây quá mười muôn ức cõi Phật, có thế giới tên là Cực Lạc, trong thế giới đó có đức Phật hiệu là A Di Đà hiện nay đương nói pháp.</p>
 <p class="viet">Xá Lợi Phất! Cõi đó vì sao tên là Cực lạc? Vì chúng sanh trong cõi đó không có bị những sự khổ, chỉ hưởng những điều vui, nên nước đó tên là Cực Lạc.</p>
 <p class="viet">Xá Lợi Phất! Lại trong cõi Cực Lạc có bảy từng bao lơn, bảy từng mành lưới, bảy từng hàng cây, đều bằng bốn chất báu bao bọc giáp vòng, vì thế nên nước đó tên là Cực Lạc.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 346c10–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">gdptvietnam.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 346c10–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ba điểm đáng chú ý trong đoạn mở đầu:
@@ -55,7 +55,7 @@ Ba điểm đáng chú ý trong đoạn mở đầu:
 <p class="viet">Xá Lợi Phất! Lại trong cõi Cực Lạc có ao bằng bảy chất báu, trong ao đầy dẫy nước đủ tám công đức, đáy ao thuần dùng cát vàng trải làm đất. Vàng bạc, lưu ly, pha lê hiệp thành những thềm, đường ở bốn bên ao; trên thềm đường có lầu gác cũng đều nghiêm sức bằng vàng, bạc, lưu ly, pha lê, xa cừ, xích châu, mã não.</p>
 <p class="viet">Trong ao có hoa sen lớn như bánh xe: hoa sắc xanh thời ánh sáng xanh, sắc vàng thời ánh sáng vàng, sắc đỏ thời ánh sáng đỏ, sắc trắng thời ánh sánh trắng, mầu nhiệm thơm tho trong sạch.</p>
 <p class="viet">Xá Lợi Phất! Cõi nước Cực Lạc thành tựu công đức trang nghiêm dường ấy.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 346c16–347a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">gdptvietnam.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 346c16–347a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hình ảnh trong đoạn này rất cụ thể: nước "tám công đức" (<span class="han">八功德水</span>), cát vàng làm đáy, thềm bằng vàng bạc, hoa sen lớn như bánh xe. Câu tả hoa sen có một nhịp rất đặc trưng: **màu nào thì ánh sáng ấy** — xanh thì ánh xanh, vàng thì ánh vàng, đỏ thì ánh đỏ, trắng thì ánh trắng. Mỗi hoa tỏa sáng đúng với màu của nó, không hoa nào phải đổi màu cho giống hoa khác.
@@ -73,7 +73,7 @@ Kinh tiếp tục tả: nhạc trời thường trỗi, đất bằng vàng ròn
 <p class="viet">Tiếng chim đó diễn nói những pháp như ngũ căn, ngũ lực, thất bồ đề phần, bát thánh đạo phần..v..v.. Chúng sanh trong cõi đó nghe tiếng chim xong thảy đều niệm Phật, niệm Pháp, niệm Tăng!</p>
 <p class="viet">Xá-Lợi-Phất! Ông chớ cho rằng những giống chim đó thiệt là do tội báo sanh ra. Vì sao? Vì cõi của đức Phật đó không có ba đường dữ.</p>
 <p class="viet">Xá-Lợi-Phất! Cõi của đức Phật đó tên đường dữ còn không có huống gì lại có sự thật. Những giống chim đó là do đức Phật A Di Đà muốn làm cho tiếng pháp được tuyên lưu mà biến hóa làm ra đấy thôi.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 347a12–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">gdptvietnam.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 347a12–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này là chỗ Kinh A-di-đà nối thẳng với giáo lý căn bản: tiếng chim "diễn nói" **năm căn, năm lực, bảy giác chi, tám chánh đạo** — tức phần lớn nhóm "ba mươi bảy phẩm trợ đạo" đã quen thuộc trong kinh Nikāya và A-hàm. Cực Lạc, theo kinh, không phải nơi chỉ có hưởng thụ: ngay cả âm thanh của tự nhiên cũng nhắc người ta tu tập, và kết quả là ai nghe cũng "niệm Phật, niệm Pháp, niệm Tăng".
@@ -90,7 +90,7 @@ Với người tụng kinh hằng ngày, đoạn này có thể đọc như mộ
 <p class="viet">Xá-Lợi-Phất! Nơi ý ông nghĩ sao? Đức Phật đó vì sao hiệu là A Di Đà?</p>
 <p class="viet">Xá-Lợi-Phất! Đức Phật đó, hào quang sáng chói vô lượng, soi suốt các cõi nước trong mười phương không bị chướng ngại vì thế nên hiệu là A Di Đà.</p>
 <p class="viet">Xá-Lợi-Phất! Đức Phật đó và nhân dân của Ngài sống lâu vô lượng vô biên a tăng kỳ kiếp, nên hiệu là A Di Đà.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 347a25–a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">gdptvietnam.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 347a25–a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **A-di-đà** (<span class="han">阿彌陀</span>) là phiên âm từ Sanskrit *amita*, "vô lượng, không đo lường được". Kinh đưa ra hai lý do cho danh hiệu:
@@ -140,5 +140,5 @@ Truyền thống Tịnh độ tin Cực Lạc là một cõi do nguyện lực P
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T12, no. 366, 佛說阿彌陀經, 姚秦 鳩摩羅什譯, p. 346b28–347b09 — <a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0366_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Kinh A Di Đà" (Hán dịch: Ngài Cưu-ma-la-thập; Việt dịch: HT. Thích Trí Tịnh) — trích từ <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">gdptvietnam.org</a>; cùng bản, cùng tên dịch giả tại <a href="https://lienhoatinhvien.vn/kinh-a-di-da-nghia-dich-nghia-thich-tri-tinh/" target="_blank" rel="noopener">Liên Hoa Tịnh Viện</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T12, no. 366, 佛說阿彌陀經, 姚秦 鳩摩羅什譯, p. 346b28–347b09 — <a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Kinh A Di Đà" (Hán dịch: Ngài Cưu-ma-la-thập; Việt dịch: HT. Thích Trí Tịnh) — trích từ <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>; cùng bản, cùng tên dịch giả tại <a href="https://lienhoatinhvien.vn/kinh-a-di-da-nghia-dich-nghia-thich-tri-tinh/" target="_blank" rel="noopener">Liên Hoa Tịnh Viện</a>. Chính tả giữ theo nguồn.

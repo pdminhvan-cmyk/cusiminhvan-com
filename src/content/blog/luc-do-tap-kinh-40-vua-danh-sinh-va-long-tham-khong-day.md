@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 40 Lục Độ Tập Kinh: Vua Đảnh Sinh và l�
 faq:
   - { q: "Chuyện 40 Lục Độ Tập Kinh kể gì?", a: "Vua Đảnh Sinh có đủ bảy báu, lần lượt chinh phục cõi phía Tây, Nam, Đông, Bắc, mỗi lần đều nghĩ có thêm đất nữa thì sung sướng hơn, rồi còn muốn lên cõi trời." }
   - { q: "Chuyện 40 thuộc ba-la-mật nào?", a: "Thuộc chương Giới độ vô cực (chuyện 27–41), minh họa hạnh trì giới của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Kinh Đảnh Sinh Thánh vương.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ. Khi ấy Tôn giả A-nan rảnh rỗi, nên suy nghĩ sâu xa: “Chúng sinh từ đầu đến cuối, ít người chán ghét năm dục”. Sau bữa trưa, Tôn giả đến chỗ Đức Phật, cúi đầu lễ xong lui ra, bạch:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 40 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Phi hành hoàng đế sở dĩ mọi ước nguyện đều đạt được, không hề trái với ý là vì do kiếp trước đã tu tập các pháp Bố thí, Trì giới, Nhẫn nhục, Tinh tấn, Thiền định, Trí tuệ, chứ không phải tự nhiên mà có. Vua Đảnh Sinh ấy chính là thân Ta. Đức Phật nóikinh xong, Tôn giả A-nan vui mừng đảnh lễPhật.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Tương đương truyện Mandhātu; ngay cả quyền lực tột đỉnh cũng
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_004).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 4).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
+- Việt: Kinh Lục Độ Tập. (quyển 4).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

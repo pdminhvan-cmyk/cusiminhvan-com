@@ -35,12 +35,12 @@ Các Tỳ-kheo bạch Phật rằng vị ấy nói dối. Đức Phật dạy: k
     <p class="viet">Ở đời, vật dài, ngắn,<br/>Nhỏ, lớn, đẹp hay xấu<br/>Phàm không cho không lấy,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">所世惡法，修短巨細，<br/>無取、無捨，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Aññatarattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.27 (T 0573a01-02; SC Verse 654).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở thế ác pháp, tu đoản cự tế, vô thủ, vô xả, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 世 <em>thế</em> = đời · 惡法 <em>ác pháp</em> = pháp xấu · 修短 <em>tu đoản</em> = dài ngắn · 巨細 <em>cự tế</em> = lớn nhỏ · 無取 <em>vô thủ</em> = không lấy · 無捨 <em>vô xả</em> = không bỏ · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -70,6 +70,6 @@ Giữ giới không lấy của không cho, xét kỹ, bắt đầu từ chỗ k
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp409/en/sujato](https://suttacentral.net/dhp409/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarattheravatthu" (chuyện một vị Trưởng lão); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarattheravatthu" (chuyện một vị Trưởng lão); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

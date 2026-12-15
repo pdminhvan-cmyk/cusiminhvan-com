@@ -80,7 +80,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">Dứt Kinh Dhammika.<br/>Tiểu Phẩm là thứ nhì.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY</p>
 <p class="viet">Kinh châu báu, và kinh mùi tanh hôi, kinh hổ thẹn, kinh điềm lành tối thượng, kinh Sūciloma, kinh Kapila, và kinh truyền thống Bà-la-môn nữa, kinh Giáo Pháp, kinh với giới gì, kinh đứng lên, và kinh Rāhula, kinh Kappa, kinh du hành (chân chánh), và còn có kinh Dhammika khác nữa; mười bốn bài kinh này gọi là Tiểu Phẩm.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#14" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.14/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#14" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

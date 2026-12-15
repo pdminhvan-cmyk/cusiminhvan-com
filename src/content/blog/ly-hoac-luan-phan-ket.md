@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu phần kết - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Lời giải của ông thực sự đầy đủ hết cả, vốn không phải điều bọn tôi được nghe. Nhưng lời luận giải của ông sao chỉ dừng ở đúng ba mươi bảy điều, cũng có phép tắc gì chăng?”</p>
 <p class="viet">Mâu Tử đáp: “Cỏ bồng quay lông lốc mà bánh xe thành, gỗ trũng trôi nổi mà thuyền chèo lập. Nhện chăng tơ mà lưới bẫy bày, dấu chân chim hiện mà chữ viết làm ra. Cho nên có phép bắt chước thì thành dễ, không phép bắt chước thì thành khó.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

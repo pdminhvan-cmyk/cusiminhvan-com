@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Nỗi nghi của đức vua · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Passatāraññake bhikkhū, ajjhogāḷhe dhute guṇe; Puna passati gihī rājā, anāgāmiphale ṭhite. Ubhopi te viloketvā, uppajji saṁsayo mahā; Bujjheyya ce gihī dhamme, dhutaṅgaṁ nipphalaṁ siyā.</p>
 <p class="viet">“Đức vua nhìn các vị tỳ khưu sống ở rừng đã được gắn bó với các hạnh từ khước, rồi nhìn lại những người tại gia đã trú ở quả vị Bất Lai. … Sau khi quan sát cả hai hạng ấy, có nỗi nghi hoặc lớn đã khởi lên: ‘Nếu người tại gia có thể giác ngộ Giáo Pháp, thì pháp từ khước là không có kết quả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ mở đầu đặt hai hạng người cạnh nhau: tỳ khưu giữ [đầu-đà](/tra-cuu/dau-da/) ở rừng và [cư sĩ](/tra-cuu/cu-si/) đã chứng quả [Bất Lai](/tra-cuu/bat-lai/).
@@ -60,7 +60,7 @@ Kệ mở đầu đặt hai hạng người cạnh nhau: tỳ khưu giữ [đầ
 <div class="kinh"><div class="kinh-head">Câu hỏi · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">“bhante nāgasena, atthi koci gihī agāriko kāmabhogī puttadārasambādhasayanaṁ ajjhāvasanto kāsikacandanaṁ paccanubhonto mālāgandhavilepanaṁ dhārayanto jātarūparajataṁ sādiyanto maṇimuttākañcanavicittamoḷibaddho yena santaṁ paramatthaṁ nibbānaṁ sacchikatan”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, có người tại gia nào, sống ở nhà, trong khi sinh sống có sự thọ hưởng các dục, có việc nằm chen chúc với vợ và con, trong khi hưởng thụ vải Kāsi và trầm hương, trong khi đeo tràng hoa, vật thơm, và vật thoa, trong khi ưng thuận vàng và bạc, buộc búi tóc có trang điểm ngọc ma-ni, ngọc trai, và vàng, mà người ấy đã chứng ngộ sự an tịnh, mục đích tối hậu, Niết Bàn, không?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua cố ý kể đủ mọi thứ hưởng thụ của người tại gia, để hỏi cho thật rõ.
@@ -70,7 +70,7 @@ Vua cố ý kể đủ mọi thứ hưởng thụ của người tại gia, đ�
 <div class="kinh"><div class="kinh-head">Nước mưa đổ về biển · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, ninnunnatasamavisamathalāthaladesabhāge abhivuṭṭhaṁ udakaṁ, sabbaṁ taṁ tato vinigaḷitvā mahodadhiṁ sāgaraṁ samosarati; evameva kho, mahārāja, sampādake sati yā kāci navaṅge buddhavacane sallekhitācārappaṭipattidhutaṅgaguṇadharanissitā kathā, tā sabbā idha samosarissanti.</p>
 <p class="viet">“Tâu đại vương, giống như nước đã được đổ mưa ở các phần đất lõm xuống hoặc nhô lên, bằng phẳng hoặc gồ ghề, đất liền hay không phải đất liền, sau khi rơi xuống từng giọt ở khắp nơi rồi từ đó tập trung lại ở đại dương biển cả. Tâu đại vương, tương tợ y như thế khi có người tiếp nhận thì bất cứ lời giảng nào về Phật Pháp gồm chín thể loại được liên quan đến sự thực hành hạnh giảm thiểu và các yếu tố cao quý về hạnh từ khước, tất cả các lời giảng ấy sẽ tập trung lại ở đây.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena báo trước: mọi lời Phật dạy về hạnh giảm thiểu và từ khước sẽ quy về câu trả lời này, như nước mưa ở khắp nơi đổ về biển.
@@ -80,7 +80,7 @@ Nāgasena báo trước: mọi lời Phật dạy về hạnh giảm thiểu và
 <div class="kinh"><div class="kinh-head">Cư sĩ ở Sāvatthi · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Nagare, mahārāja, sāvatthiyā pañcakoṭimattā ariyasāvakā bhagavato upāsakaupāsikāyo sattapaṇṇāsasahassāni tīṇi ca satasahassāni anāgāmiphale patiṭṭhitā, te sabbepi gihīyeva, na pabbajitā.</p>
 <p class="viet">“Tâu đại vương, ở thành Sāvatthi, có khoảng năm koṭi (năm mươi triệu) Thánh đệ tử là các cận sự nam và cận sự nữ của đức Thế Tôn, (trong số đó) ba trăm năm mươi bảy ngàn người đã được thiết lập vào quả vị Bất Lai, tất cả những vị ấy đều là người tại gia, họ không phải bậc xuất gia.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con số rất lớn ở [Sāvatthi](/tra-cuu/savatthi/) cho thấy quả Thánh không dành riêng cho người xuất gia.
@@ -90,7 +90,7 @@ Con số rất lớn ở [Sāvatthi](/tra-cuu/savatthi/) cho thấy quả Thánh
 <div class="kinh"><div class="kinh-head">Chư Thiên cũng là người tại gia · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Ye te, mahārāja, devā gihīyeva, na te pabbajitā, etāni ceva, mahārāja, aññāni ca anekāni devatākoṭisatasahassāni gihī agārikā kāmabhogino santaṁ paramatthaṁ nibbānaṁ sacchikariṁsū”ti.</p>
 <p class="viet">“Tâu đại vương, những vị nào là chư Thiên, những vị ấy cũng chính là người tại gia, họ không phải bậc xuất gia. Tâu đại vương, những người này, và luôn cả nhiều trăm ngàn koṭi (nhiều tỷ) chư Thiên khác nữa đều là người tại gia, sống ở nhà, có sự thọ hưởng các dục, đã chứng ngộ sự an tịnh, mục đích tối hậu, Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sau khi kể [Rājagaha](/tra-cuu/rajagaha/) và [Kapilavatthu](/tra-cuu/kapilavatthu/), Ngài khép lại: tất cả đều là người tại gia đã chứng ngộ [Niết Bàn](/tra-cuu/niet-ban/).

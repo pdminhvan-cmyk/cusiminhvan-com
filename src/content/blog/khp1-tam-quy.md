@@ -48,7 +48,7 @@ Bản Việt trên SuttaCentral do [HT. Thích Minh Châu](/tra-cuu/thich-minh-c
 <p class="viet">Lần thứ ba đệ tử quy y Phật</p>
 <p class="viet">Lần thứ ba đệ tử quy y Pháp.</p>
 <p class="viet">Lần thứ ba đệ tử quy y Tăng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp1/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp1/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp1/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp1/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp1/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Pāḷi có thêm dòng kính lễ mở đầu: <span class="pali">Namo tassa Bhagavato Arahato Sammāsambuddhassa</span>. Bản Việt trên SuttaCentral không dịch dòng này, nên bài không đặt lời Việt cho nó.

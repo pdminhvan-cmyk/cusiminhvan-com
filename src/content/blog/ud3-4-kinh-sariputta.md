@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 3.4 nói gì?", a: "Như ngọn núi đá không lay, khéo an trú, vị Tỳ-kheo đã đoạn diệt si cũng như núi, không dao động." }
   - { q: "Bản Việt và bản Pāli khác nhau ở đâu?", a: "Bài kệ Pāli có bốn câu; bản Việt dịch thành sáu câu, lặp lại hình ảnh ngọn núi bằng đá ở câu thứ năm." }
   - { q: "Ud 3.4 có kinh tương đương không?", a: "Theo SuttaCentral: Trưởng Lão Tăng Kệ 14.1 (Tôn giả Revata) và 17.2 (Tôn giả Sāriputta) có câu kệ gần giống, cùng Udānavarga 32. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.4"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.4"
 draft: false
 index: false
 ---
@@ -57,7 +57,7 @@ Toàn bộ kinh và trọn lời cảm hứng ngữ:
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena āyasmā sāriputto bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā.<br/>Addasā kho bhagavā āyasmantaṁ sāriputtaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Yathāpi pabbato selo, acalo suppatiṭṭhito;<br/>Evaṁ mohakkhayā bhikkhu, pabbatova na vedhatī”ti.<br/>Catutthaṁ.</p>
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, ngôi vườn ông Anàthapindika. Lúc bấy giờ Tôn giả Sàriputta ngồi không xa Thế Tôn bao nhiêu, ngồi kiết già lưng thẳng, đặt niệm trước mặt. Thế Tôn thấy Tôn giả Sàriputta ngồi không xa bao nhiêu, ngồi kiết già lưng thẳng, đặt niệm trước mặt, rồi sau khi biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>4. Như ngọn núi bằng đá,<br/>Không động, khéo an trú,<br/>Cũng vậy vị Tỳ-kheo,<br/>Ðoạn diệt được ngu si,<br/>Như ngọn núi bằng đá,<br/>Không có bị dao động.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Sumanā, vị ni xuất gia ở tuổi già
 <p class="viet">“Này sư cụ ni, được trùm lên bằng mảnh vải đã tự làm, bà hãy ngủ an lạc. Bởi vì sự luyến ái của bà đã lặng yên, bà có được trạng thái mát mẻ, chứng được Niết Bàn.”</p>
 <p class="viet">Trưởng lão ni Sumanā, vị ni xuất gia ở tuổi già, đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sumanā, vị xuất gia ở tuổi già.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.16/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.16/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.16/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

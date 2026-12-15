@@ -108,4 +108,4 @@ Khuôn này lặp với chín nhóm pháp khác: [bốn chánh đoạn](/tra-cuu
 - Hán: Trung A-hàm, T26, quyển 60, kinh số 222: [CBETA T0026_060](https://cbetaonline.dila.edu.tw/zh/T0026_060)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma222/vi/tue_sy](https://suttacentral.net/ma222/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma222](https://suttacentral.net/ma222)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

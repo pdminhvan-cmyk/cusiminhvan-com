@@ -35,12 +35,12 @@ Từ đó anh bất mãn, bỏ cả việc quán ba mươi hai thể trược, c
     <p class="han">意微難見，　隨欲而行，<br/>慧常自護，　能守即安。</p>
     <p class="viet">Tâm khó thấy, tế nhị,<br/>Theo các dục quay cuồng.<br/>Người trí phòng hộ tâm,<br/>Tâm hộ, an lạc đến.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Aññataraukkaṇṭhitabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññataraukkaṇṭhitabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a07).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ý vi nan kiến, tùy dục nhi hành; tuệ thường tự hộ, năng thủ tức an.</em><br/>
 <strong>Nghĩa từ:</strong> 意 <em>ý</em> = tâm, ý · 微 <em>vi</em> = nhỏ nhiệm, tế vi · 難見 <em>nan kiến</em> = khó thấy · 隨欲 <em>tùy dục</em> = chạy theo dục · 而行 <em>nhi hành</em> = mà vận hành, mà chạy · 慧 <em>tuệ</em> = trí tuệ · 自護 <em>tự hộ</em> = tự phòng hộ, giữ gìn · 能守 <em>năng thủ</em> = khéo gìn giữ được · 即安 <em>tức an</em> = liền được an.</p>
@@ -69,6 +69,6 @@ Tích truyện là phép thử rất sát. Vị tỳ-kheo kia không bỏ tu vì
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp36/en/sujato](https://suttacentral.net/dhp36/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Một tỳ-kheo bất mãn" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một người gầy guộc đứng trên mỏm đá
 faq:
   - { q: "Vì sao phẩm này là phẩm cuối của Nhóm Một Kệ Ngôn?", a: "Nhóm Một Kệ Ngôn gồm 150 chuyện (Ja 1-150), chia 15 phẩm mỗi phẩm 10 chuyện. Phẩm Con Tắc Kè là phẩm thứ mười lăm; từ Ja 151 bắt đầu Nhóm Hai Kệ Ngôn, mỗi chuyện có hai bài kệ." }
   - { q: "Bài kệ Cây Có Một Lá (Ja 149) dạy điều gì?", a: "Cây mới một lá mà trái đã có vị độc thì lớn lên sẽ làm hại nhiều hơn. Bài kệ khuyên nhận ra cái ác từ khi còn nhỏ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja141 đến ja150). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja141 đến ja150). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja141 đến ja150 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Con Tắc Kè (<span class="pali">Kakaṇṭakavagga</span>) là phẩm thứ mười lăm, phẩm cuối của Nhóm Một Kệ Ngôn (<span class="pali">Ekakanipāta</span>), khép lại 150 chuyện mỗi chuyện một bài kệ. Tên phẩm lấy theo con tắc kè trong bài kệ Ja 141. Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm cuối phần 32-01c.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Con Tắc Kè trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Con Tắc Kè](http://budsas.net/uni/u-kinh-tieubo5/tb5-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Con Tắc Kè
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 141 · Godhajātaka</div><div class="kinh-body">
 <p class="pali">“Na pāpajanasaṁsevī, / accantasukhamedhati; / Godhākulaṁ kakaṇṭāva, / kaliṁ pāpeti attanan”ti.</p>
 <p class="viet">"Người có sự thân cận với kẻ ác không đạt được sự an lạc tột đỉnh, còn khiến cho bản thân lâm vào tai họa, tựa như con tắc kè hại gia tộc kỳ đà vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja141/pli/ms" target="_blank" rel="noopener">ja141:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja141/pli/ms" target="_blank" rel="noopener">ja141:1.1-1.4</a></span>
 </div></div>
 
 Thân cận kẻ ác không những không được an lạc mà còn rước họa, như gia tộc kỳ đà bị hại vì con tắc kè. Bài kệ mở phẩm bằng chủ đề sẽ khép phẩm ở Ja 150.
@@ -55,7 +55,7 @@ Thân cận kẻ ác không những không được an lạc mà còn rước h�
 <div class="kinh"><div class="kinh-head">Ja 142 · Siṅgālajātaka</div><div class="kinh-body">
 <p class="pali">“Etañhi te durājānaṁ, / yaṁ sesi matasāyikaṁ; / Yassa te kaḍḍhamānassa, / hatthā daṇḍo na muccatī”ti.</p>
 <p class="viet">"Chính việc ấy của ngươi là khó nhận biết được, là việc ngươi đã nằm dài như thế nằm của người đã chết. Nhưng do việc ngươi đang lôi kéo, nên chiếc gậy không rời khỏi cánh tay của ngươi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja142/pli/ms" target="_blank" rel="noopener">ja142:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja142/pli/ms" target="_blank" rel="noopener">ja142:1.1-1.4</a></span>
 </div></div>
 
 Kẻ nằm giả chết khó bị nhận ra, nhưng bàn tay vẫn giữ chặt cây gậy đã tố cáo nó. Bài kệ nói sự giả trá luôn để lộ dấu vết.
@@ -65,7 +65,7 @@ Kẻ nằm giả chết khó bị nhận ra, nhưng bàn tay vẫn giữ chặt 
 <div class="kinh"><div class="kinh-head">Ja 143 · Virocanajātaka</div><div class="kinh-body">
 <p class="pali">“Lasī ca te nipphalitā, / matthako ca padālito; / Sabbā te phāsukā bhaggā, / ajja kho tvaṁ virocasī”ti.</p>
 <p class="viet">"Óc não của ngươi bị nát bấy, và đầu của ngươi bị bể tan, tất cả các xương sườn của ngươi bị bẻ gãy, hôm nay ngươi thật sự chói sáng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja143/pli/ms" target="_blank" rel="noopener">ja143:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja143/pli/ms" target="_blank" rel="noopener">ja143:1.1-1.4</a></span>
 </div></div>
 
 Lời mỉa mai dành cho kẻ tự chuốc họa vì muốn "chói sáng" vượt sức mình: óc nát, đầu vỡ, sườn gãy, và đó là thứ "chói sáng" nó nhận được.
@@ -75,7 +75,7 @@ Lời mỉa mai dành cho kẻ tự chuốc họa vì muốn "chói sáng" vư�
 <div class="kinh"><div class="kinh-head">Ja 144 · Naṅguṭṭhajātaka</div><div class="kinh-body">
 <p class="pali">“Bahumpetaṁ asabbhi jātaveda, / Yaṁ taṁ vāladhinābhipūjayāma; / Maṁsārahassa natthajja maṁsaṁ, / Naṅguṭṭhampi bhavaṁ paṭiggahātū”ti.</p>
 <p class="viet">"Này thần lửa ti tiện, chừng này cũng là nhiều, là việc chúng ta cúng dường ngài chỉ mỗi cái đuôi. Hôm nay không có thịt cho người đáng được thịt, xin ngài hãy thọ nhận chi mỗi cái đuôi bò."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja144/pli/ms" target="_blank" rel="noopener">ja144:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja144/pli/ms" target="_blank" rel="noopener">ja144:1.1-1.4</a></span>
 </div></div>
 
 Người cúng gọi thần lửa là "ti tiện" và chỉ dâng mỗi cái đuôi bò, vì hôm nay không còn thịt. Bài kệ cho thấy sự hoài nghi đối với lễ thờ lửa (<span class="pali">aggi</span>).
@@ -85,7 +85,7 @@ Người cúng gọi thần lửa là "ti tiện" và chỉ dâng mỗi cái đu
 <div class="kinh"><div class="kinh-head">Ja 145 · Rādhajātaka</div><div class="kinh-body">
 <p class="pali">“Na tvaṁ rādha vijānāsi, / aḍḍharatte anāgate; / Abyayataṁ vilapasi, / virattā kosiyāyane”ti.</p>
 <p class="viet">"Này Rādha, em không biết rõ về những kẻ còn chưa đến vào lúc nửa đêm. Em nói năng không suy xét, người vợ không còn luyến ái (với chồng)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja145/pli/ms" target="_blank" rel="noopener">ja145:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja145/pli/ms" target="_blank" rel="noopener">ja145:1.1-1.4</a></span>
 </div></div>
 
 Lời nhắc Rādha: nói năng không suy xét về chuyện mình không biết rõ thì chỉ gây hại. Cùng chủ đề lời nói đúng lúc như các bài kệ về [chánh ngữ](/tra-cuu/chanh-ngu/) ở các phẩm trước.
@@ -95,7 +95,7 @@ Lời nhắc Rādha: nói năng không suy xét về chuyện mình không biế
 <div class="kinh"><div class="kinh-head">Ja 146 · Samuddakākajātaka</div><div class="kinh-body">
 <p class="pali">“Api nu hanukā santā, / mukhañca parisussati; / Oramāma na pārema, / pūrateva mahodadhī”ti.</p>
 <p class="viet">"Thậm chí quai hàm của chúng ta cũng bị mỏi mệt, và miệng trở nên khô khốc. Chúng ta dậm chân tại chỗ, không dứt điểm được; đại dương vẫn tràn đầy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja146/pli/ms" target="_blank" rel="noopener">ja146:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja146/pli/ms" target="_blank" rel="noopener">ja146:1.1-1.4</a></span>
 </div></div>
 
 Bầy quạ muốn tát cạn đại dương, đến mỏi hàm khô miệng mà biển vẫn đầy. Hình ảnh rõ của một việc làm vô ích vì không biết sức mình.
@@ -105,7 +105,7 @@ Bầy quạ muốn tát cạn đại dương, đến mỏi hàm khô miệng mà
 <div class="kinh"><div class="kinh-head">Ja 147 · Puppharattajātaka</div><div class="kinh-body">
 <p class="pali">“Nayidaṁ dukkhaṁ aduṁ dukkhaṁ, / Yaṁ maṁ tudati vāyaso; / Yaṁ sāmā puppharattena, / Kattikaṁ nānubhossatī”ti.</p>
 <p class="viet">"Việc này không có khổ, là việc con quạ mổ vào (mắt) ta; việc kia mới khổ, là việc vợ ta sẽ không tham dự lễ hội Kattika với vải choàng hoa đỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja147/pli/ms" target="_blank" rel="noopener">ja147:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja147/pli/ms" target="_blank" rel="noopener">ja147:1.1-1.4</a></span>
 </div></div>
 
 Bị quạ mổ mắt chưa phải khổ; khổ là vợ không có vải choàng hoa đỏ đi hội Kattika. Bài kệ cho thấy dục ái có thể làm người ta coi nhẹ cả nỗi đau thân thể.
@@ -115,7 +115,7 @@ Bị quạ mổ mắt chưa phải khổ; khổ là vợ không có vải choàn
 <div class="kinh"><div class="kinh-head">Ja 148 · Siṅgālajātaka</div><div class="kinh-body">
 <p class="pali">“Nāhaṁ punaṁ na ca punaṁ, / na cāpi apunappunaṁ; / Hatthibondiṁ pavekkhāmi, / tathā hi bhayatajjito”ti.</p>
 <p class="viet">"Không có lần nữa, không có lần khác nữa, thậm chí không có lần nào khác nữa khiến ta sẽ đi vào trong thân thể của con voi, bởi vì như thế ấy thì ta sẽ bị đe dọa bởi nỗi sợ hãi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja148/pli/ms" target="_blank" rel="noopener">ja148:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja148/pli/ms" target="_blank" rel="noopener">ja148:1.1-1.4</a></span>
 </div></div>
 
 Lời thề của con chó rừng: không bao giờ nữa đi vào trong thân con voi, vì đã bị nỗi sợ hãi đe dọa. Bài kệ là lời tự răn sau khi đã nếm cái giá của việc mình làm.
@@ -125,7 +125,7 @@ Lời thề của con chó rừng: không bao giờ nữa đi vào trong thân c
 <div class="kinh"><div class="kinh-head">Ja 149 · Ekapaṇṇajātaka</div><div class="kinh-body">
 <p class="pali">“Ekapaṇṇo ayaṁ rukkho, / na bhūmyā caturaṅgulo; / Phalena visakappena, / mahāyaṁ kiṁ bhavissatī”ti.</p>
 <p class="viet">"Cây này có một lá, từ mặt đất không hơn bốn ngón tay. Với trái như là có vị của chất độc, cây này khi cao lớn sẽ làm được gì?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja149/pli/ms" target="_blank" rel="noopener">ja149:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja149/pli/ms" target="_blank" rel="noopener">ja149:1.1-1.4</a></span>
 </div></div>
 
 Cây mới một lá, cao chưa quá bốn ngón tay mà trái đã có vị độc; lớn lên sẽ ra sao. Bài kệ nói về việc nhận ra cái ác từ lúc còn nhỏ, trước khi nó thành lớn.
@@ -135,7 +135,7 @@ Cây mới một lá, cao chưa quá bốn ngón tay mà trái đã có vị đ�
 <div class="kinh"><div class="kinh-head">Ja 150 · Sañjīvajātaka</div><div class="kinh-body">
 <p class="pali">“Asantaṁ yo paggaṇhāti, / asantaṁ cūpasevati; / Tameva ghāsaṁ kurute, / byaggho sañjīvako yathā”ti.</p>
 <p class="viet">"Kẻ nào kết giao với người không tốt, và thân cận với người không tốt, chính kẻ ấy bị xem là vật thực, giống như con cọp và thanh niên Sañjīva."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja150/pli/ms" target="_blank" rel="noopener">ja150:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja150/pli/ms" target="_blank" rel="noopener">ja150:1.1-1.4</a></span>
 </div></div>
 
 Kết giao và thân cận người không tốt thì chính mình thành mồi, như thanh niên Sañjīva với con cọp. Bài kệ khép Nhóm Một Kệ Ngôn, quay về ý của Ja 141.

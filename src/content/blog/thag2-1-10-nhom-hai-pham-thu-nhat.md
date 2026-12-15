@@ -69,7 +69,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sau khi biết được điều bất lợi này, tôi không có mục đích ở sự hiện hữu. Được thoát ra khỏi tất cả các dục, tôi đã đạt được sự cạn kiệt của các lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Uttara đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Uttara.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Uttara thấy không có hiện hữu nào thường còn, các uẩn sanh diệt liên tục. Thấy sự bất lợi ấy, Ngài không còn mong cầu hiện hữu, thoát khỏi các dục và đạt sự cạn kiệt các [Lậu hoặc](/tra-cuu/lau-hoac/).
@@ -82,7 +82,7 @@ Tôn giả Uttara thấy không có hiện hữu nào thường còn, các uẩn
 <p class="viet">Các vị đã tuyên bố việc đảnh lễ và cúng dường ở các gia đình chỉ là ‘bùn lầy.’ Mũi tên mảnh mai thì khó rút ra, sự tôn vinh là khó từ bỏ đối với người ti tiện.”</p>
 <p class="viet">Đại đức trưởng lão Piṇḍolabhāradvāja đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Piṇḍolabhāradvāja.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Piṇḍola Bhāradvāja nói thân sống nhờ thức ăn nên Ngài đi khất thực, nhưng gọi sự đảnh lễ, cúng dường ở các nhà là bùn lầy, là mũi tên mảnh khó rút. Danh vọng là thứ khó bỏ nhất.
@@ -95,7 +95,7 @@ Tôn giả Piṇḍola Bhāradvāja nói thân sống nhờ thức ăn nên Ngà
 <p class="viet">Này khỉ, người hãy đứng yên, chớ có chạy, bởi vì việc ấy đối với ngươi không như trước đây nữa. Ngươi đã bị chế ngự bởi trí tuệ, ngươi sẽ không còn đi xa được nữa.”</p>
 <p class="viet">Đại đức trưởng lão Valliya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Valliya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Valliya ví tâm như con khỉ trong cái cốc năm cửa (năm giác quan), chạy từ cửa này sang cửa kia. Câu thứ hai Ngài bảo con khỉ đứng yên: nó đã bị trí tuệ chế ngự, không còn chạy xa như trước.
@@ -108,7 +108,7 @@ Tôn giả Valliya ví tâm như con khỉ trong cái cốc năm cửa (năm gi�
 <p class="viet">Trong khoảng thời gian hai năm, một câu nói đã được tôi thốt ra. Vào khoảng giữa năm thứ ba, khối đống tăm tối (vô minh) đã được phá tan.”</p>
 <p class="viet">Đại đức trưởng lão Gaṅgātīriya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Gaṅgātīriya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Gaṅgātīriya kể đời sống tối giản bên bờ sông Gaṅgā: cốc ba lá cọ, bát là chậu đồ cúng người chết, y vải quăng bỏ. Hai năm chỉ nói một câu, giữa năm thứ ba thì phá tan khối tăm tối ([vô minh](/tra-cuu/vo-minh/)).
@@ -121,7 +121,7 @@ Tôn giả Gaṅgātīriya kể đời sống tối giản bên bờ sông Gaṅ
 <p class="viet">Còn cá nhân nào ở thế gian này là người có lợi lộc về cơm nước, thậm chí là có ác pháp, kẻ ấy cũng được chúng trọng vọng.”</p>
 <p class="viet">Đại đức trưởng lão Ajina đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ajina.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ajina nói người ngu khinh bậc Lậu Tận có [Tam minh](/tra-cuu/tam-minh/) chỉ vì vị ấy không có tiếng tăm, còn kẻ có nhiều lợi lộc dù làm ác vẫn được trọng vọng. Một nhận xét tỉnh táo về cách thế gian đánh giá người.
@@ -134,7 +134,7 @@ Tôn giả Ajina nói người ngu khinh bậc Lậu Tận có [Tam minh](/tra-c
 <p class="viet">… về người hướng dẫn đoàn xe, đấng Đại Hùng, bậc tối thượng cao quý trong số những người điều khiển xe. Nỗi nghi ngờ của tôi về Đạo Lộ hay sự thực hành là không có.”</p>
 <p class="viet">Đại đức trưởng lão Melajina đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Melajina.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Meḷajina nghe [Đức Phật](/tra-cuu/duc-phat/) thuyết pháp và hết nghi ngờ về bậc Toàn Tri, bậc dẫn đoàn xe, cũng hết nghi về Đạo Lộ và sự thực hành. Hai câu kệ là một câu nói liền mạch.
@@ -148,7 +148,7 @@ Tôn giả Meḷajina nghe [Đức Phật](/tra-cuu/duc-phat/) thuyết pháp v�
 <p class="viet">Đại đức trưởng lão Rādha đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Rādha.</p>
 <p class="viet">Vaggo paṭhamo.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Rādha dùng ví dụ mái nhà: lợp vụng thì mưa xuyên qua, lợp khéo thì không. Tâm không tu tập bị luyến ái xuyên thủng, tâm khéo tu tập thì không. Cùng ý với [Pháp Cú 13-14](/blog/phap-cu-13-14-tam-vung-tu-nhu-nha-dot/).
@@ -161,7 +161,7 @@ Tôn giả Rādha dùng ví dụ mái nhà: lợp vụng thì mưa xuyên qua, l
 <p class="viet">Vì mục đích nào mà tôi đã xuất gia, rời nhà sống không nhà, mục đích ấy của tôi, sự cạn kiệt tất cả các điều ràng buộc, đã được thành tựu.”</p>
 <p class="viet">Đại đức trưởng lão Surādha đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Surādha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Surādha tuyên bố tái sanh đã cạn, màng lưới đã dứt, lối dẫn đến hiện hữu đã xóa; mục đích [Xuất gia](/tra-cuu/xuat-gia/) là cạn kiệt mọi ràng buộc đã thành tựu.
@@ -174,7 +174,7 @@ Tôn giả Surādha tuyên bố tái sanh đã cạn, màng lưới đã dứt, 
 <p class="viet">Này dục vọng, chúng tôi đã thực hành việc giết chết ngươi. Giờ đây, đối với ngươi chúng tôi không còn nợ nần. Giờ đây, chúng tôi đi đến Niết Bàn, là nơi không sầu muộn sau khi đi đến.”</p>
 <p class="viet">Đại đức trưởng lão Gotama đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Gotama.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Gotama nói bậc hiền trí không bị trói buộc thì ngủ an. Câu thứ hai Ngài nói với dục vọng: đã giết được nó, không còn nợ nần gì nữa, nay đi đến [Niết-bàn](/tra-cuu/niet-ban/), nơi không sầu muộn.
@@ -189,7 +189,7 @@ Tôn giả Gotama nói bậc hiền trí không bị trói buộc thì ngủ an.
 <p class="viet">Kệ ngôn của trưởng lão Vasabha.</p>
 <p class="viet">Phẩm thứ nhất.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Uttara, và luôn cả vị Piṇḍola, vị Valliya, và vị ẩn sĩ Tīriya, vị Ajina và vị Melajina, vị Rādha, vị Surādha, vị Gotama, với vị Vasabha; các vị này là mười vị trưởng lão có đại thần lực.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vasabha nói kẻ ác hại mình trước rồi mới hại người, như kẻ bẫy chim dùng chim mồi. Bà-la-môn không ở sắc tướng bên ngoài mà ở bên trong; ai có nghiệp ác thì kẻ ấy mới là đen. Câu kệ nói với Sujampati (tên gọi của Sakka, theo ghi chú của bản Việt là Chúa Trời).

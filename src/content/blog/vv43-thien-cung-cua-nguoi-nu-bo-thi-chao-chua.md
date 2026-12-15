@@ -59,7 +59,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Một trăm con voi giống Hi-mã-lạp, có ngà như gọng xe, vững chãi, có chuông vàng, là loài long tượng có trang phục với yên cương bằng vàng, (cũng) không giá trị bằng một phần mười sáu của sự dâng cúng cháo chua này.</p>
 <p class="viet">Người nào có thể hành xử vương quyền ở nơi đây, thậm chí đối với bốn châu lục, (cũng) không giá trị bằng một phần mười sáu của sự dâng cúng cháo chua này.”</p>
 <p class="viet">Thiên Cung của Người Nữ Bố Thí Cháo Chua.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv43/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv43/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv43/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv43/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv43/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv43/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

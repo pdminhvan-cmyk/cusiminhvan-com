@@ -35,12 +35,12 @@ Chú giải kể thêm: sau kiếp ấy, con heo tái sinh qua nhiều nơi, l�
     <p class="viet">Như cây bị chặt đốn,<br/>Gốc chưa hại vẫn bền<br/>Ái tùy miên chưa nhổ,<br/>Khổ này vẫn sanh hoài.<br/><br/>Ba mươi sáu dòng ái,<br/>Trôi người đến khả ái.<br/>Các tư tưởng tham ái.<br/>Cuốn trôi người tà kiến.<br/><br/>Dòng ái dục chảy khắp,<br/>Như giây leo mọc tràn,<br/>Thấy giây leo vừa sanh,<br/>Với tuệ, hãy đoạn gốc.<br/><br/>Người đời nhớ ái dục,<br/>Ưa thích các hỷ lạc.<br/>Tuy mong cầu an lạc,<br/>Chúng vẫn phải sanh già.<br/><br/>Người bị ái buộc ràng,<br/>Vùng vẫy và hoảng sợ,<br/>Như thỏ bị sa lưới.<br/>Chúng sanh ái trói buộc,<br/>Chịu khổ đau dài dài.<br/><br/>Người bị ái buộc ràng,<br/>Vùng vẫy và hoảng sợ,<br/>Như thỏ bị sa lưới.<br/>Do vậy vị tỷ kheo,<br/>Mong cầu mình ly tham<br/>Nên nhiếp phục ái dục.</p>
     <p class="han">如樹根深固，雖截猶復生，<br/>愛意不盡除，輒當還受苦。<br/><br/>貪意為常流，習與憍慢并，<br/>思想猗婬欲，自覆無所見。<br/><br/>一切意流衍，愛結如葛藤，<br/>唯慧分別見，能斷意根原。<br/><br/>夫從愛潤澤，思想為滋蔓，<br/>愛欲深無底，老死是用增。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Sūkarapotikāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sūkarapotikāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.8, 32.10-32.12 (T 0571a04-05, a08-13; SC Verse 551, 553-555).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như thụ căn thâm cố, tuy tiệt do phục sinh, ái ý bất tận trừ, triếp đương hoàn thụ khổ. / Tham ý vi thường lưu, tập dữ kiêu mạn tinh, tư tưởng y dâm dục, tự phú vô sở kiến. / Nhất thiết ý lưu diễn, ái kết như cát đằng, duy tuệ phân biệt kiến, năng đoạn ý căn nguyên. / Phù tùng ái nhuận trạch, tư tưởng vi tư mạn, ái dục thâm vô để, lão tử thị dụng tăng.</em><br/>
 <strong>Nghĩa từ:</strong> 根深固 <em>căn thâm cố</em> = rễ sâu chắc · 截 <em>tiệt</em> = chặt đứt · 復生 <em>phục sinh</em> = mọc lại · 常流 <em>thường lưu</em> = dòng chảy mãi · 憍慢 <em>kiêu mạn</em> = kiêu ngạo · 葛藤 <em>cát đằng</em> = dây sắn dây leo · 根原 <em>căn nguyên</em> = gốc rễ · 老死 <em>lão tử</em> = già chết</p>
@@ -71,6 +71,6 @@ Hai bài cuối gần như trùng nhau: chúng sinh bị ái thúc đẩy chạy
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp338/en/sujato](https://suttacentral.net/dhp338/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sūkarapotikāvatthu" (chuyện con heo nái tơ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sūkarapotikāvatthu" (chuyện con heo nái tơ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

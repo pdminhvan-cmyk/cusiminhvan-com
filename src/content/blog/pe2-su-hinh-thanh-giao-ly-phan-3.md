@@ -13,7 +13,7 @@ faq:
   - { q: "Ví dụ rỉ sét trong Tam Tạng Chỉ Nam nói gì?", a: "Rỉ sét sanh từ sắt rồi ăn mòn chính sắt, cũng vậy việc làm của bản thân dẫn người dùng vật dụng thiếu quán xét đến khổ cảnh. Sách xếp phần đầu là nghiệp, \"dẫn đến khổ cảnh\" là quả." }
   - { q: "Kinh \"được diễn giải\" và \"không được diễn giải\" khác nhau thế nào?", a: "Kinh được diễn giải là kinh mà ý nghĩa đã được giải thích (ví dụ câu kệ chiếc xe một căm, được Gia chủ Citta giải); kinh không được diễn giải chỉ nêu ra mà chưa giảng, như câu kệ Mucalinda hay Tám Suy Tầm của bậc Đại Nhân." }
   - { q: "Trí và điều có thể biết là gì?", a: "Trí (ñāṇa) là sự biết, như ba quyền vị tri, dĩ tri, cụ tri; điều có thể biết (neyya) là đối tượng được biết, như việc thấy tất cả các pháp là vô ngã." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe2"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nghiệp · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ kammaṁ? “Yo pāṇamatipāteti, musāvādañca bhāsati; Loke adinnaṁ ādiyati, paradārañca gacchati. Surāmerayapānañca, yo naro anuyuñjati; Appahāya pañca verāni, dussīlo iti vuccati”. Tīṇimāni, bhikkhave, duccaritāni. Idaṁ kammaṁ.</p>
 <p class="viet">"Ở đấy, điều gì là nghiệp? … “Kẻ nào giết hại sanh mạng, và nói lời dối trá, lấy vật không được cho ở thế gian, và đi đến với vợ của người khác, và người nam nào đam mê việc uống rượu và chất lên men … “Này các tỳ khưu, đây là ba uế hạnh;” điều này là nghiệp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ trong [Pháp Cú 246-248](/blog/phap-cu-246-248-tu-dao-boi-goc-minh/) (năm điều ác ngược với năm giới). Câu kệ chỉ tả việc làm, không nói quả, nên được xếp là Kinh về [nghiệp](/tra-cuu/nghiep/).
@@ -56,7 +56,7 @@ Câu kệ trong [Pháp Cú 246-248](/blog/phap-cu-246-248-tu-dao-boi-goc-minh/) 
 <div class="kinh"><div class="kinh-head">Quả thành tựu · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamo vipāko? Saṭṭhivassasahassāni, yathārūpī vipaccagā. “Diṭṭhā mayā, bhikkhave, cha phassāyatanikā nāma nirayā. Diṭṭhā mayā, bhikkhave, cha phassāyatanikā nāma saggā”. Ayaṁ vipāko.</p>
 <p class="viet">"Ở đấy, điều gì là quả thành tựu? … “Này các tỳ khưu, địa ngục tên Sáu Xúc Xứ đã được Ta nhìn thấy; cõi Trời tên Sáu Xúc Xứ đã được Ta nhìn thấy;” điều này là quả thành tựu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoạn kinh chỉ nói cảnh giới người ta gặp (quả), không nói việc làm dẫn đến đó.
@@ -66,7 +66,7 @@ Câu kệ trong [Pháp Cú 246-248](/blog/phap-cu-246-248-tu-dao-boi-goc-minh/) 
 <div class="kinh"><div class="kinh-head">Nghiệp và quả: rỉ sét ăn mòn sắt · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ kammañca vipāko ca? “Ayasāva malaṁ samuṭṭhitaṁ, Tatuṭṭhāya tameva khādati; Evaṁ atidhonacārinaṁ, Sāni kammāni nayanti duggatiṁ”. Ayasāva malaṁ samuṭṭhitaṁ, yāva sāni kammānīti idaṁ kammaṁ. Nayanti duggatinti vipāko.</p>
 <p class="viet">"“Ví như chất rỉ sét đã được sanh lên từ khối sắt, sau khi sanh lên từ khối sắt nó ăn mòn chính khối sắt ấy, tương tự như thế, các việc làm của bản thân dẫn dắt kẻ có sự thọ dụng bốn món vật dụng thiếu sự quán xét đi đến khổ cảnh.” … ‘Ví như chất rỉ sét đã được sanh lên từ khối sắt’ ... cho đến ... ‘các việc làm của bản thân’ là nghiệp, ‘dẫn dắt … đến khổ cảnh’ là quả thành tựu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 240](/blog/phap-cu-240-nhu-set-tu-sat-sinh-ti-kheo-tissa/). Một câu kệ chứa cả nghiệp lẫn quả.
@@ -76,7 +76,7 @@ Câu kệ trong [Pháp Cú 246-248](/blog/phap-cu-246-248-tu-dao-boi-goc-minh/) 
 <div class="kinh"><div class="kinh-head">Kinh được diễn giải: chiếc xe một căm · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ niddiṭṭhaṁ suttaṁ? “Nelaṅgo setapacchādo, ekāro vattatī ratho; Anīghaṁ passa āyantaṁ, chinnasotaṁ abandhanaṁ; Yaṁ vā cittaṁ samaṇesu, cittāgahapati dissati”. Evaṁ imāya gāthāya niddiṭṭho attho.</p>
 <p class="viet">"“Không chút lỗi lầm, có mái che màu trắng, chiếc xe có một căm lăn bánh. Hãy nhìn vị đang đi đến, vị không phiền muộn, có dòng chảy đã bị chặt đứt, không còn sự trói buộc.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Ud 7.5](/blog/ud7-5-kinh-lakundakabhaddiya-khac/). Bản Việt chú theo Chú giải Udāna: chiếc xe là vị tỳ khưu Lakuṇṭaka-bhaddiya, mái che trắng là quả A-la-hán, một căm là niệm, dòng chảy là tham ái. Sách nói ý nghĩa câu kệ được Gia chủ Citta giải thích, nên gọi là "được diễn giải".
@@ -86,7 +86,7 @@ Câu kệ thuộc [Ud 7.5](/blog/ud7-5-kinh-lakundakabhaddiya-khac/). Bản Vi�
 <div class="kinh"><div class="kinh-head">Kinh không được diễn giải · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamo aniddiṭṭho attho? “Sukho viveko tuṭṭhassa, sutadhammassa passato; Abyāpajjaṁ sukhaṁ loke, pāṇabhūtesu saṁyamoti. Sukhā virāgatā loke, kāmānaṁ samatikkamo; Asmimānassa yo vinayo, etaṁ ve paramaṁ sukhanti”. Idaṁ aniddiṭṭhaṁ. Aṭṭha mahāpurisavitakkā. Idaṁ aniddiṭṭhaṁ.</p>
 <p class="viet">"“Sự sống cách ly là an lạc đối với vị hoan hỷ, đối với vị có Pháp đã được nghe, đối với vị đang xem xét. Sự không oán hận, sự chế ngự đối với các chúng sanh có mạng sống là niềm hạnh phúc ở trên đời. … Tám Suy Tầm của bậc Đại Nhân. (Kinh) này không được diễn giải."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Kinh Mucalinda (Ud 2.1)](/blog/ud2-1-kinh-mucalinda/). Kinh chỉ nêu các niềm an lạc mà không giảng từng chữ, người đọc phải tự diễn giải.
@@ -96,7 +96,7 @@ Câu kệ thuộc [Kinh Mucalinda (Ud 2.1)](/blog/ud2-1-kinh-mucalinda/). Kinh c
 <div class="kinh"><div class="kinh-head">Trí · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ ñāṇaṁ? “Paññā hi seṭṭhā lokasmiṁ, yāyaṁ nibbedhagāminī; Yāya sammā pajānāti, jātimaraṇasaṅkhayaṁ”. Tīṇimāni indriyāni anaññātaññassāmītindriyaṁ aññindriyaṁ aññātāvindriyaṁ, idaṁ ñāṇaṁ.</p>
 <p class="viet">"“Chính tuệ là tối thượng ở thế gian, cái này dẫn đến sự thấu triệt, nhờ nó mà nhận biết đúng đắn sự diệt trừ hoàn toàn của sanh và tử.” … “Đây là ba quyền: vị tri quyền, dĩ tri quyền, cụ tri quyền.” Cái này là trí."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt chú câu kệ tương tự kệ 3 của Kinh Thấp Kém Về Tuệ (Phật Thuyết Như Vậy). [Tuệ](/tra-cuu/tue-panna/) và ba quyền là chủ thể biết.
@@ -106,7 +106,7 @@ Bản Việt chú câu kệ tương tự kệ 3 của Kinh Thấp Kém Về Tu�
 <div class="kinh"><div class="kinh-head">Trí và điều có thể biết · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ ñāṇañca neyyañca? “Sabbe dhammā anattāti, yadā paññāya passati; Atha nibbindati dukkhe, esa maggo visuddhiyā”. Yadā passatīti ñāṇaṁ. Yo sabbadhamme anattākārena upaṭṭhapeti idaṁ neyyaṁ.</p>
 <p class="viet">"‘Khi nhận thức’ là trí (sự biết). Vị thiết lập thông qua biểu hiện vô ngã về tất cả các pháp; đây là điều-có-thể-biết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách dùng lại câu kệ Pháp Cú 279: chữ "khi nhận thức" là phía biết, "tất cả các pháp là vô ngã" là phía được biết.
@@ -116,7 +116,7 @@ Sách dùng lại câu kệ Pháp Cú 279: chữ "khi nhận thức" là phía b
 <div class="kinh"><div class="kinh-head">Sự thấy · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ dassanaṁ? “Eseva maggo natthañño, Dassanassa visuddhiyā; Etañhi tumhe paṭipajjatha, Mārassetaṁ pamohanaṁ”. Catūhi aṅgehi samannāgato ariyasāvako attanāva attānaṁ byākareyya “khīṇanirayomhi yāva sotāpannohamasmi avinipātadhammo niyato sambodhiparāyaṇo”ti. Idaṁ dassanaṁ.</p>
 <p class="viet">"“Chính cái này là đạo lộ, không có cái (đạo lộ) khác, đưa đến sự thanh tịnh của nhận thức. Vì thế, các ngươi hãy thực hành đạo lộ này; đạo lộ này là sự mê mờ đối với Ma Vương.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 274](/blog/phap-cu-273-276-tam-chanh-la-duong-thu-thang/). Ví dụ văn xuôi đi kèm là vị Thánh đệ tử đủ bốn yếu tố tự tuyên bố mình là Nhập Lưu: "sự thấy" ứng với đạo đầu tiên.

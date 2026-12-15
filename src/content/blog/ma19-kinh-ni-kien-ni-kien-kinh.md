@@ -340,5 +340,5 @@ Thế Tôn thuyết như vậy; chư Tỳ-kheo sau khi nghe, hoan hỷ phụng h
 - Bản Việt — HT. Tuệ Sỹ dịch: [Kinh Ni-kiền — SuttaCentral](https://suttacentral.net/ma19/vi/tue_sy)
 - Bài song tạng (Pāḷi): [MN101 - Kinh Devadaha](/blog/mn101-kinh-devadaha-devadaha/) · nguyên văn [MN 101 — SuttaCentral](https://suttacentral.net/mn101/pli/ms)
 - Danh mục kinh tương đương: [SuttaCentral — ma19](https://suttacentral.net/ma19) (API parallels)
-- Chú giải Trung Bộ (*Papañcasūdanī*): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài **không** trích nội dung Chú giải; phần tương ứng cho Trung A-hàm **chưa đối chiếu**.
+- Chú giải Trung Bộ (*Papañcasūdanī*): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài **không** trích nội dung Chú giải; phần tương ứng cho Trung A-hàm **chưa đối chiếu**.
 - Âm Hán-Việt tên kinh (*Ni-kiền kinh*) chuyển bằng máy, nguồn chuyển: `kit/tools/hanviet.json` (bảng Hán-Việt tự soạn).

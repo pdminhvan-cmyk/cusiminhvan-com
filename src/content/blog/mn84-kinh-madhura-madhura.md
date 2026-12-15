@@ -204,6 +204,6 @@ MN84 **không có** bản tương đương trong Trung A-hàm (Madhyama-āgama) 
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn84/vi/minh_chau](https://suttacentral.net/mn84/vi/minh_chau)
 - English — Bhikkhu Sujato, <span class="deva" lang="pi-Deva">अत् मधुरा</span> *At Madhurā*: [suttacentral.net/mn84/en/sujato](https://suttacentral.net/mn84/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn84](https://suttacentral.net/mn84) (API parallels, tra ngày 25/10/2026)
-- Hán tạng tương đương — Tạp A-hàm 548 (<span class="han">摩偷羅</span>): [Tạp A-hàm 548 — Taishō (suttacentral.net)](https://suttacentral.net/sa548/lzh/taisho) (nay đã đăng — xem [bài SA548](/blog/sa548-kinh-ma-thau-la/))
-- Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Madhura (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-84-giai-thich-kinh-madhura.html)
-- [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của trang hiện có MN1–50, phần MN84 lấy theo bản Thái–Việt ở trên; bài chỉ dẫn vài chi tiết bối cảnh "theo Chú giải".
+- Hán tạng tương đương — Tạp A-hàm 548 (<span class="han">摩偷羅</span>): [Tạp A-hàm 548 — Taishō](https://suttacentral.net/sa548/lzh/taisho) (nay đã đăng — xem [bài SA548](/blog/sa548-kinh-ma-thau-la/))
+- Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Madhura](https://sudhamma.net/chu-giai-thai-viet/kinh-so-84-giai-thich-kinh-madhura.html)
+- [Chú Giải Trung Bộ Kinh, bản Việt](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của trang hiện có MN1–50, phần MN84 lấy theo bản Thái–Việt ở trên; bài chỉ dẫn vài chi tiết bối cảnh "theo Chú giải".

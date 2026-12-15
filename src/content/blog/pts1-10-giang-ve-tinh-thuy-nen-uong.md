@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Ba loại tịnh thủy · Pts 1.10</div><div class="kinh-body">
 <p class="pali">“Maṇḍapeyyamidaṁ, bhikkhave, brahmacariyaṁ. Satthā sammukhībhūto tidhattamaṇḍo. Satthari sammukhībhūte desanāmaṇḍo, paṭiggahamaṇḍo, brahmacariyamaṇḍo”.</p>
 <p class="viet">“Này các tỳ khưu, tịnh thủy nên uống là Phạm hạnh này, là bậc Đạo Sư khi còn tại tiền. Khi bậc Đạo Sư còn tại tiền, bản chất của tịnh thủy có ba loại là: tịnh thủy về sự thuyết giảng, tịnh thủy về người thọ nhận, tịnh thủy về Phạm hạnh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở là lời Đức Phật được luận dẫn ra (Pāḷi đặt trong ngoặc kép); SuttaCentral không ghi kinh nguồn cho chuyên luận này.
@@ -58,7 +58,7 @@ Câu mở là lời Đức Phật được luận dẫn ra (Pāḷi đặt trong
 <div class="kinh"><div class="kinh-head">Người thọ nhận · Pts 1.10</div><div class="kinh-body">
 <p class="pali">Katamo paṭiggahamaṇḍo? Bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā ye vā panaññepi keci viññātāro— ayaṁ paṭiggahamaṇḍo.</p>
 <p class="viet">“Là các tỳ khưu, các tỳ khưu ni, các nam cư sĩ, các nữ cư sĩ, chư thiên, nhân loại, hoặc bất cứ những ai khác là người hiểu biết; đây là tịnh thủy về người thọ nhận.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người nghe hiểu được Pháp cũng là một phần của tinh chất ấy: Pháp được giảng mà không ai thọ nhận thì chưa trọn.
@@ -68,7 +68,7 @@ Người nghe hiểu được Pháp cũng là một phần của tinh chất ấ
 <div class="kinh"><div class="kinh-head">Phạm hạnh là Thánh Đạo · Pts 1.10</div><div class="kinh-body">
 <p class="pali">Katamo brahmacariyamaṇḍo? Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi— ayaṁ brahmacariyamaṇḍo.</p>
 <p class="viet">“Điều này chính là Thánh Đạo tám chi phần tức là chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định; đây là tịnh thủy về Phạm hạnh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).
@@ -78,7 +78,7 @@ Xem [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).
 <div class="kinh"><div class="kinh-head">Tịnh thủy của tín quyền · Pts 1.10</div><div class="kinh-body">
 <p class="pali">Adhimokkhamaṇḍo saddhindriyaṁ, assaddhiyaṁ kasaṭo; assaddhiyaṁ kasaṭaṁ chaḍḍetvā saddhindriyassa adhimokkhamaṇḍaṁ pivatīti— maṇḍapeyyaṁ.</p>
 <p class="viet">“‘Tịnh thủy về cương quyết là tín quyền, không có đức tin là cặn bã; sau khi loại bỏ cặn bã không có đức tin, uống tịnh thủy cương quyết của tín quyền’ là tịnh thủy nên uống.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khuôn này lặp cho năm quyền, rồi [ngũ lực](/tra-cuu/ngu-luc/), bảy giác chi và tám chi đạo. Xem [ngũ căn](/tra-cuu/ngu-can/).
@@ -88,7 +88,7 @@ Khuôn này lặp cho năm quyền, rồi [ngũ lực](/tra-cuu/ngu-luc/), bảy
 <div class="kinh"><div class="kinh-head">Cốt lõi là nên uống · Pts 1.10</div><div class="kinh-body">
 <p class="pali">Atthi maṇḍo, atthi peyyaṁ, atthi kasaṭo. Adhimokkhamaṇḍo saddhindriyaṁ, assaddhiyaṁ kasaṭo; yo tattha attharaso dhammaraso vimuttiraso— idaṁ peyyaṁ.</p>
 <p class="viet">“Có tịnh thủy, có vật nên uống, có cặn bã. … Ở đây, điều gì là cốt lõi của ý nghĩa, cốt lõi của Pháp, cốt lõi của giải thoát, điều ấy là nên uống.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phân biệt ba lớp: tịnh thủy (pháp lành), vật nên uống (cái vị cốt lõi của nó), cặn bã (pháp đối nghịch).
@@ -98,7 +98,7 @@ Phân biệt ba lớp: tịnh thủy (pháp lành), vật nên uống (cái vị
 <div class="kinh"><div class="kinh-head">Mọi pháp trợ đạo là tịnh thủy · Pts 1.10</div><div class="kinh-body">
 <p class="pali">Ādhipateyyaṭṭhena indriyā maṇḍo, akampiyaṭṭhena balā maṇḍo, niyyānaṭṭhena bojjhaṅgā maṇḍo, hetuṭṭhena maggo maṇḍo, upaṭṭhānaṭṭhena satipaṭṭhānā maṇḍo, padahanaṭṭhena sammappadhānā maṇḍo, ijjhanaṭṭhena iddhipādā maṇḍo, tathaṭṭhena saccā maṇḍo, avikkhepaṭṭhena samatho maṇḍo, anupassanaṭṭhena vipassanā maṇḍo, ekarasaṭṭhena samathavipassanā maṇḍo, anativattanaṭṭhena yuganaddhā maṇḍo, saṁvaraṭṭhena sīlavisuddhi maṇḍo, avikkhepaṭṭhena cittavisuddhi maṇḍo, dassanaṭṭhena diṭṭhivisuddhi maṇḍo, muttaṭṭhena vimokkho maṇḍo, paṭivedhaṭṭhena vijjā maṇḍo, pariccāgaṭṭhena vimutti maṇḍo, samucchedaṭṭhena khaye ñāṇaṁ maṇḍo, paṭippassaddhaṭṭhena anuppāde ñāṇaṁ maṇḍo, chando mūlaṭṭhena maṇḍo, manasikāro samuṭṭhānaṭṭhena maṇḍo, phasso samodhānaṭṭhena maṇḍo, vedanā samosaraṇaṭṭhena maṇḍo, samādhi pamukhaṭṭhena maṇḍo, sati ādhipateyyaṭṭhena maṇḍo, paññā taduttaraṭṭhena maṇḍo, vimutti sāraṭṭhena maṇḍo, amatogadhaṁ nibbānaṁ pariyosānaṭṭhena maṇḍoti.</p>
 <p class="viet">“Theo ý nghĩa pháp chủ đạo, quyền là tịnh thủy; theo ý nghĩa không dao động, lực là tịnh thủy; theo ý nghĩa dẫn xuất (ra khỏi luân hồi), giác chi là tịnh thủy; theo ý nghĩa chủng tử, Đạo là tịnh thủy”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Gần như từng chữ trùng với đoạn kết của Giảng Về Đạo, chỉ thay chữ Đạo bằng tịnh thủy.
@@ -108,7 +108,7 @@ Gần như từng chữ trùng với đoạn kết của Giảng Về Đạo, ch
 <div class="kinh"><div class="kinh-head">Niết Bàn là chỗ kết thúc · Pts 1.10</div><div class="kinh-body">
 <p class="pali">Ādhipateyyaṭṭhena indriyā maṇḍo, akampiyaṭṭhena balā maṇḍo, niyyānaṭṭhena bojjhaṅgā maṇḍo, hetuṭṭhena maggo maṇḍo, upaṭṭhānaṭṭhena satipaṭṭhānā maṇḍo, padahanaṭṭhena sammappadhānā maṇḍo, ijjhanaṭṭhena iddhipādā maṇḍo, tathaṭṭhena saccā maṇḍo, avikkhepaṭṭhena samatho maṇḍo, anupassanaṭṭhena vipassanā maṇḍo, ekarasaṭṭhena samathavipassanā maṇḍo, anativattanaṭṭhena yuganaddhā maṇḍo, saṁvaraṭṭhena sīlavisuddhi maṇḍo, avikkhepaṭṭhena cittavisuddhi maṇḍo, dassanaṭṭhena diṭṭhivisuddhi maṇḍo, muttaṭṭhena vimokkho maṇḍo, paṭivedhaṭṭhena vijjā maṇḍo, pariccāgaṭṭhena vimutti maṇḍo, samucchedaṭṭhena khaye ñāṇaṁ maṇḍo, paṭippassaddhaṭṭhena anuppāde ñāṇaṁ maṇḍo, chando mūlaṭṭhena maṇḍo, manasikāro samuṭṭhānaṭṭhena maṇḍo, phasso samodhānaṭṭhena maṇḍo, vedanā samosaraṇaṭṭhena maṇḍo, samādhi pamukhaṭṭhena maṇḍo, sati ādhipateyyaṭṭhena maṇḍo, paññā taduttaraṭṭhena maṇḍo, vimutti sāraṭṭhena maṇḍo, amatogadhaṁ nibbānaṁ pariyosānaṭṭhena maṇḍoti.</p>
 <p class="viet">“tuệ theo ý nghĩa cao thượng trong các pháp thiện là tịnh thủy, sự giải thoát theo ý nghĩa cốt lỏi là tịnh thủy, Niết Bàn liên quan đến bất tử theo ý nghĩa kết thúc là tịnh thủy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi kết đi từ ước muốn, tác ý, xúc, thọ đến định, niệm, tuệ, giải thoát và dừng ở [Niết Bàn](/tra-cuu/niet-ban/).

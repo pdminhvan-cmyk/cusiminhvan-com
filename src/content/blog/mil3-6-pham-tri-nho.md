@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Thân như vết thương · Mil 3.6.1 Kāyapiyāyanapañha</div><div class="kinh-body">
 <p class="pali">“Na me, bhante, piyo vaṇo, api ca maṁsassa ruhanatthāya ālepena ca ālimpīyati telena ca makkhīyati sukhumena ca coḷapaṭṭena paliveṭhīyatī”ti. “Evameva kho, mahārāja, appiyo pabbajitānaṁ kāyo, atha ca pabbajitā anajjhositā kāyaṁ pariharanti brahmacariyānuggahāya. ‘Allacammappaṭicchanno, navadvāro mahāvaṇo; Samantato paggharati, asucipūtigandhiyo’”ti.</p>
 <p class="viet">“Thưa ngài, vết thương quả là không đáng yêu đối với trẫm. Tuy nhiên, nhằm mục đích làm lành da thịt nên nó được bôi cao, được thoa dầu, và được băng bó bằng miếng vải mềm. … Được bao bọc bởi lớp da ẩm ướt, vết thương lớn có chín cửa (cửu khiếu) rỉ ra xung quanh những mùi hôi thối, không trong sạch.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chăm sóc thân để tu, không phải vì dính mắc vào thân. Xem [xuất gia](/tra-cuu/xuat-gia/).
@@ -60,7 +60,7 @@ Chăm sóc thân để tu, không phải vì dính mắc vào thân. Xem [xuất
 <div class="kinh"><div class="kinh-head">Thầy thuốc cho uống thuốc đúng lúc · Mil 3.6.2 Sabbaññūbhāvapañha</div><div class="kinh-body">
 <p class="pali">“Sampatte kāle, bhante, gilānakaṁ bhesajjaṁ pāyeti, no asampatte kāle”ti? “Evameva kho, mahārāja, bhagavā sabbaññū sabbadassāvī na asampatte kāle sāvakānaṁ sikkhāpadaṁ paññāpeti, sampatte kāle sāvakānaṁ sikkhāpadaṁ paññāpeti yāvajīvaṁ anatikkamanīyan”ti.</p>
 <p class="viet">“Thưa ngài, vị ấy cho người bệnh uống thuốc khi thời điểm đã đến, không phải khi thời điểm chưa đến. … Tâu đại vương, tương tợ y như thế đức Thế Tôn là vị biết tất cả, thấy tất cả; ngài không quy định điều học cho các đệ tử khi không phải là thời điểm. Khi thời điểm đã đến, ngài mới quy định điều học cho các đệ tử, cho đến trọn đời không nên vượt qua.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các điều học trong Luật được chế ra theo từng sự việc. Nāgasena giải thích đó không phải vì Phật không biết trước mà vì chọn đúng thời điểm.
@@ -70,7 +70,7 @@ Các điều học trong Luật được chế ra theo từng sự việc. Nāga
 <div class="kinh"><div class="kinh-head">Hoa sen không giống bùn · Mil 3.6.3 Mahāpurisalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Kaddame jāyati udake āsīyatī”ti. “Kiṁ nu kho, mahārāja, padumaṁ kaddamena sadisaṁ vaṇṇena vā gandhena vā rasena vā”ti? “Na hi, bhante”ti. “Evameva kho, mahārāja, bhagavā dvattiṁsamahāpurisalakkhaṇehi samannāgato asītiyā ca anubyañjanehi parirañjito suvaṇṇavaṇṇo kañcanasannibhattaco byāmappabho, no cassa mātāpitaro dvattiṁsamahāpurisalakkhaṇehi samannāgatā asītiyā ca anubyañjanehi parirañjitā suvaṇṇavaṇṇā kañcanasannibhattacā byāmappabhā”ti.</p>
 <p class="viet">“Nó sanh ra ở trong bùn, sống ở trong nước. … Tâu đại vương, phải chăng hoa sen có sắc, hoặc có mùi, hoặc có vị tương tợ như bùn? … Tâu đại vương, tương tợ y như thế đức Thế Tôn hội đủ ba mươi hai tướng của bậc đại nhân và được phân biệt với tám mươi tướng phụ, có sắc vàng, có làn da như là vàng, có hào quang một sải tay.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua cho rằng con giống mẹ hoặc giống họ mẹ; Nāgasena đáp: sen sanh trong bùn, sống trong nước mà không có sắc, mùi, vị của bùn hay nước. Xem [tướng đại nhân](/tra-cuu/dai-nhan-tuong/).
@@ -80,7 +80,7 @@ Vua cho rằng con giống mẹ hoặc giống họ mẹ; Nāgasena đáp: sen s
 <div class="kinh"><div class="kinh-head">Phạm Thiên là học trò của đức Thế Tôn · Mil 3.6.4 Bhagavatobrahmacāripañha</div><div class="kinh-body">
 <p class="pali">“Kiṁ pana, mahārāja, brahmā sabuddhiko abuddhiko”ti? “Sabuddhiko, bhante”ti. “Tena hi, mahārāja, brahmā bhagavato sisso”ti.</p>
 <p class="viet">“Tâu đại vương, có phải Phạm Thiên có tánh giác? … Tâu đại vương, chính vì điều ấy Phạm Thiên là học trò của đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua suy luận: hành Phạm hạnh nghĩa là học trò của Phạm Thiên. Nāgasena đảo lại: voi rống giống tiếng cò không vì thế mà làm học trò cò; Phạm Thiên có giác tánh là nhờ đức Phật. Xem [Phạm Thiên](/tra-cuu/pham-thien/).
@@ -90,7 +90,7 @@ Vua suy luận: hành Phạm hạnh nghĩa là học trò của Phạm Thiên. N
 <div class="kinh"><div class="kinh-head">Nước mắt nào là liều thuốc · Mil 3.6.6 Assubhesajjābhesajjapañha</div><div class="kinh-body">
 <p class="pali">“Ekassa kho, mahārāja, assu rāgadosamohehi samalaṁ uṇhaṁ, ekassa pītisomanassena vimalaṁ sītalaṁ. Yaṁ kho, mahārāja, sītalaṁ, taṁ bhesajjaṁ, yaṁ uṇhaṁ, taṁ na bhesajjan”ti.</p>
 <p class="viet">“Tâu đại vương, nước mắt của một người là nóng nảy, do tham sân si, có vấy bụi, của một người là mát mẻ, do hỷ và thiện tâm, không có vấy bụi. Tâu đại vương, cái nào mát mẻ cái ấy là liều thuốc, cái nào nóng này cái ấy không phải là liều thuốc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai giọt nước mắt giống nhau bên ngoài, khác nhau ở tâm sanh ra nó: một do [tham sân si](/tra-cuu/tam-doc/), một do hỷ và thiện tâm.
@@ -100,7 +100,7 @@ Hai giọt nước mắt giống nhau bên ngoài, khác nhau ở tâm sanh ra n
 <div class="kinh"><div class="kinh-head">Người có tham và người lìa tham · Mil 3.6.7 Sarāgavītarāganānākaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Avītarāgo kho, mahārāja, rasapaṭisaṁvedī ca rasarāgapaṭisaṁvedī ca bhojanaṁ bhuñjati, vītarāgo pana rasapaṭisaṁvedī bhojanaṁ bhuñjati, no ca kho rasarāgapaṭisaṁvedī”ti.</p>
 <p class="viet">“Tâu đại vương, người chưa lìa tham ái thọ dụng vật thực có sự nhận biết về mùi vị, có sự nhận biết về tham ái ở mùi vị, còn người đã lìa tham ái thọ dụng vật thực có sự nhận biết về mùi vị nhưng sự nhận biết về tham ái ở mùi vị là không có.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bậc lìa tham vẫn biết ngon dở; điều mất đi là sự dính mắc vào vị ngon. Xem [tham](/tra-cuu/tham/).
@@ -110,7 +110,7 @@ Bậc lìa tham vẫn biết ngon dở; điều mất đi là sự dính mắc v
 <div class="kinh"><div class="kinh-head">Luân hồi như hạt xoài · Mil 3.6.9 Saṁsārapañha</div><div class="kinh-body">
 <p class="pali">“Idha, mahārāja, jāto idheva marati, idha mato aññatra uppajjati, tahiṁ jāto tahiṁyeva marati, tahiṁ mato aññatra uppajjati, evaṁ kho, mahārāja, saṁsāro hotī”ti. “Yathā, mahārāja, kocideva puriso pakkaṁ ambaṁ khāditvā aṭṭhiṁ ropeyya, tato mahanto ambarukkho nibbattitvā phalāni dadeyya, atha so puriso tatopi pakkaṁ ambaṁ khāditvā aṭṭhiṁ ropeyya, tatopi mahanto ambarukkho nibbattitvā phalāni dadeyya, evametesaṁ rukkhānaṁ koṭi na paññāyati; evameva kho, mahārāja, idha jāto idheva marati, idha mato aññatra uppajjati, tahiṁ jāto tahiṁyeva marati, tahiṁ mato aññatra uppajjati, evaṁ kho, mahārāja, saṁsāro hotī”ti.</p>
 <p class="viet">“Tâu đại vương, người sanh ra ở nơi đây, chết ngay tại nơi đây; chết tại nơi đây, sanh lên ở nơi khác; sanh ra ở nơi kia, chết ngay tại nơi kia; chết tại nơi kia, sanh lên ở nơi khác. Tâu đại vương, luân hồi là như vậy. … Tâu đại vương, giống như người nào đó sau khi ăn trái xoài chín rồi ươm trồng cái hột, từ đó cây xoài nảy mầm, lớn lên, rồi cho các trái.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ăn xoài, trồng hột, cây lớn cho trái, lại ăn, lại trồng: vòng nối tiếp không thấy điểm cuối. Xem [luân hồi](/tra-cuu/luan-hoi/).
@@ -120,7 +120,7 @@ Bậc lìa tham vẫn biết ngon dở; điều mất đi là sự dính mắc v
 <div class="kinh"><div class="kinh-head">Quên là thiếu trí nhớ, không phải thiếu tâm · Mil 3.6.10 Cirakatasaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Kiṁ nu kho tvaṁ, mahārāja, tasmiṁ samaye acittako ahosī”ti? “Na hi, bhante, sati tasmiṁ samaye nāhosī”ti. “Atha kasmā tvaṁ, mahārāja, evamāha— ‘cittena sarati, no satiyā’”ti?</p>
 <p class="viet">“Tâu đại vương, phải chăng vào thời điểm ấy ngài là không có tâm? … Thưa ngài, không đúng. Vào thời điểm ấy trẫm đã không có trí nhớ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.6.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.6.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.6.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.6.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua cho rằng hồi tưởng là bằng tâm; Nāgasena hỏi lúc quên việc thì vua có tâm không. Có tâm mà vẫn quên, vậy hồi tưởng là nhờ trí nhớ. Xem [chánh niệm](/tra-cuu/chanh-niem/).

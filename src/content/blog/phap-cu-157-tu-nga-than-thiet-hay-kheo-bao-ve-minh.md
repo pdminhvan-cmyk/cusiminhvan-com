@@ -38,12 +38,12 @@ Hoàng tử mất người thợ nhưng vẫn khánh thành lâu đài, thỉnh 
     <p class="han">自愛身者，慎護所守，<br/>悕望欲解，學正不寐。</p>
     <p class="viet">Nếu biết yêu tự ngã,<br/>Phải khéo bảo vệ mình,<br/>Người trí trong ba canh,<br/>Phải luôn luôn tỉnh thức.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Bodhirājakumāravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bodhirājakumāravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0565c21).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tự ái thân giả, thận hộ sở thủ; hy vọng dục giải, học chánh bất mị.</em><br/>
 <strong>Nghĩa từ:</strong> 自愛身 <em>tự ái thân</em> = tự thương lấy thân mình · 慎護 <em>thận hộ</em> = cẩn thận canh giữ · 所守 <em>sở thủ</em> = điều phải gìn giữ · 悕望 <em>hy vọng</em> = mong mỏi, khát khao · 欲解 <em>dục giải</em> = muốn giải thoát · 學正 <em>học chánh</em> = tu học theo chánh pháp · 不寐 <em>bất mị</em> = không ngủ mê, giữ sự tỉnh thức.</p>
@@ -74,6 +74,6 @@ Bản dịch Việt của Hòa thượng Thích Minh Châu chọn chữ "tỉnh 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp157/en/sujato](https://suttacentral.net/dhp157/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hoàng tử Bodhi" (Bodhirājakumāravatthu); bản Việt tại kinhphapcu.vn và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hoàng tử Bodhi" (Bodhirājakumāravatthu); bản Việt và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

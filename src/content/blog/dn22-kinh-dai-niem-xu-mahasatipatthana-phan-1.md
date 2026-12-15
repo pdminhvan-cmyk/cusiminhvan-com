@@ -139,5 +139,5 @@ Sau mỗi phép quán, kinh lặp lại một đoạn: quán nội thân, ngoạ
 
 ## Nguồn tham khảo
 
-- **Pāli DN 22:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn22/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn22</a>.
-- **Bản Việt DN 22:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn22/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn22/vi/minh_chau</a>.
+- **Pāli DN 22:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn22/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 22:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn22/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

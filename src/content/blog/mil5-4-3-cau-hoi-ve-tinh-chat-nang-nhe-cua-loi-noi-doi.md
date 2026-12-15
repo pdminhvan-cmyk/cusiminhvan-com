@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai điều luật · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
 <p class="pali">‘sampajānamusāvāde pārājiko hotī’ti. Puna ca bhaṇitaṁ— ‘sampajānamusāvāde lahukaṁ āpattiṁ āpajjati ekassa santike desanāvatthukan’ti.</p>
 <p class="viet">“Khi cố tình nói dối thì phạm tội pārājika.’ Và thêm nữa, Ngài đã nói rằng: ‘Khi cố tình nói dối thì phạm tội nhẹ với việc sám hối trong sự hiện diện của một vị.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cả hai đều là lời trong Luật, nghe như mâu thuẫn trực tiếp.
@@ -60,7 +60,7 @@ Cả hai đều là lời trong Luật, nghe như mâu thuẫn trực tiếp.
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
 <p class="pali">Bhante nāgasena, ko panettha viseso, kiṅkāraṇaṁ, yañcekena musāvādena ucchijjati, yañcekena musāvādena satekiccho hoti?</p>
 <p class="viet">“Thưa ngài Nāgasena, vậy thì ở đây có điều gì khác nhau? Lý do gì mà do một lời nói dối thì bị đứt đoạn và do một lời nói dối lại có được sự sửa chữa?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một lời nói dối làm đứt đoạn đời tu, một lời khác chỉ cần sửa chữa.
@@ -70,7 +70,7 @@ Một lời nói dối làm đứt đoạn đời tu, một lời khác chỉ c�
 <div class="kinh"><div class="kinh-head">Tùy theo sự việc · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
 <p class="pali">‘sampajānamusāvāde lahukaṁ āpattiṁ āpajjati ekassa santike desanāvatthukan’ti, tañca pana vatthuvasena garukalahukaṁ hoti. Taṁ kiṁ maññasi, mahārāja, idha koci puriso parassa pāṇinā pahāraṁ dadeyya, tassa tumhe kiṁ daṇḍaṁ dhārethā”ti?</p>
 <p class="viet">“Và điều ấy là nặng hay nhẹ tùy theo mức độ của sự việc. Tâu đại vương, đại vương nghĩ gì về điều này? Ở đây, có kẻ tung cú đấm bằng bàn tay vào người khác, đại vương xét xử hình phạt gì đối với kẻ ấy?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena dẫn vua vào ví dụ từ chính việc xử án của vua.
@@ -80,7 +80,7 @@ Nāgasena dẫn vua vào ví dụ từ chính việc xử án của vua.
 <div class="kinh"><div class="kinh-head">Đấm vào vua · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
 <p class="pali">“Hatthampissa, bhante, chedāpeyyāma, pādampi chedāpeyyāma, yāva sīsaṁ kaḷīracchejjaṁ chedāpeyyāma, sabbampi taṁ gehaṁ vilumpāpeyyāma, ubhatopakkhe yāva sattamaṁ kulaṁ samugghātāpeyyāmā”ti.</p>
 <p class="viet">“Thưa ngài, đối với kẻ ấy trẫm có thể bảo chặt bàn tay, cũng có thể bảo chặt bàn chân, có thể bảo chặt theo lối xử trảm đến tận cái đầu, cũng có thể cho tịch thu toàn bộ nhà cửa của kẻ ấy, và thủ tiêu hai bên nội ngoại cho đến bảy đời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một hành động, hình phạt khác xa nhau.
@@ -90,7 +90,7 @@ Cùng một hành động, hình phạt khác xa nhau.
 <div class="kinh"><div class="kinh-head">Do sự cách biệt giữa người với người · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
 <p class="pali">“Manussantarena, bhante”ti. “Evameva kho, mahārāja, sampajānamusāvādo vatthuvasena garukalahuko hotī”ti.</p>
 <p class="viet">“Thưa ngài, do sự cách biệt giữa loài người. … Tâu đại vương, tương tợ y như thế việc cố tình nói dối là nặng hay nhẹ tùy theo mức độ của sự việc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sức nặng của lời nói dối nằm ở điều được nói dối và hậu quả của nó.

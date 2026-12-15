@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Nhờ tâm hay nhờ trí · Pts 3.3</div><div class="kinh-body">
 <p class="pali">Abhisamayoti. Kena abhisameti? Cittena abhisameti. Hañci cittena abhisameti, tena hi aññāṇī abhisameti? Na aññāṇī abhisameti. Ñāṇena abhisameti. Hañci ñāṇena abhisameti, tena hi acittena ca ñāṇena ca acittako abhisameti? Na acittako abhisameti. Cittena ca ñāṇena ca abhisameti.</p>
 <p class="viet">“Sự lãnh hội: Lãnh hội nhờ vào gì? Lãnh hội nhờ vào tâm. Nếu lãnh hội nhờ vào tâm, vậy thì người không có trí (có thể) lãnh hội? Người không có trí không (thể) lãnh hội. Lãnh hội nhờ vào trí. … Nếu lãnh hội nhờ vào trí, vậy thì người không có tâm (có thể) lãnh hội? Người không có tâm không (thể) lãnh hội. Lãnh hội nhờ vào tâm và nhờ vào trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sau đó luận loại dần: không phải tâm dục giới, sắc giới, vô sắc giới, không phải tâm quá khứ, vị lai, cũng không phải tâm hiện tại thuộc thế gian.
@@ -58,7 +58,7 @@ Sau đó luận loại dần: không phải tâm dục giới, sắc giới, vô
 <div class="kinh"><div class="kinh-head">Ở sát-na Đạo siêu thế · Pts 3.3</div><div class="kinh-body">
 <p class="pali">Kathaṁ lokuttaramaggakkhaṇe paccuppannacittena ca ñāṇena ca abhisameti?</p>
 <p class="viet">“Lãnh hội nhờ vào tâm hiện tại và nhờ vào trí ở sát-na Đạo Siêu Thế là (có ý nghĩa) thế nào?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời trong luận: tâm làm nhân duyên cho trí, trí làm nhân duyên cho tâm, cả hai lấy sự diệt tận ([Niết Bàn](/tra-cuu/niet-ban/)) làm hành xứ. Bản Việt đoạn này có vài chữ dính liền do lỗi gõ (xem bên dưới).
@@ -68,7 +68,7 @@ Câu trả lời trong luận: tâm làm nhân duyên cho trí, trí làm nhân 
 <div class="kinh"><div class="kinh-head">Tám chi đạo là lãnh hội · Pts 3.3</div><div class="kinh-body">
 <p class="pali">Kiṁ nu ettakoyeva abhisamayoti? Na hi. Lokuttaramaggakkhaṇe dassanābhisamayo sammādiṭṭhi, abhiniropanābhisamayo sammāsaṅkappo, pariggahābhisamayo sammāvācā, samuṭṭhānābhisamayo sammākammanto, vodānābhisamayo sammāājīvo, paggahābhisamayo sammāvāyāmo, upaṭṭhānābhisamayo sammāsati, avikkhepābhisamayo sammāsamādhi;</p>
 <p class="viet">“Có phải sự lãnh hội chỉ là bấy nhiêu? Không phải, ở sát-na Đạo Siêu Thế: sự lãnh hội về nhận thấy là chánh kiến, sự lãnh hội về việc gắn chặt (tâm vào cảnh) là chánh tư duy, sự lãnh hội về gìn giữ là chánh ngữ, sự lãnh hội về nguồn sanh khởi là chánh nghiệp, sự lãnh hội về trong sạch là chánh mạng, sự lãnh hội về ra sức là chánh tinh tấn, sự lãnh hội về thiết lập là chánh niệm, sự lãnh hội về không tản mạn là chánh định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng cách gọi tên các chi đạo theo chức năng như trong [Pts 2.5](/blog/pts2-5-giang-ve-ly-tham-ai/). Xem [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
@@ -78,7 +78,7 @@ Cùng cách gọi tên các chi đạo theo chức năng như trong [Pts 2.5](/b
 <div class="kinh"><div class="kinh-head">Không dứt bỏ phiền não của thời nào · Pts 3.3</div><div class="kinh-body">
 <p class="pali">Na hi atīte kilese pajahati, na anāgate kilese pajahati, na paccuppanne kilese pajahatīti. Hañci na atīte kilese pajahati, na anāgate …pe… na paccuppanne kilese pajahati, tena hi natthi maggabhāvanā, natthi phalasacchikiriyā, natthi kilesappahānaṁ, natthi dhammābhisamayoti? Atthi maggabhāvanā, atthi phalasacchikiriyā, atthi kilesappahānaṁ, atthi dhammābhisamayo.</p>
 <p class="viet">“(Vị ấy) không dứt bỏ các phiền não thuộc quá khứ, không dứt bỏ các phiền não thuộc vị lai, không dứt bỏ các phiền não thuộc hiện tại: Nếu (vị ấy) không dứt bỏ các phiền não thuộc quá khứ, không dứt bỏ các phiền não thuộc vị lai, không dứt bỏ các phiền não thuộc hiện tại, vậy thì (phải chăng) không có sự tu tập Đạo, không có sự tác chứng Quả, không có sự dứt bỏ các phiền não, không có sự lãnh hội các pháp? Có sự tu tập Đạo, có sự tác chứng Quả, có sự dứt bỏ các phiền não, có sự lãnh hội các pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phiền não quá khứ đã qua, vị lai chưa đến, hiện tại thì đang có mặt cùng tâm nên không thể bỏ ngay lúc ấy: luận dồn câu hỏi đến chỗ tưởng như bế tắc.
@@ -88,7 +88,7 @@ Phiền não quá khứ đã qua, vị lai chưa đến, hiện tại thì đang
 <div class="kinh"><div class="kinh-head">Chặt gốc cây non · Pts 3.3</div><div class="kinh-body">
 <p class="pali">Yathā kathaṁ viya? Seyyathāpi taruṇo rukkho ajātaphalo. Tamenaṁ puriso mūlaṁ chindeyya. Ye tassa rukkhassa ajātaphalā, te ajātāyeva na jāyanti, anibbattāyeva na nibbattanti, anuppannāyeva na uppajjanti, apātubhūtāyeva na pātubhavanti.</p>
 <p class="viet">“Như thế là (có ý nghĩa) thế nào? Giống như thân cây còn nhỏ có trái cây chưa được sanh ra, người ta có thể đốn ngã chính gốc cây ấy. Những trái cây chưa được sanh ra của cây ấy, chính vì chưa được sanh ra nên (sẽ) không được sanh ra, chính vì chưa được tạo lập nên (sẽ) không được tạo lập”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đạo không đánh vào từng phiền não đã có, mà cắt cái nhân để phiền não không còn điều kiện sanh.
@@ -98,7 +98,7 @@ Phiền não quá khứ đã qua, vị lai chưa đến, hiện tại thì đang
 <div class="kinh"><div class="kinh-head">Diệt nhân thì diệt khổ · Pts 3.3</div><div class="kinh-body">
 <p class="pali">Evamevaṁ uppādo hetu, uppādo paccayo kilesānaṁ nibbattiyāti. Uppāde ādīnavaṁ disvā anuppāde cittaṁ pakkhandati. Evaṁ hetunirodhā dukkhanirodho.</p>
 <p class="viet">“Tương tợ như thế, sự sanh lên là nhân, sự sanh lên là duyên đưa đến sự tạo lập các phiền não. Sau khi thấy được tai hại trong sự sanh lên, tâm tiến đến sự không sanh lên. … Như vậy, do sự diệt tận của nhân có sự diệt tận của Khổ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết nối chuyên luận với [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) và [duyên khởi](/tra-cuu/duyen-khoi/).

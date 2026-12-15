@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Lời nói không thiếu sót · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
 <p class="pali">‘aṭṭhime, bhikkhave, hetū aṭṭha paccayā mahato bhūmicālassa pātubhāvāyā’ti. Asesavacanaṁ idaṁ, nissesavacanaṁ idaṁ, nippariyāyavacanaṁ idaṁ, natthañño navamo hetu mahato bhūmicālassa pātubhāvāya.</p>
 <p class="viet">“Này các tỳ khưu, có tám nhân tám duyên này đưa đến hiện tượng dao động dữ dội của trái đất.’ Đây là lời nói không thiếu sót, đây là lời nói đầy đủ, đây là lời nói không thay đổi, không có nhân thứ chín nào khác đưa đến hiện tượng dao động dữ dội của trái đất.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua nhấn mạnh tính đầy đủ của lời Phật để dựng câu hỏi đối chọi.
@@ -60,7 +60,7 @@ Vua nhấn mạnh tính đầy đủ của lời Phật để dựng câu hỏi 
 <div class="kinh"><div class="kinh-head">Việc bất thường · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
 <p class="pali">Yaṁ vessantarena raññā mahādāne dīyamāne sattakkhattuṁ mahāpathavī kampitā, tañca pana akālikaṁ kadācuppattikaṁ aṭṭhahi hetūhi vippamuttaṁ, tasmā agaṇitaṁ aṭṭhahi hetūhi.</p>
 <p class="viet">“Còn đại địa đầu đã rúng động bảy lần vào lúc cuộc đại thí đang được trao ra bởi đức vua Vessantara, tuy nhiên điều ấy là bất thường, đôi lúc có xảy ra, được loại ra khỏi tám nhân. Vì thế không được tính vào tám nhân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena không phủ nhận cả hai: tám nhân là quy luật thường, đại thí Vessantara là ngoại lệ hiếm có.
@@ -70,7 +70,7 @@ Nāgasena không phủ nhận cả hai: tám nhân là quy luật thường, đ�
 <div class="kinh"><div class="kinh-head">Cơn mưa sái mùa · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, loke tayoyeva meghā gaṇīyanti vassiko hemantiko pāvusakoti.</p>
 <p class="viet">“Tâu đại vương, giống như ở thế gian chỉ có ba loại mưa được tính là ‘(mưa) thuộc mùa mưa, (mưa) thuộc mùa lạnh, và cơn mưa rào.’ Nếu có cơn mưa khác không thuộc vào ba loại này mà đổ mưa, thì cơn mưa ấy không được tính vào các loại mưa đã được công nhận, và chỉ được xem là ‘cơn mưa sái mùa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai ví dụ tương tự: trong năm trăm con sông chỉ mười con được tính; trong hàng trăm quan chỉ sáu người được tính là quan lớn.
@@ -80,7 +80,7 @@ Hai ví dụ tương tự: trong năm trăm con sông chỉ mười con được
 <div class="kinh"><div class="kinh-head">Gánh nặng của đức hạnh · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
 <p class="pali">Na, mahārāja, tāvatakena vīriyena tāvatakena parakkamena mahāpathavī kampati, guṇabhārabharitā, mahārāja, sabbasoceyyakiriyaguṇabhārabharitā dhāretuṁ na visahantī mahāpathavī calati kampati pavedhati.</p>
 <p class="viet">“Tâu đại vương, đại địa cầu không rúng động với sự tinh tấn chừng ấy, với sự nỗ lực chừng ấy. Tâu đại vương, bị chồng chất gánh nặng về đức hạnh, bị chồng chất toàn bộ gánh nặng về sự trong sạch, hành động, và đức hạnh, trong khi không thể nâng đỡ, đại địa cầu lay động, rúng động, chuyển động.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ xe tải quá tải gãy trục và bầu trời nặng nước đổ mưa. Xem [ba-la-mật](/tra-cuu/ba-la-mat/).
@@ -90,7 +90,7 @@ Ví dụ xe tải quá tải gãy trục và bầu trời nặng nước đổ m
 <div class="kinh"><div class="kinh-head">Tâm không do tham sân si · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
 <p class="pali">Rañño, mahārāja, vessantarassa satataṁ samitaṁ dasasu ṭhānesu mānasaṁ ṭhapitaṁ hoti dame same khantiyaṁ saṁvare yame niyame akkodhe avihiṁsāyaṁ sacce soceyye.</p>
 <p class="viet">“Tâu đại vương, bởi vì tâm của đức vua Vessantara không vận hành do tác động của tham, không vận hành do tác động của sân, không vận hành do tác động của si, không vận hành do tác động của ngã mạn, không vận hành do tác động của tà kiến, không vận hành do tác động của phiền não, không vận hành do tác động của suy tầm, không vận hành do tác động của ganh ghét.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điều làm đất rung không phải là lượng của cải mà là tâm bố thí trong sạch. Xem [tam độc](/tra-cuu/tam-doc/).
@@ -100,7 +100,7 @@ Ví dụ xe tải quá tải gãy trục và bầu trời nặng nước đổ m
 <div class="kinh"><div class="kinh-head">Chỉ vì sự Giác Ngộ · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
 <p class="pali">‘Jāliṁ kaṇhājinaṁ dhītaṁ, maddideviṁ patibbataṁ; Cajamāno na cintesiṁ, bodhiyāyeva kāraṇā’ti.</p>
 <p class="viet">“Chỉ vì lý do là sự Giác Ngộ, ta đã không nghĩ suy trong khi buông bỏ Jāli, con gái Kaṇhājinā, và hoàng hậu Maddī chung thủy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vessantara bố thí cả con và vợ, không vì tái sanh, của cải hay danh tiếng mà vì Giác Ngộ. Xem [Bồ Tát](/tra-cuu/bo-tat/).

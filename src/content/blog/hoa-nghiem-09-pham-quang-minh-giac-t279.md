@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm quang minh giác", "
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Quang Minh Giác (光明覺品)"
 heroImage: "/images/posts/hoa-nghiem-09-quang-minh-giac-hero-v1.webp"
 heroAlt: "Phẩm Quang Minh Giác - chữ Hán 光明覺品"
-source: "CBETA T279 quyển 13 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 13 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -49,7 +49,7 @@ Kinh kể ánh sáng chiếu qua mười lớp, mỗi lớp rộng gấp mười
 <p class="viet">Thể tướng vô sở hữu</p>
 <p class="viet">Tu tập được rõ ràng</p>
 <p class="viet">Người này mau thành Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 062c12–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 062c12–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ đầu tiên đã đặt chuẩn: thấy Đức Phật giải thoát mà chỉ thấy bên ngoài thì chưa phải có mắt đạo; ai hiểu rằng thể tướng Như Lai **vô sở hữu** (không phải một vật để nắm giữ) và tu tập cho rõ ràng thì mau thành Phật.
@@ -69,7 +69,7 @@ Bài kệ đầu tiên đã đặt chuẩn: thấy Đức Phật giải thoát m
 <p class="viet">Trong vô lượng: hiểu một</p>
 <p class="viet">Rõ kia sanh lẫn nhau</p>
 <p class="viet">Sẽ thành vô sở úy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 063a01–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 063a01–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn câu này là một trong những công thức nổi tiếng nhất của Hoa Nghiêm. Diễn ý theo ngôn ngữ ngày nay: không có cái một nào đứng riêng, cái một được tạo thành từ vô số điều kiện; và vô số điều kiện ấy cũng chỉ hiện ra qua từng cái một. Đây là cách Hoa Nghiêm nói về [duyên khởi](/tra-cuu/duyen-khoi/): mọi thứ nương nhau mà có, nên hiểu được một điều cho thấu đáo là chạm tới cả mạng lưới.
@@ -89,7 +89,7 @@ Bốn câu này là một trong những công thức nổi tiếng nhất của 
 <p class="viet">Dầu thấy nhưng chẳng thấy như lòa</p>
 <p class="viet">Phân biệt chấp tướng chẳng thấy Phật</p>
 <p class="viet">Rốt ráo lìa chấp mới thấy Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066a20–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066a20–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đến lớp ánh sáng cuối, bài kệ khép lại vấn đề: còn phân biệt, bám vào hình tướng thì có thấy cũng như người mù nhìn; rốt ráo lìa chấp mới thấy Phật.
@@ -107,7 +107,7 @@ Bốn câu này là một trong những công thức nổi tiếng nhất của 
 <p class="viet">Không lai không khứ khắp mười phương</p>
 <p class="viet">Sanh thành diệt hoại vô sở y</p>
 <p class="viet">Phật khắp hư không cũng như vậy</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066a24–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066a24–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hình ảnh khép phẩm là hư không: vô lượng cõi sanh thành rồi hoại diệt trong hư không mà hư không không đến không đi. Phật hiện diện khắp nơi theo nghĩa ấy, như tánh giác không bị giới hạn bởi chỗ chốn, chứ không phải một thân thể khổng lồ.
@@ -130,6 +130,6 @@ Hình ảnh khép phẩm là hư không: vô lượng cõi sanh thành rồi ho�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

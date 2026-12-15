@@ -31,7 +31,7 @@ index: false
 <p class="viet">Bạch Đức Thế Tôn! Con từ nay cho đến ngày thành đạo quả Bồ đề, đối với các chúng sanh không khởi tâm giận tức.</p>
 <p class="viet">Bạch Đức Thế Tôn! Con từ hôm nay cho đến khi thành đạo Bồ đề, đối với sắc thân và sự thọ dụng phong phú của họ, không khởi tâm đố kỵ.</p>
 <p class="viet">Bạch Đức Thế Tôn! Con từ nay cho đến khi thành đạo Bồ đề, đối với nội ngoại pháp không khởi tâm lẫn tiếc!</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 217b24-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 217b24-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Năm đại thọ đầu đều là "không khởi tâm": không khởi tâm phạm giới, khinh mạn, giận tức, đố kỵ, lẫn tiếc. Giới ở đây không chỉ là hành vi mà đi vào tận gốc của ý. Đây đúng là trình tự Giới - Định - Tuệ: giữ giới ở thân khẩu, rồi canh giữ tâm trước khi nó thành hành động. Kinh Pali gọi đó là "chánh tinh tấn": ngăn ác pháp chưa sanh, đoạn ác pháp đã sanh (SN 45.8).
@@ -46,7 +46,7 @@ Không đố kỵ với "thân sắc và đồ dùng của người khác" là p
 <p class="viet">Bạch Đức Thế Tôn! Con từ hôm nay cho đến khi thành đạo Bồ đề, không vị kỷ nhận chứa tài vật cho mình. Phàm hễ có thọ nhận thì thảy đều thành thục chúng sanh bần khổ.</p>
 <p class="viet">Bạch Đức Thế Tôn! Con từ hôm nay cho đến khi thành đạo Bồ đề, không vì tự kỷ mà hành Tứ nhiếp pháp. Duy nhất vì tất cả chúng sanh nên đem tâm không ái nhiễm, tâm không nhàm đủ, tâm không trở ngại để nhiếp thọ chúng sanh.</p>
 <p class="viet">Bạch Đức Thế Tôn! Con từ nay cho đến lúc thành đạo Bồ đề, nếu thấy chúng sanh cô độc, tật bệnh, lầm than, tối tăm, các thứ gian nan khốn khổ đeo đuổi buộc ràng không lúc nào dứt, thì con quyết làm cho họ được an ổn, lấy việc nghĩa khiến cho họ ấm no, lợi ích, thoát ly các khổ mới thôi.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 217c02-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 217c02-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 "Không vì tự kỷ mà thâu chứa tài vật": của cải không bị chê, nhưng mục đích của nó được chuyển hướng. Tứ nhiếp pháp (bố thí, ái ngữ, lợi hành, đồng sự) vốn có trong kinh Pali (AN 4.32) như bốn cách gắn kết người với người; Thắng Man nguyện dùng chúng "với tâm không ái nhiễm", tức không để lòng tốt trở thành cách giữ người cho mình.
@@ -59,7 +59,7 @@ Không đố kỵ với "thân sắc và đồ dùng của người khác" là p
 <p class="han">我見攝受正法如是大力，佛為實眼實智，為法根本、為通達法、為正法依，亦悉知見</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã kiến nhiếp thọ chính pháp như thị đại lực, Phật vi thật nhãn thật trí, vi pháp căn bản, vi thông đạt pháp, vi chính pháp y, diệc tất tri kiến</p>
 <p class="viet">Bạch Đức Thế Tôn! Con thấy nhiếp thọ chánh pháp có đại lực lớn như thế, quả thật Phật là bậc thật nhãn thật trí, Phật là cội gốc của chánh pháp, thông đạt chánh pháp, là nơi nương tựa của chánh pháp, cũng là bậc thấy biết tất cả.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 219a15-a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 219a15-a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Phật tùy hỷ: sức mạnh của nhiếp thọ chánh pháp
@@ -72,7 +72,7 @@ Không đố kỵ với "thân sắc và đồ dùng của người khác" là p
 <p class="viet">Lại như hình sắc của vua trâu thì không trâu nào bì kịp, hơn tất cả trâu thường. Cũng như thế đó, Đại thừa ít nhiếp thọ chánh pháp cũng vẫn thắng hơn tất cả căn lành của Nhị thừa. Bởi lẽ nhiếp thọ chánh pháp là quảng đại.</p>
 <p class="viet">Lại như núi Tu Di vương đặc thù đoan nghiêm hùng vĩ hơn tất cả núi. Cũng như thế, Đại thừa xả bỏ thân mạng tài sản để đem tâm hạnh nhiếp thọ chánh pháp thì thắng hơn tất cả căn lành của bậc sơ trụ Đại thừa không xả thân mạng tài sản huống nữa là hàng Nhị thừa ư? Bởi vì quảng đại vậy.</p>
 <p class="viet">Thế nên Thắng Man cần phải dùng nhiếp thọ chánh pháp để khai thị chúng sanh, giáo hoá chúng sanh, kiến lập chúng sanh. Như vậy đó Thắng Man, nhiếp thọ chánh pháp thì được đại lợi ích, đại phước báo, đại quả đức. Này Thắng Man! Ta đã từng trong kiếp a tăng kỳ giảng nói về ý nghĩa nhiếp thọ chánh pháp công đức không ngằn mé. Thế cho nên công đức nhiếp thọ chánh pháp thì vô lượng vô biên.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 219a18-b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 353, p. 219a18-b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">CBETA T0353</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Đức Niệm (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 "Nhiếp thọ chánh pháp" (<span class="han">攝受正法</span>) không có nghĩa là giữ một cuốn kinh hay bảo vệ một tổ chức. Đó là nhận pháp vào trong mình và sống theo pháp. Ba ví dụ của Đức Phật đều nói một ý: chỉ một chút nhiếp thọ chánh pháp thật cũng làm "ma" khổ não. Ma, theo kinh Pali, là tham ái và phiền não trói buộc con người vào khổ (SN 23.1: "sắc là ma..."). Khi pháp thật sự được sống, phiền não mất chỗ đứng.
@@ -108,6 +108,6 @@ Câu "Phật là cội gốc của chánh pháp, là nơi nương tựa của ch
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T12, no. 353, 勝鬘師子吼一乘大方便方廣經, Cầu-na-bạt-đà-la dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0353_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Đức Niệm dịch giải, Kinh Thắng Man (NXB Tôn giáo, 2003) - trích phần chánh văn từ <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>, đối chiếu bản PDF tại <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Thang-Man/Kinh-Thang-Man-HT-Duc-Niem.pdf" target="_blank" rel="noopener">phapthihoi.org</a>. Chỉ trích chánh văn, bỏ phần lời giải; chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T12, no. 353, 勝鬘師子吼一乘大方便方廣經, Cầu-na-bạt-đà-la dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0353_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Đức Niệm dịch giải, Kinh Thắng Man (NXB Tôn giáo, 2003) - trích phần chánh văn từ <a href="https://www.tuvienquangduc.com.au/kinhdien/292kinhthangman.html" target="_blank" rel="noopener">bản gốc</a>, đối chiếu bản PDF tại <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Thang-Man/Kinh-Thang-Man-HT-Duc-Niem.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích chánh văn, bỏ phần lời giải; chính tả giữ theo nguồn.
 - **Đối chiếu:** SN 45.8, AN 4.32 Saṅgaha, SN 23.1 Māra, MN 47, AN 8.83, DN 16 Mahāparinibbāna.

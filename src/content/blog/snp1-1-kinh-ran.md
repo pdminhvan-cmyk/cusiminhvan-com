@@ -12,7 +12,7 @@ heroAlt: "Đức Phật ngồi thiền dưới gốc cây bên bờ sông, một
 faq:
   - { q: "Kinh Rắn (Snp 1.1) dạy gì?", a: "Mười bảy bài kệ, mỗi bài nêu một điều vị tỳ khưu cần buông: sân, luyến ái, tham ái, ngã mạn, suy tầm, các pháp tiềm ẩn, năm pháp che lấp. Câu điệp khúc so sánh vị ấy với con rắn bỏ lớp da cũ, bỏ cả bờ này và bờ kia." }
   - { q: "Snp 1.1 có kinh tương đương nào?", a: "Theo /api/parallels của SuttaCentral: Pháp Cú Gāndhārī và Patna, Udānavarga phẩm 18 và 32, T213 Pháp Tập Yếu Tụng Kinh phẩm 18; riêng kệ 6 tương đương Ud 2.10. Các bản này chưa có bài trên site." }
-  - { q: "Bản Việt trong bài là của ai?", a: "Bản văn xuôi của Ngài Tỳ khưu Indacanda trong Tam Tạng Pāli - Việt tập 29 (tamtangpaliviet.net), đặt cạnh Pāḷi Buddha Jayanti. Cả loạt Kinh Tập trên site dùng thống nhất bản này." }
+  - { q: "Bản Việt trong bài là của ai?", a: "Bản văn xuôi của Ngài Tỳ khưu Indacanda trong Tam Tạng Pāli - Việt tập 29, đặt cạnh Pāḷi Buddha Jayanti. Cả loạt Kinh Tập trên site dùng thống nhất bản này." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.1"
 draft: false
 index: false
@@ -66,7 +66,7 @@ Bản Việt dùng cho cả loạt Kinh Tập là bản văn xuôi của Ngài T
 <p class="viet">16. Đối với vị (tỳ khưu) nào mà các pháp sanh ra từ sự bám lấy đối tượng, (là) các pháp làm nhân đưa đến sự trói chặt vào hiện hữu, đều không hiện diện, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
 <p class="viet">17. Vị (tỳ khưu) nào sau khi đã dứt bỏ năm pháp che lấp, không có phiền muộn, có sự nghi ngờ đã được vượt qua, có mũi tên đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
 <p class="viet">Dứt Kinh Rắn.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.1/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

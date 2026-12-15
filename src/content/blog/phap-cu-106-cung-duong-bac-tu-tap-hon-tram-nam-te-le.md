@@ -35,12 +35,12 @@ Khi ấy Đức Thế Tôn mới dạy: việc bố thí hào phóng kia, dù ô
     <p class="han">月千反祠，終身不輟，<br/>不如須臾，一心念法，<br/>一念道福，勝彼終身。</p>
     <p class="viet">Tháng tháng bỏ ngàn vàng,<br/>Tế tự cả trăm năm,<br/>Chẳng bằng trong giây lát,<br/>Cúng dường bậc tự tu,<br/>Cúng dường vậy tốt hơn,<br/>Hơn trăm năm tế tự.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Sāriputtattherassa mātulabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sāriputtattherassa mātulabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Thiên 述千品 (T04 no210, T 0564b27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nguyệt thiên phản từ, chung thân bất xuyết; bất như tu du, nhất tâm niệm pháp; nhất niệm đạo phúc, thắng bỉ chung thân.</em><br/>
 <strong>Nghĩa từ:</strong> 月 <em>nguyệt</em> = tháng · 千 <em>thiên</em> = ngàn · 反 <em>phản</em> = lặp đi lặp lại · 祠 <em>từ</em> = tế tự, cúng tế · 終身 <em>chung thân</em> = suốt đời · 輟 <em>xuyết</em> = ngừng, thôi · 須臾 <em>tu du</em> = khoảnh khắc, giây lát · 一心 <em>nhất tâm</em> = chuyên nhất một lòng · 念法 <em>niệm pháp</em> = tưởng niệm Chánh pháp · 道福 <em>đạo phúc</em> = phước của đạo · 勝彼 <em>thắng bỉ</em> = hơn hẳn cái kia.</p>
@@ -72,8 +72,8 @@ Câu chuyện là phép thử rõ ràng cho bài kệ. Người cậu không thi
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp106/en/sujato](https://suttacentral.net/dhp106/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Người cậu bà-la-môn của Tôn giả Xá-lợi-phất" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản dịch tại kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Người cậu bà-la-môn của Tôn giả Xá-lợi-phất" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản dịch).
 </content>
 </invoke>

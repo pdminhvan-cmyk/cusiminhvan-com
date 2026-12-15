@@ -419,6 +419,6 @@ Phần cốt lõi — chậu nước, con voi, cái gương, phản tỉnh ba ng
 - Danh mục kinh tương đương: [MN 61 — SuttaCentral](https://suttacentral.net/mn61) (API parallels, tra ngày 18/10/2026)
 - Hán tạng tương đương — Trung A-hàm 14, *Kinh La-hầu-la*: [ma14/lzh/taisho — SuttaCentral](https://suttacentral.net/ma14/lzh/taisho) · bản Việt HT. Tuệ Sỹ: [ma14/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma14/vi/tue_sy) · bài trên site: [MA14 - Kinh La-hầu-la](/blog/ma14-kinh-la-hau-la-la-van-kinh/)
 - Chú giải Pāḷi: <span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī* (Majjhimanikāya-aṭṭhakathā), Ambalaṭṭhikarāhulovādasuttavaṇṇanā, Ps (PTS) III 124–129 (bản VRI Chaṭṭha Saṅgāyana).
-- Chú giải Trung Bộ Kinh, bản Thái-Việt (sudhamma.net), mục *Kinh số 61 – Giải thích Kinh Giáo giới Rāhula ở Ambalaṭṭhika*: [Chú giải Trung Bộ Kinh (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet) — bản web không có số trang.
-- Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net): [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản này chỉ gồm MN1–50, **không** có phần MN61; bài không trích từ bản này.
+- Chú giải Trung Bộ Kinh, bản Thái-Việt, mục *Kinh số 61 – Giải thích Kinh Giáo giới Rāhula ở Ambalaṭṭhika*: [Chú giải Trung Bộ Kinh](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet) — bản web không có số trang.
+- Chú Giải Trung Bộ Kinh, bản Việt: [chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản này chỉ gồm MN1–50, **không** có phần MN61; bài không trích từ bản này.
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 341–347 (Dharma Drum, 2011) — thứ cấp.

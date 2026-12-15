@@ -13,7 +13,7 @@ faq:
   - { q: "Udaya hỏi đức Phật điều gì?", a: "Ông xin bậc có thiền chứng, không còn lậu hoặc nói về sự giải thoát do trí giác ngộ, về sự phá vỡ vô minh; rồi hỏi thế gian bị ràng buộc bởi gì." }
   - { q: "Thế gian bị ràng buộc bởi điều gì?", a: "Bởi vui thích; suy tầm là phương tiện xem xét nó; do lìa bỏ tham ái mà được gọi là Niết Bàn." }
   - { q: "Thức được đình chỉ như thế nào?", a: "Đối với vị có niệm, không thích thú cảm thọ ở nội phần và ngoại phần, trong lúc thực hành như vậy thì thức được đình chỉ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd17). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd17). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd17"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Dứt bỏ mong muốn về dục và ưu phiền · Nidd 2.17 Udayamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Pahānaṁ kāmacchandānaṁ, (udayāti bhagavā) Domanassāna cūbhayaṁ; Thinassa ca panūdanaṁ, Kukkuccānaṁ nivāraṇan”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Udaya,) sự dứt bỏ đối với những mong muốn về dục và những nỗi ưu phiền, cả hai loại, việc xua đi sự dã dượi, và việc che lấp các trạng thái hối hận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải câu này theo các tầng [thiền](/tra-cuu/thien-jhana/): dứt dục tham, ưu phiền, hôn trầm và hối hận là bước vào định.
@@ -57,7 +57,7 @@ Diễn Giải giải câu này theo các tầng [thiền](/tra-cuu/thien-jhana/)
 <div class="kinh"><div class="kinh-head">Xả và niệm hoàn toàn trong sạch · Nidd 2.17 Udayamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Upekkhāsatisaṁsuddhaṁ, dhammatakkapurejavaṁ; Aññāvimokkhaṁ pabrūmi, avijjāya pabhedanan”ti.</p>
 <p class="viet">"Ta nói về sự giải thoát do trí giác ngộ, về sự phá vỡ vô minh có xả và niệm hoàn toàn trong sạch, có sự suy tầm đúng pháp đi trước."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giải thoát do trí được mô tả bằng xả và niệm thanh tịnh của thiền thứ tư, có chánh tư duy đi trước, phá vỡ [vô minh](/tra-cuu/vo-minh/).
@@ -67,7 +67,7 @@ Giải thoát do trí được mô tả bằng xả và niệm thanh tịnh củ
 <div class="kinh"><div class="kinh-head">Do lìa bỏ tham ái được gọi là Niết Bàn · Nidd 2.17 Udayamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Nandisaṁyojano loko, vitakkassa vicāraṇaṁ; Taṇhāya vippahānena, nibbānaṁ iti vuccatī”ti.</p>
 <p class="viet">"Thế gian có vui thích là sự ràng buộc. Suy tầm, đối với nó, là phương tiện xem xét. Do lìa bỏ tham ái được gọi là ‘Niết Bàn.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sợi dây buộc thế gian là sự vui thích; khi lìa [tham ái](/tra-cuu/ai-tanha/) thì đó là [Niết Bàn](/tra-cuu/niet-ban/).
@@ -77,7 +77,7 @@ Sợi dây buộc thế gian là sự vui thích; khi lìa [tham ái](/tra-cuu/a
 <div class="kinh"><div class="kinh-head">Không thích thú cảm thọ · Nidd 2.17 Udayamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Ajjhattañca bahiddhā ca, vedanaṁ nābhinandato; Evaṁ satassa carato, viññāṇaṁ uparujjhatī”ti.</p>
 <p class="viet">"Đối với vị không thích thú cảm thọ ở nội phần và ngoại phần, đối với vị có niệm như vậy, trong lúc thực hành, thức (của vị ấy) được đình chỉ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không thích thú [thọ](/tra-cuu/tho-vedana/) ở trong lẫn ngoài, sống có niệm, thì [thức](/tra-cuu/thuc-vinnana/) tái sanh được đình chỉ.

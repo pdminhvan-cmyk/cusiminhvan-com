@@ -121,7 +121,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">Khi được nói như vậy, hai thanh niên Bà-la-môn Vāseṭṭha và Bhāradvāja đã nói với đức Thế Tôn điều này:</p>
 <p class="viet">“Thưa Ngài Gotama, thật là tuyệt vời! —như trên—Chúng tôi đây xin đi đến nương nhờ Ngài Gotama, Giáo Pháp, và Tăng Chúng tỳ khưu. Xin Ngài Gotama hãy ghi nhận chúng tôi là những nam cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.”</p>
 <p class="viet">Dứt Kinh Vāseṭṭha.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#09" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.9/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

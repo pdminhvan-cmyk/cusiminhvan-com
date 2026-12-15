@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.5.5 Buddhaaviheṭhakapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘pubbe vāhaṁ manussabhūto samāno sattānaṁ aviheṭhakajātiko ahosin’ti. Puna ca bhaṇitaṁ— ‘lomasakassapo nāma isi samāno anekasate pāṇe ghātayitvā vājapeyyaṁ mahāyaññaṁ yajī’ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, điều này cũng đã được đức Thế Tôn nói đến: ‘Vào thời quá khứ, trong khi có bản thể nhân loại, Ta đã là người có bản tánh không hãm hại chúng sanh.’ Và thêm nữa, Ngài đã nói rằng: ‘Trong khi là vị ẩn sĩ tên Lomasakassapa đã giết chết hàng trăm mạng sống và đã hiến cúng đại lễ tế thần Vājapeyya.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một lời nói về bản tánh, một lời kể một việc làm cụ thể.
@@ -60,7 +60,7 @@ Một lời nói về bản tánh, một lời kể một việc làm cụ thể
 <div class="kinh"><div class="kinh-head">Do tác động của ái luyến · Mil 5.5.5 Buddhaaviheṭhakapañha</div><div class="kinh-body">
 <p class="pali">‘pubbe vāhaṁ manussabhūto samāno sattānaṁ aviheṭhakajātiko ahosin’ti, ‘lomasakassapena isinā anekasate pāṇe ghātayitvā vājapeyyaṁ mahāyaññaṁ yajitaṁ’, tañca pana rāgavasena visaññinā, no sacetanenā”ti.</p>
 <p class="viet">“Tuy nhiên, việc ấy là do tác động của ái luyến, không có sự suy nghĩ, không có sự cố ý.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena không chối sự việc, mà chỉ ra trạng thái tâm lúc làm. Xem [ái](/tra-cuu/ai-tanha/).
@@ -70,7 +70,7 @@ Nagasena không chối sự việc, mà chỉ ra trạng thái tâm lúc làm. X
 <div class="kinh"><div class="kinh-head">Tám hạng người giết hại · Mil 5.5.5 Buddhaaviheṭhakapañha</div><div class="kinh-body">
 <p class="pali">“Aṭṭhime, bhante nāgasena, puggalā pāṇaṁ hananti. Katame aṭṭha? Ratto rāgavasena pāṇaṁ hanati, duṭṭho dosavasena pāṇaṁ hanati, mūḷho mohavasena pāṇaṁ hanati, mānī mānavasena pāṇaṁ hanati, luddho lobhavasena pāṇaṁ hanati, akiñcano jīvikatthāya pāṇaṁ hanati, bālo hassavasena pāṇaṁ hanati, rājā vinayanavasena pāṇaṁ hanati. Ime kho, bhante nāgasena, aṭṭha puggalā pāṇaṁ hananti. Pākatikaṁyeva, bhante nāgasena, bodhisattena katan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, tám hạng người này giết hại mạng sống. Tám hạng nào? Hạng luyến ái giết hại mạng sống do tác động của luyến ái, hạng xấu xa giết hại mạng sống do tác động của sân, hạng mê mờ giết hại mạng sống do tác động của si, hạng ngã mạn giết hại mạng sống do tác động của ngã mạn, hạng tham lam giết hại mạng sống do tác động của tham, hạng không có gì giết hại mạng sống vì mục đích nuôi mạng, hạng ngu dốt giết hại mạng sống do tác động của sự đùa giỡn, đức vua giết hại mạng sống do tác động của kỷ cương. Thưa ngài Nāgasena, đây là tám hạng người giết hại mạng sống. Thưa ngài Nāgasena, có phải việc đã làm bởi đức Bồ Tát có tính chất tự nhiên?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua liệt kê tám động cơ sát sanh rồi hỏi: việc của Bồ Tát có phải tự nhiên không?
@@ -80,7 +80,7 @@ Vua liệt kê tám động cơ sát sanh rồi hỏi: việc của Bồ Tát c�
 <div class="kinh"><div class="kinh-head">Lời kệ với Sayha · Mil 5.5.5 Buddhaaviheṭhakapañha</div><div class="kinh-body">
 <p class="pali">“Na, mahārāja, pākatikaṁ bodhisattena kataṁ, yadi, mahārāja, bodhisatto pakatibhāvena onameyya mahāyaññaṁ yajituṁ, na yimaṁ gāthaṁ bhaṇeyya— ‘Sasamuddapariyāyaṁ, mahiṁ sāgarakuṇḍalaṁ; Na icche saha nindāya, evaṁ seyha vijānahī’ti.</p>
 <p class="viet">“Tâu đại vương, việc đã làm bởi đức Bồ Tát không phải có tính chất tự nhiên. Tâu đại vương, nếu đức Bồ Tát hạ thấp (phẩm cách) để hiến cúng đại lễ tế thần vì bản tánh tự nhiên thì không nói lên lời kệ này: … Ta không mong muốn vùng đất có sự bao quanh của biển cả, có biển là vòng đai, cùng với lời phỉ báng. Này Sayha, ngươi hãy nhận biết như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi tâm còn tỉnh, ẩn sĩ từ chối cả quả đất nếu phải chịu tiếng chê; điều đó cho thấy bản tánh thật.
@@ -90,7 +90,7 @@ Khi tâm còn tỉnh, ẩn sĩ từ chối cả quả đất nếu phải chịu
 <div class="kinh"><div class="kinh-head">Kẻ điên không bị xử tội nặng · Mil 5.5.5 Buddhaaviheṭhakapañha</div><div class="kinh-body">
 <p class="pali">“Iti kho, mahārāja, ummattakassa aparādhe daṇḍopi na bhavati, tasmā ummattakassa katepi na doso bhavati satekiccho. Evameva kho, mahārāja, lomasakassapo isi saha dassanena candavatiyā rājakaññāya visaññī ahosi khittacitto ratto visaññibhūto visaṭapayāto ākulākulo turitaturito, tena vikkhittabhantaluḷitacittena mahatimahāpasughātagalaruhirasañcayaṁ vājapeyyaṁ mahāyaññaṁ yaji. Yadā ca pana pakaticitto ahosi paṭiladdhassati, tadā punadeva pabbajitvā pañcābhiññāyo nibbattetvā brahmalokūpago ahosī”ti.</p>
 <p class="viet">“Tâu đại vương, như thế cũng không có hình phạt trong việc phạm tội của kẻ điên khùng. Vì thế, trong việc đã làm của kẻ điên khùng thì không có sự sai trái, có thể tha thứ. Tâu đại vương, tương tợ y như thế vị ẩn sĩ Lomasakassapa do việc nhìn thấy nàng Candavatī, con gái của đức vua, đã không còn có sự suy nghĩ, tâm bị tán loạn, bị luyến ái, có trạng thái không suy nghĩ, đã đi ra ngoài sự kiềm chế, vô cùng bối rối, vô cùng vội vã. Với tâm đã bị tán loạn, đã bị lay động, đã bị khuấy động ấy, vị ấy đã hiến cúng đại lễ tế thần Vājapeyya với sự tích lũy to lớn khổng lồ về lượng máu từ cần cổ của những con thú bị giết. Hơn nữa, đến khi đã có tâm trở lại bình thường, có trí nhớ đã được hồi phục, khi ấy (Lomasakassapa) sau khi xuất gia trở lại lần nữa, đã làm sanh khởi năm thắng trí, và đã đi đến cõi Phạm Thiên.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tâm tán loạn làm giảm nặng nhẹ của nghiệp; khi tâm trở lại, vị ấy quay về đời sống xuất gia.

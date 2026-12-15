@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Con trăn và người quét cội Bồ Đề · Tha-ap 423 Sakiṁsammajjaka</div><div class="kinh-body">
 <p class="pali">Tādimaggena gacchāmi, / saranto bodhimuttamaṁ; / Ajagaro maṁ pīḷesi, / ghorarūpo mahabbalo. // Āsanne me kataṁ kammaṁ, / phalena tosayī mamaṁ; / Kaḷevaraṁ me gilati, / devaloke ramāmahaṁ.</p>
 <p class="viet">"Trong khi tưởng nhớ đến cội cây Bồ Đề tối thượng, tôi bước đi ở lối đi bộ. Có con trăn có hình dáng khủng khiếp, có sức mạnh lớn lao đã bức hiếp tôi. … Hành động đã được tôi làm trong lúc gần đây đã khiến cho tôi được vui lòng với kết quả. Con trăn nuốt chửng lấy thân hình của tôi, và tôi sướng vui ở thế giới chư Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap423/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap423/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap423/pli/ms" target="_blank" rel="noopener">tha-ap423:4-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap423/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap423/pli/ms" target="_blank" rel="noopener">tha-ap423:4-5</a></span>
 </div></div>
 
 Pāḷi "Ajagaro maṁ pīḷesi, ghorarūpo mahabbalo ... Kaḷevaraṁ me gilati, devaloke ramāmahaṁ": con trăn hình dáng ghê rợn bức hại tôi; nó nuốt thân tôi, (còn) tôi vui ở cõi trời. Câu kệ nhấn mạnh sức mạnh của việc lành làm ngay trước lúc chết.
@@ -71,7 +71,7 @@ Pāḷi "Ajagaro maṁ pīḷesi, ghorarūpo mahabbalo ... Kaḷevaraṁ me gila
 <div class="kinh"><div class="kinh-head">Tấm vải choàng duy nhất · Tha-ap 424 Ekadussadāyaka</div><div class="kinh-body">
 <p class="pali">Idaṁ me sāṭakaṁ ekaṁ, / natthi me koci dāyako; / Dukkho nirayasamphasso, / ropayissāmi dakkhiṇaṁ’. // Evāhaṁ cintayitvāna, / sakaṁ cittaṁ pasādayiṁ; / Ekaṁ dussaṁ gahetvāna, / buddhaseṭṭhassadāsahaṁ.</p>
 <p class="viet">"Đây là tấm vải choàng duy nhất của ta. Ta không có gì để trở thành người thí chủ. Việc tiếp xúc với địa ngục là khổ sở. Ta sẽ ươm trồng vật cúng dường.” … Sau khi suy nghĩ như thế, tôi đã làm cho tâm của mình được tịnh tín. Tôi đã cầm lấy tấm vải độc nhất và đã dâng cúng đến đức Phật tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap424/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap424/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap424/pli/ms" target="_blank" rel="noopener">tha-ap424:4-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap424/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap424/pli/ms" target="_blank" rel="noopener">tha-ap424:4-5</a></span>
 </div></div>
 
 Pāḷi "Idaṁ me sāṭakaṁ ekaṁ, natthi me koci dāyako": đây là tấm vải duy nhất của ta, ta không có gì để làm thí chủ. Người gánh cỏ ở Haṁsavatī dâng chính thứ mình đang mặc.
@@ -81,7 +81,7 @@ Pāḷi "Idaṁ me sāṭakaṁ ekaṁ, natthi me koci dāyako": đây là tấm
 <div class="kinh"><div class="kinh-head">Không bay qua được đức Phật · Tha-ap 429 Ekadhammasavaṇiya</div><div class="kinh-body">
 <p class="pali">Buddhaseṭṭhassa upari, / gantuṁ na visahāmahaṁ; / Pakkhīva selamāsajja, / gamanaṁ na labhāmahaṁ. // Udake vokkamitvāna, / evaṁ gacchāmi ambare; / Na me idaṁ bhūtapubbaṁ, / iriyāpathavikopanaṁ.</p>
 <p class="viet">"Tôi không thể di chuyển ở phía trên của đức Phật tối thượng. Như là con chim bị va vào tảng đá, tôi không đạt được sự di chuyển. … Tợ như người đã đi vào trong nước, tôi di chuyển ở hư không như vậy. Sự hư hoại về các oai nghi này chưa từng xảy ra cho tôi trước đây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap429/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap429/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap429/pli/ms" target="_blank" rel="noopener">tha-ap429:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap429/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap429/pli/ms" target="_blank" rel="noopener">tha-ap429:3-4</a></span>
 </div></div>
 
 Pāḷi "Pakkhīva selamāsajja, gamanaṁ na labhāmahaṁ": như con chim va vào tảng đá, tôi không bay tiếp được. Pāḷi "Udake vokkamitvāna, evaṁ gacchāmi ambare": tôi đi trên không như người lội xuống nước; bản Việt dịch "tợ như người đã đi vào trong nước".
@@ -91,7 +91,7 @@ Pāḷi "Pakkhīva selamāsajja, gamanaṁ na labhāmahaṁ": như con chim va v
 <div class="kinh"><div class="kinh-head">Phần lúa đầu mùa dâng Hội Chúng · Tha-ap 430 Sucintita</div><div class="kinh-body">
 <p class="pali">Nacchannaṁ nappatirūpaṁ, / jānantassa guṇāguṇaṁ; / Yohaṁ saṅghe adatvāna, / aggaṁ bhuñjeyya ce tadā. // Ayaṁ buddho asamasamo, / dvattiṁsavaralakkhaṇo; / Tato pabhāvito saṅgho, / puññakkhetto anuttaro.</p>
 <p class="viet">"“Thật không đúng đắn, không tốt đẹp cho ta là người biết về lành dữ, sao ta có thể thọ dụng phẩm vật đầu mùa nếu khi ấy ta chưa dâng cúng đến Hội Chúng! … Vị này là đức Phật có ba mươi hai hảo tướng, tương đương với bậc không thể sánh bằng. Nhờ Ngài, Hội Chúng là Phước Điền vô thượng đã được thành lập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap430/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap430/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap430/pli/ms" target="_blank" rel="noopener">tha-ap430:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap430/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap430/pli/ms" target="_blank" rel="noopener">tha-ap430:3-4</a></span>
 </div></div>
 
 Pāḷi "Tato pabhāvito saṅgho, puññakkhetto anuttaro": nhờ Ngài, Hội Chúng là phước điền vô thượng được thành lập. Tục dâng phần đầu mùa (agga) trước khi tự dùng là một hình ảnh quen thuộc trong văn hóa Phật giáo nông nghiệp.
@@ -101,7 +101,7 @@ Pāḷi "Tato pabhāvito saṅgho, puññakkhetto anuttaro": nhờ Ngài, Hội 
 <div class="kinh"><div class="kinh-head">Bầu nước rửa chân đức Phật · Tha-ap 432 Soṇṇakontarika</div><div class="kinh-body">
 <p class="pali">Alābunodakaṁ gayha, / buddhaseṭṭhaṁ upāgamiṁ; / Buddhassa pāde dhovitvā, / alābukamadāsahaṁ. // Āṇāpesi ca sambuddho, / padumuttaranāmako; / ‘Iminā dakamāhatvā, / pādamūle ṭhapehi me’.</p>
 <p class="viet">"Sau khi lấy nước bằng cái bầu (đựng nước), tôi đã đi đến đức Phật tối thượng. Sau khi rửa các bàn chân của đức Phật, tôi đã dâng cúng cái bầu nước. … Và bậc Toàn Giác, đấng Lãnh Đạo Padumuttara đã truyền lệnh rằng: “Bằng cái bầu này, ngươi hãy đem nước lại và hãy đặt ở cạnh bàn chân của Ta.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap432/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap432/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap432/pli/ms" target="_blank" rel="noopener">tha-ap432:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap432/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap432/pli/ms" target="_blank" rel="noopener">tha-ap432:3-4</a></span>
 </div></div>
 
 Pāḷi "Alābunodakaṁ gayha ... alābukamadāsahaṁ": lấy nước bằng trái bầu khô, rửa chân đức Phật rồi dâng cái bầu ấy. Đức Phật Padumuttara bảo dùng chính cái bầu ấy mang nước lại đặt bên chân Ngài.
@@ -126,5 +126,5 @@ Phẩm Sakiṁsammajjaka gom những việc làm chỉ một lần: quét một 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap423](https://suttacentral.net/tha-ap423/vi/indacanda), [tha-ap424](https://suttacentral.net/tha-ap424/vi/indacanda), [tha-ap425](https://suttacentral.net/tha-ap425/vi/indacanda), [tha-ap426](https://suttacentral.net/tha-ap426/vi/indacanda), [tha-ap427](https://suttacentral.net/tha-ap427/vi/indacanda), [tha-ap428](https://suttacentral.net/tha-ap428/vi/indacanda), [tha-ap429](https://suttacentral.net/tha-ap429/vi/indacanda), [tha-ap430](https://suttacentral.net/tha-ap430/vi/indacanda), [tha-ap431](https://suttacentral.net/tha-ap431/vi/indacanda), [tha-ap432](https://suttacentral.net/tha-ap432/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap423](https://suttacentral.net/tha-ap423/vi/indacanda), [tha-ap424](https://suttacentral.net/tha-ap424/vi/indacanda), [tha-ap425](https://suttacentral.net/tha-ap425/vi/indacanda), [tha-ap426](https://suttacentral.net/tha-ap426/vi/indacanda), [tha-ap427](https://suttacentral.net/tha-ap427/vi/indacanda), [tha-ap428](https://suttacentral.net/tha-ap428/vi/indacanda), [tha-ap429](https://suttacentral.net/tha-ap429/vi/indacanda), [tha-ap430](https://suttacentral.net/tha-ap430/vi/indacanda), [tha-ap431](https://suttacentral.net/tha-ap431/vi/indacanda), [tha-ap432](https://suttacentral.net/tha-ap432/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap423](https://suttacentral.net/tha-ap423/pli/ms), [tha-ap424](https://suttacentral.net/tha-ap424/pli/ms), [tha-ap425](https://suttacentral.net/tha-ap425/pli/ms), [tha-ap426](https://suttacentral.net/tha-ap426/pli/ms), [tha-ap427](https://suttacentral.net/tha-ap427/pli/ms), [tha-ap428](https://suttacentral.net/tha-ap428/pli/ms), [tha-ap429](https://suttacentral.net/tha-ap429/pli/ms), [tha-ap430](https://suttacentral.net/tha-ap430/pli/ms), [tha-ap431](https://suttacentral.net/tha-ap431/pli/ms), [tha-ap432](https://suttacentral.net/tha-ap432/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -14,7 +14,7 @@ faq:
   - { q: "Tôn giả Sāriputta phản ứng thế nào?", a: "Khi Tôn giả Mahā Moggallāna hỏi thăm, Tôn giả Sāriputta nói mình có thể kham nhẫn, có thể chịu đựng, chỉ hơi đau đầu. Hai vị khen ngợi nhau: một vị chịu được cú đánh, một vị thấy được Dạ-xoa." }
   - { q: "Lời cảm hứng của Ud 4.4 nói gì?", a: "Ai có tâm như tảng đá, an trú không dao động, không tham đắm vật khả ái, không sân trước điều đáng phẫn nộ, tâm tu tập như vậy thì khổ từ đâu đến được." }
   - { q: "Ud 4.4 có kinh tương đương không?", a: "Theo SuttaCentral: Tạp A-hàm 1330, Biệt dịch Tạp A-hàm 329, Tăng Nhất A-hàm 48.6, Trưởng Lão Tăng Kệ 2.36 (Nitaka), Udānavarga 31 và bản Hán T212, T213. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.4"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.4"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Thế Tôn với Thiên nhĩ thanh tịnh siêu nhân, nghe được câu chuyện như vậy giữa hai vị long tượng ấy.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>4. Tâm ai như tảng đá,<br/>An trú không dao động,<br/>Không tham vật khả ái,<br/>Ðáng phẫn nộ, không sân,<br/>Tâm ai tu như vậy,<br/>Từ đâu khổ đến được?</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

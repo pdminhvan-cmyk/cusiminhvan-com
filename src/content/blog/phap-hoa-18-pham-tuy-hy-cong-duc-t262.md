@@ -34,7 +34,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="viet">Khi đó Phật bảo Ngài Di Lặc Bồ Tát rằng:</p>
 <p class="viet">A Dật Đa! Sau khi Như Lai diệt độ nếu có Tỳ kheo, Tỳ kheo ni, Ưu ba tắc, Ưu bà di và người trí khác, hoặc lớn, hoặc nhỏ nghe kinh này mà tùy hỷ rồi, từ trong Pháp hội ra đến chỗ khác, hoặc tại tăng phường, hoặc chỗ vắng vẻ, hoặc thành ấp, đường xá, xóm làng, ruộng rẫy, đem pháp đúng như chỗ đã nghe mà vì cha mẹ tôn thân, thiện hữu tri thức tuỳ sức diễn nói. Các người đó nghe rồi tùy hỷ lại đi truyền dạy người khác nghe rồi cũng tuỳ hỷ truyền dạy, xoay vần như thế đến người thứ năm mươi.</p>
 <p class="viet">A Dật Đa! Công đức tùy hỷ của Thiện nam tử, Thiện nữ nhơn thứ năm mươi đó, ta nay nói, ông phải lóng nghe.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 46b22-c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 46b22-c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Hình ảnh rất đời thường: nghe xong, ra khỏi pháp hội, kể lại cho cha mẹ, bà con, bạn bè "tùy sức mình". Người nghe lại vui và kể tiếp. Tùy hỷ (<span class="han">隨喜</span>) chính là hỷ tâm (*muditā*) trong [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/): vui với điều lành của người khác, không ganh tị. Kinh Pali xếp hỷ tâm cùng từ, bi, xả như những trạng thái tâm rộng lớn, đưa đến định ([MN 7](/blog/mn7-kinh-vi-du-tam-vai-vattha/)).
@@ -47,7 +47,7 @@ Hình ảnh rất đời thường: nghe xong, ra khỏi pháp hội, kể lại
 <p class="viet">Phật bảo Ngài Di Lặc:</p>
 <p class="viet">Ta nay rành rẽ nói cùng ông, người đó đem tất cả đồ vui thích thí cho sáu đường chúng sanh trong bốn trăm ức vô số thế giới lại khiến được quả A la hán, công đức của người đó chẳng được bằng công đức của người thứ năm mươi kia nghe một bài kệ kinh Pháp Hoa mà tùy hỷ, trăm phần nghìn phần, muôn ức phần chẳng bằng một phần, nhẫn đến tánh, đếm, thí dụ không thể biết được.</p>
 <p class="viet">A Dật Đa! Người thứ năm mươi như thế, xoay vần nghe kinh Pháp Hoa, công đức tuỳ hỷ còn vô lượng vô biên a tăng kỳ, huống là người tối sơ ở trong hội nghe kinh mà tùy hỷ, phước đó lại hơn vô lượng vô biên a tăng kỳ không thể sánh được.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 46c23-47a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 46c23-47a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đại thí chủ trong kinh không chỉ cho của mà còn dạy pháp, giúp vô số người đắc A-la-hán - vậy mà vẫn "chẳng bằng" người thứ năm mươi nghe một kệ mà tùy hỷ. Lối so sánh này dễ bị đọc như phép cộng phước báo. Nên hiểu theo hướng khác: điều kinh muốn nói là giá trị của khoảnh khắc tâm mở ra với Pháp ngay trong chính mình. Của cải đem cho là việc bên ngoài; một niệm hoan hỷ với chánh pháp là hạt giống bên trong, tự nó lớn lên.
@@ -58,7 +58,7 @@ Hình ảnh rất đời thường: nghe xong, ra khỏi pháp hội, kể lại
 <p class="han">阿逸多！汝且觀是，勸於一人令往聽法，功德如此，何況一心聽說、讀誦，而於大眾為人分別、如說修行？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-dật-đa! Nhữ thả quán thị, khuyến ư nhất nhân lệnh vãng thính pháp, công đức như thử, hà huống nhất tâm thính thuyết, độc tụng, nhi ư đại chúng vi nhân phân biệt, như thuyết tu hành?</p>
 <p class="viet">A Dật Đa! Người hãy xem khuyên nơi một người khiến qua nghe pháp mà công đức như thế, huống là một lòng nghe, nói, đọc, tụng, lại ở trong đại chúng vì người phân biệt, đúng như lời dạy mà tu hành.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 47a20-a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 47a20-a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trước đoạn này kinh liệt kê dung mạo đẹp đẽ của người khuyên bạn đi nghe pháp - lối nói của thời đại, chỉ quả lành của lời nói lành. Câu chốt mới quan trọng: khuyên một người đi nghe đã như thế, huống là chính mình một lòng nghe, đọc tụng và "như lời tu hành". Kinh Pali (AN 5.202) kể năm lợi ích của việc nghe pháp: nghe điều chưa nghe, làm rõ điều đã nghe, dứt nghi, thấy đúng, tâm được tịnh tín. Nghe là bước đầu; "như thuyết tu hành" mới hoàn tất.
@@ -115,6 +115,6 @@ Trước đoạn này kinh liệt kê dung mạo đẹp đẽ của người khu
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 隨喜功德品, quyển 6, phẩm 18 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_006</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 18 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 隨喜功德品, quyển 6, phẩm 18 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 18 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-18-tuy-hy-cong-duc/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
 - **Đối chiếu:** MN 7 Vatthūpama (bốn tâm vô lượng), AN 5.202 Dhammassavana (lợi ích nghe pháp).

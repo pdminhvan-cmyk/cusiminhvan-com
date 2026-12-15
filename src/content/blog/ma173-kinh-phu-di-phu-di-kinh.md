@@ -251,5 +251,5 @@ Cả hai truyền thống đều lấy tên vị trưởng lão đặt cho kinh 
 - Bản Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma173/vi/tue_sy](https://suttacentral.net/ma173/vi/tue_sy)
 - Bài song tạng (Pāḷi): [MN126 - Kinh Phù-di (Bhūmija Sutta)](/blog/mn126-kinh-phu-di-bhumija/) — Pāḷi [suttacentral.net/mn126/pli/ms](https://suttacentral.net/mn126/pli/ms), Việt HT. Thích Minh Châu
 - Danh mục kinh tương đương: [suttacentral.net/ma173](https://suttacentral.net/ma173) (API parallels, tra ngày 06/11/2026)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài **không** trích nội dung Chú giải Hán tạng; chỉ dẫn một ý ngắn của Chú giải bản Pāḷi (Phù-di là cậu của vương tử)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài **không** trích nội dung Chú giải Hán tạng; chỉ dẫn một ý ngắn của Chú giải bản Pāḷi (Phù-di là cậu của vương tử)
 - Âm Hán-Việt tên kinh (<span class="han">浮彌經</span> → "Phù-di kinh") chuyển bằng bảng `kit/tools/hanviet.json` (bảng tự soạn, chuyển bằng máy)

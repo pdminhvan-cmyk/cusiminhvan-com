@@ -38,12 +38,12 @@ Trở về, Tôn giả hỏi Phật có phải người tạo nhiều phước �
     <p class="han">譬人久行，<br/>從遠吉還，<br/>親厚普安，<br/>歸來喜歡。<br/><br/>好行福者，<br/>從此到彼，<br/>自受福祚，<br/>如親來喜。</p>
     <p class="viet">Khách lâu ngày ly hương,<br/>An toàn từ xa về,<br/>Bà con cùng thân hữu,<br/>Hân hoan đón chào mừng.<br/><br/>Cũng vậy các phước nghiệp,<br/>Đón chào người làm lành,<br/>Đời này đến đời kia.<br/>Như thân nhân, đón chào.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Nandiyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Nandiyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hảo Hỷ 好喜品 (T04 no210, T 0567c24-27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thí nhân cửu hành, tùng viễn cát hoàn, thân hậu phổ an, quy lai hỷ hoan. Hảo hành phước giả, tùng thử đáo bỉ, tự thọ phước tộ, như thân lai hỷ.</em><br/>
 <strong>Nghĩa từ:</strong> 久行 <em>cửu hành</em> = đi xa lâu ngày · 吉還 <em>cát hoàn</em> = trở về bình an · 親厚 <em>thân hậu</em> = người thân, bạn thân · 歸來 <em>quy lai</em> = trở về · 好行福 <em>hảo hành phước</em> = ưa làm việc phước · 從此到彼 <em>tùng thử đáo bỉ</em> = từ đời này sang đời kia · 福祚 <em>phước tộ</em> = phước báu · 如親來喜 <em>như thân lai hỷ</em> = như người thân đến mừng</p>
@@ -74,6 +74,6 @@ Tích truyện cũng cho thấy phước không đến từ một việc lớn d
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ: [suttacentral.net/t210.24/lzh](https://suttacentral.net/t210.24/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ: [suttacentral.net/t210.24/lzh](https://suttacentral.net/t210.24/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp220/en/sujato](https://suttacentral.net/dhp220/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Nandiyavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

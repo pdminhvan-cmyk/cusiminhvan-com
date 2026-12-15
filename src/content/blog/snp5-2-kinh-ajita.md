@@ -56,7 +56,7 @@ Kinh gồm kệ 1036-1043 theo TTPV (số SuttaCentral 1032-1039). Bản TTPV gh
 <p class="viet">1042. “Những vị nào đã hiểu rõ Giáo Pháp (các bậc A-la- hán) và những vị nào là các bậc Hữu Học đông đảo ở nơi này, tôi hỏi bậc chín chắn về oai nghi của những vị ấy, thưa ngài, xin ngài hãy nói lên.”</p>
 <p class="viet">1043. “Vị tỳ khưu không nên khát khao ở các dục, không nên bị vẩn đục ở tâm, thiện xảo đối với tất cả các pháp, có niệm, nên ra đi du phương.”</p>
 <p class="viet">Kinh Ajita là thứ nhất.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#01" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.2/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

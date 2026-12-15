@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sau khi biết nghiệp là ‘nghiệp’ và quả thành tựu là quả thành tựu, có sự nhìn thấy bằng ánh sáng chân thật đối với các pháp tùy thuận sanh khởi, (con đường Thánh tám chi phần) là an tịnh, có sự dẫn đến chốn an toàn vĩ đại, có sự tốt đẹp ở phần cuối (Niết Bàn).”</p>
 <p class="viet">Đại đức trưởng lão Migajāla đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Migajāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu giới thiệu: con đường đã được đức Phật, bậc Hữu Nhãn, thân quyến mặt trời khéo thuyết giảng; Ngài đã vượt mọi ràng buộc, tiêu diệt mọi xoay vần.

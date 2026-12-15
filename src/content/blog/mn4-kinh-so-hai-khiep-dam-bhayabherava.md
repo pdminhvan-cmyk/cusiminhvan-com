@@ -313,4 +313,4 @@ Theo SuttaCentral, MN4 **không có bản tương đương trong Hán tạng** T
 - Nguyên văn Pāḷi: [MN 4 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn4/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn4/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn4/en/sujato)
-- Chú giải: [Papañcasūdanī — Chú giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 122–152
+- Chú giải: [Papañcasūdanī — Chú giải Trung Bộ Kinh, bản Việt](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 122–152

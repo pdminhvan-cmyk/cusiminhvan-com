@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm phật bất tư ngh
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Phật Bất Tư Nghì Pháp (佛不思議法品)"
 heroImage: "/images/posts/hoa-nghiem-33-bat-tu-nghi-1-hero-v1.webp"
 heroAlt: "Phẩm Phật Bất Tư Nghì Pháp phần 1 - chữ Hán 不思議"
-source: "CBETA T279 quyển 46 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 46 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -36,7 +36,7 @@ Sau ba phẩm của Tâm Vương Bồ-tát, phẩm 33 quay về câu hỏi lớn
 <p class="viet">Tự tại của chư Phật, thế nào là bất tư nghì?</p>
 <p class="viet">Vô ngại của chư Phật, thế nào là bất tư nghì?</p>
 <p class="viet">Giải thoát của chư Phật, thế nào là bất tư nghì?</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 242a06–a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 242a06–a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Cảnh giới vô tỷ
@@ -55,7 +55,7 @@ Sau ba phẩm của Tâm Vương Bồ-tát, phẩm 33 quay về câu hỏi lớn
 <p class="viet">Tám là tất cả chư Phật ở trong một niệm đều hiện Như Lai vô lượng oai đức.</p>
 <p class="viet">Chín là tất cả chư Phật ở trong một niệm duyên khắp tam thế: Phật và chúng sanh, tâm không tạp loạn.</p>
 <p class="viet">Mười là tất cả chư Phật ở trong một niệm cùng với tam thế tất cả Phật đồng một thể không hai.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 242c09–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 242c09–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mỗi câu đều có dạng một và tất cả: một lần ngồi, khắp mười phương; một câu nghĩa, khai thị mọi pháp; một niệm, khắp ba đời. Đây là ngôn ngữ biểu tượng quen thuộc của Hoa Nghiêm về duyên khởi trùng trùng, một pháp chứa liên hệ với mọi pháp. Không nên hiểu thành một siêu năng lực để cầu xin.
@@ -78,7 +78,7 @@ Mỗi câu đều có dạng một và tất cả: một lần ngồi, khắp m�
 <p class="viet">Tám là hiện thân biến hóa hằng không đoạn tuyệt.</p>
 <p class="viet">Chín là thần thông tự đại chưa từng thôi nghỉ.</p>
 <p class="viet">Mười là an trụ pháp giới hay khắp quán sát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 243b28–c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 243b28–c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mười Phật sự này rất gần đời thường. Ai có lòng tin trong sạch thì thiện căn lớn lên; ai tâm chưa thuận thì được nghe pháp; sự giáo hóa không mỏi, lòng đại bi không bỏ ai. Đọc kỹ, đó là mô tả một tâm thức luôn đáp ứng theo duyên của người khác.
@@ -101,7 +101,7 @@ Mười Phật sự này rất gần đời thường. Ai có lòng tin trong s�
 <p class="viet">Tám là tất cả chư Phật dùng cảnh giới chư Phật vì chúng sanh mà làm Phật sự.</p>
 <p class="viet">Chín là tất cả chư Phật nghiêm tịnh cõi Phật vì chúng sanh mà làm Phật sự.</p>
 <p class="viet">Mười là tất cả chư Phật vắng lặng không lời vì chúng sanh mà làm Phật sự.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 244a08–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 244a08–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu cuối đáng dừng lại: vắng lặng không lời (<span class="han">寂寞無言</span>) cũng là Phật sự. Không phải lúc nào giúp người cũng cần nói nhiều; có lúc sự yên lặng đúng lúc là lời dạy rõ nhất.
@@ -123,6 +123,6 @@ Câu cuối đáng dừng lại: vắng lặng không lời (<span class="han">�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

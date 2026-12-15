@@ -87,7 +87,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Thần thông cao quý, phước báu cao quý, và (các) tướng trạng đã được đơm hoa, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đức Phật, bậc Chiến Thắng cao quý Vipassī đã Niết Bàn tại tu viện Sumitta. Ngôi bảo tháp cao quý dành cho vị ấy đã được dựng lên cao bảy do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Vipassī là phần thứ mười chín.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv21/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

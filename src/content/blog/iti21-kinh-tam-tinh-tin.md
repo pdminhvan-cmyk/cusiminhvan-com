@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia chắp tay đứng trên vách núi, nhìn về 
 faq:
   - { q: "Iti 21 nói vì sao người ấy sanh lên thiên giới?", a: "Vì tâm người ấy thiện ý (Pāḷi pasanna, tịnh tín). Do nhân tâm thiện ý, chúng sanh sau khi thân hoại mạng chung đi đến thiện thú, thiên giới." }
   - { q: "Iti 21 liên hệ thế nào với Iti 20?", a: "Iti 21 là mặt ngược của Iti 20: cùng khuôn kinh, tâm ác ý dẫn đến địa ngục, tâm thiện ý dẫn đến thiên giới." }
-  - { q: "Iti 21 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti21"
+  - { q: "Iti 21 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti21"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Biết được tâm thiện ý,<br/>Của hạng người ở đời,<br/>Ðức Phật giữa Tỷ-kheo,<br/>Ðã nói ý nghĩa này,<br/>Chính trong thời gian này,<br/>Người ấy bị mạng chung,<br/>Người ấy sẽ được sanh,<br/>Lên thiên giới thiện thú,<br/>Vì tâm có thiện ý,<br/>Tuỳ theo lấy những gì,<br/>Tương xứng được lãnh thọ,<br/>Như vậy được tương xứng.<br/>Do nhân tâm thiện ý,<br/>Chúng sanh đi thiện thú.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti21/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

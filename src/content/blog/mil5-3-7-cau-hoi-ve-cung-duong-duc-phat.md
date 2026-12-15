@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Chớ bận rộn cúng dường · Mil 5.3.7 Buddhapūjanapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ tathāgatena ‘abyāvaṭā tumhe, ānanda, hotha tathāgatassa sarīrapūjāyā’ti.</p>
 <p class="viet">“Này Ānanda, các ngươi chớ bị bận rộn với việc cúng dường nhục thân của Như Lai.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất, lời Phật trong những ngày cuối.
@@ -60,7 +60,7 @@ Vế thứ nhất, lời Phật trong những ngày cuối.
 <div class="kinh"><div class="kinh-head">Hãy cúng dường xá-lợi · Mil 5.3.7 Buddhapūjanapañha</div><div class="kinh-body">
 <p class="pali">‘Pūjetha naṁ pūjaniyassa dhātuṁ, Evaṁ kira saggamito gamissathā’ti.</p>
 <p class="viet">“Các ngươi hãy cúng dường xá-lợi của bậc đáng được cúng dường. Làm như vậy, các ngươi từ chốn này sẽ đi đến cõi trời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai, câu kệ hứa quả sanh thiên cho người cúng dường xá-lợi.
@@ -70,7 +70,7 @@ Vế thứ hai, câu kệ hứa quả sanh thiên cho người cúng dường x�
 <div class="kinh"><div class="kinh-head">Chỉ dành cho người xuất gia · Mil 5.3.7 Buddhapūjanapañha</div><div class="kinh-body">
 <p class="pali">‘abyāvaṭā tumhe, ānanda, hotha tathāgatassa sarīrapūjāyā’ti.</p>
 <p class="viet">“Tuy nhiên, điều đã được nói ấy: ‘Này Ānanda, các ngươi chớ bị bận rộn với việc cúng dường nhục thân của Như Lai’ không dành cho tất cả, mà chỉ liên quan đến các người con trai của đấng Chiến Thắng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một lời dạy có đối tượng cụ thể, không phải quy tắc cho tất cả.
@@ -80,7 +80,7 @@ Một lời dạy có đối tượng cụ thể, không phải quy tắc cho t�
 <div class="kinh"><div class="kinh-head">Việc của người con đấng Chiến Thắng · Mil 5.3.7 Buddhapūjanapañha</div><div class="kinh-body">
 <p class="pali">Akammaṁ hetaṁ, mahārāja, jinaputtānaṁ yadidaṁ pūjā, sammasanaṁ saṅkhārānaṁ, yoniso manasikāro, satipaṭṭhānānupassanā, ārammaṇasāraggāho, kilesayuddhaṁ, sadatthamanuyuñjanā, etaṁ jinaputtānaṁ karaṇīyaṁ, avasesānaṁ devamanussānaṁ pūjā karaṇīyā.</p>
 <p class="viet">“Tâu đại vương, điều này, tức là việc cúng dường, không phải là việc làm của những người con trai của đấng Chiến Thắng. Việc quán sát về các hành, tác ý đúng đường lối, quan sát về bốn sự thiết lập niệm, nắm lấy điều tinh túy của đề mục, sự chiến đấu với các phiền não, sự bám theo mục đích của mình, điều này là việc cần phải làm của những người con trai của đấng Chiến Thắng. Cúng dường là việc nên làm đối với các thành phần còn lại là chư Thiên và nhân loại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phận sự của người xuất gia được liệt kê rõ: quán các hành, tác ý đúng, tứ niệm xứ, chiến đấu với phiền não.
@@ -90,7 +90,7 @@ Phận sự của người xuất gia được liệt kê rõ: quán các hành,
 <div class="kinh"><div class="kinh-head">Hoàng tử và thương buôn · Mil 5.3.7 Buddhapūjanapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, mahiyā rājaputtānaṁ hatthiassarathadhanutharulekhamuddāsikkhākhaggamantasutisammutiyuddhayujjhāpanakiriyā karaṇīyā, avasesānaṁ puthuvessasuddānaṁ kasi vaṇijjā gorakkhā karaṇīyā;</p>
 <p class="viet">“Tâu đại vương, giống như đối với các vị hoàng tử ở trên quả đất thì có các môn học về voi, ngựa, xe, cung, gươm, viết chữ, quản lý, binh thư, lắng nghe, khéo tiếp nhận, chiến đấu, động viên là công việc cần phải làm; còn đối với các thành phần còn lại như các thương buôn và nô lệ phàm phu thì việc trồng trọt, buôn bán, chăn giữ trâu bò là việc cần phải làm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi hạng người có phận sự của mình.
@@ -100,7 +100,7 @@ Mỗi hạng người có phận sự của mình.
 <div class="kinh"><div class="kinh-head">Vì sao Phật dặn như vậy · Mil 5.3.7 Buddhapūjanapañha</div><div class="kinh-body">
 <p class="pali">āha— ‘abyāvaṭā tumhe, ānanda, hotha tathāgatassa sarīrapūjāyā’ti. Yadetaṁ, mahārāja, tathāgato na bhaṇeyya, pattacīvarampi attano pariyādāpetvā bhikkhū buddhapūjaṁyeva kareyyun”ti.</p>
 <p class="viet">“Tâu đại vương, do đó đức Như Lai (nghĩ rằng): ‘Chớ để những người này vướng bận về những việc không phải là phận sự. Hãy để những người này gắn bó với những công việc của chính mình’ nên đã nói rằng: ‘Này Ānanda, các ngươi chớ bị bận rộn với việc cúng dường nhục thân của Như Lai.’ Tâu đại vương, nếu đức Như Lai không nói điều này, thì các vị tỳ khưu sau khi nhận lấy y và bình bát của mình rồi làm chỉ mỗi việc cúng dường đức Phật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dặn giữ người xuất gia khỏi lạc vào việc không phải phận sự của mình.

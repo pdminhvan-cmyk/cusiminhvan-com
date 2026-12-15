@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 77 Lục Độ Tập Kinh: Thái tử ra bốn c�
 faq:
   - { q: "Chuyện 77 Lục Độ Tập Kinh kể gì?", a: "Thái tử dạo chơi, lần lượt gặp người già, người bệnh, người chết do chư thiên hóa ra, rồi gặp vị Sa-môn." }
   - { q: "Chuyện 77 thuộc ba-la-mật nào?", a: "Thuộc chương Thiền độ vô cực (chuyện 74–82), minh họa hạnh thiền định của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -45,7 +45,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">-Sao gọi là già?</p>
 <p class="viet">Thưa:</p>
 <p class="viet">-Bốn đại trong các căn đã rệu rã, mạng sống còn lại khổng bao nhiêu!</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -58,7 +58,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 77 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Khi mặt trời lên cao nắng chiếu vào thân thái tử, cây liền rũ thấp cành xuống che, không cho mặt trời thiêu đốt. Vua cha tìm đến chỗ thái tử, từ xa trông thấy uy linh của bậc Thánh đức vô thượng, lòng buồn vui lẫn lộn, bất giác gieo mình cúi đầu làm lễ. Thái tử cũng cúi đầu sát đất. Cha con thăm hỏi nhau xong, Vua trở về cung, thái tử dốc lòng nhập thiền. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -79,6 +79,6 @@ Lục Độ Tập Kinh đặt chuyện bốn cửa vào chương thiền, nhấn
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_007).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 7).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
+- Việt: Kinh Lục Độ Tập. (quyển 7).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

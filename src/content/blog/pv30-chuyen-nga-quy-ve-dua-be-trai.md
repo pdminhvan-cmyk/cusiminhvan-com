@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Đứa bé có sự hành trì ấy, thêm nữa có hạnh kiểm cao đẹp ấy, quả thành tựu này là của việc thực hành ấy khiến sau khi nhận chịu sự bất hạnh như thế này thì sẽ hưởng thụ sự thành công như thế ấy.</p>
 <p class="viet">Đứa bé ấy, sau khi tồn tại ngay ở nơi này một trăm năm, được đầy đủ với tất cả các dục, do sự tan rã của thân xác, vào kiếp sống kế tiếp (sẽ) đi đến sự cộng trú với (Thiên Chủ) Vāsava.”</p>
 <p class="viet">Chuyện Ngạ Quỷ về Đứa Bé Trai là thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv30/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv30/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv30/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv30/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv30/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv30/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

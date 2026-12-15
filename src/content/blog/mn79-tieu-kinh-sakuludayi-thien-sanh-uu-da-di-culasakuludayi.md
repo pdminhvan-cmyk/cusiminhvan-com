@@ -407,4 +407,4 @@ Ngoài ra, riêng đoạn "các pháp cao thượng hơn" (khuôn sa-môn-quả:
 - English — Bhikkhu Sujato, *The Shorter Discourse With Sakuludāyī*: [suttacentral.net/mn79/en/sujato](https://suttacentral.net/mn79/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn79](https://suttacentral.net/mn79) (API parallels, tra ngày 25/10/2026)
 - Hán tạng tương đương — Trung A-hàm 208 (<span class="han">箭毛經</span>): [MA208 - Kinh Tiễn Mao](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · nguyên văn [suttacentral.net/ma208/lzh/taisho](https://suttacentral.net/ma208/lzh/taisho)
-- Chú Giải Trung Bộ Kinh, bản Việt — [vietheravada.net (Chú giải Trung Bộ)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài có dẫn ý Chú giải ở mục Giải thích; bản web không có số trang nên chưa đối chiếu trang in)
+- Chú Giải Trung Bộ Kinh, bản Việt — [ (Chú giải Trung Bộ)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài có dẫn ý Chú giải ở mục Giải thích; bản web không có số trang nên chưa đối chiếu trang in)

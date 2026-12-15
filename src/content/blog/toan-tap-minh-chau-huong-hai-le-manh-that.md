@@ -25,7 +25,7 @@ Một bài thơ được Lê Quý Đôn chép trong Kiến văn tiểu lục v�
 
 <div class="kinh"><div class="kinh-head">Wikipedia tiếng Việt - Wikipedia tiếng Việt, mục Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Bài khác cũng được Lê Quý Đôn chép trong Kiến văn tiểu lục, ghi là của Hương Hải thiền sư thời nhà Lê.</p>
-<span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Ý nghĩa
 
@@ -44,6 +44,6 @@ Phát hiện này nằm trong loạt nghiên cứu về tác quyền thơ thiề
 
 ## Nguồn tham khảo
 
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

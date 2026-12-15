@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.2.6 Kammajādipañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katame ettha kammajā, katame hetujā, katame utujā, katame na kammajā, na hetujā, na utujā”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, ở đây những cái nào là sanh ra do nghiệp, những cái nào là sanh ra do nhân, những cái nào sanh ra do mùa tiết, những cái nào không sanh ra do nghiệp, không sanh ra do nhân, không sanh ra do mùa tiết?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua hỏi theo lối phân loại: mỗi thứ ở đời từ đâu mà có.
@@ -60,7 +60,7 @@ Vua hỏi theo lối phân loại: mỗi thứ ở đời từ đâu mà có.
 <div class="kinh"><div class="kinh-head">Ba nguồn sanh và hai thứ ngoài cả ba · Mil 6.2.6 Kammajādipañha</div><div class="kinh-body">
 <p class="pali">“Ye keci, mahārāja, sattā sacetanā, sabbe te kammajā; aggi ca sabbāni ca bījajātāni hetujāni; pathavī ca pabbatā ca udakañca vāto ca, sabbe te utujā; ākāso ca nibbānañca ime dve akammajā ahetujā anutujā.</p>
 <p class="viet">“Tâu đại vương, những chúng sanh nào có suy tư, tất cả các hạng ấy là sanh ra do nghiệp. Lửa và tất cả các thứ được sanh ra từ hạt giống là sanh ra do nhân. Trái đất, núi, nước, và gió, tất cả các thứ ấy là sanh ra do mùa tiết. Hư không và Niết Bàn, đây là hai thứ không sanh ra do nghiệp, không sanh ra do nhân, không sanh ra do mùa tiết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỉ chúng sanh có suy tư (sacetana) mới được gọi là sanh do nghiệp; lửa, cây cỏ, núi non thì không.
@@ -70,7 +70,7 @@ Chỉ chúng sanh có suy tư (sacetana) mới được gọi là sanh do nghi�
 <div class="kinh"><div class="kinh-head">Niết Bàn được thấy bằng ý · Mil 6.2.6 Kammajādipañha</div><div class="kinh-body">
 <p class="pali">Nibbānaṁ pana, mahārāja, na vattabbaṁ kammajanti vā hetujanti vā utujanti vā uppannanti vā anuppannanti vā uppādanīyanti vā atītanti vā anāgatanti vā paccuppannanti vā cakkhuviññeyyanti vā sotaviññeyyanti vā ghānaviññeyyanti vā jivhāviññeyyanti vā kāyaviññeyyanti vā, api ca, mahārāja, manoviññeyyaṁ nibbānaṁ, yaṁ so sammāpaṭipanno ariyasāvako visuddhena ñāṇena passatī”ti.</p>
 <p class="viet">“Tâu đại vương, hơn nữa Niết Bàn không nên được nói là ‘sanh ra do nghiệp,’ ‘sanh ra do nhân,’ ‘sanh ra do mùa tiết,’ ‘được sanh lên,’ hoặc là ‘không được sanh lên,’ hoặc là ‘sẽ được làm cho sanh lên,’ hoặc là ‘quá khứ,’ hoặc là ‘hiện tại,’ hoặc là ‘vị lai,’ hoặc là ‘được nhận thức bởi mắt,’ hoặc là ‘được nhận thức bởi tai,’ hoặc là ‘được nhận thức bởi mũi,’ hoặc là ‘được nhận thức bởi lưỡi,’ hoặc là ‘được nhận thức bởi thân.’ Tâu đại vương, Niết Bàn là được nhận thức bởi ý, vị đệ tử của bậc Thánh thực hành đúng đắn nhìn thấy Niết Bàn với tâm ý trong sạch.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Niết Bàn không thuộc ba thời, không phải đối tượng của năm giác quan; chỉ tâm ý trong sạch của bậc Thánh mới thấy.
@@ -80,7 +80,7 @@ Niết Bàn không thuộc ba thời, không phải đối tượng của năm g
 <div class="kinh"><div class="kinh-head">Vua tán thán · Mil 6.2.6 Kammajādipañha</div><div class="kinh-body">
 <p class="pali">“Ramaṇīyo, bhante nāgasena, pañho suvinicchito nissaṁsayo ekantagato, vimati uppacchinnā, tvaṁ gaṇivarapavaramāsajjā”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, câu hỏi thú vị đã khéo được giải quyết, sự không còn nghi ngờ đã được xác định, sự phân vân đã được chặt đứt, ngài đã tiến đến vị thế cao quý và ưu tú trong số các vị có đồ chúng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời tán thán quen thuộc khép lại câu hỏi.

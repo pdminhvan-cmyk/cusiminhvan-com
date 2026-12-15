@@ -94,7 +94,7 @@ Kinh gồm hai phần: hai mươi kệ giới thiệu (682-701 theo TTPV) kể c
 <p class="viet">725. Điều mà Sa-môn nói nhiều là điều được liên quan, chứa đựng sự lợi ích. Có chủ tâm vị ấy thuyết giảng Giáo Pháp, có chủ tâm vị ấy nói nhiều.</p>
 <p class="viet">726. Và vị nào có chủ tâm gắn bó sự an tịnh, có chủ tâm không nói nhiều, vị hiền trí ấy xứng đáng bản thể hiền trí, vị hiền trí ấy đã chứng đạt bản thể hiền trí."</p>
 <p class="viet">Dứt Kinh Nālaka.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#11" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.11/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

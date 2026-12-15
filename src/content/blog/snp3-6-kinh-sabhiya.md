@@ -104,7 +104,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">“Thưa ngài, nếu người trước đây theo ngoại đạo mong mỏi sự xuất gia trong Pháp và Luật này, mong mỏi việc tu lên bậc trên, (phải) sống thử thách bốn tháng. Sau bốn tháng, có tâm được hài lòng, các vị tỳ khưu (sẽ) cho xuất gia, (sẽ) cho tu lên bậc trên để trở thành tỳ khưu, thì con sẽ sống thử thách bốn năm. Sau bốn năm, có tâm được hài lòng, các vị tỳ khưu hãy cho xuất gia, hãy cho tu lên bậc trên để trở thành tỳ khưu.”</p>
 <p class="viet">Quả vậy, du sĩ ngoại đạo Sabhiya đã đạt được sự xuất gia trong sự hiện diện của đức Thế Tôn, đã đạt được sự tu lên bậc trên. —như trên— Và thêm một vị nữa là đại đức Sabhiya đã trở thành vị A-la-hán.</p>
 <p class="viet">Dứt Kinh Sabhiya.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#06" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.6/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

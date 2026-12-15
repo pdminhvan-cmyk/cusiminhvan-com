@@ -32,7 +32,7 @@ Bài ca thường được xếp cùng [Cư Trần Lạc Đạo Phú](/blog/tran
 <p class="viet">Ta lại xá ta;</p>
 <p class="viet">Đắc ý cong lòng,</p>
 <p class="viet">Cười riêng ha hả.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%AFc_th%C3%BA_l%C3%A2m_tuy%E1%BB%81n_th%C3%A0nh_%C4%91%E1%BA%A1o_ca" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%AFc_th%C3%BA_l%C3%A2m_tuy%E1%BB%81n_th%C3%A0nh_%C4%91%E1%BA%A1o_ca" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Lòng thanh tịnh
 
@@ -45,7 +45,7 @@ Bài ca thường được xếp cùng [Cư Trần Lạc Đạo Phú](/blog/tran
 <p class="viet">Thị phi chẳng hề.</p>
 <p class="viet">Rèn một tấm lòng,</p>
 <p class="viet">Đêm ngày đon đả.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%AFc_th%C3%BA_l%C3%A2m_tuy%E1%BB%81n_th%C3%A0nh_%C4%91%E1%BA%A1o_ca" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%AFc_th%C3%BA_l%C3%A2m_tuy%E1%BB%81n_th%C3%A0nh_%C4%91%E1%BA%A1o_ca" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết
 
@@ -54,7 +54,7 @@ Bài ca thường được xếp cùng [Cư Trần Lạc Đạo Phú](/blog/tran
 <p class="viet">Lương phong xuy đệ nhập tùng âm.</p>
 <p class="viet">Thiền sàng thọ hạ nhất kinh quyển,</p>
 <p class="viet">Lưỡng tự thanh nhàn thắng vạn câm (kim).</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%AFc_th%C3%BA_l%C3%A2m_tuy%E1%BB%81n_th%C3%A0nh_%C4%91%E1%BA%A1o_ca" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BA%AFc_th%C3%BA_l%C3%A2m_tuy%E1%BB%81n_th%C3%A0nh_%C4%91%E1%BA%A1o_ca" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,5 +72,5 @@ Khác với Cư Trần Lạc Đạo Phú nhấn mạnh tu giữa đời, bài ca
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

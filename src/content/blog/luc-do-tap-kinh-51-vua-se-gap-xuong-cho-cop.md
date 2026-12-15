@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 51 Lục Độ Tập Kinh: Vua sẻ gắp xương 
 faq:
   - { q: "Chuyện 51 Lục Độ Tập Kinh kể gì?", a: "Cọp bị xương mắc răng sắp chết; vua sẻ chui vào miệng cọp mổ xương ra suốt nhiều ngày đến mỏ bị thương." }
   - { q: "Chuyện 51 thuộc ba-la-mật nào?", a: "Thuộc chương Nhẫn nhục độ vô cực (chuyện 42–54), minh họa hạnh nhẫn nhục của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 51 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh Vua sẻ.</p>
 <p class="viet">Thuở xưa, Bồ-tát thân làm vua sẻ, lòng Từ luôn cứu giúp chúne sinh, hơn cả mẹ hiền thương các con gian khổ, thân sơ bình đẳng, thây người thọ nhận đạo pháp thì vui mừng như chính mình làm được, thương yêu nuôi dưỡng muôn loài như tự chăm sóc vết thương nơi thân mình.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 51 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Vua sẻ là thân Ta, cọp là Điều-đạt. Bậc Khai sĩ đời đời có lòng thương cứu giúp chúng sinh, lấy việc người lo lắng như tự lo cho chính bản thân. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Tương đương truyện Javasakuṇa; giúp người không có nghĩa là ng�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_005).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 5).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
+- Việt: Kinh Lục Độ Tập. (quyển 5).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

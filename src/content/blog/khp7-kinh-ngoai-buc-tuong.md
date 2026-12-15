@@ -98,7 +98,7 @@ Chư Tăng được cúng dường,
 Cũng tăng thêm dõng mãnh,
 Người tích tụ công đức,
 Thật to lớn biết bao.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp7/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp7/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp7/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp7/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp7/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp7/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -248,4 +248,4 @@ Giáo lý "nhiều cảm thọ" và cách đếm tới 108 thọ cũng xuất hi
 - Nguyên văn Pāḷi: [MN 59 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn59/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn59/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn59/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

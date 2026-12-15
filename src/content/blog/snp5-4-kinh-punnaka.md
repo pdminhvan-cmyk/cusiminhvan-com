@@ -53,7 +53,7 @@ Câu hỏi thứ ba của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](/b
 <p class="viet">1050. (Đức Thế Tôn nói: “Này Puṇṇaka,) những kẻ mong ước, tán dương, cầu khấn, cúng tế, cầu khấn các dục bởi vì lợi lộc, Ta nói rằng: ‘Những kẻ ấy, do sự gắn bó vào tế lễ, bị luyến ái với sự ái luyến vào hiện hữu, đã không vượt qua sanh và già.’”</p>
 <p class="viet">1051. (Tôn giả Puṇṇaka nói:) “Thưa ngài, quả thật những kẻ ấy do sự gắn bó vào tế lễ đã không vượt qua sanh và già nhờ vào những lễ hiến tế, thưa ngài. Thưa ngài, vậy giờ đây người nào ở thế giới chư Thiên và nhân loại đã vượt qua sanh và già? Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này.”</p>
 <p class="viet">1052. (Đức Thế Tôn nói: “Này Puṇṇaka,) sau khi đã suy xét nơi này và nơi khác ở thế gian, đối với vị nào sự dao động là không có bất cứ đâu ở thế gian, có sự an tịnh, không còn sân hận, không phiền muộn, không mong cầu, Ta nói rằng: ‘Vị ấy đã vượt qua sanh và già.’”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#03" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.4/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

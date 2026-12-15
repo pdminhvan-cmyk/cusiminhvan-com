@@ -253,7 +253,7 @@ Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song 
 - **Cùng khung giáo lý:** cả truyền thống đều giữ cấu trúc "năm tâm hoang vu + năm tâm triền phược + bốn như ý túc + nỗ lực = mười lăm yếu tố", và ảnh dụ gà mái ấp trứng ở phần kết.
 - **Khác biệt chính so với bản Hán MA206:** năm tâm triền phược là hai danh sách gần như khác hẳn (Pāḷi: dục, thân, sắc, ăn–ngủ, mong sinh thiên; Hán: thân, dục, thuyết, tụ hội, thăng tiến — chỉ chung thân và dục); năm tâm hoang vu của Pāḷi có "Tăng (Saṅgha)" và "học pháp", còn bản Hán tách thành "giới" và "giáo", không nêu Tăng; yếu tố thứ năm sau bốn như ý túc là *nỗ lực* (Pāḷi) so với *kham nhiệm* (Hán); ảnh dụ gà là "tám–mười–mười hai trứng" (Pāḷi) so với "mười hoặc mười hai trứng" (Hán). Chi tiết xem bài MA206.
 
-Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (phần MN1–50), được dùng ở bài này cho từ nguyên và phần Giải thích; các trang dẫn (411–415) ghi theo bản Việt *Chú Giải Trung Bộ Kinh* (vietheravada.net).
+Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (phần MN1–50), được dùng ở bài này cho từ nguyên và phần Giải thích; các trang dẫn (411–415) ghi theo bản Việt *Chú Giải Trung Bộ Kinh*.
 
 ## Tra cứu trong bài
 
@@ -272,4 +272,4 @@ Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (ph�
 - English — Bhikkhu Sujato, *Hard-heartedness*: [suttacentral.net/mn16/en/sujato](https://suttacentral.net/mn16/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn16](https://suttacentral.net/mn16) (API parallels, tra ngày 23/10/2026)
 - Bài song tạng trên site: [MA206 - Kinh Tâm Uế (Trung A-hàm 206)](/blog/ma206-kinh-tam-ue-tam-ue-kinh/)
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 411–415.
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 411–415.

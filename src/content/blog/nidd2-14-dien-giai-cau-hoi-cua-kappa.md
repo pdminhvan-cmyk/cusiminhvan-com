@@ -13,7 +13,7 @@ faq:
   - { q: "Kappa xin đức Phật điều gì?", a: "Xin Ngài nói về hòn đảo cho những người đứng giữa hồ nước, giữa dòng lũ nguy hiểm, bị già và chết chế ngự, để khổ không còn tái diễn." }
   - { q: "Hòn đảo ấy là gì?", a: "Là không vướng bận, không nắm giữ, không có cái nào khác; đức Phật gọi đó là Niết Bàn, sự đoạn diệt hoàn toàn già và chết." }
   - { q: "Người hiểu điều này thì ra sao?", a: "Những người có niệm, đã thấy Giáo Pháp và đã được diệt tắt thì không đi theo quyền lực của Ma Vương, không làm nô bộc của Ma Vương." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd14). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd14). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd14"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Xin hãy nói về hòn đảo · Nidd 2.14 Kappamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Majjhe sarasmiṁ tiṭṭhataṁ, (iccāyasmā kappo) Oghe jāte mahabbhaye; Jarāmaccuparetānaṁ, Dīpaṁ pabrūhi mārisa; Tvañca me dīpamakkhāhi, Yathāyidaṁ nāparaṁ siyā”ti.</p>
 <p class="viet">"(Tôn giả Kappa nói rằng:) “Thưa ngài, xin ngài hãy nói về hòn đảo cho những người đang bị chế ngự bởi sanh và tử, cho những người đang đứng giữa hồ nước, ở dòng lũ có sự nguy hiểm lớn đã được sanh ra. Và xin ngài hãy nói ra cho con về hòn đảo để cho cái (khổ) khác giống như cái (khổ) này không thể xảy ra."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "hồ nước" là vòng luân hồi và "dòng lũ" là dục, hữu, kiến, vô minh; người hỏi đang bị [già chết](/tra-cuu/lao-tu/) vây quanh.
@@ -57,7 +57,7 @@ Diễn Giải giải "hồ nước" là vòng luân hồi và "dòng lũ" là d�
 <div class="kinh"><div class="kinh-head">Ta sẽ nói với ngươi về hòn đảo · Nidd 2.14 Kappamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Majjhe sarasmiṁ tiṭṭhataṁ, (kappāti bhagavā) Oghe jāte mahabbhaye; Jarāmaccuparetānaṁ, Dīpaṁ pabrūmi kappa te”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Kappa,) Ta sẽ nói với ngươi về hòn đảo cho những người đang bị chế ngự bởi sanh và tử, cho những người đang đứng giữa hồ nước, ở dòng lũ có sự nguy hiểm lớn đã được sanh ra, này Kappa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật nhận lời bằng chính hình ảnh Kappa đã dùng, để câu trả lời đi thẳng vào nỗi lo của người hỏi.
@@ -67,7 +67,7 @@ Diễn Giải giải "hồ nước" là vòng luân hồi và "dòng lũ" là d�
 <div class="kinh"><div class="kinh-head">Ta gọi cái ấy là Niết Bàn · Nidd 2.14 Kappamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Akiñcanaṁ anādānaṁ, etaṁ dīpaṁ anāparaṁ; Nibbānaṁ iti naṁ brūmi, jarāmaccuparikkhayan”ti.</p>
 <p class="viet">"Hòn đảo này là không vướng bận, không nắm giữ, không có cái nào khác, Ta gọi cái ấy là ‘Niết Bàn,’ sự đoạn diệt hoàn toàn sanh và tử."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hòn đảo không phải một nơi chốn mà là sự không nắm giữ; đây là định nghĩa [Niết Bàn](/tra-cuu/niet-ban/) gọn nhất trong Phẩm Đường Đến Bờ Kia.
@@ -77,7 +77,7 @@ Hòn đảo không phải một nơi chốn mà là sự không nắm giữ; đ�
 <div class="kinh"><div class="kinh-head">Không đi theo quyền lực của Ma Vương · Nidd 2.14 Kappamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Etadaññāya ye satā, diṭṭhadhammābhinibbutā; Na te māravasānugā, na te mārassa paddhagū”ti.</p>
 <p class="viet">"Sau khi hiểu thông điều này, những người nào có niệm, đã nhận thức được Giáo Pháp, đã được diệt tắt, những người ấy không đi theo quyền lực của Ma Vương, những người ấy không là nô bộc của Ma Vương."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người có [niệm](/tra-cuu/chanh-niem/) và đã thấy pháp thì ra khỏi lãnh địa của [Ma Vương](/tra-cuu/ma-vuong/), tức là ra khỏi vòng sanh tử.

@@ -38,12 +38,12 @@ Hàng vạn cư sĩ đệ tử Phật ở Xá-vệ chọn cách lui về. Họ n
     <p class="han">愚人意難解，貪亂好諍訟，<br/>上智常重慎，護斯為寶尊。<br/><br/>莫貪、莫好諍，亦莫嗜欲樂，<br/>思心不放逸，可以獲大安。</p>
     <p class="viet">Chúng ngu si, thiếu trí,<br/>Chuyên sống đời phóng dật.<br/>Người trí, không phóng dật,<br/>Như giữ tài sản quý.<br/><br/>Chớ sống đời phóng dật,<br/>Chớ mê say dục lạc.<br/>Không phóng dật, thiền định,<br/>Đạt được an lạc lớn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Bālanakkhattasaṅghuṭṭhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bālanakkhattasaṅghuṭṭhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c03-06).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu nhân ý nan giải, tham loạn hiếu tranh tụng; thượng trí thường trọng thận, hộ tư vi bảo tôn. — Mạc tham, mạc hiếu tranh, diệc mạc thị dục lạc; tư tâm bất phóng dật, khả dĩ hoạch đại an.</em><br/>
 <strong>Nghĩa từ:</strong> 愚人 <em>ngu nhân</em> = kẻ ngu · 意難解 <em>ý nan giải</em> = tâm ý mê tối khó mở · 貪亂 <em>tham loạn</em> = tham lam loạn động · 好諍訟 <em>hiếu tranh tụng</em> = ưa tranh cãi, kiện tụng · 上智 <em>thượng trí</em> = bậc trí cao · 重慎 <em>trọng thận</em> = cẩn trọng gìn giữ · 護斯 <em>hộ tư</em> = giữ gìn điều ấy · 寶尊 <em>bảo tôn</em> = vật quý được tôn trọng · 莫 <em>mạc</em> = chớ · 嗜欲樂 <em>thị dục lạc</em> = ham đắm dục lạc · 思心 <em>tư tâm</em> = giữ tâm chánh niệm · 獲大安 <em>hoạch đại an</em> = đạt được sự an ổn lớn.</p>
@@ -76,6 +76,6 @@ Lễ hội trong tích truyện chính là "phép thử" cho lời kệ. Bảy n
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp26/en/sujato](https://suttacentral.net/dhp26/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ngày lễ của kẻ ngu" (Bālanakkhattasaṅghuṭṭhavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

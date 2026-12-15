@@ -69,7 +69,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Trải qua nhiều kiếp không thể đếm được, họ đã tự thân chứng đắc. Đối với các vị ấy, đây là lần cuối cùng, đây là xác thân sau chót có sự luân hồi sanh tử, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Kumārakassapa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kumārakassapa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.41/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.41/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.41/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.41/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.41/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.41/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kumārakassapa tán thán chư Phật, các Pháp và sự thành tựu của bậc Đạo Sư, nhờ Ngài mà đệ tử chứng ngộ. Câu thứ hai nói về những vị đã tự thân chứng đắc qua vô số kiếp: đây là thân sau chót, không còn tái sanh.
@@ -82,7 +82,7 @@ Tôn giả Kumārakassapa tán thán chư Phật, các Pháp và sự thành t�
 <p class="viet">Bởi vậy, bậc thông minh, trong khi ghi nhớ lời dạy của chư Phật, nên ra sức về đức tin, về giới, về niềm hoan hỷ, và về việc nhận thức Giáo Pháp.”</p>
 <p class="viet">Đại đức trưởng lão Dhammapāla đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Dhammapāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.42/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.42/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.42/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.42/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.42/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.42/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Dhammapāla nói vị tỳ khưu trẻ nỗ lực theo lời Phật là người tỉnh thức giữa kẻ ngủ say. Người trí nên ra sức về đức tin, giới, hoan hỷ và nhận thức Giáo Pháp. Cùng tinh thần với [Pháp Cú 382](/blog/phap-cu-382-nhu-trang-thoat-khoi-may/).
@@ -95,7 +95,7 @@ Tôn giả Dhammapāla nói vị tỳ khưu trẻ nỗ lực theo lời Phật l
 <p class="viet">Các giác quan của tôi đã đi đến sự yên lặng, giống như những con ngựa đã khéo được huấn luyện bởi người đánh xe, tôi có ngã mạn đã được dứt bỏ, không còn lậu hoặc, ngay cả chư Thiên cũng yêu mến tôi, là người có đức tính như thế ấy.”</p>
 <p class="viet">Đại đức trưởng lão Brahmāli đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Brahmāli.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.43/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.43/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.43/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.43/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.43/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.43/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Brahmāli nói vị có các giác quan lắng yên như ngựa khéo được huấn luyện, đã bỏ ngã mạn, không còn [Lậu hoặc](/tra-cuu/lau-hoac/), thì chư Thiên cũng yêu mến; câu thứ hai Ngài lặp lại ở ngôi thứ nhất. Trùng ý [Pháp Cú 94](/blog/phap-cu-94-can-an-tinh-chu-thien-cung-ai-mo/).
@@ -108,7 +108,7 @@ Tôn giả Brahmāli nói vị có các giác quan lắng yên như ngựa khéo
 <p class="viet">‘Toàn thể những người dân xứ Magadha có thóc lúa được thành tựu,’ là điều con đã được nghe. Được che phủ bởi rơm rạ, con có thể nằm xuống, giống như những người khác có cuộc sống thoải mái.”</p>
 <p class="viet">Đại đức trưởng lão Mogharāja đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mogharāja.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.44/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.44/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.44/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.44/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.44/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.44/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu là lời hỏi Tôn giả Mogharāja: thân xấu xí mà tâm hiền thiện, đêm đông giá lạnh thì sẽ làm sao. Ngài đáp: dân Magadha được mùa, phủ rơm rạ mà nằm cũng thoải mái như ai. Một bài học tri túc rất đời thường.
@@ -121,7 +121,7 @@ Câu đầu là lời hỏi Tôn giả Mogharāja: thân xấu xí mà tâm hi�
 <p class="viet">Với vị có sự nhìn thấy ý nghĩa vô cùng vi tế, vi diệu, là vị thiện xảo về sự suy nghĩ, có cách cư xử khiêm tốn, có giới được rèn luyện và tăng trưởng, với vị ấy Niết Bàn không hẳn là điều khó đạt được.”</p>
 <p class="viet">Đại đức trưởng lão Visākhapañcālaputta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Visākhapañcālaputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.45/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.45/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.45/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.45/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.45/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.45/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Visākha Pañcāliputta khuyên chớ nâng mình, chớ làm khó người, chớ bôi nhọ bậc đã qua bờ kia, chớ tự khen giữa đám đông. Với người khiêm tốn, giới được rèn luyện, thấy nghĩa vi tế, thì [Niết-bàn](/tra-cuu/niet-ban/) không khó đạt.
@@ -134,7 +134,7 @@ Tôn giả Visākha Pañcāliputta khuyên chớ nâng mình, chớ làm khó ng
 <p class="viet">Với dáng vóc vô cùng thích hợp của người có tâm ý tốt đẹp, ngươi hãy suy nghiệm về điều ấy. Lành thay sự ra đi tốt đẹp ở Giáo Pháp của đức Phật Toàn Giác! Ngươi hãy chạm đến vị thế vô cùng trong sạch và tinh khiết, tế nhị, rất khó nhìn thấy, tối thượng, vĩnh cửu ấy.”</p>
 <p class="viet">Đại đức trưởng lão Cūḷaka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Cūḷaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.46/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.46/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.46/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.46/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.46/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.46/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Cūḷaka tả chim công kêu, mặt đất cỏ xanh ướt nước, bầu trời mây đẹp; rồi nhắc tâm mình suy nghiệm và chạm đến vị thế trong sạch, tế nhị, khó thấy, tối thượng. Cảnh đẹp mùa mưa trở thành lời thúc giục tu tập.
@@ -147,7 +147,7 @@ Tôn giả Cūḷaka tả chim công kêu, mặt đất cỏ xanh ướt nước
 <p class="viet">Ta gọi ngươi là tâm tội lỗi, ta gọi ngươi là tâm bội bạc, đấng Đạo Sư là bậc khó gặp được, nay ngươi đã được gặp; ngươi chớ xúi giục ta những việc không phải là mục đích.”</p>
 <p class="viet">Đại đức trưởng lão Anūpama đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Anūpama.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.47/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.47/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.47/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.47/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.47/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.47/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Anūpama gọi tâm là kẻ tội lỗi, bội bạc, cứ tìm đến chỗ cọc nhọn hành quyết. Đấng Đạo Sư khó gặp nay đã gặp, nên Ngài bảo tâm đừng xúi giục mình những việc không phải mục đích.
@@ -160,7 +160,7 @@ Tôn giả Anūpama gọi tâm là kẻ tội lỗi, bội bạc, cứ tìm đ�
 <p class="viet">Tôi đây không bị xao lãng, các sự luân hồi của tôi đã bị phá hủy, tất cả các cảnh giới tái sanh đã được trừ tuyệt, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Vajjita đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vajjita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.48/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.48/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.48/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.48/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.48/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.48/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vajjita nhìn lại con đường luân hồi dài: lăn lóc nhiều cảnh giới vì không thấy các Chân Lý cao thượng, là phàm phu mù lòa. Nay không xao lãng, các cảnh giới tái sanh đã trừ tuyệt.
@@ -177,7 +177,7 @@ Tôn giả Vajjita nhìn lại con đường luân hồi dài: lăn lóc nhiều
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị trưởng lão Kumārakassapa, vị Dhammapāla, và vị Brahmāli, vị Mogharājā và vị Visākha, vị Cūḷaka và vị Anūpama, vị Vajjita, vị trưởng lão Sandhita có sự mang đi phiền não luyến ái.”</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Có chín mươi tám câu kệ ở nhóm hai, bốn mươi chín vị trưởng lão là những vị thuyết giảng, là những vị rành rẽ về phương thức.”</p>
 <p class="viet">Nhóm Hai được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.49/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.49/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.49/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.49/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.49/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.49/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sandhita kể dưới cội Assattha Ngài khởi một tưởng niệm về đức Phật, từ ba mươi mốt kiếp trước; nhờ tác động của tưởng niệm ấy mà nay đạt sự cạn kiệt các [Lậu hoặc](/tra-cuu/lau-hoac/).

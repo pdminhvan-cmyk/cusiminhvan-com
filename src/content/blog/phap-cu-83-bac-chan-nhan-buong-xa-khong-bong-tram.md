@@ -37,12 +37,12 @@ Giải xong tích Bổn Sanh *Vālodaka* (Tịnh Thủy), Đức Phật kết lu
     <p class="han">大人體無欲，　在所照然明，<br/>雖或遭苦樂，　不高現其智。</p>
     <p class="viet">Người hiền bỏ tất cả,<br/>Người lành không bàn dục,<br/>Dầu cảm thọ lạc khổ,<br/>Bậc trí không vui buồn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a13, SC Verse 248).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đại nhân thể vô dục, tại sở chiếu nhiên minh; tuy hoặc tao khổ lạc, bất cao hiện kỳ trí.</em><br/>
 <strong>Nghĩa từ:</strong> 大人 <em>đại nhân</em> = bậc cao cả, người hiền · 體 <em>thể</em> = tự thân, bản tính · 無欲 <em>vô dục</em> = không ham muốn · 在所 <em>tại sở</em> = ở bất cứ nơi đâu · 照然明 <em>chiếu nhiên minh</em> = soi tỏ sáng rõ · 遭 <em>tao</em> = gặp, chạm phải · 苦樂 <em>khổ lạc</em> = khổ và vui · 不高 <em>bất cao</em> = không bốc lên, không tỏ cao hứng · 現其智 <em>hiện kỳ trí</em> = phô bày trí của mình.</p>
@@ -73,6 +73,6 @@ Nét thứ hai: *na kāmakāmā lapayanti santo* — bậc tịch tịnh (<span 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hiền Trí (Paṇḍitavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp83/en/sujato](https://suttacentral.net/dhp83/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Năm trăm vị tỳ-khưu" (Pañcasatabhikkhuvatthu), gắn Bổn Sanh *Vālodaka*; bản Việt tham khảo kinhphapcu.vn và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Năm trăm vị tỳ-khưu" (Pañcasatabhikkhuvatthu), gắn Bổn Sanh *Vālodaka*; bản Việt tham khảo  và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

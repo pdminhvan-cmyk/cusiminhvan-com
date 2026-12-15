@@ -91,7 +91,7 @@ Là điềm lành tối thượng.</p>
 Không chỗ nào thất bại,
 Khắp nơi được an toàn,
 Là điềm lành tối thượng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp5/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp5/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp5/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp5/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp5/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp5/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn
@@ -113,7 +113,7 @@ Pháp Cú Thí Dụ Kinh (T211) có cùng khung điệp khúc. Bối cảnh khá
 <div class="kinh"><div class="kinh-head">Bản Hán tương đương</div><div class="kinh-body">
 <p class="han">友賢擇善居，常先為福德，勅身承貞正，是為最吉祥。去惡從就善，避酒知自節，不婬於女色，是為最吉祥。多聞如戒行，法律精進學，修己無所爭，是為最吉祥。居孝事父母，治家養妻子，不為空乏行，是為最吉祥。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu hiền trạch thiện cư, thường tiên vi (vy, vị) phúc đức, sắc thân thừa trinh chính, thị vi tối cát tường. Khứ ác (ố, ô) tùng (thung, tung, tòng, túng, tụng) tựu thiện, tị tửu tri tự tiết, bất dâm ư nữ sắc, thị vi tối cát tường. Đa văn như giới hành (hạnh, hàng, hạng), pháp luật tinh tiến học, tu kỷ vô sở tranh (tránh), thị vi tối cát tường. Cư hiếu sự phụ mẫu, trị gia dưỡng (dượng, dường) thê tử, bất vi không phạp hành, thị vi tối cát tường.</p>
-<span class="kinh-cite">T211 (Pháp Cú Thí Dụ Kinh), phẩm Cát Tường thứ 39, trang 0609a · <a href="https://suttacentral.net/t211.39/lzh/taisho" target="_blank" rel="noopener">suttacentral.net/t211.39/lzh/taisho</a></span>
+<span class="kinh-cite">T211 (Pháp Cú Thí Dụ Kinh), phẩm Cát Tường thứ 39, trang 0609a · <a href="https://suttacentral.net/t211.39/lzh/taisho" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu <span class="han">友賢擇善居</span> <span class="hanviet-inline">(hữu hiền trạch thiện cư)</span> gần với "gần gũi bậc Trí" và "trú xứ thích hợp"; câu <span class="han">避酒知自節</span> <span class="hanviet-inline">(tị tửu tri tự tiết)</span> gần với "Chế ngự đam mê rượu"; câu <span class="han">居孝事父母</span> <span class="hanviet-inline">(cư hiếu sự phụ mẫu)</span> gần với "Hiếu dưỡng mẹ và cha". Bản Hán xếp thứ tự và số kệ khác, nhưng ý chính giống nhau.

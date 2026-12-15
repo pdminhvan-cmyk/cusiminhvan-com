@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Trời mưa giống như (đang hát) bài hát hay, cái cốc nhỏ của tôi đã được lợp, thoải mái, kín gió, và tâm của tôi khéo được định tĩnh. Như vậy, này ông Trời, nếu ông muốn, ông hãy đổ mưa.”</p>
 <p class="viet">Đại đức trưởng lão Godhika đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Godhika.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.51/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.51/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.51/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.51/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.51/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.51/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mưa thứ nhất: cốc kín gió, tâm khéo định tĩnh, trời muốn mưa thì cứ mưa. Khuôn câu giống lời Tôn giả Subhūti ở Thag 1.1, thêm hình ảnh mưa như đang hát.
@@ -80,7 +80,7 @@ Câu kệ mưa thứ nhất: cốc kín gió, tâm khéo định tĩnh, trời m
 <p class="viet">“Trời mưa giống như (đang hát) bài hát hay, cái cốc nhỏ của tôi đã được lợp, thoải mái, kín gió, và tâm khéo được định tĩnh ở thân. Như vậy, này ông Trời, nếu ông muốn, ông hãy đổ mưa.”</p>
 <p class="viet">Đại đức trưởng lão Subāhu đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Subāhu.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.52/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.52/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.52/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.52/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.52/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.52/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Subāhu đổi một chữ: tâm khéo định tĩnh ở thân, gợi niệm thân.
@@ -92,7 +92,7 @@ Tôn giả Subāhu đổi một chữ: tâm khéo định tĩnh ở thân, gợi
 <p class="viet">“Trời mưa giống như (đang hát) bài hát hay, cái cốc nhỏ của tôi đã được lợp, thoải mái, kín gió, tôi sống ở nơi ấy, không xao lãng. Như vậy, này ông Trời, nếu ông muốn, ông hãy đổ mưa.”</p>
 <p class="viet">Đại đức trưởng lão Valliya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Valliya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.53/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.53/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.53/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.53/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.53/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.53/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Valliya đổi câu thứ ba thành sống ở đó không xao lãng.
@@ -104,7 +104,7 @@ Tôn giả Valliya đổi câu thứ ba thành sống ở đó không xao lãng.
 <p class="viet">“Trời mưa giống như (đang hát) bài hát hay, cái cốc nhỏ của tôi đã được lợp, thoải mái, kín gió, tôi sống ở nơi ấy, không người thứ hai. Như vậy, này ông Trời, nếu ông muốn, ông hãy đổ mưa.”</p>
 <p class="viet">Đại đức trưởng lão Uttiya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Uttiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.54/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.54/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.54/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.54/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.54/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.54/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Uttiya sống trong cốc không người thứ hai, tức một mình. Bốn câu cùng khuôn cho thấy mỗi vị nhấn một mặt khác nhau của đời sống tu.
@@ -116,7 +116,7 @@ Tôn giả Uttiya sống trong cốc không người thứ hai, tức một mìn
 <p class="viet">“Sau khi làm cái cốc kích thước bằng chiếc kiệu vuông, tôi đã đi sâu vào khu rừng Añjana. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Añjanavaniya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Añjanavaniya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.55/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.55/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.55/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.55/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.55/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.55/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Añjanavaniya làm một cái cốc nhỏ cỡ chiếc kiệu rồi vào sâu rừng Añjana, thành tựu [Tam minh](/tra-cuu/tam-minh/).
@@ -128,7 +128,7 @@ Tôn giả Añjanavaniya làm một cái cốc nhỏ cỡ chiếc kiệu rồi v
 <p class="viet">“(Người canh ruộng hỏi:) ‘Ai trong chòi?’ (Vị trưởng lão đáp:) ‘Trong chòi là vị tỳ khưu, có tham ái đã lìa, có tâm khéo được định tĩnh. Này đạo hữu, ông hãy biết như vầy, cái chòi đã được ông làm là không có vô ích.’”</p>
 <p class="viet">Đại đức trưởng lão Kuṭivihārī đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kuṭivihārī.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.56/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.56/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.56/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.56/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.56/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.56/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Kuṭivihārī là một cuộc đối đáp: người canh ruộng hỏi ai trong chòi, vị tỳ khưu đáp trong chòi là người đã lìa tham ái, nên cái chòi ông làm không vô ích.
@@ -140,7 +140,7 @@ Câu kệ của Tôn giả Kuṭivihārī là một cuộc đối đáp: ngườ
 <p class="viet">“Đây là cái cốc cũ, ngài mong mỏi cái cốc khác mới. Này vị tỳ khưu, ngài hãy dẹp bỏ ước muốn về cái cốc, cái cốc mới là khổ thêm lần nữa.”</p>
 <p class="viet">Đại đức trưởng lão Kuṭivihārī thứ nhì đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kuṭivihārī thứ nhì.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.57/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.57/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.57/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.57/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.57/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.57/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu của Tôn giả Kuṭivihārī thứ hai là lời khuyên một vị đang mong cốc mới: hãy bỏ ước muốn ấy, cốc mới là khổ thêm lần nữa. Chữ cốc ở đây cũng gợi đến thân, cái nhà mà ái dục cứ muốn dựng lại.
@@ -152,7 +152,7 @@ Câu của Tôn giả Kuṭivihārī thứ hai là lời khuyên một vị đan
 <p class="viet">“Cái cốc của tôi là đáng yêu, vật thí của niềm tin, làm thích ý. Này các cô, tôi không có nhu cầu với các cô gái, đối với những ai có nhu cầu, các cô hãy đi đến nơi ấy.”</p>
 <p class="viet">Đại đức trưởng lão Ramaṇīyakuṭika đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ramaṇīyakuṭika.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.58/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.58/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.58/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.58/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.58/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.58/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ramaṇīyakuṭika bảo các cô gái rằng cốc của Ngài đáng yêu vì là vật thí của niềm tin, còn Ngài không cần đến các cô.
@@ -164,7 +164,7 @@ Tôn giả Ramaṇīyakuṭika bảo các cô gái rằng cốc của Ngài đá
 <p class="viet">“Vì lòng tin, tôi đã xuất gia, cái cốc của tôi đã được làm ở trong rừng. Tôi không xao lãng, và có sự tinh cần, có sự nhận biết rõ, có niệm.”</p>
 <p class="viet">Đại đức trưởng lão Kosalavihārī đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kosalavihārī.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.59/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.59/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.59/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.59/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.59/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.59/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kosalavihārī xuất gia vì lòng tin, cốc làm trong rừng; Ngài sống không xao lãng, tinh cần, tỉnh giác, có niệm.
@@ -178,7 +178,7 @@ Tôn giả Kosalavihārī xuất gia vì lòng tin, cốc làm trong rừng; Ng�
 <p class="viet">Kệ ngôn của trưởng lão Sīvali.</p>
 <p class="viet">Phẩm thứ sáu.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Godhika, và vị Subāhu, vị Valliya, vị ẩn sĩ Uttiya, trưởng lão Añjanavaniya, hai vị Kuṭivihārī, và vị Ramaṇīyakuṭika, vị tên Kosala, và vị Sīvali.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.60/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.60/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.60/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.60/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.60/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.60/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sīvali đã thành tựu điều mong muốn khi vào cốc, bỏ được ngã mạn tiềm ẩn và sẽ đến minh và giải thoát. Sau câu kệ là bài tóm lược của phẩm.

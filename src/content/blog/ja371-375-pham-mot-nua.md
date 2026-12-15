@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: sân chùa cổ với cây cổ thụ, đèn đá v�
 faq:
   - { q: "Ja 371 có liên hệ gì với Kinh Pháp Cú?", a: "Ba bài kệ cuối của Ja 371 (\"nó sỉ vả tôi, nó đánh đập tôi…\", \"các sự thù hận không bao giờ được lặng yên bởi sự hận thù\") được SuttaCentral ghi song song Pháp Cú 3-5 và MN 128." }
   - { q: "Kệ \"lỗi người dễ thấy\" nằm ở chuyện nào?", a: "Ở Ja 374 (Tiểu Xạ Thủ), kệ thứ năm: lỗi của người khác thì dễ thấy, của bản thân thì khó thấy; SuttaCentral ghi song song Pháp Cú 252." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja371 đến ja375). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja371 đến ja375). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja371 đến ja375 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Một Nửa (<span class="pali">Aḍḍhavagga</span>) là phẩm thứ ba và cuối của Nhóm Năm Kệ Ngôn, chỉ có năm chuyện (Ja 371-375), nên trên site là một bài. Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 817-847 ở phần 32-05 (trang nguồn ghi "Phẩm Một Nửa là thứ ba"). Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-11](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm) (Ja 371) và [tb6-12](http://budsas.net/uni/u-kinh-tieubo6/tb6-12.htm) (Ja 372-375).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Một Nửa trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Một Nửa](http://budsas.net/uni/u-kinh-tieubo6/tb6-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Một Nửa
 
@@ -50,7 +50,7 @@ Phần này có ba mươi mốt bài kệ (6 + 7 + 5 + 7 + 6), số trong ngoặ
 <p class="viet">(820) "Nó đã sỉ vả tôi, nó đã đánh đập tôi, nó đã chế ngự tôi, nó đã tước đoạt của tôi. Những người nào ấp ủ điều ấy, sự thù hận của những người ấy không được lặng yên."</p>
 <p class="viet">(821) "Nó đã sỉ vả tôi, nó đã đánh đập tôi, nó đã chế ngự tôi, nó đã tước đoạt của tôi. Những người nào không ấp ủ điều ấy, sự thù hận ở những người ấy được lặng yên."</p>
 <p class="viet">(822) "Ở thế gian này, các sự thù hận không bao giờ được lặng yên bởi sự hận thù, và chúng được lặng yên bởi sự không thù hận; điều này là quy luật cổ xưa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja371/pli/ms" target="_blank" rel="noopener">ja371:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja371/pli/ms" target="_blank" rel="noopener">ja371:1.1-6.4</a></span>
 </div></div>
 
 Người nắm quyền hỏi nhà vua đang trong tay mình có cách nào thoát khổ; vua đáp không. Người kia nói: ngoài hạnh tốt và lời nói tốt, không gì che chở lúc chết. Ba kệ cuối: "nó sỉ vả tôi, đánh tôi…", ai ôm ấp thì hận thù không dứt, ai không ôm ấp thì hận thù lắng yên; hận thù không dứt bằng hận thù, mà bằng không hận thù, đó là quy luật cổ xưa.
@@ -66,7 +66,7 @@ Người nắm quyền hỏi nhà vua đang trong tay mình có cách nào thoá
 <p class="viet">(827) "Quả thật, trong khi tôi đang bị thiêu đốt tựa như ngọn lửa được rưới bơ lỏng, ngài có thể dập tắt tất cả nỗi buồn bực như là đang rưới nước xuống."</p>
 <p class="viet">(828) "Khi tôi bị sầu muộn chế ngự, người nào đã xua đi nỗi sầu muộn về người con trai của tôi, người ấy quả thật đã rút ra mũi tên đã cắm vào trái tim của tôi."</p>
 <p class="viet">(829) "Tôi đây, có mũi tên đã được rút ra, có sự sầu muộn đã được xa lìa, không bị vẩn đục. Thưa Thiên chủ, sau khi lắng nghe ngài, tôi không sầu muộn, không khóc lóc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja372/pli/ms" target="_blank" rel="noopener">ja372:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja372/pli/ms" target="_blank" rel="noopener">ja372:1.1-7.4</a></span>
 </div></div>
 
 Thiên chủ Sakka trách vị Sa-môn khóc người đã chết; vị ấy đáp sống chung thì sinh thương, không thể không sầu. Sakka nói: khóc người đã chết là vô ích; nếu khóc mà người chết sống lại thì mọi người cùng khóc. Ba kệ cuối: lời ấy như nước dập lửa, rút mũi tên sầu muộn khỏi tim; vị ấy không còn sầu, không khóc.
@@ -80,7 +80,7 @@ Thiên chủ Sakka trách vị Sa-môn khóc người đã chết; vị ấy đ�
 <p class="viet">(832) "Này kẻ ngu muội, ngươi là con nít, còn non trẻ, ở giai đoạn đầu của cuộc đời. Sau khi cầm lấy vật có cán dài này, ta sẽ không cho ngươi toàn mạng sống."</p>
 <p class="viet">(833) "Ta chưa ngự đến cung điện ở cõi trời, hoặc chưa thoát khỏi sự liên hệ với thân thể của ta hoặc với đứa con trai, tuy nhiên ta bị chính đứa con trai cầu mong cho chết và ta được thoát chết nhờ những bài thơ."</p>
 <p class="viet">(834) "Nên học tập mọi loại kiến thức thấp thỏi, cao siêu, và trung bình. Nên hiểu biết ý nghĩa của tất cả và không nên gắn bó với tất cả. Vào thời điểm như thế ấy, kiến thức là có sự đem lại lợi ích."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja373/pli/ms" target="_blank" rel="noopener">ja373:1.1-5.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja373/pli/ms" target="_blank" rel="noopener">ja373:1.1-5.6</a></span>
 </div></div>
 
 Kệ đầu: người ta hỏi "nó đi đâu?", chỉ một mình nhà vua biết con chuột đã chết trong giếng. Hai kệ kế nói với kẻ đi tới đi lui như con lừa sau khi giết con chuột, và với kẻ còn non trẻ: ta sẽ không để ngươi toàn mạng. Vị vua nói mình thoát chết nhờ những bài kệ dù bị chính con trai mong cho chết. Kệ cuối: nên học mọi loại kiến thức, hiểu ý nghĩa mà không gắn bó; lúc cần, kiến thức đem lại lợi ích.
@@ -96,7 +96,7 @@ Kệ đầu: người ta hỏi "nó đi đâu?", chỉ một mình nhà vua bi�
 <p class="viet">(839) "Lỗi của những người khác thì dễ nhìn thấy, trái lại của bản thân thì khó nhìn thấy. Nàng đã bị mất người chồng và người tình, chính nàng còn bị bứt rứt hơn ta nữa."</p>
 <p class="viet">(840) "Này chúa tể của loài thú, điều ấy là như vậy, này sơn cẩu, giống như ngươi nói. Chắc chắn ta đây, sau khi đi khỏi nơi này, sẽ là người vợ phục tùng chồng."</p>
 <p class="viet">(841) "Kẻ nào có thể lấy trộm cái đĩa bằng đất sét, kẻ ấy có thể lấy trộm cái đĩa bằng đồng. Nàng đã dám làm việc xấu xa, thì nàng sẽ còn làm như vậy nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja374/pli/ms" target="_blank" rel="noopener">ja374:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja374/pli/ms" target="_blank" rel="noopener">ja374:1.1-7.4</a></span>
 </div></div>
 
 Người đàn bà gọi người Bà-la-môn quay lại đưa mình qua sông; gã đáp nàng đã bỏ chồng chung thủy chọn gã, nàng cũng có thể chọn người khác, rồi bỏ đi. Chó rừng mất cá lẫn thịt bị chế giễu, đáp lại: lỗi người dễ thấy, lỗi mình khó thấy; nàng đã mất cả chồng lẫn người tình. Nàng hứa sẽ làm vợ phục tùng chồng; kệ cuối: kẻ lấy trộm đĩa đất sẽ lấy trộm đĩa đồng.
@@ -111,7 +111,7 @@ Người đàn bà gọi người Bà-la-môn quay lại đưa mình qua sông; 
 <p class="viet">(845) "Bạn đã được tắm rửa kỹ càng, đã được thoa dầu kỹ lưỡng, đã được thỏa mãn với cơm ăn và nước uống. Và cổ của bạn có hạt ngọc bích, phải chăng bạn đã đi đến Bārāṇasī?"</p>
 <p class="viet">(846) "Chớ để bạn hay thù của bạn đi đến Bārāṇasī. Tại nơi ấy, chúng đã nhổ các lông của tôi và buộc mảnh sành vào ở cổ."</p>
 <p class="viet">(847) "Này bạn, bạn lại phạm vào điều ác, bởi vì bản chất của bạn là như thế ấy, bởi vì của cải thuộc con người là không dễ gì thọ dụng bởi loài chim."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja375/pli/ms" target="_blank" rel="noopener">ja375:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja375/pli/ms" target="_blank" rel="noopener">ja375:1.1-6.4</a></span>
 </div></div>
 
 Kệ đầu: kẻ nói mình an vui vì chim bồ câu đã ra ngoài, định ăn thịt và rau. Kệ hai là lời xua đuổi "con hạc nâu có chỏm lông, kẻ trộm cướp". Kẻ bị vặt lông, bôi bột xin đừng cười mình; được hỏi có phải đã đi Bārāṇasī, nó đáp chớ để bạn hay thù đến đó. Kệ cuối: bản chất bạn là vậy, của cải loài người không dễ cho loài chim thọ dụng.

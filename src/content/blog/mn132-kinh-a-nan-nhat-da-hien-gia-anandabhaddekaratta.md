@@ -184,5 +184,5 @@ Về Hán tạng, bản tương đương của kinh này là **[MA167 - Kinh A-n
 - Nguyên văn Pāḷi: [MN 132 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn132/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn132/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn132/en/sujato)
-- Chú giải Trung Bộ (Papañcasūdanī): [vietheravada.net — Chú giải Trung Bộ Kinh (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải Trung Bộ (Papañcasūdanī): [ — Chú giải Trung Bộ Kinh (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Bài song tạng (Hán): [MA167 - Kinh A-nan Thuyết (Trung A-hàm 167)](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/)

@@ -31,7 +31,7 @@ Bản Việt trích dưới đây là của **Nguyên Thuận**. Mỗi khối tr
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vi Phật đệ tử, thường ư trú dạ, chí tâm tụng niệm, bát đại nhân giác: Đệ nhất giác ngộ: Thế gian vô thường, quốc thổ nguy thúy; tứ đại khổ không, ngũ ấm vô ngã; sinh diệt biến dị, hư ngụy vô chủ; tâm thị ác nguyên, hình vi tội tẩu. Như thị quán sát, tiệm ly sinh tử.</p>
 <p class="viet">Là đệ tử của Phật thì ngày đêm phải luôn chí tâm tụng niệm tám điều giác ngộ của bậc đại nhân.</p>
 <p class="viet">Điều Giác Ngộ Thứ Nhất: Thế gian vô thường. Quốc gia nguy hiểm, mỏng manh. Tứ đại khổ, không. Năm uẩn không có ngã. Sanh diệt biến đổi, hư ngụy, vô chủ. Tâm là gốc của ác; thân là nơi chứa của tội. Hãy quán sát như thế thì dần dần sẽ xa rời sanh tử.</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b06–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">phatphapungdung.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b06–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Điều thứ nhất là nền của cả bảy điều sau. Nó đi từ ngoài vào trong: **thế gian** vô thường, **quốc độ** mong manh (<span class="han">國土危脆</span>), **thân tứ đại** khổ và không, **năm uẩn** không có ngã. Đây chính là ba pháp ấn quen thuộc của mọi truyền thống Phật giáo: vô thường, khổ, vô ngã.
@@ -45,7 +45,7 @@ Câu "tâm là nguồn ác, thân là rừng tội" (<span class="han">心是惡
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ nhị giác tri: Đa dục vi khổ, sinh tử bì lao, tùng tham dục khởi; thiểu dục vô vi, thân tâm tự tại. Đệ tam giác tri: Tâm vô yếm túc, duy đắc đa cầu, tăng trường tội ác; Bồ-tát bất nhĩ, thường niệm tri túc, an bần thủ đạo, duy tuệ thị nghiệp.</p>
 <p class="viet">Điều Giác Ngộ Thứ Nhì: Nhiều ham muốn sẽ khổ. Sanh tử nhọc nhằn là do khởi từ lòng ham muốn. Ít ham muốn và không tạo tác thì thân tâm tự tại.</p>
 <p class="viet">Điều Giác Ngộ Thứ Ba: Cái tâm này không bao giờ biết đủ và mãi luôn mong cầu. Cho nên nó làm cho tội ác tăng trưởng. Bồ-Tát thì không như thế. Các ngài luôn có chánh niệm và biết đủ. Họ sống an nhàn giản dị là để tu Đạo. Việc làm duy nhất của họ là tu tập trí tuệ.</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b10–b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">phatphapungdung.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b10–b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai điều này đi thành cặp: **thiểu dục** (<span class="han">少欲</span>, ít muốn) và **tri túc** (<span class="han">知足</span>, biết đủ). Khác nhau ở chỗ: ít muốn là chưa có thì không mong nhiều; biết đủ là đã có thì không đòi thêm.
@@ -58,7 +58,7 @@ Hai điều này đi thành cặp: **thiểu dục** (<span class="han">少欲</
 <p class="han">第四覺知：懈怠墜落；常行精進，破煩惱惡，摧伏四魔，出陰界獄。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ tứ giác tri: Giải đãi trụy lạc; thường hành tinh tiến, phá phiền não ác, tồi phục tứ ma, xuất ấm giới ngục.</p>
 <p class="viet">Điều Giác Ngộ Thứ Tư: Lười biếng dẫn đến trụy lạc. Phải luôn tu hành tinh tấn, phá phiền não ác, tồi phục bốn loại ma, và ra khỏi ngục tù của năm uẩn.</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b14–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">phatphapungdung.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b14–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Bốn ma** (<span class="han">四魔</span>) theo cách giải thích truyền thống là: phiền não ma, ngũ uẩn ma, tử ma và thiên ma. Ba ma đầu không phải là quỷ thần bên ngoài mà là chính những gì cản trở ta từ bên trong: phiền não, sự bám vào thân tâm, và nỗi sợ chết. "Ra khỏi ngục ấm giới" (<span class="han">出陰界獄</span>) là ra khỏi sự giam hãm của năm uẩn, mười tám giới: những thứ ta tưởng là "mình".
@@ -73,7 +73,7 @@ Các điều thứ năm đến thứ bảy, không trích ở đây, lần lư�
 <p class="han">第八覺知：生死熾然，苦惱無量。發大乘心，普濟一切；願代眾生，受無量苦；令諸眾生，畢竟大樂。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ bát giác tri: Sinh tử sí nhiên, khổ não vô lượng. Phát đại thừa tâm, phổ tế nhất thiết; nguyện đại chúng sinh, thọ vô lượng khổ; lệnh chư chúng sinh, tất cánh đại lạc.</p>
 <p class="viet">Điều Giác Ngộ Thứ Tám: Sanh tử ví như ngọn lửa cháy phừng và chúng mang theo vô lượng khổ não. Hãy phát tâm Đại Thừa để rộng độ tất cả. Hãy nguyện vì chúng sanh mà thọ vô lượng khổ của họ và chỉ dẫn hết thảy đến niềm an lạc cứu cánh.</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b23–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">phatphapungdung.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b23–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bảy điều đầu phần lớn hướng vào việc tự tu: thấy vô thường, bớt muốn, biết đủ, tinh tấn, học hỏi, bố thí, xa dục. Điều thứ tám xoay hướng ra ngoài: thấy sinh tử như **lửa cháy** (<span class="han">熾然</span>, gợi nhớ bài kinh Lửa Cháy, SN 35.28), người có tâm lớn không chỉ tìm đường ra cho riêng mình mà **phát tâm Đại Thừa, độ khắp tất cả**, thậm chí nguyện **chịu khổ thay** chúng sinh (<span class="han">願代眾生，受無量苦</span>).
@@ -111,5 +111,5 @@ Tên "đại nhân giác" có gốc rõ trong AN 8.30: tám suy niệm của b�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T17, no. 779, 佛說八大人覺經, 後漢 安世高譯, p. 715b06–b25 — <a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0779_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Nguyên Thuận dịch, "Kinh Tám Điều Giác Ngộ Của Bậc Đại Nhân" — trích từ <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">phatphapungdung.com</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T17, no. 779, 佛說八大人覺經, 後漢 安世高譯, p. 715b06–b25 — <a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA).
+- **Bản Việt:** Nguyên Thuận dịch, "Kinh Tám Điều Giác Ngộ Của Bậc Đại Nhân" — trích từ <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Định nghĩa thứ nhất · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
 <p class="pali">‘āsavānaṁ khayā samaṇo hotī’ti.</p>
 <p class="viet">“Do sự cạn kiệt của các lậu hoặc mà trở thành vị Sa-môn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sa-môn theo nghĩa cao nhất là bậc A-la-hán.
@@ -60,7 +60,7 @@ Sa-môn theo nghĩa cao nhất là bậc A-la-hán.
 <div class="kinh"><div class="kinh-head">Định nghĩa thứ hai · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
 <p class="pali">‘Catubbhi dhammehi samaṅgibhūtaṁ, Taṁ ve naraṁ samaṇaṁ āhu loke’ti.</p>
 <p class="viet">“Vị có trạng thái đã sở hữu bốn pháp, đương nhiên thế gian đã gọi vị ấy là Sa-môn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thế gian gọi Sa-môn theo những đức tính nhìn thấy được.
@@ -70,7 +70,7 @@ Thế gian gọi Sa-môn theo những đức tính nhìn thấy được.
 <div class="kinh"><div class="kinh-head">Bốn pháp · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
 <p class="pali">Tatrime cattāro dhammā khanti appāhāratā rativippahānaṁ ākiñcaññaṁ. Sabbāni panetāni aparikkhīṇāsavassa sakilesasseva honti.</p>
 <p class="viet">“Trong trường hợp ấy, bốn pháp này là: kham nhẫn, hạn chế về vật thực, dứt trừ hẳn sự thỏa thích, không sở hữu bất cứ vật gì. Tuy nhiên, người có lậu hoặc chưa được đoạn diệt, thậm chí còn ô nhiễm, vẫn có tất cả các pháp này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỗ vướng của vua: người còn phiền não cũng có thể nhẫn nại, ít ăn.
@@ -80,7 +80,7 @@ Chỗ vướng của vua: người còn phiền não cũng có thể nhẫn nạ
 <div class="kinh"><div class="kinh-head">Lời theo đức hạnh, lời trọn vẹn · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
 <p class="pali">Tadidaṁ, mahārāja, vacanaṁ tesaṁ tesaṁ puggalānaṁ guṇavasena bhaṇitaṁ— ‘catubbhi dhammehi samaṅgibhūtaṁ, taṁ ve naraṁ samaṇaṁ āhu loke’ti, idaṁ pana niravasesavacanaṁ ‘āsavānaṁ khayā samaṇo hotī’ti. Api ca, mahārāja, ye keci kilesūpasamāya paṭipannā, te sabbe upādāyupādāya samaṇo khīṇāsavo aggamakkhāyati.</p>
 <p class="viet">“Tâu đại vương, lời nói này đây đã được nói về phương diện đức hạnh của những con người ấy đấy: ‘Vị có trạng thái đã sở hữu bốn pháp, đương nhiên thế gian đã gọi vị ấy là Sa-môn.’ Còn đây là lời nói trọn vẹn: ‘Do sự cạn kiệt của các lậu hoặc mà trở thành vị Sa-môn.’ Hơn nữa tâu đại vương, liên quan và đề cập đến tất cả những vị đã thực hành nhằm làm an tịnh các phiền não thì vị Sa-môn có lậu hoặc đã cạn kiệt được gọi là hạng nhất.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai định nghĩa không loại trừ nhau mà là hai mức độ.
@@ -90,7 +90,7 @@ Hai định nghĩa không loại trừ nhau mà là hai mức độ.
 <div class="kinh"><div class="kinh-head">Hoa nhài · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, yāni kānici jalajathalajapupphāni, vassikaṁ tesaṁ aggamakkhāyati, avasesāni yāni kānici vividhāni pupphajātāni, sabbāni tāni pupphāniyeva, upādāyupādāya pana vassikaṁyeva pupphaṁ janassa patthitaṁ pihayitaṁ; evameva kho, mahārāja, ye keci kilesūpasamāya paṭipannā, te sabbe upādāyupādāya samaṇo khīṇāsavo aggamakkhāyati.</p>
 <p class="viet">“Tâu đại vương, giống như trong số bất cứ các loài hoa nào sống ở nước hoặc sống ở đất liền, thì hoa nhài được gọi là hạng nhất. Hơn nữa, liên quan và đề cập đến tất cả các loài hoa nào đó còn lại, đủ các hạng, thì chỉ riêng hoa nhài là được con người mong cầu, ước muốn. Tâu đại vương, tương tợ y như thế liên quan và đề cập đến tất cả những vị đã thực hành nhằm làm an tịnh các phiền não thì vị Sa-môn có lậu hoặc đã cạn kiệt được gọi là hạng nhất.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mọi loài hoa đều là hoa, nhưng hoa nhài được xem là hạng nhất.
@@ -100,7 +100,7 @@ Mọi loài hoa đều là hoa, nhưng hoa nhài được xem là hạng nhất.
 <div class="kinh"><div class="kinh-head">Gạo sāli · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, sabbadhaññānaṁ sāli aggamakkhāyati, yā kāci avasesā vividhā dhaññajātiyo, tā sabbā upādāyupādāya bhojanāni sarīrayāpanāya, sāliyeva tesaṁ aggamakkhāyati;</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như trong số tất cả các loại hạt thì gạo sāli được gọi là hạng nhất. Liên quan và đề cập đến bất cứ các loại hạt còn lại, đủ các hạng, là các loại vật thực nhằm nuôi dưỡng cơ thể, thì chỉ riêng gạo sāli được gọi là hạng nhất trong số các loại ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mọi người tu đều đáng quý; vị dứt lậu hoặc đứng đầu. Xem [A-la-hán](/tra-cuu/a-la-han/).

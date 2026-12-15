@@ -252,4 +252,4 @@ Khác biệt đáng kể giữa hai bản song tạng:
 - Bài song tạng Pāḷi tương đương: [MN33 - Đại Kinh Người Chăn Bò (Mahāgopālaka Sutta)](/blog/mn33-dai-kinh-nguoi-chan-bo-mahagopalaka/)
 - Bản Pāḷi gần tương đương trong Tăng Chi Bộ — AN 11.17 Gopālasutta: [suttacentral.net/an11.17](https://suttacentral.net/an11.17)
 - Danh mục kinh tương đương: [suttacentral.net/sa1249](https://suttacentral.net/sa1249) (API parallels, tra ngày 11/11/2026)
-- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* về mười một pháp nằm ở [bài MN33](/blog/mn33-dai-kinh-nguoi-chan-bo-mahagopalaka/#giải-thích) — xem [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* về mười một pháp nằm ở [bài MN33](/blog/mn33-dai-kinh-nguoi-chan-bo-mahagopalaka/#giải-thích) — xem [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).

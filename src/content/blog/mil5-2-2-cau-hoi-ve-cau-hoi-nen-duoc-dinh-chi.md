@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Không biết hay che giấu? · Mil 5.2.2 Abyākaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">‘natthānanda, tathāgatassa dhammesu ācariyamuṭṭhī’ti, puna ca therena mālukyaputtena pañhaṁ puṭṭho na byākāsi. Eso kho, bhante nāgasena, pañho dvayanto ekantanissito bhavissati ajānanena vā guyhakaraṇena vā.</p>
 <p class="viet">“Này Ānanda, không có bàn tay nắm lại của vị thầy ở các giáo lý của đức Như Lai.’ Và thêm nữa khi được trưởng lão Māluṅkyaputta hỏi câu hỏi, Ngài đã không trả lời. Thưa ngài Nāgasena, câu hỏi này có hai đầu mối và sẽ được nương vào một đầu mối: hoặc là do sự không biết hoặc là do việc che giấu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua dồn câu hỏi vào hai đầu: im lặng là vì không biết (trái với toàn tri) hoặc vì giấu (trái với lời Phật).
@@ -60,7 +60,7 @@ Vua dồn câu hỏi vào hai đầu: im lặng là vì không biết (trái v�
 <div class="kinh"><div class="kinh-head">Bốn cách trả lời · Mil 5.2.2 Abyākaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Cattārimāni, mahārāja, pañhabyākaraṇāni. Katamāni cattāri? Ekaṁsabyākaraṇīyo pañho vibhajjabyākaraṇīyo pañho paṭipucchābyākaraṇīyo pañho ṭhapanīyo pañhoti.</p>
 <p class="viet">“Tâu đại vương, đây là bốn cách trả lời câu hỏi. Bốn cách nào? ‘Câu hỏi nên được trả lời dứt khoát, câu hỏi nên được trả lời sau khi phân tích, câu hỏi nên được trả lời bằng sự hỏi lại, câu hỏi nên được đình chỉ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn cách này cũng được kể trong Tăng Chi Bộ (AN 4.42).
@@ -70,7 +70,7 @@ Bốn cách này cũng được kể trong Tăng Chi Bộ (AN 4.42).
 <div class="kinh"><div class="kinh-head">Trả lời dứt khoát · Mil 5.2.2 Abyākaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Katamo ca, mahārāja, ekaṁsabyākaraṇīyo pañho? ‘Rūpaṁ aniccan’ti ekaṁsabyākaraṇīyo pañho,</p>
 <p class="viet">“Tâu đại vương, câu hỏi nên được trả lời dứt khoát là câu hỏi nào? ‘Có phải sắc là vô thường?’ là câu hỏi nên được trả lời dứt khoát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sắc là [vô thường](/tra-cuu/vo-thuong/): câu trả lời là “phải”, không cần phân tích. Xem [năm uẩn](/tra-cuu/ngu-uan/).
@@ -80,7 +80,7 @@ Sắc là [vô thường](/tra-cuu/vo-thuong/): câu trả lời là “phải�
 <div class="kinh"><div class="kinh-head">Câu hỏi nên được đình chỉ · Mil 5.2.2 Abyākaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Katamo ṭhapanīyo pañho? ‘Sassato loko’ti ṭhapanīyo pañho, ‘asassato loko’ti, ‘antavā loko’ti, ‘anantavā loko’ti, ‘antavā ca anantavā ca loko’ti, ‘nevantavā nānantavā loko’ti, ‘taṁ jīvaṁ taṁ sarīran’ti, ‘aññaṁ jīvaṁ aññaṁ sarīran’ti, ‘hoti tathāgato paraṁ maraṇā’ti, ‘na hoti tathāgato paraṁ maraṇā’ti, ‘hoti ca na ca hoti tathāgato paraṁ maraṇā’ti, ‘neva hoti na na hoti tathāgato paraṁ maraṇā’ti ṭhapanīyo pañho, ayaṁ ṭhapanīyo pañho.</p>
 <p class="viet">“Câu hỏi nên được đình chỉ là câu hỏi nào? ‘Thế giới là thường còn’ là câu hỏi nên được đình chỉ. ‘Thế giới là không thường còn,’ ‘Thế giới là có giới hạn,’ ‘Thế giới là không có giới hạn,’ ‘Thế giới là có giới hạn và không có giới hạn,’ ‘Thế giới không phải là có giới hạn và cũng không phải là không có giới hạn,’ ‘Mạng sống là vật ấy thân thể là vật ấy,’ ‘Mạng sống là vật khác thân thể là vật khác,’ ‘Có phải đức Như Lai hiện hữu ở nơi khác sau khi chết,’ ‘Có phải đức Như Lai không hiện hữu ở nơi khác sau khi chết,’ ‘Có phải đức Như Lai hiện hữu và không hiện hữu ở nơi khác sau khi chết,’ ‘Có phải đức Như Lai không hiện hữu và không phải là không hiện hữu ở nơi khác sau khi chết’ là câu hỏi nên được đình chỉ. Đây là câu hỏi nên được đình chỉ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách đầy đủ gồm mười câu về thế giới, về mạng sống và thân, và về Như Lai sau khi chết.
@@ -90,7 +90,7 @@ Danh sách đầy đủ gồm mười câu về thế giới, về mạng sống
 <div class="kinh"><div class="kinh-head">Không có lý do để làm sáng tỏ · Mil 5.2.2 Abyākaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Bhagavā, mahārāja, therassa mālukyaputtassa taṁ ṭhapanīyaṁ pañhaṁ na byākāsi. So pana pañho kiṅkāraṇā ṭhapanīyo? Na tassa dīpanāya hetu vā kāraṇaṁ vā atthi, tasmā so pañho ṭhapanīyo. Natthi buddhānaṁ bhagavantānaṁ akāraṇamahetukaṁ giramudīraṇan”ti.</p>
 <p class="viet">“Tâu đại vương, đức Thế Tôn đã không trả lời câu hỏi nên được đình chỉ ấy của trưởng lão Māluṅkyaputta. Vậy thì vì lý do gì mà câu hỏi ấy là nên được đình chỉ? Không có nguyên nhân hay là lý do cho việc làm sáng tỏ nó, do đó câu hỏi ấy là nên được đình chỉ. Đối với chư Phật Thế Tôn, không có việc thốt lên lời nói không có lý do, không có nguyên nhân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu then chốt: im lặng không phải là giấu, mà vì câu hỏi không dẫn đến lợi ích nào. Xem [vô ký](/tra-cuu/vo-ky/).

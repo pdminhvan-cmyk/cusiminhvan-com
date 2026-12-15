@@ -96,7 +96,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">680. Những cỗ xe chở hạt mè so sánh với (thời gian ở) địa ngục Paduma đã được các bậc hiểu biết tính đếm là năm mươi nghìn koṭi (5 x 10.000 x 10 triệu = 500 tỷ) thêm vào một ngàn hai trăm koṭi (12 x 100 x 10 triệu = 12 tỷ) nữa.</p>
 <p class="viet">681. Các địa ngục khổ đau đến chừng nào, thậm chí còn phải sống lâu ở nơi ấy đến chừng ấy, đã được nói đến ở đây; vì thế, nên thận trọng giữ gìn lời nói và ý nghĩ đối với những bậc có đức hạnh trong sạch, hiền thiện, và tốt lành.”</p>
 <p class="viet">Dứt Kinh Kokālika.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#10" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.10/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

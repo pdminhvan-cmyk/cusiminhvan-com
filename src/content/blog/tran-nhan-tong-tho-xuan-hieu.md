@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">不知春已歸</p>
 <p class="viet">一雙白蝴蝶</p>
 <p class="viet">拍拍趁花飛</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_hi%E1%BB%83u_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_hi%E1%BB%83u_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân hiểu, Phiên âm Hán Việt - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Thụy khởi khải song phi</p>
 <p class="viet">Bất tri xuân dĩ quy</p>
 <p class="viet">Nhất song bạch hồ điệp</p>
 <p class="viet">Phách phách sấn hoa phi.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_hi%E1%BB%83u_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_hi%E1%BB%83u_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân hiểu, Bản dịch của Ngô Tất Tố - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Ngủ dậy ngỏ song mây,</p>
 <p class="viet">Xuân về vẫn chửa hay.</p>
 <p class="viet">Song song đôi bướm trắng,</p>
 <p class="viet">Phất phất sấn hoa bay.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_hi%E1%BB%83u_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_hi%E1%BB%83u_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

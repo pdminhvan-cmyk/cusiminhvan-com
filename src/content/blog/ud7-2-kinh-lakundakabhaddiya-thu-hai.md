@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Đức Phật nói kệ ở đây?", a: "Theo Ud 7.1, vị ấy đã giải thoát khỏi các lậu hoặc. Bài kệ mô tả người đã cắt đứt vòng luân chuyển, như con sông khô không còn chảy: không cần dạy thêm để vượt khổ nữa." }
   - { q: "Hữu học là gì?", a: "Hữu học (sekha) là người đã vào dòng thánh nhưng còn phải tu học, chưa đạt A-la-hán. Bậc A-la-hán được gọi là vô học." }
   - { q: "Ud 7.2 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T210, T212, T213 và Udānavarga 26. Chưa có bài tương đương trên site." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.2"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.2"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Như vầy tôi nghe:</p>
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ Tôn giả Sàriputta, với pháp thoại gồm nhiều pháp môn, đang thuyết trình, khích lệ, làm cho phấn khởi, làm cho hoan hỷ, Tôn giả Bhaddiya người lùn; lại càng nhiệt tình hơn lên khi Tôn giả Sàriputta nghĩ rằng: "Tôn giả Bhaddiya người lùn là một vị hữu học". Thế Tôn thấy Tôn giả Sàriputta với pháp thoại gồm nhiều pháp môn, là một vị hữu học. Sau khi hiểu biết ý nghĩa này, Thế Tôn ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>2. Cắt đứt được luân chuyển,<br/>Ðạt được sự không dục,<br/>Hoàn toàn được khô cạn,<br/>Nước sông không chảy nữa,<br/>Cắt đứt, lưu chuyển đứng,<br/>Là giải thoát đau khổ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

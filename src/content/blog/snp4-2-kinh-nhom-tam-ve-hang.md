@@ -56,7 +56,7 @@ Kinh không có văn xuôi duyên khởi. Tên Việt theo Ngài Indacanda: "Kin
 <p class="viet">782. Nên dẹp bỏ sự mong muốn ở cả hai thái cực, sau khi biết toàn diện về xúc thì không còn thèm muốn, bản thân chê trách điều nào thì không làm điều ấy, người sáng trí không nhơ bẩn ở những điều đã được thấy đã được nghe.</p>
 <p class="viet">783. Sau khi biết toàn diện về tưởng, có thể băng qua dòng lũ, bậc hiền trí không bị vấy bẩn ở các sự bám giữ, có mũi tên đã được lấy ra, không bị xao lãng trong khi sinh hoạt, không mong ước đời này và đời khác.</p>
 <p class="viet">Dứt Kinh Nhóm Tám về Hang.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#02" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.2/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

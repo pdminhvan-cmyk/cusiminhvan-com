@@ -198,5 +198,5 @@ Khác biệt đáng kể giữa hai bản:
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 548 — SuttaCentral](https://suttacentral.net/sa548/vi/tue_sy-thang)
 - Bài song tạng Pāḷi tương đương: [MN84 - Kinh Madhurà (Madhura Sutta)](/blog/mn84-kinh-madhura-madhura/)
 - Danh mục kinh tương đương: [suttacentral.net/sa548](https://suttacentral.net/sa548) (API parallels, tra ngày 11/11/2026)
-- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* về bối cảnh (dòng dõi, xuất thân nhà vua) nằm ở [bài MN84](/blog/mn84-kinh-madhura-madhura/#giải-thích) — xem [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* về bối cảnh (dòng dõi, xuất thân nhà vua) nằm ở [bài MN84](/blog/mn84-kinh-madhura-madhura/#giải-thích) — xem [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
 - Âm Hán-Việt tên kinh/nhân vật do chuyển tự (nguồn chuyển: `kit/tools/hanviet.json`); <span class="han">摩偷羅</span> = Ma-thâu-la, <span class="han">摩訶迦旃延</span> = Ma-ha Ca-chiên-diên.

@@ -88,7 +88,7 @@ Bài kệ dài 75 kệ. Dưới đây trích kệ 1-3, 10, 13, 18, 33, 41-44, 49
 <p class="viet">Sau khi đứng lên, Aṇīkadatta ấy đã chắp tay thỉnh cầu mẹ cha của nàng rằng: ‘Quý vị hãy cho phép Sumedhā được xuất gia; nàng sẽ có sự nhìn thấy Giải Thoát và Chân Lý.’</p>
 <p class="viet">Được mẹ cha cho phép, bị sợ hãi vì sự sầu muộn và lo sợ (luân hồi), nàng đã xuất gia. Trong khi còn là vị ni tu tập sự, sáu Thắng Trí và quả vị cao cả đã được (nàng) chứng ngộ.</p>
 <p class="viet">Những người nào tin tưởng vào lời nói của bậc Trí Tuệ Cao Thượng thì thực hành như vậy, họ nhàm chán việc đi đến các hữu, sau khi nhàm chán họ lìa khỏi ái luyến.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig16.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig16.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig16.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig16.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig16.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig16.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

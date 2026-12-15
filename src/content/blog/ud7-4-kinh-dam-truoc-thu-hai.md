@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ Ud 7.4 dùng những hình ảnh nào?", a: "Mù vì dục, bị lưới che phủ, bị ái bao trùm, bị trói bởi kẻ thân của sự phóng dật, như cá mắc miệng lưới; họ đi đến già chết như con bê bú sữa đi theo mẹ." }
   - { q: "Kẻ thân của phóng dật là ai?", a: "Pāli pamattabandhu thường được hiểu là Ma vương, kẻ làm bạn với người phóng dật. Bản Việt dịch là trói buộc phóng dật." }
   - { q: "Ud 7.4 có kinh tương đương không?", a: "Theo SuttaCentral: Trưởng Lão Tăng Kệ 4.8, bản Hán T210, T212, T213, Udānavarga 3. Chưa có bài tương đương trên site." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.4"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.4"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ, nhiều người ở Sàvatthi phần lớn đắm say quá độ về các dục (như trên III)... trong các dục. Rồi Thế Tôn vào buổi sáng đắp y, cầm bát đi vào Sàvatthi để khất thực. Rồi Thế Tôn thấy các người ấy ở Sàvatthi... trong các dục.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>4. Bị mù bởi các dục,<br/>Bị bao phủ bởi lưới,<br/>Bị ái dục bao trùm,<br/>Lại còn bị trói buộc,<br/>Bởi trói buộc phóng dật,<br/>Như cá mắc miệng lưới,<br/>Họ đi đến già chết,<br/>Như con bê bú sữa.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

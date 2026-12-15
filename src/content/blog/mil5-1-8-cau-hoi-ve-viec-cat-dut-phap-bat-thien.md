@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mọi cảm thọ đều do nghiệp? · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
 <p class="pali">Natthi, bhante, vinā kammena vedayitaṁ, sabbaṁ taṁ vedayitaṁ kammamūlakaṁ, taṁ kammeneva vedayati, ayampi ubhato koṭiko pañho tavānuppatto, so tayā nibbāhitabbo”ti.</p>
 <p class="viet">“Thưa ngài, không có cảm thọ tách rời khỏi nghiệp, tất cả cảm thọ ấy có gốc rễ ở nghiệp, được cảm nhận chỉ do nghiệp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là tiền đề của vua, cũng là quan điểm mà kinh gọi là “mọi cảm thọ do việc làm trong quá khứ”.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Tám lý do của cảm thọ · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
 <p class="pali">“Na hi, mahārāja, sabbaṁ taṁ vedayitaṁ kammamūlakaṁ. Aṭṭhahi, mahārāja, kāraṇehi vedayitāni uppajjanti, yehi kāraṇehi puthū sattā vedanā vediyanti.</p>
 <p class="viet">“Tâu đại vương, không hẳn tất cả cảm thọ ấy có gốc rễ ở nghiệp. Tâu đại vương, các cảm thọ sanh lên do tám lý do, do các lý do ấy chúng sanh phàm phu cảm nhận các thọ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [thọ](/tra-cuu/tho-vedana/).
@@ -70,7 +70,7 @@ Xem [thọ](/tra-cuu/tho-vedana/).
 <div class="kinh"><div class="kinh-head">Phần do nghiệp là ít · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
 <p class="pali">Iti kho, mahārāja, appaṁ kammavipākajaṁ, bahutaraṁ avasesaṁ. Tattha bālā ‘sabbaṁ kammavipākajaṁ yevā’ti atidhāvanti. Taṁ kammaṁ na sakkā vinā buddhañāṇena vavatthānaṁ kātuṁ.</p>
 <p class="viet">“Tâu đại vương, như thế do quả thành tựu của nghiệp thì ít, phần còn lại thì nhiều hơn. Ở đây, những kẻ ngu vượt quá (khi cho rằng): ‘Tất cả đều do quả thành tựu của nghiệp;’ thiếu đi trí tuệ của đức Phật không thể thực hiện việc xác định đối với nghiệp ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỉ trí tuệ của đức Phật mới phân định được phần nào do [nghiệp](/tra-cuu/nghiep/); người thường quy hết cho nghiệp là “vượt quá”.
@@ -80,7 +80,7 @@ Chỉ trí tuệ của đức Phật mới phân định được phần nào do
 <div class="kinh"><div class="kinh-head">Hòn đá của Devadatta · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
 <p class="pali">Devadatto hi, mahārāja, bahūni jātisatasahassāni tathāgate āghātaṁ bandhi, so tena āghātena mahatiṁ garuṁ silaṁ gahetvā ‘matthake pātessāmī’ti muñci, athaññe dve selā āgantvā taṁ silaṁ tathāgataṁ asampattaṁyeva sampaṭicchiṁsu, tāsaṁ pahārena papaṭikā bhijjitvā bhagavato pāde patitvā ruhiraṁ uppādesi, kammavipākato vā, mahārāja, bhagavato esā vedanā nibbattā kiriyato vā, tatuddhaṁ natthaññā vedanā.</p>
 <p class="viet">“Tâu đại vương, bởi vì Devadatta đã buộc oan trái với đức Như Lai nhiều trăm ngàn kiếp sống. Do sự oan trái ấy, kẻ ấy đã cầm lấy hòn đá to nặng rồi buông ra (nghĩ rằng): ‘Ta sẽ làm cho rơi ở đỉnh đầu.’ Khi ấy, có hai tảng đá khác đã tiến đến hứng chịu hòn đá ấy khi còn chưa chạm vào đức Như Lai. Do sự va chạm của chúng, có miểng đá bị bể đã rơi vào bàn chân của đức Thế Tôn và làm chảy máu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Oan trái của Devadatta kéo dài nhiều trăm ngàn kiếp sống, nhưng vết thương là do hành động ngay lúc ấy.
@@ -90,7 +90,7 @@ Oan trái của Devadatta kéo dài nhiều trăm ngàn kiếp sống, nhưng v�
 <div class="kinh"><div class="kinh-head">Cục đất rơi xuống đại địa · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
 <p class="pali">Yathā leḍḍu pubbe akatena mahāpathaviyaṁ nipatati; evameva kho, mahārāja, tathāgatassa pubbe akatena sā sakalikā pāde nipatitā.</p>
 <p class="viet">“Giống như cục đất rơi xuống đại địa cầu không do nghiệp đã làm trước đây, tâu đại vương, tương tợ y như thế đối với đức Như Lai miểng đá ấy đã rơi xuống ở bàn chân không do nghiệp đã làm trước đây.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đại địa không có nghiệp nào khiến cục đất rơi vào nó; người ta đào xới đất cũng không vì nghiệp của đất.
@@ -100,7 +100,7 @@ Oan trái của Devadatta kéo dài nhiều trăm ngàn kiếp sống, nhưng v�
 <div class="kinh"><div class="kinh-head">Lời dạy Sīvaka · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
 <p class="pali">Tatra, sīvaka, ye te samaṇabrāhmaṇā evaṁvādino evaṁdiṭṭhino “yaṁ kiñcāyaṁ purisapuggalo paṭisaṁvedeti sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā, sabbaṁ taṁ pubbe katahetū”ti. Yañca sāmaṁ ñātaṁ, tañca atidhāvanti, yañca loke saccasammataṁ, tañca atidhāvanti. Tasmā tesaṁ samaṇabrāhmaṇānaṁ micchāti vadāmi.</p>
 <p class="viet">“Này Sīvaka, về điều này những Sa-môn, Bà-la-môn nào có học thuyết như vầy, có quan điểm như vầy: ‘Bất cứ điều gì mà người nam này cảm giác được, là lạc, hay là khổ, hay là không khổ không lạc, tất cả điều ấy có nhân là việc đã làm trong quá khứ,’ họ vượt quá điều đã được tự mình biết, họ vượt quá điều đã được chấp nhận là sự thật ở thế gian. Vì thế, Ta nói rằng: ‘Điều sai trái thuộc về các Sa-môn, Bà-la-môn ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phật bác bỏ thuyết “tất cả do việc làm trong quá khứ” vì nó vượt quá điều tự mình biết và điều thế gian công nhận.

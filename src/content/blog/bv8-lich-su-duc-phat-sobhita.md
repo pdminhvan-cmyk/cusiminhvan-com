@@ -87,7 +87,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Đức Phật ấy là vị tương đương với các bậc không thể sánh bằng, và các vị Thinh Văn ấy là đã thành tựu các năng lực, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đức Phật Sobhita, đấng Toàn Giác cao quý đã Niết Bàn tại tu viện Sīha. Đã có sự phân tán xá-lợi từ xứ sở ấy đến khắp các nơi.</p>
 <p class="viet">Lịch sử đức Phật Sobhita là phần thứ sáu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv8/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

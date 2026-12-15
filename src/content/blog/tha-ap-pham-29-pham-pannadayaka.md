@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ẩn sĩ dâng lá cây trong gian nhà lá · Tha-ap 283 Paṇṇadāyaka</div><div class="kinh-body">
 <p class="pali">“Paṇṇasāle nisinnomhi, / paṇṇabhojanabhojano; / Upaviṭṭhañca maṁ santaṁ, / upāgacchi mahāisi. // Siddhattho lokapajjoto, / sabbalokatikicchako; / Tassa paṇṇaṁ mayā dinnaṁ, / nisinnaṁ paṇṇasanthare.</p>
 <p class="viet">"Tôi đã ngồi xuống trong gian nhà lá, có bữa ăn là vật thực bằng lá cây. Bậc Đại Hiền Trí đã đi đến gần tôi trong lúc tôi đang ngồi. … Bậc Quang Đăng của thế gian Siddhattha là người thầy thuốc của tất cả thế gian. Khi Ngài đã ngồi xuống ở tấm thảm lá cây, tôi đã dâng cúng lá cây đến Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap283/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap283/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap283/pli/ms" target="_blank" rel="noopener">tha-ap283:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap283/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap283/pli/ms" target="_blank" rel="noopener">tha-ap283:1-2</a></span>
 </div></div>
 
 Pāḷi "paṇṇasāle nisinnomhi, paṇṇabhojanabhojano": ngồi trong nhà lá, ăn thức ăn bằng lá. Đức Phật Siddhattha được gọi là "người thầy thuốc của tất cả thế gian" (sabbalokatikicchako). Ẩn sĩ dâng chính thức ăn của mình, trên tấm thảm lá (paṇṇasanthare).
@@ -71,7 +71,7 @@ Pāḷi "paṇṇasāle nisinnomhi, paṇṇabhojanabhojano": ngồi trong nhà 
 <div class="kinh"><div class="kinh-head">Yêu tinh ở cánh cổng phía nam dâng một bông hoa · Tha-ap 286 Ekapupphiya</div><div class="kinh-body">
 <p class="pali">“Dakkhiṇamhi duvāramhi, / pisāco āsahaṁ tadā; / Addasaṁ virajaṁ buddhaṁ, / pītaraṁsiṁva bhāṇumaṁ. // Vipassissa naraggassa, / sabbalokahitesino; / Ekapupphaṁ mayā dinnaṁ, / dvipadindassa tādino.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là con yêu tinh ở cánh cổng phía nam. Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm, tợ như mặt trời có tia sáng màu vàng. … Tôi đã dâng cúng một bông hoa đến bậc Tối Thượng Nhân Vipassī, vị có sự tầm cầu lợi ích cho tất cả thế gian, bậc Chúa Tể của loài người như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap286/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap286/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap286/pli/ms" target="_blank" rel="noopener">tha-ap286:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap286/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap286/pli/ms" target="_blank" rel="noopener">tha-ap286:1-2</a></span>
 </div></div>
 
 Pāḷi "dakkhiṇamhi duvāramhi, pisāco āsahaṁ tadā": tôi là con yêu tinh (pisāca) ở cánh cổng phía nam. Vật dâng chỉ là một bông hoa (ekapupphaṁ), từ đó có tên ký sự.
@@ -81,7 +81,7 @@ Pāḷi "dakkhiṇamhi duvāramhi, pisāco āsahaṁ tadā": tôi là con yêu t
 <div class="kinh"><div class="kinh-head">Dâng người phục vụ lên đức Phật · Tha-ap 288 Upaṭṭhākadāyaka</div><div class="kinh-body">
 <p class="pali">Pakkosāpiya tassāhaṁ, / sabbalokahitesino; / Upaṭṭhāko mayā dinno, / siddhatthassa mahesino. // Paṭiggahetvā sambuddho, / niyyādesi mahāmuni; / Uṭṭhāya āsanā tamhā, / pakkāmi pācināmukho.</p>
 <p class="viet">"Sau khi cho người thỉnh mời bậc có sự tầm cầu lợi ích cho tất cả thế gian ấy, tôi đã dâng cúng người phục vụ đến bậc Đại Ẩn Sĩ Siddhattha. … Sau khi tiếp nhận, đấng Toàn Giác bậc Đại Hiền Trí đã gởi trả lại (người phục vụ cho tôi), rồi đã từ chỗ ngồi ấy đứng dậy và ra đi, mặt hướng phía đông."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap288/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap288/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap288/pli/ms" target="_blank" rel="noopener">tha-ap288:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap288/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap288/pli/ms" target="_blank" rel="noopener">tha-ap288:2-3</a></span>
 </div></div>
 
 Pāḷi "upaṭṭhāko mayā dinno": người phục vụ đã được tôi dâng. Đức Phật nhận rồi "gởi trả lại" (niyyādesi) và ra đi "mặt hướng phía đông" (pācināmukho). Tên ký sự Upaṭṭhākadāyaka nghĩa là "người dâng người hầu".
@@ -91,7 +91,7 @@ Pāḷi "upaṭṭhāko mayā dinno": người phục vụ đã được tôi d�
 <div class="kinh"><div class="kinh-head">Bảy ngày xuất gia sau nỗi bất hạnh · Tha-ap 290 Sattāhapabbajita</div><div class="kinh-body">
 <p class="pali">“Vipassissa bhagavato, / saṅgho sakkatamānito; / Byasanaṁ me anuppattaṁ, / ñātibhedo pure ahu. // Pabbajjaṁ upagantvāna, / byasanupasamāyahaṁ; / Sattāhābhirato tattha, / satthusāsanakamyatā.</p>
 <p class="viet">"Hội Chúng của đức Thế Tôn Vipassī là được tôn sùng kính trọng. Có điều bất hạnh đã xảy đến cho tôi là trước đây thân quyến đã có sự chia rẽ. … Tôi đã đi đến sự xuất gia nhằm làm lắng dịu điều bất hạnh. Tại nơi ấy, do sự mong mỏi Giáo Pháp của bậc Đạo Sư, tôi đã được thỏa thích trong bảy ngày."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap290/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap290/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap290/pli/ms" target="_blank" rel="noopener">tha-ap290:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap290/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap290/pli/ms" target="_blank" rel="noopener">tha-ap290:1-2</a></span>
 </div></div>
 
 Pāḷi "byasanupasamāyahaṁ": để làm lắng dịu điều bất hạnh. Xuất gia ở đây bắt đầu từ một nỗi đau gia đình (thân quyến chia rẽ), không phải từ lý tưởng; vậy mà bảy ngày "thỏa thích" (sattāhābhirato) trong lời dạy cũng được kể là quả báu của việc xuất gia (pabbajjāya idaṁ phalaṁ).
@@ -101,7 +101,7 @@ Pāḷi "byasanupasamāyahaṁ": để làm lắng dịu điều bất hạnh. X
 <div class="kinh"><div class="kinh-head">Người đứng đầu tám mươi bốn ngàn người xuất gia · Tha-ap 292 Pubbaṅgamiya</div><div class="kinh-body">
 <p class="pali">“Cullāsītisahassāni, / pabbajimha akiñcanā; / Tesaṁ pubbaṅgamo āsiṁ, / uttamatthassa pattiyā. // Sarāgā sabhavā cete, / vippasannamanāvilā; / Upaṭṭhahiṁsu sakkaccaṁ, / pasannā sehi pāṇibhi.</p>
 <p class="viet">"Nhằm đạt đến mục đích tối thượng, chúng tôi tám mươi bốn ngàn người đã xuất gia, không còn sở hữu gì. Trong số các vị ấy, tôi đã là người đứng đầu. … Và các vị này được thanh tịnh, không bị chộn rộn, dầu còn tham ái và còn sự tái sanh. Được tịnh tín, các vị này đã tự tay phục vụ (chư Thánh nhân) một cách tôn kính."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap292/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap292/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap292/pli/ms" target="_blank" rel="noopener">tha-ap292:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap292/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap292/pli/ms" target="_blank" rel="noopener">tha-ap292:1-2</a></span>
 </div></div>
 
 Pāḷi "cullāsītisahassāni": tám mươi bốn ngàn. Những người này "còn tham ái và còn sự tái sanh" (sarāgā sabhavā) nhưng tự tay phục vụ các đấng Tự Chủ (sayambhū) đã đoạn tận lậu hoặc, tức các vị Phật Độc Giác (bản Việt ghi chung là "chư Thánh nhân"). Kệ kết gọi quả báu là "quả báu của việc tự chế ngự" (saññamassa idaṁ phalaṁ).
@@ -126,5 +126,5 @@ Phẩm Paṇṇadāyaka cho thấy việc thiện có thể rất nhỏ hoặc r
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap283](https://suttacentral.net/tha-ap283/vi/indacanda), [tha-ap284](https://suttacentral.net/tha-ap284/vi/indacanda), [tha-ap285](https://suttacentral.net/tha-ap285/vi/indacanda), [tha-ap286](https://suttacentral.net/tha-ap286/vi/indacanda), [tha-ap287](https://suttacentral.net/tha-ap287/vi/indacanda), [tha-ap288](https://suttacentral.net/tha-ap288/vi/indacanda), [tha-ap289](https://suttacentral.net/tha-ap289/vi/indacanda), [tha-ap290](https://suttacentral.net/tha-ap290/vi/indacanda), [tha-ap291](https://suttacentral.net/tha-ap291/vi/indacanda), [tha-ap292](https://suttacentral.net/tha-ap292/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap283](https://suttacentral.net/tha-ap283/vi/indacanda), [tha-ap284](https://suttacentral.net/tha-ap284/vi/indacanda), [tha-ap285](https://suttacentral.net/tha-ap285/vi/indacanda), [tha-ap286](https://suttacentral.net/tha-ap286/vi/indacanda), [tha-ap287](https://suttacentral.net/tha-ap287/vi/indacanda), [tha-ap288](https://suttacentral.net/tha-ap288/vi/indacanda), [tha-ap289](https://suttacentral.net/tha-ap289/vi/indacanda), [tha-ap290](https://suttacentral.net/tha-ap290/vi/indacanda), [tha-ap291](https://suttacentral.net/tha-ap291/vi/indacanda), [tha-ap292](https://suttacentral.net/tha-ap292/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap283](https://suttacentral.net/tha-ap283/pli/ms), [tha-ap284](https://suttacentral.net/tha-ap284/pli/ms), [tha-ap285](https://suttacentral.net/tha-ap285/pli/ms), [tha-ap286](https://suttacentral.net/tha-ap286/pli/ms), [tha-ap287](https://suttacentral.net/tha-ap287/pli/ms), [tha-ap288](https://suttacentral.net/tha-ap288/pli/ms), [tha-ap289](https://suttacentral.net/tha-ap289/pli/ms), [tha-ap290](https://suttacentral.net/tha-ap290/pli/ms), [tha-ap291](https://suttacentral.net/tha-ap291/pli/ms), [tha-ap292](https://suttacentral.net/tha-ap292/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

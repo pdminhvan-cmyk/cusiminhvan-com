@@ -52,7 +52,7 @@ Câu hỏi thứ mười một của các học trò Bà-la-môn Bāvarī (xem [
 <p class="viet">1103. (Đức Thế Tôn nói: “Này Jatukaṇṇi,) ngươi hãy xua đi sự thèm khát ở các dục để nhìn thấy sự xuất ly là an toàn. Đối với ngươi, chớ có bất cứ điều gì được nắm bắt hay bị rời bỏ.</p>
 <p class="viet">1104. Điều (ô nhiễm) nào trước đây (quá khứ), ngươi hãy làm cho nó khô héo. Chớ có bất cứ (ô nhiễm) gì ở nơi ngươi sau này (vị lai). Nếu ngươi sẽ không nắm lấy (điều gì) ở khoảng giữa (hiện tại), ngươi sẽ sống an tịnh.</p>
 <p class="viet">1105. Này ông Bà-la-môn, đối với vị đã xa lìa sự thèm khát ở danh và sắc về mọi phương diện, đối với vị ấy các lậu hoặc không hiện hữu, bởi vì chúng con người rơi vào sự thống trị của Tử thần.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#11" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.12/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

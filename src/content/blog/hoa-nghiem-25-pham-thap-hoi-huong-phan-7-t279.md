@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thập hồi hướn
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thập Hồi Hướng (十迴向品)"
 heroImage: "/images/posts/hoa-nghiem-25-hoi-huong-7-hero-v1.webp"
 heroAlt: "Phẩm Thập Hồi Hướng phần 7 - chữ Hán 真如"
-source: "CBETA T279 quyển 29-30 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 29-30 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -47,7 +47,7 @@ index: false
 <p class="viet">Tất cả sở hữu của thế gian</p>
 <p class="viet">Các thứ quả báo đều chẳng đồng</p>
 <p class="viet">Tất cả đều do nghiệp lực thành</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 160b26–c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 160b26–c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh không nói về một đấng ban thưởng hay trừng phạt. Thế gian khác nhau vì hành động bằng thân, lời nói, ý nghĩ khác nhau. Câu chúng sinh như huyễn hóa không có thật không phủ nhận con người, mà nói rằng không có một cái tôi cố định đứng sau hành động; chính chuỗi nhân quả tạo nên những gì ta thấy.
@@ -91,7 +91,7 @@ Kinh không nói về một đấng ban thưởng hay trừng phạt. Thế gian
 <p class="viet">Như tánh chơn như, hạnh cũng vậy</p>
 <p class="viet">Như tánh chơn như vốn chơn thiệt</p>
 <p class="viet">Hạnh cũng như vậy đồng chơn như.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 164c22–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 164c22–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Chân như ở đây không phải một thực thể ẩn sau thế giới, mà là cách nói về tánh như thật của các pháp: không có pháp nào có tự tánh riêng (<span class="han">不得自性是真性</span>). Hành động của Bồ-tát cũng vậy, có mặt khắp nơi nhưng không bám vào chỗ nào. Với người trẻ, có thể hiểu đơn giản: làm việc tốt theo cách tự nhiên như quy luật vận hành, không cần dán nhãn tôi.
@@ -115,6 +115,6 @@ Chân như ở đây không phải một thực thể ẩn sau thế giới, mà
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

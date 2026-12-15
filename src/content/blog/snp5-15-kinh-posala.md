@@ -51,7 +51,7 @@ Câu hỏi thứ mười bốn của các học trò Bà-la-môn Bāvarī (xem [
 <p class="viet">1118. Đối với vị có sắc tưởng đã không còn, có sự dứt bỏ toàn bộ về thân, đang nhìn thấy nội phần và ngoại phần là ‘không có gì,’ thưa vị dòng Sakya, tôi hỏi thêm về trí (của vị ấy). Vị thuộc hạng như thế ấy nên được hướng dẫn như thế nào?”</p>
 <p class="viet">1119. (Đức Thế Tôn nói: “Này Posāla,) trong khi biết rõ tất cả các chỗ trú của thức, đức Như Lai biết vị ấy đang trú (ở đâu), được tự do, có nơi ấy là mục tiêu chính yếu.</p>
 <p class="viet">1120. Sau khi biết được nguồn sanh khởi của Vô sở hữu xứ, (biết được) ‘vui thích là sự ràng buộc,’ sau khi biết rõ điều ấy như vậy, từ đó nhìn thấy rõ nơi ấy; đây là trí như thật của vị Bà-la-môn đã sống hoàn hảo ấy.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#14" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.15/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#14" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

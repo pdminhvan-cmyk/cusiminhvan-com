@@ -35,12 +35,12 @@ Một hôm, thầy mang cháo về trai đường thì hết nước uống, bè
     <p class="viet">Người tà ý nhiếp phục,<br/>Tham sắc bén nhìn tịnh,<br/>Người ấy ái tăng trưởng,<br/>Làm giây trói mình chặt.<br/><br/>Ai vui, an tịnh ý,<br/>Quán bất tịnh, thường niệm,<br/>Người ấy sẽ diệt ái,<br/>Cắt đứt Ma trói buộc.</p>
     <p class="han">心念放逸者，見婬以為淨，<br/>恩愛意盛增，從是造獄牢；<br/><br/>覺意滅婬者，常念欲不淨，<br/>從是出邪獄，能斷老死患。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Cūḷadhanuggahapaṇḍitavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cūḷadhanuggahapaṇḍitavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.18-32.19 (T 0571a24-27; SC Verse 561-562).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm niệm phóng dật giả, kiến dâm dĩ vi tịnh, ân ái ý thịnh tăng, tùng thị tạo ngục lao. / Giác ý diệt dâm giả, thường niệm dục bất tịnh, tùng thị xuất tà ngục, năng đoạn lão tử hoạn.</em><br/>
 <strong>Nghĩa từ:</strong> 放逸 <em>phóng dật</em> = buông lung · 以為淨 <em>dĩ vi tịnh</em> = cho là đẹp sạch · 盛增 <em>thịnh tăng</em> = tăng mạnh · 獄牢 <em>ngục lao</em> = nhà tù · 覺意 <em>giác ý</em> = ý tỉnh giác · 不淨 <em>bất tịnh</em> = không sạch · 邪獄 <em>tà ngục</em> = ngục tà vạy · 老死 <em>lão tử</em> = già chết</p>
@@ -70,6 +70,6 @@ Chuyện tiền thân trong tích truyện giống một lời nhắc: lòng ái
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp349/en/sujato](https://suttacentral.net/dhp349/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cūḷadhanuggahapaṇḍitavatthu" (chuyện chàng xạ thủ trẻ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cūḷadhanuggahapaṇḍitavatthu" (chuyện chàng xạ thủ trẻ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

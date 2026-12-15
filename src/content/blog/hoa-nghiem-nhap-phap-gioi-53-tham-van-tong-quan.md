@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm nhập pháp giới"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Nhập Pháp Giới (入法界品)"
 heroImage: "/images/posts/hoa-nghiem-nhap-phap-gioi-53-tham-van-hero-v1.webp"
 heroAlt: "Nhập Pháp Giới tổng quan - chữ Hán 善財"
-source: "CBETA T279 quyển 60-80 · Phạn Gaṇḍavyūha (GRETIL) · 84000 Toh 44-45 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net, buddhamountain.ca)"
+source: "CBETA T279 quyển 60-80 · Phạn Gaṇḍavyūha (GRETIL) · 84000 Toh 44-45 · Bản Việt HT. Thích Trí Tịnh "
 draft: false
 index: false
 ---
@@ -97,7 +97,7 @@ Hành trình bắt đầu và kết thúc với Văn Thù. Ở lần gặp thứ
 <p class="han">若離信根，心劣憂悔，功行不具，退失精勤，於一善根心生住著，於少功德便以為足</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ly tín căn, tâm liệt ưu hối, công hành bất cụ, thoái thất tinh cần, ư nhất thiện căn tâm sanh trú trước, ư thiểu công đức tiện dĩ vi túc</p>
 <p class="viet">Lành thay ! lành thay ! Nầy Thiện nam tử ! nếu rời tín căn thời tâm yếu kém, lo sợ an năn công hạnh chẳng tròn đủ, thối thất tinh cần, nơi một thiện căn sanh lòng trụ trước, với chút ít công đức đã cho là đủ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 439b10–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 439b10–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Rồi Thiện Tài gặp Phổ Hiền, và hành trình khép lại bằng chữ đồng:
@@ -106,7 +106,7 @@ Rồi Thiện Tài gặp Phổ Hiền, và hành trình khép lại bằng chữ
 <p class="han">當是之時，善財童子則次第得普賢菩薩諸行願海，與普賢等，與諸佛等，一身充滿一切世界</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương thị chi thời, thiện tài đồng tử tắc thứ đệ đắc phổ hiền bồ tát chư hành nguyện hải, dữ phổ hiền đẳng, dữ chư Phật đẳng, nhất thân sung mãn nhất thiết thế giới</p>
 <p class="viet">Đương lúc đó, Thiện Tài thứ đệ được những hạnh nguyện hải của Phổ Hiền Bồ Tát, đồng với Phổ Hiền, đồng với chư Phật một thân sung mãn tất cả thế giới</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 442b21–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 442b21–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Cách đọc hành trình
@@ -128,8 +128,8 @@ Rồi Thiện Tài gặp Phổ Hiền, và hành trình khép lại bằng chữ
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279, quyển 60-80 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279, quyển 60-80 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Phạn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>. Tên chương theo bản này.
 - **Anh:** 84000, The Stem Array - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co</a>.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -159,4 +159,4 @@ Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ 
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma20/vi/tue_sy](https://suttacentral.net/ma20/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma20](https://suttacentral.net/ma20)
 - Pāḷi tương đương: SN42.13, [suttacentral.net/sn42.13](https://suttacentral.net/sn42.13)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

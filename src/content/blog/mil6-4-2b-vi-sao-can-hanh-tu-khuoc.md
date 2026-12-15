@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Lời vặn của vua · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yadi, bhante nāgasena, gihī agārikā kāmabhogino santaṁ paramatthaṁ nibbānaṁ sacchikaronti, atha imāni dhutaṅgāni kimatthaṁ sādhenti, tena kāraṇena dhutaṅgāni akiccakarāni honti.</p>
 <p class="viet">“Thưa ngài Nāgasena, nếu những người tại gia, sống ở nhà, có sự thọ hưởng các dục, chứng ngộ sự an tịnh, mục đích tối hậu, Niết Bàn, thế thì các pháp từ khước phục vụ mục đích gì?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là phản bác mạnh nhất: nếu không cần mà vẫn đến được, thì con đường khó là thừa.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Đánh thắng bằng nắm tay · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Yadi muṭṭhīhi paṭisattuniggaho bhavati, kiṁ asisattisaradhanukodaṇḍalaguḷamuggarehi?</p>
 <p class="viet">“Nếu sự trấn áp kẻ thù nghịch là bằng các nắm tay, thì cần gì với gươm, giáo, tên, cung, nỏ, đùi cui, chày vồ?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một trong chín ví dụ vua đưa ra: thuốc men, vũ khí, cái thang, giường nằm, cây cầu...
@@ -70,7 +70,7 @@ Một trong chín ví dụ vua đưa ra: thuốc men, vũ khí, cái thang, giư
 <div class="kinh"><div class="kinh-head">Hai mươi tám đức tính · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Aṭṭhavīsati kho panime, mahārāja, dhutaṅgaguṇā yathābhuccaguṇā, yehi guṇehi dhutaṅgāni sabbabuddhānaṁ pihayitāni patthitāni.</p>
 <p class="viet">“Tâu đại vương, hai mươi tám đức tính này của các pháp từ khước là các đức tính đúng theo bản thể; do những đức tính này, các pháp từ khước được chư Phật ước ao, mong mỏi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena không trả lời ngay mà nêu giá trị của hạnh từ khước trước: nuôi mạng trong sạch, có quả an lạc, không tội lỗi.
@@ -80,7 +80,7 @@ Nāgasena không trả lời ngay mà nêu giá trị của hạnh từ khước
 <div class="kinh"><div class="kinh-head">Mười hạng người xứng đáng · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Dasa ime, mahārāja, puggalā dhutaguṇārahā. Katame dasa? Saddho hoti hirimā dhitimā akuho atthavasī alolo sikkhākāmo daḷhasamādāno anujjhānabahulo mettāvihārī, ime kho, mahārāja, dasa puggalā dhutaguṇārahā.</p>
 <p class="viet">“Tâu đại vương, mười hạng người này là xứng đáng với hạnh từ khước. Mười hạng nào? Là người có đức tin, có sự hổ thẹn (tội lỗi), có sự sáng suốt, không lường gạt, có khả năng đối với mục đích, không tham, ưa thích sự học tập, có sự thọ trì kiên cố, không có nhiều sự than phiền, có sự an trú tâm từ. Tâu đại vương, mười hạng người này là xứng đáng với hạnh từ khước.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hạnh từ khước không phải cho bất kỳ ai: cần [đức tin](/tra-cuu/tin-saddha/), sự hổ thẹn và tâm từ đi kèm.
@@ -90,7 +90,7 @@ Hạnh từ khước không phải cho bất kỳ ai: cần [đức tin](/tra-cu
 <div class="kinh"><div class="kinh-head">Câu trả lời chính · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Ye te, mahārāja, gihī agārikā kāmabhogino santaṁ paramatthaṁ nibbānaṁ sacchikaronti, sabbe te purimāsu jātīsu terasasu dhutaguṇesu katūpāsanā katabhūmikammā, te tattha cārañca paṭipattiñca sodhayitvā ajjetarahi gihīyeva santā santaṁ paramatthaṁ nibbānaṁ sacchikaronti.</p>
 <p class="viet">“Tâu đại vương, những người nào là người tại gia, sống ở nhà, có sự thọ hưởng các dục, chứng ngộ sự an tịnh, mục đích tối hậu, Niết Bàn, tất cả những người ấy trong những kiếp sống trước đây đã thực hành sự huấn luyện, đã thực hành các công việc căn bản trong mười ba hạnh từ khước. Những người ấy, sau khi đã hoàn chỉnh cách cư xử và sự thực hành ở tại nơi ấy, giờ đây hôm nay trong khi còn là người tại gia vẫn chứng ngộ sự an tịnh, mục đích tối hậu, Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cư sĩ chứng ngộ không phải không có công phu: công phu ấy đã làm ở các đời trước.
@@ -100,7 +100,7 @@ Cư sĩ chứng ngộ không phải không có công phu: công phu ấy đã l�
 <div class="kinh"><div class="kinh-head">Không có tập luyện trước · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Na, mahārāja, dhutaguṇesu pubbāsevanaṁ vinā ekissāyeva jātiyā arahattaṁ sacchikiriyā hoti, uttamena pana vīriyena uttamāya paṭipattiyā tathārūpena ācariyena kalyāṇamittena arahattaṁ sacchikiriyā hoti.</p>
 <p class="viet">“không có sự luyện tập trước đây về các hạnh từ khước thì không có được sự chứng ngộ phẩm vị A-la-hán chỉ trong một kiếp sống, hơn nữa với sự tinh tấn tột bực, với sự thực hành tột bực, với người thầy có hình thức như thế, với người bạn tốt lành thì có được sự chứng ngộ phẩm vị A-la-hán.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ người cung thủ dạy học trò ở phòng tập rồi mới ra trận: chứng [A-la-hán](/tra-cuu/a-la-han/) trong một đời cần nền tảng đã tập.
@@ -110,7 +110,7 @@ Ví dụ người cung thủ dạy học trò ở phòng tập rồi mới ra tr
 <div class="kinh"><div class="kinh-head">Hạt giống không được tưới · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, udakassa asecanena bījānaṁ avirūhanaṁ hoti; evameva kho, mahārāja, dhutaguṇehi avisuddhānaṁ dhammābhisamayo na hoti.</p>
 <p class="viet">“Tâu đại vương, giống như không có sự rưới nước thì không có sự mọc lên của hạt giống. Tâu đại vương, tương tợ y như thế không có sự lãnh hội Giáo Pháp đối với những người chưa được hoàn thiện về các hạnh từ khước.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu ngắn gọn nhất của phần này.

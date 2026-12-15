@@ -13,7 +13,7 @@ faq:
   - { q: "Hemaka không hài lòng điều gì?", a: "Những gì các thầy trước đây giải thích cho ông khác với lời dạy của Gotama đều là nghe nói lại theo truyền thống, làm tăng trưởng suy nghĩ." }
   - { q: "Niết bàn được mô tả thế nào trong câu trả lời?", a: "Sự xua đi mong muốn và luyến ái ở các vật đáng yêu đã được thấy, nghe, cảm giác, nhận thức là vị thế Niết Bàn, Bất Hoại." }
   - { q: "Ai đã vượt qua sự vướng mắc?", a: "Những người hiểu thông điều này, có niệm, đã nhận thức Giáo Pháp, đã diệt tắt và luôn yên tịnh." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd12"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Mọi điều ấy là sự tăng trưởng suy nghĩ · Nidd 2.12 Hemakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Ye me pubbe viyākaṁsu, (iccāyasmā hemako) Huraṁ gotamasāsanā; Iccāsi iti bhavissati, Sabbaṁ taṁ itihītihaṁ; Sabbaṁ taṁ takkavaḍḍhanaṁ, Nāhaṁ tattha abhiramin”ti.</p>
 <p class="viet">"(Tôn giả Hemaka nói rằng:) “Những người nào trước đây đã giải thích cho con khác với lời dạy của Gotama (nói rằng): ‘Đã là như vầy, sẽ là như vầy,’ mọi điều ấy đều do nghe nói lại theo truyền thống, mọi điều ấy đều là sự tăng trưởng suy nghĩ, con không thích thú về điều ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hemaka phân biệt hai loại hiểu biết: điều nghe nói lại theo truyền thống và điều tự thấy; loại thứ nhất chỉ làm suy nghĩ tăng thêm.
@@ -57,7 +57,7 @@ Hemaka phân biệt hai loại hiểu biết: điều nghe nói lại theo truy�
 <div class="kinh"><div class="kinh-head">Vị thế Niết Bàn, Bất Hoại · Nidd 2.12 Hemakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Idha diṭṭhasutamutaviññātesu, Piyarūpesu hemaka; Chandarāgavinodanaṁ, Nibbānapadamaccutan”ti.</p>
 <p class="viet">"Ở đây, sự xua đi mong muốn và luyến ái ở các vật có vẻ đáng yêu đã được thấy, đã được nghe, đã được cảm giác, đã được nhận thức, này Hemaka, là vị thế Niết Bàn, Bất Hoại."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Niết bàn](/tra-cuu/niet-ban/) ở đây được nói bằng ngôn ngữ của kinh nghiệm thường ngày: buông luyến ái với những gì thấy, nghe, cảm, biết.
@@ -67,7 +67,7 @@ Hemaka phân biệt hai loại hiểu biết: điều nghe nói lại theo truy�
 <div class="kinh"><div class="kinh-head">Đã vượt qua sự vướng mắc ở thế gian · Nidd 2.12 Hemakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Etadaññāya ye satā, diṭṭhadhammābhinibbutā; Upasantā ca te sadā, tiṇṇā loke visattikan”ti.</p>
 <p class="viet">"Sau khi hiểu thông điều này, những người nào có niệm, đã nhận thức được Giáo Pháp, đã được diệt tắt, và những người ấy luôn luôn yên tịnh, họ đã vượt qua sự vướng mắc ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Có [niệm](/tra-cuu/chanh-niem/), thấy pháp, diệt tắt, yên tịnh: bốn nét của người đã đến bờ kia.

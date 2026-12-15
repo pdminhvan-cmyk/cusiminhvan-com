@@ -54,7 +54,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Con đứng ở đầu, nơi chóp đỉnh, của chính kẻ có hành động ác xấu ấy, và kẻ ấy đã đạt đến lãnh vực khác, là người hầu hạ của riêng con.</p>
 <p class="viet">Thưa ngài, vật nào mà những người khác thải ra, vật ấy là thức ăn của con. Và sau đó, vật mà con thải ra, kẻ ấy sống nhờ vật ấy.”</p>
 <p class="viet">Chuyện Nữ Ngạ Quỷ Ăn Phân là thứ chín.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv44/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv44/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv44/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv44/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv44/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv44/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

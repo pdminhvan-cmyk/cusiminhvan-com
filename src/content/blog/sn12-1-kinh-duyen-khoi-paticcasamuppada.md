@@ -77,5 +77,5 @@ Chiều diệt cho thấy khổ không phải định mệnh. Cắt được m�
 
 ## Nguồn tham khảo
 
-- **Pāli SN 12.1:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn12.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn12.1</a>.
-- **Bản Việt SN 12.1:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn12.1/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn12.1/vi/minh_chau</a>.
+- **Pāli SN 12.1:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn12.1/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 12.1:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn12.1/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

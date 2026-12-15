@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Danh mục tiêu đề · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Nicchāto, mokkho vimokkho, vijjāvimutti, adhisīlaṁ, adhicittaṁ, adhipaññā, passaddhi, ñāṇaṁ, dassanaṁ, visuddhi, nekkhammaṁ, nissaraṇaṁ, paviveko, vosaggo, cariyā, jhānavimokkho, bhāvanā, adhiṭṭhānaṁ, jīvitaṁ. [19]</p>
 <p class="viet">“Không khát khao, ‘Được giải thoát’ là giải thoát, minh và giải thoát, thắng giới, thắng tâm, thắng tuệ, tịnh, trí, sự nhận thấy, sự thanh tịnh, sự thoát ly, sự xuất ly, sự tách ly, sự xả ly, hành vi, giải thoát do thiền, sự tu tập, sự khẳng định, cuộc sống.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi tiêu đề sau đó được giải bằng cùng một chuỗi pháp đối trị.
@@ -58,7 +58,7 @@ Mỗi tiêu đề sau đó được giải bằng cùng một chuỗi pháp đ�
 <div class="kinh"><div class="kinh-head">Minh và giải thoát · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Vijjāvimuttīti nekkhammaṁ vijjatīti vijjā, kāmacchandato muccatīti vimutti. Vijjanto muccati, muccanto vijjatīti— vijjāvimutti.</p>
 <p class="viet">“Minh và giải thoát: ‘Sự thoát ly được biết đến’ là minh, ‘được giải thoát khỏi ước muốn trong các dục’ là giải thoát, ‘trong khi được biết đến thì được giải thoát, trong khi được giải thoát thì được biết đến’ là minh và giải thoát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pali chơi chữ <span class="pali">vijjati</span> (được biết, hiện hữu) và <span class="pali">vijjā</span> (minh). Xem [giải thoát](/tra-cuu/giai-thoat/).
@@ -68,7 +68,7 @@ Pali chơi chữ <span class="pali">vijjati</span> (được biết, hiện hữ
 <div class="kinh"><div class="kinh-head">Thắng giới, thắng tâm, thắng tuệ · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Adhisīlaṁ adhicittaṁ adhipaññāti nekkhammena kāmacchandaṁ, saṁvaraṭṭhena sīlavisuddhi, avikkhepaṭṭhena cittavisuddhi, dassanaṭṭhena diṭṭhivisuddhi. Yo tattha saṁvaraṭṭho, ayaṁ adhisīlasikkhā. Yo tattha avikkhepaṭṭho, ayaṁ adhicittasikkhā. Yo tattha dassanaṭṭho, ayaṁ adhipaññāsikkhā.</p>
 <p class="viet">“Thắng giới, thắng tâm, thắng tuệ: Nhờ vào sự thoát ly, có giới thanh tịnh theo ý nghĩa thu thúc ước muốn trong các dục, có tâm thanh tịnh theo ý nghĩa không tản mạn, có kiến thanh tịnh theo ý nghĩa nhận thấy. Trong trường hợp này điều nào có ý nghĩa thu thúc điều ấy là sự học tập về thắng giới, trong trường hợp này điều nào có ý nghĩa không tản mạn điều ấy là sự học tập về thắng tâm, trong trường hợp này điều nào có ý nghĩa nhận thấy điều ấy là sự học tập về thắng tuệ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba học có mặt trong cùng một pháp tu, không phải ba giai đoạn tách rời. Xem [tam học](/tra-cuu/tam-hoc/).
@@ -78,7 +78,7 @@ Ba học có mặt trong cùng một pháp tu, không phải ba giai đoạn tá
 <div class="kinh"><div class="kinh-head">Sự thoát ly · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Nekkhammanti kāmānametaṁ nissaraṇaṁ, yadidaṁ nekkhammaṁ. Rūpānametaṁ nissaraṇaṁ, yadidaṁ āruppaṁ. Yaṁ kho pana kiñci bhūtaṁ saṅkhataṁ paṭiccasamuppannaṁ, nirodho tassa nekkhammaṁ. Byāpādassa abyāpādo nekkhammaṁ.</p>
 <p class="viet">“Sự thoát ly: Đây là sự xuất ly khỏi các dục, tức là sự thoát ly. Đây là sự xuất ly khỏi các sắc, tức là vô sắc. Hơn nữa, bất cứ điều gì hiện hữu, còn tạo tác, được tùy thuận sanh lên, sự diệt tận là thoát ly khỏi điều ấy. Đối với sân độc, không sân độc là sự thoát ly.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu “thoát ly khỏi các dục, vô sắc thoát khỏi các sắc, diệt tận thoát khỏi mọi pháp hữu vi” cũng gặp trong Kinh Phật Thuyết Như Vậy (Itivuttaka 72). Xem [xuất ly](/tra-cuu/xuat-ly/).
@@ -88,7 +88,7 @@ Câu “thoát ly khỏi các dục, vô sắc thoát khỏi các sắc, diệt 
 <div class="kinh"><div class="kinh-head">Giải thoát do thiền · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Jhānavimokkhoti nekkhammaṁ jhāyatīti— jhānaṁ. Kāmacchandaṁ jhāpetīti— jhānaṁ. Jhāyanto muccatīti— jhānavimokkho. Jhāpento muccatīti— jhānavimokkho. Jhāyantīti dhammā. Jhāpentīti kilese. Jhāte ca jhāpe ca jānātīti— jhānajhāyī.</p>
 <p class="viet">“Giải thoát do thiền: ‘Sự thoát ly được nung nấu là thiền, ‘(hành giả) thiêu đốt ước muốn trong các dục’ là thiền, ‘trong khi được nung nấu, (hành giả) giải thoát’ là giải thoát do thiền, ‘trong khi thiêu đốt, (hành giả) giải thoát’ là giải thoát do thiền, ‘được nung nấu’ là các pháp, ‘(hành giả) thiêu đốt’ là các phiền não, ‘biết điều được nung nấu và điều được thiêu đốt’ là có sự thiêu đốt do thiền.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pali chơi chữ <span class="pali">jhāyati</span> (thiền, được nung nấu) và <span class="pali">jhāpeti</span> (thiêu đốt). Xem [thiền](/tra-cuu/thien-jhana/).
@@ -98,7 +98,7 @@ Pali chơi chữ <span class="pali">jhāyati</span> (thiền, được nung nấ
 <div class="kinh"><div class="kinh-head">Sự tu tập, sự khẳng định, cuộc sống · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Bhāvanā adhiṭṭhānaṁ jīvitanti kāmacchandaṁ pajahanto nekkhammaṁ bhāvetīti— bhāvanāsampanno. Nekkhammavasena cittaṁ adhiṭṭhātīti— adhiṭṭhānasampanno.</p>
 <p class="viet">“Sự tu tập, sự khẳng định, cuộc sống: ‘Trong khi dứt bỏ ước muốn trong các dục, (hành giả) tu tập sự thoát ly,’ (vị ấy) có được sự tu tập. ‘Do nhờ năng lực của sự thoát ly, (hành giả) khẳng định tâm,’ (vị ấy) có được sự khẳng định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự khẳng định (<span class="pali">adhiṭṭhāna</span>): tâm được đặt vững trên pháp đã tu.
@@ -108,7 +108,7 @@ Sự khẳng định (<span class="pali">adhiṭṭhāna</span>): tâm được 
 <div class="kinh"><div class="kinh-head">Đến hội chúng nào cũng tự tín · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Svāyaṁ evaṁ bhāvanāsampanno adhiṭṭhānasampanno ājīvasampanno yaññadeva parisaṁ upasaṅkamati— yadi khattiyaparisaṁ yadi brāhmaṇaparisaṁ yadi gahapatiparisaṁ yadi samaṇaparisaṁ— visārado upasaṅkamati amaṅkubhūto. Taṁ kissa hetu? Tathā hi so bhāvanāsampanno adhiṭṭhānasampanno ājīvasampanno.</p>
 <p class="viet">“Có được sự tu tập, có được sự khẳng định, có được cuộc sống như thế, vị này đây đi đến bất cứ tập thể nào, dầu là tập thể Sát-đế-lỵ, dầu là tập thể Bà-la-môn, dầu là tập thể gia chủ, dầu là tập thể Sa-môn, vị ấy đi đến với lòng tự tín, không bị bối rối.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết của chuyên luận đưa toàn bộ phân tích về đời sống: người tu thật sự không cần che giấu điều gì khi đứng trước người khác.
@@ -118,7 +118,7 @@ Câu kết của chuyên luận đưa toàn bộ phân tích về đời sống:
 <div class="kinh"><div class="kinh-head">Kệ tóm phẩm Tuệ · Pts 3.10</div><div class="kinh-body">
 <p class="pali">Paññā iddhi abhisamayo, viveko cariyapañcamo; Pāṭihāri samasīsi, satipaṭṭhānā vipassanā; Tatiye paññāvaggamhi, mātikāya ca te dasāti.</p>
 <p class="viet">“Tuệ, thần thông, lãnh hội, → viễn ly, hạnh thứ năm, phép kỳ diệu, đứng đầu, thiết lập niệm, minh sát, tiêu đề nữa là mười thuộc phẩm Tuệ, thứ ba.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ tóm mười chuyên luận của phẩm Tuệ, từ [Pts 3.1](/blog/pts3-1-giang-ve-tue/) đến bài này.

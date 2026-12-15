@@ -77,7 +77,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Mahāpanthaka.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Trưởng lão Mahākaccāyana, vị Sirimitta, vị Mahāpanthaka. Ở nhóm tám này, có hai mươi bốn câu kệ.”</p>
 <p class="viet">Nhóm Tám được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag8.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag8.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag8.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag8.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag8.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag8.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu là khoảnh khắc gặp gỡ: lần đầu thấy bậc Đạo Sư không sợ hãi từ bất cứ đâu, Ngài chấn động; ai đã gặp vận may như thế mà còn bỏ qua cơ hội?

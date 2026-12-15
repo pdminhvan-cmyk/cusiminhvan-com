@@ -331,5 +331,5 @@ Trong nội bộ Trung Bộ, nên phân biệt MN88 với **MN89 (Kinh Pháp Tra
 - English — Bhikkhu Sujato, *The Foreign Cloth*: [suttacentral.net/mn88/en/sujato](https://suttacentral.net/mn88/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn88](https://suttacentral.net/mn88) (API parallels, tra ngày 25/10/2026)
 - Bản Hán tương đương: [MA214 — Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [ma214 (SuttaCentral)](https://suttacentral.net/ma214)
-- Chú giải (Papañcasūdanī) — bản Thái-Việt, sudhamma.net: [Giải thích Kinh Bāhitika (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-88-giai-thich-kinh-bahitika.html) · bản web không có số trang
-- [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī) — bản Thái-Việt: [Giải thích Kinh Bāhitika](https://sudhamma.net/chu-giai-thai-viet/kinh-so-88-giai-thich-kinh-bahitika.html) · bản web không có số trang
+- [Chú Giải Trung Bộ Kinh, bản Việt](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

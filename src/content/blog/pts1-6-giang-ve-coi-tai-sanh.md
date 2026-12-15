@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi · Pts 1.6</div><div class="kinh-body">
 <p class="pali">Khattiyamahāsālānaṁ brāhmaṇamahāsālānaṁ gahapatimahāsālānaṁ kāmāvacarānaṁ devānaṁ ñāṇasampayutte katinaṁ hetūnaṁ paccayā upapatti hoti?</p>
 <p class="viet">“Đối với các gia tộc giàu sang dòng Sát-đế-lỵ, các gia tộc giàu sang dòng Bà-la-môn, các gia tộc giàu sang của gia chủ, và chư thiên dục giới, khi được liên kết với trí thì sự sanh lên là do duyên của bao nhiêu nhân?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận hỏi lần lượt cho bốn nhóm: cõi tốt nói chung, gia tộc giàu sang và chư thiên dục giới, chư thiên sắc giới, chư thiên vô sắc giới.
@@ -58,7 +58,7 @@ Luận hỏi lần lượt cho bốn nhóm: cõi tốt nói chung, gia tộc gi�
 <div class="kinh"><div class="kinh-head">Tám nhân · Pts 1.6</div><div class="kinh-body">
 <p class="pali">Gatisampattiyā ñāṇasampayutte aṭṭhannaṁ hetūnaṁ paccayā upapatti hoti.</p>
 <p class="viet">“Đối với sự thành tựu cõi tái sanh, khi được liên kết với trí thì sự sanh lên là do duyên của tám nhân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời giống nhau cho cả bốn nhóm khi tái sanh có trí đi kèm.
@@ -68,7 +68,7 @@ Câu trả lời giống nhau cho cả bốn nhóm khi tái sanh có trí đi k�
 <div class="kinh"><div class="kinh-head">Sát-na tục sinh · Pts 1.6</div><div class="kinh-body">
 <p class="pali">Paṭisandhikkhaṇe pañcakkhandhā sahajātapaccayā honti, aññamaññapaccayā honti, nissayapaccayā honti, vippayuttapaccayā honti.</p>
 <p class="viet">“Vào sát-na tục sinh, năm uẩn là các đồng sanh duyên, là các hỗ tương duyên, là các y chỉ duyên”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận dùng tên các duyên của Vi Diệu Pháp để tả khoảnh khắc nối kiếp. Xem [luân hồi](/tra-cuu/luan-hoi/).
@@ -78,7 +78,7 @@ Luận dùng tên các duyên của Vi Diệu Pháp để tả khoảnh khắc n
 <div class="kinh"><div class="kinh-head">Sáu nhân · Pts 1.6</div><div class="kinh-body">
 <p class="pali">khattiyamahāsālānaṁ brāhmaṇamahāsālānaṁ gahapatimahāsālānaṁ kāmāvacarānaṁ devānaṁ ñāṇavippayutte imesaṁ channaṁ hetūnaṁ paccayā upapatti hotī”ti.</p>
 <p class="viet">“Đối với sự thành tựu cõi tái sanh, khi không được liên kết với trí thì sự sanh lên là do duyên của sáu nhân này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi tái sanh không có trí đi kèm, bớt đi nhân vô si ở hai sát-na, còn sáu nhân.

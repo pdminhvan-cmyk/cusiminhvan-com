@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 3 Lục Độ Tập Kinh: Người nghèo hóa cá
 faq:
   - { q: "Chuyện 3 Lục Độ Tập Kinh kể gì?", a: "Một người nghèo đi cùng các thương nhân, không có của để cho nên tự gieo mình xuống biển cho đàn cá nhỏ khỏi bị ăn." }
   - { q: "Chuyện 3 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org) · Lê Mạnh Thát dịch (thuvienphatviet.com)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt) · Lê Mạnh Thát dịch"
 index: false
 ---
 
@@ -41,13 +41,13 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">-Chúng tôi đều có lòng thương xót, giúp cho, còn ông thì lấy gì để bố thí?</p>
 <p class="viet">Bồ-tát đáp:</p>
 <p class="viet">-Ôi! Thân mạng là thứ mượn tạm, không gì là chẳng thể từ bỏ.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 3 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xưa có vị Bồ tát rất đỗi nghèo khổ, cùng các lái buôn đi đến nước khác.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -60,7 +60,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Người nghèo thuở ấy chính là thân Ta, vì nhiều kiếp thực hiện nhân từ bố thí, cứu vớt chúng sinh, công đức không hề bị hủy hoại, nên nay đắc quả Phật, hiệu Thiên Trung Thiên, là Bậc Đại Hùng trong ba cõi. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -81,6 +81,6 @@ Khi không có của cải, Bồ-tát vẫn còn thân mạng và lòng thương
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 1). Lê Mạnh Thát dịch, quyển 1, đăng tại thuvienphatviet.com.
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
+- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

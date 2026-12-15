@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.5.3 Buddhaappābādhapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘ahamasmi, bhikkhave, brāhmaṇo yācayogo sadā payatapāṇi antimadehadharo anuttaro bhisakko sallakatto’ti. Puna ca bhaṇitaṁ bhagavatā— ‘etadaggaṁ, bhikkhave, mama sāvakānaṁ bhikkhūnaṁ appābādhānaṁ yadidaṁ bākulo’ti. Bhagavato ca sarīre bahukkhattuṁ ābādho uppanno dissati.</p>
 <p class="viet">“Thưa ngài Nāgasena, điều này cũng đã được đức Thế Tôn nói đến: ‘Này các tỳ khưu, Ta là vị Bà-la-môn sẵn sàng đáp ứng sự cầu xin, luôn có bàn tay đưa ra (bố thí), mang thân mạng cuối cùng, là vị y sĩ, vị phẫu thuật vô thượng.’ Và thêm nữa, đức Thế Tôn đã nói rằng: ‘Này các tỳ khưu, vị đứng đầu trong số các tỳ khưu đệ tử ít có bệnh tật của Ta, tức là Bakkula.’ Và bệnh tật được nhìn thấy đã nhiều lần sanh khởi ở cơ thể của đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua thêm một sự thật: thân Phật nhiều lần có bệnh, nên danh hiệu "y sĩ vô thượng" càng khó hiểu.
@@ -60,7 +60,7 @@ Vua thêm một sự thật: thân Phật nhiều lần có bệnh, nên danh hi
 <div class="kinh"><div class="kinh-head">Lời khen xét theo sự chứng đắc riêng · Mil 5.5.3 Buddhaappābādhapañha</div><div class="kinh-body">
 <p class="pali">bākulo’ti, tañca pana bāhirānaṁ āgamānaṁ adhigamānaṁ pariyattīnaṁ attani vijjamānataṁ sandhāya bhāsitaṁ.</p>
 <p class="viet">“Tuy nhiên, điều ấy được nói có liên quan đến tình trạng đang có ở bản thân đối với sự chứng đắc và việc học tập ở bên ngoài (của Tam Tạng).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena tách hai bình diện: một chi phần riêng của đệ tử, và toàn bộ cương vị của bậc Giác Ngộ.
@@ -70,7 +70,7 @@ Nagasena tách hai bình diện: một chi phần riêng của đệ tử, và t
 <div class="kinh"><div class="kinh-head">Đức Thế Tôn vượt trội toàn diện · Mil 5.5.3 Buddhaappābādhapañha</div><div class="kinh-body">
 <p class="pali">Bhagavā pana, mahārāja, anuttaro sīlena samādhinā paññāya vimuttiyā vimuttiñāṇadassanena dasahi ca balehi catūhi vesārajjehi aṭṭhārasahi buddhadhammehi chahi asādhāraṇehi ñāṇehi, kevale ca buddhavisaye taṁ sandhāya bhaṇitaṁ—</p>
 <p class="viet">“Tâu đại vương, tuy nhiên đức Thế Tôn là vượt trội về giới, về định, về tuệ, về giải thoát, về trí tuệ và nhận thức về sự giải thoát, về mười lực, về bốn pháp tự tín, về mười tám pháp của vị Phật, về sáu trí không phổ thông (đến các vị Thinh Văn).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là danh sách các phẩm chất chỉ bậc Chánh Đẳng Giác có đủ. Xem [Mười Như Lai lực](/tra-cuu/nhu-lai-luc/) và [bốn vô sở úy](/tra-cuu/vo-so-uy/).
@@ -80,7 +80,7 @@ Nagasena tách hai bình diện: một chi phần riêng của đệ tử, và t
 <div class="kinh"><div class="kinh-head">Như vị vua giữa muôn người · Mil 5.5.3 Buddhaappābādhapañha</div><div class="kinh-body">
 <p class="pali">Idha, mahārāja, manussesu eko jātimā hoti, eko dhanavā, eko vijjavā, eko sippavā, eko sūro, eko vicakkhaṇo, sabbepete abhibhaviya rājāyeva tesaṁ uttamo hoti; evameva kho, mahārāja, bhagavā sabbasattānaṁ aggo jeṭṭho seṭṭho.</p>
 <p class="viet">“Tâu đại vương, nơi đây ở giữa loài người: một người là có dòng dõi, một người có tài sản, một người có kiến thức, một người có tài nghệ, một người là anh hùng, một người có sự cảnh giác, sau khi vượt trội tất cả những người này, chính đức vua là tối thượng trong số những người ấy. Tâu đại vương, tương tợ y như thế đức Thế Tôn là vị đứng đầu, cao cả, tối thượng trong số tất cả các chúng sanh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người có dòng dõi, có tài sản, có tài nghệ mỗi người hơn ở một mặt, nhưng vua đứng trên tất cả.
@@ -90,7 +90,7 @@ Người có dòng dõi, có tài sản, có tài nghệ mỗi người hơn ở
 <div class="kinh"><div class="kinh-head">Do năng lực của ước nguyện · Mil 5.5.3 Buddhaappābādhapañha</div><div class="kinh-body">
 <p class="pali">Yaṁ pana āyasmā bākulo appābādho ahosi, taṁ abhinīhāravasena, so hi, mahārāja, anomadassissa bhagavato udaravātābādhe uppanne vipassissa ca bhagavato aṭṭhasaṭṭhiyā ca bhikkhusatasahassānaṁ tiṇapupphakaroge uppanne sayaṁ tāpaso samāno nānābhesajjehi taṁ byādhiṁ apanetvā appābādhataṁ patto, bhaṇito ca ‘etadaggaṁ …pe…</p>
 <p class="viet">“Trái lại, về việc đại đức Bakkula đã là người ít có bệnh tật, việc ấy là do năng lực của sự ước nguyện. Tâu đại vương, bởi vì khi bệnh đau bụng bão của đức Thế Tôn Anomadassī đã sanh khởi, và khi bệnh hoa cỏ (dị ứng?) của đức Thế Tôn Vipassī và sáu mươi tám ngàn vị tỳ khưu đã sanh khởi, vị ấy, trong khi bản thân là đạo sĩ khổ hạnh, đã xua đi cơn bệnh ấy bằng vô số thuốc men khác loại nên đã đạt được trạng thái ít bệnh tật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự ít bệnh của Bakkula là quả của việc chữa bệnh cho chư Phật và chư Tăng trong quá khứ.

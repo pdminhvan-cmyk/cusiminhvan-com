@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi thiền trên tòa sen trong am tre giữa rừng
 faq:
   - { q: "Ba kinh Iti 1-3 nói về gì?", a: "Về ba gốc bất thiện: tham (Iti 1), sân (Iti 2), si (Iti 3). Mỗi kinh dạy từ bỏ một gốc và hứa không có tái sanh." }
   - { q: "Si trong kinh nghĩa là gì?", a: "Si (moha) là mê mờ, không thấy rõ sự thật; bài kệ nói chúng sanh vì si mê mà đi đến ác thú." }
-  - { q: "Iti 3 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti3"
+  - { q: "Iti 3 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti3"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Với si bị si mê<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ si mê ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti3/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

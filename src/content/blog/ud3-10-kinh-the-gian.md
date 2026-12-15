@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 3.10 nói gì?", a: "Đời bị thiêu đốt, bị xúc chi phối, hoan hỷ với hữu; nơi nào có hoan hỷ nơi ấy có sợ hãi, có sợ hãi là có khổ. Phạm hạnh được sống để đoạn hữu. Ai thấy như thật, đoạn tận hữu ái thì mát lạnh, vượt mọi hữu." }
   - { q: "Bản Việt và bản Pāli khác nhau ở đâu?", a: "Pāli anissaṭā bhavasmā là không thoát ly khỏi hữu; bản Việt dịch không nương tựa nơi hữu, có lẽ đọc nissaṭa thành nissita. Ngoài ra bản Việt in vi hữu ở chỗ nên là vì hữu." }
   - { q: "Ud 3.10 có kinh tương đương không?", a: "Theo SuttaCentral: Mahāvastu (bản Phạn), Udānavarga 32, Nettippakaraṇa, Peṭakopadesa và bản Hán T210, T212, T213. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.10"
 draft: false
 index: false
 ---
@@ -62,7 +62,7 @@ Toàn bộ kinh: cái nhìn bằng Phật nhãn, bài kệ thứ nhất, đoạn
 <p class="viet">Những Sa môn hay những Bà-la-môn nào đã tuyên bố rằng sự xuất ly khỏi hữu là do phi hữu, tất cả những vị ấy, Ta tuyên bố rằng chúng không nương tựa nơi hữu.</p>
 <p class="viet">Do duyên sanh y, khổ này được sanh khởi. Chính do đoạn diệt tất cả sanh y, khổ không có hiện hữu.</p>
 <p class="viet"><em>11. Hãy xem đời rộng này,<br/>Bị vô minh chi phối,<br/>Các sanh loại được sanh,<br/>Ưa thích được sanh khởi,<br/>Không thoát được sanh hữu.<br/>Với ai đốt sanh hữu,<br/>Tất cả mọi thời, xứ,<br/>Tất cả sanh hữu này,<br/>Vô thường khổ biến hoại,<br/>Như vậy, thấy như thật,<br/>Với chơn chánh trí tuệ,<br/>Hữu ái được đoạn tận,<br/>Phi hữu ái hoan hỷ<br/>Ðoạn diệt ái hoàn toàn,<br/>Ly tham, diệt, hoàn toàn,<br/>Như vậy là Niết Bàn,<br/>Tỷ-kheo ấy mát lạnh,<br/>Không chấp thủ tái sanh,<br/>Nhiếp phục được ma vương,<br/>Trận chiến đã chiến thắng,<br/>Vị Tỷ-kheo như vậy,<br/>Vượt qua mọi sanh hữu.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

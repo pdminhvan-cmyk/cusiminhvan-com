@@ -54,7 +54,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Chàng hãy tạo nghiệp đưa đến cảm thọ ở nơi này, và tâm của chàng hãy tập trung ở nơi này, sau khi đã tạo nghiệp đưa đến cảm thọ ở nơi này, như vậy chàng sẽ đạt được (thiếp) người có dục lạc theo như ước muốn.”</p>
 <p class="viet">“Tốt lắm!” Người ấy sau khi hứa hẹn với nàng ấy, đã tạo nghiệp đưa đến cảm thọ ở nơi ấy, sau khi đã tạo nghiệp đưa đến cảm thọ ở nơi ấy, người thanh niên ấy đã được sanh lên cộng trú với nàng ấy.</p>
 <p class="viet">Chuyện Ngạ Quỷ ở Hồ Rathakāra là thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv28/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv28/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv28/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

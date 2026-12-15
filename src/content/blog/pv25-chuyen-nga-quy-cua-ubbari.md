@@ -67,7 +67,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Sau khi phát triển tâm từ nhằm đạt đến thế giới Phạm Thiên, sau khi xa lìa tâm của người nữ, nàng đã đi đến thế giới Phạm Thiên.”</p>
 <p class="viet">Chuyện Ngạ Quỷ của Ubbarī là thứ mười ba.</p>
 <p class="viet">Phẩm Ubbarī là thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv25/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv25/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv25/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

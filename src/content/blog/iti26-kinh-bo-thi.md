@@ -12,8 +12,8 @@ heroAlt: "Hàng Tỷ-kheo ôm bát nhận lễ vật từ người dân trước
 faq:
   - { q: "Iti 26 nói vì sao người ta không bố thí?", a: "Vì chúng sanh không biết quả dị thục của san sẻ bố thí như Đức Phật biết, nên uế nhiễm xan tham ám ảnh tâm họ." }
   - { q: "Iti 26 nói về miếng ăn cuối cùng thế nào?", a: "Nếu biết quả của bố thí, dầu là miếng ăn cuối cùng, họ cũng không ăn khi chưa san sẻ, nếu có người nhận." }
-  - { q: "Iti 26 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti26"
+  - { q: "Iti 26 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti26"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đấy, điều này được nói đến.</p>
 <p class="viet"><em>Nếu các hàng chúng sanh,<br/>Có thể biết như vậy,<br/>Như bậc Ðại ẩn sĩ,<br/>Ðã nói, tuyên bố lên,<br/>Qua dị thục lớn thay,<br/>Của san sẻ bố thí!<br/>Nhiếp phục uế xan tham,<br/>Với tâm thật thanh tịnh<br/>Ðúng thời họ bố thí,<br/>Ðối với các thánh nhân,<br/>Tại đây bố thí vậy,<br/>Có quả thật to lớn<br/>Cho nhiều các thức ăn,<br/>Kính lễ người đáng kính,<br/>Từ đãy xả, từ bỏ,<br/>Ðịa vị làm con người,<br/>Các người làm bố thí<br/>Ðược đi đến cõi Trời,<br/>Họ đi đến cõi trời,<br/>Tại đấy chúng hoan hỷ,<br/>Với mọi điều sở thích,<br/>Họ thọ hưởng như ý,<br/>Vị không có xan tham,<br/>Ðược thọ hưởng đầy đủ,<br/>Quả dị thục của chúng,<br/>Nhờ san sẻ bố thí.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti26/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti26/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti26/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -30,7 +30,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Chiêm chi tại tiền.</p>
 <p class="viet">Phu thị chi vị,</p>
 <p class="viet">Thượng sĩ chi Thiền.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A1n_Tu%E1%BB%87_Trung_th%C6%B0%E1%BB%A3ng_s%C4%A9" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A1n_Tu%E1%BB%87_Trung_th%C6%B0%E1%BB%A3ng_s%C4%A9" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tán Tuệ Trung thượng sĩ, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Nhìn lên càng thấy cao,</p>
@@ -39,7 +39,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Nhìn lại thấy ở phía trước.</p>
 <p class="viet">Cái đó gọi là:</p>
 <p class="viet">Đạo Thiền của Thượng sĩ.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A1n_Tu%E1%BB%87_Trung_th%C6%B0%E1%BB%A3ng_s%C4%A9" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%C3%A1n_Tu%E1%BB%87_Trung_th%C6%B0%E1%BB%A3ng_s%C4%A9" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -57,5 +57,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

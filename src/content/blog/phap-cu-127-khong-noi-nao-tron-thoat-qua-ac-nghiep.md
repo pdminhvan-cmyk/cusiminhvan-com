@@ -39,12 +39,12 @@ Nghe xong, một vị thưa: vậy thì khi đã tạo ác nghiệp, dù bay lê
     <p class="han">非空、非海中、非隱山石間，<br/>莫能於此處，避免宿惡殃。</p>
     <p class="viet">Không trên trời, giữa biển,<br/>Không lánh vào động núi,<br/>Không chỗ nào trên đời,<br/>Trốn được quả ác nghiệp.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Tayojanavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tayojanavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hành 惡行品 (T04 no210, T 0565a25).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phi không, phi hải trung, phi ẩn sơn thạch gian; mạc năng ư thử xứ, tị miễn túc ác ương.</em><br/>
 <strong>Nghĩa từ:</strong> 非 <em>phi</em> = chẳng phải, không · 空 <em>không</em> = hư không, bầu trời · 海中 <em>hải trung</em> = giữa biển · 隱 <em>ẩn</em> = ẩn náu · 山石間 <em>sơn thạch gian</em> = giữa núi đá · 莫能 <em>mạc năng</em> = chẳng thể · 避免 <em>tị miễn</em> = tránh khỏi · 宿 <em>túc</em> = đời trước, xưa cũ (túc nghiệp) · 惡殃 <em>ác ương</em> = tai ương do ác nghiệp.</p>
@@ -76,6 +76,6 @@ Ba cảnh trong tích truyện là ba "phép thử" cho đúng ba nơi ẩn náu
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hành: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hành: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp127/en/sujato](https://suttacentral.net/dhp127/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ba nhóm tỳ-kheo" (Tayojanavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame.

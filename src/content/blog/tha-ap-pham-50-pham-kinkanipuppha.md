@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba bông hoa cho tấm y trên ngọn cây · Tha-ap 494 Paṁsukūlapūjaka</div><div class="kinh-body">
 <p class="pali">“Himavantassāvidūre, / udaṅgaṇo nāma pabbato; / Tatthaddasaṁ paṁsukūlaṁ, / dumaggamhi vilambitaṁ. // Tīṇi kiṅkaṇipupphāni, / ocinitvānahaṁ tadā; / Haṭṭho haṭṭhena cittena, / paṁsukūlamapūjayiṁ.</p>
 <p class="viet">"Ở không xa núi Hi-mã-lạp, có ngọn núi tên là Udaṅgaṇa. Tại nơi ấy, tôi đã nhìn thấy tấm y may từ vải bị quăng bỏ được treo ở ngọn cây. … Khi ấy, sau khi hái xuống ba bông hoa kiṅkaṇi, tôi đã trở nên mừng rỡ. Với tâm mừng rỡ, tôi đã cúng dường (ba bông hoa) đến tấm y may từ vải bị quăng bỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap494/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap494/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap494/pli/ms" target="_blank" rel="noopener">tha-ap494:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap494/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap494/pli/ms" target="_blank" rel="noopener">tha-ap494:1-2</a></span>
 </div></div>
 
 Pāḷi "Tīṇi kiṅkaṇipupphāni, ocinitvānahaṁ tadā; Haṭṭho haṭṭhena cittena, paṁsukūlamapūjayiṁ": hái ba bông hoa kiṅkaṇi, tôi hoan hỷ với tâm hoan hỷ, cúng dường tấm y phấn tảo. Câu kết gọi tấm y là "arahaddhaja", ngọn cờ (biểu tượng) của bậc A-la-hán.
@@ -71,7 +71,7 @@ Pāḷi "Tīṇi kiṅkaṇipupphāni, ocinitvānahaṁ tadā; Haṭṭho haṭ�
 <div class="kinh"><div class="kinh-head">Ba dấu chân quanh chỗ ở người thợ rừng · Tha-ap 495 Koraṇḍapupphiya</div><div class="kinh-body">
 <p class="pali">Mama āsayasāmantā, / tisso lokagganāyako; / Padāni tīṇi dassesi, / anukampāya cakkhumā. // Akkante ca pade disvā, / tissanāmassa satthuno; / Haṭṭho haṭṭhena cittena, / pade cittaṁ pasādayiṁ.</p>
 <p class="viet">"Do lòng thương tưởng, đấng Lãnh Đạo Thế Gian Tissa, bậc Hữu Nhãn, đã lưu lại ba (dấu) bàn chân ở xung quanh chỗ cư ngụ của tôi. … Và sau khi nhìn thấy ba (dấu) bàn chân đã đi qua của bậc Đạo Sư tên Tissa, tôi đã trở nên mừng rỡ. Với tâm mừng rỡ, tôi đã làm cho tâm được tịnh tín ở (dấu) bàn chân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap495/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap495/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap495/pli/ms" target="_blank" rel="noopener">tha-ap495:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap495/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap495/pli/ms" target="_blank" rel="noopener">tha-ap495:2-3</a></span>
 </div></div>
 
 Pāḷi "Mama āsayasāmantā, tisso lokagganāyako; Padāni tīṇi dassesi, anukampāya cakkhumā": quanh chỗ ở của tôi, đức Tissa bậc Hữu Nhãn vì lòng thương tưởng đã để lộ ba dấu chân. Người kể tự nhận "kusalaṁ me na vijjati" (tôi không có điều lành nào) trước khi gặp dấu chân.
@@ -81,7 +81,7 @@ Pāḷi "Mama āsayasāmantā, tisso lokagganāyako; Padāni tīṇi dassesi, an
 <div class="kinh"><div class="kinh-head">Người làm thuê chia nửa tấm vải · Tha-ap 497 Upaḍḍhadussadāyaka</div><div class="kinh-body">
 <p class="pali">“Padumuttarabhagavato, / sujāto nāma sāvako; / Paṁsukūlaṁ gavesanto, / saṅkāre carate tadā. // Nagare haṁsavatiyā, / paresaṁ bhatako ahaṁ; / Upaḍḍhadussaṁ datvāna, / sirasā abhivādayiṁ.</p>
 <p class="viet">"Lúc bấy giờ, vị Thinh Văn tên Sujāta của đức Thế Tôn Padumuttara, trong lúc tìm kiếm vải bị quăng bỏ, đã đi quanh quẩn ở đống rác. … Là người làm thuê cho những người khác ở trong thành phố Haṁsavatī, tôi đã dâng cúng một nửa số vải và đã đê đầu đảnh lễ (vị ấy)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap497/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap497/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap497/pli/ms" target="_blank" rel="noopener">tha-ap497:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap497/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap497/pli/ms" target="_blank" rel="noopener">tha-ap497:1-2</a></span>
 </div></div>
 
 Pāḷi "Nagare haṁsavatiyā, paresaṁ bhatako ahaṁ; Upaḍḍhadussaṁ datvāna, sirasā abhivādayiṁ": ở thành Haṁsavatī, tôi là người làm thuê cho kẻ khác; dâng nửa tấm vải, tôi cúi đầu đảnh lễ. Người nhận là Tôn giả Sujāta, đệ tử đức Padumuttara, đang tìm vải bỏ ở đống rác.
@@ -91,7 +91,7 @@ Pāḷi "Nagare haṁsavatiyā, paresaṁ bhatako ahaṁ; Upaḍḍhadussaṁ da
 <div class="kinh"><div class="kinh-head">Bảo tháp cát bên sông Amarikā · Tha-ap 500 Pulinathūpiya</div><div class="kinh-body">
 <p class="pali">Nadiṁ amarikaṁ nāma, / upagantvānahaṁ tadā; / Saṁvaḍḍhayitvā pulinaṁ, / akaṁ pulinacetiyaṁ. // Ye te ahesuṁ sambuddhā, / bhavantakaraṇā munī; / Tesaṁ etādiso thūpo, / taṁ nimittaṁ karomahaṁ. // Karitvā pulinaṁ thūpaṁ, / sovaṇṇaṁ māpayiṁ ahaṁ; / Soṇṇakiṅkaṇipupphāni, / sahasse tīṇi pūjayiṁ.</p>
 <p class="viet">"Khi ấy, tôi đã đi đến con sông tên là Amarikā. Tôi đã gom cát lại và đã thực hiện ngôi bảo tháp bằng cát. … “Những vị nào đã là các bậc Toàn Giác, là những vị Hiền Trí có sự đoạn tận việc tái sanh, ngôi bảo tháp như thế này là dành cho các vị ấy;” tôi đã làm điều ấy trở thành ấn chứng. … Sau khi thực hiện ngôi bảo tháp cát, tôi đã biến hóa thành vàng. Tôi đã cúng dường ba ngàn bông hoa kiṅka bằng vàng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap500/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap500/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap500/pli/ms" target="_blank" rel="noopener">tha-ap500:8-10</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap500/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap500/pli/ms" target="_blank" rel="noopener">tha-ap500:8-10</a></span>
 </div></div>
 
 Pāḷi "Nadiṁ amarikaṁ nāma, upagantvānahaṁ tadā; Saṁvaḍḍhayitvā pulinaṁ, akaṁ pulinacetiyaṁ": đến sông Amarikā, tôi gom cát lại và làm bảo tháp cát. Đạo sĩ Nārada chưa gặp vị Phật nào, chỉ làm tháp "dành cho các bậc Toàn Giác đã có" (Ye te ahesuṁ sambuddhā).
@@ -101,7 +101,7 @@ Pāḷi "Nadiṁ amarikaṁ nāma, upagantvānahaṁ tadā; Saṁvaḍḍhayitv�
 <div class="kinh"><div class="kinh-head">Thấy tháp vàng, nhớ tháp cát · Tha-ap 500 Pulinathūpiya</div><div class="kinh-body">
 <p class="pali">Saha disvānahaṁ thūpaṁ, / sariṁ pulinacetiyaṁ; / Ekāsane nisīditvā, / arahattamapāpuṇiṁ.</p>
 <p class="viet">"Sau khi nhìn thấy ngôi bảo tháp (vàng), tôi đã nhớ lại ngôi bảo tháp bằng cát. Tôi đã ngồi ở ngay chỗ ngồi ấy và đã thành tựu phẩm vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap500/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap500/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap500/pli/ms" target="_blank" rel="noopener">tha-ap500:29</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap500/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap500/pli/ms" target="_blank" rel="noopener">tha-ap500:29</a></span>
 </div></div>
 
 Pāḷi "Saha disvānahaṁ thūpaṁ, sariṁ pulinacetiyaṁ; Ekāsane nisīditvā, arahattamapāpuṇiṁ": vừa thấy bảo tháp, tôi nhớ lại tháp cát; ngồi trên một chỗ ngồi, tôi đắc A-la-hán. Các kệ sau ghi ông xuất gia với vị Tướng Quân Chánh Pháp (dhammasenāpati, tức Tôn giả Sāriputta) và đắc quả khi bảy tuổi.
@@ -111,7 +111,7 @@ Pāḷi "Saha disvānahaṁ thūpaṁ, sariṁ pulinacetiyaṁ; Ekāsane nisīdi
 <div class="kinh"><div class="kinh-head">Căn chòi sậy cho bậc Tự Chủ Nārada · Tha-ap 501 Naḷakuṭidāyaka</div><div class="kinh-body">
 <p class="pali">Naḷāgāraṁ karitvāna, / tiṇena chādayiṁ ahaṁ; / Caṅkamaṁ sodhayitvāna, / sayambhussa adāsahaṁ.</p>
 <p class="viet">"Tôi đã làm gian nhà bằng cây sậy và đã lợp mái bằng cỏ. Tôi đã làm sạch sẽ đường kinh hành và đã dâng cúng đến bậc Tự Chủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap501/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap501/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap501/pli/ms" target="_blank" rel="noopener">tha-ap501:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap501/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap501/pli/ms" target="_blank" rel="noopener">tha-ap501:2</a></span>
 </div></div>
 
 Pāḷi "Naḷāgāraṁ karitvāna, tiṇena chādayiṁ ahaṁ; Caṅkamaṁ sodhayitvāna, sayambhussa adāsahaṁ": làm căn nhà sậy, lợp bằng cỏ, dọn sạch đường kinh hành, tôi dâng lên bậc Tự Chủ. Đây là bậc Tự Chủ tên Nārada, khác với đạo sĩ Nārada trong Tha-ap 500.
@@ -136,5 +136,5 @@ Phẩm Kiṅkaṇipuppha có nhiều người cúng dường khi không có đ�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap493](https://suttacentral.net/tha-ap493/vi/indacanda), [tha-ap494](https://suttacentral.net/tha-ap494/vi/indacanda), [tha-ap495](https://suttacentral.net/tha-ap495/vi/indacanda), [tha-ap496](https://suttacentral.net/tha-ap496/vi/indacanda), [tha-ap497](https://suttacentral.net/tha-ap497/vi/indacanda), [tha-ap498](https://suttacentral.net/tha-ap498/vi/indacanda), [tha-ap499](https://suttacentral.net/tha-ap499/vi/indacanda), [tha-ap500](https://suttacentral.net/tha-ap500/vi/indacanda), [tha-ap501](https://suttacentral.net/tha-ap501/vi/indacanda), [tha-ap502](https://suttacentral.net/tha-ap502/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap493](https://suttacentral.net/tha-ap493/vi/indacanda), [tha-ap494](https://suttacentral.net/tha-ap494/vi/indacanda), [tha-ap495](https://suttacentral.net/tha-ap495/vi/indacanda), [tha-ap496](https://suttacentral.net/tha-ap496/vi/indacanda), [tha-ap497](https://suttacentral.net/tha-ap497/vi/indacanda), [tha-ap498](https://suttacentral.net/tha-ap498/vi/indacanda), [tha-ap499](https://suttacentral.net/tha-ap499/vi/indacanda), [tha-ap500](https://suttacentral.net/tha-ap500/vi/indacanda), [tha-ap501](https://suttacentral.net/tha-ap501/vi/indacanda), [tha-ap502](https://suttacentral.net/tha-ap502/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap493](https://suttacentral.net/tha-ap493/pli/ms), [tha-ap494](https://suttacentral.net/tha-ap494/pli/ms), [tha-ap495](https://suttacentral.net/tha-ap495/pli/ms), [tha-ap496](https://suttacentral.net/tha-ap496/pli/ms), [tha-ap497](https://suttacentral.net/tha-ap497/pli/ms), [tha-ap498](https://suttacentral.net/tha-ap498/pli/ms), [tha-ap499](https://suttacentral.net/tha-ap499/pli/ms), [tha-ap500](https://suttacentral.net/tha-ap500/pli/ms), [tha-ap501](https://suttacentral.net/tha-ap501/pli/ms), [tha-ap502](https://suttacentral.net/tha-ap502/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

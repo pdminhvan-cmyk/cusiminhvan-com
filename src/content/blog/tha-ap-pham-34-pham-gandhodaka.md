@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Tấm vải choàng duy nhất của người gánh cỏ · Tha-ap 336 Ekadussadāyaka</div><div class="kinh-body">
 <p class="pali">Sake ghare nisīditvā, / evaṁ cintesahaṁ tadā; / ‘Buddho loke samuppanno, / deyyadhammo ca natthi me. // Idaṁ me sāṭakaṁ ekaṁ, / natthi me koci dāyako; / Dukkho nirayasamphasso, / ropayissāmi dakkhiṇaṁ’.</p>
 <p class="viet">"Sau khi ngồi xuống ở căn nhà của mình, vào lúc ấy tôi đã suy nghĩ như vầy: “Đức Phật đã hiện khởi ở thế gian, và vật xứng đáng để dâng cúng thì ta không có. … Đây là tấm vải choàng duy nhất của ta. Ta không có người thí chủ nào. Việc tiếp xúc với địa ngục là khổ sở. Ta sẽ ươm trồng vật cúng dường.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap336/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap336/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap336/pli/ms" target="_blank" rel="noopener">tha-ap336:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap336/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap336/pli/ms" target="_blank" rel="noopener">tha-ap336:3-4</a></span>
 </div></div>
 
 Pāḷi "deyyadhammo ca natthi me ... natthi me koci dāyako": ta không có vật để dâng, không có ai làm thí chủ cho ta. Người ấy nói thẳng lý do: "Dukkho nirayasamphasso" (chạm đến địa ngục là khổ), nên "ropayissāmi dakkhiṇaṁ" (ta sẽ gieo vật cúng dường).
@@ -71,7 +71,7 @@ Pāḷi "deyyadhammo ca natthi me ... natthi me koci dāyako": ta không có v�
 <div class="kinh"><div class="kinh-head">Dọn sạch bảo tháp đổ nát trong rừng · Tha-ap 338 Pabhaṅkara</div><div class="kinh-body">
 <p class="pali">Disvānāhaṁ buddhathūpaṁ, / garucittaṁ upaṭṭhahiṁ; / Buddhaseṭṭhassa thūpoyaṁ, / paluggo acchatī vane. // Nacchannaṁ nappatirūpaṁ, / jānantassa guṇāguṇaṁ; / Buddhathūpaṁ asodhetvā, / aññaṁ kammaṁ payojaye.</p>
 <p class="viet">"Sau khi nhìn thấy ngôi bảo tháp của đức Phật, tôi đã thiết lập tâm cung kính rằng: “Đây là ngôi bảo tháp của đức Phật tối thượng, nó đã bị sụp đổ và còn tồn tại ở trong khu rừng. … Thật không đúng đắn, không hợp lẽ đối với người biết được điều phải quấy! Ta hãy dọn sạch ngôi bảo tháp của đức Phật rồi hãy chăm lo công việc khác.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap338/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap338/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap338/pli/ms" target="_blank" rel="noopener">tha-ap338:4-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap338/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap338/pli/ms" target="_blank" rel="noopener">tha-ap338:4-5</a></span>
 </div></div>
 
 Pāḷi "Buddhathūpaṁ asodhetvā, aññaṁ kammaṁ payojaye": chưa dọn bảo tháp của đức Phật mà lo việc khác (là không hợp lẽ). Phần quả báu sau đó lặp lại sáu lần công thức "còn có điều phi thường khác nữa".
@@ -81,7 +81,7 @@ Pāḷi "Buddhathūpaṁ asodhetvā, aññaṁ kammaṁ payojaye": chưa dọn b
 <div class="kinh"><div class="kinh-head">Xin chủ nghỉ một ngày để dựng lều cỏ · Tha-ap 339 Tiṇakuṭidāyaka</div><div class="kinh-body">
 <p class="pali">Tiṇakaṭṭhañca valliñca, / āharitvānahaṁ tadā; / Tidaṇḍake ṭhapetvāna, / akaṁ tiṇakuṭiṁ ahaṁ. // Saṅghassatthāya kuṭikaṁ, / niyyādetvāna taṁ ahaṁ; / Tadaheyeva āgantvā, / kammasāmiṁ upāgamiṁ.</p>
 <p class="viet">"Khi ấy, tôi đã mang lại cỏ, cây gỗ, và dây leo. Sau khi dựng lên ba cây gậy, tôi đã thực hiện cái lều bằng cỏ. … Sau khi cúng hiến cái lều nhỏ ấy vì sự lợi ích của Hội Chúng, tôi đã trở về nội trong ngày hôm ấy và đã đi đến gặp người chủ công việc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap339/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap339/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap339/pli/ms" target="_blank" rel="noopener">tha-ap339:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap339/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap339/pli/ms" target="_blank" rel="noopener">tha-ap339:5-6</a></span>
 </div></div>
 
 Pāḷi "Tidaṇḍake ṭhapetvāna, akaṁ tiṇakuṭiṁ ahaṁ": dựng ba cây gậy, tôi làm lều cỏ. Lều dâng "vì lợi ích của Hội Chúng" (saṅghassatthāya), rồi người ấy về ngay trong ngày để trả công việc cho chủ.
@@ -91,7 +91,7 @@ Pāḷi "Tidaṇḍake ṭhapetvāna, akaṁ tiṇakuṭiṁ ahaṁ": dựng ba 
 <div class="kinh"><div class="kinh-head">Bài kệ vô thường · Tha-ap 341 Dhammasavaṇiya</div><div class="kinh-body">
 <p class="pali">Aniccā vata saṅkhārā, / uppādavayadhammino; / Uppajjitvā nirujjhanti, / tesaṁ vūpasamo sukho.</p>
 <p class="viet">"“Quả vậy, các pháp hữu vi là vô thường, có pháp sanh và diệt, sau khi sanh lên chúng hoại diệt, sự tịnh lặng của chúng là an lạc.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap341/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap341/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap341/pli/ms" target="_blank" rel="noopener">tha-ap341:13</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap341/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap341/pli/ms" target="_blank" rel="noopener">tha-ap341:13</a></span>
 </div></div>
 
 Pāḷi "Aniccā vata saṅkhārā, uppādavayadhammino; uppajjitvā nirujjhanti, tesaṁ vūpasamo sukho". Ký sự cho biết vị ấy nhớ "tưởng vô thường" qua nhiều đời nhưng chưa thấu triệt Niết Bàn, cho đến khi nghe lại bài kệ này.
@@ -115,5 +115,5 @@ Phẩm Gandhodaka nghiêng về những người ít của: tấm vải duy nh�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap333](https://suttacentral.net/tha-ap333/vi/indacanda), [tha-ap334](https://suttacentral.net/tha-ap334/vi/indacanda), [tha-ap335](https://suttacentral.net/tha-ap335/vi/indacanda), [tha-ap336](https://suttacentral.net/tha-ap336/vi/indacanda), [tha-ap337](https://suttacentral.net/tha-ap337/vi/indacanda), [tha-ap338](https://suttacentral.net/tha-ap338/vi/indacanda), [tha-ap339](https://suttacentral.net/tha-ap339/vi/indacanda), [tha-ap340](https://suttacentral.net/tha-ap340/vi/indacanda), [tha-ap341](https://suttacentral.net/tha-ap341/vi/indacanda), [tha-ap342](https://suttacentral.net/tha-ap342/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap333](https://suttacentral.net/tha-ap333/vi/indacanda), [tha-ap334](https://suttacentral.net/tha-ap334/vi/indacanda), [tha-ap335](https://suttacentral.net/tha-ap335/vi/indacanda), [tha-ap336](https://suttacentral.net/tha-ap336/vi/indacanda), [tha-ap337](https://suttacentral.net/tha-ap337/vi/indacanda), [tha-ap338](https://suttacentral.net/tha-ap338/vi/indacanda), [tha-ap339](https://suttacentral.net/tha-ap339/vi/indacanda), [tha-ap340](https://suttacentral.net/tha-ap340/vi/indacanda), [tha-ap341](https://suttacentral.net/tha-ap341/vi/indacanda), [tha-ap342](https://suttacentral.net/tha-ap342/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap333](https://suttacentral.net/tha-ap333/pli/ms), [tha-ap334](https://suttacentral.net/tha-ap334/pli/ms), [tha-ap335](https://suttacentral.net/tha-ap335/pli/ms), [tha-ap336](https://suttacentral.net/tha-ap336/pli/ms), [tha-ap337](https://suttacentral.net/tha-ap337/pli/ms), [tha-ap338](https://suttacentral.net/tha-ap338/pli/ms), [tha-ap339](https://suttacentral.net/tha-ap339/pli/ms), [tha-ap340](https://suttacentral.net/tha-ap340/pli/ms), [tha-ap341](https://suttacentral.net/tha-ap341/pli/ms), [tha-ap342](https://suttacentral.net/tha-ap342/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

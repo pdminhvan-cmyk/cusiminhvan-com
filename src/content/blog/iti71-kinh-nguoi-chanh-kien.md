@@ -12,8 +12,8 @@ heroAlt: "Một vị cao tuổi đội mũ miện, áo rộng, chắp tay bướ
 faq:
   - { q: "Theo Iti 71, người như thế nào sanh lên cõi trời?", a: "Người thân, lời, ý làm thiện, không chỉ trích các bậc Thánh, có chánh kiến và làm theo chánh kiến." }
   - { q: "Iti 71 liên quan gì với Iti 70?", a: "Hai kinh là một cặp đối xứng: Iti 70 nói người tà kiến sanh địa ngục, Iti 71 nói người chánh kiến sanh cõi trời." }
-  - { q: "Iti 71 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti71"
+  - { q: "Iti 71 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti71"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Dẫn ý vào đường chánh,<br/>Nói những lời chánh ngữ,<br/>Với thân làm nghiệp chánh,<br/>Người ở đời làm vậy.<br/>Nghe nhiều học hỏi nhiều<br/>Làm các việc công đức,<br/>Ở đây sống trong đời,<br/>Với sanh mạng ít oi,<br/>Khi thân hoại mạng chung,<br/>Người ấy với trí tuệ.<br/>Người ấy làm như vậy,<br/>Ðược sanh lên cõi Trời.</em></p>
 <p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti71/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti71/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti71/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

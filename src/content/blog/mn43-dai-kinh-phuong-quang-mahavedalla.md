@@ -462,4 +462,4 @@ Một lưu ý về nguồn: Akanuma từng xếp **SA 251** (Tạp A-hàm) là b
 - English — Bhikkhu Sujato, *The Great Elaboration*: [suttacentral.net/mn43/en/sujato](https://suttacentral.net/mn43/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn43](https://suttacentral.net/mn43) (API parallels, tra ngày 24/10/2026)
 - Hán tạng tương đương — Trung A-hàm 211 (<span class="han">大拘絺羅經</span>): [suttacentral.net/ma211/lzh/taisho](https://suttacentral.net/ma211/lzh/taisho) (bài trên site: chưa có)
-- Chú Giải Trung Bộ Kinh, bản Việt — [vietheravada.net (ebook Chú giải Trung Bộ)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), phần MN43 "Giải Thích Đại Kinh Phương Quảng", tr. 813–847.
+- Chú Giải Trung Bộ Kinh, bản Việt — [ (ebook Chú giải Trung Bộ)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), phần MN43 "Giải Thích Đại Kinh Phương Quảng", tr. 813–847.

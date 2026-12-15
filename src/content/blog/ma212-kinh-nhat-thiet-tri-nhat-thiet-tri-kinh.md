@@ -351,5 +351,5 @@ Bản Hán **không có** phần Chú giải riêng trong kho nguồn của tran
 - Bài song tạng (Pāḷi): [MN90 - Kinh Kaṇṇakatthala](/blog/mn90-kinh-kannakatthala-kannakatthala/).
 - Danh mục kinh tương đương: [suttacentral.net/ma212](https://suttacentral.net/ma212) (API parallels, tra ngày 02/11/2026) — Pāḷi: Trung Bộ 90 (MN90).
 - Âm Hán-Việt tên kinh (<span class="han">一切智經</span> = Nhất Thiết Trí kinh) và tên riêng do chuyển theo bảng `kit/tools/hanviet.json`.
-- Chú giải: bản Hán của kinh này **không** có trong kho Chú giải của site; bài này **không** trích nội dung Chú giải Trung Bộ Kinh ([vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)) — phần Chú giải chỉ liên quan bản Pāḷi MN90.
+- Chú giải: bản Hán của kinh này **không** có trong kho Chú giải của site; bài này **không** trích nội dung Chú giải Trung Bộ Kinh ([](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)) — phần Chú giải chỉ liên quan bản Pāḷi MN90.
 

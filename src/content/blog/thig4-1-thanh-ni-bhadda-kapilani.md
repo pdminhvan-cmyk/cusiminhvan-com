@@ -75,7 +75,7 @@ Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập 
 <p class="viet">Trưởng lão ni Bhaddākāpilānī đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Bhaddākāpilānī.</p>
 <p class="viet">Nhóm Bốn được chấm dứt.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig4.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig4.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

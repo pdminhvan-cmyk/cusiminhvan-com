@@ -89,7 +89,7 @@ Tôn giả Sāriputta đắp y, cầm bát, đi cùng Tôn giả [Ānanda](/tra-
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn143/pli/ms" target="_blank" rel="noopener">mn143:4.1–4.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn143/vi/minh_chau" target="_blank" rel="noopener">mn143/vi/minh_chau</a>)</span>
 </div></div>
 
-Ở ví dụ thứ nhất, bản Việt dịch "chém đầu (một người khác) với một thanh kiếm sắc bén"; Pāḷi là <span class="deva" lang="pi-Deva">तिण्हेन सिखरेन मुद्धनि अभिमत्थेय्य</span> *tiṇhena sikharena muddhani abhimattheyya*, Bhikkhu Sujato dịch "khoan vào đầu bằng một mũi nhọn sắc" (*drilling into my head with a sharp point*) — hình ảnh đâm, khoan hơn là chém. Theo Chú giải (Ps V 78), đây là cơn đau cận tử (<span class="deva" lang="pi-Deva">मारणन्तिका वेदना</span> *māraṇantikā vedanā*): bản Việt Chú giải (sudhamma.net) ví nó "giống như ngọn lửa đang cháy bùng trong gió ngược" — chừng nào hơi nóng chưa tắt hết thì nỗ lực lớn đến đâu cũng không làm dịu được, hơi nóng tắt rồi nó mới lắng.
+Ở ví dụ thứ nhất, bản Việt dịch "chém đầu (một người khác) với một thanh kiếm sắc bén"; Pāḷi là <span class="deva" lang="pi-Deva">तिण्हेन सिखरेन मुद्धनि अभिमत्थेय्य</span> *tiṇhena sikharena muddhani abhimattheyya*, Bhikkhu Sujato dịch "khoan vào đầu bằng một mũi nhọn sắc" (*drilling into my head with a sharp point*) — hình ảnh đâm, khoan hơn là chém. Theo Chú giải (Ps V 78), đây là cơn đau cận tử (<span class="deva" lang="pi-Deva">मारणन्तिका वेदना</span> *māraṇantikā vedanā*): bản Việt Chú giải ví nó "giống như ngọn lửa đang cháy bùng trong gió ngược" — chừng nào hơi nóng chưa tắt hết thì nỗ lực lớn đến đâu cũng không làm dịu được, hơi nóng tắt rồi nó mới lắng.
 
 ## Khuôn chung của mười nhóm không chấp thủ
 
@@ -109,7 +109,7 @@ Nghe xong, Tôn giả Sāriputta không nói chuyện gì khác. Theo Chú giả
 
 <img src="/images/posts/mn143-muoi-nhom-v2.webp" alt="Sơ đồ mười nhóm không chấp thủ trong MN143: sáu căn, sáu trần, sáu thức, sáu xúc, sáu thọ, sáu giới, năm uẩn, bốn xứ vô sắc, đời này và đời sau, mọi điều đã thấy nghe cảm biết — cộng 48 đối tượng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Theo Chú giải (Ps V 78), "Do vậy" nghĩa là: vì người nắm giữ con mắt bằng **ba cách nắm giữ** (<span class="deva" lang="pi-Deva">तीहि गाहेहि</span> *tīhi gāhehi*; bản Việt sudhamma.net chú là tham ái, ngã mạn và tà kiến) thì không thể ngăn được cảm thọ cận tử đã khởi lên — cho nên hãy tập không nắm giữ. Các nhóm dưới đây chỉ khác nhau ở chữ X. Bản Việt rút gọn phần giữa bằng "…" ngay từ chữ "mũi"; Pāḷi chép đủ sáu căn, từ nhóm sáu trần trở đi mới rút gọn (*…pe…*, "…").
+Theo Chú giải (Ps V 78), "Do vậy" nghĩa là: vì người nắm giữ con mắt bằng **ba cách nắm giữ** (<span class="deva" lang="pi-Deva">तीहि गाहेहि</span> *tīhi gāhehi*; bản Việt  chú là tham ái, ngã mạn và tà kiến) thì không thể ngăn được cảm thọ cận tử đã khởi lên — cho nên hãy tập không nắm giữ. Các nhóm dưới đây chỉ khác nhau ở chữ X. Bản Việt rút gọn phần giữa bằng "…" ngay từ chữ "mũi"; Pāḷi chép đủ sáu căn, từ nhóm sáu trần trở đi mới rút gọn (*…pe…*, "…").
 
 ### 1. Sáu căn: mắt, tai, mũi, lưỡi, thân, ý
 
@@ -411,7 +411,7 @@ Theo danh mục tương đương của SuttaCentral (tra ngày 19/10/2026), MN14
 - Hán tạng (tương đương một phần) — Trung A-hàm 28, <span class="han">教化病經</span>: [ma28/lzh/taisho — SuttaCentral](https://suttacentral.net/ma28/lzh/taisho) · bản Việt HT. Tuệ Sỹ: [ma28/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma28/vi/tue_sy) · bài trên site: [MA28 - Kinh Giáo Hóa Bịnh](https://cusiminhvan.com/blog/ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh/)
 - HT. Thích Tuệ Sỹ (dịch, chú), *Trung A-hàm*, tập I, tr. 207, chú thích 2; tr. 208, chú thích 4 (Kinh Giáo Hóa Bịnh).
 - Chú giải Pāḷi: <span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī* (Majjhimanikāya-aṭṭhakathā), <span class="deva" lang="pi-Deva">अनाथपिण्डिकोवादसुत्तवण्णना</span> *Anāthapiṇḍikovādasuttavaṇṇanā*, Ps (PTS) V 77–81 (bản VRI Chaṭṭha Saṅgāyana).
-- Chú giải Trung Bộ Kinh, bản Thái-Việt (sudhamma.net), mục *Kinh số 143 — Giải thích kinh Giáo giới Anāthapiṇḍika*: [Chú giải Trung Bộ Kinh (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet) — bản web không có số trang; số trang trong bài là trang PTS của bản Pāḷi.
-- Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net): [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản này chỉ gồm MN1–50, **không** có phần MN143; bài không trích từ bản này.
+- Chú giải Trung Bộ Kinh, bản Thái-Việt, mục *Kinh số 143 — Giải thích kinh Giáo giới Anāthapiṇḍika*: [Chú giải Trung Bộ Kinh](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet) — bản web không có số trang; số trang trong bài là trang PTS của bản Pāḷi.
+- Chú Giải Trung Bộ Kinh, bản Việt: [chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản này chỉ gồm MN1–50, **không** có phần MN143; bài không trích từ bản này.
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 821–825 (Dharma Drum, 2011) — thứ cấp.
 - Đối chiếu câu thỉnh pháp: [MN 26 — SuttaCentral](https://suttacentral.net/mn26/pli/ms), mn26:20.6–20.7.

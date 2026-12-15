@@ -14,7 +14,7 @@ faq:
   - { q: "Vô dư y địa khác gì Hữu dư y địa?", a: "Vô dư y là Niết-bàn không còn chỗ nương: không tương ưng với mọi chỗ nương, trái với dòng phiền não và khổ, là cõi chân vô lậu do chuyển y hiển lộ. Luận ví như đèn tắt." }
   - { q: "Vì sao luận xếp các địa khác vào Hữu dư y?", a: "Theo phần địa thi thiết, trừ một phần của năm địa (Vô tâm, Tu sở thành, Thanh văn, Độc giác, Bồ-tát) và trừ toàn bộ Vô dư y địa, các địa còn lại đều thuộc Hữu dư y." }
   - { q: "Hai loại Niết-bàn này có trong kinh Pāḷi không?", a: "Có. Kinh Itivuttaka 44 nói hai Niết-bàn giới: saupādisesā (còn dư y) và anupādisesā (không còn dư y)." }
-source: "CBETA, T30, no. 1579, q.50 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch (kinh.viengiac.info); Pāḷi: SuttaCentral Iti 44"
+source: "CBETA, T30, no. 1579, q.50 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch; Pāḷi: SuttaCentral Iti 44"
 draft: false
 index: false
 ---

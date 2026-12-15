@@ -33,12 +33,12 @@ Ngài dạy: Ta không gọi ai là Trưởng lão chỉ vì người ấy già,
     <p class="viet">Không phải là trưởng lão,<br/>Nếu cho có bạc đầu.<br/>Người chỉ tuổi tác cao,<br/>Được gọi là “Lão ngu”.<br/><br/>Ai chân thật, đúng pháp,<br/>Không hại, biết chế phục,<br/>Bậc trí không cấu uế,<br/>Mới xứng danh “Trưởng Lão”.</p>
     <p class="han">所謂老者，不必年耆，<br/>形熟髮白，憃愚而已；<br/><br/>謂懷諦法，順調慈仁，<br/>明遠清潔，是為長老。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Lakuṇḍakabhaddiyattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Lakuṇḍakabhaddiyattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.5-27.6 (T 0568c26-28; SC Verse 455-456).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị lão giả, bất tất niên kỳ, hình thục phát bạch, xuẩn ngu nhi dĩ; vị hoài đế pháp, thuận điều từ nhân, minh viễn thanh khiết, thị vi trưởng lão.</em><br/>
 <strong>Nghĩa từ:</strong> 年耆 <em>niên kỳ</em> = tuổi già · 髮白 <em>phát bạch</em> = tóc bạc · 憃愚 <em>xuẩn ngu</em> = ngu tối · 諦法 <em>đế pháp</em> = chân lý và pháp · 慈仁 <em>từ nhân</em> = hiền từ · 清潔 <em>thanh khiết</em> = trong sạch · 長老 <em>trưởng lão</em> = bậc lão thành</p>
@@ -70,6 +70,6 @@ Câu chuyện thêm một lớp nữa: ba mươi vị khách nhìn vóc dáng m�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp260/en/sujato](https://suttacentral.net/dhp260/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Lakuṇḍakabhaddiyattheravatthu" (Trưởng lão Lakuṇṭaka Bhaddiya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Lakuṇḍakabhaddiyattheravatthu" (Trưởng lão Lakuṇṭaka Bhaddiya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

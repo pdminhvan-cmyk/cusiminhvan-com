@@ -12,8 +12,8 @@ heroAlt: "Cột đá đứng bên mặt hồ lặng, bóng in xuống nước d�
 faq:
   - { q: "Ba giới trong Iti 51 là gì?", a: "Sắc giới, vô sắc giới và diệt giới (nirodhadhātu). Diệt giới không phải cõi tái sanh mà là sự đoạn diệt." }
   - { q: "Kệ Iti 51 khuyên gì về vô sắc giới?", a: "Liễu tri sắc giới, không an trú trong vô sắc, giải thoát nơi đoạn diệt giới thì xả ly được thần chết." }
-  - { q: "Iti 51 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti51"
+  - { q: "Iti 51 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti51"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ai liễu tri sắc giới,<br/>Không an trú vô sắc,<br/>Những ai được giải thoát,<br/>Ðối với đoạn diệt giới,<br/>Các chúng sanh như vậy,<br/>Xả ly được thần chết,<br/>Với thân cảm giác được,<br/>Bất tử, không sanh y,<br/>Xả ly, từ bỏ hẳn,<br/>Sanh y đưa đến hữu,<br/>Sau khi tự chứng được,<br/>Không còn có lậu hoặc,<br/>Bậc Chánh Ðẳng Chánh Giác,<br/>Thuyết pháp con đường chánh,<br/>Không có gì sầu muộn,<br/>Trong sạch không cấu uế.</em></p>
 <p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti51/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti51/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti51/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -14,7 +14,7 @@ faq:
   - { q: "Năm lợi ích của giữ giới là gì?", a: "Được tài sản lớn nhờ không phóng dật, tiếng tốt đồn xa, đến hội chúng nào cũng không sợ hãi, khi chết không si ám, sau khi chết sanh thiện thú, cõi trời." }
   - { q: "Đức Phật báo trước gì về Pāṭaliputta?", a: "Nơi đây sẽ thành một thành phố tối thượng, nơi các kiện hàng được mở ra, và sẽ có ba tai nạn: lửa, nước và chia rẽ nội bộ." }
   - { q: "Bài kệ cuối Ud 8.6 nói gì?", a: "Người đời phải làm cầu, cột bè mới qua được sông; bậc trí đã qua sông. Hình ảnh nói về việc vượt dòng sinh tử." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.6"
 draft: false
 index: false
 ---
@@ -83,7 +83,7 @@ Toàn bộ kinh, các bài kệ và lời cảm hứng ngữ:
 <p class="viet"><em>5. Tại chỗ nào bậc trí,<br/>Làm thành chỗ an trú,<br/>Hãy cúng các món ăn,<br/>Cho những người giữ giới,<br/>Cho người biết chế ngự,<br/>Sống đời sống Phạm hạnh,<br/>Ở đấy chư Thiên trú,<br/>Hãy cúng dường chư Thiên<br/>Ðược cúng dường, chư Thiên,<br/>Cúng dường lại vị ấy,<br/>Ðược cung kính, chư Thiên,<br/>Cung kính lại vị ấy,<br/>Họ từ mẫn vị ấy<br/>Như mẹ thương con mình,<br/>Người được chư Thiên thương,<br/>Luôn luôn thấy hiền thiện.</em></p>
 <p class="viet">Rồi Thế Tôn sau khi nói lời tuỳ hỷ công đức với những bài kệ này cho Sunìdha và Vasakara, đại thần xứ Magadha, từ chỗ ngồi đứng dậy và ra đi. Lúc bấy giờ Sunìdha và Vassakara, đại thần xứ Magadha đi theo sau lưng Thế Tôn và nghĩ rằng: "Hôm nay, Sa-môn Gotama đi ra cửa nào, cửa ấy sẽ đặt tên là cửa thành Gotama. Tại bến nước nào Sa-môn Gotama sẽ đi qua sông Hằng, bến nước ấy sẽ đặt tên là bến nước Gotama". Và cửa nào Thế Tôn đã đi ra khỏi, các vị ấy đặt tên là cửa thành Gotama. Và Thế Tôn đi đến sông Hằng, nước sông tràn đầy đến bờ, con quạ có thể uống được, một số người đi tìm thuyền, một số người đi tìm bè, một số người cột chiếc bè để đi qua sông. Rồi như người lực sĩ duỗi cánh tay đang co lại, hay co lại bàn tay đang duỗi ra, cũng vậy Thế Tôn biến mất từ bờ bên này sông Hằng và đứng qua bờ bên kia với chúng Tỷ-kheo. Thế Tôn thấy các người ấy, một số người đi tìm thuyền, một số người đi tìm bè, một số người cột lại chiếc bè để qua sông, sau khi hiểu biết ý nghĩa này, Thế Tôn ngay trong lúc ấy, nói lên bài kệ:</p>
 <p class="viet"><em>6. Sau khi làm cái cầu,<br/>Họ vượt qua thác nước,<br/>Họ vượt qua hồ nước,<br/>Họ vượt qua đầm lầy,<br/>Có người cột chiếc bè,<br/>Bậc trí đã qua sông.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

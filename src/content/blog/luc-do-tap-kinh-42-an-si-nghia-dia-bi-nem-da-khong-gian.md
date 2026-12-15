@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 42 Lục Độ Tập Kinh: Ẩn sĩ nghĩa địa 
 faq:
   - { q: "Chuyện 42 Lục Độ Tập Kinh kể gì?", a: "Thấy đời loạn, Bồ-tát ẩn trong nghĩa địa tu nhẫn, sống đạm bạc đến mức hình dung đen xấu." }
   - { q: "Chuyện 42 thuộc ba-la-mật nào?", a: "Thuộc chương Nhẫn nhục độ vô cực (chuyện 42–54), minh họa hạnh nhẫn nhục của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 42 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, có vị Bồ-tát thấy đời dơ đục, vua tôi vô đạo, bỏ chân theo tà, khó đem đạo pháp ra hóa độ, nên mới che khôn giấu bóng, ẩn thân nơi một nghĩa địa để tu tập hạnh nhẫn. Trong nghĩa địa có con trâu nghé, Bồ-tát thường lấy phân và nước tiểu của nó làm đồ ăn, thức uống kéo dài mạng sống. Dung mạo đen xấu, mọi người đều gớm ghiếc, người trong nước thấy ngài thường bảo nhau:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 42 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Khi ta thành Như Lai Vô Sở Trước Chánh Chân Giác Đạo, ta quyết độ hết họ. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Mở đầu chương Nhẫn với một chuyện ngắn: nhẫn là thấy đư�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_005).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 5).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
+- Việt: Kinh Lục Độ Tập. (quyển 5).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

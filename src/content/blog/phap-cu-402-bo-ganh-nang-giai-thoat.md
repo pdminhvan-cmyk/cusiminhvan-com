@@ -33,12 +33,12 @@ Một hôm, Đức Phật cùng vị A-la-hán ấy vào thành khất thực. N
     <p class="viet">Ai tự trên đời này,<br/>Giác khổ, diệt trừ khổ,<br/>Bỏ gánh nặng, giải thoát,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">覺生為苦，從是滅意，<br/>能下重擔，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.20 (T 0572c21-22; SC Verse 647).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giác sanh vi khổ, tùng thị diệt ý, năng hạ trọng đảm, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 覺 <em>giác</em> = biết rõ · 生為苦 <em>sanh vi khổ</em> = sự sống là khổ · 從是 <em>tùng thị</em> = từ đó · 滅意 <em>diệt ý</em> = dứt tâm (tham cầu) · 能下 <em>năng hạ</em> = đặt xuống được · 重擔 <em>trọng đảm</em> = gánh nặng · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -69,6 +69,6 @@ Bài kệ đi theo đúng trình tự: biết khổ, biết sự chấm dứt kh
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp402/en/sujato](https://suttacentral.net/dhp402/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Aññatarabrāhmaṇavatthu” (chuyện một vị Bà-la-môn); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Aññatarabrāhmaṇavatthu” (chuyện một vị Bà-la-môn); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

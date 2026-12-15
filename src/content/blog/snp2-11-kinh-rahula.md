@@ -56,7 +56,7 @@ Kinh gồm tám kệ (337-344) và một câu văn xuôi kết. Người đượ
 <p class="viet">344. Và con hãy tu tập về vô tướng. Con hãy nhổ bỏ sự tiềm ẩn của ngã mạn. Từ đó, nhờ vào sự lĩnh hội về ngã mạn, con sẽ sống được an tịnh.”</p>
 <p class="viet">Như thế, đức Thế Tôn thường xuyên giáo huấn đại đức Rāhula bằng những lời kệ này.</p>
 <p class="viet">Dứt Kinh Rāhula.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.11/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -33,12 +33,12 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
     <p class="viet">Chỉ khất thực nhờ người,<br/>Đâu phải là Tỳ-kheo!<br/>Phải theo pháp toàn diện,<br/>Khất sĩ không, không đủ.<br/><br/>Ai vượt qua thiện ác,<br/>Chuyên sống đời Phạm Hạnh,<br/>Sống thẩm sát ở đời,<br/>Mới xứng danh tỳ-kheo.</p>
     <p class="han">所謂比丘，非時乞食，<br/>邪行婬彼，稱名而已；<br/><br/>謂捨罪福，淨修梵行，<br/>慧能破惡，是為比丘。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.11-27.12 (T 0569a06-08; SC Verse 461-462).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị tỳ-kheo, phi thời khất thực, tà hành dâm bỉ, xưng danh nhi dĩ; vị xả tội phúc, tịnh tu phạm hạnh, tuệ năng phá ác, thị vi tỳ-kheo.</em><br/>
 <strong>Nghĩa từ:</strong> 比丘 <em>tỳ-kheo</em> = vị tăng khất sĩ · 乞食 <em>khất thực</em> = xin ăn · 邪行 <em>tà hành</em> = làm điều sai · 稱名 <em>xưng danh</em> = chỉ mang tên gọi · 捨罪福 <em>xả tội phúc</em> = buông cả tội lẫn phúc · 梵行 <em>phạm hạnh</em> = đời sống thanh tịnh · 破惡 <em>phá ác</em> = phá điều ác</p>
@@ -68,6 +68,6 @@ Câu trả lời của Đức Phật không hạ thấp người Bà-la-môn; Ng
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp266/en/sujato](https://suttacentral.net/dhp266/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarabrāhmaṇavatthu" (Một người Bà-la-môn); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarabrāhmaṇavatthu" (Một người Bà-la-môn); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

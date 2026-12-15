@@ -33,12 +33,12 @@ Hôm sau, các Tỳ-kheo đem chuyện ấy ra bàn trong giảng đường: ng�
     <p class="han">世皆沒淵，　鮮尅度岸，<br/>如或有人，　欲度必奔。<br/><br/>誠貪道者，　覽受正教，<br/>此近彼岸，　脫死為上。</p>
     <p class="viet">Ít người giữa nhân loại,<br/>Đến được bờ bên kia,<br/>Còn số người còn lại,<br/>Xuôi ngược chạy bờ này.<br/><br/>Những ai hành trì pháp,<br/>Theo Chánh pháp khéo dạy,<br/>Sẽ đến bờ bên kia,<br/>Vượt ma lực khó thoát.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Dhammassavanattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dhammassavanattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a19).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thế giai một uyên, tiển khắc độ ngạn; như hoặc hữu nhân, dục độ tất bôn. — Thành tham đạo giả, lãm thọ chính giáo; thử cận bỉ ngạn, thoát tử vi thượng.</em><br/>
 <strong>Nghĩa từ:</strong> 世 <em>thế</em> = đời, thế gian · 沒淵 <em>một uyên</em> = chìm trong vực sâu · 鮮 <em>tiển</em> = ít, hiếm · 度岸 <em>độ ngạn</em> = qua được tới bờ · 奔 <em>bôn</em> = chạy vội, bon chen · 誠 <em>thành</em> = thật lòng · 貪道 <em>tham đạo</em> = thiết tha với đạo · 覽受 <em>lãm thọ</em> = tiếp nhận, lãnh thọ · 正教 <em>chính giáo</em> = giáo pháp chân chánh · 彼岸 <em>bỉ ngạn</em> = bờ bên kia · 脫死 <em>thoát tử</em> = thoát khỏi cái chết.</p>
@@ -69,7 +69,7 @@ Câu 86 không dừng ở lời than. Nó chỉ ra điều kiện để thuộc 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hiền Trí (Paṇḍitavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp86/en/sujato](https://suttacentral.net/dhp86/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Nghe thuyết pháp" (Dhammassavanattheravatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
 </content>

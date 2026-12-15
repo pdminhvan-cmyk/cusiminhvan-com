@@ -35,12 +35,12 @@ Dân chúng không thấy Ngài đi khất thực, tìm đến thì thấy Ngài
     <p class="han">愚生念慮，至終無利，<br/>自招刀杖，報有印章。</p>
     <p class="viet">Tự nó chịu bất hạnh,<br/>Khi danh đến kẻ ngu.<br/>Vận may bị tổn hại,<br/>Đầu nó bị nát tan.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Saṭṭhikūṭapetavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Saṭṭhikūṭapetavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c11).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu sinh niệm lự, chí chung vô lợi; tự chiêu đao trượng, báo hữu ấn chương.</em><br/>
 <strong>Nghĩa từ:</strong> 愚 <em>ngu</em> = kẻ ngu · 生 <em>sinh</em> = sinh khởi · 念慮 <em>niệm lự</em> = toan tính, mưu lự · 至終 <em>chí chung</em> = rốt cuộc, đến cùng · 無利 <em>vô lợi</em> = không lợi ích · 自招 <em>tự chiêu</em> = tự rước lấy · 刀杖 <em>đao trượng</em> = dao gậy (tai họa, hình phạt giáng vào thân) · 報 <em>báo</em> = quả báo · 印章 <em>ấn chương</em> = con dấu — ở đây là dấu hằn của nghiệp, đóng vào là không xóa được.</p>
@@ -72,6 +72,6 @@ Hai vế sau tả cái giá. <span class="pali">Hanti bālassa sukkaṁsaṁ</sp
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp72/en/sujato](https://suttacentral.net/dhp72/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), "Tích Ngạ Quỷ Bị Búa Đập Đầu" (Saṭṭhikūṭapeta); bản Việt (HT Pháp Minh; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

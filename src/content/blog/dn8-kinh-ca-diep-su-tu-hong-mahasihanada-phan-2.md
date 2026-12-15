@@ -152,5 +152,5 @@ Người từng theo giáo phái khác muốn xuất gia thì phải sống th�
 
 ## Nguồn tham khảo
 
-- **Pāli DN 8:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn8/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn8</a>.
-- **Bản Việt DN 8:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn8/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn8/vi/minh_chau</a>.
+- **Pāli DN 8:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn8/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 8:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn8/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

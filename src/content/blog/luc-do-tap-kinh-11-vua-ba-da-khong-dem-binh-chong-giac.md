@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 11 Lục Độ Tập Kinh: Vua Ba-da không đem b
 faq:
   - { q: "Chuyện 11 Lục Độ Tập Kinh kể gì?", a: "Vua Ba-da nước Ba-la-nại trị nước bằng nhân từ." }
   - { q: "Chuyện 11 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh vua Ba-da.</p>
 <p class="viet">Xưa, vua nước Ba-la-nại tên là Ba-da, dùng nhân từ trị nước, bỏ binh đao, dẹp roi gậy, hủy nhà tù, ngoài đường không tiếng than trách muôn dân an cư, nước mạnh, dân giàu, chư Thiên khen ngợi đức nhân từ ấy. Thành của vua rộng dài bốn trăm dặm, chu vi một ngàn sáu trăm dặm. Hàng ngày, người trong thành ăn uống vua đều cho họ theo ý muốn.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">– Vị vua nhân từ ấy là thân Ta, vua nước láng giềng là Mục-kiền-liên, quần thần nước đó nay là các Tỳ-kheo. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Kinh đặt mạng sống của dân lên trên quyền vị của người cai 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_002).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 2).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (.tw/zh/T0152_002).
+- Việt: Kinh Lục Độ Tập. (quyển 2).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Dhīrā đã nói lời kệ như thế" ([
 <p class="viet">“Này Dhīrā, cô hãy chạm đến sự tịch diệt, sự tịnh lặng của các tưởng, sự an lạc; hãy thành tựu Niết Bàn vô thượng, sự lặng yên của các điều ràng buộc.”</p>
 <p class="viet">Trưởng lão ni Dhīrā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Dhīrā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.6/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.6/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

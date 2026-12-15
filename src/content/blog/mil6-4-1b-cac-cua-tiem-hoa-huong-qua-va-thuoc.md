@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Cửa tiệm hoa · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katamaṁ buddhassa bhagavato pupphāpaṇan”ti? “Atthi kho pana, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena ārammaṇavibhattiyo akkhātā. Seyyathidaṁ— aniccasaññā dukkhasaññā anattasaññā asubhasaññā ādīnavasaññā pahānasaññā virāgasaññā nirodhasaññā sabbaloke anabhiratisaññā sabbasaṅkhāresu aniccasaññā ānāpānassati uddhumātakasaññā vinīlakasaññā vipubbakasaññā vicchiddakasaññā vikkhāyitakasaññā vikkhittakasaññā hatavikkhittakasaññā lohitakasaññā puḷavakasaññā aṭṭhikasaññā mettāsaññā karuṇāsaññā muditāsaññā upekkhāsaññā maraṇānussati kāyagatāsati, ime kho, mahārāja, buddhena bhagavatā ārammaṇavibhattiyo akkhātā.</p>
 <p class="viet">“Thưa ngài Nāgasena, cửa tiệm bông hoa của đức Phật Thế Tôn là cái nào? … Tâu đại vương, có các sự phân loại về đối tượng (tham thiền) đã được đức Thế Tôn ấy, vị biết, vị thấy, bậc A-la-hán, Chánh Đẳng Giác, nói đến như là: tưởng về vô thường, tưởng về khổ não, tưởng về vô ngã, tưởng về bất mỹ”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hoa ở đây là các đề mục thiền, mỗi người chọn một.
@@ -60,7 +60,7 @@ Hoa ở đây là các đề mục thiền, mỗi người chọn một.
 <div class="kinh"><div class="kinh-head">Kệ về tiền vốn · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">‘Kammamūlaṁ gahetvāna, āpaṇaṁ upagacchatha; Ārammaṇaṁ kiṇitvāna, tato muccatha muttiyā’”ti.</p>
 <p class="viet">“Sau khi nắm lấy tiền vốn là nghiệp (thiện),hãy đi đến cửa tiệm, hãy mua lấy đối tượng, từ đó hãy được tự do ở sự giải thoát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vốn mua là [nghiệp](/tra-cuu/nghiep/) lành, không phải tiền bạc.
@@ -70,7 +70,7 @@ Vốn mua là [nghiệp](/tra-cuu/nghiep/) lành, không phải tiền bạc.
 <div class="kinh"><div class="kinh-head">Cửa tiệm hương · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katamaṁ buddhassa bhagavato gandhāpaṇan”ti? “Atthi kho pana, mahārāja, tena bhagavatā sīlavibhattiyo akkhātā, yena sīlagandhena anulittā bhagavato puttā sadevakaṁ lokaṁ sīlagandhena dhūpenti sampadhūpenti, disampi anudisampi anuvātampi paṭivātampi vāyanti ativāyanti, pharitvā tiṭṭhanti.</p>
 <p class="viet">“Thưa ngài Nāgasena, cửa tiệm hương liệu của đức Phật Thế Tôn là cái nào? … Tâu đại vương, có các sự phân loại về giới đã được đức Thế Tôn ấy nói đến. Được thoa bởi hương thơm của giới ấy, các người con trai của đức Thế Tôn tỏa hơi, tràn ngập thế gian luôn cả chư Thiên bằng hương thơm của giới”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hương là [giới](/tra-cuu/tri-gioi/), lan cả đến chư Thiên.
@@ -80,7 +80,7 @@ Hương là [giới](/tra-cuu/tri-gioi/), lan cả đến chư Thiên.
 <div class="kinh"><div class="kinh-head">Hương bay ngược gió · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">‘Na pupphagandho paṭivātameti, Na candanaṁ taggaramallikā vā; Satañca gandho paṭivātameti, Sabbā disā sappuriso pavāyati.</p>
 <p class="viet">“Hương thơm của bông hoa không bay ngược chiều gió, … (hương thơm của) gỗ trầm, gỗ tagara, hoặc hoa nhài cũng không. … Còn hương thơm của những người tốt bay ngược chiều gió, … bậc thiện nhân tỏa hương (thơm giới hạnh) khắp mọi phương.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng ý với Kinh Pháp Cú 54: [Hương đức hạnh bay ngược gió](/blog/phap-cu-54-55-huong-duc-hanh-bay-nguoc-gio/).
@@ -90,7 +90,7 @@ Cùng ý với Kinh Pháp Cú 54: [Hương đức hạnh bay ngược gió](/blo
 <div class="kinh"><div class="kinh-head">Cửa tiệm trái cây · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katamaṁ buddhassa bhagavato phalāpaṇan”ti? “Phalāni kho, mahārāja, bhagavatā akkhātāni. Seyyathidaṁ— sotāpattiphalaṁ sakadāgāmiphalaṁ anāgāmiphalaṁ arahattaphalaṁ suññataphalasamāpatti animittaphalasamāpatti appaṇihitaphalasamāpatti.</p>
 <p class="viet">“Thưa ngài Nāgasena, cửa tiệm trái cây của đức Phật Thế Tôn là cái nào? … Tâu đại vương, các loại quả đã được đức Thế Tôn ấy nói đến như là: Quả vị Nhập Lưu, quả vị Nhất Lai, quả vị Bất Lai, quả vị A-la-hán, sự thể nhập quả vị không tánh, sự thể nhập quả vị vô tướng, sự thể nhập quả vị vô nguyện”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn quả Thánh: Nhập Lưu, [Nhất Lai](/tra-cuu/nhat-lai/), [Bất Lai](/tra-cuu/bat-lai/), [A-la-hán](/tra-cuu/a-la-han/).
@@ -100,7 +100,7 @@ Bốn quả Thánh: Nhập Lưu, [Nhất Lai](/tra-cuu/nhat-lai/), [Bất Lai](/
 <div class="kinh"><div class="kinh-head">Thuốc giải độc là Giáo Pháp · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">‘Ye keci agadā loke, visānaṁ paṭibāhakā; Dhammāgadasamaṁ natthi, etaṁ pivatha bhikkhavo’”ti.</p>
 <p class="viet">“Bất cứ các thuốc giải độc nào ở thế gian đều là những vật đẩy lùi các chất độc, không có loại nào sánh bằng thuốc giải độc là Giáo Pháp, này các tỳ khưu, các ngươi hãy uống loại này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thuốc giải độc là Bốn Sự Thật, giải độc phiền não.
@@ -110,7 +110,7 @@ Thuốc giải độc là Bốn Sự Thật, giải độc phiền não.
 <div class="kinh"><div class="kinh-head">Cửa tiệm thuốc bất tử · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katamaṁ buddhassa bhagavato amatāpaṇan”ti? “Amataṁ kho, mahārāja, bhagavatā akkhātaṁ, yena amatena so bhagavā sadevakaṁ lokaṁ abhisiñci, yena amatena abhisittā devamanussā jātijarābyādhimaraṇasokaparidevadukkhadomanassupāyāsehi parimucciṁsu. ‘Byādhitaṁ janataṁ disvā, Amatāpaṇaṁ pasārayi; Kammena taṁ kiṇitvāna, Amataṁ ādetha bhikkhavo’”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, cửa tiệm thuốc bất tử của đức Phật Thế Tôn là cái nào? … Sau khi nhìn thấy loài người bị bệnh, Ngài đã bày ra cửa hàng thuốc bất tử. Này các tỳ khưu, các người hãy mua vật ấy bằng nghiệp (thiện) và hãy nhận lấy thuốc bất tử.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bất tử (<span class="pali">amata</span>) là tên gọi của [Niết Bàn](/tra-cuu/niet-ban/); ở đây là pháp dẫn đến đó.

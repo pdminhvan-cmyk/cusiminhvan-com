@@ -141,4 +141,4 @@ Mười hạng được xếp theo cách kiếm của: phi pháp vô đạo, v�
 - Hán: Trung A-hàm, T26, quyển 30, kinh số 126: [CBETA T0026_030](https://cbetaonline.dila.edu.tw/zh/T0026_030)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma126/vi/tue_sy](https://suttacentral.net/ma126/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma126](https://suttacentral.net/ma126)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

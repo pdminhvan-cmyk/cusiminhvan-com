@@ -32,12 +32,12 @@ Phật hỏi chuyện. Bà thưa: đứa cháu thân yêu, thật thà, trung t�
     <p class="pali">Pemato jāyatī soko,<br/>pemato jāyatī bhayaṁ;<br/>Pemato vippamuttassa,<br/>natthi soko kuto bhayaṁ.</p>
     <p class="viet">Ái luyến sinh sầu ưu,<br/>Ái luyến sinh sợ hãi.<br/>Ai giải thoát ái luyến<br/>Không sầu, đâu sợ hãi?</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Visākhāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Visākhāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>(đang bổ sung - Phẩm Hảo Hỷ 好喜品 của T 210 chỉ có ba bài cùng khuôn (愛喜 / 好樂 / 貪欲) cho năm bài Pāli 212-216, nên chưa xác định chắc câu Hán tương ứng Dhp 213; tạm để trống, không suy đoán.)</em><br/>
 <strong>Nghĩa từ (thuật ngữ Hán-Việt dùng trong bản dịch):</strong> 愛戀 <em>ái luyến</em> = thương mến, quyến luyến · 憂 <em>ưu</em> = sầu lo · 畏 <em>úy</em> = sợ hãi · 解脫 <em>giải thoát</em> = thoát ra khỏi</p>
@@ -68,6 +68,6 @@ Bà Visākhā là một bậc Thánh đệ tử, vậy mà vẫn khóc khi mất
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp213/en/sujato](https://suttacentral.net/dhp213/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Visākhāvatthu" (Bà Visākhā); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

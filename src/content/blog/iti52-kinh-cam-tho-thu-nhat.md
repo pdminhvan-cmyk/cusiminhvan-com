@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi thiền dưới gốc cây đa lớn trong rừng, rễ
 faq:
   - { q: "Ba cảm thọ trong Iti 52 là gì?", a: "Lạc thọ, khổ thọ và bất khổ bất lạc thọ." }
   - { q: "Đệ tử Phật quán tri gì về cảm thọ theo Iti 52?", a: "Quán tri các cảm thọ, nguồn sanh của chúng, chỗ chúng diệt và con đường đưa đến diệt; nhờ thọ diệt mà không còn ham muốn, tịch tịnh." }
-  - { q: "Iti 52 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti52"
+  - { q: "Iti 52 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti52"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ðịnh tĩnh và tỉnh giác,<br/>Chánh niệm đệ tử Phật,<br/>Quán tri các cảm thọ,<br/>Và hiện hữu các thọ.<br/>Tại đấy, tâm được diệt,<br/>Con đường đưa đến diệt,<br/>Tỷ-kheo nhờ diệt thọ,<br/>Không ham muốn, tịch tịnh.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti52/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti52/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti52/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

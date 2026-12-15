@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm phổ hiền hạnh"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Phổ Hiền Hạnh (普賢行品)"
 heroImage: "/images/posts/hoa-nghiem-36-pho-hien-hanh-2-hero-v1.webp"
 heroAlt: "Phẩm Phổ Hiền Hạnh phần 2 - chữ Hán 一念"
-source: "CBETA T279 quyển 49 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 49 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ index: false
 <p class="viet">Thế gian trụ nơi tâm</p>
 <p class="viet">Nơi đây chẳng vọng khởi</p>
 <p class="viet">Phân biệt hai, chẳng hai</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 260c17–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 260c17–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu tâm trụ nơi thế gian, thế gian trụ nơi tâm (<span class="han">心住於世間，世間住於心</span>) là chỗ then chốt. Kinh không nói thế gian chỉ là tưởng tượng, cũng không nói tâm chỉ là sản phẩm của thế gian; hai bên nương nhau mà có. Dài và ngắn của thời gian cũng vậy, tùy cách tâm nắm bắt. Ai từng thấy một giờ chờ đợi dài hơn một buổi chiều vui có thể hiểu phần nào ý ấy, dù kinh nói ở mức sâu hơn nhiều.
@@ -91,7 +91,7 @@ Câu tâm trụ nơi thế gian, thế gian trụ nơi tâm (<span class="han">�
 <p class="viet">Ảnh tượng không lai khứ</p>
 <p class="viet">Pháp thân khắp thế gian</p>
 <p class="viet">Nên biết cũng như vậy</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 261a16–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 261a16–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Thế gian do vọng tưởng
@@ -121,7 +121,7 @@ Câu tâm trụ nơi thế gian, thế gian trụ nơi tâm (<span class="han">�
 <p class="viet">Do nghiệp vọng tưởng sanh</p>
 <p class="viet">Vì vọng tưởng vô biên</p>
 <p class="viet">Thế gian cũng vô lượng</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 261c16–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 261c16–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này nói rõ con người tạo ra cõi sống của mình bằng tưởng và nghiệp: tưởng lành thì sanh lên, tưởng dữ thì đọa xuống. Không cần đọc thiên và địa ngục chỉ như những nơi chốn; ngay trong một ngày, tâm sân có thể tạo một bầu không khí như địa ngục quanh mình.
@@ -141,7 +141,7 @@ Câu tâm trụ nơi thế gian, thế gian trụ nơi tâm (<span class="han">�
 <p class="viet">Hiện tại trong vị lai</p>
 <p class="viet">Tam thế lẫn thấy nhau</p>
 <p class="viet">Mỗi mỗi đều rõ ràng</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 262a06–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 262a06–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Quá khứ chứa mầm vị lai, vị lai mang dấu hiện tại. Đây là cách Hoa Nghiêm nói về duyên khởi trên trục thời gian: không có một khoảnh khắc nào tách rời. Nên hiểu như một biểu tượng triết lý, không phải mô tả về du hành thời gian.
@@ -163,6 +163,6 @@ Quá khứ chứa mầm vị lai, vị lai mang dấu hiện tại. Đây là c�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 5 Lục Độ Tập Kinh: Vua Càn-di bố thí c�
 faq:
   - { q: "Chuyện 5 Lục Độ Tập Kinh kể gì?", a: "Vua Thiên Duyệt nước Càn-di nổi tiếng không từ chối ai." }
   - { q: "Chuyện 5 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org) · Lê Mạnh Thát dịch (thuvienphatviet.com)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt) · Lê Mạnh Thát dịch"
 index: false
 ---
 
@@ -38,13 +38,13 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa có vị Bồ-tát làm bậc đại quốc vương, nước tên Càn-di, vua hiệu là Thiên Duyệt, trong sáng, ngoài nhân, nét mặt luôn hiền hòa, thẳng thắn, muôn dân thuận theo đức giáo hóa của vua, ngục tù đều trống rỗng, dân chúng nghèo thiếu xin gì cũng cho, đức từ thấm nhuần, ân như Đế Thích.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 5 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xưa có Bồ Tát làm đại quốc vương, nước tên Càn Di, vua hiệu Thiên Duyệt, trong sáng ngoài nhân, nét mặt hiền hòa ngay thẳng công bình, dân theo đức hóa, ngục không nhốt tù, lê dân nghèo thiếu, mặc lòng cầu xin, vua thương cho khắp, ân sánh Đế Thích, đạo sĩ nước khác phục vua nhân từ, bố thí theo lòng chúng muốn.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -57,7 +57,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Vua nước Càn-di lấc đó là thân Ta, Thệ tâm kia là Điều-đạt. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưthế.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -78,6 +78,6 @@ Có kẻ lợi dụng lòng tốt để hại người tốt; câu chuyện ghi 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 1). Lê Mạnh Thát dịch, quyển 1, đăng tại thuvienphatviet.com.
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
+- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

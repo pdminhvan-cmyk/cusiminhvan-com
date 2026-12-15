@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "t294", "t295", "t1891", "ga
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh, phẩm Nhập Pháp Giới (入法界品) và các bản tương ứng"
 heroImage: "/images/posts/thien-tai-so-vi-thien-tri-thuc-hero-v1.webp"
 heroAlt: "Số vị thiện tri thức của Thiện Tài - chữ Hán 善知識"
-source: "CBETA T279, T294, T295, T1891 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net) · GRETIL (ed. Vaidya, DSBC)"
+source: "CBETA T279, T294, T295, T1891 · Bản Việt HT. Thích Trí Tịnh · GRETIL (ed. Vaidya, DSBC)"
 draft: false
 index: false
 ---
@@ -109,8 +109,8 @@ Trong T295, vị Bà-la-môn ở cuối đoạn được gọi là 尸毘最勝;
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279, 294, 295; T45 no. 1891 - <a href="https://cbetaonline.dila.edu.tw/zh/T0294_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Hoa Nghiêm 80 quyển - <a href="https://rongmotamhon.net" target="_blank" rel="noopener">rongmotamhon.net</a>. Tên các vị giữ theo bản này.
+- **Hán văn:** CBETA T10 no. 279, 294, 295; T45 no. 1891 - <a href="https://cbetaonline.dila.edu.tw/zh/T0294_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Hoa Nghiêm 80 quyển - <a href="https://rongmotamhon.net" target="_blank" rel="noopener">bản gốc</a>. Tên các vị giữ theo bản này.
 - **Phạn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>. Tên chương theo bản này.
 - T294, T295 và T1891 chưa có bản dịch tiếng Việt; các đoạn diễn ý trong bài chỉ để người đọc nắm ý, không phải bản dịch.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

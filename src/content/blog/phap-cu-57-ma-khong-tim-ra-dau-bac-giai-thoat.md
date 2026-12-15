@@ -37,12 +37,12 @@ Tìm mãi không ra, Ma vương hiện hình một thanh niên ôm cây đàn, �
     <p class="han">戒具成就，行無放逸，<br/>定意度脫，長離魔道。</p>
     <p class="viet">Giữa ai có giới hạnh,<br/>An trú không phóng dật,<br/>Chánh trí, chân giải thoát,<br/>Ác ma không thấy đường.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Godhikattheraparinibbānavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Godhikattheraparinibbānavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b13).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giới cụ thành tựu, hành vô phóng dật; định ý độ thoát, trường ly ma đạo.</em><br/>
 <strong>Nghĩa từ:</strong> 戒具 <em>giới cụ</em> = giới đức đầy đủ · 成就 <em>thành tựu</em> = thành tựu, viên mãn · 行 <em>hành</em> = nếp sống, hành vi · 放逸 <em>phóng dật</em> = buông lung · 定意 <em>định ý</em> = tâm định, nhất tâm · 度脫 <em>độ thoát</em> = vượt thoát, giải thoát · 長離 <em>trường ly</em> = lìa hẳn mãi mãi · 魔道 <em>ma đạo</em> = đường ma, cảnh giới của Ma.</p>
@@ -74,6 +74,6 @@ Chi tiết Tôn giả Godhika "đắc đạo ngay trong khoảnh khắc buông d
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa.
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp57/en/sujato](https://suttacentral.net/dhp57/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Godhika viên tịch" (bản Việt HT Pháp Minh, kinhphapcu.vn; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, tapchinghiencuuphathoc.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Godhika viên tịch" (bản Việt HT Pháp Minh; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

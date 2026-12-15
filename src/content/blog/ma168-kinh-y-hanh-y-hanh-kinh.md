@@ -123,4 +123,4 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Hán: Trung A-hàm, T26, quyển 43, kinh số 168: [CBETA T0026_043](https://cbetaonline.dila.edu.tw/zh/T0026_043)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma168/vi/tue_sy](https://suttacentral.net/ma168/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma168](https://suttacentral.net/ma168)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

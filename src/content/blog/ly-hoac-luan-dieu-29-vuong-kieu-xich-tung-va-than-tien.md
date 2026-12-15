@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 29 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Vương Kiều, Xích Tùng vào sổ thần tiên, sách thần có một trăm bảy mươi quyển. Chuyện trường sinh ấy với kinh Phật há giống nhau sao?”</p>
 <p class="viet">Mâu Tử đáp: “So sánh loại đó như Ngũ bá so với Ngũ đế, Dương Hóa so với Trọng Ni; so sánh hình thể ấy như gò đống so với núi Hoa núi Hằng, dòng nước nhỏ so với sông biển; so sánh văn phong ấy như da hổ trơn so với da cừu, hoa văn rực rỡ so với gấm vóc vậy. Đạo có chín mươi sáu thứ, đến như tôn đại không gì hơn Phật đạo. Sách thần tiên nghe thì tràn ngập bên tai, nhưng tìm hiệu quả của nó thì như nắm gió bắt bóng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

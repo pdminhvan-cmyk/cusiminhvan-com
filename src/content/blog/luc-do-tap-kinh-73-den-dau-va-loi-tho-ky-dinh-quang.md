@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 73 Lục Độ Tập Kinh: Đèn dầu và lời t
 faq:
   - { q: "Chuyện 73 Lục Độ Tập Kinh kể gì?", a: "Một vị Sa-môn già ít học nhưng giới hạnh cao, đi xin dầu để thắp đèn cúng Phật; một bà mẹ góa bán dầu ngày ngày dâng dầu đầy đủ." }
   - { q: "Chuyện 73 thuộc ba-la-mật nào?", a: "Thuộc chương Tinh tấn độ vô cực (chuyện 55–73), minh họa hạnh tinh tấn của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 73 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh Người Thắp Đèn Được Thọ Ký.</p>
 <p class="viet">Bồ-tát thuở xưa, thân làm người nữ, trẻ đã góa bụa, thủ tiết, quy y ba ngôi báu, sống đời nghèo, vui đạo pháp, tinh tấn không mệt mỏi, từ bỏ những thứ lợi dữ, lấy việc bán dầu làm nghề nghiệp.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 73 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Bây giờ, chính người ấy khuyến dạy dẫn dắt quần sinh, số không kể hết. Đức Phật bảo Thu Lộ Tử: -Vị Tỳ-kheo già thời ấy là Đức Phật Định Quang, người mẹ góa là thân Ta.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Truyện cuối chương Tinh tấn; người ít học vẫn được thọ ký
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_006).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 6).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
+- Việt: Kinh Lục Độ Tập. (quyển 6).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -130,5 +130,5 @@ Có bốn thứ lạc thú thấp kém: sát sanh, trộm cắp, nói dối, bu�
 
 ## Nguồn tham khảo
 
-- **Pali DN 29:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn29/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn29</a>.
-- **Bản Việt DN 29:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn29/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn29/vi/minh_chau</a>.
+- **Pali DN 29:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn29/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 29:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn29/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

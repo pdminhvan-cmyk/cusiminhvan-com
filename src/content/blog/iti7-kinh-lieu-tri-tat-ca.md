@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi trên bệ đá giữa rừng núi, các vị xu�
 faq:
   - { q: "Tất cả trong Iti 7 nghĩa là gì?", a: "Văn kinh Iti 7 không định nghĩa. Kinh tương đương SN 35.26 giải thích tất cả là sáu căn, sáu cảnh và các pháp sinh từ đó." }
   - { q: "Thắng tri và liễu tri khác nhau thế nào?", a: "Thắng tri là biết bằng trí vượt trội; liễu tri là biết trọn vẹn, thấu suốt. Kinh nói cần cả hai thì tâm mới ly tham, từ bỏ và diệt được khổ." }
-  - { q: "Iti 7 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti7"
+  - { q: "Iti 7 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti7"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ai hiểu, rõ biết được,<br/>Tất cả là tất cả,<br/>Ðối với tất cả chỗ,<br/>Không có sự tham đắm,<br/>Vị như vậy chắc chắn,<br/>Liễu tri được tất cả,<br/>Và có thể vượt qua,<br/>Tất cả mọi đau khổ.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti7/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

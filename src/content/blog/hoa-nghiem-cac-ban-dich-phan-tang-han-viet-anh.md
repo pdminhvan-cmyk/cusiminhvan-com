@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "t287", "t293", "dasabhumika
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經) và các bản tương ứng: Daśabhūmika, Gaṇḍavyūha, Phal po che, Thập Địa Kinh (佛說十地經)"
 heroImage: "/images/posts/hoa-nghiem-cac-ban-dich-hero-v1.webp"
 heroAlt: "Các bản dịch Kinh Hoa Nghiêm - chữ Hán 華嚴經"
-source: "CBETA T278, T279, T287, T293 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net; phẩm 40: tuvienquangduc.com.au) · GRETIL (ed. Vaidya, DSBC) · Derge Kangyur (Esukhia) · 84000 Toh 44"
+source: "CBETA T278, T279, T287, T293 · Bản Việt HT. Thích Trí Tịnh (phẩm 40:) · GRETIL (ed. Vaidya, DSBC) · Derge Kangyur (Esukhia) · 84000 Toh 44"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Bảng chỉ nêu tên bản để người đọc biết bản nào dịch từ
 <p class="han">爾時，世尊在他化自在天王宮摩尼寶藏殿，與大菩薩眾俱。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại tha hoa tự tại thiên vương cung ma ni bảo tạng điện, dữ đại bồ tát chúng câu.</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ngự ở điện Ma Ni Bửu Tạng trong cung của Tha Hoá Tự Tại Thiên Vương câu hội với chư đại Bồ Tát từ phương khác đến.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Anh (84000, dịch từ Tạng), chương 31 - Toh 44, Chapter 31: The Ten Bhumis</div><div class="kinh-body">
@@ -109,7 +109,7 @@ Bài kệ *Bhadracarī* (Hạnh Hiền) cuối kinh *Gaṇḍavyūha* tương �
 <p class="viet">Ở nơi thế giới khắp mười phương</p>
 <p class="viet">Tôi đem thân ngữ ý trong sạch</p>
 <p class="viet">Khắp lạy chư Phật không hề sót</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 847a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>) · Bản dịch HT. Thích Trí Tịnh (phẩm 40 Phổ Hiền Hạnh Nguyện, in kèm bản Việt Hoa Nghiêm; tương ứng T293 quyển 40) (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 847a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>) · Bản dịch HT. Thích Trí Tịnh (phẩm 40 Phổ Hiền Hạnh Nguyện, in kèm bản Việt Hoa Nghiêm; tương ứng T293 quyển 40) (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn gói trong hai dòng: chư Phật trong mười phương, ba đời (*sarvatriyadhvagatā narasiṃhāḥ*, các bậc sư tử giữa loài người), lễ khắp không sót, bằng thân, lời, ý thanh tịnh. Bản Hán giữ đúng bốn ý ấy, kể cả hình ảnh <span class="han">人師子</span>. Bản Việt Trí Tịnh dịch gọn thành chư Phật trong ba đời, không giữ chữ sư tử. Đây là lựa chọn của dịch giả cho dễ tụng, không làm sai ý.
@@ -136,8 +136,8 @@ Bản Việt của HT. Thích Trí Tịnh dịch 80 quyển T279 và in thêm ph
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T09 no. 278; T10 no. 279, 287, 293 - <a href="https://cbetaonline.dila.edu.tw/zh/T0287_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>; phẩm 40 - <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T09 no. 278; T10 no. 279, 287, 293 - <a href="https://cbetaonline.dila.edu.tw/zh/T0287_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>; phẩm 40 - <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Phạn:** ed. P. L. Vaidya, DSBC - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dazabhUmikasUtra.txt" target="_blank" rel="noopener">GRETIL Daśabhūmika</a> · <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL Gaṇḍavyūha</a>.
 - **Tạng/Anh:** 84000, *A Multitude of Buddhas*, Chapter 31: The Ten Bhūmis - <a href="https://84000.co/translation/toh44-31" target="_blank" rel="noopener">84000.co/translation/toh44-31</a> (CC BY-NC-ND 4.0).
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">(Giờ đây) vào ban đêm tôi hoàn toàn hài lòng, vào ban ngày tôi đi đến khổ cảnh, bị nhai nghiến. Do nghiệp thiện ấy, tôi hưởng thụ (dục lạc) không thuộc loài người vào ban đêm, vào ban ngày các con chó vừa mới bị đánh đập chạy đến gần (tôi) để nhai nghiến khắp mọi chỗ.</p>
 <p class="viet">Và những vị nào thường xuyên đeo đuổi, luôn luôn gắn bó vào lời dạy của đấng Thiện Thệ, tôi nghĩ rằng những người ấy chứng đắc trọn vẹn chính trạng thái Bất Tử, vị thế không bị tạo tác.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Người Thợ Săn Thú thứ nhì là thứ tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv33/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv33/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv33/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv33/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv33/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv33/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

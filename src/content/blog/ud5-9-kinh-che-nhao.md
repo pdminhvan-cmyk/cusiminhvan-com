@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ nói gì?", a: "Những kẻ ra vẻ hiểu biết nhưng tâm rối loạn, chỉ nói theo tầm ngôn ngữ, mở miệng rộng tùy ý muốn, mà không biết cái gì dẫn dắt mình." }
   - { q: "Đức Phật đáp lại lời nhiếc mắng thế nào?", a: "Kinh không ghi Ngài đáp lại các thanh niên. Ngài chỉ thấy, hiểu ý nghĩa và nói lên lời cảm hứng." }
   - { q: "Ud 5.9 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong Trung Bộ 128 (Kinh Tùy Phiền Não), Luật tạng Đại phẩm phần Kosambī, Jātaka 428 và Udānavarga 14." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.9"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn bộ hành giữa dân chúng Kosala cùng với đại chúng Tỷ-kheo. Lúc bấy giờ, nhiều thanh niên Bà-la-môn, không xa Thế Tôn bao nhiêu, dùng những lời nhiếc mắng vượt đà quá xa. Thế Tôn thấy nhiều thanh niên, không xa bao nhiêu, dùng những lời nhiếc mắng, vượt đà quá xa.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>9. Lời nói của kẻ trí,<br/>Khi bối rối luống cuống,<br/>Rơi vào nhiều đề tài,<br/>Nhiều lãnh vực sai khác,<br/>Họ muốn miệng mở rộng,<br/>Cái gì dắt dẫn họ,<br/>Họ đâu có biết rõ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

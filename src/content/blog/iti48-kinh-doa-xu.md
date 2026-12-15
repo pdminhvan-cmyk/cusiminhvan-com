@@ -12,8 +12,8 @@ heroAlt: "Dân làng quỳ bên bờ sông cầm bát, phía trước có hòn s
 faq:
   - { q: "Hai hạng người bị đọa địa ngục trong Iti 48 là ai?", a: "Người sống phi Phạm hạnh mà tự cho là sống Phạm hạnh, và người vu khống người sống Phạm hạnh thanh tịnh là phi Phạm hạnh không có căn cứ." }
   - { q: "Kệ Iti 48 có trong Kinh Pháp Cú không?", a: "Có. Ba bài kệ của Iti 48 chính là Pháp Cú 306, 307 và 308; kệ đầu cũng có trong Phật Tự Thuyết 4.8 (Kinh Sundarī)." }
-  - { q: "Iti 48 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti48"
+  - { q: "Iti 48 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti48"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ai nói lời không chơn,<br/>Rơi vào cõi địa ngục,<br/>Ai sau khi đã làm,<br/>Lại nói tôi không làm,<br/>Cả hai sau khi chết,<br/>Ðều đồng đẳng như nhau,<br/>Họ đều là những người,<br/>Làm các nghiệp hạ liệt,<br/>Thuộc về cảnh đời sau,<br/>Lại có rất nhiều người,<br/>Tuy mang áo cà-sa,<br/>Họ không có chế ngự,<br/>Ðối với các pháp ác,<br/>Do họ làm nghiệp ác,<br/>Họ phải sanh địa ngục,<br/>Tốt hơn đối với họ,<br/>Là nuốt cục sắt tròn<br/>Cháy đỏ như đống lửa,<br/>Còn hơn kẻ ác giới,<br/>Không biết có chế ngự,<br/>Nếu có ăn dùng gì,<br/>Các món ăn quốc độ.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti48/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti48/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti48/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

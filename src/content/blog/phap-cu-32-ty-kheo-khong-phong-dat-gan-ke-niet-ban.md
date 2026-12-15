@@ -37,12 +37,12 @@ Rồi Ngài nhắc lại một tiền thân. Thuở xưa, hàng ngàn con vẹt 
     <p class="han">守戒福致善，犯戒有懼心，<br/>能斷三界漏，此乃近泥洹。</p>
     <p class="viet">Vui thích không phóng dật,<br/>Tỷ kheo sợ phóng dật,<br/>Không thể bị thối đọa,<br/>Nhất định gần Niết Bàn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Nigamavāsitissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Nigamavāsitissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thủ giới phúc trí thiện, phạm giới hữu cụ tâm; năng đoạn tam giới lậu, thử nãi cận Nê-hoàn.</em><br/>
 <strong>Nghĩa từ:</strong> 守戒 <em>thủ giới</em> = giữ gìn giới hạnh · 福 <em>phúc</em> = phước lành · 致 <em>trí</em> = đưa đến · 善 <em>thiện</em> = điều lành · 犯戒 <em>phạm giới</em> = phạm giới · 懼心 <em>cụ tâm</em> = tâm biết sợ (sợ tội) · 斷 <em>đoạn</em> = cắt đứt · 三界漏 <em>tam giới lậu</em> = lậu hoặc ba cõi · 泥洹 <em>Nê-hoàn</em> = Niết-bàn (phiên âm <span class="pali">nibbāna</span>).</p>
@@ -74,6 +74,6 @@ Tích truyện Tissa là phép thử rất đời cho câu kệ. Bên ngoài, vi
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp32/en/sujato](https://suttacentral.net/dhp32/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Tissa ở phố chợ" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

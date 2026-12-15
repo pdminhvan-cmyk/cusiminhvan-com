@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một vị sư đắp y đi một mình trên lối 
 faq:
   - { q: "Ja 435 khuyên nên thân cận người như thế nào?", a: "Người có thể tin con và được con tin, biết lắng nghe và nhẫn nhịn; người không có việc làm sai trái bằng thân, bằng khẩu, bằng ý; người cư xử đúng pháp, không tự cao, có trí tuệ (kệ 1321-1323). Còn người tâm chao đảo như khỉ thì không nên gần." }
   - { q: "Theo Ja 434, sắc đẹp và sức mạnh do đâu mà có?", a: "Kệ 1318: nếu thọ hưởng dù chút ít mà bình yên, không do bạo lực, không hãm hại người khác thì sắc đẹp và sức mạnh sẽ có, vì không phải toàn bộ sắc đẹp chỉ do vật thực tạo thành." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja433 đến ja438). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja433 đến ja438). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-09.htm; Pāḷi Mahāsaṅgīti ja433 đến ja438 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Nhóm Chín Kệ Ngôn (<span class="pali">Navakanipāta</span>), gồm Ja 433-438 (phần đầu: [Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 1301-1354 ở phần 32-09; trang nguồn kết bằng "Nhóm Chín Kệ Ngôn được chấm dứt". Bản kể của Giáo sư Trần Phương Lan: [tb7-06](http://budsas.net/uni/u-kinh-tieubo7/tb7-06.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Nhóm Chín Kệ Ngôn trên budsas.net](http://budsas.net/uni/u-kinh-tieubo7/tb7-06.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Nhóm Chín Kệ Ngôn](http://budsas.net/uni/u-kinh-tieubo7/tb7-06.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Nhóm Chín Kệ Ngôn
 
@@ -53,7 +53,7 @@ Dưới đây là đủ năm mươi bốn bài kệ của Ja 433-438 (9 bài m�
 <p class="viet">(1307) "Giống như nàng Candavatī, vì mục đích của vua cha, đã khiến cho vị ẩn sĩ an tịnh, có sự khổ hạnh cao tột Lomasakassapa hiến cúng cuộc lễ tế thần Vājapeyya."</p>
 <p class="viet">(1308) "Việc làm ấy được tạo ra do tham, (có quả) cay đắng, có nhân là dục vọng, ta sẽ tìm kiếm gốc rễ của nó, ta sẽ cắt đứt sự luyến ái luôn cả sự trói buộc."</p>
 <p class="viet">(1309) "Thật xấu hổ thay các dục là quá nhiều ở thế gian! Tâu bệ hạ, khổ hạnh quả nhiên tốt hơn các loại dục. Thần sẽ thực hành khổ hạnh sau khi dứt bỏ các dục, vương quốc và công chúa Candavatī hãy thuộc về bệ hạ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja433/pli/ms" target="_blank" rel="noopener">ja433:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja433/pli/ms" target="_blank" rel="noopener">ja433:1.1-9.4</a></span>
 </div></div>
 
 Có người tâu: nếu khiến ẩn sĩ Lomasakassapa làm lễ tế thần, vua sẽ sánh bằng Inda. Lời đáp: không muốn cả mặt đất có biển bao quanh mà kèm sự chê bai; sống không nhà với bình bát còn tốt hơn tầm cầu phi pháp. Kệ 1306-1307: phụ nữ có năng lực vượt trội, như nàng Candavatī đã khiến vị ẩn sĩ làm lễ tế Vājapeyya. Hai kệ cuối: việc ấy do tham; vị ấy sẽ cắt đứt luyến ái, trả lại vương quốc và Candavatī.
@@ -71,7 +71,7 @@ Có người tâu: nếu khiến ẩn sĩ Lomasakassapa làm lễ tế thần, v
 <p class="viet">(1316) "Ngươi có thức ăn không trong sạch, có sự đeo đuổi cơ hội, thức ăn nước uống của ngươi đạt được một cách khó khăn. Này quạ, ngươi không vui thích với các trái cây, hoặc các loại thịt ở giữa bãi tha ma."</p>
 <p class="viet">(1317) "Kẻ nào đạt được các của cải bằng bạo lực, rồi thọ dụng, này quạ, là kẻ có sự đeo đuổi cơ hội. Về sau, tự bản thân (kẻ ấy) khiển trách kẻ ấy. Bị khiển trách, kẻ ấy đánh rơi sắc đẹp và sức mạnh."</p>
 <p class="viet">(1318) "Nếu chỉ có chút ít (thức ăn), nếu thọ hưởng sự bình yên, không do bạo lực, không có sự hãm hại người khác, khi ấy sắc đẹp và sức mạnh sẽ có cho người này, bởi vì không phải toàn bộ sắc đẹp chi do mỗi vật thực tạo thành."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja434/pli/ms" target="_blank" rel="noopener">ja434:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja434/pli/ms" target="_blank" rel="noopener">ja434:1.1-9.4</a></span>
 </div></div>
 
 Con quạ hỏi đôi chim lông vàng cam: loài chim nào được ca ngợi? Chúng đáp: loài hồng hạc, ăn rong rêu, không làm ác vì miếng ăn. Quạ kể mình ăn thịt, trái cây, cơm có muối và dầu mà vẫn không có vóc dáng như vậy. Ba kệ cuối: thức ăn kiếm bằng bạo lực, rình cơ hội thì người ăn tự khiển trách, đánh rơi sắc đẹp và sức mạnh; sắc đẹp không chỉ do vật thực tạo thành.
@@ -89,7 +89,7 @@ Con quạ hỏi đôi chim lông vàng cam: loài chim nào được ca ngợi? 
 <p class="viet">(1325) "Con hãy lánh xa (người ấy) tựa như lánh xa con rắn có nọc độc đã nổi giận, lánh xa con đường lớn bị phân lem luốc, ví như người đi xe lánh xa con đường không bằng phẳng."</p>
 <p class="viet">(1326) "Này con, các sự bất lợi tăng trưởng cho người thân cận mật thiết với kẻ ngu. Vậy chớ có đi chung với kẻ ngu, cũng như với kẻ thù, vào mọi lúc."</p>
 <p class="viet">(1327) "Này con, cha cầu xin con về điều ấy, con hãy làm theo lời nói của cha. Vậy chớ có đi chung với kẻ ngu. Sự kết hợp với những kẻ ngu là khổ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja435/pli/ms" target="_blank" rel="noopener">ja435:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja435/pli/ms" target="_blank" rel="noopener">ja435:1.1-9.4</a></span>
 </div></div>
 
 Người con từ rừng sắp vào làng hỏi cha nên thân cận người nào. Người cha đáp: người tin con và được con tin, biết lắng nghe và nhẫn nhịn; người không làm sai trái bằng thân, khẩu, ý; người cư xử đúng pháp, không tự cao. Đừng gần người tâm chao đảo như khỉ; hãy lánh xa như lánh rắn độc. Kệ cuối: "Sự kết hợp với những kẻ ngu là khổ."
@@ -107,7 +107,7 @@ Người con từ rừng sắp vào làng hỏi cha nên thân cận người n�
 <p class="viet">(1334) "Tôi đã nghĩ về một người phụ nữ không đoan chính, không tự kiềm chế rằng: 'Nàng ở bên trong cơ thể của ta. Nàng là của ta.' Cô ấy, sau khi xem thường đạo đức, đã thực hành việc phi đạo đức. Sự thân thiết với những người phụ nữ là hình thức không nên làm."</p>
 <p class="viet">(1335) "Làm sao có thể tin rằng nàng đã được khéo gìn giữ bởi ta? Bởi vì không có sự gìn giữ ở đây, ở người phụ nữ có nhiều tâm tánh. Chính những người nữ này giống như khe sâu và vực thẳm, người nam bị xao lãng ở đây sẽ đọa vào cảnh bất hạnh."</p>
 <p class="viet">(1336) "Chính vì thế, những người nào sống cách ly với những người phụ nữ, nhừng người ấy có sự an lạc, có sự sầu muộn được xa lìa. Trong khi ước nguyện sự an toàn tối thượng, không nên tạo ra sự thân thiết với những người phụ nữ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja436/pli/ms" target="_blank" rel="noopener">ja436:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja436/pli/ms" target="_blank" rel="noopener">ja436:1.1-9.4</a></span>
 </div></div>
 
 Vị ẩn sĩ chào "ba người quý vị"; gã khổng lồ nói chỉ có một mình. Vị ấy giải thích: người vợ được giấu trong cái hộp, để vào trong bụng, và ở đó nàng vui thích cùng con trai của Vāyu. Gã ói cái hộp ra và thấy đúng như vậy. Các kệ sau là lời gã than: giữ gìn như sinh mạng mà vẫn bị phản bội; kệ cuối khuyên không nên thân thiết với phụ nữ.
@@ -125,7 +125,7 @@ Vị ẩn sĩ chào "ba người quý vị"; gã khổng lồ nói chỉ có m�
 <p class="viet">(1343) "Đoàn tùy tùy của bạn là những loại nào để tôi sẽ làm thức ăn cho họ? Và tất cả bọn họ có tên gọi là gì? Được hỏi, xin bạn hãy giải thích điều ấy cho tôi."</p>
 <p class="viet">(1344) "Là bốn giống chó tên Māliya, Caturakkha, và Piṅgala, rồi Jambuka, đoàn tùy tùy của tôi là như thế ấy, bạn cần phải làm thức ăn cho họ."</p>
 <p class="viet">(1345) "Trong lúc bạn rời khỏi nhà, đồ đạc cũng bị mất mát. Tôi sẽ nói cho chồng về sự khỏe mạnh của bạn. Bạn hãy sống ngay tại đây, chớ đi đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja437/pli/ms" target="_blank" rel="noopener">ja437:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja437/pli/ms" target="_blank" rel="noopener">ja437:1.1-9.4</a></span>
 </div></div>
 
 Một con vật nói không ưa "cái ngước nhìn" của Pūtimaṃsa và muốn tránh xa; người vợ trách chồng đã giả chết mà còn ngước nhìn không đúng lúc. Rồi lời mời qua lại: người vợ mời bạn đến, bạn hứa sẽ đến cùng đoàn tùy tùng đông đảo, là bốn con chó Māliya, Caturakkha, Piṅgala, Jambuka. Kệ cuối: người vợ vội bảo bạn cứ ở yên đó, chớ đến.
@@ -143,7 +143,7 @@ Một con vật nói không ưa "cái ngước nhìn" của Pūtimaṃsa và mu�
 <p class="viet">(1352) "Gã đã đi lại ở xứ sở Kaliṅga, đã hành nghề buôn bán. Với cây gậy chống, gã đã đi lại ở con đường gồ ghề khó đi. Gã đã du hành cùng với những người nhảy múa và những người ca hát. Gã cũng đã tham gia cuộc chiến đấu bằng gậy gộc ở giữa các lễ hội."</p>
 <p class="viet">(1353) "Gã đã đánh bắt những con chim, đã làm việc cân đong thóc gạo, đã thắng trò chơi xúc xắc, đã vi phạm sự thu thúc về giới, đã ngăn lại dòng máu chảy lúc nửa đêm, hai bàn tay gã đã bị phỏng vì chứa đựng thức ăn."</p>
 <p class="viet">(1354) "Tôi đã nhìn thấy các phạm vi hoạt động ấy của gã này có liên quan đến tính chất chung về hành vi của con người. Giống như mảnh lông này được nhìn thấy và hai con bò đã bị giết, vậy thì còn việc gì với bạn gà gô nữa?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja438/pli/ms" target="_blank" rel="noopener">ja438:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja438/pli/ms" target="_blank" rel="noopener">ja438:1.1-9.4</a></span>
 </div></div>
 
 Có tiếng giục cắn kẻ đã ăn thịt hai đứa con nhỏ; lời đáp: kẻ ấy bị lem luốc khắp người, không có chỗ nào để cắn; kẻ không biết ơn thì cho cả trái đất cũng không vừa lòng. Rồi có người hỏi cọp Subāhu sao vội quay lại với người thanh niên; cọp kể những việc gã từng làm (buôn bán ở Kaliṅga, bẫy chim, cờ bạc, phạm giới) và kết: thấy mảnh lông này thì còn hỏi gì về bạn gà gô nữa.

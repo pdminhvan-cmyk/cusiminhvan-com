@@ -124,4 +124,4 @@ Thấy như thật thì yếm ly, yếm ly thì vô dục, vô dục thì giải
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma42/vi/tue_sy](https://suttacentral.net/ma42/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma42](https://suttacentral.net/ma42)
 - Pāḷi tương đương: AN11.1, AN10.1, [suttacentral.net/an11.1](https://suttacentral.net/an11.1)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -106,7 +106,7 @@ Diễn ý: người đời gọi là thần Kāma, kẻ cầm vũ khí nhiều m
 
 <div class="kinh"><div class="kinh-head">Nidānakathā: đất vô tri làm chứng - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">vessantarattabhāve pana ṭhatvā mayhaṃ sattasatakamahādānassa dinnabhāve ayaṃ acetanāpi ghanamahāpathavī sakkhī</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 Diễn ý: trong đời làm Vessantara, khi Ta bố thí bảy trăm món đại thí, mặt đất dày chắc này, dù vô tri, là chứng nhân. Chú giải kể tiếp đất gầm vang, voi Girimekhala quỳ gối, quân Ma tan chạy.
 
@@ -146,7 +146,7 @@ Những cảnh hoành tráng của truyện hậu là ngôn ngữ nghệ thuật
 
 ## Nguồn tham khảo
 
-- SN 4.1 Tapokammasutta (Pāli, bản Việt HT. Thích Minh Châu), SN 4.2 Hatthirājavaṇṇasutta, SN 4.3 Subhasutta (Pāli, bản Anh Bhikkhu Sujato): suttacentral.net. SN 4.2-4.3 chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý trong bài không phải bản dịch.
-- Luật Đại Phẩm, Mahākhandhaka 1.7 (Pāli, bản Anh Bhikkhu Brahmali): suttacentral.net.
+- SN 4.1 Tapokammasutta (Pāli, bản Việt HT. Thích Minh Châu), SN 4.2 Hatthirājavaṇṇasutta, SN 4.3 Subhasutta (Pāli, bản Anh Bhikkhu Sujato):. SN 4.2-4.3 chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý trong bài không phải bản dịch.
+- Luật Đại Phẩm, Mahākhandhaka 1.7 (Pāli, bản Anh Bhikkhu Brahmali):.
 - Buddhacarita 13 (ed. E. H. Johnston) và Lalitavistara 21 (ed. P. L. Vaidya): GRETIL.
 - Jātaka-aṭṭhakathā, Nidānakathā (Avidūrenidāna): bản Chaṭṭha Saṅgāyana của VRI. Chưa có bản Việt; diễn ý không phải bản dịch.

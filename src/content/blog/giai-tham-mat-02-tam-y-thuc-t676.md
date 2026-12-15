@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "giải thâm mật", "t676", "a-đà-na thức", "
 work: "Giải Thâm Mật Kinh (解深密經)"
 heroImage: "/images/posts/giai-tham-mat-02-hero-v1.webp"
 heroAlt: "Kinh Giải Thâm Mật bài 2 — chữ Hán 阿陀那識, dòng thác"
-source: "CBETA, T16, no. 676 (Huyền Trang dịch, đời Đường) · Bản Việt: Thích Trí Quang dịch, trên rongmotamhon.net · Pāli SN 12.61: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T16, no. 676 (Huyền Trang dịch, đời Đường) · Bản Việt: Thích Trí Quang dịch · Pāli SN 12.61: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -20,7 +20,7 @@ index: false
 
 Phẩm Tâm Ý Thức Tướng (<span class="han">心意識相品</span>) ngắn, nằm cuối quyển 1 bản Huyền Trang. Truyền thống Duy Thức về sau dựa nhiều vào phẩm này để nói về thức thứ tám. Bài chỉ đọc những gì kinh nói, không trình bày toàn bộ học thuyết Duy Thức.
 
-Bản Việt trích là của **Thích Trí Quang** (rongmotamhon.net). Bài chỉ trích phần Chính Văn, không trích phần Lược Giải của dịch giả. Vài ký tự bị lỗi mã hóa trên trang nguồn (dạng y kèm ký tự lạ) đã được khôi phục thành chữ ỹ theo mã gốc.
+Bản Việt trích là của **Thích Trí Quang**. Bài chỉ trích phần Chính Văn, không trích phần Lược Giải của dịch giả. Vài ký tự bị lỗi mã hóa trên trang nguồn (dạng y kèm ký tự lạ) đã được khôi phục thành chữ ỹ theo mã gốc.
 
 ## Câu hỏi của Bồ-tát Quảng Tuệ
 
@@ -30,7 +30,7 @@ Bản Việt trích là của **Thích Trí Quang** (rongmotamhon.net). Bài ch�
 <p class="han">爾時，世尊告廣慧菩薩摩訶薩曰：「善哉，善哉！廣慧！汝今乃能請問如來如是深義；汝今為欲利益安樂無量眾生，哀愍世間、及諸天、人、阿素洛等；為令獲得義利安樂，故發斯問。汝應諦聽，吾當為汝說心意識祕密之義。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo quảng tuệ Bồ-tát ma ha tát viết: “Thiện tai, thiện tai! Quảng tuệ! Nhữ kim nãi năng thỉnh vấn Như Lai như thị thâm nghĩa; nhữ kim vi dục lợi ích an lạc vô lượng chúng sanh, ai mẫn thế gian, cập chư thiên, nhân, a tố lạc đẳng; vi lệnh hoạch đắc nghĩa lợi an lạc, cố phát tư vấn. Nhữ ưng đế thính, ngô đương vị nhữ thuyết tâm ý thức bí mật chi nghĩa.</p>
 <p class="viet">Lúc bấy giờ đại bồ tát Quảng tuệ thưa Phật: Bạch đức Thế tôn, như Ngài nói Bồ tát khéo biết mật nghĩa (51) tâm ý thức, vậy Bồ tát khéo biết mật nghĩa tâm ý thức là ngang đâu mới được gọi là Bồ tát khéo biết mật nghĩa tâm ý thức? và ngang đâu mới được Ngài qui định vị Bồ tát ấy là Bồ tát khéo biết mật nghĩa tâm ý thức (52) ? Đại bồ tát Quảng tuệ bạch hỏi như vậy rồi, đức Thế tôn dạy ngài: Tốt lắm, Quảng tuệ, ông có thể hỏi Như lai cái thâm nghĩa như vậy. Vậy là ông muốn lợi ích yên vui cho vô lượng chúng sinh. Ông thương tưởng cả thế giới loài người, và tám bộ loại khác, muốn làm cho họ được lợi thật, được yên vui, nên phát ra câu hỏi vừa rồi. Ông hãy nghe kỹ. Như lai sẽ nói cho ông về mật nghĩa tâm ý thức.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692a28–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692a28–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu hỏi không phải "thức là gì", mà là: **đến mức nào** thì một Bồ-tát được gọi là khéo hiểu điều sâu kín của tâm, ý, thức. Câu trả lời có hai tầng, tương ứng với hai đoạn dưới đây.
@@ -49,7 +49,7 @@ Câu hỏi không phải "thức là gì", mà là: **đến mức nào** thì m
 <p class="viet">(Trước hết), Quảng tuệ, ông nên nhận thức rằng sự sinh tử trong sáu đường, chúng sinh chết ở thế giới nào rồi sinh vào thế giới nào (53) , thì thân thể hoặc sinh trong loài sinh bằng trứng, hoặc sinh trong loài sinh bằng thai, hoặc sinh trong loài sinh bằng ẩm thấp, hoặc sinh trong loài sinh bằng biến hóa. Sự sinh ấy đầu tiên do chủng tử thức vốn đã thành thục nay triển chuyển hóa hợp, tuần tự lớn lên (53B) , với hai sự chấp thọ của thức ấy: một là chấp thọ các sắc căn và sở y của các sắc căn, hai là chấp thọ chủng tử của tướng, danh và phân biệt, loại chủng tử do ngôn từ hý luận mà có (54) . Sinh trong thế giới có hình sắc thì có đủ hai sự chấp thọ vừa nói, còn sinh trong thế giới không hình sắc thì không đủ hai sự chấp thọ ấy (55) .</p>
 <p class="viet">Thứ nữa, Quảng tuệ, thức ấy cũng tên là a đà na, vì nó theo mà nắm giữ thân thể; cũng tên là a lại da, vì nó chấp thọ mà cùng yên cùng nguy với thân thể; cũng tên là tâm, vì nó do sắc thanh hương vị xúc pháp tích tụ tăng trưởng (56) .</p>
 <p class="viet">Sau nữa, Quảng tuệ, chính a đà na thức làm nền tảng và xây dựng mà phát sinh sáu thức nhãn nhĩ tỹ thiệt thân ý: do nhãn căn và sắc cảnh làm duyên tố mà phát sinh nhãn thức, đồng thời đồng cảnh có ý thức cùng phát sinh với nhãn thức ấy; do các căn nhĩ tỹ thiệt thân và các cảnh thanh hương vị xúc làm duyên tố mà phát sinh các thức nhĩ tỹ thiệt thân, đồng thời đồng cảnh có ý thức cùng phát sinh với các thức nhĩ tỹ thiệt thân ấy. Như vậy nếu một lúc nào đó chỉ có một thức phát sinh thì lúc đó chỉ có một ý thức cùng phát sinh với một thức ấy, nếu một lúc nào đó có hai đến năm thức phát sinh thì lúc đó cũng chỉ có một ý thức cùng phát sinh với hai đến năm thức ấy. Ví như dòng nước chảy vừa mạnh vừa lớn, nếu có duyên tố nổi một cơn sóng thì một cơn sóng nổi lên, nếu có duyên tố nổi hai đến nhiều cơn sóng thì hai đến nhiều cơn sóng nổi lên, nhưng bản thân dòng nước vẫn chảy mãi, không đứt không hết. Lại như mặt gương tốt và sáng, nếu có duyên tố hiện một hình ảnh thì chỉ một hình ảnh hiện ra, nếu có hai đến nhiều duyên tố hiện hai đến nhiều hình ảnh thì hai đến nhiều hình ảnh hiện ra, nhưng không phải mặt gương biến thành hình ảnh, cũng không có sự hết hiện hình ảnh. Tương tự như vậy, do dòng nước a đà na thức làm nền tảng và xây dựng, nên một lúc nào đó có duyên tố phát sinh của một thức thì lúc đó một thức phát sinh, nếu một lúc nào đó có duyên tố phát sinh của hai đến năm thức thì lúc đó có hai đến năm thức phát sinh (57) .</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692b08–c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692b08–c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Những ý chính của đoạn này:
@@ -67,7 +67,7 @@ Ví dụ dòng thác cho thấy thức nền **không phải một vật đứng
 <p class="han">「廣慧！如是菩薩雖由法住智為依止、為建立故，於心意識祕密善巧。然諸如來不齊於此，施設彼為於心意識一切祕密善巧菩薩。廣慧！若諸菩薩於內各別：如實不見阿陀那、不見阿陀那識；不見阿賴耶、不見阿賴耶識；不見積集、不見心；不見眼色及眼識；不見耳聲及耳識；不見鼻香及鼻識；不見舌味及舌識；不見身觸及身識；不見意法及意識；是名勝義善巧菩薩；如來施設彼為勝義善巧菩薩。廣慧！齊此名為於心意識一切祕密善巧菩薩；如來齊此施設彼為於心意識一切祕密善巧菩薩。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Quảng tuệ! Như thị Bồ-tát tuy do pháp trú trí vi y chỉ, vi kiến lập cố, ư tâm ý thức bí mật thiện xảo. Nhiên chư Như Lai bất tề ư thử, thí thiết bỉ vi ư tâm ý thức nhất thiết bí mật thiện xảo Bồ-tát. Quảng tuệ! Nhược chư Bồ-tát ư nội các biệt: như thực bất kiến a đà na, bất kiến a đà na thức; bất kiến a lại da, bất kiến a lại da thức; bất kiến tích tập, bất kiến tâm; bất kiến nhãn sắc cập nhãn thức; bất kiến nhĩ thanh cập nhĩ thức; bất kiến tỵ hương cập tỵ thức; bất kiến thiệt vị cập thiệt thức; bất kiến thân xúc cập thân thức; bất kiến ý pháp cập ý thức; thị danh thắng nghĩa thiện xảo Bồ-tát; Như Lai thí thiết bỉ vi thắng nghĩa thiện xảo Bồ-tát. Quảng tuệ! Tề thử danh vi ư tâm ý thức nhất thiết bí mật thiện xảo Bồ-tát; Như Lai tề thử thí thiết bỉ vi ư tâm ý thức nhất thiết bí mật thiện xảo Bồ-tát.”</p>
 <p class="viet">Quảng tuệ, như trên là Bồ tát do cái trí pháp trú (58) làm nền tảng và xây dựng mà khéo biết mật nghĩa tâm ý thức. Thế nhưng Như lai không ngang đây qui định vị Bồ tát ấy là Bồ tát khéo biết tất cả mật nghĩa của tâm ý thức. Quảng tuệ nếu Bồ tát từ bên trong và rành rẽ, đúng như sự thật mà không thấy (59) a đà na và a đà na thức, không thấy a lại da và a lại da thức, không thấy tích tập và tích tập tâm, không thấy nhãn căn sắc cảnh và nhãn thức, cho đến không thấy ý căn pháp cảnh và ý thức, như thế mới gọi là vị Bồ tát khéo biết thắng nghĩa, và ngang đây Như lai qui định vị Bồ tát ấy là Bồ tát khéo biết thắng nghĩa; cũng ngang đây gọi là vị Bồ tát khéo biết tất cả mật nghĩa của tâm ý thức, và cũng ngang đây Như lai qui định vị Bồ tát ấy là Bồ tát khéo biết tất cả mật nghĩa của tâm ý thức.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692c08–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692c08–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh nói hiểu được cơ chế thức nền và sáu thức thì mới là hiểu một phần. Bồ-tát thật sự khéo hiểu là người, ở bên trong mình, **không thấy** A-đà-na, A-lại-da, tâm, hay mắt, sắc, nhãn thức như những thực thể. Nói cách khác: mô tả tâm thức là phương tiện; nếu biến mô tả ấy thành một "cái tôi" mới thì đã hiểu sai.
@@ -90,7 +90,7 @@ Kinh nói hiểu được cơ chế thức nền và sáu thức thì mới là 
 <p class="viet">cho kẻ phàm ngu,</p>
 <p class="viet">sợ họ phân biệt</p>
 <p class="viet">chấp làm bản ngã.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692c22–c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 692c22–c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">CBETA T0676_001</a>) · Bản dịch Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ bốn câu này rất nổi tiếng. Đức Phật nói A-đà-na thức "cùng cực vi tế", chứa mọi chủng tử như dòng nước mạnh, và Ngài **không nói cho kẻ phàm ngu**, vì sợ họ phân biệt rồi **chấp nó làm bản ngã**. Kinh tự cảnh báo trước nguy cơ lớn nhất khi học về thức: biến nó thành một linh hồn thường hằng.
@@ -140,7 +140,7 @@ So sánh:
 
 ## Nguồn tham khảo
 
-- **Hán văn T676:** CBETA, T16, no. 676, 解深密經, 唐 玄奘譯, quyển 1 — <a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0676_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T676:** Thích Trí Quang dịch, "Kinh Giải Thâm Mật" — <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chỉ trích phần Chính Văn; không trích phần Lược Giải của dịch giả. Số chú thích và ký tự giữ theo nguồn.
-- **Pāli SN 12.61:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/sn12.61/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn12.61</a>; bản Việt HT. Thích Minh Châu, Kinh Tương Ưng.
+- **Hán văn T676:** CBETA, T16, no. 676, 解深密經, 唐 玄奘譯, quyển 1 — <a href="https://cbetaonline.dila.edu.tw/zh/T0676_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T676:** Thích Trí Quang dịch, "Kinh Giải Thâm Mật" — <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmtmtd_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần Chính Văn; không trích phần Lược Giải của dịch giả. Số chú thích và ký tự giữ theo nguồn.
+- **Pāli SN 12.61:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/sn12.61/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tương Ưng.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

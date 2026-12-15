@@ -37,12 +37,12 @@ Nghe tin có người đẹp hơn tượng vàng, lòng ham muốn trong chàng 
     <p class="pali">Kāmato jāyatī soko,<br/>kāmato jāyatī bhayaṁ;<br/>Kāmato vippamuttassa,<br/>natthi soko kuto bhayaṁ.</p>
     <p class="viet">Dục ái sinh sầu ưu,<br/>Dục ái sinh sợ hãi,<br/>Ai thoát khỏi dục ái,<br/>Không sầu, đâu sợ hãi?</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Anitthigandhakumāravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Anitthigandhakumāravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>(đang bổ sung - Phẩm Hảo Hỷ 好喜品 của T 210 có bài 貪欲生憂 (tham dục sinh ưu), nhưng vì T 210 chỉ có ba bài cho năm bài Pāli 212-216 nên chưa chắc bài ấy ứng với Dhp 215 hay 216; tạm để trống, không suy đoán.)</em><br/>
 <strong>Nghĩa từ (thuật ngữ Hán-Việt dùng trong bản dịch):</strong> 欲愛 <em>dục ái</em> = ham muốn dục lạc · 憂 <em>ưu</em> = sầu lo · 畏 <em>úy</em> = sợ hãi · 須陀洹 <em>Tu-đà-hoàn</em> = quả Thánh đầu tiên (Nhập lưu)</p>
@@ -72,6 +72,6 @@ Bài kệ vì thế chỉ ra chỗ đáng xem: sầu và sợ không nằm ở �
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp215/en/sujato](https://suttacentral.net/dhp215/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Anitthigandhakumāravatthu" (Chàng Anitthigandha); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

@@ -253,7 +253,7 @@ Bài kinh khép lại bằng chính lời giải thích tên gọi: vì **Ác ma
 
 **Điểm tranh luận "viññāṇaṁ anidassanaṁ".** Như đã ghi chú ở trên, câu "Thức phi sở kiến, không biên tế, chói sáng tất cả" là một trong những câu được bàn nhiều nhất trong kinh tạng Pāḷi. Bài này không đưa ra phán quyết; chỉ nêu rằng bản dịch Việt đặt nó trong lời Baka, còn Chú giải giải là lời Thế Tôn mô tả Niết-bàn. Người đọc muốn đi sâu nên đối chiếu thêm bản Anh của Bhikkhu Sujato và phần Chú giải.
 
-*(Các số trang Chú giải dẫn trong bài lấy theo bản Việt "Chú Giải Trung Bộ Kinh" tại vietheravada.net.)*
+*(Các số trang Chú giải dẫn trong bài lấy theo bản Việt "Chú Giải Trung Bộ Kinh".)*
 
 ## Đối chiếu các tạng
 
@@ -274,4 +274,4 @@ Bài kinh khép lại bằng chính lời giải thích tên gọi: vì **Ác ma
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn49/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn49/en/sujato)
 - Bài song tạng (Hán): [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 927–946
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 927–946

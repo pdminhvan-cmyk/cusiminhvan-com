@@ -13,7 +13,7 @@ faq:
   - { q: "Sự xoay vần (āvaṭṭa) là gì?", a: "Khi có một nền tảng trong câu kinh, tìm nền tảng còn lại, rồi xoay sang phía đối nghịch; như từ Khổ và Tập xoay sang Đạo và Diệt." }
   - { q: "Kệ \"hãy nỗ lực, hãy cố gắng\" chứa nền tảng của những pháp nào?", a: "Nỗ lực là nền tảng của tấn, gắn bó vào lời dạy của đức Phật là nền tảng của định, dẹp bỏ đạo binh của Thần Chết là nền tảng của tuệ." }
   - { q: "Tham, sân, si được dứt bỏ bằng gì theo chương này?", a: "Tham bởi quán bất tịnh, sân bởi từ ái, si bởi tuệ; hoặc tham do xả, sân do từ và bi, si do hỷ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne10"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Kệ con voi phá chòi lau · Ne 10 Āvaṭṭahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Ārambhatha nikkamatha, Yuñjatha buddhasāsane; Dhunātha maccuno senaṁ, Naḷāgāraṁva kuñjaro”ti.</p>
 <p class="viet">"Các người hãy nỗ lực, hãy cố gắng, hãy gắn bó vào lời dạy của đức Phật. Các người hãy dẹp bỏ đạo binh của Thần Chết, tựa như con voi phá bỏ căn chòi bằng lau sậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là câu kệ mẫu đầu tiên của chương; Cẩm Nang trước hết chỉ ra nền tảng của từng vế.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba nền tảng trong một kệ · Ne 10 Āvaṭṭahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Ārambhatha nikkamathā”ti vīriyassa padaṭṭhānaṁ. “Yuñjatha buddhasāsane”ti samādhissa padaṭṭhānaṁ. “Dhunātha maccuno senaṁ, naḷāgāraṁva kuñjaro”ti paññāya padaṭṭhānaṁ.</p>
 <p class="viet">"“Các người hãy nỗ lực, hãy cố gắng” là nền tảng của tấn. “Hãy gắn bó vào lời dạy của đức Phật” là nền tảng của định. “Các người hãy dẹp bỏ đạo binh của Thần Chết, tựa như con voi phá bỏ căn chòi bằng lau sậy” là nền tảng của tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba vế ứng với [tinh tấn](/tra-cuu/tinh-tan/), định và [tuệ](/tra-cuu/tue-panna/), cũng là tấn quyền, định quyền, tuệ quyền.
@@ -66,7 +66,7 @@ Ba vế ứng với [tinh tấn](/tra-cuu/tinh-tan/), định và [tuệ](/tra-c
 <div class="kinh"><div class="kinh-head">Bốn loại xao lãng · Ne 10 Āvaṭṭahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">So pamādo duvidho taṇhāmūlako avijjāmūlako ca. Tattha avijjāmūlako yena aññāṇena nivuto ñeyyaṭṭhānaṁ nappajānāti pañcakkhandhā uppādavayadhammāti, ayaṁ avijjāmūlako. Yo taṇhāmūlako, so tividho anuppannānaṁ bhogānaṁ uppādāya pariyesanto pamādaṁ āpajjati, uppannānaṁ bhogānaṁ ārakkhanimittaṁ paribhoganimittañca pamādaṁ āpajjati ayaṁ loke catubbidho pamādo ekavidho avijjāya tividho taṇhāya.</p>
 <p class="viet">"Sự xao lãng ấy có hai loại: loại có gốc rễ tham ái và loại có gốc rễ vô minh. … Đây là bốn loại xao lãng ở thế gian: một loại do vô minh, ba loại do tham ái."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba loại do tham ái là: tầm cầu của cải chưa có, bảo vệ và hưởng thụ của cải đã có. Từ tham ái và vô minh sanh bốn [thủ](/tra-cuu/thu-upadana/); các uẩn có thủ là Khổ, bốn thủ là Tập.
@@ -76,7 +76,7 @@ Ba loại do tham ái là: tầm cầu của cải chưa có, bảo vệ và hư
 <div class="kinh"><div class="kinh-head">Gốc cây chưa bứng · Ne 10 Āvaṭṭahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Yathāpi mūle anupaddave daḷhe, Chinnopi rukkho punareva rūhati; Evampi taṇhānusaye anūhate, Nibbattatī dukkhamidaṁ punappunaṁ”. Yena taṇhānusayaṁ samūhanati, ayaṁ samatho. Yena taṇhānusayassa paccayaṁ avijjaṁ vārayati, ayaṁ vipassanā.</p>
 <p class="viet">"Giống như khi bộ rễ vẫn chưa bị tổn hại và còn vững chắc, cội cây, mặc dầu đã bị đốn ngã, cũng vẫn đâm chồi trở lại, cũng như vậy, khi sự tiềm ẩn của tham ái chưa bị tận diệt, khổ đau này còn sanh lên đợt này này đến đợt khác. … Hành giả bứng lên hoàn toàn sự tiềm ẩn của tham ái nhờ vào chỉ tịnh, chặn đứng vô minh là duyên cho sự tiềm ẩn của tham ái nhờ vào minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là phép xoay vần: từ [tùy miên](/tra-cuu/tuy-mien/) của ái (Tập) xoay sang [chỉ và quán](/tra-cuu/chi-quan/) (Đạo), quả là tâm giải thoát và tuệ giải thoát (Diệt).
@@ -86,7 +86,7 @@ Ba loại do tham ái là: tầm cầu của cải chưa có, bảo vệ và hư
 <div class="kinh"><div class="kinh-head">Không làm mọi điều ác · Ne 10 Āvaṭṭahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Sabbapāpassa akaraṇaṁ, kusalassa upasampadā; Sacittapariyodāpanaṁ, etaṁ buddhāna sāsanan”ti. Tattha lobho asubhāya pahīyati. Doso mettāya. Moho paññāya.</p>
 <p class="viet">"Không làm mọi điều ác, thành tựu việc thiện, thanh lọc tâm của mình, điều này là lời giáo huấn của chư Phật. … Ở đấy, tham được dứt bỏ bởi sự bất tịnh, sân bởi từ ái, si bởi tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Mọi điều ác" được giải là ba uế hạnh, mười [nghiệp đạo bất thiện](/tra-cuu/thap-thien-nghiep-dao/), xuất phát từ [tham, sân, si](/tra-cuu/tam-doc/); lần giải thứ hai là tám tà đạo, đối nghịch là [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
@@ -96,7 +96,7 @@ Ba loại do tham ái là: tầm cầu của cải chưa có, bảo vệ và hư
 <div class="kinh"><div class="kinh-head">Tảng đá không nổi vì lời cầu · Ne 10 Āvaṭṭahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Seyyathāpi, gāmaṇi, puriso mahatiṁ puthusilaṁ gambhīre udakarahade pakkhipeyya, tamenaṁ mahā janakāyo saṅgamma samāgamma āyāceyya thomeyya pañjaliko anuparisakkeyya ‘ummujja, bho, puthusile, uplava bho puthusile, thalamuplava, bho puthusile’ti.</p>
 <p class="viet">"Này thôn trưởng, cũng giống như một người ném tảng đá lớn vào hồ nước sâu. Đám đông dân chúng tụ hội, tụ tập lại, khẩn cầu, ca ngợi, chắp tay đi vòng quanh chính tảng đá ấy (nói rằng): ‘Này bạn đá tảng, hãy nổi lên. Này bạn đá tảng, hãy trồi lên. Này bạn đá tảng, hãy trôi vào bờ.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời Phật dạy thôn trưởng Asibandhakaputta ở Nālandā: người làm mười điều ác không lên cõi Trời vì lời cầu khẩn, như đá không nổi; người làm thiện không đọa vì lời trù, như bơ và dầu nổi lên. Đó là "thiện pháp hộ trì khỏi các đọa xứ".
@@ -106,7 +106,7 @@ Lời Phật dạy thôn trưởng Asibandhakaputta ở Nālandā: người làm
 <div class="kinh"><div class="kinh-head">Hộ trì theo bốn Chân Lý · Ne 10 Āvaṭṭahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha yaṁ paṭivedhena rakkhati, idaṁ dukkhaṁ. Yato rakkhati, ayaṁ samudayo. Yena rakkhati, ayaṁ maggo. Yaṁ rakkhati, ayaṁ nirodho.</p>
 <p class="viet">"Ở đấy, hộ trì cái nào nhờ vào sự thấu triệt, cái ấy là Khổ; hộ trì khỏi cái nào, cái ấy là Tập; hộ trì nhờ vào cái nào, cái ấy là Đạo; cái nào hộ trì, cái ấy là Diệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết đặt chữ "hộ trì" của kệ vào khung [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).

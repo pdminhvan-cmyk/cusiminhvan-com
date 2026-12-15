@@ -320,4 +320,4 @@ Theo danh mục đối chiếu của SuttaCentral, MA187 là bản **tương đ�
 - Nguyên văn Hán: [MA 187 Kinh Thuyết Trí — SuttaCentral (Taishō T26)](https://suttacentral.net/ma187/lzh/taisho)
 - Bản Việt: [HT. Thích Tuệ Sỹ dịch — SuttaCentral](https://suttacentral.net/ma187/vi/tue_sy)
 - Bài song tạng (Pāḷi): [MN112 - Kinh Sáu Thanh Tịnh (Chabbisodhana)](/blog/mn112-kinh-sau-thanh-tinh-chabbisodhana/) · [MN 112 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn112/pli/ms)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Chabbisodhanasuttavaṇṇanā (tham khảo cho bài Pāḷi tương đương).
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Chabbisodhanasuttavaṇṇanā (tham khảo cho bài Pāḷi tương đương).

@@ -18,15 +18,15 @@ index: false
 
 ## Bối cảnh
 
-Thông tin xuất bản theo thư mục Quảng Đức và thuvienphatgiao.com; lời giới thiệu và mục lục còn lưu trên thuvienphatgiao.com.
+Thông tin xuất bản theo thư mục Quảng Đức.
 
 ## Mục đích
 
 Lời giới thiệu cho biết kỷ yếu nhằm đưa ra cái nhìn bao quát và đúng đắn hơn về sự kiện và nhân vật của phong trào năm 1963, vốn do thiếu tư liệu mà từng bị mô tả sai, đồng thời tưởng niệm sự hy sinh của Bồ Tát Thích Quảng Đức.
 
-<div class="kinh"><div class="kinh-head">Lời giới thiệu - Lê Mạnh Thát, Bồ Tát Quảng Đức, ngọn lửa và trái tim (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời giới thiệu - Lê Mạnh Thát, Bồ Tát Quảng Đức, ngọn lửa và trái tim (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Chúng tôi hy vọng trong tương lai, khi điều kiện cho phép, sẽ tổ chức một Hội thảo tiếp theo nhằm giải quyết một số vấn đề, mà cuộc Hộ thảo này vẫn còn để mở.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Bồ Tát Quảng Đức, ngọn lửa và trái tim (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-89/Bo-Tat-Quang-Duc-ngon-lua-va-trai-tim.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Bồ Tát Quảng Đức, ngọn lửa và trái tim (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-89/Bo-Tat-Quang-Duc-ngon-lua-va-trai-tim.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Nội dung
 
@@ -45,6 +45,6 @@ Theo mục lục: phần khai mạc (diễn từ của HT. Thích Minh Châu, đ
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Bồ Tát Quảng Đức, ngọn lửa và trái tim (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-89/Bo-Tat-Quang-Duc-ngon-lua-va-trai-tim.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Bồ Tát Quảng Đức, ngọn lửa và trái tim (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-89/Bo-Tat-Quang-Duc-ngon-lua-va-trai-tim.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

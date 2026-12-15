@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.2.2 Khīṇāsavabhāvapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘yo gihī arahattaṁ patto, dve vāssa gatiyo bhavanti anaññā, tasmiṁyeva divase pabbajati vā parinibbāyati vā. Na so divaso sakkā atikkametun’ti. Sace so, bhante nāgasena, tasmiṁ divase ācariyaṁ vā upajjhāyaṁ vā pattacīvaraṁ vā na labhetha, api nu kho so arahā sayaṁ vā pabbajeyya divasaṁ vā atikkameyya, añño koci arahā iddhimā āgantvā taṁ pabbājeyya vā parinibbāyeyya vā”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Người tại gia nào đạt đến phẩm vị A-la-hán, đối với vị này chỉ có hai lối đi không có lối khác: xuất gia nội trong ngày ấy, hoặc viên tịch Niết Bàn; ngày ấy là không thể vượt qua.’ Thưa ngài Nāgasena, nếu vị ấy, trong ngày hôm ấy, không có được thầy tuyên ngôn, hoặc thầy tế độ, hoặc y và bình bát, có phải vị A-la-hán ấy có thể tự mình xuất gia, hoặc có thể để cho ngày ấy trôi qua? Hoặc có vị nào khác, là A-la-hán, có thần thông, đi đến rồi cho vị ấy xuất gia? Hoặc có thể viên tịch Niết Bàn?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đặt ra tình huống thực tế: không có thầy, không có y bát.
@@ -60,7 +60,7 @@ Vua đặt ra tình huống thực tế: không có thầy, không có y bát.
 <div class="kinh"><div class="kinh-head">Không thể tự xuất gia · Mil 6.2.2 Khīṇāsavabhāvapañha</div><div class="kinh-body">
 <p class="pali">“Na so, mahārāja, arahā sayaṁ pabbajeyya, sayaṁ pabbajanto theyyaṁ āpajjati, na ca divasaṁ atikkameyya, aññassa arahantassa āgamanaṁ bhaveyya vā na vā bhaveyya, tasmiṁyeva divase parinibbāyeyyā”ti.</p>
 <p class="viet">“Tâu đại vương, vị A-la-hán ấy không thể tự mình xuất gia, trong khi tự mình xuất gia thì phạm vào việc trộm cắp (hình tướng). Và không thể để cho ngày ấy trôi qua. Nếu có thể hoặc không thể có việc đi đến của vị A-la-hán khác, thì sẽ viên tịch Niết Bàn nội trong ngày ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tự khoác y mà không thọ giới là "trộm hình tướng", điều vị A-la-hán không làm.
@@ -70,7 +70,7 @@ Tự khoác y mà không thọ giới là "trộm hình tướng", điều vị 
 <div class="kinh"><div class="kinh-head">Lỗi ở hình tướng tại gia · Mil 6.2.2 Khīṇāsavabhāvapañha</div><div class="kinh-body">
 <p class="pali">“Visamaṁ, mahārāja, gihiliṅgaṁ, visame liṅge liṅgadubbalatāya arahattaṁ patto gihī tasmiṁyeva divase pabbajati vā parinibbāyati vā. Neso, mahārāja, doso arahattassa, gihiliṅgasseveso doso yadidaṁ liṅgadubbalatā.</p>
 <p class="viet">“Tâu đại vương, hình tướng tại gia là không tương xứng. Khi hình tướng là không tương xứng, do tính chất yếu ớt của hình tướng, người tại gia đạt được phẩm vị A-la-hán (phải) xuất gia, hoặc viên tịch Niết Bàn nội trong ngày ấy. Tâu đại vương, điều ấy không phải là sự sai trái của phẩm vị A-la-hán, điều ấy là sự sai trái của hình tướng tại gia, tức là tính chất yếu ớt của hình tướng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena không nói đời sống tại gia xấu, mà nói nó không tương xứng với quả vị cao nhất.
@@ -80,7 +80,7 @@ Nagasena không nói đời sống tại gia xấu, mà nói nó không tương 
 <div class="kinh"><div class="kinh-head">Như thức ăn với bao tử yếu · Mil 6.2.2 Khīṇāsavabhāvapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, bhojanaṁ sabbasattānaṁ āyupālakaṁ jīvitarakkhakaṁ visamakoṭṭhassa mandadubbalagahaṇikassa avipākena jīvitaṁ harati. Neso, mahārāja, doso bhojanassa, koṭṭhasseveso doso yadidaṁ aggidubbalatā.</p>
 <p class="viet">“Tâu đại vương, giống như vật thực là vật hộ trì tuổi thọ, là vật duy trì mạng sống của tất cả chúng sanh, nhưng lại lấy đi mạng sống của người có bao tử không điều hòa, có sự hấp thụ trì trệ yếu đuối, vì không tiêu hóa được. Tâu đại vương, điều ấy không phải là sự sai trái của vật thực, điều ấy là sự sai trái của bao tử, tức là tính chất yếu ớt của lửa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thức ăn tốt, nhưng bao tử phải đủ mạnh để tiêu hóa.
@@ -90,7 +90,7 @@ Thức ăn tốt, nhưng bao tử phải đủ mạnh để tiêu hóa.
 <div class="kinh"><div class="kinh-head">Như cọng cỏ dưới tảng đá · Mil 6.2.2 Khīṇāsavabhāvapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, parittaṁ tiṇasalākaṁ upari garuke pāsāṇe ṭhapite dubbalatāya bhijjitvā patati; evameva kho, mahārāja, arahattaṁ patto gihī tena liṅgena arahattaṁ dhāretuṁ asakkonto tasmiṁyeva divase pabbajati vā parinibbāyati vā.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như cọng cỏ nhỏ nhoi khi bị tảng đá nặng đặt lên trên, thì bị dập nát, đổ xuống vì tính chất yếu ớt. Tâu đại vương, tương tợ y như thế người tại gia đạt được phẩm vị A-la-hán, vì hình tướng ấy không thể nâng đỡ phẩm vị A-la-hán, nên (phải) xuất gia nội trong ngày ấy, hoặc viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh ngắn gọn nhất của cả bài.

@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hoa ummā lơ lửng như tấm thảm · Tha-ap 323 Ummāpupphiya</div><div class="kinh-body">
 <p class="pali">Umāpupphaṁ gahetvāna, / buddhassa abhiropayiṁ; / Sabbapupphā ekasīsā, / uddhaṁvaṇṭā adhomukhā.</p>
 <p class="viet">"Tôi đã cầm lấy bông hoa ummā và đã dâng lên đức Phật. Tất cả các bông hoa có đầu quay về một hướng, có cuống hoa ở phía trên, có miệng hoa ở phía dưới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap323/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap323/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap323/pli/ms" target="_blank" rel="noopener">tha-ap323:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap323/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap323/pli/ms" target="_blank" rel="noopener">tha-ap323:2</a></span>
 </div></div>
 
 Pāḷi "Sabbapupphā ekasīsā, uddhaṁvaṇṭā adhomukhā": tất cả bông hoa chụm đầu một hướng, cuống ở trên, miệng hoa ở dưới. Hình ảnh hoa dâng lên tự đứng giữa không trung là motif lặp lại nhiều lần trong Apadāna.
@@ -71,7 +71,7 @@ Pāḷi "Sabbapupphā ekasīsā, uddhaṁvaṇṭā adhomukhā": tất cả bôn
 <div class="kinh"><div class="kinh-head">Lời khuyên dành cho người chủ lễ tế · Tha-ap 326 Yaññasāmika</div><div class="kinh-body">
 <p class="pali">‘Ahiṁsā sabbapāṇīnaṁ, / kumāra mama ruccati; / Theyyā ca aticārā ca, / majjapānā ca ārati. // Rati ca samacariyāya, / bāhusaccaṁ kataññutā; / Diṭṭhe dhamme parattha ca, / dhammā ete pasaṁsiyā.</p>
 <p class="viet">"“Này người trai trẻ, việc không hãm hại sanh mạng của mọi loài, sự xa lánh việc trộm cắp, việc gian dâm, và việc uống chất say khiến Ta được hoan hỷ. … Và sự thích thú trong sở hành bình lặng, sự hiểu rộng, lòng biết ơn, các pháp này nên được ca ngợi ở thế giới này và thế giới khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap326/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap326/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap326/pli/ms" target="_blank" rel="noopener">tha-ap326:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap326/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap326/pli/ms" target="_blank" rel="noopener">tha-ap326:5-6</a></span>
 </div></div>
 
 Pāḷi "Ahiṁsā sabbapāṇīnaṁ, kumāra mama ruccati": này người trai trẻ, việc không hãm hại mọi sinh mạng làm Ta hoan hỷ. Câu trước kể tám mươi bốn ngàn con thú (cullāsītisahassāni) đã sẵn sàng cho lễ tế; lời dạy đi thẳng vào điều người ấy đang làm.
@@ -81,7 +81,7 @@ Pāḷi "Ahiṁsā sabbapāṇīnaṁ, kumāra mama ruccati": này người trai
 <div class="kinh"><div class="kinh-head">Con nai vàng bên sông Candabhāgā · Tha-ap 327 Nimittasaññaka</div><div class="kinh-body">
 <p class="pali">“Candabhāgānadītīre, / vasāmi assame ahaṁ; / Suvaṇṇamigamaddakkhiṁ, / carantaṁ vipine ahaṁ. // Mige cittaṁ pasādetvā, / lokajeṭṭhaṁ anussariṁ; / Tena cittappasādena, / aññe buddhe anussariṁ.</p>
 <p class="viet">"Tôi sống ở khu ẩn cư tại bờ sông Candabhāgā. Tôi đã nhìn thấy con nai màu vàng chói đang bước đi ở trong khu rừng. … Sau khi làm cho tâm được tịnh tín ở con nai, tôi đã tưởng nhớ đến đấng Trưởng Thượng của thế gian. Do sự tịnh tín ấy ở trong tâm, tôi đã tưởng nhớ đến các vị Phật khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap327/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap327/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap327/pli/ms" target="_blank" rel="noopener">tha-ap327:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap327/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap327/pli/ms" target="_blank" rel="noopener">tha-ap327:1-2</a></span>
 </div></div>
 
 Pāḷi "Mige cittaṁ pasādetvā, lokajeṭṭhaṁ anussariṁ": tịnh tín nơi con nai, tôi tưởng nhớ bậc Trưởng Thượng của thế gian. Một hình ảnh đẹp trong rừng trở thành cửa vào niệm Phật.
@@ -91,7 +91,7 @@ Pāḷi "Mige cittaṁ pasādetvā, lokajeṭṭhaṁ anussariṁ": tịnh tín 
 <div class="kinh"><div class="kinh-head">Ba lời chư Thiên tiễn bạn · Tha-ap 329 Nigguṇḍipupphiya</div><div class="kinh-body">
 <p class="pali">“Yadā devo devakāyā, / cavate āyusaṅkhayā; / Tayo saddā niccharanti, / devānaṁ anumodataṁ. // ‘Ito bho sugatiṁ gaccha, / manussānaṁ sahabyataṁ; / Manussabhūto saddhamme, / labha saddhaṁ anuttaraṁ.</p>
 <p class="viet">"Khi vị Thiên nhân mệnh chung từ tập thể chư Thiên do sự chấm dứt của tuổi thọ, chư Thiên đang tùy hỷ thường thốt lên ba lời nói rằng: … “Này bạn, từ nơi đây bạn hãy đi đến nhàn cảnh có sự cộng trú với loài người. Có bản thể nhân loại, bạn hãy đạt được niềm tin tối thượng vào Chánh Pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap329/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap329/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap329/pli/ms" target="_blank" rel="noopener">tha-ap329:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap329/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap329/pli/ms" target="_blank" rel="noopener">tha-ap329:1-2</a></span>
 </div></div>
 
 Pāḷi "Ito bho sugatiṁ gaccha, manussānaṁ sahabyataṁ": này bạn, từ đây hãy đi đến nhàn cảnh, sống chung với loài người. Đoạn này gần với lời chư Thiên trong Itivuttaka 83 (It 83), nơi cõi người được gọi là nhàn cảnh của chư Thiên.
@@ -101,7 +101,7 @@ Pāḷi "Ito bho sugatiṁ gaccha, manussānaṁ sahabyataṁ": này bạn, từ
 <div class="kinh"><div class="kinh-head">Chiếc lọng tự bay đến trên đầu đức Phật · Tha-ap 332 Saparivārachattadāyaka</div><div class="kinh-body">
 <p class="pali">Chattaṁ alaṅkataṁ gayha, / upagacchiṁ naruttamaṁ; / Haṭṭho haṭṭhena cittena, / ākāse ukkhipiṁ ahaṁ. // Susaṅgahitayānaṁva, / dantova sāvakuttamo; / Upagantvāna sambuddhaṁ, / matthake sampatiṭṭhahi.</p>
 <p class="viet">"Tôi đã cầm lấy chiếc lọng che đã được tô điểm, và đã đi đến gặp bậc Tối Thượng Nhân. Tôi đã trở nên mừng rỡ, với tâm mừng rỡ tôi đã ném (chiếc lọng) lên không trung. … Tợ như chiếc xe kéo đã được khéo điều khiển, tợ như vị đứng đầu các bậc Thinh Văn đã được huấn luyện, (chiếc lọng che) đã tiến đến gần đấng Toàn Giác và đã đứng yên ở trên đỉnh đầu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap332/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap332/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap332/pli/ms" target="_blank" rel="noopener">tha-ap332:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap332/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap332/pli/ms" target="_blank" rel="noopener">tha-ap332:3-4</a></span>
 </div></div>
 
 Pāḷi "Susaṅgahitayānaṁva, dantova sāvakuttamo": như cỗ xe khéo điều khiển, như vị Thinh Văn tối thượng đã được huấn luyện, chiếc lọng đến đứng yên trên đầu đức Phật (matthake sampatiṭṭhahi).
@@ -125,5 +125,5 @@ Phẩm Ummāpupphiya đặt cạnh nhau những việc thiện rất khác: mộ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap323](https://suttacentral.net/tha-ap323/vi/indacanda), [tha-ap324](https://suttacentral.net/tha-ap324/vi/indacanda), [tha-ap325](https://suttacentral.net/tha-ap325/vi/indacanda), [tha-ap326](https://suttacentral.net/tha-ap326/vi/indacanda), [tha-ap327](https://suttacentral.net/tha-ap327/vi/indacanda), [tha-ap328](https://suttacentral.net/tha-ap328/vi/indacanda), [tha-ap329](https://suttacentral.net/tha-ap329/vi/indacanda), [tha-ap330](https://suttacentral.net/tha-ap330/vi/indacanda), [tha-ap331](https://suttacentral.net/tha-ap331/vi/indacanda), [tha-ap332](https://suttacentral.net/tha-ap332/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap323](https://suttacentral.net/tha-ap323/vi/indacanda), [tha-ap324](https://suttacentral.net/tha-ap324/vi/indacanda), [tha-ap325](https://suttacentral.net/tha-ap325/vi/indacanda), [tha-ap326](https://suttacentral.net/tha-ap326/vi/indacanda), [tha-ap327](https://suttacentral.net/tha-ap327/vi/indacanda), [tha-ap328](https://suttacentral.net/tha-ap328/vi/indacanda), [tha-ap329](https://suttacentral.net/tha-ap329/vi/indacanda), [tha-ap330](https://suttacentral.net/tha-ap330/vi/indacanda), [tha-ap331](https://suttacentral.net/tha-ap331/vi/indacanda), [tha-ap332](https://suttacentral.net/tha-ap332/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap323](https://suttacentral.net/tha-ap323/pli/ms), [tha-ap324](https://suttacentral.net/tha-ap324/pli/ms), [tha-ap325](https://suttacentral.net/tha-ap325/pli/ms), [tha-ap326](https://suttacentral.net/tha-ap326/pli/ms), [tha-ap327](https://suttacentral.net/tha-ap327/pli/ms), [tha-ap328](https://suttacentral.net/tha-ap328/pli/ms), [tha-ap329](https://suttacentral.net/tha-ap329/pli/ms), [tha-ap330](https://suttacentral.net/tha-ap330/pli/ms), [tha-ap331](https://suttacentral.net/tha-ap331/pli/ms), [tha-ap332](https://suttacentral.net/tha-ap332/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

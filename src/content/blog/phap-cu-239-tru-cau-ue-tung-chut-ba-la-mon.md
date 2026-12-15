@@ -36,12 +36,12 @@ Khi ngôi nhà xong, ông thỉnh Đức Phật và chư Tăng đến cúng dư�
     <p class="han">慧人以漸，安徐稍進，<br/>洗除心垢，如工鍊金。</p>
     <p class="viet">Bậc trí theo tuần tự,<br/>Từng sát-na trừ dần.<br/>Như thợ vàng lọc bụi,<br/>Trừ cấu uế nơi mình.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Trần Cấu 塵垢品 (T04 no210, T 0568b19-21).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuệ nhân dĩ tiệm, an từ sảo tiến, tẩy trừ tâm cấu, như công luyện kim.</em><br/>
 <strong>Nghĩa từ:</strong> 慧人 <em>tuệ nhân</em> = người trí · 以漸 <em>dĩ tiệm</em> = theo cách dần dần · 安徐 <em>an từ</em> = thong thả, vững vàng · 稍進 <em>sảo tiến</em> = tiến từng chút · 洗除 <em>tẩy trừ</em> = rửa sạch · 心垢 <em>tâm cấu</em> = vết nhơ của tâm · 鍊金 <em>luyện kim</em> = luyện kim loại quý</p>
@@ -73,6 +73,6 @@ Với người đọc hôm nay, đây là một lời nhắc dễ chịu: không
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế.
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp239/en/sujato](https://suttacentral.net/dhp239/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarabrāhmaṇavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarabrāhmaṇavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

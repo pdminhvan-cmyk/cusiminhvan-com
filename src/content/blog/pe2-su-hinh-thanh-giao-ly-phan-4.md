@@ -13,7 +13,7 @@ faq:
   - { q: "\"Lời nói của Ta\" và \"lời nói của vị khác\" là gì?", a: "Lời nói của Ta (sakavacana) là lời chính đức Phật dạy, như kệ \"không làm mọi điều ác\"; lời của vị khác (paravacana) là lời người khác được kể lại, như câu Ma vương nói \"người có con vui thích với những đứa con\"." }
   - { q: "Sự xác định chúng sanh và sự xác định pháp khác nhau ra sao?", a: "Xác định chúng sanh là kinh lấy con người làm chủ đề (ba vị thầy); xác định pháp là kinh lấy pháp làm chủ đề (bảy giác chi). Ví dụ khúc gỗ trên sông Gaṅgā có cả hai." }
   - { q: "Câu kệ \"nên làm việc tốt lành bằng thân\" vừa cho phép vừa từ khước thế nào?", a: "Sách nói đoạn thứ nhất và thứ tư (làm việc tốt, thực hành thiện hạnh) là cho phép, đoạn thứ ba (từ bỏ uế hạnh về thân) là từ khước." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe2"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Không phải quả, cũng không phải pháp đưa đến quả · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamo nevavipāko navipākadhammadhammo? “Ye evaṁ paṭipajjanti, nayaṁ buddhena desitaṁ; Te dukkhassantaṁ karissanti, satthusāsanakārakā”ti. Iti yā ca sammāpaṭipatti yo ca nirodho, ubhayametaṁ nevavipāko navipākadhammo.</p>
 <p class="viet">"“Những người nào thực hành như vậy, theo phương pháp đã được đức Phật chỉ bảo, những người ấy sẽ thực hiện sự chấm dứt của khổ, là những người thực hành lời dạy của đấng Đạo Sư.” … Như thế, sự thực hành đúng đắn và sự tịch diệt, cả hai điều này là không phải quả thành tựu và cũng không phải là pháp bản thể của quả thành tựu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đạo và Niết Bàn không thuộc vòng nghiệp-quả: chúng không phải quả của nghiệp, cũng không tạo quả tái sanh.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời nói của Ta · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ sakavacanaṁ? “Sabbapāpassa akaraṇaṁ, kusalassa upasampadā; Sacittapariyodāpanaṁ, etaṁ buddhāna sāsanaṁ”. Tīṇimāni, bhikkhave, vimokkhamukhāni. Idaṁ sakavacanaṁ.</p>
 <p class="viet">"“Không làm mọi điều ác, thành tựu việc thiện, thanh lọc tâm của mình, điều này là lời giáo huấn của chư Phật.” … “Này các tỳ khưu, đây là ba lối vào giải thoát.” Đây là lời nói của Ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 183](/blog/loi-day-co-dong-cua-chu-phat-dhp183/) và [ba cửa giải thoát](/tra-cuu/tam-giai-thoat-mon/) là lời chính đức Phật nói ra.
@@ -66,7 +66,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời của vị khác và lời của Ta · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Nandati puttehi puttimā, Gomā gohi tatheva nandati; Upadhī hi narassa nandanā, Na hi so nandati yo nirūpadhī”ti— paravacanaṁ. “Socati puttehi puttimā, Gomā gohi tatheva socati; Upadhī hi narassa socanā, Na hi so socati yo nirūpadhī”ti— sakavacanaṁ. Idaṁ sakavacanaṁ paravacanañca.</p>
 <p class="viet">"“Người có con vui thích với những đứa con, tương tự y như thế, người chủ bầy bò vui thích với bầy bò. Bởi vì mầm tái sanh là niềm vui thích của con người, người nào không có mầm tái sanh, người ấy không vui thích.” Như thế là lời nói của vị khác. … Đây là lời nói của Ta và lời nói của vị khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trong [Kinh Dhaniya (Snp 1.2)](/blog/snp1-2-kinh-dhaniya/), Ma vương nói câu "vui thích", đức Phật đáp bằng câu "sầu muộn" cùng khuôn: đặt hai câu cạnh nhau là cặp "lời của vị khác" và "lời của Ta".
@@ -76,7 +76,7 @@ Trong [Kinh Dhaniya (Snp 1.2)](/blog/snp1-2-kinh-dhaniya/), Ma vương nói câu
 <div class="kinh"><div class="kinh-head">Xác định chúng sanh · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ sattādhiṭṭhānaṁ? “Ye keci bhūtā bhavissanti ye vāpi, Sabbe gamissanti pahāya dehaṁ; Taṁ sabbajāniṁ kusalo viditvā, Dhamme ṭhito brahmacariyaṁ careyya”. Tayome, bhikkhave, satthāro, tathāgato arahaṁ sekkho paṭipado. Idaṁ sattādhiṭṭhānaṁ.</p>
 <p class="viet">"“Tất cả mọi loài đã được sanh hoặc sẽ được sanh ra, tất cả sẽ ra đi sau khi buông bỏ thân xác. Sau khi biết được mọi sự mất mát ấy, bậc thiện xảo có nhiệt tâm nên thực hành Phạm hạnh.” … “Này các tỳ khưu, đây là ba vị thầy: Đức Như Lai bậc A-la-hán, bậc Hữu Học, vị có đường lối thực hành.” Đây là sự xác định chúng sanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Ud 5.2](/blog/ud5-2-kinh-tho-mang-ngan/). Chủ đề là con người (chúng sanh, bậc thầy), nên gọi là xác định chúng sanh.
@@ -86,7 +86,7 @@ Câu kệ thuộc [Ud 5.2](/blog/ud5-2-kinh-tho-mang-ngan/). Chủ đề là con
 <div class="kinh"><div class="kinh-head">Xác định pháp · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ dhammādhiṭṭhānaṁ? “Yañca kāmasukhaṁ loke, yañcidaṁ diviyaṁ sukhaṁ; Taṇhakkhayasukhassete, kalaṁ nāgghanti soḷasiṁ”. Sattime, bhikkhave, bojjhaṅgā, idaṁ dhammādhiṭṭhānaṁ.</p>
 <p class="viet">"“Khoái lạc ngũ dục nào ở thế gian, và sự an lạc nào thuộc cõi Trời, mười sáu phần này không giá trị bằng (một phần) an lạc của sự diệt tận tham ái.” … “Này các tỳ khưu, đây là bảy yếu tố đưa đến giác ngộ;” đây là sự xác định pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Ud 2.2](/blog/ud2-2-kinh-cac-vua/). Chủ đề là pháp (an lạc diệt ái, [bảy giác chi](/tra-cuu/that-giac-chi/)).
@@ -96,7 +96,7 @@ Câu kệ thuộc [Ud 2.2](/blog/ud2-2-kinh-cac-vua/). Chủ đề là pháp (an
 <div class="kinh"><div class="kinh-head">Sự ca tụng · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamo thavo? “Maggānaṭṭhaṅgiko seṭṭho, saccānaṁ caturo padā; Virāgo seṭṭho dhammānaṁ, dvipadānañca cakkhumā”. Tīṇimāni, bhikkhave, aggāni— buddho sattānaṁ, virāgo dhammānaṁ, saṅgho gaṇānaṁ. Ayaṁ thavo.</p>
 <p class="viet">"“Trong số các đạo lộ, (đạo lộ) Tám Chi Phần là tối cao. Trong số các chân lý, bốn Lời Nói (là tối cao). Trong số các pháp, không luyến ái (Niết Bàn) là tối cao. Và trong số các loài hai chân, bậc Hữu Nhãn (là tối cao).” … “Này các tỳ khưu, đây là ba chóp đỉnh: trong số các chúng sanh là đức Phật, trong số các pháp là sự lìa khỏi luyến ái, trong số các tập thể là Tăng Chúng;” đây là sự ca tụng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 273](/blog/phap-cu-273-276-tam-chanh-la-duong-thu-thang/) tán dương [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/), bốn Chân Lý, Niết Bàn và đức Phật.
@@ -106,7 +106,7 @@ Câu kệ thuộc [Ud 2.2](/blog/ud2-2-kinh-cac-vua/). Chủ đề là pháp (an
 <div class="kinh"><div class="kinh-head">Cho phép và từ khước trong một câu kệ · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ anuññātañca paṭikkhittañca? “Kāyena kusalaṁ kare, assa kāyena saṁvuto; Kāyaduccaritaṁ hitvā, kāyasucaritaṁ care”. Dvīhi paṭhamapadehi catutthena ca padena anujānāti. Kāyaduccaritaṁ hitvāti tatiyena padena paṭikkhittanti.</p>
 <p class="viet">"“Nên làm việc tốt lành bằng thân, nên thu thúc bằng thân, sau khi từ bỏ uế hạnh về thân, nên thực hành thiện hạnh về thân.” … Ngài cho phép với đoạn kệ thứ nhất và đoạn kệ thứ tư. Điều bị từ khước là với đoạn kệ thứ ba: ‘Sau khi từ bỏ uế hạnh về thân.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc nhóm [Pháp Cú 231-234](/blog/phap-cu-231-234-giu-than-khau-y-luc-quan-ti-kheo/). Câu kệ này cũng được dùng ở Lãnh Vực Thứ Ba để minh họa sự xác định thân nghiệp.

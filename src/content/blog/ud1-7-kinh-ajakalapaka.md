@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật phản ứng thế nào?", a: "Ngài không đáp lời Dạ-xoa mà nói lên lời cảm hứng: khi vị Bà-la-môn đã đạt bờ kia đối với pháp của mình, vị ấy vượt qua được ác quỷ yêu ma này." }
   - { q: "Kinh xảy ra ở đâu?", a: "Bản Pāli Mahāsaṅgīti ghi tại điện thờ Ajakalāpaka ở Pāvā; bản Việt của Hòa thượng Thích Minh Châu ghi Pàtali. Bài giữ nguyên cả hai cách ghi." }
   - { q: "Ud 1.7 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng), các bản Hán T 212.34, T 213.33; Nettippakaraṇa có nhắc." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.7"
 draft: false
 index: false
 ---
@@ -56,7 +56,7 @@ Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng t�
 <p class="viet">Như vầy tôi nghe:</p>
 <p class="viet">Một thời Thế Tôn trú ở Pàtali tại Ajakalàpaka, chỗ ở của Dạ-xoa Ajakalàpa. Lúc bấy giờ Thế Tôn đang ngồi ngoài trời, trong đêm tối đen, và trời mưa từng hột xuống. Rồi Dạ-xoa Ajakalàpaka muốn làm cho Thế Tôn sợ hãi, hoảng sợ, lông tóc dựng ngược, đi đến Thế Tôn, sau khi đến, ba lần nói lên gần Thế Tôn tiếng gào thét của mình là Akkulopakkulo: "Này Sa môn, có con quỷ cho Ông ". Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy nói lên lời cảm hứng này:</p>
 <p class="viet"><em>7. Khi nào Bà-la-môn<br/>Ðối với pháp của mình,<br/>Ðã đạt được bờ kia,<br/>Vị ấy vượt qua được,<br/>Ác quỷ yêu ma này.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

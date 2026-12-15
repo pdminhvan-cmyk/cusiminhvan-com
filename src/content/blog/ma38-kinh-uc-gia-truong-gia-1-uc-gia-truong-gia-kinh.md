@@ -126,4 +126,4 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma38/vi/tue_sy](https://suttacentral.net/ma38/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma38](https://suttacentral.net/ma38)
 - Pāḷi tương đương: AN8.21, [suttacentral.net/an8.21](https://suttacentral.net/an8.21)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

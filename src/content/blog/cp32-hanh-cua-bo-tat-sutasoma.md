@@ -57,7 +57,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Trong trường hợp ấy, không có sự phân vân ở ta về việc kẻ ấy sẽ giết hay không (giết). Trong khi bảo vệ lời nói chân thật, ta đã đi đến để buông bỏ mạng sống. Không có ai bằng (ta) về sự chân thật, điều này là sự toàn hảo về chân thật của ta.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Sutasoma là phần thứ mười hai.</p>
 <p class="viet">Dứt sự toàn hảo về chân thật.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp32/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp32/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp32/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp32/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp32/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp32/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

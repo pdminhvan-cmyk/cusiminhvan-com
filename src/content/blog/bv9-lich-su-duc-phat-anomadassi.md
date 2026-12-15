@@ -87,7 +87,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Bậc Đạo Sư có danh tiếng vô lượng ấy và hai vị (Thinh Văn hàng đầu) vô song ấy, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đấng Chiến Thắng, bậc Đạo Sư Anomadassī đã Niết Bàn tại tu viện Dhamma. Ngôi bảo tháp của đấng Chiến Thắng dành cho vị ấy có chiều cao hai mươi lăm (do-tuần) ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Anomadassī là phần thứ bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv9/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

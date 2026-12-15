@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 64 Lục Độ Tập Kinh: Kinh Vua Ong Mật: đ�
 faq:
   - { q: "Chuyện 64 Lục Độ Tập Kinh kể gì?", a: "Hai Tỳ-kheo cùng nghe pháp: Tinh Tấn Biện chứng bất thoái, còn Đức Lạc Chánh ngủ quên." }
   - { q: "Chuyện 64 thuộc ba-la-mật nào?", a: "Thuộc chương Tinh tấn độ vô cực (chuyện 55–73), minh họa hạnh tinh tấn của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -41,7 +41,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ. Đức Phật bảo các đệ tử:</p>
 <p class="viet">-Hãy siêng năng, tinh tấn, nghe nhớ, đọc tụng, không được biếng trễ, để khỏi bị vòng tối của các ấm phủ che.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -54,7 +54,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 64 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Đức Phật nói như vậy rồi, thì vô số người đều phát tâm Vô thượng bình đẳng. Bồ-tát luyện chí Độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -75,6 +75,6 @@ Ngủ nghỉ là một trong năm triền cái; tinh tấn là tỉnh thức.
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_006).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 6).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
+- Việt: Kinh Lục Độ Tập. (quyển 6).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

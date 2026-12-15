@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng trong Ud 1.9 dạy gì?", a: "Thanh tịnh không đến từ nước tắm; ai có chân thật và Chánh pháp, người ấy mới là thanh tịnh, là Phạm chí." }
   - { q: "Ud 1.9 liên hệ với Kinh Pháp Cú thế nào?", a: "SuttaCentral xếp bài kệ này tương đương với phẩm Bà-la-môn (Dhp 383-423) và Udānavarga 33. Pháp Cú 393 cũng nói không vì bện tóc mà thành Bà-la-môn." }
   - { q: "Đạo sĩ bện tóc là ai?", a: "Bản Việt gọi là kẻ bện tóc (Pāli jaṭila), những người tu khổ hạnh để tóc kết, thờ lửa và tắm gội theo nghi lễ để cầu thanh tịnh." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.9"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng t�
 <p class="viet">Một thời Thế Tôn trú ở Gayà, tại Gayasisa. Lúc bấy giờ, nhiều kẻ bện tóc, trong những đêm gió lạnh mùa đông, giữa những ngày mồng tám, trong thời tuyết rơi, đang lặn xuống và nổi lên trong nước, làm việc lặn xuống nổi lên, tưới nước và tế lửa, nghĩ rằng: "Với hành động này, được thanh tịnh ".</p>
 <p class="viet">Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>9. Thanh tịnh không có nước,<br/>Ở đây nhiều người tắm,<br/>Trong ai có chân thật,<br/>Lại thêm có Chánh pháp,<br/>Người ấy là Thanh tịnh,<br/>Người ấy là Phạm chí.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

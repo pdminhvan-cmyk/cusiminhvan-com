@@ -85,7 +85,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Đức Phật ấy, vị tương đương với các bậc không thể sánh bằng, luôn cả các đức hạnh vô song ấy, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đấng Hiền Triết cao quý Piyadassī ấy đã Niết Bàn tại tu viện Assattha. Ngôi bảo tháp của đấng Chiến Thắng dành cho vị ấy đã được dựng lên cao ba do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Piyadassī là phần thứ mười ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv15/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

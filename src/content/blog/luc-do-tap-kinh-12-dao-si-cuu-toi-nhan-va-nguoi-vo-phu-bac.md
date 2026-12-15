@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 12 Lục Độ Tập Kinh: Đạo sĩ cứu tội 
 faq:
   - { q: "Chuyện 12 Lục Độ Tập Kinh kể gì?", a: "Người anh nhường ngôi, đưa vợ vào núi tu." }
   - { q: "Chuyện 12 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Kinh vua nước Ba-la-nại.</p>
 <p class="viet">Xưa kia, thái tử của vua nước Ba-la-nại, tên là Ca-lan, có hai anh em. Khi vua cha qua đời, anh em nhường cho nhau, không chịu lên ngôi. Người anh đem vợ trốn vào trong núi học đạo, đến ngụ bên bờ sông.</p>
 <p class="viet">Bấy giờ, ở nước khác có một tội phạm, theo phép nước bị chặt cả tay chân, cắt tai mũi, bỏ bè trôi sông. Tội nhân kêu trời kể lể. Đạo sĩ nghe tiếng kêu thảm thiết, động lòng thương cảm, nghĩ:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">– Vị vua ấy là thân Ta, tội nhân là Điều-đạt, người vợ là con gái củ a Hoài Vu. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Lòng thương không đòi người được cứu phải biết ơn; nhân qu�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_002).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 2).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (.tw/zh/T0152_002).
+- Việt: Kinh Lục Độ Tập. (quyển 2).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

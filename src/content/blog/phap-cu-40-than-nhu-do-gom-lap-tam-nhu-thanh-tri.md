@@ -37,12 +37,12 @@ Hết tiếng ma quái, tâm các thầy lắng lại. Ngày đêm tọa thiền
     <p class="han">藏六如龜，　防意如城，<br/>慧與魔戰，　勝則無患。</p>
     <p class="viet">Biết thân như đồ gốm,<br/>Trú tâm như thành trì,<br/>Chống Ma với gươm trí;<br/>Giữ chiến thắng không tham.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a19).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tàng lục như quy, phòng ý như thành; tuệ dữ ma chiến, thắng tắc vô hoạn.</em><br/>
 <strong>Nghĩa từ:</strong> 藏六 <em>tàng lục</em> = giấu kín sáu căn · 龜 <em>quy</em> = con rùa · 防 <em>phòng</em> = phòng giữ · 意 <em>ý</em> = tâm ý · 城 <em>thành</em> = thành trì · 慧 <em>tuệ</em> = trí tuệ · 魔 <em>ma</em> = Ma (Māra) · 戰 <em>chiến</em> = đánh, giao chiến · 勝 <em>thắng</em> = thắng trận · 患 <em>hoạn</em> = tai họa, lo lắng.</p>
@@ -73,6 +73,6 @@ Câu chuyện là phép thử sống động cho chữ "gươm trí" ấy. Đám
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp40/en/sujato](https://suttacentral.net/dhp40/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Năm trăm tỳ-kheo" (Pañcasatabhikkhuvatthu); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu).

@@ -90,7 +90,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Đối với vị ấy, trong lúc đang nhận thức cũng như đang tiếp xúc với pháp như thế nào mà thọ được cạn kiệt, không được tích lũy, thì vị ấy hành xử như vậy, có niệm; đối với vị không tích lũy khổ đau như thế, được gọi là gần bên Niết Bàn.”</p>
 <p class="viet">Đại đức trưởng lão Māluṅkyaputta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Māluṅkyaputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến mười hai là sáu cặp câu cho sáu cảnh: sau khi thấy sắc, nghe thinh, ngửi hương, nếm vị, chạm xúc, biết pháp mà chú ý đến dấu hiệu yêu thích thì niệm bị quên; tâm luyến ái cảm nhận và bám vào; các thọ phát sanh từ cảnh ấy tăng trưởng, tham lam và bực bội làm tổn hại tâm; người tích lũy khổ như thế gọi là xa [Niết-bàn](/tra-cuu/niet-ban/).

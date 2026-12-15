@@ -12,8 +12,8 @@ heroAlt: "Đức Phật tỏa hào quang ngồi trên tòa sen trong chánh đi�
 faq:
   - { q: "Ba pháp giúp vượt thế lực Ác ma trong Iti 59 là gì?", a: "Vô học giới uẩn, vô học định uẩn và vô học tuệ uẩn." }
   - { q: "Iti 59 nằm ở đâu trong Phật Thuyết Như Vậy?", a: "Là kinh thứ mười, kinh cuối của Chương Ba Pháp, Phẩm I; Iti 60 mở Phẩm II." }
-  - { q: "Iti 59 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti59"
+  - { q: "Iti 59 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti59"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Giới, định và trí tuệ,<br/>Với ai khéo tu tập,<br/>Vị ấy vượt qua khỏi<br/>Thế lực của Ác ma,<br/>Và chói sáng rực sáng,,<br/>Như mặt trời chói sáng.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti59/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti59/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti59/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

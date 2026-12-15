@@ -43,12 +43,12 @@ Họ đến [Tôn giả A-nan](/tra-cuu/ananda/), kể lại hai lần trước,
     <p class="viet">Sáng sáng, thẩm xét kỹ.<br/>Bậc có trí tán thán.<br/>Bậc trí không tỳ vết,<br/>Đầy đủ giới định tuệ.</p>
     <p class="viet">Hạnh sáng như vàng ròng,<br/>Ai dám chê vị ấy?<br/>Chư thiên phải khen thưởng,<br/>Phạm Thiên cũng tán dương.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Atulaupāsakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Atulaupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a14-20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhân tương báng hủy, tự cổ chí kim, ký hủy đa ngôn, hựu hủy nột nhẫn, diệc hủy trung hòa, thế vô bất hủy. Dục ý phi thánh, bất năng chế trung. Nhất hủy nhất dự, đãn vị lợi danh. Minh trí sở dự, duy xưng thị hiền. Tuệ nhân thủ giới, vô sở cơ báng. Như La-hán tịnh, mạc nhi vu báng, chư nhân tư ta, Phạm Thích sở xưng.</em><br/>
 <strong>Nghĩa từ:</strong> 謗毀 <em>báng hủy</em> = chê bai, nói xấu · 自古至今 <em>tự cổ chí kim</em> = từ xưa đến nay · 多言 <em>đa ngôn</em> = nói nhiều · 訥忍 <em>nột nhẫn</em> = ít nói, nhịn lời · 中和 <em>trung hòa</em> = vừa phải · 譽 <em>dự</em> = khen · 明智 <em>minh trí</em> = người sáng suốt · 咨嗟 <em>tư ta</em> = tấm tắc khen · 梵釋 <em>Phạm Thích</em> = Phạm Thiên và Đế Thích</p>
@@ -79,6 +79,6 @@ Với người nghe hôm nay, bài kệ có hai mặt. Khi bị chê, đừng v�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ.
-- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp227/en/sujato](https://suttacentral.net/dhp227/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Atulaupāsakavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Atulaupāsakavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).

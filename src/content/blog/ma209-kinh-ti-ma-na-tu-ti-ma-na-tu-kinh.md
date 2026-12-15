@@ -337,5 +337,5 @@ Các bản ngoài kho (Sanskrit, Tây Tạng…) nếu SuttaCentral có liệt k
 - Hán (Taishō T26, <span class="han">鞞摩那修經</span> <span class="hanviet-inline">(bệ ma na tu kinh)</span>): [suttacentral.net/ma209/lzh/taisho](https://suttacentral.net/ma209/lzh/taisho)
 - Việt — HT. Thích Tuệ Sỹ dịch (Kinh Trung A-hàm): [suttacentral.net/ma209/vi/tue_sy](https://suttacentral.net/ma209/vi/tue_sy)
 - Bản Pāḷi song tạng — [MN80 - Kinh Vekhanassa](/blog/mn80-kinh-vekhanassa-vekhanasa/) (Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu)
-- Chú Giải Trung Bộ Kinh, bản Việt (*Papañcasūdanī*): [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài chỉ dẫn **một ý** của Chú giải Pāḷi (dục tối thượng lạc = Niết-bàn) để đối chiếu với bản Pāḷi MN80; Chú giải này thuộc tạng Pāḷi, **chưa đối chiếu** số trang và không áp cho bản Hán.
+- Chú Giải Trung Bộ Kinh, bản Việt (*Papañcasūdanī*): [chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài chỉ dẫn **một ý** của Chú giải Pāḷi (dục tối thượng lạc = Niết-bàn) để đối chiếu với bản Pāḷi MN80; Chú giải này thuộc tạng Pāḷi, **chưa đối chiếu** số trang và không áp cho bản Hán.
 - Danh mục kinh tương đương: [suttacentral.net/ma209](https://suttacentral.net/ma209) (API parallels, tra ngày 02/11/2026)

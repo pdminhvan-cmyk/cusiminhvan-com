@@ -33,12 +33,12 @@ Chuyện về Tôn giả đã được kể đầy đủ trong phần chú giả
     <p class="viet">Người sống ở đời này<br/>Không nhiễm cả thiện ác,<br/>Không sầu, sạch không bụi<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">於罪與福，兩行永除，<br/>無憂、無塵，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Revatattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Revatattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.30 (T 0573a05-06; SC Verse 657).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ư tội dữ phúc, lưỡng hành vĩnh trừ, vô ưu, vô trần, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 罪 <em>tội</em> = điều ác · 福 <em>phúc</em> = phước, điều thiện · 兩行 <em>lưỡng hành</em> = cả hai đường · 永除 <em>vĩnh trừ</em> = dứt hẳn · 無憂 <em>vô ưu</em> = không sầu · 無塵 <em>vô trần</em> = không bụi · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -68,6 +68,6 @@ Với người còn đang học, phước vẫn là chỗ nương quan trọng. 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp412/en/sujato](https://suttacentral.net/dhp412/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Revatattheravatthu" (chuyện Trưởng lão Revata); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Revatattheravatthu" (chuyện Trưởng lão Revata); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

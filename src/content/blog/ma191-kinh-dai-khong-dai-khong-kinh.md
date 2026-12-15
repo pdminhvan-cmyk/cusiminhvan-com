@@ -430,4 +430,4 @@ Nhìn chung hai bản trùng khít về mạch lập luận; khác biệt chủ 
 - Âm Hán-Việt tên kinh (<span class="han">大空經</span> = "Đại Không kinh") do chuyển bằng máy, nguồn chuyển: `kit/tools/hanviet.json` (bảng Hán-Việt tự soạn).
 - Danh mục kinh tương đương: [MA191 — SuttaCentral](https://suttacentral.net/ma191) (API parallels, tra ngày 06/11/2026)
 - Bản Pāḷi tương đương (song tạng): [MN122 - Kinh Đại Không (Mahāsuññata Sutta)](/blog/mn122-kinh-dai-khong-mahasunnata/) · [MN122 — SuttaCentral](https://suttacentral.net/mn122)
-- Chú giải: bài này **không** trích nội dung Chú giải Hán tạng; kho Chú giải của trang hiện chỉ có Trung Bộ (Pāḷi), nên phần Hán tạng **chưa đối chiếu** Chú giải. Tham khảo Chú giải Pāḷi tương ứng: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không** trích nội dung Chú giải Hán tạng; kho Chú giải của trang hiện chỉ có Trung Bộ (Pāḷi), nên phần Hán tạng **chưa đối chiếu** Chú giải. Tham khảo Chú giải Pāḷi tương ứng: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).

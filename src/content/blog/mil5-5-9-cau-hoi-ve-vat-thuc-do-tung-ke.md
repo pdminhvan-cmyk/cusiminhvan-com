@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bài kệ khước từ vật thực · Mil 5.5.9 Gāthābhigītabhojanakathāpañha</div><div class="kinh-body">
 <p class="pali">‘Gāthābhigītaṁ me abhojaneyyaṁ, Sampassataṁ brāhmaṇa nesa dhammo; Gāthābhigītaṁ panudanti buddhā, Dhamme satī brāhmaṇa vuttiresā’ti.</p>
 <p class="viet">“(Vật thực do) việc ngâm nga các bài kệ sẽ không được Ta thọ dụng. Này Bà-la-môn, đối với những vị đang xem xét thì việc ấy không phải là Pháp. Chư Phật khước từ việc ngâm nga các bài kệ. Này Bà-la-môn, việc ấy là cách hành xử khi Giáo Pháp hiện hữu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là lời Phật trong Kinh Kasibhāradvāja.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bài thuyết về bố thí trước tiên · Mil 5.5.9 Gāthābhigītabhojanakathāpañha</div><div class="kinh-body">
 <p class="pali">Puna ca bhagavā parisāya dhammaṁ desento kathento anupubbikathaṁ paṭhamaṁ tāva dānakathaṁ katheti, pacchā sīlakathaṁ, tassa bhagavato sabbalokissarassa bhāsitaṁ sutvā devamanussā abhisaṅkharitvā dānaṁ denti, tassa taṁ uyyojitaṁ dānaṁ sāvakā paribhuñjanti.</p>
 <p class="viet">“Và thêm nữa, đức Thế Tôn trong khi thuyết giảng Giáo Pháp có phương pháp, trong khi giảng giải theo thứ lớp, trước tiên hết giảng giải bài thuyết về bố thí, kế đến là bài thuyết về giới. Sau khi lắng nghe lời giảng giải của đức Thế Tôn ấy, vị chúa tể của tất cả các thế giới, chư Thiên và nhân loại chuẩn bị và dâng cúng vật thí. Vật thí ấy đã được gởi đến cho Ngài và các đệ tử thọ dụng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thứ lớp giảng dạy quen thuộc: bố thí, rồi giới, rồi các pháp cao hơn.
@@ -70,7 +70,7 @@ Thứ lớp giảng dạy quen thuộc: bố thí, rồi giới, rồi các phá
 <div class="kinh"><div class="kinh-head">Như đồ chơi cho trẻ nhỏ · Mil 5.5.9 Gāthābhigītabhojanakathāpañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, manussā taruṇadārakānaṁ paṭhamaṁ tāva kīḷābhaṇḍakāni denti. Seyyathidaṁ— vaṅkakaṁ ghaṭikaṁ ciṅgulakaṁ pattāḷhakaṁ rathakaṁ dhanukaṁ, pacchā te sake sake kamme niyojenti. Evameva kho, mahārāja, tathāgato paṭhamaṁ dānakathāya cittaṁ abhiramāpetvā pacchā sīle niyojeti.</p>
 <p class="viet">“Tâu đại vương, giống như đối với những đứa trẻ còn nhỏ, người ta trước tiên hết cho chúng những món đồ chơi, như là móc câu, gậy ngắn, cối xay, vật đong đo, xe kéo, cây cung, sau đó gắn bó chúng theo hành động của mỗi đứa. Tâu đại vương, tương tợ y như thế đức như Lai trước tiên hết làm cho tâm (người nghe) được thích thú bằng bài thuyết về bố thí sau đó khiến cho (người nghe) gắn bó vào giới.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bố thí là bước đầu làm tâm ưa thích điều thiện, rồi mới dẫn vào giới. Xem [bố thí](/tra-cuu/bo-thi/).
@@ -80,7 +80,7 @@ Bố thí là bước đầu làm tâm ưa thích điều thiện, rồi mới d
 <div class="kinh"><div class="kinh-head">Kệ về sự cầu xin của bậc Thánh · Mil 5.5.9 Gāthābhigītabhojanakathāpañha</div><div class="kinh-body">
 <p class="pali">‘Na ve yācanti sappaññā, Dhīro ca veditumarahati; Uddissa ariyā tiṭṭhanti, Esā ariyāna yācanā’ti.</p>
 <p class="viet">“Các bậc có trí tuệ không cầu xin, các bậc Thánh chê trách việc cầu xin. Các bậc Thánh đứng theo quy định, việc ấy là sự cầu xin của các bậc Thánh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bậc Thánh chỉ đứng theo quy định, không nói ra điều mình cần.
@@ -90,7 +90,7 @@ Bậc Thánh chỉ đứng theo quy định, không nói ra điều mình cần.
 <div class="kinh"><div class="kinh-head">Tôn giả Sāriputta từ chối thuốc · Mil 5.5.9 Gāthābhigītabhojanakathāpañha</div><div class="kinh-body">
 <p class="pali">Nanu, mahārāja, theropi sāriputto atthaṅgate sūriye rattibhāge gilāno samāno therena mahāmoggallānena bhesajjaṁ pucchīyamāno vācaṁ bhindi, tassa tena vacībhedena bhesajjaṁ uppajji. Atha thero sāriputto ‘vacībhedena me imaṁ bhesajjaṁ uppannaṁ, mā me ājīvo bhijjī’ti ājīvabhedabhayā taṁ bhesajjaṁ pajahi na upajīvi.</p>
 <p class="viet">“Tâu đại vương, quả là trưởng lão Sāriputta, trong lúc bị bệnh vào ban đêm khi mặt trời đã lặn, trong khi được trưởng lão Mahāmoggallāna hỏi về thuốc chữa bệnh, đã nói ra lời. Do việc nói ra lời ấy của vị ấy, thuốc chữa bệnh đã phát sanh. Rồi trưởng lão Sāriputta (nghĩ rằng): ‘Do việc nói ra lời của ta mà thuốc chữa bệnh này đã được phát sanh. Chớ để cho sự nuôi mạng của ta bị hư hỏng,’ do sự lo âu về việc làm hư hỏng sự nuôi mạng nên đã từ chối, đã không sử dụng thuốc chữa bệnh ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một tấm gương nghiêm khắc: dù đang bệnh, Tôn giả vẫn giữ sự nuôi mạng trong sạch.
@@ -100,7 +100,7 @@ Một tấm gương nghiêm khắc: dù đang bệnh, Tôn giả vẫn giữ s�
 <div class="kinh"><div class="kinh-head">Vì sao bữa ăn của Kasībhāradvāja bị khước từ · Mil 5.5.9 Gāthābhigītabhojanakathāpañha</div><div class="kinh-body">
 <p class="pali">Yaṁ pana, mahārāja, tathāgato kasibhāradvājassa brāhmaṇassa bhojanaṁ pajahi, taṁ āveṭhanaviniveṭhanakaḍḍhananiggahappaṭikammena nibbatti, tasmā tathāgato taṁ piṇḍapātaṁ paṭikkhipi na upajīvī”ti.</p>
 <p class="viet">“Tâu đại vương, trái lại việc đức Như Lai đã từ chối bữa ăn của Bà-la-môn Kasībhāradvāja, bữa ăn ấy được phát sanh do việc gây rối, việc tháo gỡ, việc lôi kéo, việc phê bình, và việc công kích. Do đó, đức Như Lai đã khước từ, đã không sử dụng phần vật thực ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vật thực có được từ cuộc tranh luận, công kích thì không phải là vật thí trong sạch.

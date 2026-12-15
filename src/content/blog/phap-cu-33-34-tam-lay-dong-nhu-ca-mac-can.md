@@ -35,12 +35,12 @@ Không chịu nổi, Meghiya vội quay về, trình hết sự tình lên Đứ
     <p class="han">意使作㺃，難護、難禁，<br/>慧正其本，其明乃大。</p>
     <p class="viet">Tâm hoảng hốt dao động,<br/>Khó hộ trì, khó nhiếp,<br/>Người trí làm tâm thẳng,<br/>Như thợ tên, làm tên.<br/><br/>Như cá quăng lên bờ,<br/>Vất ra ngoài thủy giới;<br/>Tâm này vùng vẫy mạnh,<br/>Hãy đoạn thế lực Ma.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Meghiyattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Meghiyattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a04).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ý sử tác cẩu, nan hộ nan cấm; tuệ chính kỳ bản, kỳ minh nãi đại.</em><br/>
 <strong>Nghĩa từ:</strong> 意 <em>ý</em> = tâm ý · 使 <em>sử</em> = khiến, sai khiến · 難護 <em>nan hộ</em> = khó giữ gìn · 難禁 <em>nan cấm</em> = khó ngăn cấm · 慧 <em>tuệ</em> = trí tuệ · 正 <em>chính</em> = làm cho ngay thẳng · 本 <em>bản</em> = gốc · 明 <em>minh</em> = sáng · 大 <em>đại</em> = lớn · 㺃 <em>cẩu</em> = chữ hiếm (dị thể gần với 狗), nghĩa trong câu còn dị bản, chưa thống nhất.</p>
@@ -72,6 +72,6 @@ Meghiya là phép thử sống cho cả hai kệ. Ông tưởng chỉ cần mộ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp33/en/sujato](https://suttacentral.net/dhp33/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Meghiya" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame); đối chiếu duyên khởi Meghiya-sutta.

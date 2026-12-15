@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Nāgasena chỉ là tên gọi · Mil 3.1.1 Paññattipañha</div><div class="kinh-body">
 <p class="pali">“‘Nāgaseno’ti kho ahaṁ, mahārāja, ñāyāmi, ‘nāgaseno’ti kho maṁ, mahārāja, sabrahmacārī samudācaranti, api ca mātāpitaro nāmaṁ karonti ‘nāgaseno’ti vā ‘sūraseno’ti vā ‘vīraseno’ti vā ‘sīhaseno’ti vā, api ca kho, mahārāja, saṅkhā samaññā paññatti vohāro nāmamattaṁ yadidaṁ nāgasenoti, na hettha puggalo upalabbhatī”ti.</p>
 <p class="viet">“Tâu đại vương, vả lại ‘Nāgasena’ cũng chỉ là từ phân biệt, là tên thừa nhận, là tên quy định, là tên gọi thông thường, bởi vì không người nào được tìm thấy ở đây.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời đầu tiên đã chạm đến [vô ngã](/tra-cuu/vo-nga/): tên là quy ước, không chỉ đến một thực thể cố định.
@@ -60,7 +60,7 @@ Câu trả lời đầu tiên đã chạm đến [vô ngã](/tra-cuu/vo-nga/): t
 <div class="kinh"><div class="kinh-head">Hãy chỉ cỗ xe cho tôi · Mil 3.1.1 Paññattipañha</div><div class="kinh-body">
 <p class="pali">“Sace tvaṁ, mahārāja, rathenāgatosi, rathaṁ me ārocehi, kiṁ nu kho, mahārāja, īsā ratho”ti?</p>
 <p class="viet">“Tâu đại vương, nếu bệ hạ đi đến bằng cỗ xe, xin bệ hạ hãy chỉ cỗ xe cho tôi. Tâu đại vương, có phải cái gọng là cỗ xe?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua vừa truy từng bộ phận thân và từng uẩn để tìm Nāgasena; Nāgasena dùng đúng phương pháp ấy với cỗ xe của vua.
@@ -70,7 +70,7 @@ Vua vừa truy từng bộ phận thân và từng uẩn để tìm Nāgasena; N
 <div class="kinh"><div class="kinh-head">Do các bộ phận mà có tên cỗ xe · Mil 3.1.1 Paññattipañha</div><div class="kinh-body">
 <p class="pali">“nāhaṁ, bhante nāgasena, musā bhaṇāmi, īsañca paṭicca akkhañca paṭicca cakkāni ca paṭicca rathapañjarañca paṭicca rathadaṇḍakañca paṭicca ‘ratho’ti saṅkhā samaññā paññatti vohāro nāmamattaṁ pavattatī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, trẫm không nói lời dối trá. Do cái gọng, do cái trục, do các bánh xe, do thùng xe, do thanh chống mà có được từ phân biệt, tên thừa nhận, tên quy định, tên gọi thông thường là ‘cỗ xe’.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chính nhà vua tự nói ra câu trả lời. Nāgasena chỉ cần áp lại cho năm uẩn.
@@ -80,7 +80,7 @@ Chính nhà vua tự nói ra câu trả lời. Nāgasena chỉ cần áp lại c
 <div class="kinh"><div class="kinh-head">Kệ của tỳ khưu ni Vajirā · Mil 3.1.1 Paññattipañha</div><div class="kinh-body">
 <p class="pali">Bhāsitampetaṁ, mahārāja, vajirāya bhikkhuniyā bhagavato sammukhā— ‘Yathā hi aṅgasambhārā, hoti saddo ratho iti; Evaṁ khandhesu santesu, hoti “satto”ti sammutī’”ti.</p>
 <p class="viet">“Giống y như việc ráp chung lại các bộ phận thì có tiếng gọi là ‘cỗ xe,’ tương tợ như vậy khi các uẩn hiện diện thì có sự công nhận là ‘con người’.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ này là của tỳ khưu ni Vajirā trong Tương Ưng Bộ. Xem [năm uẩn](/tra-cuu/ngu-uan/).
@@ -90,7 +90,7 @@ Kệ này là của tỳ khưu ni Vajirā trong Tương Ưng Bộ. Xem [năm u�
 <div class="kinh"><div class="kinh-head">Cái bóng của nhà vua · Mil 3.1.2 Vassagaṇanapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, vassānaṁ gaṇanā satta, na panāhaṁ satta, maṁ pana nissāya satta pavattati, chāyūpamaṁ, mahārājā”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế, việc tính đếm các năm tu là bảy, tôi (đây) không phải là bảy. Tuy nhiên, nương vào tôi (đây) mà có được con số bảy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con số, như cái bóng, nương vào người mà có. Đây là cách Nāgasena tách tên gọi khỏi cái được gọi tên.
@@ -100,7 +100,7 @@ Con số, như cái bóng, nương vào người mà có. Đây là cách Nāgas
 <div class="kinh"><div class="kinh-head">Hơi thở không phải là sự sống · Mil 3.1.4 Anantakāyapañha</div><div class="kinh-body">
 <p class="pali">“Neso jīvo, assāsapassāsā nāmete kāyasaṅkhārā”ti thero abhidhammakathaṁ kathesi.</p>
 <p class="viet">“Cái ấy không phải là sự sống. Hơi thở vào hơi thở ra, những cái này gọi là thân hành.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Quan Anantakāya cho rằng hơi gió ra vào là “Nāgasena”. Người thổi tù và không hít vào mà vẫn sống, nên hơi thở không phải là linh hồn. Xem [niệm hơi thở](/tra-cuu/niem-hoi-tho/).
@@ -110,7 +110,7 @@ Quan Anantakāya cho rằng hơi gió ra vào là “Nāgasena”. Người th�
 <div class="kinh"><div class="kinh-head">Mục đích xuất gia · Mil 3.1.5 Pabbajjapañha</div><div class="kinh-body">
 <p class="pali">“kinti, mahārāja, idaṁ dukkhaṁ nirujjheyya, aññañca dukkhaṁ na uppajjeyyāti. Etadatthā, mahārāja, amhākaṁ pabbajjā, anupādā parinibbānaṁ kho pana amhākaṁ paramattho”ti.</p>
 <p class="viet">“Tâu đại vương, làm cách nào để cho khổ này diệt, và khổ khác không thể sanh lên? Tâu đại vương, sự xuất gia của chúng tôi là với mục đích ấy. Còn mục đích tối hậu của chúng tôi là Niết Bàn không còn chấp thủ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena thừa nhận có người xuất gia vì sợ vua, sợ cướp, vì nợ hay để nuôi thân; chỉ người xuất gia chân chánh mới vì mục đích này. Xem [Niết Bàn](/tra-cuu/niet-ban/).
@@ -120,7 +120,7 @@ Nāgasena thừa nhận có người xuất gia vì sợ vua, sợ cướp, vì 
 <div class="kinh"><div class="kinh-head">Ai tái sanh? · Mil 3.1.6 Paṭisandhipañha</div><div class="kinh-body">
 <p class="pali">“Sakileso, mahārāja, paṭisandahati, nikkileso na paṭisandahatī”ti.</p>
 <p class="viet">“Tâu đại vương, người còn phiền não tái sanh. Người không còn phiền não không tái sanh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi được hỏi chính ngài có tái sanh không, Nāgasena trả lời có điều kiện: còn chấp thủ thì tái sanh, hết chấp thủ thì không.
@@ -130,7 +130,7 @@ Khi được hỏi chính ngài có tái sanh không, Nāgasena trả lời có 
 <div class="kinh"><div class="kinh-head">Người gặt lúa · Mil 3.1.8 Manasikāralakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, yavalāvako vāmena hatthena yavakalāpaṁ gahetvā dakkhiṇena hatthena dāttaṁ gahetvā yavaṁ chindati; evameva kho, mahārāja, yogāvacaro manasikārena mānasaṁ gahetvā paññāya kilese chindati, evaṁ kho, mahārāja, ūhanalakkhaṇo manasikāro, evaṁ chedanalakkhaṇā paññā”ti.</p>
 <p class="viet">“tương tợ y như thế hành giả nắm lấy ý bằng sự tác ý rồi cắt đứt các phiền não bằng tuệ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trước (3.1.7) đã phân biệt: dê, cừu, bò có [tác ý](/tra-cuu/nhu-ly-tac-y/) nhưng không có [tuệ](/tra-cuu/tue-panna/). Tác ý gom tâm lại như tay trái nắm bó lúa; tuệ cắt như cái liềm.

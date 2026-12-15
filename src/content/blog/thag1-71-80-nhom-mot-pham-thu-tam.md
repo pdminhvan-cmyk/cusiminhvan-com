@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Với vị có sự nhìn thấy ý nghĩa vô cùng vi tế, vi diệu, là vị thiện xảo về sự suy nghĩ, có cách cư xử khiêm tốn, có giới được rèn luyện và tăng trưởng, với vị ấy Niết Bàn không hẳn là điều khó đạt được.”</p>
 <p class="viet">Đại đức trưởng lão Vacchapāla đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vacchapāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.71/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.71/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.71/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.71/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.71/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.71/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vacchapāla nói với người thấy nghĩa vi tế, khéo suy nghĩ, khiêm tốn, giới hạnh tăng trưởng, thì [Niết-bàn](/tra-cuu/niet-ban/) không khó đạt.
@@ -80,7 +80,7 @@ Tôn giả Vacchapāla nói với người thấy nghĩa vi tế, khéo suy ngh�
 <p class="viet">“Giống như mụt măng non có chồi đã phát triển, đã đâm nhánh, thì khó dời đi, tương tự như thế tôi (khó ra đi) khi người vợ đã được đem về. Hãy cho phép tôi. Giờ đây tôi đã xuất gia.”</p>
 <p class="viet">Đại đức trưởng lão Ātuma đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ātuma.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.72/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.72/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.72/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.72/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.72/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.72/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ātuma ví mình như măng non đã đâm nhánh thì khó dời; nếu có vợ thì khó ra đi, nên xin được phép, và nay đã xuất gia.
@@ -92,7 +92,7 @@ Tôn giả Ātuma ví mình như măng non đã đâm nhánh thì khó dời; n�
 <p class="viet">“Sau khi nhìn thấy người già, và người bệnh bị khổ sở, và sau khi nhìn thấy người bị chết đã đi đến sự cạn kiệt của tuổi thọ, vì thế tôi đã ra đi, tôi đã xuất gia, sau khi dứt bỏ các dục làm thích ý.”</p>
 <p class="viet">Đại đức trưởng lão Māṇava đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Māṇava.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.73/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.73/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.73/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.73/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.73/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.73/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Māṇava thấy người già, người bệnh, người chết, nên bỏ các dục mà xuất gia, giống hình ảnh bốn cảnh trong tiểu sử Đức Phật.
@@ -104,7 +104,7 @@ Tôn giả Māṇava thấy người già, người bệnh, người chết, nê
 <p class="viet">“Ước muốn về dục, ác tâm, sự dã dượi buồn ngủ, sự phóng dật, và hoài nghi hoàn toàn không tìm thấy ở vị tỳ khưu.”</p>
 <p class="viet">Đại đức trưởng lão Suyāma đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Suyāma.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.74/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.74/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.74/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.74/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.74/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.74/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Suyāma liệt kê năm điều không còn ở vị tỳ khưu: ước muốn dục, ác tâm, hôn trầm buồn ngủ, phóng dật và hoài nghi, gần với [năm triền cái](/tra-cuu/nam-trien-cai/).
@@ -116,7 +116,7 @@ Câu kệ của Tôn giả Suyāma liệt kê năm điều không còn ở vị 
 <p class="viet">“Tốt đẹp thay việc gặp gỡ các vị khéo được rèn luyện! Nghi ngờ được cắt đứt, sự giác ngộ tăng trưởng. Thậm chí kẻ ngu si, các vị cũng làm cho trở thành sáng trí; vì thế việc tiếp xúc với những người chân chánh là tốt đẹp.”</p>
 <p class="viet">Đại đức trưởng lão Susārada đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Susārada.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.75/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.75/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.75/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.75/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.75/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.75/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Susārada ca ngợi việc gặp người khéo tu: nghi được cắt, giác ngộ tăng, kẻ ngu cũng thành sáng trí; nên gần người chân chánh là tốt.
@@ -128,7 +128,7 @@ Tôn giả Susārada ca ngợi việc gặp người khéo tu: nghi được c�
 <p class="viet">“Nên cúi xuống trong khi họ đang ngước lên, nên ngước lên trong khi họ đang cúi xuống, nên trú ngụ trong khi họ không trú ngụ, không nên thích thú trong khi họ đang thích thú.”</p>
 <p class="viet">Đại đức trưởng lão Piyañjaha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Piyañjaha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.76/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.76/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.76/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.76/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.76/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.76/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Piyañjaha đi ngược thế gian: cúi khi người ta ngẩng, ngẩng khi người ta cúi, ở khi người ta không ở, không vui khi người ta vui.
@@ -140,7 +140,7 @@ Câu kệ của Tôn giả Piyañjaha đi ngược thế gian: cúi khi người
 <p class="viet">“Trước đây, cái tâm này đã du hành lang thang bằng cách nào theo ý thích, đến nơi nào theo ước muốn, một cách thoải mái, giờ đây tôi sẽ chế ngự nó theo đúng đường lối, tựa như người cầm móc câu chế ngự con voi bị phát dục.”</p>
 <p class="viet">Đại đức trưởng lão Hatthārohaputta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Hatthārohaputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.77/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.77/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.77/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.77/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.77/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.77/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Hatthārohaputta (con người nài voi) nói tâm xưa kia lang thang theo ý thích, nay sẽ chế ngự nó như người cầm móc điều con voi phát dục. Câu này trùng [Pháp Cú 326](/blog/phap-cu-326-cam-moc-dieu-tam/).
@@ -152,7 +152,7 @@ Tôn giả Hatthārohaputta (con người nài voi) nói tâm xưa kia lang than
 <p class="viet">“Tôi đã trải qua sự luân hồi trong nhiều kiếp sống không ngừng nghỉ. Tôi đây đã bị sanh khởi khổ đau, (giờ đây) đối với tôi khổ uẩn đã chấm dứt.”</p>
 <p class="viet">Đại đức trưởng lão Meṇḍasira đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Meṇḍasira.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.78/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.78/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.78/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.78/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.78/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.78/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Meṇḍasira đã trôi lăn qua nhiều kiếp, đã chịu khổ, nay khổ uẩn đã chấm dứt. Hai dòng đầu Pāḷi trùng [Pháp Cú 153](/blog/phap-cu-153-154-loi-khai-hoan-nguoi-lam-nha/), lời Đức Phật nói sau khi thành đạo.
@@ -164,7 +164,7 @@ Tôn giả Meṇḍasira đã trôi lăn qua nhiều kiếp, đã chịu khổ, 
 <p class="viet">“Tất cả sự luyến ái của tôi đã được dứt bỏ, tất cả sân hận đã được xóa sạch, tất cả si mê của tôi đã được xa lìa, tôi có được trạng thái mát mẻ, chứng được Niết Bàn.”</p>
 <p class="viet">Đại đức trưởng lão Rakkhita đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Rakkhita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.79/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.79/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.79/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.79/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.79/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.79/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Rakkhita tuyên bố tham, sân, si đều đã dứt, Ngài được mát mẻ, chứng Niết-bàn.
@@ -178,7 +178,7 @@ Tôn giả Rakkhita tuyên bố tham, sân, si đều đã dứt, Ngài được
 <p class="viet">Kệ ngôn của trưởng lão Ugga.</p>
 <p class="viet">Phẩm thứ tám.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị trưởng lão nào là Vacchapāla, vị Ātuma, và vị ẩn sĩ Māṇava, vị Suyāma, và vị Susārada, và vị trưởng lão nào là Piyañjaha, vị Ārohaputta, vị Meṇḍasira, vị Rakkhita, vị có tên Ugga.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.80/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.80/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.80/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.80/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.80/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.80/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ugga nói mọi nghiệp đã làm, ít hay nhiều, đều đã đoạn tận, không còn tái sanh. Sau câu kệ là bài tóm lược của phẩm.

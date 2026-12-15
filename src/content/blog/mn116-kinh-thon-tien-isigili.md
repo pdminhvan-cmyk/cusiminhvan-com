@@ -189,4 +189,4 @@ Về chủ đề, lý tưởng "sống đơn độc như sừng tê giác" của
 - Nguyên văn Pāḷi: [MN 116 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn116/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn116/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn116/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần Giải thích Kinh Isigili tham khảo thêm bản Thái–Việt [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-116-giai-thich-kinh-isigili.html)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần Giải thích Kinh Isigili tham khảo thêm bản Thái–Việt [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-116-giai-thich-kinh-isigili.html)

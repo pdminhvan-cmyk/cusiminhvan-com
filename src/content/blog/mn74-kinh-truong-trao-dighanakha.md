@@ -229,4 +229,4 @@ Phần Chú giải (Papañcasūdanī, bản Thái–Việt) chỉ được dùng
 - Bản Anh — Bhikkhu Sujato, *With Dīghanakha*: [SuttaCentral](https://suttacentral.net/mn74/en/sujato)
 - Bài song tạng Hán tương đương: [SA969 - Kinh Trường Trảo (Tạp A-hàm 969)](/blog/sa969-kinh-truong-trao/)
 - Danh mục kinh tương đương: [MN 74 — parallels](https://suttacentral.net/mn74) (tra ngày 25/10/2026)
-- Chú Giải Trung Bộ Kinh, bản Việt: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 74](https://sudhamma.net/chu-giai-thai-viet/kinh-so-74-giai-thich-kinh-dighanakha.html)
+- Chú Giải Trung Bộ Kinh, bản Việt: [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [ — Kinh số 74](https://sudhamma.net/chu-giai-thai-viet/kinh-so-74-giai-thich-kinh-dighanakha.html)

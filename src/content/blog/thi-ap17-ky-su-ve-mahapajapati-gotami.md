@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Người mẹ và người cha · Thi-ap 17 Mahāpajāpatigotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">“Ahaṁ sugata te mātā, / tvañca vīra pitā mama; / Saddhammasukhada nātha, / tayā jātāmhi gotama.</p>
 <p class="viet">"“Bạch đấng Thiện Thệ, con là mẹ của Ngài. Và bạch đấng Anh Hùng, Ngài là cha của con. Bạch đấng Bảo Hộ, Ngài là người ban cho niềm an lạc trong Chánh Pháp. Bạch ngài Gotama, con đã được sanh ra bởi Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:35</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:35</a></span>
 </div></div>
 
 Hai chiều ân nghĩa: bà nuôi sắc thân của đức Phật, đức Phật sanh ra Pháp thân cho bà.
@@ -56,7 +56,7 @@ Hai chiều ân nghĩa: bà nuôi sắc thân của đức Phật, đức Phật
 <div class="kinh"><div class="kinh-head">Danh xưng khó đạt · Thi-ap 17 Mahāpajāpatigotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Rañño mātā mahesīti, / sulabhaṁ nāmamitthinaṁ; / Buddhamātāti yaṁ nāmaṁ, / etaṁ paramadullabhaṁ.</p>
 <p class="viet">"Đối với hàng phụ nữ, danh xưng ‘Hoàng hậu mẹ của đức vua’ là dễ dàng đạt được. Còn danh xưng ‘Người mẹ của đức Phật’ là đạt được vô cùng khó khăn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:40</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:40</a></span>
 </div></div>
 
 Về sau, chính đức Phật đặt cho bà danh xưng "Người Mẹ của đức Phật" khi bà đã viên tịch.
@@ -66,7 +66,7 @@ Về sau, chính đức Phật đặt cho bà danh xưng "Người Mẹ của đ
 <div class="kinh"><div class="kinh-head">Cách tôn vinh chư Phật · Thi-ap 17 Mahāpajāpatigotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">‘Āraddhavīriye pahitatte, / Niccaṁ daḷhaparakkame; / Samagge sāvake passa, / Etaṁ buddhānavandanaṁ’.</p>
 <p class="viet">"“Bà hãy nhìn xem các vị đệ tử là có sự hòa hợp, có sự ra sức tinh tấn, có tính khẳng quyết, có sự nỗ lực mạnh mẽ một cách bền bĩ; ấy là sự tôn vinh chư Phật.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:76</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:76</a></span>
 </div></div>
 
 Bà chúc đức Phật sống lâu; Ngài dạy rằng tôn vinh đúng là một Tăng đoàn [hòa hợp](/tra-cuu/hoa-hop/) và [tinh tấn](/tra-cuu/tinh-tan/). Bà hiểu ý và quyết định viên tịch khi Tăng đoàn còn hòa hợp.
@@ -76,7 +76,7 @@ Bà chúc đức Phật sống lâu; Ngài dạy rằng tôn vinh đúng là m�
 <div class="kinh"><div class="kinh-head">Lời thọ ký thời đức Phật Padumuttara · Thi-ap 17 Mahāpajāpatigotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Satasahassito kappe, / okkākakulasambhavo; / Gotamo nāma gottena, / satthā loke bhavissati. // Tassa dhammesu dāyādā, / orasā dhammanimmitā; / Gotamī nāma nāmena, / hessati satthu sāvikā. // Tassa buddhassa mātucchā, / jīvitāpādikā ayaṁ; / Rattaññūnañca aggattaṁ, / bhikkhunīnaṁ labhissati’.</p>
 <p class="viet">"Vào một trăm ngàn kiếp về sau này, bậc Đạo Sư tên Gotama, thuộc dòng dõi, xuất thân gia tộc Okkāka sẽ xuất hiện ở thế gian. … Người nữ này sẽ là người dì nuôi dưỡng mạng sống của vị Phật ấy và sẽ đạt được vị thế hạng nhất trong số các tỳ khưu ni kỳ cựu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:107-109</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:107-109</a></span>
 </div></div>
 
 Việc thiện thời quá khứ: cúng dường đức Phật Padumuttara và Tăng chúng trong bảy ngày rồi phát nguyện. Bài lược kệ giữa (bà sẽ là nữ Thinh Văn tên Gotamī).
@@ -86,7 +86,7 @@ Việc thiện thời quá khứ: cúng dường đức Phật Padumuttara và T
 <div class="kinh"><div class="kinh-head">Tất cả pháp hữu vi là vô thường · Thi-ap 17 Mahāpajāpatigotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Yattha nāma jinassāyaṁ, / mātucchā buddhaposikā; / Gotamī nidhanaṁ yāti, / aniccaṁ sabbasaṅkhataṁ”.</p>
 <p class="viet">"Ngay cả bà Gotamī này, đối với đấng Chiến Thắng là người dì, là người nuôi dưỡng Đức Phật, rồi cũng đi đến sự tử vong; tất cả pháp hữu vi là vô thường."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:64</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:64</a></span>
 </div></div>
 
 Lời suy xét của hai vị A-la-hán Nanda và Rāhula khi nghe bà từ biệt: không sầu muộn, chỉ thấy [vô thường](/tra-cuu/vo-thuong/).
@@ -96,7 +96,7 @@ Lời suy xét của hai vị A-la-hán Nanda và Rāhula khi nghe bà từ bi�
 <div class="kinh"><div class="kinh-head">Danh xưng "Người Mẹ của đức Phật" · Thi-ap 17 Mahāpajāpatigotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Buddhamātāti paññattiṁ, / ṭhapayitvā gatāsamaṁ; / Na yattha pañcanettopi, / gatiṁ dakkhati nāyako.</p>
 <p class="viet">"Sau khi đã thiết lập danh xưng cho vị ni đã ngự đến Niết Bàn là ‘Người Mẹ của đức Phật,’ đấng Lãnh Đạo, dầu là bậc Ngũ Nhãn, cũng không nhìn thấy nơi nào là nơi (bà) đã đi đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:163</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:163</a></span>
 </div></div>
 
 Lời Tôn giả Ānanda báo tin cho chư tỳ khưu. Vị đã [Niết-bàn](/tra-cuu/niet-ban/) không còn nơi đến để có thể chỉ ra.
@@ -106,7 +106,7 @@ Lời Tôn giả Ānanda báo tin cho chư tỳ khưu. Vị đã [Niết-bàn](/
 <div class="kinh"><div class="kinh-head">Hãy là hòn đảo của chính mình · Thi-ap 17 Mahāpajāpatigotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Attadīpā tato hotha, / satipaṭṭhānagocarā; / Bhāvetvā sattabojjhaṅge, / dukkhassantaṁ karissatha”.</p>
 <p class="viet">"Do đó, các ngươi hãy là hòn đảo của chính bản thân, có hành xứ là các sự thiết lập niệm. Sau khi tu tập bảy chi phần giác ngộ, các ngươi sẽ làm chấm dứt sự khổ đau.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:193</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap17/pli/ms" target="_blank" rel="noopener">thi-ap17:193</a></span>
 </div></div>
 
 Câu kệ cuối của đức Phật bên xá-lợi bà Gotamī, gợi lại lời dạy "tự mình là hòn đảo" với [Tứ niệm xứ](/tra-cuu/tu-niem-xu/) và [Thất giác chi](/tra-cuu/that-giac-chi/).
@@ -129,5 +129,5 @@ Ký sự này là một trong những đoạn cảm động nhất của Tiểu 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap17/vi/indacanda](https://suttacentral.net/thi-ap17/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap17/vi/indacanda](https://suttacentral.net/thi-ap17/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/thi-ap17/pli/ms](https://suttacentral.net/thi-ap17/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

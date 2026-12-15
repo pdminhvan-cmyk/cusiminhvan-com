@@ -147,4 +147,4 @@ Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "
 - Hán: Trung A-hàm, T26, quyển 19, kinh số 80: [CBETA T0026_019](https://cbetaonline.dila.edu.tw/zh/T0026_019)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma80/vi/tue_sy](https://suttacentral.net/ma80/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma80](https://suttacentral.net/ma80)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

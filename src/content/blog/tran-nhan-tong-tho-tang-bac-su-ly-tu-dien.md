@@ -32,7 +32,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">勝如琴殿五絃薰。</p>
 <p class="viet">乾坤兼愛無南北，</p>
 <p class="viet">何患雲雷復有屯。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BA%B7ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_T%C6%B0_Di%E1%BB%85n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BA%B7ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_T%C6%B0_Di%E1%BB%85n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tặng Bắc sứ Lý Tư Diễn, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Vũ lộ uông dương phổ Hán ân,</p>
@@ -43,7 +43,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Thắng như cầm điện ngũ huyền huân.</p>
 <p class="viet">Càn khôn kiêm ái vô Nam Bắc,</p>
 <p class="viet">Hà hoạn vân lôi phục hữu truân.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BA%B7ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_T%C6%B0_Di%E1%BB%85n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BA%B7ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_T%C6%B0_Di%E1%BB%85n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tặng Bắc sứ Lý Tư Diễn, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Ơn nhà Hán như mưa móc tràn trề khắp nơi,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Nhưng hơn hẳn tiếng hòa âm của chiếc đàn cầm năm dây.</p>
 <p class="viet">Trời đất vốn một lòng yêu thương không phân biệt Nam, Bắc.</p>
 <p class="viet">Còn lo gì gặp bước gian truân gió mưa sấm sét.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BA%B7ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_T%C6%B0_Di%E1%BB%85n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BA%B7ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_T%C6%B0_Di%E1%BB%85n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -72,5 +72,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

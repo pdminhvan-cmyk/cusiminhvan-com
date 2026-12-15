@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đóa hoa trời che đức Phật bảy ngày · Tha-ap 363 Mandāravapupphiya</div><div class="kinh-body">
 <p class="pali">“Tāvatiṁsā idhāgantvā, / maṅgalo nāma māṇavo; / Mandāravaṁ gahetvāna, / vipassissa mahesino. // Samādhinā nisinnassa, / matthake dhārayiṁ ahaṁ; / Sattāhaṁ dhārayitvāna, / devalokaṁ punāgamiṁ.</p>
 <p class="viet">"Sau khi từ cõi trời Đạo Lợi đi đến nơi đây, người thanh niên tên Maṅgala đã cầm lấy bông hoa mandārava dành cho bậc Đại Ẩn Sĩ Vipassī. … Tôi đã đặt ở trên đỉnh đầu của (đức Phật) đang ngồi nhập định. Sau khi đã duy trì bảy ngày, tôi đã trở về lại thế giới chư Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap363/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap363/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap363/pli/ms" target="_blank" rel="noopener">tha-ap363:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap363/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap363/pli/ms" target="_blank" rel="noopener">tha-ap363:1-2</a></span>
 </div></div>
 
 Pāḷi "Samādhinā nisinnassa, matthake dhārayiṁ ahaṁ; sattāhaṁ dhārayitvāna": tôi đã giữ (hoa) trên đầu Ngài đang ngồi nhập định, giữ suốt bảy ngày. Hoa mandārava là hoa cõi trời; người dâng là vị trời xuống cõi người rồi trở lại thiên giới.
@@ -71,7 +71,7 @@ Pāḷi "Samādhinā nisinnassa, matthake dhārayiṁ ahaṁ; sattāhaṁ dhāra
 <div class="kinh"><div class="kinh-head">Từ lâu đài nhìn xuống phố chợ · Tha-ap 368 Kadambapupphiya</div><div class="kinh-body">
 <p class="pali">“Suvaṇṇavaṇṇaṁ sambuddhaṁ, / Gacchantaṁ antarāpaṇe; / Kañcanagghiyasaṅkāsaṁ, / Bāttiṁsavaralakkhaṇaṁ. // Nisajja pāsādavare, / addasaṁ lokanāyakaṁ; / Kadambapupphaṁ paggayha, / vipassiṁ abhipūjayiṁ.</p>
 <p class="viet">"Đấng Toàn Giác có màu da vàng chói, tợ như cây cột trụ bằng vàng, có ba mươi hai hảo tướng, đang đi ở khu phố chợ. … Sau khi ngồi xuống ở nơi cao quý của tòa lâu đài, tôi đã nhìn thấy đấng Lãnh Đạo Thế Gian. Tôi đã cầm lấy bông hoa kadamda và đã cúng dường đến đức Phật Vipassī."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap368/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap368/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap368/pli/ms" target="_blank" rel="noopener">tha-ap368:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap368/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap368/pli/ms" target="_blank" rel="noopener">tha-ap368:1-2</a></span>
 </div></div>
 
 Pāḷi "Gacchantaṁ antarāpaṇe": đang đi giữa khu phố chợ. Bản Việt in "kadamda", Pāḷi là kadamba (Kadambapupphaṁ paggayha). Người dâng hoa không xuống đường, chỉ từ lầu cao nâng hoa cúng dường.
@@ -81,7 +81,7 @@ Pāḷi "Gacchantaṁ antarāpaṇe": đang đi giữa khu phố chợ. Bản Vi
 <div class="kinh"><div class="kinh-head">Kim-sỉ-điểu dâng hoa salala · Tha-ap 372 Salalapupphiya</div><div class="kinh-body">
 <p class="pali">“Candabhāgānadītīre, / ahosiṁ kinnaro tadā; / Tatthaddasaṁ devadevaṁ, / caṅkamantaṁ narāsabhaṁ. // Ocinitvāna saḷalaṁ, / pupphaṁ buddhassadāsahaṁ; / Upasiṅghi mahāvīro, / saḷalaṁ devagandhikaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là loài kim-sỉ-điểu ở bờ sông Candabhāgā. Tại nơi ấy, tôi đã nhìn thấy vị Trời của chư Thiên, đấng Nhân Ngưu, đang đi kinh hành. … Tôi đã thu hái bông hoa salala và đã dâng cúng đến đức Phật. Đấng Đại Hùng đã ngửi bông hoa salala có hương thơm của cõi trời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap372/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap372/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap372/pli/ms" target="_blank" rel="noopener">tha-ap372:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap372/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap372/pli/ms" target="_blank" rel="noopener">tha-ap372:1-2</a></span>
 </div></div>
 
 Pāḷi "Candabhāgānadītīre, ahosiṁ kinnaro tadā": khi ấy tôi là kim-sỉ-điểu bên bờ sông Candabhāgā. Chi tiết đức Phật "ngửi" (upasiṅghi) bông hoa cho thấy vật dâng được Ngài đón nhận trước mắt người dâng.
@@ -91,7 +91,7 @@ Pāḷi "Candabhāgānadītīre, ahosiṁ kinnaro tadā": khi ấy tôi là kim-
 <div class="kinh"><div class="kinh-head">Hoa aṅkola trên núi Cittakūṭa · Tha-ap 367 Aṅkolapupphiya</div><div class="kinh-body">
 <p class="pali">“Padumo nāma sambuddho, / cittakūṭe vasī tadā; / Disvāna taṁ ahaṁ buddhaṁ, / sayambhuṁ aparājitaṁ. // Aṅkolaṁ pupphitaṁ disvā, / ocinitvānahaṁ tadā; / Upagantvāna sambuddhaṁ, / pūjayiṁ padumaṁ jinaṁ.</p>
 <p class="viet">"Lúc bấy giờ, bậc Giác Ngộ tên Paduma đã sống ở ngọn núi Cittakūṭa. Tôi đã nhìn thấy đức Phật, đấng Tự Chủ, bậc không bị đánh bại ấy. … Sau khi nhìn thấy cây aṅkola đã được trổ hoa, khi ấy tôi đã thu nhặt (bông hoa). Tôi đã đi đến gặp bậc Giác Ngộ và đã cúng dường đấng Chiến Thắng Paduma."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap367/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap367/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap367/pli/ms" target="_blank" rel="noopener">tha-ap367:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap367/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap367/pli/ms" target="_blank" rel="noopener">tha-ap367:1-2</a></span>
 </div></div>
 
 Pāḷi gọi vị Phật này là "sayambhuṁ aparājitaṁ" (đấng Tự Chủ, bậc không bị đánh bại), cách gọi thường dành cho Phật Độc Giác; núi Cittakūṭa trong truyền thống là một trong các ngọn núi quanh hồ Anotatta.
@@ -101,7 +101,7 @@ Pāḷi gọi vị Phật này là "sayambhuṁ aparājitaṁ" (đấng Tự Ch�
 <div class="kinh"><div class="kinh-head">Rải hoa timira lên đầu Phật Độc Giác · Tha-ap 371 Timirapupphiya</div><div class="kinh-body">
 <p class="pali">“Candabhāgānadītīre, / anusotaṁ vajāmahaṁ; / Addasaṁ virajaṁ buddhaṁ, / sālarājaṁva phullitaṁ. // Pasannacitto sumano, / paccekamunimuttamaṁ; / Gahetvā timiraṁ pupphaṁ, / matthake okiriṁ ahaṁ.</p>
 <p class="viet">"Tôi đi xuôi theo dòng nước ở bờ sông Candabhāgā. Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm, tợ như cây sālā chúa đã được trổ hoa. … Với tâm tịnh tín, với ý vui mừng, tôi đã cầm lấy bông hoa timira và đã rải rắc ở đỉnh đầu đấng Hiền Trí Độc Giác tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap371/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap371/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap371/pli/ms" target="_blank" rel="noopener">tha-ap371:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap371/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap371/pli/ms" target="_blank" rel="noopener">tha-ap371:1-2</a></span>
 </div></div>
 
 Pāḷi "paccekamunimuttamaṁ": bậc Hiền Trí Độc Giác tối thượng. Người dâng đang đi xuôi dòng sông (anusotaṁ vajāmahaṁ) thì gặp; một việc thiện giữa đường cũng được ghi nhớ chín mươi mốt kiếp.
@@ -125,5 +125,5 @@ Phẩm Mandāravapupphiya là chuỗi những khoảnh khắc nhỏ: một đóa
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap363](https://suttacentral.net/tha-ap363/vi/indacanda), [tha-ap364](https://suttacentral.net/tha-ap364/vi/indacanda), [tha-ap365](https://suttacentral.net/tha-ap365/vi/indacanda), [tha-ap366](https://suttacentral.net/tha-ap366/vi/indacanda), [tha-ap367](https://suttacentral.net/tha-ap367/vi/indacanda), [tha-ap368](https://suttacentral.net/tha-ap368/vi/indacanda), [tha-ap369](https://suttacentral.net/tha-ap369/vi/indacanda), [tha-ap370](https://suttacentral.net/tha-ap370/vi/indacanda), [tha-ap371](https://suttacentral.net/tha-ap371/vi/indacanda), [tha-ap372](https://suttacentral.net/tha-ap372/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap363](https://suttacentral.net/tha-ap363/vi/indacanda), [tha-ap364](https://suttacentral.net/tha-ap364/vi/indacanda), [tha-ap365](https://suttacentral.net/tha-ap365/vi/indacanda), [tha-ap366](https://suttacentral.net/tha-ap366/vi/indacanda), [tha-ap367](https://suttacentral.net/tha-ap367/vi/indacanda), [tha-ap368](https://suttacentral.net/tha-ap368/vi/indacanda), [tha-ap369](https://suttacentral.net/tha-ap369/vi/indacanda), [tha-ap370](https://suttacentral.net/tha-ap370/vi/indacanda), [tha-ap371](https://suttacentral.net/tha-ap371/vi/indacanda), [tha-ap372](https://suttacentral.net/tha-ap372/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap363](https://suttacentral.net/tha-ap363/pli/ms), [tha-ap364](https://suttacentral.net/tha-ap364/pli/ms), [tha-ap365](https://suttacentral.net/tha-ap365/pli/ms), [tha-ap366](https://suttacentral.net/tha-ap366/pli/ms), [tha-ap367](https://suttacentral.net/tha-ap367/pli/ms), [tha-ap368](https://suttacentral.net/tha-ap368/pli/ms), [tha-ap369](https://suttacentral.net/tha-ap369/pli/ms), [tha-ap370](https://suttacentral.net/tha-ap370/pli/ms), [tha-ap371](https://suttacentral.net/tha-ap371/pli/ms), [tha-ap372](https://suttacentral.net/tha-ap372/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

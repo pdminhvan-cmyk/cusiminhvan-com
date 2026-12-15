@@ -13,7 +13,7 @@ faq:
   - { q: "Lượng là gì trong Hồi tránh luận?", a: "Lượng (pramāṇa) là phương tiện nhận biết đúng, như thấy trực tiếp hay suy luận. Đối phương cho rằng các pháp được xác lập nhờ lượng; Long Thọ hỏi ngược lại chính lượng được xác lập bằng gì." }
   - { q: "Vì sao luận nói lửa không tự chiếu?", a: "Cái bình trong bóng tối không thấy được, có lửa chiếu mới thấy. Lửa thì không có lúc nào ở trong bóng tối rồi mới được chiếu, nên nói lửa tự chiếu là không đúng. Luận còn hỏi: nếu lửa tự chiếu thì sao không tự đốt." }
   - { q: "Ví dụ cha con muốn nói gì?", a: "Nếu lượng thành nhờ sở lượng và sở lượng thành nhờ lượng, thì giống như nói cha sinh con và con sinh cha: không biết ai sinh ai, ai là cha ai là con. Hai bên nương nhau như vậy thì không bên nào tự đứng được." }
-source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng và bản dịch của site"
 draft: false
 index: false
 ---
@@ -41,7 +41,7 @@ Bản cư sĩ Đỗ Đình Đồng tách ý này thành ba tụng (31-33). Tụn
 <p class="han">猶如火明故，能自照照他，彼量亦如是，自他二俱成。汝語言有過，非是火自照，以彼不相應，如見闇中瓶。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hỏa minh cố, năng tự chiếu chiếu tha, bỉ lượng diệc như thị, tự tha nhị câu thành. Nhữ ngữ ngôn hữu quá, phi thị hỏa tự chiếu, dĩ bỉ bất tương ưng, như kiến ám trung bình.</p>
 <p class="viet">Nếu như ông nói rằng / Các phương tiện tri thức / Là chính chúng tự thành. / Cũng giống như lửa kia / Tự chiếu, chiếu vật khác. / Khẳng định này có lỗi, / Vì lửa không tự chiếu. / Không nhận thức về lửa / Không giống không nhận thức / Cái bình trong bóng tối.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14b08-b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 34 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14b08-b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 34 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn của câu đáp trên GRETIL: *"viṣamopanyāso 'yaṃ na hy ātmānaṃ prakāśayaty agniḥ / na hi tasyānupalabdhiḥ dṛṣṭā tamasīva kumbhasya"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Hai câu đầu trong bản Hán là ví dụ của đối phương: lửa vừa tự chiếu vừa chiếu cái khác, lượng cũng tự thành và thành cái khác. Hai câu sau là lời đáp. Cái bình ở trong tối thì không thấy, có lửa mới thấy; lửa không có lúc nào ở trong tối chờ được chiếu, nên chữ tự chiếu không có nghĩa.
@@ -50,7 +50,7 @@ Bản Phạn của câu đáp trên GRETIL: *"viṣamopanyāso 'yaṃ na hy ātm
 <p class="han">又若汝說言，火能自他照，如火能燒他，何故不自燒？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hựu nhược nhữ thuyết ngôn, hỏa năng tự tha chiếu, như hỏa năng thiêu tha, hà cố bất tự thiêu?</p>
 <p class="viet">Nếu như ông nói rằng, / Lửa tự chiếu sáng nó, / Cũng chiếu sáng vật khác. / Lửa cũng đốt cháy nó / Và đốt cháy vật khác.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14b12-b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 35 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14b12-b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 35 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các kệ tiếp theo (p.14b14-b21) đi tiếp: nếu lửa tự chiếu thì bóng tối cũng phải tự che chính nó; trong lửa không có bóng tối thì lửa chiếu cái gì; lửa vừa sinh chưa chạm bóng tối thì chưa phá được nó; nếu không chạm mà vẫn phá được, thì một ngọn lửa ở đây phải phá hết bóng tối khắp nơi. Ví dụ lửa và nhiên liệu cũng là đề tài riêng trong Trung luận, và cách đặt câu hỏi gần với [Trung luận phẩm 1](/blog/trung-luan-pham-1-quan-nhan-duyen/).
@@ -61,7 +61,7 @@ Các kệ tiếp theo (p.14b14-b21) đi tiếp: nếu lửa tự chiếu thì b�
 <p class="han">為是父生子？為是子生父？何者是能生？何者是所生？為何者是父？為何者是子？汝說此二種，父子相可疑。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vi (vị) thị phụ sinh tử? Vi (vị) thị tử sinh phụ? Hà giả thị năng sinh? Hà giả thị sở sinh? Vi (vị) hà giả thị phụ? Vi (vị) hà giả thị tử? Nhữ thuyết thử nhị chủng, phụ tử tướng khả nghi.</p>
 <p class="viet">Nếu con do cha sinh / Rồi cha do con sinh / Hãy nói cho tôi biết: / Vậy thì ai sinh ai? Hãy nói cho tôi biết: / Vậy thì ai là cha, / Đồng thời ai là con? / Vì trong trường hợp đó / Mỗi người đều mang tướng / Của cả cha và con. / Do vậy có hoài nghi.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14c09-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 49-50 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14c09-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 49-50 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn của tụng 49 trên GRETIL: *"pitra yady utpādyaḥ putro yadi tena caiva putreṇa / utpādyaḥ sa yadi pitā vada tatrotpādayati kaḥ kaṃ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Trước đó (p.14b22-c08) luận đã xét lần lượt: lượng tự thành mà không cần sở lượng (vật được biết), sở lượng phải chờ lượng mới thành, rồi lượng và sở lượng thành lẫn cho nhau. Khả năng cuối cùng rơi vào ví dụ cha con.
@@ -70,7 +70,7 @@ Bản Phạn của tụng 49 trên GRETIL: *"pitra yady utpādyaḥ putro yadi t
 <p class="han">量非自能成，非是自他成，非是異量成，非無因緣成。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Lượng phi tự năng thành, phi thị tự tha thành, phi thị dị lượng thành, phi vô nhân duyên thành.</p>
 <p class="viet">Các phương tiện tri thức / Không riêng mình tự thành / Không tùy nhau mà thành, / Cũng không thành tùy vào / Phương tiện tri thức khác / Hay tùy vật nhận thức. / Và chúng cũng không thành / Dù không có căn bản.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14c13-c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 51 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14c13-c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 51 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn khả năng bị loại: tự thành, nhờ cái khác, nhờ lượng khác, không do nhân duyên. Cách chia này giống tứ cú trong [Trung luận phẩm 1](/blog/trung-luan-pham-1-quan-nhan-duyen/) (không tự sinh, không tha sinh, không cộng sinh, không vô nhân sinh), nay áp vào chính công cụ nhận thức.
@@ -109,5 +109,5 @@ Bốn khả năng bị loại: tự thành, nhờ cái khác, nhờ lượng kh�
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">bản gốc</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

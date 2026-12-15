@@ -56,7 +56,7 @@ Kinh không có văn xuôi; gồm kệ 800-807 theo TTPV. Dòng kết trong ngu�
 <p class="viet">806. Sự nhận thức được xếp đặt liên quan đến điều đã được thấy, đã được nghe, hoặc đã được cảm giác ở nơi đây, dầu là nhỏ nhoi, cũng không có đối với vị ấy; vị Bà-la-môn ấy không chấp thủ tà kiến, ở thế gian này đây với cái gì có thể chi phối được vị ấy?</p>
 <p class="viet">807. (Các bậc A-la-hán) không sắp đặt, không chú trọng, luôn cả các pháp (tà kiến), đối với các vị ấy, đều không được chấp nhận. Vị Bà-la- môn không bị dẫn dắt đi bởi giới và phận sự, là bậc tự tại, đã đi đến bờ kia, không quay trở lại.</p>
 <p class="viet">Kinh Nhóm Tám về Tối Thắng.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#05" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.5/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

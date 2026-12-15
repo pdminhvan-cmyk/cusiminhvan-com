@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh Sāriputta hỏi điều gì?", a: "Tôn giả Sāriputta hỏi đức Phật: vị tỳ khưu nhờm gớm sanh già bệnh chết, sống ở chỗ ngồi nằm trống vắng, nên thực hành thế nào." }
   - { q: "Vị tỳ khưu nên đối mặt với bệnh tật, đói, lạnh thế nào?", a: "Nên chịu đựng và thể hiện sự nỗ lực tinh tấn một cách vững chãi." }
   - { q: "Kinh kết thúc bằng lời dạy gì?", a: "Vị tỳ khưu có niệm, tâm khéo giải thoát, nên loại bỏ sự mong muốn ở các pháp, suy xét đúng đắn về Giáo Pháp và diệt trừ sự tăm tối." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd16"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nhẫn chịu bệnh tật, đói, lạnh · Nidd 1.16 Sāriputtasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Ātaṅkaphassena khudāya phuṭṭho, Sītaṁ athuṇhaṁ adhivāsayeyya; So tehi phuṭṭho bahudhā anoko, Vīriyaparakkamaṁ daḷhaṁ kareyya.</p>
 <p class="viet">"Bị tác động bởi sự xúc chạm của bệnh tật, của cơn đói, nên chịu đựng sự lạnh, sự nóng. Bị tác động bởi những việc ấy dưới nhiều hình thức, vị ấy, bậc không trú xứ, nên thể hiện sự nỗ lực tinh tấn một cách vững chãi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đời sống nơi vắng vẻ không tránh khỏi khổ thân; lời dạy là chịu đựng và tinh tấn vững chãi.
@@ -57,7 +57,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Chú trọng về tuệ · Nidd 1.16 Sāriputtasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Paññaṁ purakkhatvā kalyāṇapīti, Vikkhambhaye tāni parissayāni; Aratiṁ sahetha sayanamhi pante, Caturo sahetha paridevadhamme.</p>
 <p class="viet">"Sau khi chú trọng về tuệ, với sự hoan hỷ về thiện pháp, nên loại trừ các hiểm họa ấy, nên khống chế sự không ưa thích ở chỗ trú ngụ xa vắng, nên khống chế bốn pháp tạo nên sự than vãn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lấy [tuệ](/tra-cuu/tue-panna/) làm đầu để vượt qua sự không ưa thích chỗ vắng và các suy tầm than vãn.
@@ -67,7 +67,7 @@ Lấy [tuệ](/tra-cuu/tue-panna/) làm đầu để vượt qua sự không ưa
 <div class="kinh"><div class="kinh-head">Biết chừng mực về vật thực, y phục · Nidd 1.16 Sāriputtasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Annañca laddhā vasanañca kāle, Mattaṁ sa jaññā idha tosanatthaṁ; So tesu gutto yatacāri gāme, Rusitopi vācaṁ pharusaṁ na vajjā.</p>
 <p class="viet">"Sau khi đạt được vật thực và y phục lúc đúng thời, vị ấy nên biết chừng mực ở đây, với mục đích vừa lòng. Vị ấy, được bảo vệ về các điều ấy, có đời sống thu thúc ở trong làng, dầu cho bị xúc phạm, không nên nói lời nói thô lỗ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Biết đủ và giữ lời nói: dù bị xúc phạm cũng không đáp lại bằng lời thô.
@@ -77,7 +77,7 @@ Biết đủ và giữ lời nói: dù bị xúc phạm cũng không đáp lại
 <div class="kinh"><div class="kinh-head">Mắt nhìn xuống, chuyên tâm tham thiền · Nidd 1.16 Sāriputtasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Okkhittacakkhu na ca pādalolo, Jhānānuyutto bahujāgarassa; Upekkhamārabbha samāhitatto, Takkāsayaṁ kukkuccañcupacchinde.</p>
 <p class="viet">"Có mắt nhìn xuống và không buông thả bàn chân (đi đó đây), nên gắn bó với việc tham thiền, nên có nhiều tỉnh thức, sau khi nỗ lực về hành xả, có bản thân định tĩnh, nên cắt đứt chỗ trú của sự suy nghĩ và (nên cắt đứt) sự hối hận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh quen thuộc của vị tỳ khưu: mắt nhìn xuống, tỉnh thức, hành xả, cắt đứt suy nghĩ lan man và hối hận.
@@ -87,7 +87,7 @@ Hình ảnh quen thuộc của vị tỳ khưu: mắt nhìn xuống, tỉnh th�
 <div class="kinh"><div class="kinh-head">Diệt trừ sự tăm tối · Nidd 1.16 Sāriputtasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Etesu dhammesu vineyya chandaṁ, Bhikkhu satimā suvimuttacitto; Kālena so sammā dhammaṁ parivīmaṁsamāno, Ekodibhūto vihane tamaṁ so.</p>
 <p class="viet">"Vị tỳ khưu có niệm, có tâm khéo được giải thoát, nên loại bỏ sự mong muốn ở các pháp ấy. Vị ấy, đúng thời điểm, trong khi suy xét toàn diện một cách đúng đắn về Giáo Pháp, có trạng thái chuyên nhất (của tâm), vị ấy có thể diệt trừ sự tăm tối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết của Đại Diễn Giải: loại bỏ mong muốn, suy xét đúng về Pháp, đó là con đường ra khỏi tăm tối.

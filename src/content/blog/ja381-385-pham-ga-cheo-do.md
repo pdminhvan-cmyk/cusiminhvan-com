@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: vị vua già đội mũ miện, chắp tay bước 
 faq:
   - { q: "Theo Ja 382, may mắn ở với người như thế nào?", a: "Với người chịu đựng nóng lạnh đói khát, siêng năng không bỏ lỡ việc đúng lúc, không giận, thân thiện, rộng rãi, có giới, ngay thẳng, khiêm tốn và không nói lời thô; kệ cuối nói mỗi người tự tạo may mắn hay bất hạnh cho mình." }
   - { q: "Ja 384 có liên hệ gì với Kinh Pháp Cú?", a: "Kệ đầu Ja 384, \"người thực hành đạo đức nằm ngủ thoải mái ở đời này và đời sau\", được SuttaCentral ghi song song Pháp Cú 168-169." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja381 đến ja385). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja381 đến ja385). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja381 đến ja385 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Phẩm Gã Chèo Đò (<span class="pali">Avāriyavagga</span>), phẩm thứ nhất của Nhóm Sáu Kệ Ngôn, gồm Ja 381-385 (phần đầu: [Ja 376-380, Phẩm Gã Chèo Đò](/blog/ja376-380-pham-ga-cheo-do/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 881-923 ở phần 32-06. Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-13](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Gã Chèo Đò trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Gã Chèo Đò](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Gã Chèo Đò
 
@@ -50,7 +50,7 @@ Dưới đây là đủ các bài kệ của Ja 381-385 (6 + 18 + 7 + 6 + 6; tra
 <p class="viet">(884) "Chim kên kên Migālopa đã không làm theo lời dạy của con chim cha già cả tên Aparaṇṇa. Nó đã vượt quá làn gió đen và đã đi vào vùng tác động của các luồng gió Veramba."</p>
 <p class="viet">(885) "Các chim con, các con chim mái, và những những con chim khác sống phụ thuộc vào nó, tất cả đều gánh chịu điều bất hạnh khi con chim kên kên Migālopa không làm theo lời giáo huấn (của chim cha)."</p>
 <p class="viet">(886) "Cũng y như vậy, ở đây người nào không nhận chân được lời nói của các bậc trưởng thượng, kẻ ấy có sự hành xử vượt quá giới hạn, cao ngạo, tựa như con chim kên kên đã vượt qua lời chỉ dạy. Sau khi không thực hành lời dạy của đức Phật, tất cả không đạt được sự hiểu biết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja381/pli/ms" target="_blank" rel="noopener">ja381:1.1-6.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja381/pli/ms" target="_blank" rel="noopener">ja381:1.1-6.6</a></span>
 </div></div>
 
 Ba kệ đầu là lời chim cha: con bay quá cao; khi thấy quả đất chỉ còn như khoảnh đất vuông thì phải quay lại. Kệ 884-885 kể kên kên con không nghe, vượt làn gió đen, vào vùng gió Veramba, và cả bầy sống nhờ nó cùng gặp bất hạnh. Kệ cuối áp dụng: người không nghe lời bậc trưởng thượng cũng như vậy.
@@ -76,7 +76,7 @@ Ba kệ đầu là lời chim cha: con bay quá cao; khi thấy quả đất ch�
 <p class="viet">(901-902) "Vì thế, ở nơi người nam ấy, thiếp trở nên không còn nhỏ bé, cũng giống như đối với những người đang quan sát màu sắc của biển cả, thì các làn sóng đang tiến đến chồng lên nhau đường như có vẻ đồ sộ. Và người nam nào, đối với bạn hay thù, đối với người xuất sắc, tương đương, hoặc kém cỏi, trong lúc thực hành điều lợi ích hay là không lợi ích, có thể vận hành sự tiếp độ trực tiếp hay gián tiếp, không nói lời thô lỗ bất cứ lúc nào, thiếp là thuộc về người nam ấy, dầu đã chết hay còn sống."</p>
 <p class="viet">(903) "Người nam nào đã đạt được một đức tính nào đó trong số các đức tính này, là kẻ thiểu trí (nghĩ rẵng): 'Nàng Sirī đáng yêu say mê ta,' thiếp tránh xa kẻ có bản chất ngạo mạn, đang hành xử không nhất quán ấy, tựa như tránh xa đống phân."</p>
 <p class="viet">(904) "Mỗi người tự bản thân tạo ra sự may mắn, tự bản thân tạo ra sự bất hạnh, bởi vì không ai là người tạo ra may mắn hay bất hạnh cho người khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja382/pli/ms" target="_blank" rel="noopener">ja382:1.1-18.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja382/pli/ms" target="_blank" rel="noopener">ja382:1.1-18.4</a></span>
 </div></div>
 
 Hai tiên nữ tự giới thiệu. Kāḷī (Kāḷakaṇṇī, người nữ bất hạnh) ưa người gièm pha, ganh tỵ, bỏn xẻn, giận dữ, hay hẹn "để mai", bị bạn bè bỏ. Sirī (người nữ may mắn) ưa người chịu đựng nóng lạnh đói khát, siêng năng đúng lúc, không giận, có giới, thẳng thắn, khiêm tốn, không nói lời thô. Kệ cuối: mỗi người tự tạo may mắn hay bất hạnh cho mình, không ai tạo cho người khác.
@@ -92,7 +92,7 @@ Hai tiên nữ tự giới thiệu. Kāḷī (Kāḷakaṇṇī, người nữ b
 <p class="viet">(909) "Cũng tương tự như vậy, những người nữ khôn lanh, sau khi nhìn thấy người nam cao quý, thì dụ dỗ bằng những lời nói mềm mỏng, ví như con mèo cái dụ dỗ con gà trống."</p>
 <p class="viet">(910) "Thật vậy, người nào không mau chóng nhận biết sự việc đã nảy sanh, rồi đi theo sự khống chế của kẻ thù, về sau sẽ hối tiếc."</p>
 <p class="viet">(911) "Và người nào nhận chân sự việc đã nảy sanh thật mau chóng, người ấy thoát khỏi sự ngược đãi của kẻ thù, tựa như con gà trống với con mèo cái vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja383/pli/ms" target="_blank" rel="noopener">ja383:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja383/pli/ms" target="_blank" rel="noopener">ja383:1.1-7.4</a></span>
 </div></div>
 
 Mèo cái dụ gà trống xuống cành, hứa làm vợ, làm nữ tỳ. Gà đáp: bốn chân và hai chân không kết hợp được, và gọi thẳng nó là kẻ sát hại gà trống. Ba kệ cuối rút bài học: ai không nhận ra ngay sự việc vừa nảy sanh thì rơi vào tay kẻ thù và hối tiếc; ai nhận ra mau chóng thì thoát, như gà trống với mèo cái.
@@ -107,7 +107,7 @@ Mèo cái dụ gà trống xuống cành, hứa làm vợ, làm nữ tỳ. Gà �
 <p class="viet">(915) "Nó nói điều khác bằng lời nói, nó làm bằng thân điều khác. Bằng lời nói chứ không bằng thân, nó không đứng vững ở đạo đức ấy."</p>
 <p class="viet">(916) "Nó có sự tử tế về lời nói, có sự khúc mắc về tâm ý, tựa như con rắn độc màu đen ẩn nấp ở trong hang hốc, có biểu hiện đạo đức, là người tốt lành ở trong làng và thị trấn, được công nhận là khó có thể biết được bởi người thiểu trí."</p>
 <p class="viet">(917) "Hãy tấn công con chim này với các mỏ, với các cánh, và bắng các bàn chân. Hãy tiêu diệt loài tệ hại này. Hạng này không xứng đáng sống chung với chúng ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja384/pli/ms" target="_blank" rel="noopener">ja384:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja384/pli/ms" target="_blank" rel="noopener">ja384:1.1-6.4</a></span>
 </div></div>
 
 Con chim đứng một chân giảng "hãy thực hành đạo đức", được khen là bậc đạo đức cao tột. Các kệ sau vạch trần: nó ăn trứng và chim con mà miệng vẫn nói "đạo đức"; lời nói khác việc làm, như rắn độc nấp trong hang. Kệ đầu có câu "người thực hành đạo đức nằm ngủ thoải mái ở đời này và đời sau", cùng lời với Pháp Cú 169.
@@ -122,7 +122,7 @@ Con chim đứng một chân giảng "hãy thực hành đạo đức", được
 <p class="viet">(921) "Trước đây, ta đã là con nai chúa ở Niketava thuộc xứ Kosala, tên là Nandiya, là loài bốn chân có vóc dáng xinh đẹp."</p>
 <p class="viet">(922) "Vị vua xứ Kosala đã đi đến để giết chết chính ta ở vườn nai thuộc khu rừng Añjanā. Vị vua đã kéo căng dây cung và kết hợp với mũi tên."</p>
 <p class="viet">(923) "Ta đã phô bày phần bên hông về phía cung tên của vị vua ấy, khi ấy ta được tự do, thoải mái, ta đã đi đến gặp gỡ mẹ của ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja385/pli/ms" target="_blank" rel="noopener">ja385:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja385/pli/ms" target="_blank" rel="noopener">ja385:1.1-6.4</a></span>
 </div></div>
 
 Cha mẹ già nhờ Bà-la-môn nhắn nai con Nandiya về. Nai đáp đã thọ dụng vật nuôi của vua thì không thể ăn không, sẽ phô hông trước cung tên của vua rồi mới về gặp mẹ. Ba kệ cuối là lời kể lại: vua Kosala kéo cung đến giết, nai đã phô hông, được tự do và về gặp mẹ.

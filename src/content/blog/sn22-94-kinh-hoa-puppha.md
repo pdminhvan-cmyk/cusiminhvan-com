@@ -81,5 +81,5 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 ## Nguồn tham khảo
 
-- **Pāli SN 22.94:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.94/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn22.94</a>.
-- **Bản Việt SN 22.94:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn22.94/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn22.94/vi/minh_chau</a>.
+- **Pāli SN 22.94:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.94/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 22.94:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn22.94/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

@@ -11,7 +11,7 @@ heroAlt: "Minh họa Chứng Đạo Ca phần 1"
 faq:
   - { q: "Phần 1 gồm những câu nào?", a: "Các câu 1 đến 45 theo dòng bản CBETA T2014." }
   - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản dịch thơ của Trúc Thiên." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch (phatphapungdung.com)"
+source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
 index: false
 ---
 
@@ -28,14 +28,14 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tuyệt học vô vi gian đạo nhân, bất trừ vọng tưởng bất cầu chân; vô minh thực tính tức Phật tính, huyễn hoa không thân tức pháp thân. Pháp thân giáo liễu vô nhất vật, bản nguyên tự tính thiên chân Phật;</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 395c09-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 1–6 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 1–6 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Dứt học, vô vi ấy đạo nhân,</p>
 <p class="viet">Không trừ vọng tưởng, chẳng cầu chân.</p>
 <p class="viet">Tánh thực vô minh tức Phật tánh,</p>
 <p class="viet">Thân không ảo hóa tức pháp thân.</p>
 <p class="viet">Pháp thân giác rồi không một vật,</p>
 <p class="viet">Bổn nguồn tự tánh thiên chân Phật.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết phần
 
@@ -44,12 +44,12 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thường độc hành, thường độc bộ, đạt giả đồng du Niết-bàn lộ; điệu cổ thần thanh phong tự cao, mạo tuỵ cốt cương nhân bất cố.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 395c25-c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 42–45 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 42–45 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Thường một mình, thường tản bộ,</p>
 <p class="viet">Ðạt giả lại qua Niết-bàn lộ.</p>
 <p class="viet">Ðiệu xưa thần nhẹ dáng thanh thanh,</p>
 <p class="viet">Xương cứng thân gầy ai chiếu cố.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc phần này thế nào
 
@@ -69,5 +69,5 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 ## Nguồn tham khảo
 
 - Hán: Vĩnh Gia Chứng Đạo Ca (永嘉證道歌), T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch, đăng tại phatphapungdung.com (trích một phần).
+- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

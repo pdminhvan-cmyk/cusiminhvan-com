@@ -37,12 +37,12 @@ Hết mùa an cư, Tôn giả Sāriputta cùng Tôn giả Mahā Moggallāna và 
     <p class="han">利求之願異，求道意亦異；<br/>是以有識者，出為佛弟子，<br/>棄愛捨世習，終不墮生死。</p>
     <p class="viet">Khác thay duyên thế lợi,<br/>Khác thay đường Niết Bàn.<br/>Tỷ kheo, đệ tử Phật,<br/>Hãy như vậy thắng tri.<br/>Chớ ưa thích cung kính,<br/>Hãy tu hạnh viễn ly.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Vanavāsitissasāmaṇeravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Vanavāsitissasāmaṇeravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Lợi cầu chi nguyện dị, cầu đạo ý diệc dị; thị dĩ hữu thức giả, xuất vi Phật đệ tử, khí ái xả thế tập, chung bất đọa sinh tử.</em><br/>
 <strong>Nghĩa từ:</strong> 利 <em>lợi</em> = mối lợi, lợi dưỡng · 願 <em>nguyện</em> = mong cầu, ý hướng · 異 <em>dị</em> = khác · 道 <em>đạo</em> = con đường giải thoát · 意 <em>ý</em> = tâm ý, chí hướng · 有識者 <em>hữu thức giả</em> = người có trí hiểu biết · 出 <em>xuất</em> = xuất gia · 佛弟子 <em>Phật đệ tử</em> = đệ tử của Phật · 棄愛 <em>khí ái</em> = dứt bỏ tham ái · 捨世習 <em>xả thế tập</em> = buông thói quen thế tục · 終不墮生死 <em>chung bất đọa sinh tử</em> = rốt cuộc không còn rơi vào vòng sinh tử.</p>
@@ -74,8 +74,8 @@ Chuyện sa-di Tissa là phép thử sống động. Chú không bị cám dỗ 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp75/en/sujato](https://suttacentral.net/dhp75/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện sa-di Tissa ở rừng (Vanavāsitissasāmaṇeravatthu); bản Việt tham khảo tại kinhphapcu.vn và "The Dhammapada: Verses and Stories" (tipitaka.net).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện sa-di Tissa ở rừng (Vanavāsitissasāmaṇeravatthu); bản Việt tham khảo và "The Dhammapada: Verses and Stories".
 </content>
 </invoke>

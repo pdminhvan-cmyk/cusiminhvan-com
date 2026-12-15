@@ -375,5 +375,5 @@ Cấu trúc bài kinh đi từ **gần tới xa, từ lý tới quả**: trướ
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn73/vi/minh_chau](https://suttacentral.net/mn73/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn73/en/sujato](https://suttacentral.net/mn73/en/sujato)
 - Bài song tạng Hán tương đương: [SA964 - Kinh Xuất Gia (Tạp A-hàm)](/blog/sa964-kinh-xuat-gia/)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [suttacentral.net/mn73](https://suttacentral.net/mn73)

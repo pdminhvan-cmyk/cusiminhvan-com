@@ -35,12 +35,12 @@ Từ hình ảnh rất đời thường ấy — con người ta lặn lội kh�
     <p class="han">孰能擇地，　　捨鑑取天？<br/>誰說法句，　　如擇善華？<br/><br/>學者擇地，　　捨鑑取天；<br/>善說法句，　　能採德華。</p>
     <p class="viet">Ai chinh phục đất này<br/>Dạ ma, Thiên giới này?<br/>Ai khéo giảng Pháp cú,<br/>Như người khéo hái hoa?<br/><br/>Hữu học chinh phục đất,<br/>Dạ ma, Thiên giới này.<br/>Hữu học giảng Pháp cú,<br/>Như người khéo hái hoa.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Pathavikathāpasutapañcasatabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pathavikathāpasutapañcasatabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563a23, SC Verse 201-202).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thục năng trạch địa, xả giám thủ thiên? Thuỳ thuyết Pháp Cú, như trạch thiện hoa? — Học giả trạch địa, xả giám thủ thiên; thiện thuyết Pháp Cú, năng thái đức hoa.</em><br/>
 <strong>Nghĩa từ:</strong> 孰 <em>thục</em> = ai · 能 <em>năng</em> = có thể · 擇 <em>trạch</em> = chọn lựa, tuyển · 地 <em>địa</em> = đất · 捨 <em>xả</em> = buông bỏ · 鑑 <em>giám</em> = (vốn nghĩa "gương"; ở đây ứng với cõi Dạ-ma/Diêm-ma — <span class="pali">Yamaloka</span> — trong bản Pāḷi) · 取 <em>thủ</em> = lấy, giữ lấy · 天 <em>thiên</em> = cõi trời, thiên giới · 誰 <em>thuỳ</em> = ai · 法句 <em>pháp cú</em> = câu/lời Pháp · 善華 <em>thiện hoa</em> = hoa lành, hoa đẹp · 採 <em>thái</em> = hái, thu hái · 德華 <em>đức hoa</em> = hoa công đức.</p>
@@ -71,6 +71,6 @@ Chính hình ảnh **người thợ hái hoa** là cầu nối giữa tích truy
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa.
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương 華香品: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương 華香品: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp45/en/sujato](https://suttacentral.net/dhp45/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Năm trăm tỳ-kheo đàm luận về địa đại" (bản Việt: Tích Truyện Pháp Cú, Thiền viện Viên Chiếu; daotrangtuphat.com; kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Năm trăm tỳ-kheo đàm luận về địa đại" (bản Việt: Tích Truyện Pháp Cú, Thiền viện Viên Chiếu;).

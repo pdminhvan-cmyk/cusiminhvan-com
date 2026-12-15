@@ -13,7 +13,7 @@ faq:
   - { q: "Tham ái và ngã mạn \"tốt\" là gì theo Cẩm Nang?", a: "Tham ái tốt là tham ái về việc dứt bỏ, đưa đến giảm thiểu; ngã mạn tốt là ngã mạn mà nương vào đó người ta dứt bỏ ngã mạn. Loại không tốt thì đưa đến luân hồi và sanh ra khổ." }
   - { q: "Trong mười đề mục (kasiṇa), cái nào thuộc chỉ tịnh, cái nào thuộc minh sát?", a: "Tám đề mục từ đất, nước, lửa, gió đến xanh, vàng, đỏ, trắng là chỉ tịnh; đề mục hư không và đề mục thức là minh sát." }
   - { q: "Ba hạng tánh hạnh đi ra bằng cửa giải thoát nào?", a: "Người có tánh luyến ái đi ra bằng cửa vô tướng (học thắng tâm), người có tánh sân hận bằng cửa vô nguyện (học thắng giới), người có tánh si mê bằng cửa không tánh (học thắng tuệ)." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne21). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne21). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne21"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Tham ái và ngã mạn có hai loại · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha katamo vicayo hārasampāto? Tattha taṇhā duvidhā kusalāpi akusalāpi. Akusalā saṁsāragāminī, kusalā apacayagāminī pahānataṇhā. Mānopi duvidho kusalopi akusalopi. Yaṁ mānaṁ nissāya mānaṁ pajahati, ayaṁ māno kusalo. Yo pana māno dukkhaṁ nibbattayati, ayaṁ māno akusalo.</p>
 <p class="viet">"Ở đấy, sự phối hợp cách truyền đạt bằng sự tìm hiểu là sự việc nào? Ở đấy, tham ái có hai loại: tốt và không tốt. Không tốt đưa đến luân hồi, tốt đưa đến giảm thiểu, là tham ái về việc dứt bỏ. Ngã mạn cũng có hai loại: tốt và không tốt. Nương vào ngã mạn nào mà dứt bỏ ngã mạn, ngã mạn này là tốt. Trái lại, ngã mạn nào sanh ra khổ, ngã mạn này là không tốt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ "tốt" ở đây dịch kusala: [ái](/tra-cuu/ai-tanha/) hướng về sự dứt bỏ được dùng như phương tiện, giống chiếc bè, rồi cũng sẽ được buông.
@@ -56,7 +56,7 @@ Chữ "tốt" ở đây dịch kusala: [ái](/tra-cuu/ai-tanha/) hướng về s
 <div class="kinh"><div class="kinh-head">Nỗi ưu phiền dựa vào xuất ly · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha yaṁ nekkhammasitaṁ domanassaṁ kudāssunāmāhaṁ taṁ āyatanaṁ sacchikatvā upasampajja viharissaṁ yaṁ ariyā santaṁ āyatanaṁ sacchikatvā upasampajja viharantīti tassa uppajjati pihā, pihāpaccayā domanassaṁ, ayaṁ taṇhā kusalā rāgavirāgā cetovimutti, tadārammaṇā kusalā avijjāvirāgā paññāvimutti.</p>
 <p class="viet">"Ở đấy, nỗi ưu phiền dựa vào việc xuất ly là: “Khi nào ta sẽ chứng ngộ và đạt đến xứ ấy, rồi an trú, là xứ an tịnh mà các bậc Thánh đã chứng ngộ và đạt đến, rồi an trú?” Như thế sự mong cầu sanh khởi đến vị ấy; do duyên mong cầu, ưu phiền (sanh khởi); tham ái này là tốt, (bởi vì) có sự giải thoát của tâm do xa lìa luyến ái; (tham ái) với điều ấy làm đối tượng là tốt, (bởi vì) có sự giải thoát của tuệ do xa lìa vô minh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai vế ứng với tâm giải thoát và tuệ giải thoát; xem [giải thoát](/tra-cuu/giai-thoat/).
@@ -66,7 +66,7 @@ Hai vế ứng với tâm giải thoát và tuệ giải thoát; xem [giải tho
 <div class="kinh"><div class="kinh-head">Tâm ở tứ thiền hội đủ tám chi phần · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">So kattha daṭṭhabbo? Catutthe jhāne pāramitāya. Catutthe hi jhāne aṭṭhaṅgasamannāgataṁ cittaṁ bhāvayati parisuddhaṁ pariyodātaṁ anaṅgaṇaṁ vigatūpakkilesaṁ mudu kammaniyaṁ ṭhitaṁ āneñjappattaṁ.</p>
 <p class="viet">"Điều ấy có thể được thấy ở đâu? Ở trạng thái toàn hảo ở tứ thiền. Bởi vì ở tứ thiền, tâm được hội đủ tám chi phần: hoàn toàn trong sạch, tinh khiết, không bợn nhơ, lìa khỏi phiền não, nhu thuận, có thể sử dụng, ổn định, đã đạt đến trạng thái vững chắc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tám phẩm chất này là công thức quen thuộc của [thiền thứ tư](/tra-cuu/tu-thien/) trước khi hướng tâm đến các thắng trí ([lục thông](/tra-cuu/luc-thong/)).
@@ -76,7 +76,7 @@ Tám phẩm chất này là công thức quen thuộc của [thiền thứ tư](
 <div class="kinh"><div class="kinh-head">Định sáu chi: phần nào là chỉ, phần nào là quán · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">Anabhijjhāsahagataṁ me mānasaṁ sabbaloke, abyāpannaṁ me cittaṁ sabbasattesu, āraddhaṁ me vīriyaṁ paggahitaṁ, passaddho me kāyo asāraddho, samāhitaṁ me cittaṁ avikkhittaṁ, upaṭṭhitā me sati asammuṭṭhā, tattha yañca anabhijjhāsahagataṁ mānasaṁ sabbaloke yañca abyāpannaṁ cittaṁ sabbasattesu yañca āraddhaṁ vīriyaṁ paggahitaṁ yañca samāhitaṁ cittaṁ avikkhittaṁ, ayaṁ samatho. Yo passaddho kāyo asāraddho, ayaṁ samādhiparikkhāro. Yā upaṭṭhitā sati asammuṭṭhā ayaṁ vipassanā.</p>
 <p class="viet">"Ở đấy, ý về toàn bộ thế gian không đồng hành với tham đắm, tâm không sân hận đối với tất cả chúng sanh, sự nỗ lực tinh tấn đã được ra sức, tâm được định tĩnh không bị tán loạn, điều này là chỉ tịnh; thân được an tịnh không bị kích động là sự thiết yếu của định; niệm được thiết lập không bị lơ đễnh là minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Chỉ tịnh" và "minh sát" là cách bản Việt dịch samatha và vipassanā, tức [chỉ và quán](/tra-cuu/chi-quan/).
@@ -86,7 +86,7 @@ Tám phẩm chất này là công thức quen thuộc của [thiền thứ tư](
 <div class="kinh"><div class="kinh-head">Năm sự lan tỏa của định · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">So samādhi pañcavidhena veditabbo pītipharaṇatā sukhapharaṇatā cetopharaṇatā ālokapharaṇatā paccavekkhaṇānimittaṁ. Tattha yo ca pītipharaṇo yo ca sukhapharaṇo yo ca cetopharaṇo, ayaṁ samatho. Yo ca ālokapharaṇo yañca paccavekkhaṇānimittaṁ. Ayaṁ vipassanā.</p>
 <p class="viet">"Định ấy nên được biết theo năm cách: Trạng thái lan tỏa của hỷ, trạng thái lan tỏa của lạc, trạng thái lan tỏa của tâm, trạng thái lan tỏa của ánh sáng, hiện tướng quán xét lại. Ở đấy, sự lan tỏa của hỷ, sự lan tỏa của lạc, sự lan tỏa của tâm là chỉ tịnh; sự lan tỏa của ánh sáng và hiện tướng quán xét lại là minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm chi này cũng gặp trong định năm chi của Tăng Chi Bộ (AN 5.28).
@@ -96,7 +96,7 @@ Năm chi này cũng gặp trong định năm chi của Tăng Chi Bộ (AN 5.28).
 <div class="kinh"><div class="kinh-head">Mười đề mục · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">Dasa kasiṇāyatanāni pathavīkasiṇaṁ āpokasiṇaṁ tejokasiṇaṁ vāyokasiṇaṁ nīlakasiṇaṁ pītakasiṇaṁ lohitakasiṇaṁ odātakasiṇaṁ ākāsakasiṇaṁ viññāṇakasiṇaṁ. Tattha yañca pathavīkasiṇaṁ yañca āpokasiṇaṁ evaṁ sabbaṁ, yañca odātakasiṇaṁ. Imāni aṭṭha kasiṇāni samatho. Yañca ākāsakasiṇaṁ yañca viññāṇakasiṇaṁ, ayaṁ vipassanā.</p>
 <p class="viet">"Mười lãnh vực của đề mục: đề mục đất, đề mục nước, đề mục lửa, đề mục gió, đề mục xanh, đề mục vàng, đề mục đỏ, đề mục trắng, đề mục hư không, đề mục thức. Ở đấy, đề mục đất, đề mục nước, (toàn bộ là tương tự như vậy) và đề mục trắng, tám đề mục này là chỉ tịnh; đề mục hư không và đề mục thức là minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang không bàn kỹ thuật tu từng đề mục, chỉ xếp chúng vào hai phía chỉ và quán.
@@ -106,7 +106,7 @@ Cẩm Nang không bàn kỹ thuật tu từng đề mục, chỉ xếp chúng v�
 <div class="kinh"><div class="kinh-head">Ba tánh hạnh, ba cửa giải thoát · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">Rāgacarito puggalo animittena vimokkhamukhena niyyāti adhicittasikkhāya sikkhanto lobhaṁ akusalamūlaṁ pajahanto sukhavedanīyaṁ phassaṁ anupagacchanto sukhaṁ vedanaṁ parijānanto rāgamalaṁ pavāhento rāgarajaṁ niddhunanto rāgavisaṁ vamento rāgaggiṁ nibbāpento rāgasallaṁ uppāṭento rāgajaṭaṁ vijaṭento. Dosacarito puggalo appaṇihitena vimokkhamukhena niyyāti adhisīlasikkhāya sikkhanto dosaṁ akusalamūlaṁ pajahanto dukkhavedanīyaṁ phassaṁ anupagacchanto dukkhavedanaṁ parijānanto dosamalaṁ pavāhento dosarajaṁ niddhunanto dosavisaṁ vamento dosaggiṁ nibbāpento dosasallaṁ uppāṭento dosajaṭaṁ vijaṭento. Mohacarito puggalo suññatavimokkhamukhena niyyāti adhipaññāsikkhāya sikkhanto mohaṁ akusalamūlaṁ pajahanto adukkhamasukhavedanīyaṁ phassaṁ anupagacchanto adukkhamasukhaṁ vedanaṁ parijānanto mohamalaṁ pavāhento moharajaṁ niddhunanto mohavisaṁ vamento mohaggiṁ nibbāpento mohasallaṁ uppāṭento mohajaṭaṁ vijaṭento.</p>
 <p class="viet">"Người có tánh luyến ái đi ra khỏi bằng lối vào giải thoát vô tướng trong khi học tập với sự học tập về thắng tâm, trong khi dứt bỏ gốc rễ bất thiện — tham … Người có tánh sân hận đi ra khỏi bằng lối vào giải thoát vô nguyện trong khi học tập với sự học tập về thắng giới, trong khi dứt bỏ gốc rễ bất thiện — sân … Người có tánh si mê đi ra khỏi bằng lối vào giải thoát không tánh trong khi học tập với sự học tập về thắng tuệ, trong khi dứt bỏ gốc rễ bất thiện — si"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba cửa vô tướng, vô nguyện, không tánh là [tam giải thoát môn](/tra-cuu/tam-giai-thoat-mon/); ba gốc tham, sân, si là [tam độc](/tra-cuu/tam-doc/); ba sự học là [tam học](/tra-cuu/tam-hoc/).
@@ -116,7 +116,7 @@ Ba cửa vô tướng, vô nguyện, không tánh là [tam giải thoát môn](/
 <div class="kinh"><div class="kinh-head">Ba uẩn và chỉ, quán · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha suññatavimokkhamukhaṁ paññākkhandho, animittavimokkhamukhaṁ samādhikkhandho, appaṇihitavimokkhamukhaṁ sīlakkhandho. Tattha sīlakkhandho ca samādhikkhandho ca samatho, paññākkhandho vipassanā.</p>
 <p class="viet">"Ở đấy, lối vào giải thoát không tánh là tuệ uẩn, lối vào giải thoát vô tướng là định uẩn, lối vào giải thoát vô nguyện là giới uẩn. … Ở đấy, giới uẩn và định uẩn là chỉ tịnh, tuệ uẩn là minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giữa hai câu, bản văn chia [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) vào ba uẩn: chánh ngữ, nghiệp, mạng là giới; tinh tấn, niệm, định là định; chánh kiến, chánh tư duy là tuệ.
@@ -126,7 +126,7 @@ Giữa hai câu, bản văn chia [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) v
 <div class="kinh"><div class="kinh-head">Năm loại chứng đắc · Ne 21 Vicayahārasampāta</div><div class="kinh-body">
 <p class="pali">So samathavipassanaṁ bhāvayanto pañcavidhaṁ adhigamaṁ gacchati, khippādhigamo ca hoti, vimuttādhigamo ca hoti, mahādhigamo ca hoti, vipulādhigamo ca hoti, anavasesādhigamo ca hoti. Tattha samathena khippādhigamo ca mahādhigamo ca vipulādhigamo ca hoti, vipassanāya vimuttādhigamo ca anavasesādhigamo ca hoti.</p>
 <p class="viet">"Vị ấy, trong khi tu tập chỉ tịnh và minh sát, chứng đắc năm loại chứng đắc: Là sự chứng đắc mau chóng, là sự chứng đắc về giải thoát, là sự chứng đắc vĩ đại, là sự chứng đắc rộng lớn, là sự chứng đắc không còn dư sót. Ở đấy, thông qua chỉ tịnh là sự chứng đắc mau chóng, sự chứng đắc vĩ đại, và sự chứng đắc rộng lớn, thông qua minh sát là sự chứng đắc về giải thoát và sự chứng đắc không còn dư sót."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kết phần 1: chỉ và quán cùng tu thì đủ năm mặt chứng đắc, không mặt nào thiếu.

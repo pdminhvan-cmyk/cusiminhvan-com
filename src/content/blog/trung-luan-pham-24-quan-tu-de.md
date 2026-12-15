@@ -13,7 +13,7 @@ faq:
   - { q: "Nhị đế trong Trung luận là gì?", a: "Kệ 8 nói chư Phật nương hai đế để thuyết pháp: thế tục đế (sự thật quy ước) và đệ nhất nghĩa đế (sự thật tối hậu). Kệ 10 thêm rằng không nương tục đế thì không đạt đệ nhất nghĩa, không đạt đệ nhất nghĩa thì không chứng Niết-bàn." }
   - { q: "Câu chúng nhân duyên sinh pháp, ngã thuyết tức thị không nằm ở đâu?", a: "Ở kệ 18 phẩm 24 Trung luận, T30n1564 quyển 4, trang 33b. Bản CBETA chép chữ cuối câu thứ hai là 無 (vô); văn xuôi giải thích ngay sau đó và cách đọc phổ biến dùng 空 (không), đúng với chữ śūnyatā trong bản Phạn." }
   - { q: "Không tánh có phá Tứ đế không?", a: "Long Thọ trả lời ngược lại: chính vì các pháp không có tự tánh nên mới có khổ sinh từ tập, có diệt và có đạo để tu. Nếu khổ có tự tánh cố định thì không thể diệt, đạo cũng không thể tu." }
-source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) và bản dịch của trang · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh và bản dịch của trang · Phạn văn GRETIL"
 draft: false
 index: false
 ---
@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là phần 3/4 của đợt đầu loạt Trung luận, nằm ở quyển 4 của T1564. Phẩm 24 là chỗ Trung Quán tự bảo vệ trước lời phê bình rằng tánh không là hư vô. Thiền sư Nhất Hạnh gọi đây là một trong những phẩm quan trọng nhất, với ba bài kệ lớn: kệ 8 về hai đế, kệ 14 về nghĩa không và kệ 18. Bản Việt các kệ 1-18 trích của Thiền sư (langmai.org); các kệ khác bản ấy không có, trang tự dịch sát chữ Hán và ghi rõ.
+Đây là phần 3/4 của đợt đầu loạt Trung luận, nằm ở quyển 4 của T1564. Phẩm 24 là chỗ Trung Quán tự bảo vệ trước lời phê bình rằng tánh không là hư vô. Thiền sư Nhất Hạnh gọi đây là một trong những phẩm quan trọng nhất, với ba bài kệ lớn: kệ 8 về hai đế, kệ 14 về nghĩa không và kệ 18. Bản Việt các kệ 1-18 trích của Thiền sư; các kệ khác bản ấy không có, trang tự dịch sát chữ Hán và ghi rõ.
 
 ## Kệ 1-2: lời trách của người phản biện
 
@@ -31,7 +31,7 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược nhất thiết giai không, vô sinh diệc vô diệt, như thị tắc vô hữu, tứ thánh đế chi pháp. Dĩ vô tứ đế cố, kiến khổ dữ đoạn tập, chứng diệt cập tu đạo, như thị sự giai vô.</p>
 <p class="viet">Nếu tất cả đều không<br>Không sinh cũng không diệt<br>Như thế thì không có<br>Pháp bốn Thánh đế được</p>
 <p class="viet">Vì không bốn Thánh đế<br>Việc thấy khổ dứt tập<br>Chứng diệt và tu đạo<br>Cũng đều là không có</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.32b13-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>; trích 2 kệ đầu của khối kệ p.32b13-b22) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán Tứ đế (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">langmai.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.32b13-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>; trích 2 kệ đầu của khối kệ p.32b13-b22) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán Tứ đế (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Người phản biện đi từng bước: không có [Tứ đế](/tra-cuu/tu-dieu-de/) thì không có thấy khổ, đoạn tập, chứng diệt, tu đạo; không có các việc ấy thì không có bốn quả, bốn hướng, Tăng bảo, Pháp bảo, rồi Phật bảo (kệ 3-5), cuối cùng là phá nhân quả, tội phước và mọi pháp thế gian (kệ 6). Đây là lời trách nghiêm túc nhất có thể nhắm vào tánh không.
@@ -49,7 +49,7 @@ Người phản biện đi từng bước: không có [Tứ đế](/tra-cuu/tu-d
 <p class="han">若不依俗諦，不得第一義，不得第一義，則不得涅槃。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược bất y tục đế, bất đắc đệ nhất nghĩa, bất đắc đệ nhất nghĩa, tắc bất đắc Niết-bàn.</p>
 <p class="viet">Nếu không nương tục đế<br>Thì không đạt chân đế<br>Nếu không đạt chân đế.<br>Thì không chứng Niết bàn</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.32c16-c19 và p.33a02-a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 24.8 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.32c16-c19 và p.33a02-a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 24.8 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Bồ-tát Long Thọ trả lời: người trách lẫn lộn hai tầng sự thật. Ở tầng thế tục, quy ước (Phạn *lokasaṃvṛtisatya*), có khổ, có tập, có Tam bảo, có tu và có chứng. Ở tầng đệ nhất nghĩa (*paramārtha*), các pháp ấy không có tự tánh. Hai tầng không loại trừ nhau, và kệ 10 nói tầng thứ nhất là con đường duy nhất dẫn đến tầng thứ hai: bỏ quy ước, bỏ ngôn ngữ, thì cũng không chạm được cái vượt ngoài ngôn ngữ.
@@ -61,7 +61,7 @@ Bồ-tát Long Thọ trả lời: người trách lẫn lộn hai tầng sự th
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ hữu không nghĩa cố, nhất thiết pháp đắc thành, nhược vô không nghĩa giả, nhất thiết tắc bất thành.</p>
 <p class="pali" lang="sa-Latn">sarvaṃ ca yujyate tasya śūnyatā yasya yujyate /<br>sarvaṃ na yujyate tasya śūnyaṃ yasya na yujyate // (24.14)</p>
 <p class="viet">Chính nhờ vào nghĩa không<br>Mà mọi pháp được thành.<br>Nếu mà không có không,<br>Chẳng pháp nào thành lập.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.33a22-a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 24.14 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">langmai.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.33a22-a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 24.14 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là chỗ Bồ-tát Long Thọ lật ngược lời trách. Thứ thật sự phá Tứ đế là quan niệm *tự tánh*: khổ có tự tánh thì không từ tập sinh ra, không thể diệt, và đạo không thể tu (kệ 21-24). Chỉ vì các pháp [không có tự tánh](/tra-cuu/khong-tanh/) nên chúng mới đổi thay được, nên mới có con đường.
@@ -77,7 +77,7 @@ Bồ-tát Long Thọ trả lời: người trách lẫn lộn hai tầng sự th
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị tằng hữu nhất pháp, bất tùng nhân duyên sinh, thị cố nhất thiết pháp, vô bất thị không giả.</p>
 <p class="pali" lang="sa-Latn">apratītya samutpanno dharmaḥ kaścin na vidyate /<br>yasmāt tasmād aśūnyo hi dharmaḥ kaścin na vidyate // (24.19)</p>
 <p class="viet">Chưa từng có một pháp<br>Không từ nhân duyên sinh;<br>Cho nên tất cả pháp<br>Không pháp nào chẳng không.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.33b11-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>; chữ cuối câu 2 giữ đúng 無 theo CBETA, xem ghi chú bên dưới) · Phạn: Mūlamadhyamakakārikā 24.18-19 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Kệ 18: bản dịch Thiền sư Nhất Hạnh, dịch theo cách đọc 空 (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">langmai.org</a>) · Kệ 19: bản dịch của trang, dịch sát chữ Hán</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.33b11-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>; chữ cuối câu 2 giữ đúng 無 theo CBETA, xem ghi chú bên dưới) · Phạn: Mūlamadhyamakakārikā 24.18-19 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Kệ 18: bản dịch Thiền sư Nhất Hạnh, dịch theo cách đọc 空 (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">bản gốc</a>) · Kệ 19: bản dịch của trang, dịch sát chữ Hán</span>
 </div></div>
 
 **Ghi chú văn bản kệ 18.** CBETA (theo Đại Chánh tạng) chép câu thứ hai là <span class="han">我說即是無</span> <span class="hanviet-inline">(ngã thuyết tức thị vô)</span>. Chú thích cuối trang của Đại Chánh tạng tại chỗ này ghi bản Phạn kèm chú *無＝空, Śūnyatā*, tức chữ 無 ở đây tương ứng với không tánh. Văn xuôi của Thanh Mục giải thích ngay sau kệ (T30n1564, q.4, p.33b15) lại chép <span class="han">眾因緣生法，我說即是空</span> <span class="hanviet-inline">(chúng nhân duyên sinh pháp, ngã thuyết tức thị không)</span>, và đó cũng là cách đọc quen thuộc mà bản Việt của Thiền sư Nhất Hạnh dựa vào. Bản Phạn ghi *śūnyatāṃ tāṃ pracakṣmahe*: chúng tôi gọi đó là không tánh.
@@ -152,6 +152,6 @@ Kệ kết của phẩm trả lại chính chủ đề Tứ đế: ai thấy duy
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 4 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a> (CBETA, CC BY-NC-SA). Chú thích Đại Chánh tạng về chữ 無 ở kệ 18 xem trong bản CBETA tại p.33b11.
-- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán Tứ đế - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">langmai.org</a>. Kệ 19, kệ 40 và đoạn văn xuôi p.33b15-b19: bản dịch của trang.
+- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán Tứ đế - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-tu-de/" target="_blank" rel="noopener">bản gốc</a>. Kệ 19, kệ 40 và đoạn văn xuôi p.33b15-b19: bản dịch của trang.
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** MN 28 Mahāhatthipadopama, MN 141 Saccavibhaṅga, MA 31 Phân biệt Thánh đế kinh.

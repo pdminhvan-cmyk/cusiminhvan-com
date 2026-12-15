@@ -78,7 +78,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Thần thông ấy, danh tiếng ấy, và các bánh xe châu báu ấy ở hai bàn chân, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đấng Chiến Thắng, bậc Đạo Sư Dīpaṅkara đã Niết Bàn tại tu viện Nandā. Bảo tháp của đấng Chiến Thắng dành cho vị ấy có chiều cao ba mươi sáu do-tuần là ở ngay tại nơi ấy.”</p>
 <p class="viet">Lịch sử đức Phật Dīpaṅkara là phần thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv3/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

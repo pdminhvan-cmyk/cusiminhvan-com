@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 59 Lục Độ Tập Kinh: Ngựa chúa đưa thư
 faq:
   - { q: "Chuyện 59 Lục Độ Tập Kinh kể gì?", a: "Quỷ nữ trên đảo dụ thương nhân rồi ăn thịt họ." }
   - { q: "Chuyện 59 thuộc ba-la-mật nào?", a: "Thuộc chương Tinh tấn độ vô cực (chuyện 55–73), minh họa hạnh tinh tấn của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 59 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Bồ-tát thuở xưa, thân làm ngựa chúa, tên là Khu-da, thường ở ven biển để độ người nổi trôi.</p>
 <p class="viet">Bấy giờ, ở bờ bên kia, có bọn quỷ dâm nữ rất đông. Chúng thấy các lái buôn đi qua, liền hóa làm thành quách, nơi ở, vườn tược, kỹ nhạc, đồ ăn thức uống, rồi biến làm người đẹp, nhan sắc rực rỡ, gọi mời đám thương nhân ấy, rượu nhạc vui chơi. Quỷ mị mê hoặc bao người, khiến họ đều lưu lại ăn ở với chúng.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 59 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Ngựa chúa ngày ấy là thân Ta. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Cùng mô-típ truyện 37; ngựa chúa là biểu tượng của chánh pháp 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_006).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 6).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
+- Việt: Kinh Lục Độ Tập. (quyển 6).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

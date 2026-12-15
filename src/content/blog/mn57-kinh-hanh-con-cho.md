@@ -287,4 +287,4 @@ Tra cứu [SuttaCentral parallels/mn57](https://suttacentral.net/api/parallels/m
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn57/en/sujato)
 - Bản song song Pāḷi: [AN 4.233 (Vitthārasutta) — SuttaCentral](https://suttacentral.net/an4.233/pli/ms) (**chưa đối chiếu**)
 - Bản song song Hán: [T1536.5 — SuttaCentral](https://suttacentral.net/t1536.5) (<span class="han">四法品</span>, **chưa đối chiếu**, ngoài kho corpus)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải (corpus mn-atthakatha chỉ có đến MN50)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải (corpus mn-atthakatha chỉ có đến MN50)

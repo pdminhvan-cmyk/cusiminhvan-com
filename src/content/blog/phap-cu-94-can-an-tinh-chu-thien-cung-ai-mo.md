@@ -35,12 +35,12 @@ Mấy vị tỳ-kheo trông thấy liền bực mình, cho rằng Đế Thích t
     <p class="han">制根從止，如馬調御，<br/>捨憍慢習，為天所敬。</p>
     <p class="viet">Ai nhiếp phục các căn,<br/>Như đánh xe điều ngự,<br/>Mạn trừ, lậu hoặc dứt,<br/>Người vậy, Chư Thiên mến.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Mahākaccāyanattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākaccāyanattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm La Hán 羅漢品 (T04 no210, T 0564b08).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chế căn tùng chỉ, như mã điều ngự; xả kiêu mạn tập, vị thiên sở kính.</em><br/>
 <strong>Nghĩa từ:</strong> 制 <em>chế</em> = chế ngự, kiểm soát · 根 <em>căn</em> = các căn (mắt, tai…) · 從止 <em>tùng chỉ</em> = thuận theo sự tĩnh lặng · 調御 <em>điều ngự</em> = điều phục, luyện (như luyện ngựa) · 捨 <em>xả</em> = buông bỏ · 憍慢 <em>kiêu mạn</em> = ngã mạn, kiêu căng · 習 <em>tập</em> = tập khí, thói quen · 為天所敬 <em>vị thiên sở kính</em> = được chư thiên tôn kính.</p>
@@ -73,6 +73,6 @@ Câu chuyện Đế Thích là phép thử sống động cho câu kệ. Vua tr�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm La Hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm La Hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp94/en/sujato](https://suttacentral.net/dhp94/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Mahākaccāyana" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

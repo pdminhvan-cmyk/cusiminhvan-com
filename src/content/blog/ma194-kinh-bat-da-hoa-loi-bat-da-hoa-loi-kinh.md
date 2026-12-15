@@ -380,4 +380,4 @@ Bản dịch Việt của MA194 (Tuệ Sỹ) có vài chỗ lệch/sai chính t�
 - Danh mục kinh tương đương: [suttacentral.net/ma194](https://suttacentral.net/ma194) (API parallels, tra ngày 01/11/2026)
 - Bản Pāḷi tương đương: [MN65 - Kinh Bhaddāli](/blog/mn65-kinh-bhaddali-bhaddali/) · [suttacentral.net/mn65](https://suttacentral.net/mn65)
 - Âm Hán-Việt tên kinh (<span class="han">跋陀和利經</span> = Bạt-đà-hòa-lợi kinh) do chuyển âm; nguồn chuyển `kit/tools/hanviet.json`.
-- Chú giải Trung Bộ Kinh (Papañcasūdanī), bản Việt tham khảo chung: [vietheravada.net — Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Bài này **không** trích nội dung Chú giải; phần nhân duyên theo Chú giải Pāḷi được nêu ở bài [MN65](/blog/mn65-kinh-bhaddali-bhaddali/).
+- Chú giải Trung Bộ Kinh (Papañcasūdanī), bản Việt tham khảo chung: [ — Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Bài này **không** trích nội dung Chú giải; phần nhân duyên theo Chú giải Pāḷi được nêu ở bài [MN65](/blog/mn65-kinh-bhaddali-bhaddali/).

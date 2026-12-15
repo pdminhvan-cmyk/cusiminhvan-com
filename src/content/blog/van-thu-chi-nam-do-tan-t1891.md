@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t1891", "phẩm nhập pháp giới
 work: "Phật Quốc thiền sư Văn Thù chỉ nam đồ tán (佛國禪師文殊指南圖讚)"
 heroImage: "/images/posts/van-thu-chi-nam-do-tan-hero-v1.webp"
 heroAlt: "Văn Thù chỉ nam đồ tán - chữ Hán 指南圖讚"
-source: "CBETA T45 no. 1891 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net, buddhamountain.ca)"
+source: "CBETA T45 no. 1891 · Bản Việt HT. Thích Trí Tịnh "
 draft: false
 index: false
 ---
@@ -148,7 +148,7 @@ Chữ *đồ* trong tên sách cho biết tác phẩm vốn đi kèm tranh. Bả
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T45 no. 1891 - <a href="https://cbetaonline.dila.edu.tw/zh/T1891_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt kinh đối chiếu:** HT. Thích Trí Tịnh dịch, Kinh Hoa Nghiêm 80 quyển - <a href="https://rongmotamhon.net" target="_blank" rel="noopener">rongmotamhon.net</a>.
+- **Hán văn:** CBETA T45 no. 1891 - <a href="https://cbetaonline.dila.edu.tw/zh/T1891_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt kinh đối chiếu:** HT. Thích Trí Tịnh dịch, Kinh Hoa Nghiêm 80 quyển - <a href="https://rongmotamhon.net" target="_blank" rel="noopener">bản gốc</a>.
 - T1891 chưa có bản dịch tiếng Việt; các đoạn diễn ý trong bài chỉ để người đọc nắm ý, không phải bản dịch.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

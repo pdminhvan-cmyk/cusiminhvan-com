@@ -33,12 +33,12 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
     <p class="viet">Được gọi Bà-la-môn,<br/>Không vì đầu bện tóc,<br/>Không chủng tộc, thọ sanh,<br/>Ai thật chân, chánh, tịnh,<br/>Mới gọi Bà-la-môn.</p>
     <p class="han">非蔟結髮，名為梵志；<br/>誠行法行，清白則賢。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Jaṭilabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Jaṭilabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.11 (T 0572c09-10; SC Verse 638).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phi thốc kết phát, danh vi Phạm chí; thành hành pháp hành, thanh bạch tắc hiền.</em><br/>
 <strong>Nghĩa từ:</strong> 非 <em>phi</em> = không phải · 結髮 <em>kết phát</em> = bện tóc · 名為梵志 <em>danh vi Phạm chí</em> = gọi là Phạm chí · 誠行 <em>thành hành</em> = sống chân thật · 法行 <em>pháp hành</em> = sống theo pháp · 清白 <em>thanh bạch</em> = trong sạch · 賢 <em>hiền</em> = bậc hiền</p>
@@ -69,6 +69,6 @@ Lời dạy này lặp lại nhiều lần trong phẩm Bà-la-môn, mỗi lần
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp393/en/sujato](https://suttacentral.net/dhp393/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Jaṭilabrāhmaṇavatthu” (chuyện Bà-la-môn bện tóc); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Jaṭilabrāhmaṇavatthu” (chuyện Bà-la-môn bện tóc); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hơn hai trăm loại trí · Pts 1.3</div><div class="kinh-body">
 <p class="pali">Soḷasavatthukaṁ ānāpānassatisamādhiṁ bhāvayato samadhikāni dve ñāṇasatāni uppajjanti—</p>
 <p class="viet">“Đối với vị đang tu tập định của niệm hơi thở vào hơi thở ra theo 16 nền tảng, có hơn 200 pháp sanh lên (ở vị ấy)”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là câu mở và cũng là câu kết chuyên luận. Bản Việt ghi pháp, Pāḷi ghi <span class="pali">ñāṇasatāni</span> (hàng trăm trí).
@@ -58,7 +58,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Ngăn trở và hỗ trợ · Pts 1.3</div><div class="kinh-body">
 <p class="pali">Kāmacchando samādhissa paripantho, nekkhammaṁ samādhissa upakāraṁ.</p>
 <p class="viet">“Ước muốn trong các dục là sự ngăn trở của định, sự thoát ly là sự hỗ trợ của định. Sân độc là sự ngăn trở của định, không sân độc là sự hỗ trợ của định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi [triền cái](/tra-cuu/nam-trien-cai/) có một pháp đối trị; danh sách này cũng xuất hiện ở trí 35 của [Giảng Về Trí](/blog/pts1-1b-giang-ve-tri-phan-2/).
@@ -68,7 +68,7 @@ Mỗi [triền cái](/tra-cuu/nam-trien-cai/) có một pháp đối trị; danh
 <div class="kinh"><div class="kinh-head">Ví dụ người cưa cây · Pts 1.3</div><div class="kinh-body">
 <p class="pali">Seyyathāpi rukkho same bhūmibhāge nikkhitto. Tamenaṁ puriso kakacena chindeyya. Rukkhe phuṭṭhakakacadantānaṁ vasena purisassa sati upaṭṭhitā hoti; na āgate vā gate vā kakacadante manasi karoti.</p>
 <p class="viet">“Cũng giống như thân cây được đặt nằm ở trên mặt đất bằng, một người đàn ông có thể cắt chính nó bằng cái cưa. Niệm của người đàn ông được thiết lập theo tác động của các răng cưa chạm vào thân cây mà không chú ý ở các răng cưa tiến tới hoặc thụt lùi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận giải tiếp: thân cây như hiện tướng gắn niệm, răng cưa như hơi thở. Niệm đứng yên ở chóp mũi hay môi trên, không chạy theo hơi thở vào trong hay ra ngoài.
@@ -78,7 +78,7 @@ Luận giải tiếp: thân cây như hiện tướng gắn niệm, răng cưa n
 <div class="kinh"><div class="kinh-head">Bài kệ · Pts 1.3</div><div class="kinh-body">
 <p class="pali">paripuṇṇā subhāvitā; Anupubbaṁ paricitā, yathā buddhena desitā; So imaṁ lokaṁ pabhāseti, abbhā muttova candimāti.</p>
 <p class="viet">“tròn đủ, khéo tu tập, / tuần tự được tích lũy, theo như lời Phật dạy, / tỏa sáng thế giới này, tợ trăng thoát mây che.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận giảng bài kệ này từng chữ, mỗi câu thành một nhóm trí trong việc thanh lọc.
@@ -88,7 +88,7 @@ Luận giảng bài kệ này từng chữ, mỗi câu thành một nhóm trí t
 <div class="kinh"><div class="kinh-head">Tợ trăng thoát mây che · Pts 1.3</div><div class="kinh-body">
 <p class="pali">Abbhā muttova candimāti yathā abbhā, evaṁ kilesā. Yathā cando, evaṁ ariyañāṇaṁ.</p>
 <p class="viet">“Đám mây che như thế nào, các phiền não là như thế. Mặt trăng như thế nào, trí của các bậc Thánh là như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách giải hình ảnh rất gọn: mây là phiền não, trăng là trí của bậc Thánh.
@@ -98,7 +98,7 @@ Cách giải hình ảnh rất gọn: mây là phiền não, trăng là trí c�
 <div class="kinh"><div class="kinh-head">Công thức thực hành · Pts 1.3</div><div class="kinh-body">
 <p class="pali">Idha bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā. So satova assasati sato passasati.</p>
 <p class="viet">“Ở đây, vị tỳ khưu đi đến khu rừng, hoặc đi đến gốc cây, hoặc đi đến nơi thanh vắng, ngồi xuống, xếp chân thế kiết già, giữ thân thẳng và thiết lập niệm luôn hiện diện. Có niệm vị ấy thở vào, có niệm vị ấy thở ra.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là công thức của [MN 118](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/); luận giải từng chữ, như khu rừng là toàn bộ khoảng đất ra khỏi cọc ranh.

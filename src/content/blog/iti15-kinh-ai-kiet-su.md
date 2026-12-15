@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia đắp y đi trên con đường mòn về phía
 faq:
   - { q: "Iti 15 nói kiết sử nào trói buộc nhất?", a: "Ái (taṇhā). Đức Phật nói Ngài không thấy kiết sử nào khác trói chúng sanh lưu chuyển lâu dài như ái kiết sử." }
   - { q: "Bài kệ Iti 15 còn xuất hiện ở đâu?", a: "Theo SuttaCentral, kệ tương đương có trong Snp 3.12 (đã có trên site), AN 4.9 và Iti 105." }
-  - { q: "Iti 15 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti15"
+  - { q: "Iti 15 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti15"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Người có ái làm bạn,<br/>Thời gian dài, lưu chuyển,<br/>Không vượt được lưu chuyển,<br/>Sanh hữu vậy hay khác.<br/>Ai biết nguy hiểm này,<br/>Biết ái tác thành khổ,<br/>Bỏ ái, không chấp trước,<br/>Tỷ-kheo giữ chánh niệm,<br/>Bỏ gia đình xuất gia,<br/>Sống nếp sống như vậy.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti15/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

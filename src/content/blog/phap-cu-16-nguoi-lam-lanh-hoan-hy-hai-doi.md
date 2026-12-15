@@ -37,12 +37,12 @@ Khi chư Tăng về tới tịnh xá, [Đức Phật](/tra-cuu/duc-phat/) hỏi 
     <p class="han">造喜後喜，行善兩喜，<br/>彼喜惟歡，見福心安。</p>
     <p class="viet">Nay vui, đời sau vui,<br/>Làm phước, hai đời vui.<br/>Người ấy vui, an vui,<br/>Thấy nghiệp tịnh mình làm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Dhammikaupāsakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dhammikaupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562b10).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tạo hỷ hậu hỷ, hành thiện lưỡng hỷ; bỉ hỷ duy hoan, kiến phúc tâm an.</em><br/>
 <strong>Nghĩa từ:</strong> 造 <em>tạo</em> = gây tạo · 喜 <em>hỷ</em> = vui mừng · 後 <em>hậu</em> = về sau · 行善 <em>hành thiện</em> = làm điều lành · 兩 <em>lưỡng</em> = cả hai · 彼 <em>bỉ</em> = người ấy · 惟 <em>duy</em> = thật là, chỉ · 歡 <em>hoan</em> = hân hoan · 見福 <em>kiến phúc</em> = thấy phước (việc lành) mình làm · 心安 <em>tâm an</em> = lòng an ổn.</p>
@@ -74,7 +74,7 @@ Chính cái chết của Dhammika là phép thử cho câu kệ. Một người 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp16/en/sujato](https://suttacentral.net/dhp16/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Thiện nam Dhammika" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).
 Burlingame).

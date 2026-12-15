@@ -58,7 +58,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Bởi vì của cải thóc gạo là tạm bợ, mạng sống ở đời này là tạm bợ, sau khi biết được tạm bợ là tạm bợ, người sáng trí nên tạo lập hòn đảo (chốn nương nhờ).</p>
 <p class="viet">Những người nhận biết như vậy là những người thông hiểu Giáo Pháp. Sau khi lắng nghe lời dạy của các vị A-la-hán, họ không xao lãng trong việc bố thí.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Voi là thứ mười một.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv11/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

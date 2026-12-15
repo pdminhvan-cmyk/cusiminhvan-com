@@ -37,12 +37,12 @@ Về sau, bước vào [Sāvatthī](/tra-cuu/savatthi/) khất thực, ông bị
     <p class="han">人前為惡，後止不犯；<br/>是炤世間，如月雲消。</p>
     <p class="viet">Ai dùng các hạnh lành,<br/>Làm xóa mờ nghiệp ác,<br/>Chói sáng rực đời này,<br/>Như trăng thoát mây che.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Aṅgulimālattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aṅgulimālattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c26).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhân tiền vi ác, hậu chỉ bất phạm; thị chiếu thế gian, như nguyệt vân tiêu.</em><br/>
 <strong>Nghĩa từ:</strong> 前 <em>tiền</em> = trước đây · 為惡 <em>vi ác</em> = làm điều ác · 後 <em>hậu</em> = về sau · 止 <em>chỉ</em> = dừng lại · 不犯 <em>bất phạm</em> = không tái phạm · 炤 <em>chiếu</em> = soi sáng (dạng khác của 照) · 世間 <em>thế gian</em> = cõi đời · 如月 <em>như nguyệt</em> = như vầng trăng · 雲消 <em>vân tiêu</em> = mây tan.</p>
@@ -76,7 +76,7 @@ Chính câu chuyện là phép thử cho lời kệ. Nếu một kẻ đã giế
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp173/en/sujato](https://suttacentral.net/dhp173/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Aṅgulimāla (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu); Kinh Aṅgulimāla (Majjhima Nikāya 86); G.P. Malalasekera, *Dictionary of Pāḷi Proper Names*, mục "Aṅgulimāla".
 </content>

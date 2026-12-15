@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia đắp y một mình đi trên lối rừng, xa 
 faq:
   - { q: "Iti 18 nói pháp nào gây bất hạnh cho nhiều người?", a: "Phá hòa hợp Tăng. Khi Tăng bị phá thì có tranh luận, mắng nhiếc, ngăn cách, từ bỏ lẫn nhau, và lòng tin của người khác bị tổn hại." }
   - { q: "Iti 18 có kinh tương đương không?", a: "Theo SuttaCentral có Tăng Chi Bộ 10.39, phần Phá Tăng trong Luật tạng (Kd 17) và Bản Sự Kinh T765; trên site chưa có các bài này." }
-  - { q: "Iti 18 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti18"
+  - { q: "Iti 18 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti18"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Bị rơi vào đọa xứ,<br/>Bị rơi vào địa ngục,<br/>Trú đến trọn cả kiếp,<br/>Người phá hòa hợp Tăng.<br/>Ưa thích phá hòa hợp,<br/>An trú trên phi pháp,<br/>Rơi rớt, vượt ra khỏi.<br/>An ổn khỏi khổ ách;<br/>Kẻ phá sự hòa hợp,<br/>Của Tăng chúng hòa hợp,<br/>Bị nung nấu trọn kiếp,<br/>Trong cảnh giới địa ngục.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti18/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

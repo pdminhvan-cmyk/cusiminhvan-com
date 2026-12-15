@@ -118,5 +118,5 @@ Ngài xét lần lượt giới, định, tuệ, giải thoát, giải thoát tr
 
 ## Nguồn tham khảo
 
-- Saṃyutta Nikāya 47.18, 47.43, 48.57; Aṅguttara Nikāya 4.21: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato, bản Việt HT. Thích Minh Châu (suttacentral.net). SN 47.43 dùng bản Pāli và Anh.
+- Saṃyutta Nikāya 47.18, 47.43, 48.57; Aṅguttara Nikāya 4.21: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato, bản Việt HT. Thích Minh Châu. SN 47.43 dùng bản Pāli và Anh.
 - Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1): Pāli, bản Anh Bhikkhu Brahmali.

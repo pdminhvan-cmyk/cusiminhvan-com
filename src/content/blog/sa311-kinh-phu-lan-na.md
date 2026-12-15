@@ -224,5 +224,5 @@ Bản Hán xưng "Ưu-bà-tắc" và nói ngài dựng **năm trăm tăng-già-l
 - Bài song tạng Pāḷi tương đương: [MN145 - Kinh Giáo Giới Phú-lâu-na (Puṇṇovāda Sutta)](/blog/mn145-kinh-giao-gioi-phu-lau-na-punnovada/)
 - Bản Pāḷi gần tương đương trong Tương Ưng Bộ — SN 35.88: [suttacentral.net/sn35.88](https://suttacentral.net/sn35.88)
 - Danh mục kinh tương đương: [suttacentral.net/sa311](https://suttacentral.net/sa311) (API parallels, tra ngày 10/11/2026)
-- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* (dục hỷ, "bảy tiếng rống sư tử", *damūpasama*) nằm ở [bài MN145](/blog/mn145-kinh-giao-gioi-phu-lau-na-punnovada/#giải-thích) — xem [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* (dục hỷ, "bảy tiếng rống sư tử", *damūpasama*) nằm ở [bài MN145](/blog/mn145-kinh-giao-gioi-phu-lau-na-punnovada/#giải-thích) — xem [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
 - Âm Hán-Việt tên kinh/nhân vật do chuyển tự (nguồn chuyển: `kit/tools/hanviet.json`); <span class="han">富樓那</span> = Phú-lâu-na, bản Việt Tạp A-hàm phiên "Phú-lan-na".

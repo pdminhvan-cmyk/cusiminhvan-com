@@ -13,7 +13,7 @@ faq:
   - { q: "Thành duy thức luận được tạo ra để làm gì?", a: "Theo phần mở đầu quyển 1, luận được tạo để người mê lầm về hai Không (ngã không, pháp không) hiểu đúng, nhờ đó đoạn hai chướng phiền não và sở tri, chứng giải thoát và đại Bồ-đề." }
   - { q: "Ngã và pháp trong Duy thức được định nghĩa thế nào?", a: "Luận nói ngã là chủ tể, pháp là quỹ trì (giữ khuôn phép). Cả hai chỉ là giả nói, nương nơi sự chuyển biến của thức mà thi thiết, không có thật tánh." }
   - { q: "Ba lối chấp thật ngã mà luận bác bỏ là gì?", a: "Ngã thường và cùng khắp như hư không; ngã thường nhưng co giãn theo thân; và ngã thường, nhỏ như một cực vi, chạy trong thân để tạo tác." }
-source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
+source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF )"
 draft: false
 index: false
 ---

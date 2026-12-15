@@ -36,12 +36,12 @@ Một ngày vua đến kể với Phật: giờ con đã đủ sức đi săn; m
     <p class="han">無病最利，知足最富；<br/>厚為最友，泥洹最快。</p>
     <p class="viet">Không bệnh, lợi tối thượng,<br/>Biết đủ, tiền tối thượng,<br/>Thành tín đối với nhau,<br/>Là bà con tối thượng.<br/>Niết Bàn, lạc tối thượng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Pasenadikosalavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pasenadikosalavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Nê Hoàn 泥洹品 (T04 no210, T 0573a27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Vô bệnh tối lợi, tri túc tối phú; hậu vi tối hữu, nê hoàn tối khoái.</em><br/>
 <strong>Nghĩa từ:</strong> 無病 <em>vô bệnh</em> = không bệnh · 最利 <em>tối lợi</em> = lợi lớn nhất · 知足 <em>tri túc</em> = biết đủ · 最富 <em>tối phú</em> = giàu nhất · 厚 <em>hậu</em> = tình thâm hậu, thành tín · 最友 <em>tối hữu</em> = bạn thân nhất · 泥洹 <em>nê hoàn</em> = Niết-bàn · 最快 <em>tối khoái</em> = vui sướng nhất.</p>
@@ -73,6 +73,6 @@ Câu chuyện vua Ba-tư-nặc là một bài thực hành rất cụ thể cho 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210, phẩm Nê Hoàn 泥洹品: [suttacentral.net/t210.36/lzh/taisho](https://suttacentral.net/t210.36/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Nê Hoàn 泥洹品: [suttacentral.net/t210.36/lzh/taisho](https://suttacentral.net/t210.36/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp204/en/sujato](https://suttacentral.net/dhp204/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pasenadikosalavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

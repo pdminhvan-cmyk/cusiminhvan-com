@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ước nguyện thời đức Phật Padumuttara · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Atikkante ca sattāhe, / mahāpaññānamuttamaṁ; / Bhikkhuniṁ etadaggamhi, / ṭhapesi narasārathi.</p>
 <p class="viet">"Và khi bảy ngày đã trôi qua, đấng Điều Phục Nhân đã thiết lập vị tỳ khưu ni đứng đầu trong số các vị ni có đại trí tuệ vào vị thế tối thắng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:5</a></span>
 </div></div>
 
 Mô thức quen thuộc của Thánh Nhân Ký Sự: thấy một vị đệ tử được tuyên bố đứng đầu, rồi ước nguyện vị thế ấy. Sau bảy ngày cúng dường, cô con gái nhà triệu phú phát nguyện làm vị ni đứng đầu về trí tuệ.
@@ -56,7 +56,7 @@ Mô thức quen thuộc của Thánh Nhân Ký Sự: thấy một vị đệ t�
 <div class="kinh"><div class="kinh-head">Học thuộc Kinh Đại Duyên · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Kadāci so narādicco, / dhammaṁ desesi abbhutaṁ; / Mahānidānasuttantaṁ, / sutvā taṁ pariyāpuṇiṁ.</p>
 <p class="viet">"Có lần nọ đấng Mặt Trời của nhân loại ấy thuyết giảng Giáo Pháp tuyệt vời. Sau khi lắng nghe bài Kinh Mahānidāna tôi đã học thuộc lòng bài Kinh ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:34</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:34</a></span>
 </div></div>
 
 Thời đức Phật [Kassapa](/tra-cuu/kassapa-phat/), bà là Samaṇī, con gái lớn của vua Kikī. Kinh Mahānidāna (Kinh Đại Duyên, DN 15) là bài kinh về [duyên khởi](/tra-cuu/duyen-khoi/); đời cuối, chính bài kinh này được giảng cho bà ở Trúc Lâm.
@@ -66,7 +66,7 @@ Thời đức Phật [Kassapa](/tra-cuu/kassapa-phat/), bà là Samaṇī, con g
 <div class="kinh"><div class="kinh-head">Hoàng hậu say mê sắc đẹp · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Yadāhaṁ yobbanaṁ pattā, / rūpalāvaññabhūsitā; / Tadā adāsi maṁ tāto, / bimbisārassa rājino. // Tassāhaṁ suppiyā āsiṁ, / rūpake lāyane ratā; / Rūpānaṁ dosavādīti, / na upesiṁ mahādayaṁ.</p>
 <p class="viet">"Khi đạt đến tuổi thanh xuân, tôi được tô điểm bởi sắc đẹp và sự mặn mà, khi ấy người cha đã dâng tôi cho đức vua Bimbisāra. … Tôi đã là người nữ vô cùng yêu quý của vị (vua) ấy. Thích thú trong việc trau chuốt xác thân, tôi đã không tỏ ra rộng lượng đối với những lời nói về sự xấu xa của các sắc thân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:38-39</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:38-39</a></span>
 </div></div>
 
 Vua [Bimbisāra](/tra-cuu/bimbisara/) là thí chủ đã dâng vườn Trúc Lâm. Bà không chịu đến gặp đức Phật vì nghe nói Ngài chê sắc thân; vua bèn cho ca sĩ hát ngợi khen khu vườn.
@@ -76,7 +76,7 @@ Vua [Bimbisāra](/tra-cuu/bimbisara/) là thí chủ đã dâng vườn Trúc L�
 <div class="kinh"><div class="kinh-head">Thiếu nữ quạt hầu · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Ekakaṁ sukhamāsīnaṁ, / bījamānaṁ varitthiyā; / Disvānevaṁ vicintesiṁ, / ‘nāyaṁ lūkho narāsabho.</p>
 <p class="viet">"(Tôi đã nhìn thấy đấng Chiến Thắng) ngồi mỗi một mình một cách an lạc, đang được quạt bởi người nữ quý phái. Sau khi nhìn thấy tôi đã suy gẫm như vầy: “Bậc Nhân Ngưu này không có quê kệch.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:56</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:56</a></span>
 </div></div>
 
 Ký sự tả rất kỹ vẻ đẹp của thiếu nữ: mặt như sen, môi đỏ, răng như hoa nhài. Chính vẻ đẹp tuyệt đối ấy là chỗ cho bài học sắp đến.
@@ -86,7 +86,7 @@ Ký sự tả rất kỹ vẻ đẹp của thiếu nữ: mặt như sen, môi đ
 <div class="kinh"><div class="kinh-head">Tuổi già hiện ra · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Tato jarābhibhūtā sā, / vivaṇṇā vikatānanā; / Bhinnadantā setasirā, / salālā vadanāsuci.</p>
 <p class="viet">"Kế đó, bị chế ngự bởi sự già, nàng ấy (trở nên) có dung nhan tàn tạ, khuôn mặt chảy dài, răng sứt mẻ, đầu bạc, miệng có nước dãi, dơ dáy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:61</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:61</a></span>
 </div></div>
 
 Trong vài câu kệ, cả một đời người trôi qua trước mắt: lưng còng, chống gậy, run rẩy té nhào. Bà Khemā chấn động: "Thật là xấu hổ cho xác thân bất tịnh là nơi mà những kẻ ngu hứng thú!"
@@ -96,7 +96,7 @@ Trong vài câu kệ, cả một đời người trôi qua trước mắt: lưng
 <div class="kinh"><div class="kinh-head">Lời dạy về thân · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">‘Āturaṁ asuciṁ pūtiṁ, / passa kheme samussayaṁ; / Uggharantaṁ paggharantaṁ, / bālānaṁ abhinanditaṁ. // Asubhāya cittaṁ bhāvehi, / ekaggaṁ susamāhitaṁ; / Sati kāyagatā tyatthu, / nibbidā bahulā bhava.</p>
 <p class="viet">"“Này Khemā, hãy nhìn xem thân thể bệnh hoạn, bất tịnh, hôi thối đang tiết ra, đang rò rỉ lại được hứng thú đối với những kẻ ngu. … Nàng hãy tu tập tâm cho được chuyên nhất khéo tập trung về đề mục bất mỹ, niệm hãy được hướng đến thân, nàng hãy có nhiều sự nhàm chán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:66-67</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:66-67</a></span>
 </div></div>
 
 Đây là pháp quán bất tịnh và [thân niệm xứ](/tra-cuu/than-niem-xu/): không phải để ghét thân, mà để buông sự dính mắc vào sắc đẹp mà bà vốn tự hào.
@@ -106,7 +106,7 @@ Trong vài câu kệ, cả một đời người trôi qua trước mắt: lưng
 <div class="kinh"><div class="kinh-head">Con nhện sa vào lưới · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Ye rāgarattānupatanti sotaṁ, / Sayaṁ kataṁ makkaṭakova jālaṁ; / Etampi chetvāna paribbajanti, / Anapekkhino kāmasukhaṁ pahāya’.</p>
 <p class="viet">"Những người bị đắm nhiễm ái dục rơi vào dòng chảy, tương tợ như con nhện sa vào mạng lưới được tạo nên bởi chính nó, sau khi cắt đứt luôn cả điều ấy, xuất gia, từ bỏ dục lạc, trở thành những người vô tư lự.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:70</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:70</a></span>
 </div></div>
 
 Kệ này chính là Pháp Cú 347, và chú giải Pháp Cú cũng gắn kệ ấy với câu chuyện của bà Khemā.
@@ -116,7 +116,7 @@ Kệ này chính là Pháp Cú 347, và chú giải Pháp Cú cũng gắn kệ �
 <div class="kinh"><div class="kinh-head">Lời xin phép vua · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Yadi te ruccate rāja, / sāsane tassa tādino; / Pabbajissāmi rūpehaṁ, / nibbinnā munivāṇinā’.</p>
 <p class="viet">"Tâu bệ hạ, nếu ngài vui thích thiếp sẽ xuất gia trong Giáo Pháp của vị như thế ấy. Nhờ vào lời nói của bậc Hiền Trí, thiếp đã nhàm chán sắc thân.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:82</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:82</a></span>
 </div></div>
 
 Vua Bimbisāra chắp tay: "Này hiền thê, trẫm cho phép nàng." Nửa tháng sau khi xuất gia, nhìn ngọn đèn sáng lên rồi tắt, bà chứng quả [A-la-hán](/tra-cuu/a-la-han/).
@@ -126,7 +126,7 @@ Vua Bimbisāra chắp tay: "Này hiền thê, trẫm cho phép nàng." Nửa th�
 <div class="kinh"><div class="kinh-head">Trả lời vua Pasenadi · Thi-ap 18 Khemātherīapadāna</div><div class="kinh-body">
 <p class="pali">Tadā sa rājā sugataṁ, / upasaṅkamma pucchatha; / Tatheva buddho byākāsi, / yathā te byākatā mayā.</p>
 <p class="viet">"Sau đó, vị vua ấy đã đi đến gặp đấng Thiện Thệ và đã hỏi lại. Các điều ấy đã được tôi giải thích như thế nào thì đức Phật đã giải thích y như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:92</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap18/pli/ms" target="_blank" rel="noopener">thi-ap18:92</a></span>
 </div></div>
 
 Vua [Pasenadi](/tra-cuu/pasenadi/) hỏi bà những câu hỏi khó, rồi hỏi lại đức Phật và được câu trả lời y hệt; đó là lý do bà được xếp đứng đầu về đại trí tuệ. Trong Tương Ưng Bộ (SN 44.1), câu hỏi là về việc Như Lai còn hay không còn sau khi chết.
@@ -150,5 +150,5 @@ Câu chuyện bà Khemā là một bài học về cách dạy: đức Phật kh
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap18/vi/indacanda](https://suttacentral.net/thi-ap18/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap18/vi/indacanda](https://suttacentral.net/thi-ap18/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/thi-ap18/pli/ms](https://suttacentral.net/thi-ap18/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

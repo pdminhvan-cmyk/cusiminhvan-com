@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Sống một mình trong khu rừng đáng yêu · Tha-ap 433 Ekavihāriya</div><div class="kinh-body">
 <p class="pali">Pabbajitvā tadāpāhaṁ, / cintento jinasāsanaṁ; / Ekakova vane ramme, / vasiṁ saṁsaggapīḷito. // Sakkāyavūpakāso me, / hetubhūto mamābhavī; / Manaso vūpakāsassa, / saṁsaggabhayadassino.</p>
 <p class="viet">"Và sau khi xuất gia, lúc bấy giờ trong khi suy nghĩ về Giáo Pháp của đấng Chiến Thắng, bị quấy rối bởi việc chung đụng nên tôi đã sống chỉ mỗi một mình ở trong khu rừng đáng yêu. … Sự yên tịnh về thân của tôi trở thành nhân duyên chính yếu cho tôi có được sự yên tịnh ở tâm, có được sự nhìn thấy nỗi sợ hãi trong việc chung đụng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap433/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap433/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap433/pli/ms" target="_blank" rel="noopener">tha-ap433:8-9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap433/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap433/pli/ms" target="_blank" rel="noopener">tha-ap433:8-9</a></span>
 </div></div>
 
 Pāḷi "Ekakova vane ramme, vasiṁ saṁsaggapīḷito": bị việc chung đụng quấy rầy, tôi sống một mình trong khu rừng đáng yêu. Ký sự giải thích độc cư bằng mối liên hệ thân - tâm: thân xa lìa (kāya-vūpakāsa) làm nhân cho tâm xa lìa.
@@ -71,7 +71,7 @@ Pāḷi "Ekakova vane ramme, vasiṁ saṁsaggapīḷito": bị việc chung đ�
 <div class="kinh"><div class="kinh-head">Tiếng tù và trọn ngày ở cội Bồ Đề · Tha-ap 434 Ekasaṁkhiya</div><div class="kinh-body">
 <p class="pali">Tato saṅkhaṁ gahetvāna, / bodhirukkhamupaṭṭhahiṁ; / Dhamanto sabbadivasaṁ, / avandiṁ bodhimuttamaṁ.</p>
 <p class="viet">"Do đó, tôi đã cầm lấy chiếc tù và vỏ ốc và đã phục vụ cội cây Bồ Đề. Trong khi thổi (tù và) trọn cả ngày, tôi đã đảnh lễ cội Bồ Đề tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap434/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap434/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap434/pli/ms" target="_blank" rel="noopener">tha-ap434:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap434/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap434/pli/ms" target="_blank" rel="noopener">tha-ap434:3</a></span>
 </div></div>
 
 Pāḷi "Tato saṅkhaṁ gahetvāna, bodhirukkhamupaṭṭhahiṁ; Dhamanto sabbadivasaṁ": cầm tù và vỏ ốc, tôi hầu cội Bồ Đề, thổi suốt cả ngày. Ông suy luận: một bậc đạo sư có cội Bồ Đề được tôn kính như thế không thể là người tầm thường.
@@ -81,7 +81,7 @@ Pāḷi "Tato saṅkhaṁ gahetvāna, bodhirukkhamupaṭṭhahiṁ; Dhamanto sab
 <div class="kinh"><div class="kinh-head">Tiếng trống tự vang khi Phật vào thành · Tha-ap 435 Pāṭihīrasaññaka</div><div class="kinh-body">
 <p class="pali">Buddhassa ānubhāvena, / bherī vajjumaghaṭṭitā; / Sayaṁ vīṇā pavajjanti, / buddhassa pavisato puraṁ.</p>
 <p class="viet">"Trong khi đức Phật đang đi vào thành phố, do năng lực của đức Phật những chiếc trống đã vang lên dầu không được vỗ, các cây đàn vīṇātự phát ra âm thanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap435/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap435/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap435/pli/ms" target="_blank" rel="noopener">tha-ap435:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap435/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap435/pli/ms" target="_blank" rel="noopener">tha-ap435:3</a></span>
 </div></div>
 
 Pāḷi "Buddhassa ānubhāvena, bherī vajjumaghaṭṭitā; Sayaṁ vīṇā pavajjanti": do oai lực đức Phật, trống vang lên dù không ai đánh, đàn vīṇā tự phát âm. Người kể không thấy đức Phật mà chỉ thấy điều kỳ diệu, và tịnh tín từ đó.
@@ -91,7 +91,7 @@ Pāḷi "Buddhassa ānubhāvena, bherī vajjumaghaṭṭitā; Sayaṁ vīṇā p
 <div class="kinh"><div class="kinh-head">Ngợi ca trí tuệ đức Phật · Tha-ap 436 Ñāṇatthavika</div><div class="kinh-body">
 <p class="pali">“Kaṇikāraṁva jalitaṁ, / dīparukkhaṁva jotitaṁ; / Kañcanaṁva virocantaṁ, / addasaṁ dvipaduttamaṁ. // Kamaṇḍaluṁ ṭhapetvāna, / vākacīrañca kuṇḍikaṁ; / Ekaṁsaṁ ajinaṁ katvā, / buddhaseṭṭhaṁ thaviṁ ahaṁ.</p>
 <p class="viet">"Tôi đã nhìn thấy bậc Tối Thượng Nhân giống như là cây kaṇikārađược cháy sáng, như là cây đèn được chiếu sáng, như là kim loại vàng đang tỏa sáng. … Sau khi xếp đặt túi nước, y phục vỏ cây, và bình đựng nước, tôi đã khoác tấm da dê một bên vai rồi đã ngợi ca đức Phật tối thượng rằng:"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap436/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap436/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap436/pli/ms" target="_blank" rel="noopener">tha-ap436:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap436/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap436/pli/ms" target="_blank" rel="noopener">tha-ap436:1-2</a></span>
 </div></div>
 
 Pāḷi "Kaṇikāraṁva jalitaṁ, dīparukkhaṁva jotitaṁ": như cây kaṇikāra rực cháy, như cây đèn chiếu sáng. Theo DPPN, vị ẩn sĩ ngợi ca trí tuệ này là tiền thân Tôn giả Sobhita (Thag 2.23), người về sau được xếp đứng đầu về nhớ các đời trước.
@@ -101,7 +101,7 @@ Pāḷi "Kaṇikāraṁva jalitaṁ, dīparukkhaṁva jotitaṁ": như cây ka�
 <div class="kinh"><div class="kinh-head">Trái harītaka cho vị Phật đang bệnh · Tha-ap 440 Harītakadāyaka</div><div class="kinh-body">
 <p class="pali">Disvāna pabbhāragataṁ, / jhāyiṁ jhānarataṁ muniṁ; / Ābādhena āpīḷentaṁ, / adutīyaṁ mahāmuniṁ. // Harītakaṁ gahetvāna, / sayambhussa adāsahaṁ; / Khādamattamhi bhesajje, / byādhi passambhi tāvade.</p>
 <p class="viet">"Tôi đã nhìn thấy bậc Hiền Trí là vị có thiền chứng, được thích thú về thiền, đã đi đến sườn núi. Bậc Đại Hiền Trí đang bị hành hạ bởi cơn bệnh, không có người thứ hai (phục vụ). … Tôi đã cầm lấy trái harītakavà đã dâng cúng đến đấng Tự Chủ. Khi thuốc men vừa mới tác dụng, cơn bệnh đã lắng dịu ngay lập tức."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap440/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap440/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap440/pli/ms" target="_blank" rel="noopener">tha-ap440:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap440/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap440/pli/ms" target="_blank" rel="noopener">tha-ap440:2-3</a></span>
 </div></div>
 
 Pāḷi "Khādamattamhi bhesajje, byādhi passambhi tāvade": thuốc vừa được dùng, cơn bệnh lắng dịu ngay. Kệ sau nói từ đó đến đời này người dâng thuốc không mắc bệnh (byādhi me nupapajjatha), gần với chuyện Tôn giả Bakkula ở phẩm 40.
@@ -126,5 +126,5 @@ Phẩm Ekavihārī mở đầu bằng một vị chọn sống một mình để
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap433](https://suttacentral.net/tha-ap433/vi/indacanda), [tha-ap434](https://suttacentral.net/tha-ap434/vi/indacanda), [tha-ap435](https://suttacentral.net/tha-ap435/vi/indacanda), [tha-ap436](https://suttacentral.net/tha-ap436/vi/indacanda), [tha-ap437](https://suttacentral.net/tha-ap437/vi/indacanda), [tha-ap438](https://suttacentral.net/tha-ap438/vi/indacanda), [tha-ap439](https://suttacentral.net/tha-ap439/vi/indacanda), [tha-ap440](https://suttacentral.net/tha-ap440/vi/indacanda), [tha-ap441](https://suttacentral.net/tha-ap441/vi/indacanda), [tha-ap442](https://suttacentral.net/tha-ap442/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap433](https://suttacentral.net/tha-ap433/vi/indacanda), [tha-ap434](https://suttacentral.net/tha-ap434/vi/indacanda), [tha-ap435](https://suttacentral.net/tha-ap435/vi/indacanda), [tha-ap436](https://suttacentral.net/tha-ap436/vi/indacanda), [tha-ap437](https://suttacentral.net/tha-ap437/vi/indacanda), [tha-ap438](https://suttacentral.net/tha-ap438/vi/indacanda), [tha-ap439](https://suttacentral.net/tha-ap439/vi/indacanda), [tha-ap440](https://suttacentral.net/tha-ap440/vi/indacanda), [tha-ap441](https://suttacentral.net/tha-ap441/vi/indacanda), [tha-ap442](https://suttacentral.net/tha-ap442/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap433](https://suttacentral.net/tha-ap433/pli/ms), [tha-ap434](https://suttacentral.net/tha-ap434/pli/ms), [tha-ap435](https://suttacentral.net/tha-ap435/pli/ms), [tha-ap436](https://suttacentral.net/tha-ap436/pli/ms), [tha-ap437](https://suttacentral.net/tha-ap437/pli/ms), [tha-ap438](https://suttacentral.net/tha-ap438/pli/ms), [tha-ap439](https://suttacentral.net/tha-ap439/pli/ms), [tha-ap440](https://suttacentral.net/tha-ap440/pli/ms), [tha-ap441](https://suttacentral.net/tha-ap441/pli/ms), [tha-ap442](https://suttacentral.net/tha-ap442/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

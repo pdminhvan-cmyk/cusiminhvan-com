@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Muôn vật có ở thế gian · Mil 6.2.4 Lokenatthibhāvapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, dissanti loke buddhā, dissanti paccekabuddhā, dissanti tathāgatassa sāvakā, dissanti cakkavattirājāno, dissanti padesarājāno, dissanti devamanussā, dissanti sadhanā, dissanti adhanā, dissanti sugatā, dissanti duggatā, dissati purisassa itthiliṅgaṁ pātubhūtaṁ, dissati itthiyā purisaliṅgaṁ pātubhūtaṁ, dissati sukataṁ dukkataṁ kammaṁ, dissanti kalyāṇapāpakānaṁ kammānaṁ vipākūpabhogino sattā, atthi loke sattā aṇḍajā jalābujā saṁsedajā opapātikā, atthi sattā apadā dvipadā catuppadā bahuppadā, atthi loke yakkhā rakkhasā kumbhaṇḍā asurā dānavā gandhabbā petā pisācā, atthi kinnarā mahoragā nāgā supaṇṇā siddhā vijjādharā, atthi hatthī assā gāvo mahiṁsā oṭṭhā gadrabhā ajā eḷakā migā sūkarā sīhā byagghā dīpī acchā kokā taracchā soṇā siṅgālā, atthi bahuvidhā sakuṇā, atthi suvaṇṇaṁ rajataṁ muttā maṇi saṅkho silā pavāḷaṁ lohitaṅko masāragallaṁ veḷuriyo vajiraṁ phalikaṁ kāḷalohaṁ tambalohaṁ vaṭṭalohaṁ kaṁsalohaṁ, atthi khomaṁ koseyyaṁ kappāsikaṁ sāṇaṁ bhaṅgaṁ kambalaṁ, atthi sāli vīhi yavo kaṅgu kudrūso varako godhūmo muggo, māso tilaṁ kulatthaṁ, atthi mūlagandho sāragandho pheggugandho tacagandho pattagandho pupphagandho phalagandho sabbagandho, atthi tiṇalatāgaccharukkhaosadhivanappatinadīpabbatasamuddamacchakacchapā sabbaṁ loke atthi.</p>
 <p class="viet">“Thưa ngài Nāgasena, chư Phật được thấy ở thế gian, chư Phật Độc Giác được thấy, các đệ tử của đức Như Lai được thấy, các vị vua Chuyển Luân được thấy, các vị vua của các xứ sở được thấy, chư Thiên và loài người được thấy, những người có tài sản được thấy, những người không có tài sản được thấy, những người may mắn được thấy, những người bất hạnh được thấy, tướng trạng người nữ xuất hiện ở người nam được thấy, tướng trạng người nam xuất hiện ở người nữ được thấy, hành động khéo làm và vụng làm được thấy, các chúng sanh thọ hưởng quả thành tựu của các nghiệp thiện và ác được thấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoạn mở đầu bản liệt kê, từ chư Phật đến quả của nghiệp thiện ác.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.2.4 Lokenatthibhāvapañha</div><div class="kinh-body">
 <p class="pali">Yaṁ, bhante, loke natthi, taṁ me kathehī”ti.</p>
 <p class="viet">“Tất cả có ở thế gian. Thưa ngài, vật gì không có ở thế gian, xin ngài hãy nói về vật ấy cho trẫm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sau danh sách rất dài, câu hỏi chỉ còn một dòng.
@@ -70,7 +70,7 @@ Sau danh sách rất dài, câu hỏi chỉ còn một dòng.
 <div class="kinh"><div class="kinh-head">Ba vật không có ở thế gian · Mil 6.2.4 Lokenatthibhāvapañha</div><div class="kinh-body">
 <p class="pali">“Tīṇimāni, mahārāja, loke natthi. Katamāni tīṇi? Sacetanā vā acetanā vā ajarāmarā loke natthi, saṅkhārānaṁ niccatā natthi, paramatthena sattūpaladdhi natthi, imāni kho, mahārāja, tīṇi loke natthī”ti.</p>
 <p class="viet">“Tâu đại vương, ba vật này không có ở thế gian. Ba vật nào? Vật có tâm thức hoặc không có tâm thức mà không già hoặc không chết là không có, tính chất thường còn của các hành là không có, cái được thừa nhận là chúng sanh theo ý nghĩa rốt ráo là không có. Tâu đại vương, đây là ba vật không có ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không già chết, không [thường còn](/tra-cuu/vo-thuong/), không có chúng sanh rốt ráo: cũng là [vô ngã](/tra-cuu/vo-nga/).

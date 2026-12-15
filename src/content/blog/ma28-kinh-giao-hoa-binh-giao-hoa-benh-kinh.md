@@ -567,6 +567,6 @@ Theo danh mục của SuttaCentral (API parallels, tra ngày 19/10/2026), MA28 c
 - SN 10.8 *Sudatta Sutta* (chuyện gặp Phật ở Vương Xá): [sn10.8 Pāḷi — SuttaCentral](https://suttacentral.net/sn10.8/pli/ms) · [bản Anh Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/sn10.8/en/sujato)
 - Bài cùng cặp trên site (chỉ chung khung mở đầu): [MN143 - Kinh Giáo Giới Cấp Cô Độc](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/)
 - Anālayo, *A Comparative Study of the Majjhima-nikāya* (Dharma Drum, 2011): vol. 2, tr. 821, chú 1; vol. 1, tr. 408, chú 94; vol. 1, tr. 521, chú 383 — thứ cấp.
-- Chú giải Pāḷi MN143: *Papañcasūdanī*, *Anāthapiṇḍikovādasuttavaṇṇanā*, Ps (PTS) V 78–80 (bản VRI Chaṭṭha Saṅgāyana) — chỉ dùng cho chi tiết tiểu sử ở Bối cảnh; chú giải này viết cho MN143, không cho MA28. Bản Thái-Việt: [Chú giải Trung Bộ Kinh (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet).
-- Chú Giải Trung Bộ Kinh, bản Việt: [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản này chỉ gồm MN1–50; bài này **không** trích từ bản này.
+- Chú giải Pāḷi MN143: *Papañcasūdanī*, *Anāthapiṇḍikovādasuttavaṇṇanā*, Ps (PTS) V 78–80 (bản VRI Chaṭṭha Saṅgāyana) — chỉ dùng cho chi tiết tiểu sử ở Bối cảnh; chú giải này viết cho MN143, không cho MA28. Bản Thái-Việt: [Chú giải Trung Bộ Kinh](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet).
+- Chú Giải Trung Bộ Kinh, bản Việt: [chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản này chỉ gồm MN1–50; bài này **không** trích từ bản này.
 - Âm Hán-Việt tên kinh trong đường dẫn (giáo hóa bệnh kinh) do chuyển bằng `kit/tools/hanviet.json`.

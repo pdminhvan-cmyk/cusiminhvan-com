@@ -34,12 +34,12 @@ Theo Chú giải: mẹ là ẩn dụ cho tham ái, cha là ngã mạn; hai vị 
     <p class="pali">Mātaraṁ pitaraṁ hantvā,<br/>rājāno dve ca khattiye;<br/>Raṭṭhaṁ sānucaraṁ hantvā,<br/>anīgho yāti brāhmaṇo.<br/><br/>Mātaraṁ pitaraṁ hantvā,<br/>rājāno dve ca sotthiye;<br/>Veyagghapañcamaṁ hantvā,<br/>anīgho yāti brāhmaṇo.</p>
     <p class="viet">Sau khi giết mẹ cha<br/>Giết hai vua Sát-lỵ<br/>Giết vương quốc, quần thần<br/>Vô ưu, Phạm chí sống.<br/><br/>Sau khi giết mẹ cha,<br/>Hai vua Bà-la-môn<br/>Giết hổ tướng thứ năm<br/>Vô ưu, Phạm chí sống.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp290-305/pli/ms</a> (duyên khởi <span class="pali">Lakuṇḍakabhaddiyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Lakuṇḍakabhaddiyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -66,6 +66,6 @@ Người đã "giết" hết những thứ đó được gọi là bà-la-môn, 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp290-305/pli/ms](https://suttacentral.net/dhp290-305/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tạp Lục: [suttacentral.net/dhp290-305/vi/phantuananh](https://suttacentral.net/dhp290-305/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp294/en/sujato](https://suttacentral.net/dhp294/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Lakuṇḍakabhaddiyavatthu" (Tôn giả Lakuṇṭaka Bhaddiya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Lakuṇḍakabhaddiyavatthu" (Tôn giả Lakuṇṭaka Bhaddiya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)

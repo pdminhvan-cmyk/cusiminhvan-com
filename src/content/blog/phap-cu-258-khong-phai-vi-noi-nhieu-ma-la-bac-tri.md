@@ -33,12 +33,12 @@ Các Tỳ-kheo đem chuyện bạch Phật. Ngài dạy: Ta không gọi ai là 
     <p class="viet">Không phải vì nói nhiều,<br/>Mới xứng danh bậc trí.<br/>An ổn, không oán sợ.<br/>Thật đáng gọi bậc Trí.</p>
     <p class="han">所謂智者，不必辯言，<br/>無恐、無懼，守善為智。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Chabbaggiyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Chabbaggiyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.3 (T 0568c22-23; SC Verse 453).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị trí giả, bất tất biện ngôn, vô khủng, vô cụ, thủ thiện vi trí.</em><br/>
 <strong>Nghĩa từ:</strong> 所謂 <em>sở vị</em> = cái gọi là · 智者 <em>trí giả</em> = người trí · 不必 <em>bất tất</em> = không cần phải · 辯言 <em>biện ngôn</em> = lời biện luận, nói giỏi · 無恐 <em>vô khủng</em> = không sợ hãi · 無懼 <em>vô cụ</em> = không e ngại · 守善 <em>thủ thiện</em> = giữ điều lành</p>
@@ -68,6 +68,6 @@ Nửa sau đưa ra tiêu chuẩn thay thế bằng ba chữ: <span class="pali">
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp258/en/sujato](https://suttacentral.net/dhp258/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Chabbaggiyavatthu" (Nhóm sáu Tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Chabbaggiyavatthu" (Nhóm sáu Tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

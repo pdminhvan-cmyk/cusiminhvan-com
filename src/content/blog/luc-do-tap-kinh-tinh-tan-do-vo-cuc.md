@@ -11,7 +11,7 @@ heroAlt: "Minh họa chương Tinh tấn độ vô cực trong Lục Độ Tập
 faq:
   - { q: "Chương Tinh tấn độ vô cực có bao nhiêu chuyện?", a: "19 chuyện, từ chuyện 55 đến chuyện 73." }
   - { q: "Tinh tấn độ vô cực là gì?", a: "Là cách Lục Độ Tập Kinh gọi ba-la-mật tinh tấn: hạnh tinh tấn của Bồ-tát đưa đến bờ giải thoát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -30,7 +30,7 @@ Lục Độ Tập Kinh do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dị
 
 <div class="kinh"><div class="kinh-head">Định nghĩa tinh tấn độ vô cực - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Sao gọi là Tinh tấn độ vô cực? -Tinh là chuyên giữ đạo thâm diệu. Tấn là không chút biếng trễ. Nằm, ngồi, đi, đứng, hít thở… không chút xao lãng. Mắt hằng thấy phảng phất hình bóng linh của Phật biến hóa trước mặt mình. Tai thường nghe tiếng đức chánh chân dạy bảo. Mũi ngửi mùi đạo, miệng nói lời đạo, tay làm việc đạo, chân bước trong nhà đạo, không rời bỏ chí ấy dù chỉ trong hơi thở.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Các chuyện trong chương Tinh tấn độ vô cực
 
@@ -77,5 +77,5 @@ Các chuyện trong chương đều xoay quanh hạnh tinh tấn, nhưng nhân v
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, bản CBETA.
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, thienphatgiao.org.
+- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

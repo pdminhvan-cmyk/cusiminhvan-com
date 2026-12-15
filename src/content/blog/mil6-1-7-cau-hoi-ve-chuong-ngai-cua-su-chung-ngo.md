@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.1.7 Abhisamayantarāyakarapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, idha yo koci gihī pārājikaṁ ajjhāpanno bhaveyya, so aparena samayena pabbājeyya, attanāpi so na jāneyya ‘gihipārājikaṁ ajjhāpannosmī’ti, napi tassa añño koci ācikkheyya ‘gihipārājikaṁ ajjhāpannosī’ti. So ca tathattāya paṭipajjeyya, api nu tassa dhammābhisamayo bhaveyyā”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, ở đây có người tại gia nào đó phạm tội cực nặng, người ấy vào lúc khác xuất gia, người ấy tự mình cũng không biết rằng: ‘Khi là người tại gia, ta đã phạm tội cực nặng;’ cũng không có ai nói cho người ấy rằng: ‘Khi là người tại gia, ngươi đã phạm tội cực nặng.’ Và người ấy thực hành để chứng đạt Niết Bàn, phải chăng đối với người ấy có thể có sự chứng ngộ Giáo Pháp?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điểm mấu chốt: người ấy hoàn toàn không biết mình đã phạm tội.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi quanh co khúc mắc · Mil 6.1.7 Abhisamayantarāyakarapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘jānantassa kukkuccaṁ hoti, kukkucce sati āvaraṇaṁ hoti, āvaṭe citte dhammābhisamayo na hotī’ti. Imassa pana ajānantassa akukkuccajātassa santacittassa viharato kena kāraṇena dhammābhisamayo na hoti, visamena visameneso pañho gacchati, cintetvā visajjethā”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Đối với người biết thì có sự hối hận. Khi có sự hối hận thì có sự che lấp, khi tâm bị che lấp thì không có sự chứng ngộ Giáo Pháp.’ Tuy nhiên, người này trong khi không biết, thì đã không sanh lòng hối hận, sống có tâm an tịnh, vì lý do gì mà đối với người này thì không có sự chứng ngộ Giáo Pháp? Câu hỏi này quanh co khúc mắc. Xin ngài suy nghĩ rồi hãy trả lời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua dùng chính lời Nagasena để chất vấn: không hối hận thì đâu có che lấp?
@@ -70,7 +70,7 @@ Vua dùng chính lời Nagasena để chất vấn: không hối hận thì đâ
 <div class="kinh"><div class="kinh-head">Hạt giống trên tảng đá · Mil 6.1.7 Abhisamayantarāyakarapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, yena hetunā tassa dhammābhisamayo bhaveyya, so tassa hetu samucchinno, ahetunā dhammābhisamayo na hoti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế với điều kiện nào mà người ấy có sự chứng ngộ Giáo Pháp, điều kiện ấy đối với người ấy đã bị trừ tuyệt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chướng ngại không nằm ở cảm giác hối hận, mà ở việc điều kiện đã mất.
@@ -80,7 +80,7 @@ Chướng ngại không nằm ở cảm giác hối hận, mà ở việc điề
 <div class="kinh"><div class="kinh-head">Như độc dược nuốt nhầm · Mil 6.1.7 Abhisamayantarāyakarapañha</div><div class="kinh-body">
 <p class="pali">“Api nu, mahārāja, visaṁ halāhalaṁ ajānantena khāyitaṁ jīvitaṁ haratī”ti? “Āma, bhante”ti. “Evameva kho, mahārāja, ajānantenapi kataṁ pāpaṁ abhisamayantarāyakaraṁ hoti.</p>
 <p class="viet">“Tâu đại vương, phải chăng chất độc dữ dội đã được ăn vào mặc dầu không biết, cũng lấy đi mạng sống? … Tâu đại vương, tương tợ y như thế việc ác đã được làm mặc dầu không biết, cũng là việc tạo ra chướng ngại cho sự chứng ngộ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nghiệp vận hành theo nhân quả, không tùy vào việc ta biết hay không biết.
@@ -90,7 +90,7 @@ Nghiệp vận hành theo nhân quả, không tùy vào việc ta biết hay kh�
 <div class="kinh"><div class="kinh-head">Vua Kāliṅga và cội Bồ Đề · Mil 6.1.7 Abhisamayantarāyakarapañha</div><div class="kinh-body">
 <p class="pali">Nanu, mahārāja, kāliṅgarājā samaṇakolañño sattaratanaparikiṇṇo hatthiratanamabhiruyha kuladassanāya gacchanto ajānantopi nāsakkhi bodhimaṇḍassa uparito gantuṁ, idamettha, mahārāja, kāraṇaṁ, yena kāraṇena ajānantenapi kataṁ pāpaṁ abhisamayantarāyakaraṁ hotī”ti?</p>
 <p class="viet">“Tâu đại vương, quả là Samaṇakolañña, vua xứ Kāliṅga, được tùy tùng với bảy báu vật, sau khi cỡi lên con voi báu, trong khi đi đến thăm gia đình, mặc dầu không biết cũng đã không thể di chuyển phía bên trên khu vực cội cây Bồ Đề. Tâu đại vương, ở đây điều này là lý do mà với lý do ấy việc ác đã được làm, mặc dầu không biết, cũng là việc tạo ra chướng ngại cho sự chứng ngộ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu chuyện vua Kāliṅga cưỡi voi báu không vượt qua được khu vực cội Bồ Đề được truyền trong Bổn Sanh (Kāliṅgabodhi Jātaka).

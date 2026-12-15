@@ -13,7 +13,7 @@ faq:
   - { q: "Puṇṇaka hỏi đức Phật điều gì?", a: "Vì nương vào điều gì mà các ẩn sĩ, loài người, Sát-đế-lỵ, Bà-la-môn chuẩn bị nhiều lễ hiến tế cho chư thiên, và họ có vượt qua sanh già nhờ tế lễ không." }
   - { q: "Đức Phật trả lời ra sao?", a: "Họ tế lễ vì mong ước bản thể này, vì lợi lộc và vì luyến ái hữu; Ta nói họ đã không vượt qua sanh và già." }
   - { q: "Vậy ai vượt qua sanh già?", a: "Vị đã suy xét nơi này nơi khác, không còn dao động ở bất cứ đâu, an tịnh, không khói mù, không phiền muộn, không mong cầu." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd7"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nương vào gì mà tế lễ? · Nidd 2.7 Puṇṇakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Anejaṁ mūladassāviṁ, (iccāyasmā puṇṇako) Atthi pañhena āgamaṁ; Kiṁ nissitā isayo manujā, Khattiyā brāhmaṇā devatānaṁ; Yaññamakappayiṁsu puthūdha loke, Pucchāmi taṁ bhagavā brūhi metan”ti.</p>
 <p class="viet">"(Tôn giả Puṇṇaka nói rằng:) “Với ý định hỏi câu hỏi, tôi đã đi đến với bậc không dục vọng, bậc có sự nhìn thấy gốc rễ (của các pháp): ‘Nương tựa vào điều gì, các vị ẩn sĩ, loài người, các Sát-đế-lỵ, các Bà-la-môn, đối với các thiên thần, đã chuẩn bị lễ hiến tế đông đảo tại nơi này, ở thế gian. Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi không bác bỏ tế lễ mà hỏi động cơ: người ta tế lễ vì dựa vào điều gì.
@@ -57,7 +57,7 @@ Câu hỏi không bác bỏ tế lễ mà hỏi động cơ: người ta tế l�
 <div class="kinh"><div class="kinh-head">Tế lễ vì mong ước bản thể này · Nidd 2.7 Puṇṇakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Ye kecime isayo manujā, (puṇṇakāti bhagavā) Khattiyā brāhmaṇā devatānaṁ; Yaññamakappayiṁsu puthūdha loke, Āsīsamānā puṇṇaka itthattaṁ; Jaraṁ sitā yaññamakappayiṁsū”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Puṇṇaka,) bất cứ những ai, các vị ẩn sĩ, loài người, các Sát-đế-lỵ, các Bà-la-môn, đối với các thiên thần, đã chuẩn bị lễ hiến tế đông đảo tại nơi này, ở thế gian, này Puṇṇaka, trong khi mong ước bản thể này, bị phụ thuộc vào tuổi già, họ đã chuẩn bị lễ hiến tế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Động cơ là mong cầu một đời sống như thế này, và chính sự lệ thuộc vào già chết thúc đẩy việc cúng tế.
@@ -67,7 +67,7 @@ Câu hỏi không bác bỏ tế lễ mà hỏi động cơ: người ta tế l�
 <div class="kinh"><div class="kinh-head">Không vượt qua sanh và già · Nidd 2.7 Puṇṇakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Āsīsanti thomayanti abhijappanti juhanti, (puṇṇakāti bhagavā) Kāmābhijappanti paṭicca lābhaṁ; Te yājayogā bhavarāgarattā, Nātariṁsu jātijaranti brūmī”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Puṇṇaka,) những kẻ mong ước, khen ngợi, cầu khấn, cúng tế, những kẻ cầu khấn các dục bởi vì lợi lộc, Ta nói rằng: ‘Những kẻ ấy, do sự gắn bó vào tế lễ, bị luyến ái với sự luyến ái vào hữu, đã không vượt qua sanh và già.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tế lễ gắn với mong cầu lợi lộc và luyến ái [hữu](/tra-cuu/huu-bhava/), nên không thể đưa ra khỏi [sanh](/tra-cuu/sanh-jati/) và già.
@@ -77,7 +77,7 @@ Tế lễ gắn với mong cầu lợi lộc và luyến ái [hữu](/tra-cuu/hu
 <div class="kinh"><div class="kinh-head">Bậc an tịnh đã vượt qua · Nidd 2.7 Puṇṇakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Saṅkhāya lokasmi paroparāni, (puṇṇakāti bhagavā) Yassiñjitaṁ natthi kuhiñci loke; Santo vidhūmo anīgho nirāso, Atāri so jātijaranti brūmī”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Puṇṇaka,) sau khi đã suy xét nơi này và nơi khác ở thế gian, vị nào không có sự dao động tại bất cứ nơi nào ở thế gian, là bậc an tịnh, không còn khói mù, không phiền muộn, không mong cầu, Ta nói rằng, vị ấy đã vượt qua sanh và già."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết thay "lửa tế" bằng hình ảnh "không còn khói mù": người đã dứt mong cầu mới thật vượt qua sanh già.

@@ -129,4 +129,4 @@ Từ thọ, kinh chuyển sang [Bốn Thánh đế](/tra-cuu/tu-dieu-de/): biế
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma13/vi/tue_sy](https://suttacentral.net/ma13/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma13](https://suttacentral.net/ma13)
 - Pāḷi tương đương: AN3.61, [suttacentral.net/an3.61](https://suttacentral.net/an3.61)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

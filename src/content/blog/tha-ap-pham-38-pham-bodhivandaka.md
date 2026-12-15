@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đảnh lễ cây như đảnh lễ đức Phật · Tha-ap 373 Bodhivandaka</div><div class="kinh-body">
 <p class="pali">“Pāṭaliṁ haritaṁ disvā, / pādapaṁ dharaṇīruhaṁ; / Ekaṁsaṁ añjaliṁ katvā, / avandiṁ pāṭaliṁ ahaṁ. // Añjaliṁ paggahetvāna, / garuṁ katvāna mānasaṁ; / Antosuddhaṁ bahisuddhaṁ, / suvimuttamanāsavaṁ. // Vipassiṁ lokamahitaṁ, / karuṇāñāṇasāgaraṁ; / Sammukhā viya sambuddhaṁ, / avandiṁ pāṭaliṁ ahaṁ.</p>
 <p class="viet">"Sau khi nhìn thấy cây pāṭalī, một loài thảo mộc mọc ở trên trái đất, được xanh tươi, tôi đã đắp y một bên vai, chắp tay lên, và đã đảnh lễ cây pāṭalī. … Tôi đã chắp tay lên và thể hiện tâm ý cung kính đến bậc trong sạch bên trong, trong sạch bên ngoài, đã khéo được giải thoát, không còn lậu hoặc. … Tôi đã đảnh lễ cây pāṭalī tợ như (đảnh lễ) đấng Toàn Giác Vipassī, bậc được thế gian tôn sùng, là đại dương về lòng bi mẫn và trí tuệ, đang ở trước mặt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap373/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap373/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap373/pli/ms" target="_blank" rel="noopener">tha-ap373:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap373/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap373/pli/ms" target="_blank" rel="noopener">tha-ap373:1-3</a></span>
 </div></div>
 
 Pāḷi "Sammukhā viya sambuddhaṁ, avandiṁ pāṭaliṁ ahaṁ": tôi đảnh lễ cây pāṭalī như (đảnh lễ) bậc Toàn Giác ngay trước mặt. Đây là một trong những chứng tích sớm về việc tôn kính cội Bồ Đề như một biểu tượng của đức Phật.
@@ -71,7 +71,7 @@ Pāḷi "Sammukhā viya sambuddhaṁ, avandiṁ pāṭaliṁ ahaṁ": tôi đả
 <div class="kinh"><div class="kinh-head">Ba bông hoa trong vạt áo · Tha-ap 374 Pāṭalipupphiya</div><div class="kinh-body">
 <p class="pali">Tīṇi pāṭalipupphāni, / ucchaṅge ṭhapitāni me; / Sīsaṁ nhāyitukāmova, / nadītitthaṁ agacchahaṁ. // Nikkhamma bandhumatiyā, / addasaṁ lokanāyakaṁ; / Indīvaraṁva jalitaṁ, / ādittaṁva hutāsanaṁ.</p>
 <p class="viet">"Tôi đã đặt ba bông hoa pāṭalī vào lòng của tôi. Chính vì có ý định gội đầu, tôi đã đi đến bến tàu ở dòng sông. … Sau khi đi ra khỏi thành Bandhumatī, tôi đã nhìn thấy đấng Lãnh Đạo Thế Gian được chói sáng như là bông hoa súng, được cháy rực như là ngọn lửa tế thần."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap374/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap374/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap374/pli/ms" target="_blank" rel="noopener">tha-ap374:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap374/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap374/pli/ms" target="_blank" rel="noopener">tha-ap374:2-3</a></span>
 </div></div>
 
 Pāḷi "Sīsaṁ nhāyitukāmova, nadītitthaṁ agacchahaṁ": tôi định đi gội đầu ở bến sông. Ba bông hoa vốn để dùng cho mình được dâng lên đức Phật Vipassī khi gặp Ngài ngoài thành Bandhumatī.
@@ -81,7 +81,7 @@ Pāḷi "Sīsaṁ nhāyitukāmova, nadītitthaṁ agacchahaṁ": tôi định đ
 <div class="kinh"><div class="kinh-head">Con khỉ dâng ba đóa sen xanh · Tha-ap 375 Ti-uppalamāliya</div><div class="kinh-body">
 <p class="pali">Pūjayitvāna pupphāni, / phussassāhaṁ mahesino; / Sagāravo bhavitvāna, / pakkāmiṁ uttarāmukho. // Gacchanto paṭikuṭiko, / vippasannena cetasā; / Selantare patitvāna, / pāpuṇiṁ jīvitakkhayaṁ.</p>
 <p class="viet">"Sau khi cúng dường các bông hoa đến bậc Đại Ẩn Sĩ Phussa, sau khi thể hiện sự tôn kính, tôi đã ra đi, mặt hướng phía bắc. … Trong khi đang cúi mình ra đi với tâm ý trong sạch, tôi đã rơi xuống ở giữa tảng đá và đã đi đến sự chấm dứt mạng sống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap375/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap375/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap375/pli/ms" target="_blank" rel="noopener">tha-ap375:4-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap375/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap375/pli/ms" target="_blank" rel="noopener">tha-ap375:4-5</a></span>
 </div></div>
 
 Pāḷi "Selantare patitvāna, pāpuṇiṁ jīvitakkhayaṁ": rơi xuống khe đá, tôi đi đến sự chấm dứt mạng sống. Câu kệ tiếp theo nói nhờ việc làm tốt đẹp và ước nguyện, con khỉ bỏ thân cũ mà sanh lên cõi Đạo Lợi.
@@ -91,7 +91,7 @@ Pāḷi "Selantare patitvāna, pāpuṇiṁ jīvitakkhayaṁ": rơi xuống khe 
 <div class="kinh"><div class="kinh-head">Hoa dâng khi rước nhục thân đức Phật · Tha-ap 376 Paṭṭipupphiya</div><div class="kinh-body">
 <p class="pali">“Yadā nibbāyi sambuddho, / mahesī padumuttaro; / Samāgamma janā sabbe, / sarīraṁ nīharanti te. // Nīharante sarīramhi, / vajjamānāsu bherisu; / Pasannacitto sumano, / paṭṭipupphaṁ apūjayiṁ.</p>
 <p class="viet">"Vào lúc đấng Toàn Giác, bậc Đại Ẩn Sĩ Padumuttara đã Niết Bàn, tất cả dân chúng đã tụ hội lại và họ đã di chuyển nhục thân (của Ngài). … Trong khi nhục thân đang được di chuyển, trong khi các chiếc trống đang được vang lên, với tâm tịnh tín, với ý vui mừng, tôi đã cúng dường bông hoa paṭṭi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap376/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap376/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap376/pli/ms" target="_blank" rel="noopener">tha-ap376:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap376/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap376/pli/ms" target="_blank" rel="noopener">tha-ap376:1-2</a></span>
 </div></div>
 
 Pāḷi "Nīharante sarīramhi, vajjamānāsu bherisu": khi nhục thân được rước đi, khi trống đang vang lên. Câu kết gọi đây là quả báu của việc cúng dường nhục thân (sarīrapūjite phalaṁ).
@@ -101,7 +101,7 @@ Pāḷi "Nīharante sarīramhi, vajjamānāsu bherisu": khi nhục thân đượ
 <div class="kinh"><div class="kinh-head">Chiếc quạt lá cọ phủ hoa nhài · Tha-ap 380 Sumanatālavaṇṭiya</div><div class="kinh-body">
 <p class="pali">“Siddhatthassa bhagavato, / tālavaṇṭamadāsahaṁ; / Sumanehi paṭicchannaṁ, / dhārayāmi mahārahaṁ. // Catunnavutito kappe, / tālavaṇṭamadāsahaṁ; / Duggatiṁ nābhijānāmi, / tālavaṇṭassidaṁ phalaṁ.</p>
 <p class="viet">"Tôi sở hữu chiếc quạt lá cọ vô cùng giá trị được bao phủ với các bông hoa nhài, và tôi đã dâng cúng đến đức Thế Tôn Siddhattha. … (Kể từ khi) tôi đã dâng cúng chiếc quạt lá cọ trước đây chín mươi hai kiếp, tôi không còn biết đến khổ cảnh; điều này là quả báu của chiếc quạt lá cọ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap380/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap380/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap380/pli/ms" target="_blank" rel="noopener">tha-ap380:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap380/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap380/pli/ms" target="_blank" rel="noopener">tha-ap380:1-2</a></span>
 </div></div>
 
 Pāḷi "Catunnavutito kappe": chín mươi bốn kiếp; bản Việt ghi chín mươi hai kiếp (xem mục khác biệt). Chiếc quạt (tālavaṇṭa) là vật dụng hằng ngày, được phủ hoa nhài (sumana) rồi dâng đức Phật Siddhattha.
@@ -125,5 +125,5 @@ Phẩm Bodhivandaka gom những cách tôn kính khác nhau: đảnh lễ một 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap373](https://suttacentral.net/tha-ap373/vi/indacanda), [tha-ap374](https://suttacentral.net/tha-ap374/vi/indacanda), [tha-ap375](https://suttacentral.net/tha-ap375/vi/indacanda), [tha-ap376](https://suttacentral.net/tha-ap376/vi/indacanda), [tha-ap377](https://suttacentral.net/tha-ap377/vi/indacanda), [tha-ap378](https://suttacentral.net/tha-ap378/vi/indacanda), [tha-ap379](https://suttacentral.net/tha-ap379/vi/indacanda), [tha-ap380](https://suttacentral.net/tha-ap380/vi/indacanda), [tha-ap381](https://suttacentral.net/tha-ap381/vi/indacanda), [tha-ap382](https://suttacentral.net/tha-ap382/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap373](https://suttacentral.net/tha-ap373/vi/indacanda), [tha-ap374](https://suttacentral.net/tha-ap374/vi/indacanda), [tha-ap375](https://suttacentral.net/tha-ap375/vi/indacanda), [tha-ap376](https://suttacentral.net/tha-ap376/vi/indacanda), [tha-ap377](https://suttacentral.net/tha-ap377/vi/indacanda), [tha-ap378](https://suttacentral.net/tha-ap378/vi/indacanda), [tha-ap379](https://suttacentral.net/tha-ap379/vi/indacanda), [tha-ap380](https://suttacentral.net/tha-ap380/vi/indacanda), [tha-ap381](https://suttacentral.net/tha-ap381/vi/indacanda), [tha-ap382](https://suttacentral.net/tha-ap382/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap373](https://suttacentral.net/tha-ap373/pli/ms), [tha-ap374](https://suttacentral.net/tha-ap374/pli/ms), [tha-ap375](https://suttacentral.net/tha-ap375/pli/ms), [tha-ap376](https://suttacentral.net/tha-ap376/pli/ms), [tha-ap377](https://suttacentral.net/tha-ap377/pli/ms), [tha-ap378](https://suttacentral.net/tha-ap378/pli/ms), [tha-ap379](https://suttacentral.net/tha-ap379/pli/ms), [tha-ap380](https://suttacentral.net/tha-ap380/pli/ms), [tha-ap381](https://suttacentral.net/tha-ap381/pli/ms), [tha-ap382](https://suttacentral.net/tha-ap382/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

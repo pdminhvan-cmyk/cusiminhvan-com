@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.2.7 Bhikkhusaṁghapariharaṇapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘tathāgatassa kho, ānanda, na evaṁ hoti “ahaṁ bhikkhusaṅghaṁ pariharissāmī”ti vā, “mamuddesiko bhikkhusaṅgho”ti vā’ti. Puna ca metteyyassa bhagavato sabhāvaguṇaṁ paridīpayamānena bhagavatā evaṁ bhaṇitaṁ— ‘so anekasahassaṁ bhikkhusaṅghaṁ pariharissati, seyyathāpi ahaṁ etarahi anekasataṁ bhikkhusaṅghaṁ pariharāmī’ti.</p>
 <p class="viet">“Này Ānanda, Như Lai không khởi ý như vầy: ‘Ta sẽ quản trị hội chúng tỳ khưu’ hoặc là: ‘Hội chúng tỳ khưu là thuộc sự chỉ đạo của Ta.’ Và thêm nữa, trong khi làm sáng tỏ đức hạnh về bản thể của đức Thế Tôn Metteyya, Ngài đã nói như vầy: ‘Vị ấy sẽ quản trị hội chúng tỳ khưu nhiều ngàn năm, cũng giống như Ta hiện nay quản trị hội chúng tỳ khưu nhiều trăm năm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt ghi “nhiều trăm năm”; Pāḷi <span class="pali">anekasataṁ bhikkhusaṅghaṁ</span> nghĩa là “hội chúng nhiều trăm vị”.
@@ -60,7 +60,7 @@ Bản Việt ghi “nhiều trăm năm”; Pāḷi <span class="pali">anekasata�
 <div class="kinh"><div class="kinh-head">Hội chúng theo Như Lai · Mil 5.2.7 Bhikkhusaṁghapariharaṇapañha</div><div class="kinh-body">
 <p class="pali">Etasmiñca, mahārāja, pañhe eko attho sāvaseso, eko attho niravaseso. Na, mahārāja, tathāgato parisāya anugāmiko, parisā pana tathāgatassa anugāmikā. Sammuti, mahārāja, esā ‘ahan’ti ‘mamā’ti, na paramattho eso, vigataṁ, mahārāja, tathāgatassa pemaṁ, vigato sineho, ‘mayhan’tipi tathāgatassa gahaṇaṁ natthi, upādāya pana avassayo hoti.</p>
 <p class="viet">“Tâu đại vương, ở câu hỏi này, một ý nghĩa có sự thiếu sót, một ý nghĩa không có sự thiếu sót. Tâu đại vương, đức Như Lai không phụ thuộc vào tập thể, trái lại tập thể phụ thuộc vào đức Như Lai. Tâu đại vương, điều này là quan niệm chung: ‘tôi,’ ‘của tôi,’ điều này không phải là ý nghĩa tuyệt đối. Tâu đại vương, đối với đức Như Lai việc được lìa xa là điều ưa thích, việc được lìa xa là điều yêu mến. Đối với đức Như Lai không có sự nắm giữ như là ‘của tôi.’ Tuy nhiên, do sự bám víu mà có sự nương nhờ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Quy ước (<span class="pali">sammuti</span>) và ý nghĩa tuyệt đối (<span class="pali">paramattha</span>) là hai tầng ngôn ngữ.
@@ -70,7 +70,7 @@ Quy ước (<span class="pali">sammuti</span>) và ý nghĩa tuyệt đối (<sp
 <div class="kinh"><div class="kinh-head">Đại địa nâng đỡ · Mil 5.2.7 Bhikkhusaṁghapariharaṇapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, pathavī bhūmaṭṭhānaṁ sattānaṁ patiṭṭhā hoti upassayaṁ, pathaviṭṭhā cete sattā, na ca mahāpathaviyā ‘mayhete’ti apekkhā hoti; evameva kho, mahārāja, tathāgato sabbasattānaṁ patiṭṭhā hoti upassayaṁ, tathāgataṭṭhā cete sattā, na ca tathāgatassa ‘mayhete’ti apekkhā hoti.</p>
 <p class="viet">“Tâu đại vương, giống như địa cầu đất là nơi nâng đỡ cho các chúng sanh có sự cư ngụ ở mặt đất. Và các chúng sanh này cư ngụ ở địa cầu. Nhưng đại địa cầu không có điều mong mỏi ở những người ấy rằng: ‘Họ thuộc về tôi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như Lai là nơi nương tựa cho chúng sanh mà không có ý sở hữu.
@@ -80,7 +80,7 @@ Như Lai là nơi nương tựa cho chúng sanh mà không có ý sở hữu.
 <div class="kinh"><div class="kinh-head">Đám mây mưa · Mil 5.2.7 Bhikkhusaṁghapariharaṇapañha</div><div class="kinh-body">
 <p class="pali">Evameva kho, mahārāja, tathāgato sabbasattānaṁ kusaladhamme janeti anupāleti, satthūpajīvino cete sattā sabbe, na ca tathāgatassa ‘mayhete’ti apekkhā hoti. Taṁ kissa hetu? Attānudiṭṭhiyā pahīnattā”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế đức Như Lai làm sanh ra và duy trì các pháp thiện đối với tất cả các chúng sanh, và tất cả các chúng sanh này có sự sinh tồn nhờ có đấng Đạo Sư, nhưng đức Như Lai không có điều mong mỏi ở những người ấy rằng: ‘Họ thuộc về tôi.’ Điều ấy có nguyên nhân là gì? Sự dứt bỏ đối với tà kiến về bản thân (tùy ngã kiến).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nguyên nhân sâu xa: đã dứt bỏ tùy ngã kiến. Xem [thân kiến](/tra-cuu/than-kien/).

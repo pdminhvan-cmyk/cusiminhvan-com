@@ -62,7 +62,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Tôi có thức ăn là mủ máu của những loài thú nuôi và của những con người, không chốn nương tựa, và không nơi cư trú, có chỗ nghỉ ngơi là chiếc giường xám xanh (dùng khiêng tử thi).</p>
 <p class="viet">Nhờ vào sự bố thí của Sāriputta, tôi vui sướng, không có sự sợ hãi từ bất cứ đâu. Thưa ngài, tôi đi đến để đảnh lễ bậc hiền trí, đấng bi mẫn ở thế gian.”</p>
 <p class="viet">Chuyện Ngạ Quỷ—Mẹ của Trưởng Lão Sāriputta là thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv14/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

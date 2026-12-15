@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "kim cang", "bát-nhã", "t235", "32 phần", "ưng
 work: "Kim Cang Bát-nhã Ba-la-mật Kinh (金剛般若波羅蜜經)"
 heroImage: "/images/posts/kim-cang-32-phan-hero-v1.webp"
 heroAlt: "Kinh Kim Cang 32 phần — chữ Hán 金剛般若波羅蜜經, mục lục từng phần"
-source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt: HT. Thích Trí Tịnh dịch, trên rongmotamhon.net · Pāli: SuttaCentral (Mahāsaṅgīti) · Việt Nikāya: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt: HT. Thích Trí Tịnh dịch · Pāli: SuttaCentral (Mahāsaṅgīti) · Việt Nikāya: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -22,7 +22,7 @@ Bản Kim Cang phổ biến nhất ở Việt Nam là bản Hán của Ngài [C�
 
 Về nội dung, Kim Cang là cuộc vấn đáp giữa [Đức Phật](/tra-cuu/duc-phat/) và Tôn giả [Tu-bồ-đề](/tra-cuu/subhuti/), xoay quanh một câu hỏi lặp lại hai lần: người phát tâm Bồ-đề thì **tâm nên an trụ thế nào, hàng phục tâm thế nào**. Câu trả lời đi qua nhiều hình ảnh (chiếc bè, núi Tu-di, cát sông Hằng, vua Ca-lợi), nhưng trục chính chỉ một: làm mọi việc lành mà **không trụ vào tướng**, không thấy có "ta" làm, có "người" nhận.
 
-Bản Việt trích trong bài là của **HT. Thích Trí Tịnh**, lấy từ kho Kinh Bắc truyền rongmotamhon.net; Pāli và bản Việt Nikāya lấy từ SuttaCentral.
+Bản Việt trích trong bài là của **HT. Thích Trí Tịnh**, lấy từ kho Kinh Bắc truyền ; Pāli và bản Việt Nikāya lấy từ SuttaCentral.
 
 ## Mục lục 32 phần
 
@@ -90,7 +90,7 @@ Kim Cang kết bằng bài kệ bốn câu nổi tiếng nhất của kinh (ph�
 <p class="viet">Khác nào mộng, huyễn, khác gì điện, sương.</p>
 <p class="viet">Như bóng nước, như ảnh-tượng.</p>
 <p class="viet">Xét suy như thế cho thường chớ quên!</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752b28–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752b28–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trong sáu hình ảnh của câu kệ Hán (mộng, huyễn, bọt, bóng, sương, điện), hai hình ảnh "huyễn" (trò ảo thuật) và "bọt" (<span class="han">泡</span>, bọt, bong bóng nước) đã có trong bài kệ cuối của Kinh Bọt Nước thuộc Tương Ưng Bộ:
@@ -130,7 +130,7 @@ Phần 26 có bài kệ mà nhiều người thuộc lòng:
 <p class="viet">Dùng tiếng tăm cầu ta,</p>
 <p class="viet">Người ấy tu đạo tà!</p>
 <p class="viet">Chẳng thấy được Như-Lai.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752a17–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752a17–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Tương Ưng Bộ kể chuyện Tỳ-kheo Vakkali bệnh nặng, chỉ mong được thấy Đức Phật lần cuối. Khi Đức Phật đến, Ngài nói:
@@ -154,7 +154,7 @@ Câu trả lời đầu tiên cho câu hỏi tâm nên trụ thế nào là ph�
 <div class="kinh"><div class="kinh-head">Phần 3: độ tất cả mà không thấy chúng sinh được độ - T0235</div><div class="kinh-body">
 <p class="han">佛告須菩提：「諸菩薩摩訶薩應如是降伏其心：『所有一切眾生之類，若卵生、若胎生、若濕生、若化生，若有色、若無色，若有想、若無想、若非有想非無想，我皆令入無餘涅槃而滅度之。如是滅度無量、無數、無邊眾生，實無眾生得滅度者。』何以故？須菩提！若菩薩有我相、人相、眾生相、壽者相，即非菩薩。</p>
 <p class="viet">Đức Phật bảo ngài Tu-Bồ-Đề: "Các vị đại Bồ-tát phải hàng-phục tâm mình như thế này: bao nhiêu những loài chúng-sanh, hoặc là loài noãn-sanh, hoặc loài thai-sanh, hoặc loài thấp-sanh, hoặc loài hóa-sanh, hoặc loài có hình-sắc, hoặc loài không-hình-sắc, hoặc loài có-tư-tưởng, hoặc loài không-tư-tưởng, hoặc loài chẳng-phải-có-tư-tưởng, mà cũng chẳng-phải-không-tư-tưởng, thời Ta đều làm cho được diệt-độ, và đưa tất cả vào nơi vô-dư niết-bàn. Diệt-độ vô-lượng, vô-số, vô-biên chúng-sanh như thế, mà thiệt không có chúng-sanh nào là kẻ được diệt-độ cả. Tại sao vậy? Này, Tu-Bồ-Đề! Nếu vị Bồ-tát còn có tướng ngã, tướng nhân, tướng chúng-sanh, tướng thọ-giả, thời chẳng phải là Bồ-tát.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 749a05–a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 749a05–a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn "tướng" (ngã, nhân, chúng sinh, thọ giả) là những cách bám vào một cái "ta" cố định. Trong kinh Nikāya, cái "ta" ấy được xem xét qua năm uẩn: Đức Phật hỏi năm vị Tỷ-kheo, cái gì vô thường, khổ, biến hoại thì có nên xem là "của tôi, là tôi" không.
@@ -205,8 +205,8 @@ Chỗ nối giữa hai kinh, theo cách đọc của bài:
 
 ## Nguồn tham khảo
 
-- **Hán văn T235:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 748c–752c — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0235_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA. Tiêu đề 32 phần không có trong văn bản CBETA; bài dùng theo lối chia quen thuộc trong các bản tụng.
-- **Bản Việt T235:** HT. Thích Trí Tịnh dịch, "Kinh Kim Cang Bát Nhã Ba La Mật", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
-- **Pāli:** SuttaCentral, bản Mahāsaṅgīti (CC0): SN 22.95, SN 22.87, SN 22.59 — <a href="https://suttacentral.net/" target="_blank" rel="noopener">suttacentral.net</a>.
+- **Hán văn T235:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 748c–752c — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA. Tiêu đề 32 phần không có trong văn bản CBETA; bài dùng theo lối chia quen thuộc trong các bản tụng.
+- **Bản Việt T235:** HT. Thích Trí Tịnh dịch, "Kinh Kim Cang Bát Nhã Ba La Mật", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_kinh-kim-cang-bat-nha-ba-la-mat_psqlgmc_viet2.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
+- **Pāli:** SuttaCentral, bản Mahāsaṅgīti (CC0): SN 22.95, SN 22.87, SN 22.59 — <a href="https://suttacentral.net/" target="_blank" rel="noopener">bản gốc</a>.
 - **Bản Việt Nikāya:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ, trên SuttaCentral.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

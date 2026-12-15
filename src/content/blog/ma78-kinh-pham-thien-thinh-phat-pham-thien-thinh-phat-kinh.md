@@ -339,4 +339,4 @@ Bài kinh tự giải thích tên gọi: vì có **lời thỉnh cầu của Ph�
 - Bản Việt: [HT. Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma78/vi/tue_sy)
 - Âm Hán-Việt tên kinh (<span class="han">梵天請佛經</span> = "Phạm Thiên Thỉnh Phật Kinh") do chuyển theo bảng `kit/tools/hanviet.json`.
 - Bài song tạng (Pāḷi): [MN49 - Kinh Phạm Thiên Cầu Thỉnh](/blog/mn49-kinh-pham-thien-cau-thinh-brahmanimantanika/)
-- Chú giải (cho bản Pāḷi, dùng khi đối chiếu): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 927–946 — bài này **không** trích nội dung Chú giải cho MA78.
+- Chú giải (cho bản Pāḷi, dùng khi đối chiếu): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 927–946 — bài này **không** trích nội dung Chú giải cho MA78.

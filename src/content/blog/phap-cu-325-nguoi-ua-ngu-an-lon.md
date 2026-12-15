@@ -34,12 +34,12 @@ Muốn giúp vua, Ngài dạy thêm hai câu về người khôn ăn uống vừ
     <p class="pali">Middhī yadā hoti mahagghaso ca,<br/>Niddāyitā samparivattasāyī;<br/>Mahāvarāhova nivāpapuṭṭho,<br/>Punappunaṁ gabbhamupeti mando.</p>
     <p class="viet">Người ưa ngủ, ăn lớn<br/>Nằm lăn lóc qua lại,<br/>Chẳng khác heo no bụng,<br/>Kẻ ngu nhập thai mãi.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp320-333/pli/ms</a> (duyên khởi <span class="pali">Pasenadikosalavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pasenadikosalavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -67,6 +67,6 @@ Cách Đức Phật dạy nhà vua cũng đáng học. Ngài không cấm, khôn
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp320-333/pli/ms](https://suttacentral.net/dhp320-333/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Voi: [suttacentral.net/dhp320-333/vi/phantuananh](https://suttacentral.net/dhp320-333/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp325/en/sujato](https://suttacentral.net/dhp325/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pasenadikosalavatthu" (chuyện vua Pasenadi nước Kosala); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pasenadikosalavatthu" (chuyện vua Pasenadi nước Kosala); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)

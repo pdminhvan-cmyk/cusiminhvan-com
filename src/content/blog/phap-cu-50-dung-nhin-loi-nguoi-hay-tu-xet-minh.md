@@ -35,12 +35,12 @@ Những lời cay độc ấy cứ vang vọng trong đầu người nữ cư s�
     <p class="han">不務觀彼，　　作與不作，<br/>常自省身，　　知正不正。</p>
     <p class="viet">Không nên nhìn lỗi người,<br/>Người làm hay không làm.<br/>Nên nhìn tự chính mình,<br/>Có làm hay không làm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Pāṭhikājīvakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pāṭhikājīvakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b04).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất vụ quan bỉ, tác dữ bất tác; thường tự tỉnh thân, tri chánh bất chánh.</em><br/>
 <strong>Nghĩa từ:</strong> 不務 <em>bất vụ</em> = chớ mải, đừng lo việc · 觀 <em>quan</em> = nhìn, xét · 彼 <em>bỉ</em> = người kia · 作與不作 <em>tác dữ bất tác</em> = (việc người) đã làm hay chưa làm · 常 <em>thường</em> = luôn luôn · 自省 <em>tự tỉnh</em> = tự xét lại mình · 身 <em>thân</em> = bản thân · 知正不正 <em>tri chánh bất chánh</em> = biết điều đúng, điều chưa đúng (nơi mình).</p>
@@ -69,6 +69,6 @@ Chính câu chuyện là phép thử sống động. Người nữ cư sĩ khôn
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hoa (Pupphavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp50/en/sujato](https://suttacentral.net/dhp50/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nữ cư sĩ và ẩn sĩ lõa thể Pàthika (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản daotrangtuphat.com).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nữ cư sĩ và ẩn sĩ lõa thể Pàthika (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản ).

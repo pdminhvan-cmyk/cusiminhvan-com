@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay (buddhismtoday.com); bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
+Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
 
 ## Lục Độ Tập Kinh sau thời Hai Bà Trưng
 
@@ -32,9 +32,9 @@ Một luận điểm quan trọng của chương là dựa vào lời Đàm Thi�
 
 Nửa sau chương khảo Cựu tạp thí dụ kinh: thông điệp đề cao giới luật, khuynh hướng chính trị hóa giới luật, mầm mống của lối ngộ thiền, và những truyện có quan hệ với văn học Việt Nam. Tác giả cũng bàn niên đại và các yếu tố ngôn ngữ trong Tạp thí dụ kinh.
 
-<div class="kinh"><div class="kinh-head">Chương 2 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 2 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Như vậy, ta được biết vào năm 138 sdl ít nhất có ba bộ kinh bằng tiếng Việt đã được lưu hành trong dân gian.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Tra cứu trong bài
 
@@ -51,7 +51,7 @@ Nửa sau chương khảo Cựu tạp thí dụ kinh: thông điệp đề cao g
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023: <a href="https://chonthieng.com/tu-lieu/le-manh-that-2023-lich-su-phat-giao-viet-nam-3-tap-tai-ban-va-bo-sung-nxb-dong-nai/" target="_blank" rel="noopener">chonthieng.com</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023: <a href="https://chonthieng.com/tu-lieu/le-manh-that-2023-lich-su-phat-giao-viet-nam-3-tap-tai-ban-va-bo-sung-nxb-dong-nai/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

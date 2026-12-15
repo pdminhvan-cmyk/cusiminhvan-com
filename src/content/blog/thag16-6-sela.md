@@ -94,7 +94,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Ba trăm vị tỳ khưu này đứng yên, chắp tay. Bậc đấng Anh Hùng, xin Ngài hãy duỗi ra các bàn chân, hãy để cho các bậc long tượng đảnh lễ đấng Đạo Sư.”</p>
 <p class="viet">Đại đức trưởng lão Sela đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sela.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến sáu là lời Sela: thân Ngài tròn đủ, rực rỡ, màu vàng, răng trắng; mọi [Đại nhân tướng](/tra-cuu/dai-nhan-tuong/) đều có trên thân Ngài; giữa chúng Sa-môn Ngài sáng như mặt trời; cần gì đời Sa-môn khi xứng làm Chuyển Luân Vương, chúa của Jambusaṇḍa; xin Ngài hãy cai trị vương quốc.

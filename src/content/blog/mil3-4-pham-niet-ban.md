@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Nước chấm nhiều vị · Mil 3.4.1 Phassādivinibbhujanapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, rañño sūdo arasaṁ vā rasaṁ vā kareyya, so tattha dadhimpi pakkhipeyya, loṇampi pakkhipeyya, siṅgiverampi pakkhipeyya, jīrakampi pakkhipeyya, maricampi pakkhipeyya, aññānipi pakārāni pakkhipeyya, tamenaṁ rājā evaṁ vadeyya, ‘dadhissa me rasaṁ āhara, loṇassa me rasaṁ āhara, siṅgiverassa me rasaṁ āhara, jīrakassa me rasaṁ āhara, maricassa me rasaṁ āhara, sabbesaṁ me pakkhittānaṁ rasaṁ āharā’ti. Sakkā nu kho, mahārāja, tesaṁ rasānaṁ ekatobhāvagatānaṁ vinibbhujitvā vinibbhujitvā rasaṁ āharituṁ ambilattaṁ vā lavaṇattaṁ vā tittakattaṁ vā kaṭukattaṁ vā kasāyattaṁ vā madhurattaṁ vā”ti? “Na hi, bhante, sakkā tesaṁ rasānaṁ ekatobhāvagatānaṁ vinibbhujitvā vinibbhujitvā rasaṁ āharituṁ ambilattaṁ vā lavaṇattaṁ vā tittakattaṁ vā kaṭukattaṁ vā kasāyattaṁ vā madhurattaṁ vā, api ca kho pana sakena sakena lakkhaṇena upaṭṭhahantī”ti. “Evameva kho, mahārāja, na sakkā imesaṁ dhammānaṁ ekatobhāvagatānaṁ vinibbhujitvā vinibbhujitvā nānākaraṇaṁ paññāpetuṁ ‘ayaṁ phasso, ayaṁ vedanā, ayaṁ saññā, ayaṁ cetanā, idaṁ viññāṇaṁ, ayaṁ vitakko, ayaṁ vicāro’ti, api ca kho pana sakena sakena lakkhaṇena upaṭṭhahantī”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế đối với các pháp được gom chung thành một bản thể này, không thể nào lần lượt tách rời và chỉ ra sự khác biệt của chúng: ‘cái này là xúc, cái này là thọ, cái này là tưởng, cái này là tư, cái này là thức, cái này là tầm, cái này là tứ,’ mặc dầu chúng hiện diện với đặc điểm riêng của từng pháp một.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xúc, thọ, tưởng, tư, thức, tầm, tứ cùng sanh trong một sát-na tâm nên không thể nhặt riêng từng thứ ra, dù mỗi thứ có đặc điểm riêng, như các vị trong một chén nước chấm. Xem [xúc](/tra-cuu/xuc/).
@@ -60,7 +60,7 @@ Xúc, thọ, tưởng, tư, thức, tầm, tứ cùng sanh trong một sát-na t
 <div class="kinh"><div class="kinh-head">Vì sao loài người không giống nhau · Mil 3.4.4 Kammanānākaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, kammānaṁ nānākaraṇena manussā na sabbe samakā, aññe appāyukā, aññe dīghāyukā, aññe bahvābādhā, aññe appābādhā, aññe dubbaṇṇā, aññe vaṇṇavanto, aññe appesakkhā, aññe mahesakkhā, aññe appabhogā, aññe mahābhogā, aññe nīcakulīnā, aññe mahākulīnā, aññe duppaññā, aññe paññavanto. Bhāsitampetaṁ, mahārāja, bhagavatā— ‘kammassakā, māṇava, sattā kammadāyādā kammayonī kammabandhū kammappaṭisaraṇā, kammaṁ satte vibhajati yadidaṁ hīnappaṇītatāyā’”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế vì việc làm khác nhau của các nghiệp mà toàn thể loài người là không giống nhau … Này người thanh niên, chúng sanh là các chủ nhân của nghiệp, là những kẻ thừa tự của nghiệp, có nghiệp là căn nguyên, có nghiệp là thân quyến, có nghiệp là nơi nương tựa, nghiệp phân loại các chúng sanh tức là theo tính chất hạ liệt hay cao quý.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời dùng lại ví dụ cây cối: trái chua hay ngọt tùy hạt giống. Lời Phật được dẫn là câu mở đầu của [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Xem [nghiệp](/tra-cuu/nghiep/).
@@ -70,7 +70,7 @@ Câu trả lời dùng lại ví dụ cây cối: trái chua hay ngọt tùy h�
 <div class="kinh"><div class="kinh-head">Đào giếng khi đã khát · Mil 3.4.5 Vāyāmakaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Taṁ kiṁ maññasi, mahārāja, yadā tvaṁ pipāsito bhaveyyāsi, tadā tvaṁ udapānaṁ khaṇāpeyyāsi, taḷākaṁ khaṇāpeyyāsi ‘pānīyaṁ pivissāmī’”ti? “Na hi, bhante”ti. “Evameva kho, mahārāja, sampatte kāle vāyāmo akiccakaro bhavati, paṭikacceva vāyāmo kiccakaro bhavatī”ti. ‘Paṭikacceva taṁ kayirā, yaṁ jaññā hitamattano; Na sākaṭikacintāya, mantā dhīro parakkame.</p>
 <p class="viet">“Tâu đại vương, đại vương nghĩ gì về điều này? Phải chăng khi nào đại vương bị khát thì khi ấy đại vương mới bảo đào giếng nước, mới bảo đào hồ nước (nghĩ rằng): ‘Ta sẽ uống nước’? … Người biết việc nào lợi ích cho mình thì nên làm việc ấy trước. Không có ý nghĩ như kẻ đánh xe bò, bậc thông minh sáng trí nên cố gắng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tinh tấn để chấm dứt khổ phải làm trước khi khổ đến, như đào giếng trước khi khát, tập trận trước khi có chiến tranh. Xem [tinh tấn](/tra-cuu/tinh-tan/).
@@ -80,7 +80,7 @@ Tinh tấn để chấm dứt khổ phải làm trước khi khổ đến, như 
 <div class="kinh"><div class="kinh-head">Bào thai trong bụng cá sấu · Mil 3.4.6 Nerayikaggiuṇhabhāvapañha</div><div class="kinh-body">
 <p class="pali">“Maññāmi, bhante, kammādhikatena na vilayaṁ gacchatī”ti. “Evameva kho, mahārāja, kammādhikatena nerayikā sattā anekānipi vassasahassāni niraye paccamānā na vilayaṁ gacchanti. Bhāsitampetaṁ, mahārāja, bhagavatā— ‘so na tāva kālaṁ karoti, yāva na taṁ pāpakammaṁ byantīhotī’”ti.</p>
 <p class="viet">“Thưa ngài, trẫm nghĩ do tác động của nghiệp khiến chúng không bị tiêu hoại. … Cho đến khi nào nghiệp ác ấy còn chưa được diệt tận thì chúng sanh địa ngục ấy vẫn không chết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua không tin chúng sanh bị nung nấu ngàn năm mà không tan rã. Nāgasena chỉ ra: đá sỏi tan trong bụng cá sấu cái, nhưng bào thai trong bụng ấy thì không, do sức của nghiệp. Xem [địa ngục](/tra-cuu/dia-nguc/).
@@ -90,7 +90,7 @@ Vua không tin chúng sanh bị nung nấu ngàn năm mà không tan rã. Nāgas
 <div class="kinh"><div class="kinh-head">Nước đặt trên gió · Mil 3.4.7 Pathavisandhārakapañha</div><div class="kinh-body">
 <p class="pali">Thero dhammakarakena udakaṁ gahetvā rājānaṁ milindaṁ saññāpesi— “yathā, mahārāja, imaṁ udakaṁ vātena ādhāritaṁ, evaṁ tampi udakaṁ vātena ādhāritan”ti.</p>
 <p class="viet">“Vị trưởng lão đã lấy nước bằng bình đựng nước rồi giúp cho đức vua Milinda hiểu được rằng: “Tâu đại vương, nước này được nâng đỡ bởi gió như thế nào thì nước kia cũng được nâng đỡ bởi gió như thế ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena múc nước bằng bình lọc nước: nước không rơi vì được gió (không khí) nâng đỡ. Một minh họa bằng việc làm thay vì lời nói.
@@ -100,7 +100,7 @@ Nāgasena múc nước bằng bình lọc nước: nước không rơi vì đư�
 <div class="kinh"><div class="kinh-head">Sự diệt tận là Niết Bàn · Mil 3.4.8 Nirodhanibbānapañha</div><div class="kinh-body">
 <p class="pali">“Sabbe bālaputhujjanā kho, mahārāja, ajjhattikabāhire āyatane abhinandanti abhivadanti ajjhosāya tiṭṭhanti, te tena sotena vuyhanti, na parimuccanti jātiyā jarāya maraṇena sokena paridevena dukkhehi domanassehi upāyāsehi ‘na parimuccanti dukkhasmā’ti vadāmi. Sutavā ca kho, mahārāja, ariyasāvako ajjhattikabāhire āyatane nābhinandati nābhivadati nājjhosāya tiṭṭhati, tassa taṁ anabhinandato anabhivadato anajjhosāya tiṭṭhato taṇhā nirujjhati, taṇhānirodhā upādānanirodho, upādānanirodhā bhavanirodho, bhavanirodhā jātinirodho, jātinirodhā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā nirujjhanti, evametassa kevalassa dukkhakkhandhassa nirodho hoti, evaṁ kho, mahārāja, nirodho nibbānan”ti.</p>
 <p class="viet">“Tâu đại vương, còn vị Thánh đệ tử, có sự học hỏi, không thích thú không tán thưởng, không bám víu vào các nội và ngoại xứ. Trong khi vị ấy không thích thú không tán thưởng, không bám víu vào các nội và ngoại xứ, ái bị diệt tận; do sự diệt tận của ái, có sự diệt tận của thủ; do sự diệt tận của thủ, có sự diệt tận của hữu; do sự diệt tận của hữu, có sự diệt tận của sanh; do sự diệt tận của sanh, già chết sầu bi khổ ưu não bị diệt tận. Như thế là sự diệt tận của toàn bộ khổ uẩn này. Tâu đại vương, sự diệt tận là Niết Bàn nghĩa là như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là chuỗi [duyên khởi](/tra-cuu/duyen-khoi/) chiều diệt: ái diệt thì thủ, hữu, sanh, già chết diệt. Xem [ái](/tra-cuu/ai-tanha/), [Niết Bàn](/tra-cuu/niet-ban/).
@@ -110,7 +110,7 @@ Nāgasena múc nước bằng bình lọc nước: nước không rơi vì đư�
 <div class="kinh"><div class="kinh-head">Ai đạt được Niết Bàn · Mil 3.4.9 Nibbānalabhanapañha</div><div class="kinh-body">
 <p class="pali">“Na kho, mahārāja, sabbeva labhanti nibbānaṁ, api ca kho, mahārāja, yo sammā paṭipanno abhiññeyye dhamme abhijānāti, pariññeyye dhamme parijānāti, pahātabbe dhamme pajahati, bhāvetabbe dhamme bhāveti, sacchikātabbe dhamme sacchikaroti, so labhati nibbānan”ti.</p>
 <p class="viet">“Tâu đại vương, người nào thực hành chân chánh biết rõ các pháp cần được biết rõ, biết toàn diện các pháp cần được biết toàn diện, dứt bỏ các pháp cần được dứt bỏ, tu tập các pháp cần được tu tập, chứng ngộ các pháp cần được chứng ngộ, người ấy đạt được Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm động từ (biết rõ, biết toàn diện, dứt bỏ, tu tập, chứng ngộ) ứng với bốn nhiệm vụ đối với [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
@@ -120,7 +120,7 @@ Năm động từ (biết rõ, biết toàn diện, dứt bỏ, tu tập, chứn
 <div class="kinh"><div class="kinh-head">Biết an lạc khi chưa đạt · Mil 3.4.10 Nibbānasukhajānanapañha</div><div class="kinh-body">
 <p class="pali">“Aññesaṁ, bhante, chinnahatthapādānaṁ paridevitasaddaṁ sutvā jānanti ‘dukkhaṁ hatthapādacchedanan’”ti. “Evameva kho, mahārāja, yesaṁ diṭṭhaṁ nibbānaṁ, tesaṁ saddaṁ sutvā jānāti ‘sukhaṁ nibbānan’”ti.</p>
 <p class="viet">“Thưa ngài, sau khi lắng nghe tiếng rên rỉ của những người khác có tay chân bị chặt đứt, họ biết được sự chặt đứt tay chân là đau đớn. … Tâu đại vương, tương tợ y như thế sau khi lắng nghe những người đã thấy được Niết Bàn mà biết được Niết Bàn là an lạc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người chưa chứng có thể biết Niết Bàn là an lạc qua lời của người đã thấy, như biết đau đớn qua tiếng rên của người khác. Đó là niềm tin có lý do, chưa phải tự chứng.

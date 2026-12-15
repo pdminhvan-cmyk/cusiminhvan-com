@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bài kệ của voi chúa Chaddanta · Mil 5.5.6 Chaddantajotipālārabbhapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā chaddanto nāgarājā— ‘Vadhissametanti parāmasanto, Kāsāvamaddakkhi dhajaṁ isīnaṁ; Dukkhena phuṭṭhassudapādi saññā, Arahaddhajo sabbhi avajjharūpo’ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, điều này cũng đã được đức Thế Tôn nói đến khi là voi chúa Chaddanta:‘Trong khi siết chặt (nghĩ rằng): Ta có thể hủy diệt gã này,’ con voi đã nhìn thấy tấm y ca-sa, biểu tượng của các vị ẩn sĩ. Con thú bị hành hạ đau khổ đã có ý tưởng sanh khởi rằng: Biểu tượng của các vị A-la-hán là cao quý, là hình bóng không thể bị hủy diệt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dù bị thương, voi chúa vẫn thấy y ca-sa là biểu tượng của bậc A-la-hán, không thể hủy diệt.
@@ -60,7 +60,7 @@ Dù bị thương, voi chúa vẫn thấy y ca-sa là biểu tượng của bậ
 <div class="kinh"><div class="kinh-head">Jotipāla chê Phật Kassapa · Mil 5.5.6 Chaddantajotipālārabbhapañha</div><div class="kinh-body">
 <p class="pali">Puna ca bhaṇitaṁ— ‘jotipālamāṇavo samāno kassapaṁ bhagavantaṁ arahantaṁ sammāsambuddhaṁ muṇḍakavādena samaṇakavādena asabbhāhi pharusāhi vācāhi akkosi paribhāsī’ti.</p>
 <p class="viet">“Và thêm nữa, Ngài đã nói rằng: ‘Trong khi là người thanh niên Bà-la-môn Jotipāla thì đã sỉ vả, đã chê bai đức Thế Tôn, bậc A-la-hán, Chánh Đẳng Giác Kassapa bằng những lời nói vô lễ, thô lỗ nói là kẻ trọc đầu, nói là kẻ Sa-môn nhỏ nhoi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một con thú biết kính, còn một người có trí lại chê; đó là chỗ vua thấy mâu thuẫn.
@@ -70,7 +70,7 @@ Một con thú biết kính, còn một người có trí lại chê; đó là c
 <div class="kinh"><div class="kinh-head">Do tác động của gia tộc · Mil 5.5.6 Chaddantajotipālārabbhapañha</div><div class="kinh-body">
 <p class="pali">Jotipālena ca māṇavena kassapo bhagavā arahaṁ sammāsambuddho muṇḍakavādena samaṇakavādena asabbhāhi pharusāhi vācāhi akkuṭṭho paribhāsito, tañca pana jātivasena kulavasena. Jotipālo, mahārāja, māṇavo assaddhe appasanne kule paccājāto, tassa mātāpitaro bhaginibhātaro dāsidāsaceṭakaparivārakamanussā brahmadevatā brahmagarukā, te ‘brāhmaṇā eva uttamā pavarā’ti avasese pabbajite garahanti jigucchanti, tesaṁ taṁ vacanaṁ sutvā jotipālo māṇavo ghaṭikārena kumbhakārena satthāraṁ dassanāya pakkosito evamāha— ‘kiṁ pana tena muṇḍakena samaṇakena diṭṭhenā’ti.</p>
 <p class="viet">“Tuy nhiên, điều đó là do tác động của dòng dõi, do tác động của gia tộc. Tâu đại vương, thanh niên Bà-la-môn Jotipāla đã được sanh ra ở gia tộc không có đức tin, không có tịnh tín. Cha mẹ, anh chị em, và những người tôi trai, tớ gái, kẻ hầu, và tùy tùng của anh ta là những người thờ phụng đấng Brahmā, kính trọng đấng Brahmā. Họ (nghĩ rằng): ‘Chỉ có các vị Bà-la-môn là tối thượng, cao quý’ rồi chê trách, nhờm gớm các vị xuất gia còn lại. Thanh niên Bà-la-môn Jotipāla đã nghe điều ấy từ những người ấy, nên khi được người thợ làm đồ gốm Ghaṭīkāra mời mọc về việc diện kiến đấng Đạo Sư đã nói như vầy: ‘Cái gì với việc diện kiến vị Sa-môn nhỏ nhoi trọc đầu của ngươi?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Môi trường gia đình định hình cách nhìn, đến cả một vị Bồ Tát cũng chịu ảnh hưởng.
@@ -80,7 +80,7 @@ Môi trường gia đình định hình cách nhìn, đến cả một vị Bồ
 <div class="kinh"><div class="kinh-head">Thuốc trường sanh gần thuốc độc · Mil 5.5.6 Chaddantajotipālārabbhapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, amataṁ visamāsajja tittakaṁ hoti, yathā ca sītodakaṁ aggimāsajja uṇhaṁ hoti; evameva kho, mahārāja, jotipālo māṇavo assaddhe appasanne kule paccājāto, so kulavasena andho hutvā tathāgataṁ akkosi paribhāsi.</p>
 <p class="viet">“Tâu đại vương, giống như thuốc trường sanh sau khi đặt gần thuốc độc thì trở nên đắng. Và giống như nước mát sau khi để gần ngọn lửa thì trở nên nóng. Tâu đại vương, tương tợ y như thế thanh niên Bà-la-môn Jotipāla đã được sanh ra ở gia tộc không có đức tin, không có tịnh tín; anh ta, sau khi trở nên mù quáng vì tác động của gia tộc, đã sỉ vả, đã chê bai đức Như Lai.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phẩm chất tốt vẫn có thể bị che lấp khi đặt sai chỗ.
@@ -90,7 +90,7 @@ Phẩm chất tốt vẫn có thể bị che lấp khi đặt sai chỗ.
 <div class="kinh"><div class="kinh-head">Khối lửa gặp nước · Mil 5.5.6 Chaddantajotipālārabbhapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, jalitapajjalito mahāaggikkhandho sappabhāso udakamāsajja upahatappabhātejo sītalo kāḷako bhavati paripakkanigguṇḍiphalasadiso; evameva kho, mahārāja, jotipālo māṇavo puññavā saddho ñāṇavipulasappabhāso assaddhe appasanne kule paccājāto, so kulavasena andho hutvā tathāgataṁ akkosi paribhāsi, upagantvā ca buddhaguṇamaññāya ceṭakabhūto viya ahosi, jinasāsane pabbajitvā abhiññā ca samāpattiyo ca nibbattetvā brahmalokūpago ahosī”ti.</p>
 <p class="viet">“Tâu đại vương, giống như khối lửa lớn đã được đốt lên phát cháy, có ánh sáng, sau khi gặp nước thì trở nên có màu đen, mát lạnh, ánh sáng và sức nóng bị mất đi, tợ như trái cây nigguṇḍi đã được chín muồi. Tâu đại vương, tương tợ y như thế thanh niên Bà-la-môn Jotipāla có phước đức, có đức tin, có sự sáng láng bao la của trí tuệ, sau khi đã được sanh ra ở gia tộc không có đức tin, không có tịnh tín; anh ta, sau khi trở nên mù quáng vì tác động của gia tộc, đã sỉ vả, đã chê bai đức Như Lai, và sau khi đi đến gần và đã biết được ân đức của Phật thì đã trở thành như là người hầu, và sau khi xuất gia trong Giáo Pháp của đấng Chiến Thắng, đã làm sanh khởi các thắng trí và các thiền chứng, rồi đã đi đến cõi Phạm Thiên.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ánh sáng tạm bị dập tắt, nhưng khi gặp được Phật thì phước đức và trí tuệ của Jotipāla hiện lại.

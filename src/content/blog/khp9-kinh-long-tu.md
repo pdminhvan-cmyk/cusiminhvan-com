@@ -109,7 +109,7 @@ Giữ giới, đủ chánh kiến,
 Nhiếp phục được tham ái,
 Đối với các dục vọng,
 Không còn phải tái sanh, Đi đến thai tạng nữa.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp9/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp9/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp9/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp9/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp9/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp9/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

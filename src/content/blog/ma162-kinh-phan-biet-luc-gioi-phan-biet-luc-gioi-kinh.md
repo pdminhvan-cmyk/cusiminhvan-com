@@ -455,4 +455,4 @@ Theo SuttaCentral, MA162 có bản **Pāḷi tương đương đầy đủ** là
 - Nguyên văn Hán: [MA 162 — SuttaCentral (Taishō T26)](https://suttacentral.net/ma162/lzh/taisho)
 - Bản Việt: [HT. Thích Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma162/vi/tue_sy)
 - Bản Pāḷi tương đương: [MN 140 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn140/pli/ms); bài trên trang: [MN140 - Kinh Giới Phân Biệt](/blog/mn140-kinh-gioi-phan-biet-dhatuvibhanga/)
-- Chú giải (thứ cấp, cho bối cảnh Pāḷi — bài này **không** trích nội dung Chú giải): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (thứ cấp, cho bối cảnh Pāḷi — bài này **không** trích nội dung Chú giải): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

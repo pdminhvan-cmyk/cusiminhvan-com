@@ -13,7 +13,7 @@ faq:
   - { q: "Các pháp \"đã lóng tai nghe\" đem lại lợi ích gì?", a: "Theo sách, người đã nghe pháp có thể đạt được sự thù thắng khi đang gắn bó tu tập, khi là người bệnh, vào lúc chết, khi tái sanh làm vị Thiên nhân, hoặc do sự luyến ái với Pháp mà đạt quả vị Độc Giác." }
   - { q: "Bốn hay năm điều lợi ích?", a: "Bản BJT ghi \"bốn điều lợi ích\", bản Miến Điện và PTS ghi \"năm\" (pañcānisaṁsā). Người dịch theo chữ \"bốn\" của BJT nhưng chú rằng đúng ra phải là năm, như ở phần (8) trang 39 của bản Việt." }
   - { q: "Ba tuệ được giải thế nào?", a: "Điều khéo tích lũy qua lời nói, qua tiếng nói của người khác là tuệ văn; pháp đã được suy nghĩ kỹ bằng ý là tuệ tư; điều đã khéo thấu triệt bằng (chánh) kiến là tuệ tu." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ai đạt được, khi nào · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha yo puggalo dhammānusārī tassa yadi sotānugatā dhammā honti so yuñjanto pāpuṇāti. Yo dhammānusārī mudindriyo, so gilāno pāpuṇāti.</p>
 <p class="viet">"Ở đấy, người nào có xu hướng về pháp, đối với người ấy nếu các pháp là đã được lóng tai nghe, thì người ấy đạt được (sự thù thắng) trong khi đang gắn bó; người nào có xu hướng về pháp có quyền yếu kém thì đạt được khi là người bệnh;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách xếp thời điểm đạt được theo căn tánh: người thiên về pháp, căn bén thì đạt ngay khi tu; căn yếu hơn thì đến lúc bệnh, lúc chết, hay khi đã sanh lên cõi trời.
@@ -56,7 +56,7 @@ Sách xếp thời điểm đạt được theo căn tánh: người thiên về
 <div class="kinh"><div class="kinh-head">Nhớ lại ở cõi trời · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">So evaṁ jānāti “ayaṁ so dhammavinayo yattha mayaṁ pubbe manussabhūtā brahmacariyaṁ carimhā”ti.</p>
 <p class="viet">"Người ấy biết như vầy: “Đây chính là Pháp và Luật mà trước đây, trong lúc làm người, chúng ta đã thực hành Phạm hạnh.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điều đã nghe kỹ không mất: sanh lên làm Thiên nhân, người ấy nhận ra lại Pháp đã học khi còn làm người và tiếp tục đạt được.
@@ -66,7 +66,7 @@ Sách xếp thời điểm đạt được theo căn tánh: người thiên về
 <div class="kinh"><div class="kinh-head">Ba tuệ · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yā paratoghosena vacasā suparicitā, ayaṁ sutamayī paññā. Ye pana dhammā honti manasā anupekkhitā, ayaṁ cintāmayī paññā. Yaṁ diṭṭhiyā suppaṭividdhā, ayaṁ bhāvanāmayī paññā.</p>
 <p class="viet">"Điều nào khéo được tích lũy qua lời nói, qua tiếng nói của người khác, đây là tuệ văn. Còn những pháp nào đã được suy nghĩ kỹ lưỡng bằng ý, đây là tuệ tư. Điều nào đã khéo được thấu triệt bằng (chánh) kiến, đây là tuệ tu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn câu kinh được nối với [tam tuệ](/tra-cuu/tam-tue/): nghe, suy xét, tu tập mà thấy.
@@ -76,7 +76,7 @@ Bốn câu kinh được nối với [tam tuệ](/tra-cuu/tam-tue/): nghe, suy x
 <div class="kinh"><div class="kinh-head">Ba sự thoát ra · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Sotānugatā dhammāti kāmānaṁ nissaraṇaṁ dasseti. Manasā anupekkhitāti rūpadhātuyā nissaraṇaṁ dasseti. Diṭṭhiyā suppaṭividdhāti tedhātukānaṁ nissaraṇaṁ dasseti.</p>
 <p class="viet">"‘Các pháp đã được lóng tai nghe’: Ngài giúp cho thấy sự thoát ra đối với các dục. ‘Đã được suy nghĩ kỹ lưỡng bằng ý’: Ngài giúp cho thấy sự thoát ra đối với Sắc Giới. ‘Đã khéo được thấu triệt bằng (chánh) kiến’: Ngài giúp cho thấy sự thoát ra đối với Tam Giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi bậc hiểu biết tương ứng với một tầng ra khỏi: khỏi dục, khỏi sắc giới, rồi khỏi cả ba cõi.
@@ -86,7 +86,7 @@ Mỗi bậc hiểu biết tương ứng với một tầng ra khỏi: khỏi d�
 <div class="kinh"><div class="kinh-head">Sự kết nối · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Sutena sutamayipaññaṁ paṭilabhati. Cintāya cintāmayipaññaṁ bhāvanāya bhāvanāmayipaññaṁ paṭilabhati.</p>
 <p class="viet">"Đạt được tuệ văn do đã nghe, đạt được tuệ tư do đã suy nghĩ, đạt được tuệ tu do sự tu tập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một câu ngắn tóm thứ tự của cả việc học: không bỏ qua được bước nghe.
@@ -96,7 +96,7 @@ Một câu ngắn tóm thứ tự của cả việc học: không bỏ qua đư�
 <div class="kinh"><div class="kinh-head">Hai lối thực hành · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Assavanena ca amanasikārena ca appaṭivedhena ca sakkāyasamudayagāminī paṭipadā vuttā. Savanena ca manasikārena ca paṭivedhena ca sakkāyanirodhagāminī paṭipadā vuttā.</p>
 <p class="viet">"Do không lắng nghe, do không tác ý, và do không thấu triệt, lối thực hành đưa đến nhân sanh của hiện thân được nói đến. Do lắng nghe, do tác ý, và do thấu triệt, lối thực hành đưa đến sự diệt tận của hiện thân được nói đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự xoay vần đặt hai chiều cạnh nhau: không nghe dẫn đến tiếp tục "hiện thân", nghe và thấu triệt dẫn đến sự diệt tận của nó.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng sự xoay vần đặt hai chiều cạnh nhau: kh�
 <div class="kinh"><div class="kinh-head">Duyên và nhân của việc nghe · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Parikkhāroti dhammassavanassa payirupāsanā paccayo, saddhā hetu.</p>
 <p class="viet">"Đối với việc lắng nghe Giáo Pháp, việc ngồi gần là duyên, niềm tin là nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Muốn nghe được pháp phải đến gần người giảng (duyên) và có [niềm tin](/tra-cuu/tin-saddha/) (nhân).

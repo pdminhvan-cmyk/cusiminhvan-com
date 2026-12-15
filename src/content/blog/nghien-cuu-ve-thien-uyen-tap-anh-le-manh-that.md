@@ -20,15 +20,15 @@ index: false
 
 ## Bối cảnh
 
-In lần đầu bằng rônêô năm 1976 (Tu thư Vạn Hạnh), tái bản năm 1999 (Nxb TP. Hồ Chí Minh, khoảng 920 trang) và 2006 (Nxb Phương Đông). Lời tựa bản 1999 còn lưu trên trang Tu viện Quảng Đức.
+In lần đầu bằng rônêô năm 1976 (Tu thư Vạn Hạnh), tái bản năm 1999 (Nxb TP. Hồ Chí Minh, khoảng 920 trang) và 2006 (Nxb Phương Đông).
 
 ## Những điểm mới của lần in 1999
 
 Theo lời tựa, tác giả tái dựng quá trình truyền bản Thiền uyển tập anh qua các đời Trần, Hồ, Lê sơ và Lê; có trong tay cả bản Lê I (1715) lẫn Lê II (khoảng 1750) nên phân biệt được hai bản; in lại bản 1715 vốn đã thất lạc ở thư viện Hán Nôm; mô tả khuyết tật của bản chép tay A.2767; đánh số các thiền sư và ghi niên đại dương lịch đã điều chỉnh; bổ sung phụ lục trích văn từ các truyền bản.
 
-<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (tuvienquangduc.com.au)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa</div><div class="kinh-body">
 <p class="viet">sách Nghiên cứu về Thiền uyển tập anh này là bản in lại của lần in thứ nhất năm 1976</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (tuvienquangduc.com.au) (<a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">www.tuvienquangduc.com.au</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (<a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Về tác giả Thiền uyển tập anh
 
@@ -36,7 +36,7 @@ Bản 1976 đề nghị thiền sư Kim Sơn có thể là người chấp bút.
 
 <div class="kinh"><div class="kinh-head">Đánh giá của Văn hóa Nghệ An - Văn hóa Nghệ An, Mấy vấn đề đặt ra từ Nghiên cứu về Thiền uyển tập anh</div><div class="kinh-body">
 <p class="viet">Có thể coi đây là những công trình khảo cứu, phiên dịch chuyên sâu và cơ bản nhất về biệt tập TUTA từ trước đến nay.</p>
-<span class="kinh-cite">Trích: Văn hóa Nghệ An, Mấy vấn đề đặt ra từ Nghiên cứu về Thiền uyển tập anh (<a href="http://vanhoanghean.com.vn/chi-tiet-tin-tuc/4972-may-van-de-dat-ra-tu-nghien-cuu-ve-thien-uyen-tap-anh-1" target="_blank" rel="noopener">vanhoanghean.com.vn</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Văn hóa Nghệ An, Mấy vấn đề đặt ra từ Nghiên cứu về Thiền uyển tập anh (<a href="http://vanhoanghean.com.vn/chi-tiet-tin-tuc/4972-may-van-de-dat-ra-tu-nghien-cuu-ve-thien-uyen-tap-anh-1" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
@@ -55,7 +55,7 @@ Bài viết trên Văn hóa Nghệ An đánh giá cao tầm bao quát tư liệu
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (tuvienquangduc.com.au): <a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">www.tuvienquangduc.com.au</a>
-- Văn hóa Nghệ An, Mấy vấn đề đặt ra từ Nghiên cứu về Thiền uyển tập anh: <a href="http://vanhoanghean.com.vn/chi-tiet-tin-tuc/4972-may-van-de-dat-ra-tu-nghien-cuu-ve-thien-uyen-tap-anh-1" target="_blank" rel="noopener">vanhoanghean.com.vn</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa: <a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">bản gốc</a>
+- Văn hóa Nghệ An, Mấy vấn đề đặt ra từ Nghiên cứu về Thiền uyển tập anh: <a href="http://vanhoanghean.com.vn/chi-tiet-tin-tuc/4972-may-van-de-dat-ra-tu-nghien-cuu-ve-thien-uyen-tap-anh-1" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

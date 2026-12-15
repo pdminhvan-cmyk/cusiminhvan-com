@@ -148,4 +148,4 @@ Theo bảng trên, thứ tự hạng năm và hạng sáu trong hai bản bị �
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma6/vi/tue_sy](https://suttacentral.net/ma6/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma6](https://suttacentral.net/ma6)
 - Pāḷi tương đương: AN7.55, [suttacentral.net/an7.55](https://suttacentral.net/an7.55)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

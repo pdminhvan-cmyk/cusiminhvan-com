@@ -66,7 +66,7 @@ Sau khi mười sáu học trò được giải đáp, Tôn giả Piṅgiya tr�
 <p class="viet">1152. “Sau khi lắng nghe lời nói của bậc hiền trí, tôi đây càng thêm tịnh tín. Ngài là bậc Chánh Đẳng Giác, có màn che đã được cuốn lên, không cọc nhọn (ô nhiễm), có tài biện giải.</p>
 <p class="viet">1153. Sau khi biết rõ chư Thiên bậc cao, Ngài đã hiểu tất cả từ thấp đến cao. Bậc Đạo Sư, vị làm chấm dứt các câu hỏi của những người có sự nghi hoặc, của những người bộc lộ cho biết.</p>
 <p class="viet">1154. Đương nhiên, tôi sẽ đi đến trạng thái (Niết Bàn) không bị tiêu hoại, không bị lay chuyển, điều tương đương với pháp (Niết Bàn) ấy là không có ở bất cứ đâu. Sự nghi hoặc của tôi về nơi này (Niết Bàn) là không có. Như vậy xin Ngài hãy ghi nhận tôi là người có tâm đã được khẳng định.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#17" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.19/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.19/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#17" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

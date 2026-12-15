@@ -125,4 +125,4 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 - Hán: Trung A-hàm, T26, quyển 23, kinh số 94: [CBETA T0026_023](https://cbetaonline.dila.edu.tw/zh/T0026_023)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma94/vi/tue_sy](https://suttacentral.net/ma94/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma94](https://suttacentral.net/ma94)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

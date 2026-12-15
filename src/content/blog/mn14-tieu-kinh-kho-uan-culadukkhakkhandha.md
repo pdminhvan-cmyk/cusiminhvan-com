@@ -324,5 +324,5 @@ Trong Pāḷi tạng, MN14 đi liền với **MN13 — Đại Kinh Khổ Uẩn (
 - English — Bhikkhu Sujato, *The Shorter Discourse on the Mass of Suffering*: [suttacentral.net/mn14/en/sujato](https://suttacentral.net/mn14/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn14](https://suttacentral.net/mn14)
 - Hán tạng tương đương đầy đủ — [MA100 — Kinh Khổ Ấm (Trung A-hàm 100)](/blog/ma100-kinh-kho-am-kho-am-kinh/) (đã đăng trên site); nguyên văn Hán: [suttacentral.net/ma100](https://suttacentral.net/ma100)
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Tiểu kinh Khổ Uẩn, tr. 402–407)
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Tiểu kinh Khổ Uẩn, tr. 402–407)
 inh.pdf) (Tiểu kinh Khổ Uẩn, tr. 402–407)

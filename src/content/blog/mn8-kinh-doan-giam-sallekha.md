@@ -339,8 +339,8 @@ Các thuật ngữ liên quan: [sở kiến và ngã luận](/tra-cuu/than-nga/)
 
 ## Nguồn tham khảo
 
-- Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 8 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn8/pli/ms)
+- Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 8 — SuttaCentral](https://suttacentral.net/mn8/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [suttacentral.net/mn8/vi/minh_chau](https://suttacentral.net/mn8/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [suttacentral.net/mn8/en/sujato](https://suttacentral.net/mn8/en/sujato)
 - Bài song tạng (Hán): [MA91 - Kinh Chu-na Vấn Kiến (Trung A-hàm 91)](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/)
-- Chú Giải Trung Bộ Kinh, bản Việt (Sallekhasuttavaṇṇanā, tr. 214-230): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh, bản Việt (Sallekhasuttavaṇṇanā, tr. 214-230): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

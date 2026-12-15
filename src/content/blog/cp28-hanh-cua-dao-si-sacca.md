@@ -51,7 +51,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="pali">“Punāparaṁ yadā homi,<br/>Tāpaso saccasavhayo;<br/>Saccena lokaṁ pālesiṁ,<br/>Samaggaṁ janamakāsahan”ti.<br/>Saccatāpasacariyaṁ aṭṭhamaṁ.</p>
 <p class="viet">Vào một thời điểm khác nữa, khi ta là đạo sĩ khổ hạnh tên gọi Sacca. Ta đã hộ trì thế gian bằng sự chân thật; ta đã làm cho mọi người hợp nhất.</p>
 <p class="viet">Hạnh của đạo sĩ Sacca là phần thứ tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp28/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp28/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp28/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

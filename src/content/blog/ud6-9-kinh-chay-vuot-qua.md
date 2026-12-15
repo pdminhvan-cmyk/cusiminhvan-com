@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ Ud 6.9 so sánh điều gì?", a: "Có những người chạy vượt qua mà không đạt đến lõi, làm tăng thêm những trói buộc mới, như côn trùng lao vào ngọn lửa; đó là những người bám vào điều được thấy, được nghe." }
   - { q: "Tên kinh nghĩa là gì?", a: "Upātidhāvanti là chữ đầu bài kệ, nghĩa là chạy vượt qua, chạy quá. Tên Việt của bài được đặt theo nghĩa ấy." }
   - { q: "Ud 6.9 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 29." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.9"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn của ông Anàathapindika. Lúc bấy giờ, Thế Tôn đang ngồi giữa trời, trong đêm tối mù mịt, với những cây đèn dầu đang chói sáng. Lúc bấy giờ, nhiều loại côn trùng có cánh tiếp tục rơi vào trong những đèn dầu ấy và gặp phải tai nạn, gặp phải hoại diệt, gặp phải tai nạn hoại diệt. Thế Tôn thấy nhiều loại côn trùng có cánh tiếp tục rơi vào...</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy nói lên lời cảm hứng:</p>
 <p class="viet"><em>9. Họ chạy gấp vượt qua,<br/>Nhưng bỏ mất lối cây,<br/>Họ làm cho tăng trưởng,<br/>Các trói buộc mới mẻ,<br/>Như các loại côn trùng,<br/>Rơi vào trong ánh sáng,<br/>Có người sống dựa vào<br/>Ðiều được thấy được nghe.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

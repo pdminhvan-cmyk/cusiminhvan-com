@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Khi đức Gotama, đấng Vô Lượng, viên tịch Niết Bàn, có tâm tịnh tín, tôi đã cúng dâng tấm màng lưới bằng vàng được tô điểm với các viên ngọc ma-ni và vàng, được kết chuỗi với các viên ngọc trai, được che phủ bởi mạng lưới bằng vàng.</p>
 <p class="viet">Sau khi đã thực hiện việc làm ấy, là việc tốt lành đã được đức Phật khen ngợi, với nỗi sầu muộn đã được xa lìa, được an vui, tôi khởi tâm hân hoan, không có tật bệnh.”</p>
 <p class="viet">Thiên Cung của Mallikā.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv36/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv36/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv36/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv36/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

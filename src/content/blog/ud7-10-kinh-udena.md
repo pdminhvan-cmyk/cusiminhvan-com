@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật nói gì về các nữ cư sĩ ấy?", a: "Trong số họ có người là bậc Dự lưu, có người là bậc Nhất lai, có người là bậc Bất lai; tất cả mạng chung không phải là không có kết quả." }
   - { q: "Bài kệ Ud 7.10 nói gì?", a: "Đời bị si trói buộc, kẻ ngu bị sanh y trói, bị bóng tối vây quanh, tưởng mọi thứ thường còn; nhưng với người thấy rõ thì không còn vật gì." }
   - { q: "Ud 7.10 liên quan bài nào trên site?", a: "Tích truyện Pháp Cú 21 kể chi tiết chuyện hoàng hậu Sāmāvatī bị thứ hậu Māgandiyā thiêu cung; bài Pháp Cú 21 trên site đã liên kết với Ud 7.10." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.10"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Này các Tỷ-kheo, có nữ cư sĩ là bậc Dự lưu, có nhất bậc Nhất lai, có bậc Bất Lai. Này các Tỷ-kheo, tất cả các nữ cư sĩ ấy mạng chung không phải không có kết quả.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>10. Ðời bị si trói buộc,<br/>Ðược thấy bị tái sanh,<br/>Bị trói bởi sanh y,<br/>Kẻ ngu bị mù vây,<br/>Tự thấy mình thường còn,<br/>Nhưng với ai thấy được,<br/>Sẽ không có vật gì.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

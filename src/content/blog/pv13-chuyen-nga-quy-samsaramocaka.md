@@ -66,7 +66,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Có nước trong, có những bến bãi xinh đẹp, mát mẻ, có mùi thơm, được che phủ bởi nhiều loại sen hồng và sen xanh, tràn ngập nước và phấn hoa.</p>
 <p class="viet">Con đây hưởng lạc, nô đùa, vui sướng, không có sự sợ hãi từ bất cứ đâu. Thưa ngài, con đi đến để đảnh lễ bậc hiền trí, đấng bi mẫn ở thế gian.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Saṁsāramocaka là thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv13/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

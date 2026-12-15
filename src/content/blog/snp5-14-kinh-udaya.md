@@ -54,7 +54,7 @@ Câu hỏi thứ mười ba của các học trò Bà-la-môn Bāvarī (xem [Snp
 <p class="viet">1114. (Đức Thế Tôn nói: “Này Udaya,) thế gian có vui thích là sự ràng buộc? Suy tầm là phương tiện xét đoán của nó. Do lìa bỏ tham ái được gọi là ‘Niết Bàn.’”</p>
 <p class="viet">1115. (Tôn giả Udaya nói:) “Đối với vị đang thực hành niệm, thức (của vị ấy) được hoại diệt như thế nào? Chúng tôi đã đi đến để hỏi đức Thế Tôn, hãy cho chúng tôi nghe lời nói của ngài.”</p>
 <p class="viet">1116. “Đối với vị không thích thú cảm thọ ở nội phần và ngoại phần, đối với vị đang thực hành niệm như vậy, thức (của vị ấy) được hoại diệt.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#13" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.14/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#13" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

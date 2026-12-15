@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật trả lời thế nào?", a: "Ngài xác nhận và nói thêm: mẹ của các vị Bồ-tát đều thọ mạng ít, mệnh chung bảy ngày sau khi sanh Bồ-tát và sanh lên cõi trời Đâu-suất." }
   - { q: "Lời cảm hứng nói gì?", a: "Tất cả hữu tình đã có hay sẽ có đều sẽ bỏ thân mà đi; hiểu rõ sự mất mát của tất cả như vậy, người thiện xảo hãy nhiệt tâm sống đời phạm hạnh." }
   - { q: "Ud 5.2 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T213 và Udānavarga 1 (phẩm Vô thường); ngoài ra được nhắc trong Nettippakaraṇa và Peṭakopadesa." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.2"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.2"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Chính là như vậy, này Ananda! Thọ mạng ít thay là mẹ vị Bồ Tát. Sau khi sanh Thế Tôn bảy ngày, mẹ Thế Tôn mệnh chung, được sanh ở cõi trời Ðâu suất! Thọ mạng ít thay là các bà mẹ của các Bồ Tát. Sau khi sanh bảy ngày, các bà mẹ của Bồ-tát mệnh chung, và được sanh lên cõi trời Ðâu suất.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu rõ ý nghĩa này, ngay trong lúc ấy, nói lên lời kệ:</p>
 <p class="viet"><em>2. Tất cả hữu tình nào,<br/>Sẽ có mặt ở đời,<br/>Tất cả chúng sẽ đi,<br/>Sau khi bỏ sắc thân,<br/>Hiểu tất cả là vậy,<br/>Bậc thiện sanh nhiệt tâm,<br/>Sống đời sống Phạm hạnh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -70,7 +70,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi quyết định các điều này, ta đã sống trong mười sáu năm. Không có ai bằng (ta) về sự quyết định, điều này là sự toàn hảo về quyết định của ta.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Temiya là phần thứ sáu.</p>
 <p class="viet">Dứt sự toàn hảo về quyết định.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp26/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp26/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp26/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

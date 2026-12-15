@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Thiên nga chúa dùng mỏ dâng sen · Tha-ap 343 Ekapadumiya</div><div class="kinh-body">
 <p class="pali">Disvānahaṁ devadevaṁ, / sayambhuṁ lokanāyakaṁ; / Vaṇṭe chetvāna padumaṁ, / satapattaṁ manoramaṁ. // Mukhatuṇḍena paggayha, / pasanno lokanāyake; / Ukkhipitvāna gagane, / buddhaseṭṭhaṁ apūjayiṁ.</p>
 <p class="viet">"Sau khi nhìn thấy vị Trời của chư Thiên, bậc Tự Chủ, đấng Lãnh Đạo Thế Gian, tôi đã ngắt đóa sen hồng trăm cánh đáng yêu ở cuống hoa. … Được tịnh tín vào đấng Lãnh Đạo Thế Gian, sau khi dùng mỏ gắp lấy và thảy lên bầu trời, tôi đã cúng dường đến đức Phật tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap343/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap343/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap343/pli/ms" target="_blank" rel="noopener">tha-ap343:4-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap343/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap343/pli/ms" target="_blank" rel="noopener">tha-ap343:4-5</a></span>
 </div></div>
 
 Pāḷi "Mukhatuṇḍena paggayha ... ukkhipitvāna gagane": dùng mỏ ngậm lấy, tung lên bầu trời. Đóa sen là sen trăm cánh (satapattaṁ). Lời tùy hỷ của đức Phật lặp khuôn "do một đóa sen này... không đi đến đọa xứ trong một trăm ngàn kiếp".
@@ -71,7 +71,7 @@ Pāḷi "Mukhatuṇḍena paggayha ... ukkhipitvāna gagane": dùng mỏ ngậm 
 <div class="kinh"><div class="kinh-head">Con khỉ dâng ba đóa sen xanh rồi rơi xuống vực · Tha-ap 344 Ti-uppalamāliya</div><div class="kinh-body">
 <p class="pali">Pupphāni abhiropetvā, / vipassissa mahesino; / Sagāravo bhavitvāna, / pakkāmiṁ uttarāmukho. // Gacchanto paṭikuṭiko, / vippasannena cetasā; / Selantare patitvāna, / pāpuṇiṁ jīvitakkhayaṁ.</p>
 <p class="viet">"Sau khi dâng lên các bông hoa đến bậc Đại Ẩn Sĩ Vipassī, sau khi đạt đến sự tôn kính, tôi đã ra đi, mặt hướng phía bắc. … Trong khi đang cúi mình ra đi với tâm ý trong sạch, tôi đã rơi xuống ở giữa tảng đá và đã đi đến sự chấm dứt mạng sống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap344/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap344/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap344/pli/ms" target="_blank" rel="noopener">tha-ap344:4-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap344/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap344/pli/ms" target="_blank" rel="noopener">tha-ap344:4-5</a></span>
 </div></div>
 
 Pāḷi "Selantare patitvāna, pāpuṇiṁ jīvitakkhayaṁ": rơi xuống khe đá, tôi mất mạng. Con khỉ lùi bước ra đi trong tư thế cúi mình (paṭikuṭiko) để giữ lễ, và chết trong lúc tâm còn trong sạch (vippasannena cetasā).
@@ -81,7 +81,7 @@ Pāḷi "Selantare patitvāna, pāpuṇiṁ jīvitakkhayaṁ": rơi xuống khe 
 <div class="kinh"><div class="kinh-head">Nắm cỏ và cái chết của người thợ săn · Tha-ap 350 Tiṇamuṭṭhidāyaka</div><div class="kinh-body">
 <p class="pali">Aciraṁ gatamattaṁ maṁ, / migarājā apothayi; / Sīhena pothito santo, / tattha kālaṅkato ahaṁ. // Āsanne me kataṁ kammaṁ, / buddhaseṭṭhe anāsave; / Sumutto saravegova, / devalokaṁ agañchahaṁ.</p>
 <p class="viet">"Vừa mới ra đi không bao lâu, (con sư tử) vua của loài thú đã tấn công tôi. Trong lúc bị con sư tử vật ngã, tôi đã mệnh chung ở tại nơi ấy. … (Do) việc làm đã được tôi thực hiện đến đức Phật tối thượng, bậc không còn lậu hoặc, là vừa mới xảy ra đây, tợ như tốc độ của mũi tên khéo được bắn ra, tôi đã đi đến thế giới của chư Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap350/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap350/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap350/pli/ms" target="_blank" rel="noopener">tha-ap350:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap350/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap350/pli/ms" target="_blank" rel="noopener">tha-ap350:5-6</a></span>
 </div></div>
 
 Pāḷi "Sumutto saravegova, devalokaṁ agañchahaṁ": như mũi tên khéo bắn ra, tôi đã đến cõi trời. Câu "Āsanne me kataṁ kammaṁ" (việc làm của tôi vừa mới xảy ra) gần với ý niệm nghiệp cận tử (āsannakamma) trong Vi Diệu Pháp.
@@ -91,7 +91,7 @@ Pāḷi "Sumutto saravegova, devalokaṁ agañchahaṁ": như mũi tên khéo b�
 <div class="kinh"><div class="kinh-head">Một lần chắp tay bên bờ sông · Tha-ap 352 Ekañjaliya</div><div class="kinh-body">
 <p class="pali">“Romaso nāma sambuddho, / nadīkūle vasī tadā; / Addasaṁ virajaṁ buddhaṁ, / pītaraṁsiṁva bhāṇumaṁ.</p>
 <p class="viet">"Lúc bấy giờ, bậc Toàn Giác tên Revata đã cư ngụ ở bờ sông. Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm tợ như mặt trời có tia sáng màu vàng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap352/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap352/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap352/pli/ms" target="_blank" rel="noopener">tha-ap352:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap352/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap352/pli/ms" target="_blank" rel="noopener">tha-ap352:1</a></span>
 </div></div>
 
 Pāḷi "pītaraṁsiṁva bhāṇumaṁ": như mặt trời có tia sáng vàng. Bản Việt và bản Pāḷi khác nhau về tên vị Phật (xem mục khác biệt).
@@ -116,5 +116,5 @@ Phẩm Ekapadumiya đầy hình ảnh thiên nhiên: hồ nước, núi gần Hi
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap343](https://suttacentral.net/tha-ap343/vi/indacanda), [tha-ap344](https://suttacentral.net/tha-ap344/vi/indacanda), [tha-ap345](https://suttacentral.net/tha-ap345/vi/indacanda), [tha-ap346](https://suttacentral.net/tha-ap346/vi/indacanda), [tha-ap347](https://suttacentral.net/tha-ap347/vi/indacanda), [tha-ap348](https://suttacentral.net/tha-ap348/vi/indacanda), [tha-ap349](https://suttacentral.net/tha-ap349/vi/indacanda), [tha-ap350](https://suttacentral.net/tha-ap350/vi/indacanda), [tha-ap351](https://suttacentral.net/tha-ap351/vi/indacanda), [tha-ap352](https://suttacentral.net/tha-ap352/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap343](https://suttacentral.net/tha-ap343/vi/indacanda), [tha-ap344](https://suttacentral.net/tha-ap344/vi/indacanda), [tha-ap345](https://suttacentral.net/tha-ap345/vi/indacanda), [tha-ap346](https://suttacentral.net/tha-ap346/vi/indacanda), [tha-ap347](https://suttacentral.net/tha-ap347/vi/indacanda), [tha-ap348](https://suttacentral.net/tha-ap348/vi/indacanda), [tha-ap349](https://suttacentral.net/tha-ap349/vi/indacanda), [tha-ap350](https://suttacentral.net/tha-ap350/vi/indacanda), [tha-ap351](https://suttacentral.net/tha-ap351/vi/indacanda), [tha-ap352](https://suttacentral.net/tha-ap352/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap343](https://suttacentral.net/tha-ap343/pli/ms), [tha-ap344](https://suttacentral.net/tha-ap344/pli/ms), [tha-ap345](https://suttacentral.net/tha-ap345/pli/ms), [tha-ap346](https://suttacentral.net/tha-ap346/pli/ms), [tha-ap347](https://suttacentral.net/tha-ap347/pli/ms), [tha-ap348](https://suttacentral.net/tha-ap348/pli/ms), [tha-ap349](https://suttacentral.net/tha-ap349/pli/ms), [tha-ap350](https://suttacentral.net/tha-ap350/pli/ms), [tha-ap351](https://suttacentral.net/tha-ap351/pli/ms), [tha-ap352](https://suttacentral.net/tha-ap352/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

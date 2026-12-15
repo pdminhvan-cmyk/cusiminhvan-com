@@ -14,7 +14,7 @@ faq:
   - { q: "Lakuṇḍakabhaddiya là ai?", a: "Lakuṇḍaka nghĩa là người thấp lùn; Bhaddiya là tên. Bản Việt gọi vị này là Tôn giả Bhaddiya người lùn. Phẩm Nhỏ có ba kinh về vị này: Ud 7.1, 7.2 và 7.5." }
   - { q: "Bài kệ Ud 7.1 nói gì?", a: "Người được giải thoát trên dưới khắp nơi, không còn nhìn thấy cái này là tôi, đã vượt dòng nước lũ trước đây chưa ai vượt, không còn tái sanh." }
   - { q: "Ud 7.1 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 27, và được trích trong Nettippakaraṇa, Peṭakopadesa. Chưa có bài tương đương trên site." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.1"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi tại Jetavana, khu vườn cuả ông Anàthapindika. Lúc bấy giờ Sàriputta, với pháp thoại gồm nhiều pháp môn đang trình bày, khích lệ, làm cho phấn khởi, làm cho hoan hỷ Tôn giả Lakumthakabbaddiya. Do Tôn giả Sàriputta, với pháp thoại gồm nhiều pháp môn trình bày, khích lệ, làm cho phấn khởi, làm cho hoan hỷ nên tâm của Tôn giả Lakumthakabhaddiya được giải thoát các lậu hoặc không có chấp thủ. Thế Tôn thấy Tôn giả Lakumthakabbaddiya, do Tôn giả Sàriputta với pháp thoại gồm nhiều pháp môn trình bày, khích lệ, làm cho phấn khởi, làm cho hoan hỷ nên tâm được giải thoát khỏi các lậu hoặc không có chấp thủ.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>1. Trên dưới khắp tất cả,<br/>Ðược giải thoát hoàn toàn,<br/>Không còn có tùy quán<br/>"Cái này chính là tôi".<br/>Giải thoát vậy vượt dòng,<br/>Trước chưa từng vượt qua,<br/>Không còn có rơi rớt<br/>Vào sanh hữu thọ sanh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

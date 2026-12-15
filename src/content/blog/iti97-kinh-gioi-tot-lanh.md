@@ -12,8 +12,8 @@ heroAlt: "Hai vị tu sĩ cầm gậy đi trên cây cầu đá giữa rừng tr
 faq:
   - { q: "Ba pháp tốt lành trong Iti 97 là gì?", a: "Giới tốt lành, pháp tốt lành và tuệ tốt lành." }
   - { q: "Thế nào là pháp tốt lành theo Iti 97?", a: "Là vị Tỷ-kheo sống chuyên tâm tu tập bảy pháp giác chi (Pāli: bảy pháp thuộc phần giác ngộ)." }
-  - { q: "Iti 97 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti97"
+  - { q: "Iti 97 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti97"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Và thế nào là Tuệ tốt lành? Ở đây, này các Tỷ-kheo, vị Tỷ-kheo do diệt trừ các lậu hoặc, ngay trong hiện tại, tự mình với thắng trí chứng ngộ chứng đạt và an trú vô lậu tâm giải thoát, tuệ giải thoát. Như vậy, này các Tỷ-kheo, là vị Tỷ-kheo có tuệ tốt lành.</p>
 <p class="viet">Như vậy, một người có giới tốt lành, có pháp tốt lành, có tuệ tốt lành được gọi trong Pháp và Luật là vị toàn hảo.</p>
 <p class="viet"><em>Ai với thân, với lời,<br/>Với ý, không làm ác,<br/>Vị ấy giới tốt lành,<br/>Ðược gọi là Tỷ-kheo<br/>Có được lòng xấu hổ,<br/>Ai, pháp khéo tu tập,<br/>Những pháp giúp đạt đến,<br/>Chứng được quả Bồ-đề,<br/>Vị ấy pháp tốt lành,<br/>Ðược gọi là Tỷ-kheo<br/>Không có dục trào ra.<br/>Ai quán tri đau khổ,<br/>Ở đây, diệt trừ khổ,<br/>Vị ấy tuệ tốt lành,<br/>Ðược gọi là Tỷ-kheo<br/>Không có các lậu hoặc,<br/>Ðầy đủ những pháp ấy,<br/>Thoát khỏi sự phiền muộn<br/>Chặt đứt mọi nghi ngờ,<br/>Không luyến ái tham đắm<br/>Mọi sự vật ở đời,<br/>Vị ấy được xưng gọi<br/>Vị đoạn tận tất cả.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti97/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti97/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti97/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -35,12 +35,12 @@ Thấy vua không trừng phạt, nhóm tỳ-kheo càng bất mãn, buông lời
     <p class="han">不當麤言，言當畏報，<br/>惡往禍來，刀杖歸軀；<br/><br/>出言以善，如叩鐘磬，<br/>身無論議，度世則易。</p>
     <p class="viet">Chớ nói lời ác độc,<br/>Nói ác, bị nói lại,<br/>Khổ thay lời phẫn nộ,<br/>Đao trượng phản chạm người.<br/><br/>Nếu tự mình yên lặng,<br/>Như quả chuông bể miệng,<br/>Người đã chứng Niết-bàn,<br/>Sẽ không còn phẫn nộ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Koṇḍadhānattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Koṇḍadhānattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b06-b08).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất đương thô ngôn, ngôn đương úy báo; ác vãng họa lai, đao trượng quy khu. Xuất ngôn dĩ thiện, như khấu chung khánh; thân vô luận nghị, độ thế tắc dị.</em><br/>
 <strong>Nghĩa từ:</strong> 麤言 <em>thô ngôn</em> = lời thô ác · 畏報 <em>úy báo</em> = sợ (sẽ bị) đáp trả · 惡往禍來 <em>ác vãng họa lai</em> = ác đi thì họa tới · 刀杖歸軀 <em>đao trượng quy khu</em> = dao gậy quay về chính thân mình · 叩 <em>khấu</em> = gõ, đánh · 鐘磬 <em>chung khánh</em> = chuông và khánh (pháp khí) · 論議 <em>luận nghị</em> = tranh cãi, bàn cãi · 度世 <em>độ thế</em> = vượt qua cõi đời (giải thoát).</p>
@@ -72,6 +72,6 @@ Tích truyện là phép thử sắc bén cho hai câu này. Koṇḍadhāna ch�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hình Phạt (Đao Trượng).
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp134/en/sujato](https://suttacentral.net/dhp134/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Tôn giả Koṇḍadhāna; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch từ *Buddhist Legends*, E. W. Burlingame).

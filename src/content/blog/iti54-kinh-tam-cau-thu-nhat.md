@@ -12,8 +12,8 @@ heroAlt: "Vị sư ngồi thiền trên tảng đá dưới gốc cây cổ th�
 faq:
   - { q: "Ba tầm cầu trong Iti 54 là gì?", a: "Dục tầm cầu, hữu tầm cầu và Phạm hạnh tầm cầu." }
   - { q: "Iti 54 giống Iti 52 ở điểm nào?", a: "Bài kệ cùng một khuôn: đệ tử Phật chánh niệm quán tri đối tượng, nguồn sanh, chỗ diệt và con đường đến diệt; Iti 52 nói về thọ, Iti 54 nói về tầm cầu." }
-  - { q: "Iti 54 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti54"
+  - { q: "Iti 54 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti54"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ðịnh tĩnh và tỉnh giác,<br/>Chánh niệm đệ tử Phật,<br/>Quán tri các tầm cầu,<br/>Và hiện hữu tầm cầu,<br/>Ở đây, tâm ấy diệt.<br/>Và con đường đến diệt.<br/>Tỷ-kheo do diệt tận,<br/>Các loại tầm cầu ấy,<br/>Không còn có ước muốn<br/>Ðược lắng dịu tịch tịnh.</em></p>
 <p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti54/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti54/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti54/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "vô lượng thọ", "t360", "di-lặc", "thai sin
 work: "Phật Thuyết Vô Lượng Thọ Kinh (佛說無量壽經)"
 heroImage: "/images/posts/vo-luong-tho-07-hero-v1.webp"
 heroAlt: "Kinh Vô Lượng Thọ bài 7 - chữ Hán 佛說無量壽經"
-source: "CBETA, T12, no. 360 (Khương Tăng Khải dịch, đời Tào Ngụy) · Bản Việt: Thích Tuệ Đăng dịch, trên rongmotamhon.net · Pāli SN 56.48: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T12, no. 360 (Khương Tăng Khải dịch, đời Tào Ngụy) · Bản Việt: Thích Tuệ Đăng dịch · Pāli SN 56.48: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-Sau phần năm điều ác (bài 6), Phật bảo A-nan đứng dậy lễ Phật Vô Lượng Thọ; cả hội chúng được thấy cõi An Lạc. Từ đó Di-lặc hỏi tiếp về hai cách sinh. Bản Việt trích là của **Thích Tuệ Đăng** (rongmotamhon.net). Bản dịch có chỗ không khớp số với Hán văn (ví dụ cõi Phật Cam Lộ Vị: Hán "二百五十億", bản Việt ghi "hai trăm năm mươi"), nên các con số trong bài lấy theo Hán văn CBETA.
+Sau phần năm điều ác (bài 6), Phật bảo A-nan đứng dậy lễ Phật Vô Lượng Thọ; cả hội chúng được thấy cõi An Lạc. Từ đó Di-lặc hỏi tiếp về hai cách sinh. Bản Việt trích là của **Thích Tuệ Đăng**. Bản dịch có chỗ không khớp số với Hán văn (ví dụ cõi Phật Cam Lộ Vị: Hán "二百五十億", bản Việt ghi "hai trăm năm mươi"), nên các con số trong bài lấy theo Hán văn CBETA.
 
 ## Vì sao có thai sinh, hóa sinh
 
@@ -30,7 +30,7 @@ Sau phần năm điều ác (bài 6), Phật bảo A-nan đứng dậy lễ Ph�
 <p class="viet">- Nếu có chúng sinh tu các công đức, nguyện sinh về cõi kia, nhưng đem lòng ngờ vực thì chẳng rõ được trí của Phật, trí chẳng thể nghĩ bàn, trí chẳng thể ngợi khen, trí đại thặng rộng lớn, trí trên hơn hết, không có trí nào sánh bằng. Ðối với các thứ trí ấy, ngờ vực chẳng tin. Song còn biết tin tội tin phúc, tu tập điều lành, nguyện sinh về cõi Cực Lạc.</p>
 <p class="viet">Những chúng sinh đó khi mệnh chung lại được sinh nơi cung điện kia, thọ năm trăm tuổi, thường chẳng thấy Phật, chẳng nghe kinh Pháp, chẳng thấy Bồ Tát, Thanh Văn, Thánh chúng. Bởi thế, ở cõi nước kia gọi là thai sinh. Nếu có chúng sinh, tin rõ Phật trí cho đến Thắng trí, làm mọi công đức, lòng tin hồi hướng, sẽ được hóa sinh trong hoa thất bảo, ngồi xếp bằng tròn, trong khoảng giây phút, thân tướng trang nghiêm, công đức trí tuệ, đều trọn đủ cả, như các Bồ Tát vậy.</p>
 <p class="viet">Lại nữa, Từ Thị! Các Ðại Bồ Tát ở phương khác phát tâm muốn được thấy đức Phật Vô Lượng Thọ và các chúng Bồ Tát, Thanh Văn bên nước của Ngài để cung kính cúng dường, thì các Bồ Tát ấy, khi mệnh chung được sinh về cõi Phật Vô Lượng Thọ, tự nhiên hóa sinh, trong hoa thất bảo. Di Lặc nên biết: Bậc hóa sinh thì có trí tuệ rộng lớn. Còn hạng thai sinh thì trí tuệ thấp kém, trong năm trăm năm chẳng được thấy Phật, chẳng nghe kinh Pháp, chẳng thấy Bồ Tát, các chúng Thanh Văn; không được cúng dường chư Phật, chẳng biết phép tắc Bồ Tát, chẳng được tu tập công đức. Hạng người này, bởi đời trước không có trí tuệ, ngờ vực trong lúc tu nhân, nên hậu quả là như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 278a22–b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 278a22–b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Điểm then chốt: người "thai sinh" **vẫn làm lành**, vẫn "tin tội tin phúc, tu tập điều lành". Cái thiếu là **trí tuệ và lòng tin sáng rõ**: còn ngờ vực "trí của Phật. Kinh gọi đó là thai" vì như còn ở trong bào thai: có đủ mọi thứ nhưng chưa thấy ánh sáng. Ngược lại, người "tin rõ Phật trí, làm mọi công đức, lòng tin hồi hướng" thì "hóa sinh trong hoa thất bảo".
@@ -45,7 +45,7 @@ Sau phần năm điều ác (bài 6), Phật bảo A-nan đứng dậy lễ Ph�
 <p class="viet">- Bạch đức thế Tôn! Chắc hẳn không thích. Chỉ muốn tìm đủ mọi cách, cầu mọi thế lực, mong được ra khỏi chốn ấy.</p>
 <p class="viet">Phật bảo Di Lặc:</p>
 <p class="viet">- Chúng sinh tu phúc, cũng giống như thế, vì còn ngờ vực trí tuệ của Phật, nên tuy sinh vào cung điện bảy báu, không có hình phạt, không có khổ sở. Nhưng trong năm trăm năm, chẳng thấy Tam Bảo, chẳng được cúng dường, chẳng được tu các nhân lành, nên lấy đó làm khổ. Tuy vui có thừa, nhưng cũng chẳng vui bằng cõi Phật Vô Lượng Thọ. Nếu chúng sinh ấy biết được lỗi mình, ăn năn tự trách, cầu lìa khỏi đấy liền được như ý, dần được đến chỗ cõi Phật Vô Lượng Thọ và vô lượng vô số các cõi Phật khác, cung kính cúng dường và tu mọi công đức. Di Lặc nên biết: Hễ có Bồ Tát nào sinh tâm ngờ vực là mất lợi lớn. Vì thế, nên phải hiểu rõ và tin tưởng vào trí tuệ tuyệt vời của chư Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 278b12–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 278b12–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là đoạn đáng nhớ nhất của phần kết. Một nơi **đầy đủ tiện nghi**, "không thiếu thứ gì", mà các vương tử vẫn chỉ mong ra khỏi. Lý do: không thấy Tam Bảo, không được tu nhân lành. Kinh nói thẳng: "lấy đó làm khổ". Cách đọc theo tinh thần tu tâm:
@@ -67,7 +67,7 @@ Kinh kể tên mười bốn cõi Phật có Bồ-tát vãng sinh (Viễn Chiế
 <p class="viet">Này Di Lặc! Nếu có lửa dữ, đầy khắp ba ngàn Ðại Thiên thế giới, gắng sức vượt qua, được nghe Kinh này, vui mừng tin ưa, chịu giữ đọc tụng, theo như Phật dạy mà tu hành thì được lợi ích không thể kể xiết.</p>
 <p class="viet">Vì sao vậy? Vì có nhiều Bồ Tát muốn được nghe kinh này. Nếu lại có người, được nghe kinh này thì đạo Vô Thượng quyết không lui chuyển. Do đó, nên phải chuyên tâm tin chịu, trì tụng, khiến được thấy Phật Vô Lượng Thọ và tất cả cảnh vật kỳ diệu ở cõi nước Cực Lạc.</p>
 <p class="viet">Nay Như Lai vì chúng sinh mà nói kinh này, nếu làm điều gì, trước nên cầu thỉnh và thực hành ngay. Ðừng để khi ta diệt độ rồi, lại sinh tâm ngờ vực. Như Lai đem lòng từ bi thương xót nói cho ông rõ: Về đời mạt pháp, kinh giáo diệt hết, chỉ còn riêng kinh này trụ lại một trăm năm, nếu có người nào gặp được kinh này, tùy theo ý nguyện, đều được độ thoát.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 279a01–a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 279a01–a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai chi tiết cần đọc kỹ:
@@ -81,7 +81,7 @@ Hai chi tiết cần đọc kỹ:
 <p class="han">佛語彌勒：「如來興世難值難見、諸佛經道難得難聞；菩薩勝法諸波羅蜜得聞亦難；遇善知識、聞法能行此亦為難；若聞斯經信樂受持，難中之難無過此難。是故我法，如是作、如是說、如是教，應當信順，如法修行。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngữ di lặc: “Như Lai hưng thế nan trị nan kiến, chư Phật kinh đạo nan đắc nan văn; Bồ-tát thắng pháp chư ba la mật đắc văn diệc nan; ngộ thiện tri thức, văn pháp năng hành thử diệc vi nan; nhược văn tư kinh tín lạc thọ trì, nan trung chi nan vô quá thử nan. Thị cố ngã pháp, như thị tác, như thị thuyết, như thị giáo, ưng đương tín thuận, như pháp tu hành.”</p>
 <p class="viet">- Như Lai ra đời, khó gặp khó thấy, kinh giáo của Phật khó được khó nghe, thắng pháp của Bồ Tát, các pháp Ba La Mật, cũng khó được nghe; gặp bậc thiện tri thức, được nghe pháp mà tu hành cũng lại là rất khó. Nếu người nghe Kinh này mà tín tâm chịu giữ thì lại càng khó, chẳng gì khó hơn. Vì thế, pháp của Như Lai, làm như vậy, nói như vậy, dạy như vậy, phải tin theo, đúng pháp mà tu hành.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 279a14–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 279a14–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh xếp thành một bậc thang: Như Lai ra đời khó gặp; kinh giáo khó nghe; các pháp Ba-la-mật khó nghe; gặp thiện tri thức, nghe pháp mà làm được cũng khó; nghe kinh mà tin nhận thì "khó trong các điều khó". Câu chốt: "làm như vậy, nói như vậy, dạy như vậy, phải tin theo, đúng pháp mà tu hành".
@@ -132,7 +132,7 @@ So hai kinh:
 
 ## Nguồn tham khảo
 
-- **Hán văn T360:** CBETA, T12, no. 360, 佛說無量壽經, 曹魏 康僧鎧譯, quyển hạ - <a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0360_002</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T360:** Thích Tuệ Đăng dịch, "Kinh Vô Lượng Thọ Phật", quyển 2 - <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn; bản dịch có chỗ diễn ý, con số lấy theo Hán văn.
-- **Pāli SN 56.48:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn56.48/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn56.48</a>; bản Việt HT. Thích Minh Châu, Kinh Tương Ưng.
+- **Hán văn T360:** CBETA, T12, no. 360, 佛說無量壽經, 曹魏 康僧鎧譯, quyển hạ - <a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T360:** Thích Tuệ Đăng dịch, "Kinh Vô Lượng Thọ Phật", quyển 2 - <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn; bản dịch có chỗ diễn ý, con số lấy theo Hán văn.
+- **Pāli SN 56.48:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn56.48/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tương Ưng.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

@@ -13,7 +13,7 @@ faq:
   - { q: "Phần Diễn Giải Phụ nằm ở đâu trong sách?", a: "SuttaCentral tách nó thành pe7 (Pakiṇṇakaniddesa); bản Việt của Tỳ khưu Indacanda đặt nó làm mục 7-1, mở đầu Lãnh Vực Thứ Bảy \"Phối Hợp Cách Truyền Đạt\"." }
   - { q: "Tầm và tứ khác nhau thế nào?", a: "Tầm là sự tiếp xúc đầu tiên, tứ là sự xem xét điều đã nhận được. Như con chim lúc đầu vỗ cánh (tầm), về sau duỗi cánh lượn (tứ); như thấy người từ xa (tầm) rồi xét kỹ người ấy là ai, giữ giới hay không (tứ)." }
   - { q: "Bảy hạng người theo căn tánh là ai?", a: "Người có tánh tham, tánh sân, tánh si, tánh tham và sân, tánh tham và si, tánh sân và si, và người có ba phần đồng đều. Theo sách, chỉ thiền của người có ba phần đồng đều là liên quan đến thù thắng." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe7"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Thiền là lìa khỏi luyến ái · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Jhānaṁ virāgo. Cattāri jhānāni vitthārena kātabbāni. Tāni duvidhāni; bojjhaṅgavippayuttāni ca bojjhaṅgasampayuttāni ca.</p>
 <p class="viet">"Thiền là lìa khỏi luyến ái. Bốn thiền nên được thực hiện với chi tiết. … Chúng có hai loại: tách rời khỏi các giác chi và gắn liền với các giác chi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt chú "giác chi" (bojjhaṅga) ở đây là yếu tố đưa đến giác ngộ ([thất giác chi](/tra-cuu/that-giac-chi/)).
@@ -56,7 +56,7 @@ Bản Việt chú "giác chi" (bojjhaṅga) ở đây là yếu tố đưa đế
 <div class="kinh"><div class="kinh-head">Thiền của ngoại đạo, thiền của bậc Thánh · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Tattha bojjhaṅgavippayuttāni bāhirakāni, bojjhaṅgasampayuttāni ariyapuggalāni.</p>
 <p class="viet">"Ở đấy, (các thiền) tách rời khỏi các giác chi là liên quan đến ngoại đạo, (các thiền) gắn liền với các giác chi là (thuộc về) các Thánh nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng là [thiền](/tra-cuu/thien-jhana/), chỗ khác là có hay không các yếu tố giác ngộ đi kèm.
@@ -66,7 +66,7 @@ Cùng là [thiền](/tra-cuu/thien-jhana/), chỗ khác là có hay không các 
 <div class="kinh"><div class="kinh-head">Ba tầm bổ túc ba thiện căn · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Tattha alobhassa pāripūriyā nekkhammavitakkaṁ vitakketi. Tattha adosassa pāripūriyā abyāpādavitakkaṁ vitakketi. Tattha amohassa pāripūriyā avihiṁsāvitakkaṁ vitakketi.</p>
 <p class="viet">"Ở đấy, (hành giả) suy tầm về xuất ly nhằm bổ túc vô tham; ở đấy, (hành giả) suy tầm về không oán hận nhằm bổ túc vô sân; ở đấy, (hành giả) suy tầm về không hãm hại nhằm bổ túc vô si."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba chánh tư duy ([xuất ly](/tra-cuu/xuat-ly/), không oán hận, không hãm hại) nuôi ba [thiện căn](/tra-cuu/thien-can/).
@@ -76,7 +76,7 @@ Ba chánh tư duy ([xuất ly](/tra-cuu/xuat-ly/), không oán hận, không hã
 <div class="kinh"><div class="kinh-head">Người nhìn từ xa · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Tattha paṭhamābhinipāto vitakko, paṭiladdhassa vicaraṇaṁ vicāro. Yathā puriso dūrato purisaṁ passati āgacchantaṁ, na ca tāva jānāti eso itthīti vā purisoti vā yadā tu paṭilabhati itthīti vā purisoti vā evaṁ vaṇṇoti vā evaṁ saṇṭhānoti vā ime vitakkayanto uttari upaparikkhanti kiṁ nu kho ayaṁ sīlavā udāhu dussīlo aḍḍho vā duggatoti vā.</p>
 <p class="viet">"Ở đấy, suy tầm (tầm) là sự tiếp xúc đầu tiên, xem xét (tứ) là sự xem xét điều đã nhận được. Giống như người nhìn thấy một người từ đằng xa đang đi đến và còn chưa biết người ấy là ‘nữ’ hay là ‘nam.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu tiếp: khi đã nhận ra là nữ hay nam, người ấy xét thêm "người này giữ giới hay giới tồi, giàu hay nghèo"; đó là tứ bám theo [tầm](/tra-cuu/suy-tam/).
@@ -86,7 +86,7 @@ Câu tiếp: khi đã nhận ra là nữ hay nam, người ấy xét thêm "ngư
 <div class="kinh"><div class="kinh-head">Con chim vỗ cánh và lượn · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Yathā pakkhī pubbaṁ āyūhati pacchā nāyūhati yathā āyūhanā evaṁ vitakko, yathā pakkhānaṁ pasāraṇaṁ evaṁ vicāro anupālati vitakketi vicarati vicāreti.</p>
 <p class="viet">"Giống như con chim rướn sức (vỗ cánh) lúc ban đầu, về sau không rướn sức. Sự rướn sức là như thế nào, sự suy tầm là tương tự như vậy; sự duỗi thẳng của cặp cánh (lúc bay lượn) là như thế nào, sự xem xét là tương tự như vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh quen thuộc về tầm và tứ, về sau cũng được các bản chú giải dùng.
@@ -96,7 +96,7 @@ Hình ảnh quen thuộc về tầm và tứ, về sau cũng được các bản
 <div class="kinh"><div class="kinh-head">Người đọc tụng lẩm nhẩm · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Yathā paliko tuṇhiko sajjhāyaṁ karoti evaṁ vitakko, yathā taṁyeva anupassati evaṁ vicāro.</p>
 <p class="viet">"Vị đọc tụng theo cách lẩm nhẩm thực hiện việc học tập như thế nào, tầm là tương tự như vậy; vị ấy quan sát chính việc ấy như thế nào, tứ là tương tự như vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ thứ ba, lấy từ việc học thuộc kinh.
@@ -106,7 +106,7 @@ Ví dụ thứ ba, lấy từ việc học thuộc kinh.
 <div class="kinh"><div class="kinh-head">Hai loại lạc của sơ thiền · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Imesu vitakkavicāresu ṭhitassa duvidhaṁ dukkhaṁ na uppajjati kāyikañca cetasikañca; duvidhaṁ sukhaṁ uppajjati kāyikañca cetasikañca.</p>
 <p class="viet">"Đối với vị đã trú vững ở tầm và tứ này, hai loại khổ thuộc thân và thuộc tâm không sanh khởi, hai loại lạc thuộc thân và thuộc tâm sanh khởi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu tiếp: lạc thuộc tâm sanh từ tầm là hỷ; có thêm trạng thái chuyên nhất của tâm là đủ năm yếu tố sơ thiền.
@@ -116,7 +116,7 @@ Câu tiếp: lạc thuộc tâm sanh từ tầm là hỷ; có thêm trạng thá
 <div class="kinh"><div class="kinh-head">Ba căn tánh, ba chỗ cần thanh lọc · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Tattha yo rāgacarito puggalo tassa sukhindriyañca somanassindriyañca; yo dosacarito puggalo tassa dukkhindriyañca domanassindriyañca; yo mohacarito puggalo tassa asati ca asampajaññañca.</p>
 <p class="viet">"Ở đấy, người có tánh luyến ái có lạc quyền và hỷ quyền, người có tánh sân hận có khổ quyền và ưu quyền, người có tánh si mê có sự thất niệm và sự không nhận biết rõ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu tiếp: với người tánh luyến ái, sự ưa chuộng diệt ở tam thiền và tứ thiền; với người tánh sân, sự bất bình diệt ở sơ thiền và nhị thiền.
@@ -126,7 +126,7 @@ Câu tiếp: với người tánh luyến ái, sự ưa chuộng diệt ở tam 
 <div class="kinh"><div class="kinh-head">Hạng người có ba phần đồng đều · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Tattha rāgadosamohasamabhāgacaritassa puggalassa visesabhāgiyaṁ jhānaṁ hoti, imāni cattāri jhānāni sattasu puggalesu niddisitabbāni.</p>
 <p class="viet">"Ở đấy, đối với người có tánh có sự đồng đều của ba phần luyến ái, sân hận, và si mê, thiền (của vị ấy) là liên quan đến thù thắng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba hạng có hai tánh trộn lẫn thì thiền "liên quan đến thoái hóa"; câu kết: bốn thiền được diễn giải ở bảy hạng người.
@@ -136,7 +136,7 @@ Ba hạng có hai tánh trộn lẫn thì thiền "liên quan đến thoái hóa
 <div class="kinh"><div class="kinh-head">Bốn thiền và bốn định · Pe 7 Pakiṇṇakaniddesa</div><div class="kinh-body">
 <p class="pali">Catūsu ca samādhīsu chandasamādhinā paṭhamaṁ jhānaṁ, vīriyasamādhinā dutiyaṁ jhānaṁ, cittasamādhinā tatiyaṁ jhānaṁ, vīmaṁsāsamādhinā catutthaṁ jhānaṁ.</p>
 <p class="viet">"với định do mong muốn là sơ thiền, với định do tinh tấn là nhị thiền, với định do tâm là tam thiền, với định do thẩm xét là tứ thiền."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn định này là bốn nền của bốn [như ý túc](/tra-cuu/tu-nhu-y-tuc/); sách còn ghép bốn thiền với vô nguyện, không tánh, vô tướng và niệm hơi thở.

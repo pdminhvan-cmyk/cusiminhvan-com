@@ -64,7 +64,7 @@ Kinh không có văn xuôi; gồm kệ 866-881 theo TTPV (số SuttaCentral 862-
 <p class="viet">880. “Một số bậc sáng suốt ở nơi đây nói rằng sự trong sạch của chúng sanh chỉ đến chừng này là cao nhất. Trái lại, một số trong số đó nói về sự tịch diệt (đoạn kiến), tuyên bố là thiện xảo về trạng thái không còn dư sót.”</p>
 <p class="viet">881. Và sau khi nhận biết những người này là ‘những kẻ nương tựa,’<br/>sau khi nhận biết, bậc hiền trí ấy có sự cân nhắc về các sự nương tựa,<br/>sau khi nhận biết, bậc đã được giải thoát không đi đến tranh cãi,<br/>bậc sáng trí không đi đến tái sanh ở hữu và phi hữu.”</p>
 <p class="viet">Dứt Kinh Cãi Cọ và Tranh Cãi.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#11" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.11/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

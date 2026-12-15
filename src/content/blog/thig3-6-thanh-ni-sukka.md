@@ -73,7 +73,7 @@ Pāḷi kết bằng <span class="pali">"Sukkā therī"</span> ([thig3.6/pli/ms]
 <p class="viet">Với các pháp (siêu thế) trong sạch, có sự luyến ái đã được xa lìa, được định tĩnh, Sukkā mang thân mạng cuối cùng, sau khi chiến thắng Ma Vương cùng với đạo quân binh.”</p>
 <p class="viet">Trưởng lão ni Sukkā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sukkā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig3.6/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig3.6/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

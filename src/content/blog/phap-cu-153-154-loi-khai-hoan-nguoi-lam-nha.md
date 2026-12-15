@@ -38,12 +38,12 @@ Về sau, hai kệ ấy được Ngài nhắc lại cho Trưởng lão [Ānanda]
     <p class="han">(đối chiếu Hán: đang bổ sung)</p>
     <p class="viet">Lang thang bao kiếp sống<br/>Ta tìm nhưng chẳng gặp,<br/>Người xây dựng nhà này,<br/>Khổ thay, phải tái sanh.<br/><br/>Ôi! Người làm nhà kia<br/>Nay ta đã thấy ngươi!<br/>Ngươi không làm nhà nữa.<br/>Đòn tay ngươi bị gẫy,<br/>Kèo cột ngươi bị tan,<br/>Tâm ta đạt tịch diệt,<br/>Tham ái thảy tiêu vong.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Udānavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Udānavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Già 老耗品 (T04 no210) — đối chiếu câu đang bổ sung.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Pāḷi xếp đây là hai kệ: 153 gồm bốn dòng, 154 gồm sáu dòng — chung một mạch cảm hứng nên trên site để liền thành một bài. Trong bản Hán 法句經, phẩm Già 老耗品 (14 câu, SC Verse 318-331) nói về vô thường của tấm thân, nhưng không có câu đối ứng trực tiếp với "kẻ làm nhà"; phần đối chiếu Hán vì vậy để "đang bổ sung" thay vì gán nhầm.</p>
 
@@ -75,6 +75,6 @@ Phép thử của chính câu chuyện nằm ở chữ "thấy". Ngài không đ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Già (Jarāvagga).
-- Hán — Pháp Cú kinh T 210, phẩm Già 老耗品: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Già 老耗品: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp154/en/sujato](https://suttacentral.net/dhp154/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Udānavatthu (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu daotrangtuphat.com).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Udānavatthu (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

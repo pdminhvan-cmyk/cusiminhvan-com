@@ -26,10 +26,10 @@ Các mốc 5 thời kỳ theo bài thuyết trình của tác giả tại Viện
 
 Tác giả cho rằng phân kỳ theo dòng thiền chỉ phản ánh một bộ phận Phật giáo, còn phân kỳ theo triều đại thì lấy tiêu chí chính trị bên ngoài thay cho diễn biến nội tại.
 
-<div class="kinh"><div class="kinh-head">Thay lời tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Thay lời tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Một là vấn đề phân kỳ của lịch sử Phật giáo Việt Nam, tức lịch sử Phật giáo Việt Nam có thể chia ra bao nhiêu thời kỳ và dựa trên những tiêu chí nào để tiến hành phân chia như thế.</p>
 <p class="viet">Cách phân kỳ thứ hai là phân kỳ theo triều đại.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-399/Lich-su-Phat-Giao-Viet-nam-Tap-2-TuLy-Nam-De-den-Ly-Thai-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-399/Lich-su-Phat-Giao-Viet-nam-Tap-2-TuLy-Nam-De-den-Ly-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Năm thời kỳ
 
@@ -52,7 +52,7 @@ Theo chính lời tựa, các công trình trước đây thường phân kỳ t
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-399/Lich-su-Phat-Giao-Viet-nam-Tap-2-TuLy-Nam-De-den-Ly-Thai-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">tnti.vnu.edu.vn</a>
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-399/Lich-su-Phat-Giao-Viet-nam-Tap-2-TuLy-Nam-De-den-Ly-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>
+- Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

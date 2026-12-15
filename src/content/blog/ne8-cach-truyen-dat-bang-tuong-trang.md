@@ -13,7 +13,7 @@ faq:
   - { q: "Cách truyền đạt bằng tướng trạng là gì?", a: "Các pháp nào có chung tướng trạng thì khi một pháp được nói đến, các pháp còn lại cũng được xem là đã nói đến; người giảng nhờ đó mở rộng câu kinh." }
   - { q: "Vì sao nói mắt là đã nói cả sáu xứ?", a: "Vì cả sáu xứ thuộc nội phần có chung tướng trạng với ý nghĩa là kẻ sát thủ; tương tự nói sắc uẩn là đã nói cả năm uẩn." }
   - { q: "Một câu niệm thân bao gồm những quyền nào?", a: "Có nhiệt tâm là tấn quyền, có nhận biết rõ rệt là tuệ quyền, có niệm là niệm quyền, loại trừ tham đắm và ưu phiền là định quyền." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nguyên tắc tướng trạng chung · Ne 8 Lakkhaṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Ye dhammā ekalakkhaṇā, tesaṁ dhammānaṁ ekasmiṁ dhamme vutte avasiṭṭhā dhammā vuttā bhavanti.</p>
 <p class="viet">"Các pháp nào có chung tướng trạng; khi một pháp trong số các pháp ấy được nói đến, thì các pháp còn lại được nói đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là định nghĩa của cả chương, nhắc lại ở câu kết với bốn tiêu chí: phận sự, tướng trạng, tính chất tương tự, hoại diệt và sanh lên.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Mắt là kẻ sát thủ · Ne 8 Lakkhaṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Cakkhuṁ, bhikkhave, anavaṭṭhitaṁ ittaraṁ parittaṁ pabhaṅgu parato dukkhaṁ byasanaṁ calanaṁ kukkuḷaṁ saṅkhāraṁ vadhakaṁ amittamajjhe”. Imasmiṁ cakkhusmiṁ vutte avasiṭṭhāni ajjhattikāni āyatanāni vuttāni bhavanti. Kena kāraṇena? Sabbāni hi cha ajjhattikāni āyatanāni vadhakaṭṭhena ekalakkhaṇāni.</p>
 <p class="viet">"Này các tỳ khưu, mắt là không vững chãi, ngắn ngủi, nhỏ nhoi, mảnh mai, xa lạ, khổ đau, là sự tổn hại, bị dao động, là tro bụi, là pháp tạo tác, kẻ sát thủ giữa những kẻ thù. … Khi mắt này được nói đến, thì các xứ thuộc nội phần còn lại được nói đến. Bởi lý do gì? Bởi vì tất cả sáu xứ thuộc nội phần có chung tướng trạng với ý nghĩa là kẻ sát thủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng lý ấy, lời dạy Tôn giả Rādha về sắc được xem là nói cho cả [năm uẩn](/tra-cuu/ngu-uan/).
@@ -66,7 +66,7 @@ Cùng lý ấy, lời dạy Tôn giả Rādha về sắc được xem là nói c
 <div class="kinh"><div class="kinh-head">Niệm thân bao gồm bốn niệm · Ne 8 Lakkhaṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Yesañca susamāraddhā, niccaṁ kāyagatāsati; Akiccaṁ te na sevanti, kicce sātaccakārino”. Iti kāyagatāya satiyā vuttāya vuttā bhavanti vedanāgatā sati cittagatā dhammagatā ca.</p>
 <p class="viet">"Còn đối với những vị nào khéo nỗ lực, thường xuyên có niệm hướng đến thân, các vị ấy không phụng sự việc không cần làm, có sự thực hiện đều đặn các việc cần làm. … Như thế, khi niệm hướng đến thân được nói đến, thì niệm hướng đến thọ, niệm hướng đến tâm và hướng đến pháp được nói đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ này là Pháp Cú 293. Nói một niệm xứ là đã nói cả [tứ niệm xứ](/tra-cuu/tu-niem-xu/).
@@ -76,7 +76,7 @@ Kệ này là Pháp Cú 293. Nói một niệm xứ là đã nói cả [tứ ni�
 <div class="kinh"><div class="kinh-head">Bốn quyền trong một câu · Ne 8 Lakkhaṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Ātāpī”ti vīriyindriyaṁ, “sampajāno”ti paññindriyaṁ, “satimā”ti satindriyaṁ, “vineyya loke abhijjhādomanassan”ti samādhindriyaṁ, evaṁ kāye kāyānupassino viharato cattāro satipaṭṭhānā bhāvanāpāripūriṁ gacchanti.</p>
 <p class="viet">"“Có nhiệt tâm” là tấn quyền; “có sự nhận biết rõ rệt” là tuệ quyền; “có niệm” là niệm quyền; “sau khi đã loại trừ tham đắm và ưu phiền ở thế gian” là định quyền"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vì bốn quyền có chung tướng trạng, tu một niệm xứ thì bốn niệm xứ đầy đủ, rồi lần lượt [tứ chánh cần](/tra-cuu/tu-chanh-can/), bốn như ý túc, [năm quyền](/tra-cuu/ngu-can/), [năm lực](/tra-cuu/ngu-luc/), [bảy giác chi](/tra-cuu/that-giac-chi/) và [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) cùng đầy đủ.
@@ -86,7 +86,7 @@ Vì bốn quyền có chung tướng trạng, tu một niệm xứ thì bốn ni
 <div class="kinh"><div class="kinh-head">Thọ không khổ không lạc · Ne 8 Lakkhaṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yattha vā pana adukkhamasukhā vedanā desitā, desitaṁ tattha upekkhindriyaṁ sabbo ca paṭiccasamuppādo. Kena kāraṇena, adukkhamasukhāya hi vedanāya avijjā anuseti.</p>
 <p class="viet">"Hoặc là, nơi nào thọ không khổ không lạc được chỉ bảo, nơi ấy xả quyền và toàn bộ tùy thuận sanh khởi được chỉ bảo. Bởi lý do gì? Bởi vì vô minh tiềm ẩn ở thọ không khổ không lạc"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vì [vô minh](/tra-cuu/vo-minh/) tiềm ẩn ở thọ xả, nói thọ xả là đã chạm đến cả chuỗi [duyên khởi](/tra-cuu/duyen-khoi/) mà vô minh đứng đầu.
@@ -96,7 +96,7 @@ Vì [vô minh](/tra-cuu/vo-minh/) tiềm ẩn ở thọ xả, nói thọ xả l�
 <div class="kinh"><div class="kinh-head">Bốn tiêu chí tướng trạng chung · Ne 8 Lakkhaṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Evaṁ ye dhammā ekalakkhaṇā kiccato ca lakkhaṇato ca sāmaññato ca cutūpapātato ca, tesaṁ dhammānaṁ ekasmiṁ dhamme vutte avasiṭṭhā dhammā vuttā bhavanti.</p>
 <p class="viet">"Như vậy, các pháp nào có chung tướng trạng về phận sự, về tướng trạng, về tính chất tương tự, về sự hoại diệt và sự sanh lên, khi một pháp trong số các pháp ấy được nói đến, thì các pháp còn lại được nói đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết gom các ví dụ trong chương thành bốn cách xếp nhóm.

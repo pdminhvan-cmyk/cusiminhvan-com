@@ -291,4 +291,4 @@ Khi một vị đã vượt qua trọn sáu đề mục, đại chúng không nh
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn112/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn112/en/sujato)
 - Bài song tạng (Hán): [MA187 - Kinh Thuyết Trí (Trung A-hàm 187)](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Chabbisodhanasuttavaṇṇanā (tham khảo cho mục Giải thích).
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Chabbisodhanasuttavaṇṇanā (tham khảo cho mục Giải thích).

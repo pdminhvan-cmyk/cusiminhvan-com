@@ -51,7 +51,7 @@ Kinh có bốn kệ (333-336), không có văn xuôi dẫn truyện. Lời kệ 
 <p class="viet">335. Chư Thiên và nhân loại bị lệ thuộc vào điều nào mà tồn tại và có sự mong cầu, các ngươi hãy vượt qua điều vướng mắc ấy. Chớ để thời khắc trôi qua đối với ngươi, bởi vì những kẻ để thời khắc trôi qua (sẽ) sầu muộn khi bị đọa vào địa ngục.</p>
 <p class="viet">336. Sự xao lãng là bụi bặm, sự xao lãng kế tiếp sự xao lãng là bụi bặm. Nhờ không xao lãng, nhờ vào minh, có thể nhổ lên mũi tên của bản thân.</p>
 <p class="viet">Dứt Kinh Đứng Lên.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#10" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.10/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -60,7 +60,7 @@ Kinh toàn bằng kệ (195-208), không có văn xuôi dẫn truyện, không n
 <p class="viet">206. Đã lìa khỏi lòng mong muốn và luyến ái, ở đây vị tỳ khưu ấy, thành tựu tuệ, đã đạt đến Bất Tử, An Tịnh, vị thế Niết Bàn, Bất Hoại.</p>
 <p class="viet">207. Thân xác có hai chân này, không sạch sẽ, có mùi hôi, lại được săn sóc; nó tràn đầy chất thối rửa, đang rỉ nước từ nơi kia nơi nọ.</p>
 <p class="viet">208. Với thân xác như thế này, kẻ nào nghĩ đến kiêu hãnh, hoặc khi dễ người khác, còn có điều gì khác ngoài việc không nhìn thấy?</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#11" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.11/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

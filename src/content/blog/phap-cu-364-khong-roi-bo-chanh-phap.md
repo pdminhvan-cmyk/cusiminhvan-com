@@ -33,12 +33,12 @@ Các tỳ-kheo đến thưa rằng Dhammārāma không có lòng kính Thế Tô
     <p class="viet">Vị tỳ-kheo thích Pháp,<br/>Mến pháp, suy tư Pháp.<br/>Tâm tư niệm chánh Pháp,<br/>Không rời bỏ chánh Pháp.</p>
     <p class="han">樂法欲法，思惟安法，<br/>比丘依法，正而不費。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Dhammārāmattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dhammārāmattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.4 (T 0572a07-08; SC Verse 599).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Lạc pháp dục pháp, tư duy an pháp, tỳ-kheo y pháp, chánh nhi bất phí.</em><br/>
 <strong>Nghĩa từ:</strong> 樂法 <em>lạc pháp</em> = vui với pháp · 欲法 <em>dục pháp</em> = ưa muốn pháp · 思惟 <em>tư duy</em> = suy nghĩ · 安法 <em>an pháp</em> = an trú nơi pháp · 依法 <em>y pháp</em> = nương theo pháp · 正 <em>chánh</em> = ngay thẳng · 不費 <em>bất phí</em> = không hao mất</p>
@@ -70,6 +70,6 @@ Câu kết nói kết quả: người như vậy không rời bỏ chánh pháp 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp360-382/pli/ms](https://suttacentral.net/dhp360-382/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tỳ-kheo: [suttacentral.net/dhp360-382/vi/phantuananh](https://suttacentral.net/dhp360-382/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp364/en/sujato](https://suttacentral.net/dhp364/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dhammārāmattheravatthu" (chuyện Trưởng lão Dhammārāma); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dhammārāmattheravatthu" (chuyện Trưởng lão Dhammārāma); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)

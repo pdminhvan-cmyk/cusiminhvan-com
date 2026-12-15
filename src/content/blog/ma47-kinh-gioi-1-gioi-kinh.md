@@ -107,4 +107,4 @@ Chiều thuận ngược với chiều nghịch: tỳ-kheo giữ giới thì tu 
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma47/vi/tue_sy](https://suttacentral.net/ma47/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma47](https://suttacentral.net/ma47)
 - Pāḷi tương đương: [suttacentral.net/an10.3](https://suttacentral.net/an10.3)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

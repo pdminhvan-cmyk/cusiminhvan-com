@@ -37,12 +37,12 @@ Cùng lúc ấy, Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) khất thự
     <p class="han">弓工調角、水人調船、<br/>材匠調木、智者調身。</p>
     <p class="viet">Người trị thủy dẫn nước,<br/>Kẻ làm tên nắn tên,<br/>Người thợ mộc uốn gỗ,<br/>Bậc trí nhiếp tự thân.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Paṇḍitasāmaṇeravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Paṇḍitasāmaṇeravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Cung công điều giác, thuỷ nhân điều thuyền; tài tượng điều mộc, trí giả điều thân.</em><br/>
 <strong>Nghĩa từ:</strong> 弓工 <em>cung công</em> = thợ làm cung · 調 <em>điều</em> = chỉnh, điều phục · 角 <em>giác</em> = sừng (vật liệu làm cung) · 水人 <em>thuỷ nhân</em> = người sông nước, lái thuyền · 船 <em>thuyền</em> = con thuyền · 材匠 <em>tài tượng</em> = thợ mộc · 木 <em>mộc</em> = gỗ · 智者 <em>trí giả</em> = người có trí · 身 <em>thân</em> = thân, chính mình.</p>
@@ -76,6 +76,6 @@ Vế thứ tư bẻ ngoặt vào trong: <span class="pali">attānaṁ damayanti 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hiền Trí.
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp80/en/sujato](https://suttacentral.net/dhp80/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sa-di Paṇḍita" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu daotrangtuphat.com, kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sa-di Paṇḍita" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

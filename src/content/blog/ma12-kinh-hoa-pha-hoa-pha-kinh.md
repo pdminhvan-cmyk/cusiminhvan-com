@@ -138,4 +138,4 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma12/vi/tue_sy](https://suttacentral.net/ma12/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma12](https://suttacentral.net/ma12)
 - Pāḷi tương đương: AN4.195, [suttacentral.net/an4.195](https://suttacentral.net/an4.195)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

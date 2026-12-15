@@ -75,7 +75,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Do đó, người thông minh, trong lúc ghi nhớ lời giáo huấn của chư Phật, nên gắn bó với đức tin, giới, sự tịnh tín, và sự nhận thức về Giáo Pháp.”</p>
 <p class="viet">Đại đức trưởng lão Sirimitta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sirimitta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag8.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag8.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag8.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag8.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag8.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag8.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm câu đầu cùng một nửa câu: không nổi giận, không thù hằn, không xảo trá, không nói đâm thọc. Nửa sau đổi lần lượt: có đức tính thế ấy, có các giác quan được bảo vệ, có giới tốt đẹp, có bạn bè tốt đẹp, có trí tuệ tốt đẹp; và đều kết bằng sau khi qua đời không bị sầu muộn.

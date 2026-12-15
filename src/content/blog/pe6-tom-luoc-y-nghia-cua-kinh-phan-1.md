@@ -13,7 +13,7 @@ faq:
   - { q: "Lãnh vực thứ sáu bắt đầu thế nào?", a: "Bằng câu: lời giáo huấn của chư Phật đi đến sự tổng hợp theo ba loại là uẩn, giới, xứ; rồi giải nghĩa từng loại và sự biết toàn diện về chúng (vô thường, khổ não, rỗng không, vô ngã)." }
   - { q: "Uẩn, giới, xứ được giải nghĩa ra sao?", a: "Uẩn là \"gom lại, chất đống\" như đống gỗ, đám rừng; giới là \"yếu tố\", \"bản thể tự nhiên\"; xứ là \"hầm mỏ\" nơi bầy bò tâm và sở hữu tâm vươn dậy, và là \"sự cho phép tiếp cận\" như đường vào gặp vua." }
   - { q: "Ba uẩn giới, định, tuệ đối trị gì?", a: "Đứng vững ở giới uẩn thì bứng sân tiềm ẩn, vượt Dục giới; ở định uẩn thì bứng luyến ái tiềm ẩn, vượt Sắc giới; ở tuệ uẩn thì bứng vô minh tiềm ẩn, vượt Vô Sắc giới." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe6"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba chỗ gom giáo pháp · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Buddhānaṁ bhagavantānaṁ sāsanaṁ tividhena saṅgahaṁ gacchati, khandhesu dhātūsu āyatanesu ca.</p>
 <p class="viet">"Lời giáo huấn của chư Phật Thế Tôn đi đến sự tổng hợp theo ba loại: ở các uẩn, ở các giới, ở các xứ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở đầu lãnh vực thứ sáu: [năm uẩn](/tra-cuu/ngu-uan/), [mười tám giới](/tra-cuu/gioi-dhatu/), mười hai xứ.
@@ -56,7 +56,7 @@ Câu mở đầu lãnh vực thứ sáu: [năm uẩn](/tra-cuu/ngu-uan/), [mư�
 <div class="kinh"><div class="kinh-head">Nghĩa của uẩn · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Samūhattho khandhattho, puñjattho khandhattho, rāsattho khandhattho. Taṁ yathā dabbakkhandho vanakkhandho dārukkhandho aggikkhandho udakakkhandho vāyukkhandho iti evaṁ khandhesu sabbasaṅgahova evaṁ khandhattho.</p>
 <p class="viet">"Ý nghĩa ‘gom lại’ là ý nghĩa của uẩn, ý nghĩa ‘chất đống’ là ý nghĩa của uẩn, ý nghĩa ‘một số lượng’ là ý nghĩa của uẩn. Điều ấy giống như là: đống cỏ, đám rừng, đống gỗ, khối lửa, khối nước, lượng gió;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Uẩn (khandha) là một khối gom lại, không phải một thực thể.
@@ -66,7 +66,7 @@ Uẩn (khandha) là một khối gom lại, không phải một thực thể.
 <div class="kinh"><div class="kinh-head">Xứ như hầm mỏ · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Yathā suvaṇṇākaro dubbaṇṇākaro, yathā dvīhi tehi ākārehi te te gāvā uttiṭṭhanti. Evaṁ ete hi cittacetasikā gāvā uttiṭṭhanti kammakilesā dukkhadhammā ca.</p>
 <p class="viet">"Giống như bầy bò nọ kia đứng lên từ nơi hai hầm mỏ ấy, tương tự như vậy, bầy bò tâm và sở hữu tâm vươn dậy từ những nơi này, có ô nhiễm của nghiệp và có bản chất khổ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trước đó: "ý nghĩa hầm mỏ là ý nghĩa của xứ giống như mỏ vàng, mỏ bạc". Xứ ([lục nhập](/tra-cuu/luc-nhap/)) là nơi tâm và sở hữu tâm phát sanh.
@@ -76,7 +76,7 @@ Câu trước đó: "ý nghĩa hầm mỏ là ý nghĩa của xứ giống như 
 <div class="kinh"><div class="kinh-head">Xứ như đường vào gặp vua · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Punarāha āyadānattho āyatanattho. Yathā rañño āyadānehi āyo bhavati, evaṁ āyadānattho āyatanattho.</p>
 <p class="viet">"Giống như đối với đức vua, việc tiếp cận là thông qua các sự cho phép tiếp cận, tương tự như vậy, ý nghĩa cho phép tiếp cận là ý nghĩa của xứ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nghĩa thứ hai của xứ (āyatana): lối đi vào.
@@ -86,7 +86,7 @@ Nghĩa thứ hai của xứ (āyatana): lối đi vào.
 <div class="kinh"><div class="kinh-head">Bốn Chân Lý nói gọn · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Dukkhaṁ yathā samāsena dhammācariyaṁ mānasañca, samudayo samāsena avijjā ca taṇhā ca, nirodho samāsena vijjā ca vimutti ca, maggo samāsena samatho ca vipassanā ca.</p>
 <p class="viet">"Giống như Khổ, theo nghĩa bao hàm, là thể xác và tinh thần; Tập, theo nghĩa bao hàm, là vô minh và tham ái; Diệt, theo nghĩa bao hàm, là minh và giải thoát; Đạo, theo nghĩa bao hàm, là chỉ tịnh và minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) thu về từng cặp pháp; cặp của Đạo là [chỉ và quán](/tra-cuu/chi-quan/).
@@ -96,7 +96,7 @@ Nghĩa thứ hai của xứ (āyatana): lối đi vào.
 <div class="kinh"><div class="kinh-head">Đạo tám chi phần là ba uẩn · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Tattha yā ca sammāvācā yo ca sammākammanto yo ca sammāājīvo, ayaṁ sīlakkhandho. Yā ca sammāsati yo ca sammāvāyāmo yo ca sammāsamādhi, ayaṁ samādhikkhandho. Yo ca sammāsaṅkappo yā ca sammādiṭṭhi, ayaṁ paññākkhandho.</p>
 <p class="viet">"Ở đấy, chánh ngữ, chánh nghiệp, chánh mạng là giới uẩn; chánh niệm, chánh tinh tấn và chánh định là định uẩn; chánh tư duy và chánh kiến là tuệ uẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách kết: "như vậy, uẩn là ba sự học tập" ([tam học](/tra-cuu/tam-hoc/)).
@@ -106,7 +106,7 @@ Sách kết: "như vậy, uẩn là ba sự học tập" ([tam học](/tra-cuu/t
 <div class="kinh"><div class="kinh-head">Ba uẩn vượt qua Tam Giới · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Iti tīhi khandhehi tīṇi akusalamūlāni na upādiyati, cattāri sallāni uddharati, tisso vedanā parijānāti, tedhātukaṁ samatikkamati.</p>
 <p class="viet">"Như thế, với ba uẩn, hành giả không chấp thủ ba gốc rễ của bất thiện, nhổ lên bốn mũi tên, biết toàn diện về ba thọ, vượt qua hẳn Tam Giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giới uẩn đối với sân và Dục giới, định uẩn đối với tham và Sắc giới, tuệ uẩn đối với si và Vô Sắc giới ([tam giới](/tra-cuu/tam-gioi/)).
@@ -116,7 +116,7 @@ Giới uẩn đối với sân và Dục giới, định uẩn đối với tham
 <div class="kinh"><div class="kinh-head">Tướng trạng của vô minh · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Tattha andhakāratimisā yathābhūtaṁ appajānanalakkhaṇā avijjā saṅkhārānaṁ padaṭṭhānaṁ.</p>
 <p class="viet">"Ở đấy, vô minh là sự tối tăm và mờ mịt, có sự không nhận biết đúng theo thực thể là tướng trạng, là nền tảng của các hành."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mở đầu chuỗi: mỗi chi [duyên khởi](/tra-cuu/thap-nhi-nhan-duyen/) có một tướng trạng và là nền tảng của chi kế.
@@ -126,7 +126,7 @@ Mở đầu chuỗi: mỗi chi [duyên khởi](/tra-cuu/thap-nhi-nhan-duyen/) c�
 <div class="kinh"><div class="kinh-head">Thọ và tham ái · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Anubhavanalakkhaṇā vedanā, sā taṇhāya padaṭṭhānaṁ. Ajjhosānalakkhaṇā taṇhā, sā upādānassa padaṭṭhānaṁ.</p>
 <p class="viet">"Thọ có sự chấp nhận là tướng trạng, nó là nền tảng của tham ái. Tham ái có sự bám chặt là tướng trạng, nó là nền tảng của thủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai mắt xích nơi người tu có thể dừng chuỗi: [thọ](/tra-cuu/tho-vedana/) và [ái](/tra-cuu/ai-tanha/).

@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 38 Lục Độ Tập Kinh: Thái tử Mộ Phách 
 faq:
   - { q: "Chuyện 38 Lục Độ Tập Kinh kể gì?", a: "Thái tử Mộ Phách thông minh tuyệt vời nhưng đến mười ba tuổi vẫn không nói; các Phạm chí bảo nên chôn sống." }
   - { q: "Chuyện 38 thuộc ba-la-mật nào?", a: "Thuộc chương Giới độ vô cực (chuyện 27–41), minh họa hạnh trì giới của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -41,7 +41,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Văn vật. Bấy giờ, Đức Phật bảo các vị Sa-môn:</p>
 <p class="viet">-Xưa có quốc gia tên là Ba-la-nại, vua có thái tử tên là Mộ Phách, sinh ra đã thông minh vô cùng, các việc quá khứ, hiện tại, vị lai, trí đều thông suốt, không chút trở ngại, thân tướng tươi sáng như trăng giữa các vì sao. Là con một của vua, nên cả nước không ai là không yêu mến.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -54,7 +54,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 38 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Nếu người muôn khỏi nạn, khổng tội thì không được quên lời Phật dạy. Hành đạo tuy khổ còn hơn là sống trong ba đường ác. Làm người thì được xa cảnh bần cùng lam lũ, không bị tám nạn. Nếu chí dốc học đạo thì phải theo hạnh như Phật. Người muốn đạt được bậc Duyên giác, ứng chân, giải thoát thì phải theo đúng hạnh ấy mới có thểđạtđược. Đức Phật nói kinh xong, các vị Sa-môn đều vui mừng, cúi đầu làm lễ.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -75,6 +75,6 @@ Tương đương truyện Temiya trong Jātaka Pāli; chủ đề là thấy rõ
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_004).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 4).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
+- Việt: Kinh Lục Độ Tập. (quyển 4).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

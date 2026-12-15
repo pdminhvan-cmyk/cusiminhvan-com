@@ -104,7 +104,7 @@ Phần kệ dài nhất của Kinh Tập: kệ 980-1035 theo TTPV (số SuttaCen
 <p class="viet">1034. Từ cơ hội đã được tạo ra, ngươi hãy hỏi mọi điều hoài nghi của tất cả, của Bāvarī, hoặc của ngươi, bất cứ điều gì ngươi mong muốn ở trong tâm.”</p>
 <p class="viet">1035. Với cơ hội đã được tạo ra bởi đấng Toàn Giác, Ajita đã ngồi xuống, chắp tay lại, tại nơi ấy đã hỏi đức Như Lai câu hỏi thứ nhất.</p>
 <p class="viet">Dứt Kệ Ngôn Giới Thiệu.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#00" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.1/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#00" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

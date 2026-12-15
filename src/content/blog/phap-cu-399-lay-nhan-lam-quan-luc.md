@@ -35,12 +35,12 @@ Các Tỳ-kheo bàn ở Pháp đường: thật kỳ diệu hạnh nhẫn của 
     <p class="viet">Không ác ý, nhẫn chịu,<br/>Phỉ báng, đánh, phạt hình,<br/>Lấy nhẫn làm quân lực,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">見罵見擊，默受不怒，<br/>有忍辱力，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Akkosakabhāradvājavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Akkosakabhāradvājavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.17 (T 0572c17-18; SC Verse 644).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến mạ kiến kích, mặc thọ bất nộ, hữu nhẫn nhục lực, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 見罵 <em>kiến mạ</em> = bị mắng · 見擊 <em>kiến kích</em> = bị đánh · 默受 <em>mặc thọ</em> = lặng lẽ chịu · 不怒 <em>bất nộ</em> = không giận · 忍辱力 <em>nhẫn nhục lực</em> = sức mạnh nhẫn nhục · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -70,6 +70,6 @@ Với người học, thực tập ở đây rất cụ thể: khi bị nói n�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp399/en/sujato](https://suttacentral.net/dhp399/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Akkosakabhāradvājavatthu” (chuyện Bà-la-môn Akkosaka Bhāradvāja); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Akkosakabhāradvājavatthu” (chuyện Bà-la-môn Akkosaka Bhāradvāja); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

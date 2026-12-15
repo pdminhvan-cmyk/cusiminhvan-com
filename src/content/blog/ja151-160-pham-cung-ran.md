@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một người nữ ngồi thiền an tĩnh trong gi
 faq:
   - { q: "Câu \"lấy không giận thắng giận\" trong Ja 151 có phải Pháp Cú 223 không?", a: "Đúng. SuttaCentral ghi bài kệ thứ hai của Ja 151 song song với Pháp Cú 223: thắng giận bằng không giận, thắng xấu bằng tốt, thắng bỏn xẻn bằng bố thí, thắng dối bằng thật." }
   - { q: "Vì sao Ja 159 có bốn bài kệ?", a: "Con công tụng bài hộ trì hai lần mỗi ngày: sáng khi mặt trời mọc và chiều khi mặt trời lặn, mỗi lần hai bài kệ, nên chuyện này có bốn bài kệ thay vì hai." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja151 đến ja160). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja151 đến ja160). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja151 đến ja160 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Cứng Rắn (<span class="pali">Daḷhavagga</span>) mở đầu Nhóm Hai Kệ Ngôn (<span class="pali">Dukanipāta</span>), lấy tên theo chữ đầu bài kệ Ja 151 (<span class="pali">daḷhaṃ</span>, "cứng rắn"). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở phần 32-02a. Từ nhóm này, số bài kệ trong bản Việt không còn trùng số chuyện: Ja 151 gồm bài kệ 151-152, Ja 152 gồm bài kệ 153-154, và cứ thế tiếp, đến Ja 160 gồm bài kệ 171-172.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Cứng Rắn trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-04.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Cứng Rắn](http://budsas.net/uni/u-kinh-tieubo5/tb5-04.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Cứng Rắn
 
@@ -46,7 +46,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn có hai bài kệ, riêng Ja 159 (Con 
 <p class="pali">“Daḷhaṁ daḷhassa khipati, / balliko mudunā muduṁ; / Sādhumpi sādhunā jeti, / asādhumpi asādhunā; / Etādiso ayaṁ rājā, / maggā uyyāhi sārathi”. / “Akkodhena jine kodhaṁ, / asādhuṁ sādhunā jine; / Jine kadariyaṁ dānena, / saccenālikavādinaṁ; / Etādiso ayaṁ rājā, / maggā uyyāhi sārathī”ti.</p>
 <p class="viet">(151) "Vua Mallika chứng tỏ sự cứng rắn đối với người cứng rắn, sự mềm mỏng đối với người mềm mỏng, chiến thắng người tốt bằng điều tốt, người không tốt bằng điều không tốt. Vị vua này là như thế ấy, này xa phu, hãy nhường đường."</p>
 <p class="viet">(152) "Nên chinh phục người giận dữ bằng sự không giận dữ, nên chinh phục người không tốt bằng điều tốt, nên chinh phục người bỏn xẻn bằng sự bố thí, (nên chinh phục) người có lời nói sai trái bằng sự chân thật. Vị vua này là như thế ấy, này xa phu, hãy nhường đường."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja151/pli/ms" target="_blank" rel="noopener">ja151:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja151/pli/ms" target="_blank" rel="noopener">ja151:1.1-2.6</a></span>
 </div></div>
 
 Hai người đánh xe khoe vua của mình. Vua Mallika đối cứng với cứng, mềm với mềm, ác với ác; vị vua kia thắng giận bằng không giận, thắng xấu bằng tốt, thắng bỏn xẻn bằng [bố thí](/tra-cuu/bo-thi/), thắng dối bằng thật. Bài kệ thứ hai được SuttaCentral ghi song song với [Pháp Cú 223](/blog/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac/), cùng các bản Hán và Udānavarga.
@@ -57,7 +57,7 @@ Hai người đánh xe khoe vua của mình. Vua Mallika đối cứng với c�
 <p class="pali">“Asamekkhitakammantaṁ, / turitābhinipātinaṁ; / Sāni kammāni tappenti, / uṇhaṁvajjhohitaṁ mukhe”. / “Sīho ca sīhanādena, / daddaraṁ abhinādayi; / Sutvā sīhassa nigghosaṁ, / siṅgālo daddare vasaṁ; / Bhīto santāsamāpādi, / hadayañcassa apphalī”ti.</p>
 <p class="viet">(153) "Đối với kẻ vội vã lao vào công việc chưa được xem xét, các việc làm của gã khiến cho gã bực bội, tựa như thức ăn nóng được nuốt vào miệng."</p>
 <p class="viet">(154) "Và con sư tử, với tiếng rống sư tử, đã rống lên ở núi Daddara. Sau khi nghe được tiếng gầm thét của con sư tử, con chó rừng đang sống ở núi Daddara, bị kinh sợ, đã phải run lẩy bẩy, và quả tim của nó đã vỡ đôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja152/pli/ms" target="_blank" rel="noopener">ja152:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja152/pli/ms" target="_blank" rel="noopener">ja152:1.1-2.6</a></span>
 </div></div>
 
 Việc làm vội vã mà không xem xét thì quay lại làm khổ mình, như nuốt thức ăn nóng. Bài kệ thứ hai cho thấy cái kết: con chó rừng nghe tiếng rống sư tử mà vỡ tim.
@@ -68,7 +68,7 @@ Việc làm vội vã mà không xem xét thì quay lại làm khổ mình, như
 <p class="pali">“Catuppado ahaṁ samma, / tvampi samma catuppado; / Ehi samma nivattassu, / kiṁ nu bhīto palāyasi”. / “Asuci pūtilomosi, / duggandho vāsi sūkara; / Sace yujjhitukāmosi, / jayaṁ samma dadāmi te”ti.</p>
 <p class="viet">(155) "Này anh bạn, ta là loài bốn chân. Này anh bạn, ngươi cũng là loài bốn chân. Hãy đến, này sư tử, hãy quay lại. Ngươi sợ cái gì mà chạy trốn?"</p>
 <p class="viet">(156) "Ngươi không sạch sẽ, bộ lông dơ dáy, này heo rừng, ngươi toát ra mùi hôi thối. Nếu ngươi muốn đánh nhau, này anh bạn, ta cho ngươi thắng trận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja153/pli/ms" target="_blank" rel="noopener">ja153:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja153/pli/ms" target="_blank" rel="noopener">ja153:1.1-2.4</a></span>
 </div></div>
 
 Con heo rừng tưởng mình ngang hàng sư tử vì cùng bốn chân. Sư tử không đánh mà nhường cho nó "thắng", vì đụng vào kẻ dơ bẩn chỉ làm bẩn mình. Có những cuộc tranh chấp không đáng để thắng.
@@ -79,7 +79,7 @@ Con heo rừng tưởng mình ngang hàng sư tử vì cùng bốn chân. Sư t�
 <p class="pali">“Idhūragānaṁ pavaro paviṭṭho, / Selassa vaṇṇena pamokkhamicchaṁ; / Brahmañca vaṇṇaṁ apacāyamāno, / Bubhukkhito no vitarāmi bhottuṁ”. / “So brahmagutto cirameva jīva, / Dibyā ca te pātubhavantu bhakkhā; / Yo brahmavaṇṇaṁ apacāyamāno, / Bubhukkhito no vitarāsi bhottun”ti.</p>
 <p class="viet">(157) "Chúa của bầy rắn đã đi vào chỗ này, trong khi ước muốn việc (con rắn) ra khỏi hình dạng của viên đá, trong khi tôn kính hình bóng Phạm hạnh, dầu bị đói, nhưng con không mạo hiểm ăn (con rắn)."</p>
 <p class="viet">(158) "Ngươi đây được Phạm hạnh hộ trì, ngươi hãy sống trường thọ, và thức ăn của cõi Trời hãy hiện ra cho ngươi. Là người tôn kính hình bóng Phạm hạnh, dầu bị đói, nhưng ngươi không mạo hiểm ăn (con rắn)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja154/pli/ms" target="_blank" rel="noopener">ja154:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja154/pli/ms" target="_blank" rel="noopener">ja154:1.1-2.4</a></span>
 </div></div>
 
 Dù đói, người nói không dám bắt con rắn đã nương vào hình bóng người phạm hạnh. Bài kệ thứ hai là lời chúc phúc đáp lại sự tôn kính ấy.
@@ -90,7 +90,7 @@ Dù đói, người nói không dám bắt con rắn đã nương vào hình bó
 <p class="pali">“Jīva vassasataṁ bhagga, / aparāni ca vīsatiṁ; / Mā maṁ pisācā khādantu, / jīva tvaṁ sarado sataṁ”. / “Tvampi vassasataṁ jīva, / aparāni ca vīsatiṁ; / Visaṁ pisācā khādantu, / jīva tvaṁ sarado satan”ti.</p>
 <p class="viet">(159) "Thưa cha Gagga, mong cha hãy sống trăm năm, và thêm hai mươi năm khác nữa. Các yêu tinh chớ có ăn thịt tôi. Mong cha hãy sống trăm năm."</p>
 <p class="viet">(160) "Mong con cũng sống được trăm năm, và thêm hai mươi năm khác nữa. Các yêu tinh hãy ăn thuốc độc. Mong con hãy sống trăm năm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja155/pli/ms" target="_blank" rel="noopener">ja155:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja155/pli/ms" target="_blank" rel="noopener">ja155:1.1-2.4</a></span>
 </div></div>
 
 Hai lời chúc thọ qua lại giữa con và cha: sống trăm năm và thêm hai mươi năm. Lời chúc đáp lời chúc, và điều dữ được trả về cho các yêu tinh: "hãy ăn thuốc độc".
@@ -101,7 +101,7 @@ Hai lời chúc thọ qua lại giữa con và cha: sống trăm năm và thêm 
 <p class="pali">“Alīnacittaṁ nissāya, / pahaṭṭhā mahatī camū; / Kosalaṁ senāsantuṭṭhaṁ, / jīvaggāhaṁ agāhayi. / Evaṁ nissayasampanno, / bhikkhu āraddhavīriyo; / Bhāvayaṁ kusalaṁ dhammaṁ, / yogakkhemassa pattiyā; / Pāpuṇe anupubbena, / sabbasaṁyojanakkhayan”ti.</p>
 <p class="viet">(161) "Nương tựa vào hoàng tử Alīnacitta, đạo binh to lớn, được phấn khởi, đã ra lệnh bắt sống vua Kosala, kẻ không vừa lòng với vương quốc của mình."</p>
 <p class="viet">(162) "Tương tự như thế, vị tỳ khưu đầy đủ pháp nương nhờ, có sự ra sức tinh tấn, trong lúc tu tập thiện pháp nhằm đạt đến sự an toàn đối với các trói buộc, có thể đạt được theo tuần tự sự cạn kiệt của tất cả các ràng buộc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja156/pli/ms" target="_blank" rel="noopener">ja156:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja156/pli/ms" target="_blank" rel="noopener">ja156:1.1-2.6</a></span>
 </div></div>
 
 Bài kệ đầu kể đạo binh nương vào hoàng tử Alīnacitta mà thắng; bài kệ sau áp ý ấy vào người tu: vị tỳ khưu có chỗ nương tựa đầy đủ và [tinh tấn](/tra-cuu/tinh-tan/) sẽ tuần tự đoạn tận mọi ràng buộc.
@@ -112,7 +112,7 @@ Bài kệ đầu kể đạo binh nương vào hoàng tử Alīnacitta mà thắ
 <p class="pali">“Yena kāmaṁ paṇāmeti, / dhammo balavataṁ migī; / Unnadantī vijānāhi, / jātaṁ saraṇato bhayaṁ”. / “Api cepi dubbalo mitto, / mittadhammesu tiṭṭhati; / So ñātako ca bandhu ca, / so mitto so ca me sakhā; / Dāṭhini mātimaññittho, / siṅgālo mama pāṇado”ti.</p>
 <p class="viet">(163) "Con sư tử cái hành động theo như ý thích, ả đang gầm thét; điều ấy là quy luật của những kẻ có sức mạnh, ngươi hãy nhận biết (như vậy). Sự sợ hãi sanh ra từ sự nương tựa."</p>
 <p class="viet">(164) "Tuy nhiên, nếu người bạn, dầu là yếu đuối, tồn tại trong các quy luật về tình bạn, kẻ ấy là thân quyến và là bà con, kẻ ấy là bạn, kẻ ấy là bằng hữu của ta. Này ả có răng nanh (sư tử cái), chớ có khinh khi (kẻ ấy), con chó rừng là kẻ đã ban cho ta mạng sống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja157/pli/ms" target="_blank" rel="noopener">ja157:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja157/pli/ms" target="_blank" rel="noopener">ja157:1.1-2.6</a></span>
 </div></div>
 
 Sư tử nhắc sư tử cái chớ khinh con chó rừng: bạn dù yếu mà giữ đúng đạo bạn bè thì là thân quyến, là người đã cứu mạng mình. Cùng ý với Ja 121 ở Phẩm Cỏ Ống Kusa.
@@ -123,7 +123,7 @@ Sư tử nhắc sư tử cái chớ khinh con chó rừng: bạn dù yếu mà g
 <p class="pali">“Nayidaṁ visamasīlena, / soṇena suhanū saha; / Suhanūpi tādisoyeva, / yo soṇassa sagocaro. / Pakkhandinā pagabbhena, / niccaṁ sandānakhādinā; / Sameti pāpaṁ pāpena, / sameti asatā asan”ti.</p>
 <p class="viet">(165) "Con ngựa Suhanu này với con ngựa Soṇa có bản tính khác biệt là không đúng, con ngựa Suhanu cũng y như con ngựa kia, là có cùng hành xứ với con ngựa Soṇa."</p>
 <p class="viet">(166) "Do sự xông xáo, do sự xấc xược, do việc thường xuyên nhai gặm dây cương, cái xấu với cái xấu gặp nhau, cái không tốt với cái không tốt gặp nhau."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja158/pli/ms" target="_blank" rel="noopener">ja158:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja158/pli/ms" target="_blank" rel="noopener">ja158:1.1-2.4</a></span>
 </div></div>
 
 Hai con ngựa dữ gặp nhau thì hợp nhau ngay: cái xấu tìm đến cái xấu. Bài kệ nói về sự đồng loại hút nhau, mặt trái của việc chọn bạn.
@@ -136,7 +136,7 @@ Hai con ngựa dữ gặp nhau thì hợp nhau ngay: cái xấu tìm đến cái
 <p class="viet">(168) "Những vị nào là các bậc Bà-la-môn, đã thông hiểu tất cả các pháp, tôi kính lễ các vị ấy, và mong các vị ấy hộ trì đến tôi. Xin kính lễ đến các bậc đã giác ngộ, xin kính lễ đến sự giác ngộ. xin kính lễ đến các bậc đã giải thoát, xin kính lễ đến sự giải thoát. Sau khi đã thực hiện sự bảo vệ này, con công ấy đi kiếm ăn."</p>
 <p class="viet">(169) "Vị này biến mất, là bậc có mắt, vị vua độc nhất, có sắc vàng chói, có sự chiếu sáng trái đất. Tôi lễ bái ngài ấy, bậc có sắc vàng chói, có sự chiếu sáng trái đất. Hôm nay, được bảo vệ bởi ngài, chúng tôi có thể sống (an toàn) trọn đêm."</p>
 <p class="viet">(170) "Những vị nào là các bậc Bà-la-môn, đã thông hiểu tất cả các pháp, tôi kính lễ các vị ấy, và mong các vị ấy hộ trì đến tôi. Xin kính lễ đến các bậc đã giác ngộ, xin kính lễ đến sự giác ngộ. xin kính lễ đến các bậc đã giải thoát, xin kính lễ đến sự giải thoát. Sau khi đã thực hiện sự bảo vệ này, con công ấy đã sắp xếp chỗ cư ngụ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja159/pli/ms" target="_blank" rel="noopener">ja159:1.1-4.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja159/pli/ms" target="_blank" rel="noopener">ja159:1.1-4.6</a></span>
 </div></div>
 
 Bốn bài kệ của con công: sáng chào mặt trời mọc, kính lễ các bậc giác ngộ và giải thoát rồi đi kiếm ăn; chiều chào mặt trời lặn, kính lễ lần nữa rồi về chỗ ngủ. Đây là một bài hộ trì (<span class="pali">paritta</span>) được tụng trong truyền thống Theravāda.
@@ -147,7 +147,7 @@ Bốn bài kệ của con công: sáng chào mặt trời mọc, kính lễ các
 <p class="pali">“Evameva nūna rājānaṁ, / vedehaṁ mithilaggahaṁ; / Assā vahanti ājaññā, / yathā haṁsā vinīlakaṁ”. / “Vinīla duggaṁ bhajasi, / abhūmiṁ tāta sevasi; / Gāmantakāni sevassu, / etaṁ mātālayaṁ tavāti.</p>
 <p class="viet">(171) "Thật vậy, các con ngựa thuần chủng đưa rước đức vua trị vì ở thành Mithilā, xứ Videha, giống y như cách các con thiên nga đưa Vinīlaka đi vậy."</p>
 <p class="viet">(172) "Này Vinīla, con đi đến nơi hiểm trở. Này con thân, con lai vãng chốn không thích hợp. Con hãy lai vãng các chỗ ven làng, chỗ ngụ ấy là của mẹ con."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja160/pli/ms" target="_blank" rel="noopener">ja160:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja160/pli/ms" target="_blank" rel="noopener">ja160:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu so cảnh Vinīlaka được thiên nga đưa đi với vua xứ Videha ngồi xe ngựa thuần chủng. Lời cha nhắc con về chỗ thích hợp với mình khép phẩm: biết mình ở đâu mới an.

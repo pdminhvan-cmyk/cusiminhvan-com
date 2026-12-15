@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: vị sư đứng giữa trận mưa tiền vàng rơ
 faq:
   - { q: "Ja 258 liên quan gì đến Kinh Pháp Cú?", a: "SuttaCentral ghi hai bài kệ cuối của Ja 258 (mưa tiền vàng không thỏa mãn dục; đệ tử bậc Chánh Đẳng Giác vui ở sự cạn kiệt tham ái) song song với Pháp Cú 186-187." }
   - { q: "\"Mũi tên\" trong Ja 251 là gì?", a: "Theo bản Việt của Tỳ khưu Indacanda, đó là mũi tên ái dục, được tưới bằng luyến ái cùng tư duy và nương vào suy tầm, không do thợ làm tên chế ra mà đâm vào tim." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja251 đến ja260). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja251 đến ja260). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja251 đến ja260 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Tư Duy (<span class="pali">Saṅkappavagga</span>) là phẩm thứ nhất của Nhóm Ba Kệ Ngôn (<span class="pali">Tikanipāta</span>), lấy tên theo Ja 251 (mũi tên ái dục được tưới bằng tư duy). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở đầu phần 32-03, bài kệ số 358-387.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Tư Duy trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-14.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Tư Duy](http://budsas.net/uni/u-kinh-tieubo5/tb5-14.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Tư Duy
 
@@ -47,7 +47,7 @@ Mỗi chuyện trong Nhóm Ba Kệ Ngôn có ba bài kệ. Dưới đây là đ�
 <p class="viet">(358) "Mũi tên ấy đã được tưới nước luyến ái cùng với sự tư duy (về dục), và đã được nương vào sự suy tầm, không được trau chuốt, tốt đẹp, và không được tạo ra bởi người thợ làm tên."</p>
 <p class="viet">(359) "Nó không được bắn ra sau khi kéo căng đến tận lỗ tai, cũng không được thực hiện với lông chim công. Ta đã bị mũi tên (ái dục) ấy đâm vào trái tim cùng với sự nóng nảy của toàn bộ thân thể."</p>
 <p class="viet">(360) "Và ta không nhìn thấy chỗ bị đâm, từ đó máu có thể chảy ra. Chừng nào tâm còn hoạt động không đúng đường lối, ta còn đem đến khổ đau cho chính mình."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja251/pli/ms" target="_blank" rel="noopener">ja251:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja251/pli/ms" target="_blank" rel="noopener">ja251:1.1-3.4</a></span>
 </div></div>
 
 Ba bài kệ tả một mũi tên lạ: không do thợ làm tên chế ra, không gắn lông công, không bắn từ dây cung, mà được tưới bằng luyến ái cùng tư duy và mài bằng suy tầm. Mũi tên ấy đâm vào tim, không thấy vết thương, và chừng nào tâm còn hoạt động không đúng đường lối ([như lý tác ý](/tra-cuu/nhu-ly-tac-y/)) thì còn tự chuốc khổ.
@@ -59,7 +59,7 @@ Ba bài kệ tả một mũi tên lạ: không do thợ làm tên chế ra, khô
 <p class="viet">(361) "Hôm nay, trẫm cũng nghĩ đến điều ấy, là việc khanh phạt trẫm vì nắm hạt mè; khanh đã nắm lấy trẫm ở cánh tay và đã đánh trẫm bằng cây gậy."</p>
 <p class="viet">(362) "Chẳng phải khanh không vui thích mạng sống sao? Vì việc ấy, vị Bà-la- môn đã đi đến, là việc sau khi nắm lấy cánh tay trẫm, khanh đã đánh trẫm ba lần."</p>
 <p class="viet">(363) "Vị thánh thiện, trong lúc làm việc không thánh thiện, là vị cấm đoán bằng gậy gộc với mục đích chỉ dạy, việc ấy không phải là thù hận, các bậc sáng suốt hiểu rõ điều ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja252/pli/ms" target="_blank" rel="noopener">ja252:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja252/pli/ms" target="_blank" rel="noopener">ja252:1.1-3.4</a></span>
 </div></div>
 
 Một vị vua nhắc lại việc ngày trước bị thầy nắm tay đánh ba lần vì nắm hạt mè, và hỏi thầy không thiết sống sao mà còn đến. Bài kệ thứ ba trả lời: bậc thánh thiện ngăn người làm việc không thánh thiện bằng gậy là để dạy, không phải thù hận; người trí hiểu như vậy.
@@ -71,7 +71,7 @@ Một vị vua nhắc lại việc ngày trước bị thầy nắm tay đánh b
 <p class="viet">(364) "Cơm và nước của ta được dồi dào, tuyệt hảo, được sanh lên do nhân của viên ngọc ma-ni này. Ngươi là kẻ xin quá lố, ta không cho vật ấy, và ta cũng sẽ không đến khu ẩn cư của ngươi nữa."</p>
 <p class="viet">(365) "Như là những đứa trẻ tay cầm dao mài bén, ngươi làm ta run rẩy trong khi cầu xin viên ngọc. Ngươi là kẻ xin quá lố, ta không cho vật ấy, và ta cũng sẽ không đến khu ẩn cư của ngươi nữa."</p>
 <p class="viet">(366) "Dầu mong được vật yêu quý của người, chớ van xin vật ấy. Do cầu xin quá đáng trở thành bị ghét bỏ. Con rồng bị người Bà-la-môn cầu xin ngọc ma-ni, từ khi ấy, nó đã không còn xuất hiện nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja253/pli/ms" target="_blank" rel="noopener">ja253:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja253/pli/ms" target="_blank" rel="noopener">ja253:1.1-3.4</a></span>
 </div></div>
 
 Con rồng nói cơm nước dồi dào của nó có nhờ viên ngọc; người xin quá lố làm nó sợ như trẻ con cầm dao, nên nó không cho và không đến khu ẩn cư nữa. Bài kệ thứ ba rút ra: chớ xin vật quý của người mình thương, vì xin quá đáng thì thành bị ghét.
@@ -83,7 +83,7 @@ Con rồng nói cơm nước dồi dào của nó có nhờ viên ngọc; ngư�
 <p class="viet">(367) "Ngươi đã ăn thức ăn chính là cỏ, ngươi đã ăn cháo cám gạo đỏ. Vật này đã là thức ăn của ngươi, vì sao giờ đây ngươi không ăn?"</p>
 <p class="viet">(368) "Ở nơi nào số đông không nhận biết một người về sanh chủng hoặc kỹ năng, ở nơi ấy, thưa tôn ông, thậm chí cháo cám gạo đỏ cũng là nhiều."</p>
 <p class="viet">(369) "Và ngài quả thật biết rõ về tôi rằng: 'Ngựa như thế này là ngựa hạng nhất.' Tôi biết, bởi vì biết thế nên tôi sẽ không ăn cám gạo đỏ của ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja254/pli/ms" target="_blank" rel="noopener">ja254:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja254/pli/ms" target="_blank" rel="noopener">ja254:1.1-3.4</a></span>
 </div></div>
 
 Người chủ hỏi vì sao con ngựa trước ăn cỏ, ăn cháo cám mà nay không ăn. Ngựa đáp: ở nơi người ta không biết mình về dòng giống, kỹ năng thì cháo cám cũng là nhiều; ông đã biết tôi là ngựa hạng nhất nên tôi không ăn cám của ông nữa.
@@ -95,7 +95,7 @@ Người chủ hỏi vì sao con ngựa trước ăn cỏ, ăn cháo cám mà na
 <p class="viet">(370) "Cho đến chừng nào con chim ấy còn biết chừng mực về vật thực, cho đến khi ấy nó còn đạt được tuổi thọ và còn cung phụng người mẹ."</p>
 <p class="viet">(371) "Và thật vậy, vào lúc nó đã thu nạp vật thực nhiều hơn trước, sau đó, nó đã bị chìm xuống ngay tại chỗ ấy, bởi vì nó đã không biết chừng mực."</p>
 <p class="viet">(372) "Do đó, thật tốt đẹp thay sự biết chừng mực, sự không thèm khát về vật thực. Chính những người không biết chừng mực chìm xuống, còn những người biết chừng mực không chìm xuống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja255/pli/ms" target="_blank" rel="noopener">ja255:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja255/pli/ms" target="_blank" rel="noopener">ja255:1.1-3.4</a></span>
 </div></div>
 
 Ba bài kệ về biết chừng mực trong ăn uống: con chim còn biết chừng mực thì còn sống lâu và nuôi được mẹ; khi ăn nhiều hơn trước thì chìm xuống ngay tại chỗ. Kết: người không biết chừng mực chìm, người biết chừng mực không chìm. Mahāsaṅgīti gọi là <span class="pali">Sukajātaka</span> (chim két, vẹt).
@@ -107,7 +107,7 @@ Ba bài kệ về biết chừng mực trong ăn uống: con chim còn biết ch
 <p class="viet">(373) "Những người thương buôn có nhu cầu về nước, trong khi đào bới cái giếng cũ, các thương buôn đã đạt được nhiều sắt, đồng, thiếc và chì, bạc và vàng, ngọc trai, ngọc bích."</p>
 <p class="viet">(374) "Và bọn họ, không vừa lòng với chừng ấy, đã đào thêm, thêm nữa. Họ đã bị con rắn độc ghê rợn, có uy lực, giết chết tại nơi ấy bằng uy lực."</p>
 <p class="viet">(375) "Vì thế, nên đào, không nên đào quá, bởi vì đào bới quá lố là xấu xa. Và do đào bới, tài sản đã đạt được; do đã đào bới quá lố, tài sản bị tiêu tán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja256/pli/ms" target="_blank" rel="noopener">ja256:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja256/pli/ms" target="_blank" rel="noopener">ja256:1.1-3.4</a></span>
 </div></div>
 
 Các thương buôn đào giếng cũ tìm nước, được sắt, đồng, thiếc, chì, bạc, vàng, ngọc; chưa vừa lòng nên đào mãi và bị rắn độc giết. Bài kệ thứ ba: nên đào, không nên đào quá; đào thì được của, đào quá lố thì mất của. Đây là lời răn về [tham](/tra-cuu/tham/) không biết dừng.
@@ -119,7 +119,7 @@ Các thương buôn đào giếng cũ tìm nước, được sắt, đồng, thi
 <p class="viet">(376) "Gã này không thiện xảo về nhà cửa. Gã này buông lung, có khuôn mặt nhăn nhó. Nó có thể phá hỏng việc này việc khác đã làm xong, dòng dõi này có bản tính như vậy."</p>
 <p class="viet">(377) "Gã có lông này không thuộc loài có trí, gã là con thú không đáng tin. Kiến thức do cha tôi Janasandha dạy rằng: 'Gã này không biết bất cứ điều gì.'"</p>
 <p class="viet">(378) "Cha tôi Dasaratha đã dạy rằng: 'Người như thế ấy không giúp đỡ mẹ hay cha, anh em trai, chị em gái, hay bạn bè.'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja257/pli/ms" target="_blank" rel="noopener">ja257:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja257/pli/ms" target="_blank" rel="noopener">ja257:1.1-3.4</a></span>
 </div></div>
 
 Kệ đầu chê con khỉ không khéo việc nhà, mặt nhăn nhó, phá hỏng việc đã làm. Kệ thứ hai và ba dẫn lời dạy của cha (Janasandha, Dasaratha): con vật đầy lông lá ấy không đáng tin, không biết gì, và người như thế không giúp đỡ cha mẹ, anh chị em, bạn bè.
@@ -131,7 +131,7 @@ Kệ đầu chê con khỉ không khéo việc nhà, mặt nhăn nhó, phá hỏ
 <p class="viet">(379) "Những sanh mạng nào nương tựa vào trái đất, cho đến mặt trăng và mặt trời bảo hộ (núi Sineru), các tia sáng chiếu sáng các phương, toàn bộ tất cả là nô lệ của Chuyển Luân Vương Mandhātu."</p>
 <p class="viet">(380) "Không phải do trận mưa tiền vàng mà sự thỏa mãn ở các dục được tìm thấy. Bậc sáng suốt đã biết rằng: 'Các dục là khổ đau, có ít khoái lạc.'"</p>
 <p class="viet">(381) "Thậm chí vị ấy cũng không đạt đến sự vui thích trong các dục thuộc cõi Trời. Vị Thinh Văn đệ tử của đấng Chánh Đẳng Giác vui thích ở sự cạn kiệt tham ái."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja258/pli/ms" target="_blank" rel="noopener">ja258:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja258/pli/ms" target="_blank" rel="noopener">ja258:1.1-3.4</a></span>
 </div></div>
 
 Kệ đầu nói mọi sinh mạng trên đất, trong tầm mặt trăng mặt trời, đều là nô lệ của vua chuyển luân Mandhātu. Hai kệ sau: mưa tiền vàng cũng không thỏa mãn dục; dục ít vị nhiều khổ; đệ tử bậc Chánh Đẳng Giác không vui cả với dục cõi trời mà vui ở sự cạn kiệt tham ái. Hai kệ sau trùng ý với [Pháp Cú 186-187](/blog/phap-cu-186-187-mua-vang-khong-thoa-duc-bac-tri-vui-doan-ai/) (SuttaCentral ghi song song).
@@ -143,7 +143,7 @@ Kệ đầu nói mọi sinh mạng trên đất, trong tầm mặt trăng mặt 
 <p class="viet">(382) "Người này không có bất cứ sự hiểu biết nào, không là thân quyến, hơn nữa không phải là bạn bè của bệ hạ. Vậy thì bởi lý do gì mà Tirīṭavaccha, kẻ có ba cây gậy, thọ dụng thực phẩm cao quý?"</p>
 <p class="viet">(383) "Khi trẫm bị thua trận, ở vào các cảnh hiểm nghèo, chỉ còn một mình, trẫm đã ở trong khu rừng ghê rợn, Vị này đã đưa bàn tay ra cho trẫm, kẻ bị lâm cảnh khó khăn. Nhờ vào vị ấy, trẫm đã vượt lên, dầu bị dày vò đau khổ."</p>
 <p class="viet">(384) "Với sự giúp đỡ của vị này, trẫm đã đạt đến nơi đây, ở thế giới của sống còn, khỏi phạm vi của Thần Chết. Này con, vị Tirīṭavaccha là xứng đáng với bổng lộc, hãy ban tặng của cải và hãy cống hiến phẩm vật đến vị này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja259/pli/ms" target="_blank" rel="noopener">ja259:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja259/pli/ms" target="_blank" rel="noopener">ja259:1.1-3.4</a></span>
 </div></div>
 
 Người trong triều hỏi vì sao ẩn sĩ Tirīṭavaccha, không bà con bạn bè, lại được thọ dụng thực phẩm cao quý. Vua đáp: khi trẫm thua trận, một mình trong rừng ghê rợn, vị này đã đưa tay kéo trẫm lên; nhờ vị ấy trẫm sống sót, nên vị ấy xứng đáng được ban của cải và cúng dường. Ba bài kệ về lòng biết ơn.
@@ -155,7 +155,7 @@ Người trong triều hỏi vì sao ẩn sĩ Tirīṭavaccha, không bà con b�
 <p class="viet">(385) "Vì nhu cầu của cái bụng, người ta đi đến nơi xa xôi để cầu xin ngay cả kẻ thù. Tâu đấng thủ lãnh xa binh, thần là sứ giả của cái bụng. Xin ngài chớ giận dữ với thần."</p>
 <p class="viet">(386) "Ngày và đêm, các chàng thanh niên đi theo quyền lực của cái bụng. Tâu đấng thủ lãnh xa binh, thần là sứ giả của cái bụng. Xin ngài chớ giận dữ với thần."</p>
 <p class="viet">(387) "Này Bà-la-môn, trẫm ban cho khanh một ngàn bò cái màu hung đỏ với một con bò mộng. Bởi vì là người sứ giả, tại sao trẫm lại không ban tặng cho người sứ giả? Chúng ta cũng đều là sứ giả của chính cái bụng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja260/pli/ms" target="_blank" rel="noopener">ja260:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja260/pli/ms" target="_blank" rel="noopener">ja260:1.1-3.4</a></span>
 </div></div>
 
 Người Bà-la-môn tự xưng là sứ giả của cái bụng: vì cái bụng mà người ta đi xa, xin cả kẻ thù; ngày đêm thanh niên đi theo quyền lực của cái bụng. Bài kệ thứ ba là lời vua ban ngàn bò cái và bò mộng, vì "chúng ta cũng đều là sứ giả của chính cái bụng".

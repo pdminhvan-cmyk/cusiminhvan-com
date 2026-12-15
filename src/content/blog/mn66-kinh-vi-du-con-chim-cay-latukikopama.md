@@ -316,7 +316,7 @@ Nấc thứ chín là **Diệt thọ tưởng**, vượt lên cả Phi tưởng 
 
 **4. Vì sao giới "nhỏ" lại quan trọng.** Câu chuyện người đàn bà tưởng gặp quỷ không chỉ là một mẩu đời thường cho vui. Nó cho thấy các học giới về ăn uống phi thời, về khất thực ban đêm ra đời từ những va chạm thật, và rằng giữ một giới nhỏ cũng là giữ phẩm giá của Tăng đoàn trong mắt người đời. Người trọng pháp thấy được điều đó thì buông nhẹ; kẻ chỉ tiếc miếng ăn thì thấy nặng.
 
-**Ghi chú bản dịch.** <span class="deva" lang="pi-Deva">लटुकिका</span> *Laṭukikā* được HT. Thích Minh Châu dịch "con chim cáy"; bản Chú giải Việt (sudhamma.net) gọi "con chim cút"; Bhikkhu Sujato dịch "quail" — đều chỉ một loài chim nhỏ. <span class="deva" lang="pi-Deva">उपधि</span> *Upadhi* ("sanh y") theo Chú giải gồm bốn thứ làm mầm tái sinh: uẩn, phiền não, thắng hành, và sự trói buộc trong các dục. Cụm "sống với một tâm như con thú rừng" (<span class="deva" lang="pi-Deva">मिगभूतेन चेतसा</span> *migabhūtena cetasā*) được Chú giải giải là tâm an trú ở phía không còn mong cầu, như con thú bị thương lui vào rừng tự lành.
+**Ghi chú bản dịch.** <span class="deva" lang="pi-Deva">लटुकिका</span> *Laṭukikā* được HT. Thích Minh Châu dịch "con chim cáy"; bản Chú giải Việt gọi "con chim cút"; Bhikkhu Sujato dịch "quail" — đều chỉ một loài chim nhỏ. <span class="deva" lang="pi-Deva">उपधि</span> *Upadhi* ("sanh y") theo Chú giải gồm bốn thứ làm mầm tái sinh: uẩn, phiền não, thắng hành, và sự trói buộc trong các dục. Cụm "sống với một tâm như con thú rừng" (<span class="deva" lang="pi-Deva">मिगभूतेन चेतसा</span> *migabhūtena cetasā*) được Chú giải giải là tâm an trú ở phía không còn mong cầu, như con thú bị thương lui vào rừng tự lành.
 
 ## Đối chiếu các tạng
 
@@ -338,4 +338,4 @@ Bản song song của MN66 trong Hán tạng là **Trung A-hàm 192** — [MA192
 - English — Bhikkhu Sujato, *The Simile of the Quail*: [SuttaCentral (mn66/en/sujato)](https://suttacentral.net/mn66/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral (mn66)](https://suttacentral.net/mn66) (API parallels: MĀ192; tra ngày 25/10/2026)
 - Bản Hán tương đương: [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · [suttacentral.net/ma192](https://suttacentral.net/ma192)
-- Chú giải (Papañcasūdanī), bản Thái–Việt: [Giải thích Kinh Ví dụ Con chim cút — sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-66-giai-thich-kinh-vi-du-con-chim-cut.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Thái–Việt: [Giải thích Kinh Ví dụ Con chim cút —](https://sudhamma.net/chu-giai-thai-viet/kinh-so-66-giai-thich-kinh-vi-du-con-chim-cut.html) · [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.4.1 Iddhikammavipākapañha</div><div class="kinh-body">
 <p class="pali">‘etadaggaṁ, bhikkhave, mama sāvakānaṁ bhikkhūnaṁ iddhimantānaṁ yadidaṁ mahāmoggallāno’ti. Puna ca kira so laguḷehi paripothito bhinnasīso sañcuṇṇitaṭṭhimaṁsadhamanichinnaparigatto parinibbuto.</p>
 <p class="viet">“Này các tỳ khưu, vị đứng đầu trong số các tỳ khưu đệ tử có thần thông của Ta tức là Mahāmoggallāna.’ Và thêm nữa, nghe nói vị ấy bị đánh bằng những cây côn, có đầu bị vỡ, xương thịt gân bị nghiền nát thành bột, và toàn thân bị chặt đứt, rồi viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất là lời xếp hạng của Phật; vế thứ hai là sự kiện được truyền lại.
@@ -60,7 +60,7 @@ Vế thứ nhất là lời xếp hạng của Phật; vế thứ hai là sự k
 <div class="kinh"><div class="kinh-head">Do bị chế ngự bởi nghiệp · Mil 5.4.1 Iddhikammavipākapañha</div><div class="kinh-body">
 <p class="pali">Āyasmā ca mahāmoggallāno laguḷahato parinibbuto, tañca pana kammādhiggahitenā”ti.</p>
 <p class="viet">“Và đại đức Mahāmoggallāna đã bị đánh bằng cây côn rồi viên tịch Niết Bàn. Tuy nhiên, điều ấy là do đã bị chế ngự bởi nghiệp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời ngắn gọn ngay từ đầu.
@@ -70,7 +70,7 @@ Câu trả lời ngắn gọn ngay từ đầu.
 <div class="kinh"><div class="kinh-head">Lấy cái không thể nghĩ bàn chọi cái không thể nghĩ bàn · Mil 5.4.1 Iddhikammavipākapañha</div><div class="kinh-body">
 <p class="pali">“Nanu, bhante nāgasena, iddhimato iddhivisayopi kammavipākopi dve acintiyā, acintiyena acintiyaṁ apanayitabbaṁ. Yathā nāma, bhante, keci phalakāmā kapitthena kapitthaṁ pothenti, ambena ambaṁ pothenti; evameva kho, bhante nāgasena, acintiyena acintiyaṁ pothayitvā apanetabban”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, thế không phải lãnh vực của thần thông đối với người có thần thông và quả thành tựu của nghiệp là hai điều không thể nghĩ bàn hay sao? Và có thể tránh né việc không thể nghĩ bàn (này) bằng việc không thể nghĩ bàn (khác)? Thưa ngài, giống như những ai mong muốn trái cây thì chọi thẳng trái táo rừng bằng trái táo rừng, chọi thẳng trái xoài bằng trái xoài, thưa ngài Nāgasena, tương tợ y như thế sau khi đối chọi việc không thể nghĩ bàn (này) bằng việc không thể nghĩ bàn (khác) thì có thể tránh né được.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đề nghị một lối nghĩ hợp lý: hai sức mạnh ngang nhau thì có thể triệt tiêu nhau, như lấy trái chọi trái.
@@ -80,7 +80,7 @@ Vua đề nghị một lối nghĩ hợp lý: hai sức mạnh ngang nhau thì c
 <div class="kinh"><div class="kinh-head">Ông vua giữa các vua · Mil 5.4.1 Iddhikammavipākapañha</div><div class="kinh-body">
 <p class="pali">“Acintiyānampi, mahārāja, ekaṁ adhimattaṁ balavataraṁ. Yathā, mahārāja, mahiyā rājāno honti samajaccā, samajaccānampi tesaṁ eko sabbe abhibhavitvā āṇaṁ pavatteti; evameva kho, mahārāja, tesaṁ acintiyānaṁ kammavipākaṁyeva adhimattaṁ balavataraṁ, kammavipākaṁ yeva sabbe abhibhaviya āṇaṁ pavatteti, kammādhiggahitassa avasesā kiriyā okāsaṁ na labhanti.</p>
 <p class="viet">“Tâu đại vương, tuy nhiên trong hai điều không thể nghĩ bàn thì một điều là trội hơn, có năng lực lớn hơn. Tâu đại vương, giống như các vị vua ở trên trái đất là tương đương về dòng dõi. Tuy nhiên trong số các vị tương đương về dòng dõi ấy, có một vị thống trị tất cả và thể hiện quyền hành. Tâu đại vương, tương tợ y như thế trong số các điều không thể nghĩ bàn ấy, thì chính quả thành tựu của nghiệp là trội hơn, có năng lực lớn hơn. Chính quả thành tựu của nghiệp thống trị tất cả và thể hiện quyền hành. Đối với người đã bị chế ngự bởi nghiệp, các hành động còn lại không đạt được cơ hội.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai điều cùng "không thể nghĩ bàn" không có nghĩa là ngang sức.
@@ -90,7 +90,7 @@ Hai điều cùng "không thể nghĩ bàn" không có nghĩa là ngang sức.
 <div class="kinh"><div class="kinh-head">Lửa rừng · Mil 5.4.1 Iddhikammavipākapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, mahiyā davaḍāhe samuṭṭhite ghaṭasahassampi udakaṁ na sakkoti nibbāpetuṁ, atha kho aggiyeva tattha abhibhaviya āṇaṁ pavatteti. Kiṁ tattha kāraṇaṁ? Balavatā tejassa. Evameva kho, mahārāja, tesaṁ acintiyānaṁ kammavipākaṁ yeva adhimattaṁ balavataraṁ, kammavipākaṁyeva sabbe abhibhaviya āṇaṁ pavatteti, kammādhiggahitassa avasesā kiriyā okāsaṁ na labhanti, tasmā, mahārāja, āyasmato mahāmoggallānassa kammādhiggahitassa laguḷehi pothiyamānassa iddhiyā samannāhāro nāhosī”ti.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như đám lửa rừng khi đã phát khởi ở trái đất thì cho dầu một ngàn lu nước cũng không thể nào dập tắt. Khi ấy, chính ngọn lửa thống trị ở nơi ấy và thể hiện quyền hành. Trong trường hợp ấy cái gì là nguyên nhân? Là do sức mạnh của ngọn lửa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi nghiệp đã chín, mọi phương tiện khác như ngàn lu nước trước đám cháy rừng.

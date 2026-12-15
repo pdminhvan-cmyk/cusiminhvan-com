@@ -33,12 +33,12 @@ Người Bà-la-môn ấy xuất gia theo một vị thầy khác chứ không t
     <p class="viet">Dứt ác gọi Phạm chí,<br/>Tịnh hạnh gọi Sa-môn,<br/>Tự mình xuất cấu uế,<br/>Nên gọi bậc xuất gia.</p>
     <p class="han">出惡為梵志，入正為沙門，<br/>棄我眾穢行，是則為捨家。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇapabbajitavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇapabbajitavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.7 (T 0572c03-04; SC Verse 634).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Xuất ác vi Phạm chí, nhập chánh vi Sa-môn, khí ngã chúng uế hạnh, thị tắc vi xả gia.</em><br/>
 <strong>Nghĩa từ:</strong> 出惡 <em>xuất ác</em> = ra khỏi điều ác · 梵志 <em>Phạm chí</em> = Bà-la-môn · 入正 <em>nhập chánh</em> = vào đường chánh · 沙門 <em>Sa-môn</em> = người tu hành · 棄 <em>khí</em> = vứt bỏ · 穢行 <em>uế hạnh</em> = hạnh nhơ bẩn · 捨家 <em>xả gia</em> = bỏ nhà, xuất gia</p>
@@ -68,6 +68,6 @@ Chữ “tự mình” (<span class="pali">attano</span>) là điểm tựa củ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp388/en/sujato](https://suttacentral.net/dhp388/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Aññatarabrāhmaṇapabbajitavatthu” (chuyện một người Bà-la-môn xuất gia); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Aññatarabrāhmaṇapabbajitavatthu” (chuyện một người Bà-la-môn xuất gia); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

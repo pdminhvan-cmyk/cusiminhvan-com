@@ -61,7 +61,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Ở thế gian luôn cả chư Thiên và luôn cả Ma Vương, không có vị hiền trí nào khác là người có lòng thương tưởng hơn ngài. Thưa ngài, bởi vì tôi đã được ngài thương tưởng thật nhiều, tôi xin đảnh lễ (ngài) với lòng tri ân.</p>
 <p class="viet">Ở thế gian này hay là ở đời kế tiếp đi nữa, không có vị hiền trí nào khác là người có lòng thương tưởng hơn ngài. Thưa ngài, bởi vì tôi đã được ngài thương tưởng thật nhiều, tôi xin đảnh lễ (ngài) với lòng tri ân.”</p>
 <p class="viet">Thiên Cung của Người Chăn Bò.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv80/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv80/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv80/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv80/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv80/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv80/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

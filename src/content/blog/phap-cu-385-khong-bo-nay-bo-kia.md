@@ -33,12 +33,12 @@ Một hôm, Ma vương giả dạng một người khác, đến chỗ Đức Ph
     <p class="viet">Không bờ này, bờ kia<br/>Cả hai bờ không có,<br/>Lìa khổ, không trói buộc<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">適彼無彼，彼彼已空，<br/>捨離貪婬，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.3 (T 0572b24-25; SC Verse 630).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thích bỉ vô bỉ, bỉ bỉ dĩ không, xả ly tham dâm, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 適彼 <em>thích bỉ</em> = đến bờ kia · 無彼 <em>vô bỉ</em> = không có bờ kia · 彼彼已空 <em>bỉ bỉ dĩ không</em> = cả hai bờ đều đã không · 捨離 <em>xả ly</em> = buông bỏ, lìa xa · 貪婬 <em>tham dâm</em> = tham dục · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí (Bà-la-môn)</p>
@@ -68,6 +68,6 @@ Hai chữ cuối của nửa sau là <span class="pali">vītaddaraṁ</span> (l�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp385/en/sujato](https://suttacentral.net/dhp385/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Māravatthu” (chuyện Ma vương); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Māravatthu” (chuyện Ma vương); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

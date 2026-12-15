@@ -68,7 +68,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">359. Vị có lời nói như thế nào thì có hành động như thế ấy đã là đệ tử của đức Phật. Vị ấy đã cắt đứt tấm lưới chắc chắn của Thần Chết xảo quyệt đã được giăng ra.</p>
 <p class="viet">360. Bạch đức Thế Tôn, vị Kappiya đã nhìn thấy sự khởi đầu của chấp thủ. Quả thật, vị Kappāyana đã băng qua lãnh địa của Thần Chết, là nơi rất khó vượt qua.”</p>
 <p class="viet">Dứt Kinh Nigrodhakappa.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#12" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.12/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

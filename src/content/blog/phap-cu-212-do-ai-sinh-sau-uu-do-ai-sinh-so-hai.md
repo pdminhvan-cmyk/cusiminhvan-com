@@ -33,12 +33,12 @@ Phật hỏi vì sao ông buồn. Ông thưa: con trai mới mất. Ngài dạy:
     <p class="viet">Do ái sinh sầu ưu,<br/>Do ái sinh sợ hãi,<br/>Ai thoát khỏi tham ái,<br/>Không sầu, đâu sợ hãi?</p>
     <p class="han">愛喜生憂，愛喜生畏；<br/>無所愛喜，何憂何畏？</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Aññatarakuṭumbikavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarakuṭumbikavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Hảo Hỷ 好喜品 thứ 24, k. 4.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> Ái hỷ sinh ưu, ái hỷ sinh úy; / vô sở ái hỷ, hà ưu hà úy?<br/>
 <strong>Nghĩa từ:</strong> 愛喜 <em>ái hỷ</em> = yêu thích, thương mến · 生憂 <em>sinh ưu</em> = sinh sầu lo · 生畏 <em>sinh úy</em> = sinh sợ hãi · 無所 <em>vô sở</em> = không còn điều gì · 何憂何畏 <em>hà ưu hà úy</em> = lo gì, sợ gì</p>
@@ -68,6 +68,6 @@ Câu cuối Pāli rất đáng để ý: <span class="pali">natthi soko kuto bha
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp212/en/sujato](https://suttacentral.net/dhp212/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarakuṭumbikavatthu" (Một cư sĩ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

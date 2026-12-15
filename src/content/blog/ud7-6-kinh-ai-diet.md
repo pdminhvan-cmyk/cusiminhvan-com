@@ -14,7 +14,7 @@ faq:
   - { q: "Aññāsikoṇḍañña là ai?", a: "Là Tôn giả Koṇḍañña, một trong năm vị Tỳ-kheo đầu tiên. Chữ Aññāsi (đã hiểu) được thêm vào tên vì vị ấy là người đầu tiên hiểu pháp khi Đức Phật giảng bài pháp đầu tiên. Bản Việt viết Annatakondanna." }
   - { q: "Bài kệ Ud 7.6 nói gì?", a: "Người không có rễ bám đất, không lá, huống gì dây leo; bậc trí đã thoát trói buộc ấy, ai đáng chê trách? Chư Thiên khen vị ấy, Phạm Thiên cũng khen." }
   - { q: "Ud 7.6 có bài tương đương trên site không?", a: "Có. SuttaCentral xếp Pháp Cú 230 làm tương đương; bài Pháp Cú 227-230 đã có trên site. Ngoài ra còn Tăng Chi 4.6, 4.28, 5.42 và các bản Hán, Udānavarga." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.6"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ, Tôn giả Annatakondanna ngồi không xa Thế Tôn bao nhiêu, ngồi kiết già, lưng thẳng, suy tư đến sự giải thoát do ái được diệt. Thế Tôn thấy Tôn giả Annatakondanna ngồi không xa bao nhiêu, ngồi kiết già lưng thẳng, suy tư đến sự giải thoát do ái được diệt.</p>
 <p class="viet">Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>6. Rễ không có bén đất,<br/>Không lá, đâu dây leo,<br/>Bậc trí thoát trói buộc,<br/>Ai xứng đáng được khen,<br/>Chư Thiên khen người ấy,<br/>Phạm Thiên cũng ngợi khen.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -14,7 +14,7 @@ faq:
   - { q: "Tôn giả Saṅgāmaji phản ứng thế nào?", a: "Tôn giả im lặng cả ba lần, không nhìn và không nói gì với đứa bé. Người vợ cũ thấy vậy liền quay lại bồng con đi." }
   - { q: "Lời cảm hứng nói gì?", a: "Không hoan hỷ khi nàng đến, không sầu muộn khi nàng đi; người đã giải thoát khỏi ái phược như Saṅgāmaji, Đức Phật gọi là Bà-la-môn." }
   - { q: "Ud 1.8 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Tạp A-hàm 1072 (T 99), Biệt dịch Tạp A-hàm (T 100) 11, Tăng Nhất A-hàm 35.10, T 212.34 và Udānavarga 33." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.8"
 draft: false
 index: false
 ---
@@ -63,7 +63,7 @@ Lời yêu cầu được lặp ba lần; bài dẫn đoạn mở, lần thứ b
 <p class="viet">Tôn giả Sangamàji không có ngó đến đứa nhỏ ấy, cũng không nói gì. Rồi người vợ trước kia của Tôn giả Sangamàji sau khi đi không xa, ngó lui lại thấy Tôn giả Sangamàji không ngó đứa con nhỏ ấy, cũng không nói; thấy vậy liền suy nghĩ: "Sa môn này không muốn ngó đến người con ". Nàng liền trở lui lại, bồng lấy đứa con rồi ra đi. Thế Tôn với Thiên nhãn thanh tịnh siêu nhân, thấy cử chỉ thô bạo như vậy của người vợ trước kia của Tôn giả Sangamàji.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết được ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>8. Không hoan hỷ, nàng đến,<br/>Không sầu muộn, nàng đi,<br/>Giải thoát khỏi ái phược,<br/>Là Sangamàji<br/>Ta gọi người như vậy,<br/>Là vị Bà-la-môn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

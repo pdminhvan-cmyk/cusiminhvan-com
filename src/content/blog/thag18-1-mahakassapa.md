@@ -108,7 +108,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Mahākassapa.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Ở nhóm Bốn Mươi, vị tên Mahākassapa là vị trưởng lão độc nhất, và các câu kệ là bốn mươi hai.”</p>
 <p class="viet">Nhóm Bốn Mươi được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag18.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag18.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag18.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag18.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag18.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag18.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến ba: không nên sống được đồ chúng tôn vinh, bị bận tâm thì định khó đạt; vị hiền trí không nên đến các gia đình; việc đảnh lễ, cúng dường ở các gia đình chỉ là bùn lầy, sự tôn vinh khó bỏ với người ti tiện. Câu bốn đến bảy: tôi vào làng khất thực, đứng gần người cùi đang ăn; người ấy dâng vắt cơm bằng bàn tay lở loét, ngón tay rụng xuống; tôi dựa chân tường thọ dụng, không có sự ghê tởm. Vị nào sống với vắt cơm khất thực, nước tiểu hôi thối làm thuốc, gốc cây làm chỗ ở, vải quăng bỏ làm y, vị ấy là người của bốn phương.

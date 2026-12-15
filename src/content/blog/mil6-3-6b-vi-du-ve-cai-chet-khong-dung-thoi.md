@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Vua xin lý do · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, akāle maraṇaṁ atthīti yaṁ vadesi, iṅgha me tvaṁ tattha kāraṇaṁ atidisāti”.</p>
 <p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Có cái chết không đúng thời;’ vậy xin ngài hãy chỉ cho trẫm lý do của trường hợp ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phần 1 đã có kết luận; vua muốn thấy lý lẽ.
@@ -60,7 +60,7 @@ Phần 1 đã có kết luận; vua muốn thấy lý lẽ.
 <div class="kinh"><div class="kinh-head">Lửa tắt vì hết củi · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, mahatimahāaggikkhandho ādinnatiṇakaṭṭhasākhāpalāso pariyādinnabhakkho upādānasaṅkhayā nibbāyati, so aggi vuccati ‘anītiko anupaddavo samaye nibbuto nāmā’ti; evameva kho, mahārāja, yo koci bahūni divasasahassāni jīvitvā jarājiṇṇo āyukkhayā anītiko anupaddavo marati, so vuccati ‘samaye maraṇamupagato’ti.</p>
 <p class="viet">“Tâu đại vương, giống như khối lửa to lớn khổng lồ có cỏ, củi, cành, lá đã được đem lại, có đồ tiếp liệu đã được tiêu thụ hết, bị tắt ngấm do cạn nguồn nhiên liệu. Ngọn lửa ấy được gọi là ‘đã được tắt ngấm hợp lúc, không có rủi ro, không có bất hạnh.’ Tâu đại vương, tương tợ y như thế người nào đó sau khi sống nhiều ngàn ngày, trở nên già lão, rồi chết do hết tuổi thọ, không có rủi ro, không có bất hạnh, người ấy được gọi là ‘đã tiến đến cái chết hợp lúc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là mẫu của cái chết đúng thời: hết nhiên liệu, hết tuổi thọ.
@@ -70,7 +70,7 @@ Phần 1 đã có kết luận; vua muốn thấy lý lẽ.
 <div class="kinh"><div class="kinh-head">Lửa bị mưa dập · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, mahatimahāaggikkhandho ādinnatiṇakaṭṭhasākhāpalāso assa, taṁ apariyādinneyeva tiṇakaṭṭhasākhāpalāse mahatimahāmegho abhippavassitvā nibbāpeyya, api nu kho, mahārāja, mahāaggikkhandho samaye nibbuto nāma hotī”ti? “Āgantukena, bhante, meghena paṭipīḷito so aggikkhandho asamaye nibbuto”ti.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như khối lửa to lớn khổng lồ có cỏ, củi, cành, lá đã được đem lại, rồi có đám mưa to lớn khổng lồ đổ xuống làm tắt ngấm khối lửa ấy mặc dầu cỏ, củi, cành, lá còn chưa được tiêu thụ hết. Tâu đại vương, phải chăng khối lửa to lớn khổng lồ ấy gọi là đã được tắt ngấm hợp lúc? … Thưa ngài, bị quấy nhiễu bởi cơn mưa đột ngột, khối lửa ấy đã được tắt ngấm không hợp lúc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Củi vẫn còn, nhưng cơn mưa bất chợt đã dập tắt lửa.
@@ -80,7 +80,7 @@ Củi vẫn còn, nhưng cơn mưa bất chợt đã dập tắt lửa.
 <div class="kinh"><div class="kinh-head">Áp vào con người · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, yo koci akāle marati, so āgantukena rogena paṭipīḷito vātasamuṭṭhānena vā pittasamuṭṭhānena vā semhasamuṭṭhānena vā sannipātikena vā utupariṇāmajena vā visamaparihārajena vā opakkamikena vā jighacchāya vā pipāsāya vā sappadaṭṭhena vā visamāsitena vā agginā vā udakena vā sattivegappaṭipīḷito vā akāle marati. Idamettha, mahārāja, kāraṇaṁ, yena kāraṇena akāle maraṇaṁ atthi.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế người nào đó chết không đúng thời, người ấy bị quấy nhiễu bởi căn bệnh đột ngột, hoặc bởi nguồn sanh khởi là gió, bởi nguồn sanh khởi là mật, bởi nguồn sanh khởi là đàm, do sự hội tụ (của các dịch chất trong cơ thể), do sự chuyển biến của mùa tiết, do sự bảo dưỡng không đều đặn, do sự đột ngột, hoặc bị quấy nhiễu bởi sự thèm ăn, bởi sự thèm uống, do việc bị rắn cắn, do việc bị ăn vào chất độc, do lửa, do nước, hoặc bởi gươm đao, rồi chết không đúng thời. Tâu đại vương, ở đây điều này là lý do mà với lý do ấy có sự chết không đúng thời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách các nguyên nhân lặp lại tám cách và bảy hạng ở phần 1.
@@ -90,7 +90,7 @@ Danh sách các nguyên nhân lặp lại tám cách và bảy hạng ở phần
 <div class="kinh"><div class="kinh-head">Mũi tên bị chộp lại · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, issāso saraṁ pāteyya, tassa taṁ saraṁ tasmiṁyeva khaṇe koci gaṇheyya, api nu kho so, mahārāja, saro yathāgatigamanapathamatthakaṁ gato nāma hotī”ti? “Āgantukena, bhante, gahaṇena tassa sarassa gamanaṁ upacchinnan”ti.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như người cung thủ bắn ra mũi tên, ngay vào giấy phút ấy người nào đó chộp lấy mũi tên ấy của người ấy. Tâu đại vương, phải chăng mũi tên ấy gọi là đã đi đến điểm cuối của cuộc hành trình theo đúng lộ trình? … Thưa ngài, việc di chuyển của mũi tên ấy đã bị gián đoạn vì sự chộp lấy đột ngột.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mũi tên không hỏng; nó chỉ bị chặn giữa đường.
@@ -100,7 +100,7 @@ Mũi tên không hỏng; nó chỉ bị chặn giữa đường.
 <div class="kinh"><div class="kinh-head">Mùa màng bị sâu phá · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">Sutapubbaṁ pana tayā, mahārāja, ‘sampannataruṇasassaṁ kimayo uṭṭhahitvā samūlaṁ nāsentī’”ti? “Akāle, bhante, yadi kho taṁ, bhante, sassaṁ kimayo na khādeyyuṁ, sassuddharaṇasamayaṁ pāpuṇeyyā”ti.</p>
 <p class="viet">“Tâu đại vương, có phải ngài đã được nghe trước đây là khi mùa màng còn non được đạt đến, thì các con sâu xuất hiện và tàn phá bộ rễ? … Thưa ngài, không đúng thời. Thưa ngài, nếu các con sâu không gặm nhấm mùa màng ấy, thì có thể đạt đến lúc thâu hoạch mùa màng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đã tận mắt thấy: lúa non bị sâu ăn rễ thì không tới mùa gặt.
@@ -110,7 +110,7 @@ Vua đã tận mắt thấy: lúa non bị sâu ăn rễ thì không tới mùa 
 <div class="kinh"><div class="kinh-head">Vua nói vì sao chưa chấp nhận ngay · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">Paṭhamopammenevāhaṁ, bhante, saññatto ‘atthi akāle maraṇan’ti, api ca aparāparaṁ nibbāhanaṁ sotukāmo na sampaṭicchin”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, cho dầu chỉ cần với một ví dụ thôi, thậm chí người có tâm lơ đễnh cũng có thể đi đến kết luận là ‘có sự chết không đúng thời,’ vậy thì còn có điều gì nữa với người có tâm tư? Thưa ngài, chỉ với ví dụ đầu tiên thì trẫm đã hiểu được là: ‘Có sự chết không đúng thời.’ Tuy nhiên, là người có ước muốn được nghe sự giải quyết theo tuần tự nên trẫm đã không chấp nhận.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một chi tiết dễ thương: vua hiểu từ ví dụ đầu, nhưng muốn nghe đủ để học cách lập luận.

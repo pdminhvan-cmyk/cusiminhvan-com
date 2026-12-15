@@ -267,7 +267,7 @@ Tiếp theo lời ấy là dòng kết thúc kinh — *"Kinh Kaṇṇakatthala, 
 
 Theo danh mục tương đương của SuttaCentral, MN90 có một bản song song **đầy đủ** trong Hán tạng là **[Trung A-hàm 212 — Kinh Nhất Thiết Trí (MA212)](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/)** — cùng một cuộc gặp giữa vua Pasenadi / Ba-tư-nặc và Đức Phật. Bản Hán khác bản Pāḷi ở vài điểm: Phật dời sang ngôi nhà lớn hướng Đông để vua gõ cửa; hai bà tên Hiền và Nguyệt (thay Somā và Sakulā); bốn giai cấp ghi là Sát-lị / Bà-la-môn / Cư sĩ / Công sư; câu hỏi giai cấp được tách thành nhiều vế (thêm ví dụ bốn sự chế ngự voi–ngựa–bò–người); và lời tổng kết của vua không kể riêng vế chư Thiên. Ngoài MA212, danh mục SuttaCentral không nêu bản song song nào khác cho bài kinh này.
 
-Phần Chú giải dẫn trong bài lấy từ bản Thái–Việt (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*, kinh số 90) trên sudhamma.net; bản web không ghi số trang nên các chỗ dẫn chỉ ghi "theo Chú giải". Kho Chú giải Trung Bộ bản Việt của site hiện mới có các kinh đầu, phần MN90 **chưa đối chiếu** với bản PDF đầy đủ.
+Phần Chú giải dẫn trong bài lấy từ bản Thái–Việt (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*, kinh số 90); bản web không ghi số trang nên các chỗ dẫn chỉ ghi "theo Chú giải". Kho Chú giải Trung Bộ bản Việt của site hiện mới có các kinh đầu, phần MN90 **chưa đối chiếu** với bản PDF đầy đủ.
 
 ## Tra cứu trong bài
 
@@ -286,6 +286,6 @@ Phần Chú giải dẫn trong bài lấy từ bản Thái–Việt (<span class
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn90/vi/minh_chau](https://suttacentral.net/mn90/vi/minh_chau)
 - English — Bhikkhu Sujato, <span class="deva" lang="pi-Deva">अत् कण्णकत्थल</span> *At Kaṇṇakatthala*: [suttacentral.net/mn90/en/sujato](https://suttacentral.net/mn90/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn90](https://suttacentral.net/mn90) (API parallels, tra ngày 25/10/2026) — Hán tạng: [Trung A-hàm 212 (MA212)](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
-- Chú giải (Papañcasūdanī), bản Thái–Việt — [Giải thích Kinh Kaṇṇakatthala (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-90-giai-thich-kinh-ka%e1%b9%87%e1%b9%87akatthala.html).
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có các kinh đầu; phần MN90 chưa đối chiếu với bản PDF này).
+- Chú giải (Papañcasūdanī), bản Thái–Việt — [Giải thích Kinh Kaṇṇakatthala](https://sudhamma.net/chu-giai-thai-viet/kinh-so-90-giai-thich-kinh-ka%e1%b9%87%e1%b9%87akatthala.html).
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có các kinh đầu; phần MN90 chưa đối chiếu với bản PDF này).
  mới có các kinh đầu; phần MN90 chưa đối chiếu với bản PDF này).

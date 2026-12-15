@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Chớ vui mừng khi được khen · Mil 5.3.10 Vaṇṇabhaṇanapañha</div><div class="kinh-body">
 <p class="pali">‘mamaṁ vā, bhikkhave, pare vaṇṇaṁ bhāseyyuṁ, dhammassa vā, saṅghassa vā vaṇṇaṁ bhāseyyuṁ, tatra tumhehi na ānando, na somanassaṁ, na cetaso uppilāvitattaṁ karaṇīyan’ti puna ca tathāgato selassa brāhmaṇassa yathābhucce vaṇṇe bhaññamāne ānandito sumano uppilāvito bhiyyo uttariṁ sakaguṇaṁ pakittesi—</p>
 <p class="viet">“Thưa ngài Nāgasena, điều này cũng đã được đức Thế Tôn nói đến: ‘Này các tỳ khưu, nếu những người khác nói lời ca ngợi về Ta, nói lời ca ngợi về Giáo Pháp hoặc về Hội Chúng, trong trường hợp ấy các ngươi không nên thể hiện nỗi vui mừng, niềm hoan hỷ, hay tâm trạng phấn khởi của tâm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất, từ Kinh Phạm Võng.
@@ -60,7 +60,7 @@ Vế thứ nhất, từ Kinh Phạm Võng.
 <div class="kinh"><div class="kinh-head">Ta là Pháp vương · Mil 5.3.10 Vaṇṇabhaṇanapañha</div><div class="kinh-body">
 <p class="pali">‘Rājāhamasmi selāti, dhammarājā anuttaro; Dhammena cakkaṁ vattemi, cakkaṁ appaṭivattiyan’ti.</p>
 <p class="viet">“Này Sela, Ta là đức vua, đấng Pháp vương vô thượng. Ta chuyển vận bánh xe theo Giáo Pháp, là bánh xe không thể bị chuyển vận nghịch lại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai, câu kệ Phật đáp Sela.
@@ -70,7 +70,7 @@ Vế thứ hai, câu kệ Phật đáp Sela.
 <div class="kinh"><div class="kinh-head">Nói về bản chất của Pháp · Mil 5.3.10 Vaṇṇabhaṇanapañha</div><div class="kinh-body">
 <p class="pali">Paṭhamaṁ, mahārāja, bhagavatā dhammassa sabhāvasarasalakkhaṇaṁ sabhāvaṁ avitathaṁ bhūtaṁ tacchaṁ tathatthaṁ paridīpayamānena bhaṇitaṁ— ‘mamaṁ vā bhikkhave, pare vaṇṇaṁ bhāseyyuṁ, dhammassa vā saṅghassa vā vaṇṇaṁ bhāseyyuṁ, tatra tumhehi na ānando, na somanassaṁ, na cetaso uppilāvitattaṁ karaṇīyan’ti.</p>
 <p class="viet">“Tâu đại vương, trong khi đang giải thích về hiện tướng của bản thể luôn cả cốt lõi, về bản thể, về sự hiển hiện, về sự hiện hữu, về thực thể, về trạng thái thật của Giáo Pháp, đức Thế Tôn đã nói lên câu thứ nhất rằng: ‘Này các tỳ khưu, nếu những người khác nói lời ca ngợi về Ta, nói lời ca ngợi về Giáo Pháp hoặc về Hội Chúng, trong trường hợp ấy các ngươi không nên thể hiện nỗi vui mừng, niềm hoan hỷ, hay tâm trạng phấn khởi của tâm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời thứ nhất là lời giải thích tự tánh của Pháp: khen hay chê đều không làm Pháp thay đổi.
@@ -80,7 +80,7 @@ Lời thứ nhất là lời giải thích tự tánh của Pháp: khen hay chê
 <div class="kinh"><div class="kinh-head">Không vì danh lợi · Mil 5.3.10 Vaṇṇabhaṇanapañha</div><div class="kinh-body">
 <p class="pali">Yaṁ pana bhagavatā selassa brāhmaṇassa yathābhucce vaṇṇe bhaññamāne bhiyyo uttariṁ sakaguṇaṁ pakittitaṁ— ‘rājāhamasmi selāti, dhammarājā anuttaro’ti taṁ na lābhahetu, na yasahetu, na attahetu, na pakkhahetu, na antevāsikamyatāya, atha kho anukampāya kāruññena hitavasena evaṁ imassa dhammābhisamayo bhavissati tiṇṇañca māṇavakasatānanti, evaṁ bhiyyo uttariṁ sakaguṇaṁ bhaṇitaṁ— ‘rājāhamasmi selāti, dhammarājā anuttaro’”ti.</p>
 <p class="viet">“điều ấy không do nhân lợi lộc, không do nhân danh vọng, không do nhân phe nhóm, không vì lòng mong mỏi đệ tử. Khi ấy, vì lòng thương tưởng, vì lòng bi mẫn, vì ước muốn điều lợi ích (nghĩ rằng): ‘Như vầy sẽ có sự lãnh hội cho người này và ba trăm thanh niên Bà-la-môn,’ nên Ngài đã công bố nhiều hơn, vượt trội hơn về đức hạnh của bản thân rằng: ‘Này Sela, Ta là đức vua, đấng Pháp vương vô thượng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tiêu chuẩn của lời tự xưng: động cơ là bi mẫn và lợi ích của người nghe. Xem [bi](/tra-cuu/bi-karuna/).

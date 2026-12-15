@@ -68,7 +68,7 @@ Bản TTPV không có văn xuôi duyên khởi; kinh mở thẳng bằng kệ 57
 <p class="viet">595. Người tầm cầu sự an lạc cho bản thân nên nhổ lên mũi tên của mình, sự than vãn, sự khởi tham muốn, và nỗi ưu phiền của bản thân.</p>
 <p class="viet">596. Người có mũi tên đã được nhổ lên, không còn lệ thuộc, sau khi đã đạt được sự an tịnh của tâm, trong khi vượt qua mọi sầu muộn, trở thành không còn sầu muộn, được tịch tịnh.</p>
 <p class="viet">Dứt Kinh Mũi Tên.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#08" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.8/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#08" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

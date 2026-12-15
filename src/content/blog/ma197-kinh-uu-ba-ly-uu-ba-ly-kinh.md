@@ -128,4 +128,4 @@ Các câu tiếp theo cùng một khuôn, lần lượt đổi chỗ từng cặ
 - Hán: Trung A-hàm, T26, quyển 52, kinh số 197: [CBETA T0026_052](https://cbetaonline.dila.edu.tw/zh/T0026_052)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma197/vi/tue_sy](https://suttacentral.net/ma197/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma197](https://suttacentral.net/ma197)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

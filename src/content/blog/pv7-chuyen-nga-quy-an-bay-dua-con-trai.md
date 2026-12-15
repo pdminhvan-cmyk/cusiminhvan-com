@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Con đây đã nói lời thề khủng khiếp và là lời nói dối trá: ‘Nếu việc ấy do tôi gây ra, thì tôi sẽ ăn thịt những đứa con trai.’</p>
 <p class="viet">Do quả thành tựu của cả hai, của nghiệp ấy và của việc nói dối, con ăn thịt những đứa con trai, con bị lấm lem bởi máu mủ.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Ăn Bảy Đứa Con Trai là thứ bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv7/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

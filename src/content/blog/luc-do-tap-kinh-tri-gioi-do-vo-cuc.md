@@ -11,7 +11,7 @@ heroAlt: "Minh họa chương Giới độ vô cực trong Lục Độ Tập Kin
 faq:
   - { q: "Chương Giới độ vô cực có bao nhiêu chuyện?", a: "15 chuyện, từ chuyện 27 đến chuyện 41." }
   - { q: "Giới độ vô cực là gì?", a: "Là cách Lục Độ Tập Kinh gọi ba-la-mật trì giới: hạnh trì giới của Bồ-tát đưa đến bờ giải thoát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -30,7 +30,7 @@ Lục Độ Tập Kinh do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dị
 
 <div class="kinh"><div class="kinh-head">Định nghĩa giới độ vô cực - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Sao gọi là Giới độ vô cực? -Cuồng ngu, hung ngược, ưa tàn sát mạng sống, tham lam, trộm cắp, dâm dật uế tạp, nói hai lưỡi, nói lời ác, nói dối, nói thêu dệt, lòng ganh ghét, giận dữ, ngu si, hại người thân, làm nhục bậc Thánh nhân, bài báng Phật, quấy nhiễu người hiền, lấy vật nơi tông miếu, mang lòng xấu ác, hủy hoại ba ngôi báu. Độc ác như thế thà chịu phanh thây, bị băm vằm nơi chợ, rốt cuộc quyết không bao giờ làm.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Các chuyện trong chương Giới độ vô cực
 
@@ -73,5 +73,5 @@ Các chuyện trong chương đều xoay quanh hạnh trì giới, nhưng nhân 
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, bản CBETA.
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, thienphatgiao.org.
+- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

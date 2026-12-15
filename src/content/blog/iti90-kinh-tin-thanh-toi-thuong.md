@@ -12,8 +12,8 @@ heroAlt: "Tượng Phật trên bàn thờ trong chánh điện, các vị tu s�
 faq:
   - { q: "Ba tín thành tối thượng trong Iti 90 là gì?", a: "Lòng tin nơi Như Lai, nơi pháp ly tham (Niết-bàn), và nơi Tăng chúng đệ tử của Như Lai." }
   - { q: "Theo Iti 90, bố thí cho bậc tối thượng được gì?", a: "Công đức tăng trưởng đến tối thượng: thọ mạng, dung sắc, danh vọng, tiếng tốt, an lạc và sức mạnh." }
-  - { q: "Iti 90 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti90"
+  - { q: "Iti 90 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti90"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây điều này được nói đến.</p>
 <p class="viet"><em>Những ai có lòng tin,<br/>Lòng tín nơi tối thượng,<br/>Chính là sự rõ biết,<br/>Biết Chánh pháp tối thượng.<br/>Những ai có lòng tin,<br/>Nơi đức Phật tối thượng,<br/>Bậc Vô thượng xứng đáng,<br/>Xứng đáng được cúng dường.<br/>Những ai có lòng tin,<br/>Nơi Chánh pháp tối thượng,<br/>Những pháp rời bỏ tham,<br/>An tịnh, thật tịnh lạc.<br/>Những ai có lòng tin,<br/>Nơi Tăng chúng tối thượng.<br/>Những ruộng phước công đức,<br/>Vô thượng không gì hơn.<br/>Những ai đã bố thí,<br/>Với đối tượng tối thượng,<br/>Công đức được tăng trưởng,<br/>Tăng trưởng đến tối thượng.<br/>Thọ mạng được tối thượng,<br/>Dung sắc cũng tối thượng,<br/>Danh vọng, tiếng đồn tốt,<br/>An lạc và sức mạnh.<br/>Bậc trí có bố thí,<br/>Bố thí vị tối thượng,<br/>Vị định tĩnh, thiền định,<br/>Trong Chánh pháp tối thượng,<br/>Chư Thiên hay loài Người,<br/>Ðạt được sự tối thượng,<br/>Họ sung sướng hân hoan.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti90/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti90/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti90/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

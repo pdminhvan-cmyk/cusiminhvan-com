@@ -35,12 +35,12 @@ Ma vương bắt được ý nghĩ ấy, cho rằng Sa-môn Cồ-đàm đang mu�
     <p class="viet">Vui thay, bạn lúc cần!<br/>Vui thay, sống biết đủ,<br/>Vui thay, chết có đức!<br/>Vui thay, mọi khổ đoạn.<br/><br/>Vui thay, hiếu kính mẹ,<br/>Vui thay, hiếu kính cha,<br/>Vui thay, kính Sa-môn,<br/>Vui thay, kính Hiền Thánh.<br/><br/>Vui thay, già có giới!<br/>Vui thay, tín an trú!<br/>Vui thay, được trí tuệ,<br/>Vui thay, ác không làm.</p>
     <p class="han">生而有利安，伴軟和為安，<br/>命盡為福安，眾惡不犯安。<br/><br/>人家有母樂，有父斯亦樂，<br/>世有沙門樂，天下有道樂。<br/><br/>持戒終老安，信正所正善，<br/>智慧最安身，不犯惡最安。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp320-333/pli/ms</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Tượng Dụ 象喻品, b. 31.12-31.14 (T 0570c04-09; SC Verse 537-539).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sinh nhi hữu lợi an, bạn nhuyễn hòa vi an, mệnh tận vi phúc an, chúng ác bất phạm an. / Nhân gia hữu mẫu lạc, hữu phụ tư diệc lạc, thế hữu sa-môn lạc, thiên hạ hữu đạo lạc. / Trì giới chung lão an, tín chánh sở chánh thiện, trí tuệ tối an thân, bất phạm ác tối an.</em><br/>
 <strong>Nghĩa từ:</strong> 利 <em>lợi</em> = lợi ích, điều được nhờ · 伴 <em>bạn</em> = bạn đồng hành · 命盡 <em>mệnh tận</em> = lúc mạng chung · 福 <em>phúc</em> = phước đức · 母 <em>mẫu</em> = mẹ · 沙門 <em>sa-môn</em> = người xuất gia tu hành · 持戒 <em>trì giới</em> = giữ giới · 智慧 <em>trí tuệ</em> = hiểu biết sáng suốt</p>
@@ -70,6 +70,6 @@ Bài hai nói về sự kính trọng: kính mẹ (<span class="pali">matteyyat�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp320-333/pli/ms](https://suttacentral.net/dhp320-333/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Voi: [suttacentral.net/dhp320-333/vi/phantuananh](https://suttacentral.net/dhp320-333/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: [suttacentral.net/t210.31/lzh](https://suttacentral.net/t210.31/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: [suttacentral.net/t210.31/lzh](https://suttacentral.net/t210.31/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp331/en/sujato](https://suttacentral.net/dhp331/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Māravatthu" (chuyện Ma vương); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Māravatthu" (chuyện Ma vương); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)

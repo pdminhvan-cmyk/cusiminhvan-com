@@ -54,7 +54,7 @@ Kinh gồm bảy kệ (326-332), không có văn xuôi dẫn truyện. Kệ đ�
 <p class="viet">331. Các cốt lõi đã được nhận thức là các lời đã được khéo nói. Điều đã được nghe và điều đã được nhận thức là cốt lõi của định. Người nam nào nóng nảy và xao lãng, tuệ và điều đã được nghe của người ấy không tăng trưởng.</p>
 <p class="viet">332. Những người nào thích thú ở Giáo Pháp đã được tuyên thuyết bởi bậc Thánh nhân, những người ấy là không vượt hơn được về lời nói, về ý, và về hành động, những người ấy đã đứng vững ở sự an tịnh, ở sự hiền hòa, và ở định, họ đã đạt đến cốt lõi của điều đã được nghe và của tuệ.</p>
 <p class="viet">Dứt Kinh Với Giới Gì.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.9/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -49,7 +49,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Thưa vị Dạ-xoa, ngài là người mong mỏi sự tốt đẹp cho thiếp. Thưa vị Thiên nhân, ngài là người mong mỏi sự lợi ích cho thiếp. Thiếp thực hành lời nói của ngài; ngài là thầy dạy học của thiếp.</p>
 <p class="viet">Thiếp đã nhìn thấy địa ngục, chủng loại súc sanh, ngạ quỷ, A-tu-la, luôn cả loài người, chư Thiên. Thiếp đã đích thân nhìn thấy quả thành tựu của nghiệp của bản thân, thiếp sẽ thực hiện không ít các việc phước thiện.”</p>
 <p class="viet">Chuyện Ngạ Quỷ ở Pāṭaliputta là thứ mười một.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv46/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv46/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv46/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv46/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv46/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv46/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

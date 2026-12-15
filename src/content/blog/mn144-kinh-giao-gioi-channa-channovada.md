@@ -256,9 +256,9 @@ Về mặt **bản dịch Việt** của chính MN144, có hai chỗ lệch vớ
 
 ## Nguồn tham khảo
 
-- Pāḷi (Mahāsaṅgīti): [MN 144 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn144/pli/ms)
+- Pāḷi (Mahāsaṅgīti): [MN 144 — SuttaCentral](https://suttacentral.net/mn144/pli/ms)
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn144/vi/minh_chau](https://suttacentral.net/mn144/vi/minh_chau)
 - English — Bhikkhu Sujato, *Advice to Channa*: [suttacentral.net/mn144/en/sujato](https://suttacentral.net/mn144/en/sujato)
 - Bài song tạng Hán tương đương: [SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266)](/blog/sa1266-kinh-xien-da/)
 - Danh mục kinh tương đương: [suttacentral.net/mn144](https://suttacentral.net/mn144) (API parallels, tra ngày 28/10/2026)
-- Chú giải Trung Bộ (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Thái–Việt (không số trang): [Chú giải Kinh số 144 — Giáo giới Channa (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-144-giai-thich-kinh-giao-gioi-channa.html) · bản PDF: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải Trung Bộ (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Thái–Việt (không số trang): [Chú giải Kinh số 144 — Giáo giới Channa](https://sudhamma.net/chu-giai-thai-viet/kinh-so-144-giai-thich-kinh-giao-gioi-channa.html) · bản PDF: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

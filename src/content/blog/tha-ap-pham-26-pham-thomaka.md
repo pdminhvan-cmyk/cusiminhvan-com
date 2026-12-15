@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời tán dương đức Phật Vipassī · Tha-ap 253 Thomaka</div><div class="kinh-body">
 <p class="pali">“Devaloke ṭhito santo, / vipassissa mahesino; / Dhammaṁ suṇitvā mudito, / imaṁ vācaṁ abhāsahaṁ. // ‘Namo te purisājañña, / namo te purisuttama; / Bahujjanaṁ tārayasi, / desento amataṁ padaṁ’.</p>
 <p class="viet">"Trong khi đang trú ở thế giới chư Thiên, tôi được hoan hỷ sau khi lắng nghe Giáo Pháp của bậc Đại Ẩn Sĩ Vipassī, và tôi đã nói nên lời nói này: … “Bạch đấng Siêu Nhân, con kính lễ Ngài! Bạch đấng Tối Thượng Nhân, con kính lễ Ngài! Trong khi thuyết giảng về vị thế Bất Tử, Ngài đã giúp cho nhiều người vượt qua. ”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap253/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap253/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap253/pli/ms" target="_blank" rel="noopener">tha-ap253:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap253/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap253/pli/ms" target="_blank" rel="noopener">tha-ap253:1-2</a></span>
 </div></div>
 
 Pāḷi "Namo te purisājañña, namo te purisuttama": hai danh xưng "bậc Siêu Nhân" (purisājañña, người thuần chủng như ngựa thuần) và "đấng Tối Thượng Nhân". Kệ kết gọi quả báu là "quả báu của việc tán dương" (thomanāya idaṁ phalaṁ).
@@ -71,7 +71,7 @@ Pāḷi "Namo te purisājañña, namo te purisuttama": hai danh xưng "bậc Si�
 <div class="kinh"><div class="kinh-head">Vật thực dâng Tôn giả Devala · Tha-ap 254 Ekāsanadāyaka</div><div class="kinh-body">
 <p class="pali">“Vijahitvā devavaṇṇaṁ, / sabhariyo idhāgamiṁ; / Adhikāraṁ kattukāmo, / buddhaseṭṭhassa sāsane. // Devalo nāma nāmena, / padumuttarasāvako; / Tassa bhikkhā mayā dinnā, / vippasannena cetasā.</p>
 <p class="viet">"Có ước muốn thực hiện hành động hướng thượng ở Giáo Pháp của đức Phật tối thượng, tôi đã lìa bỏ vóc dáng Thiên nhân và đã cùng với người vợ đi đến nơi này. … Vị Thinh Văn của (đức Phật) Padumuttara tên là Devala. Vật thực đã được tôi dâng cúng đến vị ấy với tâm ý trong sạch."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap254/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap254/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap254/pli/ms" target="_blank" rel="noopener">tha-ap254:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap254/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap254/pli/ms" target="_blank" rel="noopener">tha-ap254:1-2</a></span>
 </div></div>
 
 Người kể là vị trời "lìa bỏ vóc dáng Thiên nhân" cùng người vợ xuống cõi người để làm "hành động hướng thượng" (adhikāra). Vật dâng là vật thực khất thực (bhikkhā) đến Tôn giả Devala, đệ tử của đức Phật Padumuttara; tên ký sự Ekāsanadāyaka ("người dâng một chỗ ngồi") không khớp với nội dung, ở cả bản Việt lẫn Pāḷi.
@@ -81,7 +81,7 @@ Người kể là vị trời "lìa bỏ vóc dáng Thiên nhân" cùng người
 <div class="kinh"><div class="kinh-head">Lễ hỏa táng đấng Tự Chủ Ānanda · Tha-ap 255 Citakapūjaka</div><div class="kinh-body">
 <p class="pali">“Ānando nāma sambuddho, / sayambhū aparājito; / Araññe parinibbāyi, / amanussamhi kānane. // Devalokā idhāgantvā, / citaṁ katvānahaṁ tadā; / Sarīraṁ tattha jhāpesiṁ, / sakkārañca akāsahaṁ.</p>
 <p class="viet">"Bậc Giác Ngộ, đấng Tự Chủ, bậc không bị đánh bại tên Ānanda đã viên tịch Niết Bàn ở trong rừng già hoang rậm, không có bóng người. … Khi ấy, tôi đã từ thế giới chư Thiên đi đến nơi đây và đã thực hiện lễ hỏa táng. Tại đó, tôi đã thiêu đốt thi thể và đã thể hiện sự tôn kính."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap255/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap255/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap255/pli/ms" target="_blank" rel="noopener">tha-ap255:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap255/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap255/pli/ms" target="_blank" rel="noopener">tha-ap255:1-2</a></span>
 </div></div>
 
 Vị Phật Độc Giác (sayambhū) tên Ānanda viên tịch một mình "trong rừng già không có bóng người" (amanussamhi kānane). Người kể từ cõi trời xuống dựng giàn hỏa (citaṁ), thiêu thi thể và làm lễ tôn kính. Tên Citakapūjaka nghĩa là "người cúng dường giàn hỏa".
@@ -91,7 +91,7 @@ Vị Phật Độc Giác (sayambhū) tên Ānanda viên tịch một mình "tron
 <div class="kinh"><div class="kinh-head">Đôi dép và lời nguyện giác ngộ · Tha-ap 258 Upāhanadāyaka</div><div class="kinh-body">
 <p class="pali">“Ahosiṁ candano nāma, / sambuddhassatrajo tadā; / Ekopāhano mayā dinno, / bodhiṁ sampajja me tuvaṁ.</p>
 <p class="viet">"Lúc bấy giờ, vị tên Candana đã là người con trai của đấng Giác Ngộ. Tôi đã dâng cúng (đến vị ấy) một đôi dép (ước nguyện rằng): “Xin ngài hãy giúp con thành tựu quả vị Giác Ngộ.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap258/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap258/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap258/pli/ms" target="_blank" rel="noopener">tha-ap258:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap258/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap258/pli/ms" target="_blank" rel="noopener">tha-ap258:1</a></span>
 </div></div>
 
 Pāḷi "sambuddhassatrajo": Candana là "người con của đấng Giác Ngộ" (có thể hiểu là con trai ruột hoặc đệ tử). Lời nguyện "bodhiṁ sampajja me tuvaṁ": xin ngài giúp con thành tựu giác ngộ. Pāḷi "ekopāhano" có thể hiểu là "một chiếc dép"; bản Việt dịch "một đôi dép".
@@ -101,7 +101,7 @@ Pāḷi "sambuddhassatrajo": Candana là "người con của đấng Giác Ngộ
 <div class="kinh"><div class="kinh-head">Ẩn sĩ dâng lá cây lên đức Phật · Tha-ap 260 Paṇṇadāyaka</div><div class="kinh-body">
 <p class="pali">“Pabbate himavantamhi, / vākacīradharo ahaṁ; / Aloṇapaṇṇabhakkhomhi, / niyamesu ca saṁvuto. // Pātarāse anuppatte, / siddhattho upagacchi maṁ; / Tāhaṁ buddhassa pādāsiṁ, / pasanno sehi pāṇibhi.</p>
 <p class="viet">"Tôi là vị mặc y phục bằng vỏ cây ở ngọn núi Hi-mã-lạp. Thu thúc trong các điều kiện hạn chế, tôi có thức ăn là muối và lá cây. … Vào lúc bữa ăn sáng đã điểm, (đức Phật) Siddhattha đã đi đến gặp tôi. Được tịnh tín, tôi đã tự tay mình dâng lên các thứ ấy đến đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap260/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap260/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap260/pli/ms" target="_blank" rel="noopener">tha-ap260:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap260/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap260/pli/ms" target="_blank" rel="noopener">tha-ap260:1-2</a></span>
 </div></div>
 
 Người ẩn sĩ mặc y vỏ cây (vākacīra), sống bằng lá cây, dâng chính thức ăn của mình khi đức Phật Siddhattha đến vào giờ ăn sáng. Vật dâng nghèo nhất trong phẩm, nhưng là tất cả những gì người ấy có.
@@ -126,5 +126,5 @@ Phẩm Thomaka cho thấy việc thiện không nhất thiết là vật chất:
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap253](https://suttacentral.net/tha-ap253/vi/indacanda), [tha-ap254](https://suttacentral.net/tha-ap254/vi/indacanda), [tha-ap255](https://suttacentral.net/tha-ap255/vi/indacanda), [tha-ap256](https://suttacentral.net/tha-ap256/vi/indacanda), [tha-ap257](https://suttacentral.net/tha-ap257/vi/indacanda), [tha-ap258](https://suttacentral.net/tha-ap258/vi/indacanda), [tha-ap259](https://suttacentral.net/tha-ap259/vi/indacanda), [tha-ap260](https://suttacentral.net/tha-ap260/vi/indacanda), [tha-ap261](https://suttacentral.net/tha-ap261/vi/indacanda), [tha-ap262](https://suttacentral.net/tha-ap262/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap253](https://suttacentral.net/tha-ap253/vi/indacanda), [tha-ap254](https://suttacentral.net/tha-ap254/vi/indacanda), [tha-ap255](https://suttacentral.net/tha-ap255/vi/indacanda), [tha-ap256](https://suttacentral.net/tha-ap256/vi/indacanda), [tha-ap257](https://suttacentral.net/tha-ap257/vi/indacanda), [tha-ap258](https://suttacentral.net/tha-ap258/vi/indacanda), [tha-ap259](https://suttacentral.net/tha-ap259/vi/indacanda), [tha-ap260](https://suttacentral.net/tha-ap260/vi/indacanda), [tha-ap261](https://suttacentral.net/tha-ap261/vi/indacanda), [tha-ap262](https://suttacentral.net/tha-ap262/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap253](https://suttacentral.net/tha-ap253/pli/ms), [tha-ap254](https://suttacentral.net/tha-ap254/pli/ms), [tha-ap255](https://suttacentral.net/tha-ap255/pli/ms), [tha-ap256](https://suttacentral.net/tha-ap256/pli/ms), [tha-ap257](https://suttacentral.net/tha-ap257/pli/ms), [tha-ap258](https://suttacentral.net/tha-ap258/pli/ms), [tha-ap259](https://suttacentral.net/tha-ap259/pli/ms), [tha-ap260](https://suttacentral.net/tha-ap260/pli/ms), [tha-ap261](https://suttacentral.net/tha-ap261/pli/ms), [tha-ap262](https://suttacentral.net/tha-ap262/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

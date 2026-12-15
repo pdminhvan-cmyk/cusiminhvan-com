@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật dạy cách nào để biết một người?", a: "Sống chung mới biết giới đức, giao thiệp mới biết sự thanh liêm, gặp lúc bất hạnh mới biết sự trung kiên, đàm luận mới biết trí tuệ; và phải lâu ngày, có tác ý, có trí tuệ." }
   - { q: "Vua Pasenadi tiết lộ điều gì?", a: "Theo bản Pāli, những người ấy là người của vua, đi do thám khắp xứ rồi về báo; sau đó họ sẽ tắm rửa, mặc áo trắng và hưởng năm dục." }
   - { q: "Ud 6.2 có kinh tương đương không?", a: "Theo SuttaCentral: Tương Ưng Bộ 3.11 (Kinh Bảy Vị Bện Tóc), Tạp A-hàm 1148, Biệt dịch Tạp A-hàm 71, bản Hán T212, T213 và Udānavarga 13." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.2"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.2"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Thật là hy hữu, bạch Thế Tôn! Thật là kỳ diệu, bạch Thế Tôn, khi Thế Tôn đã khéo nói như sau: "Thưa Ðại vương, khi Ðại vương còn là cư sĩ... không phải với ác tuệ". Bạch Thế Tôn, có những trinh thám này của con những người trinh sát sau khi đi trinh sát mặt nước, chúng đến con. Trước hết họ báo cáo rồi con mới đúc kết. Bạch Thế Tôn, ở đây những người ấy sau khi tẩy sạch bụi và nhớp, sau khi tắm rửa và xoa dầu, sau khi chải sạch râu tóc, mặc áo vải trắng, chúng được hầu hạ săn sóc và cho thọ hưởng năm dục công đức.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên bài kệ này:</p>
 <p class="viet"><em>2. Phải siêng năng cố gắng,<br/>Tại bất cứ chỗ nào,<br/>Chớ trở thành là người<br/>Thuộc vào con người khác,<br/>Chớ có sống ỷ lại,<br/>Nương tựa vào ngưòi khác,<br/>Chớ sống nghề buôn bán,<br/>Ðem pháp để kiếm lời.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

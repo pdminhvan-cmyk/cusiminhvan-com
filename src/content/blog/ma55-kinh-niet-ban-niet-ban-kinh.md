@@ -125,4 +125,4 @@ Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùn
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 55: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma55/vi/tue_sy](https://suttacentral.net/ma55/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma55](https://suttacentral.net/ma55)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

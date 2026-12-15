@@ -13,7 +13,7 @@ faq:
   - { q: "Piṅgiya tự giới thiệu mình thế nào?", a: "Ông đã già, yếu sức, không còn vẻ đẹp, mắt không trong, tai nghe không rõ, và mong đừng mệnh chung khi còn mê muội." }
   - { q: "Lời dạy đầu tiên cho Piṅgiya là gì?", a: "Thấy người xao lãng bị khổ sở vì các sắc, hãy không xao lãng mà từ bỏ sắc để không còn hiện hữu lại nữa." }
   - { q: "Lời dạy cuối cùng cho Piṅgiya là gì?", a: "Thấy con người bị tham ái ngự trị, bực bội và bị già chế ngự, hãy không xao lãng mà từ bỏ tham ái để không còn hiện hữu lại nữa." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd20). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd20). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd20"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Con đã già, yếu sức · Nidd 2.20 Piṅgiyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Jiṇṇohamasmi abalo vītavaṇṇo, (iccāyasmā piṅgiyo) Nettā na suddhā savanaṁ na phāsu; Māhaṁ nassaṁ momuho antarāva, Ācikkha dhammaṁ yamahaṁ vijaññaṁ; Jātijarāya idha vippahānan”ti.</p>
 <p class="viet">"(Tôn giả Piṅgiya nói rằng:) “Con đã già, yếu sức, không còn vẻ đẹp, cặp mắt không còn trong sáng, việc nghe không thoải mái. Mong rằng con chớ mệnh chung trong lúc còn mê muội. Xin Ngài hãy chỉ dạy về Giáo Pháp để con có thể nhận thức sự lìa bỏ đối với sanh và già ở nơi đây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời thỉnh cầu thẳng thắn của người đối diện tuổi già: ông chỉ sợ chết khi chưa hiểu pháp.
@@ -57,7 +57,7 @@ Lời thỉnh cầu thẳng thắn của người đối diện tuổi già: ôn
 <div class="kinh"><div class="kinh-head">Hãy từ bỏ sắc · Nidd 2.20 Piṅgiyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Disvāna rūpesu vihaññamāne, (piṅgiyāti bhagavā) Ruppanti rūpesu janā pamattā; Tasmā tuvaṁ piṅgiya appamatto, Jahassu rūpaṁ apunabbhavāyā”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Piṅgiya,) sau khi nhìn thấy những người bị sầu khổ ở các sắc, các hạng người xao lãng bị khổ sở ở các sắc, vì thế, này Piṅgiya, ngươi (là người) không xao lãng, hãy từ bỏ sắc để không còn hiện hữu lại nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật chỉ vào chính thân sắc đang làm Piṅgiya khổ: người xao lãng bị sắc làm khổ, người không xao lãng thì từ bỏ sắc.
@@ -67,7 +67,7 @@ Lời thỉnh cầu thẳng thắn của người đối diện tuổi già: ôn
 <div class="kinh"><div class="kinh-head">Không có điều gì ở thế gian là không được thấy · Nidd 2.20 Piṅgiyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Disā catasso vidisā catasso, Uddhaṁ adho dasa disā imāyo; Na tuyhaṁ adiṭṭhaṁ asutaṁ amutaṁ, Atho aviññātaṁ kiñcanamatthi loke; Ācikkha dhammaṁ yamahaṁ vijaññaṁ, Jātijarāya idha vippahānan”ti.</p>
 <p class="viet">"Bốn hướng chính, bốn hướng phụ, bên trên, bên dưới, đây là mười phương. Đối với Ngài, không có điều gì ở thế gian là không được thấy, không được nghe, không được cảm giác, và không được nhận thức (bởi Ngài). Xin Ngài hãy chỉ dạy về Giáo Pháp để con có thể nhận thức sự lìa bỏ đối với sanh và già ở nơi đây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Piṅgiya hỏi lần nữa, nhắc lại ước nguyện thấy được sự lìa bỏ [sanh](/tra-cuu/sanh-jati/) và già.
@@ -77,7 +77,7 @@ Piṅgiya hỏi lần nữa, nhắc lại ước nguyện thấy được sự l
 <div class="kinh"><div class="kinh-head">Hãy từ bỏ tham ái · Nidd 2.20 Piṅgiyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Taṇhādhipanne manuje pekkhamāno, (piṅgiyāti bhagavā) Santāpajāte jarasā parete; Tasmā tuvaṁ piṅgiya appamatto, Jahassu taṇhaṁ apunabbhavāyā”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Piṅgiya,) trong khi xem xét những con người bị ngự trị bởi tham ái, bị sanh khởi bực bội, bị chế ngự bởi già; vì thế, này Piṅgiya, ngươi (là người) không xao lãng, hãy từ bỏ tham ái để không còn hiện hữu lại nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời cuối đi vào gốc: không phải sắc mà [tham ái](/tra-cuu/ai-tanha/) đối với sắc mới khiến con người bị [già chết](/tra-cuu/lao-tu/) chế ngự.

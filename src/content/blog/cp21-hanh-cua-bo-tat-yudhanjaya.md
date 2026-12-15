@@ -56,7 +56,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Trong khi từ bỏ toàn bộ trái đất, vương quốc, quyến thuộc, người hầu, và danh vọng, ta đã không suy nghĩ (đến điều gì khác) với lý do chỉ là vì quả vị giác ngộ.</p>
 <p class="viet">Me cha không có bị ta ghét bỏ, danh vọng lớn lao cũng không có bị ta ghét bỏ, đối với ta quả vị Toàn Giác là yêu quý; vì thế ta đã từ bỏ vương quốc.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Yudhañjaya là phần thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp21/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật quán điều gì trong đêm canh đầu?", a: "Ngài tác ý lý duyên khởi theo chiều thuận: từ vô minh có các hành, cho đến sanh có già, chết, sầu bi khổ ưu não, tức sự tập khởi của khổ uẩn." }
   - { q: "Lời cảm hứng (udāna) nói gì?", a: "Khi các pháp hiện khởi với vị Bà-la-môn nhiệt tâm thiền định, mọi nghi hoặc tiêu trừ vì vị ấy biết rõ pháp cùng với các nhân của nó." }
   - { q: "Ud 1.1 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Đại Phẩm, Kd 1), Mahāvastu, Udānavarga 33 (bản Phạn và Tạng) đều có đoạn tương ứng." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.1"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Kinh ngắn, dẫn trọn bản Việt và đoạn Pāli tương ứng.
 <p class="viet">Một thời Thế Tôn ở Uruvelà, trên bờ sông Neranjarà, dưới gốc cây Bồ đề, khi mới chứng Chánh Ðẳng Giác. Lúc bấy giờ, Thế Tôn trong bảy ngày ngồi trong một thế ngồi kiết-già, thọ hưởng lạc giải thoát. Rồi Thế Tôn sau bảy ngày ấy, ra khỏi định ấy, trong đêm canh thứ nhứt, khéo thuận chiều tác ý lý Duyên khởi: "Do cái này có mặt, cái kia hiện hữu. Do cái này sanh, cái kia sanh. Tức là duyên vô minh, có các hành; duyên các hành, có thức; duyên thức, có danh sắc; duyên danh sắc, có sáu xứ; duyên sáu xứ, có xúc; duyên xúc, có thọ; duyên thọ, có ái; duyên ái, có thủ; duyên thủ, có hữu; duyên hữu, có sanh; duyên sanh, có già, chết, sầu bi khổ ưu não. Như vậy là sự tập khởi của khổ uẩn này".</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>1. Thật sự, khi các pháp,<br/>Có mặt, hiện khởi lên,<br/>Ðối vị Bà-la-môn,<br/>Nhiệt tâm hành thiền định,<br/>Khi ấy, với vị ấy,<br/>Các nghi hoặc tiêu trừ,<br/>Vì quản tri hoàn toàn,<br/>Pháp cùng với các nhân.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -31,7 +31,7 @@ Bài này là thư mục, ghi theo trang tiểu sử và thư mục của Tu vi�
 
 <div class="kinh"><div class="kinh-head">Thư mục Quảng Đức - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Toàn Tập Chân Đạo Chánh Thống (Complete Works of Chân Đạo Chánh Thống)</p>
-<span class="kinh-cite">Trích: Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát (<a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát (<a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Bài nghiên cứu
 
@@ -59,6 +59,6 @@ Bài này là thư mục, ghi theo trang tiểu sử và thư mục của Tu vi�
 
 ## Nguồn tham khảo
 
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

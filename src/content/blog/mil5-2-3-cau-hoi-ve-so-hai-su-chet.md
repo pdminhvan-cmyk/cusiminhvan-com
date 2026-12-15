@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘sabbe tasanti daṇḍassa, sabbe bhāyanti maccuno’ti, puna bhaṇitaṁ— ‘arahā sabbabhayamatikkanto’ti.</p>
 <p class="viet">“Tất cả run sợ hình phạt, tất cả sợ hãi sự chết.’ Và thêm nữa Ngài đã nói rằng: ‘Vị A-la-hán đã vượt qua mọi sự sợ hãi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu thứ nhất là [Pháp Cú 129](/blog/phap-cu-129-moi-loai-so-hinh-phat-cho-giet-hai/).
@@ -60,7 +60,7 @@ Câu thứ nhất là [Pháp Cú 129](/blog/phap-cu-129-moi-loai-so-hinh-phat-ch
 <div class="kinh"><div class="kinh-head">Nhân sợ hãi đã bị trừ diệt · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
 <p class="pali">Arahato, mahārāja, sabbagati upacchinnā, yoni viddhaṁsitā, paṭisandhi upahatā, bhaggā phāsukā, samūhatā sabbabhavālayā, samucchinnā sabbasaṅkhārā, hataṁ kusalākusalaṁ, vihatā avijjā, abījaṁ viññāṇaṁ kataṁ, daḍḍhā sabbakilesā, ativattā lokadhammā, tasmā arahā na tasati sabbabhayehi.</p>
 <p class="viet">“Tâu đại vương, đối với vị A-la-hán tất cả cảnh giới tái sanh đã bị chặt đứt, nguồn sản xuất đã bị tiêu hoại, sự nối liền với việc tái sanh đã bị hủy diệt, khung sườn đã bị phá vỡ, tất cả các điều kiện của hữu đã bị tiêu hủy, tất cả các hành đã bị trừ tuyệt, thiện và bất thiện đã bị thủ tiêu, vô minh đã bị tiêu tan, thức không còn chủng tử đã được tạo lập, tất cả phiền não đã được đốt cháy, các pháp thế gian đã được vượt lên; vì thế vị A-la-hán không run sợ đối với tất cả các nỗi sợ hãi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách những gì đã chấm dứt nơi bậc [A-la-hán](/tra-cuu/a-la-han/), từ cảnh giới tái sanh đến các pháp thế gian.
@@ -70,7 +70,7 @@ Danh sách những gì đã chấm dứt nơi bậc [A-la-hán](/tra-cuu/a-la-ha
 <div class="kinh"><div class="kinh-head">Ông mõ làng · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
 <p class="pali">Iti so, mahārāja, gāmassāmiko kuṭipurise sannipātento sabbe gāmike āṇāpeti, te ca āṇattā na sabbe sannipatanti, kuṭipurisāyeva sannipatanti, ‘ettakāyeva me gāmikā’ti gāmassāmiko ca tathā sampaṭicchati, aññe bahutarā anāgatā itthipurisā dāsidāsā bhatakā kammakarā gāmikā gilānā gomahiṁsā ajeḷakā suvānā, ye anāgatā, sabbe te agaṇitā, kuṭipuriseyeva upādāya āṇāpitattā ‘sabbe sannipatantū’ti.</p>
 <p class="viet">“Tâu đại vương, người trưởng làng ấy, trong khi bảo những người chủ chốt tụ tập lại, thì ra lệnh cho tất cả dân làng như thế, và những người (dân làng) ấy dầu được ra lệnh nhưng không phải tất cả đều tụ tập lại, chỉ có những người chủ chốt tụ tập lại. Và người trưởng làng chấp nhận như thế: ‘Chỉ bấy nhiêu là dân làng của tôi.’ Những người khác đã không đến là nhiều hơn: đàn bà, đàn ông, tớ gái, tôi nam, người làm thuê, nhân công, khách lữ hành, người bệnh, bò, trâu, dê, cừu, chó; tất cả những ai không đến đều không tính. Điều đã được ra lệnh: ‘Tất cả hãy tụ tập lại’ chỉ liên quan đến những người chủ chốt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lệnh gọi “tất cả” nhưng ai cũng hiểu chỉ người chủ chốt phải đến.
@@ -80,7 +80,7 @@ Lệnh gọi “tất cả” nhưng ai cũng hiểu chỉ người chủ chốt
 <div class="kinh"><div class="kinh-head">Năm cách tiếp thu ý nghĩa · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
 <p class="pali">Pañcavidhehi, mahārāja, kāraṇehi attho sampaṭicchitabbo āhaccapadena rasena ācariyavaṁsena adhippāyā kāraṇuttariyatāya. Ettha hi āhaccapadanti suttaṁ adhippetaṁ. Rasoti suttānulomaṁ. Ācariyavaṁsoti ācariyavādo. Adhippāyoti attano mati. Kāraṇuttariyatāti imehi catūhi samentaṁ kāraṇaṁ.</p>
 <p class="viet">“Tâu đại vương, ý nghĩa nên được tiếp thu theo năm cách: theo đoạn văn trích dẫn, theo nghĩa chính yếu, theo truyền thống của vị thầy, theo ý định, theo tính chất vượt trên lý do. Chính ở đây, ‘đoạn văn trích dẫn’ là đoạn Kinh thích hợp, ‘nghĩa chính yếu’ là phù hợp với Kinh, ‘truyền thống của vị thầy’ là học thuyết của vị thầy, ‘ý định’ là quan niệm của bản thân, ‘tính chất vượt trên lý do’ là lý do đã được tổng hợp từ bốn cách này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một nguyên tắc giải kinh: đoạn kinh, sự phù hợp với kinh, truyền thống thầy dạy, ý kiến riêng, và lý lẽ tổng hợp.
@@ -90,7 +90,7 @@ Một nguyên tắc giải kinh: đoạn kinh, sự phù hợp với kinh, truy�
 <div class="kinh"><div class="kinh-head">Quyền lực của sự chết · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
 <p class="pali">Maraṇasseva so, mahārāja, sarasasabhāvatejo, tassa sarasasabhāvatejena sakilesā sattā maraṇassa tasanti bhāyanti, muccitukāmāpi, mahārāja, nerayikā sattā maraṇassa tasanti bhāyanti.</p>
 <p class="viet">“Tâu đại vương, việc chúng sanh còn phiền não run sợ, sợ hãi sự chết, điều ấy là quyền lực của thực chất và bản thể của sự chết. Tâu đại vương, mặc dầu có mong muốn được giải thoát chúng sanh địa ngục cũng run sợ sự chết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [địa ngục](/tra-cuu/dia-nguc/), [phiền não](/tra-cuu/phien-nao-can-ban/).
@@ -100,7 +100,7 @@ Xem [địa ngục](/tra-cuu/dia-nguc/), [phiền não](/tra-cuu/phien-nao-can-b
 <div class="kinh"><div class="kinh-head">Con rắn được gọi về · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
 <p class="pali">Aniṭṭhaṁ, mahārāja, sabbasattānaṁ maraṇaṁ, tasmā nerayikā sattā nirayā parimuccitukāmāpi maccuno bhāyantī”ti.</p>
 <p class="viet">“Tâu đại vương, đối với tất cả chúng sanh sự chết là điều không được mong muốn. Do đó, các chúng sanh ở địa ngục, mặc dầu có ước muốn được giải thoát khỏi địa ngục, cũng sợ hãi về sự chết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết: nỗi sợ chết không tùy thuộc hoàn cảnh sống tốt hay xấu.

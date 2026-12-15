@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bảy giác chi · Pts 2.3</div><div class="kinh-body">
 <p class="pali">“Sattime, bhikkhave, bojjhaṅgā. Katame satta? Satisambojjhaṅgo, dhammavicayasambojjhaṅgo, vīriyasambojjhaṅgo, pītisambojjhaṅgo, passaddhisambojjhaṅgo, samādhisambojjhaṅgo, upekkhāsambojjhaṅgo—</p>
 <p class="viet">“Này các tỳ khưu, có bảy giác chi. Bảy là gì? Niệm giác chi, trạch pháp giác chi, cần giác chi, hỷ giác chi, tịnh giác chi, định giác chi, xả giác chi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt gọi tịnh giác chi cho <span class="pali">passaddhisambojjhaṅgo</span>, thường quen gọi khinh an giác chi. Xem [niệm giác chi](/tra-cuu/niem-giac-chi/), [xả giác chi](/tra-cuu/xa-giac-chi/).
@@ -58,7 +58,7 @@ Bản Việt gọi tịnh giác chi cho <span class="pali">passaddhisambojjhaṅ
 <div class="kinh"><div class="kinh-head">Nghĩa của chữ giác chi · Pts 2.3</div><div class="kinh-body">
 <p class="pali">Bojjhaṅgāti kenaṭṭhena bojjhaṅgā? Bodhāya saṁvattantīti—bojjhaṅgā. Bujjhantīti— bojjhaṅgā.</p>
 <p class="viet">“Các giác chi là với ý nghĩa gì? ‘Đưa đến giác ngộ’ là các giác chi. ‘Được giác ngộ (Sơ Đạo)’ là các giác chi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ trong ngoặc là chú của dịch giả: bốn mức giác ngộ ứng với bốn Đạo.
@@ -68,7 +68,7 @@ Chữ trong ngoặc là chú của dịch giả: bốn mức giác ngộ ứng v
 <div class="kinh"><div class="kinh-head">Chỉ và quán trong giác chi · Pts 2.3</div><div class="kinh-body">
 <p class="pali">Samathassa avikkhepaṭṭhaṁ bujjhantīti—bojjhaṅgā. Vipassanāya anupassanaṭṭhaṁ bujjhantīti—bojjhaṅgā.</p>
 <p class="viet">“‘Được giác ngộ ý nghĩa không tản mạn của chỉ tịnh’ là các giác chi. ‘Được giác ngộ ý nghĩa quán xét của minh sát’ là các giác chi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nối với chuyên luận trước về [chỉ quán](/tra-cuu/chi-quan/) kết hợp chung.
@@ -78,7 +78,7 @@ Nối với chuyên luận trước về [chỉ quán](/tra-cuu/chi-quan/) kết
 <div class="kinh"><div class="kinh-head">Nâng tâm trì trệ · Pts 2.3</div><div class="kinh-body">
 <p class="pali">Līnassa cittassa paggahaṭṭhaṁ bujjhantīti—bojjhaṅgā.</p>
 <p class="viet">“‘Được giác ngộ ý nghĩa ra sức đối với tâm bị trì trệ’”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giác chi cũng là việc giữ quân bình: nâng tâm khi chìm, kiềm tâm khi dao động.
@@ -88,7 +88,7 @@ Giác chi cũng là việc giữ quân bình: nâng tâm khi chìm, kiềm tâm 
 <div class="kinh"><div class="kinh-head">Lời Tôn giả Sāriputta · Pts 2.3</div><div class="kinh-body">
 <p class="pali">Imesaṁ khvāhaṁ, āvuso, sattannaṁ bojjhaṅgānaṁ yena yena bojjhaṅgena ākaṅkhāmi pubbaṇhasamayaṁ viharituṁ, tena tena bojjhaṅgena pubbaṇhasamayaṁ viharāmi.</p>
 <p class="viet">“Này các đại đức, trong số bảy giác chi này, (nếu) tôi đây mong muốn an trú vào buổi sáng với bất cứ giác chi nào thì tôi an trú vào buổi sáng với chính giác chi ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 SuttaCentral ghi kinh này là SN 46.4.
@@ -98,7 +98,7 @@ SuttaCentral ghi kinh này là SN 46.4.
 <div class="kinh"><div class="kinh-head">Rương vải · Pts 2.3</div><div class="kinh-body">
 <p class="pali">Seyyathāpi, āvuso, rañño vā rājamahāmattassa vā nānārattānaṁ dussānaṁ dussakaraṇḍako pūro assa. So yaññadeva dussayugaṁ ākaṅkheyya pubbaṇhasamayaṁ pārupituṁ, taṁ tadeva dussayugaṁ pubbaṇhasamayaṁ pārupeyya.</p>
 <p class="viet">“Này các đại đức, cũng giống như trường hợp đức vua hoặc vị quan đại thần của đức vua có chiếc rương đầy các loại vải nhiều màu sắc khác nhau.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bậc đã thuần thục chọn giác chi để an trú dễ như chọn áo mặc mỗi buổi.
@@ -108,7 +108,7 @@ Bậc đã thuần thục chọn giác chi để an trú dễ như chọn áo m�
 <div class="kinh"><div class="kinh-head">Vô lượng · Pts 2.3</div><div class="kinh-body">
 <p class="pali">Pamāṇabaddhā kilesā, sabbe ca pariyuṭṭhānā, ye ca saṅkhārā ponobhavikā appamāṇo nirodho acalaṭṭhena asaṅkhataṭṭhena.</p>
 <p class="viet">“Các phiền não, toàn bộ các pháp đã xâm nhập, và các hành đưa đến tái sanh là có tính chất hạn lượng; sự diệt tận theo ý nghĩa không thể bị lay chuyển, theo ý nghĩa không tạo tác là vô hạn lượng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giác chi là vô lượng chừng nào sự diệt tận ([Niết Bàn](/tra-cuu/niet-ban/)) còn được thiết lập làm đối tượng.
@@ -118,7 +118,7 @@ Giác chi là vô lượng chừng nào sự diệt tận ([Niết Bàn](/tra-cu
 <div class="kinh"><div class="kinh-head">Tám biểu hiện tồn tại · Pts 2.3</div><div class="kinh-body">
 <p class="pali">Anuppādaṁ āvajjitattā satisambojjhaṅgo tiṭṭhati, uppādaṁ anāvajjitattā satisambojjhaṅgo tiṭṭhati, appavattaṁ āvajjitattā satisambojjhaṅgo tiṭṭhati, pavattaṁ anāvajjitattā satisambojjhaṅgo tiṭṭhati, animittaṁ āvajjitattā satisambojjhaṅgo tiṭṭhati, nimittaṁ anāvajjitattā satisambojjhaṅgo tiṭṭhati, nirodhaṁ āvajjitattā satisambojjhaṅgo tiṭṭhati, saṅkhāre anāvajjitattā satisambojjhaṅgo tiṭṭhati—</p>
 <p class="viet">“Do hướng tâm đến sự không sanh khởi, niệm giác chi tồn tại; do không hướng tâm đến sự sanh khởi, niệm giác chi tồn tại”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngược lại, hướng tâm đến sanh khởi, vận hành, hiện tướng, các hành thì giác chi biến mất.

@@ -58,7 +58,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Cũng giống như người bị bệnh, sau khi làm hài lòng vị thầy thuốc với vàng bạc cho việc chữa lành căn bệnh, thì (sẽ) được hoàn toàn thoát khỏi căn bệnh.</p>
 <p class="viet">Tương tợ y như thế, khi biết được (điều ấy), để làm viên mãn (pháp bố thí) không bị thiếu sót và làm cho đầy đủ tâm ý còn khiếm khuyết, ta đã ban phát vật thí cho những người cầu xin, không luyến tiếc, không mong mỏi sự đền đáp nhằm thành tựu quả vị Toàn Giác.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Mahāsudassana là phần thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp4/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

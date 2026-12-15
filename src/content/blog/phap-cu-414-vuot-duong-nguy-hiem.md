@@ -35,12 +35,12 @@ Một hôm các Tỳ-kheo bàn trong pháp đường: một vị Sa-môn cao qu�
     <p class="viet">Vượt đường nguy hiểm này,<br/>Nhiếp phục luân hồi, si,<br/>Đến bờ kia thiền định<br/>Không dục ái, không nghi,<br/>Không chấp trước, tịch tịnh,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">見癡往來，墮塹受苦，<br/>欲單渡岸，不好他語，<br/>唯滅不起，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Sīvalittheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sīvalittheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.32 (T 0573a08-10; SC Verse 659).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến si vãng lai, đọa tiệm thọ khổ, dục đơn độ ngạn, bất hiếu tha ngữ, duy diệt bất khởi, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 見癡往來 <em>kiến si vãng lai</em> = thấy vòng si mê qua lại (luân hồi) · 墮塹 <em>đọa tiệm</em> = rơi xuống hào sâu · 受苦 <em>thọ khổ</em> = chịu khổ · 渡岸 <em>độ ngạn</em> = sang bờ · 不好他語 <em>bất hiếu tha ngữ</em> = không ưa lời khác (không nghi ngờ, không theo thuyết khác) · 唯滅不起 <em>duy diệt bất khởi</em> = chỉ tịch diệt, không khởi lại · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -70,6 +70,6 @@ Câu chuyện đặt bài kệ vào một bối cảnh rất thân thể: bảy 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp414/en/sujato](https://suttacentral.net/dhp414/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sīvalittheravatthu" (chuyện Trưởng lão Sīvali); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sīvalittheravatthu" (chuyện Trưởng lão Sīvali); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

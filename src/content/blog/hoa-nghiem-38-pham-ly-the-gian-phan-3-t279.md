@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm ly thế gian", "bì
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Ly Thế Gian (離世間品)"
 heroImage: "/images/posts/hoa-nghiem-38-ly-the-gian-3-hero-v1.webp"
 heroAlt: "Phẩm Ly Thế Gian phần 3 - chữ Hán 清淨悲"
-source: "CBETA T279 quyển 57-58 – Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 57-58 – Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -28,7 +28,7 @@ index: false
 <p class="viet">Ðầu gánh đội chúng sanh, vì thành tựu tướng nhục kế trên đảnh.</p>
 <p class="viet">Ðầu chẳng khinh tiện người, vì ở tất cả chỗ thường là bực tôn thắng.</p>
 <p class="viet">Ðầu Bát nhã Ba la mật, vì trưởng dưỡng tất cả pháp công đức.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 302c08–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 302c08–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Cái đầu thường gắn với kiêu hãnh: ngẩng đầu, cúi đầu. Kinh đặt cái đầu tôn thắng cạnh cái đầu chẳng khinh người, như muốn nói sự cao quý thật sự không cần hạ thấp ai.
@@ -42,7 +42,7 @@ Cái đầu thường gắn với kiêu hãnh: ngẩng đầu, cúi đầu. Kinh
 <p class="viet">Nghe những hơi thơm, không cho đó là thơm.</p>
 <p class="viet">Thơm hôi đều nghe tâm Bồ Tát bình đẳng.</p>
 <p class="viet">Chẳng thơm chẳng hôi thời an trụ nơi xả.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 303a07–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 303a07–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Chữ Hán <span class="han">聞</span> vừa là nghe vừa là ngửi; bản Việt nguồn giữ chữ nghe. Ở đây nghĩa là ngửi.
@@ -57,7 +57,7 @@ Cái đầu thường gắn với kiêu hãnh: ngẩng đầu, cúi đầu. Kinh
 <p class="viet">Thạnh tịnh bi, không bạn bè, vì riêng mình phát tâm đó.</p>
 <p class="viet">Thạnh tịnh bi, không mỏi nhàm, vì thay thế tất cả chúng sanh thọ khổ chẳng cho là nhọc.</p>
 <p class="viet">Thạnh tịnh bi, thọ sanh ở xứ nạn, vì cứu độ chúng sanh nạn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 305c19–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 305c19–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Bản Việt nguồn in Thạnh tịnh bi, đối chiếu Hán <span class="han">清淨悲</span> là thanh tịnh bi; giữ nguyên chánh tả nguồn trong khối trích.
@@ -81,6 +81,6 @@ Lòng bi không bạn bè nghĩa là không chờ ai cùng làm mới làm. Lòn
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chánh tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chánh tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

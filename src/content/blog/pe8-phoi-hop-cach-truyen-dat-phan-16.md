@@ -13,7 +13,7 @@ faq:
   - { q: "Câu kệ được giải là gì?", a: "Câu kệ \"Phước thiện tăng trưởng cho người bố thí, sự thù oán không được tích lũy đối với người đang tự chế ngự, và người hiền thiện từ bỏ điều ác, do sự cạn kiệt luyến ái, sân hận, và si mê, vị ấy được tịch diệt\". Pāḷi của câu kệ trùng với lời cảm hứng cuối kinh Ud 8.5 Kinh Cunda (đã đối chiếu với bài Ud 8.5 trên site)." }
   - { q: "Bố thí lúc nào thì phước không tăng?", a: "Theo sách, người bố thí do sợ hình phạt của vua, hoặc bố thí đến người có giới bằng vật dụng không được phép, thì phước thiện không tăng trưởng; thí gậy gộc, gươm dao thì tăng trưởng điều vô phước." }
   - { q: "Câu kệ được nối với các bậc tu thế nào?", a: "Hai câu đầu là lãnh vực phàm phu, \"người hiền thiện từ bỏ điều ác\" là lãnh vực bậc Hữu Học, \"vị ấy được tịch diệt\" là lãnh vực bậc Vô Học." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Phước bố thí, phước trì giới · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Dadatoti dānamayikapuññakiriyavatthu vuttaṁ. Saṁyamato veraṁ na cīyatīti sīlamayikapuññakiriyavatthu vuttaṁ.</p>
 <p class="viet">"“Cho người bố thí”: việc làm phước bố thí được nói đến. “Sự thù oán không được tích lũy đối với người đang tự chế ngự”: việc làm phước trì giới được nói đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu ứng với hai nền tảng làm phước: [bố thí](/tra-cuu/bo-thi/) và [trì giới](/tra-cuu/tri-gioi/).
@@ -56,7 +56,7 @@ Hai câu đầu ứng với hai nền tảng làm phước: [bố thí](/tra-cuu
 <div class="kinh"><div class="kinh-head">Thiện căn thế gian và xuất thế gian · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Dadato puññaṁ pavaḍḍhati, saṁyamatoti tīhi padehi lokikaṁ kusalamūlaṁ vuttaṁ. Rāgadosamohakkhayā sa nibbutoti lokuttaraṁ kusalamūlaṁ vuttaṁ.</p>
 <p class="viet">"“Phước thiện tăng trưởng cho người bố thí, … đối với người đang tự chế ngự, …”: với ba đoạn kệ, gốc rễ của thiện thuộc thế gian được nói đến. “Do sự cạn kiệt luyến ái, sân hận, và si mê, vị ấy được tịch diệt”: gốc rễ của thiện xuất thế gian được nói đến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng là [thiện căn](/tra-cuu/thien-can/), ba câu đầu thuộc thế gian, câu cuối thuộc xuất thế gian.
@@ -66,7 +66,7 @@ Cùng là [thiện căn](/tra-cuu/thien-can/), ba câu đầu thuộc thế gian
 <div class="kinh"><div class="kinh-head">Ba lãnh vực · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Dadato puññaṁ pavaḍḍhati, saṁyamato veraṁ na cīyatīti puthujjanabhūmiṁ manteti. Kusalo ca jahāti pāpakanti sekkhabhūmiṁ manteti.</p>
 <p class="viet">"“Phước thiện tăng trưởng cho người bố thí, sự thù oán không được tích lũy đối với người đang tự chế ngự”: bàn luận về lãnh vực phàm phu. “Và người hiền thiện từ bỏ điều ác”: bàn luận về lãnh vực của bậc Hữu Học."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kế: "vị ấy được tịch diệt" là lãnh vực của bậc Vô Học. Một câu kệ bốn dòng đi trọn đường tu.
@@ -76,7 +76,7 @@ Câu kế: "vị ấy được tịch diệt" là lãnh vực của bậc Vô H�
 <div class="kinh"><div class="kinh-head">Bố thí sự không sợ hãi · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Dadato puññaṁ pavaḍḍhatīti pāṇānaṁ abhayadānena pāṇātipātā veramaṇisattānaṁ abhayaṁ deti.</p>
 <p class="viet">"“Phước thiện tăng trưởng cho người bố thí”: Với việc bố thí sự không sợ hãi đến các sinh mạng, với việc tránh xa sự giết hại sinh mạng, (vị ấy) bố thí sự không sợ hãi đến các chúng sanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giữ giới không sát sanh cũng là một sự bố thí: cho chúng sanh sự an toàn. Sách nói các điều học khác cũng hiểu như vậy.
@@ -86,7 +86,7 @@ Giữ giới không sát sanh cũng là một sự bố thí: cho chúng sanh s�
 <div class="kinh"><div class="kinh-head">Hai việc được viên mãn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yuttīti dāne ṭhito ubhayaṁ hi paripūreti. Macchariyañca pajahati. Puññañca pavaḍḍhati.</p>
 <p class="viet">"Người đã đứng vững ở việc bố thí làm viên mãn hai việc: (Vị ấy) dứt bỏ sự bỏn xẻn và việc phước tăng trưởng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự kết nối: bố thí vừa bớt một điều xấu (bỏn xẻn) vừa thêm một điều tốt (phước).
@@ -96,7 +96,7 @@ Cách truyền đạt bằng sự kết nối: bố thí vừa bớt một đi�
 <div class="kinh"><div class="kinh-head">Không phải mọi sự cho đều là phước · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Vibhattīti dadato puññaṁ pavaḍḍhatīti na ekaṁsena yo rājadaṇḍabhayena deti, yo ca akappiyassa paribhogena sīlavantesu deti, na tassa puññaṁ pavaḍḍhatīti so cetaṁ dānaṁ akusalena deti, daṇḍadānaṁ satthadānaṁ apuññamayaṁ pavaḍḍhati, na puññaṁ.</p>
 <p class="viet">"Người nào bố thí do sợ hãi hình phạt của vua và người nào bố thí đến các vị có giới với vật dụng chưa làm thành được phép, phước thiện không tăng trưởng cho người ấy; người ấy bố thí vật thí ấy do bất thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích: tâm khi cho (sợ hãi) và vật đem cho (không hợp luật) đều quyết định phước có tăng hay không.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng sự phân tích: tâm khi cho (sợ hãi) và vậ
 <div class="kinh"><div class="kinh-head">Tùy hỷ cũng có phước · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Vevacananti dadato puññaṁ pavaḍḍhati, anumodatopi puññaṁ pavaḍḍhati.</p>
 <p class="viet">"Phước thiện cũng tăng trưởng cho người tùy hỷ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng từ đồng nghĩa mở rộng chữ "người bố thí": người tùy hỷ và người phục vụ cũng được phước.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng từ đồng nghĩa mở rộng chữ "người b�
 <div class="kinh"><div class="kinh-head">Duyên và nhân của bố thí · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Parikkhāroti dānassa pāmojjaṁ paccayo, alobho hetu.</p>
 <p class="viet">"Đối với sự bố thí, hân hoan là duyên, vô tham là nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự thiết yếu: cho với tâm vui là điều kiện, tâm không tham là gốc.

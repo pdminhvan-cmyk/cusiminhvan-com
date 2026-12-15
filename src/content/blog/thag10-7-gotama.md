@@ -78,7 +78,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Gotama khác.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị trưởng lão Kāḷudāyī ấy, vị Ekavihārī, và vị Kappina, vị Cūḷapanthaka, vị Kappa, vị Upasena, và vị Gotama, bảy vị trưởng lão này ở nhóm mười, và ở đây có bảy mươi câu kệ.”</p>
 <p class="viet">Nhóm Mười được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag10.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag10.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một là lời mở: hãy nhận thức mục đích của mình, xem xét lời Phật dạy, và điều gì ở đời thích hợp với người đã thành Sa-môn.

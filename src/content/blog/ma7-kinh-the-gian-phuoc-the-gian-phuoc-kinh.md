@@ -181,4 +181,4 @@ Sau ví dụ năm con sông lớn của châu Diêm-phù chảy vào biển, Đ�
 - Hán: Trung A-hàm, T26, quyển 2, kinh số 7: [CBETA T0026_002](https://cbetaonline.dila.edu.tw/zh/T0026_002)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma7/vi/tue_sy](https://suttacentral.net/ma7/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma7](https://suttacentral.net/ma7)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

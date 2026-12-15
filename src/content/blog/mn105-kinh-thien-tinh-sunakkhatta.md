@@ -314,4 +314,4 @@ Ví dụ cuối là con rắn cực độc: người ham sống, sợ khổ sẽ
 - Nguyên văn Pāḷi: [MN 105 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn105/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn105/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn105/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-105-giai-thich-kinh-thien-tinh.html)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-105-giai-thich-kinh-thien-tinh.html)

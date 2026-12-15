@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 19 Lục Độ Tập Kinh: Thiên nga mẹ rỉa t
 faq:
   - { q: "Chuyện 19 Lục Độ Tập Kinh kể gì?", a: "Gặp hạn hán, thiên nga mẹ rỉa thịt dưới nách để nuôi ba con." }
   - { q: "Chuyện 19 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 19 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, Bồ-tát làm thân thiên nga, sinh được ba con. Gặp lúc trời hạn hán, không có gì nuôi con, thiên nga mẹ đành rỉa thịt dưới nách để cứu mạng các con. Ba con nghĩ: “Thịt này mùi vị cùng với hơi hướng nơi thân mẹ ta không khác. Không lẽ mẹ đã dùng thịt mình làm đồ ăn cho chúng ta?” Ba con xót xa lòng đầy bi thương, lại nói:</p>
 <p class="viet">-Thà mất mạng chúng ta cứ không thể mất mạng mẹ. Thề rồi chúng ngậm miệng không ăn. Mẹ thấy con không ăn thì lại rỉa thêm thịt. Thiên thần khen:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 19 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Thiên nga mẹ là thân Ta đó, ba con ấy là Xá-lợi-phất, Mục- kiền-liên và A-nan. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Truyện ngắn nhất chương bố thí, đặt tình mẹ và lòng hiếu c�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

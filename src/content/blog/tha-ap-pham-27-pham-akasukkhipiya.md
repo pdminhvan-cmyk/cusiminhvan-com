@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Một hoa dưới chân, một hoa tung lên trời · Tha-ap 263 Ākāsukkhipiya</div><div class="kinh-body">
 <p class="pali">“Suvaṇṇavaṇṇaṁ siddhatthaṁ, / Gacchantaṁ antarāpaṇe; / Jalajagge duve gayha, / Upāgacchiṁ narāsabhaṁ. // Ekañca pupphaṁ pādesu, / buddhaseṭṭhassa nikkhipiṁ; / Ekañca pupphaṁ paggayha, / ākāse ukkhipiṁ ahaṁ.</p>
 <p class="viet">"Trong khi đấng Nhân Ngưu Siddhattha có màu da vàng chói đang đi ở khu phố chợ, tôi đã cầm lấy hai bông hoa cao quý mọc ở trong nước và đã đi đến gặp Ngài. … Tôi đã đặt xuống một bông hoa ở các bàn chân ở đức Phật tối thượng, và tôi đã cầm lấy một bông hoa rồi đã thảy lên không trung."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap263/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap263/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap263/pli/ms" target="_blank" rel="noopener">tha-ap263:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap263/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap263/pli/ms" target="_blank" rel="noopener">tha-ap263:1-2</a></span>
 </div></div>
 
 "Hai bông hoa cao quý mọc ở trong nước" là Pāḷi "jalajagge duve" (hai hoa sen). Đức Phật Siddhattha đang đi giữa khu chợ (antarāpaṇe), giữa đời sống thường nhật; một hoa đặt dưới chân, một hoa tung lên không trung (ākāse ukkhipiṁ), từ đó có tên ký sự.
@@ -71,7 +71,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời tùy hỷ của đấng Tự Chủ · Tha-ap 267 Biḷālidāyaka</div><div class="kinh-body">
 <p class="pali">Biḷāliyo gahetvāna, / samaṇassa adāsahaṁ; / Anumodi mahāvīro, / sayambhū aparājito. // Biḷālī te mama dinnā, / vippasannena cetasā; / Bhave nibbattamānamhi, / phalaṁ nibbattataṁ tava.</p>
 <p class="viet">"Tôi đã cầm lấy củ biḷālī và đã dâng cúng đến vị Sa-môn. Bậc Đại Hùng, đấng Tự Chủ, bậc không bị đánh bại, đã nói lời tùy hỷ rằng: … “Ngươi đã dâng cúng củ biḷālī đến Ta với tâm ý trong sạch. Trong khi (ngươi) tái sanh vào cõi hữu, quả báu sẽ sanh khởi đến ngươi.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap267/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap267/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap267/pli/ms" target="_blank" rel="noopener">tha-ap267:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap267/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap267/pli/ms" target="_blank" rel="noopener">tha-ap267:2-3</a></span>
 </div></div>
 
 Hiếm khi trong phẩm có lời của vị được cúng dường: đấng Tự Chủ (sayambhū) tùy hỷ (anumodi), nói rằng quả báu sẽ sanh khởi cho người dâng trong các đời sau. Vật dâng là củ biḷālī, một loại củ rừng.
@@ -81,7 +81,7 @@ Hiếm khi trong phẩm có lời của vị được cúng dường: đấng T�
 <div class="kinh"><div class="kinh-head">Chim ó dâng con cá · Tha-ap 268 Macchadāyaka</div><div class="kinh-body">
 <p class="pali">“Candabhāgānadītīre, / ukkuso āsahaṁ tadā; / Mahantaṁ macchaṁ paggayha, / siddhatthamunino adaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là con chim ưng ở bờ sông Candabhāgā. Tôi đã gắp lấy con cá lớn và đã dâng cúng đến bậc Hiền Trí Siddhattha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap268/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap268/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap268/pli/ms" target="_blank" rel="noopener">tha-ap268:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap268/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap268/pli/ms" target="_blank" rel="noopener">tha-ap268:1</a></span>
 </div></div>
 
 Bản Việt "chim ưng", Pāḷi "ukkuso", một loài chim săn mồi (thường hiểu là chim ó bắt cá). Con chim dâng chính con mồi của mình lên đức Phật Siddhattha. Đây là chi tiết truyền kỳ, không nên đọc như một khuyến khích dâng thịt cá.
@@ -91,7 +91,7 @@ Bản Việt "chim ưng", Pāḷi "ukkuso", một loài chim săn mồi (thườ
 <div class="kinh"><div class="kinh-head">Quỷ dữ ra đảnh lễ đức Phật Vipassī · Tha-ap 271 Upāgatāsaya</div><div class="kinh-body">
 <p class="pali">“Himavantassa vemajjhe, / saro āsi sunimmito; / Tatthāhaṁ rakkhaso āsiṁ, / heṭhasīlo bhayānako. // Anukampako kāruṇiko, / vipassī lokanāyako; / Mamuddharitukāmo so, / āgacchi mama santikaṁ. // Upāgataṁ mahāvīraṁ, / devadevaṁ narāsabhaṁ; / Āsayā abhinikkhamma, / avandiṁ satthuno ahaṁ.</p>
 <p class="viet">"Ở trung tâm của núi Hi-mã-lạp có cái hồ nước đã khéo được tạo lập. Tôi đã là loài quỷ dữ ở tại nơi ấy, có bản chất quấy rối, là kẻ gây nên nỗi hãi sợ. … Có ý muốn tiếp độ tôi, bậc Thương Tưởng, đấng Bi Mẫn, bậc Lãnh Đạo Thế Gian Vipassī ấy đã đi đến gặp tôi. … Khi bậc Đại Hùng, vị Trời của chư Thiên, đấng Nhân Ngưu đã đi đến gần, tôi đã đi ra khỏi nơi trú ẩn và đã đảnh lễ đấng Đạo Sư."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap271/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap271/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap271/pli/ms" target="_blank" rel="noopener">tha-ap271:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap271/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap271/pli/ms" target="_blank" rel="noopener">tha-ap271:1-3</a></span>
 </div></div>
 
 Chính đức Phật đi đến với ý muốn "tiếp độ" (mamuddharitukāmo: muốn kéo tôi lên). Kẻ gây sợ hãi được đối xử bằng lòng bi mẫn, và việc thiện của nó chỉ là bước ra khỏi chỗ trú (āsayā abhinikkhamma) để đảnh lễ.
@@ -101,7 +101,7 @@ Chính đức Phật đi đến với ý muốn "tiếp độ" (mamuddharitukām
 <div class="kinh"><div class="kinh-head">Đưa đức Phật Vipassī qua sông · Tha-ap 272 Taraṇiya</div><div class="kinh-body">
 <p class="pali">“Suvaṇṇavaṇṇo sambuddho, / vipassī dakkhiṇāraho; / Nadītīre ṭhito satthā, / bhikkhusaṅghapurakkhato. // Nāvā na vijjate tattha, / santāraṇī mahaṇṇave; / Nadiyā abhinikkhamma, / tāresiṁ lokanāyakaṁ.</p>
 <p class="viet">"Bậc Toàn Giác Vipassī có màu da vàng chói là bậc xứng đáng sự cúng dường. Bậc Đạo Sư dẫn đầu Hội Chúng tỳ khưu đã đứng ở bờ sông. … Thuyền bè là phương tiện vượt qua biển cả không được tìm thấy ở tại nơi ấy. Tôi đã đi ra khỏi dòng sông và đã đưa đấng Lãnh Đạo Thế Gian sang (sông)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap272/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap272/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap272/pli/ms" target="_blank" rel="noopener">tha-ap272:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap272/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap272/pli/ms" target="_blank" rel="noopener">tha-ap272:1-2</a></span>
 </div></div>
 
 Không có thuyền (nāvā na vijjate), người kể "đi ra khỏi dòng sông" và đưa đức Phật sang bờ. Pāḷi gọi dòng sông là "mahaṇṇave" (biển lớn), cách nói phóng đại. Ký sự cùng tên Taraṇiya ở Tha-ap 206 kể việc đưa đức Phật Atthadassī qua sông Gaṅgā.
@@ -126,5 +126,5 @@ Phẩm Ākāsukkhipiya mở rộng vòng người làm phước ra ngoài loài 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap263](https://suttacentral.net/tha-ap263/vi/indacanda), [tha-ap264](https://suttacentral.net/tha-ap264/vi/indacanda), [tha-ap265](https://suttacentral.net/tha-ap265/vi/indacanda), [tha-ap266](https://suttacentral.net/tha-ap266/vi/indacanda), [tha-ap267](https://suttacentral.net/tha-ap267/vi/indacanda), [tha-ap268](https://suttacentral.net/tha-ap268/vi/indacanda), [tha-ap269](https://suttacentral.net/tha-ap269/vi/indacanda), [tha-ap270](https://suttacentral.net/tha-ap270/vi/indacanda), [tha-ap271](https://suttacentral.net/tha-ap271/vi/indacanda), [tha-ap272](https://suttacentral.net/tha-ap272/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap263](https://suttacentral.net/tha-ap263/vi/indacanda), [tha-ap264](https://suttacentral.net/tha-ap264/vi/indacanda), [tha-ap265](https://suttacentral.net/tha-ap265/vi/indacanda), [tha-ap266](https://suttacentral.net/tha-ap266/vi/indacanda), [tha-ap267](https://suttacentral.net/tha-ap267/vi/indacanda), [tha-ap268](https://suttacentral.net/tha-ap268/vi/indacanda), [tha-ap269](https://suttacentral.net/tha-ap269/vi/indacanda), [tha-ap270](https://suttacentral.net/tha-ap270/vi/indacanda), [tha-ap271](https://suttacentral.net/tha-ap271/vi/indacanda), [tha-ap272](https://suttacentral.net/tha-ap272/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap263](https://suttacentral.net/tha-ap263/pli/ms), [tha-ap264](https://suttacentral.net/tha-ap264/pli/ms), [tha-ap265](https://suttacentral.net/tha-ap265/pli/ms), [tha-ap266](https://suttacentral.net/tha-ap266/pli/ms), [tha-ap267](https://suttacentral.net/tha-ap267/pli/ms), [tha-ap268](https://suttacentral.net/tha-ap268/pli/ms), [tha-ap269](https://suttacentral.net/tha-ap269/pli/ms), [tha-ap270](https://suttacentral.net/tha-ap270/pli/ms), [tha-ap271](https://suttacentral.net/tha-ap271/pli/ms), [tha-ap272](https://suttacentral.net/tha-ap272/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

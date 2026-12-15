@@ -12,8 +12,8 @@ heroAlt: "Vị sư già chắp tay đứng bên bờ ao, một chú tiểu ngồ
 faq:
   - { q: "Iti 41 nói người thối đọa khỏi Thánh trí tuệ sống ra sao?", a: "Ngay trong hiện tại họ sống trong đau khổ, với tàn hại, ưu não, nhiệt não; sau khi chết chờ đợi là ác thú. Người không thối đọa thì sống an lạc, chờ đợi là thiện thú." }
   - { q: "Iti 41 có kinh tương đương trên site không?", a: "Có. SuttaCentral xếp Kinh Tập 3.12 (Kinh Quán Xét Hai Khía Cạnh) làm tương đương, với câu kệ thế giới cùng chư Thiên an trú trong danh sắc." }
-  - { q: "Iti 41 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti41"
+  - { q: "Iti 41 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti41"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Thối đọa khỏi trí tuệ,<br/>Hãy nhìn xem, thế giới<br/>Với hàng ngũ chư Thiên,<br/>An trú trong danh sắc,<br/>Nghĩ rằng: "Ðây sự thật"<br/>Nhưng thù thắng ở đời,<br/>Lại chính là trí tuệ,<br/>Chính tuệ dắt dẫn đến<br/>Thể nhập được Niết-bàn,<br/>Và chơn chánh quán tri,<br/>Sự hoại diệt sanh hữu,<br/>Chư Thiên và loài Người,<br/>Hoan hỷ được chiêm ngưỡng,<br/>Chư Phật Chánh Ðẳng Giác,<br/>Những bậc giữ chánh niệm,<br/>Ðầy đủ với trí tuệ,<br/>Mang thâm này cuối cùng.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti41/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti41/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti41/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

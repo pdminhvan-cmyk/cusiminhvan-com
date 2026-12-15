@@ -12,8 +12,8 @@ heroAlt: "Bốn vị tu sĩ ngồi trên bậc đá dưới cây cổ thụ, hai
 faq:
   - { q: "Vì sao Iti 91 gọi đi khất thực là nghề tận cùng?", a: "Vì đời xem nó là nghề thấp nhất, bị nhiếc mắng; vậy mà thiện gia nam tử chọn nó vì lý tưởng chấm dứt khổ, không vì bị ép buộc." }
   - { q: "Que lửa thiêu xác trong Iti 91 ví cho ai?", a: "Người xuất gia mà vẫn tham dục, sân hận, thất niệm, các căn không chế ngự: bỏ tài sản gia đình nhưng không viên mãn Sa-môn hạnh." }
-  - { q: "Iti 91 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti91"
+  - { q: "Iti 91 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti91"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, nghĩa này là nghề tận cùng trong các nghề nuôi sống, tức là đi bát khất thực; Này các Tỷ-kheo, danh từ nhiếc mắng ở trong đời là nói rằng: "Ông là kẻ đi bát, với bát cầm tay, ông đi khắp mọi nơi". Tuy vậy chính nghề nuôi sống này được các thiện gia nam tử chấp nhận, những người sống vì lý tưởng, vì duyên sống với lý tưởng, không bị thúc đẩy làm nghề ấy vì sợ vua, vì sợ ăn trộm, vì mắc nợ, vì sợ hãi, không phải vì mất nghề nuôi sống; nhưng vì nghĩ rằng: "Nay ta bị rơi vào sanh, già, chết, sầu, bi, khổ, ưu, não, bị khổ tràn đầy, bị khổ chinh phục. Rất có thể, một số phương pháp chấm dứt toàn bộ khổ uẩn này có thể trình bày".</p>
 <p class="viet">Này các Tỷ-kheo, thiện nam tử này xuất gia như vậy, tham ái trong các dục, với lòng tham sắc xảo, với tâm sân hận, ý tư duy nhiễm ác, thất niệm, không tỉnh giác, không định tĩnh, tâm tán loạn, với các căn hoang dại. Này các Tỷ-kheo, như một que lửa lấy từ chỗ thiêu xác, cả hai đầu đều cháy đỏ, ở giữa lại lắm phân, không hoàn thành được mục đích làm que củi ở trong làng hay ở trong rừng. Này các Tỷ-kheo, Ta nói người này như ví dụ như vậy, dầu cho bỏ tài sản gia đình nhưng không làm viên mãn mục đích Sa-môn hạnh.</p>
 <p class="viet"><em>Tài sản ở gia đình,<br/>Ðược đoạn tận từ bỏ,<br/>Nhưng khó dự phần được,<br/>Mục đích Sa-môn hạnh,<br/>Tự đưa đến tổn hại,<br/>Và đưa đến tán loạn,<br/>Giống que lửa thiêu xác,<br/>Ði đến chỗ hoại vong.<br/>Tốt hơn nuốt hòn sắt,<br/>Chảy đỏ, một cục lửa,<br/>Nếu kẻ hành ác giới,<br/>Ăn đồ ăn quốc độ,<br/>Không biết có chế ngự.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti91/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti91/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti91/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

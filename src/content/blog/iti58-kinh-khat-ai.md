@@ -12,8 +12,8 @@ heroAlt: "Người nữ đứng trong hành lang ngôi đình, phía sau Đức 
 faq:
   - { q: "Ba khát ái trong Iti 58 là gì?", a: "Dục ái, hữu ái và phi hữu ái." }
   - { q: "Theo Iti 58, ai đến được bờ bên kia?", a: "Những ai đoạn được ái, ly ái đối với hữu và phi hữu, chứng đạt được các lậu hoặc đoạn tận." }
-  - { q: "Iti 58 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti58"
+  - { q: "Iti 58 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti58"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, ý nghĩa này được nói đến.</p>
 <p class="viet"><em>Trói buộc bởi ái triền,<br/>Tâm ưa hữu, phi hữu,<br/>Bị ma triền trói buộc,<br/>Chúng sanh ấy không được,<br/>An ổn khỏi ách nạn.<br/>Chúng sanh đi luân chuyển,<br/>Ðến sanh rồi đến chết.<br/>Những ai đoạn được ái,<br/>Ly ái hữu, phi hữu,<br/>Họ đến bờ bên kia,<br/>Trong thế giới hiện tại,<br/>Họ đã chứng đạt được,<br/>Các lậu hoặc đoạn tận.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti58/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti58/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti58/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

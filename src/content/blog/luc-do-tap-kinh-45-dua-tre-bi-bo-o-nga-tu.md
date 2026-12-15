@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 45 Lục Độ Tập Kinh: Đứa trẻ bị bỏ 
 faq:
   - { q: "Chuyện 45 Lục Độ Tập Kinh kể gì?", a: "Một đứa trẻ bị bỏ ở ngã tư được ông Tứ tánh không con nhận nuôi." }
   - { q: "Chuyện 45 thuộc ba-la-mật nào?", a: "Thuộc chương Nhẫn nhục độ vô cực (chuyện 42–54), minh họa hạnh nhẫn nhục của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 45 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Ngày xưa, có vị Bồ-tát sinh vào một gia đình nghèo. Gia đình nghèo này không nuôi, bèn bọc trong tấm áo lót, chờ đến tối vắng người, đem bỏ ở ngã tư đường với một ngàn đồng tiền đặt trên đầu. Tục của nước này lấy ngày hôm ấy là ngày lành, cả nước tổ chức lễ hội. Người quân tử, kẻ tiểu nhân đều theo từng loại tổ chức ăn uống, vui chơi. Có một Phạm chí tham gia buổi hội vui, khen:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 45 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Đồng tử ấy là thân Ta, vợ là Câu-di, còn ông Tứ tánh là Điều-đạt. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Truyện cho thấy nhẫn như một cách đối đãi kiên trì với ngư�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_005).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 5).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
+- Việt: Kinh Lục Độ Tập. (quyển 5).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -517,4 +517,4 @@ Các bản đối chiếu Pāḷi–Hán chi tiết (số hiệu tương đươn
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn100/vi/minh_chau](https://suttacentral.net/mn100/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Saṅgārava*: [suttacentral.net/mn100/en/sujato](https://suttacentral.net/mn100/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn100](https://suttacentral.net/mn100) (API parallels, tra ngày 26/10/2026)
-- Chú giải (Papañcasūdanī) — bản Việt tham khảo: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-100-giai-thich-kinh-sa%e1%b9%85garava.html) (bài có dẫn ý Chú giải ở phần Bối cảnh và Giải thích, ghi rõ "theo Chú giải").
+- Chú giải (Papañcasūdanī) — bản Việt tham khảo: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-100-giai-thich-kinh-sa%e1%b9%85garava.html) (bài có dẫn ý Chú giải ở phần Bối cảnh và Giải thích, ghi rõ "theo Chú giải").

@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 37 Lục Độ Tập Kinh: Đảo quỷ nữ và n
 faq:
   - { q: "Chuyện 37 Lục Độ Tập Kinh kể gì?", a: "Các thương nhân bị những người đẹp trên một hòn đảo dụ ở lại; sau năm năm, Bồ-tát được người trong thành sắt báo đó là quỷ ăn thịt người." }
   - { q: "Chuyện 37 thuộc ba-la-mật nào?", a: "Thuộc chương Giới độ vô cực (chuyện 27–41), minh họa hạnh trì giới của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 37 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, có vị Bồ-tát đi thuyền vượt biển tìm kiếm châu báu để cứu giúp người nghèo khổ. Trên bờ biển có thành quách, vườn tược đầy đủ. Gái đẹp lên bãi đón họ, nói:</p>
 <p class="viet">-Nước này giàu có, đẹp đẽ, châu báu muốn bao nhiêu cũng được, nên chịu khó vào thành xem dân có không?</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 37 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Rồi Bồ-tát Ma-ha-tát dốc giữ giới đức thêm rộng nhiều, nên thành Phật đạo. Trưởng giả bấy giờ là thân Ta, nhà vua thời ấy là vị Tỳ-kheo chứng quả Câu cảng, quỷ là con gái của Phạm chí, người trong thành sắt là Thu Lộ Tử. Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_004).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 4).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
+- Việt: Kinh Lục Độ Tập. (quyển 4).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

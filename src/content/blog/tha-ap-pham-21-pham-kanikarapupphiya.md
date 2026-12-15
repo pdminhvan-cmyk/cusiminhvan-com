@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đưa đức Phật qua sông Gaṅgā · Tha-ap 206 Taraṇiya</div><div class="kinh-body">
 <p class="pali">“Atthadassī tu bhagavā, / dvipadindo narāsabho; / Purakkhato sāvakehi, / gaṅgātīramupāgami. // Samatitti kākapeyyā, / gaṅgā āsi duruttarā; / Uttārayiṁ bhikkhusaṅghaṁ, / buddhañca dvipaduttamaṁ.</p>
 <p class="viet">"Đức Thế Tôn Atthadassī, bậc Chúa Tể của loài người, đấng Nhân Ngưu dẫn dầu các bậc Thinh Văn đã đi đến bờ sông Gaṅgā. … Sông Gaṅgā đã tràn nước đến mé bờ khiến loài quạ có thể uống được, khó thể vượt qua. Tôi đã đưa đức Phật, bậc Tối Thượng của loài người, cùng với Hội Chúng tỳ khưu sang sông."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap206/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap206/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap206/pli/ms" target="_blank" rel="noopener">tha-ap206:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap206/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap206/pli/ms" target="_blank" rel="noopener">tha-ap206:1-2</a></span>
 </div></div>
 
 Pāḷi "samatitti kākapeyyā": nước sông đầy ngang bờ, quạ đứng trên bờ cũng uống được, thành ngữ chỉ sông đầy nước. Việc thiện ở đây là công sức chở đò, và kệ kết gọi quả báu là "quả báu của việc đưa sang (sông)" (taraṇāya idaṁ phalaṁ).
@@ -71,7 +71,7 @@ Pāḷi "samatitti kākapeyyā": nước sông đầy ngang bờ, quạ đứng 
 <div class="kinh"><div class="kinh-head">Bình nước dâng đức Phật đang thọ thực · Tha-ap 208 Udakadāyaka</div><div class="kinh-body">
 <p class="pali">“Bhuñjantaṁ samaṇaṁ disvā, / vippasannamanāvilaṁ; / Ghaṭenodakamādāya, / siddhatthassa adāsahaṁ. // Nimmalo homahaṁ ajja, / vimalo khīṇasaṁsayo; / Bhave nibbattamānamhi, / phalaṁ nibbattate mama.</p>
 <p class="viet">"Sau khi nhìn thấy vị Sa-môn có tâm ý thanh tịnh, không bị chộn rộn, đang thọ thực, tôi đã cầm lấy bình nước và đã dâng cúng đến (đức Phật) Siddhattha. … Giờ đây, tôi không còn bợn nhơ, được xa lìa ô nhiễm, sự hoài nghi đã được đoạn tận. Trong khi sanh lên ở cõi hữu, quả báu tốt đẹp phát sanh (đến tôi)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap208/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap208/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap208/pli/ms" target="_blank" rel="noopener">tha-ap208:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap208/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap208/pli/ms" target="_blank" rel="noopener">tha-ap208:1-2</a></span>
 </div></div>
 
 Một vật rất thường là bình nước (Pāḷi ghaṭenodakamādāya, "lấy nước bằng bình"), dâng đúng lúc đức Phật Siddhattha đang thọ thực. Kệ thứ hai là lời của vị A-la-hán nhìn lại: không còn bợn nhơ, hết hoài nghi.
@@ -81,7 +81,7 @@ Một vật rất thường là bình nước (Pāḷi ghaṭenodakamādāya, "l
 <div class="kinh"><div class="kinh-head">Bông hoa cắt bằng mũi tên · Tha-ap 209 Salalamāliya</div><div class="kinh-body">
 <p class="pali">“Kaṇikāraṁva jotantaṁ, / nisinnaṁ pabbatantare; / Obhāsentaṁ disā sabbā, / siddhatthaṁ narasārathiṁ. // Dhanuṁ advejjhaṁ katvāna, / usuṁ sannayhahaṁ tadā; / Pupphaṁ savaṇṭaṁ chetvāna, / buddhassa abhiropayiṁ.</p>
 <p class="viet">"(Tôi đã nhìn thấy) bậc Điều Phục Nhân Siddhattha ngồi ở trong vùng đồi núi đang chói sáng như là cây kaṇikāra, đang làm cho tất cả các phương rực sáng. … Khi ấy, không do dự tôi đã dùng cây cung và đã dương lên mũi tên. Sau khi đã cắt đứt bông hoa có luôn cả cuống, tôi đã dâng lên đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap209/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap209/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap209/pli/ms" target="_blank" rel="noopener">tha-ap209:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap209/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap209/pli/ms" target="_blank" rel="noopener">tha-ap209:1-2</a></span>
 </div></div>
 
 Đức Phật được ví như cây kaṇikāra rực sáng giữa vùng đồi núi. Người kể dùng cây cung và mũi tên để cắt bông hoa cả cuống (Pāḷi pupphaṁ savaṇṭaṁ chetvāna) rồi dâng lên. Bản Việt "không do dự" dịch chữ advejjhaṁ.
@@ -91,7 +91,7 @@ Một vật rất thường là bình nước (Pāḷi ghaṭenodakamādāya, "l
 <div class="kinh"><div class="kinh-head">Hoa dâng ở dấu chân đức Phật · Tha-ap 210 Koraṇḍapupphiya</div><div class="kinh-body">
 <p class="pali">“Akkantañca padaṁ disvā, / cakkālaṅkārabhūsitaṁ; / Padenānupadaṁ yanto, / vipassissa mahesino. // Koraṇḍaṁ pupphitaṁ disvā, / samūlaṁ pūjitaṁ mayā; / Haṭṭho haṭṭhena cittena, / avandiṁ padamuttamaṁ.</p>
 <p class="viet">"Trong khi đi theo sau từng bước chân của bậc Đại Ẩn Sĩ Vipassī, tôi đã nhìn thấy bàn chân đang bước đi được điểm tô dấu hiệu hình bánh xe (của Ngài). … Sau khi nhìn thấy cây koraṇḍa đã được trổ hoa, tôi đã cúng dường (bông hoa) ở dấu chân (Ngài). Trở nên mừng rỡ, tôi đã đảnh lễ dấu chân tối thượng với tâm mừng rỡ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap210/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap210/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap210/pli/ms" target="_blank" rel="noopener">tha-ap210:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap210/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap210/pli/ms" target="_blank" rel="noopener">tha-ap210:1-2</a></span>
 </div></div>
 
 Người kể đi theo từng bước chân đức Phật Vipassī, thấy dấu chân có hình bánh xe (một trong các tướng tốt), bèn dâng hoa koraṇḍa và đảnh lễ "dấu chân tối thượng" (padamuttamaṁ). Cúng dường dấu chân là hình thức tôn kính khi bậc Đạo Sư đã đi qua.
@@ -101,7 +101,7 @@ Người kể đi theo từng bước chân đức Phật Vipassī, thấy dấu
 <div class="kinh"><div class="kinh-head">Chiếc lọng dâng đức Phật Tissa · Tha-ap 212 Vātātapanivāriya</div><div class="kinh-body">
 <p class="pali">“Tissassa tu bhagavato, / devadevassa tādino; / Ekacchattaṁ mayā dinnaṁ, / vippasannena cetasā. // Nivutaṁ hoti me pāpaṁ, / kusalassupasampadā; / Ākāse chattaṁ dhārenti, / pubbakammassidaṁ phalaṁ.</p>
 <p class="viet">"Tôi đã cúng dường một chiếc lọng đến đức Thế Tộn Tissa, vị Trời của chư Thiên như thế ấy, với tâm ý trong sạch. … Điều ác xấu của tôi được chận đứng, có sự thành tựu của điều thiện. (Chư Thiên) nắm giữ chiếc lọng ở không trung (che cho tôi), điều này là quả báu của nghiệp quá khứ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap212/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap212/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap212/pli/ms" target="_blank" rel="noopener">tha-ap212:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap212/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap212/pli/ms" target="_blank" rel="noopener">tha-ap212:1-2</a></span>
 </div></div>
 
 Quả báu tương ứng với vật dâng: dâng lọng thì đời sau có lọng che trên không trung. Tên Pāḷi Pāpanivāriya ("ngăn điều ác") lấy từ câu "điều ác xấu của tôi được chận đứng" (nivutaṁ hoti me pāpaṁ).
@@ -126,5 +126,5 @@ Phẩm Kaṇikārapupphiya cho thấy các việc thiện thường gắn với 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap203](https://suttacentral.net/tha-ap203/vi/indacanda), [tha-ap204](https://suttacentral.net/tha-ap204/vi/indacanda), [tha-ap205](https://suttacentral.net/tha-ap205/vi/indacanda), [tha-ap206](https://suttacentral.net/tha-ap206/vi/indacanda), [tha-ap207](https://suttacentral.net/tha-ap207/vi/indacanda), [tha-ap208](https://suttacentral.net/tha-ap208/vi/indacanda), [tha-ap209](https://suttacentral.net/tha-ap209/vi/indacanda), [tha-ap210](https://suttacentral.net/tha-ap210/vi/indacanda), [tha-ap211](https://suttacentral.net/tha-ap211/vi/indacanda), [tha-ap212](https://suttacentral.net/tha-ap212/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap203](https://suttacentral.net/tha-ap203/vi/indacanda), [tha-ap204](https://suttacentral.net/tha-ap204/vi/indacanda), [tha-ap205](https://suttacentral.net/tha-ap205/vi/indacanda), [tha-ap206](https://suttacentral.net/tha-ap206/vi/indacanda), [tha-ap207](https://suttacentral.net/tha-ap207/vi/indacanda), [tha-ap208](https://suttacentral.net/tha-ap208/vi/indacanda), [tha-ap209](https://suttacentral.net/tha-ap209/vi/indacanda), [tha-ap210](https://suttacentral.net/tha-ap210/vi/indacanda), [tha-ap211](https://suttacentral.net/tha-ap211/vi/indacanda), [tha-ap212](https://suttacentral.net/tha-ap212/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap203](https://suttacentral.net/tha-ap203/pli/ms), [tha-ap204](https://suttacentral.net/tha-ap204/pli/ms), [tha-ap205](https://suttacentral.net/tha-ap205/pli/ms), [tha-ap206](https://suttacentral.net/tha-ap206/pli/ms), [tha-ap207](https://suttacentral.net/tha-ap207/pli/ms), [tha-ap208](https://suttacentral.net/tha-ap208/pli/ms), [tha-ap209](https://suttacentral.net/tha-ap209/pli/ms), [tha-ap210](https://suttacentral.net/tha-ap210/pli/ms), [tha-ap211](https://suttacentral.net/tha-ap211/pli/ms), [tha-ap212](https://suttacentral.net/tha-ap212/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

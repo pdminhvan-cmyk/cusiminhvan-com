@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 47 Lục Độ Tập Kinh: Vượn cứu người 
 faq:
   - { q: "Chuyện 47 Lục Độ Tập Kinh kể gì?", a: "Vượn chúa cõng người rơi xuống hang lên mặt đất rồi nằm nghỉ vì mệt." }
   - { q: "Chuyện 47 thuộc ba-la-mật nào?", a: "Thuộc chương Nhẫn nhục độ vô cực (chuyện 42–54), minh họa hạnh nhẫn nhục của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 47 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, Bồ-tát thân làm con vượn, sức quản bầy nhỏ, minh triết hơn người, thường mang lòng Từ rộng lớn cứu vớt chúng sinh. Một hôm, leo cây hái trái, vượn thấy trong hang núi có người bị rớt xuống đấy không thể tự lên được, suốt ngày khóc thương, kêu trời xin được sống. Nghe tiếng kêu bi ai, vượn rơi nước mắt, nghĩ: “Ta thề dốc thành Phật là vì những chúng sinh như thế. Nay nếu không đem được người này ra khỏi hang thì anh ta sẽ chết.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 47 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Con vượn là thân Ta, còn người ở trong hang là Điều-đạt. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Nhẫn trước sự phụ ơn trắng trợn; truyện cũng cho thấy giới 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_005).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 5).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
+- Việt: Kinh Lục Độ Tập. (quyển 5).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

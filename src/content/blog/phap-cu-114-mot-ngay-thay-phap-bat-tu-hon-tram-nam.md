@@ -38,12 +38,12 @@ Về sau, một đêm thắp đèn trong giảng đường, ni cô Kisā Gotamī
     <p class="han">若人壽百歲，不見甘露道，<br/>不如生一日，服行甘露味。</p>
     <p class="viet">Ai sống một trăm năm,<br/>Không thấy câu bất tử,<br/>Tốt hơn sống một ngày,<br/>Thấy được câu bất tử.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Kisāgotamīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kisāgotamīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngàn 述千品 (T04 no210, T 0564c15).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, bất kiến cam lộ đạo; bất như sinh nhất nhật, phục hành cam lộ vị.</em><br/>
 <strong>Nghĩa từ:</strong> 若 <em>nhược</em> = nếu · 壽 <em>thọ</em> = sống thọ · 百歲 <em>bách tuế</em> = trăm tuổi/trăm năm · 甘露 <em>cam lộ</em> = nước bất tử (dịch chữ <span class="pali">amata</span>, chỉ Niết-bàn) · 道 <em>đạo</em> = đường, con đường · 不如 <em>bất như</em> = không bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 服行 <em>phục hành</em> = nếm trải, thực hành · 味 <em>vị</em> = hương vị, mùi vị.</p>
@@ -75,6 +75,6 @@ Chính câu chuyện là "phép thử" cho ý này. Suốt một ngày đi xin h
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp114/en/sujato](https://suttacentral.net/dhp114/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Kisā Gotamī và nhúm hạt cải (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; thuongchieu.net; Tạp chí Nghiên cứu Phật học).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Kisā Gotamī và nhúm hạt cải (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu;; Tạp chí Nghiên cứu Phật học).

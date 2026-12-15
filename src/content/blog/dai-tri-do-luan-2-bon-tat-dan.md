@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao kinh khi nói có người, khi nói không có người?", a: "Luận giải: theo Thế giới tất-đàn thì có người, vì năm uẩn hòa hợp nên có, như xe do các bộ phận hợp thành; theo Đệ nhất nghĩa tất-đàn thì không có người riêng biệt." }
   - { q: "Đối trị tất-đàn là gì?", a: "Là pháp được nói như thuốc theo bệnh: quán bất tịnh trị tham, từ tâm trị sân, quán nhân duyên trị si. Pháp ấy đúng với bệnh này nhưng không đúng với bệnh khác, nên có theo đối trị mà không có thật tánh." }
   - { q: "Đệ nhất nghĩa tất-đàn khác ba tất-đàn kia thế nào?", a: "Luận nói mọi luận nghị và ngôn ngữ đều có thể phân tích mà phá; riêng pháp chân thật mà chư Phật, Bích-chi Phật, A-la-hán thực hành thì không thể phá. Những gì không thông trong ba tất-đàn trước thì thông ở đây." }
-source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
+source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF , Tập 1)"
 draft: false
 index: false
 ---

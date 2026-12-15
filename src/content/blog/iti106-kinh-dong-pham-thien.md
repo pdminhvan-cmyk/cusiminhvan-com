@@ -12,8 +12,8 @@ heroAlt: "Một gia đình dắt con nhỏ đi trên đường làng cùng cụ 
 faq:
   - { q: "Iti 106 gọi mẹ cha bằng những danh xưng nào?", a: "Phạm thiên, đạo sư thời xưa và bậc đáng được cúng dường; bản Pāli thêm chư thiên thời trước." }
   - { q: "Vì sao mẹ cha được tôn quý như vậy theo Iti 106?", a: "Vì mẹ cha giúp đỡ con cái rất nhiều: nuôi lớn, dưỡng dục và giới thiệu con vào đời." }
-  - { q: "Iti 106 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti106"
+  - { q: "Iti 106 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti106"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Những gia đình nào, này các Tỷ-kheo, trong ấy các con cái kính lễ mẹ cha ở trong nhà, những gia đình ấy được chấp nhận ngang bằng với Phạm thiên. Những gia đình nào, này các Tỷ-kheo, trong ấy các con cái kính lễ mẹ cha ở trong nhà, những gia đình ấy được chấp nhận như các đạo sư thời xưa. Những gia đình nào, này các Tỷ-kheo, trong ấy con cái kính lễ mẹ cha ở trong nhà, những gia đình ấy được chấp nhận là đáng được cúng dường.</p>
 <p class="viet">Phạm thiên, này các Tỷ-kheo, là đồng nghĩa với mẹ cha. Các đạo sư thời xưa, này các Tỷ-kheo, là đồng nghĩa với mẹ cha. Ðáng được cúng dường, này các Tỷ-kheo, là đồng nghĩa với mẹ cha. Vì cớ sao? Giúp đỡ rất nhiều, này các Tỷ-kheo, là mẹ cha đối với con cái, nuôi chúng lớn, dưỡng dục chúng, giới thiệu chúng vào đời.</p>
 <p class="viet"><em>Mẹ cha gọi Phạm thiên,<br/>Bậc Ðạo Sư thời trước,<br/>Xứng đáng để con cháu,<br/>Nuôi dưỡng và cúng dường.<br/>Do vậy, bậc hiền triết,<br/>Ðảnh lễ và tôn trọng,<br/>Dâng đồ ăn đồ uống,<br/>Vải mặc và giường nằm,<br/>Thoa bóp cả thân mình,<br/>Tắm rửa cả chân tay,<br/>Với sở hành như vậy,<br/>Ðối với mẹ và cha,<br/>Ðời này người hiền khen,<br/>Dời sau hưởng Thiên lạc.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti106/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti106/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti106/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

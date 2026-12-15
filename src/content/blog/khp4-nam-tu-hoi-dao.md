@@ -49,7 +49,7 @@ Văn bản không ghi ai hỏi, ai đáp. Bài dẫn trọn văn bản, rồi đ
 <p class="viet">Thế nào là tám? - Thánh đạo tám ngành.</p>
 <p class="viet">Thế nào là chín? - Chín nơi cư trú của các loài hữu tình.</p>
 <p class="viet">Thế nào là mười? - Vị nào có đủ mười đức tánh được gọi là vị A-la-hán.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp4/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp4/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp4/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp4/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp4/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng câu
@@ -74,7 +74,7 @@ Văn bản không ghi ai hỏi, ai đáp. Bài dẫn trọn văn bản, rồi đ
 <div class="kinh"><div class="kinh-head">Bản Hán tương đương</div><div class="kinh-body">
 <p class="han">若於一法，生正厭離、不樂、背捨，得盡諸漏，所謂一切眾生由食而存。復有二法，名及色。復有三法，謂三受。復有四法，謂四食。復有五法，謂五受陰。復有六法，謂六內外入處。復有七法，謂七識住。復有八法，謂世八法。復有九法，謂九眾生居。復有十法，謂十業跡</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ư nhất pháp, sinh chính yếm ly, bất lạc (nhạc, nhạo), bối xả, đắc tận chư lậu, sở vị nhất thiết chúng sinh do thực (tự) nhi tồn. Phục (phúc) hữu nhị pháp, danh cập sắc. Phục hữu tam pháp, vị tam thọ. Phục hữu tứ pháp, vị tứ thực. Phục hữu ngũ pháp, vị ngũ thọ ấm. Phục hữu lục pháp, vị lục nội ngoại nhập xứ (xử). Phục hữu thất pháp, vị thất thức (chí) trụ. Phục hữu bát pháp, vị thế bát pháp. Phục hữu cửu pháp, vị cửu chúng sinh cư. Phục hữu thập pháp, vị thập nghiệp tích</p>
-<span class="kinh-cite">SA 486 - T99 (Tạp A-hàm), quyển 17, trang 0124b · <a href="https://suttacentral.net/sa486/lzh/taisho" target="_blank" rel="noopener">suttacentral.net/sa486/lzh/taisho</a></span>
+<span class="kinh-cite">SA 486 - T99 (Tạp A-hàm), quyển 17, trang 0124b · <a href="https://suttacentral.net/sa486/lzh/taisho" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Hán trả lời câu bốn là <span class="han">四食</span> <span class="hanviet-inline">(tứ thực (tự))</span>, câu bảy là <span class="han">七識住</span> <span class="hanviet-inline">(thất thức (chí) trụ)</span>, câu tám là <span class="han">世八法</span> <span class="hanviet-inline">(thế bát pháp)</span>, câu mười là <span class="han">十業跡</span> <span class="hanviet-inline">(thập nghiệp tích)</span>. Như vậy AN 10.27 và SA486 giống nhau, còn Khp 4 thay bốn câu ấy bằng các pháp tu: Thánh đế, giác chi, Thánh đạo và quả A-la-hán.

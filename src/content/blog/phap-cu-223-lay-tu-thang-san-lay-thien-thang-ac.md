@@ -37,12 +37,12 @@ Uttarā bảo cô hãy đến xin sám hối trước Đức Phật. Hôm sau, s
     <p class="han">忍辱勝恚，善勝不善，<br/>勝者能施，至誠勝欺。</p>
     <p class="viet">Lấy không giận thắng giận,<br/>Lấy thiện thắng không thiện,<br/>Lấy thí thắng xan tham,<br/>Lấy chơn thắng hư ngụy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Uttarāupāsikavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Uttarāupāsikavatthu</span>) ·
       Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhẫn nhục thắng nhuế, thiện thắng bất thiện, thắng giả năng thí, chí thành thắng khi.</em><br/>
 <strong>Nghĩa từ:</strong> 忍辱 <em>nhẫn nhục</em> = nhịn nhục · 勝 <em>thắng</em> = thắng, vượt hơn · 恚 <em>nhuế</em> = giận, sân · 善 <em>thiện</em> = điều lành · 施 <em>thí</em> = bố thí · 至誠 <em>chí thành</em> = chân thật hết lòng · 欺 <em>khi</em> = dối gạt.</p>
@@ -74,6 +74,6 @@ Lời Uttarā tự nhủ — nếu còn một mảy sân thì bơ sẽ làm ph�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ (Sân Hận).
-- Hán — Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh/taisho](https://suttacentral.net/t210.25/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh/taisho](https://suttacentral.net/t210.25/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp223/en/sujato](https://suttacentral.net/dhp223/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nữ cư sĩ Uttarā (bản Việt tại kinhphapcu.vn; tham khảo thêm phatgiao.org.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nữ cư sĩ Uttarā (bản Việt; tham khảo thêm ).

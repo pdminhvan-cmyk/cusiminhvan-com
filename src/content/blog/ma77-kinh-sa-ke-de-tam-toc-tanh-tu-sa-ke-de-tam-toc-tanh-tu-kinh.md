@@ -282,5 +282,5 @@ Các bản khác trong danh mục SuttaCentral (nếu có, như mảnh Sanskrit)
 - Bản Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma77/vi/tue_sy](https://suttacentral.net/ma77/vi/tue_sy)
 - Bản Pāḷi song tạng: [MN 68 — Naḷakapānasutta (SuttaCentral)](https://suttacentral.net/mn68/pli/ms)
 - Bài song tạng trên site: [MN68 — Kinh Naḷakapāna](/blog/mn68-kinh-nalakapana-nalakapana/)
-- Chú giải: bản Hán MA77 không kèm chú giải trong chánh văn; tham khảo bản Pāḷi tương đương ở [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bản Hán MA77 không kèm chú giải trong chánh văn; tham khảo bản Pāḷi tương đương ở [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
 - Danh mục kinh tương đương: [suttacentral.net/ma77](https://suttacentral.net/ma77) (API parallels, tra ngày 01/11/2026)

@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ Ud 6.3 nói gì?", a: "Bốn câu nói về sự đổi thay đã hoàn tất: điều trước có (pháp bất thiện) nay không còn, điều trước chưa có (pháp thiện) nay đã có; cái đã đoạn thì không có, sẽ không có và hiện cũng không có." }
   - { q: "Quán sát (paccavekkhaṇa) là gì?", a: "Là nhìn lại, xét lại. Ở đây Đức Phật tự xét những gì đã đoạn và đã tu trong chính mình, đúng như cách Ngài dạy người tu tự kiểm điểm." }
   - { q: "Ud 6.3 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T210, T212, T213 và Udānavarga 26; ngoài ra có các bài tương tự xa trong Pháp Cú và Udānavarga 29." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.3"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Như vầy tôi nghe:</p>
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ Thế Tôn ngồi quán sát của pháp bất thiện của mình được trừ diệt, và các pháp thiện của mình được tu tập, làm cho tăng trưởng. Rồi Thế Tôn sau khi biết các pháp bất thiện của mình đã được trừ diệt và các pháp thiện của mình được tu tập, được làm cho sung mãn, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>3. Trước có nay không có,<br/>Trước không có nay có,<br/>Ðã không và sẽ không,<br/>Và nay hiện không có.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

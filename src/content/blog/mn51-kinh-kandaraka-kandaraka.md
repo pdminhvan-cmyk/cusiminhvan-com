@@ -325,4 +325,4 @@ Một chi tiết dễ bị bỏ qua: lời Pessa về **loài người rối ren
 - Nguyên văn Pāḷi: [MN 51 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn51/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn51/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn51/en/sujato)
-- Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Giải thích Kinh Kandaraka (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-51-giai-thich-kinh-kandaraka.html).
+- Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Giải thích Kinh Kandaraka](https://sudhamma.net/chu-giai-thai-viet/kinh-so-51-giai-thich-kinh-kandaraka.html).

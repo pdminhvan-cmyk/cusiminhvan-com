@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: các vị sư già cúi đầu trước túp lều t
 faq:
   - { q: "Vì sao phẩm này có hai tên?", a: "Bản BJT mà Tỳ khưu Indacanda dịch gọi là Araññavagga (Phẩm Khu Rừng); bản Mahāsaṅgīti trên SuttaCentral gọi là Udapānavagga (Phẩm Giếng Nước), theo chuyện đầu Ja 271." }
   - { q: "Ja 278 liên quan gì đến Hạnh Tạng?", a: "SuttaCentral ghi Ja 278 (Con Trâu) tương ứng với Cp 15 (Hạnh của Con Trâu Chúa): con trâu nhẫn chịu con khỉ quấy phá, không trả đũa." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja271 đến ja280). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja271 đến ja280). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja271 đến ja280 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Khu Rừng (<span class="pali">Araññavagga</span>, theo bản BJT mà Tỳ khưu Indacanda dịch; SuttaCentral gọi là <span class="pali">Udapānavagga</span>, Phẩm Giếng Nước) là phẩm thứ ba của Nhóm Ba Kệ Ngôn. Trên trang song ngữ, phẩm này nằm ở phần 32-03, bài kệ số 418-447. Bản kể Chú giải của HT Thích Minh Châu và GS Trần Phương Lan nằm ở tập III: Ja 271-273 ở [tb6-01](http://budsas.net/uni/u-kinh-tieubo6/tb6-01.htm), Ja 274-280 ở [tb6-02](http://budsas.net/uni/u-kinh-tieubo6/tb6-02.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Khu Rừng trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Khu Rừng](http://budsas.net/uni/u-kinh-tieubo6/tb6-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Khu Rừng
 
@@ -47,7 +47,7 @@ Mỗi chuyện trong Nhóm Ba Kệ Ngôn có ba bài kệ. Dưới đây là đ�
 <p class="viet">(418) "Giếng nước đẫ được thực hiện một cách khó khăn dành cho các vị ấn sĩ tu trong rừng và các đạo sĩ trường kỳ khổ hạnh, này bạn, tại sao bạn lại làm nhơ bẩn?"</p>
 <p class="viet">(419) "Điều ấy là tập quán của các con chó rừng, chúng tôi đại tiện sau khi uống nước, là thói quen của cha ông, bạn không xứng đáng để lên án điều ấy."</p>
 <p class="viet">(420) "Việc như thế này đối với các bạn đây là điều hợp pháp, thế thì việc như thế nào là điều phi pháp? Chớ để chúng tôi nhìn thấy điều hợp pháp hay phi pháp của các bạn vào bất cứ lúc nào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja271/pli/ms" target="_blank" rel="noopener">ja271:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja271/pli/ms" target="_blank" rel="noopener">ja271:1.1-3.4</a></span>
 </div></div>
 
 Người hỏi vì sao làm nhơ giếng nước khó nhọc đào cho các ẩn sĩ. Con chó rừng đáp: uống xong rồi đại tiện là tập quán cha ông, không đáng chê. Bài kệ thứ ba: nếu đó là "hợp pháp" thì phi pháp là gì nữa; mong đừng bao giờ thấy pháp hay phi pháp của các bạn. Lấy thói quen làm lẽ phải là điều bài kệ bác bỏ.
@@ -59,7 +59,7 @@ Người hỏi vì sao làm nhơ giếng nước khó nhọc đào cho các ẩn
 <p class="viet">(421) "Do sự tiếp xúc với người bạn nào khiến sự an toàn đối với các trói buộc bị tổn giảm, thì nên duy trì sự khống chế đối với kẻ ấy giống như trước đây, tựa như người sáng suốt bảo vệ cặp mắt."</p>
 <p class="viet">(422) "Do sự tiếp xúc với người bạn nào khiến sự an toàn đối với các trói buộc được tăng trưởng, người sáng suốt nên thực hiện sự đối xử bình đẳng như là đối với bản thân trong tất cả các công việc."</p>
 <p class="viet">(423) "Này các ông hổ, xin các ông hãy đi đến, xin các ông hãy quay lại, xin các ông hãy trở về khu rừng lớn. Chớ để người ta chặt phá khu rừng không có cọp. Mong rằng các ông hổ chớ lìa khỏi khu rừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja272/pli/ms" target="_blank" rel="noopener">ja272:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja272/pli/ms" target="_blank" rel="noopener">ja272:1.1-3.4</a></span>
 </div></div>
 
 Hai kệ đầu là lời dạy về bạn: kết giao với ai làm tổn giảm sự an toàn thì giữ khoảng cách như giữ mắt; kết giao với ai làm an toàn tăng trưởng thì đối xử như chính mình. Kệ thứ ba gọi các con hổ trở về rừng lớn, để người ta không chặt phá khu rừng không có cọp. Rừng và cọp cần nhau, như người với [bạn lành](/tra-cuu/thien-tri-thuc/).
@@ -71,7 +71,7 @@ Hai kệ đầu là lời dạy về bạn: kết giao với ai làm tổn giả
 <p class="viet">(424) "Ai giống như là người có bữa ăn thịnh soạn, ai tựa như vị Bà-la-môn với hai tay được chất đầy? Vậy đã đi khất thực nơi đâu, đã đi đến tín đồ nào?"</p>
 <p class="viet">(425) "Tôi là con khỉ ngu muội. Tôi đã sờ vào những chỗ không nên sờ đến. Xin ngài hãy cứu thoát tôi. Cầu mong sự tốt đẹp đến ngài. Được tự do, tôi sẽ đi đến ngọn núi."</p>
 <p class="viet">(426) "Loài rùa là dòng họ Kassapa, loài khỉ là dòng họ Koṇḍañña. Này Kassapa, hãy phóng thích Koṇḍañña. Ngươi đã làm việc có tính chất đôi lứa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja273/pli/ms" target="_blank" rel="noopener">ja273:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja273/pli/ms" target="_blank" rel="noopener">ja273:1.1-3.4</a></span>
 </div></div>
 
 Một người hỏi ai trông như vừa ăn no, tay đầy quà như Bà-la-môn. Con khỉ tự nhận ngu muội vì đã sờ chỗ không nên sờ và xin được cứu. Bài kệ thứ ba gọi rùa là dòng Kassapa, khỉ là dòng Koṇḍañña, bảo rùa thả khỉ. Ba bài kệ không nói gì hơn; bối cảnh xem bản kể theo Chú giải.
@@ -83,7 +83,7 @@ Một người hỏi ai trông như vừa ăn no, tay đầy quà như Bà-la-m�
 <p class="viet">(427) "Con hạc nâu có chỏm lông này, kẻ trộm cướp, tổ tiên của cơn dông, là ai? Này hạc nâu, hãy đi đến nơi khác, con quạ bạn của tôi là dữ tợn."</p>
 <p class="viet">(428) "Tôi không phải là con hạc nâu có chỏm lông, tôi là con quạ tham lam. Sau khi không làm theo lời nói của bạn, bạn hãy nhìn xem tôi đã đi đến tình trạng bị vặt trụi lông."</p>
 <p class="viet">(429) "Này bạn, bạn lại phạm vào điều ác, bởi vì bản chất của bạn là như thế ấy, bởi vì của cải thuộc con người là không dễ gì thọ dụng bởi loài chim."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja274/pli/ms" target="_blank" rel="noopener">ja274:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja274/pli/ms" target="_blank" rel="noopener">ja274:1.1-3.4</a></span>
 </div></div>
 
 Một con chim gọi "con hạc nâu có chỏm lông" lại gần. Con quạ tự nhận mình là quạ tham, vì không nghe lời bạn mà bị vặt trụi lông. Bài kệ thứ ba: bạn lại phạm điều ác vì bản tánh như thế, của cải loài người không dễ cho loài chim thọ dụng. Mahāsaṅgīti gọi là <span class="pali">Lolajātaka</span>.
@@ -95,7 +95,7 @@ Một con chim gọi "con hạc nâu có chỏm lông" lại gần. Con quạ t�
 <p class="viet">(430) "Con hạc nâu xinh xắn này là ai mà ngụ ở trong ổ của con quạ? Con quạ bạn của tôi là dữ tợn, và cái tổ này là của nó."</p>
 <p class="viet">(431) "Này bạn, chẳng lẽ bạn không biết tôi? Này chim (bồ câu), này loài có thức ăn là hạt kê, sau khi không làm theo lời nói của bạn, bạn hãy nhìn xem tôi đã đi đến tình trạng bị vặt trụi lông."</p>
 <p class="viet">(432) "Này bạn, bạn lại phạm vào điều ác, bởi vì bản chất của bạn là như thế ấy, bởi vì của cải thuộc con người là không dễ gì thọ dụng bởi loài chim."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja275/pli/ms" target="_blank" rel="noopener">ja275:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja275/pli/ms" target="_blank" rel="noopener">ja275:1.1-3.4</a></span>
 </div></div>
 
 Ba bài kệ gần giống Ja 274: hỏi con hạc xinh xắn nào nằm trong ổ quạ; con quạ trả lời đã bị vặt trụi lông vì không nghe lời; bài kệ thứ ba lặp nguyên văn kệ cuối Ja 274. Hai chuyện liền nhau cùng răn về [tham](/tra-cuu/tham/).
@@ -107,7 +107,7 @@ Ba bài kệ gần giống Ja 274: hỏi con hạc xinh xắn nào nằm trong �
 <p class="viet">(433) "Tâu quân vương, biết được đức tin và giới hạnh của ngài, chúng tôi, thay mặt vua xứ Kāliṅga, xin trao đổi vàng bạc lấy con voi Añjanavaṇṇa."</p>
 <p class="viet">(434) "Người nào đi đến nơi này liên quan đến việc phục dịch kiếm ăn và không phục dịch, tất cả bọn họ đều không bị xua đuổi; điều này là lời dạy của các bậc cha mẹ (vị thầy đầu tiên)."</p>
 <p class="viet">(435) "Này các Bà-la-môn, trẫm sẽ ban cho các khanh con voi ấy, (là con voi) có danh tiếng, xứng đáng với vua, thuộc sở hữu của vua, (con voi) đã được trang điểm, đã được choàng lên bằng tấm lưới vàng, cùng với viên quản tượng. Các khanh hãy ra đi theo như ý thích."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja276/pli/ms" target="_blank" rel="noopener">ja276:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja276/pli/ms" target="_blank" rel="noopener">ja276:1.1-3.4</a></span>
 </div></div>
 
 Sứ giả xứ Kāliṅga, biết đức tin và giới hạnh của vua, xin con voi Añjanavaṇṇa. Bài kệ thứ hai: ai đến đây, có phục dịch hay không, đều không bị xua đuổi, đó là lời dạy của các bậc thầy đầu tiên. Vua ban con voi được trang điểm, có cả quản tượng. Ba bài kệ về [bố thí](/tra-cuu/bo-thi/) không phân biệt.
@@ -119,7 +119,7 @@ Sứ giả xứ Kāliṅga, biết đức tin và giới hạnh của vua, xin c
 <p class="viet">(436) "Sánh bằng hoặc hơn năm mươi năm, chúng ta đã sống ở hang đá, này Romaka. Trong khi không nghi ngờ, có trạng thái tĩnh lặng, trước đây, các con chim (bồ câu) đi đến với ta trong khoảng tầm tay."</p>
 <p class="viet">(437) "Này Vakkaṅga, giờ đây, chúng vì lý do gì mà có vẻ chộn rộn? Các con chim rủ nhau đi đến hang núi khác, phải chăng chúng nghĩ rằng ta không còn giống như trước đây, hay những con này không phải là chúng, khi sống xa cách đã lâu?"</p>
 <p class="viet">(438) "Chúng tôi biết ông, chúng tôi không phải là khờ dại, ông vẫn y như thế, chúng tôi cũng vậy, không phải những ai khác, nhưng tâm của ông là độc ác với lũ chim chúng tôi. Này gã tu khổ hạnh, vì thế chúng tôi khiếp sợ ông."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja277/pli/ms" target="_blank" rel="noopener">ja277:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja277/pli/ms" target="_blank" rel="noopener">ja277:1.1-3.4</a></span>
 </div></div>
 
 Vị khổ hạnh hỏi vì sao bầy chim từng đến gần tay, nay chộn rộn kéo sang hang khác. Bầy chim đáp: chúng tôi biết ông, ông vẫn vậy, chúng tôi cũng vậy, nhưng tâm ông độc ác với chúng tôi nên chúng tôi sợ. Vẻ ngoài tu hành không che được tâm đã đổi.
@@ -131,7 +131,7 @@ Vị khổ hạnh hỏi vì sao bầy chim từng đến gần tay, nay chộn r
 <p class="viet">(439) "Đối với con khỉ, kẻ có tâm khinh suất, bội bạc, có thái độ như là của người ban cho mọi điều mong muốn (có thái độ như là của chủ nhân), liên quan đến lợi ích gì gì mà ngài chịu đựng khổ đau này?"</p>
 <p class="viet">(440) "Bạn hãy quật ngã con thú này bằng sừng và hãy dẫm đạp nó bằng bàn chân. Và nếu không có người ngăn chặn, những kẻ ngu dốt có thể quậy phá nhiều hơn nữa."</p>
 <p class="viet">(441) "Nó cũng sẽ làm như vậy với kẻ khác trong khi nghĩ rằng kẻ này chính là ta. Trong trường hợp ấy, chúng sẽ giết chết nó, sự giải thoát (khỏi việc) ấy sẽ có cho ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja278/pli/ms" target="_blank" rel="noopener">ja278:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja278/pli/ms" target="_blank" rel="noopener">ja278:1.1-3.4</a></span>
 </div></div>
 
 Một bên hỏi vì sao con trâu chịu đựng khổ từ con khỉ bội bạc, khuyên dùng sừng và chân mà trị, vì không ai ngăn thì kẻ ngu càng quậy. Trâu đáp: nó sẽ làm vậy với kẻ khác, tưởng là ta, và bị giết; ta sẽ được thoát. Ba bài kệ về [nhẫn nhục](/tra-cuu/nhan-nhuc/); SuttaCentral ghi tương ứng với [Cp 15](/blog/cp15-hanh-cua-con-trau-chua/).
@@ -143,7 +143,7 @@ Một bên hỏi vì sao con trâu chịu đựng khổ từ con khỉ bội b�
 <p class="viet">(442) "Giống như chàng trai trẻ trên đường đi nghĩ rằng con chó rừng cái–đi kiếm ăn ở khu rừng, có ý định tốt, đang (tìm cách) thông báo (tai họa)–là 'kẻ có ý định không tốt,' và nghĩ rằng con chim gõ kiến–có ý định không tốt– là 'kẻ có ý định tốt.'"</p>
 <p class="viet">(443) "Tương tự y như vậy, một người nào đó, ở đây, là thuộc hạng người như vậy, khi được nói lời nói với những điều lợi ích, thì tiếp thu ngược lại."</p>
 <p class="viet">(444) "Và thật vậy, những người nào khen ngợi và tán dương kẻ ấy do sự sợ hãi, kẻ ấy nghĩ rằng chính người kia là bạn bè, tựa như chàng trai trẻ nghĩ về con chim gõ kiến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja279/pli/ms" target="_blank" rel="noopener">ja279:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja279/pli/ms" target="_blank" rel="noopener">ja279:1.1-3.4</a></span>
 </div></div>
 
 Chàng trai trẻ nghĩ con chó rừng cái báo tai họa là có ý xấu, còn con chim gõ kiến có ý xấu là có ý tốt. Hai kệ sau áp vào người: có kẻ được nói điều lợi ích thì tiếp thu ngược lại, còn ai khen tặng vì sợ hãi thì kẻ ấy coi là bạn. Bài kệ về chỗ nhận lầm bạn và thù.
@@ -155,7 +155,7 @@ Chàng trai trẻ nghĩ con chó rừng cái báo tai họa là có ý xấu, c�
 <p class="viet">(445) "Có lẽ vua loài thú đương nhiên là rành rẽ về việc làm giỏ. Bởi vì, gã làm hỏng cái giỏ như thế này, có lẽ gã sẽ làm cái khác."</p>
 <p class="viet">(446) "Cha tôi hoặc mẹ tôi là không rành rẽ về việc làm giỏ. Chúng tôi quả thật làm hỏng từng cái giỏ đã được làm ra; gia tộc có tập quán này như vậy."</p>
 <p class="viet">(447) "Việc như thế này đối với các bạn đây là tập quán, thế thì việc như thế nào là phi tập quán? Chớ để chúng tôi nhìn thấy tập quán hay phi tập quán các bạn vào bất cứ lúc nào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja280/pli/ms" target="_blank" rel="noopener">ja280:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja280/pli/ms" target="_blank" rel="noopener">ja280:1.1-3.4</a></span>
 </div></div>
 
 Người chê con khỉ đầu đàn làm hỏng cái giỏ, có lẽ sẽ làm cái khác. Con khỉ đáp: cha mẹ tôi không rành làm giỏ, chúng tôi làm hỏng từng cái, gia tộc có tập quán như vậy. Bài kệ thứ ba lặp ý kệ cuối Ja 271: nếu đó là tập quán thì phi tập quán là gì.

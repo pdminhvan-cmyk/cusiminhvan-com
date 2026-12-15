@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Đức Phật gọi các vị ấy là Bà-la-môn?", a: "Một Tỳ-kheo vốn sinh trong dòng Bà-la-môn hỏi thế nào là Bà-la-môn; Đức Phật đáp rằng người loại ác pháp, thường chánh niệm, đoạn kiết sử, giác ngộ mới thật là Bà-la-môn." }
   - { q: "Bài kệ này giống Ud 1.4 ở điểm nào?", a: "Cả hai cùng định nghĩa Bà-la-môn bằng phẩm hạnh chứ không bằng dòng dõi; Ud 1.5 nhấn thêm chánh niệm và sự đoạn trừ kiết sử." }
   - { q: "Ud 1.5 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng) và bản Hán T 213.33; Nettippakaraṇa có nhắc kệ này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.5"
 draft: false
 index: false
 ---
@@ -62,7 +62,7 @@ Bản Việt dẫn trọn (kinh ngắn); phần Pāli dẫn đoạn câu hỏi v
 <p class="viet">- Cho đến như thế nào, bạch Thế Tôn, là Bà-la-môn, và có bao nhiêu pháp, tác thành Bà-la-môn?</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>5. Sau khi loại ác pháp,<br/>Ai thường hành chánh niệm,<br/>Kiết sử đoạn, giác ngộ,<br/>Những vị ấy ở đời,<br/>Thật là Bà-la-môn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

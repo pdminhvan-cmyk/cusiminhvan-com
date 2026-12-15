@@ -17,15 +17,15 @@ index: false
 
 ## Bối cảnh
 
-Theo thư mục Quảng Đức: tuyển tập 1977 (280 trang), toàn tập I-II 1980 (450 và 646 trang), toàn tập III 1982 (920 trang). Lời giới thiệu tập I còn lưu trên thuvienphatgiao.com.
+Theo thư mục Quảng Đức: tuyển tập 1977 (280 trang), toàn tập I-II 1980 (450 và 646 trang), toàn tập III 1982 (920 trang).
 
 ## Vì sao nghiên cứu Chân Nguyên
 
 Theo lời giới thiệu, Chân Nguyên là tác giả lớn cuối thế kỷ XVII đầu XVIII, có quan điểm đáng lưu ý trong lịch sử tư tưởng Phật giáo nước ta, nhưng thường bị bỏ qua, còn tác phẩm thì bị bàn cãi mập mờ vì không rõ tác quyền.
 
-<div class="kinh"><div class="kinh-head">Lời giới thiệu - Lê Mạnh Thát, Chân Nguyên Thiền sư Toàn tập tập 1 (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời giới thiệu - Lê Mạnh Thát, Chân Nguyên Thiền sư Toàn tập tập 1 (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Chân Nguyên là một tác giả lớn của hậu bán thế kỷ XVII và đầu thế kỷ XVIII.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Chân Nguyên Thiền sư Toàn tập tập 1 (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1752/Chan-Nguyen-Thien-su-Toan-tap-Tap-1.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Chân Nguyên Thiền sư Toàn tập tập 1 (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1752/Chan-Nguyen-Thien-su-Toan-tap-Tap-1.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Nội dung tập I
 
@@ -44,6 +44,6 @@ Nghiên cứu về thiền sư Chân Nguyên (thời đại và con người, t�
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Chân Nguyên Thiền sư Toàn tập tập 1 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1752/Chan-Nguyen-Thien-su-Toan-tap-Tap-1.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Chân Nguyên Thiền sư Toàn tập tập 1 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1752/Chan-Nguyen-Thien-su-Toan-tap-Tap-1.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

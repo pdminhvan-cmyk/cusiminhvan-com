@@ -63,7 +63,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Ở nơi ấy, với tâm ý thanh tịnh tôi đã dâng cúng vật thơm, tràng hoa, dầu thoa giá trị, và ngôi trú xá đến bậc Đạo Sư.</p>
 <p class="viet">Do việc ấy, điều này đã đạt được cho tôi; tôi vận hành quyền lực ở Nandana. Ở khu vườn Nandana đáng yêu, được những bầy chim khác nhau gắn bó, được tôn vinh bởi các tiên nữ, tôi thích thú với những điệu múa lời ca.”</p>
 <p class="viet">Thiên Cung Bằng Vàng.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv78/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv78/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv78/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv78/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv78/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv78/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

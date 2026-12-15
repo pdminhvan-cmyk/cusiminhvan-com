@@ -28,14 +28,14 @@ Bài phú được chép trong các tập sách Thiền Trúc Lâm khắc in v�
 <p class="viet">涅用山林</p>
 <p class="viet">怺業朗安閑體性</p>
 <p class="viet">姅挧耒自在身心</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Hội 1, quốc ngữ - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Mình ngồi thành thị;</p>
 <p class="viet">Nết dụng sơn lâm.</p>
 <p class="viet">Muôn nghiệp lặng an nhàn thể tính;</p>
 <p class="viet">Nửa ngày rồi tự tại thân tâm.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Mục lục
 
@@ -68,5 +68,5 @@ Tác phẩm vừa là văn học Nôm vừa là thiền ngữ. Nhiều câu dùn
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

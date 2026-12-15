@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Chỗ ngồi và nước ở cổng tu viện · Tha-ap 233 Udakāsanadāyaka</div><div class="kinh-body">
 <p class="pali">“Ārāmadvārā nikkhamma, / phalakaṁ santhariṁ ahaṁ; / Udakañca upaṭṭhāsiṁ, / uttamatthassa pattiyā. // Ekattiṁse ito kappe, / yaṁ kammamakariṁ tadā; / Duggatiṁ nābhijānāmi, / āsane codake phalaṁ.</p>
 <p class="viet">"Sau khi đi ra khỏi cổng của tu viện, tôi đã trải ra tấm ván. Và tôi đã phục vụ nước nhằm đạt đến mục đích tối thượng. … Kể từ khi tôi đã thực hiện việc làm ấy trước đây ba mươi mốt kiếp, tôi không còn biết đến khổ cảnh; điều này là quả báu ở (sự bố thí) chỗ ngồi và nước."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap233/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap233/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap233/pli/ms" target="_blank" rel="noopener">tha-ap233:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap233/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap233/pli/ms" target="_blank" rel="noopener">tha-ap233:1-2</a></span>
 </div></div>
 
 Pāḷi "phalakaṁ santhariṁ ... udakañca upaṭṭhāsiṁ": trải tấm ván làm chỗ ngồi và đặt sẵn nước ở cổng tu viện. Việc phục vụ đơn sơ cho người qua lại được làm "nhằm đạt đến mục đích tối thượng" (uttamatthassa pattiyā).
@@ -71,7 +71,7 @@ Pāḷi "phalakaṁ santhariṁ ... udakañca upaṭṭhāsiṁ": trải tấm v
 <div class="kinh"><div class="kinh-head">Người thợ gốm cung cấp bát đĩa · Tha-ap 234 Bhājanadāyaka</div><div class="kinh-body">
 <p class="pali">“Nagare bandhumatiyā, / kumbhakāro ahaṁ tadā; / Bhājanaṁ anupālesiṁ, / bhikkhusaṅghassa tāvade. // Ekanavutito kappe, / bhājanaṁ anupālayiṁ; / Duggatiṁ nābhijānāmi, / bhājanassa idaṁ phalaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là người thợ làm gốm ở thành phố Bandhumatī. Trong khi ấy tôi đã cung cấp bát đĩa đến Hội Chúng tỳ khưu. … (Kể từ khi) tôi đã cung cấp bát đĩa trước đây chín mươi mốt kiếp, tôi không còn biết đến khổ cảnh; điều này là quả báu của (việc dâng cúng) bát đĩa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap234/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap234/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap234/pli/ms" target="_blank" rel="noopener">tha-ap234:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap234/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap234/pli/ms" target="_blank" rel="noopener">tha-ap234:1-2</a></span>
 </div></div>
 
 Người thợ gốm ở Bandhumatī (thành của đức Phật Vipassī) cung cấp bát đĩa cho Hội Chúng tỳ khưu. Pāḷi dùng động từ anupālesiṁ ("đã cung cấp, đã lo liệu"), tên ký sự Pāḷi là Bhājanapālaka.
@@ -81,7 +81,7 @@ Người thợ gốm ở Bandhumatī (thành của đức Phật Vipassī) cung 
 <div class="kinh"><div class="kinh-head">Người thợ đan dâng chiếc chiếu · Tha-ap 236 Kilañjadāyaka</div><div class="kinh-body">
 <p class="pali">“Tivarāyaṁ pure ramme, / naḷakāro ahaṁ tadā; / Siddhatthe lokapajjote, / pasannā janatā tahiṁ. // Pūjatthaṁ lokanāthassa, / kilañjaṁ pariyesati; / Buddhapūjaṁ karontānaṁ, / kilañjaṁ adadiṁ ahaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là người thợ đan lát ở trong thành phố Tivarā đáng yêu. Dân chúng ở nơi ấy được tịnh tín ở đấng Quang Đăng của thế gian Siddhattha. … Người ta tìm kiếm chiếc chiếu nhằm mục đích cúng dường đến đấng Bảo Hộ Thế Gian. Tôi đã dâng cúng chiếc chiếu đến những người đang tiến hành việc cúng dường đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap236/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap236/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap236/pli/ms" target="_blank" rel="noopener">tha-ap236:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap236/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap236/pli/ms" target="_blank" rel="noopener">tha-ap236:1-2</a></span>
 </div></div>
 
 Dân chúng thành Tivarā đi tìm chiếc chiếu để làm lễ cúng dường đức Phật Siddhattha; người thợ đan lát cung cấp chiếu cho họ. Đây là phước của người góp phần vào việc cúng dường của người khác.
@@ -91,7 +91,7 @@ Dân chúng thành Tivarā đi tìm chiếc chiếu để làm lễ cúng dườ
 <div class="kinh"><div class="kinh-head">Người thợ nhuộm nhuộm vải bảo tháp · Tha-ap 238 Vaṇṇakāra</div><div class="kinh-body">
 <p class="pali">“Nagare aruṇavatiyā, / vaṇṇakāro ahaṁ tadā; / Cetiye dussabhaṇḍāni, / nānāvaṇṇaṁ rajesahaṁ. // Ekattiṁse ito kappe, / yaṁ vaṇṇaṁ rajayiṁ tadā; / Duggatiṁ nābhijānāmi, / vaṇṇadānassidaṁ phalaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là người thợ nhuộm màu ở thành phố Aruṇavatī. Tôi đã nhuộm các màu sắc khác nhau cho các xấp vải ở ngôi bảo tháp. … Kể từ khi tôi đã nhuộm màu sắc trước đây ba mươi mốt kiếp, tôi không còn biết đến khổ cảnh; điều này là quả báu của việc dâng cúng màu sắc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap238/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap238/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap238/pli/ms" target="_blank" rel="noopener">tha-ap238:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap238/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap238/pli/ms" target="_blank" rel="noopener">tha-ap238:1-2</a></span>
 </div></div>
 
 Người thợ nhuộm ở Aruṇavatī nhuộm nhiều màu cho các xấp vải (dussabhaṇḍāni) ở bảo tháp. Kệ kết gọi đó là "quả báu của việc dâng cúng màu sắc" (vaṇṇadānassidaṁ phalaṁ).
@@ -101,7 +101,7 @@ Người thợ nhuộm ở Aruṇavatī nhuộm nhiều màu cho các xấp vả
 <div class="kinh"><div class="kinh-head">Người thợ rèn dâng lưỡi rìu · Tha-ap 242 Vāsidāyaka</div><div class="kinh-body">
 <p class="pali">“Kammārohaṁ pure āsiṁ, / tivarāyaṁ puruttame; / Ekā vāsi mayā dinnā, / sayambhuṁ aparājitaṁ. // Catunnavutito kappe, / yaṁ vāsimadadiṁ tadā; / Duggatiṁ nābhijānāmi, / vāsidānassidaṁ phalaṁ.</p>
 <p class="viet">"Trước đây, tôi đã là người thợ rèn ở trong kinh thành Tivarā. Tôi đã dâng cúng một lưỡi rìu đến đấng Tự Chủ, bậc không bị đánh bại. … Kể từ khi tôi đã dâng cúng lưỡi rìu trước đây chín mươi bốn kiếp, tôi không còn biết đến khổ cảnh; điều này là quả báu của việc dâng cúng lưỡi rìu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap242/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap242/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap242/pli/ms" target="_blank" rel="noopener">tha-ap242:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap242/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap242/pli/ms" target="_blank" rel="noopener">tha-ap242:1-2</a></span>
 </div></div>
 
 Người thợ rèn ở Tivarā dâng một lưỡi rìu đến "đấng Tự Chủ" (sayambhuṁ), danh xưng thường dùng cho bậc Toàn Giác hoặc Phật Độc Giác; văn bản không nêu tên vị ấy. Một dụng cụ lao động cũng là vật thí hữu ích cho đời sống tu viện.
@@ -125,5 +125,5 @@ Phẩm Udakāsana là phẩm của những người lao động: thợ gốm, th
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap233](https://suttacentral.net/tha-ap233/vi/indacanda), [tha-ap234](https://suttacentral.net/tha-ap234/vi/indacanda), [tha-ap235](https://suttacentral.net/tha-ap235/vi/indacanda), [tha-ap236](https://suttacentral.net/tha-ap236/vi/indacanda), [tha-ap237](https://suttacentral.net/tha-ap237/vi/indacanda), [tha-ap238](https://suttacentral.net/tha-ap238/vi/indacanda), [tha-ap239](https://suttacentral.net/tha-ap239/vi/indacanda), [tha-ap240](https://suttacentral.net/tha-ap240/vi/indacanda), [tha-ap241](https://suttacentral.net/tha-ap241/vi/indacanda), [tha-ap242](https://suttacentral.net/tha-ap242/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap233](https://suttacentral.net/tha-ap233/vi/indacanda), [tha-ap234](https://suttacentral.net/tha-ap234/vi/indacanda), [tha-ap235](https://suttacentral.net/tha-ap235/vi/indacanda), [tha-ap236](https://suttacentral.net/tha-ap236/vi/indacanda), [tha-ap237](https://suttacentral.net/tha-ap237/vi/indacanda), [tha-ap238](https://suttacentral.net/tha-ap238/vi/indacanda), [tha-ap239](https://suttacentral.net/tha-ap239/vi/indacanda), [tha-ap240](https://suttacentral.net/tha-ap240/vi/indacanda), [tha-ap241](https://suttacentral.net/tha-ap241/vi/indacanda), [tha-ap242](https://suttacentral.net/tha-ap242/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap233](https://suttacentral.net/tha-ap233/pli/ms), [tha-ap234](https://suttacentral.net/tha-ap234/pli/ms), [tha-ap235](https://suttacentral.net/tha-ap235/pli/ms), [tha-ap236](https://suttacentral.net/tha-ap236/pli/ms), [tha-ap237](https://suttacentral.net/tha-ap237/pli/ms), [tha-ap238](https://suttacentral.net/tha-ap238/pli/ms), [tha-ap239](https://suttacentral.net/tha-ap239/pli/ms), [tha-ap240](https://suttacentral.net/tha-ap240/pli/ms), [tha-ap241](https://suttacentral.net/tha-ap241/pli/ms), [tha-ap242](https://suttacentral.net/tha-ap242/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

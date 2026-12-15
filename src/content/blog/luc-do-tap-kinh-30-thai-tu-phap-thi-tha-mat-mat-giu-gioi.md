@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 30 Lục Độ Tập Kinh: Thái tử Pháp Thí t
 faq:
   - { q: "Chuyện 30 Lục Độ Tập Kinh kể gì?", a: "Người thiếp yêu của vua quyến rũ thái tử Pháp Thí; thái tử tránh né và lỡ làm rơi mũ vị tướng quốc." }
   - { q: "Chuyện 30 thuộc ba-la-mật nào?", a: "Thuộc chương Giới độ vô cực (chuyện 27–41), minh họa hạnh trì giới của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 30 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, Bồ-tát làm thái tử con vua, tên là Pháp Thí, trong ngoài đều trong sạch, thường lấy cái họa đi theo nẻo tà để tự răn lòng, tôn trọng Hiền thánh, hiếu đễ với người thân, luôn thương xót cứu giúp chúng sinh.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 30 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thái tử Pháp Thí lúc ấy là thân Ta. Tướng quốc là Điều-đạt, người thiếp yêu của vua là vợ Điều-đạt. Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Bản Việt ghi lời kết: thà chịu móc mắt mà chết chứ không ph�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_004).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 4).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
+- Việt: Kinh Lục Độ Tập. (quyển 4).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

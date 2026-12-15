@@ -533,4 +533,4 @@ Phần **đối thoại riêng của MN36** (luận điểm tu thân – tu tâm
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral](https://suttacentral.net/mn36/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *The Longer Discourse With Saccaka*: [SuttaCentral](https://suttacentral.net/mn36/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn36](https://suttacentral.net/mn36) (API parallels, tra ngày 24/10/2026)
-- Chú giải (Papañcasūdanī — <span class="deva" lang="pi-Deva">महासच्चकसुत्तवण्णना</span> *Mahāsaccakasuttavaṇṇanā*), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 728–745: [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī — <span class="deva" lang="pi-Deva">महासच्चकसुत्तवण्णना</span> *Mahāsaccakasuttavaṇṇanā*), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 728–745: [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

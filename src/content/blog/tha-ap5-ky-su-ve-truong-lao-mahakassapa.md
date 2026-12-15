@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Rủ nhau cúng dường · Tha-ap 5 Mahākassapattherāpadāna</div><div class="kinh-body">
 <p class="pali">Ñātimitte samānetvā, / idaṁ vacanamabraviṁ; / Parinibbuto mahāvīro, / handa pūjaṁ karomase.</p>
 <p class="viet">"Tôi đã đưa quyến thuộc bạn bè đến và đã nói lời nói này: “Đấng Đại Hùng đã Viên Tịch Niết Bàn, giờ đây chúng ta hãy thực hiện sự cúng dường.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:3</a></span>
 </div></div>
 
 Việc thiện không làm một mình: Ngài khuyến khích người thân cùng làm, và kệ kế tiếp nói họ còn vui mừng hơn cả Ngài.
@@ -56,7 +56,7 @@ Việc thiện không làm một mình: Ngài khuyến khích người thân cù
 <div class="kinh"><div class="kinh-head">Lễ đài cao trăm cánh tay · Tha-ap 5 Mahākassapattherāpadāna</div><div class="kinh-body">
 <p class="pali">Agghiyaṁ sukataṁ katvā, / satahatthasamuggataṁ; / Diyaḍḍhahatthapatthaṭaṁ, / vimānaṁ nabhamuggataṁ.</p>
 <p class="viet">"Họ đã thiết lập lễ đài khéo được thực hiện cao một trăm cánh tay, trải dài 150 cánh tay, là cung điện vươn cao đến tận bầu trời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:5</a></span>
 </div></div>
 
 Đối tượng cúng dường là ngôi bảo tháp (cetiya) thờ đức Phật đã nhập diệt: ký sự này là một chứng tích sớm của việc tôn thờ bảo tháp trong văn học Pāḷi.
@@ -66,7 +66,7 @@ Việc thiện không làm một mình: Ngài khuyến khích người thân cù
 <div class="kinh"><div class="kinh-head">Bảo tháp chiếu sáng · Tha-ap 5 Mahākassapattherāpadāna</div><div class="kinh-body">
 <p class="pali">Aggikkhandhova jalito, / kiṁsuko iva phullito; / Indalaṭṭhīva ākāse, / obhāsati catuddisā.</p>
 <p class="viet">"Ngôi bảo tháp chiếu sáng bốn phương trông như là khối lửa được phát cháy, như là cây sālā chúa đã được trổ hoa, như là cầu vồng ngũ sắc ở không trung."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:7</a></span>
 </div></div>
 
 Ba hình ảnh so sánh: khối lửa, cây trổ hoa, cầu vồng. Xem chỗ khác nhau về tên cây ở mục bên dưới.
@@ -76,7 +76,7 @@ Ba hình ảnh so sánh: khối lửa, cây trổ hoa, cầu vồng. Xem chỗ k
 <div class="kinh"><div class="kinh-head">Tâm tịnh tín và sanh thiên · Tha-ap 5 Mahākassapattherāpadāna</div><div class="kinh-body">
 <p class="pali">Tattha cittaṁ pasādetvā, / katvāna kusalaṁ bahuṁ; / Pubbakammaṁ saritvāna, / tidasaṁ upapajjahaṁ.</p>
 <p class="viet">"Tại nơi ấy, sau khi đã làm cho tâm được tịnh tín, sau khi đã thực hiện nhiều việc tốt lành, sau khi nhớ lại nghiệp quá khứ, tôi đã sanh lên cõi trời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:8</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:8</a></span>
 </div></div>
 
 Ký sự nhấn vào tâm tịnh tín lúc làm phước và lúc nhớ lại phước, như nhiều kinh dạy về niệm thí.
@@ -86,7 +86,7 @@ Ký sự nhấn vào tâm tịnh tín lúc làm phước và lúc nhớ lại ph
 <div class="kinh"><div class="kinh-head">Làm vua và Chuyển Luân Vương · Tha-ap 5 Mahākassapattherāpadāna</div><div class="kinh-body">
 <p class="pali">Saṭṭhikappasahassamhi, / ubbiddho nāma khattiyo; / Cāturanto vijitāvī, / pathaviṁ āvasiṁ ahaṁ. // Tatheva bhaddake kappe, / tiṁsakkhattuṁ ahosahaṁ; / Sakakammābhiraddhomhi, / cakkavattī mahabbalo. // Sattaratanasampanno, / catudīpamhi issaro; / Tatthāpi bhavanaṁ mayhaṁ, / indalaṭṭhīva uggataṁ.</p>
 <p class="viet">"Trong sáu mươi ngàn kiếp, tôi đã là vị Sát-đế-lỵ tên Ubbiddha cư trú ở trái đất, là người chinh phục bốn phương. … Tương tợ y như thế, được hài lòng với nghiệp của chính mình, trong kiếp Bhadda tôi đã ba mươi lần trở thành đấng Chuyển Luân Vương có oai lực lớn lao, được thành tựu bảy loại báu vật, là chúa tể của bốn châu lục."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:14-16</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:14-16</a></span>
 </div></div>
 
 [Chuyển Luân Vương](/tra-cuu/chuyen-luan-thanh-vuong/) có bảy báu là hình ảnh quả phước thế gian cao nhất trong kinh điển. Bản Việt gộp hai kệ Pāḷi 15-16 (đến "bốn châu lục") vào một đoạn BJT 413.
@@ -96,7 +96,7 @@ Ký sự nhấn vào tâm tịnh tín lúc làm phước và lúc nhớ lại ph
 <div class="kinh"><div class="kinh-head">Bỏ tám mươi koṭi vàng · Tha-ap 5 Mahākassapattherāpadāna</div><div class="kinh-body">
 <p class="pali">Brāhmaññakulasambhūto, / mahāratanasañcayo; / Asītikoṭiyo hitvā, / hiraññassāpi pabbajiṁ.</p>
 <p class="viet">"Được sanh ra ở gia tộc Bà-la-môn có sự tích lũy nhiều châu ngọc, tôi cũng đã từ bỏ tám mươi koṭi vàng và tôi đã xuất gia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:22</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap5/pli/ms" target="_blank" rel="noopener">tha-ap5:22</a></span>
 </div></div>
 
 Sau bao kiếp hưởng phước, đời cuối cùng là bỏ tất cả: tài sản lớn không làm Ngài dừng lại. Đây là cầu nối với hình ảnh bậc đầu-đà, [thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) quen thuộc trong các kinh.
@@ -120,5 +120,5 @@ Ký sự Mahākassapa là một bài học về phước cúng dường đối v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap5/vi/indacanda](https://suttacentral.net/tha-ap5/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap5/vi/indacanda](https://suttacentral.net/tha-ap5/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/tha-ap5/pli/ms](https://suttacentral.net/tha-ap5/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -35,9 +35,9 @@ Tống Cao Tăng Truyện do Tán Ninh soạn cuối thế kỷ 10. Truyện Huy
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ký quyết sở nghi, năng lưu nhất túc, gào viết nhất túc giáo</p>
 <span class="kinh-cite">Hán: CBETA, T50, no. 2061, p. 758a10-b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T2061_008" target="_blank" rel="noopener">CBETA T2061_008</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Nhất túc giác (tiểu dẫn) - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Nhất túc giác (tiểu dẫn) - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Về sau, nhân được thiền sư Tá Khê Huyền Lãng khích lệ, ngài cùng với thiền sư Đông Dương Huyền Sách đến tham bái Lục tổ Huệ Năng, chỉ một đêm ngài được ấn khả nên người đời gọi là Nhất túc giác.</p>
-<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net), phần tiểu dẫn (kể lại, không phải bản dịch Tống Cao Tăng Truyện) (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">www.tvsungphuc.net</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch, phần tiểu dẫn (kể lại, không phải bản dịch Tống Cao Tăng Truyện) (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Thị tịch
 
@@ -46,9 +46,9 @@ Tống Cao Tăng Truyện do Tán Ninh soạn cuối thế kỷ 10. Truyện Huy
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ tiên thiên nhị niên thập nguyệt thập thất nhật ư long hưng biệt viện đoan tọa nhập định, di nhiên bất động.</p>
 <span class="kinh-cite">Hán: CBETA, T50, no. 2061, p. 758a10-b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T2061_008" target="_blank" rel="noopener">CBETA T2061_008</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Thị tịch (tiểu dẫn) - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Thị tịch (tiểu dẫn) - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Ngày 17 tháng 10 năm thứ hai niên hiệu Tiên Thiên (713 TL) đời vua Đường Huyền Tông, ngài an tọa thị tịch.</p>
-<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net), phần tiểu dẫn (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">www.tvsungphuc.net</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch, phần tiểu dẫn (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Theo lời tựa của Ngụy Tĩnh
 
@@ -57,9 +57,9 @@ Tống Cao Tăng Truyện do Tán Ninh soạn cuối thế kỷ 10. Truyện Huy
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại sư tục tính đội thị, vĩnh gia nhân dã.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2013, p. 387b21-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2013_001" target="_blank" rel="noopener">CBETA T2013_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Lời tựa Vĩnh Gia Tập - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa Vĩnh Gia Tập - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Đại sư họ Đới, người ở Vĩnh Gia.</p>
-<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net) (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">www.tvsungphuc.net</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Trước tác
 
@@ -78,5 +78,5 @@ Hai tác phẩm chính là [Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-
 ## Nguồn tham khảo
 
 - Hán: Tống Cao Tăng Truyện (宋高僧傳), T50 no. 2061, quyển 8, bản CBETA; lời tựa Vĩnh Gia Tập, T48 no. 2013.
-- Việt: HT. Thích Thanh Từ, Thiền Tông Vĩnh Gia Tập giảng giải, lời tựa và tiểu dẫn (tvsungphuc.net). Chưa tìm được bản dịch Việt của truyện trong Tống Cao Tăng Truyện.
+- Việt: HT. Thích Thanh Từ, Thiền Tông Vĩnh Gia Tập giảng giải, lời tựa và tiểu dẫn. Chưa tìm được bản dịch Việt của truyện trong Tống Cao Tăng Truyện.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

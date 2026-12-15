@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi về thiên nhãn · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
 <p class="pali">‘sivirājena yācakassa cakkhūni dinnāni, andhassa sato puna dibbacakkhūni uppannānī’ti, etampi vacanaṁ sakasaṭaṁ saniggahaṁ sadosaṁ ‘hetusamugghāte ahetusmiṁ avatthusmiṁ natthi dibbacakkhussa uppādo’ti sutte vuttaṁ, yadi, bhante nāgasena, sivirājena yācakassa cakkhūni dinnāni, tena hi ‘puna dibbacakkhūni uppannānī’ti yaṁ vacanaṁ, taṁ micchā; yadi dibbacakkhūni uppannāni, tena hi ‘sivirājena yācakassa cakkhūni dinnānī’ti yaṁ vacanaṁ, tampi micchā.</p>
 <p class="viet">“Điều đã được nói ở trong Kinh là: ‘Khi nhân đã bị lấy đi, khi không có nhân, khi không có nền tảng, thì không có sự tạo ra thiên nhãn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nếu không còn nhục nhãn (nhân, nền tảng) thì thiên nhãn từ đâu? Xem [lục thông](/tra-cuu/luc-thong/).
@@ -60,7 +60,7 @@ Nếu không còn nhục nhãn (nhân, nền tảng) thì thiên nhãn từ đâ
 <div class="kinh"><div class="kinh-head">Chính sự chân thật là nền tảng · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
 <p class="pali">“Tena hi, mahārāja, yujjati sameti sivirājassa saccabalena dibbacakkhūni uppannānīti, saccabalena, mahārāja, avatthusmiṁ dibbacakkhu uppajjati, saccaṁyeva tattha vatthu bhavati dibbacakkhussa uppādāya.</p>
 <p class="viet">“Tâu đại vương, nhờ vào năng lực của sự chân thật mà thiên nhãn đã được tạo ra khi không có nền tảng. Ở đây, chính sự chân thật là nền tảng cho việc tạo ra thiên nhãn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời chân thật (<span class="pali">saccakiriyā</span>) là một truyền thống lâu đời ở Ấn Độ: nói một sự thật của đời mình để phát nguyện. Xem [chân thật](/tra-cuu/chan-that/).
@@ -70,7 +70,7 @@ Lời chân thật (<span class="pali">saccakiriyā</span>) là một truyền t
 <div class="kinh"><div class="kinh-head">Bốn Chân Lý cũng đặt nền trên chân thật · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
 <p class="pali">Catunnampi, mahārāja, ariyasaccānaṁ paṭivedhāya natthaññaṁ vatthu, saccaṁ vatthuṁ katvā cattāri ariyasaccāni paṭivijjhantīti.</p>
 <p class="viet">“Tâu đại vương, không có nền tảng nào khác cho việc thâm nhập bốn Chân Lý Cao Thượng. Bốn Chân Lý Cao Thượng được thâm nhập sau khi đã đặt nền tảng ở sự chân thật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena nối sự chân thật trong lời nguyện với [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
@@ -80,7 +80,7 @@ Nāgasena nối sự chân thật trong lời nguyện với [Tứ Diệu Đế]
 <div class="kinh"><div class="kinh-head">Sông Hằng chảy ngược · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
 <p class="pali">‘Yo me, mahārāja, dhanaṁ deti khattiyo vā brāhmaṇo vā vesso vā suddo vā añño vā koci, tesaṁ samakaṁyeva upaṭṭhahāmi, “khattiyo”ti viseso natthi, “suddo”ti atimaññanā natthi, anunayappaṭighavippamuttā dhanassāmikaṁ paricarāmi, esā me, deva, saccakiriyā, yāyāhaṁ imaṁ mahāgaṅgaṁ paṭisotaṁ sandāpesin’ti.</p>
 <p class="viet">“Tâu đại vương, người nào dầu là Sát-đế-lỵ, hay Bà-la-môn, hoặc thương buôn, hay nô lệ, hoặc là bất cứ ai ban cho thiếp của cải, thì thiếp phục vụ những người ấy đều bình đẳng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự thật của một kỹ nữ ở thành [Pāṭaliputta](/tra-cuu/pataliputta/) cũng đủ năng lực. Điều quan trọng không phải địa vị mà là sống đúng với lời mình.
@@ -90,7 +90,7 @@ Sự thật của một kỹ nữ ở thành [Pāṭaliputta](/tra-cuu/pataliput
 <div class="kinh"><div class="kinh-head">Hai loại thiên nhãn · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
 <p class="pali">Dinnāni ca, mahārāja, sivirājena yācakassa cakkhūni, dibbacakkhūni ca uppannāni, tañca saccakiriyāya. Yaṁ pana sutte vuttaṁ— ‘maṁsacakkhusmiṁ naṭṭhe ahetusmiṁ avatthusmiṁ natthi dibbacakkhussa uppādo’ti.</p>
 <p class="viet">“Tâu đại vương, các con mắt đã được đức vua Sivi bố thí đến kẻ cầu xin, và các thiên nhãn đã được tạo ra lại. Và điều ấy là do sự phát nguyện chân thật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kinh nói về thiên nhãn do tu tập; thiên nhãn của vua Sivi thuộc loại khác.

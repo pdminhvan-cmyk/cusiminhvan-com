@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Do đó, tâm của tôi đã được giải thoát; hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Sappadāsa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sappadāsa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu là lời thú nhận: hai mươi lăm năm kể từ khi xuất gia, chưa đạt được an tịnh của tâm dù chỉ trong một cái khảy móng tay. Câu hai: không đạt nhất tâm, bị luyến ái các dục hành hạ, Ngài buông xuôi cánh tay than van, rời khỏi trú xá.

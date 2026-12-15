@@ -184,8 +184,8 @@ Bài giảng khép lại giản dị: Tôn giả Mahāmoggallāna thuyết như 
 
 ## Nguồn tham khảo
 
-- Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 15 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn15/pli/ms)
+- Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 15 — SuttaCentral](https://suttacentral.net/mn15/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [suttacentral.net/mn15/vi/minh_chau](https://suttacentral.net/mn15/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [suttacentral.net/mn15/en/sujato](https://suttacentral.net/mn15/en/sujato)
 - Bản Hán tương đương: [MA89 - Kinh Tỳ-kheo Thỉnh](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) · [suttacentral.net/ma89](https://suttacentral.net/ma89)
-- Chú Giải Trung Bộ Kinh, bản Việt (Anumānasuttavaṇṇanā, tr. 408-410): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh, bản Việt (Anumānasuttavaṇṇanā, tr. 408-410): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

@@ -17,15 +17,15 @@ index: false
 
 ## Bối cảnh
 
-Lời nói đầu viết mùa đông năm Quý Mùi (2003) tại Vạn Hạnh; sách in năm 2004 (646 trang theo thư mục Quảng Đức). Lời nói đầu và mục lục còn lưu trên thuvienphatgiao.com.
+Lời nói đầu viết mùa đông năm Quý Mùi (2003) tại Vạn Hạnh; sách in năm 2004 (646 trang theo thư mục Quảng Đức).
 
 ## Tác phẩm mới được bổ sung
 
 Tác giả cho biết số tác phẩm mới đưa vào không nhiều: hai bài thơ trong Việt âm thi tập và một bài biểu gửi vua Lý Tông nhà Tống do Lê Tắc chép trong An Nam chí lược, bài biểu chưa từng được công bố.
 
-<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Toàn tập Trần Thái Tông (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Số tác phẩm mới mà chúng tôi đưa vào trong Toàn tập này không nhiều, chỉ gồm hai bài thơ có trong Việt Âm thi tập và một bài biểu gởi cho vua Lý Tông của nhà Tống ở Trung Quốc.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Thái Tông (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-191/Toan-Tap-Tran-Thai-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-191/Toan-Tap-Tran-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Bố cục nghiên cứu
 
@@ -48,6 +48,6 @@ Gồm các bài trong Khóa hư lục như Phổ thuyết sắc thân, Khuyến 
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Toàn tập Trần Thái Tông (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-191/Toan-Tap-Tran-Thai-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-191/Toan-Tap-Tran-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

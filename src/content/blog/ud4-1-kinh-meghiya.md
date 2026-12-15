@@ -14,7 +14,7 @@ faq:
   - { q: "Năm pháp làm chín muồi tâm giải thoát là gì?", a: "Có bạn lành; giữ giới theo giới bổn Pātimokkha; được nghe những câu chuyện về ít dục, biết đủ, viễn ly, tinh cần, giới, định, tuệ, giải thoát; tinh cần tinh tấn; và có trí tuệ thấy sinh diệt." }
   - { q: "Bốn pháp cần tu thêm là gì?", a: "Bất tịnh để đoạn tham, từ để đoạn sân, niệm hơi thở để cắt đứt tầm tư, tưởng vô thường để nhổ sạch kiêu mạn tôi là." }
   - { q: "Ud 4.1 có kinh tương đương không?", a: "Có. Kinh Di Hê (Trung A-hàm 56) trên site là bản Hán tương đương; ngoài ra có Tăng Chi Bộ 9.3 và Udānavarga 31." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.1"
 draft: false
 index: false
 ---
@@ -64,7 +64,7 @@ Lời xin lần thứ hai, lời cho phép, ba tầm ác trong rừng xoài, nă
 <p class="viet">Lại nữa, này Meghiya, với vị Tỷ-kheo khéo an trú trong năm pháp này, bốn pháp cần phải tu tập thêm: Bất tịnh cần phải tu tập để đoạn tận tham; Từ cần phải tu tập để đoạn tận sân; Niệm hơi thở vô hơi thở ra cần phải tu tập để trừ khử tầm tư; Vô thường tưởng cần phải tu tập để nhổ lên kiêu mạn, tôi là. Này Meghiya, với ai có tưởng vô thường, tưởng vô ngã được an trú. Với ai có tưởng vô ngã, vị ấy đạt được sự nhổ lên kiêu mạn: tôi là, Niết-bàn ngay trong hiện tại.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>1. Các tầm nhỏ tế nhị,<br/>Hiện hành ý hoan hỷ,<br/>Do không biết đến chúng,<br/>Tâm động chạy nhiều đời,<br/>Nếu biết chúng tầm tư,<br/>Nhiệt tâm và chánh niệm,<br/>Chế ngự được tư tưởng,<br/>Khi ý không hoan hỷ,<br/>Bậc Chánh giác bỏ chúng,<br/>Không còn chút dư tàn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

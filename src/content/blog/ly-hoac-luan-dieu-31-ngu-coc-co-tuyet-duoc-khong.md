@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 31 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Ngũ cốc có thể tuyệt được không?”</p>
 <p class="viet">Mâu Tử đáp: “Khi tôi chưa hiểu đại đạo cũng từng học qua. Phép tịch cốc có hàng ngàn hàng trăm thuật, hành trì không hiệu quả, làm mà không có chứng nghiệm, nên bỏ đi mà thôi. Xem các thầy tôi theo học, gồm ba người, kẻ tự xưng bảy trăm, năm trăm, ba trăm tuổi. Nhưng tôi theo học chưa đầy ba năm, họ đều lần lượt qua đời.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

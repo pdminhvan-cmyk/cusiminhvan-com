@@ -334,4 +334,4 @@ Nhìn chung, hai bản kể **cùng một câu chuyện và cùng một lõi gi�
 - Bản Việt: [HT. Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma203/vi/tue_sy)
 - Bài song tạng (Pāḷi): [MN54 - Kinh Potaliya](/blog/mn54-kinh-potaliya-potaliya/) · [MN 54 — SuttaCentral](https://suttacentral.net/mn54/pli/ms)
 - Âm Hán-Việt tên kinh (<span class="han">晡利多經</span> → Bô-lợi-đa kinh) do chuyển tự bằng máy; bảng chuyển: `kit/tools/hanviet.json`.
-- Chú giải: bài này **không** trích nội dung Chú giải; tham khảo [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) cho bản Pāḷi tương đương.
+- Chú giải: bài này **không** trích nội dung Chú giải; tham khảo [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) cho bản Pāḷi tương đương.

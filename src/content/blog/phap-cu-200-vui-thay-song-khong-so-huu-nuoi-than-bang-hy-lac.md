@@ -35,12 +35,12 @@ Ngay khi ấy, mấy cô gái về đến cổng, trông thấy Đức Phật th
     <p class="han">我生已安，　　清淨無為，<br/>以樂為食，　　如光音天。</p>
     <p class="viet">Vui thay, chúng ta sống,<br/>Không gì, gọi của ta.<br/>Ta sẽ hưởng hỷ lạc,<br/>Như chư thiên Quang Âm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm An Ninh 安寧品 (T04 no210, T 0567b22).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngã sinh dĩ an, thanh tịnh vô vi; dĩ lạc vi thực, như Quang Âm thiên.</em><br/>
 <strong>Nghĩa từ:</strong> 我生 <em>ngã sinh</em> = đời ta, cuộc sống của ta · 已安 <em>dĩ an</em> = đã yên ổn, an lạc · 清淨 <em>thanh tịnh</em> = trong sạch, không nhiễm · 無為 <em>vô vi</em> = không tạo tác, không vướng bận · 以樂為食 <em>dĩ lạc vi thực</em> = lấy an lạc làm thức ăn · 光音天 <em>Quang Âm thiên</em> = cõi trời Quang Âm (Pāḷi <span class="pali">ābhassara</span>, hàng phạm thiên nuôi thân bằng hỷ lạc thiền định).</p>
@@ -73,6 +73,6 @@ Cái bát rỗng trong tích truyện chính là "phép thử" cho câu kệ. Ma
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210, phẩm An Ninh: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm An Ninh: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp200/en/sujato](https://suttacentral.net/dhp200/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ma vương chế ngự thôn dân" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; Tạp chí Nghiên cứu Phật học — Phẩm XV Hạnh Phúc).

@@ -12,8 +12,8 @@ heroAlt: "Mấy người quỳ dâng thúng trái cây cho vị ẩn sĩ râu d�
 faq:
   - { q: "Iti 33 nói hai pháp nào đưa lên cõi trời?", a: "Giới hiền thiện và kiến hiền thiện. Người đầy đủ hai pháp này, như vậy tương xứng được sanh lên thiên giới." }
   - { q: "Iti 33 liên hệ thế nào với Iti 32?", a: "Iti 33 là mặt ngược của Iti 32: ác giới và ác kiến đưa xuống địa ngục, giới hiền thiện và kiến hiền thiện đưa lên cõi trời." }
-  - { q: "Iti 33 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti33"
+  - { q: "Iti 33 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti33"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Người nào được thành tựu,<br/>Ðầy đủ hai pháp này,<br/>Ðầy đủ Giới hiền thiện,<br/>Ðầy đủ Kiến hiền thiện<br/>Khi thân hoại mạng chung,<br/>Người có chánh trí tuệ,<br/>Người ấy sẽ được sanh<br/>Vào cảnh giới cõi trời</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti33/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti33/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti33/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

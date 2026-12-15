@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đức Phật Sikhī đến am một mình · Tha-ap 444 Koladāyaka</div><div class="kinh-body">
 <p class="pali">Tamhi kāle sikhī buddho, / eko adutiyo ahu; / Mamassamaṁ upāgacchi, / jānanto sabbakālikaṁ. // Sakaṁ cittaṁ pasādetvā, / vanditvāna ca subbataṁ; / Ubho hatthehi paggayha, / kolaṁ buddhassadāsahaṁ.</p>
 <p class="viet">"Vào thời điểm ấy, đức Phật Sikhī đã là vị đơn độc không có người thứ hai. Trong khi biết được về mọi thời điểm, Ngài đã đi đến khu ẩn cư của tôi. … Sau khi làm cho tâm của mình được tịnh tín, tôi đã đảnh lễ bậc có sự hành trì tốt đẹp. Đưa ra bằng cả hai tay, tôi đã dâng cúng trái táo đến đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap444/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap444/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap444/pli/ms" target="_blank" rel="noopener">tha-ap444:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap444/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap444/pli/ms" target="_blank" rel="noopener">tha-ap444:2-3</a></span>
 </div></div>
 
 Pāḷi "Tamhi kāle sikhī buddho, eko adutiyo ahu": vào thời ấy, đức Phật Sikhī đi một mình, không có người thứ hai. Vị ẩn sĩ mặc y vỏ cây vừa gánh túi táo về am thì gặp Ngài; câu "Ubho hatthehi paggayha" (đưa ra bằng cả hai tay) cho thấy thái độ cung kính khi dâng.
@@ -71,7 +71,7 @@ Pāḷi "Tamhi kāle sikhī buddho, eko adutiyo ahu": vào thời ấy, đức P
 <div class="kinh"><div class="kinh-head">Xin đức Phật thương tưởng nhận vật thực · Tha-ap 446 Bhallātakadāyaka</div><div class="kinh-body">
 <p class="pali">Tiṇattharaṁ paññāpetvā, / buddhaseṭṭhaṁ ayācahaṁ; / ‘Anukampatu maṁ buddho, / bhikkhaṁ icchāmi dātave’. // Anukampako kāruṇiko, / atthadassī mahāyaso; / Mama saṅkappamaññāya, / orūhi mama assame. // Orohitvāna sambuddho, / nisīdi paṇṇasanthare; / Bhallātakaṁ gahetvāna, / buddhaseṭṭhassadāsahaṁ.</p>
 <p class="viet">"Tôi đã xếp đặt tấm trải cỏ và đã cầu xin đức Phật tối thượng rằng: “Xin đức Phật hãy thương tưởng đến con, con muốn dâng cúng vật thực.” … Sau khi biết được ý định của tôi, đấng Bi Mẫn, vị có lòng thương tưởng, có danh tiếng lớn lao Atthadassī đã ngự xuống khu ẩn cư của tôi. … Sau khi ngự xuống, đấng Toàn Giác đã ngồi xuống ở tấm thảm lá cỏ. Tôi đã cầm lấy trái cây bhallātakavà đã dâng cúng đến đức Phật tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap446/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap446/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap446/pli/ms" target="_blank" rel="noopener">tha-ap446:2-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap446/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap446/pli/ms" target="_blank" rel="noopener">tha-ap446:2-4</a></span>
 </div></div>
 
 Pāḷi "Anukampatu maṁ buddho, bhikkhaṁ icchāmi dātave": xin đức Phật thương tưởng con, con muốn dâng vật thực. Đức Phật Atthadassī biết ý (saṅkappamaññāya) và hạ xuống am của người trải sẵn tấm thảm cỏ.
@@ -81,7 +81,7 @@ Pāḷi "Anukampatu maṁ buddho, bhikkhaṁ icchāmi dātave": xin đức Phậ
 <div class="kinh"><div class="kinh-head">Chỗ ngồi giác ngộ cho đức Padumuttara · Tha-ap 449 Sīhāsanika</div><div class="kinh-body">
 <p class="pali">Bodhiyā āsanaṁ katvā, / jalajuttamanāmino; / Ucce kule pajāyāmi, / aho dhammasudhammatā.</p>
 <p class="viet">"Sau khi đã thực hiện chỗ ngồi giác ngộ cho vị tên Padumuttara, tôi được sanh ra trong gia đình thượng lưu. Ôi tính chất tốt đẹp của Giáo Pháp!"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap449/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap449/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap449/pli/ms" target="_blank" rel="noopener">tha-ap449:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap449/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap449/pli/ms" target="_blank" rel="noopener">tha-ap449:4</a></span>
 </div></div>
 
 Pāḷi "Bodhiyā āsanaṁ katvā, jalajuttamanāmino; Ucce kule pajāyāmi, aho dhammasudhammatā": làm chỗ ngồi ở cội Bồ Đề cho vị mang tên "hoa sen tối thượng" (Padumuttara), tôi sanh vào gia đình cao quý; ôi sự tốt đẹp của Pháp.
@@ -91,7 +91,7 @@ Pāḷi "Bodhiyā āsanaṁ katvā, jalajuttamanāmino; Ucce kule pajāyāmi, ah
 <div class="kinh"><div class="kinh-head">Ghế kê chân đổi lấy ghế đẩu vàng · Tha-ap 450 Pādapīṭhiya</div><div class="kinh-body">
 <p class="pali">Mayāpi sukataṁ kammaṁ, / vāṇijjaṁ suppayojitaṁ; / Pādapīṭhaṁ karitvāna, / soṇṇapīṭhaṁ labhāmahaṁ.</p>
 <p class="viet">"Việc làm cũng đã được tôi thực hiện tốt đẹp, việc đổi trao đã được gắn liền tốt đẹp. Sau khi thực hiện chiếc ghế kê chân, tôi đạt được chiếc ghế đẩu vàng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap450/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap450/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap450/pli/ms" target="_blank" rel="noopener">tha-ap450:6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap450/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap450/pli/ms" target="_blank" rel="noopener">tha-ap450:6</a></span>
 </div></div>
 
 Pāḷi "Mayāpi sukataṁ kammaṁ, vāṇijjaṁ suppayojitaṁ": việc làm của tôi khéo làm, cuộc trao đổi khéo đặt. Hình ảnh "buôn bán" (vāṇijja) cho việc cúng dường lặp lại nhiều lần trong Apadāna; quả báu được kể tương ứng với vật dâng: ghế kê chân thành ghế đẩu vàng (soṇṇapīṭha).
@@ -101,7 +101,7 @@ Pāḷi "Mayāpi sukataṁ kammaṁ, vāṇijjaṁ suppayojitaṁ": việc làm 
 <div class="kinh"><div class="kinh-head">Ngôi nhà châu báu ở cõi Đẩu Suất · Tha-ap 452 Bodhighariya</div><div class="kinh-body">
 <p class="pali">Tusitaṁ upapannomhi, / vasāmi ratane ghare; / Na me sītaṁ vā uṇhaṁ vā, / vāto gatte na samphuse.</p>
 <p class="viet">"Tôi đạt đến cõi trời Đẩu Suất. Tôi sống ở trong ngôi nhà châu báu. Sự lạnh hoặc sự nóng không có đến tôi, gió không chạm vào thân thể của tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap452/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap452/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap452/pli/ms" target="_blank" rel="noopener">tha-ap452:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap452/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap452/pli/ms" target="_blank" rel="noopener">tha-ap452:2</a></span>
 </div></div>
 
 Pāḷi "Tusitaṁ upapannomhi, vasāmi ratane ghare; Na me sītaṁ vā uṇhaṁ vā": tôi sanh lên cõi Đẩu Suất, sống trong ngôi nhà châu báu, không lạnh không nóng. Quả báu lặp lại đúng công năng của căn nhà che cội Bồ Đề: che mưa nắng, gió.
@@ -125,5 +125,5 @@ Phẩm Vibhīṭaka đi từ những trái cây rừng nhỏ bé đến các v�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap443](https://suttacentral.net/tha-ap443/vi/indacanda), [tha-ap444](https://suttacentral.net/tha-ap444/vi/indacanda), [tha-ap445](https://suttacentral.net/tha-ap445/vi/indacanda), [tha-ap446](https://suttacentral.net/tha-ap446/vi/indacanda), [tha-ap447](https://suttacentral.net/tha-ap447/vi/indacanda), [tha-ap448](https://suttacentral.net/tha-ap448/vi/indacanda), [tha-ap449](https://suttacentral.net/tha-ap449/vi/indacanda), [tha-ap450](https://suttacentral.net/tha-ap450/vi/indacanda), [tha-ap451](https://suttacentral.net/tha-ap451/vi/indacanda), [tha-ap452](https://suttacentral.net/tha-ap452/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap443](https://suttacentral.net/tha-ap443/vi/indacanda), [tha-ap444](https://suttacentral.net/tha-ap444/vi/indacanda), [tha-ap445](https://suttacentral.net/tha-ap445/vi/indacanda), [tha-ap446](https://suttacentral.net/tha-ap446/vi/indacanda), [tha-ap447](https://suttacentral.net/tha-ap447/vi/indacanda), [tha-ap448](https://suttacentral.net/tha-ap448/vi/indacanda), [tha-ap449](https://suttacentral.net/tha-ap449/vi/indacanda), [tha-ap450](https://suttacentral.net/tha-ap450/vi/indacanda), [tha-ap451](https://suttacentral.net/tha-ap451/vi/indacanda), [tha-ap452](https://suttacentral.net/tha-ap452/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap443](https://suttacentral.net/tha-ap443/pli/ms), [tha-ap444](https://suttacentral.net/tha-ap444/pli/ms), [tha-ap445](https://suttacentral.net/tha-ap445/pli/ms), [tha-ap446](https://suttacentral.net/tha-ap446/pli/ms), [tha-ap447](https://suttacentral.net/tha-ap447/pli/ms), [tha-ap448](https://suttacentral.net/tha-ap448/pli/ms), [tha-ap449](https://suttacentral.net/tha-ap449/pli/ms), [tha-ap450](https://suttacentral.net/tha-ap450/pli/ms), [tha-ap451](https://suttacentral.net/tha-ap451/pli/ms), [tha-ap452](https://suttacentral.net/tha-ap452/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

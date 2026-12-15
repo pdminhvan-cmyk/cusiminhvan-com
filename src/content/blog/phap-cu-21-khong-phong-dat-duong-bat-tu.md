@@ -37,12 +37,12 @@ Khi các Tỳ-kheo bàn về cái chết của Sāmāvatī cùng năm trăm cung
     <p class="han">戒為甘露道，放逸為死徑，<br/>不貪則不死，失道為自喪。</p>
     <p class="viet">Không phóng dật, đường sống,<br/>Phóng dật là đường chết.<br/>Không phóng dật, không chết,<br/>Phóng dật như chết rồi.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Sāmāvatīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sāmāvatīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562b22).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giới vi cam lộ đạo, phóng dật vi tử kính, bất tham tắc bất tử, thất đạo vi tự táng.</em><br/>
 <strong>Nghĩa từ:</strong> 戒 <em>giới</em> = giới hạnh · 甘露 <em>cam lộ</em> = nước bất tử (cam lồ) · 道 <em>đạo</em> = con đường · 放逸 <em>phóng dật</em> = buông lung, lơi lỏng · 死徑 <em>tử kính</em> = đường chết · 不貪 <em>bất tham</em> = không tham · 失道 <em>thất đạo</em> = mất đạo · 自喪 <em>tự táng</em> = tự chuốc diệt vong.</p>
@@ -78,6 +78,6 @@ Hai kệ kế tiếp nối mạch: Pháp Cú 22 nói người trí "biết rõ s
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp21/en/sujato](https://suttacentral.net/dhp21/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện hoàng hậu Sāmāvatī (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; nguyên tác *Buddhist Legends*, E. W. Burlingame).

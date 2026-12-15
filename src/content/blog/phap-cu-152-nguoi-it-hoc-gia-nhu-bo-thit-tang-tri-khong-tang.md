@@ -36,12 +36,12 @@ Vậy mà đến lúc đứng trước mặt vua, dồn hết sức đọc một
     <p class="han">人之無聞，老若特牛，<br/>但長肌肥，無有福慧。</p>
     <p class="viet">Người ít nghe kém học,<br/>Lớn già như trâu đực,<br/>Thịt nó tuy lớn lên,<br/>Nhưng tuệ không tăng trưởng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Lāḷudāyītheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Lāḷudāyītheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Lão Hao 老耗品 (T04 no210, T 0565c06).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhân chi vô văn, lão nhược đặc ngưu; đãn trưởng cơ phì, vô hữu phúc tuệ.</em><br/>
 <strong>Nghĩa từ:</strong> 人 <em>nhân</em> = người · 無聞 <em>vô văn</em> = ít nghe, kém học (không được nghe pháp) · 老 <em>lão</em> = già · 特牛 <em>đặc ngưu</em> = con bò đực · 但 <em>đãn</em> = chỉ, chỉ có · 長 <em>trưởng</em> = lớn lên, tăng · 肌肥 <em>cơ phì</em> = da thịt béo mập · 無有 <em>vô hữu</em> = không có · 福慧 <em>phúc tuệ</em> = phúc đức và trí tuệ.</p>
@@ -73,6 +73,6 @@ Chính Trưởng lão Lāḷudāyī là phép thử cho câu kệ. Ông học b�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Già.
-- Hán — Pháp Cú kinh T 210, phẩm Lão Hao: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Lão Hao: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp152/en/sujato](https://suttacentral.net/dhp152/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Lāḷudāyī" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

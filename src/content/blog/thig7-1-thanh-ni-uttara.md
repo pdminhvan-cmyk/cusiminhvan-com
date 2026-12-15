@@ -77,7 +77,7 @@ Pali ghi <span class="pali">"Uttarā therī"</span> ([thig7.1/pli/ms](https://su
 <p class="viet">Tôi sẽ tôn vinh và sống (với ni sư), tựa như chư Thiên cõi Ba Mươi đối với vị Trời Sakka không bị đánh bại ở chiến trường. Tôi có ba Minh, không còn lậu hoặc.’”</p>
 <p class="viet">Trưởng lão ni Uttarā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Uttarā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig7.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig7.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

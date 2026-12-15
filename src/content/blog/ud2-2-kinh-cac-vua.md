@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật dạy gì về việc hội họp?", a: "Câu chuyện ấy không thích đáng với người xuất gia vì lòng tin. Khi hội họp chỉ có hai việc nên làm: đàm luận về Chánh pháp, hoặc giữ sự im lặng của bậc Thánh." }
   - { q: "Lời cảm hứng trong Ud 2.2 nói gì?", a: "Mọi dục lạc ở đời, kể cả lạc cõi trời, không bằng một phần mười sáu của lạc do ái đoạn diệt." }
   - { q: "Ud 2.2 có kinh tương đương không?", a: "Theo SuttaCentral: Tạp A-hàm 413 (T 99), Udānavarga 30, T 212.31, T 213.30, cùng Nettippakaraṇa và Peṭakopadesa (có nhắc)." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.2"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.2"
 draft: false
 index: false
 ---
@@ -60,7 +60,7 @@ Câu chuyện của chư Tỳ-kheo, lời dạy và trọn lời cảm hứng ng
 <p class="viet">- Này các Tỷ-kheo, thật không thích đáng cho các Thầy, những thiện nam tử vì lòng tin xuất gia, từ bỏ gia đình, sống không gia đình, lại nói câu chuyện như vậy. Này các Tỳ-kheo, khi các Thầy hội họp với nhau, có hai việc cần phải làm: Ðàm luận về Chánh pháp hay giữ sự im lặng của bậc Thánh.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>2. Dục lạc gì ở đời,<br/>Kể cả thiên lạc này,<br/>Không bằng phần mười sáu,<br/>Lạc do ái đoạn diệt.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

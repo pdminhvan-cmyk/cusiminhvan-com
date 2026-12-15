@@ -226,6 +226,6 @@ Chi tiết vua Nimi **từ chối** ở lại thiên giới để về giữ B�
 - Pāḷi: [MN 83 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn83/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [suttacentral.net/mn83/vi/minh_chau](https://suttacentral.net/mn83/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn83/en/sujato](https://suttacentral.net/mn83/en/sujato)
-- Chú giải (Papañcasūdanī), bản Thái–Việt (sudhamma.net) và *Chú Giải Trung Bộ Kinh* (vietheravada.net): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Thái–Việt và *Chú Giải Trung Bộ Kinh*: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [MN 83 — SuttaCentral](https://suttacentral.net/mn83)
 - Bản Hán song tạng: [MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/) · [suttacentral.net/ma67](https://suttacentral.net/ma67)

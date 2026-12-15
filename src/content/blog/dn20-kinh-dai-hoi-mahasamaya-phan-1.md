@@ -303,5 +303,5 @@ Theo truyền thuyết Ấn Độ, kim sí điểu (supaṇṇa) là kẻ thù c
 
 ## Nguồn tham khảo
 
-- **Pāli DN 20:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn20</a>.
-- **Bản Việt DN 20:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn20/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn20/vi/minh_chau</a>.
+- **Pāli DN 20:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn20/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 20:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn20/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

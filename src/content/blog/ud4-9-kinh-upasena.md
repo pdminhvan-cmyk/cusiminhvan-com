@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật biết điều đó bằng cách nào?", a: "Kinh nói Đức Phật dùng tâm của mình biết được tâm của Tôn giả Upasena, rồi nói lời cảm hứng." }
   - { q: "Lời cảm hứng nói gì?", a: "Ai sống không nhiệt não, khi chết không sầu muộn; bậc trí đã thấy đường thì giữa sầu không sầu muộn. Tỳ-kheo đoạn hữu ái, tâm an tịnh, luân hồi đã tận, không còn tái sanh." }
   - { q: "Ud 4.9 có kinh tương đương không?", a: "Theo SuttaCentral: Kinh Tập 3.12 (Kinh Quán Xét Hai Khía Cạnh), bản Hán T212, T213 và Udānavarga 16, 32." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.9"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Ràjagaha, tại Trúc Lâm, chỗ nuôi dưỡng các con sóc. Lúc bấy giờ Tôn giả Upasena Vangantaputta trong khi độc cư thiền định, ý nghĩa như sau được khởi lên: "Thật lợi ích thay cho ta, thật khéo lợi ích thay cho ta, bậc Ðạo sư của ta, bậc Thế Tôn của ta là bậc A-la-hán, Chánh-Ðẳng-Giác. Chúng ta được xuất gia, từ bỏ gia đình, sống không gia đình, trong Pháp Luật khéo nói. Các vị đồng Phạm hạnh với ta là những người có giới, theo thiện pháp. Chúng ta là những người làm đầy đủ trong giới luật. Chúng ta có thiền định. Chúng ta có nhất tâm, là bậc A-la-hán, đoạn tận các lậu hoặc, chúng ta có đại thần lực, đại uy lực. Hiền thiện là mạng sống của ta. Hiền thiện là sự chết của ta."</p>
 <p class="viet">Rồi Thế Tôn với tâm của mình, biết được tâm của Tôn giả Upasena Vangantaputta, ngay trong lúc ấy nói lên lời cảm hứng:</p>
 <p class="viet"><em>10. Ai sống không nhiệt não<br/>Khi chết không sầu muộn,<br/>Bậc trí nếu thấy đường<br/>Giữa sầu, không sầu muộn,<br/>Tỷ-kheo đoạn hữu ái,<br/>Tâm tư được an tịnh,<br/>Luân hồi sanh tử tận,<br/>Vị ấy không tái sanh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 9 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Hiếu Kinh nói: ‘Thân thể, tóc da, nhận từ cha mẹ, không dám hủy thương’. Tăng Tử lúc sắp mất, bảo mở tay mở chân ta xem. Nay Sa-môn cạo đầu, sao lại trái với lời Thánh nhân, không hợp với đạo con hiếu như vậy? Ông thường thích luận bàn thị phi, phân định cong thẳng, mà ngược lại cho việc đó là tốt sao?”</p>
 <p class="viet">Mâu Tử đáp: “Nói xấu thánh hiền là bất nhân, phân định không đúng là bất trí. Bất nhân bất trí thì lấy gì lập đức? Đức đã không lập, thì cũng như hạng ngu muội. Luận bàn đâu có dễ dàng! Xưa có người nước Tề đi thuyền qua sông, cha bị ngã xuống nước, con giật cánh tay, túm tóc cha, kéo lộn ngược để nước trong miệng chảy ra, nhờ đó mạng cha được cứu sống.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

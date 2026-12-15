@@ -235,7 +235,7 @@ Nghe xong, Tôn giả Ānanda nêu một thắc mắc tinh tế: nếu chỉ có
 
 **5. Cùng một đường, khác căn tánh.** Câu đáp cuối — "do sự sai khác về căn tánh" — thường bị đọc lướt, nhưng Chú giải khai triển rất rõ: trong những vị cùng đi theo **mãnh lực chỉ (samatha)**, người mà "nhiệm vụ chuyên nhất của tâm" trội hơn được gọi là **tâm giải thoát**; người mà "nhiệm vụ của tuệ" trội hơn là **tuệ giải thoát** — và ngược lại với những vị đi theo **mãnh lực quán (vipassanā)**. Chú giải nêu ví dụ hai vị đại đệ tử: Tôn giả [Sāriputta](/tra-cuu/sariputta/) là tuệ giải thoát, Tôn giả [Moggallāna](/tra-cuu/moggallana/) là tâm giải thoát. Cùng một con đường, cùng một quả, nhưng "màu sắc" của sự chứng đạt khác nhau vì căn (quyền) của mỗi người mạnh yếu khác nhau.
 
-**6. Một điểm chưa chắc.** Bản Chú giải mà kho tư liệu của trang hiện có là bản Thái–Việt trên sudhamma.net, **không ghi số trang**; vì vậy những chỗ dẫn Chú giải ở trên chỉ ghi "theo Chú giải", không kèm trang. Các số hiệu đoạn Chú giải (129, 132, 133…) là của bản điện tử ấy, chưa đối chiếu với ấn bản in.
+**6. Một điểm chưa chắc.** Bản Chú giải mà kho tư liệu của trang hiện có là bản Thái–Việt, **không ghi số trang**; vì vậy những chỗ dẫn Chú giải ở trên chỉ ghi "theo Chú giải", không kèm trang. Các số hiệu đoạn Chú giải (129, 132, 133…) là của bản điện tử ấy, chưa đối chiếu với ấn bản in.
 
 ## Đối chiếu các tạng
 
@@ -265,4 +265,4 @@ Việc đối chiếu đầy đủ với MA205 được trình bày ở [bài H�
 - Danh mục kinh tương đương: [suttacentral.net/mn64](https://suttacentral.net/mn64) (API parallels, tra ngày 24/10/2026)
 - Hán tạng tương đương — Trung A-hàm 205 (<span class="han">五下分結經</span>): [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [suttacentral.net/ma205/lzh/taisho](https://suttacentral.net/ma205/lzh/taisho)
 - Song song từng phần — AN 11.16 (Kinh Bát Thành): [suttacentral.net/an11.16](https://suttacentral.net/an11.16)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Thái–Việt (sudhamma.net); tham chiếu chung: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài có dẫn ý Chú giải ở phần Giải thích, **không** đưa lời Chú giải vào khối trích Chánh tạng.
+- Chú giải Trung Bộ (Papañcasūdanī), bản Thái–Việt; tham chiếu chung: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài có dẫn ý Chú giải ở phần Giải thích, **không** đưa lời Chú giải vào khối trích Chánh tạng.

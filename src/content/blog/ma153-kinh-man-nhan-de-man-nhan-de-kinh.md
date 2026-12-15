@@ -386,4 +386,4 @@ Theo danh mục tương đương của SuttaCentral, bản Pāḷi tương đư�
 - Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma153/vi/tue_sy](https://suttacentral.net/ma153/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma153](https://suttacentral.net/ma153) (API parallels)
 - Bản Pāḷi tương đương: [MN75 - Kinh Māgaṇḍiya](/blog/mn75-kinh-magandiya-magandiya/) · [suttacentral.net/mn75](https://suttacentral.net/mn75)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt tham khảo: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải; truyền thống Chú giải Pāḷi thuộc tạng của MN75, phần Hán tạng chưa có Chú giải đối chiếu.
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt tham khảo: [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải; truyền thống Chú giải Pāḷi thuộc tạng của MN75, phần Hán tạng chưa có Chú giải đối chiếu.

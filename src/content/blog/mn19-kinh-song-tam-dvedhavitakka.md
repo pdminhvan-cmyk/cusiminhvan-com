@@ -341,7 +341,7 @@ Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song 
 - **Khác thứ tự trình bày (Anālayo, bảng 2.14):** MN19 đi theo thứ tự *(1) ý bất thiện là nguy hại → (2) nghĩ nhiều thành thói quen → (3) ảnh dụ chăn bò*; còn MA102 đặt *ảnh dụ chăn bò ngay sau (1)* rồi mới tới (2). Anālayo nhận xét cách sắp của MA102 "mạch lạc hơn", vì ảnh dụ chăn bò vốn để minh hoạ *nỗi sợ hậu quả*, không phải để minh hoạ quy luật thói quen của tâm.
 - **Khác ở phần chứng đắc:** bản Pāḷi kể **đủ ba minh** sau bốn thiền, và bốn thiền vẫn là kinh nghiệm *của chính Bồ-tát*; bản MA102 chuyển chủ ngữ sang "một vị Tỷ-kheo" nói chung, đi thẳng từ bỏ thiện tầm tới **Nhị thiền** (không kể Sơ thiền trong đoạn ấy) và chỉ nhắc **một minh thứ ba** (lậu tận), lược hai minh đầu.
 
-Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (phần MN1–50), được dùng ở bài này cho từ nguyên, bối cảnh sáu năm khổ hạnh và phần giải ảnh dụ; các trang dẫn (425–432) ghi theo bản Việt *Chú Giải Trung Bộ Kinh* (vietheravada.net).
+Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (phần MN1–50), được dùng ở bài này cho từ nguyên, bối cảnh sáu năm khổ hạnh và phần giải ảnh dụ; các trang dẫn (425–432) ghi theo bản Việt *Chú Giải Trung Bộ Kinh*.
 
 ## Tra cứu trong bài
 
@@ -360,10 +360,10 @@ Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (ph�
 - English — Bhikkhu Sujato, *Two Kinds of Thought*: [suttacentral.net/mn19/en/sujato](https://suttacentral.net/mn19/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn19](https://suttacentral.net/mn19) (API parallels, tra ngày 23/10/2026)
 - Nghiên cứu đối chiếu: Bhikkhu Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 138–140.
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.
 –140.
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.
 a-nikāya*, vol. 1, tr. 138–140.
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.
 –140.
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 425–432.

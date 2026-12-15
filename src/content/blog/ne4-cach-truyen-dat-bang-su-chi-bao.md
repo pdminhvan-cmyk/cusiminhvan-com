@@ -13,7 +13,7 @@ faq:
   - { q: "Sáu điều được chỉ bảo là gì?", a: "Sự hứng thú (vị ngọt), sự bất lợi, sự thoát ra, kết quả, cách thức và chỉ thị." }
   - { q: "Ba loại tuệ được nói thế nào?", a: "Tuệ văn nhờ lời nói từ người khác, tuệ tư do tác ý đúng đường lối tự khởi, tuệ tu là trí sanh lên nhờ cả hai." }
   - { q: "Sáu điều ấy liên hệ bốn Chân Lý ra sao?", a: "Sự bất lợi và kết quả là Khổ, sự hứng thú là Tập, sự thoát ra là Diệt, cách thức và chỉ thị là Đạo." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne4). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne4). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne4"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Sự hứng thú và sự bất lợi · Ne 4 Desanāhāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Kāmaṁ kāmayamānassa, tassa cetaṁ samijjhati; Addhā pītimano hoti, laddhā macco yadicchatī”ti. “Tassa ce kāmayānassa, chandajātassa jantuno; Te kāmā parihāyanti, sallaviddhova ruppatī”ti.</p>
 <p class="viet">"Đối với người ham muốn về dục, nếu điều ấy thành tựu đến người ấy, đương nhiên (người ấy) có ý vui mừng sau khi đã đạt được điều con người ước muốn. … Nếu đối với người ấy, —(tức là) đối với người đang ham muốn, đối với người có sự mong muốn đã sanh khởi,— các dục ấy bị suy giảm, thì (người ấy) bị khổ sở như là bị đâm xuyên bởi mũi tên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu kệ đầu Kinh Giảng về Dục (Snp 4.1) được dùng làm ví dụ cho vị ngọt và nguy hại của [dục](/tra-cuu/duc-tham/).
@@ -56,7 +56,7 @@ Hai câu kệ đầu Kinh Giảng về Dục (Snp 4.1) được dùng làm ví d
 <div class="kinh"><div class="kinh-head">Sự thoát ra · Ne 4 Desanāhāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Yo kāme parivajjeti, sappasseva padā siro; Somaṁ visattikaṁ loke, sato samativattatī”ti.</p>
 <p class="viet">"Người nào xa lánh các dục tựa như các bàn chân (xa lánh) đầu của con rắn, người ấy, có niệm, băng qua sự vướng mắc này ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lối thoát gắn với [chánh niệm](/tra-cuu/chanh-niem/): tránh dục như tránh đạp lên đầu rắn.
@@ -66,7 +66,7 @@ Lối thoát gắn với [chánh niệm](/tra-cuu/chanh-niem/): tránh dục nh�
 <div class="kinh"><div class="kinh-head">Kết quả · Ne 4 Desanāhāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Dhammo have rakkhati dhammacāriṁ, Chattaṁ mahantaṁ yatha vassakāle; Esānisaṁso dhamme suciṇṇe, Na duggatiṁ gacchati dhammacārī”ti.</p>
 <p class="viet">"Thật vậy, thiện pháp hộ trì người có sự thực hành thiện pháp, ví như chiếc lọng to lớn bảo vệ con người vào thời điểm của cơn mưa. Điều này là lợi ích khi thiện pháp khéo được thực hành: Người có sự thực hành thiện pháp không đi đến khổ cảnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ này có trong Bổn Sanh và Trưởng Lão Kệ (Thag 303); Cẩm Nang dùng nó cho "kết quả".
@@ -76,7 +76,7 @@ Câu kệ này có trong Bổn Sanh và Trưởng Lão Kệ (Thag 303); Cẩm Na
 <div class="kinh"><div class="kinh-head">Ba hạng người nghe pháp · Ne 4 Desanāhāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha bhagavā ugghaṭitaññussa puggalassa nissaraṇaṁ desayati, vipañcitaññussa puggalassa ādīnavañca nissaraṇañca desayati, neyyassa puggalassa assādañca ādīnavañca nissaraṇañca desayati.</p>
 <p class="viet">"Ở đấy, đức Thế Tôn chỉ bảo về sự thoát ra cho người hiểu-khi-được-nói-ngắn-gọn, chỉ bảo về sự bất lợi và sự thoát ra cho người hiểu-khi-được-nói-đầy-đủ, chỉ bảo về sự hứng thú, sự bất lợi, và sự thoát ra cho người cần-được-dẫn-dắt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một đề tài, đức Phật nói ít hay nhiều tùy người nghe: người lanh lợi chỉ cần nghe lối thoát.
@@ -86,7 +86,7 @@ Cùng một đề tài, đức Phật nói ít hay nhiều tùy người nghe: n
 <div class="kinh"><div class="kinh-head">Tuệ văn, tuệ tư, tuệ tu · Ne 4 Desanāhāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Paratoghosā sutamayī paññā. Paccattasamuṭṭhitā yoniso manasikārā cintāmayī paññā. Yaṁ parato ca ghosena paccattasamuṭṭhitena ca yonisomanasikārena ñāṇaṁ uppajjati, ayaṁ bhāvanāmayī paññā.</p>
 <p class="viet">"Tuệ văn là nhờ vào lời nói từ người khác. Tuệ tư là do sự tác ý đúng đường lối được khởi lên bởi bản thân. Trí sanh lên nhờ vào lời nói từ người khác và do sự tác ý đúng đường lối được khởi lên bởi bản thân, đây là tuệ tu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định nghĩa gọn của [ba loại tuệ](/tra-cuu/tam-tue/). Ngay sau đó Cẩm Nang xếp ba hạng người theo việc có hay không có tuệ văn và tuệ tư.
@@ -96,7 +96,7 @@ Cùng một đề tài, đức Phật nói ít hay nhiều tùy người nghe: n
 <div class="kinh"><div class="kinh-head">Sáu điều quy về bốn Chân Lý · Ne 4 Desanāhāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sāyaṁ dhammadesanā kiṁ desayati? Cattāri saccāni dukkhaṁ samudayaṁ nirodhaṁ maggaṁ. Ādīnavo ca phalañca dukkhaṁ, assādo samudayo, nissaraṇaṁ nirodho, upāyo āṇatti ca maggo. Imāni cattāri saccāni. Idaṁ dhammacakkaṁ.</p>
 <p class="viet">"Việc chỉ bảo Giáo Pháp này đây chỉ bảo điều gì? Bốn Chân Lý: Khổ, Tập, Diệt, Đạo. Sự bất lợi và kết quả là Khổ, sự hứng thú là Tập, sự thoát ra là Diệt, cách thức và chỉ thị là Đạo. Đây là bốn Chân Lý, đây là Bánh Xe Pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sáu điều được xếp vào [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/), và Cẩm Nang dẫn tiếp lời [Chuyển Pháp Luân](/tra-cuu/chuyen-phap-luan/) ở Isipatana.

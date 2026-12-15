@@ -32,12 +32,12 @@ Khi Đức Phật và Tôn giả [A-nan](/tra-cuu/ananda/) vào thành, những 
     <p class="pali">Ahaṁ nāgova saṅgāme,<br/>cāpato patitaṁ saraṁ;<br/>Ativākyaṁ titikkhissaṁ,<br/>dussīlo hi bahujjano.<br/><br/>Dantaṁ nayanti samitiṁ,<br/>dantaṁ rājābhirūhati;<br/>Danto seṭṭho manussesu,<br/>yotivākyaṁ titikkhati.<br/><br/>Varamassatarā dantā,<br/>ājānīyā ca sindhavā;<br/>Kuñjarā ca mahānāgā,<br/>attadanto tato varaṁ.</p>
     <p class="viet">Ta như voi giữa trận<br/>Hứng chịu cung tên rơi,<br/>Chịu đựng mọi phỉ báng.<br/>Ác giới rất nhiều người.<br/><br/>Voi luyện, đưa dự hội,<br/>Ngựa luyện, được vua cưỡi,<br/>Người luyện, bậc tối thượng<br/>Chịu đựng mọi phỉ báng.<br/><br/>Tốt thay, con la thuần,<br/>Thuần chủng loài ngựa xinh.<br/>Đại tượng, voi có ngà.<br/>Tự điều mới tối thượng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp320-333/pli/ms</a> (duyên khởi <span class="pali">Attadantavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Attadantavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -64,6 +64,6 @@ Câu trả lời của Đức Phật với Tôn giả A-nan đáng để mang th
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp320-333/pli/ms](https://suttacentral.net/dhp320-333/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Voi: [suttacentral.net/dhp320-333/vi/phantuananh](https://suttacentral.net/dhp320-333/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp320/en/sujato](https://suttacentral.net/dhp320/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Attadantavatthu" (chuyện bậc tự điều phục); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Attadantavatthu" (chuyện bậc tự điều phục); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)

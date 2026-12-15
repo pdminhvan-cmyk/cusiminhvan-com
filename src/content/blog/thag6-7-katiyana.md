@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Cây đèn có ngọn lửa yếu ớt bị vùi dập bởi ngọn gió tựa như giống dây leo, cũng tương tự như vậy, này người dòng dõi Inda, trong khi không bám víu, ngươi hãy giũ bỏ Ma Vương, có tham ái đã được xa lìa ở các cảm thọ, ngươi đây hãy chờ đợi thời điểm, ngay ở nơi này, có trạng thái mát mẻ.”</p>
 <p class="viet">Đại đức trưởng lão Kātiyāna đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kātiyāna.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu như tiếng chuông thức: này Kātiyāna, hãy đứng lên, ngồi xuống, chớ ngủ nhiều, hãy tỉnh thức, chớ để Thần Chết, kẻ thân quyến của xao lãng, thắng kẻ lười bằng mưu kế.

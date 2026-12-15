@@ -36,12 +36,12 @@ Từ nơi Hương thất, bằng thiên nhĩ thanh tịnh siêu phàm, Đức Th
     <p class="han">諸佛興快，　　說經道快，<br/>眾聚和快，　　和則常安。</p>
     <p class="viet">Vui thay, Phật ra đời!<br/>Vui thay, Pháp được giảng!<br/>Vui thay, Tăng hòa hợp!<br/>Hòa hợp tu, vui thay!</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Sambahulabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sambahulabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210, T 0567b15).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chư Phật hưng khoái, thuyết kinh đạo khoái; chúng tụ hòa khoái, hòa tắc thường an.</em><br/>
 <strong>Nghĩa từ:</strong> 諸佛 <em>chư Phật</em> = các đức Phật · 興 <em>hưng</em> = hưng khởi, xuất hiện (ra đời) · 快 <em>khoái</em> = vui, an lạc · 說經 <em>thuyết kinh</em> = giảng kinh, giảng Pháp · 道 <em>đạo</em> = đạo, chánh đạo · 眾聚 <em>chúng tụ</em> = Tăng chúng vân tập · 和 <em>hòa</em> = hòa hợp · 常安 <em>thường an</em> = thường được an ổn.</p>
@@ -75,6 +75,6 @@ Câu chuyện năm trăm vị tỳ-kheo là phép thử nhẹ nhàng cho điều
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phật Đà.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp194/en/sujato](https://suttacentral.net/dhp194/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Chư tỳ-kheo" (Sambahulabhikkhuvatthu); bản Việt tham khảo kinhphapcu.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Chư tỳ-kheo" (Sambahulabhikkhuvatthu); bản Việt tham khảo .

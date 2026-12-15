@@ -11,7 +11,7 @@ heroAlt: "Minh họa Chứng Đạo Ca"
 faq:
   - { q: "Chứng Đạo Ca của ai?", a: "Thiền sư Vĩnh Gia Huyền Giác (665–713) đời Đường." }
   - { q: "Bản dịch Việt phổ biến?", a: "Bản dịch thơ của Trúc Thiên là một bản được lưu hành rộng." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch (phatphapungdung.com)"
+source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
 index: false
 ---
 
@@ -28,12 +28,12 @@ Văn bản trong Đại Chính tạng (T2014) ghi Đường Thận Thủy sa-mô
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tuyệt học vô vi gian đạo nhân, bất trừ vọng tưởng bất cầu chân; vô minh thực tính tức Phật tính, huyễn hoa không thân tức pháp thân.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 395c09-c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Dứt học, vô vi ấy đạo nhân,</p>
 <p class="viet">Không trừ vọng tưởng, chẳng cầu chân.</p>
 <p class="viet">Tánh thực vô minh tức Phật tánh,</p>
 <p class="viet">Thân không ảo hóa tức pháp thân.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Mục lục sáu phần
 
@@ -64,5 +64,5 @@ Bài ca không trình bày giáo lý theo hệ thống mà nối các hình ản
 ## Nguồn tham khảo
 
 - Hán: T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch, đăng tại phatphapungdung.com (trích một phần).
+- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

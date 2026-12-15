@@ -37,12 +37,12 @@ Nghe con gái một đời bố thí, giữ giới nay sinh về cõi phước l
     <p class="han">今歡後歡，　　為善兩歡，<br/>厥為自祐，　　受福悅豫。</p>
     <p class="viet">Nay sướng, đời sau sướng,<br/>Làm phước, hai đời sướng.<br/>Nó sướng: “Ta làm thiện”,<br/>Sanh cõi lành, sướng hơn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Sumanadevīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sumanadevīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562b12).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kim hoan hậu hoan, vi thiện lưỡng hoan; quyết vi tự hựu, thọ phúc duyệt dự.</em><br/>
 <strong>Nghĩa từ:</strong> 今 <em>kim</em> = nay, hiện tại · 歡 <em>hoan</em> = vui mừng, hoan hỷ · 後 <em>hậu</em> = về sau · 為善 <em>vi thiện</em> = làm điều lành · 兩 <em>lưỡng</em> = cả hai (đời) · 厥 <em>quyết</em> = ấy, đó · 自祐 <em>tự hựu</em> = tự được phúc che chở · 受福 <em>thọ phúc</em> = hưởng phúc · 悅豫 <em>duyệt dự</em> = vui sướng, an vui.</p>
@@ -74,7 +74,7 @@ Câu chuyện Sumanā là phép thử cho từng vế. "Đời này sướng": c
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp18/en/sujato](https://suttacentral.net/dhp18/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Nàng Sumanādevī" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).
 </content>

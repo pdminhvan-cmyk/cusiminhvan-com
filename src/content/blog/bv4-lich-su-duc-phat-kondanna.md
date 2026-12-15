@@ -87,7 +87,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Thần thông ấy và (thiền) định đã được phát triển toàn diện bằng trí tuệ của đấng Chiến Thắng là vô song, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đức Phật Koṇḍañña, bậc có niềm vinh quang, đã Niết Bàn tại tu viện Canda. Ngôi bảo tháp đẹp đẽ (dành cho vị ấy) đã được dựng lên cao bảy do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Koṇḍañña là phần thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv4/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

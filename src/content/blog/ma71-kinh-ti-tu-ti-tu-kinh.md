@@ -164,4 +164,4 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 - Hán: Trung A-hàm, T26, quyển 16, kinh số 71: [CBETA T0026_016](https://cbetaonline.dila.edu.tw/zh/T0026_016)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma71/vi/tue_sy](https://suttacentral.net/ma71/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma71](https://suttacentral.net/ma71)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

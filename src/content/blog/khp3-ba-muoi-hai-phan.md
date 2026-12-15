@@ -40,7 +40,7 @@ Bản Việt do [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/) dịch, đăn
 <div class="kinh"><div class="kinh-head">Ba Mươi Hai Phần - Khp 3 (Dvattiṁsākāra)</div><div class="kinh-body">
 <p class="pali">Atthi imasmiṁ kāye—Kesā lomā nakhā dantā taco, maṁsaṁ nhāru aṭṭhi aṭṭhimiñjaṁ vakkaṁ, hadayaṁ yakanaṁ kilomakaṁ pihakaṁ papphāsaṁ, antaṁ antaguṇaṁ udariyaṁ karīsaṁ matthaluṅgaṁ, pittaṁ semhaṁ pubbo lohitaṁ sedo medo, assu vasā kheḷo siṅghāṇikā lasikā muttanti.<br/>Dvattiṁsākāraṁ.</p>
 <p class="viet">Trong thân này có: tóc, lông, móng, răng, da, thịt, gân, xương, tủy, thận, tim, gan, hoành cách mô, lá lách, phổi, ruột, màng ruột, bụng, phân, mật, đàm, mủ, máu, mồ hôi, mỡ, nước mắt, mỡ da, nước miếng, nước mủ, chất nhờn ở khớp, nước tiểu và não trong đầu.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp3/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp3/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp3/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp3/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp3/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp3/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ba mươi mốt và ba mươi hai

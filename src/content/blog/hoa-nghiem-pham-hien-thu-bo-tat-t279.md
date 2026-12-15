@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "hiền thủ", "đức tin"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), bản 80 quyển"
 heroImage: "/images/posts/hoa-nghiem-hien-thu-hero-v1.webp"
 heroAlt: "Kinh Hoa Nghiêm phẩm Hiền Thủ — chữ Hán 信為道元功德母"
-source: "CBETA, T10, no. 279 (Thật-xoa-nan-đà dịch, đời Đường), quyển 14 · Bản Việt: HT. Thích Trí Tịnh dịch, trên rongmotamhon.net · Pāli MN 70: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T10, no. 279 (Thật-xoa-nan-đà dịch, đời Đường), quyển 14 · Bản Việt: HT. Thích Trí Tịnh dịch · Pāli MN 70: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -20,7 +20,7 @@ index: false
 
 Phẩm Hiền Thủ nối tiếp ngay sau phẩm Tịnh Hạnh, ở quyển 14 bản Hoa Nghiêm của Ngài **Thật-xoa-nan-đà** (đời Đường). Toàn phẩm gần như là kệ. Bài đọc phần đầu của phẩm, nơi định nghĩa tâm Bồ-đề và lòng tin; phần sau của phẩm mô tả các cảnh giới, tam-muội của Bồ-tát bằng hình ảnh rất phong phú, bài không đi vào.
 
-Bản Việt trích là của **HT. Thích Trí Tịnh** (rongmotamhon.net), dịch theo thể thơ bảy chữ. Bản Việt dịch sát ý từng câu kệ; người đọc có thể đối chiếu từng dòng với Hán văn và phiên âm đi kèm.
+Bản Việt trích là của **HT. Thích Trí Tịnh**, dịch theo thể thơ bảy chữ. Bản Việt dịch sát ý từng câu kệ; người đọc có thể đối chiếu từng dòng với Hán văn và phiên âm đi kèm.
 
 ## Lời mời của Văn-thù
 
@@ -55,7 +55,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh** (rongmotamhon.net), d�
 <p class="viet">Những công đức đó chẳng lường được</p>
 <p class="viet">Nay tôi tùy sức, nói ít phần</p>
 <p class="viet">Như một giọt nước trong biển lớn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hiền Thủ mở đầu rất khiêm tốn: công đức ấy không lường được, tôi chỉ nói "như một giọt nước trong biển lớn".
@@ -123,7 +123,7 @@ Hiền Thủ mở đầu rất khiêm tốn: công đức ấy không lường �
 <p class="viet">Cũng tin Phật tử đạo tu hành</p>
 <p class="viet">Và tin vô thượng đại bồ đề</p>
 <p class="viet">Do đây Bồ Tát phát tâm nguyện.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b08–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b08–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mấy ý rõ ràng:
@@ -207,7 +207,7 @@ Mấy ý rõ ràng:
 <p class="viet">Tin hay sanh trưởng cây bồ đề</p>
 <p class="viet">Tin hay thêm lớn trí tối thắng</p>
 <p class="viet">Tin hay thị hiện tất cả Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b18–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b18–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ nói lòng tin làm được những gì; đọc kỹ thì thấy toàn là việc của tâm:
@@ -258,7 +258,7 @@ Lòng tin trong kinh không phải để xin điều gì, mà là hạt giống 
 <p class="viet">Học là siêng tu bực công đức,</p>
 <p class="viet">Nơi giới và học thường thuận làm</p>
 <p class="viet">Thời được chư Phật luôn khen ngợi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072c01–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072c01–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này cho thấy lòng tin không dừng ở cảm xúc: tin thì giữ giới, tu học; giữ giới, tu học thì đầy đủ công đức. "Giới hay khai phát gốc bồ đề". Tin mà không đổi cách sống thì chưa phải lòng tin như kinh nói.
@@ -300,7 +300,7 @@ So sánh:
 
 ## Nguồn tham khảo
 
-- **Hán văn T279:** CBETA, T10, no. 279, 大方廣佛華嚴經, 唐 實叉難陀譯, quyển 14 — <a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0279_014</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T279:** HT. Thích Trí Tịnh dịch, "Kinh Đại Phương Quảng Phật Hoa Nghiêm", quyển 14 — <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
-- **Pāli MN 70:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/mn70/pli/ms" target="_blank" rel="noopener">suttacentral.net/mn70</a>; bản Việt HT. Thích Minh Châu, Kinh Trung Bộ.
+- **Hán văn T279:** CBETA, T10, no. 279, 大方廣佛華嚴經, 唐 實叉難陀譯, quyển 14 — <a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T279:** HT. Thích Trí Tịnh dịch, "Kinh Đại Phương Quảng Phật Hoa Nghiêm", quyển 14 — <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
+- **Pāli MN 70:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/mn70/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Trung Bộ.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

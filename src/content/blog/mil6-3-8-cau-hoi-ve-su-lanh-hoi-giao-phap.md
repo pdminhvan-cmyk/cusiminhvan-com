@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi và câu đáp · Mil 6.3.8 Dhammābhisamayapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, ye te sammā paṭipajjanti, tesaṁ sabbesaṁyeva dhammābhisamayo hoti, udāhu kassaci na hotī”ti? “Kassaci, mahārāja, hoti, kassaci na hotī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, đối với những vị thực hành đúng đắn, thì có sự lãnh hội Giáo Pháp cho toàn bộ tất cả, hay là chỉ có đối với vị nào đó? … Tâu đại vương, có đối với vị nào đó, không có đối với vị nào đó.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thực hành đúng là điều kiện cần, nhưng chưa đủ.
@@ -60,7 +60,7 @@ Thực hành đúng là điều kiện cần, nhưng chưa đủ.
 <div class="kinh"><div class="kinh-head">Mười sáu hạng · Mil 6.3.8 Dhammābhisamayapañha</div><div class="kinh-body">
 <p class="pali">“Tiracchānagatassa, mahārāja, suppaṭipannassāpi dhammābhisamayo na hoti, pettivisayūpapannassa … micchādiṭṭhikassa … kuhakassa … mātughātakassa … pitughātakassa … arahantaghātakassa … saṅghabhedakassa … lohituppādakassa … theyyasaṁvāsakassa … titthiyapakkantassa … bhikkhunidūsakassa … terasannaṁ garukāpattīnaṁ aññataraṁ āpajjitvā avuṭṭhitassa … paṇḍakassa … ubhatobyañjanakassa suppaṭipannassāpi dhammābhisamayo na hoti … yopi manussadaharako ūnakasattavassiko, tassa suppaṭipannassāpi dhammābhisamayo na hoti. Imesaṁ kho, mahārāja, soḷasannaṁ puggalānaṁ suppaṭipannānampi dhammābhisamayo na hotī”ti.</p>
 <p class="viet">“Tâu đại vương, đối với thú vật cho dầu đã thực hành tốt đẹp cũng không có sự lãnh hội Giáo Pháp, đối với kẻ đã tái sanh vào cảnh giới ngạ quỷ, đối với kẻ có tà kiến, đối với kẻ xảo trá, đối với kẻ giết mẹ, đối với kẻ giết cha, đối với kẻ giết A-la-hán, đối với kẻ chia rẽ hội chúng, đối với kẻ làm chảy máu (đức Phật), đối với kẻ trộm tướng mạo (tỳ khưu), đối với kẻ đã đi theo ngoại đạo, đối với kẻ làm nhơ tỳ khưu ni, đối với kẻ chưa được thoát tội sau khi đã vi phạm tội nào đó trong mười ba tội nặng, đối với kẻ vô căn, đối với kẻ lưỡng căn, cho dầu đã thực hành tốt đẹp cũng không có sự lãnh hội Giáo Pháp. Ngay cả con người là đứa bé trai chưa đủ bảy tuổi, đối với vị ấy cho dầu đã thực hành tốt đẹp cũng không có sự lãnh hội Giáo Pháp. Tâu đại vương, đối với mười sáu cá nhân này cho dầu đã thực hành tốt đẹp cũng không có sự lãnh hội Giáo Pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đa số là người mang [tà kiến](/tra-cuu/ta-kien/) hoặc trọng nghiệp; đứa trẻ là trường hợp khác hẳn.
@@ -70,7 +70,7 @@ Thực hành đúng là điều kiện cần, nhưng chưa đủ.
 <div class="kinh"><div class="kinh-head">Tâm trẻ còn yếu · Mil 6.3.8 Dhammābhisamayapañha</div><div class="kinh-body">
 <p class="pali">Ūnakasattavassiko, mahārāja, tena dubbalena cittena parittakena mandena avibhūtena na sakkoti garukaṁ bhārikaṁ vipulaṁ mahatiṁ asaṅkhataṁ nibbānadhātuṁ paṭivijjhituṁ.</p>
 <p class="viet">“Tâu đại vương, thêm nữa tâm của người chưa đủ bảy tuổi là không mạnh mẽ, yếu đuối, nhỏ nhoi, ít ỏi, chút xíu, lờ đờ, chưa được phát triển; còn cảnh giới vô vi Niết Bàn là quan trọng, nghiêm trọng, rộng lớn, vĩ đại. Tâu đại vương, người chưa đủ bảy tuổi với tâm yếu đuối, nhỏ nhoi, lờ đờ, chưa được phát triển ấy không thể thấu triệt cảnh giới vô vi Niết Bàn quan trọng, nghiêm trọng, rộng lớn, vĩ đại được.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lý do không phải đạo đức mà là sức của tâm.
@@ -80,7 +80,7 @@ Lý do không phải đạo đức mà là sức của tâm.
 <div class="kinh"><div class="kinh-head">Ví dụ núi Sineru · Mil 6.3.8 Dhammābhisamayapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, sinerupabbatarājā garuko bhāriko vipulo mahanto, api nu kho taṁ, mahārāja, puriso attano pākatikena thāmabalavīriyena sakkuṇeyya sinerupabbatarājānaṁ uddharitun”ti? “Dubbalattā, bhante, purisassa, mahantattā sinerupabbatarājassā”ti.</p>
 <p class="viet">“Tâu đại vương, giống như núi chúa Sineru là quan trọng, nghiêm trọng, rộng lớn, vĩ đại, tâu đại vương, phải chăng người nam với sức mạnh, sức lực, và sự tinh tấn bình thường của bản thân có thể nhấc lên núi chúa Sineru ấy? … Thưa ngài, vì sức lực yếu kém của người nam, vì tính chất vĩ đại của núi chúa Sineru.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một sức lực bình thường không nâng nổi một vật vĩ đại.
@@ -90,7 +90,7 @@ Một sức lực bình thường không nâng nổi một vật vĩ đại.
 <div class="kinh"><div class="kinh-head">Ví dụ ngọn lửa yếu · Mil 6.3.8 Dhammābhisamayapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, abaladubbalaparittaappathokamandaggi bhaveyya, api nu kho, mahārāja, tāvatakena mandena agginā sakkā sadevake loke andhakāraṁ vidhamitvā ālokaṁ dassetun”ti? “Mandattā, bhante, aggissa, lokassa mahantattā”ti.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như ngọn lửa không mạnh mẽ, yếu đuối, nhỏ nhoi, ít ỏi, chút xíu, lờ đờ. Tâu đại vương, phải chăng có thể xua tan bóng tối và phô bày ánh sáng ở thế gian có cả chư Thiên bằng ngọn lửa lờ đờ? … Thưa ngài, vì tính chất lờ đờ của ngọn lửa, và tính chất vĩ đại của thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ánh sáng trí tuệ cần đủ mạnh để xua bóng tối [vô minh](/tra-cuu/vo-minh/).
@@ -100,7 +100,7 @@ Một sức lực bình thường không nâng nổi một vật vĩ đại.
 <div class="kinh"><div class="kinh-head">Kết luận · Mil 6.3.8 Dhammābhisamayapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, ūnakasattavassikassa cittaṁ abalaṁ dubbalaṁ parittaṁ appaṁ thokaṁ mandaṁ avibhūtaṁ, mahatī asaṅkhatā nibbānadhātu. So tena dubbalena cittena parittakena mandena avibhūtena na sakkoti mahatiṁ asaṅkhataṁ nibbānadhātuṁ paṭivijjhituṁ, tena kāraṇena ūnakasattavassikassa suppaṭipannassāpi dhammābhisamayo na hotī”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế tâm của người chưa đủ bảy tuổi là không mạnh mẽ, yếu đuối, nhỏ nhoi, ít ỏi, chút xíu, lờ đờ, chưa được phát triển, và cảnh giới vô vi Niết Bàn là vĩ đại. Người ấy với tâm yếu đuối, nhỏ nhoi, lờ đờ, chưa được phát triển ấy không thể thấu triệt cảnh giới vô vi Niết Bàn vĩ đại được. Vì lý do ấy, đối với người chưa đủ bảy tuổi, cho dầu đã thực hành tốt đẹp cũng không có sự lãnh hội Giáo Pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết gom lại ý của cả bốn ví dụ.

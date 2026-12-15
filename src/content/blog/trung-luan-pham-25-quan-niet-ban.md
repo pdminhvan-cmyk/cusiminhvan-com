@@ -12,7 +12,7 @@ faq:
   - { q: "Trung luận định nghĩa Niết-bàn thế nào?", a: "Kệ 3 phẩm 25: không đắc, không tới, không đoạn, không thường, không sinh, không diệt, đó gọi là Niết-bàn. Long Thọ định nghĩa bằng phủ định, vì mọi khẳng định đều kéo Niết-bàn về phía có hoặc không." }
   - { q: "Niết-bàn và thế gian không khác nhau có nghĩa là gì?", a: "Kệ 19-20 nói không có mảy may sai biệt giữa thật tế của Niết-bàn và thật tế của thế gian. Thanh Mục giải thích vì mọi pháp không sinh không diệt nên hai bên bình đẳng. Câu này không có nghĩa đời sống trong khổ đã là Niết-bàn; nó nói về bản tánh không của cả hai." }
   - { q: "Như Lai sau khi diệt độ còn hay không theo phẩm 25?", a: "Kệ 17 nói không thể nói Như Lai sau diệt độ là có, là không, vừa có vừa không, hay chẳng có chẳng không. Đây là bốn câu mà kinh A-hàm gọi là vô ký, đức Phật không trả lời." }
-source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh · Phạn văn GRETIL"
 draft: false
 index: false
 ---
@@ -21,7 +21,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là phần 3/4 của đợt hai loạt Trung luận. Phẩm 25, tên Hán <span class="han">觀涅槃品</span> <span class="hanviet-inline">(Quán Niết-bàn phẩm)</span>, nằm ở quyển 4 của T1564, có 24 kệ. Phẩm mở bằng lời phản biện: nếu tất cả pháp đều không, không sinh không diệt, thì đoạn cái gì, diệt cái gì mà gọi là Niết-bàn? Bản Việt các kệ là của Thiền sư Nhất Hạnh (langmai.org); chữ Hán theo CBETA, âm Hán Việt do trang biên soạn.
+Đây là phần 3/4 của đợt hai loạt Trung luận. Phẩm 25, tên Hán <span class="han">觀涅槃品</span> <span class="hanviet-inline">(Quán Niết-bàn phẩm)</span>, nằm ở quyển 4 của T1564, có 24 kệ. Phẩm mở bằng lời phản biện: nếu tất cả pháp đều không, không sinh không diệt, thì đoạn cái gì, diệt cái gì mà gọi là Niết-bàn? Bản Việt các kệ là của Thiền sư Nhất Hạnh; chữ Hán theo CBETA, âm Hán Việt do trang biên soạn.
 
 ## Kệ 3: định nghĩa bằng sáu cái không
 
@@ -30,7 +30,7 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô đắc diệc vô chí, bất đoạn diệc bất thường, bất sinh diệc bất diệt, thị thuyết danh Niết-bàn.</p>
 <p class="pali" lang="sa-Latn">aprahīṇam asaṃprāptam anucchinnam aśāśvatam /<br>aniruddham anutpannam etan nirvāṇam ucyate // (25.3)</p>
 <p class="viet">Không đắc cũng không tới<br>Không đoạn cũng không thường<br>Không sinh cũng không diệt<br>Đó gọi là Niết bàn.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.34c26-c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.3 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán Niết bàn (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.34c26-c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.3 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán Niết bàn (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Bản Phạn bắt đầu bằng *aprahīṇam*, không bị đoạn trừ, và *asaṃprāptam*, không được đạt tới. Niết-bàn không phải một vật để bỏ hay để nắm. Kệ 4 đến 8 tiếp tục: nếu Niết-bàn là *có* thì phải có tướng già chết và là pháp hữu vi; nếu là *không* thì cũng phải nương vào cái có mới gọi được là không.
@@ -46,7 +46,7 @@ Bản Phạn bắt đầu bằng *aprahīṇam*, không bị đoạn trừ, và 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Phật kinh trung thuyết, đoạn hữu đoạn phi hữu; thị cố tri Niết-bàn, phi hữu diệc phi vô.</p>
 <p class="pali" lang="sa-Latn">prahāṇaṃ cābravīc chāstā bhavasya vibhavasya ca /<br>tasmān na bhāvo nābhāvo nirvāṇam iti yujyate // (25.10)</p>
 <p class="viet">Như trong kinh Bụt nói<br>Đoạn có và đoạn không<br>Mà ta biết Niết bàn<br>Không có cũng không không</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.35b09-b10 và p.35b14-b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.9-10 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.35b09-b10 và p.35b14-b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.9-10 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Kệ 9 cho thấy sinh tử và Niết-bàn không phải hai nơi chốn mà là hai cách hiện hữu: nương các duyên (*upādāya pratītya*) thì là vòng luân chuyển, không còn nương thì gọi là Niết-bàn. Kệ 10 dẫn lời Phật dạy đoạn *có* và đoạn *không có*. Thanh Mục giải thích ngay sau kệ: “有名三有，非有名三有斷滅” <span class="hanviet-inline">(hữu danh tam hữu, phi hữu danh tam hữu đoạn diệt)</span>, tức *có* là ba cõi, *không có* là sự đoạn diệt của ba cõi (CBETA, T30n1564, q.4, p.35b16, <a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>). Đã dạy đoạn cả hai thì Niết-bàn không thể là một trong hai.
@@ -62,7 +62,7 @@ Kệ 9 cho thấy sinh tử và Niết-bàn không phải hai nơi chốn mà l�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Niết-bàn chi thật tế, cập dữ thế gian tế, như thị nhị tế giả, vô hào ly sai biệt.</p>
 <p class="pali" lang="sa-Latn">nirvāṇasya ca yā koṭiḥ koṭiḥ saṃsaraṇasya ca /<br>na tayor antaraṃ kiṃcit susūkṣmam api vidyate // (25.20)</p>
 <p class="viet">Thật chất của Niết bàn,<br>Thật chất của thế gian,<br>Thật chất hai thứ ấy<br>Không mảy may sai khác.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.36a04-a05 và p.36a10-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.19-20 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.36a04-a05 và p.36a10-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.19-20 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Đây là hai kệ được trích nhiều nhất của Trung luận. Bản Phạn dùng *saṃsāra* (luân hồi) chứ không phải *thế gian* chung chung, và chữ *koṭi* (biên, giới hạn) mà bản Hán dịch là <span class="han">際</span> <span class="hanviet-inline">(tế)</span>. Thanh Mục nói vì mọi pháp không sinh không diệt nên thế gian và Niết-bàn không phân biệt. Đọc trung lập, đây là nhận định về bản tánh không của cả hai, không phải lời nói rằng khổ đau thường ngày đã là Niết-bàn.
@@ -74,7 +74,7 @@ Kệ 9 cho thấy sinh tử và Niết-bàn không phải hai nơi chốn mà l�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư pháp bất khả đắc, diệt nhất thiết hí luận, vô nhân diệc vô xứ, Phật diệc vô sở thuyết.</p>
 <p class="pali" lang="sa-Latn">sarvopalambhopaśamaḥ prapañcopaśamaḥ śivaḥ /<br>na kva cit kasyacit kaścid dharmo buddhena deśitaḥ // (25.24)</p>
 <p class="viet">Các pháp không nắm được<br>Diệt hết mọi hí luận<br>Không người cũng không xứ<br>Bụt cũng không nói gì.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.36b02-b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.24 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.4, p.36b02-b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a>) · Phạn: Mūlamadhyamakakārikā 25.24 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Kệ kết của phẩm gọi trạng thái ấy là *prapañcopaśama*, sự lắng dịu của [hý luận](/tra-cuu/hy-luan-papanca/). Câu *Phật không nói pháp nào* không phủ nhận bốn mươi lăm năm thuyết pháp; nó nói không có pháp nào có tự tánh được truyền từ người này sang người kia.
@@ -119,6 +119,6 @@ Kệ kết của phẩm gọi trạng thái ấy là *prapañcopaśama*, sự l�
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T30, no. 1564, 中論, quyển 4 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán Niết bàn - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">langmai.org</a>.
+- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán Niết bàn - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-niet-ban/" target="_blank" rel="noopener">bản gốc</a>.
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** MN 72 Aggivacchagotta, SA 962, MN 63 Cūḷamāluṅkya.

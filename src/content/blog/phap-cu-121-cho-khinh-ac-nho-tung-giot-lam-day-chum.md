@@ -35,12 +35,12 @@ Ngài dạy: đừng bao giờ xem một việc làm xấu là nhỏ rồi bỏ 
     <p class="han">莫輕小惡，以為無殃，<br/>水渧雖微，漸盈大器，<br/>凡罪充滿，從小積成。</p>
     <p class="viet">Chớ chê khinh điều ác,<br/>Cho rằng "chưa đến mình",<br/>Như nước nhỏ từng giọt,<br/>Rồi bình cũng đầy tràn.<br/>Người ngu chứa đầy ác,<br/>Do chất chứa dần dần.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Asaññataparikkhāravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Asaññataparikkhāravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0565a03).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Mạc khinh tiểu ác, dĩ vi vô ương; thuỷ đế tuy vi, tiệm doanh đại khí; phàm tội sung mãn, tùng tiểu tích thành.</em><br/>
 <strong>Nghĩa từ:</strong> 莫 <em>mạc</em> = chớ, đừng · 輕 <em>khinh</em> = coi nhẹ · 小惡 <em>tiểu ác</em> = điều ác nhỏ · 殃 <em>ương</em> = tai ương, họa · 渧 <em>đế</em> = giọt nước · 微 <em>vi</em> = nhỏ, vi tế · 漸 <em>tiệm</em> = dần dần · 盈 <em>doanh</em> = (chứa) đầy · 大器 <em>đại khí</em> = chiếc chum/vò lớn · 充滿 <em>sung mãn</em> = chứa đầy · 從小積成 <em>tùng tiểu tích thành</em> = từ cái nhỏ góp lại mà thành.</p>
@@ -72,6 +72,6 @@ Tích truyện là phép thử rất đời cho câu kệ. Để một chiếc g
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ác Hạnh.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp121/en/sujato](https://suttacentral.net/dhp121/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện vị tỳ-kheo không giữ gìn đồ dùng (Asaññataparikkhāravatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

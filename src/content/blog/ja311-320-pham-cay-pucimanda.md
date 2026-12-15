@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: Đức Phật ngồi thiền trong ngôi đình mái
 faq:
   - { q: "Ja 316 liên quan gì đến Hạnh Tạng?", a: "SuttaCentral ghi Ja 316 (Con Thỏ) được kể lại trong Cp 10 (Hạnh của Con Thỏ Hiền Trí): con thỏ không có gì để cúng dường nên hiến chính thân mình." }
   - { q: "Bài kệ Ja 313 nói gì?", a: "Bị chặt tay chân, tai mũi, vị thuyết về nhẫn nại vẫn chúc vị vua ấy sống lâu, vì \"những người như ta không nổi giận\"; hai kệ sau nói vua Kāsi chịu quả cay đắng trong địa ngục." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja311 đến ja320). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja311 đến ja320). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja311 đến ja320 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Cây Pucimanda (<span class="pali">Pucimandavagga</span>) là phẩm thứ hai của Nhóm Bốn Kệ Ngôn, lấy tên theo Ja 311 (cây pucimanda, tức cây nimba). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm nằm ở phần 32-04, bài kệ số 548-587.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Cây Pucimanda trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-06.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Cây Pucimanda](http://budsas.net/uni/u-kinh-tieubo6/tb6-06.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Cây Pucimanda
 
@@ -48,7 +48,7 @@ Mỗi chuyện trong Nhóm Bốn Kệ Ngôn có bốn bài kệ. Dưới đây l
 <p class="viet">(549) "Phải chăng họ sẽ bắt được kẻ trộm, kẻ gây ra tội lỗi ở trong làng? Trong trường hợp ấy, việc gì đến cây Pucimanda đã được sanh ra và tồn tại ở trong rừng?"</p>
 <p class="viet">(550) "Này Thần cây Assattha, ngài không biết về kết cuộc của tôi và của kẻ trộm: Sau khi bắt được kẻ trộm, kẻ gây ra tội lỗi ở trong làng, những người của vua đem treo gã ở cọc cây nimba vót nhọn; ý của tôi lo ngại về điều ấy."</p>
 <p class="viet">(551) "Nên lo ngại về những điều đáng lo ngại. Nên phòng ngừa nỗi nguy hiểm ở tương lai. Vì sự nguy hiểm trong tương lai, người sáng trí xem xét cả hai đời (đời này và đời sau)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja311/pli/ms" target="_blank" rel="noopener">ja311:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja311/pli/ms" target="_blank" rel="noopener">ja311:1.1-4.4</a></span>
 </div></div>
 
 Kệ đầu đánh thức kẻ trộm nằm ngủ, kẻo người của vua bắt. Thần cây assattha hỏi: bắt trộm thì liên quan gì đến cây pucimanda? Thần cây pucimanda đáp: người ta treo kẻ trộm lên cọc gỗ nimba vót nhọn, nên tôi lo. Kệ cuối: nên lo ngại điều đáng lo, phòng ngừa nguy hiểm tương lai, người sáng trí xem xét cả hai đời.
@@ -61,7 +61,7 @@ Kệ đầu đánh thức kẻ trộm nằm ngủ, kẻo người của vua bắ
 <p class="viet">(553) "Thêm nữa, nếu những người tốt tranh cãi, họ cũng mau chóng hàn gắn lại. Còn những kẻ ngu bị tan rã, tựa như các bình bát đất; chúng không đạt đến sự hòa giải."</p>
 <p class="viet">(554) "Người biết lỗi đã vi phạm và người biết sự sám hối tội, những người này gặp gỡ nhau nhiều hơn thì sự liên kết giữa bọn họ không bị hư hoại."</p>
 <p class="viet">(555) "Người có khả năng tự mình hòa giải các sự va chạm của những người khác, chính người ấy là tốt hơn, với sự mang đi gánh nặng và sự nhận lãnh trách nhiệm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja312/pli/ms" target="_blank" rel="noopener">ja312:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja312/pli/ms" target="_blank" rel="noopener">ja312:1.1-4.4</a></span>
 </div></div>
 
 Bốn bài kệ về hòa giải: người trẻ khờ dại có chửi, có đánh, bậc trí vẫn tha thứ. Người tốt tranh cãi thì mau hàn gắn, kẻ ngu tan rã như bình bát đất. Biết lỗi mình và biết [sám hối](/tra-cuu/sam-hoi/) thì sự liên kết không hư hoại; ai tự mình hòa giải được va chạm của người khác là người gánh vác tốt hơn.
@@ -74,7 +74,7 @@ Bốn bài kệ về hòa giải: người trẻ khờ dại có chửi, có đ�
 <p class="viet">(557) "Người nào đã ra lệnh chặt đứt hai tay, hai chân, tai và mũi của ta, mong rằng vị vua ấy sống lâu, bởi vì những người như ta không nổi giận."</p>
 <p class="viet">(558) "Vào thời quá khứ, đã có vị Sa-môn với lời khen về kham nhẫn. Vua xứ Kāsi đã ra lệnh chém vị đã trú vững ở chính sự kham nhẫn ấy."</p>
 <p class="viet">(559) "Quả thành tựu của hành động thô bạo ấy đã là cay đắng, vua xứ Kāsi đã cảm thọ điều ấy khi bị đọa vào địa ngục."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja313/pli/ms" target="_blank" rel="noopener">ja313:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja313/pli/ms" target="_blank" rel="noopener">ja313:1.1-4.4</a></span>
 </div></div>
 
 Có người xin vị đại dũng sĩ hãy giận kẻ đã chặt tay chân, tai mũi mình, đừng hủy diệt xứ sở. Vị ấy đáp: mong vị vua ấy sống lâu, người như ta không nổi giận. Hai kệ sau nói về vị Sa-môn thuyết về kham nhẫn bị vua Kāsi ra lệnh chém, và quả cay đắng vua chịu trong địa ngục. Xem [nhẫn nhục](/tra-cuu/nhan-nhuc/).
@@ -87,7 +87,7 @@ Có người xin vị đại dũng sĩ hãy giận kẻ đã chặt tay chân, t
 <p class="viet">(561) "Trong khi bị nung nấu ở địa ngục với mọi hình thức, tròn đủ sáu chục ngàn năm, khi nào sẽ là sự chấm dứt (cho chúng tôi)?"</p>
 <p class="viet">(562) "Không có sự chấm dứt. Do đâu có sự chấm dứt? Sự chấm dứt không được nhìn thấy. Này các ông, bởi vì khi ấy, tội ác của tôi và của ông đã được làm ra."</p>
 <p class="viet">(563) "Chắc chắn rằng tôi đây, sau khi từ nơi này ra đi nhập vào tử cung của người nữ, tôi sẽ là người hào phóng, có đầy đủ giới hạnh, và sẽ làm nhiều việc thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja314/pli/ms" target="_blank" rel="noopener">ja314:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja314/pli/ms" target="_blank" rel="noopener">ja314:1.1-4.4</a></span>
 </div></div>
 
 Bốn bài kệ là lời những người trong địa ngục: chúng tôi sống xấu xa, có của mà không bố thí, không xây hòn đảo cho mình; bị nung nấu sáu chục ngàn năm, khi nào chấm dứt? Không thấy sự chấm dứt. Kệ cuối là lời nguyện: nếu được làm người sẽ hào phóng, đủ giới, làm nhiều việc thiện. Xem [địa ngục](/tra-cuu/dia-nguc/).
@@ -100,7 +100,7 @@ Bốn bài kệ là lời những người trong địa ngục: chúng tôi số
 <p class="viet">(565) "Tay chân này là thuộc về con người, ở thế gian gọi là anh em. Lời nói có sự tương đương với tay chân, này bạn, ta cho bạn phần thịt đùi."</p>
 <p class="viet">(566) "Người con trai trong khi nói 'cha ơi' làm rung động trái tim người cha. Lời nói có sự tương đương với trái tim, này bạn, ta cho bạn trái tim."</p>
 <p class="viet">(567) "Đối với người nào không có bạn bè ở trong làng, nơi ấy giống y như khu rừng. Lời nói có sự tương đương với tất cả, này bạn, ta cho bạn tất cả."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja315/pli/ms" target="_blank" rel="noopener">ja315:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja315/pli/ms" target="_blank" rel="noopener">ja315:1.1-4.4</a></span>
 </div></div>
 
 Bốn người xin thịt, mỗi người nhận phần tương xứng lời mình: lời thô lỗ được miếng bạc nhạc, lời gọi "anh em" được thịt đùi, lời gọi "cha ơi" được trái tim, lời nói rằng không có bạn thì làng cũng như rừng được tất cả. Bài kệ về lời nói ân cần.
@@ -113,7 +113,7 @@ Bốn người xin thịt, mỗi người nhận phần tương xứng lời mì
 <p class="viet">(569) "Tôi đã lấy đi bữa ăn tối của người giữ ruộng ấy gồm có hai xiên thịt nướng, một con kỳ đà, và một bình sữa. Này Bà-la-môn, cái này là phần tôi có. Ngài hãy ăn cái ấy rồi sống ở trong rừng."</p>
 <p class="viet">(570) "Xoài chín, nước lạnh, bóng cây dâm mát làm thích ý. Này Bà-la-môn, cái này là phần tôi có. Ngài hãy ăn cái ấy rồi sống ở trong rừng."</p>
 <p class="viet">(571) "Thỏ tôi không có mè, không có đậu, cững không có gạo. Ngài hãy ăn thịt tôi đã được nướng chín bằng ngọn lửa này, rồi sống ở trong rừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja316/pli/ms" target="_blank" rel="noopener">ja316:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja316/pli/ms" target="_blank" rel="noopener">ja316:1.1-4.4</a></span>
 </div></div>
 
 Bốn lời mời vị Bà-la-môn: bảy con cá hồng; thịt nướng, kỳ đà và bình sữa lấy của người giữ ruộng; xoài chín, nước lạnh và bóng mát. Con thỏ không có mè, đậu hay gạo, nên mời ăn thịt chính mình nướng trên lửa. SuttaCentral ghi chuyện này kể lại trong [Cp 10](/blog/cp10-hanh-cua-con-tho-hien-tri/). Xem [ba-la-mật](/tra-cuu/ba-la-mat/).
@@ -126,7 +126,7 @@ Bốn lời mời vị Bà-la-môn: bảy con cá hồng; thịt nướng, kỳ 
 <p class="viet">(573) "Chư Thiên, nhân loại, loài bốn chân, các loài chim, và các loài bò sát có thân hình to lớn, đều không có quyền hành về thân xác của mình, chúng từ bỏ mạng sống ngay trong lúc đang còn vui thích."</p>
 <p class="viet">(574) "Như vậy, hạnh phúc hay khổ đau ở loài người là bị dao động, không được ổn định, không thể trông đợi, rên rỉ và khóc lóc là không có lợi ích, tại sao quý vị lại gieo rắc lắm nỗi sầu muộn?"</p>
 <p class="viet">(575) "Những kẻ vô lại, những kẻ nghiện ngập, những kẻ vô học, những kẻ ngu si, những kẻ võ biền, những kẻ không rèn luyện, chúng nghĩ rằng người sáng suốt là 'kẻ ngu si,' chúng là những kẻ không rành rẽ về các pháp (thế gian)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja317/pli/ms" target="_blank" rel="noopener">ja317:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja317/pli/ms" target="_blank" rel="noopener">ja317:1.1-4.4</a></span>
 </div></div>
 
 Mọi người chỉ khóc người đã chết mà không khóc người sắp chết. Chư Thiên, người, thú, chim, rắn đều không làm chủ được thân, bỏ mạng ngay lúc đang vui. Hạnh phúc khổ đau đều dao động; khóc lóc vô ích. Kệ cuối: kẻ không rành pháp lại cho người sáng suốt là kẻ ngu. Xem [vô thường](/tra-cuu/vo-thuong/).
@@ -139,7 +139,7 @@ Mọi người chỉ khóc người đã chết mà không khóc người sắp 
 <p class="viet">(577) "Này ông, tôi thật sự không thể tin rằng gió có thể dời đi ngọn núi, nếu gió có thể dời đi ngọn núi thì gió có thể dời đi toàn bộ trái đất; và trường hợp nàng Sāmā đã qua đời mà nàng ấy đã nói rằng nàng vẫn khỏe mạnh."</p>
 <p class="viet">(578) "Nàng ấy chẳng những chưa qua đời mà nàng ấy còn không ưa thích người đàn ông khác. Nghe nói Sāmā chỉ ăn một bữa và mong mỏi chỉ mỗi ông thôi."</p>
 <p class="viet">(579) "Sāmā đã chọn lấy tôi, kẻ không thân thiết, thay vì người tình thân thiết lâu dài, đã chọn lấy kẻ không chung thủy thay vì người chung thủy, Sāmā cũng có thể chọn lấy người khác thay vì tôi; từ nơi này, tôi sẽ ra đi xa hơn nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja318/pli/ms" target="_blank" rel="noopener">ja318:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja318/pli/ms" target="_blank" rel="noopener">ja318:1.1-4.4</a></span>
 </div></div>
 
 Kệ đầu kể nàng Sāmā nói rằng nàng vẫn khỏe mạnh; người nghe không tin, cho rằng như gió dời được núi. Được biết nàng còn sống, chỉ ăn một bữa và mong chờ mình, người ấy đáp: Sāmā đã bỏ người tình lâu năm để chọn ta, rồi cũng có thể bỏ ta chọn người khác; ta sẽ đi xa hơn nữa.
@@ -152,7 +152,7 @@ Kệ đầu kể nàng Sāmā nói rằng nàng vẫn khỏe mạnh; người ng
 <p class="viet">(581) "Này chim, nếu tâm ý của ngươi không thiên về hành động xấu xa, sự xấu xa không làm ô nhiễm người hiền thiện, không chủ động."</p>
 <p class="viet">(582) "'Quyến thuộc của chúng ta ngồi kia,' nghĩ vậy nhiều kẻ kéo đến, rồi phạm vào nghiệp liên đới; ý của tôi lo ngại về điều ấy."</p>
 <p class="viet">(583) "Không phạm vào nghiệp liên đới, nếu tâm ý không sái quấy, sự xấu xa không làm ô nhiễm người hiền thiện, không nỗ lực."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja319/pli/ms" target="_blank" rel="noopener">ja319:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja319/pli/ms" target="_blank" rel="noopener">ja319:1.1-4.4</a></span>
 </div></div>
 
 Con chim đa đa sống sung sướng nhưng ở nơi hiểm nguy, hỏi phần số tương lai. Lời đáp: nếu tâm không nghiêng về việc ác thì điều ác không làm ô nhiễm người hiền. Chim lo: nghĩ "quyến thuộc ngồi kia", nhiều kẻ kéo đến, như vậy là phạm nghiệp liên đới; lời đáp lặp lại: không phạm nghiệp liên đới nếu tâm ý không sái quấy. Xem [nghiệp](/tra-cuu/nghiep/).
@@ -165,7 +165,7 @@ Con chim đa đa sống sung sướng nhưng ở nơi hiểm nguy, hỏi phần 
 <p class="viet">(585) "Có thể làm điều gì thì nên nói điều ấy, không thể làm điều gì thì không nên nói điều ấy. Các bậc sáng suốt biết rõ người nói mà không làm."</p>
 <p class="viet">(586) "Tâu thái tử, xin kính lễ ngài. Ngài quả đã đứng vững ở pháp chân thật. Đã bị lâm vào cảnh bất hạnh, tâm ý của ngài đây vẫn vui thích ở sự chân thật."</p>
 <p class="viet">(587) "Người nữ nào nghèo khó khi chồng nghèo khó, giàu có khi chồng giàu có, tâu bậc có danh tiếng, chính nàng ấy là người vợ hạng nhất của ngài, còn các phụ nữ khác là thuộc về đức vua, không xứng đáng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja320/pli/ms" target="_blank" rel="noopener">ja320:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja320/pli/ms" target="_blank" rel="noopener">ja320:1.1-4.4</a></span>
 </div></div>
 
 Kệ đầu chê kẻ không thí bỏ được cả điều dễ nhất, ngọn núi cho bằng lời nói. Kệ thứ hai: có thể làm thì nói, không thể làm thì đừng nói, bậc sáng suốt biết rõ kẻ nói mà không làm. Kệ thứ ba kính lễ người đứng vững ở chân thật; kệ cuối: người vợ cùng chồng nghèo khi nghèo, giàu khi giàu, là người vợ hạng nhất. Xem [chân thật](/tra-cuu/chan-that/).

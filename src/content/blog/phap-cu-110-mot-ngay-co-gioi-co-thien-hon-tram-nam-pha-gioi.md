@@ -38,12 +38,12 @@ Chú sa-di Saṅkicca nghe vậy liền xin đi — chính vì khoảnh khắc n
     <p class="han">若人壽百歲，遠正不持戒，<br/>不如生一日，守戒正意禪。</p>
     <p class="viet">Dầu sống một trăm năm,<br/>Ác giới, không thiền định,<br/>Tốt hơn sống một ngày,<br/>Trì giới, tu thiền định.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Saṅkiccasāmaṇeravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Saṅkiccasāmaṇeravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Thiên 述千品 (T04 no210, T 0564c07).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, viễn chính bất trì giới; bất như sinh nhất nhật, thủ giới chính ý thiền.</em><br/>
 <strong>Nghĩa từ:</strong> 壽 <em>thọ</em> = sống lâu · 百歲 <em>bách tuế</em> = trăm tuổi, trăm năm · 遠正 <em>viễn chính</em> = xa lìa điều chánh · 不持戒 <em>bất trì giới</em> = không giữ giới · 不如 <em>bất như</em> = chẳng bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 守戒 <em>thủ giới</em> = gìn giữ giới · 正意禪 <em>chính ý thiền</em> = tâm ngay thẳng, tu thiền định.</p>
@@ -73,6 +73,6 @@ Chính chú sa-di Saṅkicca là phép thử sống động cho câu kệ. Năm 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp110/en/sujato](https://suttacentral.net/dhp110/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sa-di Saṅkicca" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu "Thi Kệ Pháp Cú Kinh", Tịnh Minh).

@@ -60,7 +60,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Khi ấy, tài liệu cổ (porāṇikaṁ) đã nói rằng: “Vì lòng thương tưởng chúng sanh, đã có sự phân tán xá-lợi của bậc Đại Ẩn Sĩ Gotama.”</p>
 <p class="viet">Dứt Phần Giảng Giải về Việc Phân Chia Xá-Lợi.</p>
 <p class="viet">Phật Sử được chấm dứt.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv29/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv29/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv29/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv29/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv29/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv29/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

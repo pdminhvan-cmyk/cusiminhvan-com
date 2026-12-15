@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Sumedhā: ba người bạn dâng trú xá · Thi-ap 1 Sumedhā</div><div class="kinh-body">
 <p class="pali">“Bhagavati koṇāgamane, / Saṅghārāmamhi navanivesanamhi; / Sakhiyo tisso janiyo, / Vihāradānaṁ adāsimha.</p>
 <p class="viet">"Vào thời đức Thế Tôn Koṇāgamana, chúng tôi gồm ba người bạn gái thân thiết đã dâng cúng trú xá ở tại chỗ cư ngụ mới là tu viện của hội chúng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap1/pli/ms" target="_blank" rel="noopener">thi-ap1:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap1/pli/ms" target="_blank" rel="noopener">thi-ap1:3</a></span>
 </div></div>
 
 Thig 16.1 kể Sumedhā là công chúa con vua Koñca, thuyết phục cả hoàng gia rồi xuất gia; cuối bài kệ bà nhắc lại việc dâng trú xá này. Ký sự đi theo chiều ngược lại: bắt đầu từ việc dâng trú xá.
@@ -71,7 +71,7 @@ Thig 16.1 kể Sumedhā là công chúa con vua Koñca, thuyết phục cả ho�
 <div class="kinh"><div class="kinh-head">Dhanañjānī, Khemā và tôi · Thi-ap 1 Sumedhā</div><div class="kinh-body">
 <p class="pali">Idha sañcitakusalā, / susamiddhakulappajā; / Dhanañjānī ca khemā ca, / ahampi ca tayo janā.</p>
 <p class="viet">"Ở nơi này, do phước thiện đã được tích lũy, Dhanañjānī, Khemā, và tôi nữa, ba người đã là hậu duệ của các gia tộc vô cùng giàu có."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap1/pli/ms" target="_blank" rel="noopener">thi-ap1:6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap1/pli/ms" target="_blank" rel="noopener">thi-ap1:6</a></span>
 </div></div>
 
 Ba người bạn cùng làm một việc thiện, cùng đi qua nhiều đời. Ký sự cũng kể bà là bạn của bảy công chúa con vua Kikī thời đức Phật [Kassapa](/tra-cuu/kassapa-phat/).
@@ -81,7 +81,7 @@ Ba người bạn cùng làm một việc thiện, cùng đi qua nhiều đời.
 <div class="kinh"><div class="kinh-head">Niết Bàn do thỏa thích trong Giáo Pháp · Thi-ap 1 Sumedhā</div><div class="kinh-body">
 <p class="pali">So hetu ca so pabhavo, / Tammūlaṁ sāsane khamaṁ; / Paṭhamaṁ taṁ samodhānaṁ, / Taṁ dhammaratāya nibbānaṁ.</p>
 <p class="viet">"Nhân ấy, nguồn sanh khởi ấy, căn nguyên ấy, sự chăm chỉ ấy trong Giáo Pháp, sự liên kết đầu tiên ấy, việc Niết Bàn ấy là do sự thỏa thích trong Giáo Pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap1/pli/ms" target="_blank" rel="noopener">thi-ap1:18</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap1/pli/ms" target="_blank" rel="noopener">thi-ap1:18</a></span>
 </div></div>
 
 Câu kết gom lại toàn bộ ký sự: việc dâng trú xá là "sự liên kết đầu tiên", và điều giữ nó lại qua bao đời là lòng ưa thích Giáo Pháp.
@@ -91,7 +91,7 @@ Câu kết gom lại toàn bộ ký sự: việc dâng trú xá là "sự liên 
 <div class="kinh"><div class="kinh-head">Saṅkamanatthā: nằm làm cầu · Thi-ap 4 Saṅkamanatthā</div><div class="kinh-body">
 <p class="pali">Gharato nikkhamitvāna, / avakujjā nipajjahaṁ; / Anukampako lokanātho, / sirasi akkamī mama.</p>
 <p class="viet">"Tôi đã bước ra khỏi nhà, cúi mình, và nằm dài xuống. Bậc Thương Tưởng, đấng Bảo Hộ Thế Gian đã bước lên đỉnh đầu của tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap4/pli/ms" target="_blank" rel="noopener">thi-ap4:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap4/pli/ms" target="_blank" rel="noopener">thi-ap4:2</a></span>
 </div></div>
 
 Tên Saṅkamanatthā nghĩa là "người làm cầu". Cử chỉ này gợi chuyện ẩn sĩ Sumedha nằm xuống bùn cho đức Phật Dīpaṅkara bước qua trong Phật Sử; ở đây là một người nữ với đức Phật Vipassī.
@@ -101,7 +101,7 @@ Tên Saṅkamanatthā nghĩa là "người làm cầu". Cử chỉ này gợi ch
 <div class="kinh"><div class="kinh-head">Hoàng hậu tự hỏi mình đã làm điều lành nào · Thi-ap 6 Ekapiṇḍapātadāyikā</div><div class="kinh-body">
 <p class="pali">Rahogatā nisīditvā, / evaṁ cintesahaṁ tadā; / ‘Ādāya gamanīyaṁ hi, / kusalaṁ natthi me kataṁ.</p>
 <p class="viet">"Khi ấy, tôi đã đi đến nơi thanh vắng và ngồi xuống, tôi đã suy nghĩ như vầy: “Dầu đã đạt được vị thế xứng đáng, nhưng không điều lành nào đã được ta thực hiện!"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap6/pli/ms" target="_blank" rel="noopener">thi-ap6:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap6/pli/ms" target="_blank" rel="noopener">thi-ap6:2</a></span>
 </div></div>
 
 Người vợ của vua Bandhumā có địa vị cao nhất mà nhận ra mình chưa làm điều lành nào, sợ đọa địa ngục. Bà xin vua một vị sa-môn để tự tay dâng một bát vật thực.
@@ -111,7 +111,7 @@ Người vợ của vua Bandhumā có địa vị cao nhất mà nhận ra mình
 <div class="kinh"><div class="kinh-head">Một muỗng vật thực · Thi-ap 7 Kaṭacchubhikkhādāyikā</div><div class="kinh-body">
 <p class="pali">Sudinnaṁ me dānavaraṁ, / suyiṭṭhā yāgasampadā; / Kaṭacchubhikkhaṁ datvāna, / pattāhaṁ acalaṁ padaṁ.</p>
 <p class="viet">"Đối với tôi, sự bố thí cao quý là đã được bố thí tốt đẹp, sự thành công trong việc cống hiến là đã được cống hiến tốt đẹp. Sau khi bố thí muỗng vật thực, tôi đã đạt đến vị thế không bị lay chuyển."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap7/pli/ms" target="_blank" rel="noopener">thi-ap7:7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap7/pli/ms" target="_blank" rel="noopener">thi-ap7:7</a></span>
 </div></div>
 
 Lễ vật nhỏ nhất phẩm: một muỗng cơm dâng lên đức Phật Tissa đang khất thực. Câu kệ gọi đó là "sự bố thí cao quý". Giá trị của [bố thí](/tra-cuu/bo-thi/) ở đây nằm ở người nhận và tâm người cho.
@@ -121,7 +121,7 @@ Lễ vật nhỏ nhất phẩm: một muỗng cơm dâng lên đức Phật Tiss
 <div class="kinh"><div class="kinh-head">Bảy đóa sen xanh · Thi-ap 8 Sattuppalamālikā</div><div class="kinh-body">
 <p class="pali">‘Kiṁ me imāhi mālāhi, / sirasāropitāhi me; / Varaṁ me buddhaseṭṭhassa, / ñāṇamhi abhiropitaṁ’.</p>
 <p class="viet">"“Với bảy đóa hoa này được gắn ở đầu của ta thì ta có được gì? Điều cao quý đối với ta là được vươn đến trí tuệ của đức Phật tối thượng.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap8/pli/ms" target="_blank" rel="noopener">thi-ap8:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap8/pli/ms" target="_blank" rel="noopener">thi-ap8:3</a></span>
 </div></div>
 
 Hoa vốn để trang điểm cho mình được đem dâng lên đức Phật. Ký sự kể bảy đóa sen bay lên làm mái che trên đầu Ngài, và quả báu về sau là màu da như sen xanh, thân tỏa hương thơm.
@@ -131,7 +131,7 @@ Hoa vốn để trang điểm cho mình được đem dâng lên đức Phật. 
 <div class="kinh"><div class="kinh-head">Năm ngọn đèn quanh cội Bồ-đề · Thi-ap 9 Pañcadīpikā</div><div class="kinh-body">
 <p class="pali">Āsanaṁ parivāretvā, / pañca dīpāni pajjaluṁ; / Yāva udeti sūriyo, / dīpā me pajjaluṁ tadā.</p>
 <p class="viet">"Sau khi được đặt quanh chỗ ngồi, năm ngọn đèn đã phát sáng. Khi ấy, các ngọn đèn của tôi đã phát sáng cho đến khi mặt trời mọc lên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap9/pli/ms" target="_blank" rel="noopener">thi-ap9:7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap9/pli/ms" target="_blank" rel="noopener">thi-ap9:7</a></span>
 </div></div>
 
 Một nữ du sĩ ở thành Haṁsavatī ngồi bảy ngày đêm dưới cội Bồ-đề rồi thắp năm ngọn đèn. Quả báu kể theo hình ảnh ánh sáng: đời cuối, Ngài tham thiền ở đâu cũng có năm ngọn đèn chiếu sáng, và chứng A-la-hán lúc bảy tuổi.
@@ -141,7 +141,7 @@ Một nữ du sĩ ở thành Haṁsavatī ngồi bảy ngày đêm dưới cội
 <div class="kinh"><div class="kinh-head">Cô gái đội nước · Thi-ap 10 Udakadāyikā</div><div class="kinh-body">
 <p class="pali">“Nagare bandhumatiyā, / ahosiṁ udahārikā; / Udahārena jīvāmi, / tena posemi dārake. // Deyyadhammo ca me natthi, / puññakkhette anuttare; / Koṭṭhakaṁ upasaṅkamma, / udakaṁ paṭṭhapesahaṁ.</p>
 <p class="viet">"Ở thành phố Bandhumatī, tôi đã là cô gái đội nước. Tôi sống nhờ vào việc đội nước. Nhờ vào việc ấy, tôi nuôi dưỡng các đứa trẻ. … Và tôi không có gì xứng đáng để dâng cúng đến phước điền vô thượng. Tôi đã đi đến bể chứa và đã cung cấp nước."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap10/pli/ms" target="_blank" rel="noopener">thi-ap10:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap10/pli/ms" target="_blank" rel="noopener">thi-ap10:1-2</a></span>
 </div></div>
 
 Người nghèo nhất phẩm dâng đúng thứ mình có: sức gánh nước. Việc ấy được gọi là dâng đến [phước điền](/tra-cuu/phuoc-dien/) vô thượng, ngang với các lễ vật của hoàng hậu và công chúa trong cùng phẩm.
@@ -165,5 +165,5 @@ Phẩm Sumedhā cho thấy chân dung các vị Trưởng Lão Ni qua những l�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [thi-ap1](https://suttacentral.net/thi-ap1/vi/indacanda), [thi-ap2](https://suttacentral.net/thi-ap2/vi/indacanda), [thi-ap3](https://suttacentral.net/thi-ap3/vi/indacanda), [thi-ap4](https://suttacentral.net/thi-ap4/vi/indacanda), [thi-ap5](https://suttacentral.net/thi-ap5/vi/indacanda), [thi-ap6](https://suttacentral.net/thi-ap6/vi/indacanda), [thi-ap7](https://suttacentral.net/thi-ap7/vi/indacanda), [thi-ap8](https://suttacentral.net/thi-ap8/vi/indacanda), [thi-ap9](https://suttacentral.net/thi-ap9/vi/indacanda), [thi-ap10](https://suttacentral.net/thi-ap10/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [thi-ap1](https://suttacentral.net/thi-ap1/vi/indacanda), [thi-ap2](https://suttacentral.net/thi-ap2/vi/indacanda), [thi-ap3](https://suttacentral.net/thi-ap3/vi/indacanda), [thi-ap4](https://suttacentral.net/thi-ap4/vi/indacanda), [thi-ap5](https://suttacentral.net/thi-ap5/vi/indacanda), [thi-ap6](https://suttacentral.net/thi-ap6/vi/indacanda), [thi-ap7](https://suttacentral.net/thi-ap7/vi/indacanda), [thi-ap8](https://suttacentral.net/thi-ap8/vi/indacanda), [thi-ap9](https://suttacentral.net/thi-ap9/vi/indacanda), [thi-ap10](https://suttacentral.net/thi-ap10/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [thi-ap1](https://suttacentral.net/thi-ap1/pli/ms), [thi-ap2](https://suttacentral.net/thi-ap2/pli/ms), [thi-ap3](https://suttacentral.net/thi-ap3/pli/ms), [thi-ap4](https://suttacentral.net/thi-ap4/pli/ms), [thi-ap5](https://suttacentral.net/thi-ap5/pli/ms), [thi-ap6](https://suttacentral.net/thi-ap6/pli/ms), [thi-ap7](https://suttacentral.net/thi-ap7/pli/ms), [thi-ap8](https://suttacentral.net/thi-ap8/pli/ms), [thi-ap9](https://suttacentral.net/thi-ap9/pli/ms), [thi-ap10](https://suttacentral.net/thi-ap10/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

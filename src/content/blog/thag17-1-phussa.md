@@ -99,7 +99,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sau khi nhìn thấy sự xao lãng là nguy hiểm, sự không xao lãng là an toàn, các vị hãy tu tập Đạo Lộ tám chi phần, trong khi đang chạm đến vị thế Bất Tử.’”</p>
 <p class="viet">Đại đức trưởng lão Phussa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Phussa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag17.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag17.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag17.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag17.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag17.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag17.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai là câu hỏi: vị ẩn sĩ dòng Paṇḍara thấy nhiều vị có tín tâm, khéo thu thúc, nên hỏi Tôn giả Phussa người thời vị lai sẽ có ước muốn, ý định, thái độ thế nào. Câu ba đến mười tám là lời tiên báo: sẽ có nhiều kẻ giận dữ, thù hằn, ganh tỵ; tự mãn là đã biết Pháp sâu mà không kính trọng Pháp; kẻ kém đức hạnh tự tin nói ở hội chúng còn vị có đức hạnh thì yếu thế; nhận vàng bạc, ruộng vườn, dê cừu, tôi tớ; bôi dầu trên tóc, tô mắt, đi ngoài đường lộ; nhờm gớm y ca-sa mà say đắm y trắng; ham lợi lộc, ngại rừng xa nên sống gần làng; kẻ tà mạng được lợi, bậc hiền thiện không được tôn vinh.

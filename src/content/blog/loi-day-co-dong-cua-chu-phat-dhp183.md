@@ -24,12 +24,12 @@ index: false
     <p class="han">諸惡莫作，諸善奉行，<br/>自淨其意，是諸佛教。</p>
     <p class="viet">Không làm mọi điều ác.<br/>Thành tựu các hạnh lành,<br/>Tâm ý giữ trong sạch,<br/>Chính lời chư Phật dạy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp183/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp183/pli/ms</a> ·
+    Pāḷi: <a href="https://suttacentral.net/dhp183/pli/ms" target="_blank" rel="noopener">bản gốc</a> ·
       Việt (SuttaCentral, bản dịch Hòa thượng Thích Minh Châu — SuttaCentral ghi “Bhikkhu Thích Minh Châu”, mã bản phantuananh): <a href="https://suttacentral.net/dhp179-196/vi/phantuananh" target="_blank" rel="noopener">dhp179-196/vi/phantuananh</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210, 567b01).
     </span>
   </div>
-</div>
+  </div>
 
 ## Bối cảnh
 
@@ -63,4 +63,4 @@ Ba phần này tương ứng với ba môn học <strong>Giới – Định – 
 - Pāḷi: [suttacentral.net/dhp183/pli/ms](https://suttacentral.net/dhp183/pli/ms)
 - Việt — bản dịch Hòa thượng Thích Minh Châu (SuttaCentral ghi “Bhikkhu Thích Minh Châu”, mã bản phantuananh, 2021): [suttacentral.net/dhp179-196/vi/phantuananh](https://suttacentral.net/dhp179-196/vi/phantuananh)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp183/en/sujato](https://suttacentral.net/dhp183/en/sujato)
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)

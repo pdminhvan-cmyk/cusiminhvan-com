@@ -13,7 +13,7 @@ faq:
   - { q: "Phẩm Hộ giới của Bồ-đề hành kinh tương ứng với chương nào của bản Phạn?", a: "Các tụng trích trong bài tương ứng với chương 5 bản Phạn (Saṃprajanyarakṣaṇa, giữ gìn tỉnh giác), mà bản Việt Thích Trí Siêu đặt tên là Giữ Gìn Tâm Ý. Bản Hán đặt tên phẩm là Hộ giới, phẩm thứ ba." }
   - { q: "Ví dụ con voi say nói lên điều gì?", a: "Tâm buông lung nguy hại hơn voi say, vì voi say chỉ gây hại trước mắt còn tâm buông lung dẫn đến địa ngục A-tỳ. Buộc con voi tâm bằng sợi dây chánh niệm thì nỗi sợ do phóng dật tan đi." }
   - { q: "Ví dụ miếng da dép có ý nghĩa gì?", a: "Không thể lấy da che hết mặt đất, nhưng mang dép thì đi đâu cũng như đất đã được che. Cũng vậy, không thể chế ngự hết ngoại cảnh, chỉ cần chế ngự tâm mình." }
-source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
+source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu"
 draft: false
 index: false
 ---

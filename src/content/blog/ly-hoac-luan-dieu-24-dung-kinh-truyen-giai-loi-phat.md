@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 24 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Ông dùng kinh truyền để luận giải lời Phật, lời lẽ phong phú mà nghĩa lý hiển hiện, văn phong sắc sảo mà lý luận đẹp đẽ. Chẳng hay đó có phải là không từ lòng thành, mà chỉ là tài biện bác của ông sao?”</p>
 <p class="viet">Mâu Tử đáp: “Không phải cái biện của tôi, mà vì thấy rộng nên không lầm lẫn</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

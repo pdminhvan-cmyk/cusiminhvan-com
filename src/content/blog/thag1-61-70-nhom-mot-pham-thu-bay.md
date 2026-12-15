@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Người thấy nhìn thấy hạng người thấy, và nhìn thấy hạng người không thấy. Người không thấy không nhìn thấy (cả hai hạng) người không thấy và người thấy.”</p>
 <p class="viet">Đại đức trưởng lão Vappa đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vappa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.61/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.61/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.61/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.61/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.61/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.61/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Vappa như một câu đố: người thấy thì thấy được cả người thấy lẫn kẻ không thấy, còn kẻ không thấy thì không thấy ai. Thấy ở đây là thấy Pháp.
@@ -80,7 +80,7 @@ Câu kệ của Tôn giả Vappa như một câu đố: người thấy thì th�
 <p class="viet">“Chúng tôi sống đơn độc một mình ở trong khu rừng, tựa như khúc gỗ bị quăng bỏ ở trong rừng. Nhiều người ganh tỵ với tôi đây, y như những kẻ địa ngục ganh tỵ với những người đi đến cõi Trời.”</p>
 <p class="viet">Đại đức trưởng lão Vajjiputta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vajjiputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.62/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.62/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.62/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.62/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.62/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.62/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vajjiputta sống một mình trong rừng như khúc gỗ bị bỏ, vậy mà nhiều người ganh tỵ với Ngài, như kẻ ở địa ngục ganh với người lên cõi trời.
@@ -92,7 +92,7 @@ Tôn giả Vajjiputta sống một mình trong rừng như khúc gỗ bị bỏ,
 <p class="viet">“Chết đi, chúng rơi xuống. Bị rơi xuống và bị tham đắm, chúng quay trở lại. Việc cần phải làm đã được làm xong, việc đáng được ưa thích đã được ưa thích, sự an lạc được tiếp nối bằng sự an lạc.”</p>
 <p class="viet">Đại đức trưởng lão Pakkha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Pakkha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.63/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.63/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.63/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.63/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.63/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.63/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Pakkha nhìn chúng sinh rơi xuống rồi quay lại vì tham đắm; còn Ngài đã làm xong việc cần làm, an lạc nối tiếp an lạc.
@@ -104,7 +104,7 @@ Tôn giả Pakkha nhìn chúng sinh rơi xuống rồi quay lại vì tham đắ
 <p class="viet">“Được sanh ra bởi người mang tên một loài cây (kỹ nữ Ambapāli), đã được tạo ra bởi người có cây cờ màu trắng (đức vua Bimbisāra), vị hủy hoại cây cờ (người không còn ngã mạn) đã tiêu diệt kẻ có cây cờ vĩ đại (Ma Vương) bằng chính cây cờ (trí tuệ).”</p>
 <p class="viet">Đại đức trưởng lão Vimalakoṇḍañña đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vimalakoṇḍañña.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.64/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.64/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.64/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.64/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.64/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.64/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Vimalakoṇḍañña chơi chữ quanh hình ảnh cây cờ; bản Việt chú rõ từng chữ: sinh từ kỹ nữ Ambapālī, do vua Bimbisāra, vị đã hủy cây cờ ngã mạn diệt Ma Vương bằng cây cờ trí tuệ. Người mẹ, Thánh ni Ambapālī, có kệ ở [Thig 13.1](/blog/thig13-1-thanh-ni-ambapali/).
@@ -116,7 +116,7 @@ Câu kệ của Tôn giả Vimalakoṇḍañña chơi chữ quanh hình ảnh c�
 <p class="viet">“Đã ngồi xuống vững vàng, vị có sự hân hoan tột bực thuyết giảng cho hàng tại gia Pháp đã được học thuộc lòng trong nhiều năm, đã được thu thập bởi vị Vaccha.”</p>
 <p class="viet">Đại đức trưởng lão Ukkhepakaṭavaccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ukkhepakaṭavaccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.65/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.65/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.65/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.65/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.65/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.65/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ukkhepakaṭavaccha giảng cho hàng tại gia những gì đã thuộc lòng qua nhiều năm, với niềm hân hoan lớn. Câu kệ nhắc thời kinh điển còn được truyền bằng trí nhớ.
@@ -128,7 +128,7 @@ Tôn giả Ukkhepakaṭavaccha giảng cho hàng tại gia những gì đã thu�
 <p class="viet">“Đấng Đại Hùng, bậc đã đi đến bờ kia của tất cả các pháp, đã chỉ dạy. Sau khi lắng nghe Giáo Pháp của Ngài, tôi đã sống gần Ngài, có niệm. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Meghiya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Meghiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.66/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.66/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.66/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.66/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.66/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.66/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Meghiya nghe Pháp của Đấng Đại Hùng, sống gần Ngài với chánh niệm và thành tựu [Tam minh](/tra-cuu/tam-minh/). Câu chuyện Ngài xin vào rừng xoài hành thiền rồi bị ba tầm ác quấy nhiễu có trong [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/).
@@ -140,7 +140,7 @@ Tôn giả Meghiya nghe Pháp của Đấng Đại Hùng, sống gần Ngài v�
 <p class="viet">“Các phiền não của tôi đã được thiêu đốt, tất cả các hữu đã được xóa sạch, việc luân hồi tái sanh đã được triệt tiêu, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Ekadhammasavanīya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ekadhammasavanīya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.67/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.67/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.67/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.67/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.67/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.67/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ekadhammasavanīya (người nghe một pháp) tuyên bố phiền não đã thiêu đốt, luân hồi đã dứt, không còn tái sanh.
@@ -152,7 +152,7 @@ Tôn giả Ekadhammasavanīya (người nghe một pháp) tuyên bố phiền n�
 <p class="viet">“Đối với vị hiền trí có tăng thượng tâm, không xao lãng, đang học tập về đạo lộ của bậc hiền trí, an tịnh, luôn có niệm, các sự sầu muộn không hiện hữu ở vị như thế ấy.”</p>
 <p class="viet">Đại đức trưởng lão Ekudāniya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ekudāniya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.68/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.68/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.68/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.68/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.68/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.68/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Ekudāniya (người có một lời cảm hứng) trùng câu Đức Phật nói về Tôn giả Xá-lợi-phất trong [Ud 4.7](/blog/ud4-7-kinh-sariputta/): bậc hiền trí không xao lãng, an tịnh, có niệm thì không còn sầu muộn.
@@ -164,7 +164,7 @@ Câu kệ của Tôn giả Ekudāniya (người có một lời cảm hứng) tr
 <p class="viet">“Sau khi lắng nghe Giáo Pháp có hương vị vĩ đại của bậc vĩ nhân, đã được thuyết giảng bởi đấng Toàn Tri có trí tuệ cao quý, tôi đã thực hành Đạo Lộ đưa đến sự chứng đạt Bất Tử. Ngài là bậc biết rõ về con đường đưa đến sự an toàn khỏi các ràng buộc.”</p>
 <p class="viet">Đại đức trưởng lão Channa đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Channa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.69/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.69/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.69/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.69/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.69/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.69/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Channa nghe Pháp của bậc Toàn Tri và thực hành con đường đến Bất Tử. Câu kệ không cho biết thêm về thân thế Ngài.
@@ -178,7 +178,7 @@ Tôn giả Channa nghe Pháp của bậc Toàn Tri và thực hành con đườn
 <p class="viet">Kệ ngôn của trưởng lão Puṇṇa.</p>
 <p class="viet">Phẩm thứ bảy.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Vappa và vị Vajjiputta, vị Pakkha, vị Vimalakoṇḍañña, và vị Ukkhepakaṭavaccha, vị Meghiya, vị Ekadhammika, vị Ekudāniya, và vị Channa, vị trưởng lão Puṇṇa có sức mạnh vĩ đại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.70/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.70/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.70/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.70/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.70/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.70/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Puṇṇa nói giới là cao cả nhưng người có trí tuệ là tối thượng; chiến thắng giữa người và trời là nhờ giới và tuệ. Sau câu kệ là bài tóm lược của phẩm.

@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 2.5 nói gì?", a: "Người thấu hiểu Chánh pháp, nghe nhiều, không có gì sở hữu thì an lạc; hãy xem kẻ có sở hữu bị não hại, người này bị trói buộc vào người khác." }
   - { q: "Bản Việt và bản Pāli có khác nhau không?", a: "Có. Câu Pāli sukhaṁ vata tassa na hoti kiñci nghĩa là an lạc thay người không có gì; bản Việt dịch thành Không xem bất cứ gì / Là an lạc của mình. Bài viết ghi cả hai để người đọc đối chiếu." }
   - { q: "Ud 2.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (Phạn, Tạng), T 212.31 và T 213.30. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.5"
 draft: false
 index: false
 ---
@@ -60,7 +60,7 @@ Cuộc trò chuyện ngắn và trọn lời cảm hứng ngữ:
 <p class="viet">- Bạch Thế Tôn, đã lâu rồi, con muốn yết kiến Thế Tôn. Nhưng con bị bận bịu lợi bởi những công việc phải làm này nên con không thể đi đến yết kiến Thế Tôn được.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>5. Ai lão luyện Chánh pháp,<br/>Ðược nghe nhiều Chánh pháp,<br/>Không xem bất cứ gì<br/>Là an lạc của mình.<br/>Hãy xem, não hại thay,<br/>Những ai có sở hữu,<br/>Khiến cho con người này,<br/>Bị trói buộc người khác.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

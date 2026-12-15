@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi thiền trên tảng đá đỉnh đồi, nhìn xuống
 faq:
   - { q: "Ba thời gian trong Iti 63 là gì?", a: "Thời gian quá khứ, tương lai và hiện tại." }
   - { q: "Theo Iti 63, người không liễu tri rơi vào đâu?", a: "Không liễu tri điều đáng được tuyên bố thì đi đến ách nạn, dưới ách của thần chết." }
-  - { q: "Iti 63 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti63"
+  - { q: "Iti 63 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti63"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Chúng sanh cần tưởng đến<br/>Những gì được tuyên bố,<br/>An trú thật vững vàng,<br/>Trên điều được tuyên bố<br/>Nếu không có liễu tri,<br/>Ðiều đáng được tuyên bố,<br/>Họ đi đến ách nạn,<br/>Dưới ách của thần chết.<br/>Nếu đã liễu tri được<br/>Ðiều đáng được tuyên bố,<br/>Vị ấy không nghĩ đến,<br/>Ðiều đã được nói lên,<br/>Chính nhờ có tâm ý,<br/>Giải thoát được cảm giác,<br/>Về con đường an tịnh<br/>Vô thượng không gì hơn.<br/>Ai thật được đầy đủ,<br/>Về điều đáng tuyên bố,<br/>Tự mình được an tịnh,<br/>Ưa thích đường an tịnh,<br/>Sống bình tĩnh tinh tấn.<br/>An trú trên chánh pháp,<br/>Vị ấy vượt tên gọi,<br/>Thành đạt được trí tuệ.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti63/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti63/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti63/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

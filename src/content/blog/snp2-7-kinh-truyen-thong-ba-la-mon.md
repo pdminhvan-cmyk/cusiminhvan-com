@@ -80,7 +80,7 @@ Trích văn xuôi mở đầu, phần lớn kệ và lời quy y cuối kinh (l�
 <p class="viet">Khi được nói như vậy, các vị Bà-la-môn giàu có ấy đã nói với đức Thế Tôn điều này:</p>
 <p class="viet">“Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, cũng giống như người có thể lật ngửa vật đã được úp lại, hoặc mở ra vật đã bị che kín, hoặc chỉ đường cho kẻ lạc lối, hoặc đem lại cây đèn dầu nơi bóng tối (nghĩ rằng): ‘Những người có mắt sẽ nhìn thấy được các hình dáng;’ tương tự như thế Pháp đã được Ngài Gotama giảng rõ bằng nhiều phương tiện. Chúng tôi đây xin đi đến nương nhờ Ngài Gotama, Giáo Pháp, và Tăng Chúng tỳ khưu. Xin Ngài Gotama hãy ghi nhận chúng tôi là những người cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.”</p>
 <p class="viet">Dứt Kinh Truyền Thống Bà-la-môn.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#07" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.7/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#07" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

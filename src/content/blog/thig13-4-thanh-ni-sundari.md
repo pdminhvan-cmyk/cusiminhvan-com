@@ -85,7 +85,7 @@ Dưới đây trích kệ 1-4, 6, 7, 11, 16, 17, 19, 20, 24 và 25; toàn văn x
 <p class="viet">Thưa đấng tốt lành, thưa bậc chói sáng của hội chúng trưởng lão ni, ba Minh đã được (con) thành tựu, lời dạy của đức Phật đã được thực hành.</p>
 <p class="viet">‘Bạch đấng Đại Hùng, sau khi rời khỏi Bārāṇasī, con đã đi đến để gặp Ngài. Nữ đệ tử Sundarī xin đảnh lễ hai bàn chân của Ngài.</p>
 <p class="viet">Ngài là đức Phật. Ngài là bậc Đạo Sư. Bạch đấng Bà-la-môn, con là người con gái chính thống của Ngài, đã được sanh ra từ miệng, có phận sự đã làm xong, không còn lậu hoặc.’</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig13.4/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig13.4/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

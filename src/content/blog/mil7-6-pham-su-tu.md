@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Sư tử không hạ mình · Mil 7.6.1 Sīhaṅgapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, sīho jīvitapariyādānepi na kassaci onamati; evameva kho, mahārāja, yoginā yogāvacarena cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhārapariyādānepi na kassaci onamitabbaṁ. Idaṁ, mahārāja, sīhassa catutthaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, loài sư tử, dầu ở vào trường hợp chấm dứt mạng sống, cũng không hạ mình đối với bất cứ ai. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập, dầu ở vào trường hợp chấm dứt các vật dụng về y phục vật thực chỗ trú ngụ và thuốc men chữa bệnh, cũng không nên hạ mình đối với bất cứ người nào. Tâu đại vương, điều này là tính chất thứ tư của loài sư tử nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.6.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.6.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn vật dụng (y, thực, chỗ ở, thuốc) có thiếu cũng không làm người tu mất phẩm cách; đây là tinh thần [thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/).
@@ -60,7 +60,7 @@ Bốn vật dụng (y, thực, chỗ ở, thuốc) có thiếu cũng không làm
 <div class="kinh"><div class="kinh-head">Ngỗng đỏ không hại sinh mạng · Mil 7.6.2 Cakkavākaṅgapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, cakkavāko pāṇe na viheṭhayati; evameva kho, mahārāja, yoginā yogāvacarena nihitadaṇḍena nihitasatthena lajjinā dayāpannena sabbapāṇabhūtahitānukampinā bhavitabbaṁ. Idaṁ, mahārāja, cakkavākassa tatiyaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, loài ngỗng đỏ không hãm hại các sinh mạng. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập có gậy đã được bỏ xuống, có dao đã được bỏ xuống, có liêm sỉ, đã đạt được lòng trắc ẩn, có lòng thương tưởng đến sự lợi ích của tất cả các chủng loại có sinh mạng. Tâu đại vương, điều này là tính chất thứ ba của loài ngỗng đỏ nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.6.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.6.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cụm "gậy đã bỏ xuống, dao đã bỏ xuống" là công thức quen thuộc trong kinh về giới không sát sanh.
@@ -70,7 +70,7 @@ Cụm "gậy đã bỏ xuống, dao đã bỏ xuống" là công thức quen thu
 <div class="kinh"><div class="kinh-head">Bồ câu ở nhà người · Mil 7.6.4 Gharakapotaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Pavisitvā parakulaṁ, pānatthaṁ bhojanāya vā; Mitaṁ khāde mitaṁ bhuñje, na ca rūpe manaṁ kare’”ti.</p>
 <p class="viet">“Sau khi đi vào gia đình của người khác, nên ăn chừng mực, nên thọ dụng chừng mực về các thức uống hoặc các thức ăn, không nên để tâm đến cảnh sắc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.6.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.6.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dặn cho vị tỳ khưu khi vào nhà thí chủ [khất thực](/tra-cuu/khat-thuc/): ăn chừng mực, không để tâm vào cảnh sắc.
@@ -80,7 +80,7 @@ Lời dặn cho vị tỳ khưu khi vào nhà thí chủ [khất thực](/tra-cu
 <div class="kinh"><div class="kinh-head">Gõ kiến báo nguy và báo an · Mil 7.6.6 Satapattaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, satapatto ravitvā paresaṁ khemaṁ vā bhayaṁ vā ācikkhati; evameva kho, mahārāja, yoginā yogāvacarena paresaṁ dhammaṁ desayamānena vinipātaṁ bhayato dassayitabbaṁ, nibbānaṁ khemato dassayitabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như loài chim gõ kiến kêu réo báo hiệu sự an toàn hoặc sợ hãi cho những kẻ khác. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập trong khi thuyết giảng Giáo Pháp cho những người khác nên chỉ cho thấy đọa xứ là sự sợ hãi, nên chỉ cho thấy Niết Bàn là sự an toàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.6.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.6.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người giảng pháp cần nói cả hai mặt: hậu quả đáng sợ của điều ác và sự an ổn của [Niết Bàn](/tra-cuu/niet-ban/).
@@ -90,7 +90,7 @@ Người giảng pháp cần nói cả hai mặt: hậu quả đáng sợ của 
 <div class="kinh"><div class="kinh-head">Đỉa bám chặt · Mil 7.6.8 Jalūkaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Parisuddhena cittena, Ārammaṇe patiṭṭhāya; Tena cittena pātabbaṁ, Vimuttirasamasecanan’”ti.</p>
 <p class="viet">“Nên thiết lập ở đối tượng bằng tâm thanh tịnh, nên uống vị chất trọn vẹn của sự giải thoát bằng tâm ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.6.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.6.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như đỉa bám đâu hút đó, tâm bám chặt vào một đối tượng thiền để nếm vị giải thoát.
@@ -100,7 +100,7 @@ Như đỉa bám đâu hút đó, tâm bám chặt vào một đối tượng th
 <div class="kinh"><div class="kinh-head">Trăn bụng đói vẫn sống · Mil 7.6.10 Ajagaraṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Allaṁ sukkhaṁ vā bhuñjanto, Na bāḷhaṁ suhito siyā; Ūnūdaro mitāhāro, Sato bhikkhu paribbaje. Cattāro pañca ālope, abhutvā udakaṁ pive; Alaṁ phāsu vihārāya, pahitattassa bhikkhuno’”ti.</p>
 <p class="viet">“Trong khi thọ dụng đồ ăn ướt và đồ ăn khô, không nên thỏa mãn một cách quá độ. Vị tỳ khưu du hành với bao tử thiếu thốn, với vật thực chừng mực, có niệm. … Nên ngưng không ăn bốn, năm vắt cơm (sau cùng) và nên uống nước. Vậy là đủ cho sự sống thoải mái đối với vị tỳ khưu có bản tánh cương quyết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.6.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.6.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.6.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.6.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ này thuộc Trưởng Lão Kệ của Tôn giả [Sāriputta](/tra-cuu/sariputta/): ngưng trước khi no bốn, năm vắt cơm.

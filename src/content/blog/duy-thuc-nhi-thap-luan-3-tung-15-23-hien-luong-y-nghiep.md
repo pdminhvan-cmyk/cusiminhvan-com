@@ -143,6 +143,6 @@ Tha tâm trí vẫn biết được tâm người khác, nhưng không như th�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site từ chữ Hán CBETA.
 - **Đối chiếu:** MN 56 Upāli, MN 18 Madhupiṇḍika, MN 43 Mahāvedalla.

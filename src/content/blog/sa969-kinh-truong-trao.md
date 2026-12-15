@@ -241,5 +241,5 @@ Bản Hán không kèm chú giải trong kho tư liệu trang này; phần luậ
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 969 — SuttaCentral](https://suttacentral.net/sa969/vi/tue_sy)
 - Bài song tạng Pāḷi tương đương: [MN74 - Kinh Trường Trảo (Dīghanakha Sutta)](/blog/mn74-kinh-truong-trao-dighanakha/)
 - Danh mục kinh tương đương: [suttacentral.net/sa969](https://suttacentral.net/sa969) (API parallels, tra ngày 11/11/2026)
-- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* của bản Pāḷi nằm ở [bài MN74](/blog/mn74-kinh-truong-trao-dighanakha/#giải-thích) — xem [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không trích** nội dung Chú giải; phần luận giải *Papañcasūdanī* của bản Pāḷi nằm ở [bài MN74](/blog/mn74-kinh-truong-trao-dighanakha/#giải-thích) — xem [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
 - Âm Hán-Việt tên kinh/nhân vật do chuyển tự (nguồn chuyển: `kit/tools/hanviet.json`); <span class="han">長爪</span> = Trường Trảo, <span class="han">火種</span> = Hỏa chủng (dòng họ *Aggivessana*).

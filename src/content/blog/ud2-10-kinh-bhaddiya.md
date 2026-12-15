@@ -14,7 +14,7 @@ faq:
   - { q: "Tôn giả Bhaddiya giải thích thế nào?", a: "Khi làm vua, dù được canh giữ trong ngoài, Tôn giả vẫn sống sợ hãi, hồi hộp. Nay ở rừng một mình, Tôn giả sống không sợ hãi, tâm như con thú rừng." }
   - { q: "Lời cảm hứng của Ud 2.10 nói gì?", a: "Người không còn phẫn nộ trong lòng, đã vượt qua hữu và phi hữu, thì thoát sợ hãi, an lạc, không sầu muộn, chư Thiên cũng không thấy được." }
   - { q: "Ud 2.10 có kinh tương đương không?", a: "Có. Câu đầu bài kệ gần với Kinh Rắn (Snp 1.1) trên site; chuyện Bhaddiya còn có trong Luật Tạng, Tiểu Phẩm phần Phá Tăng, và Udānavarga 30." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.10"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng t�
 <p class="viet">- Bạch Thế Tôn, thuở trước khi còn ở trong gia đình, được hưởng an lạc nhà vua, trong nội cung có đặt người khéo bảo vệ, ngoại nội cung có đặt người khéo bảo vệ; trong thành nội có đặt người khéo bảo vệ, ngoài thành có đặt người khéo bảo vệ. Trong nước cũng có đặt người khéo bảo vệ, ngoài nước cũng có đặt người khéo bảo vệ. Bạch Thế Tôn, con được bảo vệ phòng giữ như vậy, nhưng con vẫn sống sợ hãi, hồi hộp, run sợ, hoảng sợ. Nhưng nay con đi đến khu rừng, đi đến gốc cây, đi đến ngôi nhà trống, con sống một mình, con sống không sợ hãi, không hồi hộp, không run sợ, không hoảng sợ, không rộn ràng, không hốt hoảng, lắng dịu, nhẹ nhàng, tâm như con thú rừng. Bạch Thế Tôn, do thấy mục đích như vậy, nên con khi đi đến khu rừng... con nói lên lời cảm hứng "... an lạc thay! ".</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này ngay trong lúc ấy nói lên lời cảm hứng này:</p>
 <p class="viet"><em>10. Với ai, trong nội tâm,<br/>Không có lòng phẫn nộ,<br/>Vượt qua hữu, phi hữu,<br/>Vị ấy thoát sợ hãi,<br/>An lạc, không sầu muộn,<br/>Chư Thiên không thấy được.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

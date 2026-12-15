@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Các pháp tối thượng ở thế gian · Pts 2.8</div><div class="kinh-body">
 <p class="pali">Katame dhammā lokuttarā? Cattāro satipaṭṭhānā, cattāro sammappadhānā, cattāro iddhipādā, pañcindriyāni, pañca balāni, satta bojjhaṅgā, ariyo aṭṭhaṅgiko maggo, cattāro ariyamaggā, cattāri ca sāmaññaphalāni, nibbānañca— ime dhammā lokuttarā.</p>
 <p class="viet">“Các pháp tối thượng ở thế gian là gì? Bốn sự thiết lập niệm, bốn chánh cần, bốn nền tảng của thần thông, năm quyền, năm lực, bảy giác chi, Thánh Đạo tám chi phần, bốn Thánh Đạo, bốn Quả vị Sa-môn, và Niết Bàn; các pháp này là tối thượng ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [tứ niệm xứ](/tra-cuu/tu-niem-xu/), [tứ chánh cần](/tra-cuu/tu-chanh-can/), [tứ như ý túc](/tra-cuu/tu-nhu-y-tuc/), [tứ Thánh quả](/tra-cuu/tu-thanh-qua/).
@@ -58,7 +58,7 @@ Xem [tứ niệm xứ](/tra-cuu/tu-niem-xu/), [tứ chánh cần](/tra-cuu/tu-ch
 <div class="kinh"><div class="kinh-head">Vượt qua thế gian · Pts 2.8</div><div class="kinh-body">
 <p class="pali">Lokuttarāti kenaṭṭhena lokuttarā? Lokaṁ tarantīti—lokuttarā. Lokā uttarantīti—lokuttarā. Lokato uttarantīti—lokuttarā. Lokamhā uttarantīti—lokuttarā. Lokaṁ atikkamantīti—lokuttarā. Lokaṁ samatikkamantīti—lokuttarā. Lokaṁ samatikkantāti—lokuttarā. Lokena atirekāti—lokuttarā. Lokantaṁ tarantīti—lokuttarā.</p>
 <p class="viet">“Tối thượng ở thế gian: Tối thượng ở thế gian với ý nghĩa gì? ‘Chúng (các pháp ấy) vượt qua thế gian’ là tối thượng ở thế gian. ‘Chúng vượt lên ra khỏi thế gian’ là tối thượng ở thế gian. ‘Chúng vượt lên khỏi thế gian’ là tối thượng ở thế gian. ‘Chúng vượt lên từ thế gian’ là tối thượng ở thế gian. ‘Chúng vượt quá thế gian’ là tối thượng ở thế gian. ‘Chúng hoàn toàn vượt quá thế gian’ là tối thượng ở thế gian. ‘Chúng là trên hẳn thế gian’ là tối thượng ở thế gian. ‘Chúng vượt qua tận cùng của thế gian’ là tối thượng ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pāḷi có chín câu (<span class="pali">tarantī, uttarantī, atikkamantī, samatikkantā, atirekā...</span>); bản Việt dịch tám câu, gộp hai câu hoàn toàn vượt quá.
@@ -68,7 +68,7 @@ Pāḷi có chín câu (<span class="pali">tarantī, uttarantī, atikkamantī, s
 <div class="kinh"><div class="kinh-head">Không trụ, không nhiễm · Pts 2.8</div><div class="kinh-body">
 <p class="pali">Loke na tiṭṭhantīti—lokuttarā. Lokasmiṁ na tiṭṭhantīti—lokuttarā. Loke na limpantīti—lokuttarā. Lokena na limpantīti—lokuttarā. Loke asaṁlittāti—lokuttarā. Lokena asaṁlittāti—lokuttarā. Loke anupalittāti—lokuttarā. Lokena anupalittāti—lokuttarā.</p>
 <p class="viet">“‘Chúng không trụ ở thế gian’ là tối thượng ở thế gian. ‘Chúng không trụ tại thế gian’ là tối thượng ở thế gian. ‘Chúng không bị nhiễm ô ở thế gian’ là tối thượng ở thế gian. ‘Chúng không bị nhiễm ô bởi thế gian’ là tối thượng ở thế gian. ‘Chúng không tự làm vấy bẩn ở thế gian’ là tối thượng ở thế gian. ‘Chúng không tự làm vấy bẩn với thế gian’ là tối thượng ở thế gian. ‘Chúng là không bị vấy bẩn ở thế gian’ là tối thượng ở thế gian. ‘Chúng là không bị vấy bẩn bởi thế gian’ là tối thượng ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Gợi hình ảnh hoa sen trong nước mà không dính nước, thường gặp trong kinh.
@@ -78,7 +78,7 @@ Gợi hình ảnh hoa sen trong nước mà không dính nước, thường gặ
 <div class="kinh"><div class="kinh-head">Không bám víu · Pts 2.8</div><div class="kinh-body">
 <p class="pali">Loke na sajjantīti—lokuttarā. Loke na gayhantīti—lokuttarā. Loke na bajjhantīti—lokuttarā.</p>
 <p class="viet">“‘Chúng không bám víu ở thế gian’ là tối thượng ở thế gian. ‘Chúng không bị nắm giữ ở thế gian’ là tối thượng ở thế gian. ‘Chúng không bị giam cầm ở thế gian’ là tối thượng ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba động từ <span class="pali">sajjanti, gayhanti, bajjhanti</span>: dính mắc, bị nắm, bị trói.
@@ -88,7 +88,7 @@ Ba động từ <span class="pali">sajjanti, gayhanti, bajjhanti</span>: dính m
 <div class="kinh"><div class="kinh-head">Đoạn trừ và làm an tịnh · Pts 2.8</div><div class="kinh-body">
 <p class="pali">Lokaṁ samucchindantīti—lokuttarā. Lokaṁ samucchinnattāti—lokuttarā. Lokaṁ paṭippassambhentīti—lokuttarā. Lokaṁ paṭippassambhitattāti—lokuttarā.</p>
 <p class="viet">“‘Chúng đoạn trừ thế gian’ là tối thượng ở thế gian. ‘Chúng có tính chất đã đoạn trừ thế gian’ là tối thượng ở thế gian. ‘Chúng làm an tịnh thế gian’ là tối thượng ở thế gian. ‘Chúng có tính chất đã làm an tịnh thế gian’ là tối thượng ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoạn trừ ứng với sát-na Đạo, làm an tịnh ứng với Quả, như cách chia trong [Pts 2.5](/blog/pts2-5-giang-ve-ly-tham-ai/).
@@ -98,7 +98,7 @@ Ba động từ <span class="pali">sajjanti, gayhanti, bajjhanti</span>: dính m
 <div class="kinh"><div class="kinh-head">Chế ngự thế gian mà an trụ · Pts 2.8</div><div class="kinh-body">
 <p class="pali">Lokaṁ vamantīti—lokuttarā. Lokaṁ na paccāvamantīti—lokuttarā. Lokaṁ pajahantīti—lokuttarā. Lokaṁ na upādiyantīti—lokuttarā. Lokaṁ samatikkamma abhibhuyya tiṭṭhantīti—lokuttarā.</p>
 <p class="viet">“‘Chúng chối từ thế gian’ là tối thượng ở thế gian. ‘Chúng không tiếp nhận lại thế gian (sau khi chối từ)’ là tối thượng ở thế gian. ‘Chúng từ bỏ thế gian’ là tối thượng ở thế gian. ‘Chúng không chấp thủ thế gian’ là tối thượng ở thế gian. … ‘Sau khi vượt qua hẳn và chế ngự thế gian, chúng an trụ’ là tối thượng ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ <span class="pali">vamanti</span> (chối từ) nghĩa đen là nôn ra; không tiếp nhận lại là không nuốt vào lại.

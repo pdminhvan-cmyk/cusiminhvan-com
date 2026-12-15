@@ -87,7 +87,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Và thân thể như là châu báu ấy, Giáo Pháp không gì tương đương ấy, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đức Phật Revata, bậc có danh tiếng, vị Đại Hiền Triết ấy đã Niết Bàn. Đã có sự phân tán xá-lợi từ xứ sở ấy đến khắp các nơi.</p>
 <p class="viet">Lịch sử đức Phật Revata là phần thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv7/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

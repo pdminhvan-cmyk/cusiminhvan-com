@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Vīrā đã nói lời kệ như thế" ([t
 <p class="viet">“Này Vīrā, vị tỳ khưu ni có các căn đã được tu tập, cô hãy tinh tấn với các Pháp, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh.”</p>
 <p class="viet">Trưởng lão ni Vīrā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Vīrā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.7/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

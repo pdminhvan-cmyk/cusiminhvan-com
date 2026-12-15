@@ -37,12 +37,12 @@ Làm xong, nữ thần đứng giữa không trung, chiếu hào quang vào phò
     <p class="han">妖𦾨見福，其惡未熟，<br/>至其惡熟，自受罪虐；<br/>貞祥見禍，其善未熟，<br/>至其善熟，必受其福。</p>
     <p class="viet">Người ác thấy là hiền,<br/>Khi ác chưa chín muồi.<br/>Khi ác nghiệp chín muồi,<br/>Người ác mới thấy ác.<br/><br/>Người hiền thấy là ác,<br/>Khi thiện chưa chín muồi.<br/>Khi thiện nghiệp chín muồi,<br/>Người hiền thấy là thiện.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Anāthapiṇḍikaseṭṭhivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Anāthapiṇḍikaseṭṭhivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0564c27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Yêu nghiệt kiến phúc, kỳ ác vị thục; chí kỳ ác thục, tự thụ tội ngược. Trinh tường kiến họa, kỳ thiện vị thục; chí kỳ thiện thục, tất thụ kỳ phúc.</em><br/>
 <strong>Nghĩa từ:</strong> 妖𦾨 <em>yêu nghiệt</em> = kẻ gian ác, tai ương (𦾨 là dị thể của 孽 <em>nghiệt</em>; 妖𦾨 tức 妖孽) · 福 <em>phúc</em> = phúc, điều lành · 惡 <em>ác</em> = điều ác · 熟 <em>thục</em> = chín, chín muồi · 貞祥 <em>trinh tường</em> = người ngay lành, điềm tốt · 禍 <em>họa</em> = tai họa · 受 <em>thụ</em> = chịu, nhận · 虐 <em>ngược</em> = tàn hại, khổ.</p>
@@ -74,7 +74,7 @@ Câu chuyện Cấp Cô Độc là phép thử cho cả hai vế. Vế người 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp119/en/sujato](https://suttacentral.net/dhp119/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ông Cấp Cô Độc đuổi nữ thần" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).
 </content>

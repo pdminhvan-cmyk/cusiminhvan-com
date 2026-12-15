@@ -35,12 +35,12 @@ Theo tích truyện, Upaka không tỏ ra đồng ý hay phản đối. Ông ch�
     <p class="viet">Ta hàng phục tất cả,<br/>Ta rõ biết tất cả,<br/>Không bị nhiễm pháp nào.<br/>Ta từ bỏ tất cả<br/>Ái diệt, tự giải thoát.<br/>Đã tự mình thắng trí,<br/>Ta gọi ai thầy ta?</p>
     <p class="han">若覺一切法，能不著諸法，<br/>一切愛意解，是為通聖意。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Upakājīvakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Upakājīvakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.23 (T 0571b07-08; SC Verse 566).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược giác nhất thiết pháp, năng bất trước chư pháp, nhất thiết ái ý giải, thị vi thông thánh ý.</em><br/>
 <strong>Nghĩa từ:</strong> 覺 <em>giác</em> = biết rõ, giác ngộ · 一切法 <em>nhất thiết pháp</em> = tất cả pháp · 不著 <em>bất trước</em> = không dính mắc · 愛意 <em>ái ý</em> = ý ái luyến · 解 <em>giải</em> = cởi, giải thoát · 通 <em>thông</em> = thấu suốt · 聖意 <em>thánh ý</em> = ý của bậc thánh</p>
@@ -70,6 +70,6 @@ Chi tiết Upaka lắc đầu rẽ sang đường khác cũng đáng nhớ. Châ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp353/en/sujato](https://suttacentral.net/dhp353/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Upakājīvakavatthu" (chuyện du sĩ Upaka); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Upakājīvakavatthu" (chuyện du sĩ Upaka); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

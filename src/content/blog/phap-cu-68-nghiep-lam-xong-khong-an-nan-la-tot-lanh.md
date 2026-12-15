@@ -39,12 +39,12 @@ Về nhà, người vợ nghe chuyện thì hoảng sợ, mắng chồng đã r�
     <p class="han">行為德善，進覩歡喜，<br/>應來受福，喜笑悅習。</p>
     <p class="viet">Và nghiệp làm chính thiện,<br/>Làm rồi không ăn năn,<br/>Hoan hỷ, ý đẹp lòng,<br/>Hưởng thọ quả dị thục.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Sumanamālākāravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sumanamālākāravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hành vi đức thiện, tiến đổ hoan hỷ; ưng lai thọ phúc, hỷ tiếu duyệt tập.</em><br/>
 <strong>Nghĩa từ:</strong> 行為 <em>hành vi</em> = việc làm, nghiệp · 德善 <em>đức thiện</em> = lành, tốt · 進 <em>tiến</em> = về sau, tiếp đó · 覩 <em>đổ</em> = trông thấy (như 睹) · 歡喜 <em>hoan hỷ</em> = vui mừng · 應 <em>ưng</em> = đáng, sẽ · 受福 <em>thọ phúc</em> = hưởng phước · 喜笑 <em>hỷ tiếu</em> = vui cười · 悅 <em>duyệt</em> = đẹp lòng, vui thích · 習 <em>tập</em> = quen, an trú (trong niềm vui ấy).</p>
@@ -76,6 +76,6 @@ Câu chuyện Sumana chính là phép thử sống động. Khoảnh khắc tung
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám 愚闇品: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám 愚闇品: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp68/en/sujato](https://suttacentral.net/dhp68/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện người kết tràng hoa Sumana (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; Chú Giải Kinh Pháp Cú Quyển II).

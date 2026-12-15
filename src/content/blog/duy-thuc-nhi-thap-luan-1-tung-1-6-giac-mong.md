@@ -155,6 +155,6 @@ Lập luận rất gọn: nghiệp được huân tập (in dấu) trong dòng t
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site từ chữ Hán CBETA.
 - **Đối chiếu:** SN 12.15 Kaccānagotta, MN 38 Mahātaṇhāsaṅkhaya, MN 18 Madhupiṇḍika.

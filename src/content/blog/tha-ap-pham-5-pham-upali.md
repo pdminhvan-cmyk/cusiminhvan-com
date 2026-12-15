@@ -59,7 +59,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Mặt trời lặn và đức Phật không xuất hiện · Tha-ap 43 Bhāgineyya-Upāli</div><div class="kinh-body">
 <p class="pali">Yathā atthaṅgate sūriye, / honti sattā tamogatā; / Evaṁ buddhe anuppanne, / hoti loko tamogato.</p>
 <p class="viet">"Giống như khi mặt trời đã lặn, các chúng sanh đi đến sự tối tăm; tương tợ như vậy khi đức Phật không xuất hiện, thế gian đi đến sự si mê."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap43/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap43/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap43/pli/ms" target="_blank" rel="noopener">tha-ap43:8</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap43/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap43/pli/ms" target="_blank" rel="noopener">tha-ap43:8</a></span>
 </div></div>
 
 Vị ẩn sĩ mặc da dê ngợi ca đức Phật Padumuttara bằng một chuỗi ví dụ về ánh sáng và bóng tối. Ý ấy gần với câu kinh "sự xuất hiện của một người là sự xuất hiện của ánh sáng lớn".
@@ -69,7 +69,7 @@ Vị ẩn sĩ mặc da dê ngợi ca đức Phật Padumuttara bằng một chu�
 <div class="kinh"><div class="kinh-head">"Hạ tiện về dòng dõi" · Tha-ap 43 Bhāgineyya-Upāli</div><div class="kinh-body">
 <p class="pali">Tusitā hi cavitvāna, / sukkamūlena codito; / Hīnova jātiyā santo, / upāli nāma hessati.</p>
 <p class="viet">"Được thúc đẩy bởi nhân tố trong sạch, sau khi mệnh chung từ chính cõi trời Đẩu Suất, (người ấy) sẽ có tên là Upāli dầu là hạ tiện về dòng dõi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap43/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap43/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap43/pli/ms" target="_blank" rel="noopener">tha-ap43:17</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap43/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap43/pli/ms" target="_blank" rel="noopener">tha-ap43:17</a></span>
 </div></div>
 
 Lời thọ ký nói thẳng xuất thân thấp của vị này, rồi kết bằng việc đức Phật Gotama "sẽ thiết lập vị đã được hiểu biết về Luật ấy vào vị thế tối thắng". Dòng dõi không cản đường đến vị trí đứng đầu Tăng đoàn về Luật.
@@ -79,7 +79,7 @@ Lời thọ ký nói thẳng xuất thân thấp của vị này, rồi kết b�
 <div class="kinh"><div class="kinh-head">Soṇa: đường kinh hành tô vôi · Tha-ap 44 Soṇa</div><div class="kinh-body">
 <p class="pali">“Anomadassissa munino, / lokajeṭṭhassa tādino; / Sudhāya lepanaṁ katvā, / caṅkamaṁ kārayiṁ ahaṁ.</p>
 <p class="viet">"Tôi đã thực hiện sự tô trét bằng vôi bột và đã cho xây dựng đường kinh hành của bậc Hiền Trí Anomadassī, đấng Trưởng Thượng của thế gian như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap44/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap44/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap44/pli/ms" target="_blank" rel="noopener">tha-ap44:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap44/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap44/pli/ms" target="_blank" rel="noopener">tha-ap44:1</a></span>
 </div></div>
 
 Ký sự dài nhất phẩm. Lời thọ ký đi qua cả truyền thuyết vua Okkāka đày các con lên núi và nguồn gốc dòng Koliya, rồi mới đến đời cuối "có tên là Soṇa".
@@ -89,7 +89,7 @@ Ký sự dài nhất phẩm. Lời thọ ký đi qua cả truyền thuyết vua 
 <div class="kinh"><div class="kinh-head">Bhaddiya: chiếc ghế bành vàng · Tha-ap 45 Bhaddiya</div><div class="kinh-body">
 <p class="pali">Satasahassapallaṅkaṁ, / sovaṇṇaṁ gonakatthataṁ; / Tūlikāpaṭalikāya, / khomakappāsikehi ca; / Mahārahaṁ paññāpayiṁ, / āsanaṁ buddhayuttakaṁ.</p>
 <p class="viet">"Tôi đã sửa soạn chiếc ghế bành bằng vàng (trị giá) một trăm ngàn, được phủ thảm lông cừu, (được làm) bằng sợi len, bông gòn, chỉ lanh, và bông vải, là chỗ ngồi vô cùng giá trị xứng đáng với đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap45/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap45/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap45/pli/ms" target="_blank" rel="noopener">tha-ap45:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap45/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap45/pli/ms" target="_blank" rel="noopener">tha-ap45:5</a></span>
 </div></div>
 
 Lễ vật xa hoa hợp với lời thọ ký "người có gia tộc cao sang trong số tất cả các dòng dõi". Trong Thag 16.7, chính Tôn giả Bhaddiya, người từng là vua dòng Sakya, nói về niềm an lạc khi ngồi dưới gốc cây, không còn lính canh.
@@ -99,7 +99,7 @@ Lễ vật xa hoa hợp với lời thọ ký "người có gia tộc cao sang t
 <div class="kinh"><div class="kinh-head">Liêu cốc trong rừng · Tha-ap 46 Sanniṭṭhāpaka</div><div class="kinh-body">
 <p class="pali">“Araññe kuṭikaṁ katvā, / vasāmi pabbatantare; / Lābhālābhena santuṭṭho, / yasena ayasena ca.</p>
 <p class="viet">"Sau khi tạo nên một liêu cốc nhỏ ở trong rừng, tôi sống ở trong vùng đồi núi, tự hài lòng với việc có hay không có, với việc có được danh tiếng hay không có danh tiếng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap46/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap46/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap46/pli/ms" target="_blank" rel="noopener">tha-ap46:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap46/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap46/pli/ms" target="_blank" rel="noopener">tha-ap46:1</a></span>
 </div></div>
 
 Đối lập với chiếc ghế bành vàng ngay trước: một người ở rừng không có gì ngoài tấm thảm cỏ, trái cây và nước, nhưng cũng được ghi "một trăm ngàn kiếp không biết đến khổ cảnh".
@@ -109,7 +109,7 @@ Lễ vật xa hoa hợp với lời thọ ký "người có gia tộc cao sang t
 <div class="kinh"><div class="kinh-head">Hoa đi theo đức Phật như học trò theo thầy · Tha-ap 47 Pañcahatthiya</div><div class="kinh-body">
 <p class="pali">Āropitā ca te pupphā, / chadanaṁ assu satthuno; / Samādhiṁsu mahānāgaṁ, / sissā ācariyaṁ yathā.</p>
 <p class="viet">"Và những bông hoa được dâng lên ấy đã trở thành mái che cho bậc Đạo Sư, và đã di chuyển theo đấng Long Tượng giống như những người học trò di chuyển theo người thầy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap47/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap47/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap47/pli/ms" target="_blank" rel="noopener">tha-ap47:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap47/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap47/pli/ms" target="_blank" rel="noopener">tha-ap47:3</a></span>
 </div></div>
 
 Năm bó sen xanh vốn để làm vòng hoa đội đầu được dâng lên đức Phật Sumedha đang đi khất thực ở phố chợ, mắt nhìn xuống, giác quan thu thúc.
@@ -119,7 +119,7 @@ Năm bó sen xanh vốn để làm vòng hoa đội đầu được dâng lên �
 <div class="kinh"><div class="kinh-head">Nắm cát trong tay đức Phật · Tha-ap 50 Caṅkamadāyaka</div><div class="kinh-body">
 <p class="pali">Paṭiggahesi bhagavā, / atthadassī naruttamo; / Hatthena pulinaṁ gayha, / imā gāthā abhāsatha.</p>
 <p class="viet">"Đức Thế Tôn, đấng Tối Thượng Nhân Atthadassī đã thọ nhận. Ngài đã cầm lấy cát bằng bàn tay và đã nói lên những lời kệ này:"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap50/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap50/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap50/pli/ms" target="_blank" rel="noopener">tha-ap50:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap50/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap50/pli/ms" target="_blank" rel="noopener">tha-ap50:3</a></span>
 </div></div>
 
 Đức Phật cầm nắm cát rải trên đường kinh hành để nói lời thọ ký: quả báu sẽ là "cát có chứa đựng bảy loại châu báu".
@@ -129,7 +129,7 @@ Năm bó sen xanh vốn để làm vòng hoa đội đầu được dâng lên �
 <div class="kinh"><div class="kinh-head">Subhadda: gặp đức Phật vào giờ cuối · Tha-ap 51 Subhadda</div><div class="kinh-body">
 <p class="pali">Tassa hīnena manasā, / vācaṁ bhāsiṁ abhaddakaṁ; / Tena kammavipākena, / pacchā me āsi bhaddakaṁ. // Upavattane sālavane, / pacchime sayane muni; / Pabbājesi mahāvīro, / hito kāruṇiko jino.</p>
 <p class="viet">"Do tâm ý kém cỏi, tôi đã nói lời nói không tốt đẹp với vị ấy. Do quả thành tựu của nghiệp ấy, tôi đã nhìn thấy đấng Chiến Thắng vào thời điểm cuối cùng. … Tại rừng cây sālā Upavattana, ở chỗ nằm cuối cùng, đấng Hiền Trí, bậc Đại Hùng, đấng Chiến Thắng, bậc có sự lợi ích và lòng bi mẫn, đã cho (tôi) xuất gia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap51/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap51/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap51/pli/ms" target="_blank" rel="noopener">tha-ap51:22-23</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap51/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap51/pli/ms" target="_blank" rel="noopener">tha-ap51:22-23</a></span>
 </div></div>
 
 "Vị ấy" là Tôn giả Tissa, con trai của người kể thời đức Phật [Kassapa](/tra-cuu/kassapa-phat/). Ký sự giải thích vì sao Subhadda chỉ gặp được đức Phật Gotama vào đêm Ngài nhập Niết Bàn, và kết bằng câu "đúng ngày hôm nay là sự xuất gia, đúng ngày hôm nay là sự tu lên bậc trên".
@@ -139,7 +139,7 @@ Năm bó sen xanh vốn để làm vòng hoa đội đầu được dâng lên �
 <div class="kinh"><div class="kinh-head">Cunda trình xá-lợi của anh · Tha-ap 52 Cunda</div><div class="kinh-body">
 <p class="pali">Bhātaraṁ me upaṭṭhitvā, / dhātuṁ pattamhi ohiya; / Sambuddhaṁ upanāmesiṁ, / lokajeṭṭhaṁ narāsabhaṁ.</p>
 <p class="viet">"Tôi đã phục vụ người anh trai của tôi, tôi đã đặt xá-lợi (của anh tôi) ở trong bình bát và đã trình lên đấng Toàn Giác, bậc Trưởng Thượng của thế gian, đấng Nhân Ngưu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap52/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap52/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap52/pli/ms" target="_blank" rel="noopener">tha-ap52:16</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap52/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap52/pli/ms" target="_blank" rel="noopener">tha-ap52:16</a></span>
 </div></div>
 
 Người anh là Tôn giả Sāriputta. [Sa-di Cunda](/tra-cuu/cunda/) đem xá-lợi về trình đức Phật, và Ngài cầm xá-lợi bằng hai tay để tán dương vị đệ tử hàng đầu. Chuyện này cũng được kể trong Tương Ưng Bộ (SN 47.13).
@@ -163,5 +163,5 @@ Phẩm Upāli đi từ vị Thánh "hạ tiện về dòng dõi" đến vị vua
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap43](https://suttacentral.net/tha-ap43/vi/indacanda), [tha-ap44](https://suttacentral.net/tha-ap44/vi/indacanda), [tha-ap45](https://suttacentral.net/tha-ap45/vi/indacanda), [tha-ap46](https://suttacentral.net/tha-ap46/vi/indacanda), [tha-ap47](https://suttacentral.net/tha-ap47/vi/indacanda), [tha-ap48](https://suttacentral.net/tha-ap48/vi/indacanda), [tha-ap49](https://suttacentral.net/tha-ap49/vi/indacanda), [tha-ap50](https://suttacentral.net/tha-ap50/vi/indacanda), [tha-ap51](https://suttacentral.net/tha-ap51/vi/indacanda), [tha-ap52](https://suttacentral.net/tha-ap52/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap43](https://suttacentral.net/tha-ap43/vi/indacanda), [tha-ap44](https://suttacentral.net/tha-ap44/vi/indacanda), [tha-ap45](https://suttacentral.net/tha-ap45/vi/indacanda), [tha-ap46](https://suttacentral.net/tha-ap46/vi/indacanda), [tha-ap47](https://suttacentral.net/tha-ap47/vi/indacanda), [tha-ap48](https://suttacentral.net/tha-ap48/vi/indacanda), [tha-ap49](https://suttacentral.net/tha-ap49/vi/indacanda), [tha-ap50](https://suttacentral.net/tha-ap50/vi/indacanda), [tha-ap51](https://suttacentral.net/tha-ap51/vi/indacanda), [tha-ap52](https://suttacentral.net/tha-ap52/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap43](https://suttacentral.net/tha-ap43/pli/ms), [tha-ap44](https://suttacentral.net/tha-ap44/pli/ms), [tha-ap45](https://suttacentral.net/tha-ap45/pli/ms), [tha-ap46](https://suttacentral.net/tha-ap46/pli/ms), [tha-ap47](https://suttacentral.net/tha-ap47/pli/ms), [tha-ap48](https://suttacentral.net/tha-ap48/pli/ms), [tha-ap49](https://suttacentral.net/tha-ap49/pli/ms), [tha-ap50](https://suttacentral.net/tha-ap50/pli/ms), [tha-ap51](https://suttacentral.net/tha-ap51/pli/ms), [tha-ap52](https://suttacentral.net/tha-ap52/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

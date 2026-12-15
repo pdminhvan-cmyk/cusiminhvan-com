@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Không nơi nào thoát Thần Chết · Mil 5.2.4 Maccupāsamuttipañha</div><div class="kinh-body">
 <p class="pali">‘Na antalikkhe na samuddamajjhe, Na pabbatānaṁ vivaraṁ pavissa; Na vijjatī so jagatippadeso, Yatthaṭṭhito mucceyya maccupāsā’ti.</p>
 <p class="viet">“Không phải ở bầu trời, không phải ở giữa biển khơi, không phải đã đi vào khe của những ngọn núi mà Tử Thần không thể áp đảo người đứng ở nơi ấy, vì khu vực ấy ở trên trái đất không được tìm thấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ là [Pháp Cú 128](/blog/phap-cu-128-khong-noi-nao-tron-thoat-than-chet/).
@@ -60,7 +60,7 @@ Câu kệ là [Pháp Cú 128](/blog/phap-cu-128-khong-noi-nao-tron-thoat-than-ch
 <div class="kinh"><div class="kinh-head">Các kinh hộ trì · Mil 5.2.4 Maccupāsamuttipañha</div><div class="kinh-body">
 <p class="pali">Puna bhagavatā parittā ca uddiṭṭhā. Seyyathidaṁ— ratanasuttaṁ mettasuttaṁ khandhaparittaṁ moraparittaṁ dhajaggaparittaṁ āṭānāṭiyaparittaṁ aṅgulimālaparittaṁ.</p>
 <p class="viet">“Và thêm nữa, các chú thuật hộ trì đã được đức Thế Tôn chỉ ra như là: ‘Ratanasutta, Khandhaparitta, Moraparitta, Dhajagga-paritta, Āṭānāṭiyaparitta, Aṅgulimālaparitta.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Pāḷi kể thêm Mettasutta sau Ratanasutta. Xem [Kinh Châu Báu](/blog/khp6-kinh-chau-bau/).
@@ -70,7 +70,7 @@ Bản Pāḷi kể thêm Mettasutta sau Ratanasutta. Xem [Kinh Châu Báu](/blog
 <div class="kinh"><div class="kinh-head">Dành cho người còn tuổi thọ · Mil 5.2.4 Maccupāsamuttipañha</div><div class="kinh-body">
 <p class="pali">maccupāsā’ti, parittā ca bhagavatā uddiṭṭhā, tañca pana sāvasesāyukassa vayasampannassa apetakammāvaraṇassa, natthi, mahārāja, khīṇāyukassa ṭhitiyā kiriyā vā upakkamo vā.</p>
 <p class="viet">“Tuy nhiên, điều ấy là dành cho người có tuổi thọ vẫn còn, đã đạt đến tuổi trưởng thành, sự ngăn cản của nghiệp đã được trừ khử, tâu đại vương nhưng không có việc áp dụng hay sự nỗ lực để duy trì đối với người có tuổi thọ đã cạn kiệt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba điều kiện để hộ trì có hiệu lực: còn tuổi thọ, đã trưởng thành, không bị nghiệp ngăn cản.
@@ -80,7 +80,7 @@ Ba điều kiện để hộ trì có hiệu lực: còn tuổi thọ, đã trư
 <div class="kinh"><div class="kinh-head">Cây đã chết · Mil 5.2.4 Maccupāsamuttipañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, matassa rukkhassa sukkhassa koḷāpassa nisnehassa uparuddhajīvitassa gatāyusaṅkhārassa kumbhasahassenapi udake ākirante allattaṁ vā pallavitaharitabhāvo vā na bhaveyya;</p>
 <p class="viet">“Tâu đại vương, giống như đối với cây đã chết, khô héo, ráo nhựa, hết tươi tắn, sức sống đã bị ngưng lại, sự tạo tác của tuổi thọ đã qua, trong khi rưới nước dầu là một ngàn chậu cũng không thể trở nên tươi tắn hoặc có trạng thái đâm chồi mọc lá xanh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngàn chậu nước cũng không làm cây chết sống lại.
@@ -90,7 +90,7 @@ Ngàn chậu nước cũng không làm cây chết sống lại.
 <div class="kinh"><div class="kinh-head">Con công có hộ trì · Mil 5.2.4 Maccupāsamuttipañha</div><div class="kinh-body">
 <p class="pali">Sutapubbaṁ pana tayā, mahārāja, ‘morassa kataparittassa sattavassasatāni luddako nāsakkhi pāsaṁ upanetuṁ, akataparittassa taṁ yeva divasaṁ pāsaṁ upanesī’”ti?</p>
 <p class="viet">“Tâu đại vương, hơn nữa đại vương đã được nghe trước đây về con chim công có chú thuật hộ trì đã được thực hiện khiến người thợ săn trong bảy trăm năm đã không thể dụ đến gần bẫy sập. Khi chú thuật hộ trì không được thực hiện thì chính vào ngày ấy người thợ săn đã dụ được nó vào bẫy sập.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuyện con công vàng tụng kệ hộ trì mỗi sáng tối là chuyện tiền thân quen thuộc (Moraparitta).
@@ -100,7 +100,7 @@ Chuyện con công vàng tụng kệ hộ trì mỗi sáng tối là chuyện ti
 <div class="kinh"><div class="kinh-head">Ba lý do hộ trì không bảo vệ · Mil 5.2.4 Maccupāsamuttipañha</div><div class="kinh-body">
 <p class="pali">Tīhi, mahārāja, kāraṇehi parittaṁ na rakkhati kammāvaraṇena, kilesāvaraṇena, asaddahanatāya.</p>
 <p class="viet">“Tâu đại vương, chú thuật hộ trì không bảo vệ vì ba lý do: Do sự ngăn cản của nghiệp, do sự ngăn cản của phiền não, do sự không có niềm tin.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [nghiệp](/tra-cuu/nghiep/), [phiền não](/tra-cuu/phien-nao-can-ban/).
@@ -110,7 +110,7 @@ Xem [nghiệp](/tra-cuu/nghiep/), [phiền não](/tra-cuu/phien-nao-can-ban/).
 <div class="kinh"><div class="kinh-head">Lỗi của chính mình · Mil 5.2.4 Maccupāsamuttipañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, sattānaṁ ārakkhaṁ parittaṁ attano aparādhena vañjhaṁ karotī”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế, sự bảo vệ các chúng sanh trở nên vô hiệu vì sự phạm tội của bản thân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như người mẹ không thể gánh thay tội của đứa con đã lớn, hộ trì không che chở được việc làm của chính người ấy.

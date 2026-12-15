@@ -11,7 +11,7 @@ heroAlt: "Minh họa chương Minh độ vô cực trong Lục Độ Tập Kinh"
 faq:
   - { q: "Chương Minh độ vô cực có bao nhiêu chuyện?", a: "9 chuyện, từ chuyện 83 đến chuyện 91." }
   - { q: "Minh độ vô cực là gì?", a: "Là cách Lục Độ Tập Kinh gọi ba-la-mật trí tuệ: hạnh trí tuệ của Bồ-tát đưa đến bờ giải thoát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -31,7 +31,7 @@ Lục Độ Tập Kinh do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dị
 <div class="kinh"><div class="kinh-head">Sáu độ, độ thứ sáu là minh độ - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Sáu hạnh cao độ vô cực là những gì?</p>
 <p class="viet">Một là Bố thí. Hai là Trì giới. Ba là Nhẫn nhục. Bốn là Tinh tấn. Năm là Thiền định. Sáu là Trí tuệ (minh).</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Các chuyện trong chương Minh độ vô cực
 
@@ -68,5 +68,5 @@ Các chuyện trong chương đều xoay quanh hạnh trí tuệ, nhưng nhân v
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, bản CBETA.
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, thienphatgiao.org.
+- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

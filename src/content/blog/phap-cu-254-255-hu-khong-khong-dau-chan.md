@@ -33,12 +33,12 @@ Chú giải kể rằng xưa kia, khi người em của Subhadda cúng dường 
     <p class="viet">Hư không, không dấu chân,<br/>Ngoài đây, không sa môn,<br/>Chúng sanh thích hý luận,<br/>Như Lai, hý luận trừ.<br/><br/>Hư không, không dấu chân,<br/>Ngoài đây, không sa môn.<br/>Các hành không thường trú,<br/>Chư Phật không dao động.</p>
     <p class="han">虛空無轍迹，沙門無外意，<br/>眾人盡樂惡，唯佛淨無穢；<br/><br/>虛空無轍迹，沙門無外意，<br/>世間皆無常，佛無我所有。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Subhaddaparibbājakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Subhaddaparibbājakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Trần Cấu 塵垢品, b. 26.18-26.19 (T 0568c14-17; SC Verse 449-450).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hư không vô triệt tích, sa-môn vô ngoại ý, chúng nhân tận lạc ác, duy Phật tịnh vô uế; / hư không vô triệt tích, sa-môn vô ngoại ý, thế gian giai vô thường, Phật vô ngã sở hữu.</em><br/>
 <strong>Nghĩa từ:</strong> 虛空 <em>hư không</em> = bầu trời, khoảng không · 轍迹 <em>triệt tích</em> = vết bánh xe, dấu vết · 外意 <em>ngoại ý</em> = ý hướng ra ngoài · 樂惡 <em>lạc ác</em> = ưa điều ác · 無穢 <em>vô uế</em> = không nhơ · 無常 <em>vô thường</em> = không thường còn · 我所有 <em>ngã sở hữu</em> = cái "của ta"</p>
@@ -68,6 +68,6 @@ Vế sau mỗi bài là cặp đối: chúng sinh thích [hý luận](/tra-cuu/h
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế: [suttacentral.net/dhp235-255/vi/phantuananh](https://suttacentral.net/dhp235-255/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu 塵垢品: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu 塵垢品: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp254/en/sujato](https://suttacentral.net/dhp254/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Subhaddaparibbājakavatthu" (Du sĩ Subhadda); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Subhaddaparibbājakavatthu" (Du sĩ Subhadda); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html)

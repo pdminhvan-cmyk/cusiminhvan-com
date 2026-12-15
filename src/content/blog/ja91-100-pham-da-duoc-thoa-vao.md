@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: rừng cây mùa thu lá rụng bay trong gió, nhi�
 faq:
   - { q: "Bài kệ \"các hành là vô thường\" có trong Bổn Sanh không?", a: "Có. Đó là bài kệ Ja 95 (Bổn sanh Vua Mahāsudassana). SuttaCentral ghi cùng bài kệ có trong Trường Bộ 16, 17, Tương Ưng 6.15, 15.20 và Thag 20.1." }
   - { q: "Hình ảnh bát dầu đầy ở Ja 96 nói gì?", a: "Người hướng về Niết-bàn nên hộ trì tâm mình như người mang bát dầu đầy tới miệng, không để đổ một giọt." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja91 đến ja100). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja91 đến ja100). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja91 đến ja100 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Đã Được Thoa Vào (<span class="pali">Littavagga</span>) là phẩm thứ mười của Nhóm Một Kệ Ngôn, lấy tên theo chuyện đầu: con xúc xắc đã được thoa độc. Đây là phẩm có nhiều bài kệ trùng với các kinh khác nhất trong Nhóm Một: bài kệ vô thường Ja 95 là lời Sakka nói khi Đức Phật nhập Niết-bàn trong Trường Bộ 16; Ja 94 tả lối khổ hạnh mà Đức Phật thuật lại trong Trung Bộ 12; Ja 100 là bài cảm hứng ngữ trong Ud 2.8.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Đã Được Thoa Vào trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-10.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Đã Được Thoa Vào](http://budsas.net/uni/u-kinh-tieubo4/tb4-10.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Đã Được Thoa Vào
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 91 · Littajātaka</div><div class="kinh-body">
 <p class="pali">“Littaṁ paramena tejasā, / Gilamakkhaṁ puriso na bujjhati; / Gila re gila pāpadhuttaka, / Pacchā te kaṭukaṁ bhavissatī”ti.</p>
 <p class="viet">"Trong khi nuốt vào con xúc xắc đã được thoa (chất độc) có năng lực cực mạnh, con người không biết được. 'Nào, hãy nuốt vào! Này kẻ vô lại xấu xa, hãy nuốt vào. Về sau, sự cay nóng sẽ có cho ngươi.'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja91/pli/ms" target="_blank" rel="noopener">ja91:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja91/pli/ms" target="_blank" rel="noopener">ja91:1.1-1.4</a></span>
 </div></div>
 
 Kẻ gian lận nuốt con xúc xắc để ăn gian, không biết nó đã bị thoa độc. Lời kệ cho thấy kết quả của việc gian dối đến chậm mà chắc: "về sau, sự cay nóng sẽ có cho ngươi".
@@ -55,7 +55,7 @@ Kẻ gian lận nuốt con xúc xắc để ăn gian, không biết nó đã b�
 <div class="kinh"><div class="kinh-head">Ja 92 · Mahāsārajātaka</div><div class="kinh-body">
 <p class="pali">“Ukkaṭṭhe sūramicchanti, / mantīsu akutūhalaṁ; / Piyañca annapānamhi, / atthe jāte ca paṇḍitan”ti.</p>
 <p class="viet">"Ở chiến trường, họ mong muốn dũng sĩ; trong số các cố vấn, (họ mong muốn) vị không bộp chộp; trong việc ăn uống, (họ mong muốn) người yêu mến; và khi công việc sanh khởi, (họ mong muốn) người sáng suốt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja92/pli/ms" target="_blank" rel="noopener">ja92:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja92/pli/ms" target="_blank" rel="noopener">ja92:1.1-1.4</a></span>
 </div></div>
 
 Mỗi việc cần một loại người: chiến trường cần dũng sĩ, bàn bạc cần người không bộp chộp, mâm cơm cần người thân, việc khó cần người sáng suốt. Bài kệ dạy biết dùng người đúng chỗ.
@@ -65,7 +65,7 @@ Mỗi việc cần một loại người: chiến trường cần dũng sĩ, bà
 <div class="kinh"><div class="kinh-head">Ja 93 · Visāsabhojanajātaka</div><div class="kinh-body">
 <p class="pali">“Na vissase avissatthe, / vissatthepi na vissase; / Vissāsā bhayamanveti, / sīhaṁva migamātukāti.</p>
 <p class="viet">"Không nên tin cậy kẻ không được tin cậy, cũng không nên tin cậy kẻ đã được tin cậy. D0 sự tin cậy, sự sợ hãi xảy đến, tựa như con nai cái đến với con sư tử."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja93/pli/ms" target="_blank" rel="noopener">ja93:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja93/pli/ms" target="_blank" rel="noopener">ja93:1.1-1.4</a></span>
 </div></div>
 
 Lời khuyên thận trọng: tin cậy quá mức có thể dẫn đến nguy, như nai cái đến gần sư tử. Chữ "D0" là nguyên văn trang HTML (lỗi đánh máy của "Do"), giữ nguyên để đúng trích dẫn.
@@ -75,7 +75,7 @@ Lời khuyên thận trọng: tin cậy quá mức có thể dẫn đến nguy, 
 <div class="kinh"><div class="kinh-head">Ja 94 · Lomahaṁsajātaka</div><div class="kinh-body">
 <p class="pali">Sotatto sosindo ceva, / eko bhiṁsanake vane; / Naggo na caggimāsīno, / esanāpasuto munī”ti.</p>
 <p class="viet">"Bị nóng ran, bị lạnh buốt, một mình trong khu rừng có nỗi kinh sợ, trần truồng, và không ngồi gần ngọn lửa, bậc hiền trí đeo đuổi sự tầm cầu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja94/pli/ms" target="_blank" rel="noopener">ja94:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja94/pli/ms" target="_blank" rel="noopener">ja94:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ tả lối [khổ hạnh](/tra-cuu/kho-hanh/) cực đoan: nóng, lạnh, một mình trong rừng đáng sợ, trần truồng, không sưởi lửa. Trong [Trung Bộ 12](/blog/mn12-dai-kinh-su-tu-hong-mahasihanada/) Đức Phật đọc lại chính bài kệ này khi kể những khổ hạnh Ngài từng làm, rồi nói rằng lối ấy không đưa đến giác ngộ.
@@ -85,7 +85,7 @@ Bài kệ tả lối [khổ hạnh](/tra-cuu/kho-hanh/) cực đoan: nóng, lạ
 <div class="kinh"><div class="kinh-head">Ja 95 · Mahāsudassanajātaka</div><div class="kinh-body">
 <p class="pali">“Aniccā vata saṅkhārā, / uppādavayadhammino; / Uppajjitvā nirujjhanti, / tesaṁ vūpasamo sukho”ti.</p>
 <p class="viet">"Quả vậy, các pháp hữu vi là vô thường, có pháp sanh và diệt, sau khi sanh lên chúng hoại diệt, sự vắng lặng của chúng là an lạc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja95/pli/ms" target="_blank" rel="noopener">ja95:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja95/pli/ms" target="_blank" rel="noopener">ja95:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ [vô thường](/tra-cuu/vo-thuong/) nổi tiếng nhất: các [hành](/tra-cuu/hanh-sankhara/) có tánh sanh diệt, sự lắng dịu của chúng là an lạc. Theo SuttaCentral, cùng bài kệ có trong Trường Bộ 16 (lời Sakka khi Đức Phật nhập diệt), Trường Bộ 17, Tương Ưng 6.15, 15.20 và [Thag 20.1](/blog/thag20-1-mahamoggallana/). Đời vua Mahāsudassana cũng là đề tài của [Hạnh Tạng 4](/blog/cp4-hanh-cua-bo-tat-mahasudassana/).
@@ -95,7 +95,7 @@ Bài kệ [vô thường](/tra-cuu/vo-thuong/) nổi tiếng nhất: các [hành
 <div class="kinh"><div class="kinh-head">Ja 96 · Telapattajātaka</div><div class="kinh-body">
 <p class="pali">“Samatittikaṁ anavasekaṁ, / Telapattaṁ yathā parihareyya; / Evaṁ sacittamanurakkhe, / Patthayāno disaṁ agatapubban”ti.</p>
 <p class="viet">"Giống như người mang đi cái bát dầu được chứa đầy ngang tới miệng, người đang ước nguyện khu vực trước đây chưa đi đến (Niết Bàn) nên hộ trì tâm của mình như vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja96/pli/ms" target="_blank" rel="noopener">ja96:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja96/pli/ms" target="_blank" rel="noopener">ja96:1.1-1.4</a></span>
 </div></div>
 
 Giữ tâm như mang bát dầu đầy tới miệng: chỉ một thoáng lơ là là đổ. Người hướng về [Niết-bàn](/tra-cuu/niet-ban/), "khu vực trước đây chưa đi đến", cần [chánh niệm](/tra-cuu/chanh-niem/) liên tục như thế.
@@ -105,7 +105,7 @@ Giữ tâm như mang bát dầu đầy tới miệng: chỉ một thoáng lơ l�
 <div class="kinh"><div class="kinh-head">Ja 97 · Nāmasiddhijātaka</div><div class="kinh-body">
 <p class="pali">“Jīvakañca mataṁ disvā, / dhanapāliñca duggataṁ; / Panthakañca vane mūḷhaṁ, / pāpako punarāgato”ti.</p>
 <p class="viet">"Sau khi nhìn thấy gã Jīvaka (người còn sống) bị chết, cô Dhanapālī (người gìn giữ tài sản) bị nghèo khổ, và gã Panthaka (người chỉ đường) bị lạc lối ở trong rừng, Pāpaka đã quay về lại."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja97/pli/ms" target="_blank" rel="noopener">ja97:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja97/pli/ms" target="_blank" rel="noopener">ja97:1.1-1.4</a></span>
 </div></div>
 
 Jīvaka ("sống") vẫn chết, Dhanapālī ("giữ của") vẫn nghèo, Panthaka ("chỉ đường") vẫn lạc. Thấy vậy, Pāpaka ("xấu") thôi tìm tên mới. Bài kệ cười nhẹ vào niềm tin rằng tên gọi định đoạt số phận.
@@ -115,7 +115,7 @@ Jīvaka ("sống") vẫn chết, Dhanapālī ("giữ của") vẫn nghèo, Panth
 <div class="kinh"><div class="kinh-head">Ja 98 · Kūṭavāṇijajātaka</div><div class="kinh-body">
 <p class="pali">“Sādhu kho paṇḍito nāma, / na tveva atipaṇḍito; / Atipaṇḍitena puttena, / manamhi upakūḷitoti.</p>
 <p class="viet">"Tốt đẹp thay có tên là 'sáng suốt', nhưng tên 'quá sáng suốt' không là vậy. Bởi đứa con trai tên 'quá sáng suốt,' ta bị cháy phỏng nửa thân người."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja98/pli/ms" target="_blank" rel="noopener">ja98:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja98/pli/ms" target="_blank" rel="noopener">ja98:1.1-1.4</a></span>
 </div></div>
 
 Sáng suốt là tốt, "quá sáng suốt" thì thành xảo trá và hại chính người nhà. Bài kệ chơi chữ giữa <span class="pali">paṇḍita</span> và <span class="pali">atipaṇḍita</span>.
@@ -125,7 +125,7 @@ Sáng suốt là tốt, "quá sáng suốt" thì thành xảo trá và hại ch�
 <div class="kinh"><div class="kinh-head">Ja 99 · Parosahassajātaka</div><div class="kinh-body">
 <p class="pali">Parosahassampi samāgatānaṁ, / Kandeyyuṁ te vassasataṁ apaññā; / Ekova seyyo puriso sapañño, / Yo bhāsitassa vijānāti atthan”ti.</p>
 <p class="viet">"Dẫu hơn một ngàn người đã tụ hội lại, những kẻ ấy than khóc một trăm năm, không có trí tuệ, chỉ một người có trí tuệ vẫn tốt hơn, là người hiểu được ý nghĩa của lời đã được nói ra."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja99/pli/ms" target="_blank" rel="noopener">ja99:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja99/pli/ms" target="_blank" rel="noopener">ja99:1.1-1.4</a></span>
 </div></div>
 
 Một người hiểu được ý nghĩa lời nói hơn ngàn người không trí tuệ. Ja 101 ở phẩm sau lặp lại gần như nguyên khung bài kệ này, chỉ đổi "ngàn" thành "trăm" và "than khóc" thành "tham thiền".
@@ -135,7 +135,7 @@ Một người hiểu được ý nghĩa lời nói hơn ngàn người không t
 <div class="kinh"><div class="kinh-head">Ja 100 · Asātarūpajātaka</div><div class="kinh-body">
 <p class="pali">“Asātaṁ sātarūpena, / piyarūpena appiyaṁ; / Dukkhaṁ sukhassa rūpena, / pamattamativattatī”ti.</p>
 <p class="viet">"Không khoái lạc dưới hình thức khoái lạc, không đáng yêu dưới hình thức đáng yêu, khổ đau dưới hình thức hạnh phúc chế ngự kẻ bị xao lãng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja100/pli/ms" target="_blank" rel="noopener">ja100:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja100/pli/ms" target="_blank" rel="noopener">ja100:1.1-1.4</a></span>
 </div></div>
 
 Cái khổ đội lốt cái vui và chế ngự người xao lãng. Theo SuttaCentral, đây cũng là bài cảm hứng ngữ trong [Ud 2.8, Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/), nơi bà Suppavāsā mang thai bảy năm vẫn muốn có thêm con.

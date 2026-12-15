@@ -33,12 +33,12 @@ Trong năm trăm người ấy, người thì chỉ giữ giới không sát sin
     <p class="viet">Ai ở đời sát sinh,<br/>Nói láo không chân thật,<br/>Ở đời lấy không cho,<br/>Qua lại với vợ người.<br/><br/>Uống rượu men, rượu nấu,<br/>Người sống đam mê vậy,<br/>Chính ngay tại đời này,<br/>Tự đào bới gốc mình.<br/><br/>Vậy người, hãy nên biết,<br/>Không chế ngự là ác,<br/>Chớ để tham phi pháp,<br/>Làm người đau khổ dài.</p>
     <p class="han">愚人好殺，言無誠實，<br/>不與而取，好犯人婦；<br/><br/>逞心犯戒，迷惑於酒，<br/>斯人世世，自掘身本。<br/><br/>人如覺是，不當念惡，<br/>愚近非法，久自燒沒。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Pañcaupāsakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcaupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Trần Cấu 塵垢品, b. 26.10-26.12 (T 0568c02-05; SC Verse 441-443).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu nhân hiếu sát, ngôn vô thành thật, bất dữ nhi thủ, hiếu phạm nhân phụ; / sính tâm phạm giới, mê hoặc ư tửu, tư nhân thế thế, tự quật thân bản. / Nhân như giác thị, bất đương niệm ác, ngu cận phi pháp, cửu tự thiêu một.</em><br/>
 <strong>Nghĩa từ:</strong> 好殺 <em>hiếu sát</em> = ưa giết hại · 不與而取 <em>bất dữ nhi thủ</em> = không cho mà lấy · 人婦 <em>nhân phụ</em> = vợ người · 迷惑於酒 <em>mê hoặc ư tửu</em> = say mê rượu · 自掘身本 <em>tự quật thân bản</em> = tự đào gốc của mình · 非法 <em>phi pháp</em> = trái pháp · 燒沒 <em>thiêu một</em> = thiêu đốt, chìm mất</p>
@@ -68,6 +68,6 @@ Bài 248 khép lại bằng một lời gọi thân tình: <span class="pali">ev
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế: [suttacentral.net/dhp235-255/vi/phantuananh](https://suttacentral.net/dhp235-255/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp246/en/sujato](https://suttacentral.net/dhp246/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcaupāsakavatthu" (Năm trăm cư sĩ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcaupāsakavatthu" (Năm trăm cư sĩ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

@@ -59,7 +59,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Tịnh tín trước một vết chân · Tha-ap 74 Padasaññaka</div><div class="kinh-body">
 <p class="pali">“Akkantañca padaṁ disvā, / tissassādiccabandhuno; / Haṭṭho haṭṭhena cittena, / pade cittaṁ pasādayiṁ.</p>
 <p class="viet">"Sau khi nhìn thấy vết chân đã bước qua của đấng quyến thuộc mặt trời Tissa, tôi đã trở nên mừng rỡ. Với tâm mừng rỡ tôi đã làm cho tâm được tịnh tín ở bàn chân của Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap74/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap74/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap74/pli/ms" target="_blank" rel="noopener">tha-ap74:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap74/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap74/pli/ms" target="_blank" rel="noopener">tha-ap74:1</a></span>
 </div></div>
 
 Không có lễ vật nào cả: chỉ là một ý nghĩ (saññā) khởi lên khi thấy dấu chân đức Phật Tissa. Tên ký sự Padasaññaka nghĩa là "người có tưởng về vết chân".
@@ -69,7 +69,7 @@ Không có lễ vật nào cả: chỉ là một ý nghĩ (saññā) khởi lên
 <div class="kinh"><div class="kinh-head">Tấm y phấn tảo trên ngọn cây · Tha-ap 75 Buddhasaññaka</div><div class="kinh-body">
 <p class="pali">“Dumagge paṁsukūlikaṁ, / laggaṁ disvāna satthuno; / Tato tamañjaliṁ katvā, / paṁsukūlaṁ avandahaṁ.</p>
 <p class="viet">"Tôi đã nhìn thấy tấm y may từ vải bị quăng bỏ của bậc Đạo Sư được treo ở ngọn cây, do đó tôi đã chắp tay lên và đã đảnh lễ tấm y may từ vải bị quăng bỏ ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap75/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap75/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap75/pli/ms" target="_blank" rel="noopener">tha-ap75:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap75/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap75/pli/ms" target="_blank" rel="noopener">tha-ap75:1</a></span>
 </div></div>
 
 Y phấn tảo (paṁsukūla) là y may từ vải bỏ đi. Người kể đảnh lễ một tấm y đang phơi trên cây như đảnh lễ đức Phật, vì thế ký sự được gọi là "tưởng về đức Phật".
@@ -79,7 +79,7 @@ Y phấn tảo (paṁsukūla) là y may từ vải bỏ đi. Người kể đả
 <div class="kinh"><div class="kinh-head">Dùng sừng mang cỏ trải chỗ ngồi · Tha-ap 78 Tiṇasantharadāyaka</div><div class="kinh-body">
 <p class="pali">Visāṇena tiṇaṁ gayha, / nisīdanamadāsahaṁ; / Nisīdi bhagavā tattha, / tisso lokagganāyako.</p>
 <p class="viet">"Bằng cái sừng, tôi đã đem cỏ lại và đã dâng cúng chỗ ngồi. Đức Thế Tôn, đấng Lãnh Đạo cao cả của ba cõi, đã ngồi xuống ở tại chỗ ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap78/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap78/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap78/pli/ms" target="_blank" rel="noopener">tha-ap78:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap78/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap78/pli/ms" target="_blank" rel="noopener">tha-ap78:4</a></span>
 </div></div>
 
 Chi tiết "bằng cái sừng" cho thấy người kể nhớ lại đời mình là một con thú (về sau làm vua tên Miga, "nai"). Đức Phật biết ý, từ không trung xuống ngồi trên thảm cỏ ấy.
@@ -89,7 +89,7 @@ Chi tiết "bằng cái sừng" cho thấy người kể nhớ lại đời mìn
 <div class="kinh"><div class="kinh-head">Năm cây kim khâu và trí tuệ sắc bén · Tha-ap 79 Sūcidāyaka</div><div class="kinh-body">
 <p class="pali">Teneva sūcidānena, / nipuṇatthavipassakaṁ; / Tikkhaṁ lahuñca phāsuñca, / ñāṇaṁ me udapajjatha.</p>
 <p class="viet">"Chính nhờ vào việc dâng cúng kim khâu ấy mà trí tuệ sắc bén, nhẹ nhàng, thoải mái, có sự nhận thấy rõ ý nghĩa vi tế, đã sanh khởi đến tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap79/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap79/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap79/pli/ms" target="_blank" rel="noopener">tha-ap79:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap79/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap79/pli/ms" target="_blank" rel="noopener">tha-ap79:3</a></span>
 </div></div>
 
 Quả báu được kể theo hình dạng của lễ vật: dâng kim nhọn để may y, được trí tuệ "sắc bén" thấy rõ nghĩa vi tế.
@@ -99,7 +99,7 @@ Quả báu được kể theo hình dạng của lễ vật: dâng kim nhọn đ
 <div class="kinh"><div class="kinh-head">Chắp tay lần nữa khi bị sét đánh · Tha-ap 81 Ṭhitañjaliya</div><div class="kinh-body">
 <p class="pali">Tato me asanīpāto, / matthake nipatī tadā; / Sohaṁ maraṇakālamhi, / akāsiṁ punarañjaliṁ.</p>
 <p class="viet">"Sau đó, tia sét đánh xuống vào lúc ấy đã giáng vào đầu của tôi. Vào thời điểm mệnh chung, tôi đây đã thực hiện việc chắp tay lần nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap81/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap81/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap81/pli/ms" target="_blank" rel="noopener">tha-ap81:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap81/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap81/pli/ms" target="_blank" rel="noopener">tha-ap81:3</a></span>
 </div></div>
 
 Người thợ săn chắp tay chào đức Phật Tissa rồi đi, bị sét đánh, và trong giây phút chết vẫn chắp tay lần nữa. Ký sự đặt trọng tâm vào tâm ở lúc lâm chung.
@@ -109,7 +109,7 @@ Người thợ săn chắp tay chào đức Phật Tissa rồi đi, bị sét đ
 <div class="kinh"><div class="kinh-head">Dâng vua hay dâng Phật · Tha-ap 82 Tipadumiya</div><div class="kinh-body">
 <p class="pali">Kiṁ me imehi pupphehi, / rañño upanitehi me; / Gāmaṁ vā gāmakhettaṁ vā, / sahassaṁ vā labheyyahaṁ. // Adantadamanaṁ vīraṁ, / sabbasattasukhāvahaṁ; / Lokanāthaṁ pūjayitvā, / lacchāmi amataṁ dhanaṁ’.</p>
 <p class="viet">"“Ta được gì với những bông hoa này khi ta đem chúng dâng đến đức vua? Ta có thể đạt được ngôi làng, hoặc cánh đồng làng, hoặc ngàn đồng tiền? … Đấng Bảo Hộ Thế Gian là vị Điều Phục những ai chưa được điều phục, là bậc Trí Tuệ, là nguồn đem lại sự an lạc cho tất cả chúng sanh, sau khi cúng dường Ngài ta sẽ đạt được tài sản Bất Tử.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap82/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap82/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap82/pli/ms" target="_blank" rel="noopener">tha-ap82:4-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap82/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap82/pli/ms" target="_blank" rel="noopener">tha-ap82:4-5</a></span>
 </div></div>
 
 Một lời độc thoại hiếm có trong Apadāna: người làm tràng hoa tính toán như một người buôn. Quà dâng vua đổi được làng, ruộng hay tiền; dâng đức Phật thì được "tài sản Bất Tử".
@@ -119,7 +119,7 @@ Một lời độc thoại hiếm có trong Apadāna: người làm tràng hoa t
 <div class="kinh"><div class="kinh-head">Ba đóa sen xòe ra trên không · Tha-ap 82 Tipadumiya</div><div class="kinh-body">
 <p class="pali">Mayā ukkhittamattamhi, / ākāse patthariṁsu te; / Dhāriṁsu matthake tattha, / uddhaṁvaṇṭā adhomukhā.</p>
 <p class="viet">"Ngay khi vừa được tôi ném lên không trung, các bông hoa ấy đã xòe ra. Chúng duy trì tại nơi ấy ở trên đầu, có cuống hoa ở phía trên, miệng hoa ở phía dưới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap82/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap82/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap82/pli/ms" target="_blank" rel="noopener">tha-ap82:7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap82/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap82/pli/ms" target="_blank" rel="noopener">tha-ap82:7</a></span>
 </div></div>
 
 Hoa úp xuống như một chiếc lọng che đức Phật Padumuttara. Người và chư Thiên đều tán thán, và đức Phật đứng ngay giữa đường nói lời thọ ký về cung điện Mahāvitthārika với mưa hoa đỏ.
@@ -129,7 +129,7 @@ Hoa úp xuống như một chiếc lọng che đức Phật Padumuttara. Ngườ
 <div class="kinh"><div class="kinh-head">Một thương vụ khéo léo · Tha-ap 82 Tipadumiya</div><div class="kinh-body">
 <p class="pali">Sudiṭṭho vata me buddho, / vāṇijjaṁ supayojitaṁ; / Padmāni tīṇi pūjetvā, / anubhosiṁ tisampadā.</p>
 <p class="viet">"Quả nhiên đức Phật đã được tôi nhìn thấy rõ ràng, thương vụ đã được kinh doanh khéo léo; sau khi cúng dường ba đóa hoa sen hồng, tôi đã thọ hưởng ba sự thành tựu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap82/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap82/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap82/pli/ms" target="_blank" rel="noopener">tha-ap82:22</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap82/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap82/pli/ms" target="_blank" rel="noopener">tha-ap82:22</a></span>
 </div></div>
 
 Ký sự kết lại đúng bằng ngôn ngữ buôn bán mà nó mở ra: "thương vụ" (vāṇijja) đã được làm khéo. Ba đóa sen đổi được ba sự thành tựu: cõi trời, cõi người, và Niết Bàn.
@@ -153,5 +153,5 @@ Phẩm Nāgasamāla đi từ những việc thiện nhỏ nhất (một ý nghĩ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap73](https://suttacentral.net/tha-ap73/vi/indacanda), [tha-ap74](https://suttacentral.net/tha-ap74/vi/indacanda), [tha-ap75](https://suttacentral.net/tha-ap75/vi/indacanda), [tha-ap76](https://suttacentral.net/tha-ap76/vi/indacanda), [tha-ap77](https://suttacentral.net/tha-ap77/vi/indacanda), [tha-ap78](https://suttacentral.net/tha-ap78/vi/indacanda), [tha-ap79](https://suttacentral.net/tha-ap79/vi/indacanda), [tha-ap80](https://suttacentral.net/tha-ap80/vi/indacanda), [tha-ap81](https://suttacentral.net/tha-ap81/vi/indacanda), [tha-ap82](https://suttacentral.net/tha-ap82/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap73](https://suttacentral.net/tha-ap73/vi/indacanda), [tha-ap74](https://suttacentral.net/tha-ap74/vi/indacanda), [tha-ap75](https://suttacentral.net/tha-ap75/vi/indacanda), [tha-ap76](https://suttacentral.net/tha-ap76/vi/indacanda), [tha-ap77](https://suttacentral.net/tha-ap77/vi/indacanda), [tha-ap78](https://suttacentral.net/tha-ap78/vi/indacanda), [tha-ap79](https://suttacentral.net/tha-ap79/vi/indacanda), [tha-ap80](https://suttacentral.net/tha-ap80/vi/indacanda), [tha-ap81](https://suttacentral.net/tha-ap81/vi/indacanda), [tha-ap82](https://suttacentral.net/tha-ap82/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap73](https://suttacentral.net/tha-ap73/pli/ms), [tha-ap74](https://suttacentral.net/tha-ap74/pli/ms), [tha-ap75](https://suttacentral.net/tha-ap75/pli/ms), [tha-ap76](https://suttacentral.net/tha-ap76/pli/ms), [tha-ap77](https://suttacentral.net/tha-ap77/pli/ms), [tha-ap78](https://suttacentral.net/tha-ap78/pli/ms), [tha-ap79](https://suttacentral.net/tha-ap79/pli/ms), [tha-ap80](https://suttacentral.net/tha-ap80/pli/ms), [tha-ap81](https://suttacentral.net/tha-ap81/pli/ms), [tha-ap82](https://suttacentral.net/tha-ap82/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

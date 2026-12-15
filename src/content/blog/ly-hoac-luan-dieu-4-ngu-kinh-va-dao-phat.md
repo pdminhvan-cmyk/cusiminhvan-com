@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 4 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Khổng Tử dùng Ngũ Kinh làm đạo giáo, có thể chắp tay mà tụng, dốc lòng mà hành. Nay ông nói Đạo hư vô thấp thoáng, không thấy ý tứ, không chỉ rõ sự việc, sao lại khác biệt với lời Thánh nhân như vậy?”</p>
 <p class="viet">Mâu Tử đáp: “Không nên xem trọng những gì mình đã quen, xem nhẹ những gì mình hiếm thấy. Hoặc bị lầm lẫn bởi vẻ bề ngoài mà đánh mất cái thực chất bên trong. Lập sự không rời đạo đức, giống như điều chỉnh dây đàn không sai cung thương. Thiên đạo phỏng theo bốn mùa, nhân đạo phỏng theo ngũ thường. Lão Tử nói: ‘Có vật hỗn thành, sinh trước cả trời đất, có thể làm mẹ thiên hạ.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

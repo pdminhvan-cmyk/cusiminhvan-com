@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Chỉ Bồ Tát Gotama hành khổ hạnh · Mil 6.3.2 Dukkarakārikapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, sabbeva bodhisattā dukkarakārikaṁ karonti, udāhu gotameneva bodhisattena dukkarakārikā katā”ti? “Natthi, mahārāja, sabbesaṁ bodhisattānaṁ dukkarakārikā, gotameneva bodhisattena dukkarakārikā katā”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, toàn bộ tất cả các đức Bồ Tát đều thực hiện việc hành khổ hạnh, hay là việc hành khổ hạnh đã được chỉ riêng Bồ Tát Gotama thực hiện? … Tâu đại vương, không có việc hành khổ hạnh đối với tất cả các đức Bồ Tát. Việc hành khổ hạnh đã được chỉ riêng Bồ Tát Gotama thực hiện.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời ngắn mở ra một chuỗi chất vấn.
@@ -60,7 +60,7 @@ Câu trả lời ngắn mở ra một chuỗi chất vấn.
 <div class="kinh"><div class="kinh-head">Bốn điểm khác biệt giữa các Bồ Tát · Mil 6.3.2 Dukkarakārikapañha</div><div class="kinh-body">
 <p class="pali">“Catūhi, mahārāja, ṭhānehi bodhisattānaṁ bodhisattehi vemattatā hoti. Katamehi catūhi? Kulavemattatā padhānavemattatā āyuvemattatā pamāṇavemattatāti. Imehi kho, mahārāja, catūhi ṭhānehi bodhisattānaṁ bodhisattehi vemattatā hoti.</p>
 <p class="viet">“Tâu đại vương, sự khác biệt giữa các vị Bồ Tát với các vị Bồ Tát là bởi bốn sự kiện. Bởi bốn sự kiện nào? Sự khác biệt về dòng dõi, sự khác biệt về khoảng thời gian, sự khác biệt về tuổi thọ, sự khác biệt về kích thước. Tâu đại vương, sự khác biệt giữa các vị Bồ Tát với các vị Bồ Tát là bởi bốn sự kiện này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chư Phật khác nhau ở hoàn cảnh, không khác ở phẩm chất giác ngộ.
@@ -70,7 +70,7 @@ Chư Phật khác nhau ở hoàn cảnh, không khác ở phẩm chất giác ng
 <div class="kinh"><div class="kinh-head">Xuất gia khi trí chưa chín · Mil 6.3.2 Dukkarakārikapañha</div><div class="kinh-body">
 <p class="pali">“Aparipakke, mahārāja, ñāṇe aparipakkāya bodhiyā gotamo bodhisatto nekkhammamabhinikkhanto aparipakkaṁ ñāṇaṁ paripācayamānena dukkarakārikā katā”ti.</p>
 <p class="viet">“Tâu đại vương, khi trí chưa được chín muồi, khi sự giác ngộ chưa được chín muồi thì đức Bồ Tát Gotama đã ra đi theo hạnh xuất ly. Trong khi đang làm chín muồi trí chưa được chín muồi thì đức Bồ Tát đã thực hiện các việc hành khổ hạnh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khổ hạnh được đặt vào vị trí: một giai đoạn làm chín, không phải con đường.
@@ -80,7 +80,7 @@ Khổ hạnh được đặt vào vị trí: một giai đoạn làm chín, khô
 <div class="kinh"><div class="kinh-head">Lời hứa như cọc sắt nung · Mil 6.3.2 Dukkarakārikapañha</div><div class="kinh-body">
 <p class="pali">Yathā nāma divasasantattaṁ ayosūlaṁ sabbattha upaḍahantaṁ kaṇṇasotaṁ paviseyya; evameva kho, mahārāja, bodhisattassa taṁ vacanaṁ kaṇṇasotaṁ pavisittha, iti so pakatiyāva ukkaṇṭhito tassā devatāya vacanena bhiyyoso mattāya ubbijji saṁvijji saṁvegamāpajji.</p>
 <p class="viet">“Tâu đại vương, giống như cái cọc sắt bị đốt lửa nguyên ngày, đang được nung nóng toàn bộ, rồi xuyên vào lỗ tai, tâu đại vương, lời nói ấy đã đi vào lỗ tai của đức Bồ Tát tương tợ y như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dụ dỗ của Ma không kéo Bồ Tát lại mà đẩy Ngài ra đi nhanh hơn.
@@ -90,7 +90,7 @@ Lời dụ dỗ của Ma không kéo Bồ Tát lại mà đẩy Ngài ra đi nha
 <div class="kinh"><div class="kinh-head">Vì sao không quay lui · Mil 6.3.2 Dukkarakārikapañha</div><div class="kinh-body">
 <p class="pali">‘Aniccan’ti, mahārāja, bodhisatto daḷhaṁ aggahesi, ‘dukkhaṁ anattā’ti daḷhaṁ aggahesi, upādānakkhayaṁ patto.</p>
 <p class="viet">“Vì lý do gì? Tâu đại vương, đức Bồ Tát đã nắm giữ chắc chắn rằng: ‘Là vô thường,’ đã nắm giữ chắc chắn rằng: ‘Là khổ não, là vô ngã,’ đã đạt đến sự cạn kiệt về chấp thủ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thấy vô thường, khổ, vô ngã thì chấp thủ cạn, không còn gì kéo lại.
@@ -100,7 +100,7 @@ Thấy vô thường, khổ, vô ngã thì chấp thủ cạn, không còn gì k
 <div class="kinh"><div class="kinh-head">Thân kiệt quệ, tâm không định · Mil 6.3.2 Dukkarakārikapañha</div><div class="kinh-body">
 <p class="pali">Bodhisattassa kho, mahārāja, khudāpipāsā kāyaṁ pariyādiyiṁsu, kāye pariyādinne cittaṁ na sammā samādhiyati āsavānaṁ khayāya.</p>
 <p class="viet">“Tâu đại vương, hơn nữa thân thể của đức Bồ Tát đã bị kiệt quệ vì sự đói khát, khi thân thể bị kiệt quệ tâm không được tập trung đúng đắn để diệt trừ các lậu hoặc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không phải quên đạo; đói khát nằm trong hai mươi lăm pháp làm tâm yếu.

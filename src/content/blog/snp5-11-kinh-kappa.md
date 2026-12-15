@@ -51,7 +51,7 @@ Câu hỏi thứ mười của các học trò Bà-la-môn Bāvarī (xem [Snp 5.
 <p class="viet">1098. (Đức Thế Tôn nói: “Này Kappa,) đối với những người đang đứng giữa hồ nước, ở dòng lũ có sự nguy hiểm lớn đã được sanh ra, này Kappa, Ta sẽ nói cho ngươi về hòn đảo dành cho những người đang bị chế ngự bởi sanh và chết.</p>
 <p class="viet">1099. Hòn đảo này là không sở hữu gì, không nắm giữ, không có cái nào khác, Ta gọi cái ấy là ‘Niết Bàn,’ sự diệt tận sanh và chết.</p>
 <p class="viet">1100. Sau khi nhận biết điều này, những người nào có niệm, đã nhận thức được Giáo Pháp, đã được diệt tắt, những người ấy không đi theo quyền lực của Ma Vương, những người ấy không là nô bộc của Ma Vương.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#10" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.11/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

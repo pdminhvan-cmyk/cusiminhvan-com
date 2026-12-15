@@ -51,7 +51,7 @@ Câu hỏi thứ tám của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 <p class="viet">1090. Và thưa bậc hiền trí, xin ngài hãy nói cho tôi về pháp diệt trừ tham ái; sau khi hiểu pháp ấy, tôi có niệm, trong khi sống, có thể vượt qua sự vướng mắc này ở thế gian.”</p>
 <p class="viet">1091. “Này Hemaka, ở đây, về các hình thức đáng yêu đã được thấy-đã được nghe-đã được cảm giác-đã được nhận thức là sự xua đi mong muốn và luyến ái (ở chúng), là vị thế Niết Bàn, Bất Hoại.</p>
 <p class="viet">1092. Sau khi nhận biết điều này, những vị nào có niệm, đã nhận thức được Giáo Pháp, đã được diệt tắt, và luôn luôn an tịnh, những vị ấy đã vượt qua sự vướng mắc này ở thế gian.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#08" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.9/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#08" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -35,12 +35,12 @@ Về đến nơi, Đức Phật hoan hỷ thăm hỏi các vị đã chứng qu�
     <p class="viet">Khi cần, không nỗ lực,<br/>Tuy trẻ mạnh, nhưng lười<br/>Chí nhu nhược, biếng nhác.<br/>Với trí tuệ thụ động,<br/>Sao tìm được chánh đạo?</p>
     <p class="han">起時當即起，莫如愚覆淵，<br/>與墮無瞻聚，計罷不進道。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Padhānakammikatissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Padhānakammikatissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Đạo Hành 道行品, b. 28.6 (T 0569a28-b02; SC Verse 473).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khởi thời đương tức khởi, mạc như ngu phúc uyên, dữ đọa vô chiêm tụ, kế bãi bất tiến đạo.</em><br/>
 <strong>Nghĩa từ:</strong> 起時 <em>khởi thời</em> = lúc cần đứng dậy · 即起 <em>tức khởi</em> = đứng dậy ngay · 愚 <em>ngu</em> = kẻ ngu · 覆淵 <em>phúc uyên</em> = rơi chìm vực sâu · 墮 <em>đọa</em> = sa đọa, buông trôi · 計罷 <em>kế bãi</em> = tính chuyện bỏ dở · 不進道 <em>bất tiến đạo</em> = không tiến trên đạo</p>
@@ -72,6 +72,6 @@ Bài học giản dị cho người tu cũng như người đời: việc nên l
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp273-289/pli/ms](https://suttacentral.net/dhp273-289/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Đạo: [suttacentral.net/dhp273-289/vi/phantuananh](https://suttacentral.net/dhp273-289/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: [suttacentral.net/t210.28/lzh](https://suttacentral.net/t210.28/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: [suttacentral.net/t210.28/lzh](https://suttacentral.net/t210.28/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp280/en/sujato](https://suttacentral.net/dhp280/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Padhānakammikatissattheravatthu" (Trưởng lão Tissa tinh cần); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [tapchinghiencuuphathoc.vn](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Padhānakammikatissattheravatthu" (Trưởng lão Tissa tinh cần); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)

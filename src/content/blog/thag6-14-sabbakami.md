@@ -75,7 +75,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Sabbakāmi.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị Uruvelakassapa và trưởng lão Tekicchakāri, vị Mahānāga, và vị Kulla, vị Māluṅkya, vị Sappadāsaka, vị Katiyāna, vị Migajāla, vị Jenta, vị có tên Sumana, vị Nhātamuni, vị Brahmadatta, vị Sirimanda, và vị Sabbakāmi, có tám mươi bốn câu kệ và ở đây là mười bốn vị trưởng lão.”</p>
 <p class="viet">Nhóm Sáu được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu là quán thân: vật có hai chân, không trong sạch, mùi hôi, chứa đầy những thứ ghê tởm, rỉ ra chỗ này chỗ nọ, vậy mà được nâng niu. Câu hai đưa ba ví dụ người săn: bẫy sập bắt nai, lưỡi câu bắt cá, chất dính bắt khỉ.

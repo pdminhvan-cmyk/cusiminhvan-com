@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Sau khi từ bỏ trạng thái người tại gia, bản thân còn chưa hoàn thiện, có miệng như cái cày, ham ăn, biếng nhác, tựa như con heo mập được nuôi bằng các loại hạt, kẻ ngu xuẩn còn tiếp tục đi đến bào thai nhiều lần nữa.”</p>
 <p class="viet">Đại đức trưởng lão Belaṭṭhānika đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Belaṭṭhānika.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.101/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.101/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.101/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.101/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.101/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.101/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Belaṭṭhānika tả người bỏ nhà mà chưa tu thân, miệng như lưỡi cày, ham ăn, biếng nhác, như con heo được vỗ béo nên còn vào thai mãi. Nửa sau câu kệ giống câu của Tôn giả Dāsaka ở [Thag 1.17](/blog/thag1-11-20-nhom-mot-pham-thu-hai/).
@@ -80,7 +80,7 @@ Tôn giả Belaṭṭhānika tả người bỏ nhà mà chưa tu thân, miệng
 <p class="viet">“Bị đánh lừa bởi ngã mạn, đang bị ô nhiễm trong các pháp hữu vi, bị khuấy động bởi có lợi lộc và không có lợi lộc, chúng không chứng đắc định.”</p>
 <p class="viet">Đại đức trưởng lão Setuccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Setuccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.102/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.102/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.102/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.102/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.102/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.102/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Setuccha nói người bị ngã mạn đánh lừa, nhiễm trong các pháp hữu vi, dao động vì được mất, thì không đạt định.
@@ -92,7 +92,7 @@ Tôn giả Setuccha nói người bị ngã mạn đánh lừa, nhiễm trong c�
 <p class="viet">“Tôi không có sự mong cầu với việc này, tôi được an lạc, được thỏa mãn với vị của Giáo Pháp. Và tôi sẽ không còn thể hiện sự thân thiết với chất độc sau khi uống vào vị nếm cao cả tối thượng.”</p>
 <p class="viet">Đại đức trưởng lão Bandhura đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bandhura.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.103/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.103/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.103/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.103/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.103/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.103/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bandhura đã thỏa mãn với vị của Giáo Pháp; uống vị nếm tối thượng rồi thì không còn thân thiết với chất độc.
@@ -104,7 +104,7 @@ Tôn giả Bandhura đã thỏa mãn với vị của Giáo Pháp; uống vị n
 <p class="viet">“Thân thể của tôi quả là nhẹ nhàng, được xúc chạm với hỷ lạc lớn lao. Tựa như bông gòn chập chờn bởi gió, thân thể của tôi như là trôi nổi.”</p>
 <p class="viet">Đại đức trưởng lão Khitaka đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Khitaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.104/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.104/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.104/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.104/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.104/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.104/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Khitaka tả thân nhẹ nhàng, thấm hỷ lạc lớn, như bông gòn bay trong gió. Một câu kệ hiếm hoi nói về cảm giác của thân khi tâm an.
@@ -116,7 +116,7 @@ Tôn giả Khitaka tả thân nhẹ nhàng, thấm hỷ lạc lớn, như bông 
 <p class="viet">“Không được hài lòng, cũng không nên cư ngụ, trong khi thích thú cũng nên ra đi, và người có sự nhận thức càng không nên sống ở trú xứ không được gắn liền với mục đích.”</p>
 <p class="viet">Đại đức trưởng lão Malitavambha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Malitavambha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.105/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.105/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.105/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.105/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.105/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.105/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Malitavambha khuyên không nên ở nơi không hài lòng, cũng nên rời nơi mình ưa thích, và nhất là không ở nơi không giúp được mục đích tu tập.
@@ -128,7 +128,7 @@ Tôn giả Malitavambha khuyên không nên ở nơi không hài lòng, cũng n�
 <p class="viet">“Đối với mục đích có một trăm biểu tượng, mang một trăm tướng trạng, kẻ ngu có sự nhìn thấy một phần, và người sáng suốt có sự nhìn thấy một trăm.”</p>
 <p class="viet">Đại đức trưởng lão Suhemanta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Suhemanta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.106/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.106/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.106/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.106/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.106/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.106/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Suhemanta nói một điều có trăm tướng: kẻ ngu thấy một phần, người sáng suốt thấy cả trăm.
@@ -140,7 +140,7 @@ Tôn giả Suhemanta nói một điều có trăm tướng: kẻ ngu thấy mộ
 <p class="viet">“Sau khi cân nhắc, tôi đã xuất gia, rời nhà sống không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Dhammasava đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Dhammasava.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.107/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.107/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.107/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.107/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.107/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.107/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Dhammasava xuất gia sau khi cân nhắc, thành tựu [Tam minh](/tra-cuu/tam-minh/).
@@ -152,7 +152,7 @@ Tôn giả Dhammasava xuất gia sau khi cân nhắc, thành tựu [Tam minh](/t
 <p class="viet">“Lúc một trăm hai mươi tuổi, tôi đã xuất gia sống đời không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Dhammasavapitu đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Dhammasavapitu.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.108/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.108/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.108/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.108/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.108/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.108/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thân phụ của Tôn giả Dhammasava xuất gia lúc một trăm hai mươi tuổi và cũng thành tựu Tam minh. Hai câu kệ cha con đặt cạnh nhau cho thấy không có tuổi nào là quá muộn.
@@ -164,7 +164,7 @@ Thân phụ của Tôn giả Dhammasava xuất gia lúc một trăm hai mươi t
 <p class="viet">“Vị này đã đi đến nơi thanh vắng, nhưng quả nhiên không quan tâm đến lời giáo huấn của bậc có lòng thương tưởng đến lợi ích tối thượng, bởi vì vị này sống có giác quan buông thả, giống như con nai cái có bản chất non trẻ ở trong rừng.”</p>
 <p class="viet">Đại đức trưởng lão Saṅgharakkhita đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Saṅgharakkhita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.109/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.109/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.109/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.109/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.109/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.109/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ ghi dưới tên Tôn giả Saṅgharakkhita nói về một vị đã vào nơi thanh vắng mà không để tâm lời dạy của bậc thương tưởng, sống buông thả giác quan như con nai non trong rừng.
@@ -178,7 +178,7 @@ Câu kệ ghi dưới tên Tôn giả Saṅgharakkhita nói về một vị đã
 <p class="viet">Kệ ngôn của trưởng lão Usabha.</p>
 <p class="viet">Phẩm thứ mười một.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Belaṭṭhānika, vị Setucchā, vị Bandhura, vị ẩn sĩ Khitaka, vị Malitavambha, vị Suhemanta, vị Dhammasava, vị Dhammasavapitā, vị trưởng lão Saṅgharakkhita, và vị đại hiền trí Usabha.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.110/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.110/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.110/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.110/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.110/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.110/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cây cối trên đỉnh núi được mưa đầu mùa tưới, làm tăng thêm điều tốt đẹp cho Tôn giả Usabha, người ưa vắng vẻ và quán tưởng về rừng. Sau câu kệ là bài tóm lược của phẩm.

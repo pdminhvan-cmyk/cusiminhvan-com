@@ -228,5 +228,5 @@ Những thuyết này là các quan niệm về khởi nguyên được bàn tro
 
 ## Nguồn tham khảo
 
-- **Pali DN 24:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn24/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn24</a>.
-- **Bản Việt DN 24:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn24/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn24/vi/minh_chau</a>.
+- **Pali DN 24:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn24/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 24:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn24/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

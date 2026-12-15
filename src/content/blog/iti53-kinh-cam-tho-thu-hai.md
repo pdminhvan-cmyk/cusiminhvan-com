@@ -12,8 +12,8 @@ heroAlt: "Thầy thuốc ngồi bên người bị mũi tên cắm vào ngực n
 faq:
   - { q: "Iti 53 dạy xem ba thọ như thế nào?", a: "Lạc thọ xem như khổ, khổ thọ xem như mũi tên, bất khổ bất lạc thọ xem như vô thường." }
   - { q: "Người thấy ba thọ như vậy được gọi là gì trong Iti 53?", a: "Được gọi là bậc Thánh đã chơn chánh thấy, đã chặt đứt ái, giải tỏa kiết sử và đoạn tận khổ đau." }
-  - { q: "Iti 53 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti53"
+  - { q: "Iti 53 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti53"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ai thấy lạc là khổ,<br/>Thấy khổ là mũi tên,<br/>Thấy bất khổ bất lạc<br/>Thọ ấy là vô thường,<br/>Tỷ-kheo ấy thật sự<br/>Ðã thấy thật chơn chánh,<br/>Chính tại ở nơi đây,<br/>Từ đấy được giải thoát.<br/>Thành tựu được thắng trí,<br/>Bậc ẩn sĩ an tịnh<br/>Chắc chắn đã vượt qua<br/>Các ách nạn trói buộc.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti53/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti53/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti53/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

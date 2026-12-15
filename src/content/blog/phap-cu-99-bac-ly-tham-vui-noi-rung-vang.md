@@ -35,12 +35,12 @@ Từ hương thất ở [Kỳ Viên](/tra-cuu/ky-vien/), Đức Phật quán sá
     <p class="han">彼樂空閑，眾人不能；<br/>快哉無望，無所欲求。</p>
     <p class="viet">Khả ái thay núi rừng,<br/>Chỗ người phàm không ưa,<br/>Vị ly tham ưa thích,<br/>Vì không tìm dục lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Aññataraitthivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññataraitthivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm La-hán 羅漢品 (T04 no210, T 0564b15, SC Verse 265).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bỉ lạc không nhàn, chúng nhân bất năng; khoái tai vô vọng, vô sở dục cầu.</em><br/>
 <strong>Nghĩa từ:</strong> 彼 <em>bỉ</em> = người ấy (bậc La-hán) · 樂 <em>lạc</em> = ưa thích, vui · 空閑 <em>không nhàn</em> = chốn vắng vẻ, tịch tĩnh · 眾人 <em>chúng nhân</em> = người đời, số đông · 不能 <em>bất năng</em> = không kham (không ưa ở được) · 快哉 <em>khoái tai</em> = vui thay, an lạc thay · 無望 <em>vô vọng</em> = không mong cầu, dứt vọng · 欲求 <em>dục cầu</em> = ham muốn, truy cầu.</p>
@@ -74,7 +74,7 @@ Tích truyện là phép thử sống động cho điều đó. Vị tỳ-kheo c
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp99/en/sujato](https://suttacentral.net/dhp99/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññataraitthivatthu" (một người nữ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu) kết hợp "Thi Kệ Pháp Cú Kinh" (Tịnh Minh), theo daotrangtuphat.com.
-h Truyện Pháp Cú" (Thiền viện Viên Chiếu) kết hợp "Thi Kệ Pháp Cú Kinh" (Tịnh Minh), theo daotrangtuphat.com.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññataraitthivatthu" (một người nữ); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu) kết hợp "Thi Kệ Pháp Cú Kinh" (Tịnh Minh).
+h Truyện Pháp Cú" (Thiền viện Viên Chiếu) kết hợp "Thi Kệ Pháp Cú Kinh" (Tịnh Minh).

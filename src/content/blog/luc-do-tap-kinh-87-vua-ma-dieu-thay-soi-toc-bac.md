@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 87 Lục Độ Tập Kinh: Vua Ma-điều thấy s
 faq:
   - { q: "Chuyện 87 Lục Độ Tập Kinh kể gì?", a: "Đức Phật mỉm cười và kể về Thánh vương Ma-điều cai trị bốn châu, dặn người hầu báo khi thấy sợi tóc bạc đầu tiên." }
   - { q: "Chuyện 87 thuộc ba-la-mật nào?", a: "Thuộc chương Minh độ vô cực (chuyện 83–91), minh họa hạnh trí tuệ của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Kỉnh Vua Ma-điều.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Thế Tôn ở nước Vô-di, ngồi bên gốc cây, dung mạo rực rỡ hơn cả vàng tía, vui vẻ mà cười, miệng phóng hào quang năm sắc. Bấy giờ, ai trông thấy, không ai là không vui thích, đều ca ngợi:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 87 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Đức Phật luôn thương xót chúng sinh, ân thấm nhuần đến như thế, công đức bất hủ, nên nay thành tựu đạo quả Phật, làm bậc tôn quý trong ba cõi, chư Thiên, Tiên thánh không ai là không tôn kính. Các Tỳ-kheo hoan hỷ làm lễ rồi lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Tương đương truyện Makhādeva và kinh MN83; tóc bạc là sứ giả c�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_008).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 8).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
+- Việt: Kinh Lục Độ Tập. (quyển 8).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

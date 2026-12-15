@@ -77,7 +77,7 @@ Dưới đây trích kệ 1, 2, 3, 7, 9, 10 và 11; toàn văn xem ở link ngu�
 <p class="viet">Tôi cũng đã nhìn thấy khi ấy, ở giữa bãi tha ma, những mẩu thịt của con trai bị ngấu nghiến (bởi loài thú). Là người nữ có gia tộc đã bị giết chết, bị mọi người quở trách, là góa phụ, tôi đã chứng đắc sự Bất Tử.</p>
 <p class="viet">Thánh Đạo tám chi phần đưa đến sự Bất Tử đã được tôi tu tập, Niết Bàn đã được tôi chứng ngộ; tôi đã nhìn thấy tấm gương Giáo Pháp.</p>
 <p class="viet">Tôi có mũi tên đã được nhổ lên, có gánh nặng đã được đặt xuống, có việc cần làm đã được làm xong. Trưởng lão ni Kisāgotamī, với tâm đã được giải thoát, đã nói lên điều này.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig10.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig10.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig10.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig10.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig10.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig10.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

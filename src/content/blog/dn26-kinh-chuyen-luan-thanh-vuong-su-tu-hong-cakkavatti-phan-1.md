@@ -136,5 +136,5 @@ Nhiều đời vua giữ đúng lời dạy. Nhưng có một vị vua không đ
 
 ## Nguồn tham khảo
 
-- **Pali DN 26:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn26/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn26</a>.
-- **Bản Việt DN 26:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn26/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn26/vi/minh_chau</a>.
+- **Pali DN 26:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn26/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 26:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn26/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

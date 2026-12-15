@@ -283,6 +283,6 @@ Cách Mallikā thuyết phục cũng là một bài học: bà không cãi, khô
 - Nguyên văn Pāḷi: [MN 87 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn87/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [SuttaCentral](https://suttacentral.net/mn87/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn87/en/sujato)
-- Chú giải (Papañcasūdanī): bài dẫn một số điểm theo bản *Chú giải Kinh Ái Sanh* (Thái–Việt, sudhamma.net, bản web **không có số trang**); tham khảo thêm [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Các điểm Chú giải trong bài **chưa đối chiếu** bản Pāḷi gốc.
+- Chú giải (Papañcasūdanī): bài dẫn một số điểm theo bản *Chú giải Kinh Ái Sanh* (Thái–Việt,, bản web **không có số trang**); tham khảo thêm [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Các điểm Chú giải trong bài **chưa đối chiếu** bản Pāḷi gốc.
 - Bản Hán tương đương: [MA216 - Kinh Ái Sanh (Trung A-hàm 216)](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/)
 - Trang kinh: [MN 87 — SuttaCentral](https://suttacentral.net/mn87)

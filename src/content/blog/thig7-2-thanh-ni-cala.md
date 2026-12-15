@@ -77,7 +77,7 @@ Pali ghi <span class="pali">"Cālā therī"</span> ([thig7.2/pli/ms](https://sut
 <p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
 <p class="viet">Trưởng lão ni Cālā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Cālā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig7.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig7.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig7.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig7.2/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig7.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig7.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi thiền trên bệ đá dưới cội cây lớn,
 faq:
   - { q: "Ba minh trong Iti 99 là gì?", a: "Nhớ nhiều đời quá khứ, thấy chúng sanh chết và sanh theo nghiệp bằng Thiên nhãn, và đoạn tận các lậu hoặc." }
   - { q: "Iti 99 có liên hệ với Pháp Cú không?", a: "Có. Bài kệ Pāli của Iti 99 có hai câu đầu trùng với kệ Pháp Cú 423." }
-  - { q: "Iti 99 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti99"
+  - { q: "Iti 99 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti99"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Lại nữa, này các Tỷ-kheo, Tỷ-kheo do diệt tận các lậu hoặc, ngay trong hiện tại, tự mình với thắng trí, chứng ngộ, chứng đạt và an trú vô lậu tâm giải thoát, tuệ giải thoát. Ðây là minh thứ ba, vị ấy chứng đạt, vô minh diệt, minh sanh; tối tăm diệt, ánh sáng sanh, do vị ấy sống không phóng dật, nhiệt tâm, tinh cần. Như vậy, này các Tỷ-kheo, Ta tuyên bố rằng một Bà-la-môn có được ba minh một cách đúng pháp, không phải người nào khác được gọi vậy chỉ vì người này bập bẹ nói lên.</p>
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ai biết được đời trước,<br/>Với Thiên giới đọa xứ,<br/>Người ấy, Ta tuyên bố,<br/>Là vị Bà-la-môn,<br/>Chớ không phải ai khác,<br/>Chỉ mở miệng bập bẹ.<br/>Ai biết được đời trước,<br/>Thấy Thiên giới, đọa xứ,<br/>Vị ấy đạt sanh diệt,<br/>Thật là bậc ẩn sĩ,<br/>Ðã thành tựu thắng trí.<br/>Ba minh này thành tựu,<br/>Là Phạm chí ba minh,<br/>Ta gọi vị như vậy,<br/>Chính là bậc Ba minh,<br/>Chớ không phải ai khác,<br/>Do nói lời bập bẹ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti99/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti99/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti99/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

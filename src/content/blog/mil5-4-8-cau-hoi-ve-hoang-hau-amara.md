@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu kệ · Mil 5.4.8 Amarādevīpañha</div><div class="kinh-body">
 <p class="pali">‘Sace labhetha khaṇaṁ vā raho vā, Nimantakaṁ vāpi labhetha tādisaṁ; Sabbāva itthī kayiruṁ nu pāpaṁ, Aññaṁ aladdhā pīṭhasappinā saddhin’ti.</p>
 <p class="viet">“Nếu có thể đạt được lúc thuận tiện hoặc chỗ kín đáo hoặc có được kẻ mời mọc là người vừa ý, tất cả các nữ nhân cũng có thể làm điều xấu xa, với cả người què quặt khi không đạt được kẻ nào khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ nói về hoàn cảnh hơn là về bản chất con người.
@@ -60,7 +60,7 @@ Câu kệ nói về hoàn cảnh hơn là về bản chất con người.
 <div class="kinh"><div class="kinh-head">Amarā từ chối · Mil 5.4.8 Amarādevīpañha</div><div class="kinh-body">
 <p class="pali">Puna ca kathīyati ‘mahosadhassa bhariyā amarā nāma itthī gāmake ṭhapitā pavutthapatikā raho nisinnā vivittā rājappaṭisamaṁ sāmikaṁ karitvā sahassena nimantīyamānā pāpaṁ nākāsī’ti.</p>
 <p class="viet">“Và thêm nữa được thuật lại rằng: ‘Người đàn bà tên Amarā, vợ của Mahosadha, đã ở lại trong thôn khi chồng đi xa. Ngồi xuống trong phòng kín, cô quạnh, nàng đã xem chồng như là vị vua và đã không làm điều xấu xa trong khi được mời mọc với một ngàn đồng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai là một câu chuyện cụ thể.
@@ -70,7 +70,7 @@ Vế thứ hai là một câu chuyện cụ thể.
 <div class="kinh"><div class="kinh-head">Không thấy lúc thuận tiện · Mil 5.4.8 Amarādevīpañha</div><div class="kinh-body">
 <p class="pali">Idha loke garahabhayā khaṇaṁ na passi, paraloke nirayabhayā khaṇaṁ na passi, kaṭukavipākaṁ pāpanti khaṇaṁ na passi, piyaṁ amuñcitukāmā khaṇaṁ na passi, sāmikassa garukatāya khaṇaṁ na passi, dhammaṁ apacāyantī khaṇaṁ na passi, anariyaṁ garahantī khaṇaṁ na passi, kiriyaṁ abhinditukāmā khaṇaṁ na passi. Evarūpehi bahūhi kāraṇehi khaṇaṁ na passi.</p>
 <p class="viet">“Nàng đã không nhìn thấy do sợ hãi về sự chê trách ở đời này, đã không nhìn thấy lúc thuận tiện do sợ hãi về địa ngục ở đời sau, đã không nhìn thấy lúc thuận tiện (vì nghĩ rằng): ‘Việc xấu xa có quả thành tựu đắng cay,’ đã không nhìn thấy lúc thuận tiện vì không có ý muốn buông bỏ người yêu, đã không nhìn thấy lúc thuận tiện do sự kính trọng đối với chồng, đã không nhìn thấy lúc thuận tiện trong khi tôn kính Giáo Pháp, đã không nhìn thấy lúc thuận tiện trong khi đang chê trách việc không thánh thiện, đã không nhìn thấy lúc thuận tiện vì không có ý muốn đổ bể việc làm. Nàng đã không nhìn thấy vì nhiều lý do có hình thức như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lúc thuận tiện không chỉ là chuyện bên ngoài; tàm quý làm cho nó không xuất hiện.
@@ -80,7 +80,7 @@ Lúc thuận tiện không chỉ là chuyện bên ngoài; tàm quý làm cho n�
 <div class="kinh"><div class="kinh-head">Không có chỗ kín · Mil 5.4.8 Amarādevīpañha</div><div class="kinh-body">
 <p class="pali">Sace sā manussehi raho labheyya, atha amanussehi raho na labheyya. Sace amanussehi raho labheyya, atha paracittavidūhi pabbajitehi raho na labheyya. Sace paracittavidūhi pabbajitehi raho labheyya, atha paracittavidūnīhi devatāhi raho na labheyya. Sace paracittavidūnīhi devatāhi raho labheyya, attanāva pāpehi raho na labheyya. Sace attanāva pāpehi raho labheyya, atha adhammena raho na labheyya. Evarūpehi bahuvidhehi kāraṇehi raho alabhitvā pāpaṁ nākāsi.</p>
 <p class="viet">“Nếu nàng ấy có thể đạt được chỗ kín đáo đối với loài người, thì có thể không đạt được chỗ kín đáo đối với phi nhân. Nếu có thể đạt được chỗ kín đáo đối với phi nhân, thì có thể không đạt được chỗ kín đáo đối với những vị xuất gia biết được tâm của người khác. Nếu có thể đạt được chỗ kín đáo đối với những vị xuất gia biết được tâm của người khác, thì có thể không đạt được chỗ kín đáo đối với chư Thiên biết được tâm của người khác. Nếu có thể đạt được chỗ kín đáo đối với chư Thiên biết được tâm của người khác, thì có thể không đạt được chỗ kín đáo đối với các điều xấu xa bởi chính mình. Nếu có thể đạt được chỗ kín đáo đối với các điều xấu xa bởi chính mình, thì có thể không đạt được chỗ kín đáo đối với điều phi pháp. Sau khi không đạt được chỗ kín đáo vì nhiều lý do có hình thức như thế, nàng đã không làm điều xấu xa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỗ kín cuối cùng không bao giờ có là đối với chính mình.
@@ -90,7 +90,7 @@ Chỗ kín cuối cùng không bao giờ có là đối với chính mình.
 <div class="kinh"><div class="kinh-head">Hai mươi tám đức tính của Mahosadha · Mil 5.4.8 Amarādevīpañha</div><div class="kinh-body">
 <p class="pali">Mahosadho, mahārāja, paṇḍito aṭṭhavīsatiyā aṅgehi samannāgato. Katamehi aṭṭhavīsatiyā aṅgehi samannāgato? Mahosadho, mahārāja, sūro hirimā ottappī sapakkho mittasampanno khamo sīlavā saccavādī soceyyasampanno akkodhano anatimānī anusūyako vīriyavā āyūhako saṅgāhako saṁvibhāgī sakhilo nivātavutti saṇho asaṭho amāyāvī atibuddhisampanno kittimā vijjāsampanno hitesī upanissitānaṁ patthito sabbajanassa dhanavā yasavā.</p>
 <p class="viet">“Tâu đại vương, bậc sáng trí Mahosadha được hội đủ với hai mươi tám yếu tố. Được hội đủ với hai mươi tám yếu tố nào? Tâu đại vương, Mahosadha là bậc anh hùng, có tàm, có quý, có tùy tùng, đạt được bạn bè, nhẫn nại, có giới hạnh, nói lời chân thật, đạt được sự thanh tịnh, không giận dữ, không ngã mạn thái quá, không ganh tỵ, có sự tinh tấn, năng nổ (làm phước thiện), hào phóng, rộng rãi, nói năng khéo léo, cư xử khiêm tốn, tế nhị, không gian trá, không xảo quyệt”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kẻ mời mọc “vừa ý” phải sánh được với người chồng như thế.

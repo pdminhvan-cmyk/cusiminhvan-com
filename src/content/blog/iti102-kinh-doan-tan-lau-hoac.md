@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi kiết già nhắm mắt thiền định trong căn ph�
 faq:
   - { q: "Iti 102 dạy lậu hoặc diệt tận cho ai?", a: "Cho người biết và thấy khổ, khổ tập, khổ diệt và con đường đưa đến khổ diệt, không cho người không biết, không thấy." }
   - { q: "Bài kệ Iti 102 nói về thứ tự trí như thế nào?", a: "Trước là trí về sự diệt tận, kế đến là chánh trí, sau cùng là giải thoát trí vô thượng khi các kiết sử đã đoạn tận." }
-  - { q: "Iti 102 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti102"
+  - { q: "Iti 102 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti102"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, Ta thuyết sự diệt tận các lậu hoặc cho người biết, cho người thấy, không phải cho người không biết, cho người không thấy. Và này các Tỷ-kheo, cho người biết gì, cho người thấy gì là sự diệt tận các lậu hoặc?</p>
 <p class="viet">Này các Tỷ-kheo, cho người biết, cho người thấy rằng: "Ðây là Khổ ", là sự diệt tận các lậu hoặc. Này các Tỷ-kheo, cho người biết, cho người thấy rằng: "Ðây là Khổ tập ", là sự diệt tận các lậu hoặc. Này các Tỷ-kheo, cho người biết, cho người thấy rằng: "Ðây là khổ diệt " Là sự diệt tận các lậu hoặc. Như vậy, này các Tỷ-kheo, cho người biết, cho người thấy, "Ðây là Con đường đưa đến khổ diệt ". là sự diệt tận các lậu hoặc. Như vậy này các Tỷ Kheo cho người biết cho người thấy là sự diệt tận các lậu hoặc.</p>
 <p class="viet"><em>Vị hữu học học tập,<br/>Hành trì đường chánh trực,<br/>Trong diệt tận ác pháp,<br/>Là trí bậc thứ nhất,<br/>Tiếp đến là chánh trí,<br/>Chánh trí này vô thượng,<br/>Tiếp theo chánh trí ấy,<br/>Chính là sự giải thoát,<br/>Giải thoát trí vô thượng,<br/>Trong diệt tận, trí khôn,<br/>Với các loại, kiết sử,<br/>Ðược đoạn tận ở đây,<br/>Không phải kẻ biếng nhác,<br/>Kẻ ngu, không biết gì,<br/>Có thể chứng ngộ được<br/>Niết-bàn vô thượng này,<br/>Sự giải thoát hoàn toàn,<br/>Tất cả mọi trói buộc.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti102/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti102/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti102/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

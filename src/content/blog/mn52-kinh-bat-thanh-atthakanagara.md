@@ -259,4 +259,4 @@ Bản Hán **[MA 217](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/)** nay đã đ�
 - Danh mục kinh tương đương: [suttacentral.net/mn52](https://suttacentral.net/mn52) (API parallels, tra ngày 24/10/2026)
 - Tăng Chi Bộ tương đương — AN 11.16: [suttacentral.net/an11.16](https://suttacentral.net/an11.16)
 - Bản Hán tương đương — MA 217: [MA217 — Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [ma217 (SuttaCentral)](https://suttacentral.net/ma217)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt tham khảo tại sudhamma.net.
+- Chú giải Trung Bộ (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt tham khảo.

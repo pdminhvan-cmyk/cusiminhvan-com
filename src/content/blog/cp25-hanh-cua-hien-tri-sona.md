@@ -57,7 +57,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Khi ấy, ta Soṇa và Nanda cùng với cả hai cha mẹ của ta cũng đã buông bỏ của cải vô số rồi đi vào trong khu rừng lớn.</p>
 <p class="viet">Hạnh của vị hiền triết Soṇa là phần thứ năm.</p>
 <p class="viet">Dứt sự toàn hảo về xuất ly.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp25/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp25/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp25/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

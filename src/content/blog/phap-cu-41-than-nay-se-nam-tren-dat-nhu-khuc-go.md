@@ -37,12 +37,12 @@ Thế là Đức Phật ra khỏi hương thất, đi vòng quanh tịnh xá r�
     <p class="han">有身不久，皆當歸土，<br/>形壞神去，寄住何貪？</p>
     <p class="viet">Không bao lâu thân này,<br/>Sẽ nằm dài trên đất,<br/>Bị vất bỏ, vô thức,<br/>Như khúc cây vô dụng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Pūtigattatissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pūtigattatissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a15).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hữu thân bất cửu, giai đương quy thổ; hình hoại thần khứ, ký trú hà tham?</em><br/>
 <strong>Nghĩa từ:</strong> 有身 <em>hữu thân</em> = có thân này · 不久 <em>bất cửu</em> = chẳng bao lâu · 皆當 <em>giai đương</em> = thảy đều sẽ · 歸土 <em>quy thổ</em> = trở về với đất · 形壞 <em>hình hoại</em> = hình hài tan rã · 神去 <em>thần khứ</em> = thần thức ra đi · 寄住 <em>ký trú</em> = chỗ tạm gá ở · 何貪 <em>hà tham</em> = còn tham luyến gì?</p>
@@ -74,6 +74,6 @@ Nhưng điều khiến bài kệ này không rơi vào bi quan nằm ở bối c
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp41/en/sujato](https://suttacentral.net/dhp41/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Pūtigatta Tissa" (bản Việt "Tích Truyện Pháp Cú", kinhphapcu.vn / Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Pūtigatta Tissa" (bản Việt "Tích Truyện Pháp Cú", / Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

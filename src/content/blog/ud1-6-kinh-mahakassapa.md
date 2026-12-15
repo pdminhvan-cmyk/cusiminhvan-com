@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Tôn giả không nhận cúng dường của chư Thiên?", a: "Kinh chỉ kể Tôn giả gạt bỏ năm trăm Thiên nhân và đi khất thực trên con đường của người nghèo, người ăn xin, thợ dệt." }
   - { q: "Lời cảm hứng nói gì?", a: "Ai sống không nhờ người, không được người biết đến, tự chế ngự, an trú trên lõi cây, đã đoạn lậu hoặc và trừ sân hận, vị ấy được Đức Phật gọi là Bà-la-môn." }
   - { q: "Ud 1.6 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng) và Tương Ưng 46.14 (Tôn giả Mahākassapa bệnh); Cūḷaniddesa có nhắc." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.6"
 draft: false
 index: false
 ---
@@ -57,7 +57,7 @@ Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng t�
 <p class="viet">Một thời Thế Tôn trú ở Vương Xá, tại Trúc lâm, chỗ nuôi dưỡng các con sóc. Lúc bấy giờ Tôn giả Mahakassapa trú ở hang Pipphali, đang bị bệnh rất khổ đau, bệnh trầm trọng. Rồi Tôn giả Mahàkassapa sau một thời gian, thoát khỏi bệnh ấy. Rồi Tôn giả Mahàkassapa thoát khỏi bệnh ấy, suy nghĩ như sau: "Ta hãy đi vào Vương Xá để khất thực ". Lúc bấy giờ, khoảng năm trăm Thiên nhân, đang cố gắng sửa soạn để Tôn giả Mahàkassapa nhận đựoc đồ ăn khất thực. Nhưng Tôn giả Mahàkassapa gạt bỏ năm trăm Thiên nhân ấy, vào buổi sáng, đắp y, cầm y bát, đi vào Vương Xá để khất thực, đi ngang những con đường những con người nghèo, con đường những người ăn xin, con đường những người thợ dệt.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>6. Ai sống không nhờ người,<br/>Không được người biết đến,<br/>Sống tự mình chế ngự,<br/>An trú trên lõi cây,<br/>Các lậu hoặc đã đoạn,<br/>Sân hận được trừ diệt,<br/>Vị ấy được Ta gọi,<br/>Là vị Bà-la-môn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

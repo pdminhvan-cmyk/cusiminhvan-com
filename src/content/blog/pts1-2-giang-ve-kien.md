@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Sáu câu hỏi mở đầu · Pts 1.2</div><div class="kinh-body">
 <p class="pali">Kā diṭṭhi, kati diṭṭhiṭṭhānāni, kati diṭṭhipariyuṭṭhānāni, kati diṭṭhiyo, kati diṭṭhābhinivesā, katamo diṭṭhiṭṭhānasamugghātoti?</p>
 <p class="viet">“Kiến là gì? Có bao nhiêu cơ sở của kiến? Có bao nhiêu cơ sở xâm nhập của kiến? Có bao nhiêu loại kiến? Có bao nhiêu sự cố chấp của kiến? Điều gì là sự tiêu diệt cơ sở của kiến?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Toàn chuyên luận là phần trả lời sáu câu này.
@@ -58,7 +58,7 @@ Toàn chuyên luận là phần trả lời sáu câu này.
 <div class="kinh"><div class="kinh-head">Kiến là sự cố chấp · Pts 1.2</div><div class="kinh-body">
 <p class="pali">Kā diṭṭhīti abhinivesaparāmāso diṭṭhi.</p>
 <p class="viet">“Kiến là gì? Sự cố chấp và bám víu là kiến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định nghĩa ngắn: kiến (<span class="pali">diṭṭhi</span>) ở đây không phải cái thấy nói chung, mà là sự nắm chặt một quan điểm. Xem [tà kiến](/tra-cuu/ta-kien/).
@@ -68,7 +68,7 @@ Toàn chuyên luận là phần trả lời sáu câu này.
 <div class="kinh"><div class="kinh-head">Các con số · Pts 1.2</div><div class="kinh-body">
 <p class="pali">Kati diṭṭhiyoti soḷasa diṭṭhiyo. … Kati diṭṭhābhinivesāti tīṇi sataṁ diṭṭhābhinivesā. … Katamo diṭṭhiṭṭhānasamugghātoti sotāpattimaggo diṭṭhiṭṭhānasamugghāto.</p>
 <p class="viet">“Có mười sáu loại kiến. … Có ba trăm sự cố chấp của kiến. … Đạo Nhập Lưu là sự tiêu diệt cơ sở của kiến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu cuối là điểm then chốt: kiến chấp không bị dẹp bằng tranh luận mà bằng Đạo Nhập Lưu. Xem [Dự lưu](/tra-cuu/du-luu/).
@@ -78,7 +78,7 @@ Câu cuối là điểm then chốt: kiến chấp không bị dẹp bằng tran
 <div class="kinh"><div class="kinh-head">Của tôi, là tôi, tự ngã của tôi · Pts 1.2</div><div class="kinh-body">
 <p class="pali">Kathaṁ abhinivesaparāmāso diṭṭhi? Rūpaṁ etaṁ mama, esohamasmi, eso me attāti— abhinivesaparāmāso diṭṭhi.</p>
 <p class="viet">“Sự cố chấp và bám víu về sắc rằng: ‘Cái này là của tôi, cái này là tôi, cái này là tự ngã của tôi’ là kiến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba cách chấp này là khuôn chung để nhận ra [thân kiến](/tra-cuu/than-kien/), lặp lại cho thọ, tưởng, hành, thức và các xứ.
@@ -88,7 +88,7 @@ Ba cách chấp này là khuôn chung để nhận ra [thân kiến](/tra-cuu/th
 <div class="kinh"><div class="kinh-head">Ví dụ ngọn đèn · Pts 1.2</div><div class="kinh-body">
 <p class="pali">Seyyathāpi telappadīpassa jhāyato “yā acci so vaṇṇo, yo vaṇṇo sā accī”ti— acciñca vaṇṇañca advayaṁ samanupassati.</p>
 <p class="viet">“Cũng giống như đối với ngọn đèn dầu đang cháy sáng (nghĩ rằng): “Cái gì là ngọn lửa, cái ấy là ánh sáng; cái gì là ánh sáng, cái ấy là ngọn lửa,” (vị ấy) nhận thấy ngọn lửa và ánh sáng chỉ là một.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người chấp đề mục thiền là tự ngã giống người thấy lửa và ánh sáng là một: không còn khoảng cách nào giữa cái được thấy và cái tôi.
@@ -98,7 +98,7 @@ Người chấp đề mục thiền là tự ngã giống người thấy lửa 
 <div class="kinh"><div class="kinh-head">Không nên gần gũi · Pts 1.2</div><div class="kinh-body">
 <p class="pali">Diṭṭhivipanno puggalo na sevitabbo na bhajitabbo na payirupāsitabbo. Taṁ kissa hetu? Diṭṭhi hissa pāpikā.</p>
 <p class="viet">“Không nên tiếp cận, không nên kết thân, không nên gần gũi người bị hư hỏng về kiến. Điều ấy có nguyên nhân thế nào? Bởi vì kiến của người này là ác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận nhấn mạnh hậu quả thực tế của tà kiến: nó lan qua thân cận.

@@ -14,7 +14,7 @@ faq:
   - { q: "Theo luận, vì sao Phật nói kinh Đại Bát-nhã?", a: "Nhân duyên đầu tiên luận nêu là: trong Tam tạng Phật nói cho hàng Thanh văn mà không nói Bồ-tát đạo, nay Phật muốn nói rộng các hạnh Bồ-tát cho Di-lặc và các vị khác, nên nói kinh này." }
   - { q: "Vì sao kinh mở đầu bằng chữ Như thị?", a: "Luận giải: Phật pháp như biển lớn, có tin thì vào được, có trí thì qua được; chữ Như thị chính là tướng của lòng tin. Người tin nói việc ấy là như vậy." }
   - { q: "Đại trí độ luận có thật do Long Thọ viết không?", a: "Truyền thống Hán ghi là Long Thọ. Một số học giả như Étienne Lamotte và Paul Demiéville nghi ngờ điều này; cũng có ý kiến cho rằng La-thập hoặc Tăng Duệ đã thêm vào hay biên tập." }
-source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
+source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF , Tập 1)"
 draft: false
 index: false
 ---

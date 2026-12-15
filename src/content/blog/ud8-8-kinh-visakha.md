@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật hỏi bà Visākhā điều gì?", a: "Ngài hỏi bà có muốn mọi người ở Sāvatthī đều là con cháu mình không, rồi hỏi mỗi ngày ở Sāvatthī có bao nhiêu người chết. Bà nhận ra nếu vậy thì không lúc nào áo tóc bà khô." }
   - { q: "Lời dạy chính của Ud 8.8 là gì?", a: "Ai có trăm người thân yêu thì có trăm sự đau khổ, cho đến ai có một người thân yêu thì có một sự đau khổ; ai không có người thân yêu thì không có đau khổ, không sầu, không tham đắm, không ưu não." }
   - { q: "Ud 8.8 liên quan bài nào trên site?", a: "Tích truyện Pháp Cú 213 kể chính chuyện bà Visākhā khóc cháu, và bài kệ Pháp Cú 213 nói ái luyến sinh sầu ưu. Hai bài đã liên kết hai chiều." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.8"
 draft: false
 index: false
 ---
@@ -67,7 +67,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Thưa không, bạch Thế Tôn! Thật là vừa đủ cho con, bạch Thế Tôn, số nhiều như vậy về con và về cháu!</p>
 <p class="viet">- Này Visàkhà, những ai có một trăm người thân yêu, những người ấy có trăm sự đau khổ! Những ai có chín mươi người thân yêu, những người ấy có chín mươi sự đau khổ! Những ai có tám mươi người thân yêu, những người ấy có tám mươi sự đau khổ! Những ai có bảy mươi.. có sáu mươi... có năm mươi... có bốn mươi... có ba mươi.. có hai mươi... có mười.. có chín... có tám... có bảy..có sáu.. có năm... có bốn... có ba... có hai... có một người thân yêu, những người ấy có một sự đau khổ. Những ai không có người thân yêu, những người ấy không có sự đau khổ. Ta nói rằng họ là người không có sầu, không có tham đắm, không có ưu não.</p>
 <p class="viet"><em>8. Sầu, than và đau khổ,<br/>Sai biệt có ở đời,<br/>Duyên thân ái, chúng có,<br/>Không thân ái, chúng không,<br/>Do vậy, người an lạc,<br/>Người không có sầu muộn,<br/>Là những ai ở đời,<br/>Không có người thân ái,<br/>Do vậy ai tha thiết,<br/>Ðược không sầu, không tham,<br/>Chớ làm thân làm ái,<br/>Với một ai ở đời.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

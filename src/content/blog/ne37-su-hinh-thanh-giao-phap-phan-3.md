@@ -13,7 +13,7 @@ faq:
   - { q: "Mười tám thuật ngữ căn bản là gì?", a: "Theo lời kết, đó là chín thuật ngữ thiện (lãnh vực các quyền) và chín thuật ngữ bất thiện (lãnh vực ô nhiễm); danh sách các cặp như hợp thế và xuất thế, nghiệp và quả... dùng để xếp loại từng câu kinh." }
   - { q: "Điều không thể trả lời là gì?", a: "Ví dụ câu hỏi \"Ba bảo vật có cái gì là sự đo lường?\" hay phạm vi của chư Phật: không thể trả lời trọn vẹn bằng lời." }
   - { q: "Cẩm Nang Học Phật kết thúc thế nào?", a: "Bằng lời: Cẩm Nang được đầy đủ là chừng này, đã được Tôn giả Mahākaccāyana thuyết, được đức Thế Tôn tùy hỷ, được trùng tụng ở lần Kết Tập gốc." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne37"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Danh sách thuật ngữ căn bản · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katame aṭṭhārasa mūlapadā? Lokiyaṁ lokuttaraṁ lokiyañca lokuttarañca, sattādhiṭṭhānaṁ dhammādhiṭṭhānaṁ sattādhiṭṭhānañca dhammādhiṭṭhānañca, ñāṇaṁ ñeyyaṁ ñāṇañca ñeyyañca, dassanaṁ bhāvanā dassanañca bhāvanā ca, sakavacanaṁ paravacanaṁ sakavacanañca paravacanañca, visajjanīyaṁ avisajjanīyaṁ visajjanīyañca avisajjanīyañca, kammaṁ vipāko kammañca vipāko ca, kusalaṁ akusalaṁ kusalañca akusalañca, anuññātaṁ paṭikkhittaṁ anuññātañca paṭikkhittañca, thavo cāti.</p>
 <p class="viet">"Ở đấy, mười tám thuật ngữ căn bản là những gì? Hợp thế, xuất thế, hợp thế và xuất thế, xác định chúng sanh, xác định pháp, xác định chúng sanh và xác định pháp, sự biết (trí), điều-có-thể-biết, sự biết và điều-có-thể-biết, sự thấy, sự tu tập, sự thấy và sự tu tập, … điều được cho phép, điều bị từ khước, điều được cho phép và bị từ khước, và sự ca tụng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách đầy đủ có hai mươi tám mục theo từng bộ ba (A, B, cả A và B); con số mười tám được giải ở lời kết.
@@ -56,7 +56,7 @@ Danh sách đầy đủ có hai mươi tám mục theo từng bộ ba (A, B, c�
 <div class="kinh"><div class="kinh-head">Hợp thế: như sữa chưa đông · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Na hi pāpaṁ kataṁ kammaṁ, Sajjukhīraṁva muccati; Ḍahantaṁ bālamanveti, Bhasmacchannova pāvako”ti. Idaṁ lokiyaṁ.</p>
 <p class="viet">"Ví như sữa không trở chua ngay lập tức, nghiệp ác đã làm không trổ quả liền liền, nó theo đuổi kẻ ngu, đốt nóng, ví như ngọn lửa đã được phủ tro."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Pháp Cú 71](/blog/phap-cu-71-nghiep-ac-am-i-nhu-lua-vui-tro/), ví dụ đầu cho loại hợp thế.
@@ -66,7 +66,7 @@ Kệ [Pháp Cú 71](/blog/phap-cu-71-nghiep-ac-am-i-nhu-lua-vui-tro/), ví dụ 
 <div class="kinh"><div class="kinh-head">Tám pháp của thế gian · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Aṭṭhime, bhikkhave, lokadhammā. Katame aṭṭha? Lābho alābho, yaso ayaso, nindā pasaṁsā, sukhaṁ dukkhaṁ. Ime kho, bhikkhave, aṭṭha lokadhammā”ti.</p>
 <p class="viet">"Này các tỳ khưu, đây là tám pháp của thế gian? Tám pháp nào? Lợi lộc và không lợi lộc, không danh vọng và danh vọng, tiếng chê và lời khen, hạnh phúc và khổ đau."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cũng là hợp thế: tám ngọn gió đời.
@@ -76,7 +76,7 @@ Cũng là hợp thế: tám ngọn gió đời.
 <div class="kinh"><div class="kinh-head">Xuất thế · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Yassindriyāni samathaṅgatāni, Assā yathā sārathinā sudantā; Pahīnamānassa anāsavassa, Devāpi tassa pihayanti tādino”ti.</p>
 <p class="viet">"Vị nào có các giác quan đã đi đến sự vắng lặng, giống như những con ngựa đã khéo được huấn luyện bởi người đánh xe, có ngã mạn đã được dứt bỏ, không còn lậu hoặc, ngay cả chư Thiên cũng yêu mến vị có đức hạnh như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Pháp Cú 94](/blog/phap-cu-94-can-an-tinh-chu-thien-cung-ai-mo/); người không còn [lậu hoặc](/tra-cuu/lau-hoac/).
@@ -86,7 +86,7 @@ Kệ [Pháp Cú 94](/blog/phap-cu-94-can-an-tinh-chu-thien-cung-ai-mo/); ngườ
 <div class="kinh"><div class="kinh-head">Cái cây lớn · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Seyyathāpi, bhikkhave, mahārukkho, tassa yāni ceva mūlāni adhogamāni yāni ca tiriyaṅgamāni, sabbāni tāni uddhaṁ ojaṁ abhiharanti.</p>
 <p class="viet">"Này các tỳ khưu, cũng giống như cái cây lớn, tất cả các rễ của nó, những cái đâm xuống luôn cả những cái đâm ngang, đều đưa dưỡng chất lên trên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ cho "hợp thế và xuất thế": cây được nuôi là chiều sanh khởi của khổ, cây bị đốn tận rễ rồi đốt thành tro là chiều diệt.
@@ -96,7 +96,7 @@ Ví dụ cho "hợp thế và xuất thế": cây được nuôi là chiều san
 <div class="kinh"><div class="kinh-head">Lời nói của Ta · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Sabbapāpassa akaraṇaṁ, kusalassa upasampadā; Sacittapariyodāpanaṁ, etaṁ buddhāna sāsanan”ti.</p>
 <p class="viet">"Không làm mọi điều ác, thành tựu việc thiện, thanh lọc tâm của mình, điều này là lời giáo huấn của chư Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 183](/blog/loi-day-co-dong-cua-chu-phat-dhp183/); "lời của vị khác" là ví dụ như kệ của Sakka hay của người ngoài.
@@ -106,7 +106,7 @@ Ví dụ cho "hợp thế và xuất thế": cây được nuôi là chiều san
 <div class="kinh"><div class="kinh-head">Điều không thể trả lời · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Tathāgatassa, bhikkhave, arahato sammāsambuddhassa loke uppādā tiṇṇaṁ ratanānaṁ uppādo buddharatanassa dhammaratanassa saṅgharatanassa”. Kiṁpamāṇāni tīṇi ratanānīti? Idaṁ avisajjanīyaṁ.</p>
 <p class="viet">"Này các tỳ khưu, từ sự hiện khởi ở thế gian của đức Như Lai, bậc A-la-hán, đấng Chánh Biến Tri, có sự hiện khởi của ba bảo vật: của Phật bảo, của Pháp bảo, của Tăng bảo. … Ba bảo vật có cái gì là sự đo lường?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Tam bảo](/tra-cuu/tam-bao/) hiện khởi thì nói được; đo lường Tam bảo thì không thể trả lời.
@@ -116,7 +116,7 @@ Ví dụ cho "hợp thế và xuất thế": cây được nuôi là chiều san
 <div class="kinh"><div class="kinh-head">Được cho phép: như ong lấy mật · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Yathāpi bhamaro pupphaṁ, Vaṇṇagandhamaheṭhayaṁ; Paleti rasamādāya, Evaṁ gāme munī care”ti.</p>
 <p class="viet">"Cũng giống như loài ong lấy mật rồi bay đi mà không gây tổn hại đến bông hoa, vẻ đẹp, và hương thơm (của nó), bậc hiền trí đi (khất thực) ở trong làng là tương tự như thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Pháp Cú 49](/blog/phap-cu-49-mau-ni-khat-thuc-nhu-ong-hut-mat/).
@@ -126,7 +126,7 @@ Kệ [Pháp Cú 49](/blog/phap-cu-49-mau-ni-khat-thuc-nhu-ong-hut-mat/).
 <div class="kinh"><div class="kinh-head">Bị từ khước: câu kệ trước · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Natthi puttasamaṁ pemaṁ, Natthi gosamitaṁ dhanaṁ; Natthi sūriyasamā ābhā, Samuddaparamā sarā”ti. Bhagavā āha— “Natthi attasamaṁ pemaṁ, natthi dhaññasamaṁ dhanaṁ; Natthi paññāsamā ābhā, vuṭṭhiveparamā sarā”ti. Ettha yaṁ purimakaṁ, idaṁ paṭikkhittaṁ.</p>
 <p class="viet">"Không có tình thương nào sánh bằng (tình thương đối với) con cái, không có tài sản nào tương đương trâu bò, không có ánh sáng nào sánh bằng mặt trời, (trong số) các hồ nước, biển cả là hạng nhất. … Không có tình thương nào sánh bằng (tình thương đối với) bản thân, không có tài sản nào sánh bằng thóc lúa, không có ánh sáng nào sánh bằng trí tuệ, (trong số) các hồ nước, mưa là hạng nhất. … Ở đây, câu kệ trước bị từ khước."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật đáp lại một kệ bằng một kệ cùng khuôn: cái thấy thế gian bị gạt đi, cái thấy trí tuệ được đặt vào.
@@ -136,7 +136,7 @@ Kệ [Pháp Cú 49](/blog/phap-cu-49-mau-ni-khat-thuc-nhu-ong-hut-mat/).
 <div class="kinh"><div class="kinh-head">Sự ca tụng · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Maggānaṭṭhaṅgiko seṭṭho, saccānaṁ caturo padā; Virāgo seṭṭho dhammānaṁ, dvipadānañca cakkhumā”ti.</p>
 <p class="viet">"Trong số các đạo lộ, (đạo lộ) Tám Chi Phần là hạng nhất. Trong số các chân lý, bốn thuật ngữ (về bốn Thánh Đế là hạng nhất). Trong số các pháp, không luyến ái là hạng nhất. Và trong số các loài hai chân, bậc Hữu Nhãn (đức Như Lai là hạng nhất)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Pháp Cú 273](/blog/phap-cu-273-276-tam-chanh-la-duong-thu-thang/); xem [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
@@ -146,7 +146,7 @@ Kệ [Pháp Cú 273](/blog/phap-cu-273-276-tam-chanh-la-duong-thu-thang/); xem [
 <div class="kinh"><div class="kinh-head">Năm hạng người có giới · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Vāsanābhāgiyaṁ suttaṁ sīlavantehi niddisitabbaṁ, te sīlavanto pañca puggalā pakatisīlaṁ samādānasīlaṁ cittappasādo samatho vipassanā cāti, vāsanābhāgiyaṁ suttaṁ imehi pañcahi puggalehi niddisitabbaṁ.</p>
 <p class="viet">"Kinh liên quan đến huân tập nên được diễn giải với người có giới. … Giới tự nhiên, giới do thọ trì, niềm tịnh tín ở tâm, chỉ tịnh, và minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Huân tập không chỉ là giữ giới mà gồm cả tịnh tín và [chỉ quán](/tra-cuu/chi-quan/).
@@ -156,7 +156,7 @@ Huân tập không chỉ là giữ giới mà gồm cả tịnh tín và [chỉ 
 <div class="kinh"><div class="kinh-head">Kệ kết và lời kết sách · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Indriyabhūmi navahi padehi niddisitabbā, kilesabhūmi navahi padehi niddisitabbā, evametāni aṭṭhārasa padāni honti nava padāni kusalāni nava padāni akusalānīti, tathāhi vuttaṁ “aṭṭhārasa mūlapadā kuhiṁ daṭṭhabbā, sāsanappaṭṭhāne”ti. Tenāha āyasmā mahākaccāyano— “Navahi ca padehi kusalā, Navahi ca yujjanti akusalapakkhā; Ete kho mūlapadā, Bhavanti aṭṭhārasa padānī”ti. Niyuttaṁ sāsanappaṭṭhānaṁ. Ettāvatā samattā netti yā āyasmatā mahākaccāyanena bhāsitā bhagavatā anumoditā mūlasaṅgītiyaṁ saṅgītāti.</p>
 <p class="viet">"Các pháp thiện với chín thuật ngữ và các phần bất thiện với chín (thuật ngữ) được kết nối; thật vậy, mười tám thuật ngữ này là các thuật ngữ căn bản. … Cẩm Nang Học Phật được đầy đủ là chừng này. (Tập Kinh này) đã được thuyết bởi đại đức Mahākaccāyana, đã được đức Thế Tôn tùy hỷ, đã được trùng tụng ở lần Kết Tập gốc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ này đã được nêu ở Phần Tóm Lược ([Ne 1-2](/blog/ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc/)), nay khép lại toàn bộ Cẩm Nang.

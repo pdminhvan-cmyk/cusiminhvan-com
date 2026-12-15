@@ -142,5 +142,5 @@ Ví dụ trong Pāli: hồ nước giữa núi trong vắt, người đứng tr�
 
 ## Nguồn tham khảo
 
-- **Pāli DN 10:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn10/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn10</a>.
-- **Bản Việt DN 10:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn10/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn10/vi/minh_chau</a>.
+- **Pāli DN 10:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn10/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 10:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn10/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

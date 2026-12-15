@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Trí về sự phân tích các pháp · Pts 1.1 (phần 2)</div><div class="kinh-body">
 <p class="pali">Saddhindriyaṁ dhammo, vīriyindriyaṁ dhammo, satindriyaṁ dhammo, samādhindriyaṁ dhammo, paññindriyaṁ dhammo.</p>
 <p class="viet">“Tín quyền là pháp, tấn quyền là pháp, niệm quyền là pháp, định quyền là pháp, tuệ quyền là pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn trí phân tích (25-28) được minh họa bằng [năm căn](/tra-cuu/ngu-can/): mỗi quyền là một pháp, mỗi pháp có ý nghĩa riêng, và cần ngôn từ để chỉ ra pháp và nghĩa ấy. Chuyên luận Pts 2.6 (Giảng Về Sự Phân Tích) sẽ trở lại đề tài này.
@@ -58,7 +58,7 @@ Bốn trí phân tích (25-28) được minh họa bằng [năm căn](/tra-cuu/n
 <div class="kinh"><div class="kinh-head">Định không gián đoạn · Pts 1.1 (phần 2)</div><div class="kinh-body">
 <p class="pali">Nekkhammavasena cittassa ekaggatā avikkhepo samādhi. Tassa samādhissa vasena uppajjati ñāṇaṁ. Tena ñāṇena āsavā khīyanti. Iti paṭhamaṁ samatho, pacchā ñāṇaṁ. Tena ñāṇena āsavānaṁ khayo hoti.</p>
 <p class="viet">“Do tác động của sự thoát ly, có trạng thái chuyên nhất không tản mạn của tâm là định. Do tác động của định ấy, trí được sanh lên. Do trí ấy, các lậu hoặc được cạn kiệt. Như thế, trước tiên là chỉ tịnh, sau đó là trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trước tiên là chỉ tịnh, sau đó là trí (<span class="pali">paṭhamaṁ samatho, pacchā ñāṇaṁ</span>) là một trong những công thức gọn nhất về quan hệ [chỉ và quán](/tra-cuu/chi-quan/).
@@ -68,7 +68,7 @@ Câu trước tiên là chỉ tịnh, sau đó là trí (<span class="pali">pa�
 <div class="kinh"><div class="kinh-head">Hai lực của thiền diệt · Pts 1.1 (phần 2)</div><div class="kinh-body">
 <p class="pali">Dvīhi balehīti dve balāni— samathabalaṁ, vipassanābalaṁ.</p>
 <p class="viet">“Với hai lực: Hai lực: là lực của chỉ tịnh và lực của minh sát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trí 34 nói về sự chứng đạt thiền diệt (<span class="pali">nirodhasamāpatti</span>), đòi hỏi đủ cả hai lực. Đề tài này cũng được bàn trong [MN 44](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/). Xem [diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/).
@@ -78,7 +78,7 @@ Trí 34 nói về sự chứng đạt thiền diệt (<span class="pali">nirodha
 <div class="kinh"><div class="kinh-head">Viên tịch Niết Bàn · Pts 1.1 (phần 2)</div><div class="kinh-body">
 <p class="pali">Idha sampajāno nekkhammena kāmacchandassa pavattaṁ pariyādiyati, abyāpādena byāpādassa pavattaṁ pariyādiyati, ālokasaññāya thinamiddhassa pavattaṁ pariyādiyati, avikkhepena uddhaccassa pavattaṁ pariyādiyati, dhammavavatthānena vicikicchāya …pe…</p>
 <p class="viet">“Do sự thoát ly, sự vận hành của ước muốn trong các dục được chấm dứt. Do không sân độc, sự vận hành của sân độc được chấm dứt. Do sự nghĩ tưởng đến ánh sáng, sự vận hành của lờ đờ buồn ngủ được chấm dứt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi pháp ngăn che bị một pháp đối trị chấm dứt; chuỗi đi đến Đạo A-la-hán chấm dứt toàn bộ phiền não. Xem [năm triền cái](/tra-cuu/nam-trien-cai/).
@@ -88,7 +88,7 @@ Mỗi pháp ngăn che bị một pháp đối trị chấm dứt; chuỗi đi đ
 <div class="kinh"><div class="kinh-head">Trí về các thể loại thần thông · Pts 1.1 (phần 2)</div><div class="kinh-body">
 <p class="pali">So anekavihitaṁ iddhividhaṁ paccanubhoti.</p>
 <p class="viet">“Vị ấy kinh nghiệm nhiều thể loại thần thông: là một hóa thành nhiều, là nhiều hóa thành một, hiện ra, biến mất”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thần thông được đặt trên nền bốn [như ý túc](/tra-cuu/tu-nhu-y-tuc/): luận dùng công thức quen thuộc của các kinh, như trong [MN 6](/blog/mn6-kinh-uoc-nguyen-akankheyya/).
@@ -98,7 +98,7 @@ Thần thông được đặt trên nền bốn [như ý túc](/tra-cuu/tu-nhu-y
 <div class="kinh"><div class="kinh-head">Trí về sự đoạn tận các lậu hoặc · Pts 1.1 (phần 2)</div><div class="kinh-body">
 <p class="pali">Katamesaṁ tiṇṇannaṁ indriyānaṁ? Anaññātaññassāmītindriyassa aññindriyassa aññātāvindriyassa.</p>
 <p class="viet">“Của ba quyền nào? Của vị tri quyền, của dĩ tri quyền, của cụ tri quyền.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trí cuối của phần này nối lậu tận với ba quyền siêu thế: quyền của người đang đi để biết điều chưa biết, của người đã biết, và của bậc đã biết trọn vẹn. Xem [lậu hoặc](/tra-cuu/lau-hoac/).

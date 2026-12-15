@@ -12,8 +12,8 @@ heroAlt: "Một người đội nón đi một mình trên bờ đất cạnh d�
 faq:
   - { q: "Iti 69 ví tham, sân, si như gì?", a: "Như đại dương có sóng biển, sóng ngầm, nước xoáy, cá mập và các loài La-sát." }
   - { q: "Iti 69 khác Iti 68 ra sao?", a: "Iti 68 dùng hình ảnh bẫy lưới Ác ma; Iti 69 dùng hình ảnh vượt đại dương đến bờ kia, và nêu cả Tỷ-kheo-ni." }
-  - { q: "Iti 69 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti69"
+  - { q: "Iti 69 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti69"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Với ai đã từ bỏ<br/>Tham, sanh và vô minh,<br/>Vị ấy được gọi là<br/>Ðã vượt qua biển này,<br/>Với cá mập, Dạ-xoa,<br/>Với sóng biển hãi hùng,<br/>Rất khó được vượt qua,<br/>Là vị vượt ác triền,<br/>Ðã từ bỏ thần chết,<br/>Không còn có sanh y,<br/>Ðã từ bỏ đau khổ,<br/>Không còn có tái sanh,<br/>Ðã đi đến mục đích,<br/>Không thể ước lượng được,<br/>Ta nói rằng vị ấy<br/>Làm ma vương si ám.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti69/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti69/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti69/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

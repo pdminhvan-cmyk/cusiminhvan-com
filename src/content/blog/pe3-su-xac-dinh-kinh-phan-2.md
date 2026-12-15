@@ -13,7 +13,7 @@ faq:
   - { q: "Phần 2 của Sự Xác Định Kinh gồm những gì?", a: "Tám loại xác định cuối trong mười bốn loại: thân nghiệp, khẩu nghiệp, ý nghiệp, rồi năm quyền tín, tấn, niệm, định, tuệ; kết bằng chín câu kệ tóm lược." }
   - { q: "Kinh phổ biến và Kinh không phổ biến khác nhau thế nào?", a: "Kinh không phổ biến chỉ nói về một pháp (như riêng thân nghiệp hay riêng tín quyền); Kinh phổ biến nói chung nhiều pháp cùng lúc, như ba sự thanh tịnh thân, khẩu, ý, hay năm quyền cùng còn yếu kém." }
   - { q: "Sách dạy diễn giải kinh theo nguyên tắc nào?", a: "Kinh nên được diễn giải theo đúng sự xác định gắn với thiện hoặc bất thiện mà kinh ấy nêu ra; không có pháp nào khác cần được diễn giải." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe3"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Xác định thân nghiệp · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ kāyakammādhiṭṭhānaṁ? “Kāyena kusalaṁ kare, assa kāyena saṁvuto; Kāyaduccaritaṁ hitvā, kāyena sucaritaṁ care”. Tīṇimāni, bhikkhave, sucaritāni. Pāṇātipātā veramaṇī, adinnādānā veramaṇī, kāmesumicchācārā veramaṇī, idaṁ kāyakammādhiṭṭhānaṁ.</p>
 <p class="viet">"Ở đấy, sự xác định thân nghiệp là gì? … “Nên làm việc tốt lành bằng thân, nên thu thúc bằng thân, sau khi từ bỏ uế hạnh về thân, nên thực hành thiện hạnh về thân.” … “Này các tỳ khưu, đây là ba thiện hạnh về thân: tránh xa việc giết hại sinh mạng, tránh xa việc lấy vật không được cho, tránh xa tà hạnh ở các dục;” đây là sự xác định thân nghiệp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ nêu pháp, đoạn kinh liệt kê nội dung: ba thiện hạnh về thân (xem [tam nghiệp](/tra-cuu/tam-nghiep/)).
@@ -56,7 +56,7 @@ Câu kệ nêu pháp, đoạn kinh liệt kê nội dung: ba thiện hạnh về
 <div class="kinh"><div class="kinh-head">Xác định khẩu nghiệp · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ vācākammādhiṭṭhānaṁ? “Subhāsitaṁ uttamamāhu santo, Dhammaṁ bhaṇe nādhammaṁ taṁ dutiyaṁ; Piyaṁ bhaṇe nāppiyaṁ taṁ tatiyaṁ, Saccaṁ bhaṇe nālikaṁ taṁ catutthaṁ”. Cattārimāni ca vacīsucaritāni idaṁ vācākammādhiṭṭhānaṁ.</p>
 <p class="viet">"“Các bậc đức độ đã nói: Lời khéo nói là tối thượng. … Nên nói lời chân thật, không giả dối; điều ấy là thứ tư. … “Và đây là bốn thiện hạnh về khẩu.” Đây là sự xác định khẩu nghiệp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Kinh Khéo Nói](/blog/snp3-3-kinh-kheo-noi/) (Snp 452 theo chú thích bản Việt): lời khéo nói, đúng pháp, khả ái, chân thật.
@@ -66,7 +66,7 @@ Câu kệ thuộc [Kinh Khéo Nói](/blog/snp3-3-kinh-kheo-noi/) (Snp 452 theo c
 <div class="kinh"><div class="kinh-head">Kinh phổ biến: ba sự thanh tịnh · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Vācānurakkhī manasā susaṁvuto, Kāyena ca nākusalaṁ kayirā; Ete tayo kammapathe visodhaye, Ārādhaye maggamisippaveditaṁ”. Tisso imā, bhikkhave, pārisuddhiyo— kāyakammapārisuddhi, vācākammapārisuddhi, manokammapārisuddhi. Tattha katamā kāyakammapārisuddhi? Pāṇātipātā veramaṇī, adinnādānā veramaṇī, kāmesumicchācārā veramaṇī. Tattha katamā vacīkammapārisuddhi? Musāvādā veramaṇī …pe… samphappalāpā veramaṇī. Tattha katamā manokammapārisuddhi? Anabhijjhā abyāpādo sammādiṭṭhi. Idaṁ sādhāraṇasuttaṁ.</p>
 <p class="viet">"Người có sự gìn giữ lời nói, đã khéo thu thúc về ý, và không nên làm việc bất thiện bằng thân, nên làm trong sạch ba đường lối tạo nghiệp này, nên thành đạt đạo lộ đã được tuyên thuyết bởi các bậc Ẩn Sĩ. … Ở đấy, thanh tịnh của ý nghiệp là gì? Không tham đắm, không oán hận, chánh kiến.” Đây là Kinh phổ biến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 281](/blog/phap-cu-281-giu-ba-nghiep-tinh/). Khi một kinh nói chung cả thân, khẩu, ý thì đó là Kinh phổ biến; nói riêng từng cửa nghiệp là Kinh không phổ biến.
@@ -76,7 +76,7 @@ Câu kệ thuộc [Kinh Khéo Nói](/blog/snp3-3-kinh-kheo-noi/) (Snp 452 theo c
 <div class="kinh"><div class="kinh-head">Xác định tín quyền · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ saddhindriyādhiṭṭhānaṁ? “Yassa saddhā tathāgate, acalā suppatiṭṭhitā; Sīlañca yassa kalyāṇaṁ, ariyakantaṁ pasaṁsitaṁ.</p>
 <p class="viet">"Người nào có niềm tin không bị dao động, đã khéo được thiết lập ở đức Như Lai, và giới của người nào là tốt đẹp, được các bậc Thánh yêu thích, được ca ngợi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt chú câu kệ này ở Trưởng Lão Kệ (câu 507-508). Niềm tin ở đây là [tín](/tra-cuu/tin-saddha/) bất động nơi Như Lai, đi cùng giới.
@@ -86,7 +86,7 @@ Bản Việt chú câu kệ này ở Trưởng Lão Kệ (câu 507-508). Niềm 
 <div class="kinh"><div class="kinh-head">Xác định tấn quyền · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ vīriyādhiṭṭhānaṁ? “Ārambhatha nikkamatha, yuñjatha buddhasāsane; Dhunātha maccuno senaṁ, naḷāgāraṁva kuñjaro”. Cattārome, bhikkhave, sammappadhānā, idaṁ vīriyādhiṭṭhānaṁ.</p>
 <p class="viet">"Các người hãy nỗ lực, hãy cố gắng, hãy gắn bó vào lời dạy của đức Phật. Các người hãy dẹp bỏ đạo binh của Thần Chết, tựa như con voi phá bỏ căn chòi bằng lau sậy. … “Này các tỳ khưu, đây là bốn chánh cần.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Tinh tấn](/tra-cuu/tinh-tan/) được cụ thể hóa thành [bốn chánh cần](/tra-cuu/tu-chanh-can/).
@@ -96,7 +96,7 @@ Bản Việt chú câu kệ này ở Trưởng Lão Kệ (câu 507-508). Niềm 
 <div class="kinh"><div class="kinh-head">Xác định niệm quyền · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ satindriyādhiṭṭhānaṁ? “Satīmato sadā bhaddaṁ, bhaddamatthu satīmato; Satīmato sadā seyyo, satīmā sukhamedhati”. Cattāro satipaṭṭhānā vitthārena kātabbā, idaṁ satindriyādhiṭṭhānaṁ.</p>
 <p class="viet">"Điều tốt lành luôn luôn thuộc về người có niệm, người có niệm thành đạt hạnh phúc. … “Bốn sự thiết lập niệm” nên được thực hiện với chi tiết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Niệm quyền được triển khai thành [bốn niệm xứ](/tra-cuu/tu-niem-xu/).
@@ -106,7 +106,7 @@ Niệm quyền được triển khai thành [bốn niệm xứ](/tra-cuu/tu-niem
 <div class="kinh"><div class="kinh-head">Xác định định quyền và tuệ quyền · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tayome, bhikkhave, samādhī— savitakko savicāro, avitakko vicāramatto, avitakko avicāro. Idaṁ samādhindriyādhiṭṭhānaṁ. Tisso imā, bhikkhave, paññā— sutamayī, cintāmayī, bhāvanāmayī, idaṁ paññindriyādhiṭṭhānaṁ suttaṁ, imāni indriyādhiṭṭhānāni asādhāraṇāni suttāni.</p>
 <p class="viet">"“Này các tỳ khưu, đây là ba định: có tầm có tứ, không tầm có tứ, không tầm không tứ.” … đây là ba tuệ: tuệ có yếu tố tạo thành do điều đã được nghe (tuệ văn), tuệ có yếu tố tạo thành do điều đã được suy tính (tuệ tư), tuệ có yếu tố tạo thành do việc tu tập (tuệ tu)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định chia theo tầm và tứ; [tuệ](/tra-cuu/tue-panna/) chia theo nguồn gốc: nghe, suy xét, tu tập (xem [tam tuệ](/tra-cuu/tam-tue/)).
@@ -116,7 +116,7 @@ Niệm quyền được triển khai thành [bốn niệm xứ](/tra-cuu/tu-niem
 <div class="kinh"><div class="kinh-head">Kinh phổ biến về quyền · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamāni sādhāraṇāni indriyādhiṭṭhānāni suttāni? “Avītarāgo kāmesu, yassa pañcindriyā mudū; Saddhā sati ca vīriyaṁ, samatho ca vipassanā; Tādisaṁ bhikkhumāsajja, pubbeva upahaññati”. Pañcimāni indriyāni.</p>
 <p class="viet">"Vị chưa xa lìa sự luyến ái ở các dục, vị có năm quyền còn yếu kém: tín, niệm, tấn, chỉ tịnh, và minh sát, (kẻ nào) công kích vị tỳ khưu như thế ấy, trước tiên bị tổn hại (chính bản thân)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ nói chung cả năm quyền ([ngũ căn](/tra-cuu/ngu-can/)), nên là Kinh phổ biến. Đáng chú ý: ở đây định và tuệ được gọi là chỉ tịnh và minh sát.
@@ -126,7 +126,7 @@ Câu kệ nói chung cả năm quyền ([ngũ căn](/tra-cuu/ngu-can/)), nên l�
 <div class="kinh"><div class="kinh-head">Nguyên tắc diễn giải · Pe 3 Suttādhiṭṭhāna</div><div class="kinh-body">
 <p class="pali">Yaṁ yassa sambandhaṁ kusalassa vā akusalassa vā tena tena adhiṭṭhānena taṁ suttaṁ niddisitabbaṁ, natthañño dhammo niddisitabbo.</p>
 <p class="viet">"Kinh ấy nên được diễn giải theo mỗi một sự xác định có sự kết nối với thiện hoặc bất thiện. Không có pháp nào khác cần được diễn giải."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu tổng kết cả Lãnh Vực Thứ Ba: đọc kinh theo đúng pháp mà kinh lấy làm gốc.

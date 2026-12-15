@@ -35,12 +35,12 @@ Rồi từ chỗ ấy, Ngài đọc lên bài kệ.
     <p class="han">一切皆懼死，　莫不畏杖痛，<br/>恕己可為譬，　勿殺勿行杖。</p>
     <p class="viet">Mọi người sợ hình phạt,<br/>Mọi người sợ tử vong.<br/>Lấy mình làm ví dụ,<br/>Không giết, không bảo giết.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Chabbaggiyabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Chabbaggiyabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b03).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhất thiết giai cụ tử, mạc bất úy trượng thống; thứ kỷ khả vi thí, vật sát vật hành trượng.</em><br/>
 <strong>Nghĩa từ:</strong> 一切 <em>nhất thiết</em> = hết thảy, mọi loài · 皆 <em>giai</em> = đều · 懼死 <em>cụ tử</em> = sợ chết · 莫不 <em>mạc bất</em> = không ai không, thảy đều · 畏 <em>úy</em> = sợ · 杖痛 <em>trượng thống</em> = cái đau của gậy gộc, hình phạt · 恕己 <em>thứ kỷ</em> = lấy lòng mình mà suy · 可為譬 <em>khả vi thí</em> = có thể lấy làm ví dụ · 勿殺 <em>vật sát</em> = chớ giết · 勿行杖 <em>vật hành trượng</em> = chớ ra tay đánh đập.</p>
@@ -73,6 +73,6 @@ Nên câu kết <span class="pali">na haneyya na ghātaye</span> có hai lớp: 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hình Phạt.
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp129/en/sujato](https://suttacentral.net/dhp129/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nhóm Lục quần tỳ-kheo, phẩm Hình Phạt (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; budsas.org).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nhóm Lục quần tỳ-kheo, phẩm Hình Phạt (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

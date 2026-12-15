@@ -12,8 +12,8 @@ heroAlt: "Chiếc lá sen lớn đọng giọt nước bên mặt hồ, xa xa m�
 faq:
   - { q: "Iti 88 gọi tham, sân, si bằng những tên nào?", a: "Nội uế, nội thù, nội đối thủ, nội sát nhân, nội thù địch." }
   - { q: "Iti 88 dùng hình ảnh gì cho người đã đoạn tham, sân, si?", a: "Tham rơi như giọt nước trên lá sen, sân rơi như trái chín rời cành, si bị quét sạch như mặt trời mọc xua tan bóng tối." }
-  - { q: "Iti 88 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti88"
+  - { q: "Iti 88 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti88"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, có ba nội uế, nội thù này, nội đối thủ, nội sát nhân, nội thù địch này. Thế nào là ba?</p>
 <p class="viet">Tham, này các Tỷ-kheo, là nội uế, nội thù, nội đối thủ, nội sát thủ, nội sát nhân, nội thù địch. Sân, này các Tỷ-kheo, là nội uế, nội thù, nội đối thủ, nội sát nhân, nội thù địch. Si, này các Tỷ-kheo, là nội uế, nội thù, nội đối thủ, nội sát nhân, nội thù địch. Này các Tỷ-kheo, có ba nội uế, nội thù, nội đối thủ, nội sát nhân, nội thù địch này.</p>
 <p class="viet"><em>Tham sanh ra bất hạnh,<br/>Tham làm tâm dao động,<br/>Tham chính là sợ hãi,<br/>Sanh ra từ bên trong,<br/>Loài Người không rõ biết<br/>Loại tham đặc biệt ấy.<br/>Người tham không biết rõ<br/>Ðâu chính là lợi ích,<br/>Người tham không thấy được<br/>Ðâu chính là Chánh pháp.<br/>Mù lòa và tối tăm,<br/>Sẽ xuất hiện, có mặt,<br/>Ở nơi một người nào,<br/>Có tham cùng chung sống.<br/>Ai đoạn trừ được tham,<br/>Không tham vật đáng tham,<br/>Với ai tham đoạn trừ<br/>Như giọt nước lá sen.<br/>Sân sanh ra bất hạnh,<br/>Sân làm tâm dao động.<br/>Sân chính là sợ hãi,<br/>Sanh ra từ bên trong<br/>Loài Người không rõ biết,<br/>Lòng sân đặc biệt ấy.<br/>Người sân không biết rõ<br/>Ðâu chính là lợi ích,<br/>Người sân không thấy được<br/>Ðâu chính là Chánh pháp,<br/>Mù lòa và tối tăm,<br/>Sẽ xuất hiện, có mặt,<br/>Ở nơi sân người nào,<br/>Có sân cùng chung sống.<br/>Ai đoạn trừ được sân,<br/>Không sân việc đáng sân,<br/>Với ai, sân đoạn trừ,<br/>Như quả cây ta-la<br/>Ðược chặt đứt khỏi cành.<br/>Si sanh ra bất hạnh,<br/>Si làm tâm dao động,<br/>Si chính là sợ hãi,<br/>Sanh ra từ bên trong,<br/>Loài Người không rõ biết<br/>Lòng si đặc biệt ấy<br/>Người si không rõ biết<br/>Ðâu chính là lợi ích,<br/>Người si không thấy được<br/>Ðâu chính là Chánh pháp,<br/>Mù lòa và tối tăm<br/>Sẽ xuất hiện, có mặt,<br/>Ở nơi một người nào,<br/>Có si cùng chung sống.<br/>Ai đoạn trừ được si,<br/>Không si việc đáng si,<br/>Vị ấy quét sạch được<br/>Tất cả mọi si ám,<br/>Như mặt trời mọc lên,<br/>Quét sạch mọi tăm tối.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti88/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti88/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti88/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

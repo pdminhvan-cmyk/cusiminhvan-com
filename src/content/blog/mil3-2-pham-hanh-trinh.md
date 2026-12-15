@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Không phải người ấy, cũng không phải người khác · Mil 3.2.1 Dhammasantatipañha</div><div class="kinh-body">
 <p class="pali">“bhante nāgasena, yo uppajjati, so eva so, udāhu añño”ti? Thero āha— “na ca so, na ca añño”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, người đi tái sanh thì cũng chính là người ấy, hay là người khác? … Không phải là người ấy, mà cũng không phải là người khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời tránh cả hai cực đoan: thường kiến (cùng một người) và đoạn kiến (người khác hẳn).
@@ -60,7 +60,7 @@ Câu trả lời tránh cả hai cực đoan: thường kiến (cùng một ngư
 <div class="kinh"><div class="kinh-head">Ngọn đèn suốt đêm · Mil 3.2.1 Dhammasantatipañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, dhammasantati sandahati, añño uppajjati, añño nirujjhati, apubbaṁ acarimaṁ viya sandahati, tena na ca so, na ca añño, purimaviññāṇe pacchimaviññāṇaṁ saṅgahaṁ gacchatī”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế sự diễn tiến của pháp được liên kết lại. Sanh lên là cái khác, hoại diệt là cái khác, được liên kết như là không trước không sau. Vì thế, không phải là người ấy, mà cũng không phải là người khác, tâm thức trước đi đến sự kết hợp với tâm thức sau.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đứa bé nằm ngửa và nhà vua trưởng thành, ngọn lửa canh đầu và canh cuối, sữa tươi thành sữa chua: tất cả là một dòng tiếp nối (<span class="pali">dhammasantati</span>), không phải một thực thể đứng yên. Xem [vô ngã](/tra-cuu/vo-nga/).
@@ -70,7 +70,7 @@ Câu trả lời tránh cả hai cực đoan: thường kiến (cùng một ngư
 <div class="kinh"><div class="kinh-head">Người nông dân thôi gieo hạt · Mil 3.2.2 Paṭisandahanapañha</div><div class="kinh-body">
 <p class="pali">“Yo hetu yo paccayo, mahārāja, paṭisandahanāya, tassa hetussa tassa paccayassa uparamā jānāti so ‘na paṭisandahissāmī’”ti.</p>
 <p class="viet">“Tâu đại vương, nhân nào duyên nào đưa đến việc tái sanh, do sự chấm dứt của nhân ấy duyên ấy nên người ấy biết rằng: ‘Ta sẽ không tái sanh.’”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như người nông dân không cày, không gieo nữa thì biết kho lúa sẽ không đầy lại.
@@ -80,7 +80,7 @@ Như người nông dân không cày, không gieo nữa thì biết kho lúa s�
 <div class="kinh"><div class="kinh-head">Bức thư viết dưới đèn · Mil 3.2.3 Ñāṇapaññāpañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, yo koci puriso rattiṁ lekhaṁ pesetukāmo lekhakaṁ pakkosāpetvā padīpaṁ āropetvā lekhaṁ likhāpeyya, likhite pana lekhe padīpaṁ vijjhāpeyya, vijjhāpitepi padīpe lekhaṁ na vinasseyya.</p>
 <p class="viet">“Tâu đại vương, giống như người nào đó có ý định gởi đi bức thơ vào ban đêm, có thể cho gọi người thơ ký đến, bảo đem lại cây đèn rồi bảo viết bức thơ. Khi bức thơ đã được viết xong thì có thể cho làm tắt cây đèn, mặc dầu cây đèn đã được làm tắt, bức thơ vẫn không biến mất”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tuệ làm xong phận sự thì diệt, nhưng điều tuệ đã thấy (vô thường, khổ, vô ngã) thì không mất. Ba ví dụ tiếp theo: năm chum nước chữa cháy, năm vị thuốc, năm mũi tên, tượng trưng năm quyền.
@@ -90,7 +90,7 @@ Tuệ làm xong phận sự thì diệt, nhưng điều tuệ đã thấy (vô t
 <div class="kinh"><div class="kinh-head">Bậc A-la-hán chờ thời điểm · Mil 3.2.4 Paṭisandahanapuggalavediyanapañha</div><div class="kinh-body">
 <p class="pali">“Natthi, mahārāja, arahato anunayo vā paṭigho vā, na ca arahanto apakkaṁ pātenti paripākaṁ āgamenti paṇḍitā. ‘Nābhinandāmi maraṇaṁ, nābhinandāmi jīvitaṁ; Kālañca paṭikaṅkhāmi, nibbisaṁ bhatako yathā.</p>
 <p class="viet">“Tâu đại vương, đối với A-la-hán không có sự bám níu hay sự ghét bỏ. Và các vị A-la-hán không hủy diệt điều chưa chín tới. Các bậc trí chờ đợi sự chín muồi. … Tôi không vui thích sự chết, tôi không vui thích sự sống, và tôi trông chờ thời điểm, giống như người làm công trông chờ tiền lương.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vị A-la-hán còn khổ thọ nơi thân nhưng không có khổ nơi tâm, nên không tìm cách kết thúc đời mình. Kệ là của Tôn giả [Sāriputta](/tra-cuu/sariputta/). Xem [A-la-hán](/tra-cuu/a-la-han/).
@@ -100,7 +100,7 @@ Vị A-la-hán còn khổ thọ nơi thân nhưng không có khổ nơi tâm, n�
 <div class="kinh"><div class="kinh-head">Trái xoài bị trộm · Mil 3.2.6 Nāmarūpaekattanānattapañha</div><div class="kinh-body">
 <p class="pali">“Na kho, mahārāja, imaṁyeva nāmarūpaṁ paṭisandahati, iminā pana, mahārāja, nāmarūpena kammaṁ karoti sobhanaṁ vā pāpakaṁ vā, tena kammena aññaṁ nāmarūpaṁ paṭisandahatī”ti. “Evameva kho, mahārāja, kiñcāpi aññaṁ māraṇantikaṁ nāmarūpaṁ, aññaṁ paṭisandhismiṁ nāmarūpaṁ, api ca tatoyeva taṁ nibbattaṁ, tasmā na mutto pāpakehi kammehī”ti.</p>
 <p class="viet">“Tâu đại vương, không phải chính danh sắc này đi tái sanh. Tâu đại vương, tuy nhiên con người tạo nghiệp thiện hoặc ác với danh sắc này, do nghiệp ấy mà danh sắc khác đi tái sanh. … Tâu đại vương, tương tợ y như thế cho dầu danh sắc cận tử là khác, danh sắc trong sự đi tái sanh là khác, tuy nhiên danh sắc ấy đã phát khởi chính từ đó. Vì thế không được thoát khỏi các nghiệp ác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kẻ trộm xoài, người đốt làng bằng ngọn đèn, kẻ cưới cô gái đã được hỏi từ nhỏ, người đòi sữa tươi đã thành sữa chua: không ai thoát trách nhiệm chỉ vì “cái sau khác cái trước”. Xem [nghiệp](/tra-cuu/nghiep/).
@@ -110,7 +110,7 @@ Kẻ trộm xoài, người đốt làng bằng ngọn đèn, kẻ cưới cô g
 <div class="kinh"><div class="kinh-head">Danh và sắc nương nhau · Mil 3.2.8 Nāmarūpapaṭisandahanapañha</div><div class="kinh-body">
 <p class="pali">“Yaṁ tattha, mahārāja, oḷārikaṁ, etaṁ rūpaṁ, ye tattha sukhumā cittacetasikā dhammā, etaṁ nāman”ti. “Bhante nāgasena, kena kāraṇena nāmaṁyeva na paṭisandahati, rūpaṁyeva vā”ti? “Aññamaññūpanissitā, mahārāja, ete dhammā ekatova uppajjantī”ti.</p>
 <p class="viet">“Tâu đại vương, ở nơi ấy cái nào thô thiển cái ấy là sắc. Ở nơi ấy những pháp nào vi tế, là tâm và sở hữu tâm, cái ấy là danh. … Tâu đại vương, các pháp này nương tựa lẫn nhau, sanh lên chung với nhau.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ mầm trứng và quả trứng của con gà mái: không có cái này thì không có cái kia.
@@ -120,7 +120,7 @@ Ví dụ mầm trứng và quả trứng của con gà mái: không có cái nà
 <div class="kinh"><div class="kinh-head">Hành trình là gì · Mil 3.2.9 Addhānapañha</div><div class="kinh-body">
 <p class="pali">“Atīto, mahārāja, addhā, anāgato addhā, paccuppanno addhā”ti. Ye ca sattā parinibbutā, so ca addhā natthi parinibbutattā”ti.</p>
 <p class="viet">“Tâu đại vương, quá khứ là hành trình, vị lai là hành trình, hiện tại là hành trình. … Và các chúng sanh nào viên tịch Niết Bàn, loại hành trình ấy là không hiện hữu, là sự viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hành trình còn hiện hữu chừng nào còn các pháp tạo quả đưa đến tái sanh; với người viên tịch [Niết Bàn](/tra-cuu/niet-ban/), hành trình chấm dứt.

@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Thần thông là thành tựu · Pts 3.2</div><div class="kinh-body">
 <p class="pali">Kā iddhi? Kati iddhiyo? Iddhiyā kati bhūmiyo, kati pādā, kati padāni, kati mūlāni? Kā iddhīti? Ijjhanaṭṭhena iddhi. Kati iddhiyoti? Dasa iddhiyo. Iddhiyā kati bhūmiyoti? Iddhiyā catasso bhūmiyo, cattāro pādā, aṭṭha padāni, soḷasa mūlāni.</p>
 <p class="viet">“Điều gì là thần thông? Thần thông có bao nhiêu loại? có bao nhiêu lãnh vực? có bao nhiêu cơ sở? có bao nhiêu căn bản? có bao nhiêu cội nguồn? … Điều gì là thần thông? Theo ý nghĩa thành tựu là thần thông. … Thần thông có bao nhiêu loại? Thần thông có mười loại. … Thần thông có bao nhiêu lãnh vực? Thần thông có bốn lãnh vực, có bốn cơ sở, có tám căn bản, có mười sáu cội nguồn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ <span class="pali">iddhi</span> đi từ động từ <span class="pali">ijjhati</span>: thành công, thành tựu.
@@ -58,7 +58,7 @@ Chữ <span class="pali">iddhi</span> đi từ động từ <span class="pali">i
 <div class="kinh"><div class="kinh-head">Mười loại thần thông · Pts 3.2</div><div class="kinh-body">
 <p class="pali">Katamā dasa iddhiyo? Adhiṭṭhānā iddhi, vikubbanā iddhi, manomayā iddhi, ñāṇavipphārā iddhi, samādhivipphārā iddhi, ariyā iddhi, kammavipākajā iddhi, puññavato iddhi, vijjāmayā iddhi, tattha tattha sammāpayogapaccayā ijjhanaṭṭhena iddhi.</p>
 <p class="viet">“Mười loại thần thông gì? Thần thông do chú nguyện, thần thông do biến hóa, thần thông do ý tạo thành, thần thông do sự can thiệp của trí, thần thông do sự can thiệp của định, thần thông thuộc về bậc Thánh, thần thông sanh lên do kết quả của nghiệp, thần thông của người có phước báu, thần thông do chú thuật, thần thông với ý nghĩa thành tựu do duyên ứng dụng đúng đắn tùy theo trường hợp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách này đặt cạnh nhau thần thông của thiền định, của nghiệp, của phước và cả của chú thuật thế gian.
@@ -68,7 +68,7 @@ Danh sách này đặt cạnh nhau thần thông của thiền định, của ng
 <div class="kinh"><div class="kinh-head">Một hóa thành nhiều · Pts 3.2</div><div class="kinh-body">
 <p class="pali">Ekopi hutvā bahudhā hotīti pakatiyā eko bahukaṁ āvajjati, sataṁ vā sahassaṁ vā satasahassaṁ vā āvajjati. Āvajjitvā ñāṇena adhiṭṭhāti— “bahulo homī”ti. Bahulo hoti. Yathāyasmā cūḷapanthako ekopi hutvā bahudhā hoti, evamevaṁ so iddhimā cetovasippatto ekopi hutvā bahudhā hoti.</p>
 <p class="viet">“Chỉ là một hóa thành nhiều: Bình thường là một, hướng tâm đến nhiều, hoặc hướng tâm đến một trăm, hoặc một ngàn, hoặc một trăm ngàn. Sau khi hướng tâm, chú nguyện bằng trí rằng: “Ta hãy là nhiều” và trở thành nhiều. Giống như đại đức Cūḷapanthaka chỉ là một hóa thành nhiều; tương tợ như thế, vị ấy, có thần thông đã đạt đến năng lực của ý, chỉ là một hóa thành nhiều.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Cūḷapanthaka (Châu-lợi-bàn-đặc) là ví dụ quen thuộc; xem [Thag 10.4](/blog/thag10-4-culapanthaka/).
@@ -78,7 +78,7 @@ Tôn giả Cūḷapanthaka (Châu-lợi-bàn-đặc) là ví dụ quen thuộc; 
 <div class="kinh"><div class="kinh-head">Thân do ý tạo · Pts 3.2</div><div class="kinh-body">
 <p class="pali">Katamā manomayā iddhi? Idha bhikkhu imamhā kāyā aññaṁ kāyaṁ abhinimmināti rūpiṁ manomayaṁ sabbaṅgapaccaṅgiṁ ahīnindriyaṁ. Seyyathāpi puriso muñjamhā īsikaṁ pavāheyya. Tassa evamassa— “ayaṁ muñjo, ayaṁ īsikā. Añño muñjo, aññā īsikā. Muñjamhā tveva īsikā pavāḷhā”ti.</p>
 <p class="viet">“Thần thông do ý tạo thành là gì? Ở đây, vị tỳ khưu từ thân này làm ra thân khác có hình thể được tạo thành bởi ý với tất cả các bộ phận lớn nhỏ và có giác quan hoàn chỉnh. Cũng giống như người đàn ông rút ra sợi rơm từ cọng cỏ muñja. Vị ấy có thể nghĩ như vậy: “Đây là cọng cỏ muñja, đây là sợi rơm. Cọng cỏ muñja là khác, sợi rơm là khác. Nhưng chính sợi rơm được rút ra từ cọng cỏ muñja.””</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai ví dụ tiếp theo là gươm rút khỏi vỏ và rắn tuốt khỏi lớp da, như trong [Trung Bộ 77](/blog/mn77-dai-kinh-sakaludayin-mahasakuludayi/).
@@ -88,7 +88,7 @@ Hai ví dụ tiếp theo là gươm rút khỏi vỏ và rắn tuốt khỏi l�
 <div class="kinh"><div class="kinh-head">Thần thông bậc Thánh · Pts 3.2</div><div class="kinh-body">
 <p class="pali">Kathaṁ paṭikūle appaṭikūlasaññī viharati? Aniṭṭhasmiṁ vatthusmiṁ mettāya vā pharati, dhātuto vā upasaṁharati. Evaṁ paṭikūle appaṭikūlasaññī viharati.</p>
 <p class="viet">“An trú vào vật nhờm gớm với sự nghĩ tưởng là không nhờm gớm là (có ý nghĩa) thế nào? Đối với sự việc không được mong muốn, hoặc là chuyên chú vào lòng từ hoặc là liên tưởng về bản thể. An trú vào vật nhờm gớm với sự nghĩ tưởng là không nhờm gớm là (có ý nghĩa) như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Liên tưởng về bản thể (<span class="pali">dhātuto upasaṁharati</span>) là nhìn đối tượng chỉ như các giới (đất, nước, lửa, gió). Xem [tâm từ](/tra-cuu/tu-metta/).
@@ -98,7 +98,7 @@ Liên tưởng về bản thể (<span class="pali">dhātuto upasaṁharati</spa
 <div class="kinh"><div class="kinh-head">Thần thông của người có phước · Pts 3.2</div><div class="kinh-body">
 <p class="pali">Katamā puññavato iddhi? Rājā cakkavattī vehāsaṁ gacchati saddhiṁ caturaṅginiyā senāya, antamaso assabandhagopurise upādāya. Jotikassa gahapatissa puññavato iddhi, jaṭilassa gahapatissa puññavato iddhi, meṇḍakassa gahapatissa puññavato iddhi, ghositassa gahapatissa puññavato iddhi, pañcannaṁ mahāpuññānaṁ puññavato iddhi. Ayaṁ puññavato iddhi.</p>
 <p class="viet">“Thần thông của người có phước báu là gì? Đức chuyển luân vương đi trên không trung cùng với đoàn quân bốn loại binh chủng thậm chí tính luôn cả những kẻ giữ ngựa chăn trâu. Thần thông của gia chủ Jotika là của người có phước báu, thần thông của gia chủ Jaṭila là của người có phước báu, thần thông của gia chủ Meṇḍaka là của người có phước báu, thần thông của gia chủ Ghosita là của người có phước báu. Đây là thần thông của người có phước báu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [chuyển luân thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) và [công đức](/tra-cuu/cong-duc/).

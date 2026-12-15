@@ -33,12 +33,12 @@ Thời [Phật Ca-diếp](/tra-cuu/kassapa-phat/), hai anh em nhà quý tộc xu
     <p class="viet">Người sống đời phóng dật,<br/>Ái tăng như dây leo.<br/>Nhảy đời này đời khác,<br/>Như vượn tham quả rừng.<br/><br/>Ai sống trong đời này,<br/>Bị ái dục buộc ràng<br/>Sầu khổ sẽ tăng trưởng,<br/>Như cỏ bi gặp mưa.<br/><br/>Ai sống trong đời này<br/>Ái dục được hàng phục<br/>Sầu rơi khỏi người ấy<br/>Như giọt nước lá sen.<br/><br/>Đây điều lành Ta dạy,<br/>Các người tụ họp đây,<br/>Hãy nhổ tận gốc ái<br/>Như nhổ gốc cỏ bi.<br/>Chớ để ma phá hoại,<br/>Như dòng nước cỏ lau.</p>
     <p class="han">心放在婬行，欲愛增枝條，<br/>分布生熾盛，超躍貪果猴。<br/><br/>以為愛忍苦，貪欲著世間，<br/>憂患日夜長，莚如蔓草生。<br/><br/>人為恩愛惑，不能捨情欲，<br/>如是憂愛多，潺潺盈于池。<br/><br/>為道行者，不與欲會，<br/>先誅愛本，無所植根，<br/>勿如刈葦，令心復生。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Kapilamacchavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kapilamacchavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.1-32.3 và 32.7 (T 0570c18-23, 0571a01-03; SC Verse 544-546, 550).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm phóng tại dâm hành, dục ái tăng chi điều, phân bố sinh sí thịnh, siêu dược tham quả hầu. / Dĩ vi ái nhẫn khổ, tham dục trước thế gian, ưu hoạn nhật dạ trường, diên như mạn thảo sinh. / Nhân vi ân ái hoặc, bất năng xả tình dục, như thị ưu ái đa, sàn sàn doanh vu trì. / Vi đạo hành giả, bất dữ dục hội, tiên tru ái bản, vô sở thực căn, vật như ngải vi, linh tâm phục sinh.</em><br/>
 <strong>Nghĩa từ:</strong> 心放 <em>tâm phóng</em> = tâm buông lung · 枝條 <em>chi điều</em> = cành nhánh · 果猴 <em>quả hầu</em> = khỉ tham trái · 蔓草 <em>mạn thảo</em> = cỏ bò lan · 恩愛 <em>ân ái</em> = tình ái luyến · 誅愛本 <em>tru ái bản</em> = diệt gốc ái · 植根 <em>thực căn</em> = bám rễ · 刈葦 <em>ngải vi</em> = cắt lau sậy</p>
@@ -71,6 +71,6 @@ Chuyện Kapila cho thấy ái không chỉ là ham muốn vật chất. Ông kh
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp334/en/sujato](https://suttacentral.net/dhp334/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Kapilamacchavatthu" (chuyện con cá Kapila); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Kapilamacchavatthu" (chuyện con cá Kapila); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

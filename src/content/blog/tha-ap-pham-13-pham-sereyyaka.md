@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hoa tung lên thành mái che · Tha-ap 123 Sereyyaka</div><div class="kinh-body">
 <p class="pali">Sereyyakaṁ gahetvāna, / ākāse ukkhipiṁ ahaṁ; / Buddhassa ānubhāvena, / parivārenti sabbaso.</p>
 <p class="viet">"Tôi đã cầm lấy bông hoa sereyya và đã ném lên không trung. Do nhờ năng lực của đức Phật, (các bông hoa ấy) quây quần ở khắp nơi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap123/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap123/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap123/pli/ms" target="_blank" rel="noopener">tha-ap123:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap123/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap123/pli/ms" target="_blank" rel="noopener">tha-ap123:3</a></span>
 </div></div>
 
 Người kể là một vị giảng huấn thông thạo ba tập Vệ-đà, thấy đức Phật đi "giống như là con sư tử". Kệ Pāḷi kế tiếp tả tấm màn hoa có "cuống hoa ở phía trong và các vành hoa bên ngoài" (antovaṇṭā bahimukhā), che trong bảy ngày rồi biến mất.
@@ -71,7 +71,7 @@ Người kể là một vị giảng huấn thông thạo ba tập Vệ-đà, th
 <div class="kinh"><div class="kinh-head">Vị thầy lâm bệnh dựng tháp hoa · Tha-ap 124 Pupphathūpiya</div><div class="kinh-body">
 <p class="pali">Ekāhaṁ abhinikkhamma, / byādhiṁ paṭilabhiṁ ahaṁ; / Byādhinā pīḷito santo, / sālaṁ vāsayituṁ gamiṁ. // Sabbe sisse samānetvā, / apucchiṁ te tathāgataṁ; / Kīdisaṁ lokanāthassa, / guṇaṁ paramabuddhino. // Te me puṭṭhā viyākaṁsu, / Yathā dassāvino tathā; / Sakkaccaṁ buddhaseṭṭhaṁ taṁ, / Desesuṁ mama sammukhā. // Tesāhaṁ vacanaṁ sutvā, / sakaṁ cittaṁ pasādayiṁ; / Pupphehi thūpaṁ katvāna, / tattha kālaṅkato ahaṁ.</p>
 <p class="viet">"Tôi đã ra đi một mình và tôi đã lâm bệnh. Trong khi bị hành hạ bởi căn bệnh, tôi đã đi đến nhà nghỉ chân để nằm nghỉ. … Sau khi lắng nghe lời nói của họ, tôi đã làm cho tâm của mình được tịnh tín. Sau khi thực hiện ngôi bảo tháp bằng các bông hoa, tôi đã mệnh chung ở tại nơi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap124/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap124/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap124/pli/ms" target="_blank" rel="noopener">tha-ap124:8-11</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap124/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap124/pli/ms" target="_blank" rel="noopener">tha-ap124:8-11</a></span>
 </div></div>
 
 Vị thầy có năm ngàn học trò; chính học trò báo tin đức Phật đã ra đời. Ông lâm bệnh trên đường, hỏi học trò đức Phật như thế nào, nghe họ tả "như Ngài đang ở trước mặt", rồi làm tháp hoa và mất. Học trò hỏa táng thầy rồi tự đi đến đảnh lễ đức Phật.
@@ -81,7 +81,7 @@ Vị thầy có năm ngàn học trò; chính học trò báo tin đức Phật 
 <div class="kinh"><div class="kinh-head">Đặt đĩa cơm sữa xuống để đảnh lễ · Tha-ap 125 Pāyāsadāyaka</div><div class="kinh-body">
 <p class="pali">Bhagavā tamhi samaye, / lokajeṭṭho narāsabho; / Caṅkamaṁ susamārūḷho, / ambare anilāyane. // Tañca acchariyaṁ disvā, / abbhutaṁ lomahaṁsanaṁ; / Ṭhapayitvā kaṁsapātiṁ, / vipassiṁ abhivādayiṁ.</p>
 <p class="viet">"Vào lúc bấy giờ, đức Thế Tôn, bậc Trưởng Thượng của thế gian, đấng Nhân Ngưu đã khéo léo bước lên con đường kinh hành ở bầu trời trên không trung. … Và sau khi nhìn thấy điều phi thường kỳ diệu khiến lông rởn ốc ấy, sau khi đặt chiếc đĩa kim loại xuống tôi đã đảnh lễ (đức Phật) Vipassī."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap125/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap125/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap125/pli/ms" target="_blank" rel="noopener">tha-ap125:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap125/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap125/pli/ms" target="_blank" rel="noopener">tha-ap125:3-4</a></span>
 </div></div>
 
 Pāḷi "kaṁsapāti" là đĩa bằng kim loại quý. Chi tiết người cầm lễ vật phải đặt đĩa xuống mới chắp tay được làm cảnh kể rất cụ thể; sau đó người ấy xin đức Phật "vì lòng thương tưởng" thọ nhận.
@@ -91,7 +91,7 @@ Pāḷi "kaṁsapāti" là đĩa bằng kim loại quý. Chi tiết người c�
 <div class="kinh"><div class="kinh-head">Bảy bước chân khi đản sanh · Tha-ap 127 Sammukhāthavika</div><div class="kinh-body">
 <p class="pali">Yasmiñca jāyamānasmiṁ, / sattāsuṁ padavikkamā; / So dāni bhagavā satthā, / dhammaṁ deseti cakkhumā.</p>
 <p class="viet">"Và vị nào trong khi đản sanh đã có việc bước đi bảy bước chân, vị ấy giờ đây là đức Thế Tôn, bậc Đạo Sư, đấng Hữu Nhãn (đang) thuyết giảng Giáo Pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap127/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap127/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap127/pli/ms" target="_blank" rel="noopener">tha-ap127:9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap127/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap127/pli/ms" target="_blank" rel="noopener">tha-ap127:9</a></span>
 </div></div>
 
 Người kể từng giải thích các điềm báo khi đức Phật Vipassī đản sanh, rồi đi khắp nơi lặp lại một điệp khúc: mười ngàn thế giới rúng động, sông ngưng chảy, lửa Avīci không cháy, chim không bay, gió ngưng thổi, châu báu rực sáng, bảy bước chân. Điều thú vị: tên các đời Chuyển Luân Vương của vị này về sau (Saritacchedana, Agginibbāpana, Vātasama, Ratanapajjala, Padavikkamana) lần lượt gợi lại chính các điềm ấy.
@@ -101,7 +101,7 @@ Người kể từng giải thích các điềm báo khi đức Phật Vipassī 
 <div class="kinh"><div class="kinh-head">Nhìn bãi cát, nhớ trí tuệ Phật · Tha-ap 130 Ñāṇasaññaka</div><div class="kinh-body">
 <p class="pali">“Pabbate himavantamhi, / vasāmi pabbatantare; / Pulinaṁ sobhanaṁ disvā, / buddhaseṭṭhaṁ anussariṁ. // Ñāṇe upanidhā natthi, / saṅkhāraṁ natthi satthuno; / Sabbadhammaṁ abhiññāya, / ñāṇena adhimuccati.</p>
 <p class="viet">"Tôi sống trong vùng đồi núi tại núi Hi-mã-lạp. Sau khi nhìn thấy bãi cát đang chói sáng, tôi đã tưởng nhớ đến đức Phật tối thượng rằng: … “Về trí tuệ, không có gì so sánh, không có gì đối địch với bậc Đạo Sư. Sau khi biết rõ tất cả các pháp, Ngài đã giải thoát nhờ vào trí tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap130/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap130/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap130/pli/ms" target="_blank" rel="noopener">tha-ap130:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap130/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap130/pli/ms" target="_blank" rel="noopener">tha-ap130:1-2</a></span>
 </div></div>
 
 Không có lễ vật, không gặp đức Phật: chỉ một bãi cát sáng gợi lên ý tưởng về trí tuệ (Pāḷi "pulinaṁ sobhanaṁ disvā, buddhaseṭṭhaṁ anussariṁ"). Ký sự gọi quả báu là "quả báu của việc suy tưởng về trí tuệ", và tên đời vua về sau là Pulinapupphiya (pulina = bãi cát).
@@ -111,7 +111,7 @@ Không có lễ vật, không gặp đức Phật: chỉ một bãi cát sáng g
 <div class="kinh"><div class="kinh-head">Lời dặn chớ xao lãng · Tha-ap 132 Padumapūjaka</div><div class="kinh-body">
 <p class="pali">Sisse tadā samānetvā, / sādhukaṁ anusāsahaṁ; / Mā kho tumhe pamajjittha, / appamādo sukhāvaho. // Evaṁ samanusāsitvā, / te sisse vacanakkhame; / Appamādaguṇe yutto, / tadā kālaṅkato ahaṁ.</p>
 <p class="viet">"Khi ấy, tôi đã triệu tập các người học trò lại và đã giáo huấn điều tốt đẹp: “Các ngươi chớ xao lãng, không xao lãng là nguồn đem lại sự an lạc.” … Sau khi đã giáo huấn như vậy cho những người học trò có sự chấp nhận lời dạy bảo ấy, được gắn bó với đức tính không xao lãng, tôi đã mệnh chung vào khi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap132/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap132/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap132/pli/ms" target="_blank" rel="noopener">tha-ap132:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap132/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap132/pli/ms" target="_blank" rel="noopener">tha-ap132:5-6</a></span>
 </div></div>
 
 Pāḷi "mā kho tumhe pamajjittha, appamādo sukhāvaho". Vị ẩn sĩ trên núi Gotama dâng hoa sen hồng hướng về đức Phật rồi để lại cho học trò đúng một lời: không xao lãng (không phóng dật), cũng là lời cuối của đức Phật Gotama trong Kinh Đại Bát Niết Bàn.
@@ -135,5 +135,5 @@ Phẩm Sereyyaka có nhiều vị thầy Bà-la-môn: người tung hoa, ngườ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap123](https://suttacentral.net/tha-ap123/vi/indacanda), [tha-ap124](https://suttacentral.net/tha-ap124/vi/indacanda), [tha-ap125](https://suttacentral.net/tha-ap125/vi/indacanda), [tha-ap126](https://suttacentral.net/tha-ap126/vi/indacanda), [tha-ap127](https://suttacentral.net/tha-ap127/vi/indacanda), [tha-ap128](https://suttacentral.net/tha-ap128/vi/indacanda), [tha-ap129](https://suttacentral.net/tha-ap129/vi/indacanda), [tha-ap130](https://suttacentral.net/tha-ap130/vi/indacanda), [tha-ap131](https://suttacentral.net/tha-ap131/vi/indacanda), [tha-ap132](https://suttacentral.net/tha-ap132/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap123](https://suttacentral.net/tha-ap123/vi/indacanda), [tha-ap124](https://suttacentral.net/tha-ap124/vi/indacanda), [tha-ap125](https://suttacentral.net/tha-ap125/vi/indacanda), [tha-ap126](https://suttacentral.net/tha-ap126/vi/indacanda), [tha-ap127](https://suttacentral.net/tha-ap127/vi/indacanda), [tha-ap128](https://suttacentral.net/tha-ap128/vi/indacanda), [tha-ap129](https://suttacentral.net/tha-ap129/vi/indacanda), [tha-ap130](https://suttacentral.net/tha-ap130/vi/indacanda), [tha-ap131](https://suttacentral.net/tha-ap131/vi/indacanda), [tha-ap132](https://suttacentral.net/tha-ap132/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap123](https://suttacentral.net/tha-ap123/pli/ms), [tha-ap124](https://suttacentral.net/tha-ap124/pli/ms), [tha-ap125](https://suttacentral.net/tha-ap125/pli/ms), [tha-ap126](https://suttacentral.net/tha-ap126/pli/ms), [tha-ap127](https://suttacentral.net/tha-ap127/pli/ms), [tha-ap128](https://suttacentral.net/tha-ap128/pli/ms), [tha-ap129](https://suttacentral.net/tha-ap129/pli/ms), [tha-ap130](https://suttacentral.net/tha-ap130/pli/ms), [tha-ap131](https://suttacentral.net/tha-ap131/pli/ms), [tha-ap132](https://suttacentral.net/tha-ap132/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

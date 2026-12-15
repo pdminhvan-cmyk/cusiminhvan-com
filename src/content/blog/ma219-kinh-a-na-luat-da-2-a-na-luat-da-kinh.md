@@ -114,4 +114,4 @@ Ba bậc giữa: quán bốn niệm xứ thân, thọ, tâm, pháp; tâm từ, b
 - Hán: Trung A-hàm, T26, quyển 60, kinh số 219: [CBETA T0026_060](https://cbetaonline.dila.edu.tw/zh/T0026_060)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma219/vi/tue_sy](https://suttacentral.net/ma219/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma219](https://suttacentral.net/ma219)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

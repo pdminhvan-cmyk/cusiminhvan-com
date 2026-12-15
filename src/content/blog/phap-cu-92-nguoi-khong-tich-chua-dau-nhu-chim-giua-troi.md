@@ -35,12 +35,12 @@ Có một chi tiết đáng dừng lại: Tôn giả Belaṭṭhasīsa làm vi�
     <p class="han">量腹而食，無所藏積，<br/>心空無想，度眾行地。<br/>如空中鳥，遠逝無礙。</p>
     <p class="viet">Tài sản không chất chứa,<br/>Ăn uống biết liễu tri,<br/>Tự tại trong hành xứ,<br/>"Không, vô tướng, giải thoát,<br/>Như chim giữa hư không,<br/>Hướng chúng đi khó tìm".</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Belaṭṭhasīsattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Belaṭṭhasīsattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm La-hán 羅漢品 (T04 no210, T 0564b04).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Lượng phúc nhi thực, vô sở tàng tích; tâm không vô tưởng, độ chúng hành địa; như không trung điểu, viễn thệ vô ngại.</em><br/>
 <strong>Nghĩa từ:</strong> 量腹 <em>lượng phúc</em> = liệu theo cái bụng (ăn vừa đủ) · 食 <em>thực</em> = ăn · 藏積 <em>tàng tích</em> = cất chứa, tích trữ · 心空 <em>tâm không</em> = tâm rỗng rang (Không) · 無想 <em>vô tưởng</em> = không nắm tướng, vô tướng · 度 <em>độ</em> = vượt qua · 行地 <em>hành địa</em> = chỗ đi lại, cảnh giới (hành xứ) · 空中鳥 <em>không trung điểu</em> = chim giữa hư không · 遠逝 <em>viễn thệ</em> = bay xa · 無礙 <em>vô ngại</em> = không vướng mắc.</p>
@@ -73,6 +73,6 @@ Nét thứ ba là chỗ khó nhất: **lấy Không và Vô tướng, sự giả
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp92/en/sujato](https://suttacentral.net/dhp92/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), phẩm A-la-hán, chuyện Tôn giả Belaṭṭhasīsa (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; nguyên tác *Buddhist Legends*, E. W. Burlingame).

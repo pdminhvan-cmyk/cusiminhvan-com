@@ -20,15 +20,15 @@ index: false
 
 ## Bối cảnh
 
-Tập 3 in năm 2002; bản trên thuvienphatgiao.com mang năm 2005 (Nxb Tổng hợp TP. Hồ Chí Minh, 597 trang). Bài dựa trên lời tựa và mục lục còn lưu tại đây.
+Tập 3 in năm 2002; bản mang năm 2005 (Nxb Tổng hợp TP. Hồ Chí Minh, 597 trang).
 
 ## Hai nét đặc trưng của giai đoạn
 
 Lời tựa nêu hai nét đặc trưng: sự xuất hiện của dòng thiền mà hơn một nửa số người đắc pháp là cư sĩ đang gánh vác việc nước, và thái độ của người Phật giáo khi nhà Lý suy, nhường ngôi cho nhà Trần. Lời tựa cũng bổ sung cho tập 2 tư liệu về đạo tràng Bảo An qua bia Đại Tùy Cửu Chân quận Bảo An đạo tràng (618).
 
-<div class="kinh"><div class="kinh-head">Thay lời tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Thay lời tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Thứ nhất là sự xuất hiện của dòng thiền, mà trong đó hơn một nửa số thiền sư đắc pháp là các phật tử tại gia đang gánh vác công việc đất nước.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Mười ba chương
 
@@ -40,7 +40,7 @@ Theo đoạn trích Giác Ngộ đăng lại, tác giả xem tư tưởng hòa q
 
 <div class="kinh"><div class="kinh-head">Trích Lịch sử Phật giáo Việt Nam (Giác Ngộ đăng lại) - Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản</div><div class="kinh-body">
 <p class="viet">Hệ tư tưởng ấy xác định cuộc sống giác ngộ chính là cuộc sống bụi bặm ở trần thế.</p>
-<span class="kinh-cite">Trích: Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản (<a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">giacngo.vn</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản (<a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Tra cứu trong bài
 
@@ -56,7 +56,7 @@ Theo đoạn trích Giác Ngộ đăng lại, tác giả xem tư tưởng hòa q
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">giacngo.vn</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">bản gốc</a>
+- Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

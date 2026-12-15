@@ -131,4 +131,4 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma61/vi/tue_sy](https://suttacentral.net/ma61/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma61](https://suttacentral.net/ma61)
 - Pāḷi tương đương: [suttacentral.net/sn22.96](https://suttacentral.net/sn22.96)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

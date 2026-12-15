@@ -167,5 +167,5 @@ Hai truyền bản chép khác nhau là chuyện thường của văn hệ A-hà
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 304 — SuttaCentral](https://suttacentral.net/sa304/vi/tue_sy-thang)
 - Bài song tạng Pāḷi tương đương: [MN148 - Kinh Sáu Sáu (Chachakka Sutta)](/blog/mn148-kinh-sau-sau-chachakka/)
 - Danh mục kinh tương đương: [suttacentral.net/sa304](https://suttacentral.net/sa304) (API parallels, tra ngày 11/11/2026)
-- Chú giải: bài này **không trích** nội dung Chú giải; bản Hán Tạp A-hàm trong kho không kèm chú giải, phần luận giải chi tiết "sáu sáu" theo truyền thống Pāḷi xem ở [bài MN148](/blog/mn148-kinh-sau-sau-chachakka/#giải-thích) và [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không trích** nội dung Chú giải; bản Hán Tạp A-hàm trong kho không kèm chú giải, phần luận giải chi tiết "sáu sáu" theo truyền thống Pāḷi xem ở [bài MN148](/blog/mn148-kinh-sau-sau-chachakka/#giải-thích) và [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
 - Âm Hán-Việt tên kinh/địa danh do chuyển tự (nguồn chuyển: `kit/tools/hanviet.json`); <span class="han">六六法</span> = Lục lục pháp, <span class="han">拘留搜</span> <span class="hanviet-inline">(câu lưu sưu)</span> = Câu-lưu-sấu.

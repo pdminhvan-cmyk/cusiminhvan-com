@@ -98,5 +98,5 @@ Như vậy câu hỏi không bị gạt đi bằng lý lẽ, mà tự rơi xuố
 
 ## Nguồn tham khảo
 
-- **Pāli DN 7:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn7/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn7</a>.
-- **Bản Việt DN 7:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn7/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn7/vi/minh_chau</a>.
+- **Pāli DN 7:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn7/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 7:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn7/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

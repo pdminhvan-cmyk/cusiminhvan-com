@@ -266,4 +266,4 @@ Về bản dịch, cần lưu ý một chỗ ở câu khung: bản Việt (HT. T
 - English — Bhikkhu Sujato, *The Longer Discourse on the Cowherd*: [suttacentral.net/mn33/en/sujato](https://suttacentral.net/mn33/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn33](https://suttacentral.net/mn33) (API parallels, tra ngày 24/10/2026)
 - Bài song tạng Hán tương đương: [SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249)](/blog/sa1249-kinh-chan-bo/)
-- Chú giải: Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), phần MN33 (Mahāgopālakasuttavaṇṇanā), tr. 687–698.
+- Chú giải: Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), phần MN33 (Mahāgopālakasuttavaṇṇanā), tr. 687–698.

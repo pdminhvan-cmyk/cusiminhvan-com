@@ -36,12 +36,12 @@ Các tỳ-kheo thấy anh tới lui cành cây hoài, hỏi đi đâu. Anh đáp
     <p class="han">世黨有人，能知慚愧，<br/>是名誘進，如策良馬、<br/>如策善馬，進道能遠。<br/><br/>人有信戒，定意精進，<br/>受道慧成，便滅眾苦。</p>
     <p class="viet">Thật khó tìm ở đời,<br/>Người biết thẹn, tự chế,<br/>Biết né tránh, chỉ trích,<br/>Như ngựa hiền tránh roi.<br/><br/>Như ngựa hiền chạm roi,<br/>Hãy nhiệt tâm hăng hái,<br/>Với tín, giới, tinh tấn,<br/>Thiền định cùng trạch pháp,<br/>Minh hạnh đủ, chánh niệm,<br/>Đoạn dứt vô lượng khổ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Pilotikatissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pilotikatissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b17-b20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thế đảng hữu nhân, năng tri tàm quý, thị danh dụ tiến, như sách lương mã, như sách thiện mã, tiến đạo năng viễn; nhân hữu tín giới, định ý tinh tấn, thụ đạo tuệ thành, tiện diệt chúng khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 慚愧 <em>tàm quý</em> = hổ với mình, thẹn với người · 能知 <em>năng tri</em> = biết được · 誘進 <em>dụ tiến</em> = dẫn dắt tiến lên · 策 <em>sách</em> = ra roi thúc ngựa · 良馬 <em>lương mã</em> / 善馬 <em>thiện mã</em> = ngựa tốt, ngựa hiền · 進道能遠 <em>tiến đạo năng viễn</em> = đi trên đường đạo được xa · 信戒 <em>tín giới</em> = lòng tin và giới · 定意 <em>định ý</em> = tâm an định · 精進 <em>tinh tấn</em> = siêng năng tới · 慧成 <em>tuệ thành</em> = trí tuệ thành tựu · 滅眾苦 <em>diệt chúng khổ</em> = dứt mọi khổ.</p>
@@ -73,7 +73,7 @@ Kệ 144 bảo đừng dừng lại ở biết thẹn, mà hãy chuyển nó th�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hình Phạt (Daṇḍavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp144/en/sujato](https://suttacentral.net/dhp144/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Pilotika; bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends*, E. W. Burlingame).
 </content>

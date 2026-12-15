@@ -84,7 +84,7 @@ Dưới đây trích kệ 1, 2, 4, 5, 14, 15, 19, 20, 23, 25, 26, 31, 32 và 34;
 <p class="viet">Với tâm ý không luyến tiếc, vị ni có khuôn mặt dễ thương, đã móc lấy (con mắt), và đã không tiếc nuối (nói rằng): ‘Này, ông hãy mang đi con mắt cho ông đi,’ đồng thời đã trao con mắt cho gã đàn ông ấy.</p>
 <p class="viet">Liền khi ấy sự luyến ái của gã ấy đã ngưng hẳn, và tại nơi ấy gã đã xin vị ni thứ lỗi: ‘Thưa vi ni thực hành Phạm hạnh, có thể tốt lành được chăng? Việc như thế này sẽ không tái diễn.</p>
 <p class="viet">Và đã được tự do lìa khỏi gã ấy, vị tỳ khưu ni ấy đã đi đến gặp đức Phật cao quý. Sau khi nhìn thấy tướng trạng phước báu cao quý, con mắt đã trở nên giống như tình trạng trước đây.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig14.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig14.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig14.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig14.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig14.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig14.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

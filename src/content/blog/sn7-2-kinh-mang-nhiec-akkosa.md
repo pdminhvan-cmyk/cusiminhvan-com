@@ -128,5 +128,5 @@ Bản kệ Pāli nói: người giận lại kẻ đang giận thì tệ hơn ch
 
 ## Nguồn tham khảo
 
-- **Pāli SN 7.2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn7.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn7.2</a>.
-- **Bản Việt SN 7.2:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn7.2/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn7.2/vi/minh_chau</a>.
+- **Pāli SN 7.2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn7.2/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 7.2:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn7.2/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

@@ -36,12 +36,12 @@ Khi tâm chàng vừa lắng xuống đủ để nghe, [Đức Phật](/tra-cuu/
     <p class="han">熱無過婬，毒無過怒；<br/>苦無過身，樂無過滅。</p>
     <p class="viet">Lửa nào sánh lửa tham?<br/>Ác nào bằng sân hận?<br/>Khổ nào sánh khổ uẩn,<br/>Lạc nào bằng tịnh lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Aññatarakuladārikāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarakuladārikāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm An Ninh 安寧品 (T04 no210, T 0567b26).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhiệt vô quá dâm, độc vô quá nộ; khổ vô quá thân, lạc vô quá diệt.</em><br/>
 <strong>Nghĩa từ:</strong> 熱 <em>nhiệt</em> = sức nóng, lửa · 無過 <em>vô quá</em> = không gì vượt hơn · 婬 <em>dâm</em> = tham dục · 毒 <em>độc</em> = chất độc · 怒 <em>nộ</em> = giận dữ (sân) · 苦 <em>khổ</em> = khổ đau · 身 <em>thân</em> = tấm thân (năm uẩn) · 樂 <em>lạc</em> = niềm vui · 滅 <em>diệt</em> = tịch diệt, Niết-bàn.</p>
@@ -73,6 +73,6 @@ Hai vế sau đi sâu hơn một tầng. "Không khổ nào bằng khổ năm u�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp202/en/sujato](https://suttacentral.net/dhp202/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarakuladārikāvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu) và "Thi Kệ Pháp Cú Kinh" (Tịnh Minh).

@@ -58,7 +58,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Sau khi tạo ra nghiệp thiện như thế này ở đời sống, tôi là người nữ có được phần giác ngộ. Do sự tan rã của thân xác, vào kiếp sống kế tiếp, tôi đã đạt được thần thông của chư Thiên, đã đi đến nhàn cảnh.</p>
 <p class="viet">Ở tòa lâu đài nơi Thiên cung cao quý, làm thích ý, tôi được hầu cận bởi đám đông tiên nữ, tôi có ánh sáng tự thân. Tôi đã đi đến cung điện của chư Thiên, là (Thiên nhân) có tuổi thọ; các tập thể chư Thiên khiến cho tôi được vui thích.”</p>
 <p class="viet">Thiên Cung Chiếc Ghế Dài.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv31/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv31/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv31/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv31/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv31/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv31/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

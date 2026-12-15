@@ -202,4 +202,4 @@ Theo bảng *parallels* của SuttaCentral (tra ngày 11/11/2026), Kinh Khất T
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn151/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn151/en/sujato)
 - Bài song tạng Hán (bản cô đọng): [SA236 - Kinh Thanh Tịnh Khất Thực Trụ (Tạp A-hàm 236)](/blog/sa236-kinh-thanh-tinh-khat-thuc-tru/)
-- Chú giải: [Chú giải Kinh Trung Bộ (Papañcasūdanī), bản Việt — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần dẫn trong bài dựa theo bản Chú giải Thái–Việt (sudhamma.net), vốn không đánh số trang.
+- Chú giải: [Chú giải Kinh Trung Bộ (Papañcasūdanī), bản Việt —](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần dẫn trong bài dựa theo bản Chú giải Thái–Việt, vốn không đánh số trang.

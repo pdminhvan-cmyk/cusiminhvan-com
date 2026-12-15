@@ -68,7 +68,7 @@ Kinh không có văn xuôi; gồm kệ 899-918 theo TTPV (số SuttaCentral 895-
 <p class="viet">917. Sau khi từ bỏ các lậu hoặc trước đây, không tạo ra những lậu hoặc mới, không là người đi theo sự (tác động của) mong muốn, cũng không phải là kẻ đã chấp chặt vào học thuyết, vị ấy đã được giải thoát khỏi các tà kiến, là bậc sáng trí, không bị nhơ bẩn ở thế gian, không có sự chê trách bản thân.</p>
 <p class="viet">918. Vị ấy là người diệt đạo binh ở tất cả các pháp (tà kiến),<br/>về bất cứ điều gì đã được thấy, đã được nghe, hoặc đã được cảm giác.<br/>Bậc hiền trí ấy có gánh nặng đã đặt xuống, đã được tách riêng,<br/>không chịu sự phân hạng, không phải kiêng chừa, không có ước nguyện.”</p>
 <p class="viet">Dứt Kinh Sự Dàn Trận Lớn.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#13" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.13/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#13" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

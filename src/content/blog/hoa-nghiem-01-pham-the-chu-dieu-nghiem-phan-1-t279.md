@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thế chủ diệu n
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thế Chủ Diệu Nghiêm (世主妙嚴品)"
 heroImage: "/images/posts/hoa-nghiem-01-the-chu-1-hero-v1.webp"
 heroAlt: "Phẩm Thế Chủ Diệu Nghiêm phần 1 - chữ Hán 世主妙嚴品"
-source: "CBETA T279 quyển 1-2 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 1-2 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -28,7 +28,7 @@ Phẩm 1 rất dài (quyển 1 đến quyển 5 bản Hán), nên được chia 
 <p class="han">爾時，世尊處于此座，於一切法成最正覺，智入三世悉皆平等，其身充滿一切世間，其音普順十方國土。譬如虛空具含眾像，於諸境界無所分別；又如虛空普遍一切，於諸國土平等隨入。身恒遍坐一切道場，菩薩眾中威光赫奕，如日輪出，照明世界。三世所行，眾福大海，悉已清淨，而恒示生諸佛國土。無邊色相，圓滿光明，遍周法界，等無差別；演一切法，如布大雲。一一毛端，悉能容受一切世界而無障礙，各現無量神通之力，教化調伏一切眾生；身遍十方而無來往，智入諸相，了法空寂。三世諸佛所有神變，於光明中靡不咸覩；一切佛土不思議劫所有莊嚴，悉令顯現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn xử vu thử tọa, ư nhất thiết pháp thành tối chánh giáo, trí nhập tam thế tất giai bình đẳng, kỳ thân sung mãn nhất thiết thế gian, kỳ âm phổ thuận thập phương quốc thổ. Thí như hư không cụ hàm chúng tượng, ư chư cảnh giới vô sở phân biệt; hựu như hư không phổ biến nhất thiết, ư chư quốc thổ bình đẳng tùy nhập. Thân hằng biến tọa nhất thiết đạo tràng, bồ tát chúng trung uy quang hách dịch, như nhật luân xuất, chiếu minh thế giới. Tam thế sở hành, chúng phúc đại hải, tất dĩ thanh tịnh, nhi hằng thị sanh chư Phật quốc thổ. Vô biên sắc tương, viên mãn quang minh, biến chu pháp giới, đẳng vô sai biệt; diễn nhất thiết pháp, như bố đại vân. Nhất nhất mao đoan, tất năng dung thọ nhất thiết thế giới nhi vô chướng ngại, các hiện vô lượng thần thông chi lực, giáo hoa điệu phục nhất thiết chúng sanh; thân biến thập phương nhi vô lai vãng, trí nhập chư tương, liễu pháp không tịch. Tam thế chư Phật sở hữu thần biến, ư quang minh trung my bất hàm đổ; nhất thiết Phật thổ bất tư nghị kiếp sở hữu trang nghiêm, tất lệnh hiển hiện.</p>
 <p class="viet">Lúc đó Ðức Thế Tôn ngự trên tòa sư tử này thành vô thượng chánh giác: trí Phật chứng nhập thời gian ba đời đều bình đẳng, thân Phật khắp đầy tất cả thế gian, tiếng Phật thuận khắp cõi nước mười phương. Ví như hư không bao gồm các sắc tướng, đối với các cảnh giới không chỗ phân biệt. Lại như hư không khắp cùng tất cả, bình đẳng vào trong tất cả quốc độ. Thân Phật thường khắp ngồi trong tất cả đạo tràng của chúng Bồ Tát, oai quang của Phật chói rỡ như mặt trời mọc lên soi sáng thế giới. Phước đức của Phật rộng lớn như biển cả, đều đã thanh tịnh, mà luôn thị hiện sanh vào quốc độ chư Phật. Vô biên sắc tướng, đầy đủ ánh sáng, cùng khắp pháp giới, bình đẳng không sai khác. Diễn thuyết tất cả pháp như giăng bủa mây lớn. Mỗi đầu sợi lông đều có thể dung thọ tất cả thế giới mà vẫn không chướng ngại. Ðều hiện vô lượng thần thông giáo hóa điều phục tất cả chúng sanh. Thân Phật khắp mười phương mà không có tướng qua lại. Trí Phật vào tất cả tướng mà rõ thấu các pháp đều không tịch. Tất cả thần biến của chư Phật ba đời đều thấy cả trong quang minh. Tất cả sự trang nghiêm của tất cả Phật độ trong kiếp số bất tư nghì đều làm cho hiển hiện.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 001c25–002a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 001c25–002a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này dùng hai phép so sánh với **hư không**: hư không chứa mọi hình tướng mà không phân biệt, và có mặt đồng đều ở mọi nơi. Thân Phật được tả như vậy, nghĩa là trí giác ngộ không đứng riêng một chỗ, mà thấm vào mọi cảnh giới. Câu mỗi đầu sợi lông dung chứa tất cả thế giới là lần đầu tiên kinh nói đến ý một chứa tất cả, chủ đề xuyên suốt Hoa Nghiêm.
@@ -54,7 +54,7 @@ Mỗi nhóm thần, trời đều có mười vị đứng đầu, mỗi vị đ
 <p class="viet">Khả Ái Nhạo Ðại Trí Thiên Vương được giải thoát môn đến thuyết pháp khắp mười phương nhưng vẫn bất động, vô sở y.</p>
 <p class="viet">Phổ Âm Trang Nghiêm Tràng Thiên Vương được giải thoát môn vào cảnh giới tịch tịnh, khắp hiện quang minh của Phật.</p>
 <p class="viet">Danh Xưng Quang Thiện Tinh Tấn Thiên Vương được giải thoát môn an trụ nơi chỗ tự ngộ, mà dùng vô biên cảnh giới rộng lớn làm cảnh sở duyên.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 005c06–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 005c06–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Sau phần kể giải thoát môn, vị đứng đầu nói kệ khen Phật:
@@ -99,7 +99,7 @@ Sau phần kể giải thoát môn, vị đứng đầu nói kệ khen Phật:
 <p class="viet">Rõ mười phương đều không có tướng</p>
 <p class="viet">Mở đạo thanh tịnh để dạy đời</p>
 <p class="viet">Tịnh Nhãn Thiên Vương quan sát thấy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 005c19–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 005c19–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ nói thân Phật đầy khắp pháp giới mà tịch diệt, không có tự tánh, không thể nắm bắt, chỉ vì cứu đời mà hiện ra. Mỗi khổ kệ kết bằng tên một vị trời: mỗi vị thấy và khen Phật từ góc nhìn của giải thoát môn mình đắc.
@@ -145,7 +145,7 @@ Cuối phần 1, hội chúng Nhật Thiên Tử (các vị trời mặt trời)
 <p class="viet">Vô lượng ngàn kiếp nói như vậy</p>
 <p class="viet">Diễn thuyết pháp môn nghĩa nhiệm mầu</p>
 <p class="viet">Phổ Vận Quang Thiên đã hiểu rõ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 010a16–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 010a16–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai hình ảnh nổi bật: Phật thắp **đèn trí tuệ** cho chúng sinh đang tối tăm vì si mê, và trong **một pháp môn có vô lượng pháp môn**. Câu sau là cùng một ý với lưới Đế Thích: một cánh cửa nhỏ, đi sâu vào, mở ra tất cả.
@@ -168,6 +168,6 @@ Hai hình ảnh nổi bật: Phật thắp **đèn trí tuệ** cho chúng sinh 
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

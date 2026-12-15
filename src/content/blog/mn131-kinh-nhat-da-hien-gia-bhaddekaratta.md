@@ -200,5 +200,5 @@ Khác với nhiều kinh Trung Bộ, **danh mục SuttaCentral không nêu bản
 - Việt — HT. Thích Minh Châu dịch: [suttacentral.net/mn131/vi/minh_chau](https://suttacentral.net/mn131/vi/minh_chau)
 - English — Bhikkhu Sujato, *One Fine Night*: [suttacentral.net/mn131/en/sujato](https://suttacentral.net/mn131/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn131](https://suttacentral.net/mn131) (API parallels, tra ngày 26/10/2026)
-- Chú giải (Papañcasūdanī — <span class="deva" lang="pi-Deva">भद्देकरत्तसुत्तवण्णना</span> *Bhaddekarattasuttavaṇṇanā*), bản Thái–Việt: [Chú giải Kinh Nhất Dạ Hiền Giả (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-131-giai-thich-kinh-nhat-da-hien-gia.html) — dùng cho các ghi chú "theo Chú giải" ở mục Giải thích.
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của trang hiện mới có MN1–50; phần MN131 dẫn theo bản Thái–Việt sudhamma.net nêu trên).
+- Chú giải (Papañcasūdanī — <span class="deva" lang="pi-Deva">भद्देकरत्तसुत्तवण्णना</span> *Bhaddekarattasuttavaṇṇanā*), bản Thái–Việt: [Chú giải Kinh Nhất Dạ Hiền Giả](https://sudhamma.net/chu-giai-thai-viet/kinh-so-131-giai-thich-kinh-nhat-da-hien-gia.html) — dùng cho các ghi chú "theo Chú giải" ở mục Giải thích.
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của trang hiện mới có MN1–50; phần MN131 dẫn theo bản Thái–Việt  nêu trên).

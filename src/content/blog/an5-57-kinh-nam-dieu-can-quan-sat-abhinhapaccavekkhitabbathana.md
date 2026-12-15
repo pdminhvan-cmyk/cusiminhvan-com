@@ -79,5 +79,5 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 ## Nguồn tham khảo
 
-- **Pāli AN 5.57:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an5.57/pli/ms" target="_blank" rel="noopener">suttacentral.net/an5.57</a>.
-- **Bản Việt AN 5.57:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an5.57/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/an5.57/vi/minh_chau</a>.
+- **Pāli AN 5.57:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an5.57/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt AN 5.57:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an5.57/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

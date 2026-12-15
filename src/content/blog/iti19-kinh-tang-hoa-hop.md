@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi trên bệ cao trong giảng đường, chư Tăn
 faq:
   - { q: "Iti 19 nói pháp nào đem lại hạnh phúc cho nhiều người?", a: "Sự hòa hợp chúng Tăng. Trong Tăng hòa hợp không có tranh luận, mắng nhiếc, ngăn cách hay từ bỏ lẫn nhau." }
   - { q: "Bản Việt Iti 19 có chỗ nào cần lưu ý?", a: "Câu đầu bản Việt có chữ không đem lại lợi ích, ngược với Pāḷi (atthāya hitāya sukhāya). Đọc theo Pāḷi thì Tăng hòa hợp đem lại lợi ích, an lạc." }
-  - { q: "Iti 19 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti19"
+  - { q: "Iti 19 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti19"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Hạnh phúc là chúng Tăng,<br/>Ðược sống trong hòa hợp,<br/>Giúp đỡ, ưa hòa hợp,<br/>Thích hòa hợp, trú pháp<br/>Không rơi rớt, vượt khỏi,<br/>An ổn khỏi khổ ách,<br/>Kẻ tạo được hòa hợp,<br/>Giữa Tăng chúng Tỷ-kheo,<br/>Trọn kiếp được an vui,<br/>Trong cảnh giới chư Thiên.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti19/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

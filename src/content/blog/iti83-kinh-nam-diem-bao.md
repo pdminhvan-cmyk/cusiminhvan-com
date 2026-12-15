@@ -12,8 +12,8 @@ heroAlt: "Vị ni ôm bát đứng trên đồi, sau lưng là bầu trời rự
 faq:
   - { q: "Năm tướng báo trước khi chư Thiên mạng chung trong Iti 83 là gì?", a: "Vòng hoa héo, áo quần dơ, mồ hôi chảy từ nách, thân sắc xấu đi, không còn vui thích chỗ ngồi của mình." }
   - { q: "Theo Iti 83, cõi lành của chư Thiên là gì?", a: "Là được làm người; được lòng tin trong Pháp và Luật là điều khéo được; lòng tin vững chắc là khéo an trú." }
-  - { q: "Iti 83 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti83"
+  - { q: "Iti 83 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti83"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">- Bạch Thế Tôn, thế nào được gọi là đi đến cõi lành của chư Thiên? Bạch Thế Tôn, thế nào được gọi là nhận được những gì khéo nhận được của chư Thiên? Bạch Thế Tôn, thế nào được gọi là khéo an trú của chư Thiên?</p>
 <p class="viet">- Này các Tỷ-kheo, được địa vị làm người được gọi là đi đến cõi lành của chư Thiên. Khi được địa vị làm người, được lòng tin trong Pháp và Luật do Như Lai thuyết giảng, này các Tỷ-kheo, đây được gọi là nhận được những gì khéo nhận được của chư Thiên. Khi lòng tin được nhập vào, được an trú thành gốc rễ, kiên trì, không bị làm tan nát bởi Sa-môn, Bà-la-môn, Thiên nhân, Ác ma, Phạm thiên hay bất cứ ai ở đời thì được gọi là khéo an trú của chư Thiên.</p>
 <p class="viet"><em>Khi nào vị Thiên nhân,<br/>Từ bỏ thân chư Thiên,<br/>Vì thọ mạng đã hết,<br/>Ba tiếng được thốt lên,<br/>Do chư Thiên an ủi,<br/>Cổ vũ khiến hoan hỷ.<br/>Từ đây, này Hiền giả,<br/>Hãy đi đến cõi lành,<br/>Cộng trú với loài Người.<br/>Khi đã được làm người,<br/>Trong Chánh pháp vi diệu,<br/>Hãy lấy được lòng tin,<br/>Lòng tin ấy vô thượng.<br/>Hiền giả hãy thâm nhập,<br/>Vào trong lòng tin ấy,<br/>An trú thành gốc rễ,<br/>Cho đến trọn sanh mạng,<br/>Không bị làm tan nát,<br/>Trong điệu pháp khéo giảng.<br/>Từ bỏ thân làm ác,<br/>Từ bỏ lời nói ác,<br/>Từ bỏ ý nghĩ ác,<br/>Và mọi hành động khác,<br/>Ðược xem là thuộc ác.<br/>Thân làm các hạnh lành,<br/>Làm nhiều lời nói lành,<br/>Sau khi ý nghĩ lành,<br/>Vô lượng, không sanh y.<br/>Rồi làm các công đức<br/>Cho sanh y đời sau<br/>Làm xong nhiều công đức<br/>Với bố thí rộng rãi,<br/>Rồi an trú người khác,<br/>Bị tử vong chi phối,<br/>Trong đời sống Phạm hạnh,<br/>Trong Chánh pháp vi diệu.<br/>Với lòng từ mẫn này,<br/>Chư Thiên khi biết được.<br/>Một Thiên nhân mệnh chung,<br/>Liền nói lời cổ vũ.<br/>Thiên nhân hãy đến đây,<br/>Hãy đến lại nhiều lần.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti83/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti83/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti83/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

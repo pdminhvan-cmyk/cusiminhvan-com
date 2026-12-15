@@ -13,7 +13,7 @@ faq:
   - { q: "Đoạn kinh được giải trong bài là gì?", a: "Lời tự bạch của ngài Sāriputta khi bị một vị tỳ khưu kết tội, với chín ví dụ (Tăng Chi Bộ, Nhóm Chín, Phẩm Tiếng Rống Sư Tử, theo chú thích bản Việt), trong đó có ví dụ về đất: đất không ghét vật dơ cũng không vui với vật sạch." }
   - { q: "Tâm bình đẳng như đất đến từ đâu?", a: "Theo sách, từ niệm hướng đến thân: ai không tu tập niệm thân mới có thể va chạm một vị đồng phạm hạnh rồi bỏ đi không xin lỗi. Nhưng không phải ai quán thân cũng chắc chắn được tâm như đất." }
   - { q: "Năm cách an trú với tưởng chán ghét và không chán ghét là gì?", a: "Là năm cách an trú: thấy không đáng ghét trong cái đáng ghét, thấy đáng ghét trong cái không đáng ghét, trong cả hai, và tránh cả hai để sống xả, có niệm và tỉnh giác. Sách giải chúng qua nhiều cách, có lúc gắn với chính ngài Sāriputta." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời tự bạch · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yassa nūna, bhante, kāyagatāsati abhāvitā, ayaṁ so aññataraṁ sabrahmacāriṁ āsajja samāpajja appaṭinissajja janapadacārikaṁ pakkameyya, so āyasmā imasmiṁ vippaṭijānāti dve pajāni paṭijānāti cittabhāvanāyañca diṭṭhiyā pahānaṁ, kāyabhāvanāyañca diṭṭhippahānaṁ, kāyabhāvanāyañca taṇhāpahānaṁ, yaṁ paṭhamaṁ upamaṁ karoti.</p>
 <p class="viet">"“Bạch Ngài, đương nhiên đối với vị nào mà niệm hướng đến thân trên thân là không được thiết lập, ở đây, vị ấy sau khi va chạm vào vị đồng phạm hạnh, lại không xin lỗi, rồi ra đi du hành.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngài Sāriputta không cãi lời kết tội mà chỉ ra gốc của việc va chạm: thiếu [niệm thân](/tra-cuu/than-niem-xu/).
@@ -56,7 +56,7 @@ Ngài Sāriputta không cãi lời kết tội mà chỉ ra gốc của việc v
 <div class="kinh"><div class="kinh-head">Ví dụ về đất · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Asucināpi sucināpi pathavī neva aṭṭiyati na jigucchati na pītipāmojjaṁ paṭilabhati, evameva hi pathavīsamena so cetasā anvayena appakena averena abyāpajjena viharāmīti.</p>
 <p class="viet">"“Đất không bị quấy rầy bởi vật dơ cũng như bởi vật sạch, không nhờm gớm, không tiếp nhận sự vui vẻ hay hân hoan, thật sự tương tự y như vậy, giống như đất, tôi đây sống với tâm ý bao la, vô lượng, không thù nghịch, không oán hận.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ thứ nhất trong chín ví dụ. Sách giải: ngài khẳng định đã dứt lạc quyền nhờ tu tập về thân và hỷ quyền nhờ tu tập về tâm, nhưng không từ khước thọ uẩn.
@@ -66,7 +66,7 @@ Ví dụ thứ nhất trong chín ví dụ. Sách giải: ngài khẳng định 
 <div class="kinh"><div class="kinh-head">Rương vải của con trai gia chủ · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Gahapatiputtopamatāya ca yathā gahapatiputtassa nānāraṅgānaṁ vatthakaraṇḍako puṇṇo bhaveyya, so yaṁ yadeva vatthayugaṁ pubbaṇhasamaye ākaṅkhati, pubbaṇhasamaye nibbāpeti, evaṁ majjhanhikasamaye, sāyanhasamaye, evameva so āyasmā cittassa subhāvitattā yathārūpena vihārena ākaṅkhati pubbaṇhasamayaṁ viharituṁ, tathārūpena pubbaṇhasamayaṁ viharati, majjhanhikasamaye, sāyanhasamaye.</p>
 <p class="viet">"giống như cái rương đầy các xấp vải với nhiều màu sắc khác nhau của con trai người gia chủ, cậu ấy mong muốn cặp vải nào vào buổi sáng thì lấy mặc vào buổi sáng, như vậy vào buổi trưa, vào buổi tối;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tâm khéo tu tập thì muốn an trú trong trạng thái nào vào lúc nào cũng được, như chọn áo trong rương.
@@ -76,7 +76,7 @@ Tâm khéo tu tập thì muốn an trú trong trạng thái nào vào lúc nào 
 <div class="kinh"><div class="kinh-head">Tưởng bất tịnh về thân · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kāyo sabbalokassa appaṭikūlo taṁ so āyasmā asubhasaññāya viharati. Evaṁ appaṭikūlesu dhammesu paṭikūlasaññī viharati.</p>
 <p class="viet">"Thân là không đáng ghét đối với tất cả thế gian. Vị đại đức ấy sống với tưởng bất tịnh về thân;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách thứ hai trong năm cách an trú: thấy đáng ghét trong cái người đời cho là không đáng ghét.
@@ -86,7 +86,7 @@ Cách thứ hai trong năm cách an trú: thấy đáng ghét trong cái ngườ
 <div class="kinh"><div class="kinh-head">Không còn gì để chán ghét · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kiṅkāraṇaṁ? Na hi taṁ atthi yassa lokassa pahānāya paṭikūlasaññī uppādeyya.</p>
 <p class="viet">"Điều gì là lý do? Bởi vì vị ấy không cần làm sanh khởi tưởng chán ghét nhằm dứt bỏ cái thế gian không còn hiện hữu nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ở cách giải thứ hai, bậc đã làm xong việc sống với tưởng không chán ghét, vì không còn gì phải dứt bỏ.
@@ -96,7 +96,7 @@ Cách thứ hai trong năm cách an trú: thấy đáng ghét trong cái ngườ
 <div class="kinh"><div class="kinh-head">Đoàn thực và xúc · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Taṇhāvasena hi sattā dvīhi dhammehi sattā, kabaḷīkāre āhāre rasataṇhāya sattā, phasse sukhasaññāya sattā. Tatthāyasmā sāriputto kabaḷīkāre ca āhāre paṭikūlasaññī viharati, phasse ca dukkhasaññī viharati.</p>
 <p class="viet">"bị dính mắc ở đoàn thực do tham ái về vị nếm, bị dính mắc ở xúc bởi lạc tưởng. Ở đấy, đại đức Sāriputta sống có tưởng chán ghét ở đoàn thực, sống có tưởng khổ não ở xúc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tham ái là pháp đáng ghét vì khiến chúng sanh dính mắc vào thức ăn và xúc; đối trị bằng tưởng nhờm gớm thức ăn và thấy xúc là khổ.
@@ -106,7 +106,7 @@ Tham ái là pháp đáng ghét vì khiến chúng sanh dính mắc vào thức 
 <div class="kinh"><div class="kinh-head">Chủ tâm của vị đại đức · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Imamhi byākaraṇe ko tassa āyasmato adhippāyo? Ye keci arahantā indriyabhāvanaṁ ākaṅkhiyanti, te pathavīsamataṁ uppādayissantīti.</p>
 <p class="viet">"“Bất cứ những vị A-la-hán nào mong muốn sự tu tập về các quyền, các vị ấy sẽ làm sanh khởi sự bình đẳng như đất.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận, ở đây xét chủ tâm của ngài Sāriputta vì đoạn kinh là lời của ngài.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng bốn sự dàn trận, ở đây xét chủ tâm c
 <div class="kinh"><div class="kinh-head">Không phải ai quán thân cũng được · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Sabbā kāyagatāsati sekkhabhāvanāya nibbānaṁ phalaṁ, ayaṁ vibhatti.</p>
 <p class="viet">"Mọi niệm hướng đến thân đưa đến sự tu tập của vị Hữu Học, có Niết Bàn là kết quả."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích: người giữ giới bị bể vỡ, bị bỏ dở thì quán thân cũng chưa đạt tâm như đất; niệm thân là con đường tu của bậc Hữu Học hướng về [Niết Bàn](/tra-cuu/niet-ban/).

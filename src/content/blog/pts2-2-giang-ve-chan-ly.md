@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bốn thực thể · Pts 2.2</div><div class="kinh-body">
 <p class="pali">“Cattārimāni, bhikkhave, tathāni avitathāni anaññathāni. Katamāni cattāri? ‘Idaṁ dukkhan’ti, bhikkhave, tathametaṁ avitathametaṁ anaññathametaṁ;</p>
 <p class="viet">“Này các tỳ khưu, đây là bốn thực thể, là không ngoài thực thể, không phải là dị thể. Bốn gì? Này các tỳ khưu, ‘Đây là Khổ,’ điều này là thực thể, điều này là không ngoài thực thể, điều này không phải là dị thể”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời kinh luận dẫn ra; SuttaCentral ghi nguồn là SN 56.20 và SN 56.27.
@@ -58,7 +58,7 @@ Lời kinh luận dẫn ra; SuttaCentral ghi nguồn là SN 56.20 và SN 56.27.
 <div class="kinh"><div class="kinh-head">Bốn ý nghĩa của Khổ · Pts 2.2</div><div class="kinh-body">
 <p class="pali">Cattāro dukkhassa dukkhaṭṭhā tathā avitathā anaññathā. Dukkhassa pīḷanaṭṭho, saṅkhataṭṭho, santāpaṭṭho, vipariṇāmaṭṭho— ime cattāro dukkhassa dukkhaṭṭhā tathā avitathā anaññathā.</p>
 <p class="viet">“Bốn ý nghĩa về khổ của Khổ là thực thể, là không ngoài thực thể, không phải là dị thể: Ý nghĩa áp bức, ý nghĩa tạo tác, ý nghĩa nóng nảy, ý nghĩa chuyển biến của Khổ”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi chân lý có bốn ý nghĩa; nhân sanh là tích lũy, căn nguyên, ràng buộc, vướng bận; diệt tận là xuất ly, viễn ly, không tạo tác, bất tử; Đạo là dẫn xuất, nguyên nhân, nhận thức, pháp chủ đạo. Xem [khổ](/tra-cuu/kho/).
@@ -68,7 +68,7 @@ Mỗi chân lý có bốn ý nghĩa; nhân sanh là tích lũy, căn nguyên, r�
 <div class="kinh"><div class="kinh-head">Thiện, bất thiện, vô ký · Pts 2.2</div><div class="kinh-body">
 <p class="pali">Catunnaṁ saccānaṁ kati kusalā, kati akusalā, kati abyākatā? Samudayasaccaṁ akusalaṁ, maggasaccaṁ kusalaṁ, nirodhasaccaṁ abyākataṁ. Dukkhasaccaṁ siyā kusalaṁ, siyā akusalaṁ, siyā abyākataṁ.</p>
 <p class="viet">“Chân lý về nhân sanh (Khổ) là bất thiện, chân lý về Đạo là thiện, chân lý về sự diệt tận là vô ký, chân lý về Khổ có thể là thiện, có thể là bất thiện, có thể là vô ký.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách xếp loại của [Vi Diệu Pháp](/tra-cuu/vi-dieu-phap/); xem [vô ký](/tra-cuu/vo-ky/).
@@ -78,7 +78,7 @@ Cách xếp loại của [Vi Diệu Pháp](/tra-cuu/vi-dieu-phap/); xem [vô ký
 <div class="kinh"><div class="kinh-head">Bồ Tát quán năm uẩn · Pts 2.2</div><div class="kinh-body">
 <p class="pali">“Pubbe me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi— ‘ko nu kho rūpassa assādo, ko ādīnavo, kiṁ nissaraṇaṁ;</p>
 <p class="viet">“Này các tỳ khưu, trước lúc Toàn Giác, khi hãy còn là Bồ Tát chưa thành Chánh Đẳng Giác, điều này đã khởi đến ta: Đối với sắc, điều gì là khoái lạc, điều gì là tai hại, điều gì là xuất ly?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kinh thứ hai được dẫn; SuttaCentral ghi nguồn là SN 22.26. Xem [ngũ uẩn](/tra-cuu/ngu-uan/).
@@ -88,7 +88,7 @@ Kinh thứ hai được dẫn; SuttaCentral ghi nguồn là SN 22.26. Xem [ngũ 
 <div class="kinh"><div class="kinh-head">Khoái lạc, tai hại, xuất ly · Pts 2.2</div><div class="kinh-body">
 <p class="pali">‘yaṁ kho rūpaṁ paṭicca uppajjati sukhaṁ somanassaṁ— ayaṁ rūpassa assādo. Yaṁ rūpaṁ aniccaṁ, taṁ dukkhaṁ vipariṇāmadhammaṁ— ayaṁ rūpassa ādīnavo. Yo rūpasmiṁ chandarāgavinayo chandarāgappahānaṁ— idaṁ rūpassa nissaraṇaṁ.</p>
 <p class="viet">“Tùy thuận vào sắc, lạc và hỷ tâm sanh lên; điều này là khoái lạc của sắc. Sắc là vô thường, là khổ não, có hiện tượng chuyển biến; điều này là tai hại của sắc. Sự loại bỏ ước muốn và tham ái ở sắc, sự từ bỏ ước muốn và tham ái ở sắc; điều này là xuất ly khỏi sắc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba câu hỏi này lặp cho thọ, tưởng, hành, thức.
@@ -98,7 +98,7 @@ Ba câu hỏi này lặp cho thọ, tưởng, hành, thức.
 <div class="kinh"><div class="kinh-head">Ghép vào bốn chân lý · Pts 2.2</div><div class="kinh-body">
 <p class="pali">Yaṁ rūpaṁ aniccaṁ taṁ dukkhaṁ vipariṇāmadhammaṁ, ayaṁ rūpassa ādīnavoti— pariññāpaṭivedho dukkhasaccaṁ.</p>
 <p class="viet">“‘Sắc là vô thường, là khổ não, có hiện tượng chuyển biến; điều này là tai hại của sắc,’ như thế sự thấu triệt do biết toàn diện là chân lý về Khổ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận ghép: khoái lạc ứng với nhân sanh (thấu triệt do dứt bỏ), tai hại ứng với Khổ, xuất ly ứng với diệt tận, và tám chi đạo ở ba chỗ ấy là Đạo.
@@ -108,7 +108,7 @@ Luận ghép: khoái lạc ứng với nhân sanh (thấu triệt do dứt bỏ)
 <div class="kinh"><div class="kinh-head">Ba nghĩa của chân lý · Pts 2.2</div><div class="kinh-body">
 <p class="pali">Saccanti katihākārehi saccaṁ? Esanaṭṭhena, pariggahaṭṭhena, paṭivedhaṭṭhena.</p>
 <p class="viet">“Chân lý là theo bao nhiêu biểu hiện? Là theo ý nghĩa tầm cầu, theo ý nghĩa nắm giữ, theo ý nghĩa thấu triệt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Rồi luận đi ngược [thập nhị nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/): lão tử do sanh, sanh do hữu... cho đến các hành do vô minh.
@@ -118,7 +118,7 @@ Rồi luận đi ngược [thập nhị nhân duyên](/tra-cuu/thap-nhi-nhan-duy
 <div class="kinh"><div class="kinh-head">Mỗi cặp là bốn chân lý · Pts 2.2</div><div class="kinh-body">
 <p class="pali">Jarāmaraṇaṁ dukkhasaccaṁ, jāti samudayasaccaṁ, ubhinnampi nissaraṇaṁ nirodhasaccaṁ, nirodhappajānanā maggasaccaṁ.</p>
 <p class="viet">“Lão tử là chân lý về Khổ, sanh là chân lý về nhân sanh, sự xuất ly cả hai là chân lý về sự diệt tận, nhận biết về sự diệt tận là chân lý của Đạo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi mắt xích duyên khởi cùng nhân của nó tạo thành trọn bốn chân lý. Xem [duyên khởi](/tra-cuu/duyen-khoi/).

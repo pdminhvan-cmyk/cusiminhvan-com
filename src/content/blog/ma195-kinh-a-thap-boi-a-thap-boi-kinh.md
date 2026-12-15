@@ -312,5 +312,5 @@ Theo danh mục tương đương của SuttaCentral, MA195 (<span class="han">�
 - Bản Việt — HT. Tuệ Sỹ dịch: [SuttaCentral](https://suttacentral.net/ma195/vi/tue_sy)
 - Bài song tạng (Pāḷi) đã đăng: [MN70 - Kinh Kīṭāgiri](/blog/mn70-kinh-kitagiri-kitagiri/)
 - Danh mục kinh tương đương: [MA 195 — parallels (SuttaCentral)](https://suttacentral.net/ma195) (tra ngày 01/11/2026; Pāḷi tương đương MN70)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải, chỉ đối chiếu Chánh tạng Hán với Pāḷi.
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải, chỉ đối chiếu Chánh tạng Hán với Pāḷi.
 - Âm Hán-Việt tên kinh và nhân vật chuyển theo bảng `kit/tools/hanviet.json`; chữ Hán trong bài lấy nguyên văn Taishō, không gõ tay.

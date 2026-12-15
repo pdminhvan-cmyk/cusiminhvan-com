@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Giới là nền tảng · Mil 3.1.9 Sīlalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Patiṭṭhānalakkhaṇaṁ, mahārāja, sīlaṁ sabbesaṁ kusalānaṁ dhammānaṁ, indriyabalabojjhaṅgamaggaṅgasatipaṭṭhānasammappadhānaiddhipādajhānavimokkhasamādhisamāpattīnaṁ sīlaṁ patiṭṭhaṁ, sīle patiṭṭhito kho, mahārāja, yogāvacaro sīlaṁ nissāya sīle patiṭṭhāya pañcindriyāni bhāveti saddhindriyaṁ vīriyindriyaṁ satindriyaṁ samādhindriyaṁ paññindriyanti, sabbe kusalā dhammā na parihāyantī”ti.</p>
 <p class="viet">“Tâu đại vương, giới có sự đặt nền tảng là tướng trạng. Giới là nền tảng của tất cả các thiện pháp, của các sự thể nhập các quyền, các lực, các chi phần đưa đến giác ngộ, các Đạo, các sự thiết lập niệm, các chánh tinh tấn, các nền tảng của thần thông, các thiền, các sự giải thoát, các tầng định. Tâu đại vương, đối với người đã đặt nền tảng ở giới thì tất cả các thiện pháp không bị suy giảm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena đưa bốn ví dụ: hạt giống nương đất, việc nặng nương đất, nhà kiến trúc dọn đất trước khi xây thành, diễn viên nhào lộn san đất trước khi biểu diễn. Xem [trì giới](/tra-cuu/tri-gioi/).
@@ -60,7 +60,7 @@ Nāgasena đưa bốn ví dụ: hạt giống nương đất, việc nặng nư�
 <div class="kinh"><div class="kinh-head">Gỡ mối rối · Mil 3.1.9 Sīlalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">‘Sīle patiṭṭhāya naro sapañño, Cittaṁ paññañca bhāvayaṁ; Ātāpī nipako bhikkhu, So imaṁ vijaṭaye jaṭanti.</p>
 <p class="viet">“Sau khi đặt nền tảng ở giới, người có trí tu tập tâm và tuệ. … Vị tỳ khưu tinh cần, chín chắn, vị ấy có thể gỡ ra mối rối này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ này là kệ mở đầu Thanh Tịnh Đạo của ngài Buddhaghosa sau này: giới, định (tâm), tuệ là ba bước gỡ rối.
@@ -70,7 +70,7 @@ Kệ này là kệ mở đầu Thanh Tịnh Đạo của ngài Buddhaghosa sau n
 <div class="kinh"><div class="kinh-head">Viên ngọc lọc nước · Mil 3.1.10 Sampasādanalakkhaṇasaddhāpañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, udakaṁ, evaṁ cittaṁ daṭṭhabbaṁ, yathā te manussā, evaṁ yogāvacaro daṭṭhabbo, yathā saṅkhasevālapaṇakaṁ kaddamo ca, evaṁ kilesā daṭṭhabbā. Yathā udakappasādako maṇi, evaṁ saddhā daṭṭhabbā, yathā udakappasādake maṇimhi udake pakkhittamatte saṅkhasevālapaṇakaṁ vigaccheyya, kaddamo ca sannisīdeyya, acchaṁ bhaveyya udakaṁ vippasannaṁ anāvilaṁ;</p>
 <p class="viet">“Tâu đại vương, nước là như thế nào thì tâm nên được xem xét như vậy. … Viên ngọc ma-ni lọc nước là như thế nào thì tín nên được xem xét như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoàn quân của chuyển luân vương lội qua vũng nước làm nước đục; viên ngọc thả vào thì bùn lắng. Tín làm tâm lắng trong. Xem [tín](/tra-cuu/tin-saddha/).
@@ -80,7 +80,7 @@ Kệ này là kệ mở đầu Thanh Tịnh Đạo của ngài Buddhaghosa sau n
 <div class="kinh"><div class="kinh-head">Người đầu tiên lội qua sông · Mil 3.1.11 Sampakkhandanalakkhaṇasaddhāpañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, uparipabbate mahāmegho abhippavasseyya, taṁ udakaṁ yathāninnaṁ pavattamānaṁ pabbatakandarapadarasākhā paripūretvā nadiṁ paripūreyya, sā ubhato kūlāni saṁvissandantī gaccheyya, atha mahājanakāyo āgantvā tassā nadiyā uttānataṁ vā gambhīrataṁ vā ajānanto bhīto vitthato tīre tiṭṭheyya, athaññataro puriso āgantvā attano thāmañca balañca sampassanto gāḷhaṁ kacchaṁ bandhitvā pakkhanditvā tareyya, taṁ tiṇṇaṁ passitvā mahājanakāyopi tareyya; ‘Saddhāya taratī oghaṁ, appamādena aṇṇavaṁ; Vīriyena dukkhamacceti, paññāya parisujjhatī’”ti.</p>
 <p class="viet">“Rồi một người nam đi đến, trong khi nhận biết thể lực và sức mạnh của mình đã buộc chặt chiếc khố rồi tiến vào và vượt qua. Sau khi nhìn thấy người ấy đã vượt qua được, đám đông người cũng vượt qua. … Vượt qua cơn lũ nhờ vào tín, vượt qua biển cả nhờ vào sự không xao lãng, vượt lên khổ đau nhờ vào sự tinh tấn, được hoàn toàn trong sạch nhờ vào tuệ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tướng trạng thứ hai của tín là sự tiến vào: thấy người khác đã giải thoát, hành giả dấn bước. Kệ này cũng có trong [Kinh Āḷavaka](/blog/snp1-10-kinh-alavaka/).
@@ -90,7 +90,7 @@ Tướng trạng thứ hai của tín là sự tiến vào: thấy người khá
 <div class="kinh"><div class="kinh-head">Cây chống ngôi nhà sắp đổ · Mil 3.1.12 Vīriyalakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, puriso gehe patante aññena dārunā upatthambheyya, upatthambhitaṁ santaṁ evaṁ taṁ gehaṁ na pateyya;</p>
 <p class="viet">“Tâu đại vương, giống như khi ngôi nhà đang sụp đổ, người đàn ông nâng đỡ bằng thanh gỗ khác. Trong khi được nâng đỡ như vậy, ngôi nhà ấy không thể bị sụp đổ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tấn có sự nâng đỡ là tướng trạng. Ví dụ thứ hai: đạo quân nhỏ được tiếp viện thì thắng đạo quân lớn. Xem [tinh tấn](/tra-cuu/tinh-tan/).
@@ -100,7 +100,7 @@ Tấn có sự nâng đỡ là tướng trạng. Ví dụ thứ hai: đạo quâ
 <div class="kinh"><div class="kinh-head">Viên quan giữ kho · Mil 3.1.13 Satilakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, rañño cakkavattissa bhaṇḍāgāriko rājānaṁ cakkavattiṁ sāyaṁ pātaṁ yasaṁ sarāpeti ‘ettakā, deva, te hatthī, ettakā assā, ettakā rathā, ettakā pattī, ettakaṁ hiraññaṁ, ettakaṁ suvaṇṇaṁ, ettakaṁ sāpateyyaṁ, taṁ devo saratū’ti rañño sāpateyyaṁ apilāpeti; ‘satiñca khvāhaṁ, bhikkhave, sabbatthikaṁ vadāmī’”ti.</p>
 <p class="viet">“Tâu đại vương, giống như viên quan giữ kho của đức chuyển luân vương sáng chiều nhắc nhở cho đức chuyển luân vương về sự vinh quang … Này các tỳ khưu, ta nói rằng niệm quả là có lợi ích về mọi mặt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Niệm không để lạc mất các pháp lành (như quan giữ kho kiểm kê tài sản) và nắm lấy điều lợi, bỏ điều hại (như vị tướng quân báu). Xem [chánh niệm](/tra-cuu/chanh-niem/).
@@ -110,7 +110,7 @@ Niệm không để lạc mất các pháp lành (như quan giữ kho kiểm kê
 <div class="kinh"><div class="kinh-head">Chóp mái nhà · Mil 3.1.14 Samādhipañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kūṭāgārassa yā kāci gopānasiyo, sabbā tā kūṭaṅgamā honti kūṭaninnā kūṭasamosaraṇā, kūṭaṁ tāsaṁ aggamakkhāyati; ‘samādhiṁ, bhikkhave, bhāvetha, samāhito, bhikkhave, bhikkhu yathābhūtaṁ pajānātī’”ti.</p>
 <p class="viet">“Tâu đại vương, giống như tất cả các cây đà của ngôi nhà mái nhọn có chóp nhọn là nơi đi đến, có chóp nhọn là nơi quy về, có chóp nhọn là nơi hội tụ. … Này các tỳ khưu, hãy tu tập về định. Vị đã định, nhận biết như thật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định có sự dẫn đầu là tướng trạng: mọi thiện pháp quy về định như mọi cây đà quy về chóp mái. Xem [chánh định](/tra-cuu/chanh-dinh/).
@@ -120,7 +120,7 @@ Niệm không để lạc mất các pháp lành (như quan giữ kho kiểm kê
 <div class="kinh"><div class="kinh-head">Cây đèn trong nhà tối · Mil 3.1.15 Paññālakkhaṇapañha</div><div class="kinh-body">
 <p class="pali">“Paññā, mahārāja, uppajjamānā avijjandhakāraṁ vidhameti, vijjobhāsaṁ janeti, ñāṇālokaṁ vidaṁseti, ariyasaccāni pākaṭāni karoti. Tato yogāvacaro ‘aniccan’ti vā ‘dukkhan’ti vā ‘anattā’ti vā sammappaññāya passatī”ti.</p>
 <p class="viet">“Tâu đại vương, tuệ trong khi được sanh lên thì xua tan bóng tối vô minh, tạo ra ánh sáng ngời của minh, phô bày ánh sáng của trí, làm cho các chân lý cao thượng được hiển hiện.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngoài tướng cắt đứt đã nói ở câu 3.1.8, tuệ còn có tướng soi sáng: thấy vô thường, khổ, vô ngã. Xem [tuệ](/tra-cuu/tue-panna/).
@@ -130,7 +130,7 @@ Ngoài tướng cắt đứt đã nói ở câu 3.1.8, tuệ còn có tướng s
 <div class="kinh"><div class="kinh-head">Các binh chủng cùng một mục đích · Mil 3.1.16 Nānādhammānaṁekakiccaabhinipphādanapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, senā nānā santā hatthī ca assā ca rathā ca pattī ca ekaṁ atthaṁ abhinipphādenti, saṅgāme parasenaṁ abhivijinanti;</p>
 <p class="viet">“Tâu đại vương, giống như các đạo quân là khác nhau: các con voi, các con ngựa, các cỗ xe, và bộ binh, nhưng chúng đạt tới cùng một mục đích là chiến thắng đạo quân đối địch ở chiến trường.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.1.16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.1.16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.1.16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.1.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu khép Đại Phẩm: các pháp khác nhau nhưng cùng nhắm diệt trừ phiền não.

@@ -35,12 +35,12 @@ Chuyện xảy ra ở [Kỳ Viên](/tra-cuu/ky-vien/). Trưởng lão ni Uttarā
     <p class="han">老則色衰，病無光澤，<br/>皮緩肌縮，死命近促。</p>
     <p class="viet">Sắc này bị suy già,<br/>Ổ tật bệnh, mỏng manh,<br/>Nhóm bất tịnh, đổ vỡ,<br/>Chết chấm dứt mạng sống.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Uttarātherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Uttarātherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Lão Háo 老耗品 (T04 no210, T 0565b29).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Lão tắc sắc suy, bệnh vô quang trạch; bì hoãn cơ súc, tử mạng cận xúc.</em><br/>
 <strong>Nghĩa từ:</strong> 老 <em>lão</em> = già · 衰 <em>suy</em> = suy tàn, kém đi · 色 <em>sắc</em> = sắc thân, dung nhan · 光澤 <em>quang trạch</em> = vẻ tươi nhuận, bóng mượt · 皮緩 <em>bì hoãn</em> = da chùng, nhão · 肌縮 <em>cơ súc</em> = thịt teo rút lại · 死命 <em>tử mạng</em> = mạng chết · 近促 <em>cận xúc</em> = gần kề, thúc bách.</p>
@@ -71,7 +71,7 @@ Chính cú ngã của ni cô Uttarā là "phép thử" cho bài kệ. Suốt m�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Già.
-- Hán — Pháp Cú kinh T 210, phẩm Lão Háo: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Lão Háo: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp148/en/sujato](https://suttacentral.net/dhp148/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão ni Uttarā" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).
 </content>

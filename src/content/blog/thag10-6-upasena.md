@@ -77,7 +77,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Đối với vị tỳ khưu có ước muốn về sự thanh tịnh, trong khi sống như vậy, tất cả các lậu hoặc của vị ấy được cạn kiệt, và (vị ấy) chứng đắc sự Tịch Tịnh.”</p>
 <p class="viet">Đại đức trưởng lão Upasena Vaṅgantaputta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Upasena.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag10.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag10.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến ba là ba điều về chỗ ở, y và khất thực: tới lui chỗ vắng có thú dữ vì mục đích thiền tịnh; lượm vải ở đống rác, bãi tha ma, đường lộ để may y hai lớp; hạ tâm xuống, khất thực tuần tự từng nhà, canh giữ cửa giác quan.

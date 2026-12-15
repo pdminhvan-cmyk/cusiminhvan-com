@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Vua: thứ gì quá mức cũng hỏng · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">“Atidānaṁ, bhante nāgasena, vessantarena raññā dinnaṁ, yaṁ so sakaṁ bhariyaṁ parassa bhariyatthāya adāsi, sake orase putte brāhmaṇassa dāsatthāya adāsi, atidānaṁ nāma, bhante nāgasena, loke vidūhi ninditaṁ garahitaṁ, yathā nāma, bhante nāgasena, atibhārena sakaṭassa akkho bhijjati, atibhārena nāvā osīdati, atibhuttena bhojanaṁ visamaṁ pariṇamati, ativassena dhaññaṁ vinassati, atidānena bhogakkhayaṁ upeti, atitāpena pathavī upaḍayhati, atirāgena ummattako hoti, atidosena vajjho hoti, atimohena anayaṁ āpajjati, atilobhena coraggahaṇamupagacchati, atibhayena nirujjhati, atipūrena nadī uttarati, ativātena asani patati, atiagginā odanaṁ uttarati, atisañcaraṇena na ciraṁ jīvati.</p>
 <p class="viet">“Thưa ngài Nāgasena, vật thí vượt trội đã được đức vua Vessantara bố thí, là việc vị ấy đã bố thí vợ của mình để làm vợ của kẻ khác, đã bố thí những đứa con ruột thịt của mình để làm nô lệ cho người Bà-la-môn. Thưa ngài Nāgasena, vật thí vượt trội đã bị lên án, đã bị chê trách bởi các bậc hiểu biết ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua dựa vào lẽ thường "quá thì hỏng" để chê sự bố thí của Vessantara.
@@ -60,7 +60,7 @@ Vua dựa vào lẽ thường "quá thì hỏng" để chê sự bố thí của
 <div class="kinh"><div class="kinh-head">Nagasena: bố thí vượt trội được khen · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">“Atidānaṁ, mahārāja, loke vidūhi vaṇṇitaṁ thutaṁ pasatthaṁ, ye keci yādisaṁ kīdisaṁ dānaṁ denti, atidānadāyī loke kittiṁ pāpuṇāti.</p>
 <p class="viet">“Tâu đại vương, vật thí vượt trội đã được ngợi khen, tán dương, ca tụng bởi các bậc hiểu biết ở thế gian. Bất cứ những ai bố thí vật thí như thế này hay như thế nào, thì người bố thí vật thí vượt trội đạt được tiếng tăm ở thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng chữ "vượt trội" (ati), Nagasena lật ngược: cái vượt trội về phẩm chất thì đáng quý.
@@ -70,7 +70,7 @@ Cùng chữ "vượt trội" (ati), Nagasena lật ngược: cái vượt trội
 <div class="kinh"><div class="kinh-head">Xin gì thì cho nấy · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">“Etaṁ kho, mahārāja, asabbhikāraṇaṁ, yaṁ puttadāraṁ yācante attānaṁ dadeyya, yaṁ yaṁ hi yācante taṁ tadeva dātabbaṁ, etaṁ sappurisānaṁ kammaṁ.</p>
 <p class="viet">“Tâu đại vương, việc ấy không phải là việc làm của người có đức hạnh, là trong khi người ta cầu xin con và vợ thì lại bố thí bản thân mình. Bởi vì trong khi người ta cầu xin cái nào, thì chính cái ấy nên được bố thí. Đây là hành động của các bậc thiện nhân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trả lời gợi ý của vua: lẽ ra nên cho chính mình thay vì vợ con.
@@ -80,7 +80,7 @@ Trả lời gợi ý của vua: lẽ ra nên cho chính mình thay vì vợ con.
 <div class="kinh"><div class="kinh-head">Không vì ghét bỏ · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">Na kho, mahārāja, vessantaro dānapati dessatāya brāhmaṇassa puttadāramadāsi, na adassanakāmatāya puttadāramadāsi, na atibahukā me puttadārā, ‘na sakkomi te posetun’ti puttadāramadāsi, na ukkaṇṭhito ‘appiyā me’ti nīharitukāmatāya puttadāramadāsi. Atha kho sabbaññutañāṇaratanasseva piyattā sabbaññutañāṇassa kāraṇā vessantaro rājā evarūpaṁ atulaṁ vipulamanuttaraṁ piyaṁ manāpaṁ dayitaṁ pāṇasamaṁ puttadāradānavaraṁ brāhmaṇassa adāsi.</p>
 <p class="viet">“Tâu đại vương, thí chủ Vessantara không phải vì ghét bỏ mà đã bố thí các con và vợ đến người Bà-la-môn, không phải vì nghĩ rằng: ‘Các con và vợ của ta là quá nhiều, ta không thể nuôi dưỡng họ’ mà đã bố thí các con và vợ, đã không bất mãn (nghĩ rằng): ‘Họ không được ta yêu quý’ mà đã bố thí các con và vợ vì muốn đuổi đi. Khi ấy, vì lòng yêu quý đối với chỉ riêng báu vật là Trí Toàn Tri, vì lý do của Trí Toàn Tri, đức vua Vessantara đã bố thí đến người Bà-la-môn vật thí quý giá gồm các con và vợ, là vật yêu quý, được ưa thích, được yêu mến, sánh bằng mạng sống, không thể đo lường, bao la, vô thượng có hình thức như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Động cơ được nói rõ: vì Trí Toàn Tri, không vì chán ghét gia đình.
@@ -90,7 +90,7 @@ Trả lời gợi ý của vua: lẽ ra nên cho chính mình thay vì vợ con.
 <div class="kinh"><div class="kinh-head">Kệ trong Hạnh Tạng · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">‘Na me dessā ubho puttā, maddī devī na dessiyā; Sabbaññutaṁ piyaṁ mayhaṁ, tasmā piye adāsahan’ti.</p>
 <p class="viet">“Cả hai người con không có bị ta ghét bỏ, Hoàng Hậu Maddī không có bị ta ghét bỏ, đối với ta quả vị Toàn Giác là yêu quý; vì thế ta đã bố thí những người thân yêu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời của chính Bồ Tát được Phật kể lại.
@@ -100,7 +100,7 @@ Lời của chính Bồ Tát được Phật kể lại.
 <div class="kinh"><div class="kinh-head">Nỗi đau của người cha · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">Tasmā, mahārāja, vessantaro rājā puttadānaṁ datvā paṇṇasālaṁ pavisitvā nipajji. Tassa atipemena dukkhitassa balavasoko uppajji, hadayavatthu uṇhamahosi. Nāsikāya appahontiyā mukhena uṇhe assāsapassāse vissajjesi, assūni parivattitvā lohitabindūni hutvā nettehi nikkhamiṁsu. Evameva kho, mahārāja, dukkhena vessantaro rājā brāhmaṇassa puttadāramadāsi ‘mā me dānapatho parihāyī’ti.</p>
 <p class="viet">“Tâu đại vương, ở nơi ấy, đức vua Vessantara, sau khi bố thí các con, đã đi vào gian nhà lá rồi nằm xuống. Vị ấy, bị đau khổ do lòng thương mến quá độ, đã khởi lên cơn sầu muộn mãnh liệt, vùng trái tim đã trở nên nóng, khi mũi không được thông, đã đưa hơi thở ra vào nóng hổi qua đường miệng, các giọt nước mắt, sau khi lăn tròn trở thành những hạt máu đỏ, đã đi ra từ những con mắt. Tâu đại vương, với nỗi khổ đau như thế đức vua Vessantara đã bố thí các con (nghĩ rằng): ‘Chớ làm suy giảm đạo lộ bố thí của ta.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bố thí không có nghĩa là không đau; chính vì đau mà sự buông xả mới khó.

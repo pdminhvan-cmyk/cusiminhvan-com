@@ -107,7 +107,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Ānanda.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị Phussa, vị Upatissa, vị Ānanda, là ba vị đã được thuật lại ở nhóm Ba Mươi, các câu kệ đã được tạo ra ở tại nơi ấy là một trăm lẻ năm.”</p>
 <p class="viet">Nhóm Ba Mươi được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag17.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag17.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag17.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag17.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag17.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag17.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai: người sáng trí không kết bạn với kẻ đâm thọc, giận dữ, bỏn xẻn; nên kết bạn với người có đức tin, khéo cư xử, có trí, nghe nhiều. Câu ba đến chín: hãy nhìn bóng dáng được vẽ màu, nơi hội tụ vết thương; chân sơn đỏ, mặt bôi phấn, tóc tám lớp, mắt bôi thuốc, đủ làm kẻ ngu mê muội nhưng không đủ với người tầm cầu bờ kia; thợ săn đặt bẫy, con nai ăn mồi xong rồi đi.

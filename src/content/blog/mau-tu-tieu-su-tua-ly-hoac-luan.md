@@ -30,7 +30,7 @@ Niên đại và danh tính Mâu Tử còn tranh luận: có học giả đặt 
 
 <div class="kinh"><div class="kinh-head">Mở đầu lời tựa - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Mâu Tử đã tu sửa kinh truyện và chư tử, sách không kể lớn nhỏ, chẳng gì không thích. Tuy không vui việc binh pháp, nhưng vẫn đọc qua. Dẫu đọc sách thần tiên bất tử, song nén lòng không tin, cho là hư huyễn. Bấy giờ sau khi Linh Đế băng hà, thiên hạ rối loạn, chỉ có Giao Châu tương đối yên ổn.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Lánh loạn ở Giao Chỉ
 
@@ -41,7 +41,7 @@ Niên đại và danh tính Mâu Tử còn tranh luận: có học giả đặt 
 
 <div class="kinh"><div class="kinh-head">Giao Châu thời loạn - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Mâu Tử đã tu sửa kinh truyện và chư tử, sách không kể lớn nhỏ, chẳng gì không thích. Tuy không vui việc binh pháp, nhưng vẫn đọc qua. Dẫu đọc sách thần tiên bất tử, song nén lòng không tin, cho là hư huyễn. Bấy giờ sau khi Linh Đế băng hà, thiên hạ rối loạn, chỉ có Giao Châu tương đối yên ổn. Dị nhân phương Bắc đều đến đây, đa số luyện thuật thần tiên tịch cốc trường sinh, người thời đó theo học rất đông.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 

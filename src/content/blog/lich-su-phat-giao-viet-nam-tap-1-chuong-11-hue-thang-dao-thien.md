@@ -17,7 +17,7 @@ index: false
 
 ## Bối cảnh
 
-Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay (buddhismtoday.com); bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
+Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
 
 ## Huệ Thắng
 
@@ -31,9 +31,9 @@ Theo Đạo Tuyên (Tục Cao Tăng truyện), Huệ Thắng người Giao Chỉ
 
 Phần cuối chương bàn về nền nghệ thuật Phật giáo vùng Tiên Sơn, nối với nghiên cứu về bệ đá Vạn Phúc trong sách Lịch sử âm nhạc Việt Nam của cùng tác giả.
 
-<div class="kinh"><div class="kinh-head">Chương 11 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 11 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Với sự chuyên chú kinh Pháp Hoa và thực hành thiền quán đó, đạo phong của Thắng đã đồn xa.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn11.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn11.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Tra cứu trong bài
 
@@ -48,7 +48,7 @@ Phần cuối chương bàn về nền nghệ thuật Phật giáo vùng Tiên S
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn11.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023: <a href="https://chonthieng.com/tu-lieu/le-manh-that-2023-lich-su-phat-giao-viet-nam-3-tap-tai-ban-va-bo-sung-nxb-dong-nai/" target="_blank" rel="noopener">chonthieng.com</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn11.htm" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023: <a href="https://chonthieng.com/tu-lieu/le-manh-that-2023-lich-su-phat-giao-viet-nam-3-tap-tai-ban-va-bo-sung-nxb-dong-nai/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

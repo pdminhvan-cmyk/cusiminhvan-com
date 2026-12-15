@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: bóng vị sư ngồi thiền bên sườn đồi d�
 faq:
   - { q: "Vì sao Ja 287 có kệ trùng với chuyện khác?", a: "Hai bài kệ \"thật xấu hổ thay danh vọng và tài sản có được bằng sai pháp\" và \"thà cầm bát sống không nhà\" của Ja 287 được SuttaCentral ghi là lặp lại trong Ja 309, Ja 310 và Ja 433." }
   - { q: "Kệ Ja 282 nói gì về tâm từ?", a: "Bài kệ nói kết giao với một người (bằng tâm từ ái) đã cứu một trăm người khỏi chết, và kết giao với cả thế gian thì mỗi người có thể sanh về cõi trời." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja281 đến ja290). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja281 đến ja290). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja281 đến ja290 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Chính Giữa (<span class="pali">Abbhantaravagga</span>) là phẩm thứ tư của Nhóm Ba Kệ Ngôn (<span class="pali">Tikanipāta</span>), lấy tên theo Ja 281: loại cây "Chính Giữa" (<span class="pali">abbhantara</span>) có trái thuộc cõi trời. Trên trang song ngữ của Tỳ khưu Indacanda, phẩm nằm ở phần 32-03, bài kệ số 448-477.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Chính Giữa trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Chính Giữa](http://budsas.net/uni/u-kinh-tieubo6/tb6-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Chính Giữa
 
@@ -47,7 +47,7 @@ Mỗi chuyện trong Nhóm Ba Kệ Ngôn có ba bài kệ. Dưới đây là đ�
 <p class="viet">(448) "Có loại cây tên là Chính Giữa, trái của nó thuộc về cõi trời. Sau khi ăn vào, người đàn bà ốm nghén (sẽ) hạ sanh vị vua chuyển luân."</p>
 <p class="viet">(449) "Tâu lệnh bà, lệnh bà là chánh cung hoàng hậu. Và lệnh bà đây được chồng yêu quý; đức vua sẽ mang lại trái Chính Giữa này cho lệnh bà."</p>
 <p class="viet">(450) "Quyền lợi nào mà người dũng sĩ đạt được trong lúc nỗ lực cho những mục đích của chủ nhân, trong khi nhận lãnh (thứ ấy), tôi là người dũng sĩ, có sự buông bỏ bản thân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja281/pli/ms" target="_blank" rel="noopener">ja281:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja281/pli/ms" target="_blank" rel="noopener">ja281:1.1-3.4</a></span>
 </div></div>
 
 Hai bài kệ đầu nói về trái cây tên Chính Giữa: người nữ ốm nghén ăn vào sẽ sanh vua chuyển luân, và hoàng hậu được chồng yêu quý nên vua sẽ mang trái ấy về. Bài kệ thứ ba là lời người dũng sĩ: ai nỗ lực vì chủ, dám buông bỏ bản thân, thì nhận lãnh quyền lợi xứng đáng.
@@ -59,7 +59,7 @@ Hai bài kệ đầu nói về trái cây tên Chính Giữa: người nữ ốm
 <p class="viet">(451) "Người thân cận với người tốt là tốt hơn, là tốt hơn một phần. Sau khi tạo sự kết giao với một người (bằng tâm từ ái), ta đã cứu thoát một trăm người khỏi phải chết."</p>
 <p class="viet">(452) "Vì thế, này các cư dân xứ Kāsi, các người hãy lắng nghe điều này. Sau khi tạo sự kết giao với tất cả thế gian (bằng tâm từ ái), mỗi một cá nhân có thể sanh về cõi trời sau khi chết."</p>
 <p class="viet">(453) "Đại vương Kaṃsa, người cai trị thành Bārāṇasī, đã nói lời này: 'Sau khi quăng bỏ cây cung và túi tên, ta đã đạt đến sự tự chế ngự (thiền chứng).'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja282/pli/ms" target="_blank" rel="noopener">ja282:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja282/pli/ms" target="_blank" rel="noopener">ja282:1.1-3.4</a></span>
 </div></div>
 
 Người thân cận người tốt thì tốt hơn. Kết giao với một người (bằng tâm từ) đã cứu một trăm người khỏi chết; kết giao với cả thế gian thì có thể sanh cõi trời. Kệ thứ ba kể vua Kaṃsa xứ Bārāṇasī bỏ cung tên để tự chế ngự. Về tâm từ xem [từ bi](/tra-cuu/tu-bi/).
@@ -71,7 +71,7 @@ Người thân cận người tốt thì tốt hơn. Kết giao với một ngư
 <p class="viet">(454) "Trước đây, sau khi đã khuất phục các con heo rừng ở khu vực này, ông đã thực hiện việc giết chết con heo nào mập nhất, ngon nhất. Bây giờ, ông đây chỉ một mình phải trốn chạy và bực bội. Này ông cọp, phải chăng hôm nay sức mạnh của ông không hiện hữu?"</p>
 <p class="viet">(455) "Trước đây, những con heo này chạy tứ tán. Bị khốn khổ vì sợ hãi, chúng tìm kiếm nơi nương náu một cách riêng rẽ. Giờ đây, chúng kết hợp lại, cùng nhau gào thét. Hôm nay, ta khó áp chế được chúng ở nơi chúng sinh sống."</p>
 <p class="viet">(456) "Hãy tỏ sự kính nể đến các hội chúng đã được tập hợp lại, ta nói về tình bằng hữu kỳ diệu sau khi tự thân nhìn thấy. Nơi ấy, những con thú có răng nanh đã chiến thắng con cọp. Do sự hợp nhất giữa các con heo rừng mà chúng được tự do."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja283/pli/ms" target="_blank" rel="noopener">ja283:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja283/pli/ms" target="_blank" rel="noopener">ja283:1.1-3.4</a></span>
 </div></div>
 
 Ba bài kệ là cuộc đối đáp quanh con cọp: trước kia nó giết con heo béo nhất; nay bầy heo tụ lại cùng gào thét nên nó khó áp chế. Bài kệ cuối kính lễ các hội chúng hòa hợp: những con thú có nanh thắng được cọp nhờ sự hợp nhất. Bài kệ nói về sức mạnh của [hòa hợp](/tra-cuu/hoa-hop/).
@@ -83,7 +83,7 @@ Ba bài kệ là cuộc đối đáp quanh con cọp: trước kia nó giết co
 <p class="viet">(457) "Những người siêng năng gom góp được nhiều tài sản không do vận may, còn những người có nghề nghiệp hoặc không có nghề nghiệp có vận may thọ hưởng chúng."</p>
 <p class="viet">(458) "Ở tất cả các nơi, nhiều của cải sanh lên cho người đã có tạo phước (trước đây) vượt trội những chúng sinh khác, thậm chí ở một số ít trường hợp không phải là đối tượng thích hợp."</p>
 <p class="viet">(459) "Con gà trống, các viên ngọc ma-ni, các cây gậy, và những người phụ nữ có phước tướng sanh lên cho người không ác độc, đã có tạo phước (trước đây)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja284/pli/ms" target="_blank" rel="noopener">ja284:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja284/pli/ms" target="_blank" rel="noopener">ja284:1.1-3.4</a></span>
 </div></div>
 
 Người siêng năng gom góp nhiều tài sản, nhưng kẻ có vận may mới thọ hưởng. Người đã tạo phước thì của cải sanh lên ở mọi nơi, kể cả nơi không thích hợp. Kệ thứ ba kể các vật quý (gà trống, ngọc ma-ni, cây gậy, người nữ có phước tướng) sanh lên cho người không ác độc, đã tạo phước.
@@ -95,7 +95,7 @@ Người siêng năng gom góp nhiều tài sản, nhưng kẻ có vận may m�
 <p class="viet">(460) "Chúng tôi gồm ba mươi mạng sống ở hang được bảy năm. 'Chúng ta hãy hủy ánh sáng của ngọc ma-ni,' chúng tôi đã có suy nghĩ như thế."</p>
 <p class="viet">(461) "Chúng tôi càng chà xát chừng nào thì ngọc ma-ni càng trong sáng thêm. Vậy giờ đây, chúng tôi hỏi điều này: 'Ở đây, ông nghĩ việc nên làm là việc gì?'"</p>
 <p class="viet">(462) "Ngọc ma-ni này là ngọc bích, không tì vết, không vết nhơ, chói sáng, các ngươi không thể nào hủy được sự chói sáng, các heo rừng hãy lánh xa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja285/pli/ms" target="_blank" rel="noopener">ja285:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja285/pli/ms" target="_blank" rel="noopener">ja285:1.1-3.4</a></span>
 </div></div>
 
 Ba mươi con heo sống trong hang bảy năm, muốn làm mờ ánh sáng viên ngọc, nhưng càng chà xát ngọc càng trong. Lời đáp: ngọc bích không tì vết thì không thể hủy được sự chói sáng, hãy lánh xa. Bài kệ dùng hình ảnh viên ngọc cho cái tốt không bị bôi nhọ.
@@ -107,7 +107,7 @@ Ba mươi con heo sống trong hang bảy năm, muốn làm mờ ánh sáng viê
 <p class="viet">(463) "Chớ mong cầu (cuộc sống) của Sāluka, nó ăn thức ăn (vỗ béo) của kẻ sắp bị giết. Em hãy ít đòi hỏi, hãy nhai rơm rạ; điều ấy là dấu hiệu của cuộc sống thọ."</p>
 <p class="viet">(464) "Giờ đây, người khách ấy, sau khi đi đến nơi này, là người phục vụ đã được giao phó. Rồi em sẽ nhìn thấy Sāluka (bị giết chết) nằm dài với phần môi phía trên."</p>
 <p class="viet">(465) "Sau khi nhìn thấy con heo bị xẻ banh, nằm dài với phần môi phía trên, hai con bò già đã cân nhắc rằng: 'Chỉ có rơm rạ là tuyệt vời cho chúng ta.'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja286/pli/ms" target="_blank" rel="noopener">ja286:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja286/pli/ms" target="_blank" rel="noopener">ja286:1.1-3.4</a></span>
 </div></div>
 
 Lời khuyên đừng mong cuộc sống của con heo Sāluka, vì nó ăn thức ăn của kẻ sắp bị giết; hãy ít đòi hỏi, nhai rơm rạ, đó là dấu hiệu sống thọ. Khi thấy heo bị xẻ thịt, hai con bò già nghĩ: chỉ có rơm rạ là tuyệt vời cho chúng ta. Bài kệ về biết đủ, đối lại với [tham](/tra-cuu/tham/) ăn.
@@ -119,7 +119,7 @@ Lời khuyên đừng mong cuộc sống của con heo Sāluka, vì nó ăn th�
 <p class="viet">(466) "Trong số những người bị mê mờ, kẻ nhận được lợi lộc không phải là kẻ không bị điên, không phải là kẻ không nói đâm thọc, không phải là kẻ không nhảy múa, không phải là kẻ không nói lung tung; sự giáo huấn này là dành cho ngươi."</p>
 <p class="viet">(467) "Thưa Bà-la-môn, thật xấu hổ thay việc đạt được danh vọng và đạt được tài sản theo lối hành xử với sự hủy hoại hoặc với việc làm sai pháp."</p>
 <p class="viet">(468) "Và hơn nữa, vị (xuất gia) không nhà nên cầm lấy bình bát hành hạnh du sĩ, chính sự nuôi mạng ấy là tốt hơn việc tầm cầu sai pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja287/pli/ms" target="_blank" rel="noopener">ja287:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja287/pli/ms" target="_blank" rel="noopener">ja287:1.1-3.4</a></span>
 </div></div>
 
 Kệ đầu nói ngược: trong đám người mê mờ, kẻ điên, kẻ đâm thọc, kẻ nhảy múa, kẻ nói lung tung mới được lợi. Hai kệ sau chê danh vọng và tài sản có được bằng hủy hoại hay sai pháp; thà cầm bát sống không nhà còn hơn tầm cầu sai pháp. Hai kệ này lặp lại trong Ja 309 và Ja 310. Xem [chánh mạng](/tra-cuu/chanh-mang/).
@@ -131,7 +131,7 @@ Kệ đầu nói ngược: trong đám người mê mờ, kẻ điên, kẻ đâ
 <p class="viet">(469) "Những con cá trị giá hơn một ngàn, không có người nào có thể tin chuyện này. Còn đối với tôi, ở đây đã là bảy xu, tôi cũng đã mua phần cá dành riêng ấy."</p>
 <p class="viet">(470) "Sau khi cho thức ăn đến những con cá, ngài đã đề cập đến việc cúng dường đến ta. Trong khi ta nhớ lại sự cúng dường ấy, sự nể vì đã được ta thực hiện."</p>
 <p class="viet">(471) "Không có sự hưng thịnh dành cho kẻ có tâm xấu xa, và các Thiên thần cũng không cúng dường kẻ ấy, kẻ đã lừa gạt, đã làm hành động sái quấy đối với người anh trai về tài sản (thừa kế) của cha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja288/pli/ms" target="_blank" rel="noopener">ja288:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja288/pli/ms" target="_blank" rel="noopener">ja288:1.1-3.4</a></span>
 </div></div>
 
 Kệ đầu: cá trị giá hơn một ngàn, không ai tin, vậy mà tôi mua phần cá ấy chỉ với bảy xu. Kệ thứ hai: người đã cho cá ăn rồi đề cập đến việc cúng dường cho ta, nên ta nhớ đến và đáp lại bằng sự nể vì. Kệ thứ ba: kẻ có tâm xấu, lừa anh trai về tài sản của cha, thì không hưng thịnh, Thiên thần không cúng dường.
@@ -143,7 +143,7 @@ Kệ đầu: cá trị giá hơn một ngàn, không ai tin, vậy mà tôi mua 
 <p class="viet">(472) "Tâu đại vương, chúng tôi sống trong một ngôi nhà với những mong muốn khác nhau, tôi thích ân huệ là ngôi làng, còn người vợ Bà-la-môn thích một trăm bò sữa."</p>
 <p class="viet">(473) "Con trai thích cỗ xe kéo bởi ngựa thuần chủng, con gái thích bông tai ngọc ma-ni, còn đứa tớ gái hèn hạ ấy mong mỏi cái cối giã."</p>
 <p class="viet">(474) "Trẫm ban cho người Bà-la-môn ân huệ là ngôi làng, cho người vợ Bà-la-môn một trăm bò sữa, cho người con trai cỗ xe kéo bởi ngựa thuần chủng, cho người con gái bông tai ngọc ma-ni, và trẫm thí cho đứa tớ gái hèn hạ ấy cái cối giã."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja289/pli/ms" target="_blank" rel="noopener">ja289:1.1-3.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja289/pli/ms" target="_blank" rel="noopener">ja289:1.1-3.6</a></span>
 </div></div>
 
 Một nhà mà mỗi người một mong muốn: người Bà-la-môn muốn làng, người vợ muốn trăm bò sữa, con trai muốn xe ngựa, con gái muốn bông tai ngọc, đứa tớ gái muốn cái cối giã. Kệ thứ ba là lời vua ban cho đủ từng người.
@@ -155,7 +155,7 @@ Một nhà mà mỗi người một mong muốn: người Bà-la-môn muốn là
 <p class="viet">(475) "Nghe nói giới là tốt lành, giới là vô thượng ở thế gian. Hãy nhìn xem con rồng dữ tợn, có nọc độc, không bị giết chết vì 'có giới hạnh.'"</p>
 <p class="viet">(476) "Tôi đây sẽ thọ trì giới, sự an toàn đã được chứng thực ở thế gian. Người có sự thực hành lối sống của bậc Thánh được gọi là 'người có giới.'"</p>
 <p class="viet">(477) "Người có giới được các thân nhân yêu quý, và chói sáng trong số những bạn bè, khi thân này bị tan rã sẽ tái sanh vào chốn an vui."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja290/pli/ms" target="_blank" rel="noopener">ja290:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja290/pli/ms" target="_blank" rel="noopener">ja290:1.1-3.4</a></span>
 </div></div>
 
 Ba bài kệ khen giới: giới là tốt lành, vô thượng ở thế gian; con rồng dữ có nọc độc mà không bị giết vì được cho là "có giới". Người nói sẽ thọ trì giới; người có giới được thân quyến yêu quý, chói sáng giữa bạn bè, sau khi chết sanh cõi an vui. Xem [trì giới](/tra-cuu/tri-gioi/).

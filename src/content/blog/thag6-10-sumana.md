@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sau khi đạt đến sự an tịnh tối thượng, sau khi chứng ngộ trạng thái không bị chuyển dịch, vị sa-di có thiện tâm mong muốn rằng: ‘Mong rằng chớ ai biết đến tôi.’”</p>
 <p class="viet">Đại đức trưởng lão Sumana đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sumana.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu: lúc mới xuất gia, bảy tuổi, Ngài dùng thần thông chế ngự con rồng chúa có đại thần lực, rồi mang nước từ hồ lớn Anotatta về cho thầy tế độ. Đức Phật thấy và nói lời khen.

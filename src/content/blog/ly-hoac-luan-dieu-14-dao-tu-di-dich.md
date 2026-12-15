@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 14 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Khổng Tử nói: 'Người Di Địch có vua, không bằng các nước Hoa Hạ mất vua'. Mạnh Tử chê Trần Tương đổi sang học thuật của Hứa Hành rằng: 'Ta nghe dùng Hoa Hạ biến đổi Di Địch, chưa nghe dùng Di Địch biến đổi Hoa Hạ'. Ông từ lúc trẻ học đạo Nghiêu, Thuấn, Chu, Khổng, nay lại vứt bỏ mà học thuật Di Địch, chẳng phải là lầm lạc lắm sao?"</p>
 <p class="viet">Mâu Tử đáp: "Đây là những lời lẽ lúc tôi chưa hiểu đại đạo mà thôi. Ông có thể nói là thấy cái hoa mỹ của lễ chế mà tăm tối trước cái thực của đạo đức; nhìn ánh sáng đuốc đèn mà chưa thấy mặt trời nơi thiên đình. Lời Khổng Tử nói là để sửa phép đời. Lời Mạnh Kha nói là vì ghét sự chuyên nhất. Xưa Khổng Tử muốn sang ở đất Cửu Di, nói rằng: 'Quân tử ở đó thì có gì là hèn lậu?'.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

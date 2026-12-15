@@ -38,12 +38,12 @@ Lễ cúng dường xong, vị thí chủ bạch Phật, xin hồi hướng qu�
     <p class="han">莫輕小善，以為無福，<br/>水滴雖微，漸盈大器，<br/>凡福充滿，從纖纖積。</p>
     <p class="viet">Chớ chê khinh điều thiện,<br/>Cho rằng "chưa đến mình",<br/>Như nước nhỏ từng giọt,<br/>Rồi bình cũng đầy tràn.<br/>Người trí chứa đầy thiện,<br/>Do chất chứa dần dần.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Biḷālapādakaseṭṭhivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Biḷālapādakaseṭṭhivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0565a05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Mạc khinh tiểu thiện, dĩ vi vô phúc; thuỷ trích tuy vi, tiệm doanh đại khí; phàm phúc sung mãn, tùng tiêm tiêm tích.</em><br/>
 <strong>Nghĩa từ:</strong> 莫輕 <em>mạc khinh</em> = chớ coi nhẹ · 小善 <em>tiểu thiện</em> = điều lành nhỏ · 以為 <em>dĩ vi</em> = cho rằng · 無福 <em>vô phúc</em> = chẳng có phước · 水滴 <em>thuỷ trích</em> = giọt nước · 漸盈 <em>tiệm doanh</em> = dần dần đầy · 大器 <em>đại khí</em> = cái bình lớn · 纖纖積 <em>tiêm tiêm tích</em> = góp nhặt từng chút li ti.</p>
@@ -74,6 +74,6 @@ Tích truyện là phép thử sống động cho ý này. Nhúm gạo ba ngón 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp122/en/sujato](https://suttacentral.net/dhp122/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Bá hộ Chân Mèo (Biḷālapādaka); bản Việt tham khảo kinhphapcu.vn & "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Bá hộ Chân Mèo (Biḷālapādaka); bản Việt tham khảo  & "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

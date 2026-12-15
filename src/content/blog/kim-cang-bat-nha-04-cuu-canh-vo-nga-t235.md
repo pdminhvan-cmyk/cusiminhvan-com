@@ -28,7 +28,7 @@ Phần 15 (Trì kinh công đức) tiếp tục so sánh phước: bố thí th�
 <p class="han">復次，須菩提！善男子、善女人受持、讀誦此經，若為人輕賤，是人先世罪業應墮惡道，以今世人輕賤故，先世罪業則為消滅，當得阿耨多羅三藐三菩提。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, Tu-bồ-đề! Thiện nam tử, thiện nữ nhân thọ trì, độc tụng thử kinh, nhược vi nhân khinh tiện, thị nhân tiên thế tội nghiệp ưng đọa ác đạo, dĩ kim thế nhân khinh tiện cố, tiên thế tội nghiệp tắc vi tiêu diệt, đương đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề.</p>
 <p class="viet">Lại nữa, nầy Tu-Bồ-Đề! Như có trang nam-tử, thiện nữ-nhân nào, thọ-trì, đọc-tụng, kinh nầy, lại bị người khinh-tiện; thì những tội nghiệp đã gây ra trong đời trước, người ấy đáng lẽ sẽ phải đọa vào ác-đạo, nhưng bởi trong đời nay, bị người khinh-tiện, nên tội-nghiệp đã gây ra trong đời trước đó, liền được tiêu-diệt, người ấy sẽ đặng đạo Vô-thượng Chánh-đẳng Chánh-giác.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750c24–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750c24–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này trả lời một thắc mắc rất đời thường: tại sao người tu tập, đọc tụng kinh, sống tử tế, mà vẫn bị người khác coi thường? Kinh không phủ nhận điều đó xảy ra; kinh đặt nó trong một cách nhìn khác: sự khinh chê ấy chính là một phần nghiệp cũ đang **trả nhẹ** — đáng lẽ phải chịu nặng hơn (đọa ác đạo), nay chỉ còn bị người coi thường.
@@ -48,7 +48,7 @@ Cuối phần 16, Phật nói nếu kể hết công đức của người thọ
 <p class="viet">Đức Phật bảo ông Tu-Bồ-Đề: "Trang thiện-nam, người thiện-nữ, phát tâm Vô-thượng Chánh-đẳng Chánh-giác đó, thời phải sanh-tâm như vầy: Ta phải diệt-độ tất cả chúng-sanh, diệt-độ tất cả chúng-sanh xong, mà không có một chúng-sanh nào thiệt diệt-độ.</p>
 <p class="viet">Bởi vì sao? Nầy Tu-Bồ-Đề! Nếu Bồ-tát mà còn có tướng ngã; tướng nhân, tướng chúng-sanh, tướng thọ-giả thời chính là chẳng phải Bồ-tát.</p>
 <p class="viet">Vì cớ sao? Nầy Tu-Bồ-Đề! Vì thiệt ra không có pháp chi phát-tâm Vô-thượng Chánh-đẳng Chánh-giác cả?</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751a08–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751a08–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 So với lần hỏi đầu (xem [Bài 1](/blog/kim-cang-bat-nha-01-phap-hoi-t235/)), câu hỏi giống hệt, câu trả lời gần giống, nhưng có thêm một câu cuối: "thật không có pháp nào gọi là phát tâm Vô thượng Chánh đẳng Chánh giác".
@@ -64,7 +64,7 @@ Lần đầu, kinh gỡ chấp về **đối tượng**: chúng sinh được đ
 <p class="viet">Nầy Tu-Bồ-Đề! Nếu còn có pháp nào mà đức Như-Lai được Vô-thượng Chánh-đẳng Chánh-giác, thời đức Phật Nhiên-Đăng bèn chẳng thọ-ký cho Ta rằng: "Ông ở đời sau sẽ được thành Phật hiệu là Thích-Ca Mâu-Ni."</p>
 <p class="viet">Bởi thiệt không có pháp chi để được Vô-thượng Chánh-đẳng Chánh-giác, cho nên đức Phật Nhiên-Đăng đã thọ ký cho Ta, mà nói lời nầy:</p>
 <p class="viet">"Ông ở đời sau sẽ được thành Phật hiệu là Thích-Ca Mâu-Ni." Bởi vì sao? Vì Như-Lai đó chính là nghĩa các pháp như-như.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751a20–a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751a20–a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Lập luận ở đây đảo ngược suy nghĩ thông thường. Ta thường nghĩ: vì Bồ-tát *đã đạt được* một điều gì, nên mới được thọ ký thành Phật. Kinh nói ngược lại: **chính vì không có pháp nào để đạt được**, nên mới được thọ ký. Nếu khi ấy Bồ-tát còn thấy "ta có một thành tựu", thì cái thấy ấy chưa phải cái thấy của một vị Phật tương lai.
@@ -84,7 +84,7 @@ Ngay sau đó kinh thêm một câu rộng mở: "tất cả pháp đều là Ph
 <p class="viet">Nầy Tu-Bồ-Đề! Nếu Bồ-tát nói như thế nầy: Ta phải trang-nghiêm Phật-độ, thời vị ấy không gọi là bực Bồ-tát.</p>
 <p class="viet">Bởi vì sao? Vì Như-Lai nói trang-nghiêm Phật độ đó, chính chẳng phải trang-nghiêm, đó tạm gọi là trang-nghiêm.</p>
 <p class="viet">Nầy Tu-Bồ-Đề! Nếu Bồ-tát thông-đạt được lý không-ngã, không-pháp đó, thời Như-Lai gọi là thiệt phải bực Bồ-tát.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751b05–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751b05–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai lời tuyên bố nghe rất "Bồ-tát" — "ta sẽ độ vô lượng chúng sinh", "ta sẽ trang nghiêm cõi Phật" — lại bị kinh nói là "không gọi là Bồ-tát". Vấn đề không nằm ở việc độ sinh hay trang nghiêm, mà ở chữ **"ta sẽ"**. Khi lý tưởng cao đẹp nhất được nói với một cái "ta" đứng giữa, lý tưởng ấy đã trở thành một dự án của bản ngã.
@@ -99,7 +99,7 @@ Phần 18 (Nhất thể đồng quán) mở bằng một loạt câu hỏi ngắ
 <p class="han">佛告須菩提：爾所國土中，所有眾生若干種心，如來悉知。何以故？如來說諸心，皆為非心，是名為心。所以者何？須菩提！過去心不可得，現在心不可得，未來心不可得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tu-bồ-đề: Nhĩ sở quốc thổ trung, sở hữu chúng sinh nhược can chủng tâm, Như Lai tất tri. Hà dĩ cố? Như Lai thuyết chư tâm, giai vi phi tâm, thị danh vi tâm. Sở dĩ giả hà? Tu-bồ-đề! Quá khứ tâm bất khả đắc, hiện tại tâm bất khả đắc, vị lai tâm bất khả đắc.</p>
 <p class="viet">Đức Phật bảo ông Tu-Bồ-Đề: "Bao nhiêu thứ tâm-niệm của tất cả chúng-sanh trong ngần ấy cõi nước, đức Như-Lai đều biết rõ. Bởi vì sao? Vì đức Như-Lai nói các thứ tâm đều là chẳng-phải-tâm, đó gọi là tâm. Vì cớ sao thế? Nầy Tu-Bồ-Đề! Tâm quá-khứ không có chi mà đặng, tâm hiện-tại không có chi mà đặng, tâm vị-lai không có chi mà đặng.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751b24–b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751b24–b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu "quá khứ tâm bất khả đắc, hiện tại tâm bất khả đắc, vị lai tâm bất khả đắc" (<span class="han">過去心不可得，現在心不可得，未來心不可得</span>) là một trong những câu Kim Cang được trích dẫn nhiều nhất, nhất là trong Thiền tông.
@@ -147,5 +147,5 @@ Lời mời thực tập: thử quan sát một ý nghĩ từ lúc khởi đến
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 750c07–751c04 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0235_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">Thư Viện Hoa Sen</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 750c07–751c04 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">Thư Viện Hoa Sen</a>. Chính tả giữ theo nguồn.

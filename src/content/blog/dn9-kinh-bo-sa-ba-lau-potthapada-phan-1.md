@@ -185,5 +185,5 @@ Phần sau sẽ đi vào câu hỏi Poṭṭhapāda đặt ra tiếp: tưởng c
 
 ## Nguồn tham khảo
 
-- **Pāli DN 9:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn9/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn9</a>.
-- **Bản Việt DN 9:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn9/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn9/vi/minh_chau</a>.
+- **Pāli DN 9:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn9/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 9:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn9/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

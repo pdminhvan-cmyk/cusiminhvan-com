@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 4.3 nói gì?", a: "Kẻ thù có thể làm hại người thù, nhưng cái tâm được hướng sai lạc còn làm hại mình nhiều hơn thế. Kinh không giải thích thêm về nhân duyên cái chết." }
   - { q: "Bài kệ này có trong Pháp Cú không?", a: "Có. Theo SuttaCentral, bài kệ tương đương Pháp Cú 42 trong phẩm Tâm, và Udānavarga 31." }
   - { q: "Ud 4.3 có kinh tương đương không?", a: "Theo SuttaCentral: Pháp Cú 42 (phẩm Tâm, Dhp 33-43) và Udānavarga 31 (bản Phạn, bản Tạng). Trên site có bài Pháp Cú 42." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.3"
 draft: false
 index: false
 ---
@@ -64,7 +64,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Bạch Thế Tôn, hôm nay chúng Tỷ-kheo với đức Phật là vị dẫn đầu đã được người chăn bò ấy tự tay mời ăn và làm cho thỏa mãn với cơm sữa đặc và bơ tươi. Người chăn bò ấy, bạch Thế Tôn, đã bị một người đoạt mạng sống tại biên giói của làng.</p>
 <p class="viet">Thế Tôn sau khi biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>3. Nếu có độc ác gì,<br/>Kẻ thù hại người thù,<br/>Tâm định hướng tà vạy,<br/>Còn làm ác hơn nữa.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

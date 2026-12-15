@@ -62,7 +62,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Khi Ngài đang còn tại tiền, và luôn cả khi Ngài đã tịch diệt, khi tâm bằng nhau thì quả báo bằng nhau. Các chúng sanh đi đến cảnh giới an vui do các yếu tố ở sự quyết định của tâm.</p>
 <p class="viet">Thật vậy, các đức Như Lai hiện khởi vì lợi ích của số đông; sau khi thực hiện sự phục vụ đến quý Ngài, các thí chủ đi đến cõi Trời.”</p>
 <p class="viet">Thiên Cung Màu Vàng.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv47/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv47/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv47/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv47/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv47/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv47/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

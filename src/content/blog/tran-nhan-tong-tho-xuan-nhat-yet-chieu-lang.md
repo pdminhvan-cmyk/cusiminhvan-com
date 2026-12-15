@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">衣冠七品通。</p>
 <p class="viet">白頭軍士在，</p>
 <p class="viet">往往說元豐。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_nh%E1%BA%ADt_y%E1%BA%BFt_Chi%C3%AAu_L%C4%83ng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_nh%E1%BA%ADt_y%E1%BA%BFt_Chi%C3%AAu_L%C4%83ng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân nhật yết Chiêu Lăng, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Tì hổ thiên môn túc,</p>
 <p class="viet">Y quan thất phẩm thông.</p>
 <p class="viet">Bạch đầu quân sĩ lại,</p>
 <p class="viet">Vãng vãng thuyết Nguyên Phong.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_nh%E1%BA%ADt_y%E1%BA%BFt_Chi%C3%AAu_L%C4%83ng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_nh%E1%BA%ADt_y%E1%BA%BFt_Chi%C3%AAu_L%C4%83ng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân nhật yết Chiêu Lăng, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Quân thị vệ như hùm gấu, trước nghìn cửa đứng nghiêm túc,</p>
 <p class="viet">Áo mũ các quan đủ cả bảy phẩm.</p>
 <p class="viet">Người lính già đầu bạc còn đến ngày nay,</p>
 <p class="viet">Thường kể lại chuyện đời Nguyên Phong.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_nh%E1%BA%ADt_y%E1%BA%BFt_Chi%C3%AAu_L%C4%83ng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_nh%E1%BA%ADt_y%E1%BA%BFt_Chi%C3%AAu_L%C4%83ng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

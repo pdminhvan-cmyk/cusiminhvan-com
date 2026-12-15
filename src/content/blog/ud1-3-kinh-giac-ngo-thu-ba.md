@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 1.3 khác hai kinh trước ra sao?", a: "Hai kinh trước nói về sự hết nghi; bài này nói vị Bà-la-môn quét sạch ma quân, đứng vững, như mặt trời chiếu sáng khắp hư không." }
   - { q: "Ma quân ở đây là gì?", a: "Là hình ảnh các thế lực của Ma vương, tức những gì trói buộc chúng sinh trong sinh tử; người đã giác ngộ vượt khỏi chúng." }
   - { q: "Ud 1.3 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1), Mahāvastu, Udānavarga 33, SF 259 và các bản Hán T 212.34, T 213.33." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.3"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Bản Việt dẫn trọn; phần Pāli dẫn đoạn mở đầu và bài kệ 
 <p class="viet">Một thời Thế Tôn ở Uruvelà, trên bờ sông Neranjarà, dưới gốc cây Bồ-đề, khi mới chứng Chánh Ðẳng Giác. Lúc bấy giờ Thế Tôn trong bảy ngày, ngồi trong một thế ngồi Kiết-già, thọ hưởng lạc giải thoát. Rồi Thế Tôn, sau bảy ngày, ra khỏi định ấy, trong đêm canh cuối cùng, khéo thuận chiều và nghịch chiều tác ý lý duyên khởi: "Do cái này có mặt, cái kia hiện hữu. Do cái này sanh, cái kia sanh. Do cái này không có mặt, cái kia không hiện hữu. Do cái này diệt, cái kia diệt". Tức là duyên vô minh có các hành. Duyên các hành có thức... Duyên sanh, có già chết, sầu bi khổ ưu não. Như vậy là tập khởi của khổ uẩn này. Do đoạn diệt, ly tham, vô minh không có dư tàn, nên các hành diệt. Do các hành diệt, nên thức diệt... Như vậy là đoạn diệt của khổ uẩn này".</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>3. Thật sự khi các pháp<br/>Có mặt, hiện khởi lên,<br/>Ðối với vị Bà-la-môn,<br/>Nhiệt tâm hành thiền định,<br/>Quét sạch các ma quân,<br/>Vị ấy đứng, an trú,<br/>Như ánh sáng mặt trời,<br/>Chói sáng khắp hư không.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

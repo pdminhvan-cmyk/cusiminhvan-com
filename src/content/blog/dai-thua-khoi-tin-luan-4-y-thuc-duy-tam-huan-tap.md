@@ -13,7 +13,7 @@ faq:
   - { q: "Câu tam giới duy tâm trong Khởi tín luận nói gì?", a: "Luận nói ba cõi hư ngụy chỉ do tâm tạo, lìa tâm thì không có cảnh giới sáu trần; mọi pháp như bóng trong gương, tâm sinh thì các pháp sinh, tâm diệt thì các pháp diệt." }
   - { q: "Nếu tâm diệt thì làm sao còn tương tục?", a: "Luận trả lời: cái diệt chỉ là tướng của tâm, không phải thể của tâm. Như gió nương nước mà có tướng động; gió dừng thì động diệt, nước không diệt. Vô minh diệt thì tướng tâm diệt theo, tâm trí không diệt." }
   - { q: "Huân tập trong Khởi tín luận là gì?", a: "Huân tập như xông hương vào áo: áo vốn không thơm, xông lâu thì có mùi. Vô minh xông vào chân như nên có tướng nhiễm; chân như xông vào vô minh nên có dụng tịnh. Nhờ vậy cả đường mê lẫn đường tu đều không dứt." }
-source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info); đoạn huân tập: bản dịch của trang"
+source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải; đoạn huân tập: bản dịch của trang"
 draft: false
 index: false
 ---
@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là bài 4/6 của loạt Đại thừa khởi tín luận (T1666, Ngài Chân Đế dịch). Sau giác và bất giác ở [bài 3](/blog/dai-thua-khoi-tin-luan-3-a-le-da-giac-bat-giac/), luận giải thích *nhân duyên sinh diệt*: tâm, ý, ý thức chuyển ra sao, và vì sao vẫn có thể quay về. Ba khối đầu dùng bản **Chân Hiền Tâm dịch và giải** (thientruclam.info). Trang chưa tìm được bản Việt trực tuyến của Chân Hiền Tâm cho đoạn huân tập, nên hai khối cuối là **bản dịch của trang**, dịch từ chữ Hán CBETA.
+Đây là bài 4/6 của loạt Đại thừa khởi tín luận (T1666, Ngài Chân Đế dịch). Sau giác và bất giác ở [bài 3](/blog/dai-thua-khoi-tin-luan-3-a-le-da-giac-bat-giac/), luận giải thích *nhân duyên sinh diệt*: tâm, ý, ý thức chuyển ra sao, và vì sao vẫn có thể quay về. Ba khối đầu dùng bản **Chân Hiền Tâm dịch và giải**. Trang chưa tìm được bản Việt trực tuyến của Chân Hiền Tâm cho đoạn huân tập, nên hai khối cuối là **bản dịch của trang**, dịch từ chữ Hán CBETA.
 
 ## Tâm, ý và năm tên của ý
 
@@ -30,7 +30,7 @@ index: false
 <p class="han">復次，生滅因緣者，所謂眾生依心，意、意識轉故。此義云何？以依阿梨耶識說有無明不覺而起，能見、能現、能取境界，起念相續，故說為意。此意復有五種名。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, sinh diệt nhân duyên giả, sở vị chúng sinh y tâm, ý, ý thức chuyển cố. Thử nghĩa vân hà? Dĩ y A-lê-da thức thuyết hữu vô minh bất giác nhi khởi, năng kiến, năng hiện, năng thủ cảnh giới, khởi niệm tương tục, cố thuyết vi (vị) ý. Thử ý phục hữu ngũ chủng danh.</p>
 <p class="viet">Lại nữa, NHÂN DUYÊN SANH DIỆT là, chúng sanh nương tâm ý, ý thức mà chuyển. Nghĩa ấy thế nào? Vì y nơi thức Alaida nói có vô minh, bất giác mà khởi hay thấy, hay hiện, hay thủ cảnh giới, khởi niệm tương tục nên nói là ý. Ý này có 5 tên.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1666, p.577b03-b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a>) · Việt: Chân Hiền Tâm dịch và giải (<a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">thientruclam.info</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1666, p.577b03-b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a>) · Việt: Chân Hiền Tâm dịch và giải (<a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Năm tên ấy là nghiệp thức, chuyển thức, hiện thức, trí thức và tương tục thức (p.577b06-b16). Hiện thức được ví *như gương sáng hiện các sắc tượng*: năm trần tới đâu thì hiện tới đó, không trước không sau. Tương tục thức giữ nghiệp thiện ác quá khứ không mất và làm chín quả khổ vui hiện tại, vị lai. Cách chia này khác hệ tám thức của [Duy thức](/tra-cuu/duy-thuc/), nhưng cùng một mối quan tâm: giải thích sự liên tục của nghiệp mà không cần một cái ngã.
@@ -41,7 +41,7 @@ Năm tên ấy là nghiệp thức, chuyển thức, hiện thức, trí thức 
 <p class="han">是故三界虛偽唯心所作，離心則無六塵境界。此義云何？以一切法皆從心起妄念而生，一切分別即分別自心，心不見心無相可得。當知世間一切境界，皆依眾生無明妄心而得住持，是故一切法，如鏡中像無體可得，唯心虛妄。以心生則種種法生，心滅則種種法滅故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố tam giới hư ngụy duy tâm sở tác, ly tâm tắc vô lục trần cảnh giới. Thử nghĩa vân hà? Dĩ nhất thiết pháp giai tùng tâm khởi vọng niệm nhi sinh, nhất thiết phân biệt tức phân biệt tự tâm, tâm bất kiến tâm vô tướng khả đắc. Đương tri thế gian nhất thiết cảnh giới, giai y chúng sinh vô minh vọng tâm nhi đắc trụ trì, thị cố nhất thiết pháp, như kính trung tượng vô thể khả đắc, duy tâm hư vọng. Dĩ tâm sinh tắc chủng chủng pháp sinh, tâm diệt tắc chủng chủng pháp diệt cố.</p>
 <p class="viet">Cho nên tam giới hư ngụy chỉ do tâm tạo. Lìa tâm thì không có cảnh giới 6 trần.<br>Nghĩa ấy thế nào? Vì tất cả pháp đều từ tâm khởi vọng niệm mà sanh. Tất cả phân biệt tức phân biệt tự tâm. Tâm chẳng thấy tâm, không tướng có thể được. Phải biết, tất cả cảnh giới ở thế gian đều nương nơi vọng tâm vô minh của chúng sanh mà được tồn tại. Cho nên, tất cả pháp như bóng trong gương, không có cái thể để nắm bắt, duy tâm hư vọng. Vì tâm sanh thì mọi thứ pháp sanh, tâm diệt thì mọi thứ pháp diệt.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1666, p.577b16-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a>) · Việt: Chân Hiền Tâm dịch và giải (<a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">thientruclam.info</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1666, p.577b16-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a>) · Việt: Chân Hiền Tâm dịch và giải (<a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu cuối <span class="han">心生則種種法生，心滅則種種法滅</span> <span class="hanviet-inline">(tâm sinh tắc chủng chủng pháp sinh, tâm diệt tắc chủng chủng pháp diệt)</span> về sau rất quen thuộc trong Thiền tông. Chữ *duy tâm* ở đây gắn với *hư ngụy*: điều luận muốn nói là cảnh giới do vọng tâm dựng lên không có thể thật, chứ không phải một học thuyết rằng chỉ có tâm là vật duy nhất tồn tại. So với [Duy thức nhị thập luận](/blog/duy-thuc-nhi-thap-luan-1-tung-1-6-giac-mong/), nơi Thế Thân lập luận bằng ví dụ giấc mộng, Khởi tín luận dùng ví dụ bóng trong gương.
@@ -52,7 +52,7 @@ Câu cuối <span class="han">心生則種種法生，心滅則種種法滅</spa
 <p class="han">問曰：若心滅者，云何相續？若相續者，云何說究竟滅？答曰：所言滅者，唯心相滅，非心體滅。如風依水而有動相。若水滅者，則風相斷絕無所依止。以水不滅，風相相續，唯風滅故動相隨滅，非是水滅。無明亦爾，依心體而動，若心體滅，則眾生斷絕無所依止。以體不滅，心得相續，唯癡滅故心相隨滅，非心智滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vấn viết: Nhược tâm diệt giả, vân hà tương tục? Nhược tương tục giả, vân hà thuyết cứu cánh diệt? Đáp viết: Sở ngôn diệt giả, duy tâm tướng diệt, phi tâm thể diệt. Như phong y thủy nhi hữu động tướng. Nhược thủy diệt giả, tắc phong tướng đoạn tuyệt vô sở y chỉ. Dĩ thủy bất diệt, phong tướng tương tục, duy phong diệt cố động tướng tùy diệt, phi thị thủy diệt. Vô minh diệc nhĩ, y tâm thể nhi động, nhược tâm thể diệt, tắc chúng sinh đoạn tuyệt vô sở y chỉ. Dĩ thể bất diệt, tâm đắc tương tục, duy si diệt cố tâm tướng tùy diệt, phi tâm trí diệt.</p>
 <p class="viet">Hỏi: Nếu tâm diệt làm sao tương tục? Nếu tương tục vì sao nói rốt ráo diệt?<br>Đáp: Nói diệt, chỉ là tướng của tâm diệt, chẳng phải thể của tâm diệt. Như gió nương nước mà có tướng động. Nếu nước diệt thì tướng gió đoạn dứt không có chỗ y chỉ. Vì nước chẳng diệt, tướng gió tương tục. Chỉ là gió diệt mà tướng động diệt theo, chẳng phải nước diệt. Vô minh cũng vậy, nương nơi thể của tâm mà động. Nếu thể của tâm diệt thì chúng sanh đoạn dứt, không có chỗ y chỉ. Vì thể chẳng diệt mà tâm được tương tục. Chỉ là si diệt nên tướng của tâm diệt theo, chẳng phải tâm trí diệt.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1666, p.578a05-a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a>) · Việt: Chân Hiền Tâm dịch và giải (<a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">thientruclam.info</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1666, p.578a05-a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a>) · Việt: Chân Hiền Tâm dịch và giải (<a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu hỏi này chặn hai lối hiểu lệch: hiểu *diệt* là tâm biến mất hoàn toàn (đoạn kiến), hoặc hiểu *tương tục* là còn một cái gì nguyên vẹn chịu luân hồi (thường kiến). Luận lặp lại ví dụ gió và nước của [bài 3](/blog/dai-thua-khoi-tin-luan-3-a-le-da-giac-bat-giac/): cái diệt là si, là động, không phải là nước.
@@ -117,6 +117,6 @@ Có Phật tánh chưa đủ: cần duyên bên ngoài là thầy, bạn, giáo 
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1666, 大乘起信論 - <a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Chân Hiền Tâm dịch và giải, trang *Hiển thị Chánh nghĩa - Nhân duyên sanh diệt* - <a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">thientruclam.info</a>; đoạn p.578a14-a21 và p.578c04-c08 là bản dịch của trang.
+- **Bản Việt:** Chân Hiền Tâm dịch và giải, trang *Hiển thị Chánh nghĩa - Nhân duyên sanh diệt* - <a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-" target="_blank" rel="noopener">bản gốc</a>; đoạn p.578a14-a21 và p.578c04-c08 là bản dịch của trang.
 - **Học thuật:** <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Wikipedia, Awakening of Faith in the Mahayana</a>.
 - **Đối chiếu:** MN 2, MN 18, MN 43.

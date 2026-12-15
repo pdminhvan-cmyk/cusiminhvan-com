@@ -49,7 +49,7 @@ Nidānakathā kể cùng sự việc vào ngày thứ 49, với hai thương nh�
 
 <div class="kinh"><div class="kinh-head">Nidānakathā: quy y và nhận tóc - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">Dve bhātaro vāṇijā buddhañca dhammañca saraṇaṃ gantvā dvevācikā upāsakā ahesuṃ. Atha nesaṃ ‘‘ekaṃ no, bhante, paricaritabbaṭṭhānaṃ dethā’’ti vadantānaṃ dakkhiṇahatthena attano sīsaṃ parāmasitvā kesadhātuyo adāsi.</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 Diễn ý: hai anh em thương nhân quy y Phật và Pháp, thành cư sĩ hai lời quy y. Khi họ thưa xin một chỗ để phụng sự, Ngài lấy tay phải vuốt đầu và cho họ tóc; về thành của mình, họ đặt tóc trong hộp vàng và dựng tháp.
 
@@ -131,7 +131,7 @@ Diễn ý: hai anh em thương nhân quy y Phật và Pháp, thành cư sĩ hai 
 
 ## Nguồn tham khảo
 
-- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka 4 (pli-tv-kd1): Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali (suttacentral.net). Chưa có bản Việt Minh Châu; diễn ý không phải bản dịch.
+- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka 4 (pli-tv-kd1): Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali. Chưa có bản Việt Minh Châu; diễn ý không phải bản dịch.
 - Jātaka-aṭṭhakathā, Nidānakathā (Santikenidāna): bản Chaṭṭha Saṅgāyana của VRI. Diễn ý không phải bản dịch.
 - Tứ Phần Luật (T1428) quyển 31; Ngũ Phần Luật (T1421) quyển 15; Phật Bản Hạnh Tập Kinh (T190) phẩm 35: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.
 - Lalitavistara ch. 24 (ed. P. L. Vaidya): GRETIL.

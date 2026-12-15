@@ -35,12 +35,12 @@ Các đệ tử khóc than, đến đảnh lễ Đức Phật mà vẫn còn kh�
     <p class="han">欲態不出，<br/>思正乃語，<br/>心無貪愛，<br/>必截流渡。</p>
     <p class="viet">Ước vọng pháp ly ngôn<br/>Ý cảm xúc thượng quả<br/>Tâm thoát ly các dục,<br/>Xứng gọi bậc Thượng Lưu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Ekaanāgāmittheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ekaanāgāmittheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hảo Hỷ 好喜品 (T04 no210, T 0567c23-24).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dục thái bất xuất, tư chánh nãi ngữ, tâm vô tham ái, tất tiệt lưu độ.</em><br/>
 <strong>Nghĩa từ:</strong> 欲態 <em>dục thái</em> = dáng vẻ ham muốn · 不出 <em>bất xuất</em> = không lộ ra · 思正 <em>tư chánh</em> = suy nghĩ chân chánh · 乃語 <em>nãi ngữ</em> = rồi mới nói · 心無貪愛 <em>tâm vô tham ái</em> = lòng không tham ái · 截流 <em>tiệt lưu</em> = cắt ngang dòng · 渡 <em>độ</em> = vượt qua bờ</p>
@@ -70,6 +70,6 @@ Câu chuyện có một nét rất người: vị Trưởng lão im lặng khôn
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ: [suttacentral.net/t210.24/lzh](https://suttacentral.net/t210.24/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ: [suttacentral.net/t210.24/lzh](https://suttacentral.net/t210.24/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp218/en/sujato](https://suttacentral.net/dhp218/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ekaanāgāmittheravatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

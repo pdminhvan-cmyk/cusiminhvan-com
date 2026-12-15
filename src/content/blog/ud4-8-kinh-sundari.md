@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật ứng xử thế nào?", a: "Ngài nói tiếng đồn chỉ tồn tại một tuần, và dạy các Tỳ-kheo đáp lại người mắng nhiếc bằng một bài kệ: người nói lời không thật và người làm rồi nói không làm đều đi đến địa ngục. Sau một tuần tiếng đồn biến mất." }
   - { q: "Lời cảm hứng cuối kinh nói gì?", a: "Người không chế ngự dùng lời đâm người khác như voi ra trận bị tên đâm; Tỳ-kheo nghe lời thô ác hãy chịu đựng, tâm không hiềm hận." }
   - { q: "Bài kệ về người nói láo có ở đâu khác?", a: "Cùng bài kệ ấy là Pháp Cú 306. SuttaCentral còn ghi Kinh Kokālika (Kinh Tập 3.10), Phật Tự Thuyết 2.4, Itivuttaka 48, bản Hán T210, T212, T213 và Udānavarga 8." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.8"
 draft: false
 index: false
 ---
@@ -77,7 +77,7 @@ Toàn bộ kinh, hai bài kệ:
 <p class="viet">- Thật vi diệu thay, bạch Thế Tôn! Thật hy hữu thay, bạch Thế Tôn! Bạch Thế Tôn, thật là khéo nói, lời này của Thế Tôn: "Này các Tỷ-kheo, tiếng đồ này sẽ không tồn tại lâu dài, chỉ có một tuần thôi, sau một tuần sẽ biến mất". Bạch Thế Tôn, tiếng đồn ấy đã biến mất.</p>
 <p class="viet">Rồi Thế Tôn sau khi rõ biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>9. Người không biết chế ngự,<br/>Với lời đâm người khác,<br/>Giống như voi bị đâm,<br/>Khi tham gia chiến trận.<br/>Nghe những lời thô ác,<br/>Tỷ-kheo hãy chịu đựng,<br/>Giữ gìn không nói lên,<br/>Tâm không có hiềm hận.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

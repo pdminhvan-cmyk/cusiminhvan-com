@@ -12,8 +12,8 @@ heroAlt: "Vị ni nhắm mắt ngồi thiền dưới gốc cây đa lớn - Ph�
 faq:
   - { q: "Iti 94 dạy quán sát như thế nào?", a: "Quán sát sao cho thức không tán loạn, không tản rộng ra ngoại trần, không trú trước nội trần, không chấp thủ." }
   - { q: "Kết quả của cách quán sát trong Iti 94 là gì?", a: "Không còn sự sanh khởi, tập khởi của khổ về sanh, già, chết trong tương lai; vị ấy không tái sanh." }
-  - { q: "Iti 94 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti94"
+  - { q: "Iti 94 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti94"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Tathā tathā, bhikkhave, bhikkhu upaparikkheyya yathā yathāssa upaparikkhato bahiddhā cassa viññāṇaṁ avikkhittaṁ avisaṭaṁ ajjhattaṁ asaṇṭhitaṁ anupādāya na paritasseyya.<br/>Bahiddhā, bhikkhave, viññāṇe avikkhitte avisaṭe sati ajjhattaṁ asaṇṭhite anupādāya aparitassato āyatiṁ jātijarāmaraṇadukkhasamudayasambhavo na hotī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Sattasaṅgappahīnassa, netticchinnassa bhikkhuno;<br/>Vikkhīṇo jātisaṁsāro, natthi tassa punabbhavo”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Pañcamaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, Tỷ-kheo cần phải quán sát một cách như thế nào, như thế nào, do quán sát như vậy, thức của vị ấy đối với ngoại trần không có tán loạn, không có tản rộng, tâm không trú trước nội trần, không chấp thủ, không bị khủng bố, sẽ không có sự sanh khởi, sự tập khởi của khổ về sanh gìa, chết, trong tương lai.</p>
 <p class="viet"><em>Tỷ-kheo đã đoạn tận,<br/>Cả bảy loại trói buộc,<br/>Ðã chấm dứt sợi dây,<br/>Vòng sanh tử luân chuyển,<br/>Ðã đoạn tận chặn đứng,<br/>Vị ấy không tái sanh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti94/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti94/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti94/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

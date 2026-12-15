@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 35 Lục Độ Tập Kinh: Chiếc chậu vàng v�
 faq:
   - { q: "Chuyện 35 Lục Độ Tập Kinh kể gì?", a: "Hai cậu cháu đi buôn." }
   - { q: "Chuyện 35 thuộc ba-la-mật nào?", a: "Thuộc chương Giới độ vô cực (chuyện 27–41), minh họa hạnh trì giới của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Thuở xưa, Bồ-tát, thân làm người phàm, quy mạng ba ngôi báu, giữ giới không thiếu sót, cùng người cậu đi buôn bán để nuôithân. Họ đến một nước xa lạ kia, người cậu qua sông trước, nghỉ tạm ở nhà một người mẹ góa. Trong nhà có một cô gái nhỏ, thưa với mẹ:</p>
 <p class="viet">-Sau nhà có cái chậu rửa, có thể đem đổi cho người lái buôn để lấy ngọc trắng.</p>
 <p class="viet">Người mẹ thuận theo ý con gái, đem bày ra. Người lái buôn dùng dao cạo thử, thì thấy quả thật là vật báu, nhưng giả vờ quăng xuống đất nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 35 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Bồ-tát giữ tín nên được của báu, Điều-đạt gian tham phải bị mất mạng. Người cháu ấy là thân Ta, người cậu là Điều-đạt. Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Giới không nói dối và không gian lận trong buôn bán, kể bằng m�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_004).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 4).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
+- Việt: Kinh Lục Độ Tập. (quyển 4).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -56,7 +56,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Này kẻ xấu xa, một cách hợp lẽ đối với ngươi. Tổng cộng là đầy đủ sáu mươi ngàn quả búa tạ rơi xuống đầu của ngươi; và chúng làm vỡ cái đầu (của ngươi).”</p>
 <p class="viet">Chuyện Ngạ Quỷ với Sáu Mươi Ngàn Quả Búa Tạ là thứ mười sáu.</p>
 <p class="viet">Đại Phẩm là thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv51/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv51/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv51/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv51/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv51/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv51/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

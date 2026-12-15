@@ -35,12 +35,12 @@ Về tinh xá, các Sa-di kể lại và nói mình không giận. Các Tỳ-khe
     <p class="viet">Thân thiện giữa thù địch<br/>Ôn hòa giữa hung hăng.<br/>Không nhiễm, giữa nhiễm trước,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">避爭不爭，犯而不慍，<br/>惡來善待，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Sāmaṇerānaṁvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sāmaṇerānaṁvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.24 (T 0572c26-27; SC Verse 651).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tị tranh bất tranh, phạm nhi bất uấn, ác lai thiện đãi, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 避爭 <em>tị tranh</em> = tránh chỗ tranh giành · 不爭 <em>bất tranh</em> = không tranh · 犯 <em>phạm</em> = bị xúc phạm · 不慍 <em>bất uấn</em> = không giận · 惡來 <em>ác lai</em> = điều ác đến · 善待 <em>thiện đãi</em> = đối lại bằng điều lành · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -70,6 +70,6 @@ Với người học, bài kệ không đòi ta phải tránh mọi chỗ va ch�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp406/en/sujato](https://suttacentral.net/dhp406/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sāmaṇerānaṁvatthu" (chuyện các Sa-di); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sāmaṇerānaṁvatthu" (chuyện các Sa-di); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

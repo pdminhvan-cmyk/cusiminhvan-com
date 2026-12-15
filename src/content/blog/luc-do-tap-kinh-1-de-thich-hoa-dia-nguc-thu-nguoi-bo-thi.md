@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 1 Lục Độ Tập Kinh: Đế Thích hóa địa
 faq:
   - { q: "Chuyện 1 Lục Độ Tập Kinh kể gì?", a: "Đế Thích sợ công đức của một vị Bồ-tát ưa bố thí sẽ làm lung lay ngôi vị của mình, nên hóa ra cảnh địa ngục và nói rằng người bố thí khi chết phải vào ngục Thái Sơn." }
   - { q: "Chuyện 1 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org) · Lê Mạnh Thát dịch (thuvienphatviet.com)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt) · Lê Mạnh Thát dịch"
 index: false
 ---
 
@@ -38,13 +38,13 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Xưa có vị Bồ-tát lòng thông nẻo chánh, thấy đời vô thường, mạng sống khó giữ nên đem hết của cải bố thí. Trời Đế Thích thấy Bồ-tát đem lòng Từ nuôi dưỡng muôn loài, bố thí cứu giúp mọi người, công cao vòi vọi, đức dội mười phương, ông sợ Bồ-tát đoạt mất ngôi vị của mình nên hóa ra cảnh địa ngục trước mặt Ngài, rồi hiện đến nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 1 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xưa có Bồ tát, lòng rõ lẽ chân, thấy đời vô thường, mạng sang khó giữ, đem hết của cải bố thí. Trời Đế Thích thấy Bồ tát thương nuôi quần sinh, bố thí cứu người, công cao vòi vọi, đức cảm mười phương, sợ đoạt ngôi mình, nên hóa địa ngục hiện ở trước mặt, nói rằng: “Bố thí cứu người khi chết hồn linh đọa vào địa ngục núi Thái, muôn độc nấu đốt.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -57,7 +57,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Đế Thích sám hốì tội lỗi xong, liền cúi đầu từ tạ. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -77,6 +77,6 @@ Bố thí của Bồ-tát không đặt trên cuộc mặc cả phước báo; n
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 1). Lê Mạnh Thát dịch, quyển 1, đăng tại thuvienphatviet.com.
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
+- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

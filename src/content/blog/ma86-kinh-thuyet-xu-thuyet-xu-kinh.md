@@ -135,4 +135,4 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 - Hán: Trung A-hàm, T26, quyển 21, kinh số 86: [CBETA T0026_021](https://cbetaonline.dila.edu.tw/zh/T0026_021)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma86/vi/tue_sy](https://suttacentral.net/ma86/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma86](https://suttacentral.net/ma86)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

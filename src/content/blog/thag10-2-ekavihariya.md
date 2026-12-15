@@ -77,7 +77,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Tôi đây, với ý định đã được tròn đủ giống như mặt trăng ngày rằm, đã được hoàn toàn cạn kiệt mọi lậu hoặc, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Ekavihāriya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ekavihāriya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag10.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag10.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu nói về niềm thoải mái của người sống một mình ở rừng, không ai phía trước hay phía sau, nơi đã được đức Phật ca ngợi cho vị tỳ khưu có bản tính cương quyết.

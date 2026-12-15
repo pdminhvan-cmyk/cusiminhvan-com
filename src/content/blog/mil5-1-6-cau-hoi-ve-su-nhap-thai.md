@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Ba yếu tố hội tụ · Mil 5.1.6 Gabbhāvakkantipañha</div><div class="kinh-body">
 <p class="pali">‘tiṇṇaṁ kho pana, bhikkhave, sannipātā gabbhassa avakkanti hoti, idha mātāpitaro ca sannipatitā honti, mātā ca utunī hoti, gandhabbo ca paccupaṭṭhito hoti, imesaṁ kho, bhikkhave, tiṇṇaṁ sannipātā gabbhassa avakkanti hotī’ti, asesavacanametaṁ, nissesavacanametaṁ, nippariyāyavacanametaṁ, arahassavacanametaṁ, sadevamanussānaṁ majjhe nisīditvā bhaṇitaṁ, ayañca dvinnaṁ sannipātā gabbhassa avakkanti dissati, dukūlena tāpasena pārikāya tāpasiyā utunikāle dakkhiṇena hatthaṅguṭṭhena nābhi parāmaṭṭhā, tassa tena nābhiparāmasanena sāmakumāro nibbatto.</p>
 <p class="viet">“Này các tỳ khưu, sự nhập vào bào thai được hội tụ bởi ba yếu tố. Ở đây, người mẹ và người cha kết hợp với nhau, người mẹ có kinh nguyệt, và chúng sanh đi đầu thai đã sẵn sàng. Này các tỳ khưu, sự nhập vào bào thai được hội tụ bởi ba yếu tố này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 “Chúng sanh đi đầu thai” (<span class="pali">gandhabba</span>) là yếu tố thứ ba. Xem [gandhabba](/tra-cuu/gandhabba/).
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Chạm vào lỗ rún · Mil 5.1.6 Gabbhāvakkantipañha</div><div class="kinh-body">
 <p class="pali">“Bhāsitampetaṁ, mahārāja, bhagavatā ‘tiṇṇaṁ kho pana, bhikkhave, sannipātā gabbhassa avakkanti hoti, idha mātāpitaro ca sannipatitā honti, mātā ca utunī hoti, gandhabbo ca paccupaṭṭhito hoti, evaṁ tiṇṇaṁ sannipātā gabbhassa avakkanti hotī’ti. Bhaṇitañca— ‘sāmo ca kumāro maṇḍabyo ca māṇavako nābhiparāmasanena nibbattā’”ti.</p>
 <p class="viet">“Và có điều đã được nói là: ‘Bé trai Sāma và thanh niên Bà-la-môn Maṇḍavya, cả hai người ấy được sanh ra do sự chạm vào lỗ rún.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena nhận cả hai vế là lời đã được nói, rồi tìm cách dung hòa.
@@ -70,7 +70,7 @@ Nāgasena nhận cả hai vế là lời đã được nói, rồi tìm cách du
 <div class="kinh"><div class="kinh-head">Hạt giống trên đất ẩm · Mil 5.1.6 Gabbhāvakkantipañha</div><div class="kinh-body">
 <p class="pali">“Suparikammakate, bhante, kalale bījaṁ nipatitvā khippaṁ saṁviruhatī”ti.</p>
 <p class="viet">“Thưa ngài, phải chăng khi hạt giống được gieo vào mảnh đất ẩm đã được chuẩn bị kỹ lưỡng thì sẽ nhanh chóng nẩy mầm?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua dùng ví dụ này để giải chuyện trưởng lão Kumārakassapa; Nāgasena khen vua “đã đi theo đường lối của tôi”.
@@ -80,7 +80,7 @@ Vua dùng ví dụ này để giải chuyện trưởng lão Kumārakassapa; Nā
 <div class="kinh"><div class="kinh-head">Lửa sưởi ấm không cần chạm · Mil 5.1.6 Gabbhāvakkantipañha</div><div class="kinh-body">
 <p class="pali">Anajjhācārepi, mahārāja, parāmasanena gabbhāvakkanti hoti. Yathā, mahārāja, aggi jalamāno aparāmasanopi upagatassa sītaṁ byapahanti; evameva kho, mahārāja, anajjhācārepi parāmasanena gabbhāvakkanti hoti.</p>
 <p class="viet">“Tâu đại vương, sự nhập vào bào thai do sự chạm vào thì cũng không ở vào trường hợp hư hỏng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chạm rún không phải là “hư hỏng” giới hạnh của hai đạo sĩ, như lửa sưởi ấm người ngồi gần mà không cần chạm.
@@ -90,7 +90,7 @@ Chạm rún không phải là “hư hỏng” giới hạnh của hai đạo s�
 <div class="kinh"><div class="kinh-head">Bốn tác động · Mil 5.1.6 Gabbhāvakkantipañha</div><div class="kinh-body">
 <p class="pali">Catunnaṁ, mahārāja, vasena sattānaṁ gabbhāvakkanti hoti kammavasena yonivasena kulavasena āyācanavasena, api ca sabbepete sattā kammasambhavā kammasamuṭṭhānā.</p>
 <p class="viet">“Tâu đại vương, sự nhập vào bào thai của chúng sanh là do bốn tác động: Do tác động của nghiệp, do tác động của nguồn gốc, do tác động của chủng loại, do tác động của sự thỉnh cầu. Hơn nữa, tất cả chúng sanh này có sự tạo thành do nghiệp, có sự sanh lên do nghiệp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nghiệp, nguồn gốc, chủng loại và sự thỉnh cầu. Phần chủng loại nói đến bốn loài sanh. Xem [tứ sanh](/tra-cuu/tu-sanh/), [nghiệp](/tra-cuu/nghiep/).
@@ -100,7 +100,7 @@ Nghiệp, nguồn gốc, chủng loại và sự thỉnh cầu. Phần chủng l
 <div class="kinh"><div class="kinh-head">Do tâm nguyện của ba người · Mil 5.1.6 Gabbhāvakkantipañha</div><div class="kinh-body">
 <p class="pali">“Tena hi, mahārāja, sāmo kumāro tiṇṇaṁ balavantānaṁ cetopasādena nibbatto isinimmito devanimmito puññanimmitoti.</p>
 <p class="viet">“Tâu đại vương, chính vì điều ấy cậu bé trai Sāma đã được sanh ra do sự hoan hỷ ở tâm của ba hạng có năng lực là: được tạo ra bởi hai vị ẩn sĩ, được tạo ra bởi vị Thiên nhân, được tạo ra do phước báu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sāma được sanh do Sakka thỉnh cầu, do cha mẹ có giới hạnh, và do phước báu của chính Sāma. Xem [Sakka](/tra-cuu/sakka/).

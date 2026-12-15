@@ -26,17 +26,17 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <div class="kinh"><div class="kinh-head">Tức sự I, Nguyên văn chữ Hán - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">會稽舊事君須記，</p>
 <p class="viet">驩演猶存十萬兵。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tức sự I, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Cối Kê cựu sự quân tu ký,</p>
 <p class="viet">Hoan Diễn do tồn thập vạn binh.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tức sự I, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Việc cũ ở Cối Kê ngươi nên nhớ,</p>
 <p class="viet">Châu Hoan, Châu Diễn đang còn hàng chục vạn quân.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -54,5 +54,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

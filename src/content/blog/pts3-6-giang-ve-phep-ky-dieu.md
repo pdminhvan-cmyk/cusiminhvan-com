@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Ba phép kỳ diệu · Pts 3.6</div><div class="kinh-body">
 <p class="pali">“Tīṇimāni, bhikkhave, pāṭihāriyāni. Katamāni tīṇi? Iddhipāṭihāriyaṁ, ādesanāpāṭihāriyaṁ, anusāsanīpāṭihāriyaṁ.</p>
 <p class="viet">“Này các tỳ khưu, đây là ba phép kỳ diệu. Ba là gì? Phép kỳ diệu về thần thông, phép kỳ diệu về điểm hóa, phép kỳ diệu về giáo hóa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là đoạn kinh gốc mà chuyên luận lấy làm đề.
@@ -58,7 +58,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Phép kỳ diệu về thần thông · Pts 3.6</div><div class="kinh-body">
 <p class="pali">Katamañca, bhikkhave, iddhipāṭihāriyaṁ? Idha, bhikkhave, ekacco anekavihitaṁ iddhividhaṁ paccanubhoti— ekopi hutvā bahudhā hoti, bahudhāpi hutvā eko hoti; āvibhāvaṁ tirobhāvaṁ …pe… yāva brahmalokāpi kāyena vasaṁ vatteti. Idaṁ vuccati, bhikkhave, iddhipāṭihāriyaṁ.</p>
 <p class="viet">“Và này các tỳ khưu, phép kỳ diệu về thần thông là gì? Này các tỳ khưu, ở đây có vị kinh nghiệm nhiều thể loại thần thông: là một hóa thành nhiều, là nhiều hóa thành một, hiện ra, biến mất …(như trên)… bằng thân vị ấy thể hiện sự tác động đến tận cõi Phạm Thiên. Này các tỳ khưu, điều này được gọi là phép kỳ diệu về thần thông.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các loại thần thông này được giảng chi tiết ở [Pts 3.2](/blog/pts3-2-giang-ve-than-thong/). Xem [lục thông](/tra-cuu/luc-thong/).
@@ -68,7 +68,7 @@ Các loại thần thông này được giảng chi tiết ở [Pts 3.2](/blog/p
 <div class="kinh"><div class="kinh-head">Điểm hóa: biết ý người · Pts 3.6</div><div class="kinh-body">
 <p class="pali">Katamañca, bhikkhave, ādesanāpāṭihāriyaṁ? Idha, bhikkhave, ekacco nimittena ādisati— ‘evampi te mano, itthampi te mano, itipi te cittan’ti. So bahuñcepi ādisati, tatheva taṁ hoti, no aññathā.</p>
 <p class="viet">“Và này các tỳ khưu, phép kỳ diệu về điểm hóa là gì? Này các tỳ khưu, ở đây có vị chỉ điểm bằng hiện tướng rằng: “Ý của ngươi là như vầy, ý của ngươi là thế ấy, tâm của ngươi là như thế.” Dẫu cho vị ấy chỉ điểm nhiều, điều ấy cũng xảy ra đúng y như thế, không có sai khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kinh kể bốn cách điểm hóa: qua hiện tướng, qua nghe tiếng người hay chư thiên, qua nghe sự suy tầm, và qua tâm biết tâm của vị nhập định không tầm không tứ.
@@ -78,7 +78,7 @@ Kinh kể bốn cách điểm hóa: qua hiện tướng, qua nghe tiếng ngư�
 <div class="kinh"><div class="kinh-head">Giáo hóa · Pts 3.6</div><div class="kinh-body">
 <p class="pali">Katamañca, bhikkhave, anusāsanīpāṭihāriyaṁ? Idha, bhikkhave, ekacco evamanusāsati— ‘evaṁ vitakketha, mā evaṁ vitakkayittha. Evaṁ manasi karotha, mā evaṁ manasākattha. Idaṁ pajahatha, idaṁ upasampajja viharathā’ti. Idaṁ vuccati, bhikkhave, anusāsanīpāṭihāriyaṁ. Imāni kho, bhikkhave, tīṇi pāṭihāriyāni”.</p>
 <p class="viet">“Và này các tỳ khưu, phép kỳ diệu về giáo hóa là gì? Này các tỳ khưu, ở đây có vị chỉ dạy như vầy: “Hãy suy tầm như vầy, chớ suy tầm như vầy. Hãy tác ý như vầy, chớ tác ý như vầy. Hãy dứt bỏ điều này, hãy thành tựu và an trú điều này.” Này các tỳ khưu, điều này được gọi là phép kỳ diệu về giáo hóa. Này các tỳ khưu, đây là ba phép kỳ diệu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phép kỳ diệu này không cần gì ngoài lời dạy đúng, và người nghe có thể tự kiểm chứng.
@@ -88,7 +88,7 @@ Phép kỳ diệu này không cần gì ngoài lời dạy đúng, và người 
 <div class="kinh"><div class="kinh-head">Thoát ly là thần thông · Pts 3.6</div><div class="kinh-body">
 <p class="pali">Nekkhammaṁ ijjhatīti—iddhi. Kāmacchandaṁ paṭiharatīti—pāṭihāriyaṁ. Ye tena nekkhammena samannāgatā, sabbe te visuddhacittā anāvilasaṅkappāti— ādesanāpāṭihāriyaṁ. “Taṁ kho pana nekkhammaṁ evaṁ āsevitabbaṁ, evaṁ bhāvetabbaṁ, evaṁ bahulīkātabbaṁ, evaṁ tadanudhammatā sati upaṭṭhāpetabbā”ti— anusāsanīpāṭihāriyaṁ.</p>
 <p class="viet">“‘Thoát ly được thành tựu’ là thần thông. ‘Phản kháng lại ước muốn trong các dục’ là phép kỳ diệu. ‘Các vị nào hội đủ sự thoát ly ấy, tất cả các vị ấy có tâm được thanh tịnh, có tư duy không bị khuấy động’ là phép kỳ diệu về điểm hóa. ‘Hơn nữa, sự thoát ly ấy nên được rèn luyện như thế, nên được tu tập như thế, nên được làm cho sung mãn như thế, niệm tùy thuận theo việc ấy nên được thiết lập như thế’ là phép kỳ diệu về giáo hóa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pali chơi chữ: <span class="pali">ijjhati</span> (thành tựu) cho <span class="pali">iddhi</span>, <span class="pali">paṭiharati</span> (đẩy lui) cho <span class="pali">pāṭihāriya</span>. Xem [xuất ly](/tra-cuu/xuat-ly/).
@@ -98,7 +98,7 @@ Pali chơi chữ: <span class="pali">ijjhati</span> (thành tựu) cho <span cla
 <div class="kinh"><div class="kinh-head">Đạo A-la-hán đẩy lui mọi phiền não · Pts 3.6</div><div class="kinh-body">
 <p class="pali">Arahattamaggo ijjhatīti—iddhi. Sabbakilese paṭiharatīti—pāṭihāriyaṁ. Ye tena arahattamaggena samannāgatā, sabbe te visuddhacittā anāvilasaṅkappāti— ādesanāpāṭihāriyaṁ. “So kho pana arahattamaggo evaṁ āsevitabbo, evaṁ bhāvetabbo, evaṁ bahulīkātabbo, evaṁ tadanudhammatā sati upaṭṭhāpetabbā”ti— anusāsanīpāṭihāriyaṁ.</p>
 <p class="viet">“‘Đạo A-la-hán được thành tựu’ là thần thông. ‘Phản kháng lại toàn bộ phiền não’ là phép kỳ diệu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi đi từ thoát ly đến Đạo A-la-hán, qua các pháp đối trị [năm triền cái](/tra-cuu/nam-trien-cai/).
@@ -108,7 +108,7 @@ Chuỗi đi từ thoát ly đến Đạo A-la-hán, qua các pháp đối trị 
 <div class="kinh"><div class="kinh-head">Thành tựu và phản kháng · Pts 3.6</div><div class="kinh-body">
 <p class="pali">Nekkhammaṁ ijjhatīti—iddhi. Kāmacchandaṁ paṭiharatīti—pāṭihāriyaṁ. Yā ca iddhi yañca pāṭihāriyaṁ, idaṁ vuccati iddhipāṭihāriyaṁ.</p>
 <p class="viet">“‘Thoát ly được thành tựu’ là thần thông. ‘Phản kháng lại ước muốn trong các dục’ là phép kỳ diệu. Thành tựu và phép kỳ diệu được gọi là phép kỳ diệu về thần thông.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết gộp hai nghĩa: thần thông thật là thành tựu pháp lành cùng với việc đẩy lui pháp ác.

@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 8 Lục Độ Tập Kinh: Lý gia Tiên Thán bố
 faq:
   - { q: "Chuyện 8 Lục Độ Tập Kinh kể gì?", a: "Lý gia Tiên Thán thấy đời vô thường nên mở kho cho ai cần cứ đến lấy." }
   - { q: "Chuyện 8 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org) · Lê Mạnh Thát dịch (thuvienphatviet.com)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt) · Lê Mạnh Thát dịch"
 index: false
 ---
 
@@ -38,13 +38,13 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Xưa, Bồ-tát là một đại Lý gia tên Tiên Thán giàu sang, của cải vô kể, thấy giáo pháp sáng tỏ của Phật, biết đời vô thường, thân mạng khó giữ, của cải không phải do mình có, chỉ có công đức bố thí là chẳng hư hoại, liền báo cho dân chúng biết: “Nếu ai nghèo thiếu thì cứ theo chỗ cần dùng mà đến lấy!”. Kéo dài trong nhiều tháng như thế.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 8 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xưa Bồ tát là một nhà giàu lớn tên Tiên Thán, của giàu vô số, thấy giáo pháp sáng suốt của Phật, biết đời vô thường, mạng sống khó giữ, của cải chẳng phải mình có, chỉ có công đức bố thí là không hư mất, liền báo cho dân rằng: “Nếu ai nghèo thiếu thì cứ theo ý muốn mà đến lấy đi”. Như vậy trải qua vài tháng.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -57,7 +57,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Tiên Thán lúc đó chính là thân Ta. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -78,6 +78,6 @@ Bố thí biết nhìn nhu cầu thật: khi người ta no rồi thì cái cầ
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 1). Lê Mạnh Thát dịch, quyển 1, đăng tại thuvienphatviet.com.
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
+- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

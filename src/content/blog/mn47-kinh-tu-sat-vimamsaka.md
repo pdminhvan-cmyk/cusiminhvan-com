@@ -238,5 +238,5 @@ Ngoài MA186, trong các nguồn đã tra **chưa thấy** bản song song nào 
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral mn47/vi/minh_chau](https://suttacentral.net/mn47/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *The Inquirer*: [SuttaCentral mn47/en/sujato](https://suttacentral.net/mn47/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral mn47](https://suttacentral.net/mn47) (API parallels, tra ngày 24/10/2026)
-- [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), Kinh Tư Sát (<span class="deva" lang="pi-Deva">वीमंसकसुत्तवण्णना</span> *Vīmaṁsakasuttavaṇṇanā*), tr. 884–902 — dùng cho phần Bối cảnh và Giải thích; các khối trích chánh tạng không lấy từ Chú giải.
+- [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), Kinh Tư Sát (<span class="deva" lang="pi-Deva">वीमंसकसुत्तवण्णना</span> *Vīmaṁsakasuttavaṇṇanā*), tr. 884–902 — dùng cho phần Bối cảnh và Giải thích; các khối trích chánh tạng không lấy từ Chú giải.
 o phần Bối cảnh và Giải thích; các khối trích chánh tạng không lấy từ Chú giải.

@@ -106,5 +106,5 @@ Tôn giả Ānanda thưa lại sự việc và xin Đức Phật dạy một ph�
 
 ## Nguồn tham khảo
 
-- **Pāli SN 54.9:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn54.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn54.9</a>.
-- **Bản Việt SN 54.9:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn54.9/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn54.9/vi/minh_chau</a>.
+- **Pāli SN 54.9:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn54.9/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 54.9:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn54.9/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

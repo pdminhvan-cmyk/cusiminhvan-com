@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm tứ thánh đế", 
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Tứ Thánh Đế (四聖諦品)"
 heroImage: "/images/posts/hoa-nghiem-08-tu-thanh-de-hero-v1.webp"
 heroAlt: "Phẩm Tứ Thánh Đế - chữ Hán 四聖諦品"
-source: "CBETA T279 quyển 12 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 12 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -32,7 +32,7 @@ Phẩm 7 vừa nói một Như Lai có vô số danh hiệu. Phẩm 8 áp dụng
 <p class="viet">Chư Phật tử! Khổ Diệt Thánh Ðế, cõi Ta Bà này, hoặc gọi là Vô tránh, là ly trần, là tịch tịnh, là vô tướng, là vô một, là vô tự tánh, là vô chướng ngại, là diệt, là thể chơn thật, là trụ tự tánh.</p>
 <p class="viet">Chư Phật tử! Khổ Diệt Ðạo Thánh Ðế, cõi Ta Bà này, hoặc gọi là Nhứt Thừa, là thú tịch, là đạo dẫn, là cứu cánh vô phân biệt, là bình đẳng, là xả đảm, là vô sở thú, là tùy thánh ý, là tiên nhơn lành, là thập tạng.</p>
 <p class="viet">Chư Phật tử! Nơi cõi Ta Bà này nói về tứ thánh đế có bốn trăm ức mười ngàn danh từ, theo tâm ý của chúng sanh khiến họ được điều phục.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 060a14–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 060a14–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mỗi đế có mười tên. Nhìn kỹ, các tên gọi ấy là những góc nhìn khác nhau về cùng một điều: Khổ là bức ngặt, biến dị, hư dối; Tập (nguyên nhân của khổ) là trói buộc, ái trước, vọng niệm, hí luận, gốc điên đảo; Diệt là tịch tịnh, vô tướng, không chướng ngại; Đạo là Nhứt Thừa, bình đẳng, xả bỏ gánh nặng. Mỗi tên gọi như một lăng kính để soi lại đời sống của chính mình.
@@ -47,7 +47,7 @@ Mỗi đế có mười tên. Nhìn kỹ, các tên gọi ấy là những góc 
 <p class="viet">Chư Phật tử! Về Khổ diệt thánh đế, trong thế giới Mật Huấn, hoặc gọi là đệ nhất nghĩa, là xuất ly, là tán thán, là an ổn, là thiện thú nhập, là điều phục, là nhứt phần, là vô tội, là ly tham, là quyết định.</p>
 <p class="viet">Chư Phật tử! Về khổ diệt đạo thánh đế, trong thế giới Mật Huấn hoặc gọi là mãnh tướng, là thượng hạnh, là siêu xuất, là hữu phương tiện, là bình đẳng nhãn, là ly biên, là liễu ngộ, là nhiếp thủ, là tối thắng nhãn, là quán phương.</p>
 <p class="viet">Chư Phật tử! Về tứ thánh đế, ở thế giới Mật Huấn có bốn trăm ức mười ngàn danh từ như vậy, tùy tâm ý của chúng sanh để khiến họ điều phục.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 060b02–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 060b02–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh lần lượt đi qua mười thế giới: Mật Huấn, Tối Thắng, Ly Cấu, Phong Dật, Nhiếp Thủ, Nhiêu Ích, Tiển Thiểu, Hoan Hỉ, Quan Thược, Chấn Âm. Ở đâu cũng có đủ bốn đế, chỉ khác tên. Trong Hoa Nghiêm, các thế giới này nên đọc như **biểu tượng** cho sự đa dạng vô tận của tâm thức và hoàn cảnh chúng sanh, không phải một bản đồ thiên văn. Điều cần giữ là ý: sự thật về khổ và con đường ra khỏi khổ không bị giới hạn bởi một ngôn ngữ hay một nền văn hóa.
@@ -58,7 +58,7 @@ Kinh lần lượt đi qua mười thế giới: Mật Huấn, Tối Thắng, Ly
 <p class="han">「諸佛子！如此娑婆世界中，說四聖諦，有四百億十千名。如是，東方百千億無數無量、無邊無等、不可數、不可稱、不可思、不可量、不可說，盡法界、虛空界、所有世界，彼一一世界中，說四聖諦，亦各有四百億十千名；隨眾生心，悉令調伏。如東方，南、西、北方，四維、上、下，亦復如是。諸佛子！如娑婆世界，有如上所說；十方世界，彼一切世界亦各有如是。十方世界，一一世界中，說苦聖諦有百億萬種名，說集聖諦、滅聖諦、道聖諦亦各有百億萬種名；皆隨眾生心之所樂，令其調伏。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Phật tử! Như thử sa bà thế giới trung, thuyết tứ thánh đế, hữu tứ bách ức thập thiên danh. Như thị, đông phương bách thiên ức vô số vô lượng, vô biên vô đẳng, bất khả số, bất khả xứng, bất khả tư, bất khả lượng, bất khả thuyết, tận pháp giới, hư không giới, sở hữu thế giới, bỉ nhất nhất thế giới trung, thuyết tứ thánh đế, diệc các hữu tứ bách ức thập thiên danh; tùy chúng sanh tâm, tất lệnh điệu phục. Như đông phương, nam, tây, bắc phương, tứ duy, thướng, hạ, diệc phục như thị. Chư Phật tử! Như sa bà thế giới, hữu như thướng sở thuyết; thập phương thế giới, bỉ nhất thiết thế giới diệc các hữu như thị. Thập phương thế giới, nhất nhất thế giới trung, thuyết khổ thánh đế hữu bách ức vạn chủng danh, thuyết tập thánh đế, diệt thánh đế, đạo thánh đế diệc các hữu bách ức vạn chủng danh; giai tùy chúng sanh tâm chi sở lạc, lệnh kỳ điệu phục.”</p>
 <p class="viet">Chư Phật tử! Như cõi Ta Bà này nói tứ thánh đế có bốn trăm ức mười ngàn danh hiệu, cũng vậy, mười phương tất cả vô lượng, vô biên, bất khả thuyết thế giới, tận pháp giới hư không giới, trong mỗi thế giới nói tứ thánh đế đều có bốn trăm ức mười ngàn danh từ, tùy tâm ý của chúng sanh khiến họ được điều phục.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 062a27–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 062a27–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu kết lặp lại điệp khúc của cả phẩm: tùy tâm ý của chúng sanh khiến họ được điều phục. Con số bốn trăm ức mười ngàn không nhằm đếm chính xác, mà diễn tả rằng cách nói về sự thật là không cùng tận, vì người nghe không ai giống ai.
@@ -81,6 +81,6 @@ Câu kết lặp lại điệp khúc của cả phẩm: tùy tâm ý của chún
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

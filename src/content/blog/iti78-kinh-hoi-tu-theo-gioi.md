@@ -12,8 +12,8 @@ heroAlt: "Vị đắp y đứng cạnh mái nhà tranh trong rừng, đối di�
 faq:
   - { q: "Giới trong Iti 78 nghĩa là gì?", a: "Là bản tánh, khuynh hướng của chúng sanh (dhātu), không phải giới luật. Chúng sanh tùy khuynh hướng mà tìm đến nhau." }
   - { q: "Iti 78 khuyên sống với ai?", a: "Với bậc Thánh viễn ly, tinh cần thiền định, luôn siêng năng; tránh kẻ lười biếng không tinh tấn." }
-  - { q: "Iti 78 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti78"
+  - { q: "Iti 78 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti78"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Rừng dục được sanh lên,<br/>Chính do sự cộng trú,<br/>Rừng dục được chặt đứt,<br/>Chính nhờ không cộng trú,<br/>Như leo tấm gỗ nhỏ,<br/>Bị chìm dưới sông lớn,<br/>Cũng vậy, nếu đi đến<br/>Với kẻ lười, biếng nhác,<br/>Bậc sống đời tốt lành,<br/>Rồi cũng bị chìm luôn.<br/>Do vậy hãy tránh xa,<br/>Kẻ lười không tinh tấn,<br/>Hãy chung sống cộng trú,<br/>Với bậc Thánh viễn ly,<br/>Với những bậc tinh cần<br/>Sống trong cảnh thiền định,<br/>Với những vị thường xuyên,<br/>Siêng năng và cần mẫn.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti78/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti78/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti78/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

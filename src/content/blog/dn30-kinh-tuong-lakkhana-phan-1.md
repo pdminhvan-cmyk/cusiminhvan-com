@@ -478,5 +478,5 @@ Bốn cách nhiếp phục lòng người là cho, nói lời dễ thương, là
 
 ## Nguồn tham khảo
 
-- **Pali DN 30:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn30/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn30</a>.
-- **Bản Việt DN 30:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn30/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn30/vi/minh_chau</a>.
+- **Pali DN 30:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn30/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 30:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn30/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

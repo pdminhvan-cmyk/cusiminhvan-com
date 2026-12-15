@@ -38,12 +38,12 @@ Sáng hôm ấy, theo lệ thường, Đức Phật quán xét thế gian và th
     <p class="han">我生已安，不慍於怨，<br/>眾人有怨，我行無怨。<br/><br/>我生已安，不病於病，<br/>眾人有病，我行無病。<br/><br/>我生已安，不慼於憂，<br/>眾人有憂，我行無憂。</p>
     <p class="viet">Vui thay, chúng ta sống,<br/>Không hận, giữa hận thù!<br/>Giữa những người thù hận,<br/>Ta sống, không hận thù!<br/><br/>Vui thay, chúng ta sống,<br/>Không bệnh, giữa ốm đau!<br/>Giữa những người bệnh hoạn,<br/>Ta sống, không ốm đau.<br/><br/>Vui thay, chúng ta sống,<br/>Không rộn giữa rộn ràng;<br/>Giữa những người rộn ràng,<br/>Ta sống, không rộn ràng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Ñātikalahavūpasamanavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ñātikalahavūpasamanavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm An Ninh 安寧品 (T04 no210, T 0567b17–22).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngã sinh dĩ an, bất uấn ư oán; chúng nhân hữu oán, ngã hành vô oán. Ngã sinh dĩ an, bất bệnh ư bệnh; chúng nhân hữu bệnh, ngã hành vô bệnh. Ngã sinh dĩ an, bất thích ư ưu; chúng nhân hữu ưu, ngã hành vô ưu.</em><br/>
 <strong>Nghĩa từ:</strong> 我生已安 <em>ngã sinh dĩ an</em> = ta sống (đời này) đã an vui · 慍 <em>uấn</em> = ôm giận, hờn · 怨 <em>oán</em> = oán thù · 病 <em>bệnh</em> = bệnh tật · 慼 <em>thích</em> = buồn rầu, lo rầu · 憂 <em>ưu</em> = lo âu · 眾人 <em>chúng nhân</em> = mọi người, số đông · 行 <em>hành</em> = sống, cư xử (ở đây: Ta sống/đi mà vẫn…).</p>
@@ -74,6 +74,6 @@ Bản chú giải cũng lưu ý: ở đây "bệnh" không chỉ là ốm đau t
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp197/en/sujato](https://suttacentral.net/dhp197/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hai hoàng tộc tranh giành nước" (Ñātikalahavūpasamanavatthu); bản Việt trên tamhoc.org và tạp chí Nghiên cứu Phật học.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hai hoàng tộc tranh giành nước" (Ñātikalahavūpasamanavatthu); bản Việt và tạp chí Nghiên cứu Phật học.

@@ -12,8 +12,8 @@ heroAlt: "Con ngựa phi trên bãi đất ven sông - Phật Thuyết Như Vậ
 faq:
   - { q: "Hai pháp trắng che chở cho đời trong Iti 42 là gì?", a: "Là xấu hổ (hiri, tàm) và sợ hãi (ottappa, quý). Nếu thiếu hai pháp này, kinh nói thế giới sẽ không còn phân biệt mẹ, dì, vợ thầy và rơi vào loạn luân như các loài thú." }
   - { q: "Iti 42 liên hệ thế nào với Iti 40?", a: "Iti 40 nói minh đi trước các pháp thiện, theo sau là xấu hổ và sợ hãi; Iti 42 nói chính hai pháp ấy che chở cho đời." }
-  - { q: "Iti 42 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti42"
+  - { q: "Iti 42 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti42"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Với những ai không có,<br/>Xấu hổ và sợ hãi,<br/>Liên tục và thường xuyên,<br/>Họ đi xuống bào thai,<br/>Dựa trên gốc tinh dịch<br/>Họ đi đến sanh tử,<br/>Với những ai chánh trí,<br/>Xấu hổ và sợ hãi,<br/>Liên tục và thường xuyên,<br/>Vững trú trên Phạm hạnh,<br/>Họ được sự an tịnh,<br/>Tái sanh được diệt tận.</em></p>
 <p class="viet">ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti42/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti42/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti42/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

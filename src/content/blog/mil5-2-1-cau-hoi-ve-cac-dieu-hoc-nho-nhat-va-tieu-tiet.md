@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đặt cạnh nhau · Mil 5.2.1 Khuddānukhuddakapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘abhiññāyāhaṁ, bhikkhave, dhammaṁ desemi no anabhiññāyā’ti. Puna ca vinayapaññattiyā evaṁ bhaṇitaṁ— ‘ākaṅkhamāno, ānanda, saṅgho mamaccayena khuddānukhuddakāni sikkhāpadāni samūhanatū’ti.</p>
 <p class="viet">“Này các tỳ khưu, Ta thuyết giảng Giáo Pháp sau khi đã hiểu biết tận tường, không phải không do Thắng Trí.’ Và còn nữa, ở sự quy định về Luật Ngài đã nói như vầy: ‘Này Ānanda, sau khi Ta tịch diệt, Hội Chúng trong khi mong muốn hãy hủy bỏ các điều học nhỏ nhặt và tiểu tiết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một lời khẳng định trí tuệ tuyệt đối của đức Phật, một lời như mở ngỏ việc sửa đổi giới luật.
@@ -60,7 +60,7 @@ Một lời khẳng định trí tuệ tuyệt đối của đức Phật, một
 <div class="kinh"><div class="kinh-head">Lời thử thách · Mil 5.2.1 Khuddānukhuddakapañha</div><div class="kinh-body">
 <p class="pali">‘ukkalessanti nu kho mama sāvakā mayā vissajjāpīyamānā mamaccayena khuddānukhuddakāni sikkhāpadāni, udāhu ādiyissantī’ti.</p>
 <p class="viet">“Tâu đại vương, đức Như Lai đã nói điều ấy trong khi thử thách các vị tỳ khưu rằng: ‘Sau khi Ta tịch diệt, các đệ tử của Ta, trong khi hết bị ràng buộc với Ta, thì sẽ loại bỏ các điều học nhỏ nhặt và tiểu tiết, hay là sẽ gắn bó?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena đọc lời Phật như một câu hỏi ngầm gửi cho các đệ tử.
@@ -70,7 +70,7 @@ Nāgasena đọc lời Phật như một câu hỏi ngầm gửi cho các đệ 
 <div class="kinh"><div class="kinh-head">Vua cha và vùng biên địa · Mil 5.2.1 Khuddānukhuddakapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, cakkavattī rājā putte evaṁ vadeyya ‘ayaṁ kho, tātā, mahājanapado sabbadisāsu sāgarapariyanto, dukkaro, tātā, tāvatakena balena dhāretuṁ, etha tumhe, tātā, mamaccayena paccante paccante dese pajahathā’ti.</p>
 <p class="viet">“Tâu đại vương, giống như đức Chuyển Luân Vương có thể nói với các con trai như vầy: ‘Này các con, lãnh thổ rộng lớn này được bao bọc bởi đại dương ở tất cả các phương. Này các con, để duy trì chừng ấy (lãnh thổ) bằng binh lực là việc làm khó khăn. Này các con, sau khi ta băng hà các con hãy buông bỏ các khu vực biên địa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các vương tử không bỏ đất đã nắm trong tay, mà còn muốn mở rộng thêm. Xem [Chuyển Luân Thánh Vương](/tra-cuu/chuyen-luan-thanh-vuong/).
@@ -80,7 +80,7 @@ Các vương tử không bỏ đất đã nắm trong tay, mà còn muốn mở 
 <div class="kinh"><div class="kinh-head">Hơn một trăm năm mươi điều học · Mil 5.2.1 Khuddānukhuddakapañha</div><div class="kinh-body">
 <p class="pali">Dukkhaparimuttiyā, mahārāja, buddhaputtā dhammalobhena aññampi uttariṁ diyaḍḍhasikkhāpadasataṁ gopeyyuṁ, kiṁ pana pakatipaññattaṁ sikkhāpadaṁ muñceyyun”ti?</p>
 <p class="viet">“Tâu đại vương, nhằm sự giải thoát hoàn toàn khổ đau, những người con trai của đức Phật với lòng tham muốn về Giáo Pháp có thể gìn giữ còn nhiều hơn một trăm năm mươi điều học, làm sao các vị lại buông lơi điều học đã được quy định theo truyền thống?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người con Phật vì “lòng tham Pháp” sẽ giữ còn nhiều hơn, không buông lơi điều đã được truyền lại. Xem [Tăng già](/tra-cuu/tang-gia/).
@@ -90,7 +90,7 @@ Người con Phật vì “lòng tham Pháp” sẽ giữ còn nhiều hơn, kh�
 <div class="kinh"><div class="kinh-head">Dukkaṭa và dubbhāsita · Mil 5.2.1 Khuddānukhuddakapañha</div><div class="kinh-body">
 <p class="pali">“Dukkaṭaṁ, mahārāja, khuddakaṁ sikkhāpadaṁ, dubbhāsitaṁ anukhuddakaṁ sikkhāpadaṁ, imāni dve khuddānukhuddakāni sikkhāpadāni, pubbakehipi, mahārāja, mahātherehi ettha vimati uppāditā, tehipi ekajjhaṁ na kato dhammasaṇṭhitipariyāye bhagavatā eso pañho upadiṭṭho”ti.</p>
 <p class="viet">“Tâu đại vương, điều học nhỏ nhặt là tội dukkaṭa (đã làm sai trái). Điều học tiểu tiết là tội dubbhāsita (đã nói sai trái). Hai loại này là các điều học nhỏ nhặt và tiểu tiết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là cách Milinda Vấn Đạo xác định; các trưởng lão thời kết tập đã không thống nhất được điều này.

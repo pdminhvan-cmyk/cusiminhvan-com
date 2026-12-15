@@ -209,4 +209,4 @@ Các bậc tiếp theo, tóm theo bản Việt:
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma1/vi/tue_sy](https://suttacentral.net/ma1/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma1](https://suttacentral.net/ma1)
 - Pāḷi tương đương: AN7.68, [suttacentral.net/an7.68](https://suttacentral.net/an7.68)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

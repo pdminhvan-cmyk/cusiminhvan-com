@@ -38,12 +38,12 @@ Thấy tâm nàng đã chín, Đức Phật dẫn nàng vào pháp quán Minh S�
     <p class="han">身為如城，骨幹肉塗，<br/>生至老死，但藏恚慢。</p>
     <p class="viet">Thành này làm bằng xương,<br/>Quét tô bằng thịt máu,<br/>Ở đây già và chết,<br/>Mạn, lừa đảo chất chứa.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Janapadakalyāṇīrūpanandātherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Janapadakalyāṇīrūpanandātherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Lão Hao 老耗品 (T04 no210, T 0565c03).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thân vi như thành, cốt cán nhục đồ; sinh chí lão tử, đãn tàng khuể mạn.</em><br/>
 <strong>Nghĩa từ:</strong> 身 <em>thân</em> = thân xác · 城 <em>thành</em> = thành trì · 骨幹 <em>cốt cán</em> = khung xương (bộ cốt làm nòng) · 肉塗 <em>nhục đồ</em> = trát bằng thịt · 生 <em>sinh</em> = sinh ra · 老死 <em>lão tử</em> = già và chết · 藏 <em>tàng</em> = cất chứa, giấu · 恚 <em>khuể</em> = sân hận · 慢 <em>mạn</em> = kiêu mạn.</p>
@@ -75,8 +75,8 @@ Chính câu chuyện Rūpanandā là phép thử cho bài kệ. Nàng ái luyế
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Già.
-- Hán — Pháp Cú kinh T 210, phẩm Lão Hao: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Lão Hao: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp150/en/sujato](https://suttacentral.net/dhp150/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-kheo-ni Rūpanandā / Sắc Nan Đà" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-kheo-ni Rūpanandā / Sắc Nan Đà" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản ).
 </content>
 </invoke>

@@ -43,9 +43,9 @@ Khác với [Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/) mang pho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại sư tục tính đội thị, vĩnh gia nhân dã. Thiểu đĩnh sanh tri, học bất gia tư, ấu tắc du tâm tam tạng, trường tắc thông chí đại thừa. Tam nghiệp tinh cần, thiên hoằng thiền quán</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2013, p. 387b21-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2013_001" target="_blank" rel="noopener">CBETA T2013_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Lời tựa - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Đại sư họ Đới, người ở Vĩnh Gia. Thuở nhỏ ngài chuyên tâm nơi tam tạng, lớn lên lão thông pháp Đại thừa, ba nghiệp siêng năng, riêng hoằng dương thiền quán.</p>
-<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net) (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">www.tvsungphuc.net</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-1-loi-tua-va-tieu-dan.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Chương 2: Răn ý kiêu sa
 
@@ -54,9 +54,9 @@ Khác với [Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/) mang pho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Y thực do lai, trường dưỡng tài chủng, khẩn thổ quật địa, diêm chử tằm nga, thành thục thí vi, tổn thương vật mạng, lệnh tha thọ tử, tư cấp tự thân. Đãn uý cơ hàn, bất quán tử khổ, sát tha hoạt kỷ, thống tai khả thương!</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2013, p. 388b01-b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2013_001" target="_blank" rel="noopener">CBETA T2013_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chương 2 - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu chương 2 - Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
 <p class="viet">Cơm áo có ra là do trồng lúa nuôi tằm. Khẩn đất đào mương, luộc nấu kén tằm, nấu chín làm ra tổn thương sanh mạng, chúng phải chịu chết để giúp thân ta. Chỉ sợ đói lạnh, chẳng biết chết là khổ, nỡ giết hại loài khác để cung cấp cho mình. Ôi, đau đớn thay!</p>
-<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net) (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-3-chuong-ii-ran-y-kieu-sa-chuong-iii-tinh-tu-ba-nghiep.html" target="_blank" rel="noopener">www.tvsungphuc.net</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (<a href="http://www.tvsungphuc.net/chi-tiet/thien-tong-vinh-gia-tap-giang-giai-phan-3-chuong-ii-ran-y-kieu-sa-chuong-iii-tinh-tu-ba-nghiep.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ba bài tụng chỉ, quán, xả
 
@@ -80,5 +80,5 @@ Kho mới có bản Việt (Thích Thanh Từ) cho lời tựa và chương 1 đ
 ## Nguồn tham khảo
 
 - Hán: Thiền Tông Vĩnh Gia Tập (禪宗永嘉集), T48 no. 2013, bản CBETA.
-- Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch (tvsungphuc.net), trích một phần.
+- Việt: Thiền Tông Vĩnh Gia Tập giảng giải, HT. Thích Thanh Từ dịch, trích một phần.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

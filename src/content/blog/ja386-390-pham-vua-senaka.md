@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: chú tiểu quỳ chắp tay bên chiếc rương b�
 faq:
   - { q: "\"Hồ nước không có bùn\" trong Ja 388 là gì?", a: "Theo chính lời kệ: Giáo Pháp là hồ nước không bùn, việc xấu xa là mồ hôi và cáu bẩn, giới hạnh là dầu thoa mới mà mùi thơm không bao giờ phai." }
   - { q: "Ja 390 dạy gì về của cải?", a: "Người gom nhiều tài sản mà không dùng cho mình và thân quyến thì cuối cùng của bị vua, trộm hay người thừa kế lấy mất, chỉ còn kêu than; bậc sáng trí dùng của giúp thân quyến, được danh tiếng và sanh cõi trời." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja386 đến ja390). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja386 đến ja390). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja386 đến ja390 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Vua Senaka (<span class="pali">Senakavagga</span>, SuttaCentral gọi <span class="pali">Kharaputtavagga</span>) là phẩm thứ hai và cuối của Nhóm Sáu Kệ Ngôn, gồm Ja 386-395; trên site chia hai bài, bài này là Ja 386-390. Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 924-955 ở phần 32-06 (trang nguồn ghi "Phẩm Vua Senaka là thứ nhì"). Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-13](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm) (Ja 386) và [tb6-14](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm) (Ja 387-390).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Vua Senaka trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Vua Senaka](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Vua Senaka
 
@@ -50,7 +50,7 @@ Dưới đây là đủ ba mươi hai bài kệ của Ja 386-390 (6 + 6 + 6 + 8 
 <p class="viet">(927) "Này bạn, việc tôi là ngu dốt, này dê chúa, bạn biết rồi. Còn vì sao vua Senaka là ngu dốt? Được hỏi, xin bạn hãy giải thích về điều ấy cho tôi."</p>
 <p class="viet">(928) "Sau khi nhận được chú thuật có lợi ích tối cao, vua Senaka sẽ ban tặng cho vợ. Vì thế, vua sẽ mất mạng sống, còn hoàng hậu sẽ không thuộc về vua nữa."</p>
 <p class="viet">(929) "Tâu chúa thượng, thật sự người như bệ hạ đây không thể nghĩ rằng: 'Đây là vật yêu quý của ta,' rồi xem nhẹ bản thân và phục vụ các vật yêu quý ấy. Chính bản thân là tốt hơn, và tốt hơn vật yêu quý khác, bởi vì vật yêu quý là có thể đạt được sau này bằng cách tuyển chọn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja386/pli/ms" target="_blank" rel="noopener">ja386:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja386/pli/ms" target="_blank" rel="noopener">ja386:1.1-6.4</a></span>
 </div></div>
 
 Dê chúa nói loài dê bị cho là ngu mà con lừa còn ngu hơn: bị buộc, bị bịt miệng mà khi được tự do không trốn; và vua Senaka cưỡi nó còn ngu hơn nữa, vì sẽ trao chú thuật cho vợ mà mất mạng. Kệ cuối: không nên vì vật yêu quý mà xem nhẹ bản thân, bản thân là tốt hơn.
@@ -65,7 +65,7 @@ Dê chúa nói loài dê bị cho là ngu mà con lừa còn ngu hơn: bị bu�
 <p class="viet">(933) "Từ nơi này, sản xuất ra các vũ khí, các dụng cụ nhiều loại khác nhau. Người này là ai mà muốn bán kim ở ngôi làng của các thợ rèn?"</p>
 <p class="viet">(934) "Người có tài trí nên bán kim ở ngôi làng của các thợ rèn. Chính các bậc thầy biết được sản phẩm đã được làm tốt hay làm vụng."</p>
 <p class="viet">(935) "Này cô nương, và nếu cha của nàng biết được cây kim này đã được tôi làm, ông sẽ gã nàng cho tôi cùng với các tài sản khác có ở trong nhà."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja387/pli/ms" target="_blank" rel="noopener">ja387:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja387/pli/ms" target="_blank" rel="noopener">ja387:1.1-6.4</a></span>
 </div></div>
 
 Chàng trai rao bán cây kim mài kỹ, mũi nhọn, xuyên vật cứng. Người làng thợ rèn hỏi ai lại đi bán kim ở làng thợ rèn. Chàng đáp: chính ở đây các bậc thầy mới biết sản phẩm làm tốt hay vụng; nếu cha nàng biết kim này do tôi làm, ông sẽ gả nàng cho tôi.
@@ -80,7 +80,7 @@ Chàng trai rao bán cây kim mài kỹ, mũi nhọn, xuyên vật cứng. Ngư�
 <p class="viet">(939) "Hồ nước nào là không có bùn? Cái gì được gọi là mồ hôi và cáu bẩn? Và dầu thoa mới loại nào, mùi thơm của cái gì không bao giờ bị phai nhạt?"</p>
 <p class="viet">(940) "Giáo Pháp là hồ nước không có bùn. Việc xấu xa nói đến mồ hôi và cáu bẩn. Và giới hạnh là dầu thoa mới, mùi thơm của giới hạnh không bao giờ bị phai nhạt."</p>
 <p class="viet">(941) "Những kẻ có sự hủy hoại mạng sống vui mừng, và những kẻ có sự duy trì mạng sống không vui mừng. Những người thật sự vui thích với sự đầy đủ về giới hạnh buông bỏ mạng sống vào những ngày trai giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja388/pli/ms" target="_blank" rel="noopener">ja388:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja388/pli/ms" target="_blank" rel="noopener">ja388:1.1-6.4</a></span>
 </div></div>
 
 Heo em sợ hãi vì máng ăn đầy, người cầm bẫy đứng gần. Heo anh khuyên vô tư lự, rồi giảng: hồ nước không bùn là Giáo Pháp, mồ hôi và cáu bẩn là việc xấu xa, dầu thoa mới là giới hạnh, mùi thơm của giới không phai. Kệ cuối: người thích giới hạnh buông bỏ mạng sống vào ngày trai giới không vui mừng như kẻ sát sanh.
@@ -97,7 +97,7 @@ Heo em sợ hãi vì máng ăn đầy, người cầm bẫy đứng gần. Heo a
 <p class="viet">(947) "Nếu cả hai chúng tôi bị ông kìm kẹp vì nguyên nhân người ấy, thì hãy giải độc cho người ấy, tôi sẽ hút ra chất độc. Và hãy lập tức phóng thích tôi và con quạ, trước khi chất độc ngấm sâu vào trong người ấy."</p>
 <p class="viet">(948) "Tôi sẽ phóng thích con rắn, nhưng con quạ thì chưa; hãy để con quạ là vật được giữ lại làm con tin. Và sau khi nhìn thấy người ấy khỏe khoắn, không bệnh, tôi sẽ phóng thích con quạ, giống y như con rắn vậy."</p>
 <p class="viet">(949) "Khi ấy, con quạ đã là Devadatta, còn Ma Vương đã là con rắn độc màu đen, Ānanda hiền thiện đã là con cua, khi ấy, ta đã là vị đạo sư Bà-la-môn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja389/pli/ms" target="_blank" rel="noopener">ja389:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja389/pli/ms" target="_blank" rel="noopener">ja389:1.1-8.4</a></span>
 </div></div>
 
 Người bị cua kẹp kêu bạn cứu; rắn lao đến, cua kẹp cả rắn và quạ. Cua giải thích: người này đã vớt nó lên khỏi hồ, nếu người chết nó sẽ khổ, còn người khác và quạ đều muốn hại nó. Cua thả rắn để hút độc, giữ quạ làm con tin. Kệ cuối cho biết quạ là Devadatta, rắn là Ma Vương, cua là Ānanda, vị đạo sư Bà-la-môn là Bồ-tát.
@@ -112,7 +112,7 @@ Người bị cua kẹp kêu bạn cứu; rắn lao đến, cua kẹp cả rắn
 <p class="viet">(953) "Người ấy không một lần hưởng thụ bất cứ vật gì về y phục, vật thực, tràng hoa, dầu thoa, và cũng không giúp đỡ cho các thân quyến."</p>
 <p class="viet">(954) "Tương tự như vậy đối với người ấy, trong lúc gìn giữ và đang kêu than 'của tôi, của tôi,' các vị vua hoặc các kẻ trộm cướp, ngay cả những người thừa kế không được yêu mến đã đoạt lấy tài sản rồi ra đi. Người ấy chỉ có kêu than."</p>
 <p class="viet">(955) "Và bậc sáng trí, sau khi thành tựu các của cải, thì giúp đỡ cho các thân quyến, nhờ thế, vị ấy đạt được danh tiếng, và vui sướng ở cõi trời sau khi chết đi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja390/pli/ms" target="_blank" rel="noopener">ja390:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja390/pli/ms" target="_blank" rel="noopener">ja390:1.1-6.4</a></span>
 </div></div>
 
 Chim Mayhaka đậu trên cây trái chín kêu "của tôi, của tôi" trong khi bầy chim khác ăn rồi bay đi. Kệ 952-954 áp dụng cho người gom nhiều tài sản mà không dùng cho mình và thân quyến; vua, trộm hay người thừa kế đoạt lấy, người ấy chỉ còn kêu than. Kệ cuối: bậc sáng trí giúp thân quyến, được danh tiếng, chết sanh cõi trời.

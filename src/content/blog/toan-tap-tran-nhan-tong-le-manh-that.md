@@ -17,15 +17,15 @@ index: false
 
 ## Bối cảnh
 
-In năm 2000 (Nxb TP. Hồ Chí Minh, khoảng 530 trang), in lại năm 2006 (Nxb Tổng hợp TP. Hồ Chí Minh, 546 trang). Lời tựa và mục lục còn lưu trên thuvienphatgiao.com.
+In năm 2000 (Nxb TP. Hồ Chí Minh, khoảng 530 trang), in lại năm 2006 (Nxb Tổng hợp TP. Hồ Chí Minh, 546 trang).
 
 ## Hai sự kiện văn hóa
 
 Lời tựa nêu hai sự kiện văn hóa thời Trần Nhân Tông: lần đầu tiếng Việt được dùng như ngôn ngữ hành chính chính thức của triều đình bên cạnh tiếng Hán và được ghi lại bằng minh văn; và việc vua thành lập dòng thiền Trúc Lâm Yên Tử với chủ trương cư trần lạc đạo.
 
-<div class="kinh"><div class="kinh-head">Tựa - Lê Mạnh Thát, Toàn tập Trần Nhân Tông (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tựa - Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Toàn tập này về cơ bản hoàn thành vào năm 1977, nhưng đến nay mới được công bố trọn vẹn.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Nhân Tông (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Bản chú Lăng Nghiêm thất lạc
 
@@ -49,7 +49,7 @@ Phần I: chương I vấn đề sử liệu; II tuổi trẻ; III, IV hai cuộ
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Toàn tập Trần Nhân Tông (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
+- Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

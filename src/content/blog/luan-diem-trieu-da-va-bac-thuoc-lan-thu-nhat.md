@@ -28,7 +28,7 @@ Tác giả nhận xét chuyện Triệu Đà đánh An Dương Vương dựa và
 
 <div class="kinh"><div class="kinh-head">Wikipedia tiếng Việt - Wikipedia tiếng Việt, mục Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Nước ta từ thời Hùng Vương vẫn là một nước độc lập kéo dài cho đến năm 43, nghĩa là giai đoạn Bắc thuộc lần thứ nhất không tồn tại.</p>
-<span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Luật Việt thời Mã Viện
 
@@ -51,7 +51,7 @@ Luận điểm đi ngược cách chép truyền thống từ Đại Việt sử
 
 ## Nguồn tham khảo
 
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
-- Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

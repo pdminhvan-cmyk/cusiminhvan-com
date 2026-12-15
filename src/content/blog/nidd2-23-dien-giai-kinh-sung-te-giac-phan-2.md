@@ -13,7 +13,7 @@ faq:
   - { q: "Phần 2 của Kinh Sừng Tê Giác nói về điều gì?", a: "Về đời sống của người đã chọn sống một mình: vượt tà kiến, phá tan kiết sử, hộ trì các căn, tinh tấn, thiền tịnh và tu tập bốn tâm vô lượng." }
   - { q: "Ba hình ảnh sư tử, làn gió, đóa sen có nghĩa gì?", a: "Không kinh sợ như sư tử trước tiếng động, không dính mắc như gió không vướng lưới, không lấm nhơ như sen không dính nước." }
   - { q: "Câu kệ cuối cùng của kinh nói gì?", a: "Người ta thân cận nhau vì lợi ích, bạn không vụ lợi ngày nay khó gặp; người chỉ biết lợi riêng thì không trong sạch, nên sống một mình." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd23). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd23). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd23"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Không cần người khác dẫn dắt · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Diṭṭhīvisūkāni upātivatto, Patto niyāmaṁ paṭiladdhamaggo; Uppannañāṇomhi anaññaneyyo, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"(Biết rằng): ‘Ta đã vượt lên trên các sự trái khuấy của tà kiến, đã đạt đến pháp bền vững, có Đạo đã được tiếp nhận, có trí đã được sanh khởi, không cần người khác dẫn dắt,’ nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "đã đạt đến pháp bền vững, có Đạo đã được tiếp nhận" là sự chứng ngộ tự thân của vị [Phật Độc Giác](/tra-cuu/doc-giac-phat/).
@@ -57,7 +57,7 @@ Diễn Giải giải "đã đạt đến pháp bền vững, có Đạo đã đ�
 <div class="kinh"><div class="kinh-head">Như ngọn lửa không quay lại nơi đã đốt · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Sandālayitvāna saṁyojanāni, Jālaṁva bhetvā salilambucārī; Aggīva daḍḍhaṁ anivattamāno, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Sau khi phá tan hoàn toàn các sự ràng buộc, tựa như loài thủy tộc đã phá tan chiếc lưới ở trong nước, tựa như ngọn lửa không quay lại nơi đã bị đốt cháy, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phá tan các [kiết sử](/tra-cuu/kiet-su/) như cá phá lưới, như lửa không trở lại chỗ đã cháy: không còn quay về với điều đã bỏ.
@@ -67,7 +67,7 @@ Phá tan các [kiết sử](/tra-cuu/kiet-su/) như cá phá lưới, như lửa
 <div class="kinh"><div class="kinh-head">Có mắt nhìn xuống, giác quan được bảo vệ · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Okkhittacakkhu na ca pādalolo, Guttindriyo rakkhitamānasāno; Anavassuto apariḍayhamāno, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Có mắt nhìn xuống, và không buông thả bàn chân (đi đó đây), có giác quan được bảo vệ, có tâm ý được hộ trì, không bị nhiễm dục vọng, không bị thiêu đốt (bởi phiền não), nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mô tả [hộ trì các căn](/tra-cuu/ho-tri-cac-can/) trong đời sống hằng ngày: mắt nhìn xuống, chân không lang thang, tâm không bị thiêu đốt.
@@ -77,7 +77,7 @@ Câu kệ mô tả [hộ trì các căn](/tra-cuu/ho-tri-cac-can/) trong đời 
 <div class="kinh"><div class="kinh-head">Như sư tử, như làn gió, như đóa sen · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Sīhova saddesu asantasanto, Vātova jālamhi asajjamāno; Padumaṁva toyena alimpamāno, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Không kinh sợ tựa như con sư tử không kinh sợ các tiếng động, không dính mắc tựa như làn gió không bị dính mắc ở mạng lưới, không bị lấm nhơ tựa như đóa sen không bị lấm nhơ bởi nước, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba hình ảnh nổi tiếng nhất của kinh: không sợ hãi, không dính mắc, không lấm nhơ.
@@ -87,7 +87,7 @@ Ba hình ảnh nổi tiếng nhất của kinh: không sợ hãi, không dính m
 <div class="kinh"><div class="kinh-head">Rèn luyện từ, bi, hỷ, xả · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Mettaṁ upekkhaṁ karuṇaṁ vimuttiṁ, Āsevamāno muditañca kāle; Sabbena lokena avirujjhamāno, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Trong khi đang rèn luyện từ, bi, hỷ, xả, và giải thoát vào thời điểm thuận tiện, trong khi không bị chống đối bởi tất cả thế gian, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sống một mình không có nghĩa là xa lìa chúng sanh: người tu [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) không bị thế gian chống đối.
@@ -97,7 +97,7 @@ Sống một mình không có nghĩa là xa lìa chúng sanh: người tu [bốn
 <div class="kinh"><div class="kinh-head">Bạn không vụ lợi ngày nay khó gặp · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Bhajanti sevanti ca kāraṇatthā, Nikkāraṇā dullabhā ajja mittā; Attatthapaññā asucī manussā, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Người ta thân cận và phục vụ có động cơ là sự lợi ích, ngày nay những người bạn không có động cơ (lợi ích) là khó đạt được, những người (chỉ) biết đến lợi ích của bản thân thì không trong sạch, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ khép lại kinh bằng một nhận xét tỉnh táo về tình bạn thế gian, nối lại với chủ đề bạn hữu ở phần 1.

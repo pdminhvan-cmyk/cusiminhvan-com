@@ -75,7 +75,7 @@ Dưới đây trích kệ 1, 6, 9, 10 và 19; toàn văn xem ở link nguồn.
 <p class="viet">Những cái răng xinh xắn của tôi trước đây trông tuyệt đẹp, tựa như nụ hoa chuối. Bởi tuổi già, chúng bị sứt mẻ và ngả màu vàng; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
 <p class="viet">Tôi đã thỏ thẻ giọng ngọt ngào tựa như con chim cu cu có sự di chuyển ở trong khu rừng lớn và rừng thưa. Bởi tuổi già, giọng ấy đã bị ngập ngừng chỗ này chỗ nọ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
 <p class="viet">Thân xác này đã trở nên như thế này, già cỗi, nơi chứa đựng nhiều khổ đau, ngôi nhà cũ kỹ bị rơi xuống các lớp vữa hồ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig13.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig13.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -17,15 +17,15 @@ index: false
 
 ## Bối cảnh
 
-Thư mục Quảng Đức ghi bản 1982 dày 320 trang; thuvienphatgiao.com ghi 219 trang. Tựa và mục lục còn lưu trên thuvienphatgiao.com.
+Thư mục Quảng Đức ghi bản 1982 dày 320 trang; ghi 219 trang.
 
 ## Dòng văn học dịch giải bằng thơ Việt
 
 Tựa sách điểm lại các tác phẩm dịch giải kinh truyện bằng thơ tiếng Việt: Nam hải Quan Âm và Đạt Na thái tử hạnh của Chân Nguyên (thế kỷ XVII), Xuất gia sa di thập giới quốc âm của Như Trừng và Oai nghi quốc ngữ của Như Thị (thế kỷ XVIII), rồi Pháp Hoa quốc ngữ kinh của Pháp Liên (thế kỷ XIX).
 
-<div class="kinh"><div class="kinh-head">Tựa - Lê Mạnh Thát, Pháp Hoa quốc ngữ kinh (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tựa - Lê Mạnh Thát, Pháp Hoa quốc ngữ kinh (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Đây là một bản giải âm tương đối dài với 3214 câu thơ viết bằng thể lục bát, trong đó có chen 350 câu bằng thể song thất lục bát.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Pháp Hoa quốc ngữ kinh (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1296/Phap-Hoa-quoc-ngu-kinh.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Pháp Hoa quốc ngữ kinh (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1296/Phap-Hoa-quoc-ngu-kinh.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Bố cục
 
@@ -44,6 +44,6 @@ Phần nghiên cứu: tình trạng văn bản; tác giả, năm soạn và tên
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Pháp Hoa quốc ngữ kinh (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1296/Phap-Hoa-quoc-ngu-kinh.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Pháp Hoa quốc ngữ kinh (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1296/Phap-Hoa-quoc-ngu-kinh.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

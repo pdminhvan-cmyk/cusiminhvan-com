@@ -37,12 +37,12 @@ Về sau, chư tỳ-kheo trong giảng đường bàn luận: Santati chỉ còn
     <p class="han">自嚴以修法，　　滅損受淨行，<br/>杖不加群生，　　是沙門道人。</p>
     <p class="viet">Ai sống tự trang sức,<br/>Nhưng an tịnh, nhiếp phục,<br/>Sống kiên trì, phạm hạnh,<br/>Không hại mọi sinh linh,<br/>Vị ấy là Phạm-chí,<br/>Hay Sa-môn, khất sĩ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Santatimahāmattavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Santatimahāmattavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b21).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tự nghiêm dĩ tu pháp, diệt tổn thọ tịnh hạnh; trượng bất gia quần sinh, thị sa-môn đạo nhân.</em><br/>
 <strong>Nghĩa từ:</strong> 自嚴 <em>tự nghiêm</em> = tự trang nghiêm, tô điểm thân mình (ứng với "trang sức") · 修法 <em>tu pháp</em> = tu tập theo Chánh pháp · 滅損 <em>diệt tổn</em> = giảm trừ (tham dục, lỗi lầm) · 受 <em>thọ</em> = lãnh thọ, giữ lấy · 淨行 <em>tịnh hạnh</em> = hạnh thanh tịnh, phạm hạnh (<span class="pali">brahmacārī</span>) · 杖 <em>trượng</em> = cây gậy, hình phạt, bạo lực (<span class="pali">daṇḍa</span>) · 群生 <em>quần sinh</em> = mọi loài chúng sinh (<span class="pali">bhūta</span>) · 沙門 <em>sa-môn</em> = bậc sa-môn (<span class="pali">samaṇa</span>) · 道人 <em>đạo nhân</em> = người hành đạo.</p>
@@ -74,6 +74,6 @@ Chính Santati là phép thử sống động. Ông không cạo tóc, không đ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hình Phạt (Đao Trượng).
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp142/en/sujato](https://suttacentral.net/dhp142/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Santati, quan đại thần của vua" (bản Việt; theravada.vn, kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Santati, quan đại thần của vua" (bản Việt;).

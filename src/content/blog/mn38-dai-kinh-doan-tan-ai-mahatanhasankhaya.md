@@ -406,5 +406,5 @@ Theo dữ liệu đối chiếu của SuttaCentral, MN38 còn có các đoạn s
 - Nguyên văn Pāḷi: [MN 38 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn38/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn38/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn38/en/sujato)
-- Chú giải: [Papañcasūdanī — Chú giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 761–772.
+- Chú giải: [Papañcasūdanī — Chú giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 761–772.
 - Song tạng (Hán): [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)

@@ -37,12 +37,12 @@ Về sau, trong giảng đường các tỳ-kheo trầm trồ: người Một Á
     <p class="han">見善不從，　　反隨惡心，<br/>求福不正，　　反樂邪婬。</p>
     <p class="viet">Hãy gấp làm điều lành,<br/>Ngăn tâm làm điều ác.<br/>Ai chậm làm việc lành,<br/>Ý ưa thích việc ác.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Cūḷekasāṭakabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cūḷekasāṭakabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0564c21, SC Verse 282).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến thiện bất tùng, phản tùy ác tâm; cầu phúc bất chính, phản lạc tà dâm.</em><br/>
 <strong>Nghĩa từ:</strong> 見善 <em>kiến thiện</em> = thấy điều lành · 不從 <em>bất tùng</em> = không làm theo · 反 <em>phản</em> = trái lại, quay ngược · 隨 <em>tùy</em> = chạy theo · 惡心 <em>ác tâm</em> = tâm xấu ác · 求福 <em>cầu phúc</em> = mong cầu phước · 不正 <em>bất chính</em> = không ngay thẳng · 樂 <em>lạc</em> = ưa thích (chữ 樂 làm động từ, âm cổ đọc <em>nhạo</em>) · 邪婬 <em>tà dâm</em> = dục tà, điều quấy.</p>
@@ -73,6 +73,6 @@ Tích người Một Áo là phép thử sống động cho câu kệ. Ý muốn
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp116/en/sujato](https://suttacentral.net/dhp116/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bà-la-môn Một Áo" (Cūḷekasāṭaka); bản Việt "Tích Truyện Pháp Cú", dịch theo *Buddhist Legends* của E. W. Burlingame.

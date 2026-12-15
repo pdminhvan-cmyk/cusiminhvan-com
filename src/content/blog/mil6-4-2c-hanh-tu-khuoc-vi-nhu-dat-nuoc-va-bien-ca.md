@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Như trái đất · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Pathavisamaṁ, mahārāja, dhutaguṇaṁ visuddhikāmānaṁ patiṭṭhānaṭṭhena.</p>
 <p class="viet">“Tâu đại vương, đối với những người có ước muốn về sự thanh tịnh, thì hạnh từ khước ví như trái đất theo ý nghĩa nơi nâng đỡ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ đầu tiên: hạnh từ khước là nền đất để mọi đức hạnh đứng lên.
@@ -60,7 +60,7 @@ Ví dụ đầu tiên: hạnh từ khước là nền đất để mọi đức 
 <div class="kinh"><div class="kinh-head">Như nước · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Āposamaṁ, mahārāja, dhutaguṇaṁ visuddhikāmānaṁ sabbakilesamaladhovanaṭṭhena.</p>
 <p class="viet">“Tâu đại vương, đối với những người có ước muốn về sự thanh tịnh, hạnh từ khước ví như nước theo ý nghĩa rửa sạch tất cả bợn nhơ phiền não.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tiếp theo là lửa đốt rừng phiền não và gió thổi bụi nhơ.
@@ -70,7 +70,7 @@ Tiếp theo là lửa đốt rừng phiền não và gió thổi bụi nhơ.
 <div class="kinh"><div class="kinh-head">Như chốn nương nhờ · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Bhīruttāṇasamaṁ, mahārāja, dhutaguṇaṁ visuddhikāmānaṁ jarāmaraṇabhītānaṁ assāsakaraṇaṭṭhena.</p>
 <p class="viet">“Tâu đại vương, đối với những người có ước muốn về sự thanh tịnh, hạnh từ khước ví như chốn nương nhờ cho người bị sợ hãi theo ý nghĩa việc làm an ủi cho những người sợ hãi sự già và sự chết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi ví dụ chuyển từ thiên nhiên sang con người: chốn nương nhờ, mẹ, cha, bạn.
@@ -80,7 +80,7 @@ Chuỗi ví dụ chuyển từ thiên nhiên sang con người: chốn nương n
 <div class="kinh"><div class="kinh-head">Như dòng sông · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Nadīsamaṁ, mahārāja, dhutaguṇaṁ visuddhikāmānaṁ kilesamalapavāhanaṭṭhena.</p>
 <p class="viet">“Tâu đại vương, đối với những người có ước muốn về sự thanh tịnh, hạnh từ khước ví như dòng sông theo ý nghĩa chuyển tải các bợn nhơ phiền não.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dòng sông cuốn trôi bợn nhơ phiền não.
@@ -90,7 +90,7 @@ Dòng sông cuốn trôi bợn nhơ phiền não.
 <div class="kinh"><div class="kinh-head">Như biển cả · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Sāgarasamaṁ, mahārāja, dhutaguṇaṁ visuddhikāmānaṁ anekavidhasāmaññaguṇavararatanuṭṭhānaṭṭhena, aparimitaasaṅkhyeyyaappameyyaṭṭhena ca.</p>
 <p class="viet">“Tâu đại vương, đối với những người có ước muốn về sự thanh tịnh, hạnh từ khước ví như biển cả theo ý nghĩa nâng cao các viên ngọc quý giá về đức hạnh Sa-môn và theo ý nghĩa không đo lường được, không thể tính toán, không thể ước lượng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ cuối cùng, nối lại với hình ảnh nước mưa đổ về biển ở phần 1.
@@ -100,7 +100,7 @@ Ví dụ cuối cùng, nối lại với hình ảnh nước mưa đổ về bi�
 <div class="kinh"><div class="kinh-head">Xua đi mọi khổ · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Evaṁ kho, mahārāja, dhutaguṇaṁ visuddhikāmānaṁ bahūpakāraṁ sabbadarathapariḷāhanudaṁ aratinudaṁ bhayanudaṁ bhavanudaṁ khīlanudaṁ malanudaṁ sokanudaṁ dukkhanudaṁ rāganudaṁ dosanudaṁ mohanudaṁ mānanudaṁ diṭṭhinudaṁ sabbākusaladhammanudaṁ yasāvahaṁ hitāvahaṁ sukhāvahaṁ phāsukaraṁ pītikaraṁ yogakkhemakaraṁ anavajjaṁ iṭṭhasukhavipākaṁ guṇarāsiguṇapuñjaaparimitaasaṅkhyeyyaappameyyaguṇaṁ varaṁ pavaraṁ aggaṁ.</p>
 <p class="viet">“Tâu đại vương, như vậy hạnh từ khước đối với những người có ước muốn về sự thanh tịnh là có nhiều sự giúp đỡ, xua đi mọi sự khó chịu và bực bội, xua đi sự không thích thú, xua đi nỗi sợ hãi, xua đi sự hiện hữu, xua đi sự cứng nhắc (của tâm), xua đi ô nhiễm, xua đi sầu muộn, xua đi khổ đau”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt kể tiếp: xua đi ái luyến, sân hận, si mê, ngã mạn, tà kiến.
@@ -110,7 +110,7 @@ Bản Việt kể tiếp: xua đi ái luyến, sân hận, si mê, ngã mạn, t
 <div class="kinh"><div class="kinh-head">Bậc Thánh nương tựa · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, manussā upatthambhavasena bhojanaṁ upasevanti, hitavasena bhesajjaṁ upasevanti, upakāravasena mittaṁ upasevanti, tāraṇavasena nāvaṁ upasevanti, sugandhavasena mālāgandhaṁ upasevanti, abhayavasena bhīruttāṇaṁ upasevanti, patiṭṭhāvasena pathaviṁ upasevanti, sippavasena ācariyaṁ upasevanti, yasavasena rājānaṁ upasevanti, kāmadadavasena maṇiratanaṁ upasevanti; evameva kho, mahārāja, sabbasāmaññaguṇadadavasena ariyā dhutaguṇaṁ upasevanti.</p>
 <p class="viet">“Tâu đại vương, giống như loài người nhờ cậy vật thực vì muốn sự nâng đỡ, nhờ cậy thuốc men vì muốn sự lợi ích, nhờ cậy bạn bè vì muốn sự giúp đỡ, nhờ cậy chiếc thuyền vì muốn sự vượt qua, nhờ cậy mùi thơm của tràng hoa vì muốn mùi thơm tốt, nhờ cậy chỗ ẩn náu đối với sự sợ hãi vì muốn sự không còn sợ hãi, nhờ cậy trái đất vì muốn chỗ nâng đỡ, nhờ cậy người thầy vì muốn nghề nghiệp, nhờ cậy đức vua vì muốn danh vọng, nhờ cậy ngọc báu ma-ni vì muốn sự ban cho điều ước muốn. Tâu đại vương, tương tợ y như thế các bậc Thánh nhờ cậy hạnh từ khước vì muốn sự ban phát tất cả đức hạnh của vị Sa-môn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mười ví dụ về sự nương nhờ trong đời sống hằng ngày, gom lại thành một ý.

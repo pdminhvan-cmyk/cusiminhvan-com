@@ -37,12 +37,12 @@ Nghe Đức Phật khen người thầy "chẳng thuộc kinh" của mình mà k
     <p class="han">巧言多求，　　放蕩無戒，<br/>懷婬怒癡，　　不惟止觀，<br/>聚如群牛，　　非佛弟子。<br/><br/>時言少求，　　行道如法，<br/>除婬怒癡，　　覺正意解，<br/>見對不起，　　是佛弟子。</p>
     <p class="viet">Nếu người nói nhiều kinh,<br/>Không hành trì, phóng dật;<br/>Như kẻ chăn bò người,<br/>Không phần Sa môn hạnh.<br/><br/>Dầu nói ít kinh điển,<br/>Nhưng hành pháp, tùy pháp,<br/>Từ bỏ tham, sân, si,<br/>Tĩnh giác, tâm giải thoát,<br/>Không chấp thủ hai đời,<br/>Dự phần Sa môn hạnh.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Dvesahāyakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dvesahāyakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562b14).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt (kệ 19):</strong> <em>Xảo ngôn đa cầu, phóng đãng vô giới; hoài dâm nộ si, bất duy chỉ quán; tụ như quần ngưu, phi Phật đệ tử.</em><br/>
 <strong>Phiên âm Hán-Việt (kệ 20):</strong> <em>Thời ngôn thiểu cầu, hành đạo như pháp; trừ dâm nộ si, giác chánh ý giải; kiến đối bất khởi, thị Phật đệ tử.</em><br/>
@@ -78,7 +78,7 @@ Chính câu chuyện hai huynh đệ là phép thử cho cặp kệ. Vị thông
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu (kệ 19-20).
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp19/en/sujato](https://suttacentral.net/dhp19/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hai vị tỳ-kheo đồng tu" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).
 </content>

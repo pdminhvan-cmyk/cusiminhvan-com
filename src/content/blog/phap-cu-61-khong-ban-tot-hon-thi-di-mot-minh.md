@@ -37,12 +37,12 @@ Sau đó, một vị Tỳ-kheo từ Rājagaha về tịnh xá Kỳ Viên gần S
     <p class="han">癡意常冥，逝如流川，<br/>在一行彊，獨而無偶。</p>
     <p class="viet">Tìm không được bạn đường,<br/>Hơn mình hay bằng mình,<br/>Thà quyết sống một mình,<br/>Không bè bạn kẻ ngu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Mahākassapasaddhivihārikavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākassapasaddhivihārikavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563b21).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Si ý thường minh, thệ như lưu xuyên; tại nhất hành cương, độc nhi vô ngẫu.</em><br/>
 <strong>Nghĩa từ:</strong> 癡 <em>si</em> = ngu si, mê muội · 意 <em>ý</em> = tâm ý · 冥 <em>minh</em> = tối tăm, u ám · 逝 <em>thệ</em> = trôi đi, qua đi · 流川 <em>lưu xuyên</em> = dòng sông chảy · 一行 <em>nhất hành</em> = một mình thực hành · 彊 <em>cương</em> = vững mạnh, kiên cố · 獨 <em>độc</em> = một mình, cô độc · 無偶 <em>vô ngẫu</em> = không bạn lứa, không đôi bạn.</p>
@@ -73,6 +73,6 @@ Chính câu chuyện là phép thử sống động. Người đệ tử ngỗ n
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp61/en/sujato](https://suttacentral.net/dhp61/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện đệ tử của Tôn giả Mahākassapa (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện đệ tử của Tôn giả Mahākassapa (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

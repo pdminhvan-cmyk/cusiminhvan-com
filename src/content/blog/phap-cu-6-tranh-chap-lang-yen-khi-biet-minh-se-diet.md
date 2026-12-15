@@ -37,12 +37,12 @@ Có vị đem chuyện bạch lên [Đức Phật](/tra-cuu/duc-phat/). Hai lầ
     <p class="han">(đối chiếu Hán: đang bổ sung)</p>
     <p class="viet">Và người khác không biết,<br/>Chúng ta đây bị hại.<br/>Chỗ ấy, ai hiểu được<br/>Tranh luận được lắng êm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Kosambakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kosambakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210) — câu đối ứng đang bổ sung.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Bản Hán 法句經 (T210) là một bản dịch/truyền thừa khác, sắp xếp và gộp kệ không trùng khít với bản Pāḷi, nên câu Hán đối ứng chính xác cho kệ này còn đang được đối chiếu và sẽ bổ sung sau.</p>
 
@@ -77,7 +77,7 @@ Hai cách hiểu không chống nhau mà bổ sung nhau. Đặt vào chuyện Ko
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp6/en/sujato](https://suttacentral.net/dhp6/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Các tỳ-khưu ở Kosambi" (bản Việt; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).
 </content>

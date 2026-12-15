@@ -130,4 +130,4 @@ Nội dung hai kinh Hán và hai kinh Pāḷi đan chéo nhau: đoạn bạch y 
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma41/vi/tue_sy](https://suttacentral.net/ma41/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma41](https://suttacentral.net/ma41)
 - Pāḷi tương đương: AN8.23, [suttacentral.net/an8.23](https://suttacentral.net/an8.23)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

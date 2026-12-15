@@ -35,12 +35,12 @@ Các tỳ-kheo đem chuyện bạch Phật và hỏi: ông sinh về đâu, vì 
     <p class="han">愚人施行，為身招患；<br/>快心作惡，自致重殃。</p>
     <p class="viet">Người ngu si thiếu trí,<br/>Tự ngã thành kẻ thù.<br/>Làm các nghiệp không thiện,<br/>Phải chịu quả đắng cay.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Suppabuddhakuṭṭhivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Suppabuddhakuṭṭhivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c02).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu nhân thi hành, vị thân chiêu hoạn; khoái tâm tác ác, tự trí trọng ương.</em><br/>
 <strong>Nghĩa từ:</strong> 愚人 <em>ngu nhân</em> = kẻ ngu · 施行 <em>thi hành</em> = buông mình làm, hành xử · 為身 <em>vị thân</em> = cho chính thân mình · 招患 <em>chiêu hoạn</em> = chuốc lấy tai hoạ · 快心 <em>khoái tâm</em> = hả hê, buông theo lòng thích · 作惡 <em>tác ác</em> = làm điều ác · 自致 <em>tự trí</em> = tự mình chuốc lấy · 重殃 <em>trọng ương</em> = tai ương nặng nề.</p>
@@ -70,6 +70,6 @@ Tích truyện là một phép thử sắc bén cho câu kệ, vì nó không đ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu (Bālavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp66/en/sujato](https://suttacentral.net/dhp66/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ông Thiện Giác cùi" (Suppabuddhakuṭṭhi); bản Việt tại kinhphapcu.vn và theravada.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ông Thiện Giác cùi" (Suppabuddhakuṭṭhi); bản Việt.

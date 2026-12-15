@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ nói gì?", a: "Thân vững, tâm vững, dù đứng, ngồi hay nằm, vị Tỳ-kheo giữ vững niệm ấy sẽ đạt được sự thù thắng trước sau, và khi đã đạt thì đi đến chỗ vua thần chết không thấy." }
   - { q: "Ud 5.10 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong bản Hán T210 (Pháp Cú), T212, T213 và Udānavarga 15." }
   - { q: "Kinh này kết thúc phẩm nào?", a: "Ud 5.10 là kinh cuối của Phẩm Trưởng Lão Soṇa, phẩm thứ năm của Phật Tự Thuyết." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.10"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ, Tôn giả Cùlapanthaka ngồi không xa Thế Tôn bao nhiêu, ngồi kiết già, lưng thẳng để niệm trước mặt. Thế Tôn thấy Tôn giả Cùlapanthaka ngồi không xa bao nhiêu, ngồi kiết già, lưng thẳng để niệm trước mặt.</p>
 <p class="viet">Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>10. Với thân, tâm an trú,<br/>Ðứng, ngồi hay nằm xuống,<br/>Tỷ-kheo an trú niệm,<br/>Trước sau được thù thắng,<br/>Trước sau được thù thắng,<br/>Vượt tầm mắt ác ma.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

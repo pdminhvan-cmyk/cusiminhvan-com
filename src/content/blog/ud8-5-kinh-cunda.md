@@ -14,7 +14,7 @@ faq:
   - { q: "Món ăn trong Ud 8.5 là gì?", a: "Pāli gọi là sūkaramaddava. Bản Việt Hòa thượng Thích Minh Châu dịch là mộc nhĩ. Các nhà chú giải và dịch giả hiểu chữ này theo nhiều cách khác nhau." }
   - { q: "Vì sao Đức Phật dặn làm tiêu tan hối hận của Cunda?", a: "Ngài biết có người sẽ trách Cunda vì Như Lai nhập diệt sau bữa ăn của ông. Ngài dạy có hai bữa ăn có quả báo ngang nhau và lớn hơn mọi bữa khác: bữa trước khi thành Chánh giác và bữa trước khi nhập Niết-bàn." }
   - { q: "Ud 8.5 tương đương kinh nào?", a: "Đây là một đoạn trong DN 16 Kinh Đại Bát-niết-bàn. Site chưa có DN 16. Cùng nhân vật Cunda con người thợ rèn có trong Kinh Tập 1.5, đã liên kết hai chiều." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.5"
 draft: false
 index: false
 ---
@@ -99,7 +99,7 @@ Toàn bộ kinh, các bài kệ và lời cảm hứng ngữ:
 <p class="viet">Này Ananda, cần phải làm cho thợ rèn tiêu tan hối hận.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu ý nghĩa này, liền thốt lời cảm khái như sau:</p>
 <p class="viet"><em>4. Công đức người bố thí,<br/>Luôn luôn được tăng trưởng,<br/>Trừ được tâm hận thù,<br/>Không chất chứa chế ngự,<br/>Kẻ chí thiện từ bỏ,<br/>Mọi ác hạnh bất thiện,<br/>Diệt trừ tham, sân, si.<br/>Tâm giải thoát thanh tịnh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

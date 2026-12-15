@@ -131,4 +131,4 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Hán: Trung A-hàm, T26, quyển 40, kinh số 158: [CBETA T0026_040](https://cbetaonline.dila.edu.tw/zh/T0026_040)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma158/vi/tue_sy](https://suttacentral.net/ma158/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma158](https://suttacentral.net/ma158)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

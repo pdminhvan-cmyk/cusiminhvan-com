@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Việc xuất gia quả là khó, các căn nhà là nơi khó cư ngụ, Giáo Pháp là thâm sâu, tài sản là khó đạt được, sự nuôi sống chỉ với vật này vật khác (tùy thuộc vào sự phát sanh) là khó khăn cho chúng tôi, điều thích hợp để thường xuyên suy nghĩ về tính chất vô thường.”</p>
 <p class="viet">Đại đức trưởng lão Jenta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Jenta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.111/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.111/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.111/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.111/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.111/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.111/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Jenta kể cái khó: xuất gia khó, ở nhà khó, Pháp sâu, của cải khó được, sinh sống khó; nên thường suy nghĩ về vô thường.
@@ -80,7 +80,7 @@ Tôn giả Jenta kể cái khó: xuất gia khó, ở nhà khó, Pháp sâu, c�
 <p class="viet">“Tôi có ba Minh, có thiền chứng lớn lao, rành rẽ về sự vắng lặng của tâm. Mục đích của bản thân đã được tôi thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Vacchagotta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vacchagotta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.112/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.112/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.112/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.112/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.112/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.112/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả [Vacchagotta](/tra-cuu/vacchagotta/) nói Ngài có Tam minh, thiền chứng lớn, rành sự vắng lặng của tâm, đã thành tựu mục đích. [MN73 - Đại Kinh Vacchagotta](/blog/mn73-dai-kinh-vaccaghotta-mahavaccha/) kể du sĩ Vacchagotta xin xuất gia và tu đến chứng quả, ăn khớp với lời tự thuật này.
@@ -92,7 +92,7 @@ Tôn giả [Vacchagotta](/tra-cuu/vacchagotta/) nói Ngài có Tam minh, thiền
 <p class="viet">“Với nước trong trẻo, với những tảng đá lớn, được lai vãng bởi các con khỉ và nai, được bao phủ bởi rong rêu ẩm ướt, những tảng núi đá ấy khiến tôi thích thú.”</p>
 <p class="viet">Đại đức trưởng lão Vanavaccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vanavaccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.113/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.113/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.113/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.113/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.113/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.113/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vanavaccha lại nói về đá núi, nước trong, khỉ nai, rong rêu. Cùng tên với vị ở [Thag 1.13](/blog/thag1-11-20-nhom-mot-pham-thu-hai/) và câu kệ cũng cùng giọng.
@@ -104,7 +104,7 @@ Tôn giả Vanavaccha lại nói về đá núi, nước trong, khỉ nai, rong 
 <p class="viet">“Trong khi mạng sống đang bị tiêu hoại (dần), đối với kẻ có sự nặng nề và thô kệch ở thân xác, bị tham đắm trong sự khoái lạc của cơ thể, tính chất tốt đẹp của Sa-môn từ đâu mà có?”</p>
 <p class="viet">Đại đức trưởng lão Adhimutta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Adhimutta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.114/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.114/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.114/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.114/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.114/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.114/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Adhimutta hỏi: mạng sống đang hao mòn, kẻ nặng nề thân xác, ham khoái lạc của thân thì phẩm chất Sa-môn từ đâu mà có?
@@ -116,7 +116,7 @@ Tôn giả Adhimutta hỏi: mạng sống đang hao mòn, kẻ nặng nề thân
 <p class="viet">“Ngươi đây bị thấp kém so với ngọn núi có nhiều bụi rậm và cây cối, ngọn núi đá Nesādaka có danh tiếng với lớp bao phủ.”</p>
 <p class="viet">Đại đức trưởng lão Mahānāma đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahānāma.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.115/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.115/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.115/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.115/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.115/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.115/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Mahānāma là lời tự trách: ngươi còn thấp kém hơn ngọn núi đá Nesādaka phủ cây rừng.
@@ -128,7 +128,7 @@ Câu kệ của Tôn giả Mahānāma là lời tự trách: ngươi còn thấp
 <p class="viet">“Sau khi từ bỏ sáu xúc xứ, với cánh cửa (của các giác quan) được canh phòng, khéo được thu thúc, sau khi loại bỏ gốc rễ của sầu khổ, tôi đã đạt được sự cạn kiệt của các lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Pārāsariya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Pārāsariya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.116/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.116/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.116/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.116/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.116/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.116/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Pārāsariya đã bỏ sáu xúc xứ, giữ cửa giác quan, nhổ gốc sầu khổ và đạt sự cạn kiệt các lậu hoặc.
@@ -140,7 +140,7 @@ Tôn giả Pārāsariya đã bỏ sáu xúc xứ, giữ cửa giác quan, nhổ 
 <p class="viet">“Khéo được bôi xức, có y phục đẹp, được điểm tô với mọi thứ trang sức, tôi đã chứng đắc ba Minh; lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Yasa đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Yasa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.117/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.117/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.117/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.117/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.117/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.117/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Yasa kể đã chứng Tam minh khi vẫn còn xức dầu thơm, mặc đẹp, đeo đủ trang sức: sự chứng ngộ không đợi hình thức bên ngoài.
@@ -152,7 +152,7 @@ Tôn giả Yasa kể đã chứng Tam minh khi vẫn còn xức dầu thơm, m�
 <p class="viet">“Tuổi tác áp đặt lên như là đã được ra lệnh, sắc thân trong khi vẫn là vậy lại tựa như cái khác. Tôi nhớ về bản thân như là của cái khác, trong khi vẫn chính là cái ấy, không có tách lìa.”</p>
 <p class="viet">Đại đức trưởng lão Kimbila đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kimbila.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.118/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.118/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.118/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.118/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.118/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.118/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kimbila thấy tuổi già đến như theo lệnh, thân vẫn là thân ấy mà như của người khác.
@@ -164,7 +164,7 @@ Tôn giả Kimbila thấy tuổi già đến như theo lệnh, thân vẫn là t
 <p class="viet">“Này vị dòng dõi Gotama (Ānanda), hãy đi đến bụi rậm ở gốc cây, hãy đặt Niết Bàn ở trong tâm, hãy tham thiền và chớ có xao lãng, việc nói năng sẽ làm được gì cho ngươi?”</p>
 <p class="viet">Đại đức trưởng lão Vajjiputta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vajjiputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.119/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.119/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.119/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.119/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.119/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.119/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vajjiputta nhắc vị dòng Gotama mà bản Việt chú là Tôn giả [Ānanda](/tra-cuu/ananda/): hãy vào gốc cây, đặt Niết-bàn trong tâm, tham thiền, đừng xao lãng; nói năng làm gì.
@@ -180,7 +180,7 @@ Tôn giả Vajjiputta nhắc vị dòng Gotama mà bản Việt chú là Tôn gi
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Jenta, và vị Vacchagotta, và vị Vaccha có tên là Vana, vị Adhimutta, vị Mahānāma, vị Pārāsariya, và luôn cả vị Yasa, vị Kimbila, và vị Vajjiputta, vị Isidatta có danh tiếng lớn lao.”</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Một trăm hai mươi vị trưởng lão có phận sự đã làm xong, không còn lậu hoặc, đã khéo được đọc tụng bởi các vị đại trí thức ở nhóm chỉ có một kệ ngôn.”</p>
 <p class="viet">Nhóm một được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.120/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.120/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.120/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.120/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.120/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.120/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Isidatta khép Nhóm Một: năm uẩn đã biết toàn diện, gốc rễ đã cắt, khổ đau và lậu hoặc đã cạn. Sau câu kệ là bài tóm lược phẩm và bài tóm lược của cả Nhóm Một.

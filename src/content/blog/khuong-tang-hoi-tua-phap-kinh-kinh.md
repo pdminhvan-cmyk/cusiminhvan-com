@@ -46,9 +46,9 @@ Diễn ý: hiền thánh đua nhau về chỗ thanh tịnh, gọi đạo ấy l�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tang sư lịch tải mạc do trùng chất. Tâm phẫn khẩu phỉ đình bút sảng như. Đôi viễn mộ thánh thế tứ tinh lưu.</p>
 <span class="kinh-cite">Hán: CBETA, T55, no. 2145, p. 46b20-c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2145_006" target="_blank" rel="noopener">CBETA T2145_006</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Đoạn cuối bài tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn cuối bài tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Tang thầy nhiều năm, (nên) không do đâu mà hỏi lại được. Lòng buồn, miệng nghẹn, dừng bút rầu rĩ, nhớ thương thánh xưa, nước mắt dàn dụa</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Đoạn này cho thấy Khương Tăng Hội viết chú giải Pháp Kính Kinh sau khi các thầy đã mất, và tình cảm sâu nặng của ông với thầy dạy ở Giao Chỉ.
 
@@ -70,5 +70,5 @@ Cùng với bài tựa An Ban, bài tựa này cho thấy Khương Tăng Hội n
 ## Nguồn tham khảo
 
 - Hán: Xuất Tam Tạng Ký Tập (出三藏記集), T55 no. 2145, quyển 6, bản CBETA.
-- Việt (đoạn cuối): Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com).
+- Việt (đoạn cuối): Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

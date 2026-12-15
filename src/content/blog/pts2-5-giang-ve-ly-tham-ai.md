@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu đề · Pts 2.5</div><div class="kinh-body">
 <p class="pali">Virāgo maggo, vimutti phalaṁ. Kathaṁ virāgo maggo? Sotāpattimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi micchādiṭṭhiyā virajjati, tadanuvattakakilesehi ca khandhehi ca virajjati, bahiddhā ca sabbanimittehi virajjati. Virāgo virāgārammaṇo virāgagocaro virāge samudāgato virāge ṭhito virāge patiṭṭhito.</p>
 <p class="viet">“Ly tham ái là Đạo, sự giải thoát là Quả. … Ly tham ái là Đạo là (có ý nghĩa) thế nào? Vào sát-na Đạo Nhập Lưu, chánh kiến theo ý nghĩa nhận thức loại bỏ tà kiến, loại bỏ các phiền não xu hướng theo điều ấy và các uẩn, loại bỏ tất cả các hiện tướng ở ngoại phần.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ <span class="pali">virajjati</span> (lìa nhiễm) bản Việt dịch là loại bỏ, cho thấy ly tham ở đây là một hành động của chi đạo, không chỉ là một trạng thái.
@@ -58,7 +58,7 @@ Chữ <span class="pali">virajjati</span> (lìa nhiễm) bản Việt dịch là
 <div class="kinh"><div class="kinh-head">Hai loại ly tham ái · Pts 2.5</div><div class="kinh-body">
 <p class="pali">Virāgoti dve virāgā— nibbānañca virāgo, ye ca nibbānārammaṇatājātā dhammā sabbe virāgā hontīti—virāgā. Sahajātāni sattaṅgāni virāgaṁ gacchantīti—virāgo maggo. Etena maggena buddhā ca sāvakā ca agataṁ disaṁ nibbānaṁ gacchantīti— aṭṭhaṅgiko maggo.</p>
 <p class="viet">“Ly tham ái: Có hai ly tham ái: Niết Bàn là ly tham ái, và tất cả các pháp sanh lên từ đối tượng Niết Bàn đều là ly tham ái. … ‘Bằng đạo lộ ấy, chư Phật và các Thinh Văn đi đến Niết Bàn là hướng chưa đi,’ như thế là đạo lộ có tám chi phần.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hướng chưa đi (<span class="pali">agataṁ disaṁ</span>) là cách gọi [Niết Bàn](/tra-cuu/niet-ban/): nơi trong vòng luân hồi chưa từng đến.
@@ -68,7 +68,7 @@ Hướng chưa đi (<span class="pali">agataṁ disaṁ</span>) là cách gọi 
 <div class="kinh"><div class="kinh-head">Sát-na Đạo A-la-hán · Pts 2.5</div><div class="kinh-body">
 <p class="pali">Arahattamaggakkhaṇe dassanaṭṭhena sammādiṭṭhi …pe… avikkhepaṭṭhena sammāsamādhi rūparāgā arūparāgā mānā uddhaccā avijjāya mānānusayā bhavarāgānusayā avijjānusayā virajjati, tadanuvattakakilesehi ca khandhehi ca virajjati, bahiddhā ca sabbanimittehi virajjati virāgo virāgārammaṇo virāgagocaro virāge samudāgato virāge ṭhito virāge patiṭṭhito.</p>
 <p class="viet">“Vào sát-na Đạo A-la-hán, chánh kiến theo ý nghĩa nhận thức …(nt)… Chánh định theo ý nghĩa không tản mạn loại bỏ ái sắc, ái vô sắc, ngã mạn, phóng dật, vô minh, ngã mạn ngủ ngầm, ái hữu ngủ ngầm, vô minh ngủ ngầm, loại bỏ các phiền não xu hướng theo điều ấy và các uẩn, loại bỏ tất cả các hiện tướng ở ngoại phần.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm [kiết sử](/tra-cuu/kiet-su/) thuộc phần trên và ba [tùy miên](/tra-cuu/tuy-mien/) cuối cùng được đoạn ở Đạo A-la-hán.
@@ -78,7 +78,7 @@ Năm [kiết sử](/tra-cuu/kiet-su/) thuộc phần trên và ba [tùy miên](/
 <div class="kinh"><div class="kinh-head">Tám chi đạo là ly tham ái · Pts 2.5</div><div class="kinh-body">
 <p class="pali">Dassanavirāgo sammādiṭṭhi. Abhiniropanavirāgo sammāsaṅkappo. Pariggahavirāgo sammāvācā. Samuṭṭhānavirāgo sammākammanto. Vodānavirāgo sammāājīvo. Paggahavirāgo sammāvāyāmo. Upaṭṭhānavirāgo sammāsati. Avikkhepavirāgo sammāsamādhi.</p>
 <p class="viet">“Ly tham ái là nhận thức, tức là chánh kiến. Ly tham ái là sự gắn chặt (tâm vào cảnh), tức là chánh tư duy. Ly tham ái là sự gìn giữ, tức là chánh ngữ. Ly tham ái là nguồn sanh khởi, tức là chánh nghiệp. Ly tham ái là sự trong sạch, tức là chánh mạng. Ly tham ái là sự ra sức, tức là chánh tinh tấn. Ly tham ái là sự thiết lập, tức là chánh niệm. Ly tham ái là sự không tản mạn, tức là chánh định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi chi đạo được gọi tên bằng chức năng riêng: nhận thức, gắn chặt, gìn giữ, nguồn sanh khởi, trong sạch, ra sức, thiết lập, không tản mạn.
@@ -88,7 +88,7 @@ Mỗi chi đạo được gọi tên bằng chức năng riêng: nhận thức, 
 <div class="kinh"><div class="kinh-head">Điểm kết thúc · Pts 2.5</div><div class="kinh-body">
 <p class="pali">Amatogadhaṁ nibbānaṁ pariyosānaṭṭhena maggo.</p>
 <p class="viet">“Niết Bàn liên quan đến bất tử, theo ý nghĩa kết thúc, là ly tham ái.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu cuối của chuỗi ly tham ái. Pāḷi ở đây ghi <span class="pali">maggo</span> (là Đạo), không phải <span class="pali">virāgo</span>; xem mục khác nhau bên dưới.
@@ -98,7 +98,7 @@ Câu cuối của chuỗi ly tham ái. Pāḷi ở đây ghi <span class="pali">
 <div class="kinh"><div class="kinh-head">Giải thoát là Quả · Pts 2.5</div><div class="kinh-body">
 <p class="pali">Kathaṁ vimutti phalaṁ? Sotāpattiphalakkhaṇe dassanaṭṭhena sammādiṭṭhi micchādiṭṭhiyā vimuttā hoti, tadanuvattakakilesehi ca khandhehi ca vimuttā hoti, bahiddhā ca sabbanimittehi vimuttā hoti, vimutti vimuttārammaṇā vimuttigocarā vimuttiyā samudāgatā vimuttiyā ṭhitā vimuttiyā patiṭṭhitā. Vimuttīti dve muttiyo— nibbānañca vimutti, ye ca nibbānārammaṇatājātā dhammā sabbe ca vimuttā hontīti— vimutti phalaṁ.</p>
 <p class="viet">“Sự giải thoát là Quả là (có ý nghĩa) thế nào? … Sự giải thoát: Có hai sự giải thoát: ‘Niết Bàn là sự giải thoát, và tất cả các pháp sanh lên từ đối tượng Niết Bàn đều là sự giải thoát;’ như thế, giải thoát là Quả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nửa sau chuyên luận lặp lại toàn bộ khung trên, chỉ đổi loại bỏ thành được giải thoát và đổi Đạo thành Quả.

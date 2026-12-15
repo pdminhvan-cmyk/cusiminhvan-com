@@ -55,7 +55,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">‘Này, ông hãy cầm lấy cây mía ở sau lưng, sau khi cầm lấy ông hãy ăn tùy theo ý thích. Do chính điều ấy, ông sẽ hoan hỷ, vui mừng, phấn khởi, và hứng thú.’</p>
 <p class="viet">Người ấy đã đi đến cầm lấy (cây mía) ở sau lưng, sau khi cầm lấy đã nhai nó tùy theo ý thích. Do chính điều ấy, ông ấy đã trở nên hoan hỷ, vui mừng, phấn khởi, và hứng thú.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Mía là thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv40/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv40/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv40/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv40/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv40/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv40/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t293", "phổ hiền hạnh nguyệ
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (bản 40 quyển, 大方廣佛華嚴經), kệ Phổ Hiền Hạnh Nguyện; Phạn: Bhadracarīpraṇidhāna"
 heroImage: "/images/posts/hoa-nghiem-40-pho-hien-hanh-nguyen-ke-hero-v1.webp"
 heroAlt: "Kệ Phổ Hiền Hạnh Nguyện - chữ Hán 普賢行願"
-source: "CBETA T293 quyển 40 - Phạn Gaṇḍavyūha (GRETIL) - Bản Việt HT. Thích Trí Tịnh (tuvienquangduc.com.au)"
+source: "CBETA T293 quyển 40 - Phạn Gaṇḍavyūha (GRETIL) - Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -34,7 +34,7 @@ Bài kệ này lưu hành rất sớm và rất rộng, cả ở Ấn Độ, Tâ
 <p class="viet">Ở nơi thế giới khắp mười phương</p>
 <p class="viet">Tôi đem thân ngữ ý trong sạch</p>
 <p class="viet">Khắp lạy chư Phật không hề sót</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 847a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 847a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Ba bản khớp ý. Phạn ghi narasiṃha, Hán ghi nhân sư tử (<span class="han">人師子</span>); bản Việt trích không giữ hình ảnh này mà nói thẳng chư Phật. Phạn có chữ prasanna; Hán và Việt nói thân ngữ ý thanh tịnh.
@@ -56,7 +56,7 @@ Lễ kính ở đây không phải cúi đầu trước một đấng ban phư�
 <p class="viet">Ngợi khen, thỉnh pháp, mời trụ thế</p>
 <p class="viet">Tuỳ hỷ, sám hối các căn lành</p>
 <p class="viet">Hồi hướng, chúng sanh cùng Phật đạo.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 847a24–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 847a24–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bài kệ này gom bảy nguyện trước thành một câu: lễ kính, cúng dường, sám hối, tùy hỷ, thỉnh pháp, thỉnh trụ thế, rồi hồi hướng. Phạn ghi gọn bodhayi nāmayamī; Hán và Việt nói rõ hồi hướng cho chúng sinh và Phật đạo.
@@ -78,7 +78,7 @@ Hồi hướng là không giữ điều lành làm của riêng. Làm được v
 <p class="viet">Trừ hết tất cả các chướng ngại</p>
 <p class="viet">Tận mặt gặp Phật A Di Ðà</p>
 <p class="viet">Liền được vãng sanh cõi Cực Lạc,</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 848a09–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 848a09–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Ba bản khớp. Phạn: Amitābha và cõi Sukhāvatī; Hán dịch là A-di-đà và cõi An Lạc (<span class="han">安樂剎</span>); bản Việt dùng tên quen là Cực Lạc.
@@ -103,7 +103,7 @@ Hồi hướng là không giữ điều lành làm của riêng. Làm được v
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 293 - <a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Hán văn:** CBETA T10 no. 293 - <a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Phạn văn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>. Chính tả giữ theo nguồn.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

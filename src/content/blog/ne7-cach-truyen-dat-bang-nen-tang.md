@@ -13,7 +13,7 @@ faq:
   - { q: "Nền tảng (padaṭṭhāna) trong Cẩm Nang là gì?", a: "Là nguyên nhân gần làm chỗ dựa cho một pháp sanh khởi; Cẩm Nang kết luận: bất cứ điều gì là sự nâng đỡ, là duyên cớ, mọi điều ấy đều là nền tảng." }
   - { q: "Năm quyền tín, tấn, niệm, định, tuệ có nền tảng gì?", a: "Tín có tịnh tín bất động, tấn có chánh cần, niệm có sự thiết lập niệm, định có các tầng thiền, tuệ có các Chân Lý làm nền tảng." }
   - { q: "Chuỗi \"biết về bến nước\" nói gì?", a: "Là chuỗi nền tảng nối tiếp từ biết bến nước, biết chừng mực, biết bản thân, qua giới, hân hoan, hỷ, tịnh, lạc, định đến giải thoát và sự biết thấy về giải thoát." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne7"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Vô minh và tham ái · Ne 7 Padaṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sabbadhammayāthāvaasampaṭivedhalakkhaṇā avijjā, tassā vipallāsā padaṭṭhānaṁ. Ajjhosānalakkhaṇā taṇhā, tassā piyarūpaṁ sātarūpaṁ padaṭṭhānaṁ.</p>
 <p class="viet">"Vô minh có sự không hoàn toàn thấu triệt chính xác về tất cả các pháp là tướng trạng, (bốn) điều trái khuấy là nền tảng của nó. Tham ái có sự bám chặt là tướng trạng, vẻ đáng yêu, vẻ khoan khoái là nền tảng của nó."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Điều trái khuấy" là bốn điên đảo: thấy thường, lạc, ngã, tịnh nơi cái vô thường, khổ, vô ngã, bất tịnh. [Vô minh](/tra-cuu/vo-minh/) đứng trên chúng; [ái](/tra-cuu/ai-tanha/) đứng trên cái khả ái.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Minh và chỉ tịnh · Ne 7 Padaṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sabbadhammasampaṭivedhalakkhaṇā vijjā, tassā sabbaṁ neyyaṁ padaṭṭhānaṁ. Cittavikkhepapaṭisaṁharaṇalakkhaṇo samatho, tassa asubhā padaṭṭhānaṁ.</p>
 <p class="viet">"Minh có sự hoàn toàn thấu triệt về tất cả các pháp là tướng trạng, tất cả điều-có-thể-biết là nền tảng của nó. Chỉ tịnh có sự ngăn chặn trạng thái tán loạn của tâm là tướng trạng, sự bất tịnh (tử thi, 32 thể trược) là nền tảng của nó."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi cặp phiền não có một cặp đối trị. Chỉ tịnh ([chỉ quán](/tra-cuu/chi-quan/)) lấy đề mục bất tịnh làm chỗ dựa để gom tâm.
@@ -66,7 +66,7 @@ Mỗi cặp phiền não có một cặp đối trị. Chỉ tịnh ([chỉ quá
 <div class="kinh"><div class="kinh-head">Nền tảng của năm quyền · Ne 7 Padaṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Ārambhalakkhaṇaṁ vīriyaṁ, tassa sammappadhānaṁ padaṭṭhānaṁ. Apilāpanalakkhaṇā sati, tassā satipaṭṭhānaṁ padaṭṭhānaṁ. Ekaggalakkhaṇo samādhi, tassa jhānāni padaṭṭhānaṁ. Pajānanalakkhaṇā paññā, tassā saccāni padaṭṭhānaṁ.</p>
 <p class="viet">"Tinh tấn có sự ra sức là tướng trạng, chánh cần là nền tảng của nó. Niệm có sự không lơ là là tướng trạng, sự thiết lập niệm là nền tảng của nó. Định có sự chuyên nhất là tướng trạng, các tầng thiền là nền tảng của nó. Tuệ có sự nhận biết rõ là tướng trạng, các Chân Lý là nền tảng của nó."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Tinh tấn](/tra-cuu/tinh-tan/) dựa trên [tứ chánh cần](/tra-cuu/tu-chanh-can/), niệm dựa trên [tứ niệm xứ](/tra-cuu/tu-niem-xu/), định dựa trên [thiền](/tra-cuu/thien-jhana/), [tuệ](/tra-cuu/tue-panna/) dựa trên bốn Chân Lý. Ngay trước đó, [tín](/tra-cuu/tin-saddha/) có tịnh tín bất động làm nền tảng.
@@ -76,7 +76,7 @@ Mỗi cặp phiền não có một cặp đối trị. Chỉ tịnh ([chỉ quá
 <div class="kinh"><div class="kinh-head">Thọ là nền tảng của ái · Ne 7 Padaṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Iṭṭhāniṭṭhaanubhavanalakkhaṇā vedanā, sā taṇhāya padaṭṭhānaṁ. Ajjhosānalakkhaṇā taṇhā, sā upādānassa padaṭṭhānaṁ.</p>
 <p class="viet">"Thọ có sự chấp nhận điều ước muốn hoặc không ước muốn là tướng trạng, nó là nền tảng của ái. Ái có sự bám chặt là tướng trạng, nó là nền tảng của thủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là hai mắt xích giữa của chuỗi [duyên khởi](/tra-cuu/duyen-khoi/) mà Cẩm Nang đi trọn từ tác ý không đúng đường lối đến luân hồi. [Thọ](/tra-cuu/tho-vedana/) là chỗ ái bám vào.
@@ -86,7 +86,7 @@ Mỗi cặp phiền não có một cặp đối trị. Chỉ tịnh ([chỉ quá
 <div class="kinh"><div class="kinh-head">Từ giới đến định · Ne 7 Padaṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Titthaññutā pītaññutāya padaṭṭhānaṁ, pītaññutā pattaññutāya padaṭṭhānaṁ, pattaññutā attaññutāya padaṭṭhānaṁ, attaññutā pubbekatapuññatāya padaṭṭhānaṁ, pubbekatapuññatā patirūpadesavāsassa padaṭṭhānaṁ, patirūpadesavāso sappurisūpanissayassa padaṭṭhānaṁ, sappurisūpanissayo attasammāpaṇidhānassa padaṭṭhānaṁ, attasammāpaṇidhānaṁ sīlānaṁ padaṭṭhānaṁ, sīlāni avippaṭisārassa padaṭṭhānaṁ, avippaṭisāro pāmojjassa padaṭṭhānaṁ, pāmojjaṁ pītiyā padaṭṭhānaṁ, pīti passaddhiyā padaṭṭhānaṁ, passaddhi sukhassa padaṭṭhānaṁ, sukhaṁ samādhissa padaṭṭhānaṁ, samādhi yathābhūtañāṇadassanassa padaṭṭhānaṁ, yathābhūtañāṇadassanaṁ nibbidāya padaṭṭhānaṁ, nibbidā virāgassa padaṭṭhānaṁ, virāgo vimuttiyā padaṭṭhānaṁ.</p>
 <p class="viet">"Việc biết về bến nước là nền tảng của việc biết được uống nước. … Các giới là nền tảng của sự không hối hận. Sự không hối hận là nền tảng của sự hân hoan. Sự hân hoan là nền tảng của hỷ. Hỷ là nền tảng của tịnh. Tịnh là nền tảng của lạc. Lạc là nền tảng của định. Định là nền tảng của sự biết và thấy đúng theo thực thể."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi tiếp đến nhàm chán, ly tham, [giải thoát](/tra-cuu/giai-thoat/) và sự biết thấy về giải thoát: mỗi bước làm nền cho bước sau.
@@ -96,7 +96,7 @@ Chuỗi tiếp đến nhàm chán, ly tham, [giải thoát](/tra-cuu/giai-thoat/
 <div class="kinh"><div class="kinh-head">Mọi duyên cớ đều là nền tảng · Ne 7 Padaṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Evaṁ yo koci upanissayo yo koci paccayo, sabbo so padaṭṭhānaṁ.</p>
 <p class="viet">"Như vậy, bất cứ điều gì là sự nâng đỡ nào, bất cứ điều gì là duyên cớ, mọi điều ấy đều là nền tảng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết mở rộng khái niệm: không chỉ các cặp trong danh mục, mà bất cứ điều gì nâng đỡ một pháp đều được xem là nền tảng của nó.

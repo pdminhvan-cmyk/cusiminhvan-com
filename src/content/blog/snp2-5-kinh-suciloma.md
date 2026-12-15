@@ -59,7 +59,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">274. Chúng sanh ra từ sự thương yêu, được hình thành ở bản ngã, tựa như việc sanh ra từ thân của giống cây nigrodha. Chúng nhiều vô số, bị vướng mắc vào các dục, tựa như loài dây leo lan rộng ở khu rừng.</p>
 <p class="viet">275. Những ai nhận biết điều ấy có căn nguyên từ đâu,<br/>những vị ấy xua đuổi nó, này Dạ-xoa, ngươi hãy lắng nghe,<br/>những vị ấy vượt qua dòng lũ này, (dòng lũ) khó vượt qua được,<br/>chưa được vượt qua trước đây, để không còn hiện hữu lại nữa.”</p>
 <p class="viet">Dứt Kinh Sūciloma.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#05" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.5/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

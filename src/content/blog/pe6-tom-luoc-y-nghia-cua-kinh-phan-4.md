@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn bánh xe là gì?", a: "Cư ngụ ở địa phương thích hợp, hầu cận bậc chân nhân, quyết định đúng đắn cho bản thân và việc đã làm phước thiện trong quá khứ. Mỗi bánh xe là nền tảng cho bánh xe kế tiếp; phước thiện là nền tảng của mọi sự thành đạt." }
   - { q: "Sự lãnh hội bốn Chân Lý xảy ra thế nào?", a: "Theo sách, hành giả gắn tâm vào đối tượng (chỉ tịnh) rồi thấy năm uẩn là khổ (minh sát); khi ấy sự lưu luyến năm uẩn bị dứt bỏ. Bốn Chân Lý được lãnh hội cùng một lúc, ở cùng một tâm, như chiếc thuyền cùng lúc làm bốn việc." }
   - { q: "Năm pháp che lấp che lấp điều gì?", a: "Theo một cách: ước muốn dục che bất tịnh, oán hận che từ ái, dã dượi che sự tịnh lặng, buồn ngủ che sự ra sức tinh tấn, phóng dật che chỉ tịnh, hối hận che sự không ăn năn, hoài nghi che tuệ. Theo cách khác, bốn pháp che chỉ tịnh, ba pháp che minh sát." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe6"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Tín quyền · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Avippaṭisāralakkhaṇā saddhā, saddahanā paccupaṭṭhānaṁ. Tassa cattāri sotāpattiyaṅgāni padaṭṭhānaṁ.</p>
 <p class="viet">"Tín có sự không ăn năn là tướng trạng, sự đặt để niềm tin là biểu hiện, nền tảng của nó là bốn chi phần của vị Nhập Lưu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mở đầu năm [quyền](/tra-cuu/ngu-can/): mỗi quyền có tướng trạng, biểu hiện, nền tảng và một câu Phật ngôn "quyền ấy được thấy ở đâu?".
@@ -56,7 +56,7 @@ Mở đầu năm [quyền](/tra-cuu/ngu-can/): mỗi quyền có tướng trạn
 <div class="kinh"><div class="kinh-head">Bốn bánh xe · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Cattāri cakkāni patirūpadesavāso cakkaṁ, sappurisūpanissayo cakkaṁ, attasammāpaṇidhānaṁ cakkaṁ, pubbe katapuññatā cakkaṁ.</p>
 <p class="viet">"Việc cư ngụ ở địa phương thích hợp là bánh xe, việc hầu cận bậc chân nhân là bánh xe, quyết định đúng đắn cho bản thân là bánh xe, việc đã làm phước thiện trong quá khứ là bánh xe."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bánh xe trước là nền tảng của bánh xe sau; hầu cận [bậc chân nhân](/tra-cuu/chan-nhan-sappurisa/) đứng thứ hai.
@@ -66,7 +66,7 @@ Bánh xe trước là nền tảng của bánh xe sau; hầu cận [bậc chân 
 <div class="kinh"><div class="kinh-head">Từ hân hoan đến lạc · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Abhippamodanalakkhaṇaṁ pāmojjaṁ, taṁ pītiyā padaṭṭhānaṁ. Attamanalakkhaṇā pīti, sā passaddhiyā padaṭṭhānaṁ. Kammaniyalakkhaṇā passaddhi, sā sukhassa padaṭṭhānaṁ.</p>
 <p class="viet">"Sự hân hoan có sự thỏa thích là tướng trạng, nó là nền tảng của sự no vui (hỷ). … Sự no vui (hỷ) có sự hoan hỷ là tướng trạng, nó là nền tảng của tịnh. … Tịnh có sự có thể sử dụng là tướng trạng, nó là nền tảng của lạc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba mắt xích giữa của chuỗi mười một pháp có gốc rễ ở giới: giới, không ăn năn, hân hoan, hỷ, tịnh, lạc, định, thấy biết như thật, nhàm chán, ly tham, giải thoát.
@@ -76,7 +76,7 @@ Ba mắt xích giữa của chuỗi mười một pháp có gốc rễ ở giớ
 <div class="kinh"><div class="kinh-head">Ba sự ràng buộc của vị Nhập Lưu · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Saha saccābhisamayā ariyasāvakassa tīṇi saṁyojanāni pahīyanti sakkāyadiṭṭhi vicikicchā sīlabbataparāmāso ca, imesaṁ tiṇṇaṁ saṁyojanānaṁ pahānā parikkhayā ariyasāvako hoti sotāpanno avinipātadhammo yāva dukkhassantaṁ karoti.</p>
 <p class="viet">"Với sự lãnh hội các Chân Lý, ba sự ràng buộc đối với vị đệ tử của bậc Thánh được dứt bỏ: sự nhận thức sai trái về thân, sự hoài nghi, sự bám víu vào giới và phận sự."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba [kiết sử](/tra-cuu/kiet-su/) đầu: [thân kiến](/tra-cuu/than-kien/), [nghi](/tra-cuu/nghi/), [giới cấm thủ](/tra-cuu/gioi-cam-thu/). Dứt ba kiết sử là [Dự lưu](/tra-cuu/du-luu/).
@@ -86,7 +86,7 @@ Ba [kiết sử](/tra-cuu/kiet-su/) đầu: [thân kiến](/tra-cuu/than-kien/),
 <div class="kinh"><div class="kinh-head">Dứt thân kiến, dứt 62 tà kiến · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Iti sakkāyadiṭṭhipahānā dvāsaṭṭhidiṭṭhigatāni pahīyanti.</p>
 <p class="viet">"Như thế, với việc dứt bỏ sự nhận thức sai trái về thân, 62 tà kiến được dứt bỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm quan điểm (xem sắc... thức là tự ngã) thuộc đoạn kiến, mười lăm quan điểm còn lại thuộc thường kiến; dứt gốc thân kiến thì [62 tà kiến](/tra-cuu/62-ta-kien/) không còn chỗ đứng.
@@ -96,7 +96,7 @@ Năm quan điểm (xem sắc... thức là tự ngã) thuộc đoạn kiến, m�
 <div class="kinh"><div class="kinh-head">Hoài nghi như cây thốt-nốt cụt ngọn · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Yāva buddhe vā dhamme vā saṅghe vā dukkhe vā samudaye vā nirodhe vā magge vā kaṅkhāyanā vimati vicikicchā dvedhāpathā āsappanā parisappanā anavaṭṭhānaṁ adhiṭṭhāgamanaṁ anekaṁso anekaṁsikatā, te tassa pahīnā bhavanti paṇunnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā.</p>
 <p class="viet">"đối với vị ấy, chúng là đã được dứt bỏ, có rễ đã được cắt lìa, như cây thốt-nốt đã bị cụt ngọn, đã đi đến việc không còn hiện hữu, không còn điều kiện sanh khởi trong tương lai."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Chúng" là mọi biểu hiện nghi ngờ về Phật, Pháp, Tăng và bốn Chân Lý.
@@ -106,7 +106,7 @@ Năm quan điểm (xem sắc... thức là tự ngã) thuộc đoạn kiến, m�
 <div class="kinh"><div class="kinh-head">Chỉ tịnh gắn tâm, minh sát thâm nhập · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Ārammaṇe cittaṁ upanibandhetvā pañcakkhandhe dukkhato passati. Tattha yo upanibandho, ayaṁ samatho. Yā pariyogāhanā, ayaṁ vipassanā.</p>
 <p class="viet">"Sau khi gắn chặt tâm vào đối tượng, (hành giả) thấy năm uẩn là khổ. Ở đấy, sự gắn chặt là chỉ tịnh, sự thâm nhập là minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định nghĩa thực hành gọn nhất của [chỉ và quán](/tra-cuu/chi-quan/) trong sách.
@@ -116,7 +116,7 @@ Năm quan điểm (xem sắc... thức là tự ngã) thuộc đoạn kiến, m�
 <div class="kinh"><div class="kinh-head">Chiếc thuyền làm bốn việc · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Evaṁ diṭṭhanto yathā nāvā jalaṁ gacchantī cattāri kiccāni karoti, pārimaṁ tīraṁ pāpeti, orimaṁ tīraṁ jahati, bhāraṁ vahati, sotaṁ chindati;</p>
 <p class="viet">"giống như chiếc thuyền, trong lúc di chuyển ở nước, thực hiện bốn công việc: làm cho đạt đến bờ bên kia, từ bỏ bờ bên này, vận chuyển khối hàng, rẽ đôi dòng nước,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỉ tịnh và minh sát kết hợp chung cũng cùng lúc làm bốn việc với bốn Chân Lý: biết toàn diện Khổ, dứt bỏ Tập, chứng ngộ Diệt, tu tập Đạo.
@@ -126,7 +126,7 @@ Chỉ tịnh và minh sát kết hợp chung cũng cùng lúc làm bốn việc 
 <div class="kinh"><div class="kinh-head">Ngọn đèn làm bốn việc · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">yathā padīpo jalanto ekakāle apubbaṁ acarimaṁ cattāri kiccāni karoti, andhakāraṁ vidhamati, ālokaṁ pātukaroti, rūpaṁ nidassīyati, upādānaṁ pariyādiyati;</p>
 <p class="viet">"Giống như ngọn đèn, trong lúc cháy sáng, thực hiện bốn công việc vào cùng một lúc, không trước không sau: Xua tan sự tối tăm, làm hiện ra ánh sáng, sắc được thấy rõ, làm cạn dần nhiên liệu,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ thứ ba sau chiếc thuyền và mặt trời; nhiên liệu cạn dần như [ái](/tra-cuu/ai-tanha/) bị dứt bỏ.
@@ -136,7 +136,7 @@ Ví dụ thứ ba sau chiếc thuyền và mặt trời; nhiên liệu cạn d�
 <div class="kinh"><div class="kinh-head">Năm pháp che lấp che lấp điều gì · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Kāmacchando asubhato nivārayati, byāpādo mettāya nivārayati, thinaṁ passaddhito nivārayati, middhaṁ vīriyārambhato nivārayati, uddhaccaṁ samathato nivārayati, kukkuccaṁ avippaṭisārato nivārayati, vicikicchā paññāto paṭiccasamuppādato nivārayati.</p>
 <p class="viet">"Sự mong muốn về dục che lấp về bất tịnh, oán hận che lấp về từ ái, sự dã dượi che lấp về sự tịnh lặng, buồn ngủ che lấp về sự ra sức tinh tấn, phóng dật che lấp về chỉ tịnh, hối hận che lấp về sự không ăn năn, hoài nghi che lấp về sự nhận biết (tuệ), về sự tùy thuận sanh khởi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi [pháp che lấp](/tra-cuu/nam-trien-cai/) chặn đúng pháp thiện đối nghịch với nó; sách còn nêu ba cách xếp khác.

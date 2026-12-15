@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 23 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Sao nói đạo Phật chí tôn, chí khoái, vô vi, điềm đạm? Người đời và học sĩ nhiều kẻ báng bổ chê bai rằng: Lời thuyết của nó trống rỗng khó dùng, hư vô khó tin, là sao?”</p>
 <p class="viet">Mâu Tử đáp: “Vị ngon nhất không hợp với miệng đám đông, tiếng lớn không vừa với tai đám đông. Trỗi nhạc Hàm trì, bày nhạc Đại chương; phát nhạc Tiêu thiều, ca bài Cửu thành; không ai họa theo cả. Gảy khúc đàn Trương, Trịnh, Vệ, là âm thanh thời tục, tất không hẹn mà vỗ tay rầm rập. Cho nên Tống Ngọc nói: ‘Khách hát ở đất Dĩnh, làm khúc Hạ lý, người họa theo có nghìn người.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

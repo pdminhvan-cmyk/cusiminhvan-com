@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh Sự Dàn Trận Nhỏ nói về điều gì?", a: "Về những người bám chặt quan điểm của mình, gọi người khác là ngu si và tự cho mình là thiện xảo, nên tranh cãi không dứt." }
   - { q: "Vì sao các Sa-môn nói không đồng nhất?", a: "Vì Sự Thật chỉ có một, nhưng họ tự mình kể lể về các sự thật khác nhau." }
   - { q: "Làm sao để không gây gổ ở thế gian?", a: "Kinh dạy từ bỏ tất cả các sự phán đoán; người đứng vững ở phán đoán của mình thì đi đến tranh cãi." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd12"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời nói nào là sự thật? · Nidd 1.12 Cūḷabyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Evampi viggayha vivādayanti, Bālo paro akkusaloti cāhu; Sacco nu vādo katamo imesaṁ, Sabbeva hīme kusalāvadānā.</p>
 <p class="viet">"Sau khi giữ khư khư (quan điểm của mình) như vậy, chúng tranh cãi, và đã nói rằng: ‘Người khác là ngu si, không thiện xảo.’ Vậy thì lời nói nào trong số này là sự thật, bởi vì tất cả những người này đều tuyên bố (họ) là thiện xảo?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi đặt ra mâu thuẫn: tất cả đều tự xưng thiện xảo, vậy ai đúng?
@@ -57,7 +57,7 @@ Câu hỏi đặt ra mâu thuẫn: tất cả đều tự xưng thiện xảo, v
 <div class="kinh"><div class="kinh-head">Tất cả quả là những kẻ ngu si · Nidd 1.12 Cūḷabyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Parassa ce dhammamanānujānaṁ, Bālomako hoti nihīnapañño; Sabbeva bālā sunihīnapaññā, Sabbevime diṭṭhiparibbasānā.</p>
 <p class="viet">"Nếu kẻ không thừa nhận pháp của người khác là ngu si, là loài thú, là có tuệ thấp kém, thì tất cả quả là những kẻ ngu si, có tuệ vô cùng thấp kém, tất cả những người này quả đang sống theo quan điểm (của mình)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Thế Tôn lật ngược lập luận: nếu không chấp nhận pháp của người khác là ngu, thì ai cũng ngu như nhau.
@@ -67,7 +67,7 @@ Câu hỏi đặt ra mâu thuẫn: tất cả đều tự xưng thiện xảo, v
 <div class="kinh"><div class="kinh-head">Sự Thật chỉ có một · Nidd 1.12 Cūḷabyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Ekañhi saccaṁ na dutīyamatthi, Yasmiṁ pajā no vivade pajānaṁ; Nānā te saccāni sayaṁ thunanti, Tasmā na ekaṁ samaṇā vadanti.</p>
 <p class="viet">"Bởi vì Sự Thật chỉ có một, không có cái thứ nhì, trong khi nhận biết về Sự Thật ấy, loài người sẽ không tranh cãi. Chúng tự mình kể lể về các sự thật khác nhau; vì thế, các vị Sa-môn nói không đồng nhất."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đại Diễn Giải giải "Sự Thật chỉ có một" là sự diệt khổ, Niết Bàn; ai thấy điều ấy thì không còn gì để cãi.
@@ -77,7 +77,7 @@ Câu hỏi đặt ra mâu thuẫn: tất cả đều tự xưng thiện xảo, v
 <div class="kinh"><div class="kinh-head">Đánh giá người khác là ngu si · Nidd 1.12 Cūḷabyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yeneva bāloti paraṁ dahāti, Tenātumānaṁ kusaloti cāha; Sayamattanā so kusalāvadāno, Aññaṁ vimāneti tadeva pāva.</p>
 <p class="viet">"Bởi chính lý do nào mà kẻ ấy đánh giá người khác là ‘ngu si,’ thì bởi lý do ấy kẻ ấy đã nói về bản thân là ‘thiện xảo.’ Kẻ ấy, trong khi tự mình tuyên bố chính mình là thiện xảo, rồi khinh thường người khác và phát biểu điều ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một lý do vừa dùng để chê người, vừa dùng để khen mình: đây là cơ chế của [mạn](/tra-cuu/mannana/) trong tranh luận.
@@ -87,7 +87,7 @@ Cùng một lý do vừa dùng để chê người, vừa dùng để khen mình
 <div class="kinh"><div class="kinh-head">Từ bỏ tất cả các sự phán đoán · Nidd 1.12 Cūḷabyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Vinicchaye ṭhatvā sayaṁ pamāya, Uddhaṁsa lokasmiṁ vivādameti; Hitvāna sabbāni vinicchayāni, Na medhagaṁ kubbati jantu loke.</p>
 <p class="viet">"Sau khi đứng vững ở sự phán đoán, sau khi tự mình ước lượng, kẻ ấy đi đến sự tranh cãi còn ở phía trước ở thế gian. Sau khi từ bỏ tất cả các sự phán đoán, con người không tạo ra sự gây gổ ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: đứng vững ở phán đoán thì còn tranh cãi; buông mọi phán đoán thì không gây gổ.

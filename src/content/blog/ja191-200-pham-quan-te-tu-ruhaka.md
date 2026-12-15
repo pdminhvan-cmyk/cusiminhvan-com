@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: mấy người trẻ dâng mâm lễ vật cho vị 
 faq:
   - { q: "Chuyện con ngựa bay (Ja 196) có trong kinh điển nào khác?", a: "SuttaCentral ghi Ja 196 tương ứng với Udānavarga và bản Hán T 213; trong Pāḷi, chuyện vua ngựa Valāhaka cứu thương buôn khỏi đảo nữ quỷ là phần Chú giải. Các bản ấy chưa có trên site." }
   - { q: "Ja 197 trùng với chuyện nào?", a: "SuttaCentral ghi hai bài kệ Ja 197 (Bạn và Thù) trùng với kệ trong Ja 473 (Bổn sanh Bạn Và Thù, kệ 1771 và 1775 bản Việt), nay có trên site." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja191 đến ja200). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja191 đến ja200). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja191 đến ja200 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Quan Tế Tự Ruhaka (<span class="pali">Ruhakavagga</span>) là phẩm thứ năm của Nhóm Hai Kệ Ngôn, lấy tên theo Ja 191 (vị quan tế tự Ruhaka). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở cuối phần 32-02a, bài kệ số 233-252.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Quan Tế Tự Ruhaka trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Quan Tế Tự Ruhaka](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Quan Tế Tự Ruhaka
 
@@ -46,7 +46,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn có hai bài kệ. Dưới đây là �
 <p class="pali">“Api ruhaka chinnāpi, / jiyā sandhīyate puna; / Sandhīyassu purāṇiyā, / mā kodhassa vasaṁ gami”. / “Vijjamānesu vākesu, / vijjamānesu kārisu; / Aññaṁ jiyaṁ karissāmi, / alaññeva purāṇiyā”ti.</p>
 <p class="viet">(233) "Này khanh Ruhaka, dây cung mặc dầu bị đứt cũng nối lại được. Khanh hãy hàn gắn với người vợ cũ, chớ rơi vào quyền lực của sự giận dữ."</p>
 <p class="viet">(234) "Khi những sợi gai còn được tìm thấy, khi những người thợ còn được tìm thấy, thần sẽ làm dây cung khác; quá đủ rồi với người vợ cũ!"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja191/pli/ms" target="_blank" rel="noopener">ja191:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja191/pli/ms" target="_blank" rel="noopener">ja191:1.1-2.4</a></span>
 </div></div>
 
 Vua khuyên Ruhaka nối lại với người vợ cũ như dây cung đứt còn nối được, chớ để [sân](/tra-cuu/san/) giận chi phối. Ruhaka từ chối: còn gai còn thợ thì làm dây cung khác. Bài kệ ghi lại lời khuyên và cả sự cố chấp.
@@ -57,7 +57,7 @@ Vua khuyên Ruhaka nối lại với người vợ cũ như dây cung đứt cò
 <p class="pali">“Itthī siyā rūpavatī, / sā ca sīlavatī siyā; / Puriso taṁ na iccheyya, / saddahāsi mahosadha”. / “Saddahāmi mahārāja, / puriso dubbhago siyā; / Sirī ca kāḷakaṇṇī ca, / na samenti kudācanan”ti.</p>
 <p class="viet">(235) "Giả sử một người nữ có sắc đẹp, và nàng ấy có đức hạnh, người nam lại không ước muốn nàng ấy, này Mahosadha, khanh có tin không?"</p>
 <p class="viet">(236) "Tâu đại vương, thần tin (điều ấy) nếu người nam có phần phước kém. Người may mắn và kẻ bất hạnh không bao giờ kết hợp với nhau."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja192/pli/ms" target="_blank" rel="noopener">ja192:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja192/pli/ms" target="_blank" rel="noopener">ja192:1.1-2.4</a></span>
 </div></div>
 
 Vua hỏi có tin chuyện người nam chê người nữ vừa đẹp vừa có đức không. Mahosadha đáp: tin, nếu người nam kém phước; người may và kẻ bất hạnh không bao giờ hợp nhau.
@@ -68,7 +68,7 @@ Vua hỏi có tin chuyện người nam chê người nữ vừa đẹp vừa c�
 <p class="pali">“Ayameva sā ahamapi so anañño, / Ayameva so hatthacchinno anañño; / Yamāha ‘komārapatī maman’ti, / Vajjhitthiyo natthi itthīsu saccaṁ. / Imañca jammaṁ musalena hantvā, / Luddaṁ chavaṁ paradārūpaseviṁ; / Imissā ca naṁ pāpapatibbatāya, / Jīvantiyā chindatha kaṇṇanāsan”ti.</p>
 <p class="viet">(237) "Người này chính là nàng ấy, còn trẫm là người ấy, không là người khác. Người này chính là gã ấy, (kẻ cướp) bị chặt tay, không là người khác, là người mà nàng đã nói rằng: 'Người chồng lúc trẻ của thiếp.' Các người nữ đáng bị xử chết, không có sự chân thật ở các người nữ."</p>
 <p class="viet">(238) "Các khanh hãy dùng cái chày giết chết gã này, là kẻ đê tiện, dữ tợn, hèn kém, có sự ve vãn vợ người khác, và các khanh hãy xẻo đứt tai và mũi của người vợ trung thành độc ác này trong khi ả còn sống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja193/pli/ms" target="_blank" rel="noopener">ja193:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja193/pli/ms" target="_blank" rel="noopener">ja193:1.1-2.4</a></span>
 </div></div>
 
 Nhà vua chỉ vào hai người: "người này chính là nàng ấy", và gã kẻ cướp bị chặt tay mà nàng từng gọi là "người chồng lúc trẻ của thiếp". Hai bài kệ là lời phán xét giận dữ của vua: không có sự chân thật ở người nữ, và lệnh trừng phạt cả hai. Đây là lời của nhân vật trong cơn giận, không phải lời dạy.
@@ -79,7 +79,7 @@ Nhà vua chỉ vào hai người: "người này chính là nàng ấy", và gã
 <p class="pali">“Na santi devā pavasanti nūna, / Na hi nūna santi idha lokapālā; / Sahasā karontānamasaññatānaṁ, / Na hi nūna santī paṭisedhitāro”. / “Akāle vassatī tassa, / kāle tassa na vassati; / Saggā ca cavati ṭhānā, / nanu so tāvatā hato”ti.</p>
 <p class="viet">(239) "Có lẽ chư Thiên không có mặt, có lẽ các ngài ngự nơi xa, có lẽ các vị hộ trì thế gian cũng không có ở chốn này! Đối với những kẻ đang hành động hung bạo, không tự kìm chế, có lẽ những người ngăn cản chúng cũng không có!"</p>
 <p class="viet">(240) "Đối với gã (vua độc ác) ấy, mưa rơi không đúng thời; đối với gã (vua độc ác) ấy, đúng thời không có mưa. Gã (vua độc ác) ấy từ địa vị cõi trời đọa xuống, đương nhiên gã (vua độc ác) ấy đã đến lúc bị giết chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja194/pli/ms" target="_blank" rel="noopener">ja194:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja194/pli/ms" target="_blank" rel="noopener">ja194:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu là lời than: có lẽ chư Thiên, các vị hộ trì thế gian không có mặt, không ai ngăn những kẻ hung bạo không tự kìm chế. Bài kệ thứ hai nói về "gã vua độc ác": với gã, mưa không đúng thời, gã từ địa vị cõi trời đọa xuống và đã đến lúc bị giết. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm)), người than là người bị vu oan trộm ngọc ma-ni.
@@ -90,7 +90,7 @@ Bài kệ đầu là lời than: có lẽ chư Thiên, các vị hộ trì thế
 <p class="pali">“Pabbatūpatthare ramme, / jātā pokkharaṇī sivā; / Taṁ siṅgālo apāpāyi, / jānaṁ sīhena rakkhitaṁ”. / “Pivanti ce mahārāja, / sāpadāni mahānadiṁ; / Na tena anadī hoti, / khamassu yadi te piyā”ti.</p>
 <p class="viet">(241) "Tại khu vực xinh xắn ở chân núi, có một hồ nước bình yên được hình thành. Con chó rừng đã uống nước hồ ấy, trong khi biết rằng hồ được bảo vệ bởi con sư tử."</p>
 <p class="viet">(242) "Tâu đại vương, các loài thú có chân đương nhiên uống nước ở sông lớn, không vì điều ấy mà không còn là sông nữa. Xin đại vương tha thứ, nếu nàng là đáng yêu đối với ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja195/pli/ms" target="_blank" rel="noopener">ja195:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja195/pli/ms" target="_blank" rel="noopener">ja195:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu nói con chó rừng đã uống nước hồ dù biết hồ được sư tử bảo vệ. Lời đáp tâu đại vương: loài thú uống nước sông lớn, sông vẫn là sông; xin tha thứ nếu nàng là người đáng yêu đối với ngài. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm)), hồ nước ví hoàng hậu, chó rừng ví người tư thông với bà.
@@ -101,7 +101,7 @@ Bài kệ đầu nói con chó rừng đã uống nước hồ dù biết hồ �
 <p class="pali">“Ye na kāhanti ovādaṁ, / narā buddhena desitaṁ; / Byasanaṁ te gamissanti, / rakkhasīhiva vāṇijā. / Ye ca kāhanti ovādaṁ, / narā buddhena desitaṁ; / Sotthiṁ pāraṁ gamissanti, / valāheneva vāṇijā”ti.</p>
 <p class="viet">(243) "Những người nào không làm theo lời giáo huấn đã được đức Phật thuyết giảng, những kẻ ấy sẽ đi đến bất hạnh, ví như các thương buôn (bị quyến rũ) bởi các nữ quỷ."</p>
 <p class="viet">(244) "Còn những người nào làm theo lời giáo huấn đã được đức Phật thuyết giảng, những người ấy sẽ đi đến bờ kia an toàn, ví như các thương buôn (được mang đi) bởi con ngựa bay."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja196/pli/ms" target="_blank" rel="noopener">ja196:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja196/pli/ms" target="_blank" rel="noopener">ja196:1.1-2.4</a></span>
 </div></div>
 
 Ai không làm theo lời giáo huấn của đức Phật thì đi đến bất hạnh, như các thương buôn bị nữ quỷ quyến rũ; ai làm theo thì đến bờ kia an toàn, như các thương buôn được con ngựa bay mang đi. Đây là ví dụ quen thuộc về [Đức Phật](/tra-cuu/duc-phat/) đưa người qua bờ.
@@ -112,7 +112,7 @@ Ai không làm theo lời giáo huấn của đức Phật thì đi đến bất
 <p class="pali">“Na naṁ umhayate disvā, / na ca naṁ paṭinandati; / Cakkhūni cassa na dadāti, / paṭilomañca vattati. / Ete bhavanti ākārā, / amittasmiṁ patiṭṭhitā; / Yehi amittaṁ jāneyya, / disvā sutvā ca paṇḍito”ti.</p>
 <p class="viet">(245) "Sau khi gặp, không cười với người ấy, không tỏ vẻ vui mừng với người ấy, không đưa cặp mắt nhìn người ấy, và tiến hành điều ngược lại."</p>
 <p class="viet">(246) "Những biểu hiện này là được thiết lập ở kẻ thù. Nhờ vào những điều ấy, sau khi thấy và nghe, bậc sáng suốt có thể biết được kẻ thù."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja197/pli/ms" target="_blank" rel="noopener">ja197:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja197/pli/ms" target="_blank" rel="noopener">ja197:1.1-2.4</a></span>
 </div></div>
 
 Bốn dấu hiệu của kẻ thù: gặp không cười, không vui, không nhìn, làm điều ngược lại. Biết các dấu hiệu ấy thì người trí nhận ra kẻ thù. SuttaCentral ghi kệ này trùng với kệ trong Ja 473.
@@ -123,7 +123,7 @@ Bốn dấu hiệu của kẻ thù: gặp không cười, không vui, không nh�
 <p class="pali">“Pavāsā āgato tāta, / idāni nacirāgato; / Kaccinnu tāta te mātā, / na aññamupasevati”. / “Na kho panetaṁ subhaṇaṁ, / Giraṁ saccupasaṁhitaṁ; / Sayetha poṭṭhapādova, / Mummure upakūthito”ti.</p>
 <p class="viet">(247) "Này con, cha đã đi về từ nơi xứ lạ, Giờ đây, cha vừa mới đi về không lâu. Này con, có phải mẹ của con không gần gũi với người đàn ông khác?"</p>
 <p class="viet">(248) "Vả lại, trong khi không khéo nói điều này, dầu là lời nói liên quan đến sự thật, tựa như con vẹt Poṭṭhapāda, nằm dài ở lò than, bị đốt cháy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja198/pli/ms" target="_blank" rel="noopener">ja198:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja198/pli/ms" target="_blank" rel="noopener">ja198:1.1-2.4</a></span>
 </div></div>
 
 Người cha đi xa về hỏi con có phải mẹ con gần gũi người đàn ông khác. Lời đáp nhắc: nói không khéo, dầu là lời liên quan đến sự thật, có thể như con vẹt Poṭṭhapāda nằm dài ở lò than, bị đốt cháy.
@@ -134,7 +134,7 @@ Người cha đi xa về hỏi con có phải mẹ con gần gũi người đàn
 <p class="pali">“Ubhayaṁ me na khamati, / ubhayaṁ me na ruccati; / Yācāyaṁ koṭṭhamotiṇṇā, / nāddasaṁ iti bhāsati. / Taṁ taṁ gāmapati brūmi, / kadare appasmi jīvite; / Dve māse saṅgaraṁ katvā, / maṁsaṁ jaraggavaṁ kisaṁ; / Appattakāle codesi, / tampi mayhaṁ na ruccatī”ti.</p>
 <p class="viet">(249) "Ta không tha thứ cho hai người, ta không ưa thích hai người. Nàng này đã đi xuống vựa lúa, nói rằng: 'Thiếp không thấy (còn lúa).'"</p>
 <p class="viet">(250) "Này trưởng làng, về việc ấy ta nói với ngươi rằng: 'Khi cuộc sống khổ cực, khan hiếm, sau khi thỏa thuận hai tháng về con bò già gầy ốm là thịt để ăn, giờ ngươi đòi nợ lúc thời điểm chưa đến, ta cũng không ưa thích điều ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja199/pli/ms" target="_blank" rel="noopener">ja199:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja199/pli/ms" target="_blank" rel="noopener">ja199:1.1-2.6</a></span>
 </div></div>
 
 Người nói không tha thứ cho cả hai: người vợ xuống vựa lúa rồi bảo "thiếp không thấy (còn lúa)", và trưởng làng đòi nợ khi chưa đến hạn hai tháng đã thỏa thuận về thịt con bò già gầy ốm lúc cuộc sống khan hiếm. Bài kệ ghi lời trách thẳng cả hai người.
@@ -145,7 +145,7 @@ Người nói không tha thứ cho cả hai: người vợ xuống vựa lúa r�
 <p class="pali">“Sarīradabyaṁ vuḍḍhabyaṁ, / sojaccaṁ sādhusīliyaṁ; / Brāhmaṇaṁ teva pucchāma, / kaṁ nu tesaṁ vanimhase”. / “Attho atthi sarīrasmiṁ, / vuḍḍhabyassa namo kare; / Attho atthi sujātasmiṁ, / sīlaṁ asmāka ruccatī”ti.</p>
 <p class="viet">(251) "Người thành tựu về vóc dáng, người lớn tuổi chững chạc, người dòng dõi cao sang, người giới hạnh tốt lành, chúng tôi hỏi vị Bà-la-môn về những người ấy, chúng tôi nên chọn người nào trong số những người ấy?"</p>
 <p class="viet">(252) "Có lợi ích ở vóc dáng, đối với người lớn tuổi thì nên kính lễ, có lợi ích ở dòng dõi cao sang, còn chúng tôi ưa thích giới hạnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja200/pli/ms" target="_blank" rel="noopener">ja200:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja200/pli/ms" target="_blank" rel="noopener">ja200:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu hỏi nên chọn ai trong bốn người: người có vóc dáng, người lớn tuổi chững chạc, người dòng dõi cao sang, người giới hạnh tốt lành. Lời đáp: vóc dáng có ích, người lớn tuổi đáng kính lễ, dòng dõi có lợi, "còn chúng tôi ưa thích giới hạnh".

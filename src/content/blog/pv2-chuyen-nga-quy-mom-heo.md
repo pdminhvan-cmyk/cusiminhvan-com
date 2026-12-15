@@ -48,7 +48,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Thưa ngài Nārada, tôi đã thu thúc về thân, tôi đã không thu thúc về khẩu, vì thế dáng vóc của tôi là thế ấy, giống như ngài nhìn thấy.</p>
 <p class="viet">Thưa ngài Nārada, tôi kể lại điều ấy với ngài, thân này của tôi đã được ngài nhìn thấy. Ngài chớ làm điều ác bằng khẩu, hãy chớ là người có mõm heo.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Mõm Heo là thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -76,7 +76,7 @@ Pali ghi <span class="pali">"Sujātā therī"</span> ([thig6.4/pli/ms](https://s
 <p class="viet">Sau đó, nhận thức được Chánh Pháp, tôi đã xuất gia sống đời không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật là không vô ích.”</p>
 <p class="viet">Trưởng lão ni Sujātā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sujātā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.4/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.4/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

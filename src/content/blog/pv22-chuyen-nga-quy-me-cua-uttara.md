@@ -56,7 +56,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">‘Vật nào mà con đã cúng dường đến các vị Sa-môn không theo sự mong muốn của mẹ là y phục và vật thực, vật dụng, chỗ nằm ngồi, …</p>
 <p class="viet">… này Uttara, vật ấy hãy trở thành máu đối với con trong kiếp sống kế tiếp.’ Do quả thành tựu của nghiệp ấy mà sông Gaṅgā trở thành máu đối với tôi.”</p>
 <p class="viet">Chuyện Ngạ Quỷ—Mẹ của Uttara là thứ mười.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv22/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

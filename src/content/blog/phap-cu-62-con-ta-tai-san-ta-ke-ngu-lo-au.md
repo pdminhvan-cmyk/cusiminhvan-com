@@ -35,12 +35,12 @@ Vừa lúc ấy, Đức Phật đi khất thực cùng Trưởng lão Ānanda, d
     <p class="han">有子、有財，　　愚惟汲汲，<br/>我且非我，　　何憂子財？</p>
     <p class="viet">"Con tôi, tài sản tôi",<br/>Người ngu sanh ưu não,<br/>Tự ta, ta không có,<br/>Con đâu, tài sản đâu?</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Ānandaseṭṭhivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ānandaseṭṭhivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563b24, SC Verse 221).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hữu tử, hữu tài, ngu duy cấp cấp; ngã thả phi ngã, hà ưu tử tài?</em><br/>
 <strong>Nghĩa từ:</strong> 有子 <em>hữu tử</em> = có con · 有財 <em>hữu tài</em> = có của · 愚 <em>ngu</em> = kẻ ngu · 惟 <em>duy</em> = chỉ, cứ mải · 汲汲 <em>cấp cấp</em> = tất bật lo lắng không yên · 我且非我 <em>ngã thả phi ngã</em> = chính "ta" còn chẳng phải là ta · 何憂 <em>hà ưu</em> = lo gì · 子財 <em>tử tài</em> = con cái và của cải.</p>
@@ -69,6 +69,6 @@ Tích truyện là phép thử sắc bén cho câu kệ. Ông phú hộ dồn c�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp62/en/sujato](https://suttacentral.net/dhp62/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện chưởng khố A-nan (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu Thi Kệ Pháp Cú Kinh, Tịnh Minh).

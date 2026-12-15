@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.4.9 Arahantaabhāyanapañha</div><div class="kinh-body">
 <p class="pali">‘vigatabhayasantāsā arahanto’ti. Puna ca nagare rājagahe dhanapālakaṁ hatthiṁ bhagavati opatantaṁ disvā pañca khīṇāsavasatāni pariccajitvā jinavaraṁ pakkantāni disāvidisaṁ ekaṁ ṭhapetvā theraṁ ānandaṁ.</p>
 <p class="viet">“Các vị A-la-hán có sự sợ hãi và run rẩy đã được xa lìa.’ Và thêm nữa ở thành Rājagaha năm trăm bậc Lậu Tận, sau khi nhìn thấy con voi Dhanapālaka đang lao đến gần đức Thế Tôn, đã rời bỏ đấng Chiến Thắng cao quý và đã tản mác khắp các phương ngoại trừ một vị là trưởng lão Ānanda.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai là một sự kiện ai cũng biết, nên câu hỏi khó né.
@@ -60,7 +60,7 @@ Vế thứ hai là một sự kiện ai cũng biết, nên câu hỏi khó né.
 <div class="kinh"><div class="kinh-head">Câu hỏi về động cơ · Mil 5.4.9 Arahantaabhāyanapañha</div><div class="kinh-body">
 <p class="pali">Kiṁ nu kho, bhante nāgasena, te arahanto bhayā pakkantā, paññāyissati sakena kammenāti dasabalaṁ pātetukāmā pakkantā, udāhu tathāgatassa atulaṁ vipulamasamaṁ pāṭihāriyaṁ daṭṭhukāmā pakkantā?</p>
 <p class="viet">“Thưa ngài Nāgasena, phải chăng các vị A-la-hán ấy đã tản mác vì sợ hãi? Hay là đã tản mác với ước muốn được chứng kiến thần thông không thể đo lường, vĩ đại, không thể sánh bằng của đức Như Lai?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đưa ra hai khả năng: sợ, hoặc muốn xem thần thông của Như Lai.
@@ -70,7 +70,7 @@ Vua đưa ra hai khả năng: sợ, hoặc muốn xem thần thông của Như L
 <div class="kinh"><div class="kinh-head">Đại địa không sợ hãi · Mil 5.4.9 Arahantaabhāyanapañha</div><div class="kinh-body">
 <p class="pali">Yena pana, mahārāja, hetunā arahanto bhāyeyyuṁ vā tāseyyuṁ vā, so hetu arahantānaṁ samucchinno, tasmā vigatabhayasantāsā arahanto, bhāyati nu, mahārāja, mahāpathavī khaṇantepi bhindantepi dhārentepi samuddapabbatagirisikhare”ti?</p>
 <p class="viet">“Tâu đại vương, do nhân nào các vị A-la-hán có thể bị sợ hãi hoặc có thể bị run rẩy, nhân ấy đã được trừ tuyệt ở các vị A-la-hán; vì thế các vị A-la-hán có sự sợ hãi và run rẩy đã được xa lìa. Tâu đại vương, vậy thì đại địa cầu có bị sợ hãi trong khi (bị) đào xới, trong khi (bị) đổ vỡ, trong khi nâng đỡ biển cả, núi non, và đỉnh núi?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không sợ vì không còn nhân của sợ, chứ không vì can đảm.
@@ -80,7 +80,7 @@ Không sợ vì không còn nhân của sợ, chứ không vì can đảm.
 <div class="kinh"><div class="kinh-head">Tâm không đổi khác · Mil 5.4.9 Arahantaabhāyanapañha</div><div class="kinh-body">
 <p class="pali">Yadipi, mahārāja, lokadhātusatasahassesu ye keci sattanikāyapariyāpannā sabbepi te sattihatthā ekaṁ arahantaṁ upadhāvitvā tāseyyuṁ, na bhaveyya arahato cittassa kiñci aññathattaṁ. Kiṅkāraṇaṁ? Aṭṭhānamanavakāsatāya.</p>
 <p class="viet">“Tâu đại vương, nếu như tất cả những ai đó được gộp vào thành phần chúng sanh ở trăm ngàn thế giới, với bàn tay cầm gươm, đuổi theo và dọa dẫm một vị A-la-hán, thì cũng không có bất cứ điều gì đổi khác ở tâm của vị A-la-hán. Vì lý do gì? Bởi vì sự không thực tế và tính chất không hợp lý.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là mô tả mạnh nhất về sự vô úy của bậc lậu tận.
@@ -90,7 +90,7 @@ Không sợ vì không còn nhân của sợ, chứ không vì can đảm.
 <div class="kinh"><div class="kinh-head">Để đức tính của Ānanda hiển lộ · Mil 5.4.9 Arahantaabhāyanapañha</div><div class="kinh-body">
 <p class="pali">Api ca, mahārāja, tesaṁ khīṇāsavānaṁ evaṁ cetoparivitakko ahosi ‘ajja naravarapavare jinavaravasabhe nagaravaramanuppaviṭṭhe vīthiyā dhanapālako hatthī āpatissati, asaṁsayamatidevadevaṁ upaṭṭhāko na pariccajissati, yadi mayaṁ sabbepi bhagavantaṁ na pariccajissāma, ānandassa guṇo pākaṭo na bhavissati, na heva ca tathāgataṁ samupagamissati hatthināgo, handa mayaṁ apagacchāma, evamidaṁ mahato janakāyassa kilesabandhanamokkho bhavissati, ānandassa ca guṇo pākaṭo bhavissatī’ti. Evaṁ te arahanto ānisaṁsaṁ disvā disāvidisaṁ pakkantā”ti.</p>
 <p class="viet">“Tâu đại vương, hơn nữa các vị A-la-hán ấy đã có ý nghĩ suy tầm như vầy: ‘Hôm nay, khi bậc cao quý và ưu tú của loài người, đấng Chiến Thắng anh hùng cao quý, đã tiến vào thành phố cao quý ở trên con đường thì con voi Dhanapālakaka sẽ lao đến. Điều không nghi ngờ là vị thị giả sẽ không rời bỏ vị Chúa của chư Thiên. Nếu tất cả chúng ta sẽ không rời bỏ đức Thế Tôn thì đức tính của Ānanda sẽ không được thể hiện, và chủ yếu là con long tượng sẽ không tự tiến đến gần đức Như Lai. Vậy chúng ta hãy tránh ra xa. Điều này là như vậy, sẽ có sự giải thoát khỏi sự trói buộc của phiền não cho đám đông người, và đức tính của Ānanda sẽ được thể hiện.’ Như vậy, sau khi nhìn thấy sự lợi ích, các vị A-la-hán ấy đã tản mác khắp các phương.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Việc tránh ra là một sự lựa chọn có chủ ý vì lợi ích, không phải phản ứng bản năng.

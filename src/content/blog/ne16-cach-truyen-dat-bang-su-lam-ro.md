@@ -13,7 +13,7 @@ faq:
   - { q: "Sự làm rõ (sodhana) là gì?", a: "Là xét từng câu đáp xem đã làm rõ đoạn kệ và phần mở đầu (ārambha) của câu hỏi chưa; khi phần mở đầu rõ ràng thì câu hỏi mới là đã được trả lời." }
   - { q: "Thế gian bị bao trùm bởi cái gì?", a: "Theo lời đáp cho Tôn giả Ajita: thế gian bị bao trùm bởi vô minh, không chói sáng bởi hoài nghi, bởi xao lãng; tham muốn là thứ làm uế nhiễm, khổ là sự nguy hiểm lớn lao." }
   - { q: "Các dòng chảy được chặn đứng bởi gì?", a: "Niệm là sự ngăn cản các dòng chảy, và chúng được chặn đứng bởi tuệ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne16"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Câu hỏi của Ajita · Ne 16 Sodhanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Kenassu nivuto loko, kenassu nappakāsati; Kissābhilepanaṁ brūsi, kiṁsu tassa mahabbhayan”ti.</p>
 <p class="viet">"Thế gian bị bao trùm bởi cái gì? Không chói sáng bởi điều gì? Ngài hãy nói cái gì là vật làm uế nhiễm? Sự nguy hiểm lớn lao của nó là gì?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn câu hỏi trong một đoạn kệ, mở đầu phần hỏi đáp ở [Kinh Ajita](/blog/snp5-2-kinh-ajita/).
@@ -56,7 +56,7 @@ Bốn câu hỏi trong một đoạn kệ, mở đầu phần hỏi đáp ở [K
 <div class="kinh"><div class="kinh-head">Lời đáp của đức Thế Tôn · Ne 16 Sodhanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Avijjāya nivuto loko, (ajitāti bhagavā) Vivicchā pamādā nappakāsati; Jappābhilepanaṁ brūmi, Dukkhamassa mahabbhayan”ti.</p>
 <p class="viet">"thế gian bị bao trùm bởi vô minh, không chói sáng bởi hoài nghi, bởi xao lãng. Ta nói tham muốn là thứ làm uế nhiễm, khổ là sự nguy hiểm lớn lao của nó (thế gian)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Vô minh](/tra-cuu/vo-minh/) che phủ, hoài nghi và xao lãng làm mờ, tham muốn làm nhiễm ô, khổ là hiểm họa.
@@ -66,7 +66,7 @@ Bốn câu hỏi trong một đoạn kệ, mở đầu phần hỏi đáp ở [K
 <div class="kinh"><div class="kinh-head">Làm rõ đoạn kệ, chưa rõ phần mở đầu · Ne 16 Sodhanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Kenassu nivuto loko”ti pañhe “avijjāya nivuto loko”ti bhagavā padaṁ sodheti, no ca ārambhaṁ.</p>
 <p class="viet">"Về câu hỏi: ‘Thế gian bị bao trùm bởi cái gì?’ (với câu trả lời): ‘Thế gian bị bao trùm bởi vô minh,’ đức Thế Tôn làm rõ đoạn kệ và không làm rõ phần mở đầu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba câu đầu đều như vậy: câu đáp đúng chỗ được hỏi nhưng chưa đủ để câu hỏi khép lại.
@@ -76,7 +76,7 @@ Ba câu đầu đều như vậy: câu đáp đúng chỗ được hỏi nhưng 
 <div class="kinh"><div class="kinh-head">Đến khổ thì phần mở đầu rõ ràng · Ne 16 Sodhanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Kiṁsu tassa mahabbhayan”ti pañhe “dukkhamassa mahabbhayan”ti suddho ārambho.</p>
 <p class="viet">"Về câu hỏi: ‘Sự nguy hiểm lớn lao của nó là gì?’ (với câu trả lời): ‘Khổ là sự nguy hiểm lớn lao của nó,’ đức Thế Tôn làm rõ đoạn kệ, và phần mở đầu được rõ ràng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi lời đáp chạm đến khổ, toàn bộ câu hỏi về thế gian mới được giải quyết.
@@ -86,7 +86,7 @@ Khi lời đáp chạm đến khổ, toàn bộ câu hỏi về thế gian mới
 <div class="kinh"><div class="kinh-head">Niệm ngăn, tuệ chặn · Ne 16 Sodhanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Yāni sotāni lokasmiṁ, (ajitāti bhagavā) Sati tesaṁ nivāraṇaṁ; Sotānaṁ saṁvaraṁ brūmi, Paññāyete pidhīyare”ti.</p>
 <p class="viet">"những dòng chảy nào hiện diện ở thế gian, niệm là sự ngăn cản chúng. Ta nói về sự chế ngự các dòng chảy, chúng được chặn đứng bởi tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cặp hỏi đáp thứ hai: vế "niệm là sự ngăn cản" chưa làm rõ phần mở đầu, đến vế "chặn đứng bởi tuệ" thì phần mở đầu được rõ ràng. Xem [chánh niệm](/tra-cuu/chanh-niem/) và [tuệ](/tra-cuu/tue-panna/).
@@ -96,7 +96,7 @@ Cặp hỏi đáp thứ hai: vế "niệm là sự ngăn cản" chưa làm rõ p
 <div class="kinh"><div class="kinh-head">Danh sắc hoại diệt ở đâu · Ne 16 Sodhanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Yametaṁ pañhaṁ apucchi, ajita taṁ vadāmi te; Yattha nāmañca rūpañca, asesaṁ uparujjhati; Viññāṇassa nirodhena, etthetaṁ uparujjhatī”ti.</p>
 <p class="viet">"Ở nơi nào danh và sắc được hoại diệt không dư sót. Do sự hoại diệt của thức, ở đây, điều này (danh và sắc) được hoại diệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi thứ ba của Ajita (tuệ, niệm, danh và sắc hoại diệt ở đâu) được đáp trọn: phần mở đầu rõ ràng ngay.
@@ -106,7 +106,7 @@ Câu hỏi thứ ba của Ajita (tuệ, niệm, danh và sắc hoại diệt ở
 <div class="kinh"><div class="kinh-head">Khi nào câu hỏi đã được trả lời · Ne 16 Sodhanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yattha evaṁ suddho ārambho, so pañho visajjito bhavati. Yattha pana ārambho asuddho, na tāva so pañho visajjito bhavati.</p>
 <p class="viet">"Ở nơi nào phần mở đầu được rõ ràng như vậy, thì câu hỏi ấy là đã được trả lời. Trái lại, ở nơi nào phần mở đầu không được rõ ràng, đến như thế thì câu hỏi ấy là chưa được trả lời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tiêu chuẩn kết thúc chương: câu hỏi chỉ xong khi phần mở đầu của nó được làm rõ.

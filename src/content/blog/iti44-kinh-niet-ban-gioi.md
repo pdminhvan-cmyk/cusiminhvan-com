@@ -12,8 +12,8 @@ heroAlt: "Người phu áo rách bên chiếc đòn gánh gặp vị Tỷ-kheo v
 faq:
   - { q: "Hai Niết-bàn giới trong Iti 44 khác nhau thế nào?", a: "Có dư y: bậc A-la-hán còn sống, năm căn còn, vẫn cảm thọ lạc khổ nhưng tham sân si đã diệt. Không dư y: mọi cảm thọ không còn được hoan hỷ, sẽ lắng dịu; kệ gọi là thuộc về tương lai." }
   - { q: "Iti 44 có kinh tương đương không?", a: "Theo SuttaCentral có Tăng Nhất A-hàm EA 16.2 và Bản Sự Kinh T765 bản Hán; trên site chưa có các bài này." }
-  - { q: "Iti 44 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti44"
+  - { q: "Iti 44 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti44"
 draft: false
 index: false
 ---
@@ -70,7 +70,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này, ở đây điều này được nói đến.</p>
 <p class="viet"><em>Hai Niết-bàn giới này,<br/>Ðược vị có pháp nhãn,<br/>Trình bày và thuyết giảng,<br/>Không y tựa như vậy,<br/>Một loại Niết-bàn giới,<br/>Ở đây, thuộc hiện tại<br/>Còn có các dư y,<br/>Nuôi dưỡng hữu bị diệt.<br/>Không dư y Niết bàn,<br/>Lại thuộc về tương lai,<br/>Với vị đạt giới này,<br/>Mọi hữu diệt hoàn toàn.<br/>Những ai với chánh trí,<br/>Biết con đường vô vi,<br/>Tâm tư được giải thoát,<br/>Nuôi dưỡng hữu bị diệt,<br/>Những ai chứng đạt được<br/>Gốc lõi của các pháp,<br/>Hoan hỷ trong diệt tận,<br/>Những vị ấy như vậy,<br/>Ðã từ bỏ hoàn toàn,<br/>Tất cả mọi sanh hữu.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti44/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti44/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti44/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -218,7 +218,7 @@ Hai dòng trên là ký hiệu kết tập của các nhà biên tập (không p
 
 Theo danh mục tương đương của SuttaCentral (tra ngày 11/11/2026), MN152 có một bản Hán song song là [SA282 - Kinh Chư Căn Tu](/blog/sa282-kinh-chu-can-tu/) (Tạp A-hàm 282, <span class="han">諸根修</span>) — cùng nhân vật Uttara – Pārāsariya – Ānanda, cùng đòn bác "người mù, người điếc", cùng ba kiểu tu căn (chi tiết đối chiếu xem ở bài SA282). Khác chính là **thứ tự và cách gán nhãn ba kiểu**: sáu ảnh dụ "xả khởi tức khắc" ở MN152 (vô thượng căn tu tập) được bản Hán xếp vào phần *Thánh đệ tử tu căn*, còn năm cách làm chủ tưởng lại thành phần *vô thượng tu căn*. Ngoài bản Hán này, các bản Sanskrit/Tây Tạng tương đương (nếu có) **chưa đối chiếu**; phần đối chiếu còn lại chỉ dừng ở các bản dịch cùng hệ Pāḷi (bản Anh của Bhikkhu Sujato, Bhikkhu Bodhi).
 
-Bản Chú giải (Papañcasūdanī) được dùng cho phần Giải thích và Bối cảnh ở trên (giải nghĩa <span class="deva" lang="pi-Deva">सुवेळुवन</span> *suveḷuvana*, <span class="deva" lang="pi-Deva">विपस्सनुपेक्खा</span> *vipassanupekkhā*, năm cách an trú), trích theo bản Thái–Việt trên sudhamma.net; bản web này **không ghi số trang** nên không dẫn số trang.
+Bản Chú giải (Papañcasūdanī) được dùng cho phần Giải thích và Bối cảnh ở trên (giải nghĩa <span class="deva" lang="pi-Deva">सुवेळुवन</span> *suveḷuvana*, <span class="deva" lang="pi-Deva">विपस्सनुपेक्खा</span> *vipassanupekkhā*, năm cách an trú), trích theo bản Thái–Việt; bản web này **không ghi số trang** nên không dẫn số trang.
 
 ## Tra cứu trong bài
 
@@ -236,5 +236,5 @@ Bản Chú giải (Papañcasūdanī) được dùng cho phần Giải thích và
 - English — Bhikkhu Sujato, *The Development of the Faculties*: [suttacentral.net/mn152/en/sujato](https://suttacentral.net/mn152/en/sujato)
 - Bài song tạng Hán tương đương: [SA282 - Kinh Chư Căn Tu (Tạp A-hàm 282)](/blog/sa282-kinh-chu-can-tu/)
 - Danh mục kinh tương đương: [suttacentral.net/mn152](https://suttacentral.net/mn152) (API parallels, tra ngày 28/10/2026)
-- Chú giải (Papañcasūdanī), bản Thái–Việt: [Kinh số 152 — Giải thích Kinh Sự Phát Triển Quyền (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-152-giai-thich-kinh-su-phat-trien-quyen.html) (bài này có trích "theo Chú giải"; bản web không ghi số trang)
-- Chú Giải Trung Bộ Kinh, bản Việt: [vietheravada.net (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Thái–Việt: [Kinh số 152 — Giải thích Kinh Sự Phát Triển Quyền](https://sudhamma.net/chu-giai-thai-viet/kinh-so-152-giai-thich-kinh-su-phat-trien-quyen.html) (bài này có trích "theo Chú giải"; bản web không ghi số trang)
+- Chú Giải Trung Bộ Kinh, bản Việt: [ (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

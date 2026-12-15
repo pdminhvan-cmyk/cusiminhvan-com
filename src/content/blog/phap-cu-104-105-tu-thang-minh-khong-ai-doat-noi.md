@@ -36,12 +36,12 @@ Nhưng Đức Phật không dừng ở lời khen. Ngài quán xét tâm tính n
     <p class="han">自勝最賢，故曰人雄，<br/>護意調身，自損至終。<br/><br/>雖曰尊天，神魔梵釋，<br/>皆莫能勝，自勝之人。</p>
     <p class="viet">Tự thắng, tốt đẹp hơn,<br/>Hơn chiến thắng người khác.<br/>Người khéo điều phục mình,<br/>Thường sống tự chế ngự.<br/><br/>Dầu Thiên Thần, Thát Bà,<br/>Dầu Ma vương, Phạm Thiên,<br/>Không ai chiến thắng nổi,<br/>Người tự thắng như vậy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Anatthapucchakabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Anatthapucchakabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Thiên 述千品 (T04 no210, T 0564b25-26, SC Verse 270-271).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tự thắng tối hiền, cố viết nhân hùng; hộ ý điều thân, tự tổn chí chung. Tuy viết tôn thiên, thần ma phạm thích; giai mạc năng thắng, tự thắng chi nhân.</em><br/>
 <strong>Nghĩa từ:</strong> 自勝 <em>tự thắng</em> = tự thắng chính mình · 最賢 <em>tối hiền</em> = bậc hiền nhất · 人雄 <em>nhân hùng</em> = đấng anh hùng trong loài người · 護意 <em>hộ ý</em> = giữ gìn tâm ý · 調身 <em>điều thân</em> = điều phục thân · 自損至終 <em>tự tổn chí chung</em> = tự khắc chế đến trọn đời · 神魔梵釋 <em>thần ma phạm thích</em> = thần, Ma, Phạm thiên, Đế Thích · 皆莫能勝 <em>giai mạc năng thắng</em> = thảy đều không thể thắng nổi.</p>
@@ -72,6 +72,6 @@ Tích truyện làm "phép thử" rất sắc. Thầy bà-la-môn giỏi thắng
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp104/en/sujato](https://suttacentral.net/dhp104/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bà-la-môn hỏi Pháp Vô ích"; bản Việt tham khảo kinhphapcu.vn và Tích Truyện Pháp Cú (Thiền viện Viên Chiếu).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bà-la-môn hỏi Pháp Vô ích"; bản Việt tham khảo  và Tích Truyện Pháp Cú (Thiền viện Viên Chiếu).

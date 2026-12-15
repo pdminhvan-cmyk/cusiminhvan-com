@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao đức Phật từ chối con gái của Māgandiya?", a: "Vì sau khi đã thấy tham ái, bất mãn và luyến ái, Ngài không còn mong muốn việc đôi lứa; Ngài gọi thân ấy là vật chứa đầy nước tiểu và phân." }
   - { q: "Kinh nói ba trạng thái kiêu mạn là gì?", a: "Là nghĩ mình bằng nhau, đặc biệt hơn, hoặc thấp hèn hơn người khác; ai nghĩ vậy sẽ tranh cãi vì điều ấy." }
   - { q: "Hình ảnh hoa sen trong kinh có ý nghĩa gì?", a: "Như cây sen sanh trong nước mà không bị vấy bởi nước và bùn, bậc hiền trí sống ở đời mà không bị vấy bẩn ở dục và ở thế gian." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd9"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Không muốn chạm đến dầu là bàn chân · Nidd 1.9 Māgaṇḍiyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Disvāna taṇhaṁ aratiṁ ragañca, Nāhosi chando api methunasmiṁ; Kimevidaṁ muttakarīsapuṇṇaṁ, Pādāpi naṁ samphusituṁ na icche.</p>
 <p class="viet">"Sau khi nhìn thấy tham ái, bất mãn, và luyến ái, ngay cả sự mong muốn về việc đôi lứa đã không có. Vật được chứa đầy nước tiểu và phân này là cái gì đây? Ta không muốn chạm đến nó dầu là bàn chân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba người con gái của Ma vương được nêu tên là Taṇhā, Arati, Ragā; đã thấy chúng mà không khởi [ái](/tra-cuu/ai-tanha/), thì sắc đẹp thế gian cũng không cám dỗ được.
@@ -57,7 +57,7 @@ Ba người con gái của Ma vương được nêu tên là Taṇhā, Arati, Ra
 <div class="kinh"><div class="kinh-head">Ba trạng thái kiêu mạn · Nidd 1.9 Māgaṇḍiyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Samo visesī uda vā nihīno, Yo maññati so vivadetha tena; Tīsu vidhāsu avikampamāno, Samo visesīti na tassa hoti.</p>
 <p class="viet">"Bằng nhau, đặc biệt, hoặc thấp hèn, kẻ nào nghĩ vậy, kẻ ấy sẽ tranh cãi vì điều ấy. Người không dao động ở ba trạng thái kiêu mạn ấy, đối với người ấy không có (ý nghĩ): ‘bằng nhau’ hay ‘đặc biệt.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bằng, hơn hay kém đều là so sánh có "ta" làm gốc; chính sự so sánh ấy là mầm tranh cãi.
@@ -67,7 +67,7 @@ Bằng, hơn hay kém đều là so sánh có "ta" làm gốc; chính sự so s�
 <div class="kinh"><div class="kinh-head">Không nhà, không thân thiết · Nidd 1.9 Māgaṇḍiyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Okaṁ pahāya aniketasārī, Gāme akubbaṁ muni santhavāni; Kāmehi ritto apurakkharāno, Kathaṁ na viggayha janena kayirā.</p>
 <p class="viet">"Sau khi từ bỏ chỗ ngụ, không có sự vương vấn nhà ở, vị hiền trí không nên tạo ra các sự thân thiết ở trong làng, trống vắng đối với các dục, không ước vọng, không nên tạo ra cuộc nói chuyện cãi vã với người (khác)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bỏ chỗ ngụ, không vương vấn nhà, không kết thân trong làng: đời sống của vị hiền trí được mô tả bằng sự không bám víu.
@@ -77,7 +77,7 @@ Bỏ chỗ ngụ, không vương vấn nhà, không kết thân trong làng: đ�
 <div class="kinh"><div class="kinh-head">Như sen có gai không vấy bùn · Nidd 1.9 Māgaṇḍiyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yehi vivitto vicareyya loke, Na tāni uggayha vadeyya nāgo; Elambujaṁ kaṇḍakavārijaṁ yathā, Jalena paṅkena canūpalittaṁ; Evaṁ munī santivādo agiddho, Kāme ca loke ca anūpalitto.</p>
 <p class="viet">"Sống ở thế gian, (bản thân) đã được viễn ly với những điều nào, bậc long tượng sẽ không tiếp thu và sẽ không nói về những điều ấy. Giống như cây sen có gai (ở cuống), được sanh ra ở trong nước, không bị vấy bẩn bởi nước và bùn, tương tự như vậy, bậc hiền trí nói về sự an tịnh, không bị thèm khát, không bị vấy bẩn ở dục và ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh quen thuộc của sen trong nước được dùng để nói về bậc long tượng: sống giữa đời mà không bị dục làm nhiễm.
@@ -87,7 +87,7 @@ Hình ảnh quen thuộc của sen trong nước được dùng để nói về 
 <div class="kinh"><div class="kinh-head">Xa lìa tưởng, không còn trói buộc · Nidd 1.9 Māgaṇḍiyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Saññāvirattassa na santi ganthā, Paññāvimuttassa na santi mohā; Saññañca diṭṭhiñca ye aggahesuṁ, Te ghaṭṭayantā vicaranti loke.</p>
 <p class="viet">"Đối với vị đã xa lìa tưởng, các trói buộc không hiện hữu, đối với vị đã được giải thoát do tuệ, các si mê không hiện hữu. Và những người nào đã nắm giữ tưởng và tà kiến, những người ấy sống, gây va chạm, ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: ai còn nắm giữ [tưởng](/tra-cuu/sanna/) và [tà kiến](/tra-cuu/ta-kien/) thì còn va chạm ở đời.

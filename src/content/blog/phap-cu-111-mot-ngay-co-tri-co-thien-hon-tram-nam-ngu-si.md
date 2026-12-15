@@ -35,12 +35,12 @@ Cảm phục trước sự bất động ấy, tên chúa đảng xin xuất gia
     <p class="han">若人壽百歲，邪偽無有智，<br/>不如生一日，一心學正智。</p>
     <p class="viet">Ai sống một trăm năm,<br/>Ác tuệ, không thiền định,<br/>Tốt hơn sống một ngày,<br/>Có tuệ, tu thiền định.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Khāṇukoṇḍaññattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Khāṇukoṇḍaññattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Ngàn 述千品 (T04 no210, T 0564c09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, tà ngụy vô hữu trí; bất như sinh nhất nhật, nhất tâm học chánh trí.</em><br/>
 <strong>Nghĩa từ:</strong> 壽百歲 <em>thọ bách tuế</em> = sống trăm tuổi · 邪偽 <em>tà ngụy</em> = tà vạy, giả dối (ngu si) · 無有智 <em>vô hữu trí</em> = không có trí tuệ · 不如 <em>bất như</em> = chẳng bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 一心 <em>nhất tâm</em> = một lòng chuyên nhất, tâm định · 正智 <em>chánh trí</em> = trí tuệ chân chánh.</p>
@@ -69,6 +69,6 @@ Chính hình ảnh vị trưởng lão ngồi bất động như gốc cây là 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Ngàn: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Ngàn: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp111/en/sujato](https://suttacentral.net/dhp111/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Khāṇu-Koṇḍañña (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

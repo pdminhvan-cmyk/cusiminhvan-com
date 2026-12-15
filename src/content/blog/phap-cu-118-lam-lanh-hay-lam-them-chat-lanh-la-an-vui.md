@@ -37,12 +37,12 @@ Tiếng than ấy vọng tới hương thất [Kỳ Viên](/tra-cuu/ky-vien/). �
     <p class="han">吉人行德，相隨積增，<br/>甘心為之，福應自然。</p>
     <p class="viet">Nếu người làm điều thiện,<br/>Nên tiếp tục làm thêm.<br/>Hãy ước muốn điều thiện,<br/>Chứa thiện, được an lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Lājadevadhītāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Lājadevadhītāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0564c26).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Cát nhân hành đức, tương tùy tích tăng; cam tâm vi chi, phúc ứng tự nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 吉人 <em>cát nhân</em> = người lành · 行德 <em>hành đức</em> = làm việc đức, tu thiện · 相隨 <em>tương tùy</em> = nối theo nhau, tiếp nối · 積增 <em>tích tăng</em> = chứa chất, dồn thêm · 甘心 <em>cam tâm</em> = vui lòng, tự nguyện · 為之 <em>vi chi</em> = làm việc ấy · 福應 <em>phúc ứng</em> = phúc báo đáp lại · 自然 <em>tự nhiên</em> = tự nhiên mà đến.</p>
@@ -73,6 +73,6 @@ Nhưng câu chuyện còn một nếp gấp tinh tế. Khi đã thành thiên n�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp118/en/sujato](https://suttacentral.net/dhp118/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện thiên nữ Làjà (Lājadevadhītāvatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

@@ -35,12 +35,12 @@ Một ngày, anh đứng trước cửa một nhà nghỉ, nhận phần cơm th
     <p class="han">不修梵行、又不富財，<br/>老如白鷺，守伺空池。<br/>既不守戒、又不積財，<br/>老羸氣竭，思故何逮？</p>
     <p class="viet">Lúc trẻ, không phạm hạnh,<br/>Không tìm kiếm bạc tiền.<br/>Như cò già bên ao,<br/>Ủ rũ, không tôm cá.<br/><br/>Lúc trẻ không phạm hạnh,<br/>Không tìm kiếm bạc tiền;<br/>Như cây cung bị gẫy,<br/>Thở than những ngày qua.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Mahādhanaseṭṭhiputtavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahādhanaseṭṭhiputtavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Lão Háo 老耗品 (T04 no210, T 0565c10–c12).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất tu phạm hạnh, hựu bất phú tài; lão như bạch lộ, thủ tý không trì. Ký bất thủ giới, hựu bất tích tài; lão luy khí kiệt, tư cố hà đãi?</em><br/>
 <strong>Nghĩa từ:</strong> 梵行 <em>phạm hạnh</em> = đời sống trong sạch, tu hành · 富財 <em>phú tài</em> = làm giàu, có của · 白鷺 <em>bạch lộ</em> = con cò (diệc) trắng · 守伺 <em>thủ tý</em> = canh rình, đợi chờ · 空池 <em>không trì</em> = ao cạn, hồ không (cá) · 守戒 <em>thủ giới</em> = giữ giới · 積財 <em>tích tài</em> = tích góp của cải · 老羸 <em>lão luy</em> = già yếu gầy mòn · 氣竭 <em>khí kiệt</em> = hơi sức cạn kiệt · 思故何逮 <em>tư cố hà đãi</em> = nghĩ chuyện cũ, nào còn kịp gì.</p>
@@ -71,6 +71,6 @@ Câu chuyện Đại Phú là phép thử cho từng chữ. Anh từng nắm hai
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Già.
-- Hán — Pháp Cú kinh T 210, phẩm Lão Háo: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Lão Háo: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp155/en/sujato](https://suttacentral.net/dhp155/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đại Phú, con của chưởng khố" (Mahādhanaseṭṭhiputtavatthu; bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

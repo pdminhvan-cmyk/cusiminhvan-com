@@ -37,12 +37,12 @@ Từ xa nơi nhà Jīvaka, Đức Phật biết duyên đã chín, phóng hào q
     <p class="han">發行不放逸，約以自調心，<br/>慧能作定明，不返冥淵中。</p>
     <p class="viet">Nỗ lực, không phóng dật,<br/>Tự điều, khéo chế ngự.<br/>Bậc trí xây hòn đảo,<br/>Nước lụt khó ngập tràn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Cūḷapanthakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cūḷapanthakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c01).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phát hành bất phóng dật, ước dĩ tự điều tâm; tuệ năng tác định minh, bất phản minh uyên trung.</em><br/>
 <strong>Nghĩa từ:</strong> 發行 <em>phát hành</em> = dấn bước tu hành · 不放逸 <em>bất phóng dật</em> = không buông lung · 約 <em>ước</em> = tự ràng buộc, tiết chế · 自調心 <em>tự điều tâm</em> = tự điều phục tâm · 慧 <em>tuệ</em> = trí tuệ · 定明 <em>định minh</em> = ánh sáng của định · 不返 <em>bất phản</em> = không quay trở lại · 冥淵 <em>minh uyên</em> = vực sâu tăm tối.</p>
@@ -76,6 +76,6 @@ Chính câu chuyện Cūḷapanthaka là phép thử sống động cho câu k�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp25/en/sujato](https://suttacentral.net/dhp25/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Cūḷapanthaka" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

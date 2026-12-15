@@ -57,7 +57,7 @@ Kinh không có văn xuôi dẫn truyện trong bản Pāḷi, chỉ gồm mư�
 <p class="viet">151. Trong khi đứng, trong khi đi, hoặc khi đã ngồi xuống, hoặc trong khi nằm, cho đến khi nào sự buồn ngủ được xa lìa, nên chuyên chú vào niệm này, ở đây việc này được gọi là sự an trú cao thượng.</p>
 <p class="viet">152. Và sau khi không đeo đuổi tà kiến, là người có giới, được thành tựu về nhận thức, sau khi xua đi sự thèm khát ở các dục, thì chắc chắn không đi đến thai bào lần nữa.</p>
 <p class="viet">Dứt Kinh Từ Ái.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.8/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

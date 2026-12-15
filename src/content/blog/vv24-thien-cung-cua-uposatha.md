@@ -66,7 +66,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Thưa bậc đại hiền trí, sau khi tồn tại ở đây thời gian ba koṭi và sáu chục ngàn năm, tôi sẽ chết từ nơi đây và đi đến cộng trú với loài người.”</p>
 <p class="viet">“Này Uposathā, nàng chớ sợ hãi. Nàng cũng đã được đấng Toàn Giác tuyên bố là vị Nhập Lưu, cảnh giới khổ đau của nàng đã được dứt bỏ.”</p>
 <p class="viet">Thiên Cung của Uposathā.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv24/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -233,7 +233,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Giống như mọi con sông đều chảy xuôi về biển cả, tương tợ như thế các thế gian luôn cả chư thiên xuôi dòng trong sự hiện diện của Ngài.”</p>
 <p class="viet">Khi ấy, được họ tán dương và ca ngợi, vị ấy đã thọ trì mười pháp. Và trong khi làm tròn đủ các pháp ấy, vị ấy đã tiến vào khu rừng thẳm.</p>
 <p class="viet">Dứt phần nói về Sumedha.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv2/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -38,12 +38,12 @@ Hôm sau, các Tỳ-kheo bàn tán về kết cục ấy. Đức Phật đến, 
     <p class="han">一法脫過，　　謂妄語人，<br/>不免後世，　　靡惡不更。</p>
     <p class="viet">Ai vi phạm một pháp,<br/>Ai nói lời vọng ngữ,<br/>Ai bác bỏ đời sau,<br/>Không ác nào không làm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Ciñcamāṇavikāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ciñcamāṇavikāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210, T 0566b08).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhất pháp thoát quá, vị vọng ngữ nhân; bất miễn hậu thế, mĩ ác bất canh.</em><br/>
 <strong>Nghĩa từ:</strong> 一法 <em>nhất pháp</em> = một pháp (ở đây là sự thật) · 脫 <em>thoát</em> = bỏ qua, vượt khỏi · 過 <em>quá</em> = lỗi, phạm · 謂 <em>vị</em> = gọi là, tức là · 妄語 <em>vọng ngữ</em> = nói dối · 不免 <em>bất miễn</em> = không tránh khỏi · 後世 <em>hậu thế</em> = đời sau · 靡 <em>mĩ</em> = không, chẳng gì · 更 <em>canh</em> = làm, trải qua.</p>
@@ -75,6 +75,6 @@ Tích truyện là phép thử sống động cho chuỗi ấy. Ciñcā không p
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian: [budsas.org/uni/u-kinh-tieubo1/tb12-pc2.htm](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc2.htm)
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp176/en/sujato](https://suttacentral.net/dhp176/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng Ciñcamāṇavikā (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu daotrangtuphat.com).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng Ciñcamāṇavikā (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

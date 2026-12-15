@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Xem hành là thường · Pts 3.9</div><div class="kinh-body">
 <p class="pali">“So vata, bhikkhave, bhikkhu kañci saṅkhāraṁ niccato samanupassanto anulomikāya khantiyā samannāgato bhavissatīti— netaṁ ṭhānaṁ vijjati; anulomikāya khantiyā asamannāgato sammattaniyāmaṁ okkamissatīti— netaṁ ṭhānaṁ vijjati; sammattaniyāmaṁ anokkamamāno sotāpattiphalaṁ vā sakadāgāmiphalaṁ vā anāgāmiphalaṁ vā arahattaṁ vā sacchikarissatīti— netaṁ ṭhānaṁ vijjati.</p>
 <p class="viet">“Này các tỳ khưu, quả thật vị tỳ khưu ấy, trong lúc đang xem xét bất cứ hành nào là thường, sẽ có được sự nhẫn nại phù hợp; sự kiện này không được biết đến. Không có được sự nhẫn nại phù hợp, (vị ấy) sẽ đạt đến sự xác định về tính chất đúng đắn; sự kiện này không được biết đến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 “Sự kiện này không được biết đến” dịch sát <span class="pali">netaṁ ṭhānaṁ vijjati</span>: điều ấy không thể xảy ra.
@@ -58,7 +58,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Xem tất cả các hành là vô thường · Pts 3.9</div><div class="kinh-body">
 <p class="pali">So vata, bhikkhave, bhikkhu sabbasaṅkhāre aniccato samanupassanto anulomikāya khantiyā samannāgato bhavissatīti— ṭhānametaṁ vijjati; anulomikāya khantiyā samannāgato sammattaniyāmaṁ okkamissatīti— ṭhānametaṁ vijjati, sammattaniyāmaṁ okkamamāno sotāpattiphalaṁ vā sakadāgāmiphalaṁ vā anāgāmiphalaṁ vā arahattaṁ vā sacchikarissatīti— ṭhānametaṁ vijjati.</p>
 <p class="viet">“Này các tỳ khưu, quả thật vị tỳ khưu ấy, trong lúc đang xem xét tất cả các hành là vô thường, sẽ có được sự nhẫn nại phù hợp; sự kiện này được biết đến. Có được sự nhẫn nại phù hợp, (vị ấy) sẽ đạt đến sự xác định về tính chất đúng đắn; sự kiện này được biết đến. Đạt đến sự xác định về tính chất đúng đắn, (vị ấy) sẽ tác chứng Quả Nhập Lưu, hoặc Quả Nhất Lai, hoặc Quả Bất Lai, hoặc Quả A-la-hán; sự kiện này được biết đến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [vô thường](/tra-cuu/vo-thuong/), [Dự Lưu](/tra-cuu/du-luu/).
@@ -68,7 +68,7 @@ Xem [vô thường](/tra-cuu/vo-thuong/), [Dự Lưu](/tra-cuu/du-luu/).
 <div class="kinh"><div class="kinh-head">Niết Bàn là lạc · Pts 3.9</div><div class="kinh-body">
 <p class="pali">So vata, bhikkhave, bhikkhu nibbānaṁ sukhato samanupassanto anulomikāya khantiyā samannāgato bhavissatīti— ṭhānametaṁ vijjati; anulomikāya khantiyā samannāgato sammattaniyāmaṁ okkamissatīti— ṭhānametaṁ vijjati; sammattaniyāmaṁ okkamamāno sotāpattiphalaṁ vā sakadāgāmiphalaṁ vā anāgāmiphalaṁ vā arahattaṁ vā sacchikarissatīti— ṭhānametaṁ vijjati”.</p>
 <p class="viet">“Này các tỳ khưu, quả thật vị tỳ khưu ấy, trong lúc đang xem xét Niết Bàn là lạc, sẽ có được sự nhẫn nại phù hợp; sự kiện này được biết đến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba cặp đầu nói về các hành và các pháp; cặp cuối đổi đối tượng sang [Niết Bàn](/tra-cuu/niet-ban/).
@@ -78,7 +78,7 @@ Ba cặp đầu nói về các hành và các pháp; cặp cuối đổi đối 
 <div class="kinh"><div class="kinh-head">Bốn mươi biểu hiện · Pts 3.9</div><div class="kinh-body">
 <p class="pali">Katihākārehi anulomikaṁ khantiṁ paṭilabhati, katihākārehi sammattaniyāmaṁ okkamati? Cattārīsāya ākārehi anulomikaṁ khantiṁ paṭilabhati, cattārīsāya ākārehi sammattaniyāmaṁ okkamati.</p>
 <p class="viet">“(Vị ấy) thành đạt sự nhẫn nại phù hợp với bốn mươi biểu hiện, đạt đến sự xác định về tính chất đúng đắn với bốn mươi biểu hiện.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phần tiếp theo kể đủ bốn mươi biểu hiện, mỗi biểu hiện một cặp.
@@ -88,7 +88,7 @@ Phần tiếp theo kể đủ bốn mươi biểu hiện, mỗi biểu hiện m�
 <div class="kinh"><div class="kinh-head">Năm uẩn và sự diệt tận năm uẩn · Pts 3.9</div><div class="kinh-body">
 <p class="pali">Pañcakkhandhe aniccato passanto anulomikaṁ khantiṁ paṭilabhati. Pañcannaṁ khandhānaṁ nirodho niccaṁ nibbānanti passanto sammattaniyāmaṁ okkamati. Pañcakkhandhe dukkhato passanto anulomikaṁ khantiṁ paṭilabhati. Pañcannaṁ khandhānaṁ nirodho sukhaṁ nibbānanti passanto sammattaniyāmaṁ okkamati.</p>
 <p class="viet">“Trong khi nhận thấy năm uẩn là vô thường, (vị ấy) thành đạt sự nhẫn nại phù hợp. Trong khi nhận thấy rằng: ‘Sự diệt tận năm uẩn là thường hằng, là Niết Bàn,’ (vị ấy) đạt đến sự xác định về tính chất đúng đắn. Trong khi nhận thấy năm uẩn là khổ não, (vị ấy) thành đạt sự nhẫn nại phù hợp. Trong khi nhận thấy rằng: ‘Sự diệt tận năm uẩn là lạc, là Niết Bàn,’ (vị ấy) đạt đến sự xác định về tính chất đúng đắn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi biểu hiện là một cặp: thấy uẩn như thế là nhẫn nại phù hợp, thấy mặt đối lại nơi sự diệt tận là vào đạo. Xem [năm uẩn](/tra-cuu/ngu-uan/).
@@ -98,7 +98,7 @@ Mỗi biểu hiện là một cặp: thấy uẩn như thế là nhẫn nại ph
 <div class="kinh"><div class="kinh-head">Bất tử · Pts 3.9</div><div class="kinh-body">
 <p class="pali">Pañcakkhandhe maraṇadhammato passanto anulomikaṁ khantiṁ paṭilabhati. Pañcannaṁ khandhānaṁ nirodho amataṁ nibbānanti passanto sammattaniyāmaṁ okkamati.</p>
 <p class="viet">“Trong khi nhận thấy năm uẩn là pháp tử, (vị ấy) thành đạt sự nhẫn nại phù hợp. Trong khi nhận thấy rằng: ‘Sự diệt tận năm uẩn là bất tử, là Niết Bàn,’ (vị ấy) đạt đến sự xác định về tính chất đúng đắn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pali <span class="pali">amataṁ nibbānaṁ</span>: Niết Bàn bất tử.
@@ -108,7 +108,7 @@ Pali <span class="pali">amataṁ nibbānaṁ</span>: Niết Bàn bất tử.
 <div class="kinh"><div class="kinh-head">Ba quán và kệ tóm · Pts 3.9</div><div class="kinh-body">
 <p class="pali">Aniccatoti, aniccānupassanā. Dukkhatoti, dukkhānupassanā. Rogatoti, dukkhānupassanā. Pañcavīsati anattānupassanā, Paññāsa aniccānupassanā; Sataṁ pañcavīsati ceva, Yāni dukkhe pavuccareti.</p>
 <p class="viet">“‘Là vô thường,’ như thế là sự quán xét về vô thường. … ‘Là khổ não,’ như thế là sự quán xét về khổ não. … ‘Là ốm đau,’ như thế là sự quán xét về khổ não. … Hai lăm quán xét về vô ngã, năm mươi quán xét về vô thường, và có đến một trăm hai lăm nói về các khổ não.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mười biểu hiện vô thường, hai mươi lăm khổ, năm vô ngã; nhân năm uẩn ra các con số trong kệ. Xem [khổ](/tra-cuu/kho/), [vô ngã](/tra-cuu/vo-nga/).

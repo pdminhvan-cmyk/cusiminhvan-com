@@ -13,7 +13,7 @@ faq:
   - { q: "Thấy được vị trong sạch có làm mình trong sạch không?", a: "Kinh bác bỏ: nếu do nhìn thấy mà được trong sạch thì người còn mầm tái sanh cũng trong sạch bằng đạo lộ khác, đó chính là tà kiến nói thay cho người ấy." }
   - { q: "Hình ảnh con khỉ nói lên điều gì?", a: "Người buông cái trước rồi nương cái khác, đeo đuổi dục vọng, nắm rồi bỏ như con khỉ nắm cành cây trước mặt, nên không vượt qua dính mắc." }
   - { q: "Vị Bà-la-môn trong kinh là ai?", a: "Là bậc đã vượt ranh giới (ô nhiễm), không còn ôm giữ điều gì là tối thắng, không luyến ái cả ái dục lẫn pháp ly ái dục." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd4). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd4). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd4"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ta nhìn thấy vị trong sạch · Nidd 1.4 Suddhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Passāmi suddhaṁ paramaṁ arogaṁ, Diṭṭhena saṁsuddhi narassa hoti; Evābhijānaṁ paramanti ñatvā, Suddhānupassīti pacceti ñāṇaṁ.</p>
 <p class="viet">"Ta nhìn thấy vị trong sạch là cao cả, vô bệnh, do việc nhìn thấy mà con người có được sự thanh tịnh. Trong khi biết rõ như vậy, sau khi biết được (việc ấy) là ‘cao cả,’ người có sự quan sát vị trong sạch trở về với trí."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ nêu quan điểm bị phê phán: nghĩ rằng chỉ cần thấy bậc trong sạch là mình được thanh tịnh.
@@ -57,7 +57,7 @@ Câu kệ nêu quan điểm bị phê phán: nghĩ rằng chỉ cần thấy b�
 <div class="kinh"><div class="kinh-head">Tà kiến mớm lời · Nidd 1.4 Suddhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Diṭṭhena ce suddhi narassa hoti, Ñāṇena vā so pajahāti dukkhaṁ; Aññena so sujjhati sopadhīko, Diṭṭhī hi naṁ pāva tathā vadānaṁ.</p>
 <p class="viet">"Nếu do nhìn thấy mà con người có được sự trong sạch, hoặc do nhận biết mà người ấy dứt bỏ khổ đau, thì người ấy--người còn mầm mống tái sanh--được trong sạch do (đạo lộ) khác (so với Thánh Đạo), chính tà kiến (thế ấy) đã mớm lời cho người ấy trong khi nói như thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ phản bác: nếu thấy mà trong sạch thì không cần Thánh Đạo; nói vậy là [tà kiến](/tra-cuu/ta-kien/) nói thay mình.
@@ -67,7 +67,7 @@ Câu kệ phản bác: nếu thấy mà trong sạch thì không cần Thánh Đ
 <div class="kinh"><div class="kinh-head">Như con khỉ chuyền cành · Nidd 1.4 Suddhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Purimaṁ pahāya aparaṁ sitāse, Ejānugā te na taranti saṅgaṁ; Te uggahāyanti nirassajanti, Kapīva sākhaṁ pamuñcaṁ gahāya.</p>
 <p class="viet">"Buông bỏ cái trước rồi nương vào cái khác, đeo đuổi dục vọng, những người ấy không vượt qua sự dính mắc. Họ nắm bắt rồi rời bỏ, tựa như con khỉ với việc nắm lấy cành cây trước mặt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh quen thuộc của tâm chạy theo đối tượng: bỏ cái này nắm cái kia, không bao giờ dừng.
@@ -77,7 +77,7 @@ Hình ảnh quen thuộc của tâm chạy theo đối tượng: bỏ cái này 
 <div class="kinh"><div class="kinh-head">Bị dính mắc vào tưởng · Nidd 1.4 Suddhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sayaṁ samādāya vatāni jantu, Uccāvacaṁ gacchati saññasatto;</p>
 <p class="viet">"Người sau khi tự mình thọ trì các phận sự thì đi đến chỗ cao chỗ thấp, bị dính mắc vào tưởng;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người tự thọ trì phận sự rồi lên xuống theo chúng; đây là [giới cấm thủ](/tra-cuu/gioi-cam-thu/).
@@ -87,7 +87,7 @@ Người tự thọ trì phận sự rồi lên xuống theo chúng; đây là [
 <div class="kinh"><div class="kinh-head">Người diệt đạo binh · Nidd 1.4 Suddhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sa sabbadhammesu visenibhūto, Yaṁ kiñci diṭṭhaṁ va sutaṁ mutaṁ vā; Tameva dassiṁ vivaṭaṁ carantaṁ, Kenīdha lokasmi vikappayeyya.</p>
 <p class="viet">"Vị ấy, người diệt đạo binh ở tất cả các pháp, về bất cứ điều gì đã thấy, đã nghe, hoặc đã cảm giác. Vị ấy, người có nhãn quan như thế, đang hành xử rõ ràng, thì có thể chi phối vị ấy bởi điều gì ở thế gian này?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vị đã thấy rõ thì không còn bị cái thấy, cái nghe chi phối.
@@ -97,7 +97,7 @@ Vị đã thấy rõ thì không còn bị cái thấy, cái nghe chi phối.
 <div class="kinh"><div class="kinh-head">Vượt quá ranh giới · Nidd 1.4 Suddhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sīmātigo brāhmaṇo tassa natthi, Ñatvā va disvā va samuggahītaṁ; Na rāgarāgī na virāgaratto, Tassīdha natthi paramuggahītaṁ.</p>
 <p class="viet">"Vị Bà-la-môn, có sự vượt quá ranh giới, đối với vị ấy không có điều gì được ôm giữ, sau khi đã biết và sau khi đã thấy, không có sự luyến ái với ái dục, không bị luyến ái ở pháp ly ái dục; đối với vị ấy, điều tối thắng được ôm giữ là không có ở nơi đây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: bậc không luyến ái cả với ái dục lẫn pháp ly ái dục, không ôm giữ điều gì là tối thắng.

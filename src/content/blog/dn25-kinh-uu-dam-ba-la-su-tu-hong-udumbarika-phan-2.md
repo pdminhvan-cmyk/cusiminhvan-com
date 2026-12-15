@@ -164,5 +164,5 @@ Hình ảnh ác ma xâm nhập là cách kinh diễn tả tâm bị che lấp: d
 
 ## Nguồn tham khảo
 
-- **Pali DN 25:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn25/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn25</a>.
-- **Bản Việt DN 25:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn25/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn25/vi/minh_chau</a>.
+- **Pali DN 25:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn25/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 25:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn25/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

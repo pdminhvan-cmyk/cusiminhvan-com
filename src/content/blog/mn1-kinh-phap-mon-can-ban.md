@@ -327,6 +327,6 @@ Như vậy, chi tiết "các Tỳ-kheo **không** hoan hỷ" của bản Pāḷi
 - Bản dịch Anh — Bhikkhu Sujato: [suttacentral.net/mn1/en/sujato](https://suttacentral.net/mn1/en/sujato)
 - Trang kinh & các bản tương đương: [suttacentral.net/mn1](https://suttacentral.net/mn1)
 - Hán tương đương: [MA106 <span class="han">想經</span> (Taishō)](https://suttacentral.net/ma106/lzh/taisho) · [EA44.6 (Taishō)](https://suttacentral.net/ea44.6/lzh/taisho) · [T56 <span class="han">樂想經</span> (Taishō)](https://suttacentral.net/t56/lzh/taisho) — EA44.6 và T56 **chưa đối chiếu bản dịch**.
-- Chú giải: [Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), phần <span class="deva" lang="pi-Deva">मूलपरियायसुत्तवण्णना</span> *Mūlapariyāyasuttavaṇṇanā*, tr. 12–68 (bài này dùng tr. 21, 26–27, 65–68).
+- Chú giải: [Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt —](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), phần <span class="deva" lang="pi-Deva">मूलपरियायसुत्तवण्णना</span> *Mūlapariyāyasuttavaṇṇanā*, tr. 12–68 (bài này dùng tr. 21, 26–27, 65–68).
 - Tham khảo thêm: Bhikkhu Ñāṇamoli & Bhikkhu Bodhi, *The Middle Length Discourses of the Buddha* (1995); Bhikkhu Bodhi, *The Discourse on the Root of Existence* (BPS, 1980) — **chưa đối chiếu** trực tiếp, chỉ được nhắc trong ghi chú bản Việt.
 - Bài song tạng (Hán): [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/).

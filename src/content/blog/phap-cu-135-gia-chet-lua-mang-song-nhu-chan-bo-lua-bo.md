@@ -36,12 +36,12 @@ Ngài dạy: chúng sinh trong thế gian đều bị sinh, già, bệnh, chết
     <p class="han">譬人操杖，　行牧食牛；<br/>老死猶然，　亦養命去。</p>
     <p class="viet">Với gậy, người chăn bò,<br/>Lùa bò ra bãi cỏ;<br/>Cũng vậy, già và chết,<br/>Lùa người đến mạng chung.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Uposathikaitthīnaṁvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Uposathikaitthīnaṁvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Vô Thường 無常品 (T04 no210, T 0559a16).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thí nhân thao trượng, hành mục thực ngưu; lão tử do nhiên, diệc dưỡng mệnh khứ.</em><br/>
 <strong>Nghĩa từ:</strong> 譬 <em>thí</em> = ví như · 操杖 <em>thao trượng</em> = cầm cây gậy · 行牧 <em>hành mục</em> = đi chăn (dắt bò đi) · 食牛 <em>thực ngưu</em> = (lùa) bò ăn cỏ · 老死 <em>lão tử</em> = già và chết · 猶然 <em>do nhiên</em> = cũng y như vậy · 亦 <em>diệc</em> = cũng · 養命 <em>dưỡng mệnh</em> = mạng sống (đang được nuôi) · 去 <em>khứ</em> = lùa đi, đưa đi.</p>
@@ -73,6 +73,6 @@ Vì thế lời dạy không nhằm phủ nhận những ước nguyện đời 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hình Phạt.
-- Hán — Pháp Cú kinh T 210, phẩm Vô Thường: [suttacentral.net/t210.1/lzh/taisho](https://suttacentral.net/t210.1/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Vô Thường: [suttacentral.net/t210.1/lzh/taisho](https://suttacentral.net/t210.1/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp135/en/sujato](https://suttacentral.net/dhp135/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-xá-khư và quyến thuộc giữ bát quan trai" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; theo *Buddhist Legends* của E. W. Burlingame).

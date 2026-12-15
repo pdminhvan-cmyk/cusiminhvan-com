@@ -293,6 +293,6 @@ MN76 nằm trong nhóm kinh mà nội dung "bốn phi phạm hạnh trú + bốn
 - English — Bhikkhu Sujato, *With Sandaka*: [suttacentral.net/mn76/en/sujato](https://suttacentral.net/mn76/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn76](https://suttacentral.net/mn76)
 - Sáu luận thuyết ngoại đạo (đối chiếu học thuyết): [Kinh Sa-môn quả — DN2 (SuttaCentral)](https://suttacentral.net/dn2)
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của trang mới có MN1–50, phần MN76 **chưa đối chiếu**).
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của trang mới có MN1–50, phần MN76 **chưa đối chiếu**).
 entral)](https://suttacentral.net/dn2)
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của trang mới có MN1–50, phần MN76 **chưa đối chiếu**).
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của trang mới có MN1–50, phần MN76 **chưa đối chiếu**).

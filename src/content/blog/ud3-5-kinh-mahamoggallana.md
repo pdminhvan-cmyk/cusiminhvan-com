@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 3.5 nói gì?", a: "Niệm thân được an lập, phòng hộ trong sáu xúc xứ, vị Tỳ-kheo luôn định tĩnh sẽ tự biết Niết-bàn cho chính mình." }
   - { q: "Thân hành niệm là gì?", a: "Pāli kāyagatāsati, niệm hướng về thân: hơi thở, oai nghi, các phần thân, tử thi. Đây là nền tảng thứ nhất trong Tứ niệm xứ." }
   - { q: "Ud 3.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 15 (Smṛtivarga, bản Phạn), bản Hán T210, T212, T213 và Peṭakopadesa. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.5"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Toàn bộ kinh và trọn lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, ngôi vườn ông Anàthapindika. Lúc bấy giờ, Tôn giả Maha Moggallàna ngồi không xa Thế Tôn bao nhiêu, ngồi kiết già lưng thẳng, nội tâm khéo an trú thân hành niệm. Thế Tôn thấy Tôn giả Maha Moggallàna ngồi không xa bao nhiêu, ngồi kiết-già lưng thẳng nội tâm khéo an trú thân hành niệm.</p>
 <p class="viet">Rồi Thế Tôn, sau khi biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>5. Thân hành niệm an lập,<br/>Sáu xúc xứ chế ngự,<br/>Tỷ-kheo thường thiền định,<br/>Tự chứng tri Niết Bàn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

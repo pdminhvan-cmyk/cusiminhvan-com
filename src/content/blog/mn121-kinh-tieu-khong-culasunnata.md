@@ -185,6 +185,6 @@ Thứ ba, trình tự các chặng không tùy tiện. Theo Chú giải, sở d�
 - Pāḷi: [suttacentral.net/mn121/pli/ms](https://suttacentral.net/mn121/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn121/vi/minh_chau](https://suttacentral.net/mn121/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn121/en/sujato](https://suttacentral.net/mn121/en/sujato)
-- Chú giải (Papañcasūdanī): bản Việt [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt mục *Kinh số 121 — Giải thích Kinh Tiểu Không*: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-121-giai-thich-kinh-tieu-khong.html)
+- Chú giải (Papañcasūdanī): bản Việt [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt mục *Kinh số 121 — Giải thích Kinh Tiểu Không*: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-121-giai-thich-kinh-tieu-khong.html)
 - Bài song tạng (Hán): [MA190 - Kinh Tiểu Không (Trung A-hàm 190)](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/)
 - Trang kinh: [suttacentral.net/mn121](https://suttacentral.net/mn121)

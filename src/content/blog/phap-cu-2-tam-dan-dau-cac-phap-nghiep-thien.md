@@ -38,12 +38,12 @@ Về sau, chính vị thiên tử ấy hiện xuống khai ngộ cho người ch
     <p class="han">心為法本，心尊心使，<br/>中心念善，即言即行，<br/>福樂自追，如影隨形。</p>
     <p class="viet">Ý dẫn đầu các pháp,<br/>Ý làm chủ, ý tạo.<br/>Nếu với ý thanh tịnh,<br/>Nói lên hay hành động,<br/>An lạc bước theo sau,<br/>Như bóng không rời hình.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Maṭṭhakuṇḍalīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Maṭṭhakuṇḍalīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562a16).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm vi pháp bản, tâm tôn tâm sử; trung tâm niệm thiện, tức ngôn tức hành; phúc lạc tự truy, như ảnh tùy hình.</em><br/>
 <strong>Nghĩa từ:</strong> 心 <em>tâm</em> = tâm, lòng · 本 <em>bản</em> = gốc · 尊 <em>tôn</em> = tôn quý, đứng đầu · 念 <em>niệm</em> = nghĩ, khởi niệm · 善 <em>thiện</em> = điều lành · 福 <em>phúc</em> = phúc · 樂 <em>lạc</em> = an lạc · 影 <em>ảnh</em> = bóng · 隨 <em>tùy</em> = theo · 形 <em>hình</em> = hình.</p>
@@ -77,6 +77,6 @@ Câu chuyện Maṭṭhakuṇḍalī là phép thử sắc bén cho câu kệ. C
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp2/en/sujato](https://suttacentral.net/dhp2/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Maṭṭhakuṇḍalī" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản trên Tạp chí Nghiên cứu Phật học).

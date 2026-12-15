@@ -13,7 +13,7 @@ faq:
   - { q: "Nguồn phát khởi phương pháp bắt đầu từ đâu?", a: "Từ câu: điểm khởi đầu ở quá khứ của vô minh và của tham ái về hữu không được biết đến; vô minh là sự che lấp, tham ái là sự ràng buộc." }
   - { q: "Hai hạng người trong chương này là ai?", a: "Người có tánh tà kiến (bị vô minh che lấp) và người có tánh tham ái (bị tham ái ràng buộc); mỗi hạng có cận phiền não và phương thuốc riêng." }
   - { q: "Năm phương pháp được nói đến ở đây là gì?", a: "Xoay vần với sự hoan hỷ, tiêu khiển của các sư tử, định hướng (xem hướng), chĩa ba và móc câu; chương này chỉ ra phạm vi của từng phương pháp." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne36). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne36). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne36"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Điểm khởi đầu không được biết đến · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Pubbā koṭi na paññāyati avijjāya ca bhavataṇhāya ca, tattha avijjānīvaraṇaṁ taṇhāsaṁyojanaṁ.</p>
 <p class="viet">"Điểm khởi đầu ở quá khứ của vô minh và của tham ái về hữu (hữu ái) không được biết đến. Ở đấy, vô minh là sự che lấp, tham ái là sự ràng buộc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở lấy từ kinh nói về luân hồi vô thủy; hai gốc [vô minh](/tra-cuu/vo-minh/) và [tham ái](/tra-cuu/ai-tanha/) chia ra người có tánh tà kiến và người có tánh tham ái.
@@ -56,7 +56,7 @@ Câu mở lấy từ kinh nói về luân hồi vô thủy; hai gốc [vô minh]
 <div class="kinh"><div class="kinh-head">Bệnh, mụt ghẻ, mũi tên và phương thuốc · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha attakilamathānuyogo kāmasukhallikānuyogo ca saṅkileso, samathavipassanā vodānaṁ. Attakilamathānuyogo kāmasukhallikānuyogo ca rogo, samathavipassanā roganigghātakabhesajjaṁ. Attakilamathānuyogo kāmasukhallikānuyogo ca gaṇḍo, samathavipassanā gaṇḍanigghātakabhesajjaṁ. Attakilamathānuyogo kāmasukhallikānuyogo ca sallo, samathavipassanā salluddharaṇabhesajjaṁ.</p>
 <p class="viet">"Ở đấy, sự gắn bó với việc hành hạ bản thân và sự gắn bó với việc say đắm về dục lạc là phiền não, chỉ tịnh và minh sát là sự thanh lọc, sự gắn bó với việc hành hạ bản thân và sự gắn bó với việc say đắm về dục lạc là cơn bệnh, chỉ tịnh và minh sát là phương thuốc diệt trừ cơn bệnh, sự gắn bó với việc hành hạ bản thân và sự gắn bó với việc say đắm về dục lạc là mụt ghẻ, chỉ tịnh và minh sát là phương thuốc diệt trừ mụt ghẻ, sự gắn bó với việc hành hạ bản thân và sự gắn bó với việc say đắm về dục lạc là mũi tên, chỉ tịnh và minh sát là phương thuốc nhổ lên mũi tên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai cực đoan khổ hạnh và dục lạc là bệnh; thuốc là [chỉ và quán](/tra-cuu/chi-quan/).
@@ -66,7 +66,7 @@ Hai cực đoan khổ hạnh và dục lạc là bệnh; thuốc là [chỉ và 
 <div class="kinh"><div class="kinh-head">Hai cực đoan và lối thực hành ở giữa · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Ime vuccanti “sassatavādino”ti, tattha ucchedasassatavādā ubho antā, ayaṁ saṁsārapavatti. Tassa paṭipakkho majjhimā paṭipadā ariyo aṭṭhaṅgiko maggo, ayaṁ saṁsāranivatti.</p>
 <p class="viet">"Ở đấy, cả hai học thuyết về đoạn kiến và thường kiến đều là cực đoan; đây là sự vận hành của luân hồi. Đối nghịch của điều ấy là lối thực hành ở giữa, là Thánh Đạo tám chi phần; đây là sự chận đứng luân hồi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoạn kiến và thường kiến được rút ra từ hai mươi dạng [thân kiến](/tra-cuu/than-kien/); xem [trung đạo](/tra-cuu/trung-dao/).
@@ -76,7 +76,7 @@ Hai cực đoan khổ hạnh và dục lạc là bệnh; thuốc là [chỉ và 
 <div class="kinh"><div class="kinh-head">Lưới si mê và kim cương trí · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Dvāsaṭṭhi diṭṭhigatāni mohajālaṁ anādianidhanappavattaṁ. Tecattālīsaṁ bodhipakkhiyā dhammā ñāṇavajiraṁ mohajālappadālanaṁ.</p>
 <p class="viet">"Sáu mươi hai tà kiến là mạng lưới si mê, không có điểm khởi đầu, có sự vận hành không đứt đoạn. Bốn mươi ba pháp góp phần vào giác ngộ là kim cương của trí, là sự phá tung mạng lưới vô minh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chú Giải kể 43 pháp gồm 37 pháp trợ đạo cộng sáu tưởng (vô thường, khổ, vô ngã, dứt bỏ, ly tham, diệt). Sáu mươi hai [tà kiến](/tra-cuu/ta-kien/) là con số của Kinh Phạm Võng.
@@ -86,7 +86,7 @@ Chú Giải kể 43 pháp gồm 37 pháp trợ đạo cộng sáu tưởng (vô 
 <div class="kinh"><div class="kinh-head">Vì sao người tánh tham ái đi ra chậm · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha kiṅkāraṇaṁ, yaṁ taṇhācarito dukkhāya paṭipadāya dandhābhiññāya khippābhiññāya ca niyyāti, tassa hi kāmā apariccattā bhavanti, so kāmehi viveciyamāno dukkhena paṭinissarati dandhañca dhammaṁ ājānāti? Yo panāyaṁ diṭṭhicarito ayaṁ āditoyeva kāmehi anatthiko bhavati.</p>
 <p class="viet">"Người có tánh tham ái đi ra khỏi nhờ vào lối thực hành khó khăn, với sự chứng đắc chậm chạp và với sự chứng đắc mau chóng, bởi vì các dục của vị ấy chưa được buông bỏ trọn vẹn. Trong khi được giải thoát khỏi các dục, vị ấy thoát ra một cách khó khăn và hiểu pháp một cách chậm chạp. Ngược lại, người có tánh tà kiến, ngay từ điểm khởi đầu là người không có sự tầm cầu các dục."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn lối thực hành (khó/dễ, chậm/nhanh) là cơ sở của phương pháp xoay vần với sự hoan hỷ.
@@ -96,7 +96,7 @@ Bốn lối thực hành (khó/dễ, chậm/nhanh) là cơ sở của phương p
 <div class="kinh"><div class="kinh-head">Lậu hoặc lớn mạnh thành dòng lũ · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tassa ime cattāro āsavā vepullaṁ gatā oghā bhavanti. Iti āsavavepullā oghavepullaṁ. Tattha kāmāsavena kāmogho, bhavāsavena bhavogho, diṭṭhāsavena diṭṭhogho, avijjāsavena avijjogho.</p>
 <p class="viet">"Đối với người ấy, các lậu hoặc này khi đã đi đến sự lớn mạnh thì trở thành dòng lũ; như thế do sự lớn mạnh của lậu hoặc mà có sự lớn mạnh của dòng lũ. Ở đấy, do dục lậu có dòng lũ của dục, do hữu lậu có dòng lũ của hữu, do tà kiến lậu có dòng lũ tà kiến, do vô minh lậu có dòng lũ vô minh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một mắt xích trong chuỗi mười nhóm bốn: [thực](/tra-cuu/tu-thuc/), điều trái khuấy, [chấp thủ](/tra-cuu/thu-upadana/), gắn bó, trói buộc, [lậu hoặc](/tra-cuu/lau-hoac/), [dòng lũ](/tra-cuu/tu-boc-luu/), mũi tên, trụ vững của thức, đi đến sai trái.
@@ -106,7 +106,7 @@ Một mắt xích trong chuỗi mười nhóm bốn: [thực](/tra-cuu/tu-thuc/)
 <div class="kinh"><div class="kinh-head">Thấu biết bốn loại thực qua ba cửa giải thoát · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha yo ca kabaḷīkāro āhāro yo ca phasso āhāro, ime appaṇihitena vimokkhamukhena pariññaṁ gacchanti, viññāṇāhāro suññatāya, manosañcetanāhāro animittena, tattha yo ca “asubhe subhan”ti vipallāso, yo ca “dukkhe sukhan”ti vipallāso, ime appaṇihitena vimokkhamukhena pahānaṁ abbhatthaṁ gacchanti.</p>
 <p class="viet">"Ở đấy, đoàn thực và xúc thực đi đến sự biết toàn diện bằng lối vào giải thoát vô nguyện, thức thực bằng không tánh, tư niệm thực bằng vô tướng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi nhóm phiền não được dứt bằng một trong [ba cửa giải thoát](/tra-cuu/tam-giai-thoat-mon/): vô nguyện cho hai nhóm đầu (tánh tham ái), không tánh và vô tướng cho hai nhóm sau (tánh tà kiến).
@@ -116,7 +116,7 @@ Mỗi nhóm phiền não được dứt bằng một trong [ba cửa giải tho�
 <div class="kinh"><div class="kinh-head">Sự tiêu khiển của các sư tử · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Sīhā buddhā paccekabuddhā sāvakā ca hatarāgadosamohā, tesaṁ vikkīḷitaṁ bhāvanā sacchikiriyā byantīkiriyā ca. Vikkīḷitaṁ indriyādhiṭṭhānaṁ vikkīḷitaṁ vipariyāsānadhiṭṭhānañca. Indriyāni saddhammagocaro vipariyāsā kilesagocaro.</p>
 <p class="viet">"Các sư tử: là chư Phật, chư Phật Độc Giác, và chư Thinh Văn có tham sân si đã được diệt trừ. Sự tiêu khiển của các vị ấy là sự tu tập, sự chứng ngộ, và sự làm chấm dứt. Sự tiêu khiển là sự phát nguyện các quyền, sự tiêu khiển là sự không phát nguyện những điều trái nghịch. Các quyền là hành xứ của chánh pháp, những điều trái nghịch là hành xứ của các ô nhiễm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phạm vi của phương pháp tiêu khiển của các sư tử và phương pháp định hướng.
@@ -126,7 +126,7 @@ Phạm vi của phương pháp tiêu khiển của các sư tử và phương ph
 <div class="kinh"><div class="kinh-head">Ba hạng người, ba cách chỉ dạy · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha bhagavā ugghaṭitaññussa puggalassa samathaṁ upadisati, neyyassa vipassanaṁ, samathavipassanaṁ vipañcitaññussa.</p>
 <p class="viet">"Ở đấy, đức Thế Tôn trình bày về chỉ tịnh cho người hiểu-khi-được-nói-ngắn-gọn, về minh sát cho người cần-được-dẫn-dắt, về chỉ tịnh và minh sát cho người hiểu-khi-được-nói-đầy-đủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba hạng người này (ugghaṭitaññū, vipañcitaññū, neyya) đã gặp ở [Ne 4](/blog/ne4-cach-truyen-dat-bang-su-chi-bao/).
@@ -136,7 +136,7 @@ Ba hạng người này (ugghaṭitaññū, vipañcitaññū, neyya) đã gặp 
 <div class="kinh"><div class="kinh-head">Phạm vi của chĩa ba và móc câu · Ne 36 Nayasamuṭṭhāna</div><div class="kinh-body">
 <p class="pali">Ayaṁ vuccati tipukkhalassa ca nayassa aṅkusassa ca nayassa bhūmīti.</p>
 <p class="viet">"Điều này được gọi là phạm vi của phương pháp chĩa ba và của phương pháp móc câu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu khép chương, sau danh sách phiền não và thanh lọc cho hai hạng người.

@@ -35,12 +35,12 @@ Tiếng lành về đức hạnh của Citta vang xa đến mức hai vị Đạ
     <p class="han">遠道近欲者，為食在學名，<br/>貪猗家居故，多取供異姓。<br/><br/>此行與愚同，但令欲慢增，<br/>利求之願異，求道意亦異。</p>
     <p class="viet">Ưa danh không tương xứng,<br/>Muốn ngồi trước tỷ-kheo,<br/>Ưa quyền tại tịnh xá,<br/>Muốn mọi người lễ kính.<br/><br/>"Mong cả hai tăng tục,<br/>Nghĩ rằng (chính ta làm),<br/>Trong mọi việc lớn nhỏ,<br/>Phải theo mệnh lệnh ta".<br/>Người ngu nghĩ như vậy,<br/>Dục và mạn tăng trưởng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Cittagahapativatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cittagahapativatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c16-21).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Viễn đạo cận dục giả, vị thực tại học danh; tham y gia cư cố, đa thủ cung dị tính. — Thử hạnh dữ ngu đồng, đãn linh dục mạn tăng; lợi cầu chi nguyện dị, cầu đạo ý diệc dị.</em><br/>
 <strong>Nghĩa từ:</strong> 遠道 <em>viễn đạo</em> = xa lìa đạo · 近欲 <em>cận dục</em> = gần với dục vọng · 學名 <em>học danh</em> = cái hư danh "người tu học" · 貪猗 <em>tham y</em> = tham đắm, dựa dẫm · 家居 <em>gia cư</em> = nhà cư sĩ · 供異姓 <em>cung dị tính</em> = cầu cúng dường từ nhà người khác họ · 欲慢 <em>dục mạn</em> = tham dục và ngã mạn · 增 <em>tăng</em> = lớn thêm · 利求 <em>lợi cầu</em> = mong cầu lợi lộc · 求道 <em>cầu đạo</em> = chí hướng cầu giải thoát.</p>
@@ -75,7 +75,7 @@ Tích truyện là phép thử rõ ràng cho điều này. Sudhamma không làm 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu (Bālavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp74/en/sujato](https://suttacentral.net/dhp74/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Citta và Sudhamma" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; nguyên tác *Buddhist Legends*, E.W. Burlingame).
 </content>

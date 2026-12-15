@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi thiền trên bệ đá dưới gốc cây trong đêm 
 faq:
   - { q: "Iti 47 khuyên Tỷ-kheo sống với những phẩm chất nào?", a: "Cảnh giác (thức tỉnh), chánh niệm, tỉnh giác, thiền định, hoan hỷ, tín thành, và quán tri đúng thời trong các pháp thiện." }
   - { q: "Vì sao kệ Iti 47 nói thức tỉnh tốt hơn ngủ?", a: "Vì đối với người thức tỉnh không có sự sợ hãi; người thức tỉnh, chánh niệm, thiền định sẽ quét sạch tăm tối và chặt đứt kiết sử." }
-  - { q: "Iti 47 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti47"
+  - { q: "Iti 47 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti47"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Hỡi các bậc cảnh giác,<br/>Hãy lắng nghe điều này,<br/>Những ai còn nằm ngủ,<br/>Hãy thức dậy tỉnh thức,<br/>Thức tỉnh là tốt hơn,<br/>Hơn kẻ đang nằm ngủ,<br/>Ðối với người thức tỉnh,<br/>Không có sự sợ hãi,<br/>Người thức tỉnh, thức giấc,<br/>Chánh niệm và tỉnh giấc,<br/>Thiền định, tâm hoan hỷ,<br/>Nhiệt tình đầy tín thành,<br/>Chơn chánh biết thời giờ,<br/>Thắng quán đến Chánh pháp,<br/>Ðạt được sự nhất tâm,<br/>Quét sạch mọi tăm tối.<br/>Do vậy hãy tu tập,<br/>Thức tỉnh và nhiệt tình,<br/>Vị Tỷ-kheo thông minh,<br/>Thận trọng, chứng cảnh thiền,<br/>Chặt đứt các kiết sử,<br/>Trói buộc sanh với già,<br/>Chính tại ở đời này,<br/>Chứng chánh giác Vô thượng.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti47/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti47/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti47/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -149,5 +149,5 @@ Vô minh không phải là thiếu kiến thức chung chung, mà là không th�
 
 ## Nguồn tham khảo
 
-- **Pāli SN 12.2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn12.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn12.2</a>.
-- **Bản Việt SN 12.2:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn12.2/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn12.2/vi/minh_chau</a>.
+- **Pāli SN 12.2:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn12.2/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 12.2:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn12.2/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

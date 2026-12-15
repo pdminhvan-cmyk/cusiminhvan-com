@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Uttarā đã nói lời kệ như thế" ([
 <p class="viet">“Tôi đã thu thúc về thân, về khẩu, rồi về ý. Sau khi nhổ lên tham ái luôn cả gốc rễ, tôi có được trạng thái mát mẻ, chứng được Niết Bàn.”</p>
 <p class="viet">Trưởng lão ni Uttarā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Uttarā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.15/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.15/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.15/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

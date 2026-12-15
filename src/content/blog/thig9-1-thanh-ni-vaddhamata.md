@@ -76,7 +76,7 @@ Bài có chín kệ. Dưới đây trích kệ 1, 3, 4, 5, 7 và 9; toàn văn x
 <p class="viet">‘Này Vaḍḍha, bất cứ các hành nào là thấp thỏi, cao thượng, hay trung bình, tham ái dầu rất nhỏ, dầu có số lượng rất nhỏ, cũng không tìm thấy ở nơi mẹ.’</p>
 <p class="viet">Cũng giống như người có lòng bi mẫn, mẹ tôi quả thật đã vận dụng cây gậy thúc tuyệt vời, (đó là) những câu kệ ngôn gắn liền với mục đích tối hậu.</p>
 <p class="viet">Tôi đây, có sự ra sức, có bản tánh cương quyết, ngày và đêm không biếng nhác, trong khi được người mẹ khích lệ, tôi đã chạm đến sự An Tịnh tối thượng.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig9.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig9.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig9.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig9.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig9.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig9.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

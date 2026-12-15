@@ -13,7 +13,7 @@ faq:
   - { q: "Phối hợp cách truyền đạt là gì?", a: "Là đem các cách truyền đạt (chỉ bảo, tìm hiểu, nền tảng, tướng trạng, bốn sự dàn trận, xoay vần, phân tích, đảo ngược, từ đồng nghĩa...) áp dụng lần lượt vào một bài kinh hay câu kệ cụ thể, như một bài tập giải kinh." }
   - { q: "Câu kệ được phân tích trong bài là câu nào?", a: "Câu kệ Udāna 7.3: \"Bị dính mắc vào các dục, bị dính mắc bởi sự quyến luyến các dục, không nhìn thấy tội lỗi ở sự ràng buộc, những kẻ ấy không thể vượt qua dòng lũ bao la rộng lớn.\"" }
   - { q: "Vị Hữu Học và phàm nhân dính mắc vào dục khác nhau thế nào?", a: "Theo sách, vị Hữu Học dính mắc chỉ với một biểu hiện, phàm nhân với hai. Vị Nhập Lưu có thể thân cận dục nhưng không chấp chặt, ra sức làm giảm chứ không tích lũy; phàm nhân thân cận dục khiến ô nhiễm sanh khởi." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lãnh vực của sơ thiền · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Savitakke savicāre vivekā anugatā paṭhame jhāne jhānabhūmi.</p>
 <p class="viet">"Lãnh vực của thiền thuộc sơ thiền có tầm có tứ là theo sau sự xuất ly."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Lãnh vực" (bhūmi) của mỗi thiền là cái nền mà thiền ấy theo sau.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Thành tố của thiền · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Jhānasambhārā nekkhammavitakko sambhāro kāmavitakkavinodanādhippāyatā. Abyāpādavitakko sambhāro byāpādavitakkapaṭivinodanādhippāyatā. Avihiṁsāvitakko sambhāro vihiṁsāvitakkapaṭivinodanādhippāyatā.</p>
 <p class="viet">"Trạng thái chủ tâm trong việc xua đi dục tầm là thành tố xuất ly tầm, trạng thái chủ tâm trong việc đuổi đi hận tầm là thành tố vô hận tầm, trạng thái chủ tâm trong việc đuổi đi hại tầm là thành tố vô hại tầm,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba thiện tầm là "vật liệu" (sambhāra) để thiền sanh khởi.
@@ -66,7 +66,7 @@ Ba thiện tầm là "vật liệu" (sambhāra) để thiền sanh khởi.
 <div class="kinh"><div class="kinh-head">Điều kiện của thiền · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kalyāṇamittatā jhānassa upanisā. Kalyāṇasampavaṅkatā jhānassa upanisā. Indriyesu guttadvāratā jhānassa upanisā.</p>
 <p class="viet">"Trạng thái có bạn lành là điều kiện của thiền, xu hướng theo việc tốt lành là điều kiện của thiền, trạng thái cửa vào được phòng vệ ở các giác quan là điều kiện của thiền,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu tiếp còn kể: không biết đủ trong thiện pháp, lắng nghe Chánh Pháp, nỗ lực đúng đường lối khi có sự kiện gây chấn động. Bạn lành đứng đầu, như [thiện tri thức](/tra-cuu/thien-tri-thuc/) trong kinh.
@@ -76,7 +76,7 @@ Câu tiếp còn kể: không biết đủ trong thiện pháp, lắng nghe Chá
 <div class="kinh"><div class="kinh-head">Sự tu tập · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Mettāsevanā abyāpādavitakkabhāvanā. Karuṇāsevanā avihiṁsāvitakkabhāvanā.</p>
 <p class="viet">"Thực hành từ ái là tu tập vô hận tầm; thực hành bi mẫn là tu tập vô hại tầm;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu của đoạn "sự tu tập" (tr. 189); bản Việt chú rằng phần còn lại của đoạn này dịch không suông sẻ vì Pāḷi có nhiều chỗ sai văn phạm, chính tả, chấm câu.
@@ -86,7 +86,7 @@ Hai câu đầu của đoạn "sự tu tập" (tr. 189); bản Việt chú rằn
 <div class="kinh"><div class="kinh-head">Ràng buộc trong và ngoài · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha bāhirasaṁyojanaṁ mamanti ajjhattasaṁyojanaṁ ahanti.</p>
 <p class="viet">"Ở đấy, sự ràng buộc ở ngoại phần là ‘của tôi,’ sự ràng buộc ở nội phần là ‘tôi.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phân tích chữ "sự ràng buộc" ([kiết sử](/tra-cuu/kiet-su/)) trong câu kệ [Ud 7.3](/blog/ud7-3-kinh-dam-truoc-thu-nhat/).
@@ -96,7 +96,7 @@ Phân tích chữ "sự ràng buộc" ([kiết sử](/tra-cuu/kiet-su/)) trong c
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ye oghaṁ taritukāmā te saṁyojanīyesu dhammesu ādīnavānupassino viharissantīti ayamettha bhagavato adhippāyo.</p>
 <p class="viet">"“Những người nào có ý muốn vượt qua dòng lũ, những người ấy sẽ sống có sự quan sát sự bất lợi ở các pháp đưa đến ràng buộc,” ở đây, điều này là chủ tâm của đức Thế Tôn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ nói mặt tiêu cực (không thấy tội lỗi thì không vượt được [dòng lũ](/tra-cuu/tu-boc-luu/)); chủ tâm của Phật là mặt tích cực: hãy quán sự bất lợi.
@@ -106,7 +106,7 @@ Câu kệ nói mặt tiêu cực (không thấy tội lỗi thì không vượt 
 <div class="kinh"><div class="kinh-head">Mong muốn xuất ly · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Itissā kāmadhātuyā nikkhamitukāmatā, ayaṁ vuccati nekkhammacchando.</p>
 <p class="viet">"Như thế, trạng thái ham muốn đi ra khỏi dục giới này được gọi là sự mong muốn xuất ly."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba mong muốn (xuất ly, không oán hận, không hãm hại) ứng với ba thiện căn; đây là phần "xoay vần" sang mặt Diệt và Đạo.
@@ -116,7 +116,7 @@ Ba mong muốn (xuất ly, không oán hận, không hãm hại) ứng với ba 
 <div class="kinh"><div class="kinh-head">Hữu Học và phàm nhân · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kāmesu sattāti ye sekkhā, te ekenevākārena sattā. Ye puthujjanā, te dvīhākārehi sattā, tassāyaṁ pañho vibhajjabyākaraṇīyo vattabbo.</p>
 <p class="viet">"Các vị Hữu Học bị dính mắc chỉ với một biểu hiện, các phàm nhân bị dính mắc với hai biểu hiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vì vậy câu hỏi "người dính mắc vào dục có vượt dòng lũ không?" là câu cần phân tích rồi mới trả lời: vị [Hữu Học](/tra-cuu/sekha/) ra sức làm giảm, còn phàm nhân để ô nhiễm sanh khởi.
@@ -126,7 +126,7 @@ Vì vậy câu hỏi "người dính mắc vào dục có vượt dòng lũ khô
 <div class="kinh"><div class="kinh-head">Đảo ngược câu kệ · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Parivattanoti kāme ye neva sajjanti na ca saṁyojanehi saṁyuttā, te oghaṁ tarissanti vipulaṁ mahantanti. Ayaṁ suttassa paṭipakkho.</p>
 <p class="viet">"“Những người nào không bao giờ dính mắc vào các dục và không bị gắn liền với các sự ràng buộc, những người ấy sẽ vượt qua dòng lũ bao la rộng lớn ấy;” đây là phần đối nghịch của Kinh (này)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự đảo ngược, áp dụng thẳng vào câu kệ.
@@ -136,7 +136,7 @@ Cách truyền đạt bằng sự đảo ngược, áp dụng thẳng vào câu 
 <div class="kinh"><div class="kinh-head">Các tên gọi khác của dục · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tatthimaṁ kāmānaṁ vevacanaṁ pāko rajo sallaṁ gaṇḍo īti upaddavoti.</p>
 <p class="viet">"đây là từ đồng nghĩa của các dục: ‘bãi lầy, bụi bặm, mũi tên, mụt ghẻ, tai họa, bất hạnh,’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng từ đồng nghĩa; "bãi lầy" và "bụi bặm" đã gặp ở [Pe 5 phần 3](/blog/pe5-phan-tich-cach-truyen-dat-phan-3/).
@@ -146,7 +146,7 @@ Cách truyền đạt bằng từ đồng nghĩa; "bãi lầy" và "bụi bặm"
 <div class="kinh"><div class="kinh-head">Nhân và duyên của sự dính mắc · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Avijjā samanantarapaccayatāya paccayo. Rāgānusayo hetupaccayatāya paccayo. Ayaṁ hetu, ayaṁ paccayo.</p>
 <p class="viet">"Vô minh là duyên với tính chất đẳng vô gián duyên. Sự tiềm ẩn về luyến ái là duyên với tính chất nhân duyên. Đây là nhân, đây là duyên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự thiết yếu: [vô minh](/tra-cuu/vo-minh/) là duyên, [tùy miên](/tra-cuu/tuy-mien/) tham là nhân.

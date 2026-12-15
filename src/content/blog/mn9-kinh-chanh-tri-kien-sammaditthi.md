@@ -319,4 +319,4 @@ Trong nội bộ Pāḷi tạng, cách trình bày "tuệ tri X, tập khởi, �
 - English — Bhikkhu Sujato, *Right View*: [suttacentral.net/mn9/en/sujato](https://suttacentral.net/mn9/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn9](https://suttacentral.net/mn9) (API parallels, tra ngày 23/10/2026)
 - Hán tạng tương đương — Trung A-hàm 29 (Đại Câu-hi-la kinh): [suttacentral.net/ma29](https://suttacentral.net/ma29) (chưa đối chiếu nguyên văn; chưa đăng trên site)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 231–263; các điểm dẫn trong mục Giải thích ghi "theo Chú giải, tr. 252".
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [ (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 231–263; các điểm dẫn trong mục Giải thích ghi "theo Chú giải, tr. 252".

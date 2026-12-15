@@ -79,7 +79,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Ở đây chỉ có giới là cao cả, tuy nhiên người có trí tuệ là tối thượng, ở giữa loài người và chư Thiên sự chiến thắng là nhờ vào giới và trí tuệ.”</p>
 <p class="viet">Đại đức trưởng lão Sīlava đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sīlava.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag12.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag12.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag12.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag12.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag12.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag12.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai: nên học giới trước hết, vì giới đã học kỹ, đã thực hành thì đem lại mọi thành tựu; người trí giữ giới khi mong ba điều hạnh phúc: được khen, được của, được vui ở cõi trời.

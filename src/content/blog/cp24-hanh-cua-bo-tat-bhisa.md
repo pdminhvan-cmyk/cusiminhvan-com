@@ -58,7 +58,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi lắng nghe lời nói của ta, họ đã thuật lại cho cha mẹ (ta). Mẹ cha ta đã nói như vầy: “Này quí vị, tất cả chúng tôi cũng xuất gia.”</p>
 <p class="viet">Cả hai mẹ cha của ta, người em gái, và bảy em trai đã buông bỏ của cải vô số rồi đi vào trong khu rừng lớn.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Bhisa là phần thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp24/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

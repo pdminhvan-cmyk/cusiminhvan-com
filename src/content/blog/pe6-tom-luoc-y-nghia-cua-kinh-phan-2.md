@@ -13,7 +13,7 @@ faq:
   - { q: "Chín thuật ngữ bất thiện là gì?", a: "Hai ô nhiễm căn bản (vô minh, hữu ái), ba gốc rễ bất thiện (tham, sân, si) và bốn sự trái khuấy (thấy thường ở vô thường, lạc ở khổ, ngã ở vô ngã, tịnh ở bất tịnh)." }
   - { q: "Sự trái khuấy là gì?", a: "Là nắm lấy điều ngược với sự thật. Có một sự trái khuấy, bốn nền tảng của nó (thân, thọ, tâm, pháp) và ba loại (của tưởng, của tâm, của kiến)." }
   - { q: "Đức Phật dạy gì để thủ tiêu bốn sự trái khuấy?", a: "Theo sách, Ngài chỉ bảo bốn sự thiết lập niệm: người sống quan sát thân trên thân thủ tiêu sự trái khuấy cho là tịnh ở bất tịnh; tương tự với thọ, tâm, pháp." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe6"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Chín thuật ngữ bất thiện · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Nava padāni yattha sabbo akusalapakkho saṅgahaṁ samosaraṇaṁ gacchati. Katamāni nava padāni? Dve mūlakilesā, tīṇi akusalamūlāni, cattāro vipallāsā.</p>
 <p class="viet">"Chín thuật ngữ là nơi mà toàn bộ phần bất thiện đi đến sự tổng hợp, sự hội tụ vào đó. Chín thuật ngữ nào? Hai ô nhiễm căn bản, ba gốc rễ của bất thiện, bốn sự trái khuấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khung của cả bài: 2 + 3 + 4.
@@ -56,7 +56,7 @@ Khung của cả bài: 2 + 3 + 4.
 <div class="kinh"><div class="kinh-head">Vô minh · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Tattha avijjā nāma catūsu ariyasaccesu yathābhūtaṁ aññāṇaṁ, ayaṁ avijjā.</p>
 <p class="viet">"Ở đấy, vô minh gọi là: sự không biết đúng theo thực thể về bốn Chân Lý Cao Thượng; điều này là vô minh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Vô minh](/tra-cuu/vo-minh/) được định nghĩa bằng [bốn Chân Lý](/tra-cuu/tu-dieu-de/).
@@ -66,7 +66,7 @@ Khung của cả bài: 2 + 3 + 4.
 <div class="kinh"><div class="kinh-head">Hữu ái · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Bhavataṇhā nāma yo bhavesu rāgo sārāgo icchā mucchā patthanā nandī ajjhosānaṁ apariccāgo, ayaṁ bhavataṇhā.</p>
 <p class="viet">"Hữu ái gọi là: sự luyến ái, luyến ái mãnh liệt, ước muốn, mê mẩn, ước nguyện, niềm vui, sự bám chặt, sự không buông bỏ về các hữu; điều này là hữu ái."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Ái](/tra-cuu/ai-tanha/) đối với sự hiện hữu; bản Việt chú "hữu ái" là cách viết gọn của "tham ái ở hữu".
@@ -76,7 +76,7 @@ Khung của cả bài: 2 + 3 + 4.
 <div class="kinh"><div class="kinh-head">Bất thiện căn sân · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">So sattesu āghāto akkhanti appaccayo byāpādo padoso anatthakāmatā cetaso paṭighāto, ayaṁ doso akusalamūlaṁ.</p>
 <p class="viet">"Là sự tức tối, sự không nhẫn nại, sự bực tức, sự oán hận, sự khởi sân, trạng thái mong muốn sự không tấn hóa, sự bất bình của tâm ở các chúng sanh, cái này là bất thiện căn sân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Sân](/tra-cuu/san/) là gốc rễ của thân, khẩu, ý nghiệp bất thiện sanh ra do sân; [tham](/tra-cuu/tham/) và [si](/tra-cuu/si/) được định nghĩa cùng một khuôn.
@@ -86,7 +86,7 @@ Khung của cả bài: 2 + 3 + 4.
 <div class="kinh"><div class="kinh-head">Một sự trái khuấy · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">“Anicce niccan”ti, “dukkhe sukhan”ti, “anattani attā”ti, “asubhe subhan”ti, ayaṁ eko vipallāso.</p>
 <p class="viet">"Nắm lấy điều bị trái khuấy bởi phần đối nghịch (cho rằng) ‘thường’ ở vô thường, ‘lạc’ ở khổ, ‘ngã’ ở vô ngã, ‘tịnh’ ở bất tịnh; điều này là một sự trái khuấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự trái khuấy ([điên đảo](/tra-cuu/dien-dao/), vipallāsa) là thấy ngược với sự thật.
@@ -96,7 +96,7 @@ Sự trái khuấy ([điên đảo](/tra-cuu/dien-dao/), vipallāsa) là thấy 
 <div class="kinh"><div class="kinh-head">Bốn nền tảng và ba loại · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Katamāni cattāri vipallāsavatthūni? Kāyo vedanā cittaṁ dhammā ca. Imāni cattāri vipallāsavatthūni. Katamāni tīṇi vipallāsāni? Saññā cittaṁ diṭṭhi ca.</p>
 <p class="viet">"Bốn nền tảng của sự trái khuấy là những gì? Thân, thọ, tâm, và pháp. … Ba sự trái khuấy là những gì? Tưởng, tâm, và kiến (sự nhận biết, sự nhận thức, và sự nhận thấy)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn nền tảng trùng với bốn đối tượng của [tứ niệm xứ](/tra-cuu/tu-niem-xu/).
@@ -106,7 +106,7 @@ Bốn nền tảng trùng với bốn đối tượng của [tứ niệm xứ](/
 <div class="kinh"><div class="kinh-head">Vô số sự trái khuấy · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Ārammaṇanānattato hi aparimitasaṅkheyyānaṁ sattānaṁ aparimitamasaṅkheyyā vipallāsā bhavanti hīnukkaṭṭhamajjhimatāya.</p>
 <p class="viet">"Bởi vì theo bản chất khác biệt của cảnh (đối tượng), (khi) các chúng sanh là không đo lường được, không thể tính toán được thì các điều trái khuấy của họ là không đo lường được, không thể tính toán được theo các bậc hạ, thượng, và trung."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Từ bốn thành mười hai, rồi sáu nhóm mười hai theo sáu xứ, rồi vô số.
@@ -116,7 +116,7 @@ Từ bốn thành mười hai, rồi sáu nhóm mười hai theo sáu xứ, rồ
 <div class="kinh"><div class="kinh-head">Bốn niệm xứ thủ tiêu bốn sự trái khuấy · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Tattha catunnaṁ vipallāsānaṁ samugghātanatthaṁ bhagavā cattāro satipaṭṭhāne deseti paññapeti kāye kāyānupassī viharato “asubhe subhan”ti. Vipallāsaṁ samugghāteti, evaṁ vedanāsu, citte, dhammesu ca kātabbaṁ.</p>
 <p class="viet">"Ở đấy, nhằm mục đích thủ tiêu bốn sự trái khuấy, đức Thế Tôn chỉ bảo, mô tả về bốn sự thiết lập niệm: Trong khi sống có sự quan sát thân trên thân, hành giả thủ tiêu sự trái khuấy (nghĩ là) ‘tịnh’ ở bất tịnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lý do của [Kinh Niệm Xứ](/blog/mn10-kinh-niem-xu-satipatthana/) theo cách đọc của sách.
@@ -126,7 +126,7 @@ Lý do của [Kinh Niệm Xứ](/blog/mn10-kinh-niem-xu-satipatthana/) theo các
 <div class="kinh"><div class="kinh-head">Tướng trạng của tham và sân · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Attāsayavañcanālakkhaṇo lobho, tassa adinnādānaṁ padaṭṭhānaṁ. Idha vivādalakkhaṇo doso, tassa pāṇātipāto padaṭṭhānaṁ.</p>
 <p class="viet">"Tham lam có sự tráo trở theo tập tính của bản thân là tướng trạng; việc trộm cắp là nền tảng của nó. Ở đây, sân hận có sự tranh cãi là tướng trạng; sự giết hại sanh mạng là nền tảng của nó."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi thuật ngữ có tướng trạng và nền tảng; nền tảng ở đây là hành động cụ thể mà nó dễ dẫn tới.
@@ -136,7 +136,7 @@ Mỗi thuật ngữ có tướng trạng và nền tảng; nền tảng ở đâ
 <div class="kinh"><div class="kinh-head">Toàn bộ phần bất thiện · Pe 6 Suttatthasamuccaya</div><div class="kinh-body">
 <p class="pali">Etehi navahi padehi uddiṭṭhehi sabbo akusalapakkho niddiṭṭho bhavati, so ca kho bahussutena sakkā jānituṁ no appassutena, paññavatā no duppaññena, yuttena no ayuttena.</p>
 <p class="viet">"Với chín thuật ngữ này đã được diễn giải, toàn bộ phần bất thiện là đã được diễn giải."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu tiếp: điều này hiểu được bởi người nghe nhiều, có tuệ, có gắn bó, không phải người ít nghe.

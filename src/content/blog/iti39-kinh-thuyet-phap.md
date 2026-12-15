@@ -12,8 +12,8 @@ heroAlt: "Chánh điện đông Tăng chúng ngồi nghe, Đức Phật ngồi t
 faq:
   - { q: "Iti 39 nói hai loại thuyết pháp nào của Như Lai?", a: "Thứ nhất: hãy thấy ác là ác. Thứ hai: sau khi thấy ác là ác, hãy nhàm chán, hãy từ bỏ, hãy thoát ly." }
   - { q: "Vì sao hai loại thuyết pháp trong Iti 39 có thứ tự?", a: "Vì cái này tiếp nối cái kia: phải thấy rõ ác là ác rồi mới có thể nhàm chán, ly tham và giải thoát khỏi nó." }
-  - { q: "Iti 39 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti39"
+  - { q: "Iti 39 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti39"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Với Như Lai, Phật Ðà,<br/>Từ mẫn mọi chúng sanh,<br/>Hãy thấy lời thuyết giảng,<br/>Tuần tự pháp theo pháp,<br/>Hai pháp được trình bày,<br/>Một là hãy nhìn rõ,<br/>Pháp ác là pháp ác<br/>Và chính tại ở đây,<br/>Từ bỏ, không tham đắm.<br/>Từ đây, không tham đắm,<br/>Hãy làm cho an tịnh,<br/>Mọi khổ đau phiền não.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti39/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti39/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti39/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

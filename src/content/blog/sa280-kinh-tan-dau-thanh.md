@@ -168,5 +168,5 @@ Theo Anālayo (dẫn trong bài MN150), các **mảnh Sanskrit** của kinh này
 - Bài song tạng Pāḷi tương đương: [MN150 - Kinh Nói Cho Dân Nagaravinda (Nagaravindeyya Sutta)](/blog/mn150-kinh-noi-cho-dan-nagaravinda-nagaravindeyya/)
 - Danh mục kinh tương đương: [suttacentral.net/sa280](https://suttacentral.net/sa280) (API parallels, tra ngày 11/11/2026)
 - Đối chiếu: Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 843–846 (dẫn qua bài MN150).
-- Chú giải: bản Hán Tạp A-hàm trong kho **không kèm chú giải**; phần luận giải "rừng vắng không có sắc khả ái" mượn từ Chú giải Trung Bộ (Papañcasūdanī) — xem [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) và [bài MN150](/blog/mn150-kinh-noi-cho-dan-nagaravinda-nagaravindeyya/).
+- Chú giải: bản Hán Tạp A-hàm trong kho **không kèm chú giải**; phần luận giải "rừng vắng không có sắc khả ái" mượn từ Chú giải Trung Bộ (Papañcasūdanī) — xem [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) và [bài MN150](/blog/mn150-kinh-noi-cho-dan-nagaravinda-nagaravindeyya/).
 - Âm Hán-Việt tên kinh/địa danh do chuyển tự (nguồn chuyển: `kit/tools/hanviet.json`); <span class="han">頻頭城</span> = Tần-đầu thành, <span class="han">申恕林</span> = Thân-thứ lâm, <span class="han">拘薩羅</span> = Câu-tát-la.

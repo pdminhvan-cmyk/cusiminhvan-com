@@ -126,4 +126,4 @@ Thương nhân có trí lén đi về phương Nam, thấy thành sắt không c
 - Hán: Trung A-hàm, T26, quyển 34, kinh số 136: [CBETA T0026_034](https://cbetaonline.dila.edu.tw/zh/T0026_034)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma136/vi/tue_sy](https://suttacentral.net/ma136/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma136](https://suttacentral.net/ma136)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

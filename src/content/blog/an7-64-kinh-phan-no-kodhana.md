@@ -98,5 +98,5 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 ## Nguồn tham khảo
 
-- **Pāli AN 7.64:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an7.64/pli/ms" target="_blank" rel="noopener">suttacentral.net/an7.64</a>.
-- **Bản Việt AN 7.64:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an7.64/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/an7.64/vi/minh_chau</a>.
+- **Pāli AN 7.64:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an7.64/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt AN 7.64:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an7.64/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

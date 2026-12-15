@@ -33,12 +33,12 @@ Muốn cầu lợi, người ấy leo lên cây xoài gần cổng thành, móc 
     <p class="viet">Kẻ ngu, có ích gì<br/>Bện tóc với da dê,<br/>Nội tâm toàn phiền não,<br/>Ngoài mặt đánh bóng suông.</p>
     <p class="han">飾髮無慧，草衣何施？<br/>內不離著，外捨何益？</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Kuhakabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kuhakabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.12 (T 0572c10-11; SC Verse 639).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sức phát vô tuệ, thảo y hà thi? Nội bất ly trước, ngoại xả hà ích?</em><br/>
 <strong>Nghĩa từ:</strong> 飾髮 <em>sức phát</em> = chải chuốt tóc · 無慧 <em>vô tuệ</em> = không có trí tuệ · 草衣 <em>thảo y</em> = áo cỏ · 何施 <em>hà thi</em> = dùng làm gì · 內 <em>nội</em> = bên trong · 不離著 <em>bất ly trước</em> = không lìa chấp trước · 外捨 <em>ngoại xả</em> = bỏ bên ngoài · 何益 <em>hà ích</em> = có ích gì</p>
@@ -69,6 +69,6 @@ Con kỳ đà trong chuyện không có gì ngoài sự quan sát: nó thấy d�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp394/en/sujato](https://suttacentral.net/dhp394/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Kuhakabrāhmaṇavatthu” (chuyện Bà-la-môn gian xảo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Kuhakabrāhmaṇavatthu” (chuyện Bà-la-môn gian xảo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

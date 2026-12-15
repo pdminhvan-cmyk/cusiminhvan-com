@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật đã làm gì?", a: "Ngài cầm tay Tôn giả, hiện lên cõi trời Ba mươi ba, cho thấy năm trăm thiên nữ chân như chim bồ câu, và nhận bảo đảm Tôn giả sẽ có được họ nếu vui sống Phạm hạnh." }
   - { q: "Tôn giả Nanda chứng quả thế nào?", a: "Các bạn đồng tu gọi Tôn giả là người làm thuê. Hổ thẹn, Tôn giả sống một mình, tinh cần, không lâu chứng A-la-hán, rồi xin Đức Phật bỏ lời hứa; Ngài đáp rằng khi tâm Tôn giả giải thoát thì Ngài cũng thoát khỏi lời hứa." }
   - { q: "Ud 3.2 có kinh tương đương không?", a: "Theo SuttaCentral: Tăng Nhất A-hàm EA 18.7 (Hán), Mi Tiên Vấn Đáp và Udānavarga 32. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.2"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.2"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Lời than của Tôn giả, chuyến lên cõi trời Ba mươi ba, lời chê 
 <p class="viet">- Này Nanda, với tâm cuả Ta, Ta rõ biết tâm của Thầy: "Do đoạn diệt các lậu hoặc, ngay trong hiện tại... tuệ giải thoát". Lại nữa một Thiên nhân có báo cho Ta tin ấy: "Bạch Thế Tôn, Tôn giả Nanda... tuệ giải thoát". Vì rằng, này Nanda, tâm của Thầy được giải thoát khỏi các lậu hoặc không còn chấp thủ, nên Ta được giải thoát khỏi lời hứa này.</p>
 <p class="viet">Thế Tôn, sau khi hiểu biết ý nghĩa này, chính trong lúc ấy, nó lên lời cảm hứng này:</p>
 <p class="viet"><em>2. Ai vượt khỏi bùn này,<br/>Ðè bẹp gai của dục,<br/>Ðạt được si đoạn diệt,<br/>Vị Tỷ-kheo như vậy,<br/>Không cảm thọ khổ lạc!</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: sóng dữ cuộn giữa hai vách núi, chiếc thu
 faq:
   - { q: "Vì sao phẩm này có hai tên?", a: "Bản BJT mà Tỳ khưu Indacanda dịch gọi là Vivaravagga (Phẩm Hãy Mở Ra), theo chữ đầu Ja 301; bản Mahāsaṅgīti trên SuttaCentral gọi là Kāliṅgavagga, theo tên Ja 301 (Cūḷakāliṅga)." }
   - { q: "Ja 303 liên quan gì đến Hạnh Tạng?", a: "SuttaCentral ghi Ja 303 (Vua Ekarāja) được kể lại trong Cp 34 (Hạnh của Bồ-tát Ekarāja): vua bị giam vẫn giữ nhẫn nại, không mất vẻ đẹp và sức mạnh." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja301 đến ja310). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja301 đến ja310). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja301 đến ja310 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Hãy Mở Ra (<span class="pali">Vivaravagga</span>; Mahāsaṅgīti trên SuttaCentral gọi là <span class="pali">Kāliṅgavagga</span>, theo Ja 301) là phẩm thứ nhất của Nhóm Bốn Kệ Ngôn (<span class="pali">Catukkanipāta</span>), lấy tên theo chữ đầu bài kệ Ja 301 "hãy mở cổng". Trên trang song ngữ của Tỳ khưu Indacanda, Nhóm Bốn ở phần 32-04; phẩm này gồm bài kệ số 508-547.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Hãy Mở Ra trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Hãy Mở Ra](http://budsas.net/uni/u-kinh-tieubo6/tb6-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Hãy Mở Ra
 
@@ -48,7 +48,7 @@ Mỗi chuyện trong Nhóm Bốn Kệ Ngôn có bốn bài kệ. Dưới đây l
 <p class="viet">(509) "'Chiến thắng là thuộc về quân của vua Kaliṅga có sức chịu đựng điều không thể chịu đựng; và sự chiến bại, sự thiệt thòi, là thuộc về quân của vua Assaka,' y như lời đã nói của ngài. Các bậc hành Phạm hạnh là những người ngay thẳng, không nói sái quấy."</p>
 <p class="viet">(510) "Chư Thiên đã đạt đến và vượt qua việc nói lời dối trá. Thưa Sakka, chân thật là tài sản tối thượng của các vị ấy. Thưa vị Chúa của chư Thiên, điều ấy của ngài đã được nói dối trá là bởi vì lý do gì, thưa vị Đại Thiên Chủ Maghavā?"</p>
 <p class="viet">(511) "Này Bà-la-môn, chẳng phải ông đã nghe điều được nói rằng: 'Chư Thiên không ganh tỵ đối với sự gắng sức của con người'? Sự tinh luyện, sự tập trung, tâm ý không bị phân tán, trạng thái không nao núng và sự xuất quân đúng thời điểm, sự vững chãi, sự tinh tấn, và sự gắng sức của con người, chính vì thế, sự thắng trận đã có cho quân của vua Assaka."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja301/pli/ms" target="_blank" rel="noopener">ja301:1.1-4.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja301/pli/ms" target="_blank" rel="noopener">ja301:1.1-4.6</a></span>
 </div></div>
 
 Kệ đầu là lệnh mở cổng thành do Nandisena, "sư tử nhân" của vua Aruṇa, canh giữ. Ba kệ sau là cuộc chất vấn Sakka: đã nói quân Kaliṅga sẽ thắng mà quân Assaka thắng, vậy Sakka nói sai? Sakka đáp: chư Thiên không ganh tỵ với sự gắng sức của con người; sự chế ngự, tập trung, vững chãi và [tinh tấn](/tra-cuu/tinh-tan/) đã đem chiến thắng cho quân Assaka.
@@ -61,7 +61,7 @@ Kệ đầu là lệnh mở cổng thành do Nandisena, "sư tử nhân" của v
 <p class="viet">(513) "Trong khi không cho vật thí ở những người không đáng cho, và người nào cho ở những người đáng cho, trong những lúc rủi ro, bị lâm vào cảnh bất hạnh, sẽ đạt được người giúp đỡ."</p>
 <p class="viet">(514) "Sự gắn bó, sự thọ hưởng chung, sự đánh giá cao ở những kẻ không có tính chất thánh thiện, ở những kẻ xảo trá sẽ bị tiêu hoại. Và việc đã được làm ở những người thánh thiện, ở những người chính trực, ở những người như thế ấy, dầu nhỏ bé cũng có quả báu lớn lao."</p>
 <p class="viet">(515) "Người đã tạo việc thiện trước đây là người đã làm công việc vô cùng khó làm ở thế gian, về sau, dầu có làm hay không làm, người ấy vẫn xứng đáng sự cúng dường tuyệt đối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja302/pli/ms" target="_blank" rel="noopener">ja302:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja302/pli/ms" target="_blank" rel="noopener">ja302:1.1-4.4</a></span>
 </div></div>
 
 Cho vật thí ở người không đáng cho mà không cho người đáng cho thì lúc hoạn nạn không có ai giúp; ngược lại thì có. Gắn bó với kẻ xảo trá thì tiêu hoại; việc làm cho người chính trực, dù nhỏ, cũng có quả lớn. Ai đã làm việc thiện trước thì xứng đáng được tôn kính mãi. Xem [bố thí](/tra-cuu/bo-thi/).
@@ -74,7 +74,7 @@ Cho vật thí ở người không đáng cho mà không cho người đáng cho
 <p class="viet">(517) "Ngay trước đây, sự nhẫn nại và khổ hạnh đã được ta mong ước, này Dabbasena. Bây giờ, sau khi đã đạt được điều ấy, này đức vua, làm thế nào ta lại có thể đánh mất vẻ đẹp và sức mạnh trước kia?"</p>
 <p class="viet">(518) "Quả thật thế, tất cả đều được hoàn thành sau khi đã chứng tỏ là người có danh vọng, có trí tuệ. Và sau khi đã đạt được danh vọng cao cả chưa đạt được trước đây, ta không thể nào đánh mất vẻ đẹp và sức mạnh trước kia."</p>
 <p class="viet">(519) "Này quân vương, sau khi đổi thay hạnh phúc bằng khổ đau, hoặc khổ đau bằng hạnh phúc, hãy chịu đựng điều không thể chịu đựng. Ở cả hai trường hợp, những người an tịnh, có bản thân tịch tịnh, đều thản nhiên ở hạnh phúc và ở khổ đau."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja303/pli/ms" target="_blank" rel="noopener">ja303:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja303/pli/ms" target="_blank" rel="noopener">ja303:1.1-4.4</a></span>
 </div></div>
 
 Kệ đầu hỏi vua Ekarāja: trước sống trong dục lạc, nay bị ném vào ngục khó di chuyển, sao vẫn không mất vẻ đẹp và sức mạnh? Vua đáp: nhẫn nại và khổ hạnh vốn là điều ta mong ước, nay đã đạt thì sao lại mất. Kệ cuối: người an tịnh thản nhiên trước hạnh phúc và khổ đau. SuttaCentral ghi chuyện này kể lại trong [Cp 34](/blog/cp34-hanh-cua-bo-tat-ekaraja/). Xem [nhẫn nhục](/tra-cuu/nhan-nhuc/).
@@ -87,7 +87,7 @@ Kệ đầu hỏi vua Ekarāja: trước sống trong dục lạc, nay bị ném
 <p class="viet">(521) "Người bị trục xuất khỏi đất nước của mình và đi đến một xứ sở khác, nên tạo ra một kho chứa lớn để chứa đựng những lời nói lăng mạ."</p>
 <p class="viet">(522) "Ở nơi nào người ta không biết về dòng dõi hoặc về tư cách của mình, ở nơi ấy, không nên tỏ ra ngã mạn trong khi sống với người không biết về mình."</p>
 <p class="viet">(523) "Người đang sống lưu trú ở nước ngoài, dầu là (chói sáng) như là ngọn lửa, với trí tuệ của mình cũng nên nhẫn nhịn sự công kích của kẻ hạ cấp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja304/pli/ms" target="_blank" rel="noopener">ja304:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja304/pli/ms" target="_blank" rel="noopener">ja304:1.1-4.4</a></span>
 </div></div>
 
 Rắn em than: những lời lăng mạ ở cõi người ("kẻ ăn ếch, kẻ ở mép nước") làm em bực bội, kẻ không có nọc độc lại chửi rắn có nọc độc. Rắn anh đáp: người bị trục xuất sang xứ khác nên có kho lớn chứa lời lăng mạ, nơi không ai biết dòng dõi mình thì đừng ngã mạn, người có trí sống ở xứ lạ nên nhẫn nhịn cả lời hăm dọa của kẻ hạ cấp.
@@ -100,7 +100,7 @@ Rắn em than: những lời lăng mạ ở cõi người ("kẻ ăn ếch, kẻ
 <p class="viet">(525) "Con không nhìn thấy nơi nào kín đáo, hoặc nơi trống vắng cũng không tìm thấy. Nơi nào con không nhìn thấy người nào khác, nơi ấy là không trống vắng bởi vì con (có mặt ở đó)."</p>
 <p class="viet">(526) "Dujjacca, Sujacca, Nanda, Sukhavacchaka, Vejja, và Addhuvasīla, tất cả bọn chúng, với mục đích (đạt được vợ), đã từ bỏ nguyên tắc đạo đức."</p>
 <p class="viet">(527) "Và làm thế nào vị Bà-la-môn có thể từ bỏ (mục đích đạt được vợ)? Vị đã đi đến bờ kia đối với tất cả các pháp là người gìn giữ nguyên tắc đạo đức, có nghị lực, có sự nỗ lực vì chân lý."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja305/pli/ms" target="_blank" rel="noopener">ja305:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja305/pli/ms" target="_blank" rel="noopener">ja305:1.1-4.4</a></span>
 </div></div>
 
 Không có chỗ kín ở thế gian cho kẻ làm ác: các sinh linh trong rừng thấy điều kẻ ngu tưởng là kín. Người nói: con không thấy nơi nào kín, nơi không có ai thì vẫn có chính con. Hai kệ sau kể sáu người đã bỏ nguyên tắc đạo đức vì mục đích (lấy vợ), còn vị Bà-la-môn gìn giữ đạo đức, có nghị lực vì chân lý thì sao bỏ được. Xem [nghiệp](/tra-cuu/nghiep/).
@@ -113,7 +113,7 @@ Không có chỗ kín ở thế gian cho kẻ làm ác: các sinh linh trong r�
 <p class="viet">(529) "Này hoàng hậu, nàng trước kia, đầu cạo, mặc y phục tàn tạ, dùng cánh tay thu gom chúng vào lòng, là trái táo của nàng đấy."</p>
 <p class="viet">(530) "'Nàng này kiêu ngạo nên không vui thích, các của cải rời bỏ nàng ấy.' Các ngươi hãy đưa nàng này về lại đúng nơi mà nàng sẽ thu gom trái táo."</p>
 <p class="viet">(531) "Tâu đại vương, những người phụ nữ này quả là do đã đạt được uy quyền. Tâu bệ hạ, xin hãy tha thứ cho nàng Sujātā. Tâu đấng thủ lãnh xa binh, xin ngài chớ nổi giận đối với nàng ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja306/pli/ms" target="_blank" rel="noopener">ja306:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja306/pli/ms" target="_blank" rel="noopener">ja306:1.1-4.4</a></span>
 </div></div>
 
 Hoàng hậu hỏi trái đỏ như trứng đặt trong mâm đồng là trái gì. Vua đáp: đó là trái táo mà nàng trước kia, đầu cạo, mặc áo tàn tạ, từng gom vào lòng; nàng kiêu ngạo nên đưa về chỗ cũ. Kệ cuối là lời xin vua tha thứ: phụ nữ khi đạt uy quyền thì như vậy. Bài kệ về ngã mạn quên gốc.
@@ -126,7 +126,7 @@ Hoàng hậu hỏi trái đỏ như trứng đặt trong mâm đồng là trái 
 <p class="viet">(533) "Được nghe tiếng là ở nơi xa xôi và to lớn, cây này đứng thẳng ở khu đất bằng, có vẻ là nơi trú ngụ của chư Thiên. Vì thế, tôi kính lễ cây palāsa này, và tài sản của chư Thiên ngụ ở nơi này là nguyên nhân."</p>
 <p class="viet">(534) "Này Bà-la-môn, trong khi xem xét trạng thái biết ơn, ta đây sẽ làm cho ngươi tùy theo năng lực. Bởi vì làm thế nào để ngươi sau khi đi đến gần bên những người tốt, những việc làm thành tín của ngươi chẳng phải rỗng không?"</p>
 <p class="viet">(535) "Ở phía trước của cây tindu, có cây sung nào to lớn, đã được rào quanh, trước đây có cuộc tế lễ, ở ngay gốc cây ấy có của cải cất giữ đã được chôn giấu, không có người thừa tự, ngươi hãy đi đến và lấy của cải ấy lên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja307/pli/ms" target="_blank" rel="noopener">ja307:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja307/pli/ms" target="_blank" rel="noopener">ja307:1.1-4.4</a></span>
 </div></div>
 
 Người hỏi vì sao vị Bà-la-môn chăm hỏi han cây palāsa không có tâm tư, không nghe, không biết. Vị ấy đáp: cây lớn nổi tiếng, có vẻ là nơi chư Thiên ngụ, nên kính lễ vì tài sản. Hai kệ sau là lời đáp: xét đến lòng biết ơn, ta sẽ giúp tùy năng lực, rồi chỉ chỗ chôn của cải ở gốc cây sung trước cây tindu. Mil 5.3.5 nêu câu kệ đầu: [Cây cối không có tâm tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/).
@@ -139,7 +139,7 @@ Người hỏi vì sao vị Bà-la-môn chăm hỏi han cây palāsa không có 
 <p class="viet">(537) "Trong khi đi vào bên trong hàm răng của ta,–kẻ có thức ăn vấy máu, thường xuyên gây nên các việc tàn bạo,–việc bạn vẫn sống còn là (đã nhận được) nhiều rồi đấy."</p>
 <p class="viet">(538) "Không có sự đền đáp đến người đã làm cho kẻ không biết ơn, cho kẻ không làm. Ở kẻ nào không có sự biết ơn, phục vụ kẻ ấy là không có lợi ích."</p>
 <p class="viet">(539) "Với công đức đã làm trực tiếp đến kẻ nào, mà pháp thân hữu không đạt được, thì nên mau chóng rời xa kẻ ấy, không phật lòng, không sỉ vả."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja308/pli/ms" target="_blank" rel="noopener">ja308:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja308/pli/ms" target="_blank" rel="noopener">ja308:1.1-4.4</a></span>
 </div></div>
 
 Kẻ đã làm phận sự cho "chúa tể của loài thú" theo khả năng, nay xin chút gì; kẻ có hàm răng vấy máu đáp: đi vào miệng ta mà còn sống là được nhiều rồi. Hai kệ sau: phục vụ kẻ vô ơn là không ích lợi; với kẻ không đáp lại tình bạn thì nên lặng lẽ rời xa, không oán, không mắng.
@@ -152,7 +152,7 @@ Kẻ đã làm phận sự cho "chúa tể của loài thú" theo khả năng, n
 <p class="viet">(541) "Ta thọ thực bữa ăn với gạo sālī, có trộn lẫn thịt tinh khiết. Vì thế, ta không thực hành việc ấy, là pháp mà các vị ẩn sĩ phụng sự."</p>
 <p class="viet">(542) "Ngài hãy ra đi, thế gian là to lớn, dầu cho các sinh mạng khác bị đọa đày. Ngài chớ thực hành việc phi pháp, tựa như hòn đá làm vỡ cái chum."</p>
 <p class="viet">(543) "Này Bà-la-môn, thật xấu hổ thay sự đạt được danh vọng và sự đạt được tài sản ấy, đó là hành vi với sự bị rơi vào đọa xứ (trong tương lai) hoặc với sự thực hành sai trái (trong hiện tại)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja309/pli/ms" target="_blank" rel="noopener">ja309:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja309/pli/ms" target="_blank" rel="noopener">ja309:1.1-4.4</a></span>
 </div></div>
 
 Kệ đầu chê cả người dạy ngồi chỗ thấp lẫn người học ngồi chỗ cao: cả hai lệch khỏi lề thói, không thấy pháp. Người kia đáp vì được ăn cơm gạo sālī trộn thịt nên không theo pháp ẩn sĩ. Hai kệ cuối khuyên ra đi, đừng làm điều phi pháp như hòn đá đập vỡ chum, và lặp lời chê danh lợi sai pháp của Ja 287.
@@ -165,7 +165,7 @@ Kệ đầu chê cả người dạy ngồi chỗ thấp lẫn người học ng
 <p class="viet">(545) "Này Bà-la-môn, thật xấu hổ thay sự đạt được danh vọng và sự đạt được tài sản ấy, đó là hành vi với sự bị rơi vào đọa xứ (trong tương lai) hoặc với sự thực hành sai trái (trong hiện tại)."</p>
 <p class="viet">(546) "Hơn nữa, nếu cầm lấy bình bát, ra đi, sống không nhà, chính sự nuôi mạng ấy là tốt hơn việc tầm cầu không đúng pháp."</p>
 <p class="viet">(547) "Hơn nữa, nếu cầm lấy bình bát, ra đi, sống không nhà, trong khi không hãm hại người khác ở thế gian, thậm chí điều ấy còn cao quý hơn cả vương quốc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja310/pli/ms" target="_blank" rel="noopener">ja310:1.1-4.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-04.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja310/pli/ms" target="_blank" rel="noopener">ja310:1.1-4.4</a></span>
 </div></div>
 
 Người nói không muốn trái đất có biển bao quanh mà kèm lời chê bai. Ba kệ sau lặp và mở rộng lời Ja 287: thà cầm bát sống không nhà, không hãm hại ai, điều ấy còn cao quý hơn vương quốc. Mil 5.5.5 nêu bài kệ đầu: [Câu hỏi về Lomasakassapa](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/). Xem [chánh mạng](/tra-cuu/chanh-mang/).

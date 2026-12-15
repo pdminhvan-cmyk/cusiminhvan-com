@@ -37,12 +37,12 @@ Về sau người đời hiếu kỳ cứ xúm lại hỏi một câu: *"Trong h
     <p class="han">是意自造，非父母為；<br/>可勉向正，為福勿回。</p>
     <p class="viet">Điều mẹ, cha, bà con,<br/>Không có thể làm được,<br/>Tâm hướng chánh làm được,<br/>Làm được tốt đẹp hơn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Soreyyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Soreyyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a18).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thị ý tự tạo, phi phụ mẫu vi; khả miễn hướng chánh, vi phúc vật hồi.</em><br/>
 <strong>Nghĩa từ:</strong> 是 <em>thị</em> = ấy, đó · 意 <em>ý</em> = ý, tâm ý · 自造 <em>tự tạo</em> = tự mình tạo nên · 非 <em>phi</em> = chẳng phải · 父母 <em>phụ mẫu</em> = cha mẹ · 為 <em>vi</em> = làm (cho) · 勉 <em>miễn</em> = gắng sức · 向正 <em>hướng chánh</em> = hướng về điều chánh · 福 <em>phúc</em> = phúc, phước · 回 <em>hồi</em> = quay lại, thối lui.</p>
@@ -74,6 +74,6 @@ Câu chuyện Soreyya là phép thử sống động cho cả hai chiều. Chi�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp43/en/sujato](https://suttacentral.net/dhp43/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Soreyya" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Soreyya" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản ).

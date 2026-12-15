@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Viên ngọc trên đầu thay cho bông hoa · Tha-ap 474 Maṇipūjaka</div><div class="kinh-body">
 <p class="pali">Mama sīse maṇiṁ gayha, / pūjayiṁ lokanāyakaṁ; / Imāya maṇipūjāya, / vipāko hotu bhaddako.</p>
 <p class="viet">"Tôi đã cầm lấy viên ngọc ma-ni ở trên đầu của tôi và đã cúng dường đến đấng Lãnh Đạo Thế Gian (ước nguyện rằng): “Do sự cúng dường viên ngọc ma-ni này, cầu mong quả thành tựu được tốt đẹp.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap474/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap474/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap474/pli/ms" target="_blank" rel="noopener">tha-ap474:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap474/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap474/pli/ms" target="_blank" rel="noopener">tha-ap474:5</a></span>
 </div></div>
 
 Pāḷi "Mama sīse maṇiṁ gayha, pūjayiṁ lokanāyakaṁ; Imāya maṇipūjāya, vipāko hotu bhaddako": lấy viên ngọc trên đầu tôi, tôi cúng dường đấng Lãnh Đạo Thế Gian; mong do sự cúng dường ngọc này mà quả báu tốt đẹp. Kệ trước kể ông tìm hoa để cúng mà không thấy, nên dâng chính viên ngọc mình đang đội.
@@ -71,7 +71,7 @@ Pāḷi "Mama sīse maṇiṁ gayha, pūjayiṁ lokanāyakaṁ; Imāya maṇipū
 <div class="kinh"><div class="kinh-head">Trăm ngọn đuốc quanh vị Phật đang thiền · Tha-ap 475 Ukkāsatika</div><div class="kinh-body">
 <p class="pali">Ukkāsate gahetvāna, / parivāresahaṁ tadā; / Sattarattindivaṁ ṭhatvā, / aṭṭhamena agacchahaṁ.</p>
 <p class="viet">"Khi ấy, tôi đã cầm lấy một trăm ngọn đuốc và đặt vòng quanh (đức Phật). Tôi đã đứng bảy ngày đêm và đã ra đi vào ngày thứ tám."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap475/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap475/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap475/pli/ms" target="_blank" rel="noopener">tha-ap475:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap475/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap475/pli/ms" target="_blank" rel="noopener">tha-ap475:3</a></span>
 </div></div>
 
 Pāḷi "Ukkāsate gahetvāna, parivāresahaṁ tadā; Sattarattindivaṁ ṭhatvā, aṭṭhamena agacchahaṁ": cầm một trăm ngọn đuốc, tôi đặt vòng quanh; đứng bảy ngày đêm, đến ngày thứ tám mới đi. Vị Phật Kosiya (bản Việt: Kosika) đang nhập thiền, xuất thiền rồi mới nhận một phần vật thực.
@@ -81,7 +81,7 @@ Pāḷi "Ukkāsate gahetvāna, parivāresahaṁ tadā; Sattarattindivaṁ ṭhat
 <div class="kinh"><div class="kinh-head">Thấy bình bát trống thì làm đầy · Tha-ap 477 Kummāsadāyaka</div><div class="kinh-body">
 <p class="pali">“Esanāya carantassa, / vipassissa mahesino; / Rittakaṁ pattaṁ disvāna, / kummāsaṁ pūrayiṁ ahaṁ.</p>
 <p class="viet">"Trong khi bậc Đại Ần Sĩ Vipassī đang đi tìm kiếm (vật thực), tôi đã nhìn thấy bình bát (của Ngài) trống không và tôi đã đặt đầy sữa đông (ở bình bát)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap477/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap477/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap477/pli/ms" target="_blank" rel="noopener">tha-ap477:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap477/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap477/pli/ms" target="_blank" rel="noopener">tha-ap477:1</a></span>
 </div></div>
 
 Pāḷi "Esanāya carantassa, vipassissa mahesino; Rittakaṁ pattaṁ disvāna, kummāsaṁ pūrayiṁ ahaṁ": khi bậc Đại Ẩn Sĩ Vipassī đi tìm vật thực, thấy bình bát trống, tôi đổ đầy kummāsa. Bản Việt dịch kummāsa là "sữa đông"; từ này thường được hiểu là một món cháo, bánh làm từ đậu hoặc lúa mạch.
@@ -91,7 +91,7 @@ Pāḷi "Esanāya carantassa, vipassissa mahesino; Rittakaṁ pattaṁ disvāna,
 <div class="kinh"><div class="kinh-head">Đôi dép đặt cạnh bàn chân đức Phật · Tha-ap 481 Pānadhidāyaka</div><div class="kinh-body">
 <p class="pali">Sakaṁ cittaṁ pasādetvā, / nīharitvāna pānadhiṁ; / Pādamūle ṭhapetvāna, / idaṁ vacanamabraviṁ. // ‘Abhirūha mahāvīra, / sugatinda vināyaka; / Ito phalaṁ labhissāmi, / so me attho samijjhatu’.</p>
 <p class="viet">"Sau khi làm cho tâm của mình được tịnh tín, tôi đã đem đôi dép lại và đặt xuống ở cạnh bàn chân (đức Phật) rồi đã nói lời nói này: … “Bạch bậc Đại Hùng, vị Chúa của nhàn cảnh, đấng Hướng Đạo, xin Ngài hãy bước lên, mong sao mục đích của con được thành tựu là con sẽ đạt được quả báu do việc này.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap481/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap481/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap481/pli/ms" target="_blank" rel="noopener">tha-ap481:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap481/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap481/pli/ms" target="_blank" rel="noopener">tha-ap481:3-4</a></span>
 </div></div>
 
 Pāḷi "Abhirūha mahāvīra, sugatinda vināyaka; Ito phalaṁ labhissāmi, so me attho samijjhatu": xin bậc Đại Hùng hãy bước lên; con sẽ được quả từ việc này, mong mục đích ấy thành tựu. Đức Phật Anomadassī bước lên đôi dép rồi thọ ký trước chư Thiên.
@@ -101,7 +101,7 @@ Pāḷi "Abhirūha mahāvīra, sugatinda vināyaka; Ito phalaṁ labhissāmi, so
 <div class="kinh"><div class="kinh-head">Đắc quả khi tóc đang được cạo · Tha-ap 481 Pānadhidāyaka</div><div class="kinh-body">
 <p class="pali">Agārā nikkhamantopi, / rathena nikkhamiṁ ahaṁ; / Kesesu chijjamānesu, / arahattamapāpuṇiṁ.</p>
 <p class="viet">"Ngay cả trong khi lìa khỏi gia đình, tôi đã rời khỏi bằng xe ngựa. Trong khi các sợi tóc đang được cạo, tôi đã thành tựu phẩm vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap481/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap481/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap481/pli/ms" target="_blank" rel="noopener">tha-ap481:14</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap481/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap481/pli/ms" target="_blank" rel="noopener">tha-ap481:14</a></span>
 </div></div>
 
 Pāḷi "Agārā nikkhamantopi, rathena nikkhamiṁ ahaṁ; Kesesu chijjamānesu, arahattamapāpuṇiṁ": ngay cả khi rời nhà, tôi đi bằng xe; khi tóc đang được cạo, tôi đắc A-la-hán. Quả báu "xe như xe chư Thiên" trong lời thọ ký đi đến tận ngày xuất gia.
@@ -111,7 +111,7 @@ Pāḷi "Agārā nikkhamantopi, rathena nikkhamiṁ ahaṁ; Kesesu chijjamānesu
 <div class="kinh"><div class="kinh-head">Người thợ săn rải cát đường kinh hành · Tha-ap 482 Pulinacaṅkamiya</div><div class="kinh-body">
 <p class="pali">“Migaluddo pure āsiṁ, / araññe kānane ahaṁ; / Vātamigaṁ gavesanto, / caṅkamaṁ addasaṁ ahaṁ. // Ucchaṅgena pulinaṁ gayha, / caṅkame okiriṁ ahaṁ; / Pasannacitto sumano, / sugatassa sirīmato.</p>
 <p class="viet">"Trong thời quá khứ, tôi đã là thợ săn thú rừng ở trong khu rừng hoang rậm. Trong lúc tìm kiếm loài linh dương, tôi đã nhìn thấy con đường kinh hành. … Với tâm tịnh tín, với ý vui mừng, tôi đã ôm cát ở bên hông (bằng vạt y) và đã rải lên đường kinh hành của đấng Thiện Thệ quang vinh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap482/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap482/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap482/pli/ms" target="_blank" rel="noopener">tha-ap482:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap482/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap482/pli/ms" target="_blank" rel="noopener">tha-ap482:1-2</a></span>
 </div></div>
 
 Pāḷi "Migaluddo pure āsiṁ ... Ucchaṅgena pulinaṁ gayha, caṅkame okiriṁ ahaṁ": xưa tôi là thợ săn; ôm cát trong vạt áo, tôi rải lên đường kinh hành. Người kể chỉ thấy con đường kinh hành, không gặp đức Phật, mà vẫn khởi tâm tịnh tín.
@@ -136,5 +136,5 @@ Phẩm Naḷamālī đặt cạnh nhau những vật dâng rất khác giá tr�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap473](https://suttacentral.net/tha-ap473/vi/indacanda), [tha-ap474](https://suttacentral.net/tha-ap474/vi/indacanda), [tha-ap475](https://suttacentral.net/tha-ap475/vi/indacanda), [tha-ap476](https://suttacentral.net/tha-ap476/vi/indacanda), [tha-ap477](https://suttacentral.net/tha-ap477/vi/indacanda), [tha-ap478](https://suttacentral.net/tha-ap478/vi/indacanda), [tha-ap479](https://suttacentral.net/tha-ap479/vi/indacanda), [tha-ap480](https://suttacentral.net/tha-ap480/vi/indacanda), [tha-ap481](https://suttacentral.net/tha-ap481/vi/indacanda), [tha-ap482](https://suttacentral.net/tha-ap482/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap473](https://suttacentral.net/tha-ap473/vi/indacanda), [tha-ap474](https://suttacentral.net/tha-ap474/vi/indacanda), [tha-ap475](https://suttacentral.net/tha-ap475/vi/indacanda), [tha-ap476](https://suttacentral.net/tha-ap476/vi/indacanda), [tha-ap477](https://suttacentral.net/tha-ap477/vi/indacanda), [tha-ap478](https://suttacentral.net/tha-ap478/vi/indacanda), [tha-ap479](https://suttacentral.net/tha-ap479/vi/indacanda), [tha-ap480](https://suttacentral.net/tha-ap480/vi/indacanda), [tha-ap481](https://suttacentral.net/tha-ap481/vi/indacanda), [tha-ap482](https://suttacentral.net/tha-ap482/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap473](https://suttacentral.net/tha-ap473/pli/ms), [tha-ap474](https://suttacentral.net/tha-ap474/pli/ms), [tha-ap475](https://suttacentral.net/tha-ap475/pli/ms), [tha-ap476](https://suttacentral.net/tha-ap476/pli/ms), [tha-ap477](https://suttacentral.net/tha-ap477/pli/ms), [tha-ap478](https://suttacentral.net/tha-ap478/pli/ms), [tha-ap479](https://suttacentral.net/tha-ap479/pli/ms), [tha-ap480](https://suttacentral.net/tha-ap480/pli/ms), [tha-ap481](https://suttacentral.net/tha-ap481/pli/ms), [tha-ap482](https://suttacentral.net/tha-ap482/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -73,7 +73,7 @@ Pāḷi kết bằng <span class="pali">"Uttamā therī"</span> ([thig3.2/pli/ms
 <p class="viet">Sau khi lắng nghe Pháp của vị ni ấy, đúng theo như vị ni ấy đã chỉ dạy cho tôi, tôi đã ngồi xuống chỉ một tư thế kiết già trong bảy ngày, đạt được sự an lạc. Vào ngày thứ tám, tôi đã duỗi ra các bàn chân, sau khi đã phá tan khối đống tăm tối (vô minh).”</p>
 <p class="viet">Trưởng lão ni Uttamā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Uttamā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig3.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig3.2/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

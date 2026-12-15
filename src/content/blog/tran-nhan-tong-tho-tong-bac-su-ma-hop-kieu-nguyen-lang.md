@@ -32,7 +32,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">鞭拂春風馬有驂。</p>
 <p class="viet">鼎語願溫中統詔，</p>
 <p class="viet">免教憂國每如惔。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_Ma_H%E1%BB%A3p%2C_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_Ma_H%E1%BB%A3p%2C_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tống Bắc sứ Ma Hợp, Kiều Nguyên Lãng, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Thiều tinh lưỡng điểm chiếu thiên Nam,</p>
@@ -43,7 +43,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Tiên phất xuân phong mã hữu tham.</p>
 <p class="viet">Đỉnh ngữ nguyện ôn Trung Thống chiếu,</p>
 <p class="viet">Miễn giao ưu quốc mỗi như đàm.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_Ma_H%E1%BB%A3p%2C_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_Ma_H%E1%BB%A3p%2C_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tống Bắc sứ Ma Hợp, Kiều Nguyên Lãng, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Hai ngôi sao sứ thần chiếu xuống trời Nam,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Ngọn roi quất trong gió xuân, ngựa có ngựa kèm.</p>
 <p class="viet">Xin hãy ôn lại lời nói "chuông vạc" trong tờ chiếu năm Trung Thống,</p>
 <p class="viet">Để tránh cho nhau khỏi mối phiền lo nước luôn luôn nung đốt trong lòng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_Ma_H%E1%BB%A3p%2C_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_Ma_H%E1%BB%A3p%2C_Ki%E1%BB%81u_Nguy%C3%AAn_L%C3%A3ng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -72,5 +72,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

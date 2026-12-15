@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ đứng dang tay trên đống tiền vàng, tiền vàng 
 faq:
   - { q: "Ba sanh khởi của dục trong Iti 95 là gì?", a: "Dục đối với sự vật hiện tại, thích thú với sự vật mình tạo ra, và chi phối sự vật do người khác tạo ra." }
   - { q: "Theo Iti 95, bậc trí làm gì với các dục?", a: "Thấy nguy hiểm trong thọ dụng dục, bậc trí từ bỏ tất cả dục, cả của chư Thiên lẫn loài người, chặt đứt dòng nước khó vượt." }
-  - { q: "Iti 95 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti95"
+  - { q: "Iti 95 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti95"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Tisso imā, bhikkhave, kāmūpapattiyo.<br/>Katamā tisso?<br/>Paccupaṭṭhitakāmā, nimmānaratino, paranimmitavasavattino— imā kho, bhikkhave, tisso kāmūpapattiyo”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Paccupaṭṭhitakāmā ca, ye devā vasavattino;<br/>Nimmānaratino devā, ye caññe kāmabhogino;<br/>Itthabhāvaññathābhāvaṁ, saṁsāraṁ nātivattare.<br/>Etamādīnavaṁ ñatvā, kāmabhogesu paṇḍito;<br/>Sabbe pariccaje kāme, ye dibbā ye ca mānusā.<br/>Piyarūpasātagadhitaṁ, chetvā sotaṁ duraccayaṁ;<br/>Asesaṁ parinibbanti, asesaṁ dukkhamaccaguṁ.<br/>Ariyaddasā vedaguno, sammadaññāya paṇḍitā;<br/>Jātikkhayamabhiññāya, nāgacchanti punabbhavan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Chaṭṭhaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, có ba sanh khởi của dục. Thế nào là ba? Dục đối với sự vật hiện tại, sự thích thú đối với sự vật mình tạo ra, sự chấp nhận sự vật do người khác tạo ra. Này các Tỷ-kheo, có ba sanh khởi này của dục.</p>
 <p class="viet"><em>Những ai có lòng dục,<br/>Ðối sự vật hiện tại,<br/>Và các loại chư Thiên,<br/>Chi phối các sự vật<br/>Do người khác tạo ra,<br/>Chư thiên ưa thích thú,<br/>Ðối sự vật mình tạo,<br/>Cùng các chúng sanh khác,<br/>Thọ dụng các loại dục.<br/>Thái độ người Hiền trí,<br/>Ðối thọ dụng các dục,<br/>Trong đời này đời khác,<br/>Từ bỏ tất cả dục,<br/>Dầu thuộc về chư Thiên<br/>Và dục thuộc loài Người.<br/>Những ai được chặt đứt<br/>Dòng nước khó vượt qua,<br/>Sự say đắm sự vật,<br/>Thân ái và tốt đẹp,<br/>Họ làm cho lắng dịu,<br/>Không có vật dư thừa,<br/>Họ vượt qua đau khổ,<br/>Không còn chút dư tàn,<br/>Những bậc Thánh đã thấy.<br/>Bậc trí tuệ hiểu biết,<br/>Là những bậc Hiền trí,<br/>Thấy được nhờ chánh trí.<br/>Do họ thắng tri được<br/>Sự diệt tận của sanh,<br/>Nên họ không đi đến,<br/>Sanh đi rồi sanh lại.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti95/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti95/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti95/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

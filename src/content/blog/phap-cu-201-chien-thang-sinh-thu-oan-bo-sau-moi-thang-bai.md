@@ -35,12 +35,12 @@ Tin ấy lan khắp thành và vào tới tinh xá. Các Tỳ-kheo thuật lại
     <p class="han">勝則生怨，負則自鄙；<br/>去勝負心，無爭自安。</p>
     <p class="viet">Chiến thắng sinh thù oán,<br/>Thất bại chịu khổ đau,<br/>Sống tịch tịnh an lạc.<br/>Bỏ sau mọi thắng bại.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Kosalaraññoparājayavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kosalaraññoparājayavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm An Ninh 安寧品 (T04 no210, T 0567b25).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thắng tắc sinh oán, phụ tắc tự bỉ; khứ thắng phụ tâm, vô tranh tự an.</em><br/>
 <strong>Nghĩa từ:</strong> 勝 <em>thắng</em> = thắng trận · 生怨 <em>sinh oán</em> = sinh ra thù oán · 負 <em>phụ</em> = thua · 自鄙 <em>tự bỉ</em> = tự thấy mình hèn kém · 去 <em>khứ</em> = bỏ đi · 勝負心 <em>thắng phụ tâm</em> = cái tâm hơn thua · 無爭 <em>vô tranh</em> = không tranh chấp · 自安 <em>tự an</em> = tự nhiên an ổn.</p>
@@ -71,6 +71,6 @@ Bài kệ không chỉ nói về chiến tranh giữa hai vương quốc. Một 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp201/en/sujato](https://suttacentral.net/dhp201/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Kosalaraññoparājayavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

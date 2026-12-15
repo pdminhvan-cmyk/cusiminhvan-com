@@ -60,7 +60,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Quả phước thiện như thế ấy không phải là ít, việc cúng dường mía của tôi có sự vinh quang lớn lao. Được hộ trì bởi vị Chúa của chư Thiên, được bảo vệ bởi chư Thiên ở cõi Ba Mươi (Ba), (tôi) tựa như vị Thần Ngàn Mắt ở khu vườn Nandana.</p>
 <p class="viet">Và thưa ngài, sau khi đến gần ngài, vị có lòng thương xót, có sự hiểu biết, tôi đã đảnh lễ và đã hỏi về sức khỏe. Do đó, có tâm tịnh tín, tôi đã dâng ngài khúc mía với niềm vui không gì sánh bằng.”</p>
 <p class="viet">Thiên Cung của Người Nữ Bố Thí Mía.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv30/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv30/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv30/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv30/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv30/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv30/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

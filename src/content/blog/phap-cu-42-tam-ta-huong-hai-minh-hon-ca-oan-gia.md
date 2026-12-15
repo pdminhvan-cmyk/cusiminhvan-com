@@ -35,12 +35,12 @@ Các tỳ-kheo đi sau trông thấy thi thể, về bạch Phật với một t
     <p class="han">心豫造處，往來無端，<br/>念多邪僻，自為招惡。</p>
     <p class="viet">Kẻ thù hại kẻ thù,<br/>Oan gia hại oan gia,<br/>Không bằng tâm hướng tà,<br/>Gây ác cho tự thân.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Nandagopālakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Nandagopālakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a16).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm dự tạo xứ, vãng lai vô đoan; niệm đa tà tịch, tự vi chiêu ác.</em><br/>
 <strong>Nghĩa từ:</strong> 心 <em>tâm</em> = tâm, ý · 豫 <em>dự</em> = toan tính, lo liệu trước · 造處 <em>tạo xứ</em> = nơi khởi tạo tác · 往來 <em>vãng lai</em> = qua lại, lui tới · 無端 <em>vô đoan</em> = không đầu mối, không ngằn mé · 念 <em>niệm</em> = ý niệm · 邪僻 <em>tà tịch</em> = tà vạy, lệch lạc · 自為 <em>tự vi</em> = tự mình làm · 招惡 <em>chiêu ác</em> = chuốc lấy điều ác.</p>
@@ -73,6 +73,6 @@ Chính cái chết của Nanda là phép thử cho câu kệ. Bề ngoài, ông 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp42/en/sujato](https://suttacentral.net/dhp42/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Nanda người chăn bò" (Nandagopālakavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

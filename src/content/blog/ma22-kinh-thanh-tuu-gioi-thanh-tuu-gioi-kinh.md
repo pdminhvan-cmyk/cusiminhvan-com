@@ -156,4 +156,4 @@ Khác biệt rõ nhất là pháp thứ tư: bản Hán là trí tuệ thấy h�
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma22/vi/tue_sy](https://suttacentral.net/ma22/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma22](https://suttacentral.net/ma22)
 - Pāḷi tương đương: AN5.166, [suttacentral.net/an5.166](https://suttacentral.net/an5.166)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Cây không có tâm tư · Mil 5.3.5 Rukkhaacetanābhāvapañha</div><div class="kinh-body">
 <p class="pali">‘Acetanaṁ brāhmaṇa assuṇantaṁ, Jāno ajānantamimaṁ palāsaṁ; Āraddhavīriyo dhuvaṁ appamatto, Sukhaseyyaṁ pucchasi kissa hetūti.</p>
 <p class="viet">“Này Bà-la-môn, nguyên nhân của điều gì mà ngươi, là người có sự tinh tấn đã được ra sức, thường xuyên không xao lãng, lại hỏi han cây cối về sự ngủ nghỉ thoải mái trong khi biết rằng cây này là loài không có tâm tư, không nghe, không biết?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất: hỏi han cây cối là việc vô ích vì cây không nghe, không biết.
@@ -60,7 +60,7 @@ Vế thứ nhất: hỏi han cây cối là việc vô ích vì cây không nghe
 <div class="kinh"><div class="kinh-head">Cây phandana đáp lời · Mil 5.3.5 Rukkhaacetanābhāvapañha</div><div class="kinh-body">
 <p class="pali">Iti phandanarukkhopi, tāvade ajjhabhāsatha; Mayhampi vacanaṁ atthi, bhāradvāja suṇohi me’ti.</p>
 <p class="viet">“Cây phandana đã tức thời đáp lại rằng:—Tôi cũng có lời trình. Này Bhāradvāja, hãy lắng nghe tôi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai: cây lại lên tiếng với Bhāradvāja.
@@ -70,7 +70,7 @@ Vế thứ hai: cây lại lên tiếng với Bhāradvāja.
 <div class="kinh"><div class="kinh-head">Cách diễn đạt của thế gian · Mil 5.3.5 Rukkhaacetanābhāvapañha</div><div class="kinh-body">
 <p class="pali">“Bhāsitampetaṁ, mahārāja, bhagavatā ‘rukkho acetano’ti, phandanena ca rukkhena bhāradvājena saddhiṁ sallapitaṁ, tañca pana vacanaṁ lokasamaññāya bhaṇitaṁ. Natthi, mahārāja, acetanassa rukkhassa sallāpo nāma, api ca, mahārāja, tasmiṁ rukkhe adhivatthāya devatāyetaṁ adhivacanaṁ rukkhoti, rukkho sallapatīti cesā lokapaṇṇatti, yathā, mahārāja, sakaṭaṁ dhaññassa paripūritaṁ dhaññasakaṭanti jano voharati, na ca taṁ dhaññamayaṁ sakaṭaṁ, rukkhamayaṁ sakaṭaṁ, tasmiṁ sakaṭe dhaññassa pana ākiritattā dhaññasakaṭanti jano voharati;</p>
 <p class="viet">“Tuy nhiên, lời nói ấy đã được nói theo cách diễn đạt của thế gian. Tâu đại vương, đối với cây cối không có tâm tư không có việc gọi là chuyện trò. Tâu đại vương, tuy nhiên ở cây ấy có thiên nhân ngự. Cái từ gọi ‘cây’ ấy là ám chỉ vị thiên nhân. Và nói ‘cây cối trò chuyện,’ đấy là quy định của thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ “cây” trong câu kệ thứ hai là cách gọi vị thiên nhân qua nơi ở của vị ấy.
@@ -80,7 +80,7 @@ Chữ “cây” trong câu kệ thứ hai là cách gọi vị thiên nhân qua
 <div class="kinh"><div class="kinh-head">Xe lúa · Mil 5.3.5 Rukkhaacetanābhāvapañha</div><div class="kinh-body">
 <p class="pali">Natthi, mahārāja, acetanassa rukkhassa sallāpo nāma, api ca, mahārāja, tasmiṁ rukkhe adhivatthāya devatāyetaṁ adhivacanaṁ rukkhoti, rukkho sallapatīti cesā lokapaṇṇatti, yathā, mahārāja, sakaṭaṁ dhaññassa paripūritaṁ dhaññasakaṭanti jano voharati, na ca taṁ dhaññamayaṁ sakaṭaṁ, rukkhamayaṁ sakaṭaṁ, tasmiṁ sakaṭe dhaññassa pana ākiritattā dhaññasakaṭanti jano voharati;</p>
 <p class="viet">“Tâu đại vương, giống như chiếc xe kéo được chất đầy lúa thì người ta gọi là ‘xe lúa,’ tuy rằng chiếc xe kéo ấy làm bằng gỗ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xe làm bằng gỗ, nhưng được gọi theo thứ chở trên xe.
@@ -90,7 +90,7 @@ Xe làm bằng gỗ, nhưng được gọi theo thứ chở trên xe.
 <div class="kinh"><div class="kinh-head">Khuấy bơ · Mil 5.3.5 Rukkhaacetanābhāvapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, dadhiṁ manthayamāno takkaṁ manthemīti voharati, na taṁ takkaṁ, yaṁ so mantheti, dadhiṁyeva so manthento takkaṁ manthemīti voharati;</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như trong khi khuấy sữa đông thì gọi là: ‘Tôi khuấy bơ.’ Vật mà người ấy khuấy không phải là bơ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người ta gọi việc làm theo kết quả mong muốn, không theo vật đang ở trong tay.
@@ -100,7 +100,7 @@ Người ta gọi việc làm theo kết quả mong muốn, không theo vật đ
 <div class="kinh"><div class="kinh-head">Như Lai dùng lời của thế gian · Mil 5.3.5 Rukkhaacetanābhāvapañha</div><div class="kinh-body">
 <p class="pali">Yā pana tasmiṁ rukkhe adhivatthā devatā, tassāyeva taṁ adhivacanaṁ rukkhoti, rukkho sallapatīti cesā lokapaṇṇatti, yāya, mahārāja, lokasamaññāya jano voharati, tathāgatopi tāyeva lokasamaññāya sattānaṁ dhammaṁ desetī”ti.</p>
 <p class="viet">“Tâu đại vương, đức Như Lai thuyết giảng Giáo Pháp cho chúng sanh cũng theo y như cách diễn đạt của thế gian mà người ta thường nói.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết là chìa khóa đọc nhiều đoạn kinh: không phải câu nào cũng nói theo nghĩa tuyệt đối.

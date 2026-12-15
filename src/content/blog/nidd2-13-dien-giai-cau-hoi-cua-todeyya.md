@@ -13,7 +13,7 @@ faq:
   - { q: "Todeyya hỏi đức Phật điều gì?", a: "Ở người không còn các dục, không còn tham ái và đã vượt qua nghi hoặc thì sự giải thoát của người ấy là như thế nào; rồi hỏi cách nhận biết bậc hiền trí." }
   - { q: "Đức Phật trả lời về sự giải thoát ra sao?", a: "Đối với người như vậy không có sự giải thoát nào khác nữa: chính sự vắng mặt của dục, ái và nghi đã là giải thoát." }
   - { q: "Bậc hiền trí được nhận biết thế nào?", a: "Vị ấy không còn mong ước, có tuệ nhưng không dùng tuệ để sắp đặt, không còn vướng bận và không dính mắc ở dục và hữu." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd13"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Sự giải thoát của người ấy như thế nào · Nidd 2.13 Todeyyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yasmiṁ kāmā na vasanti, (iccāyasmā todeyyo) Taṇhā yassa na vijjati; Kathaṅkathā ca yo tiṇṇo, Vimokkho tassa kīdiso”ti.</p>
 <p class="viet">"(Tôn giả Todeyya nói rằng:) “Ở người nào các dục không sinh tồn, đối với người nào tham ái không tìm thấy, và người nào đã vượt qua các nỗi nghi hoặc, sự giải thoát của người ấy là như thế nào?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi giả định một người đã không còn [ái](/tra-cuu/ai-tanha/) và [nghi](/tra-cuu/nghi/), rồi hỏi người ấy còn phải tìm sự giải thoát nào nữa.
@@ -57,7 +57,7 @@ Câu hỏi giả định một người đã không còn [ái](/tra-cuu/ai-tanha
 <div class="kinh"><div class="kinh-head">Không có sự giải thoát nào khác nữa · Nidd 2.13 Todeyyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yasmiṁ kāmā na vasanti, (todeyyāti bhagavā) Taṇhā yassa na vijjati; Kathaṅkathā ca yo tiṇṇo, Vimokkho tassa nāparo”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Todeyya,) ở người nào các dục không sinh tồn, đối với người nào tham ái không tìm thấy, và người nào đã vượt qua các nỗi nghi hoặc, đối với người ấy không có sự giải thoát nào khác nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật không thêm một tầng giải thoát mới: chính sự đoạn tận dục, ái và nghi đã là [giải thoát](/tra-cuu/giai-thoat/), không còn gì phải đạt thêm.
@@ -67,7 +67,7 @@ Câu hỏi giả định một người đã không còn [ái](/tra-cuu/ai-tanha
 <div class="kinh"><div class="kinh-head">Để nhận biết về vị hiền trí · Nidd 2.13 Todeyyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Nirāsaso so uda āsasāno, Paññāṇavā so uda paññakappī; Muniṁ ahaṁ sakka yathā vijaññaṁ, Taṁ me viyācikkha samantacakkhū”ti.</p>
 <p class="viet">"Vị ấy không còn mong ước, hay là (vị ấy) đang mong ước? Vị ấy có tuệ hay là có sự sắp đặt nhờ vào tuệ? Thưa vị dòng Sakya, để cho con có thể nhận biết về vị hiền trí, thưa bậc Toàn Nhãn, xin ngài hãy nói rõ điều ấy cho con."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Todeyya muốn có dấu hiệu để nhận ra bậc hiền trí: vị ấy còn mong ước hay không, có tuệ hay chỉ sắp đặt nhờ tuệ.
@@ -77,7 +77,7 @@ Todeyya muốn có dấu hiệu để nhận ra bậc hiền trí: vị ấy cò
 <div class="kinh"><div class="kinh-head">Không vướng bận, không dính mắc ở dục và hữu · Nidd 2.13 Todeyyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Nirāsaso so na ca āsasāno, Paññāṇavā so na ca paññakappī; Evampi todeyya muniṁ vijāna, Akiñcanaṁ kāmabhave asattan”ti.</p>
 <p class="viet">"Vị ấy không còn mong ước, vị ấy không mong ước. Vị ấy có tuệ và không có sự sắp đặt nhờ vào tuệ. Này Todeyya, ngươi hãy nhận biết về vị hiền trí là như vậy, là vị không còn vướng bận, không bị dính mắc ở dục và hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "sắp đặt" là sự sắp đặt do tham ái và tà kiến; bậc hiền trí có tuệ mà không dựng quan điểm, không dính mắc ở [hữu](/tra-cuu/huu-bhava/).

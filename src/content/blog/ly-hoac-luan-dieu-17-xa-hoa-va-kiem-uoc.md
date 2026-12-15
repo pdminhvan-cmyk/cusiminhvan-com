@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 17 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Khổng Tử khen: 'Xa hoa thì không khiêm tốn, tiết kiệm thì cố chấp, thà cố chấp còn hơn không khiêm tốn'. Thúc Tôn nói: 'Tiết kiệm là sự cung kính của đức, xa xỉ là cái lớn của ác'. Nay nhà Phật dốc hết tài sản để bố thí, đem hết của cải cho người là quý, liệu có phúc chăng?"</p>
 <p class="viet">Mâu Tử đáp: "Đó là một thời, đây là một thời. Lời của Trọng Ni là ghét sự xa hoa vô lễ; luận của Thúc Tôn là châm chọc việc chạm trổ cột nhà. Chứ không phải cấm bố thí. Vua Thuấn cày núi Lịch, ơn không đến được xóm giềng; Thái Công mổ trâu, huệ không đến được vợ con. Đến khi được trọng dụng, ơn lưu tám cõi, huệ ban bốn biển. Của cải nhiều thì quý ở chỗ biết cho; nghèo khổ túng thiếu thì quý ở chỗ giữ đạo.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

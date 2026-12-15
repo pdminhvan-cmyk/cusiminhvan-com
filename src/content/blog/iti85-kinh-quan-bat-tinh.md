@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ ngồi thiền trên phiến đá giữa đồi cây khô,
 faq:
   - { q: "Iti 85 dạy những pháp tu nào?", a: "Quán bất tịnh trên thân, khéo an trú niệm hơi thở vô hơi thở ra, và quán vô thường trong tất cả các hành." }
   - { q: "Mỗi pháp trong Iti 85 đoạn trừ điều gì?", a: "Quán bất tịnh đoạn tham đối với cái đẹp; niệm hơi thở làm các tâm hướng ngoại không khởi; quán vô thường diệt vô minh, khởi lên minh." }
-  - { q: "Iti 85 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti85"
+  - { q: "Iti 85 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti85"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, hãy sống tuỳ quán bất tịnh trên thân, hãy khéo an trú niệm hơi thở vô hơi thở ra, đặt niệm trước mặt, hướng về nội tâm; hãy sống tùy quán vô thường trong tất cả các hành.</p>
 <p class="viet">Này các Tỷ-kheo, khi sống tùy quán bất tịnh trên thân tham tùy miên đối với tịnh giới được đoạn trừ; khi khéo an trú niệm hơi thở vô hơi thở ra, đặt niệm trước mặt, hướng về nội tâm, thời các tâm hướng ngoại, dự phần vào tổn hại không có; khi sống tùy quán vô thường trong tất cả hành, thời vô minh trừ diệt, minh được khởi lên.</p>
 <p class="viet"><em>Quán bất tịnh trên thân,<br/>Niệm thở vô thở ra,<br/>Tịnh chỉ tất cả hành,<br/>Thường nhiệt tâm, chánh kiến,<br/>Vị Tỷ-kheo như vậy,<br/>Ðã thấy rất chơn chánh,<br/>Từ đấy ở nơi đây,<br/>Vị ấy được giải thoát,<br/>Thắng trí được thành tựu,<br/>Lắng dịu thật an tịnh,<br/>Vị ẩn sĩ như vậy,<br/>Chắc vượt khỏi ách nạn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti85/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti85/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti85/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

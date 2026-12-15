@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: người mẹ bồng con đứng dưới tán cây c
 faq:
   - { q: "Vì sao cùng lời khuyên \"chớ nóng giận\" mà kết quả khác nhau trong Ja 376?", a: "Theo kệ, đức vua nghe lời khuyên và ban thưởng một ngôi làng, còn gã chèo đò nghe cùng lời ấy lại đánh vào mặt người khuyên, nên không được lợi ích gì, như con thú đứng trước khối vàng." }
   - { q: "Ja 377 nói gì về học và hành?", a: "Người có ngàn sự hiểu biết mà không thực hành thì không thoát khổ; hiểu biết đem lại danh tiếng, còn sự thực hành với tự chế ngự mới đưa đến an tịnh." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja376 đến ja380). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja376 đến ja380). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja376 đến ja380 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Gã Chèo Đò (<span class="pali">Avāriyavagga</span>) là phẩm thứ nhất trong hai phẩm của Nhóm Sáu Kệ Ngôn (<span class="pali">Chakkanipāta</span>), gồm Ja 376-385; trên site chia hai bài, bài này là Ja 376-380. Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 848-880 ở phần 32-06 (trang nguồn ghi "Phẩm Gã Chèo Đò là thứ nhất"). Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-12](http://budsas.net/uni/u-kinh-tieubo6/tb6-12.htm) (Ja 376-378) và [tb6-13](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm) (Ja 379-380).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Gã Chèo Đò trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Gã Chèo Đò](http://budsas.net/uni/u-kinh-tieubo6/tb6-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Gã Chèo Đò
 
@@ -51,7 +51,7 @@ Dưới đây là đủ ba mươi ba bài kệ của Ja 376-380 (7 + 6 + 6 + 6 +
 <p class="viet">(852) "Dầu ở làng hoặc ở rừng, dầu ở đất trũng hoặc ở đất bằng, ở tất cả mọi nơi, ta khuyên bảo rằng, này người chèo đò, xin ông chớ nóng giận."</p>
 <p class="viet">(853) "Chỉ với lời khuyên bảo, đức vua đã ban cho ân huệ một ngôi làng, với chính lời khuyên bảo ấy, người chèo đò đã đánh vào mặt."</p>
 <p class="viet">(854) "Bữa ăn bị vỡ tan, người vợ bị đánh, và bào thai bị sẩy rơi ở mặt đất. Tựa như con thú với khổi vàng, gã chèo đò không làm tăng trưởng lợi ích với lời khuyên bảo ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja376/pli/ms" target="_blank" rel="noopener">ja376:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja376/pli/ms" target="_blank" rel="noopener">ja376:1.1-7.4</a></span>
 </div></div>
 
 Lời khuyên "chớ nóng giận" được nói với đức vua rồi với người chèo đò. Kệ 851 là lời thực tế: hãy đòi tiền công khi khách còn chưa qua sông, vì người đã qua sông nghĩ khác người đang cần qua. Hai kệ cuối đối chiếu: cùng một lời khuyên, đức vua ban cả một ngôi làng, còn gã chèo đò đánh vào mặt người khuyên, và gã không được lợi ích gì, như con thú với khối vàng.
@@ -66,7 +66,7 @@ Lời khuyên "chớ nóng giận" được nói với đức vua rồi với ng
 <p class="viet">(858) "Tâu bệ hạ, sau khi làm các hành động xấu xa, người có nhiều kiến thức còn có thể không thực hành thiện pháp. Người đã không đạt được sự thực hành, dầu có một ngàn sự hiểu biết, không vì điều ấy mà có thể thoát khỏi khổ đau."</p>
 <p class="viet">(859) "Người đã không đạt được sự thực hành, dầu có một ngàn sự hiểu biết, không vì điều ấy mà có thể thoát khỏi khổ đau. Ta nghĩ rằng các sự hiểu biết là không có kết quả, chính sự thực hành với sự tự chế ngự là chân lý."</p>
 <p class="viet">(860) "Các sự hiểu biết không hẳn là không có kết quả, chính sự thực hành với sự tự chế ngự là chân lý. Bởi vì người sau khi học tập các sự hiểu biết thì đạt được danh tiếng, còn với sự thực hành, người đã được huấn luyện đạt đến sự an tịnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja377/pli/ms" target="_blank" rel="noopener">ja377:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja377/pli/ms" target="_blank" rel="noopener">ja377:1.1-6.4</a></span>
 </div></div>
 
 Kệ đầu kể các "phương hướng" đáng tôn kính: mẹ cha, thầy dạy, người cho cơm áo, và phương hướng tối thượng là Niết Bàn. Các kệ sau hỏi những người tóc bện, mặc da dê, lẩm nhẩm chú thuật có thoát khổ không; câu trả lời: dù có một ngàn sự hiểu biết mà không thực hành thì không thoát khổ. Kệ cuối cân bằng: hiểu biết đem lại danh tiếng, thực hành với tự chế ngự đem lại an tịnh.
@@ -81,7 +81,7 @@ Kệ đầu kể các "phương hướng" đáng tôn kính: mẹ cha, thầy d�
 <p class="viet">(864) "Kẻ ấy đi đến bào thai, ví như địa ngục, có dáng vẻ ghê rợn, nơi không đẹp đẽ đối với những người tốt lành, bị ngập tràn bởi nước tiểu và phân. Những kẻ nào có sự luyến ái chưa được xa lìa khỏi các dục, những kẻ ấy bị dính mắc, bị thèm khát, chúng không từ bỏ bụng mẹ."</p>
 <p class="viet">(865) "Chúng chào đời, bị lấm lem bởi phẩn, bị bôi trét bởi máu, bị lấm lem bởi đàm. Vào khi ấy, bất cứ cái gì chúng chạm đến bằng thân, tất cả đều không có khoái lạc, toàn bộ chỉ là khổ đau."</p>
 <p class="viet">(866) "Ta nói, sau khi nhìn thấy, không phải trong khi nghe từ người khác. Ta nhớ lại vô số kiếp sống trước đây. Với những kệ ngôn phong phú đã được khéo nói, đức Phật Độc Giác Darīmukha đã giúp cho vị vua khôn ngoan thấu hiểu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja378/pli/ms" target="_blank" rel="noopener">ja378:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja378/pli/ms" target="_blank" rel="noopener">ja378:1.1-6.4</a></span>
 </div></div>
 
 Kệ đầu gọi các dục là bùn nhơ, bãi lầy, bụi bặm, khói mù và khuyên vua Brahmadatta xuất gia. Vua thú nhận mình vướng mắc, không bỏ được. Ba kệ tiếp tả cảnh kẻ không nghe lời khuyên lợi ích phải vào thai bào hết lần này đến lần khác. Kệ cuối cho biết người nói là Phật Độc Giác Darīmukha, tự thấy chứ không nghe ai kể.
@@ -96,7 +96,7 @@ Kệ đầu gọi các dục là bùn nhơ, bãi lầy, bụi bặm, khói mù v
 <p class="viet">(870) "Nơi nào có sự không kính trọng hoặc có sự xem thường đối với những người tốt, hoặc thậm chí có sự kính nể đối với những kẻ hạ liệt, không nên sống ở nơi ấy."</p>
 <p class="viet">(871) "Nơi nào kẻ lười biếng và người khôn khéo, bậc dũng cảm và kẻ nhút nhát đều được tôn vinh, những người tốt không sống nơi đó, ở ngọn núi có sự hành xử không phân biệt."</p>
 <p class="viet">(872) "Núi Neru này không phân loại hạ liệt, ưu tú, hay trung bình. Núi Neru có sự hành xử không phân biệt. Nào, chúng ta nên lìa bỏ núi Neru."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja379/pli/ms" target="_blank" rel="noopener">ja379:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja379/pli/ms" target="_blank" rel="noopener">ja379:1.1-6.4</a></span>
 </div></div>
 
 Hai kệ đầu: mọi loài đến núi này đều cùng một màu vàng, dù cao quý hay thấp kém. Ba kệ sau rút ra bài học: nơi người tốt không được kính trọng, kẻ lười và người khéo, kẻ nhát và người dũng cảm đều được tôn vinh như nhau, người tốt không nên sống ở đó.
@@ -113,7 +113,7 @@ Hai kệ đầu: mọi loài đến núi này đều cùng một màu vàng, dù
 <p class="viet">(878) "Có thể làm điều gì thì nên nói điều ấy, không thể làm điều gì thì không nên nói điều ấy. Các bậc sáng suốt biết rõ người nói mà không làm."</p>
 <p class="viet">(879) "Thật sự sức lực của trẫm bị cạn kiệt, và lương thực dự trữ không còn, trẫm hoài nghi về sự tiêu tùng của mạng sống. Nào, giờ đây, trẫm ra đi."</p>
 <p class="viet">(880) "Tâu đấng thủ lãnh xa binh, chính tiếng ấy đúng là tên của thiếp, thiếp có tên ấy. Tâu đại vương, xin bệ hạ hãy đi dến gặp cha, thiếp xin thỉnh mời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja380/pli/ms" target="_blank" rel="noopener">ja380:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja380/pli/ms" target="_blank" rel="noopener">ja380:1.1-8.4</a></span>
 </div></div>
 
 Ba kệ đầu khen niềm ao ước: dây leo cõi trời nghìn năm mới có một trái, mà chư Thiên vẫn trông chờ. Các kệ giữa đáp lại: lời nói mà không có việc làm như hoa có sắc không hương; có thể làm gì thì nói nấy (kệ 878, cùng lời với Ja 320 và Ja 363). Kệ cuối người nữ cho biết "Āsaṅkā" chính là tên mình.

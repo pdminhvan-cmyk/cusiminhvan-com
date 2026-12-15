@@ -61,7 +61,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Tôi đây, với tâm ý hoan hỷ, đã tung lên những bông hoa đến ngài Upatissa, bậc thiện xảo về mục đích và Giáo Pháp đáng được tôn trọng, vị đã được chư Thiên và nhân loại cúng dường, bậc vĩ đại, không thể đo lường, đã được tịch diệt.</p>
 <p class="viet">Và sau khi cúng dường đến vị đã đạt đến cảnh giới tuyệt đối, bậc ẩn sĩ cao cả, mang thân mạng cuối cùng, tôi đã từ bỏ xác thân nhân loại, được đi đến cõi Ba Mươi (Ba); tại đây tôi cư ngụ nơi (cung điện) này.”</p>
 <p class="viet">Thiên Cung của Sesavatī.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv35/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv35/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv35/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv35/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật dạy gì?", a: "Chuyện như vậy không xứng với người vì lòng tin xuất gia. Khi hội họp, chỉ có hai việc nên làm: nói pháp hoặc giữ im lặng của bậc Thánh." }
   - { q: "Lời cảm hứng của Ud 3.8 khác Ud 3.7 thế nào?", a: "Nửa đầu giống nhau: chư Thiên ái mộ vị khất thực tự nuôi mình. Nửa sau Ud 3.8 thêm điều kiện: nếu vị ấy y tựa vào danh vọng thì chư Thiên không ái mộ." }
   - { q: "Ud 3.8 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (bản Phạn). Trên site chưa có bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.8"
 draft: false
 index: false
 ---
@@ -63,7 +63,7 @@ Toàn bộ kinh: câu chuyện của chư Tỳ-kheo, lời hỏi và lời quở
 <p class="viet">- Này các Tỳ-kheo, chuyện này thật không xứng đáng cho các Thầy, là những thiện nam tử, vì lòng tin xuất gia, từ bỏ gia đình, sống không gia đình, khi các Thầy nói lên câu chuyện như vậy. Khi các Thầy ngồi hội họp với nhau, này các Tỷ-kheo, có hai công việc cần phải làm: Nói pháp hay giữ im lặng của bậc Thánh!.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>8. Vị Tỷ-kheo khất thực,<br/>Tự sống không nhờ người,<br/>Chư Thiên thương vị ấy,<br/>Nhưng nếu Tỷ-kheo ấy,<br/>Y tựa vào danh vọng,<br/>Chư Thiên không có thương.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

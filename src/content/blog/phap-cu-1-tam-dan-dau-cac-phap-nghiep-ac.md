@@ -37,12 +37,12 @@ Mùa an cư mãn, sáu mươi vị kia đều đắc đạo. Trải bao gian nan
     <p class="han">心為法本，心尊心使，<br/>中心念惡，即言即行，<br/>罪苦自追，車轢于轍。</p>
     <p class="viet">Ý dẫn đầu các pháp,<br/>Ý làm chủ, ý tạo;<br/>Nếu với ý ô nhiễm,<br/>Nói lên hay hành động,<br/>Khổ não bước theo sau,<br/>Như xe, chân vật kéo.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Cakkhupālattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cakkhupālattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562a13).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm vi pháp bản, tâm tôn tâm sử; trung tâm niệm ác, tức ngôn tức hành; tội khổ tự truy, xa lịch vu triệt.</em><br/>
 <strong>Nghĩa từ:</strong> 心 <em>tâm</em> = tâm, lòng · 法 <em>pháp</em> = pháp, sự vật · 本 <em>bản</em> = gốc · 使 <em>sử</em> = sai khiến · 念 <em>niệm</em> = nghĩ, khởi niệm · 惡 <em>ác</em> = điều ác · 罪 <em>tội</em> = tội lỗi · 轢 <em>lịch</em> = nghiến, cán · 轍 <em>triệt</em> = vết bánh xe.</p>
@@ -75,6 +75,6 @@ Chính câu chuyện Cakkhupāla là phép thử hai chiều cho câu kệ này.
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp1/en/sujato](https://suttacentral.net/dhp1/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Cakkhupāla" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản tóm lược Khemārāma).

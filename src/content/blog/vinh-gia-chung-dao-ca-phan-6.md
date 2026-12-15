@@ -11,7 +11,7 @@ heroAlt: "Minh họa Chứng Đạo Ca phần 6"
 faq:
   - { q: "Phần 6 gồm những câu nào?", a: "Các câu 226 đến 267 theo dòng bản CBETA T2014." }
   - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản dịch thơ của Trúc Thiên." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch (phatphapungdung.com)"
+source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
 index: false
 ---
 
@@ -28,14 +28,14 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất kiến nhất pháp tức Như Lai, phương đắc danh vi quán tự tại. Liễu tức nghiệp chướng bản lai không, vị liễu ưng tu hoàn túc trái; cơ phùng vương thiện bất năng xan, bệnh ngộ y vương tranh đắc sái?</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396c11-c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 226–231 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 226–231 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Chẳng thấy một pháp tức Như Lai,</p>
 <p class="viet">Nên cũng kêu là Quán Tự Tại.</p>
 <p class="viet">Tỏ rồi, nghiệp chướng hóa thành không,</p>
 <p class="viet">Chưa tỏ, nợ xưa đành trang trải.</p>
 <p class="viet">Ðói gặp tiệc vua không thể ăn,</p>
 <p class="viet">Bệnh tránh Y vương sao mạnh được?</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết phần
 
@@ -44,12 +44,12 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại tượng bất du ư thỏ kính, đại ngộ bất câu ư tiểu tiết; mạc tương quản kiến báng thương thương, vị liễu ngô kim vi quân quyết.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396c27-c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 264–267 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 264–267 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Voi lớn đâu thèm đi dấu thỏ,</p>
 <p class="viet">Ngộ lớn sá gì chút tiết nhỏ.</p>
 <p class="viet">Ðừng dòm trong ống biếm trời xanh,</p>
 <p class="viet">Chưa tỏ, vì anh ta mở rõ.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc phần này thế nào
 
@@ -69,5 +69,5 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 ## Nguồn tham khảo
 
 - Hán: Vĩnh Gia Chứng Đạo Ca (永嘉證道歌), T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch, đăng tại phatphapungdung.com (trích một phần).
+- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

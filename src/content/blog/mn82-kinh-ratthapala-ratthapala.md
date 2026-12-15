@@ -402,5 +402,5 @@ Bản Hán tương đương của kinh này là **[MA132 — Kinh Lại-tra-hòa
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn82/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn82/en/sujato)
 - Bài song tạng trên trang: [MA132 — Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/)
-- Chú giải (toàn tập): [Chú giải Trung Bộ Kinh — vietheravada.net (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
-- Chú giải: [Papañcasūdanī — Giải thích Kinh Raṭṭhapāla (bản Thái–Việt, sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-82-giai-thich-kinh-ra%e1%b9%ad%e1%b9%adhapala.html)
+- Chú giải (toàn tập): [Chú giải Trung Bộ Kinh — (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Papañcasūdanī — Giải thích Kinh Raṭṭhapāla (bản Thái–Việt)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-82-giai-thich-kinh-ra%e1%b9%ad%e1%b9%adhapala.html)

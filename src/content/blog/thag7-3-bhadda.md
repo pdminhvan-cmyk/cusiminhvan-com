@@ -74,7 +74,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Việc tu lên bậc trên đã đạt được bởi tôi vào năm bảy tuổi kể từ lúc sanh, ba Minh đã được thành tựu, ôi bản chất tốt đẹp của Giáo Pháp!”</p>
 <p class="viet">Đại đức trưởng lão Bhadda đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bhadda.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag7.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag7.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu kể gốc gác: con trai độc nhất, được cha mẹ thương, có được nhờ nhiều thực hành phận sự và cầu khấn. Rồi chính vì thương con, mong điều tốt, cha mẹ đưa con đến đức Phật.

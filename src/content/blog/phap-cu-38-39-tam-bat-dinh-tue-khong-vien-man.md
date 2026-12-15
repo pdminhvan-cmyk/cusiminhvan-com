@@ -35,12 +35,12 @@ Trên đường, anh lặp đi lặp lại trong lòng một câu: *mọi pháp 
     <p class="han">心無住息，亦不知法，<br/>迷於世事，無有正智。<br/><br/>念無適止，不絕無邊，<br/>福能遏惡，覺者為賢。</p>
     <p class="viet">Ai tâm không an trú,<br/>Không biết chân diệu pháp,<br/>Tịnh tín bị rúng động,<br/>Trí tuệ không viên thành.<br/><br/>Tâm không đầy tràn dục,<br/>Tâm không (hận) công phá,<br/>Đoạn tuyệt mọi thiện ác,<br/>Kẻ tỉnh không sợ hãi.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Cittahatthattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cittahatthattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a10).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm vô trụ tức, diệc bất tri pháp; mê ư thế sự, vô hữu chánh trí. — Niệm vô thích chỉ, bất tuyệt vô biên; phúc năng át ác, giác giả vi hiền.</em><br/>
 <strong>Nghĩa từ:</strong> 心 <em>tâm</em> = tâm, ý · 無住息 <em>vô trụ tức</em> = không dừng trụ, chẳng yên nghỉ · 不知法 <em>bất tri pháp</em> = không hiểu chánh pháp · 迷 <em>mê</em> = mê lầm, lạc hướng · 世事 <em>thế sự</em> = việc đời · 正智 <em>chánh trí</em> = trí tuệ chân chánh · 念 <em>niệm</em> = ý niệm, tư tưởng · 無適止 <em>vô thích chỉ</em> = không chỗ dừng thích đáng · 遏惡 <em>át ác</em> = ngăn chặn điều ác · 覺者 <em>giác giả</em> = người tỉnh giác.</p>
@@ -73,6 +73,6 @@ Câu chuyện là phép thử sống động cho cả hai vế. Suốt sáu lầ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp38/en/sujato](https://suttacentral.net/dhp38/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Cittahattha ("Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

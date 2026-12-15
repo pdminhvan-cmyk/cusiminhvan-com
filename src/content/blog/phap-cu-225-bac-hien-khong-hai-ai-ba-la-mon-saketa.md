@@ -38,12 +38,12 @@ Ba tháng Đức Phật ở Sāketa, hai vợ chồng chứng quả A-la-hán r�
     <p class="han">常自攝身，<br/>慈心不殺，<br/>是生天上，<br/>到彼無憂。</p>
     <p class="viet">Bậc hiền không hại ai,<br/>Thân thường được chế ngự,<br/>Đạt được cảnh bất tử,<br/>Đến đây, không ưu sầu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Buddhapitubrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Buddhapitubrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a12-13).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thường tự nhiếp thân, từ tâm bất sát, thị sanh thiên thượng, đáo bỉ vô ưu.</em><br/>
 <strong>Nghĩa từ:</strong> 常 <em>thường</em> = luôn luôn · 攝身 <em>nhiếp thân</em> = thu giữ thân · 慈心 <em>từ tâm</em> = lòng thương · 不殺 <em>bất sát</em> = không giết hại · 生天上 <em>sanh thiên thượng</em> = sanh lên cõi trời · 到彼 <em>đáo bỉ</em> = đến nơi ấy · 無憂 <em>vô ưu</em> = không lo buồn</p>
@@ -73,6 +73,6 @@ Câu chuyện cũng có một nét dịu dàng hiếm thấy: một đôi vợ c
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ.
-- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp225/en/sujato](https://suttacentral.net/dhp225/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Buddhapitubrāhmaṇavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Buddhapitubrāhmaṇavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).

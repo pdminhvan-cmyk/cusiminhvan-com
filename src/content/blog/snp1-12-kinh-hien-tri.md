@@ -60,7 +60,7 @@ Kinh toàn bằng kệ (209-223), không có văn xuôi dẫn truyện. Chủ đ
 <p class="viet">220. Bậc hiền trí du hành, lánh xa việc đôi lứa,<br/>vào thời tuổi trẻ, không nên gắn bó với bất cứ nơi đâu,<br/>đã lánh xa sự say sưa và xao lãng, đã được giải thoát,<br/>chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
 <p class="viet">221. Sau khi đã hiểu biết thế gian, có sự nhìn thấy chân lý tuyệt đối,<br/>sau khi đã vượt qua dòng nước lũ và biển cả, là bậc tự tại,<br/>vị ấy đã cắt đứt sự trói buộc, không còn lệ thuộc, không còn lậu hoặc,<br/>chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
 <p class="viet">222. Và cả hai không tương tự nhau, với chỗ trú ngụ và cách sinh sống khác xa nhau. Kẻ tại gia nuôi vợ, còn vị vô sở hữu có sự hành trì tốt đẹp. Kẻ tại gia không tự chế ngự ở việc chận đứng sanh mạng của kẻ khác, còn vị hiền trí, đã được chế ngự, thường xuyên bảo vệ các sanh mạng.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#12" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.12/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

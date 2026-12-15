@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bốn sự thiết lập niệm · Pts 3.8</div><div class="kinh-body">
 <p class="pali">“Cattārome, bhikkhave, satipaṭṭhānā. Katame cattāro? Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ. Vedanāsu … citte … dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ. Ime kho, bhikkhave, cattāro satipaṭṭhānā”ti.</p>
 <p class="viet">“Này các tỳ khưu, đây là bốn sự thiết lập niệm. Bốn là gì? Này các tỳ khưu, vị tỳ khưu trong giáo pháp này an trú có sự quán xét thân trên thân, có nhiệt tâm, có sự nhận biết rõ rệt, có niệm, có thể chế ngự tham và ưu phiền ở trên đời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Công thức kinh như trong [Trung Bộ 10](/blog/mn10-kinh-niem-xu-satipatthana/).
@@ -58,7 +58,7 @@ Công thức kinh như trong [Trung Bộ 10](/blog/mn10-kinh-niem-xu-satipatthan
 <div class="kinh"><div class="kinh-head">Quán thân theo bảy biểu hiện · Pts 3.8</div><div class="kinh-body">
 <p class="pali">Kathaṁ kāye kāyānupassī viharati? Idhekacco pathavīkāyaṁ aniccato anupassati, no niccato; dukkhato anupassati, no sukhato; anattato anupassati, no attato; nibbindati, no nandati; virajjati, no rajjati; nirodheti, no samudeti, paṭinissajjati, no ādiyati. Aniccato anupassanto niccasaññaṁ pajahati, dukkhato anupassanto sukhasaññaṁ pajahati, anattato anupassanto attasaññaṁ pajahati, nibbindanto nandiṁ pajahati, virajjanto rāgaṁ pajahati, nirodhento samudayaṁ pajahati, paṭinissajjanto ādānaṁ pajahati.</p>
 <p class="viet">“An trú có sự quán xét thân trên thân là (có ý nghĩa) thế nào? Ở đây, có vị quán xét thân (cấu thành bởi) nguyên tố đất là vô thường, không phải là thường; quán xét là khổ não, không phải là lạc; quán xét là vô ngã, không phải là ngã; nhàm chán, không vui thích; lìa tham ái, không tham ái; làm cho diệt tận, không làm cho sanh khởi; từ bỏ, không nắm giữ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thân ở đây được chia theo [tứ đại](/tra-cuu/gioi-dhatu/) và các phần như tóc, lông, da, thịt, máu, gân, xương, tủy.
@@ -68,7 +68,7 @@ Thân ở đây được chia theo [tứ đại](/tra-cuu/gioi-dhatu/) và các 
 <div class="kinh"><div class="kinh-head">Thân là sự thiết lập, không phải niệm · Pts 3.8</div><div class="kinh-body">
 <p class="pali">Imehi sattahi ākārehi kāyaṁ anupassati. Kāyo upaṭṭhānaṁ, no sati. Sati upaṭṭhānañceva sati ca. Tāya satiyā tena ñāṇena taṁ kāyaṁ anupassati. Tena vuccati— “kāye kāyānupassanāsatipaṭṭhānā”.</p>
 <p class="viet">“(Vị ấy) quán xét thân theo bảy biểu hiện này. Thân là sự thiết lập, không phải niệm. Niệm vừa là sự thiết lập vừa là niệm. Với niệm ấy, với trí ấy, (vị ấy) quán xét thân ấy. Vì thế, được gọi là: “Sự thiết lập niệm về quán xét thân trên thân.””</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là cách luận giải chữ <span class="pali">satipaṭṭhāna</span>: <span class="pali">upaṭṭhāna</span> (chỗ thiết lập) cộng <span class="pali">sati</span> (niệm).
@@ -78,7 +78,7 @@ Thân ở đây được chia theo [tứ đại](/tra-cuu/gioi-dhatu/) và các 
 <div class="kinh"><div class="kinh-head">Bốn sự tu tập · Pts 3.8</div><div class="kinh-body">
 <p class="pali">Bhāvanāti catasso bhāvanā— tattha jātānaṁ dhammānaṁ anativattanaṭṭhena bhāvanā, indriyānaṁ ekarasaṭṭhena bhāvanā, tadupagavīriyavāhanaṭṭhena bhāvanā, āsevanaṭṭhena bhāvanā.</p>
 <p class="viet">“Sự tu tập: Có bốn sự tu tập: là sự tu tập theo ý nghĩa không vượt trội các pháp đã được sanh lên tại nơi ấy, là sự tu tập theo ý nghĩa nhất vị đối với các quyền, là sự tu tập theo ý nghĩa khởi động tinh tấn (thích hợp) nhằm đạt đến giải thoát Niết Bàn, là sự tu tập theo ý nghĩa rèn luyện.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu này lặp lại sau mỗi phần quán, cho thấy mỗi niệm xứ được xem là một pháp tu tập trọn vẹn.
@@ -88,7 +88,7 @@ Câu này lặp lại sau mỗi phần quán, cho thấy mỗi niệm xứ đư�
 <div class="kinh"><div class="kinh-head">Quán thọ · Pts 3.8</div><div class="kinh-body">
 <p class="pali">Kathaṁ vedanāsu vedanānupassī viharati? Idhekacco sukhaṁ vedanaṁ aniccato anupassati, no niccato …pe… paṭinissajjati, no ādiyati. Aniccato anupassanto niccasaññaṁ pajahati …pe… paṭinissajjanto ādānaṁ pajahati. Imehi sattahi ākārehi vedanaṁ anupassati. Vedanā upaṭṭhānaṁ, no sati. Sati upaṭṭhānañceva sati ca. Tāya satiyā tena ñāṇena taṁ vedanaṁ anupassati. Tena vuccati— “vedanāsu vedanānupassanāsatipaṭṭhānā”.</p>
 <p class="viet">“An trú có sự quán xét thọ trên các thọ là (có ý nghĩa) thế nào? Ở đây, có vị quán xét thọ lạc là vô thường, không phải thường;”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phần sau kể thêm thọ khổ, thọ không khổ không lạc, thọ có và không có hệ lụy vật chất, thọ sanh do sáu xúc. Xem [tứ niệm xứ](/tra-cuu/tu-niem-xu/).
@@ -98,7 +98,7 @@ Phần sau kể thêm thọ khổ, thọ không khổ không lạc, thọ có v�
 <div class="kinh"><div class="kinh-head">Quán tâm · Pts 3.8</div><div class="kinh-body">
 <p class="pali">Idhekacco vītarāgaṁ cittaṁ …pe… sadosaṁ cittaṁ … vītadosaṁ cittaṁ … samohaṁ cittaṁ … vītamohaṁ cittaṁ … saṅkhittaṁ cittaṁ … vikkhittaṁ cittaṁ … mahaggataṁ cittaṁ … amahaggataṁ cittaṁ … sauttaraṁ cittaṁ … anuttaraṁ cittaṁ … samāhitaṁ cittaṁ … asamāhitaṁ cittaṁ … vimuttaṁ cittaṁ … avimuttaṁ cittaṁ … cakkhuviññāṇaṁ … sotaviññāṇaṁ … ghānaviññāṇaṁ … jivhāviññāṇaṁ … kāyaviññāṇaṁ … manoviññāṇaṁ aniccato anupassati, no niccato …pe…</p>
 <p class="viet">“Ở đây, có vị quán xét tâm lìa khỏi tham ái … tâm có sân … tâm lìa khỏi sân … tâm có si … tâm lìa khỏi si … tâm co rút … tâm tản mạn … tâm đại hành … tâm không đại hành … tâm vượt trội … tâm không vượt trội … tâm định tĩnh … tâm không định tĩnh … tâm được giải thoát … tâm chưa được giải thoát … nhãn thức … nhĩ thức … tỷ thức … thiệt thức … thân thức … ý thức là vô thường, không phải là thường;”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mười sáu loại tâm giống danh sách trong Kinh Niệm Xứ, cộng thêm sáu thức.
@@ -108,7 +108,7 @@ Mười sáu loại tâm giống danh sách trong Kinh Niệm Xứ, cộng thêm
 <div class="kinh"><div class="kinh-head">Quán pháp · Pts 3.8</div><div class="kinh-body">
 <p class="pali">Kathaṁ dhammesu dhammānupassī viharati? Idhekacco ṭhapetvā kāyaṁ ṭhapetvā vedanaṁ ṭhapetvā cittaṁ tadavasese dhamme aniccato anupassati, no niccato;</p>
 <p class="viet">“An trú có sự quán xét pháp trên các pháp là (có ý nghĩa) thế nào? Ở đây, có vị quán xét các pháp còn lại, ngoại trừ thân ngoại trừ thọ ngoại trừ tâm, là vô thường, không phải là thường;”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận định nghĩa pháp niệm xứ bằng cách loại trừ: mọi pháp còn lại ngoài thân, thọ, tâm. Xem [pháp niệm xứ](/tra-cuu/phap-niem-xu/).

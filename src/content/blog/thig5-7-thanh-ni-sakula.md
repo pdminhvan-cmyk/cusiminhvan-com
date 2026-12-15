@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Sakulā therī"</span> ([thig5.7/pli/ms](h
 <p class="viet">Sau khi nhìn thấy các hành là vô ngã, được sanh lên do nhân, (có bản chất) bị tan rã, tôi đã dứt bỏ tất cả các lậu hoặc, tôi có được trạng thái mát mẻ, chứng được Niết Bàn.”</p>
 <p class="viet">Trưởng lão ni Sakulā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sakulā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.7/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.7/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -117,4 +117,4 @@ Rồi kinh nói ngay chiều thuận: có đủ người ác thì có đủ thâ
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma53/vi/tue_sy](https://suttacentral.net/ma53/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma53](https://suttacentral.net/ma53)
 - Pāḷi tương đương: [suttacentral.net/an10.62](https://suttacentral.net/an10.62) · [suttacentral.net/an10.61](https://suttacentral.net/an10.61)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

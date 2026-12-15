@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Mogharāja phải hỏi đến lần thứ ba?", a: "Ông đã hỏi đức Phật hai lần mà chưa được giải đáp, và đã nghe rằng đến lần thứ ba thì bậc Thiên Nhân Ẩn Sĩ sẽ giải đáp." }
   - { q: "Mogharāja hỏi điều gì?", a: "Người xem xét thế giới như thế nào thì Tử Thần không nhìn thấy người ấy." }
   - { q: "Đức Phật trả lời ra sao?", a: "Hãy luôn có niệm, xem thế giới là trống không, nhổ lên tà kiến về bản ngã; người xem thế giới như vậy thì Thần Chết không thấy." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd19). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd19). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd19"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đến lần thứ ba bậc Ẩn Sĩ sẽ giải đáp · Nidd 2.19 Mogharājamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Dvāhaṁ sakkaṁ apucchissaṁ, (iccāyasmā mogharājā) Na me byākāsi cakkhumā; Yāvatatiyañca devīsi, Byākarotīti me sutan”ti.</p>
 <p class="viet">"(Tôn giả Mogharāja nói rằng:) “Con đã hỏi vị dòng Sakya hai lần. Bậc Hữu Nhãn đã không giải đáp cho con. Và con đã được nghe rằng: ‘(Được hỏi) đến lần thứ ba, bậc Thiên Nhân Ẩn Sĩ (sẽ) giải đáp.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd19/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải rằng đức Phật đợi các căn của Mogharāja chín muồi rồi mới trả lời.
@@ -57,7 +57,7 @@ Diễn Giải giải rằng đức Phật đợi các căn của Mogharāja chí
 <div class="kinh"><div class="kinh-head">Người xem xét thế giới như thế nào · Nidd 2.19 Mogharājamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Evaṁ abhikkantadassāviṁ, atthi pañhena āgamaṁ; Kathaṁ lokaṁ avekkhantaṁ, maccurājā na passatī”ti.</p>
 <p class="viet">"Con đã đi đến bậc có nhãn quan vượt trội như vậy với ý định (hỏi) câu hỏi: Người đang xem xét thế giới như thế nào thì Tử Thần không nhìn thấy (người ấy)?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd19/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi đặt thẳng vấn đề cái chết: có cách nhìn nào khiến Tử Thần không thấy mình chăng.
@@ -67,7 +67,7 @@ Câu hỏi đặt thẳng vấn đề cái chết: có cách nhìn nào khiến 
 <div class="kinh"><div class="kinh-head">Hãy xem xét thế giới là trống không · Nidd 2.19 Mogharājamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Suññato lokaṁ avekkhassu, mogharāja sadā sato; Attānudiṭṭhiṁ ūhacca, evaṁ maccutaro siyā; Evaṁ lokaṁ avekkhantaṁ, maccurājā na passatī”ti.</p>
 <p class="viet">"Ngươi hãy xem xét thế giới là trống không, này Mogharāja, hãy luôn luôn có niệm. Sau khi nhổ lên tà kiến về bản ngã, như vậy có thể vượt qua Tử Thần. Người đang xem xét thế giới như vậy, Thần Chết không nhìn thấy (người ấy)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd19/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-15-16.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "trống không" là thấy các pháp không có tự ngã, không thuộc tự ngã; đây là nền của [tánh không](/tra-cuu/khong-tanh/) trong kinh tạng Pāli. Nhổ lên [thân kiến](/tra-cuu/than-kien/) là vượt Tử Thần.

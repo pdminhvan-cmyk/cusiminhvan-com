@@ -191,8 +191,8 @@ Còn Nārada viết: "Ngài chỉ ngủ một giờ đồng hồ" (tr. 145). Ch�
 
 Bản Hán kể cùng thứ tự (thí, giới, sanh thiên, chê dục là tai hoạn, khen vô dục) và kê nhiều trạng thái tâm hơn (tám tâm, bản Pāḷi năm tâm) trước khi Đức Phật giảng Khổ, Tập, Diệt, Đạo.
 - **MN 36 — Đại kinh Saccaka:** SuttaCentral không liệt kê bản A-hàm Hán tương đương trọn kinh; bản tương đương trọn kinh là các bản Sanskrit (Divyāvadāna 27, Lalitavistara 17, Saṅghabhedavastu, Mahāvastu, SHT); các kinh Hán (DA 20–22, EA 31.8, T 757) và Pāḷi (MN 85, MN 100) chỉ được ghi là tương tự (resembling). Đoạn ngủ trưa **chưa đối chiếu**.
-- **SN 1.1 — Kinh Bộc lưu:** tương đương SA 1267 và SA² 180 (Tạp A-hàm), **chưa có trong kho, chưa đối chiếu**: [SA 1267 (suttacentral.net)](https://suttacentral.net/sa1267).
-- **SN 4.7 — Kinh Thụy miên:** tương đương SA 1087 và SA² 26, **chưa có trong kho, chưa đối chiếu**: [SA 1087 (suttacentral.net)](https://suttacentral.net/sa1087).
+- **SN 1.1 — Kinh Bộc lưu:** tương đương SA 1267 và SA² 180 (Tạp A-hàm), **chưa có trong kho, chưa đối chiếu**: [SA 1267](https://suttacentral.net/sa1267).
+- **SN 4.7 — Kinh Thụy miên:** tương đương SA 1087 và SA² 26, **chưa có trong kho, chưa đối chiếu**: [SA 1087](https://suttacentral.net/sa1087).
 
 ## Tra cứu trong bài
 
@@ -211,7 +211,7 @@ Bản Hán kể cùng thứ tự (thí, giới, sanh thiên, chê dục là tai 
 - SN 1.1 — Kinh Bộc lưu (Oghataraṇa Sutta): [Pāḷi](https://suttacentral.net/sn1.1/pli/ms) · [Việt — HT. Thích Minh Châu](https://suttacentral.net/sn1.1/vi/minh_chau) · [English — Bhikkhu Sujato](https://suttacentral.net/sn1.1/en/sujato)
 - SN 4.7 — Kinh Thụy miên (Supati Sutta): [Pāḷi](https://suttacentral.net/sn4.7/pli/ms) · [Việt — HT. Thích Minh Châu](https://suttacentral.net/sn4.7/vi/minh_chau) · [English — Bhikkhu Sujato](https://suttacentral.net/sn4.7/en/sujato)
 - MA 133 — Kinh Ưu-ba-ly: [Hán – Việt (HT. Thích Tuệ Sỹ)](https://suttacentral.net/ma133/vi/tue_sy)
-- Chú giải: bài này không trích nội dung Chú giải; chỗ nhắc *Dharmapradīpikā* và "các bản Chú giải" là theo lời Nārada (tr. 145), **chưa đối chiếu** nguyên bản. Chú giải Trung Bộ để tra thêm: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: bài này không trích nội dung Chú giải; chỗ nhắc *Dharmapradīpikā* và "các bản Chú giải" là theo lời Nārada (tr. 145), **chưa đối chiếu** nguyên bản. Chú giải Trung Bộ để tra thêm: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 
 *Ghi chú kiểm nguồn (18/10/2026):* MN 36, MN 56, MA 133 đối chiếu kho ngữ liệu của trang; SN 1.1, SN 4.7 đối chiếu bản Pāḷi Mahāsaṅgīti và bản Việt HT. Thích Minh Châu trên SuttaCentral (Tương Ưng chưa có trong kho). Câu trích sách chép từ bản chữ trong kho (sách Nārada lấy từ lớp chữ PDF; hai sách còn lại là bản OCR), **chưa đối chiếu bản in giấy**. Giờ giấc trong bài là của sách, không phải của kinh.
 

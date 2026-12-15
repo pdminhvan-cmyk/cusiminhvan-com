@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Thiện và bất thiện có khác · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena kusalakārissapi akusalakārissapi vipāko samasamo, udāhu koci viseso atthī”ti? “Atthi, mahārāja, kusalassa ca akusalassa ca viseso, kusalaṁ, mahārāja, sukhavipākaṁ saggasaṁvattanikaṁ, akusalaṁ dukkhavipākaṁ nirayasaṁvattanikan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, quả thành tựu của người làm việc thiện cũng như của người làm việc bất thiện là tương đương nhau? Hay là có sự khác biệt nào đó? … Tâu đại vương, có sự khác biệt giữa thiện và bất thiện. Tâu đại vương, thiện có an lạc là quả thành tựu, đưa đến cõi trời. Bất thiện có khổ đau là quả thành tựu, đưa đến địa ngục.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở đầu như một câu hỏi giáo lý cơ bản.
@@ -60,7 +60,7 @@ Câu mở đầu như một câu hỏi giáo lý cơ bản.
 <div class="kinh"><div class="kinh-head">Thuần đen và thuần trắng · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
 <p class="pali">‘devadatto ekantakaṇho, ekantakaṇhehi dhammehi samannāgato, bodhisatto ekantasukko, ekantasukkehi dhammehi samannāgato’ti. Puna ca devadatto bhave bhave yasena ca pakkhena ca bodhisattena samasamo hoti, kadāci adhikataro vā.</p>
 <p class="viet">“Devadatta thuần đen, hội đủ các pháp thuần đen. Đức Bồ Tát thuần trắng, hội đủ các pháp thuần trắng.’ Thêm nữa, Devadatta với đức Bồ Tát trong từng kiếp một là tương đương nhau về danh vọng và đồ chúng, hoặc đôi lúc trội hơn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Từ đó vua kể hàng loạt chuyện tiền thân.
@@ -70,7 +70,7 @@ Từ đó vua kể hàng loạt chuyện tiền thân.
 <div class="kinh"><div class="kinh-head">Đạo sĩ giảng kham nhẫn · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ yadā devadatto (…) kalābu nāma kāsirājā ahosi, tadā bodhisatto tāpaso ahosi khantivādī, tadā so rājā tassa tāpasassa kuddho hatthapāde vaṁsakaḷīre viya chedāpesi, tatthapi tāva devadattoyeva adhikataro jātiyā ca yasena ca.</p>
 <p class="viet">“Còn có điều khác nữa, vào lúc Devadatta đã là vua xứ Kāsi tên Kalābu, khi ấy đức Bồ Tát đã là vị đạo sĩ khổ hạnh giảng về sự kham nhẫn. Khi ấy, vị vua ấy, bị nổi giận, đã cho chặt đứt các bàn tay và bàn chân của vị đạo sĩ khổ hạnh ấy như là chém các chồi măng non. Luôn cả trường hợp ấy, chính Devadatta là trội hơn về dòng dõi và danh vọng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một trong những chuyện nổi tiếng nhất: vua Kalābu chặt tay chân đạo sĩ Khantivādī.
@@ -80,7 +80,7 @@ Một trong những chuyện nổi tiếng nhất: vua Kalābu chặt tay chân 
 <div class="kinh"><div class="kinh-head">Câu hỏi then chốt · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
 <p class="pali">“Yadi, bhante nāgasena, kaṇhopi sukkopi samasamagatikā honti, tena hi kusalampi akusalampi samasamavipākaṁ hotī”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, nếu đen cũng như trắng là có cảnh giới tái sanh tương đương nhau, như thế thì phải chăng thiện cũng như bất thiện có quả thành tựu tương đương nhau?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nếu cảnh giới tái sanh ngang nhau thì luật nghiệp còn ý nghĩa gì?
@@ -90,7 +90,7 @@ Nếu cảnh giới tái sanh ngang nhau thì luật nghiệp còn ý nghĩa gì
 <div class="kinh"><div class="kinh-head">Devadatta cũng làm phước · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
 <p class="pali">Devadattopi, mahārāja, issariye ṭhito janapadesu ārakkhaṁ deti, setuṁ sabhaṁ puññasālaṁ kāreti, samaṇabrāhmaṇānaṁ kapaṇaddhikavaṇibbakānaṁ nāthānāthānaṁ yathāpaṇihitaṁ dānaṁ deti. Tassa so vipākena bhave bhave sampattiyo paṭilabhati.</p>
 <p class="viet">“Tâu đại vương, ngay cả Devadatta khi được đặt vào ở vị thế quyền lực cũng ban bố sự bảo vệ đến các xứ sở, cũng cho xây dựng cầu cống, hội trường, phước xá, cũng dâng cúng vật thí theo như mong mỏi đến các Sa-môn và Bà-la-môn, đến những người khốn khổ và nghèo khó có sự bảo hộ hoặc không có sự bảo hộ. Do quả thành tựu của điều ấy, Devadatta đạt được các sự thành tựu trong từng kiếp sống một.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thiện của Devadatta cho quả thiện; ác cho quả ác. Không có sự bù trừ giữa hai loại.
@@ -100,7 +100,7 @@ Thiện của Devadatta cho quả thiện; ác cho quả ác. Không có sự b�
 <div class="kinh"><div class="kinh-head">Như nước trôi theo dòng · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, udakaṁ sotena vuyhamānaṁ suciasucikalyāṇapāpakena samāgacchati; evameva kho, mahārāja, sabbepi sattanikāyapariyāpannā saṁsārasotamanugatā saṁsārasotena vuyhantā appiyehipi piyehipi samāgacchanti.</p>
 <p class="viet">“Tâu đại vương, giống như nước, trong khi bị cuốn trôi theo dòng thì gặp gỡ với vật sạch, dơ, đẹp, xấu, tâu đại vương, tương tợ y như thế thậm chí tất cả (những ai) đã được gộp vào thành phần chúng sanh, bị xuôi theo dòng chảy luân hồi, bị cuốn trôi bởi dòng chảy luân hồi, đều gặp gỡ với những người ghét lẫn người thương.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Gặp nhau qua nhiều kiếp là chuyện bình thường của luân hồi. Xem [luân hồi](/tra-cuu/luan-hoi/).
@@ -110,7 +110,7 @@ Gặp nhau qua nhiều kiếp là chuyện bình thường của luân hồi. Xe
 <div class="kinh"><div class="kinh-head">Kết cục · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
 <p class="pali">Devadatto, mahārāja, yakkho samāno attanā adhammo pare adhamme niyojetvā sattapaññāsavassakoṭiyo saṭṭhi ca vassasatasahassāni mahāniraye pacci, bodhisattopi, mahārāja, yakkho samāno attanā dhammo pare dhamme niyojetvā sattapaññāsavassakoṭiyo saṭṭhi ca vassasatasahassāni sagge modi sabbakāmasamaṅgī, api ca, mahārāja, devadatto imasmiṁ bhave buddhaṁ anāsādanīyamāsādayitvā samaggañca saṅghaṁ bhinditvā pathaviṁ pāvisi, tathāgato bujjhitvā sabbadhamme parinibbuto upadhisaṅkhaye”ti.</p>
 <p class="viet">“Tâu đại vương, Devadatta trong khi là Dạ-xoa với bản thân theo phi pháp, sau khi khuyến khích những người khác theo phi pháp đã bị nung nấu ở đại địa ngục trong năm trăm bảy mươi sáu triệu năm. Tâu đại vương, còn đức Bồ Tát trong khi là Dạ-xoa với bản thân theo đúng pháp, sau khi khuyến khích những người khác theo đúng pháp đã vui sướng ở cõi trời, có đầy đủ tất cả các dục, trong năm trăm bảy mươi sáu triệu năm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai Dạ-xoa Dhamma và Adhamma là bằng chứng rõ nhất. Xem [địa ngục](/tra-cuu/dia-nguc/).

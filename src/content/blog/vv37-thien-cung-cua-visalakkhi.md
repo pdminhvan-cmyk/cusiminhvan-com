@@ -63,7 +63,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Thưa vị Chúa của chư Thiên, do nghiệp tôi đã cúng dâng tràng hoa mà tôi có được dáng vóc và tôi có được cảnh giới tái sanh, cùng với thần thông và năng lực.</p>
 <p class="viet">Và về việc tôi đã là người có giới, việc ấy còn chưa được chín muồi. Tuy nhiên, thưa vị Chúa của chư Thiên, tôi có niềm hy vọng là tôi có thể trở thành bậc Nhất Lai.”</p>
 <p class="viet">Thiên Cung của Visālakkhī.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv37/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv37/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv37/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv37/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

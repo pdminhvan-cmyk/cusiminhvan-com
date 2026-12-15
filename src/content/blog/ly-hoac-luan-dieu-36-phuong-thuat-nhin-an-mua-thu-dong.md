@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 36 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Phương thuật thần tiên mùa thu mùa đông không ăn, hoặc vào phòng mười ngày không ra, có thể gọi là điềm đạm đến cùng cực. Tôi cho là đáng tôn đáng quý, hẳn là Phật đạo không bằng chăng?”</p>
 <p class="viet">Mâu Tử đáp: “Chỉ Nam làm Bắc tự bảo không lầm; lấy Tây làm Đông tự bảo không mê; lấy chim cú chim diều mà cười chim phượng hoàng; bắt con sâu con giun mà trêu rùa thần rồng thiêng. Con ve không ăn, quân tử không quý; ếch rắn trốn hang, thánh nhân không trọng. Khổng Tử nói: ‘Tính của trời đất con người là quý’. Chưa từng nghe tôn sùng ve rắn vậy.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

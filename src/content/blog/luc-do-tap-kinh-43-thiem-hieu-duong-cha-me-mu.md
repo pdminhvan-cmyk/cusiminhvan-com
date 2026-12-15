@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 43 Lục Độ Tập Kinh: Thiểm hiếu dưỡng
 faq:
   - { q: "Chuyện 43 Lục Độ Tập Kinh kể gì?", a: "Thiểm đưa cha mẹ già mù vào núi phụng dưỡng." }
   - { q: "Chuyện 43 thuộc ba-la-mật nào?", a: "Thuộc chương Nhẫn nhục độ vô cực (chuyện 42–54), minh họa hạnh nhẫn nhục của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 43 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, có vị Bồ-tát tên là Thiểm, thường mang lòng Từ rộng lớn thấm nhuần khắp chúng sinh, thương xót hạng ngu muội không thấy ba ngôi báu, bèn đem cha mẹ mình vào ở trong chốn núi đầm. Cha mẹ tuổi đã cao, đôi mắt lại mù lòa, nên Thiểm lấy làm thương xót, khổ sở, nói ra rơi nước mắt. Đêm đêm, ông thức dậy ba lần để chăm sóc, hàn huyên, hạnh chí hiếu tỏa đức thơm lừng trời đất. Thần đất, rồng biển, người trong nước…</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 43 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Ta đời đời phụng thờ hạnh chí hiếu của chư Phật, đức cao, phước thịnh, nên đạt Bậc Thiên Trung Thiên, một mình qua lại ba cõi, ông Thiểm lúc ấy là thân Ta, còn quốc vương là A-nan, cha,của Thiểm là cha Ta hôm nay, bà mẹ ấy nay là Xá Diệu mẹ Ta, trời Đế Thích là Di-lặc. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Tương đương truyện Sāma; một trong những truyện hiếu đạo đư
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_005).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 5).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
+- Việt: Kinh Lục Độ Tập. (quyển 5).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -87,7 +87,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Ví như con rắn bỏ đi lớp da già cỗi, ví như cây cối rủ bỏ lá úa tàn, vị ấy sau khi buông bỏ các hành đã Niết Bàn tương tợ như ngọn lửa đã được dập tắt.</p>
 <p class="viet">Bậc Đạo Sư Paduma, đấng Chiến Thắng cao quý đã Niết Bàn tại tu viện Dhamma. Đã có sự phân tán xá-lợi từ xứ sở ấy đến khắp các nơi.</p>
 <p class="viet">Lịch sử đức Phật Paduma là phần thứ tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv10/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

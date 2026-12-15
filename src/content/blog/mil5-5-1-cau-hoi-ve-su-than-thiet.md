@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu kệ thứ nhất · Mil 5.5.1 Santhavapañha</div><div class="kinh-body">
 <p class="pali">‘Santhavato bhayaṁ jātaṁ, niketā jāyate rajo; Aniketamasanthavaṁ, etaṁ ve munidassanan’ti.</p>
 <p class="viet">“Sợ hãi sanh ra từ sự thân thiết, bụi bặm sanh ra từ nhà ở, không nhà ở không thân thiết, quả thật điều ấy là quan điểm của bậc hiền triết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cái thấy của bậc hiền trí: không nhà, không thân thiết.
@@ -60,7 +60,7 @@ Cái thấy của bậc hiền trí: không nhà, không thân thiết.
 <div class="kinh"><div class="kinh-head">Câu kệ thứ hai · Mil 5.5.1 Santhavapañha</div><div class="kinh-body">
 <p class="pali">‘vihāre kāraye ramme, vāsayettha bahussute’ti.</p>
 <p class="viet">“Và thêm nữa, Ngài đã nói rằng: ‘Nên cho xây dựng trú xá đẹp, nên thỉnh các bậc nghe nhiều (học rộng) ngụ tại nơi ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời khuyến khích người tại gia cúng dường trú xá.
@@ -70,7 +70,7 @@ Lời khuyến khích người tại gia cúng dường trú xá.
 <div class="kinh"><div class="kinh-head">Như con nai trong rừng · Mil 5.5.1 Santhavapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, āraññako migo araññe pavane caramāno nirālayo aniketo yathicchakaṁ sayati; evameva kho, mahārāja, bhikkhunā ‘santhavato bhayaṁ jātaṁ, niketā jāyate rajo. Aniketamasanthavaṁ, etaṁ ve munidassanan’ti cintetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như con nai, là loài thú rừng, trong khi lang thang ở rừng cây, rừng rậm, không chỗ ngụ, không nhà ở, thì ngủ (nơi nào) theo như ý thích, tâu đại vương, tương tợ y như thế vị tỳ khưu nên suy tư rằng: ‘Sợ hãi sanh ra từ sự thân thiết, bụi bặm sanh ra từ nhà ở, không nhà ở không thân thiết, quả thật điều ấy là quan điểm của bậc hiền triết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh con nai không chỗ ngụ, ngủ nơi nào tùy ý, là mẫu cho đời sống không bám víu.
@@ -80,7 +80,7 @@ Hình ảnh con nai không chỗ ngụ, ngủ nơi nào tùy ý, là mẫu cho �
 <div class="kinh"><div class="kinh-head">Lợi ích thứ nhất · Mil 5.5.1 Santhavapañha</div><div class="kinh-body">
 <p class="pali">‘vihāre kāraye ramme, vāsayettha bahussute’ti, taṁ dve atthavase sampassamānena bhagavatā bhaṇitaṁ. Katame dve? Vihāradānaṁ nāma sabbabuddhehi vaṇṇitaṁ anumataṁ thomitaṁ pasatthaṁ, taṁ te vihāradānaṁ datvā jātijarāmaraṇā parimuccissantīti. Ayaṁ tāva paṭhamo ānisaṁso vihāradāne.</p>
 <p class="viet">“điều ấy đã được đức Thế Tôn nói trong khi xem xét về hai lợi ích. Hai điều nào? Việc gọi là bố thí trú xá được tất cả chư Phật ngợi khen, đồng ý, tán dương, ca tụng rằng: ‘Những người ấy sau khi dâng cúng vật thí về trú xá ấy thì sẽ hoàn toàn giải thoát khỏi sanh-già-chết.’ Đây là lợi ích thứ nhất trong việc bố thí trú xá.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời khuyên xây trú xá nói với người thí, không nói với người xuất gia.
@@ -90,7 +90,7 @@ Lời khuyên xây trú xá nói với người thí, không nói với người
 <div class="kinh"><div class="kinh-head">Không biến chỗ ngụ thành nhà ở · Mil 5.5.1 Santhavapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ vihāre vijjamāne bhikkhuniyo byattasaṅketā bhavissanti, sulabhaṁ dassanaṁ dassanakāmānaṁ, anikete duddassanā bhavissantīti. Ayaṁ dutiyo ānisaṁso vihāradāne. Ime dve atthavase sampassamānena bhagavatā bhaṇitaṁ— ‘vihāre kāraye ramme, vāsayettha bahussute’ti, na tattha buddhaputtena ālayo karaṇīyo nikete”ti.</p>
 <p class="viet">“Còn có điều khác nữa, trong khi trú xá được hiện hữu thì các tỳ khưu ni sẽ có được nơi gặp gỡ các vị (tỳ khưu) có kinh nghiệm, đối với những người có ước muốn tiếp kiến thì việc tiếp kiến sẽ là việc dễ dàng đạt được, việc khó tiếp kiến sẽ xảy ra khi không có trú xứ. Đây là lợi ích thứ nhì trong việc bố thí trú xá. Trong khi xem xét về hai lợi ích này, đức Thế Tôn đã nói rằng: ‘Nên cho xây dựng trú xá đẹp, nên thỉnh các bậc nghe nhiều (học rộng) ngụ tại nơi ấy.’ Trong trường hợp ấy, người con trai của đức Phật không nên biến chỗ ngụ thành nhà ở.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết giữ cả hai lời: có trú xá, nhưng không có “nhà”. Xem [thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/).

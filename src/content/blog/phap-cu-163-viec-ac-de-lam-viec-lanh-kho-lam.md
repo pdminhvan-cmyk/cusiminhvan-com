@@ -37,12 +37,12 @@ Rời chỗ Phật, Đề-bà-đạt-đa gặp Tôn giả A-nan đang khất th�
     <p class="han">惡行危身，　　愚以為易；<br/>善最安身，　　愚以為難。</p>
     <p class="viet">Dễ làm các điều ác,<br/>Dễ làm tự hại mình.<br/>Còn việc lành, việc tốt,<br/>Thật tối thượng khó làm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Saṅghabhedaparisakkanavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Saṅghabhedaparisakkanavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0566a06).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ác hạnh nguy thân, ngu dĩ vi dị; thiện tối an thân, ngu dĩ vi nan.</em><br/>
 <strong>Nghĩa từ:</strong> 惡行 <em>ác hạnh</em> = việc làm xấu ác · 危 <em>nguy</em> = làm nguy hại · 身 <em>thân</em> = thân mình, bản thân · 愚 <em>ngu</em> = kẻ ngu · 以為 <em>dĩ vi</em> = lại cho là, tưởng là · 易 <em>dị</em> = dễ · 善 <em>thiện</em> = điều lành · 安 <em>an</em> = làm cho yên ổn · 難 <em>nan</em> = khó.</p>
@@ -73,6 +73,6 @@ Vì sao việc lành lại "khó"? Vì nó thường đi ngược dòng tham, s�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp163/en/sujato](https://suttacentral.net/dhp163/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Đề-bà-đạt-đa mưu phá hòa hợp Tăng (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; *Buddhist Legends*, E. W. Burlingame).

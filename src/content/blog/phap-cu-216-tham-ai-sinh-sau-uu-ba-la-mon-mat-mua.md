@@ -36,12 +36,12 @@ Lúa chín. Ông định hôm sau đi gọi thợ gặt. Nhưng ngay đêm ấy,
     <p class="pali">Taṇhāya jāyatī soko,<br/>taṇhāya jāyatī bhayaṁ;<br/>Taṇhāya vippamuttassa,<br/>natthi soko kuto bhayaṁ.</p>
     <p class="viet">Tham ái sinh sầu ưu,<br/>Tham ái sinh sợ hãi.<br/>Ai giải thoát tham ái,<br/>Không sầu, đâu sợ hãi?</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>(đang bổ sung - T 210 phẩm Hảo Hỷ 好喜品 chỉ có ba bài cho năm bài Pāli 212-216, chưa chắc bài nào ứng với Dhp 216; tạm để trống, không suy đoán.)</em><br/>
 <strong>Nghĩa từ (thuật ngữ Hán-Việt dùng trong bản dịch):</strong> 貪愛 <em>tham ái</em> = khát ái, lòng khao khát bám víu · 憂 <em>ưu</em> = sầu lo · 畏 <em>úy</em> = sợ hãi · 解脫 <em>giải thoát</em> = cởi bỏ trói buộc</p>
@@ -71,6 +71,6 @@ Cách Đức Phật kiên nhẫn ghé ruộng mỗi ngày cũng là một bài h
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp216/en/sujato](https://suttacentral.net/dhp216/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarabrāhmaṇavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

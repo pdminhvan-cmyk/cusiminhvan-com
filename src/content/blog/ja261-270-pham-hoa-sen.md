@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một đóa sen trắng vươn lên giữa đống g
 faq:
   - { q: "Ja 264 liên quan gì đến Trưởng Lão Tăng Kệ?", a: "SuttaCentral ghi Ja 264 (Vua Mahāpanāda) song song với Thag 2.22 của Tôn giả Bhaddaji, cùng tả tòa lâu đài của vua Panāda." }
   - { q: "Lời nói thế nào là ngọt ngào theo Ja 269?", a: "Theo bản Việt của Tỳ khưu Indacanda: có lời nói tử tế, cách nói khôn khéo, không cao ngạo, làm sáng tỏ ý nghĩa và Giáo Pháp. SuttaCentral ghi song song với Pháp Cú 363." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja261 đến ja270). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja261 đến ja270). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja261 đến ja270 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Hoa Sen (<span class="pali">Padumavagga</span>) là phẩm thứ hai của Nhóm Ba Kệ Ngôn, lấy tên theo Ja 261 (Bổn sanh Hoa Sen). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở phần 32-03, bài kệ số 388-417. Bản kể Chú giải của HT Thích Minh Châu và GS Trần Phương Lan cho phẩm này nằm ở hai trang: Ja 261-263 ở tập II ([tb5-15](http://budsas.net/uni/u-kinh-tieubo5/tb5-15.htm)), Ja 264-270 ở tập III ([tb6-01](http://budsas.net/uni/u-kinh-tieubo6/tb6-01.htm)).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Hoa Sen trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-15.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Hoa Sen](http://budsas.net/uni/u-kinh-tieubo5/tb5-15.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Hoa Sen
 
@@ -47,7 +47,7 @@ Mỗi chuyện trong Nhóm Ba Kệ Ngôn có ba bài kệ. Dưới đây là đ�
 <p class="viet">(388) "Giống như tóc và râu mỗi lần được cắt thì sẽ mọc lên, tương tự như vậy, cầu cho mũi của ông hãy mọc lại. Đã được thỉnh cầu, xin ông hãy cho hoa sen."</p>
 <p class="viet">(389) "Giống như vào mùa thu, hạt giống được gieo ở ruộng thì sẽ mọc lên, tương tự như vậy, cầu cho mũi của ông hãy mọc lại. Đã được thỉnh cầu, xin ông hãy cho hoa sen."</p>
 <p class="viet">(390) "Cả hai người này đều nói nhảm (nghĩ rằng): 'Ông ta sẽ cho các hoa sen.' Dầu họ đã nói hay không nói, không có việc mọc lại của cái mũi. Này bạn, tôi cầu xin các hoa sen. Đã được thỉnh cầu, xin ông hãy cho."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja261/pli/ms" target="_blank" rel="noopener">ja261:1.1-3.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja261/pli/ms" target="_blank" rel="noopener">ja261:1.1-3.6</a></span>
 </div></div>
 
 Ba người xin hoa sen, mỗi người một lời: hai người chúc mũi người giữ hồ mọc lại như tóc râu cắt rồi mọc, như hạt giống mùa thu. Người thứ ba thành thật: dù nói hay không, mũi cũng không mọc lại; tôi chỉ xin hoa sen. Bài kệ cho thấy lời nói thật đáng quý hơn lời nịnh không có thật.
@@ -59,7 +59,7 @@ Ba người xin hoa sen, mỗi người một lời: hai người chúc mũi ng�
 <p class="viet">(391) "Nếu có được bàn tay mềm mại, và có được con voi đã khéo được huấn luyện, trời tối, và có thể mưa, như vậy chắc chắc khi ấy là có thể."</p>
 <p class="viet">(392) "Các nàng ấy có lối nói mềm mỏng, không hề biết đủ, tựa như dòng sông, khó làm cho tràn đầy, các nàng ấy (sẽ) đọa (địa ngục); sau khi biết được điều ấy, nên lánh xa các nàng."</p>
 <p class="viet">(393) "Các nàng hầu hạ người nào, dầu do sự mong muốn hay vì tài sản, các nàng thiêu hủy người ấy một cách mau chóng, tựa như ngọn lữa đốt cháy nhiên liệu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja262/pli/ms" target="_blank" rel="noopener">ja262:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja262/pli/ms" target="_blank" rel="noopener">ja262:1.1-3.4</a></span>
 </div></div>
 
 Kệ đầu kể những điều kiện "có thể" cho một cuộc hẹn: bàn tay mềm, con voi thuần, trời tối và mưa. Hai kệ sau răn về các nàng: lời mềm mỏng mà không biết đủ như dòng sông khó đầy, thiêu người mau chóng như lửa đốt củi; biết vậy nên lánh xa.
@@ -71,7 +71,7 @@ Kệ đầu kể những điều kiện "có thể" cho một cuộc hẹn: bàn
 <p class="viet">(394) "Sau khi tự mình đi đến bằng thần thông ở mặt nước không bị xao động, sau khi đi đến sự giao tiếp với phụ nữ, ngài chìm xuống đại dương."</p>
 <p class="viet">(395) "Có sức quyến rũ, có nhiều xảo trá, có sự làm tổn hại Phạm hạnh, các nàng ấy (sẽ) đọa (địa ngục); sau khi biết được điều ấy, nên lánh xa các nàng."</p>
 <p class="viet">(396) "Các nàng hầu hạ người nào, dầu do sự mong muốn hay vì tài sản, các nàng thiêu hủy người ấy một cách mau chóng, tựa như ngọn lữa đốt cháy nhiên liệu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja263/pli/ms" target="_blank" rel="noopener">ja263:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja263/pli/ms" target="_blank" rel="noopener">ja263:1.1-3.4</a></span>
 </div></div>
 
 Kệ đầu nói người đã tự đi trên mặt nước bằng thần thông, vì giao tiếp với phụ nữ mà chìm xuống đại dương. Hai kệ sau (kệ thứ ba giống hệt kệ cuối Ja 262) răn rằng sự quyến rũ làm tổn hại Phạm hạnh. Tên Pāḷi Mahāsaṅgīti: <span class="pali">Cūḷapalobhanajātaka</span>.
@@ -83,7 +83,7 @@ Kệ đầu nói người đã tự đi trên mặt nước bằng thần thông
 <p class="viet">(397) "Vị vua ấy tên là Paṇāda, tòa lâu đài của vị ấy có nhiều màu sắc đẹp, chiều ngang 16 tầm tên bắn, chiều cao đã là 16 phần."</p>
 <p class="viet">(398) "Một trăm tầng lầu gồm một ngàn đơn vị, được trang hoàng cờ xí và làm bằng ngọc lục. Tại nơi ấy, sáu ngàn vũ công đã nhảy múa ở bảy địa điểm."</p>
 <p class="viet">(399) "Khi ấy, điều này đã là như vậy, giống như Bhaddaji nói. Khi ấy, ta đã là Thiên Chủ Sakka, người làm công việc phục dịch cho ngươi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja264/pli/ms" target="_blank" rel="noopener">ja264:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja264/pli/ms" target="_blank" rel="noopener">ja264:1.1-3.4</a></span>
 </div></div>
 
 Hai kệ đầu tả tòa lâu đài của vua Panāda: cao rộng, một trăm tầng, cờ xí, ngọc lục, sáu ngàn vũ công nhảy múa ở bảy chỗ. Kệ thứ ba là lời xác nhận: "điều này đã là như vậy, giống như Bhaddaji nói", và người nói đã là Thiên Chủ Sakka phục dịch cho người ấy. SuttaCentral ghi song song với [Thag 2.22](/blog/thag2-21-30-nhom-hai-pham-thu-ba/) của Tôn giả Bhaddaji.
@@ -95,7 +95,7 @@ Hai kệ đầu tả tòa lâu đài của vua Panāda: cao rộng, một trăm 
 <p class="viet">(400) "Sau khi nhìn thấy những mũi tên đã được bắn ra bằng lực đẩy của những cây cung, và những thanh gươm sắc bén có bôi dầu đã được nắm chặt, trong sự hiểm nguy khi thần chết hiện diện ấy, tại sao ông đã không có trạng thái khiếp đảm?"</p>
 <p class="viet">(401) "Sau khi nhìn thấy những mũi tên đã được bắn ra bằng lực đẩy của những cây cung, và những thanh gươm sắc bén có bôi dầu đã được nắm chặt, trong sự hiểm nguy khi thần chết hiện diện ấy, tôi đã có được sự hân hoan bao la và cao cả."</p>
 <p class="viet">(402) "Với niềm hân hoan sanh khởi, tôi đây đã khuất phục những kẻ thù. Ngay trước đó, mạng sống đã được tôi buông bỏ. Bởi vì trong khi không thể hiện sự bám víu vào mạng sống, người dũng sĩ có thể thực hiện phận sự dũng sĩ bất cứ lúc nào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja265/pli/ms" target="_blank" rel="noopener">ja265:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja265/pli/ms" target="_blank" rel="noopener">ja265:1.1-3.4</a></span>
 </div></div>
 
 Câu hỏi: giữa mũi tên bắn tới, gươm bén đã tuốt, cái chết kề bên, sao ông không khiếp đảm? Người dũng sĩ đáp: chính lúc ấy tôi được niềm hân hoan lớn, nhờ đó khuất phục kẻ thù, vì mạng sống đã buông từ trước; người còn bám mạng sống thì không làm được phận sự dũng sĩ.
@@ -107,7 +107,7 @@ Câu hỏi: giữa mũi tên bắn tới, gươm bén đã tuốt, cái chết k
 <p class="viet">(403) "Người tình khiến mẹ ốm o, vàng vọt, lý do khiến thức ăn không còn được ưa thích, người tình ấy đã đi đến, vì sao giờ đây mẹ lại thoái lui?"</p>
 <p class="viet">(404) "Vả lại, nếu ngay từ lúc đầu, điều gọi là sự thân mật sanh khởi, thì danh dự của hàng phụ nữ bị mất mát, này con, vì thế mẹ đã thoái lui."</p>
 <p class="viet">(405) "Người nữ nào không ưa thích người nam sanh ở gia tộc của những người có danh tiếng đã đi đến (với mình), thì sẽ sầu muộn thời gian dài, tựa như con lừa cái Kundalī và con ngựa Vātagga."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja266/pli/ms" target="_blank" rel="noopener">ja266:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja266/pli/ms" target="_blank" rel="noopener">ja266:1.1-3.4</a></span>
 </div></div>
 
 Người con hỏi vì sao mẹ ốm o vì người tình, nay người tình đến lại lánh đi. Người mẹ đáp: nếu thân mật ngay từ đầu thì danh dự phụ nữ mất. Bài kệ thứ ba lại nói người nữ không nhận người nam danh giá đã tìm đến thì sẽ sầu muộn lâu, như lừa cái Kundalī với ngựa Vātagga.
@@ -119,7 +119,7 @@ Người con hỏi vì sao mẹ ốm o vì người tình, nay người tình đ
 <p class="viet">(406) "Con thú có màu vàng sẫm, có cặp mắt lồi ra, có lớp vỏ bằng xương, sống trong nước, không có lông. Bị nó chế ngự, tôi khóc lóc một cách thảm thương, Nàng chớ bao giờ từ bỏ tôi, người sánh bằng mạng sống của nàng."</p>
 <p class="viet">(407) "Chàng ơi, thiếp sẽ không từ bỏ chàng, hỡi chàng voi với sự suy nhược ở tuổi sáu mươi. Khắp bốn phương ở trên trái đất, chàng là người vô cùng yêu quý của thiếp."</p>
 <p class="viet">(408) "Trong số các con cua ở biển cả, ở sông Gaṅgā, và sông Nammadā, ngài là loài thủy tộc hạng nhất, xin ngài hãy phóng thích người chồng của thiếp, kẻ đang khóc lóc (van xin cho chồng)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja267/pli/ms" target="_blank" rel="noopener">ja267:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja267/pli/ms" target="_blank" rel="noopener">ja267:1.1-3.4</a></span>
 </div></div>
 
 Con voi bị con cua (con thú có mắt lồi, vỏ bằng xương, sống trong nước) kẹp, khóc xin vợ đừng bỏ. Voi cái hứa không bỏ chồng đã sáu mươi tuổi, rồi quay sang xin con cua, bậc nhất trong loài thủy tộc, thả chồng mình. Ba bài kệ về lòng chung thủy.
@@ -131,7 +131,7 @@ Con voi bị con cua (con thú có mắt lồi, vỏ bằng xương, sống tron
 <p class="viet">(409) "Gã này hẳn nhiên đã được công nhận là hạng nhất trong tất cả bọn này. Trí tuệ của gã là như thế này, còn các gã khác sẽ là cái gì nữa đây?"</p>
 <p class="viet">(410) "Thưa Bà-la-môn, ngài không biết rõ nên mới chê bai như vậy. Không nhìn thấy cái rễ, làm thế nào có thể biết được cây đã phát triển như thế nào?"</p>
 <p class="viet">(411) "Ta không chê bai ngươi và những con khỉ khác ở trong rừng. Chính đức vua Vissasena mới đáng chê trách, vì ngài sử dụng những kẻ trồng cây (như các ngươi)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja268/pli/ms" target="_blank" rel="noopener">ja268:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja268/pli/ms" target="_blank" rel="noopener">ja268:1.1-3.4</a></span>
 </div></div>
 
 Người Bà-la-môn chê: con khỉ được công nhận đứng đầu mà trí tuệ như thế, bọn khác còn ra sao. Khỉ đáp: không thấy rễ, sao biết cây đã mọc thế nào. Bài kệ thứ ba: ta không chê bầy khỉ, chính vua Vissasena đáng chê vì giao việc trồng cây cho chúng. Giao việc sai người thì lỗi ở người giao.
@@ -143,7 +143,7 @@ Người Bà-la-môn chê: con khỉ được công nhận đứng đầu mà tr
 <p class="viet">(412) "Người được thành tựu sắc đẹp, có giọng nói du dương, có dáng vẻ đáng yêu, nhưng có lời nói thô lỗ thì không được yêu mến ở đời này và đời khác."</p>
 <p class="viet">(413) "Chẳng phải mẹ nhìn thấy con chim cu cu đen đủi, có màu sắc xấu xí, lốm đốm các chấm hạt mè, được yêu mến bởi nhiều sinh vật nhờ vào tiếng kêu êm dịu."</p>
 <p class="viet">(414) "Vì thế, nên có lời nói tử tế, có cách nói khôn khéo, không cao ngạo, làm sáng tỏ ý nghĩa và Giáo Pháp; lời nói của vị ấy là ngọt ngào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja269/pli/ms" target="_blank" rel="noopener">ja269:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja269/pli/ms" target="_blank" rel="noopener">ja269:1.1-3.4</a></span>
 </div></div>
 
 Người đẹp mà lời nói thô lỗ thì không được yêu mến ở đời này và đời khác; con chim cu cu đen đủi được nhiều loài yêu vì tiếng kêu êm dịu. Bài kệ thứ ba: nên nói tử tế, khôn khéo, không cao ngạo, làm sáng tỏ ý nghĩa và giáo pháp, lời ấy là ngọt ngào; SuttaCentral ghi song song với [Pháp Cú 363](/blog/phap-cu-363-loi-le-diu-ngot-ngao/). Xem thêm [chánh ngữ](/tra-cuu/chanh-ngu/).
@@ -155,7 +155,7 @@ Người đẹp mà lời nói thô lỗ thì không được yêu mến ở đ�
 <p class="viet">(415) "Nghe nói chim cú được các bà con lập làm chúa tể, nếu được bà con cho phép, tôi xin phát biểu một lời."</p>
 <p class="viet">(416) "Này bạn, hãy nói, bạn được phép nói lời có ý nghĩa và thật sự hợp lý lẽ, bởi vì còn có những con chim còn trẻ, có trí tuệ, sáng láng."</p>
 <p class="viet">(417) "Sự việc trọng đại của các vị không làm tôi vui thích, là việc phong vương cho chim cú. Hãy nhìn xem khuôn mặt của gã khi không giận dữ, khi giận dữ gã sẽ làm thế nào?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja270/pli/ms" target="_blank" rel="noopener">ja270:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja270/pli/ms" target="_blank" rel="noopener">ja270:1.1-3.4</a></span>
 </div></div>
 
 Bầy chim định lập chim cú làm vua. Một con chim xin phép nói một lời, được cho phép nói điều có ý nghĩa và hợp lý. Nó nói: tôi không vui việc phong vương cho chim cú; hãy nhìn mặt nó khi không giận, khi giận nó sẽ ra sao.

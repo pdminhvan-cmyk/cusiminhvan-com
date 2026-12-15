@@ -69,7 +69,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Nên lui tới các chỗ trú ngụ xa vắng. Nên thực hành việc thoát khỏi các sự ràng buộc. Nếu không đạt được sự thích thú tại nơi ấy, thì nên sống ở hội chúng, bản thân được bảo vệ, có niệm.”</p>
 <p class="viet">Đại đức trưởng lão Mahācunda đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahācunda.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Mahācunda nêu chuỗi: muốn nghe làm tăng nghe, nghe làm tăng [tuệ](/tra-cuu/tue-panna/), tuệ biết ý nghĩa, ý nghĩa đem lại an lạc. Câu thứ hai khuyên sống nơi xa vắng; nếu không vui ở đó thì sống trong hội chúng, giữ mình, có niệm.
@@ -82,7 +82,7 @@ Tôn giả Mahācunda nêu chuỗi: muốn nghe làm tăng nghe, nghe làm tăng
 <p class="viet">Người làm hành động nào, tốt lành hoặc xấu xa, (sẽ) là người thừa tự của chính điều ấy, của chính hành động mà họ tạo ra.”</p>
 <p class="viet">Đại đức trưởng lão Jotidāsa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Jotidāsa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Jotidāsa nói người áp bức kẻ khác sẽ phải gánh chịu y như thế, vì nghiệp không mất. Ai làm việc tốt hay xấu đều là người thừa tự của chính việc mình làm.
@@ -95,7 +95,7 @@ Tôn giả Jotidāsa nói người áp bức kẻ khác sẽ phải gánh chịu
 <p class="viet">Và trong khi làm các hành động xấu xa, kẻ ngu không thấu hiểu, về sau có sự đắng cay cho gã, bởi vì quả thành tựu của việc ấy là xấu xa.”</p>
 <p class="viet">Đại đức trưởng lão Heraññakāni đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Heraññakāni.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Heraññakāni nhắc ngày đêm trôi mau, tuổi thọ cạn dần như nước suối nhỏ. Kẻ ngu làm ác mà không biết, về sau gặt quả đắng. Câu sau gần ý [Pháp Cú 136](/blog/phap-cu-136-ke-ngu-bi-nghiep-minh-thieu-dot-nhu-lua/).
@@ -108,7 +108,7 @@ Tôn giả Heraññakāni nhắc ngày đêm trôi mau, tuổi thọ cạn dần
 <p class="viet">Nên sống với các bậc sáng suốt, sống tách ly, thánh thiện, có bản tính cương quyết, chứng thiền, thường xuyên có sự nỗ lực tinh tấn.”</p>
 <p class="viet">Đại đức trưởng lão Somacitta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Somacitta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Somamitta ví người đi với kẻ biếng nhác như leo lên khúc gỗ nhỏ giữa biển, cùng chìm. Nên sống với bậc sáng suốt, sống tách ly, chứng thiền, tinh tấn. Cùng ý chọn bạn như [Iti 78](/blog/iti78-kinh-hoi-tu-theo-gioi/).
@@ -121,7 +121,7 @@ Tôn giả Somamitta ví người đi với kẻ biếng nhác như leo lên kh�
 <p class="viet">Vậy kẻ ấy có lợi ích gì với con người, hoặc với con người đã được sanh ra? Nên đi, sau khi rời bỏ con người ấy, kẻ đã quấy rầy nhiều người.”</p>
 <p class="viet">Đại đức trưởng lão Sabbamitta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sabbamitta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sabbamitta thấy con người vướng víu, lệ thuộc, quấy rầy lẫn nhau; vậy nên rời bỏ những ràng buộc ấy mà đi.
@@ -134,7 +134,7 @@ Tôn giả Sabbamitta thấy con người vướng víu, lệ thuộc, quấy r�
 <p class="viet">Đúng vậy, kẻ nào ngu xuẩn, không biết, rồi tạo ra mầm tái sanh, còn tiếp tục đi đến khổ đau nhiều lần nữa. Vì thế, trong khi biết (vậy) không nên tạo ra mầm tái sanh. Mong rằng tôi chớ nằm xuống thêm lần nữa, với đầu bị vỡ tan.”</p>
 <p class="viet">Đại đức trưởng lão Mahākāḷa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahākāḷa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Mahākāḷa kể hình ảnh người đàn bà Kāḷī ở bãi thiêu bẻ gãy tay chân, đầu của xác chết. Ngài rút ra bài học: kẻ ngu tạo mầm tái sanh thì còn khổ mãi; mong mình không còn nằm xuống với cái đầu vỡ như thế.
@@ -147,7 +147,7 @@ Tôn giả Mahākāḷa kể hình ảnh người đàn bà Kāḷī ở bãi th
 <p class="viet">Sau khi biết được điều bất lợi này, (biết được) nỗi sợ hãi lớn lao trong các sự tôn vinh, vị tỳ khưu, có sự nhận lãnh ít ỏi, không bị tham đắm, đi du hành, có niệm.”</p>
 <p class="viet">Đại đức trưởng lão Tissa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Tissa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.17/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Tissa thấy vị sư có nhiều lợi lộc dễ bị ganh tỵ. Thấy nỗi nguy trong sự tôn vinh, vị tỳ khưu nhận ít, không tham đắm, du hành có niệm.
@@ -160,7 +160,7 @@ Tôn giả Tissa thấy vị sư có nhiều lợi lộc dễ bị ganh tỵ. Th
 <p class="viet">Có sự nỗ lực tinh tấn, có bản tính cương quyết, thường xuyên có sự ra sức vững chãi, sau khi từ bỏ niềm vui ở thế gian, các vị thích thú với niềm vui trong Giáo Pháp.”</p>
 <p class="viet">Đại đức trưởng lão Kimbila đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kimbila.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.18/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kimila (bản Việt ghi Kimbila) nhớ các người con dòng Sakya ở rừng Pācīnavaṁsa bỏ của cải, vui với vật khất thực, tinh tấn và vui trong Giáo Pháp. Câu kệ một câu của Ngài ở [Thag 1.111-1.120](/blog/thag1-111-120-nhom-mot-pham-thu-muoi-hai/) (Thag 1.118).
@@ -173,7 +173,7 @@ Tôn giả Kimila (bản Việt ghi Kimbila) nhớ các người con dòng Sakya
 <p class="viet">Nhờ vào đức Phật, vị thân quyến của mặt trời, vị thiện xảo về phương pháp, sau khi thực hành theo đúng đường lối, tôi đã đưa tâm ra khỏi hữu.”</p>
 <p class="viet">Đại đức trưởng lão Nanda đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nanda.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.19/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nanda tự nhận từng mê trang sức, kiêu căng, khổ vì dục do tác ý sai; nhờ Đức Phật, bậc khéo phương pháp, Ngài đưa tâm ra khỏi hữu. Chuyện này được kể trong [Kinh Nanda (Ud 3.2)](/blog/ud3-2-kinh-nanda/).
@@ -188,7 +188,7 @@ Tôn giả Nanda tự nhận từng mê trang sức, kiêu căng, khổ vì dụ
 <p class="viet">Kệ ngôn của trưởng lão Sirimā.</p>
 <p class="viet">Phẩm thứ nhì.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Cunda, vị Jotidāsa, và vị trưởng lão Heraññakāni, vị Somamitta, vị Sabbamitta, vị Kāla, vị Tissa và vị Kimbila, vị Nanda, và luôn cả vị Sirimā là mười vị trưởng lão có đại thần lực.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.20/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.20/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.20/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.20/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sirima nói lời khen chê của người khác không làm nên giá trị: tâm chưa định thì khen cũng sai, tâm đã khéo định thì chê cũng sai.

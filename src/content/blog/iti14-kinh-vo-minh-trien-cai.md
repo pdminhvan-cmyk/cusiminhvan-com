@@ -12,8 +12,8 @@ heroAlt: "Một người đội mũ miện đứng nơi khung cửa vòm, nhìn 
 faq:
   - { q: "Iti 14 nói triền cái nào là nặng nhất?", a: "Vô minh. Đức Phật nói Ngài không thấy triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh triền cái." }
   - { q: "Iti 14 có kinh tương đương không?", a: "Theo SuttaCentral có MA141 (đã có trên site), SN 3.17, SN 45.141-148, SA 1239, T765.1 và SF100." }
-  - { q: "Iti 14 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti14"
+  - { q: "Iti 14 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti14"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Không có một pháp khác,<br/>Quần sanh bị bao phủ,<br/>Ngày đêm chạy lưu chuyển,<br/>Như bao phủ bởi si<br/>Và ai đoạn diệt si,<br/>Ðâm thủng khối u ám,<br/>Họ không lưu chuyển nữa,<br/>Trong họ, nhân không còn.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti14/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

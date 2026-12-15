@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "quán vô lượng thọ", "t365", "tịnh nghiệ
 work: "Phật Thuyết Quán Vô Lượng Thọ Phật Kinh (佛說觀無量壽佛經)"
 heroImage: "/images/posts/quan-vo-luong-tho-02-hero-v1.webp"
 heroAlt: "Tịnh nghiệp tam phước và 16 phép quán — chữ Hán 淨業三福, mặt trời lặn"
-source: "CBETA, T12, no. 365 (Cương-lương-da-xá dịch) · Bản Việt: HT. Thích Trí Tịnh dịch, trên rongmotamhon.net · Pāli AN 6.10: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T12, no. 365 (Cương-lương-da-xá dịch) · Bản Việt: HT. Thích Trí Tịnh dịch · Pāli AN 6.10: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -22,7 +22,7 @@ Tên kinh có chữ "quán" (<span class="han">觀</span>): nhìn kỹ, quán t�
 
 Điểm đáng chú ý nhất về cấu trúc: kinh **không mở đầu bằng phép quán** mà bằng đạo đức. Ba phước được nói trước, như nền móng.
 
-Bản Việt trích là của **HT. Thích Trí Tịnh** (rongmotamhon.net).
+Bản Việt trích là của **HT. Thích Trí Tịnh**.
 
 ## Ba phước: nền móng của tịnh nghiệp
 
@@ -34,14 +34,14 @@ Bản Việt trích là của **HT. Thích Trí Tịnh** (rongmotamhon.net).
 <p class="viet">Một là hiếu nuôi cha mẹ, kính thờ bực Sư Trưởng, có tâm nhơn từ chẳng giết hại và tu tập mười nghiệp lành.</p>
 <p class="viet">Hai là thọ trì Tam Quy y, đầy đủ các cấm giới và chẳng phạm oai nghi.</p>
 <p class="viet">Ba là phát tâm Bồ Ðề, sâu tin nhơn quả, đọc tụng Kinh điển Ðại Thừa và khuyên dạy sách tiến người tu hành. Ba sự như vậy gọi là tịnh nghiệp.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c04–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c04–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ba phước là chánh nhân tịnh nghiệp của chư Phật ba đời - T0365</div><div class="kinh-body">
 <p class="han">佛告韋提希：「汝今知不？此三種業，乃是過去、未來、現在三世諸佛淨業正因。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo vi đề hy: “Nhữ kim tri bất? Thử tam chủng nghiệp, nãi thị quá khứ, vị lai, hiện tại tam thế chư Phật tịnh nghiệp chánh nhân.”</p>
 <p class="viet">Nầy Vi Ðề Hi! Nay bà có biết chăng? Ba tịnh nghiệp ấy là chánh nhơn tịnh nghiệp của tam thế chư Phật quá khứ, vị lai, hiện tại.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c13–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c13–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ba phước, đọc theo thứ tự:
@@ -58,14 +58,14 @@ Ba phước, đọc theo thứ tự:
 <p class="han">佛告韋提希：「汝是凡夫，心想羸劣，未得天眼，不能遠觀；諸佛如來有異方便，令汝得見。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo vi đề hy: “Nhữ thị phàm phu, tâm tưởng luy liệt, vị đắc thiên nhãn, bất năng viễn quán; chư Phật Như Lai hữu dị phương tiện, lệnh nhữ đắc kiến.”</p>
 <p class="viet">Ðức Phật bảo Vi Ðề Hi:" Bà là phàm phu, tâm tưởng yếu kém, chưa được thiên nhãn chẳng thể thấy được xa. Chư Phật Như Lai có phương tiện lạ khiến bà được thấy".</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c22–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c22–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vi-đề-hy hỏi cho chúng sinh đời sau - T0365</div><div class="kinh-body">
 <p class="han">時韋提希白佛言：「世尊！如我今者，以佛力故見彼國土。若佛滅後，諸眾生等，濁惡不善，五苦所逼，云何當見阿彌陀佛極樂世界？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời vi đề hy bạch Phật ngôn: “Thế Tôn! Như ngã kim giả, dĩ Phật lực cố kiến bỉ quốc thổ. Nhược Phật diệt hậu, chư chúng sanh đẳng, trọc ác bất thiện, ngũ khổ sở bức, vân hà đương kiến a di đà Phật cực lạc thế giới?”</p>
 <p class="viet">Vi Ðề Hi bạch Phật rằng:" Bạch đức Thế Tôn! Như hôm nay tôi nhờ oai lực của đức Phật Thế Tôn mà được thấy quốc độ Cực Lạc ấy. Nếu sau khi đức Phật Thế Tôn diệt độ, các chúng sanh trược ác, bất thiện, bị ngũ khổ bức ngặt, họ làm thế nào có thể được thấy A Di Ðà Phật Cực Lạc Thế Giới?".</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c24–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c24–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đức Phật nói thẳng: Vi-đề-hy là phàm phu, chưa có thiên nhãn, không thể tự thấy xa. Vi-đề-hy hỏi lại một câu rất rộng lòng: hôm nay con nhờ sức Phật mà thấy, nhưng sau khi Phật diệt độ, chúng sinh "trược ác bất thiện, bị năm khổ bức bách" thì làm sao thấy được? Mười sáu phép quán là câu trả lời cho **người đời sau**, không chỉ cho riêng bà.
@@ -78,7 +78,7 @@ Ba phước, đọc theo thứ tự:
 <p class="viet">Ðức Phật bảo Vi Ðề Hi:" Bà và chúng sanh nên phải chuyên tâm buộc niệm một chỗ, tưởng nơi phương Tây. Tưởng niệm thế nào?</p>
 <p class="viet">Tất cả chúng sanh, những người có mắt sáng mà chẳng phải là kẻ sanh manh, thì đều thấy mặt nhựt lặn cả.</p>
 <p class="viet">Phàm người tu tập quán tưởng nên phát khởi tưởng niệm, ngồi quay thẳng hướng về phía Tây, quán kỹ chỗ mặt nhựt sắp lặn, khiến tâm niệm trụ vững chuyên tưởng nhớ chẳng dời. Thấy mặt nhựt sắp lặn, dạng như mặt trống đồng treo. Ðã thấy mặt nhựt rồi, nhắm mắt mở mắt đều khiến phải sáng tỏ. Ðây là nhựt tưởng, gọi là pháp quán ban đầu.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c27–342a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c27–342a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Phép quán đầu tiên rất đơn giản và rất cụ thể: ngồi ngay ngắn quay về phía tây, nhìn kỹ mặt trời sắp lặn "như cái trống treo", giữ hình ảnh ấy cho đến khi nhắm mắt hay mở mắt đều thấy rõ. Kinh nói điều kiện duy nhất là có mắt sáng, không phải người mù từ lúc sinh: tức là ai cũng bắt đầu được.
@@ -121,7 +121,7 @@ Có hai điều đáng để ý về trình tự:
 <p class="viet">Người muốn tưởng đức Phật ấy trước nên tưởng hình tượng. Thấy một bửu tượng màu như vàng diêm phù đàn ngồi trên hoa tòa kia. Thấy tượng Phật ngồi rồi, tâm nhãn được khai thông, tỏ rõ phân minh thấy quốc độ Cực Lạc thất bửu trang nghiêm, đất báu, ao báu, cây báu bày hàng. Màn lưới báu cõi Trời giăng che phía trên, các màn lưới báu đầy khắp hư không, thấy sự như vậy khiến rất rõ ràng, như thấy trong lòng bàn tay. Thấy sự ấy rồi, lại nên tưởng một hoa sen lớn ở bên tả tượng Phật như trước không khác. Rồi lại tưởng một hoa sen lớn như trước ở bên hữu tượng Phật. Rồi tưởng một tượng Quán Thế Âm Bồ tát ngồi tòa sen bên tả, cũng kim sắc như trước. Rồi tưởng tượng Ðại Thế Chí Bồ tát ngồi hoa sen bên hữu. Lúc pháp tưởng này thành rồi, tượng Phật và tượng Bồ tát đều phóng ánh sáng. Ánh sáng ấy kim sắc chiếu những bửu thọ. Dưới mỗi mỗi bửu thọ đều có ba tòa hoa sen, tượng Phật và hai tượng Bồ tát ngồi trên ấy như vậy khắp cả quốc độ Cực Lạc.</p>
 <p class="viet">Lúc pháp tưởng này đã thành, hành giả nên nghe nước chảy, ánh sáng, các bửu thọ, những chim cưu, nhạn, uyên ương, đều diễn nói diệu pháp, lúc xuất định, lúc nhập định luôn nghe diệu pháp. Pháp được nghe trong định, lúc xuất định nhớ giữ chẳng bỏ, phải khế hiệp với lời trong Kinh. Nếu chẳng hiệp thì gọi là vọng tưởng. Nếu hiệp thì gọi là thô tưởng thấy Cực Lạc thế giới.</p>
 <p class="viet">Ðây là tưởng tượng, gọi là pháp quán thứ tám. Quán pháp này trừ được vô lượng ức kiếp tội sanh tử. Nơi thân hiện tại được niệm Phật tam muội”.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 343a18–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 343a18–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu <span class="han">是心作佛，是心是佛</span> đã được nhiều tông phái giảng theo nhiều cách. Đọc sát văn bản: kinh nói khi tâm tưởng Phật thì "tâm ấy tức là ba mươi hai tướng, tám mươi tùy hình hảo", và "biển chánh biến tri của chư Phật từ tâm tưởng sinh". Tức là hình ảnh Phật trong phép quán **không ở ngoài tâm người quán**; người quán đang tự rèn tâm mình theo hình ảnh của sự giác ngộ.
@@ -171,7 +171,7 @@ Kinh Nikāya có một pháp gần với điều này: **tùy niệm Phật** (*
 
 ## Nguồn tham khảo
 
-- **Hán văn T365:** CBETA, T12, no. 365, 佛說觀無量壽佛經, 宋 畺良耶舍譯, p. 341c–343b — <a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0365_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T365:** HT. Thích Trí Tịnh dịch, "Kinh Quán Vô Lượng Thọ Phật", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
-- **Pāli AN 6.10:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/an6.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/an6.10</a>; bản Việt HT. Thích Minh Châu, Kinh Tăng Chi Bộ.
+- **Hán văn T365:** CBETA, T12, no. 365, 佛說觀無量壽佛經, 宋 畺良耶舍譯, p. 341c–343b — <a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T365:** HT. Thích Trí Tịnh dịch, "Kinh Quán Vô Lượng Thọ Phật", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
+- **Pāli AN 6.10:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/an6.10/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tăng Chi Bộ.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

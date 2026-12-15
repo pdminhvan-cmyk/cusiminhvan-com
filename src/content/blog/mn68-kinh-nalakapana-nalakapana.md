@@ -255,5 +255,5 @@ Phần [Chú giải](/tra-cuu/lau-hoac/) Pāḷi (Papañcasūdanī) có kể m�
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn68/vi/minh_chau](https://suttacentral.net/mn68/vi/minh_chau)
 - English — Bhikkhu Sujato, <span class="deva" lang="pi-Deva">अत् नळकपान</span> *At Naḷakapāna*: [suttacentral.net/mn68/en/sujato](https://suttacentral.net/mn68/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn68](https://suttacentral.net/mn68) (API parallels, tra ngày 25/10/2026)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Việt — Kinh số 68, giải thích Kinh Naḷakapāna: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-68-giai-thich-kinh-na%e1%b8%b7akapana.html) (bài này chỉ dẫn phần nhân duyên tên gọi và các lý do "bức bách"; không trích nội dung Chú giải vào khối chánh tạng).
-- Chú Giải Trung Bộ Kinh, bản Việt (trọn bộ): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải Trung Bộ (Papañcasūdanī), bản Việt — Kinh số 68, giải thích Kinh Naḷakapāna: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-68-giai-thich-kinh-na%e1%b8%b7akapana.html) (bài này chỉ dẫn phần nhân duyên tên gọi và các lý do "bức bách"; không trích nội dung Chú giải vào khối chánh tạng).
+- Chú Giải Trung Bộ Kinh, bản Việt (trọn bộ): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).

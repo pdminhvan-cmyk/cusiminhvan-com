@@ -13,7 +13,7 @@ faq:
   - { q: "Câu kệ \"Bên trên, bên dưới, khắp mọi nơi\" lấy từ đâu?", a: "Câu kệ này có trong Phật Tự Thuyết Ud 7.1 (Kinh Lakuṇḍakabhaddiya Thứ Nhất): vị đã giải thoát bên trên, bên dưới, khắp mọi nơi, không nhận thấy \"Tôi là cái này\", đã vượt qua dòng lũ. Bản Việt Tam Tạng Chỉ Nam chú xem câu kệ đầy đủ ở trang 35." }
   - { q: "Ba hạng Nhập Lưu là gì?", a: "Theo sách: người hiểu nhanh (quyền sắc bén) là vị Nhất Chủng; người hiểu chậm là vị Gia Gia; người cần được dẫn dắt là vị Tối Đa Bảy Lần. Cả ba đều chứng Quả Nhập Lưu sau khi đạt lãnh vực của việc thấy." }
   - { q: "Người có tưởng đã đạt mà chưa đạt thì sao?", a: "Sách gọi đó là ngã mạn thái quá: định của người ấy còn liên quan vật chất, do người tầm thường tập luyện, chưa phải định của bậc Thánh." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bên trên là gì? · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha kiṁ uddhaṁ nāma? Yaṁ ito uddhaṁ bhavissati anāgāmī, idaṁ uddhaṁ.</p>
 <p class="viet">"Ở đấy, cái gì gọi là bên trên? Cái nào từ đây trở lên sẽ là tương lai, đây là bên trên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kế: bên dưới là cái đã vượt qua, quá khứ. Hai chiều thời gian ứng với hai quan điểm: thường kiến bám quá khứ, đoạn kiến về tương lai. Xem mục "Chỗ khác nhau" về chữ "tương lai".
@@ -56,7 +56,7 @@ Câu kế: bên dưới là cái đã vượt qua, quá khứ. Hai chiều thờ
 <div class="kinh"><div class="kinh-head">Không thấy "Tôi là cái này" · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">“Ayamahamasmī”ti na samanupassati. Tassa diṭṭhāsavā pahānaṁ gacchanti.</p>
 <p class="viet">"Vị không nhận thấy: ‘Tôi là cái này’ thì các tà kiến lậu của vị ấy đi đến dứt bỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Tôi là cái này" (ayamahamasmi) là cách nhìn của [thân kiến](/tra-cuu/than-kien/); tà kiến lậu là một trong bốn [lậu hoặc](/tra-cuu/lau-hoac/).
@@ -66,7 +66,7 @@ Câu kế: bên dưới là cái đã vượt qua, quá khứ. Hai chiều thờ
 <div class="kinh"><div class="kinh-head">Ba sự ràng buộc do thấy · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">“Ayamahamasmī”ti asamanupassanto tīṇi dassanappahātabbāni saṁyojanāni pajahati.</p>
 <p class="viet">"Trong khi không nhận thấy: ‘Tôi là cái này’ thì dứt bỏ ba sự ràng buộc cần được dứt bỏ do thấy (kiến)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự tìm hiểu: ba [kiết sử](/tra-cuu/kiet-su/) đoạn ở lãnh vực của việc thấy (thân kiến, hoài nghi, giới cấm thủ), tức quả vị [Nhập Lưu](/tra-cuu/du-luu/).
@@ -76,7 +76,7 @@ Cách truyền đạt bằng sự tìm hiểu: ba [kiết sử](/tra-cuu/kiet-su
 <div class="kinh"><div class="kinh-head">Hạng Nhập Lưu thứ nhất · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha ugghaṭitaññū tikkhindriyatāya dassanabhūmimāgamma sotāpattiphalaṁ pāpuṇāti, ekabījako bhavati. Ayaṁ paṭhamo sotāpanno.</p>
 <p class="viet">"Ở đấy, người hiểu nhanh với trạng thái quyền sắc bén sau khi đạt đến lãnh vực của việc thấy, chứng đắc Quả vị Nhập Lưu, và là vị Nhất Chủng; đây là hạng Nhập Lưu thứ nhất."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự kết nối: người hiểu nhanh (ugghaṭitaññū) thành vị Nhất Chủng (ekabījī), người hiểu chậm (vipañcitaññū) thành vị Gia Gia (kolaṅkola), người cần được dẫn dắt (neyya) thành vị Tối Đa Bảy Lần.
@@ -86,7 +86,7 @@ Cách truyền đạt bằng sự kết nối: người hiểu nhanh (ugghaṭit
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ye sattā ye nābhiramissanti, te diṭṭhippahānāya vāyamissanti.</p>
 <p class="viet">"Các chúng sanh nào sẽ không thích thú, họ sẽ tinh tấn để dứt bỏ tà kiến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận: ai không thích thú (với các kiến chấp) thì sẽ nỗ lực dứt bỏ [tà kiến](/tra-cuu/ta-kien/).
@@ -96,7 +96,7 @@ Cách truyền đạt bằng bốn sự dàn trận: ai không thích thú (vớ
 <div class="kinh"><div class="kinh-head">Ngã mạn thái quá · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha appatte pattasaññī adhimānaṁ gaṇhāti.</p>
 <p class="viet">"Ở đấy, người có tưởng là đã đạt được trong khi còn chưa đạt được có sự ngã mạn thái quá."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích: người thế tục có thể vượt trội nhờ giới, phận sự, học rộng, định, lạc xuất ly mà vẫn chưa dứt thân kiến; định ấy chưa phải định của bậc Thánh.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng sự phân tích: người thế tục có thể v�
 <div class="kinh"><div class="kinh-head">Sự đảo ngược · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Imāya dassanabhūmiyā kilesā pahātabbā, tehi pahīyanti aniddiṭṭhāpi bhagavatā niddisitabbā yo.</p>
 <p class="viet">"Ở lãnh vực của việc thấy này, các ô nhiễm sẽ được dứt bỏ, chúng quả thật được dứt bỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kế: dầu đức Thế Tôn chưa diễn giải, chúng cũng nên được diễn giải. Đây là chỗ sách cho phép người giải kinh nói ra điều kinh ngầm chứa.

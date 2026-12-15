@@ -35,12 +35,12 @@ Thế là nhân lúc vị Phật Độc Giác đi khất thực, chàng đập n
     <p class="han">愚憃作惡，　　不能自解，<br/>殃追自焚，　　罪成熾燃。</p>
     <p class="viet">Nghiệp ác đã được làm,<br/>Như sữa, không đông ngay,<br/>Cháy ngầm theo kẻ ngu,<br/>Như lửa tro che đậy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Ahipetavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ahipetavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c08).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu xuẩn tác ác, bất năng tự giải; ương truy tự phần, tội thành sí nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 愚憃 <em>ngu xuẩn</em> = ngu dại, mê muội · 作惡 <em>tác ác</em> = làm điều ác · 不能自解 <em>bất năng tự giải</em> = không tự gỡ nổi (khỏi quả) · 殃追 <em>ương truy</em> = tai ương đuổi theo · 自焚 <em>tự phần</em> = tự thiêu đốt mình · 罪 <em>tội</em> = tội, nghiệp ác · 熾燃 <em>sí nhiên</em> = cháy rực, bùng lên.</p>
@@ -74,6 +74,6 @@ Hiểu kệ này không phải để sợ hãi suông, mà để tỉnh: đừng
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu (Bālavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp71/en/sujato](https://suttacentral.net/dhp71/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ngạ quỷ mình rắn" (Ahipetavatthu); bản Việt tại kinhphapcu.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ngạ quỷ mình rắn" (Ahipetavatthu); bản Việt.

@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Nhận biết được bên trong, và nhìn thấy rõ bên ngoài, với sự nhìn thấy không bị che lấp, người ấy không bị lôi cuốn theo giọng nói.”</p>
 <p class="viet">Đại đức trưởng lão Lakuṇṭakabhaddiya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Lakuṇṭakabhaddiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag7.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag7.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu nói về chính mình ở ngôi thứ ba: tại cụm rừng thuộc vườn Ambāṭaka, vị Bhaddiya hiền thiện, đã nhổ tham ái tận gốc, tham thiền nơi ấy. Câu hai đặt hai niềm vui cạnh nhau: người đời vui với trống, đàn vīṇā, chập chõa; Tôn giả vui dưới gốc cây trong Giáo Pháp.

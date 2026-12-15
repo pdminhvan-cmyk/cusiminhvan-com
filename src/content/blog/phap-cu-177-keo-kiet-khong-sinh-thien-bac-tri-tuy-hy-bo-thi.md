@@ -37,12 +37,12 @@ Nhà vua hiểu lầm, tưởng mình cúng vật không thích hợp nên tìm 
     <p class="pali">Na ve kadariyā devalokaṁ vajanti,<br/>Bālā have nappasaṁsanti dānaṁ;<br/>Dhīro ca dānaṁ anumodamāno,<br/>Teneva so hoti sukhī parattha.</p>
     <p class="viet">Keo kiết không sanh thiên,<br/>Kẻ ngu ghét bố thí,<br/>Người trí thích bố thí,<br/>Đời sau, được hưởng lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Asadisadānavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Asadisadānavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210) — đối chiếu câu Hán tương đương đang bổ sung.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Bản Hán <span class="han">法句經</span> (T210) sắp các kệ theo một hệ thống phẩm khác với bản Pāḷi; phẩm Thế Tục 世俗品 không có câu nào đối ứng chắc chắn với nội dung kệ 177 (keo kiệt — bố thí — sinh thiên). Để tránh gán sai, phần đối chiếu Hán xin ghi <em>đang bổ sung</em> thay vì nêu một câu không tương xứng.</p>
 
@@ -70,6 +70,6 @@ Vế cuối mở ra lối thoát rộng rãi bất ngờ: bậc trí (<span clas
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp177/en/sujato](https://suttacentral.net/dhp177/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đại thí vô song" (Asadisadānavatthu); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu) và "Thi Kệ Pháp Cú Kinh" (Tịnh Minh).

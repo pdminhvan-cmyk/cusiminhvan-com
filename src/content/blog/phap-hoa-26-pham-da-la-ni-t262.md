@@ -38,7 +38,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn ở nơi kinh này có thể thọ trì nhẫn đến một bài kệ bốn câu đọc tụng giải nghĩa, đúng như lời mà tu hành thì công đức rất nhiều.</p>
 <p class="viet">Lúc đó, Ngài Dược Vương Bồ tát bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Con nay sẽ cho người nói kinh Pháp Hoa chú Đà la ni để giữ gìn đó.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58b09-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58b09-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Điều kiện Phật nêu rất cụ thể: thọ trì, đọc tụng, **hiểu nghĩa** và **làm đúng như lời dạy** (như thuyết tu hành). Phước không nằm ở số trang kinh, mà ở chỗ lời dạy đi vào đời sống. Kinh Pali có cùng tinh thần: người thuộc nhiều kinh mà không thực hành thì như kẻ chăn bò đếm bò cho người khác (Dhp 19-20); còn người nghe ít mà sống đúng Pháp mới là người "thấm Pháp". [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) còn cảnh báo: học Pháp mà không quán sát ý nghĩa bằng trí tuệ thì như bắt rắn đằng đuôi.
@@ -49,7 +49,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="han">世尊！是陀羅尼神呪，四十二億諸佛所說，若有侵毀此法師者，則為侵毀是諸佛已。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Thị đà la ni thần chú, tứ thập nhị ức chư Phật sở thuyết, nhược hữu xâm hủy thử pháp sư giả, tắc vi xâm hủy thị chư Phật dĩ.</p>
 <p class="viet">Thế Tôn! Thần chú Đà la ni này là của bốn mươi hai ức các Đức Phật nói, nếu có người xâm hủy vị Pháp sư này thì là xâm hủy các Đức Phật đó rồi.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59a20-a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59a20-a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu này lặp lại sau mỗi lần nói chú. Ý chính không phải là một lời đe dọa, mà là sự đồng nhất: người đang truyền Pháp là nơi Pháp còn sống, nên làm hại họ là làm hại chính dòng Pháp mà chư Phật để lại. Trong kinh Pali cũng có cảnh các vị Tứ Đại Thiên vương đến dâng bài kệ hộ trì cho tăng ni, cư sĩ tu tập nơi rừng vắng - kinh Āṭānāṭiya (DN 32). Hình ảnh các vị trời hộ pháp xuất hiện ở cả hai truyền thống, như biểu tượng cho sự nâng đỡ tự nhiên dành cho người sống thiện.
@@ -65,7 +65,7 @@ Câu này lặp lại sau mỗi lần nói chú. Ý chính không phải là m�
 <p class="viet">Hay thay! Hay thay! Các người chỉ có thể ủng hộ người thọ trì tên kinh Pháp Hoa phước chẳng thể lường được rồi, huống là ủng hộ người thọ trì toàn bộ cúng dường quyển kinh, hoa hương, chuỗi ngọc, hương bột, hương xoa, hương đốt, phan, lọng, kỹ nhạc, thắp các thứ đèn: đèn nến, đèn dầu, các thứ đèn dầu thơm, đèn dầu hoa Tô na ma, đèn dầu hoa chiêm bặc, đèn dầu hoa Bà sư ca, đèn dầu hoa Ưu bát la, nghìn trăm thứ cúng dường như thế.</p>
 <p class="viet">Cao Đế! Các người cùng quyến thuộc phải nên ủng hộ những Pháp sư như thế.</p>
 <p class="viet">Lúc nói phẩm Đà la ni này, có sáu muôn tám nghìn người được Vô sanh Pháp nhẫn.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59b17-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59b17-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 La-sát nữ vốn là loài hút "tinh khí" chúng sanh; ở đây họ cùng Quỷ Tử Mẫu đến trước Phật nguyện bảo vệ người trì kinh. Đọc theo nghĩa tu tập, đây là hình ảnh của sự chuyển hóa: chính những năng lượng dữ dằn, đáng sợ trong tâm, khi được Pháp điều phục, trở thành sức giữ gìn. Kinh Pali kể chuyện Đức Phật điều phục dạ-xoa Āḷavaka bằng câu trả lời về đức tin, tinh tấn và trí tuệ (Snp 1.10, SN 10.12) - không bằng phép lạ, mà bằng Pháp.
@@ -130,6 +130,6 @@ Hiểu theo gốc chữ, đà-la-ni gần với **niệm** (*sati*) trong kinh P
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 陀羅尼品, quyển 7, phẩm 26 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_007</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm Đà-la-ni (daithua.com đánh số phẩm 22 theo bản Việt) - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 陀羅尼品, quyển 7, phẩm 26 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm Đà-la-ni ( đánh số phẩm 22 theo bản Việt) - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
 - **Đối chiếu:** Dhp 19-20, MN 22 Alagaddūpama, DN 32 Āṭānāṭiya, SN 10.12 / Snp 1.10 Āḷavaka, Thag 303, SN 47.19 Sedaka, AN 4.67 Ahirāja, Snp 1.8 Karaṇīyametta.

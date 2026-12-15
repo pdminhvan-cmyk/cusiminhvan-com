@@ -141,4 +141,4 @@ Sau bảy cảnh, Đức Phật hỏi ai có thể tin rằng núi Tu-di sẽ s�
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma8/vi/tue_sy](https://suttacentral.net/ma8/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma8](https://suttacentral.net/ma8)
 - Pāḷi tương đương: AN7.66, [suttacentral.net/an7.66](https://suttacentral.net/an7.66)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

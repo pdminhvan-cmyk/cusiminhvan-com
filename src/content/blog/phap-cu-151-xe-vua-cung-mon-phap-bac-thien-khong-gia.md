@@ -37,12 +37,12 @@ Sáng ngày thứ tám, Đức Phật ôm bát ngự đến hoàng cung. Ngài k
     <p class="han">老則形變，喻如故車，<br/>法能除苦，宜以仂學。</p>
     <p class="viet">Xe vua đẹp cũng già.<br/>Thân này rồi sẽ già,<br/>Pháp bậc thiện, không già.<br/>Như vậy bậc chí thiện<br/>Nói lên cho bậc thiện.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Mallikādevīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mallikādevīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Lão Háo 老耗品 (T04 no210, T 0565c05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Lão tắc hình biến, dụ như cố xa; pháp năng trừ khổ, nghi dĩ lặc học.</em><br/>
 <strong>Nghĩa từ:</strong> 老 <em>lão</em> = già · 則 <em>tắc</em> = thì, ắt · 形變 <em>hình biến</em> = hình hài biến đổi · 喻如 <em>dụ như</em> = ví như · 故車 <em>cố xa</em> = cỗ xe cũ · 法 <em>pháp</em> = giáo pháp · 能除苦 <em>năng trừ khổ</em> = hay dứt được khổ · 宜 <em>nghi</em> = nên · 仂學 <em>lặc học</em> = gắng sức tu học.</p>
@@ -76,6 +76,6 @@ Vế sau là cái vượt ngoài quy luật ấy: <span class="pali">satañca dh
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Già.
-- Hán — Pháp Cú kinh T 210, phẩm Lão Háo: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Lão Háo: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp151/en/sujato](https://suttacentral.net/dhp151/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hoàng hậu Mallikā thăng hà" (bản Việt, kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hoàng hậu Mallikā thăng hà" (bản Việt).

@@ -13,7 +13,7 @@ faq:
   - { q: "Cách truyền đạt bằng từ đồng nghĩa (vevacana) là gì?", a: "Là nhận ra khi đức Thế Tôn diễn giải một pháp bằng nhiều từ đồng nghĩa tương đương, như sự mong mỏi, sự mong cầu, sự thích thú đều là tên của tham ái." }
   - { q: "Những từ nào là từ đồng nghĩa của tâm?", a: "Theo Cẩm Nang: \"tâm, ý, thức\" là từ đồng nghĩa của tâm; \"ý quyền, ý giới, ý xứ, sự nhận thức\" là từ đồng nghĩa của ý." }
   - { q: "Chương này nêu những tùy niệm nào?", a: "Năm tùy niệm: Phật, Pháp, Tăng, Giới và Thí, mỗi tùy niệm kèm chuỗi từ đồng nghĩa; riêng tùy niệm Pháp có năm câu kệ nêu các tên gọi của Niết Bàn." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne13"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Kệ về những mũi tên tham ái · Ne 13 Vevacanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Āsā ca pihā abhinandanā ca, Anekadhātūsu sarā patiṭṭhitā; Aññāṇamūlappabhavā pajappitā, Sabbā mayā byantikatā samūlikā”ti.</p>
 <p class="viet">"Sự mong mỏi, sự mong cầu, và sự thích thú, các mũi tên (tham ái) đã được thiết lập ở nhiều yếu tố, đã khởi tham muốn, có gốc rễ và nguồn phát khởi từ sự không biết, tất cả cùng với gốc rễ đã được Ta làm chấm dứt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba chữ đầu (āsā, pihā, abhinandanā) đều là tên gọi của [tham ái](/tra-cuu/ai-tanha/); "sự không biết" là [vô minh](/tra-cuu/vo-minh/), gốc rễ của chúng.
@@ -56,7 +56,7 @@ Ba chữ đầu (āsā, pihā, abhinandanā) đều là tên gọi của [tham �
 <div class="kinh"><div class="kinh-head">Mong mỏi và mong cầu khác nhau ở đâu · Ne 13 Vevacanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Āsā nāma vuccati yā bhavissassa atthassa āsīsanā avassaṁ āgamissatīti āsāssa uppajjati. Pihā nāma yā vattamānassa atthassa patthanā, seyyataraṁ vā disvā “ediso bhaveyyan”ti pihāssa uppajjati.</p>
 <p class="viet">"Gọi là sự mong mỏi nói đến sự mong ước về lợi ích sẽ có, sự mong mỏi sanh khởi đến vị này rằng: ‘Chắc chắn nó sẽ đến.’ Gọi là sự mong cầu là ước nguyện về lợi ích thuộc thời hiện tại, hoặc là sau khi nhìn thấy ai đó giỏi hơn thì có sự mong cầu sanh khởi đến vị này rằng: ‘Mong sao ta sẽ là như người này.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Từ đồng nghĩa không hoàn toàn trùng nhau: mỗi chữ soi một sắc thái của cùng một pháp (hướng về tương lai, hướng về hiện tại, giữ gìn cái đã có).
@@ -66,7 +66,7 @@ Từ đồng nghĩa không hoàn toàn trùng nhau: mỗi chữ soi một sắc 
 <div class="kinh"><div class="kinh-head">Tâm, ý, thức · Ne 13 Vevacanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Cittaṁ mano viññāṇanti cittassa etaṁ vevacanaṁ. Manindriyaṁ manodhātu manāyatanaṁ vijānanāti manassetaṁ vevacanaṁ.</p>
 <p class="viet">"‘Tâm, ý, thức,’ đây là từ đồng nghĩa của tâm. ‘Ý quyền, ý giới, ý xứ, sự nhận thức,’ đây là từ đồng nghĩa của ý."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người đọc kinh gặp các chữ này ở nhiều bài khác nhau; Cẩm Nang nhắc rằng chúng cùng chỉ một thực tại, chỉ khác góc nhìn (quyền, [giới](/tra-cuu/gioi-dhatu/), xứ).
@@ -76,7 +76,7 @@ Người đọc kinh gặp các chữ này ở nhiều bài khác nhau; Cẩm Na
 <div class="kinh"><div class="kinh-head">Năm quyền xuất thế đều là tuệ · Ne 13 Vevacanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Pañcindriyāni lokuttarāni, sabbā paññā. Api ca ādhipateyyaṭṭhena saddhā, ārambhaṭṭhena vīriyaṁ, apilāpanaṭṭhena sati, avikkhepaṭṭhena samādhi, pajānanaṭṭhena paññā.</p>
 <p class="viet">"Năm quyền xuất thế gian, tất cả là tuệ, thậm chí luôn cả tín với ý nghĩa chủ đạo, tấn với ý nghĩa ra sức, niệm với ý nghĩa không lơ là, định với ý nghĩa không tán loại, tuệ với ý nghĩa nhận biết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trước câu này, Cẩm Nang kể một chuỗi dài từ đồng nghĩa của [tuệ](/tra-cuu/tue-panna/): tuệ quyền, tuệ lực, trạch pháp giác chi, chánh kiến, minh sát, nhãn, minh... Ở tầng xuất thế, cả [năm căn](/tra-cuu/ngu-can/) được xem là tuệ.
@@ -86,7 +86,7 @@ Trước câu này, Cẩm Nang kể một chuỗi dài từ đồng nghĩa của
 <div class="kinh"><div class="kinh-head">Những tên gọi của Niết Bàn · Ne 13 Vevacanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yadidaṁ madanimmadano pipāsavinayo ālayasamugghāṭo vaṭṭūpacchedo suññato atidullabho taṇhakkhayo virāgo nirodho nibbānaṁ.</p>
 <p class="viet">"tức là sự nghiền nát sự say đắm, sự xua đi khao khát, sự thủ tiêu chỗ tàng trữ, sự cắt dứt vòng luân chuyển, không tánh, điều vô cùng khó đạt, sự diệt trừ tham ái, sự xa lìa luyến ái, sự diệt tận, Niết Bàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi này đi sau lời tùy niệm Pháp quen thuộc "Pháp của đức Thế Tôn đã khéo được thuyết giảng...", cho thấy mọi tên gọi đều hướng về [Niết Bàn](/tra-cuu/niet-ban/).
@@ -96,7 +96,7 @@ Chuỗi này đi sau lời tùy niệm Pháp quen thuộc "Pháp của đức Th
 <div class="kinh"><div class="kinh-head">Kệ Niết Bàn đã được đấng Thiện Thệ chỉ bảo · Ne 13 Vevacanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Amataṁ paṇītañca sivañca khemaṁ, Taṇhakkhayo acchariyañca abbhutaṁ; Anītikaṁ anītikadhammaṁ, Nibbānametaṁ sugatena desitaṁ.</p>
 <p class="viet">"Là bất tử, hảo hạng, may mắn, và an toàn, sự diệt trừ tham ái, kỳ diệu, và phi thường, không tai họa, hoặc là trạng thái không có tai họa, cái ấy là Niết Bàn, đã được đấng Thiện Thệ chỉ bảo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một trong năm câu kệ liền nhau, mỗi câu gom các tên gọi khác nhau của cùng một pháp: không tạo tác, bờ kia, hòn đảo, nơi nương náu...
@@ -106,7 +106,7 @@ Một trong năm câu kệ liền nhau, mỗi câu gom các tên gọi khác nha
 <div class="kinh"><div class="kinh-head">Tùy niệm Thí · Ne 13 Vevacanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā ca cāgānussatiyaṁ vuttaṁ yasmiṁ samaye ariyasāvako agāraṁ ajjhāvasati muttacāgo payatapāṇi vossaggarato yācayogo dānasaṁvibhāgaratoti cāgānussatiyā etaṁ vevacanaṁ.</p>
 <p class="viet">"Vào lúc vị Thánh Thinh Văn sống tại gia, có sự xả thí rộng mở, có bàn tay đưa ra, vui thích trong việc buông bỏ, có sự đáp ứng việc cầu xin, vui thích trong việc bố thí và san sẻ;” đây là từ đồng nghĩa của tùy niệm Thí."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm tùy niệm trong chương (Phật, Pháp, Tăng, Giới, Thí) là năm trong [sáu tùy niệm](/tra-cuu/luc-niem/); mỗi cụm từ là một mặt của cùng một đức tính được nhớ nghĩ.

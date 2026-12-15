@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 8 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Nói rằng Phật có ba mươi hai tướng tốt, tám mươi vẻ đẹp, sao lại khác người đến thế? Đó chắc là lời nói ngoa dụ, không phải chuyện có thực.”</p>
 <p class="viet">Mâu Tử đáp: “Tục ngữ có câu: Thấy ít thì lạ nhiều, nhìn thấy lạc đà lại bảo là con ngựa bị sưng lưng. Vua Nghiêu lông mày tám màu, vua Thuấn mắt có hai con ngươi, Cao Dao mỏ chim, Văn Vương bốn đầu vú, Hạ Vũ tai có ba lỗ, Chu Công lưng còng, Phục Hy mũi rồng, Trọng Ni đầu lõm; Lão Tử trán nổi hình sừng mặt lộ vẻ huyền vi, mũi có hai sống, tay nắm mười chữ, chân đạp hai số năm.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

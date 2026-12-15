@@ -361,4 +361,4 @@ Trong nội bộ tạng Pāḷi, cốt lõi "mười khả hỷ pháp" trùng kh
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn108/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn108/en/sujato)
 - Bài song tạng (Hán): [MA145 - Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

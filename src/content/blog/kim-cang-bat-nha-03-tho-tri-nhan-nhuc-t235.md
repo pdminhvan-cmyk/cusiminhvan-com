@@ -30,7 +30,7 @@ Bài này không trích nguyên văn hai phần so sánh ấy mà đi thẳng v�
 <p class="viet">Bấy giờ, ông Tu-Bồ-Đề bạch đức Phật rằng: "Bạch đức Thế-Tôn! Tên gọi kinh nầy là gì? Chúng con phải phụng-trì thế nào?"</p>
 <p class="viet">Đức Phật bảo ông Tu-Bồ-Đề rằng: "Kinh nầy tên là Kim-Cang Bát-Nhã Ba-La-Mật, ông nên theo danh-tự ấy mà phụng-trì.</p>
 <p class="viet">Bởi vì sao? Nầy Tu-Bồ-Đề, đức Phật nói Bát-nhã Ba-la-mật, chính chẳng phải Bát-nhã ba-la-mật, đó gọi là Bát-nhã Ba-la-mật.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750a11–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép; vế "đó gọi là Bát-nhã Ba-la-mật" của bản Việt không có trong chữ Hán Taishō) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750a11–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép; vế "đó gọi là Bát-nhã Ba-la-mật" của bản Việt không có trong chữ Hán Taishō) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Tên kinh có hai phần. **Kim cang** (<span class="han">金剛</span>) dịch chữ Sanskrit *vajra*: kim cương, hay chày sấm sét — vật cứng nhất, cắt được mọi thứ mà không gì cắt được nó. Tên Phạn đầy đủ là *Vajracchedikā*, "cái cắt như kim cương". **Bát-nhã Ba-la-mật** là trí tuệ đưa qua bờ bên kia. Gộp lại: một trí tuệ sắc bén cắt đứt các chỗ bám chấp.
@@ -53,7 +53,7 @@ Liền sau đó, kinh đi qua một loạt hình ảnh theo cùng cách: vi tr�
 <p class="viet">Bởi vì sao? Người ấy không có tướng ngã, không có tướng nhân, không có tướng chúng-sanh, không có tướng thọ-giả.</p>
 <p class="viet">Vì sao thế? Vì tướng ngã chính là không phải tướng, tướng nhân, tướng chúng-sanh, tướng thọ-giả, chính là không phải tướng!</p>
 <p class="viet">Bởi vì sao? Vì rời lìa tất cả tướng, chính đó gọi là chư Phật".</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750a27–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750a27–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là một trong số ít chỗ trong kinh Bát-nhã có một chi tiết cảm xúc: Tu-bồ-đề, một vị A-la-hán, **khóc** (<span class="han">涕淚悲泣</span>). Ông nói từ khi có "tuệ nhãn" đến nay, chưa từng được nghe kinh sâu như vậy. Đó không phải giọt nước mắt buồn khổ, mà là sự xúc động của người chợt thấy một điều mình đã đi gần cả đời mà chưa chạm hết.
@@ -74,7 +74,7 @@ Câu cuối "lìa tất cả các tướng, tức gọi là chư Phật" tóm l�
 <p class="viet">Nầy Tu-Bồ-Đề! Ta lại nhớ hồi thuở quá-khứ, trong năm trăm đời, Ta làm vị Tiên nhẫn-nhục. Trong bao nhiêu đời đó, Ta không tướng ngã, không tướng nhân, không tướng chúng-sanh, không tướng thọ-giả.</p>
 <p class="viet">Tu-Bồ-Đề! Vì thế nên, Bồ-tát phải rời lìa tất cả tướng, phát tâm Vô-thượng Chánh-đẳng Chánh-giác. Chẳng nên trụ-trước nơi sắc mà sanh tâm, chẳng nên trụ-trước nơi thanh, hương, vị, xúc, pháp, mà sanh tâm. Nên sanh tâm không trụ-trước vào đâu cả.</p>
 <p class="viet">Nếu như tâm còn có chỗ để trụ, thời chính là chẳng phải trụ, cho nên đức Phật nói, tâm của Bồ-tát chẳng nên trụ-trước nơi sắc mà bố-thí.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750b09–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750b09–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này nói về **nhẫn nhục ba-la-mật**, ba-la-mật thứ ba trong sáu ba-la-mật. Kinh nêu một ví dụ cực đoan: trong một đời quá khứ, Đức Phật (khi ấy còn là Bồ-tát) bị vua **Ca-lợi** (<span class="han">歌利王</span>) cắt xẻo thân thể từng đoạn. Kinh chỉ nói ngắn gọn như vậy; câu chuyện đầy đủ hơn về vị ẩn sĩ nhẫn nhục (*Khantivādī*) bị một ông vua chặt tay chân có trong truyện Tiền thân Pāḷi (Khantivādī Jātaka, Ja 313), với tên vua và chi tiết khác — ở đây chỉ nên coi là đối chiếu, không ghép hai truyện làm một.
@@ -95,7 +95,7 @@ Cuối đoạn, kinh lặp lại câu của Bài 2 với một chữ khác: "ưn
 <p class="viet">Nầy Tu-Bồ-Đề! Pháp của đức Như-Lai chứng đặng, pháp ấy, không thiệt, không hư.</p>
 <p class="viet">Nầy Tu-Bồ-Đề! Nếu tâm của Bồ-tát trụ-trước nơi pháp mà làm việc bố-thí, thời như người vào chỗ tối-tăm, liền không thấy đặng chi cả.</p>
 <p class="viet">Nếu tâm của Bồ-tát, không trụ-trước nơi pháp mà làm việc bố-thí, thời như người có mắt sáng, lại có ánh-sáng của mặt-trời chiếu đến liền thấy các thứ hình-sắc.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750b28–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 750b28–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ngay trước đoạn này, kinh nói Như Lai là người "nói lời chân thật, lời đúng thật, lời như thật, lời không dối, lời không sai khác" — để người nghe biết những câu nghe như nghịch lý ở trên không phải chơi chữ.
@@ -141,5 +141,5 @@ Nhẫn ở đây không phải nén chịu, mà là thấy rõ cơn giận cũng
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 749c23–750c06 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0235_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">Thư Viện Hoa Sen</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 749c23–750c06 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">Thư Viện Hoa Sen</a>. Chính tả giữ theo nguồn.

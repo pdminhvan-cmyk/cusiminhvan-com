@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đặt cây cung xuống trước tấm y · Tha-ap 483 Paṁsukūlasaññaka</div><div class="kinh-body">
 <p class="pali">Tatthaddasaṁ paṁsukūlaṁ, / dumagge laggitaṁ tadā; / Cāpaṁ tattheva nikkhippa, / sire katvāna añjaliṁ. // Pasannacitto sumano, / vipulāya ca pītiyā; / Buddhaseṭṭhaṁ saritvāna, / paṁsukūlaṁ avandahaṁ.</p>
 <p class="viet">"Khi ấy, tôi đã nhìn thấy tấm y may từ vải bị quăng bỏ được treo ở ngọn cây tại nơi ấy. Tôi đã để cây cung xuống ngay tại nơi ấy và đã chắp tay lên ở đầu. … Với tâm hoan hỷ, với ý vui mừng, tôi đã tưởng nhớ đến đức Phật tối thượng và đã đảnh lễ tấm y may từ vải bị quăng bỏ với niềm phỉ lạc dạt dào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap483/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap483/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap483/pli/ms" target="_blank" rel="noopener">tha-ap483:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap483/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap483/pli/ms" target="_blank" rel="noopener">tha-ap483:3-4</a></span>
 </div></div>
 
 Pāḷi "Tatthaddasaṁ paṁsukūlaṁ, dumagge laggitaṁ tadā; Cāpaṁ tattheva nikkhippa, sire katvāna añjaliṁ": tại đó tôi thấy tấm y phấn tảo vướng trên ngọn cây; đặt cây cung ngay tại đó, tôi chắp tay trên đầu. Người thợ săn không gặp đức Phật Tissa, chỉ thấy tấm y Ngài để lại, và tưởng nhớ đức Phật (Buddhaseṭṭhaṁ saritvāna) mà đảnh lễ.
@@ -71,7 +71,7 @@ Pāḷi "Tatthaddasaṁ paṁsukūlaṁ, dumagge laggitaṁ tadā; Cāpaṁ tatt
 <div class="kinh"><div class="kinh-head">Con rùa cõng đức Phật qua sông · Tha-ap 490 Taraṇiya</div><div class="kinh-body">
 <p class="pali">Udakā abhinikkhamma, / kacchapo vārigocaro; / Buddhaṁ tāretukāmohaṁ, / upesiṁ lokanāyakaṁ. // ‘Abhirūhatu maṁ buddho, / atthadassī mahāmuni; / Ahaṁ taṁ tārayissāmi, / dukkhassantakaro tuvaṁ’. // Mama saṅkappamaññāya, / atthadassī mahāyaso; / Abhirūhitvā me piṭṭhiṁ, / aṭṭhāsi lokanāyako.</p>
 <p class="viet">"Là loài rùa di chuyển ở trong nước, có ý định đưa đức Phật vượt qua, tôi đã đi ra khỏi nước và đã đi đến gần đấng Lãnh Đạo Thế Gian. … “Xin đức Phật Atthadassī bậc Đại Hiền Trí hãy bước lên ngưòi con, con sẽ đưa Ngài vượt qua. Ngài là bậc Đoạn Tận khổ đau.” … Sau khi biết được ý định của tôi, đấng Lãnh Đạo Thế Gian Atthadassī có danh vọng lớn lao đã bước lên và đứng ở trên lưng của tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap490/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap490/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap490/pli/ms" target="_blank" rel="noopener">tha-ap490:2-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap490/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap490/pli/ms" target="_blank" rel="noopener">tha-ap490:2-4</a></span>
 </div></div>
 
 Pāḷi "Abhirūhatu maṁ buddho, atthadassī mahāmuni; Ahaṁ taṁ tārayissāmi, dukkhassantakaro tuvaṁ": xin đức Phật Atthadassī bậc Đại Hiền Trí bước lên con, con sẽ đưa Ngài qua; Ngài là bậc chấm dứt khổ đau. Hình ảnh "đưa qua" (tāreti) bên bờ sông đối xứng với việc đức Phật đưa chúng sanh vượt bờ luân hồi.
@@ -81,7 +81,7 @@ Pāḷi "Abhirūhatu maṁ buddho, atthadassī mahāmuni; Ahaṁ taṁ tārayiss
 <div class="kinh"><div class="kinh-head">Con cá lớn nghe tiếng "Gotama" · Tha-ap 491 Dhammaruci</div><div class="kinh-body">
 <p class="pali">Asmiṁ kappe samuddamhi, / maccho āsiṁ timiṅgalo; / Disvāhaṁ sāgare nāvaṁ, / gocaratthamupāgamiṁ. // Disvā maṁ vāṇijā bhītā, / buddhaseṭṭhamanussaruṁ; / Gotamoti mahāghosaṁ, / sutvā tehi udīritaṁ.</p>
 <p class="viet">"Trong kiếp này, tôi đã là loài cá khổng lồ ở biển cả. Sau khi nhìn thấy con thuyền ở biển khơi, tôi đã đến gần mục tiêu của việc kiếm mồi. … Sau khi nhìn thấy tôi, các người thương buôn kinh sợ đã tưởng nhớ đến đức Phật tối thượng. Tôi đã nghe tiếng kêu lớn “Gotama” đã được thốt lên bởi những người ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap491/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap491/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap491/pli/ms" target="_blank" rel="noopener">tha-ap491:15-16</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap491/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap491/pli/ms" target="_blank" rel="noopener">tha-ap491:15-16</a></span>
 </div></div>
 
 Pāḷi "Asmiṁ kappe samuddamhi, maccho āsiṁ timiṅgalo ... Gotamoti mahāghosaṁ, sutvā tehi udīritaṁ": trong kiếp này, tôi là con cá timiṅgala ở biển; nghe các thương buôn kinh sợ thốt lên tiếng lớn "Gotama". Trước đó ông là Megha, xuất gia theo ẩn sĩ Sumedha rồi vì bạn xấu mà phạm tội giết mẹ.
@@ -91,7 +91,7 @@ Pāḷi "Asmiṁ kappe samuddamhi, maccho āsiṁ timiṅgalo ... Gotamoti mahā
 <div class="kinh"><div class="kinh-head">"Này Dhammaruci, lâu thật" · Tha-ap 491 Dhammaruci</div><div class="kinh-body">
 <p class="pali">Tadā disvā muni āha, / ciraṁ dhammarucīti maṁ; / Tatohaṁ avacaṁ buddhaṁ, / pubbakammapabhāvitaṁ.</p>
 <p class="viet">"Khi ấy, bậc Hiền Trí đã nhìn thấy và đã nói với tôi rằng: “Này Dhammaruci, lâu thật.” Do đó, tôi đã nói với đức Phật về sự việc quá khứ đã xảy ra:"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap491/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap491/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap491/pli/ms" target="_blank" rel="noopener">tha-ap491:20</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap491/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap491/pli/ms" target="_blank" rel="noopener">tha-ap491:20</a></span>
 </div></div>
 
 Pāḷi "Tadā disvā muni āha, ciraṁ dhammarucīti maṁ": khi ấy bậc Hiền Trí thấy tôi và nói: "Dhammaruci, lâu rồi". Lời đáp của Dhammaruci kết bằng câu "Na hi nassanti katāni gotama": thưa Gotama, những việc đã làm không mất đi.
@@ -101,7 +101,7 @@ Pāḷi "Tadā disvā muni āha, ciraṁ dhammarucīti maṁ": khi ấy bậc Hi
 <div class="kinh"><div class="kinh-head">Mái che hoa sālā trên đầu đức Phật · Tha-ap 492 Sālamaṇḍapiya</div><div class="kinh-body">
 <p class="pali">Catudaṇḍe ṭhapetvāna, / buddhassa uparī ahaṁ; / Maṇḍapaṁ sukataṁ katvā, / sālapupphehi chādayiṁ. // Sattāhaṁ dhārayitvāna, / maṇḍapaṁ sālachāditaṁ; / Tattha cittaṁ pasādetvā, / buddhaseṭṭhamavandahaṁ.</p>
 <p class="viet">"Tôi đã dựng bốn cây gậy và đã tạo nên mái che được làm khéo léo ở phía bên trên của đức Phật, rồi đã phủ lên bằng các bông hoa sālā. … Tôi đã cầm giữ mái che được phủ lên bằng bông hoa sālā trong bảy ngày. Tại đó, sau khi làm cho tâm được tịnh tín tôi đã đảnh lễ đức Phật tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap492/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap492/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap492/pli/ms" target="_blank" rel="noopener">tha-ap492:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap492/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap492/pli/ms" target="_blank" rel="noopener">tha-ap492:5-6</a></span>
 </div></div>
 
 Pāḷi "Catudaṇḍe ṭhapetvāna, buddhassa uparī ahaṁ; Maṇḍapaṁ sukataṁ katvā, sālapupphehi chādayiṁ": dựng bốn cây gậy, tôi làm mái che khéo léo trên đức Phật và phủ bằng hoa sālā. Ông giữ mái che suốt bảy ngày trong khi đức Phật Piyadassī nhập định.
@@ -111,7 +111,7 @@ Pāḷi "Catudaṇḍe ṭhapetvāna, buddhassa uparī ahaṁ; Maṇḍapaṁ su
 <div class="kinh"><div class="kinh-head">Cùng thân quyến cúng dường xá-lợi · Tha-ap 488 Dhātupūjaka</div><div class="kinh-body">
 <p class="pali">“Nibbute lokanāthamhi, / siddhatthe lokanāyake; / Mama ñātī samānetvā, / dhātupūjaṁ akāsahaṁ.</p>
 <p class="viet">"Khi đấng Bảo Hộ Thế Gian, bậc Lãnh Đạo Thế Gian Siddhattha Niết Bàn, tôi đã đưa các thân quyến của tôi đến và tôi đã thực hiện việc cúng dường xá-lợi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap488/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap488/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap488/pli/ms" target="_blank" rel="noopener">tha-ap488:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap488/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap488/pli/ms" target="_blank" rel="noopener">tha-ap488:1</a></span>
 </div></div>
 
 Pāḷi "Nibbute lokanāthamhi, siddhatthe lokanāyake; Mama ñātī samānetvā, dhātupūjaṁ akāsahaṁ": khi đấng Bảo Hộ Thế Gian Siddhattha đã Niết Bàn, tôi tập hợp thân quyến và cúng dường xá-lợi. Ký sự chỉ có hai câu kệ về việc thiện, rồi đến các câu kết chung.
@@ -136,5 +136,5 @@ Phẩm Paṁsukūla có những người không gặp được đức Phật mà
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap483](https://suttacentral.net/tha-ap483/vi/indacanda), [tha-ap484](https://suttacentral.net/tha-ap484/vi/indacanda), [tha-ap485](https://suttacentral.net/tha-ap485/vi/indacanda), [tha-ap486](https://suttacentral.net/tha-ap486/vi/indacanda), [tha-ap487](https://suttacentral.net/tha-ap487/vi/indacanda), [tha-ap488](https://suttacentral.net/tha-ap488/vi/indacanda), [tha-ap489](https://suttacentral.net/tha-ap489/vi/indacanda), [tha-ap490](https://suttacentral.net/tha-ap490/vi/indacanda), [tha-ap491](https://suttacentral.net/tha-ap491/vi/indacanda), [tha-ap492](https://suttacentral.net/tha-ap492/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap483](https://suttacentral.net/tha-ap483/vi/indacanda), [tha-ap484](https://suttacentral.net/tha-ap484/vi/indacanda), [tha-ap485](https://suttacentral.net/tha-ap485/vi/indacanda), [tha-ap486](https://suttacentral.net/tha-ap486/vi/indacanda), [tha-ap487](https://suttacentral.net/tha-ap487/vi/indacanda), [tha-ap488](https://suttacentral.net/tha-ap488/vi/indacanda), [tha-ap489](https://suttacentral.net/tha-ap489/vi/indacanda), [tha-ap490](https://suttacentral.net/tha-ap490/vi/indacanda), [tha-ap491](https://suttacentral.net/tha-ap491/vi/indacanda), [tha-ap492](https://suttacentral.net/tha-ap492/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap483](https://suttacentral.net/tha-ap483/pli/ms), [tha-ap484](https://suttacentral.net/tha-ap484/pli/ms), [tha-ap485](https://suttacentral.net/tha-ap485/pli/ms), [tha-ap486](https://suttacentral.net/tha-ap486/pli/ms), [tha-ap487](https://suttacentral.net/tha-ap487/pli/ms), [tha-ap488](https://suttacentral.net/tha-ap488/pli/ms), [tha-ap489](https://suttacentral.net/tha-ap489/pli/ms), [tha-ap490](https://suttacentral.net/tha-ap490/pli/ms), [tha-ap491](https://suttacentral.net/tha-ap491/pli/ms), [tha-ap492](https://suttacentral.net/tha-ap492/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

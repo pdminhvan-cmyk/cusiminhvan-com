@@ -160,6 +160,6 @@ Tiếp theo, Đức Phật đến Lộc Uyển, nơi năm vị Tỷ-kheo ban đ�
 
 ## Nguồn tham khảo
 
-- Majjhima Nikāya 26 Pāsarāsisutta: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato, bản Việt HT. Thích Minh Châu (suttacentral.net).
+- Majjhima Nikāya 26 Pāsarāsisutta: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato, bản Việt HT. Thích Minh Châu.
 - Vinaya Piṭaka, Mahāvagga, Mahākhandhaka 6 (pli-tv-kd1): Pāli, bản Anh Bhikkhu Brahmali.
 - Trung A-hàm (T26) kinh 204; Tứ Phần Luật (T1428) quyển 32: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.

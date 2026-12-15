@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 6 Lục Độ Tập Kinh: Vua nhân từ bố thí
 faq:
   - { q: "Chuyện 6 Lục Độ Tập Kinh kể gì?", a: "Một vị vua nhân từ hằng tháng đi tuần cứu người nghèo bệnh." }
   - { q: "Chuyện 6 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org) · Lê Mạnh Thát dịch (thuvienphatviet.com)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt) · Lê Mạnh Thát dịch"
 index: false
 ---
 
@@ -39,13 +39,13 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, có vị Bồ-tát làm đại quốc vương, dùng lòng nhân từ trị dân, quên mình giúp người. Hàng tháng vua đi tuần, gặp kẻ nghèo thiếu thì cứu giúp, kẻ cô quả bệnh tật thì cho thuốc thang, cơm cháo. Mỗi lần đi tuần thú thì lệnh cho xe chở theo sau nào châu báu, quần áo, thuốc men… Hễ gặp người chết thì lo chôn cất, thấy dân chúng nghèo thì tự trách lỗi mình:</p>
 <p class="viet">-Vua thiếu đức nên dân phải khổ. Vua giàu nhân đức thì dân đầy đủ ấm no. Nay dân nghèo tức ta nghèo.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 6 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xư a có Bồ tát làm đại quốc vương, lấy lòng nhân trị dân quên mình giúp người. Tháng tháng đi tuần để cứu giúp kẻ nghèo thiếu. Người cô quả bệnh tật thì cho thuốc men cơm cháo. Mỗi khi đi tuần thú, bảo hậu xa chở đủ các vật báu, áo mền thuốc men… người chết cho chôn. Khi thấy dân nghèo, vua tự trách lỗi mình: “Vua nghèo đức, dân mới mghèo; Vua giàu đức thì nhà dân đủ. Nay dân nghèo tức ta nghèo”.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -58,7 +58,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Nhà vua thời đó là thân Ta, người vợ nay là Câu-di, đứa con nay là La-vân, trời Đế Thích nay là Điều-đạt, đạo sĩ trong núi nay là Xá-lợi-phất, nhà vua chủ đất là Di-lặc. Bồ-tát từ bi thi ân, tu hạnh bố thí độ vô cực như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -79,6 +79,6 @@ Bố thí đi kèm khổ đau thật cho cả gia đình; kinh không né tránh
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 1). Lê Mạnh Thát dịch, quyển 1, đăng tại thuvienphatviet.com.
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
+- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

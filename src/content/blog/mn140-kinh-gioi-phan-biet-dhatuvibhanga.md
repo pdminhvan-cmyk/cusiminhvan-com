@@ -424,4 +424,4 @@ Một điểm cần lưu ý ngay trong bản Việt: ở §19 (SC29), câu "Do b
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn140/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn140/en/sujato)
 - Bản Hán tương đương: [MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Kinh số 140 — sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-140-giai-thich-kinh-gioi-phan-biet.html)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Kinh số 140 —](https://sudhamma.net/chu-giai-thai-viet/kinh-so-140-giai-thich-kinh-gioi-phan-biet.html)

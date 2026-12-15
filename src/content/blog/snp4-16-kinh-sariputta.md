@@ -71,7 +71,7 @@ Kinh không có văn xuôi; gồm kệ 959-979 theo TTPV (số SuttaCentral 955-
 <p class="viet">Dứt Kinh Sāriputta.<br/>Phẩm Nhóm Tám là thứ tư.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY</p>
 <p class="viet">Nhóm Tám về Dục, về Hang, về Xấu Xa, về Trong Sạch, về Tối Thắng, (bài Kinh về) Sự Già, vị Tissametteyya, vị Pasūra, và (Bà-la-môn) Māgandiya, (bài Kinh) Trước Khi Hoại Rã, sư Cãi Cọ, hai (bài Kinh) Sự Dàn Trận, rồi (bài Kinh) Một Cách Nhanh Chóng nữa, (bài Kinh) Uế Hạnh của Bản Thân, bài Kinh vị trưởng lão (Sāriputta) với câu hỏi của vị trưởng lão là mười sáu; tất cả những bài Kinh này đây là thuộc về Phẩm Nhóm Tám.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#16" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.16/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#16" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

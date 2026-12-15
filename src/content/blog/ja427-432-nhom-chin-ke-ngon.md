@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một cây già bên tường đất, lá khô bay t
 faq:
   - { q: "Ja 428 có liên hệ gì với Kinh Pháp Cú?", a: "Các kệ 1253-1256 và 1258-1260 trùng ý với Pháp Cú 3-6 và 328-330, như \"các sự thù hận không bao giờ được lặng yên bởi sự hận thù, và chúng được lặng yên bởi sự không thù hận; điều này là quy luật cổ xưa\" (kệ 1255). SuttaCentral ghi các đoạn song song này, cùng MN 128." }
   - { q: "Vì sao con két trong Ja 429 không bỏ cây khô?", a: "Theo kệ 1263-1264, bạn thật không bỏ bạn dù bạn khánh kiệt hay không; cây là thân quyến và bạn của nó, bỏ cây vì miếng ăn \"không phải là đạo lý\"." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja427 đến ja432). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja427 đến ja432). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-09.htm; Pāḷi Mahāsaṅgīti ja427 đến ja432 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Nhóm Chín Kệ Ngôn (<span class="pali">Navakanipāta</span>) chỉ có một phẩm, gồm mười hai chuyện Ja 427-438; trang nguồn không đặt tên phẩm. Bài này là phần đầu, Ja 427-432 (phần sau: [Ja 433-438](/blog/ja433-438-nhom-chin-ke-ngon/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 1242-1300 ở phần 32-09. Bản kể của Giáo sư Trần Phương Lan: [tb7-05](http://budsas.net/uni/u-kinh-tieubo7/tb7-05.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Nhóm Chín Kệ Ngôn trên budsas.net](http://budsas.net/uni/u-kinh-tieubo7/tb7-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Nhóm Chín Kệ Ngôn](http://budsas.net/uni/u-kinh-tieubo7/tb7-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Nhóm Chín Kệ Ngôn
 
@@ -53,7 +53,7 @@ Dưới đây là đủ năm mươi chín bài kệ của Ja 427-432 (9 + 10 + 1
 <p class="viet">(1248) "Khi đã đi quá lố, con người không thể quay trở lại được nữa. Khi đã đi vào vùng tác động của các luồng gió Veramba, con chim đã gánh chịu điều bất hạnh."</p>
 <p class="viet">(1249) "Các chim con, các con chim mái, và những những con chim khác sống phụ thuộc vào nó, tất cả đều gánh chịu điều bất hạnh khi con chim kên kên không làm theo lời giáo huấn (của chim cha)."</p>
 <p class="viet">(1250) "Cũng y như vậy, ở đây người nào không nhận chân được lời nói của các bậc trưởng thượng, kẻ ấy có sự hành xử vượt quá giới hạn, cao ngạo, tựa như con chim kên kên đã vượt qua lời chỉ dạy. Thật vậy, nó nhận lãnh điều bất hạnh sau khi không thực hành lời chỉ dạy của bậc trưởng thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja427/pli/ms" target="_blank" rel="noopener">ja427:1.1-9.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja427/pli/ms" target="_blank" rel="noopener">ja427:1.1-9.6</a></span>
 </div></div>
 
 Con chim kên kên nuôi cha mẹ già; chim cha dặn: khi thấy trái đất bị biển bao quanh như quả cầu tròn thì hãy quay về, chớ bay quá giới hạn. Chim con bay vượt quá, bị luồng gió Veramba xé tan; cả những con sống nhờ nó cũng gánh bất hạnh. Kệ cuối: người không nghe lời bậc trưởng thượng, hành xử vượt quá giới hạn, sẽ nhận điều bất hạnh như vậy.
@@ -72,7 +72,7 @@ Con chim kên kên nuôi cha mẹ già; chim cha dặn: khi thấy trái đất 
 <p class="viet">(1258) "Nếu có thể đạt được người bạn khôn ngoan, làm người đồng hành, có cách cư xử tốt đẹp, sáng trí, sau khi vượt qua mọi hiểm nạn nên đi với người ấy, hoan hỷ, có niệm."</p>
 <p class="viet">(1259) "Nếu không thể đạt được người bạn khôn ngoan, làm người đồng hành, có cách cư xử tốt đẹp, sáng trí, ví như vị vua đã từ bỏ vương quốc thâu phục được, nên sống một mình như là voi Mātaṅga ở trong rừng."</p>
 <p class="viet">(1260) "Sống một mình là tốt hơn, không có tình bằng hữu ở kẻ ngu. Nên sống một mình và không nên làm các điều ác, ít ham muốn, như là voi Mātaṅga ở trong rừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja428/pli/ms" target="_blank" rel="noopener">ja428:1.1-10.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja428/pli/ms" target="_blank" rel="noopener">ja428:1.1-10.4</a></span>
 </div></div>
 
 Kệ đầu tả cảnh ồn ào khi hội chúng chia rẽ: ai cũng thấy mình ngang bằng, không ai nghĩ mình ngu. Kế đó là các kệ quen thuộc trong Pháp Cú: "Nó đã sỉ vả tôi..."; hận thù không lặng yên bởi hận thù, "điều này là quy luật cổ xưa". Kẻ cướp còn biết kết hợp với nhau, sao các ngươi lại không? Ba kệ cuối: có bạn hiền thì đi cùng; không có thì sống một mình như voi Mātaṅga trong rừng.
@@ -91,7 +91,7 @@ Kệ đầu tả cảnh ồn ào khi hội chúng chia rẽ: ai cũng thấy mì
 <p class="viet">(1268) "Này bạn hiền, hãy nhìn xem cây ấy có trái cây, và cao quý. Hãy để cho nó sống chung cùng với cây sung của bạn. Cây ấy hãy đứng vững, có cành lá, có trái cây, được tăng trưởng, có mật ngọt, và tỏa sáng."</p>
 <p class="viet">(1269) "Tương tự như vậy, thưa Thiên Chủ Sakka, mong ngài được hạnh phúc cùng với tất cả thân quyến, giống như tôi hôm nay được hạnh phúc, sau khi nhìn thấy cây được kết trái."</p>
 <p class="viet">(1270) "Sau khi ban cho con chim két ân huệ, và sau khi làm cho cây có trái, ta cùng với người vợ ra đi về khu rừng Nandana của chư Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja429/pli/ms" target="_blank" rel="noopener">ja429:1.1-10.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja429/pli/ms" target="_blank" rel="noopener">ja429:1.1-10.4</a></span>
 </div></div>
 
 Cây hết trái thì chim bay đi; được hỏi sao không bỏ cây khô, con két đáp: bạn thật không bỏ bạn dù bạn khánh kiệt, cây là thân quyến và bạn của tôi. Người hỏi khen và cho một ân huệ; két xin cây sống lại, có cành lá, có trái. Kệ 1269 gọi người ban ân là Thiên Chủ Sakka; kệ cuối: vị ấy cùng người vợ về rừng Nandana.
@@ -110,7 +110,7 @@ Cây hết trái thì chim bay đi; được hỏi sao không bỏ cây khô, co
 <p class="viet">(1278) "Sau đó, Thiên Chủ Sakka đã lấy thuốc bất tử rưới lên cây ấy. Các cành của nó đã phát triển, có bóng mát, làm thích ý."</p>
 <p class="viet">(1279) "Tương tự như vậy, thưa Thiên Chủ Sakka, mong ngài được hạnh phúc cùng với tất cả thân quyến, giống như tôi hôm nay được hạnh phúc, sau khi nhìn thấy cây được kết trái."</p>
 <p class="viet">(1280) "Sau khi ban cho con chim két ân huệ, và sau khi làm cho cây có trái, ta cùng với người vợ ra đi về khu rừng Nandana của chư Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja430/pli/ms" target="_blank" rel="noopener">ja430:1.1-10.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja430/pli/ms" target="_blank" rel="noopener">ja430:1.1-10.4</a></span>
 </div></div>
 
 Cùng câu chuyện với Ja 429, ngắn gọn hơn: két đã ăn trái cây này nhiều năm, biết cây hết trái mà tình bạn vẫn như xưa; những con chim bỏ đi là kẻ chỉ biết lợi ích riêng. Được ban ân, két xin thấy cây có lá có trái trở lại; kệ 1278 kể Sakka lấy thuốc bất tử rưới lên cây.
@@ -128,7 +128,7 @@ Cùng câu chuyện với Ja 429, ngắn gọn hơn: két đã ăn trái cây n�
 <p class="viet">(1287) "Điều này được sanh lên từ cơ thể, sự luyến ái làm hư hoại nét rạng rỡ của ngài. Ngài hãy dứt bỏ việc ấy. Mong rằng sự tốt lành hãy có cho ngài. Ngài được nhiều người công nhận là thông minh."</p>
 <p class="viet">(1288) "Các dục ấy tạo ra sự tăm tối, là các chất độc dữ dội có nhiều khổ đau, thần sẽ tìm kiếm gốc rễ của chúng, sẽ cắt đứt sự luyến ái luôn cả sự trói buộc."</p>
 <p class="viet">(1289) "Sau khi nói điều này, vị ẩn sĩ Hārita, với sự nỗ lực về pháp chân thật, sau khi dứt trừ sự luyến ái ở các dục, đã là vị đạt đến thế giới Phạm Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja431/pli/ms" target="_blank" rel="noopener">ja431:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja431/pli/ms" target="_blank" rel="noopener">ja431:1.1-9.4</a></span>
 </div></div>
 
 Vua hỏi có phải Hārita đã thọ hưởng dục; vị ấy nhận là đúng, đã đi vào con đường xấu. Vua hỏi trí tuệ dùng làm gì; Hārita đáp có bốn pháp mạnh: luyến ái, sân hận, say đắm, si mê, ở đó trí tuệ không đứng vững. Vua khuyên dứt bỏ; Hārita nói sẽ tìm gốc rễ các dục, cắt đứt luyến ái. Kệ cuối: vị ấy đạt đến thế giới Phạm Thiên.
@@ -148,7 +148,7 @@ Vua hỏi có phải Hārita đã thọ hưởng dục; vị ấy nhận là đ�
 <p class="viet">(1298) "Tôi đã vui mừng khi người nào được sanh ra, và tôi đã mong mỏi sự hiện hữu của người nào, người ấy tống tôi ra khỏi nhà; sự nguy hiểm sanh lên từ nơi nương tựa."</p>
 <p class="viet">(1299) "Hỡi các dân chúng và các thị dân đã tụ tập lại, xin hãy lắng nghe tôi. Cái nào là nước, cái ấy là lửa cháy; từ nơi nào có sự an toàn, từ nơi ấy có sự nguy hiểm."</p>
 <p class="viet">(1300) "Đức vua và viên quan tế tự Bà-la- môn bóc lột đất nước, các vị hãy bảo vệ lấy bản thân; sự nguy hiểm sanh lên từ nơi nương tựa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja432/pli/ms" target="_blank" rel="noopener">ja432:1.1-11.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja432/pli/ms" target="_blank" rel="noopener">ja432:1.1-11.4</a></span>
 </div></div>
 
 Bị sông cuốn, Pāṭala được xin một bài kệ, và đáp bằng một chuỗi kệ có chung câu kết "sự nguy hiểm sanh lên từ nơi nương tựa": nước, đất, lửa, thức ăn, gió, cây cho chim nương nhờ lại bốc lửa, người vợ mình đưa về, người con mình mong đợi. Hai kệ cuối gửi dân chúng: vua và viên quan tế tự bóc lột đất nước, các vị hãy tự bảo vệ lấy mình.

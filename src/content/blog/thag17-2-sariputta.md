@@ -103,7 +103,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Quý vị hãy nỗ lực với sự không xao lãng, điều này là lời chỉ dạy của tôi. Tốt lắm, tôi sẽ viên tịch Niết Bàn, tôi đã được giải thoát về mọi mặt.”</p>
 <p class="viet">Đại đức trưởng lão Sāriputta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sāriputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag17.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag17.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag17.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag17.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag17.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag17.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến năm vẽ chân dung vị tỳ khưu: có niệm, độc cư, tự biết đủ; ăn đồ ướt hay khô không no quá độ, ngưng bốn, năm vắt cơm cuối rồi uống nước; y được làm đúng phép; ngồi kiết già mà mưa chưa ướt đầu gối. Ba lần điệp câu: vậy là đủ cho sự sống thoải mái của vị tỳ khưu bản tính cương quyết. Câu sáu: ai đã thấy lạc là khổ, thấy khổ là mũi tên, không ở giữa cả hai, còn gì trói buộc ở thế gian.

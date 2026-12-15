@@ -13,7 +13,7 @@ faq:
   - { q: "Chủng tử là vốn có hay mới sinh?", a: "Thành duy thức luận kết luận chủng tử các pháp có cả hai loại: loại vốn có (bản hữu) và loại mới sinh do huân tập (thủy khởi), vì chủ trương chỉ có một loại thì trái cả lý lẫn giáo." }
   - { q: "Sáu nghĩa của chủng tử là gì?", a: "Sát-na diệt, quả câu hữu, hằng tùy chuyển, tánh quyết định, đãi chúng duyên và dẫn tự quả. Chỉ công năng sai biệt trong bản thức có đủ sáu nghĩa này mới gọi là chủng tử." }
   - { q: "Vì sao lúa, nếp bên ngoài cũng gọi là hạt giống?", a: "Luận nói lúa, nếp bên ngoài là do thức biến hiện, nên chỉ giả lập gọi là chủng tử; chủng tử đúng nghĩa là công năng trong thức A-lại-da." }
-source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
+source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF )"
 draft: false
 index: false
 ---

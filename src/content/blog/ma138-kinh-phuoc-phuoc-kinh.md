@@ -101,7 +101,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA138 tương đương AN7.62 ([suttacentral.net/an7.62]([AN 7.62 (suttacentral.net)](https://suttacentral.net/an7.62))). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
-- **Phật Thuyết Như Vậy:** [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/): SuttaCentral xếp làm kinh tương đương; chớ sợ công đức, bảy năm tu từ tâm và quả của bố thí, nhiếp phục, chế ngự (Pali: [ITI 22 (suttacentral.net)](https://suttacentral.net/iti22)).
+- **Phật Thuyết Như Vậy:** [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/): SuttaCentral xếp làm kinh tương đương; chớ sợ công đức, bảy năm tu từ tâm và quả của bố thí, nhiếp phục, chế ngự (Pali: [ITI 22](https://suttacentral.net/iti22)).
 
 ## Tra cứu trong bài
 
@@ -119,4 +119,4 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Hán: Trung A-hàm, T26, quyển 34, kinh số 138: [CBETA T0026_034](https://cbetaonline.dila.edu.tw/zh/T0026_034)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma138/vi/tue_sy](https://suttacentral.net/ma138/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma138]([MA 138 (suttacentral.net)](https://suttacentral.net/ma138))
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

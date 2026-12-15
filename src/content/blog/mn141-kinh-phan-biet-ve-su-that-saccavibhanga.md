@@ -356,4 +356,4 @@ Trong nội bộ Pāḷi tạng, cách định nghĩa Tứ đế của MN141 tr�
 - English — Bhikkhu Sujato, *The Analysis of the Truths*: [suttacentral.net/mn141/en/sujato](https://suttacentral.net/mn141/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn141](https://suttacentral.net/mn141) (API parallels, tra ngày 28/10/2026)
 - Hán tạng tương đương — [MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31)](/blog/ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh/) · nguyên văn Hán: [suttacentral.net/ma31](https://suttacentral.net/ma31)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bản web không phân trang; các điểm dẫn ghi "theo Chú giải", chưa đối chiếu số trang bản PDF)
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bản web không phân trang; các điểm dẫn ghi "theo Chú giải", chưa đối chiếu số trang bản PDF)

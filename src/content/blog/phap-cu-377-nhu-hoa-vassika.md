@@ -31,12 +31,12 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
     <p class="viet">Như hoa Vassika,<br/>Quăng bỏ cánh úa tàn,<br/>Cũng vậy vị Tỳ-kheo,<br/>Hãy giải thoát tham sân.</p>
     <p class="han">如衛師華，熟如自墮，<br/>釋婬怒癡，生死自解。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcasatabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.17 (T 0572a25-26; SC Verse 612).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như vệ-sư hoa, thục như tự đọa, thích dâm nộ si, sanh tử tự giải.</em><br/>
 <strong>Nghĩa từ:</strong> 衛師華 <em>vệ-sư hoa</em> = hoa vassika (phiên âm) · 熟 <em>thục</em> = chín, úa · 自墮 <em>tự đọa</em> = tự rơi · 釋 <em>thích</em> = buông, cởi bỏ · 婬怒癡 <em>dâm nộ si</em> = tham, sân, si · 生死 <em>sanh tử</em> = sống chết · 自解 <em>tự giải</em> = tự được giải thoát</p>
@@ -67,6 +67,6 @@ Câu cuối là lời khuyên: hãy buông tham và sân (<span class="pali">rā
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp360-382/pli/ms](https://suttacentral.net/dhp360-382/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tỳ-kheo: [suttacentral.net/dhp360-382/vi/phantuananh](https://suttacentral.net/dhp360-382/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp377/en/sujato](https://suttacentral.net/dhp377/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcasatabhikkhuvatthu" (chuyện năm trăm vị tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcasatabhikkhuvatthu" (chuyện năm trăm vị tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)

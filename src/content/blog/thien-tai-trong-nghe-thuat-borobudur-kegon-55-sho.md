@@ -85,6 +85,6 @@ Các tác phẩm trên khác nhau về chất liệu và thời đại, nhưng c
 - Jan Fontein, *The Pilgrimage of Sudhana: A Study of Gaṇḍavyūha Illustrations in China, Japan and Java*, Mouton, 1967.
 - Jan Fontein, *Entering the Dharmadhātu: A Study of the Gaṇḍavyūha Reliefs of Borobudur*, Brill, 2012 (Studies in Asian Art and Archaeology 26).
 - e-Museum, National Institutes for Cultural Heritage (Nhật Bản), mục *Kegon gojūgo-sho emaki*, content_base_id 100286.
-- **Hán văn:** CBETA T45 no. 1891 - <a href="https://cbetaonline.dila.edu.tw/zh/T1891_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA T45 no. 1891 - <a href="https://cbetaonline.dila.edu.tw/zh/T1891_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA).
 - **Phạn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

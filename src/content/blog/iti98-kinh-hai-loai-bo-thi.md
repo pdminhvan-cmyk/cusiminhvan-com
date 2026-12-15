@@ -12,8 +12,8 @@ heroAlt: "Vị ni lớn tuổi ngồi ghế gỗ cầm kinh giảng cho đông �
 faq:
   - { q: "Hai loại bố thí trong Iti 98 là gì?", a: "Bố thí tài vật và bố thí Pháp; bố thí Pháp là tối thượng." }
   - { q: "Ngoài bố thí, Iti 98 còn so sánh những cặp nào?", a: "Phân phát tài vật và phân phát Pháp, nhiêu ích tài vật và nhiêu ích Pháp; phần Pháp luôn là tối thượng." }
-  - { q: "Iti 98 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti98"
+  - { q: "Iti 98 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti98"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Dvemāni, bhikkhave, dānāni— āmisadānañca dhammadānañca.<br/>Etadaggaṁ, bhikkhave, imesaṁ dvinnaṁ dānānaṁ yadidaṁ dhammadānaṁ.<br/>Dveme, bhikkhave, saṁvibhāgā— āmisasaṁvibhāgo ca dhammasaṁvibhāgo ca.<br/>Etadaggaṁ, bhikkhave, imesaṁ dvinnaṁ saṁvibhāgānaṁ yadidaṁ dhammasaṁvibhāgo.<br/>Dveme, bhikkhave, anuggahā— āmisānuggaho ca dhammānuggaho ca.<br/>Etadaggaṁ, bhikkhave, imesaṁ dvinnaṁ anuggahānaṁ yadidaṁ dhammānuggaho”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Yamāhu dānaṁ paramaṁ anuttaraṁ,<br/>Yaṁ saṁvibhāgaṁ bhagavā avaṇṇayi;<br/>Aggamhi khettamhi pasannacitto,<br/>Viññū pajānaṁ ko na yajetha kāle.<br/>Ye ceva bhāsanti suṇanti cūbhayaṁ,<br/>Pasannacittā sugatassa sāsane;<br/>Tesaṁ so attho paramo visujjhati,<br/>Ye appamattā sugatassa sāsane”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Navamaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, có hai loại bố thí: Bố thí tài vật và bố thí Pháp. Này các Tỷ-kheo, đây là bố thí tối thượng trong hai loại bố thí này, tức là bố thí Pháp. Này các Tỷ-kheo, có hai sự phân phát này: Phân phát tài vật và phân phát Pháp. Ðây là phân phát tối thượng trong hai loại phân phát này, tức là phân phát Pháp. Này các Tỷ-kheo, có hai loại nhiêu ích này, nhiêu ích tài vật và nhiêu ích Pháp. Này các Tỷ-kheo, đây là nhiêu ích tối thượng trong hai loại nhiêu ích này, tức là nhiêu ích Pháp.</p>
 <p class="viet"><em>Ðiều được gọi bố thí,<br/>Thù thắng và vô thượng,<br/>Và sự phân phát nào,<br/>Ðược Thế Tôn tán thán,<br/>Với tâm tư tín thành,<br/>Trong ruộng phước tối thượng,<br/>Bậc trí rõ biết vậy,<br/>Ai lại không cúng dường,<br/>Ai làm được cả hai,<br/>Nói lên và lắng nghe,<br/>Với tâm tư tịnh tín,<br/>Trong lời dạy Thiện Thệ,<br/>Lợi ích ấy của họ,<br/>Là tối thắng thanh tịnh,<br/>Những ai không phóng dật,<br/>Trong lời dạy Thiện Thệ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti98/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti98/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti98/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

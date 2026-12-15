@@ -351,4 +351,4 @@ Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song 
 - English — Bhikkhu Sujato, *The Level of the Tamed*: [suttacentral.net/mn125/en/sujato](https://suttacentral.net/mn125/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn125](https://suttacentral.net/mn125) (API parallels, tra ngày 26/10/2026)
 - Hán tạng tương đương — Trung A-hàm 198 (<span class="han">調御地經</span>): bài trên site [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · nguyên văn [suttacentral.net/ma198/lzh/taisho](https://suttacentral.net/ma198/lzh/taisho)
-- [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của site hiện mới có MN1–50; phần MN125 tham khảo bản Thái–Việt (Papañcasūdanī) trên sudhamma.net, **chưa đối chiếu** bản vietheravada gốc.
+- [Chú Giải Trung Bộ Kinh, bản Việt](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của site hiện mới có MN1–50; phần MN125 tham khảo bản Thái–Việt (Papañcasūdanī), **chưa đối chiếu** bản vietheravada gốc.

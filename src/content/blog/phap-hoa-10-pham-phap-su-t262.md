@@ -29,7 +29,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo dược vương: Hựu Như Lai diệt độ chi hậu, nhược hữu nhân văn diệu Pháp-Hoa kinh, nãi chí nhất kệ nhất cú, nhất niệm tùy hỷ giả, ngã diệc dữ thụ A-nậu-đa-la Tam-miệu Tam-bồ-đề ký.</p>
 <p class="viet">Phật bảo Dược Vương:</p>
 <p class="viet">Lại sau khi Đức Như Lai diệt độ, nếu có người nghe kinh Diệu Pháp Liên Hoa, nhẫn đến một câu niệm tùy hỷ đó, ta cũng thọ ký đạo Vô thượng Chánh đẳng Chánh giác cho.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 30c07-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 30c07-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Lời hứa này rất rộng: chỉ một niệm tùy hỷ với một câu kinh cũng là hạt giống. Cách đọc theo hướng tu tập là: một câu Pháp được nghe đúng lúc, được vui mừng đón nhận, có thể thay đổi cả hướng đi của một đời người - như vị du sĩ Tôn giả Sāriputta nghe bốn câu kệ về [duyên khởi](/tra-cuu/duyen-khoi/) từ Tôn giả Assaji mà mở mắt Pháp. Điều quan trọng không phải con số "một câu", mà là tâm thật sự đón nhận.
@@ -43,7 +43,7 @@ Lời hứa này rất rộng: chỉ một niệm tùy hỷ với một câu kin
 <p class="viet">Bồ tát cũng lại như thế, nếu chưa nghe chưa hiểu chưa có thể tu tập kinh Pháp Hoa này, phải biết người đó cách đạo Vô thượng Chánh đẳng Chánh giác còn xa.</p>
 <p class="viet">Nếu được nghe hiểu suy gẫm tu tập kinh này, thời chắc biết được gần Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">Vì sao? Vì đạo Vô thượng Chánh đẳng Chánh giác của Bồ tát đều thuộc kinh này, kinh này mở môn phương tiện bày tướng chân thật. Tạng kinh Pháp Hoa này, xa kín nhiệm sâu không có người đến được, nay Phật vì giáo hóa để thành tựu Bồ tát mà chỉ bày cho.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 31c09-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 31c09-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thí dụ này nói về sự kiên trì và về dấu hiệu tiến bộ. Người đào không thấy nước ngay; họ thấy đất khô, rồi đất ẩm, rồi bùn. Ngồi thiền hay giữ giới cũng vậy: kết quả không đến tức thì, nhưng có những dấu hiệu nhỏ - tâm bớt phản ứng, ít buông lung hơn - cho biết mình đang đi đúng hướng. Kinh Pali có hình ảnh tương tự: người thợ mộc thấy cán rìu mòn dần dù không biết mỗi ngày mòn bao nhiêu, cũng như lậu hoặc mòn dần nhờ tu tập (SN 22.101). Bốn động từ của kinh - **nghe, hiểu, suy gẫm, tu tập** - chính là văn, tư, tu.
@@ -55,7 +55,7 @@ Thí dụ này nói về sự kiên trì và về dấu hiệu tiến bộ. Ngư
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dược vương! Nhược hữu thiện nam tử, thiện nữ nhân, Như Lai diệt hậu, dục vi tứ chúng thuyết thị Pháp-Hoa kinh giả, vân hà ưng thuyết? Thị thiện nam tử, thiện nữ nhân, nhập Như Lai thất, trước Như Lai y, tọa Như Lai tọa, nhĩ nãi ưng vi tứ chúng quảng thuyết tư kinh. Như Lai thất giả, nhất thiết chúng sinh trung đại từ bi tâm thị; Như Lai y giả, nhu hòa nhẫn nhục tâm thị; Như Lai tọa giả, nhất thiết pháp không thị. An trụ thị trung, nhiên hậu dĩ bất giải đãi tâm, vị chư Bồ-tát cập tứ chúng quảng thuyết thị Pháp-Hoa kinh.</p>
 <p class="viet">Dược Vương! Nếu có người thiện nam, người thiện nữ nào, sau khi Đức Như Lai diệt độ muốn vì hàng bốn chúng mà nói kinh Pháp Hoa này thời phải nói cách thế nào? Người thiện nam, thiện nữ đó phải vào nhà Như Lai, mặc y Như Lai, ngồi tòa Như Lai, rồi mới nên vì bốn chúng mà rộng nói kinh này.</p>
 <p class="viet">Nhà Như Lai chính là tâm từ bi lớn đối với trong tất cả chúng sanh, y Như Lai chính là lòng nhu hòa nhẫn nhục, tòa Như Lai chính là nhứt thiết pháp không. An trụ trong đây, sau rồi dùng tâm không biếng trễ vì các Bồ tát và bốn chúng rộng nói kinh Pháp Hoa này.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 31c21-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 31c21-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là đoạn được trích dẫn nhiều nhất của phẩm, truyền thống gọi là "ba phép tắc hoằng kinh" (<span class="han">弘經三軌</span>):
@@ -120,6 +120,6 @@ Ba điều này là từ bi, nhẫn nhục và trí tuệ - một bản tóm g�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 法師品, quyển 4, phẩm 10 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_004</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 10 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 法師品, quyển 4, phẩm 10 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 10 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
 - **Đối chiếu:** SN 22.101 (cán rìu), AN 5.159, [MN 21](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/), [MN 121](/blog/mn121-kinh-tieu-khong-culasunnata/).

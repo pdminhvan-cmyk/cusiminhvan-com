@@ -273,5 +273,5 @@ Hai bản khớp nhau ở toàn bộ cốt lập luận; khác biệt chủ yế
 - Bản Việt — HT. Thích Tuệ Sỹ: [suttacentral.net/ma30/vi/tue_sy](https://suttacentral.net/ma30/vi/tue_sy)
 - Bản Anh — Bhikkhu Anālayo / SuttaCentral: [suttacentral.net/ma30/en/analayo](https://suttacentral.net/ma30/en/analayo)
 - Bài song tạng Pāḷi: [MN28 - Đại Kinh Ví Dụ Dấu Chân Voi](/blog/mn28-dai-kinh-du-dau-chan-voi-mahahatthipadopama/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung chú giải, chỉ dùng để đối chiếu khi cần.
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung chú giải, chỉ dùng để đối chiếu khi cần.
 - Trang kinh: [suttacentral.net/ma30](https://suttacentral.net/ma30)

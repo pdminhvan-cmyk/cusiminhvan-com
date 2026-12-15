@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm minh pháp", "pháp 
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Minh Pháp (明法品)"
 heroImage: "/images/posts/hoa-nghiem-18-minh-phap-hero-v1.webp"
 heroAlt: "Phẩm Minh Pháp - chữ Hán 明法品"
-source: "CBETA T279 quyển 18 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 18 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -28,7 +28,7 @@ index: false
 <p class="viet">Thưa Phật tử! Ðại Bồ Tát đã phát tâm vô thượng bồ đề, phải lìa si tối, tinh tấn gìn giữ chớ có phóng dật.</p>
 <p class="viet">Ðại Bồ Tát trụ mười pháp sau đây gọi là chẳng phóng dật:</p>
 <p class="viet">Một là giữ gìn giới cấm; hai là xa lìa ngu si, tâm bồ đề thanh tịnh; ba là lòng thích ngay thẳng rời điều dua phỉnh; bốn là siêng tu căn lành không thối chuyển; năm là luôn khéo tư duy tâm của mình đã phát; sáu là chẳng thích gần gũi tất cả phàm phu tại gia hay xuất gia; bảy là tu những nghiệp lành mà chẳng mong cầu quả báo thế gian; tám là lìa hẳn nhị thừa mà thật hành bồ tát hạn; chín là thích tu tập điều lành chẳng để đoạn tuyệt; mười là luôn khéo quan sát sức tương tục của mình.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 095c27–096a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 095c27–096a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mười pháp không phóng dật rất cụ thể: giữ giới, tâm ngay thẳng không dua phỉnh, siêng tu căn lành, làm việc lành mà không cầu quả báo thế gian, thường xét lại tâm mình. Không buông lung cũng là lời nhắc xuyên suốt trong kinh điển Phật giáo các truyền thống.
@@ -44,7 +44,7 @@ Mười pháp không phóng dật rất cụ thể: giữ giới, tâm ngay th�
 <p class="viet">Bồ Tát đối với người nhiều tham dục thời thuyết bất tịnh, với người nhiều sân hận thời thuyết đại từ, với người nhiều ngu si thời dạy họ siêng quan sát, với người ba độc đồng đều, thời thuyết pháp môn thành tựu thắng trí, với người ưa thích sanh tử thời thuyết ba sự khổ, với người chấp trước thời thuyết không tịch, với người giải đãi thời thuyết tinh tấn, với người ngã mạn thời thuyết pháp bình đẳng, với người nhiều dua phỉnh thời thuyết tâm chất trực, với người thích tịch tịnh thời thuyết pháp rộng, khiến họ được thành tựu.</p>
 <p class="viet">Bồ Tát tùy nghi thuyết pháp như vậy.</p>
 <p class="viet">Lúc Bồ Tát thuyết pháp: văn liên thuộc nhau, nghĩa không sai lầm, quan sát pháp trước sau dùng trí phân biệt, thẩm định phải quấy, chẳng trái pháp ấn, thứ đệ kiến lập vô biên hạnh môn khiến các chúng sanh dứt tất cả nghi ngờ, khéo biết căn tánh và giáo pháp Như Lai, chứng chơn lý, biết pháp bình đẳng, dứt những pháp ái, trừ tất cả chấp, thường nhớ chư Phật không rời nơi lòng, rõ biết âm thinh thể tánh bình đẳng, nơi các ngôn thuyết tâm không chấp trước, khó nói ví dụ không trái nghịch nhau, đều khiến được ngộ tất cả chư Phật, tùy nghi khắp hiện trí thân bình đẳng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 097a06–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 097a06–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này là một bài học về giao tiếp: người nhiều tham thì nói về bất tịnh, người nhiều sân thì nói về đại từ, người hay chấp thì nói về không tịch, người lười thì nói về tinh tấn, người ngã mạn thì nói về bình đẳng. Không có một bài giảng duy nhất đúng cho mọi người; người nói pháp phải hiểu người nghe. Đây là ý nghĩa thực tế của [phương tiện](/tra-cuu/phuong-tien/). Kinh còn nhấn mạnh: dù tùy người mà nói khác nhau, lời nói vẫn phải mạch lạc, nghĩa không sai, không trái pháp ấn.
@@ -64,7 +64,7 @@ Mười pháp không phóng dật rất cụ thể: giữ giới, tâm ngay th�
 <p class="viet">Thường chẳng phóng dật trồng kiên huệ</p>
 <p class="viet">Chánh niệm kiên cố tự siêng gắng</p>
 <p class="viet">Nơi thế không tựa không thối khiếp</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 098c21–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 098c21–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa
@@ -84,6 +84,6 @@ Mười pháp không phóng dật rất cụ thể: giữ giới, tâm ngay th�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

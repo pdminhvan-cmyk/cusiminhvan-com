@@ -33,12 +33,12 @@ Các vị đến thưa như vậy. Đức Phật nghĩ: trong truyền thống c
     <p class="viet">Không phải nói lưu loát,<br/>Không phải sắc mặt đẹp,<br/>Thành được người lương thiện,<br/>Nếu ganh, tham, dối trá.<br/><br/>Ai cắt được, phá được<br/>Tận gốc nhổ tâm ấy<br/>Người trí ấy diệt sân,<br/>Được gọi người hiền thiện.</p>
     <p class="han">所謂端政，非色如花，<br/>慳嫉虛飾，言行有違；<br/><br/>謂能捨惡，根原已斷，<br/>慧而無恚，是為端政。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Sambahulabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sambahulabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.7-27.8 (T 0568c28-0569a03; SC Verse 457-458).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị đoan chính, phi sắc như hoa, khan tật hư sức, ngôn hành hữu vi; vị năng xả ác, căn nguyên dĩ đoạn, tuệ nhi vô khuể, thị vi đoan chính.</em><br/>
 <strong>Nghĩa từ:</strong> 端政 <em>đoan chính</em> = ngay thẳng, hiền chính · 色如花 <em>sắc như hoa</em> = dung sắc như hoa · 慳嫉 <em>khan tật</em> = keo kiệt, ganh ghét · 虛飾 <em>hư sức</em> = tô vẽ giả dối · 言行有違 <em>ngôn hành hữu vi</em> = lời và việc trái nhau · 根原 <em>căn nguyên</em> = gốc rễ · 無恚 <em>vô khuể</em> = không sân</p>
@@ -69,6 +69,6 @@ Câu chuyện cho thấy cái ganh có thể nấp trong một đề nghị nghe
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp262/en/sujato](https://suttacentral.net/dhp262/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sambahulabhikkhuvatthu" (Các tỳ-kheo tham vọng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sambahulabhikkhuvatthu" (Các tỳ-kheo tham vọng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

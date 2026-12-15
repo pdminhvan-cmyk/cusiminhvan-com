@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Tập 1 và 2 in năm 2001 (922 và 848 trang), tập 3 năm 2002 (912 trang), theo thư mục Quảng Đức. Lời đầu sách còn lưu trên trang Hội đồng Hoằng pháp và thuvienphatgiao.com.
+Tập 1 và 2 in năm 2001 (922 và 848 trang), tập 3 năm 2002 (912 trang), theo thư mục Quảng Đức.
 
 ## Vì sao cần một Tổng tập
 
@@ -27,7 +27,7 @@ Lời đầu sách điểm lại hai nỗ lực trước: bộ Đại Nam thiề
 
 <div class="kinh"><div class="kinh-head">Lời đầu sách - Hội đồng Hoằng pháp, Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam</div><div class="kinh-body">
 <p class="viet">Tuy nhiên, bộ Phật điển tùng san này mắc hai khuyết điểm lớn.</p>
-<span class="kinh-cite">Trích: Hội đồng Hoằng pháp, Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam (<a href="https://hoangphap.org/le-manh-that-tong-tap-van-hoc-phat-giao-viet-nam/" target="_blank" rel="noopener">hoangphap.org</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Hội đồng Hoằng pháp, Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam (<a href="https://hoangphap.org/le-manh-that-tong-tap-van-hoc-phat-giao-viet-nam/" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Sáu phương châm
 
@@ -54,7 +54,7 @@ Tập 1: Mâu Tử và Khương Tăng Hội (Lý Hoặc Luận, Lục Độ Tậ
 
 ## Nguồn tham khảo
 
-- Hội đồng Hoằng pháp, Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam: <a href="https://hoangphap.org/le-manh-that-tong-tap-van-hoc-phat-giao-viet-nam/" target="_blank" rel="noopener">hoangphap.org</a>
-- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Hội đồng Hoằng pháp, Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam: <a href="https://hoangphap.org/le-manh-that-tong-tap-van-hoc-phat-giao-viet-nam/" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

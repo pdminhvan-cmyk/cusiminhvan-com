@@ -17,19 +17,19 @@ index: false
 
 ## Bối cảnh
 
-Thư mục Quảng Đức ghi bản Tu thư Vạn Hạnh (1978, 440 và 550 trang) và bản in lại có cập nhật năm 2005 (444 và 568 trang). Lời giới thiệu tập II còn lưu trên thuvienphatgiao.com.
+Thư mục Quảng Đức ghi bản Tu thư Vạn Hạnh (1978, 440 và 550 trang) và bản in lại có cập nhật năm 2005 (444 và 568 trang).
 
 ## Lời giới thiệu tập II
 
 Tác giả xem đây là nỗ lực đầu tiên nên không tránh khỏi thiếu sót, nhất là vì phải hoàn thành trong thời gian rất ngắn, từ 25-02 đến 10-06-1979.
 
-<div class="kinh"><div class="kinh-head">Lời giới thiệu - Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời giới thiệu - Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Toàn Nhật thiền sư toàn tập II ra đời để cùng với tập I, thu thập lại toàn bộ truyện, phú, thơ và văn do thiền sư Toàn Nhật sáng tác mà ngày nay đã phát hiện được.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-276/Toan-Tap-Toan-Nhat-Quang-Dai-tap-II.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-276/Toan-Tap-Toan-Nhat-Quang-Dai-tap-II.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Phạm vi
 
-Ban biên tập chưa có mục lục chi tiết của hai tập; tên và số trang theo thư mục Quảng Đức và thuvienphatgiao.com.
+Ban biên tập chưa có mục lục chi tiết của hai tập; tên và số trang theo thư mục Quảng Đức.
 
 ## Tra cứu trong bài
 
@@ -44,6 +44,6 @@ Ban biên tập chưa có mục lục chi tiết của hai tập; tên và số 
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-276/Toan-Tap-Toan-Nhat-Quang-Dai-tap-II.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-276/Toan-Tap-Toan-Nhat-Quang-Dai-tap-II.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

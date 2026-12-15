@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm nhập pháp giới"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Nhập Pháp Giới (入法界品)"
 heroImage: "/images/posts/hoa-nghiem-39-nhap-phap-gioi-4-hero-v1.webp"
 heroAlt: "Phẩm Nhập Pháp Giới phần 4 - chữ Hán 自心"
-source: "CBETA T279 quyển 62-63 – Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net) – Phạn Gaṇḍavyūha (GRETIL) – Anh 84000 Toh 44-45"
+source: "CBETA T279 quyển 62-63 – Bản Việt HT. Thích Trí Tịnh – Phạn Gaṇḍavyūha (GRETIL) – Anh 84000 Toh 44-45"
 draft: false
 index: false
 ---
@@ -26,7 +26,7 @@ index: false
 <p class="han">善男子！親近供養諸善知識，是具一切智最初因緣</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Thân cận cung dưỡng chư thiện tri thức, thị cụ nhất thiết trí tối sơ nhân duyên</p>
 <p class="viet">Này Thiện Nam Tử! thân cận cúng dường các bực thiện tri thức là nhơn duyên trứơc nhứt để được đầy đủ Nhứt thiết trí.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 333b27–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 333b27–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu này là chìa khóa của cả phẩm. Trí tuệ không tự mọc lên trong cô lập; nó lớn lên qua việc học hỏi từ người đi trước. Hành trình của Thiện Tài là chuỗi những lần học như vậy, với người thuộc đủ thành phần: tỳ-kheo, trưởng giả, vua, người nữ, thầy dạy chữ, người lái thuyền.
@@ -38,7 +38,7 @@ Câu này là chìa khóa của cả phẩm. Trí tuệ không tự mọc lên t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tri nhất thiết Phật cập dữ ngã tâm, tất giai như mộng; tri nhất thiết Phật do như ảnh tượng, tự tâm như thủy; tri nhất thiết Phật sở hữu sắc tương cập dĩ tự tâm, tất giai như huyễn; tri nhất thiết Phật cập dĩ kỷ tâm, tất giai như hưởng. Ngã như thị tri, như thị ức niệm: sở kiến chư Phật, giai do tự tâm</p>
 <p class="viet">Biết tất cả chư Phật cùng tâm của ta đều như mộng. Biết tất cả chư Phật như ảnh tượng, còn tâm mình như nước. Biết tất cả sắc tướng của chư Phật và tâm mình đều như huyễn. Biết tất cả Phật và tâm mình thảy đều như vang.</p>
 <p class="viet">Ta biết như vậy, ức niệm như vậy. Chư Phật được thấy đều do tự tâm.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 339c19–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 339c19–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Muktaka - Gaṇḍavyūhasūtra GV8.4</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bốn bản cùng một cặp ví dụ: Phật như giấc mộng, như bóng; t
 <p class="han">是故，善男子！應以善法扶助自心，應以法水潤澤自心</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố, thiện nam tử! Ưng dĩ thiện pháp phò trợ tự tâm, ưng dĩ pháp thủy nhuận trạch tự tâm</p>
 <p class="viet">Thiện Nam Tử! Do đây nên phải dùng thiện pháp phò trợ tự tâm. Phải dùng pháp thủy thấm nhuần tự tâm.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 340a07–a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 340a07–a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa
@@ -79,8 +79,8 @@ Bốn bản cùng một cặp ví dụ: Phật như giấc mộng, như bóng; t
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chánh tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chánh tả giữ theo nguồn.
 - **Phạn văn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - **Bản Anh:** 84000, <em>A Multitude of Buddhas</em>, chương 45 - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

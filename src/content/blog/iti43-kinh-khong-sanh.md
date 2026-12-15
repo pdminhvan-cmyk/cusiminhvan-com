@@ -12,8 +12,8 @@ heroAlt: "Vị sư ngồi thiền trên bậc thềm đá trước gian chùa g�
 faq:
   - { q: "Iti 43 nói gì về cái không sanh?", a: "Có cái không sanh, không hiện hữu, không tác thành, không làm ra; nhờ có nó nên có sự xuất ly khỏi cái sanh, hiện hữu, tác thành, làm ra." }
   - { q: "Iti 43 và Phật Tự Thuyết 8.3 giống nhau thế nào?", a: "Đoạn văn xuôi của hai kinh gần như trùng nguyên văn Pāḷi. Iti 43 thêm kệ về thân hữu vi già chết và về Niết-bàn an lạc." }
-  - { q: "Iti 43 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti43"
+  - { q: "Iti 43 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti43"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Có cái sanh, hiện hữu,<br/>Cái khởi lên làm ra,<br/>Hữu vi không thường hằng,<br/>Tác thành ra già chết,<br/>Một ổ của bệnh hoạn,<br/>Mỏng manh, giòn, dễ vỡ,<br/>Nhờ đồ ăn nuôi dưỡng,<br/>Nên mới được hiện hữu,<br/>Vật ấy thật không đủ<br/>Ðể hoan hỷ ưa thích,<br/>Thật có cái xuất ly,<br/>Ra khỏi được cái ấy,<br/>Thật có vượt lý luận,<br/>Thường hằng, không sanh khởi,<br/>Không có cái khởi lên,<br/>Con đường không cấu uế,<br/>Không đưa đến sầu muộn,<br/>Ðoạn diệt các pháp khổ,<br/>Sự tịnh chỉ mọi hành,<br/>An lạc thật tịnh lạc.</em></p>
 <p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti43/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti43/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti43/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

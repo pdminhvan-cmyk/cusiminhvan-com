@@ -53,7 +53,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Khi ấy, phẩm vật ở trong bảy vương quốc đã là của ta. Với phẩm vật ấy ta đã ban phát cuộc đại thí, tợ như biển cả không bị xáo động</p>
 <p class="viet">Không phải là của cải và lúa gạo là không được vừa ý đối với ta và cũng không phải là ở nơi ta không có sự tích trữ. Quả vị giác ngộ đối với ta rất là cao quý, do đó ta bố thí tài sản quý giá.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Mahāgovinda là phần thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp5/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

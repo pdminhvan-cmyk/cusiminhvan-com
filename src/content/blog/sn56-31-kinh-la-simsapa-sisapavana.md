@@ -79,5 +79,5 @@ Bản Pali theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích 
 
 ## Nguồn tham khảo
 
-- **Pali SN 56.31:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn56.31/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn56.31</a>.
-- **Bản Việt SN 56.31:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn56.31/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn56.31/vi/minh_chau</a>.
+- **Pali SN 56.31:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn56.31/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 56.31:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn56.31/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

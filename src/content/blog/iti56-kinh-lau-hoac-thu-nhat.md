@@ -12,8 +12,8 @@ heroAlt: "Vị Tỷ-kheo cao tuổi cùng các vị sư trẻ đắp y trên sâ
 faq:
   - { q: "Ba lậu hoặc trong Iti 56 là gì?", a: "Dục lậu, hữu lậu và vô minh lậu." }
   - { q: "Bài kệ Iti 56 giống kinh nào?", a: "Cùng khuôn với Iti 52 (về cảm thọ) và Iti 54 (về tầm cầu), chỉ thay đối tượng quán thành lậu hoặc." }
-  - { q: "Iti 56 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti56"
+  - { q: "Iti 56 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti56"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ðịnh tĩnh và tỉnh giác<br/>Chánh niệm đệ tử Phật,<br/>Quán tri các lậu hoặc,<br/>Và hiện hữu lậu hoặc,<br/>Ở đây tâm được diệt,<br/>Và con đường đến diệt,<br/>Tỷ-kheo đã diệt tận,<br/>Các loại lậu hoặc ấy,<br/>Không còn có ước muốn,<br/>Ðược lắng dịu, tịch tịnh.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti56/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti56/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti56/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

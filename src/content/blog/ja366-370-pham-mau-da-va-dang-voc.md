@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một vị sư đứng nhìn cơn gió cuốn bụi 
 faq:
   - { q: "Kệ \"bụi tung ngược gió\" trong Ja 367 nói gì?", a: "Kẻ nào làm điều xấu xa đến người trong sạch, không ô nhiễm, điều ác ấy quay lại nung nấu chính kẻ ngu, như bụi li ti tung ra ngược gió. SuttaCentral ghi song song Pháp Cú 125." }
   - { q: "Bánh xe trong Ja 369 tượng trưng cho gì?", a: "Theo kệ, bánh xe quay trên đầu kẻ bị ước muốn hành hạ: ước muốn quá to lớn khó lấp đầy, ai thèm muốn như vậy thì mang bánh xe trên đầu." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja366 đến ja370). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja366 đến ja370). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja366 đến ja370 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Phẩm Màu Da và Dáng Vóc (<span class="pali">Vaṇṇārohavagga</span>), phẩm thứ hai của Nhóm Năm Kệ Ngôn, gồm Ja 366-370. Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 792-816 ở phần 32-05. Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-11](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Màu Da và Dáng Vóc trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Màu Da và Dáng Vóc](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Màu Da và Dáng Vóc
 
@@ -49,7 +49,7 @@ Mỗi chuyện trong phần này có năm bài kệ. Dưới đây là đủ hai
 <p class="viet">(794) "Và quả thật những người nào, sau khi xem xét, đã lánh xa chất độc ấy, những người ấy được an lạc, được thoát khỏi các cơn bệnh đang thiêu đốt."</p>
 <p class="viet">(795) "Tương tự y như thế ở loài người, chất độc là các dục đã được phô bày, và vật chất này là sự trói buộc, quyền lực của thần chết có sự trú ngụ ở thân xác này."</p>
 <p class="viet">(796) "Tương tự y như thế, những người nào luôn luôn lánh xa các dục, các bệnh tật, các sự trói buộc này, những người ấy vượt qua sự quyến luyến ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja366/pli/ms" target="_blank" rel="noopener">ja366:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja366/pli/ms" target="_blank" rel="noopener">ja366:1.1-5.4</a></span>
 </div></div>
 
 Chất độc có màu, vị, hương của mật ong được dạ-xoa Gumbiya đặt trong rừng; ai tưởng là mật mà ăn thì chết, ai xem xét rồi tránh thì an lạc. Hai kệ cuối tự giải nghĩa: ở loài người, chất độc là các [dục](/tra-cuu/duc-tham/); ai luôn lánh xa các dục thì vượt qua sự quyến luyến ở đời.
@@ -63,7 +63,7 @@ Chất độc có màu, vị, hương của mật ong được dạ-xoa Gumbiya 
 <p class="viet">(799) "Kẻ nào muốn giết chết người không đánh đập và không giết hại, kẻ ấy bị giết chết nằm dài như vậy, giống như người đàn ông bị giết chết (bởi con rắn)."</p>
 <p class="viet">(800) "Giống như người tung ra nắm bụi đất ngược chiều gió, bụi bặm ấy hãm hại chính kẻ ấy, tương tự như người đàn ông bị giết chết (bởi con rắn)."</p>
 <p class="viet">(801) "Kẻ nào làm điều xấu xa đến người không làm điều xấu xa, đến người trong sạch, không có ô nhiễm, điều ác xấu sẽ nung nấu chính kẻ ngu ấy, tựa như bụi bặm li ti được tung ra ngược chiều gió."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja367/pli/ms" target="_blank" rel="noopener">ja367:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja367/pli/ms" target="_blank" rel="noopener">ja367:1.1-5.4</a></span>
 </div></div>
 
 Kẻ bảo đứa trẻ nắm con rắn độc, gọi là "chim sáo con", lại bị rắn cắn chết. Ba kệ giữa: kẻ muốn giết người vô tội tự nằm chết như vậy, như bụi tung ngược gió hại chính người tung. Kệ cuối: điều ác làm cho người trong sạch, không ô nhiễm sẽ quay lại nung nấu kẻ ngu, như bụi ngược gió.
@@ -77,7 +77,7 @@ Kẻ bảo đứa trẻ nắm con rắn độc, gọi là "chim sáo con", lại
 <p class="viet">(804) "Và thật vậy, bởi vỉ người sáng suốt trong những lúc rủi ro, không run rẩy, biết cách phán quyết tình huống. Các địch thủ của người này bị đau khổ, sau khi nhìn thấy khuôn mặt như cũ, không thay đổi."</p>
 <p class="viet">(805) "Do việc lẩm bẩm (cầu nguyện), do chú thuật, do việc khéo nói, do việc hối lộ, hoặc do dòng dõi gia tộc, ở nơi nào có thể đạt được lợi ích theo cách này hay cách khác, thì ở nơi ấy nên nỗ lực theo cách thức như thế ấy."</p>
 <p class="viet">(806) "Và khi có thể biết được rằng lợi ích ấy là không thể đạt được bởi chính ta hoặc bởi người khác, không nên sầu muộn và nên chịu đựng (nghĩ rằng): 'Nghiệp là chắc chắc, ta làm gì giờ đây.'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja368/pli/ms" target="_blank" rel="noopener">ja368:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja368/pli/ms" target="_blank" rel="noopener">ja368:1.1-5.4</a></span>
 </div></div>
 
 Bị trói bằng cật tre trong tay kẻ thù mà vẫn điềm tĩnh, vì sao? Đáp: sầu muộn không đem lại lợi ích, chỉ làm kẻ thù vui; người sáng suốt không run sợ, kẻ thù khổ khi thấy mặt không đổi. Nên nỗ lực bằng mọi cách có thể; khi biết không thể đạt được thì chịu đựng, không sầu muộn.
@@ -91,7 +91,7 @@ Bị trói bằng cật tre trong tay kẻ thù mà vẫn điềm tĩnh, vì sao
 <p class="viet">(809) "Tôi nghĩ rằng các của cải nơi kia sẽ nhiều hơn nơi này, như vậy do ý nghĩ này, ngài hãy nhìn xem tôi đã đi đến sự bất hạnh."</p>
 <p class="viet">(810) "Với bốn, gã đã đi đến tám, và với tám rồi mười sáu, và với mười sáu rồi ba mươi hai, trong khi ước muốn quá lố, gã nhận lấy bánh xe. Bánh xe quay tròn ở trên đầu của kẻ bị hành hạ bởi ước muốn."</p>
 <p class="viet">(811) "Các ước muốn quá to lớn là khó được làm cho đầy đủ, chúng có khuynh hướng lan tỏa rộng ra. Những người nào thèm muốn điều ấy, những kẻ ấy trở thành những người mang bánh xe (ở trên đầu)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja369/pli/ms" target="_blank" rel="noopener">ja369:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja369/pli/ms" target="_blank" rel="noopener">ja369:1.1-5.4</a></span>
 </div></div>
 
 Kẻ bị bánh xe quay trên đầu hỏi mình đã làm ác gì. Được hỏi vì sao vượt qua bốn lâu đài pha-lê, bạc, ngọc, vàng mà đến đây, kẻ ấy đáp tưởng nơi kia nhiều của hơn. Kệ kết: từ bốn đến tám, mười sáu, ba mươi hai, ước muốn quá lố thì nhận bánh xe; ước muốn lớn khó lấp đầy, kẻ thèm muốn mang bánh xe trên đầu.
@@ -105,7 +105,7 @@ Kẻ bị bánh xe quay trên đầu hỏi mình đã làm ác gì. Được h�
 <p class="viet">(814) "Việc bạn để cho cây con, mầm nguy hiểm, lớn lên ở chạng ba, chúng tôi đã nói điều ấy và chúng tôi ra đi; việc lớn lên của nó không làm chúng tôi vui thích."</p>
 <p class="viet">(815) "Giờ đây, nó quả thật làm tôi sợ hãi. Sau khi hiểu rõ lời chỉ dạy vĩ đại như ngọn núi Neru của chim thiên nga, nỗi sợ hãi to lớn đã đến với tôi."</p>
 <p class="viet">(816) "Cái gì hủy hoại nơi nương tựa trong khi lớn lên, sự phát triển của cái ấy không được các bậc thiện nhân khen ngợi. Trong khi nghi ngờ sự phá hoại của nó, bậc sáng trí đã giải quyết bằng sự tiêu diệt tận gốc rễ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja370/pli/ms" target="_blank" rel="noopener">ja370:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja370/pli/ms" target="_blank" rel="noopener">ja370:1.1-5.4</a></span>
 </div></div>
 
 Thiên nga cảnh báo thần cây palāsa: cây đa mọc ở chạng ba sẽ cắt đứt mạng sống. Thần cây muốn che chở nó như cha mẹ. Sau thần cây mới sợ, nhớ lời thiên nga. Kệ cuối: cái gì lớn lên mà hủy hoại chỗ nương tựa thì bậc thiện không khen; người sáng trí nhổ tận gốc khi còn nghi ngờ.

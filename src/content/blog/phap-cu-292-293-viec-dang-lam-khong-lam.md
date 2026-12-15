@@ -32,12 +32,12 @@ Các vị tỳ-kheo nơi đây có thói quen trang trí giày dép. Họ tự l
     <p class="pali">Yañhi kiccaṁ apaviddhaṁ,<br/>akiccaṁ pana karīyati;<br/>Unnaḷānaṁ pamattānaṁ,<br/>tesaṁ vaḍḍhanti āsavā.<br/><br/>Yesañca susamāraddhā,<br/>niccaṁ kāyagatā sati;<br/>Akiccaṁ te na sevanti,<br/>kicce sātaccakārino;<br/>Satānaṁ sampajānānaṁ,<br/>atthaṁ gacchanti āsavā.</p>
     <p class="viet">Việc đáng làm, không làm,<br/>Không đáng làm, lại làm,<br/>Người ngạo mạn, phóng dật,<br/>Lậu hoặc ắt tăng trưởng.<br/><br/>Người siêng năng cần mẫn,<br/>Thường thường quán thân niệm,<br/>Không làm việc không đáng,<br/>Gắng làm việc đáng làm,<br/>Người tư niệm giác tỉnh,<br/>Lậu hoặc được tiêu trừ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp290-305/pli/ms</a> (duyên khởi <span class="pali">Bhaddiyānaṁbhikkhūnaṁvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bhaddiyānaṁbhikkhūnaṁvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -65,6 +65,6 @@ Bức thứ hai: người khéo nỗ lực, thường trú niệm nơi thân (<s
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp290-305/pli/ms](https://suttacentral.net/dhp290-305/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tạp Lục: [suttacentral.net/dhp290-305/vi/phantuananh](https://suttacentral.net/dhp290-305/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp292/en/sujato](https://suttacentral.net/dhp292/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bhaddiyānaṁbhikkhūnaṁvatthu" (các tỳ-kheo ở Bhaddiya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bhaddiyānaṁbhikkhūnaṁvatthu" (các tỳ-kheo ở Bhaddiya); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)

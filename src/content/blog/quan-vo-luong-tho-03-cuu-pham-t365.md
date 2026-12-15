@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "quán vô lượng thọ", "t365", "cửu phẩm",
 work: "Phật Thuyết Quán Vô Lượng Thọ Phật Kinh (佛說觀無量壽佛經)"
 heroImage: "/images/posts/quan-vo-luong-tho-03-hero-v1.webp"
 heroAlt: "Chín phẩm vãng sanh - chữ Hán 九品"
-source: "CBETA, T12, no. 365 (Cương-lương-da-xá dịch) · Bản Việt: HT. Thích Trí Tịnh dịch, trên rongmotamhon.net · Pāli AN 3.70: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T12, no. 365 (Cương-lương-da-xá dịch) · Bản Việt: HT. Thích Trí Tịnh dịch · Pāli AN 3.70: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-Sau mười ba phép quán về cảnh giới và thân Phật ([bài 2](/blog/quan-vo-luong-tho-02-tinh-nghiep-tam-phuoc-t365/)), Đức Phật nói với A-nan và Vi-đề-hy về "người sanh Cực Lạc". Bản Việt là của **HT. Thích Trí Tịnh** (rongmotamhon.net). Kinh tự gọi ba nhóm này là thượng bối sanh tưởng, "trung bối sanh tưởng", "hạ bối sanh tưởng", tức vẫn là **phép quán**: quán xét chính hạnh của mình đang ở đâu.
+Sau mười ba phép quán về cảnh giới và thân Phật ([bài 2](/blog/quan-vo-luong-tho-02-tinh-nghiep-tam-phuoc-t365/)), Đức Phật nói với A-nan và Vi-đề-hy về "người sanh Cực Lạc". Bản Việt là của **HT. Thích Trí Tịnh**. Kinh tự gọi ba nhóm này là thượng bối sanh tưởng, "trung bối sanh tưởng", "hạ bối sanh tưởng", tức vẫn là **phép quán**: quán xét chính hạnh của mình đang ở đâu.
 
 ## Thượng phẩm thượng sanh: ba tâm và ba hạnh
 
@@ -29,7 +29,7 @@ Sau mười ba phép quán về cảnh giới và thân Phật ([bài 2](/blog/q
 <p class="viet">Còn có ba hạng chúng sanh sẽ được vãng sanh. Những gì là ba hạng?</p>
 <p class="viet">Một là từ tâm bất sát, đủ các giới hạnh. Hai là đọc tụng kinh điển Phương Ðẳng Ðại Thừa. Ba là tu hành Lục Niệm, hồi hướng phát nguyện, nguyện sanh Cực Lạc.</p>
 <p class="viet">Người đủ các công đức này từ một ngày đến bảy ngày liền được vãng sanh. Lúc sanh về nước ấy, vì người này tinh tiến dũng mãnh, nên A Di Ðà Như Lai cùng Quán Thế Âm, Ðại Thế Chí, vô số Hóa Phật, trăm ngàn Tỳ Kheo Thanh Văn đại chúng, vô lượng chư Thiên, cung điện bảy báu. Quán Thế Âm Bồ tát cầm đài kim cương cùng Ðại Thế Chí Bồ tát đến trước hành nhơn. A Di Ðà Phật phóng đại quang minh chiếu thân hành giả, cùng các Bồ Tát trao tay nghinh tiếp. Quán Thế Âm, Ðại Thế Chí, cùng vô số Bồ Tát, tán thán hành giả, khuyến khích, sách tiến tâm hành giả. Hành giả thấy rồi, hoan hỉ dũng dước, tự thấy thân mình ngồi đài kim cương, đi theo sau Phật. Như khoảng khảy ngón tay, vãng sanh nước Cực Lạc. Sanh nước Cực Lạc rồi, thấy sắc thân Phật A Di Ðà đầy đủ các tướng. Thấy chư Bồ Tát sắc tướng đầy đủ. Quang minh cây rừng báu diễn nói diệu pháp. Nghe rồi liền ngộ Vô Sanh Pháp Nhẫn. Trong thời gian giây lát, đi khắp thập phương thế giới kính thờ chư Phật. Ở trước chư Phật thứ đệ thọ ký. Trở về bổn quốc được vô lượng trăm ngàn môn đà la ni. Ðây gọi là người Thượng Phẩm Thượng Sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 344c09–345a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 344c09–345a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ba tâm (chí thành, thâm tâm, hồi hướng phát nguyện) và ba hạnh (từ tâm không giết, đọc tụng kinh Đại thừa, tu sáu niệm) là chuẩn cao nhất. Để ý chữ "**tinh tiến dũng mãnh**": phẩm cao nhất gắn với nỗ lực, không gắn với may mắn.
@@ -44,7 +44,7 @@ Ba tâm (chí thành, thâm tâm, hồi hướng phát nguyện) và ba hạnh (
 <p class="viet">Người Thượng Phẩm Hạ sanh ấy. Người này cũng tin nhơn quả, chẳng hủy báng Ðại Thừa, chỉ phát tâm Vô Thượng Bồ Ðề. Ðem công đức ấy hồi hướng, nguyện cầu sanh Cực Lạc thế giới.</p>
 <p class="viet">Hành giả ấy lúc lâm chung, A Di Ðà Phật cùng Quán Thế Âm , Ðại Thế Chí và chư Bồ Tát cầm hoa sen vàng, hóa làm năm trăm Phật đến rước. Năm trăm hóa Phật đồng thời trao tay khen rằng: Này Pháp tử, nay ngươi thanh tịnh phát tâm Vô Thượng Bồ Ðề, ta đến rước ngươi. Hành giả lúc thấy sự ấy, liền tự thấy thân mình ngồi kim liên hoa. Ngồi rồi, hoa búp lại, theo sau Phật, liền được vãng sanh Cực Lạc thế giới trong ao thất bửu. Qua một ngày một đêm kim liên hoa mới nở. Qua bảy ngày mới được thấy Phật. Dầu thấy thân Phật mà chẳng thấy tỏ rõ các tướng hảo. Sau hai mươi mốt ngày mới thấy rõ hết. Nghe các âm thanh đều diễn diệu pháp, đi khắp mười phương cúng dường chư Phật. Ở trước chư Phật nghe thậm thâm pháp. Qua ba tiểu kiếp, được bá pháp minh môn, trụ bực Hoan Hỉ Ðịa. Ðây gọi là người Thượng Phẩm Hạ Sanh vậy.</p>
 <p class="viet">Ðây gọi là pháp tưởng hàng Thượng Phẩm vãng sanh, gọi là pháp quán thứ mười bốn"</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 345a04–b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 345a04–b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai phẩm này không bắt buộc tụng nhiều kinh, nhưng phải "**khéo hiểu nghĩa thú**", "thâm tín nhân quả, chẳng hủy báng Đại thừa", hoặc "phát tâm Vô Thượng Bồ-đề". Hiểu và phát tâm được đặt lên trước số lượng.
@@ -60,7 +60,7 @@ Hai phẩm này không bắt buộc tụng nhiều kinh, nhưng phải "**khéo 
 <p class="viet">Do giới hương huân tu, hành giả này lúc lâm chung thấy A Di Ðà Phật cùng các quyến thuộc phóng kim sắc quang, cầm bửu liên hoa đến trước hành giả. Hành giả tự nghe hư không có tiếng khen rằng: Này Thiện Nam tử, như ngươi, hàng thiện nhơn, tùy thuận lời dạy tam thế chư Phật nên ta đến rước. Hành giả tự thấy thân mình ngồi trên hoa sen, hoa sen liền búp lại, sanh trong ao báu Tây Phương Cực Lạc thế giới. Qua bảy ngày liên hoa mới nở. Hoa nở rồi, mở mắt chắp tay tán thán Thế Tôn, nghe pháp hoan hỉ được quả Tu Ðà Hoàn. Qua nửa kiếp thành bực A La Hán. Ðây gọi là người Trung Phẩm Trung Sanh vậy.</p>
 <p class="viet">Trung Phẩm Hạ Sanh ấy.</p>
 <p class="viet">Nếu có thiện nam, thiện nữ hiếu dưỡng cha mẹ, làm việc nhơn từ thế gian. Người này lúc lâm chung, gặp thiện tri thức vì họ mà nói rộng những sự vui nơi quốc độ Phật A Di Ðà, cùng nói bốn mươi tám nguyện của Pháp Tạng Tỳ Kheo, nghe rồi liền chết. Ví như khoảng thời gian tráng sĩ co duỗi chân tay, liền được vãng sanh Tây Phương Cực Lạc thế giới. Qua bảy ngày, gặp Quán Thế AÂm và Ðại Thế Chí Bồ Tát, nghe pháp hoan hỉ được quả Tu Ðà Hoàn. Qua một tiểu kiếp thành A La Hán. Ðây gọi là người Trung Phẩm Hạ Sanh vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 345b08–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 345b08–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ba phẩm giữa rất gần đời sống người tại gia:
@@ -75,7 +75,7 @@ Ba phẩm giữa rất gần đời sống người tại gia:
 <p class="han">佛告阿難及韋提希：「下品下生者，或有眾生作不善業，五逆、十惡，具諸不善。如此愚人以惡業故，應墮惡道，經歷多劫，受苦無窮。如此愚人臨命終時，遇善知識，種種安慰，為說妙法，教令念佛，彼人苦逼不遑念佛。善友告言：『汝若不能念彼佛者，應稱歸命無量壽佛。』如是至心令聲不絕，具足十念，稱南無阿彌陀佛。稱佛名故，於念念中，除八十億劫生死之罪。命終之時見金蓮花，猶如日輪，住其人前，如一念頃，即得往生極樂世界。於蓮花中滿十二大劫，蓮花方開。當花敷時，觀世音、大勢至以大悲音聲，即為其人廣說實相，除滅罪法。聞已歡喜，應時即發菩提之心；是名下品下生者。是名下輩生想，名第十六觀。」</p>
 <p class="viet">Ðức Phật bảo A Nan và Vi Ðề Hi: " Người Hạ Phẩm Hạ Sanh ấy.</p>
 <p class="viet">Hoặc có chúng sanh tạo nghiệp bất thiện ngũ nghịch, thập ác, đủ các bất thiện. Người ngu như vậy, do các ác nghiệp phải đọa ác đạo, trải qua nhiều kiếp thọ khổ vô cùng. Người ngu ấy, lúc lâm chung, gặp thiện tri thức dùng nhiều lời an ủi, vì nói diệu pháp dạy bảo niệm Phật. Người ấy bị khổ bức không rảnh niệm được. Thiện hữu bảo rằng nếu người chẳng phải niệm Phật kia được, thì ngươi xưng danh hiệu Phật A Di Ðà, như vậy chí tâm khiến tiếng xưng danh chẳng dứt đủ mười niệm. Nên xưng như vầy: Nam Mô A Di Ðà Phật. Do xưng danh hiệu Phật, nên trong mỗi niệm trừ tám mươi ức kiếp tội sanh tử. Lúc mạng chung, thấy kim liên hoa dường như mặt nhựt trụ trước người ấy. Như khoảng một niệm, liền được vãng sanh Cực Lạc thế giới, ở trong hoa sen mãn mười hai đại kiếp hoa sen ấy mới nở. Quán Thế Âm Bồ Tát và Ðại Thế Chí Bồ Tát dùng âm thanh đại bi vì người ấy diễn nói thiệt tướng các pháp, nói pháp trừ diệt tội. Người ấy nghe pháp rồi, rất vui mừng liền phát tâm Vô Thượng Bồ Ðề. Ðây gọi là người Hạ Phẩm Hạ Sanh vậy".</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 346a12–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 346a12–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ba phẩm dưới nói về người đã tạo nghiệp ác, phạm giới, thậm chí "ngũ nghịch, thập ác". Cách đọc cho đúng chánh pháp:
@@ -93,7 +93,7 @@ Ba phẩm dưới nói về người đã tạo nghiệp ác, phạm giới, th�
 <p class="viet">Ðức Phật nói: " Này A Nan ! Kinh này tên là Quán Cực Lạc Quốc Ðộ Vô Lượng Thọ Phật, Quán Thế Âm Bồ Tát, Ðại Thế Chí Bồ Tát.</p>
 <p class="viet">Cũng có tên là Tịnh Trừ Nghiệp Chướng Sanh Chư Phật Tiền.</p>
 <p class="viet">Ông nên thọ trì như vậy chớ để quên mất. Người hành tam muội này thì thân hiện đời được thấy Vô Lượng Thọ Phật, Quán Thế Âm Bồ Tát và Ðại Thế Chí Bồ Tát.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 346b05–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 346b05–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Tên thứ hai của kinh là "**Tịnh trừ nghiệp chướng sanh chư Phật tiền**": làm sạch nghiệp chướng. Toàn bộ chín phẩm, đọc lại, là một bảng tự soi: mình đang giữ giới đến đâu, hiếu dưỡng đến đâu, hiểu nghĩa đến đâu.
@@ -142,6 +142,6 @@ So hai kinh:
 
 ## Nguồn tham khảo
 
-- **Hán văn T365:** CBETA, T12, no. 365, 佛說觀無量壽佛經, 宋 畺良耶舍譯, p. 344c-346b - <a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0365_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T365:** HT. Thích Trí Tịnh dịch, "Kinh Quán Vô Lượng Thọ Phật", kho Kinh Bắc truyền - <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
-- **Pāli AN 3.70:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an3.70/pli/ms" target="_blank" rel="noopener">suttacentral.net/an3.70</a>; bản Việt HT. Thích Minh Châu, Kinh Tăng Chi Bộ.
+- **Hán văn T365:** CBETA, T12, no. 365, 佛說觀無量壽佛經, 宋 畺良耶舍譯, p. 344c-346b - <a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T365:** HT. Thích Trí Tịnh dịch, "Kinh Quán Vô Lượng Thọ Phật", kho Kinh Bắc truyền - <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
+- **Pāli AN 3.70:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an3.70/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tăng Chi Bộ.

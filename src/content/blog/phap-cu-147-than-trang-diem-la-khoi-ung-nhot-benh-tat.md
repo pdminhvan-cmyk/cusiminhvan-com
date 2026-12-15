@@ -35,12 +35,12 @@ Giữa đám đông, Đức Phật bảo nhà vua cho rao: *"Hãy trả một ng
     <p class="han">見身形範，倚以為安，<br/>多想致病，豈知非真？</p>
     <p class="viet">Hãy xem bong bóng đẹp,<br/>Chỗ chất chứa vết thương,<br/>Bệnh hoạn nhiều suy tư,<br/>Thật không gì trường cửu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Sirimāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sirimāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Già 老耗品 (T04 no210, T 0565b28).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến thân hình phạm, ỷ dĩ vi an; đa tưởng trí bệnh, khởi tri phi chân?</em><br/>
 <strong>Nghĩa từ:</strong> 見 <em>kiến</em> = nhìn, xem · 身 <em>thân</em> = thân xác · 形範 <em>hình phạm</em> = cái khuôn hình, dáng vẻ bề ngoài · 倚 <em>ỷ</em> = nương, dựa · 為安 <em>vi an</em> = cho là yên ổn · 多想 <em>đa tưởng</em> = lắm mộng tưởng, nhiều suy tư · 致病 <em>trí bệnh</em> = chuốc lấy bệnh · 豈知 <em>khởi tri</em> = há biết, nào hay · 非真 <em>phi chân</em> = chẳng thật, không bền thật.</p>
@@ -78,6 +78,6 @@ Bài kệ là một lời mời nhìn thẳng. <span class="pali">Bimba</span> l
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Già.
-- Hán — Pháp Cú kinh T 210, phẩm Già 老耗品: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Già 老耗品: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp147/en/sujato](https://suttacentral.net/dhp147/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng Sirimā (bản Việt kinhphapcu.vn; "Tích Truyện Pháp Cú", budsas.org).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng Sirimā (bản Việt ; "Tích Truyện Pháp Cú").

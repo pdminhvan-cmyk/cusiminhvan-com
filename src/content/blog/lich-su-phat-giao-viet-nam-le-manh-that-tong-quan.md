@@ -37,7 +37,7 @@ Tác giả tự mô tả phương pháp của mình là phương pháp lịch s�
 
 <div class="kinh"><div class="kinh-head">Về lần tái bản 2023 - Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">thông tin trong ba tập sách gần như được ông viết mới, chỉ giữ lại một số chi tiết của bản cũ.</p>
-<span class="kinh-cite">Trích: Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát (<a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">tnti.vnu.edu.vn</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát (<a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Đọc bộ sách theo chương
 
@@ -57,8 +57,8 @@ Kho bài này tóm lược tập 1 theo từng chương (12 bài) và giới thi
 
 ## Nguồn tham khảo
 
-- Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">giacngo.vn</a>
-- Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">tnti.vnu.edu.vn</a>
-- Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023: <a href="https://chonthieng.com/tu-lieu/le-manh-that-2023-lich-su-phat-giao-viet-nam-3-tap-tai-ban-va-bo-sung-nxb-dong-nai/" target="_blank" rel="noopener">chonthieng.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>
+- Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023: <a href="https://chonthieng.com/tu-lieu/le-manh-that-2023-lich-su-phat-giao-viet-nam-3-tap-tai-ban-va-bo-sung-nxb-dong-nai/" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

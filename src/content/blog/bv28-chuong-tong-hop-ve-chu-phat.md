@@ -64,7 +64,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Trong kiếp Bhadda này đã có ba bậc Hướng Đạo là Kakusandha, Koṇāgamana, và luôn cả vị Lãnh Đạo Kassapa. Hiện nay, ta là đấng Toàn Giác và cũng sẽ có vị Metteyya nữa.</p>
 <p class="viet">Cả năm vị Phật này là các bậc thông thái và là những vị có lòng thương xót thế gian. Sau khi chỉ ra Đạo Lộ ấy của các đấng Pháp Vương này cho vô số koṭi người khác, các vị ấy đã Niết Bàn cùng với các vị Thinh Văn.</p>
 <p class="viet">Dứt Chương Tổng Hợp về Chư Phật.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv28/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv28/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv28/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv28/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

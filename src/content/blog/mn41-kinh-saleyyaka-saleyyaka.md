@@ -347,7 +347,7 @@ Như vậy phần **giáo lý** — mười nghiệp bất thiện đưa xuống
 - Nguyên văn Pāḷi: [MN 41 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn41/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu dịch, Bình Anson hiệu đính — SuttaCentral](https://suttacentral.net/mn41/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato, *The People of Sālā* — SuttaCentral](https://suttacentral.net/mn41/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Giải Thích Kinh Sāleyyaka (<span class="deva" lang="pi-Deva">सालेय्यकसुत्तवण्णना</span> *Sāleyyakasuttavaṇṇanā*), tr. 797–810 (số trang theo mốc trang của tệp trong kho nguồn). Bản Việt Chú giải có nhiều câu dịch tối nghĩa; bài này diễn ý có đối chiếu đoạn Pāḷi Chú giải đi kèm.
+- Chú giải: [Chú Giải Trung Bộ Kinh, bản Việt](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Giải Thích Kinh Sāleyyaka (<span class="deva" lang="pi-Deva">सालेय्यकसुत्तवण्णना</span> *Sāleyyakasuttavaṇṇanā*), tr. 797–810 (số trang theo mốc trang của tệp trong kho nguồn). Bản Việt Chú giải có nhiều câu dịch tối nghĩa; bài này diễn ý có đối chiếu đoạn Pāḷi Chú giải đi kèm.
 - Danh mục kinh tương đương: [SuttaCentral — MN 41](https://suttacentral.net/mn41) (API parallels, tra ngày 20/10/2026)
 - Bản Pāḷi tương đương: [MN 42 — Verañjaka Sutta (SuttaCentral)](https://suttacentral.net/mn42/pli/ms)
 - Bài song tạng Hán tương đương: [SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042)](/blog/sa1042-kinh-be-la-ma/) — nguyên văn [SĀ 1042](https://suttacentral.net/sa1042/lzh/taisho); bản gần kề [SĀ 1043](https://suttacentral.net/sa1043/lzh/taisho) — SuttaCentral

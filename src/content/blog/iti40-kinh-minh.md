@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi thiền trên tòa sen dưới mái đình tre gi
 faq:
   - { q: "Iti 40 nói gì đi trước các pháp bất thiện?", a: "Vô minh đi trước các pháp bất thiện, theo sau là không xấu hổ, không sợ hãi. Ngược lại, minh đi trước các pháp thiện, theo sau là xấu hổ và sợ hãi." }
   - { q: "Iti 40 có kinh tương đương không?", a: "Theo SuttaCentral, kinh chỉ có tương đương trong Bản Sự Kinh T765 bản Hán; trên site chưa có bài này." }
-  - { q: "Iti 40 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti40"
+  - { q: "Iti 40 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti40"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Phàm có ác thú gì,<br/>Ðời này và đời sau,<br/>Tất cả do vô minh,<br/>Làm gốc, làm cội rễ,<br/>Dục tham được cất chứa,<br/>Vì rằng kẻ ác dục,<br/>Không xấu hổ, không kính,<br/>Từ đó nó khởi ác,<br/>Do vậy đi đọa xứ.<br/>Vậy hãy nên từ bỏ,<br/>Dục tham và vô minh,<br/>Muốn minh được sanh khởi,<br/>Tỷ-kheo cần từ bỏ<br/>Tất cả mọi ác thú.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti40/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti40/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti40/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

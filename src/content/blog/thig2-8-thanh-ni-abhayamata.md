@@ -72,7 +72,7 @@ Pāḷi kết bằng <span class="pali">"Abhayamātā therī"</span> ([thig2.8/p
 <p class="viet">Trong khi an trú như vậy, tất cả luyến ái đã được xóa sạch, sự bực bội đã được trừ tuyệt, tôi có được trạng thái mát mẻ, chứng được Niết Bàn.”</p>
 <p class="viet">Trưởng lão ni Abhayamātā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Abhayamātā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.8/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.8/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

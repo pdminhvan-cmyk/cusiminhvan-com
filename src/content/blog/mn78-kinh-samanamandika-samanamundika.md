@@ -247,4 +247,4 @@ Trong phạm vi bản Pāḷi, điểm đáng lưu ý nhất đã nêu ở trên
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn78/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn78/en/sujato)
 - Bản Hán tương đương (song tạng): [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (Papañcasūdanī) — bản Việt, vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Chú Giải Trung Bộ Kinh (Papañcasūdanī) — bản Việt,](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

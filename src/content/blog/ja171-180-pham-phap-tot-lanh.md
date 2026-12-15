@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một người cung kính dâng vật thực cho hà
 faq:
   - { q: "Ja 180 \"Vật Khó Cho\" có trong Tương Ưng Bộ không?", a: "SuttaCentral ghi Ja 180 song song với SN 1.32 (kinh Keo Kiệt), cùng với kệ trong Ja 450 và Ja 547. Các bài ấy chưa có trên site." }
   - { q: "Vì sao phẩm này có nhiều chuyện con khỉ?", a: "Bốn chuyện Ja 173-176 đều có con khỉ; mỗi chuyện dùng nó để chỉ một tật: giả làm người tu, vô ơn, được khen nhầm, và tham nhỏ mất lớn." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja171 đến ja180). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja171 đến ja180). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja171 đến ja180 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Pháp Tốt Lành (<span class="pali">Kalyāṇadhammavagga</span>) là phẩm thứ ba của Nhóm Hai Kệ Ngôn, lấy tên theo Ja 171 (<span class="pali">kalyāṇadhamma</span>, "pháp tốt lành", tức danh thơm được đời khen). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở phần 32-02a, bài kệ số 193-212.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Pháp Tốt Lành trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Pháp Tốt Lành](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Pháp Tốt Lành
 
@@ -46,7 +46,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn có hai bài kệ. Dưới đây là �
 <p class="pali">“Kalyāṇadhammoti yadā janinda, / Loke samaññaṁ anupāpuṇāti; / Tasmā na hiyyetha naro sapañño, / Hiriyāpi santo dhuramādiyanti. / Sāyaṁ samaññā idha majja pattā, / Kalyāṇadhammoti janinda loke; / Tāhaṁ samekkhaṁ idha pabbajissaṁ, / Na hi matthi chando idha kāmabhoge”ti.</p>
 <p class="viet">(193) "Tâu quốc vương, khi nào đạt đến 'pháp tốt lành' theo sự quy định ở thế gian, người có trí tuệ không nên làm hư hoại điều ấy. Những người tốt nhận lấy trách nhiệm cũng vì sự hổ thẹn."</p>
 <p class="viet">(194) "Chính sự quy định ấy, gọi là 'pháp tốt lành' ở thế gian, vào ngày hôm nay, ở tại nơi này, tôi đã đạt được, tâu quốc vương. Trong khi xem xét điều ấy, tại nơi này, tôi sẽ xuất gia, bởi vì đối với tôi, sự mong muốn thọ hưởng các dục ở nơi này là không có."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja171/pli/ms" target="_blank" rel="noopener">ja171:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja171/pli/ms" target="_blank" rel="noopener">ja171:1.1-2.4</a></span>
 </div></div>
 
 Được đời gọi là người có "pháp tốt lành" thì người trí không nên làm hỏng tiếng ấy. Người nói nhận ra điều đó ngay hôm nay và quyết [xuất gia](/tra-cuu/xuat-gia/), vì không còn mong hưởng dục.
@@ -57,7 +57,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn có hai bài kệ. Dưới đây là �
 <p class="pali">“Ko nu saddena mahatā, / abhinādeti daddaraṁ; / Taṁ sīhā nappaṭinadanti, / ko nāmeso migādhibhū”. / “Adhamo migajātānaṁ, / siṅgālo tāta vassati; / Jātimassa jigucchantā, / tuṇhī sīhā samacchare”ti.</p>
 <p class="viet">(195) "Ai (đã) rống lên bằng âm thanh to lớn ở núi Daddara? Tại sao các con sư tử không rống đáp lại? Thưa chúa của loài thú, kẻ ấy tên là gì?"</p>
 <p class="viet">(196) "Này con, là con chó rừng, kẻ hạ tiện trong số các loài thú, (đã) rú lên. Trong khi ghê tởm sanh chủng của kẻ này, các con sư tử ngồi xuống, im lặng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja172/pli/ms" target="_blank" rel="noopener">ja172:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja172/pli/ms" target="_blank" rel="noopener">ja172:1.1-2.4</a></span>
 </div></div>
 
 Tiếng rú vang khắp núi Daddara không phải của sư tử mà của con chó rừng; các sư tử im lặng vì ghê tởm loài thấp kém, không thèm rống đáp. Có những tiếng ồn không đáng đáp lại.
@@ -68,7 +68,7 @@ Tiếng rú vang khắp núi Daddara không phải của sư tử mà của con 
 <p class="pali">“Tāta māṇavako eso, / tālamūlaṁ apassito; / Agārakañcidaṁ atthi, / handa demassagārakaṁ”. / “Mā kho tvaṁ tāta pakkosi, / dūseyya no agārakaṁ; / Netādisaṁ mukhaṁ hoti, / brāhmaṇassa susīlino”ti.</p>
 <p class="viet">(197) "Thưa cha, người tu khổ hạnh kia nương tựa vào gốc cây thốt nốt. Và (chúng ta) có căn nhà nhỏ này, vậy chúng ta hãy cho kẻ này (ngụ chung) căn nhà nhỏ."</p>
 <p class="viet">(198) "Này con, chớ có gọi kẻ ấy vào. Gã có thể làm bẩn căn nhà nhỏ của chúng ta. Khuôn mặt như thế này không phải là của vị Bà-la-môn có giới hạnh tốt đẹp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja173/pli/ms" target="_blank" rel="noopener">ja173:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja173/pli/ms" target="_blank" rel="noopener">ja173:1.1-2.4</a></span>
 </div></div>
 
 Người con xin cho "người tu khổ hạnh" nương ở gốc cây thốt nốt vào ở chung căn nhà nhỏ; người cha can: gã có thể làm bẩn căn nhà, khuôn mặt ấy không phải của vị Bà-la-môn có giới hạnh. Vẻ ngoài tu hành không che được bản chất. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm)), kẻ đội lốt người tu là một con khỉ.
@@ -79,7 +79,7 @@ Người con xin cho "người tu khổ hạnh" nương ở gốc cây thốt n�
 <p class="pali">“Adamha te vāri pahūtarūpaṁ, / Ghammābhitattassa pipāsitassa; / So dāni pitvāna kiriṅkarosi, / Asaṅgamo pāpajanena seyyo”. / “Ko te suto vā diṭṭho vā, / sīlavā nāma makkaṭo; / Idāni kho taṁ ohacchaṁ, / esā asmāka dhammatā”ti.</p>
 <p class="viet">(199) "Ta đã cho nước một cách dư dã đến ngươi, kẻ bị thiêu đốt bởi cơn nóng, đã bị khát nước. Ngươi đây, bây giờ sau khi uống xong, làm trò nhăn mặt khỉ, việc không kết giao với người xấu vẫn là tốt hơn."</p>
 <p class="viet">(200) "Con khỉ nào đã được ngài nghe hoặc nhìn thấy là có giới hạnh? Giờ đây, thải phân xuống đầu ngài; điều ấy là quy luật tự nhiên của chúng tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja174/pli/ms" target="_blank" rel="noopener">ja174:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja174/pli/ms" target="_blank" rel="noopener">ja174:1.1-2.4</a></span>
 </div></div>
 
 Người cho nước dư dã lúc kẻ kia khát, uống xong nó lại làm trò nhăn mặt khỉ: không kết giao với người xấu vẫn hơn. Con khỉ đáp trơ trẽn: có con khỉ nào có giới hạnh, thải phân xuống đầu ngài là quy luật tự nhiên của chúng tôi.
@@ -90,7 +90,7 @@ Người cho nước dư dã lúc kẻ kia khát, uống xong nó lại làm tr�
 <p class="pali">“Sabbesu kira bhūtesu, / santi sīlasamāhitā; / Passa sākhāmigaṁ jammaṁ, / ādiccamupatiṭṭhati”. / “Nāssa sīlaṁ vijānātha, / anaññāya pasaṁsatha; / Aggihuttañca uhannaṁ, / dve ca bhinnā kamaṇḍalū”ti.</p>
 <p class="viet">(201) "Nghe nói trong số tất cả các chúng sanh, có những người chuyên tâm về giới. Hãy nhìn xem con khỉ hèn hạ này, nó đứng hầu mặt trời."</p>
 <p class="viet">(202) "Các người không nhận biết giới hạnh của nó, các người không biết rõ nên khen ngợi nó. Bởi nó, việc thờ phượng ngọn đã bị thải phân và hai vò nước đã bị đập bể."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja175/pli/ms" target="_blank" rel="noopener">ja175:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja175/pli/ms" target="_blank" rel="noopener">ja175:1.1-2.4</a></span>
 </div></div>
 
 Người ta khen con khỉ đứng chầu mặt trời như người giữ giới. Lời đáp vạch ra việc nó làm thật: phóng uế lên chỗ thờ lửa và đập vỡ hai vò nước. Đừng khen ai khi chưa biết giới hạnh.
@@ -101,7 +101,7 @@ Người ta khen con khỉ đứng chầu mặt trời như người giữ giớ
 <p class="pali">“Bālo vatāyaṁ dumasākhagocaro, / Paññā janinda nayimassa vijjati; / Kaḷāyamuṭṭhiṁ avakiriya kevalaṁ, / Ekaṁ kaḷāyaṁ patitaṁ gavesati”. / “Evameva mayaṁ rāja, / ye caññe atilobhino; / Appena bahuṁ jiyyāma, / kaḷāyeneva vānaro”ti.</p>
 <p class="viet">(203) "Con thú này, sinh sống ở cành cây, quả thật ngu si, tâu quân vương, trí tuệ của loài thú này không có. Sau khi quăng bỏ toàn bộ nắm tay hạt đậu, nó tìm kiếm một hạt đậu đã bị rơi mất."</p>
 <p class="viet">(204) "Tâu bệ hạ, tương tự y như thế, chúng ta và những người khác là tham lam thái quá, vì chút ít chúng ta bị mất mát nhiều, tựa như là con khỉ với hạt đậu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja176/pli/ms" target="_blank" rel="noopener">ja176:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja176/pli/ms" target="_blank" rel="noopener">ja176:1.1-2.4</a></span>
 </div></div>
 
 Con thú sống ở cành cây quăng bỏ cả nắm tay hạt đậu để tìm một hạt đã rơi. Bài kệ thứ hai, lời tâu với bệ hạ, áp hình ảnh ấy vào "chúng ta và những người khác": tham lam thái quá thì vì chút ít mà mất nhiều. Lời ấy nhắm vào chính lòng [tham](/tra-cuu/tham/).
@@ -112,7 +112,7 @@ Con thú sống ở cành cây quăng bỏ cả nắm tay hạt đậu để tì
 <p class="pali">“Dhanuhatthakalāpehi, / nettiṁ savaradhāribhi; / Samantā parikiṇṇamha, / kathaṁ mokkho bhavissati”. / “Appeva bahukiccānaṁ, / attho jāyetha koci naṁ; / Atthi rukkhassa acchinnaṁ, / khajjathaññeva tindukan”ti.</p>
 <p class="viet">(205) "Chúng ta bị bao vây xung quanh bởi những người có cung ở tay và các bó tên, mang theo gươm quý, sự giải thoát sẽ có (cho chúng ta) bằng cách nào?"</p>
 <p class="viet">(206) "Biết đâu sẽ có sự việc xảy ra cho những người có nhiều công việc, một ai đó sẽ tạo ra điều ấy. Đã có sự hái trộm trái cây, hãy ăn trái cây tinduka ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja177/pli/ms" target="_blank" rel="noopener">ja177:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja177/pli/ms" target="_blank" rel="noopener">ja177:1.1-2.4</a></span>
 </div></div>
 
 Bị vây quanh bởi những người cầm cung tên, gươm quý, người hỏi làm sao thoát. Lời đáp trấn an: những người nhiều công việc biết đâu sẽ có việc xảy ra, cứ ăn trái tinduka. Bình tĩnh trước nguy biến. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm)), đây là bầy khỉ và khỉ chúa.
@@ -123,7 +123,7 @@ Bị vây quanh bởi những người cầm cung tên, gươm quý, người h�
 <p class="pali">“Janittaṁ me bhavittaṁ me, / iti paṅke avassayiṁ; / Taṁ maṁ paṅko ajjhabhavi, / yathā dubbalakaṁ tathā; / Taṁ taṁ vadāmi bhaggava, / suṇohi vacanaṁ mama”. / “Gāme vā yadi vā raññe, / sukhaṁ yatrādhigacchati; / Taṁ janittaṁ bhavittañca, / purisassa pajānato; / Yamhi jīve tamhi gacche, / na niketahato siyā”ti.</p>
 <p class="viet">(207) "'Nơi ta sanh ra, nơi ta lớn lên,' ta đã sống nương vào bãi bùn như thế."</p>
 <p class="viet">(208) "Nơi nào đạt đến sự an lạc, dầu ở làng hay ở rừng, nơi ấy là nơi sanh ra và là nơi lớn lên của người có sự nhận thức."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja178/pli/ms" target="_blank" rel="noopener">ja178:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja178/pli/ms" target="_blank" rel="noopener">ja178:1.1-2.6</a></span>
 </div></div>
 
 Bài kệ đầu là lời của kẻ "đã sống nương vào bãi bùn" vì đó là nơi mình sanh ra, lớn lên. Bài kệ thứ hai rút ra: nơi nào đạt đến an lạc, dù làng hay rừng, nơi ấy mới là chỗ sanh ra và lớn lên của người có nhận thức. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm)), đó là con rùa chết vì không chịu rời bãi bùn.
@@ -134,7 +134,7 @@ Bài kệ đầu là lời của kẻ "đã sống nương vào bãi bùn" vì �
 <p class="pali">“Tañca appañca ucchiṭṭhaṁ, / tañca kicchena no adā; / Sohaṁ brāhmaṇajātiko, / yaṁ bhuttaṁ tampi uggataṁ”. / “Evaṁ dhammaṁ niraṅkatvā, / Yo adhammena jīvati; / Satadhammova lābhena, / Laddhenapi na nandatī”ti.</p>
 <p class="viet">(209) "Vật ấy là ít ỏi và còn thừa lại, và nó đã cho vật ấy một cách khó khăn. Ta đây là dòng dõi Bà-la-môn, vật nào đã được ăn vào, vật ấy cũng đã bị trào ra."</p>
 <p class="viet">(210) "Sau khi đã bất chấp Giáo Pháp như vậy, kẻ nào sống theo phi pháp, tựa như Satadhamma, cũng không vui thích với lợi lộc đã nhận được."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja179/pli/ms" target="_blank" rel="noopener">ja179:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja179/pli/ms" target="_blank" rel="noopener">ja179:1.1-2.4</a></span>
 </div></div>
 
 Người nói kể vật được cho ít ỏi, còn thừa lại, cho một cách khó khăn; là dòng dõi Bà-la-môn, ăn vào rồi lại trào ra. Bài kệ thứ hai áp vào người sống phi pháp như Satadhamma: lợi lộc có được do bất chấp Giáo Pháp không đem lại niềm vui.
@@ -145,7 +145,7 @@ Người nói kể vật được cho ít ỏi, còn thừa lại, cho một cá
 <p class="pali">“Duddadaṁ dadamānānaṁ, / dukkaraṁ kamma kubbataṁ; / Asanto nānukubbanti, / sataṁ dhammo durannayo”. / “Tasmā satañca asataṁ, / nānā hoti ito gati; / Asanto nirayaṁ yanti, / santo saggaparāyaṇāti.</p>
 <p class="viet">(211) "Trong khi họ cho vật khó cho, trong khi họ làm công việc khó làm, những kẻ xấu không làm theo được; pháp của những người tốt là khó đạt đến."</p>
 <p class="viet">(212) "Vì thế, cảnh giới tái sanh sau kiếp này dành cho những người tốt và những kẻ không tốt là khác nhau, những kẻ không tốt đi địa ngục, những người tốt có sự đi đến cõi trời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja180/pli/ms" target="_blank" rel="noopener">ja180:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja180/pli/ms" target="_blank" rel="noopener">ja180:1.1-2.4</a></span>
 </div></div>
 
 Cho vật khó cho, làm việc khó làm, kẻ xấu không theo được; pháp của người tốt khó đạt. Vì thế nơi tái sanh của hai hạng người khác nhau: kẻ xấu đi [địa ngục](/tra-cuu/dia-nguc/), người tốt đến cõi trời. SuttaCentral ghi song song với SN 1.32 và với kệ trong Ja 450, Ja 547.

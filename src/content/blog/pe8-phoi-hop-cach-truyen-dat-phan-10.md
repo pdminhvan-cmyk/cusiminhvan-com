@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn hạng người trong bài là gì?", a: "Bóng tối có sự tiến đến bóng tối, bóng tối có sự tiến đến ánh sáng, ánh sáng có sự tiến đến bóng tối, và ánh sáng có sự tiến đến ánh sáng. Câu mở đầu \"Bốn hạng người là bóng tối có sự tiến đến bóng tối…\" trùng với kinh Tăng Chi Bộ AN 4.85; việc nhận ra nguồn là của bài này, bản Việt không ghi nguồn ở đây." }
   - { q: "Theo sách, \"bóng tối\" là gì?", a: "Là sự không biết, sự tối tăm, vô minh, si mê, khiến chúng sanh không nhận biết đúng theo thực thể. Bóng tối ấy là đối với ba con mắt: nhục nhãn, Thiên nhãn và tuệ nhãn." }
   - { q: "Điều gì quyết định người ta đi về phía sáng hay phía tối?", a: "Sách nêu ở phần sự thiết yếu: với bất thiện, có bạn ác là duyên, tác ý không đúng đường lối là nhân; với thiện, có bạn tốt là duyên, tác ý đúng đường lối là nhân." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bóng tối là vô minh · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Iti evaṁ lakkhaṇatā aññāṇaṁ tamo avijjā moho, yena sattā yathābhūtaṁ nappajānanti, iti vuccati tamoti.</p>
 <p class="viet">"Như thế, trạng thái về tướng trạng như vậy là sự không biết, sự tối tăm, vô minh, si mê, vì thế các chúng sanh không nhận biết đúng theo thực thể; như thế được gọi là bóng tối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Bóng tối" ở đây không phải là nghèo hèn hay bất hạnh mà trước hết là [vô minh](/tra-cuu/vo-minh/): không thấy sự vật đúng như chúng là.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba con mắt · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">So tiṇṇaṁ cakkhūnaṁ tamo maṁsacakkhuno dibbacakkhuno paññācakkhuno, imesaṁ cakkhūnaṁ idha tamo niddisiyati aññāṇanti.</p>
 <p class="viet">"Bóng tối ấy là đối với ba con mắt: đối với nhục nhãn, đối với Thiên nhãn, đối với tuệ nhãn;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách nói rõ: ở đây bóng tối được hiểu là "sự không biết", tức bóng tối đối với tuệ nhãn là chính.
@@ -66,7 +66,7 @@ Sách nói rõ: ở đây bóng tối được hiểu là "sự không biết", 
 <div class="kinh"><div class="kinh-head">Ánh sáng đi vào bóng tối · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Idha pana pāpamittasaṁsevano pāpamittavasānugo akusale dhamme abhivaḍḍheti, kusale dhamme pajahati.</p>
 <p class="viet">"Tuy nhiên, ở đây, với việc thân cận bạn ác, với việc hùa theo tác động của bạn ác, vị ấy làm tăng trưởng các pháp bất thiện, dứt bỏ các pháp thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người đã biết phân biệt thiện ác (ánh sáng) vẫn có thể đi về phía tối nếu thân cận bạn ác và xao lãng.
@@ -76,7 +76,7 @@ Người đã biết phân biệt thiện ác (ánh sáng) vẫn có thể đi v
 <div class="kinh"><div class="kinh-head">Người nương theo bạn tốt · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha katamo puggalo joti jotiparāyano? Tattha vuccate soyaṁ puggalo kalyāṇamittassa sannissito bhavati sakkā saṁyogī kusalaṁ gavesī, so kalyāṇamitte upasaṅkamitvā paripucchati, paripañhayati—</p>
 <p class="viet">"Ở đấy, người này đây được gọi là người đã nương theo bạn tốt, có thể là người chí cốt, là người tìm kiếm điều tốt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hạng ánh sáng có sự tiến đến ánh sáng: biết rồi vẫn tiếp tục tìm đến [thiện tri thức](/tra-cuu/thien-tri-thuc/) để học hỏi, chất vấn.
@@ -86,7 +86,7 @@ Hạng ánh sáng có sự tiến đến ánh sáng: biết rồi vẫn tiếp t
 <div class="kinh"><div class="kinh-head">Những câu hỏi đáng hỏi · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kathaṁ saṅkileso hoti, kathaṁ vodānaṁ hoti? Kathaṁ pavatti hoti, kathaṁ nivatti hoti? Kathaṁ bandho hoti, kathaṁ mokkho hoti?</p>
 <p class="viet">"Thế nào là phiền não? Thế nào là sự thanh lọc? Thế nào là sự vận hành? Thế nào là sự đình chỉ? Thế nào là bị trói buộc? Thế nào là sự giải thoát?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách câu hỏi người tìm điều tốt mang đến bạn lành, nối tiếp các câu "cái gì là thiện, cái gì là bất thiện".
@@ -96,7 +96,7 @@ Danh sách câu hỏi người tìm điều tốt mang đến bạn lành, nối
 <div class="kinh"><div class="kinh-head">Điều được chỉ bảo · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha vuccate imamhi sutte kusalākusalā dhammā desitā. Kusalākusalānañca dhammānaṁ vipāko desito.</p>
 <p class="viet">"Ở Kinh này, các pháp thiện và bất thiện là được chỉ bảo. Quả thành tựu của các pháp thiện và bất thiện là được chỉ bảo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự chỉ bảo; câu kế nói thêm: sự khác biệt về cảnh giới tái sanh của chúng sanh thấp kém và cao quý cũng được chỉ bảo.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng sự chỉ bảo; câu kế nói thêm: sự khác 
 <div class="kinh"><div class="kinh-head">Không trả lời một chiều · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tamo tamaparāyanoti na ekaṁsena.</p>
 <p class="viet">"‘Bóng tối có sự tiến đến bóng tối,’ không hẳn là như thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích: người đang ở bóng tối vẫn có thể có nghiệp thiện được cảm thọ ở đời sau, nên không phải chắc chắn đi về bóng tối.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng sự phân tích: người đang ở bóng tối v�
 <div class="kinh"><div class="kinh-head">Nhân và duyên · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Akusalassa pāpamittatā paccayo, ayoniso manasikāro hetu. Kusalassa kalyāṇamittatā paccayo, yoniso manasikāro hetu.</p>
 <p class="viet">"Đối với bất thiện, việc có bạn ác là duyên, tác ý không đúng đường lối là nhân. Đối với thiện, việc có bạn tốt là duyên, tác ý đúng đường lối là nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự thiết yếu gói lại cả mục: bạn bè là duyên bên ngoài, [như lý tác ý](/tra-cuu/nhu-ly-tac-y/) là nhân bên trong.

@@ -28,7 +28,7 @@ Bài này trích năm đoạn tiêu biểu; các đoạn khác được tóm lư
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tu-bồ-đề! Nhữ vật vị Như Lai tác thị niệm, ngã đương hữu sở thuyết pháp. Mạc tác thị niệm, hà dĩ cố? Nhược nhân ngôn Như Lai hữu sở thuyết pháp, tức vi báng Phật, bất năng giải ngã sở thuyết cố. Tu-bồ-đề! Thuyết pháp giả, vô pháp khả thuyết, thị danh thuyết pháp.</p>
 <p class="viet">"Nầy Tu-Bồ-Đề! Ông chớ nói rằng đức Như-Lai nghĩ thế nầy: Ta nên có chỗ thuyết pháp, ông đừng nghĩ như thế. Bởi vì sao? Vì nếu người nào nói rằng: Đức Như-Lai có thuyết-pháp, thời là hủy báng đức Phật, không hiểu được nghĩa-lý của Phật nói.</p>
 <p class="viet">Nầy Tu-Bồ-Đề! Thuyết pháp đó chính thiệt không có pháp chi nói được, đó tạm gọi là thuyết pháp."</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751c11–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 751c11–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Một người đã thuyết pháp suốt bốn mươi lăm năm lại nói: ai bảo Như Lai có thuyết pháp là phỉ báng Phật. Câu này nghe như nghịch lý, nhưng nối thẳng với [Bài 2](/blog/kim-cang-bat-nha-02-chiec-be-vo-tru-t235/): không có *định pháp* nào để nói. Lời Phật là thuốc theo bệnh; nói với người này khác với người kia; nói xong là xong, không đọng lại thành một khối "giáo lý của ta" để bảo vệ.
@@ -47,7 +47,7 @@ Ngay trước đoạn này (phần 20), kinh nói không thể thấy Phật qua
 <p class="viet">Đức Phật dạy rằng: "Nầy Tu-Bồ-Đề! Nếu do nơi ba mươi hai tướng mà xem là đức Như-Lai đó, thời vua Chuyển-Luân-Thánh-Vương chính là đức Như-Lai rồi!"</p>
 <p class="viet">Ông Tu-Bồ-Đề bạch với đức Phật rằng "Bạch đức Thế-Tôn! Theo như con hiểu nghĩa-lý của đức Phật nói, thời chẳng nên do nơi ba-mươi-hai tướng mà xem là đức Như-Lai". Bấy giờ đức Thế-Tôn liền nói kệ rằng:</p>
 <p class="viet">Nếu dùng sắc thấy ta,<br>Dùng tiếng tăm cầu ta,<br>Người ấy tu đạo tà!<br>Chẳng thấy được Như-Lai.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752a11–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752a11–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này có một chi tiết thú vị: lần này Tu-bồ-đề **trả lời sai** ("đúng thế, do ba mươi hai tướng mà xem là Như Lai") — trong khi ở phần 5 và phần 13, ông đã trả lời đúng câu hỏi gần giống. Chữ Hán ở đây dùng chữ **quán** (<span class="han">觀</span>, quan sát, nhận biết) thay vì chữ **kiến** (<span class="han">見</span>, thấy) của các lần trước. Một số nhà chú giải cho rằng Tu-bồ-đề cố ý trả lời như vậy để Phật có dịp nói rõ hơn; dù hiểu cách nào, câu đáp của Phật rất gọn: nếu ba mươi hai tướng là Như Lai, thì **Chuyển luân thánh vương** — vị vua lý tưởng cũng có đủ ba mươi hai tướng theo truyền thống — cũng là Như Lai.
@@ -62,7 +62,7 @@ Bài kệ không chê việc lễ tượng hay tụng kinh. Nó chỉ nhắc: t�
 <p class="han">須菩提！汝若作是念：發阿耨多羅三藐三菩提者，說諸法斷滅相。莫作是念。何以故？發阿耨多羅三藐三菩提心者，於法不說斷滅相。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tu-bồ-đề! Nhữ nhược tác thị niệm: Phát A-nậu-đa-la Tam-miệu Tam-bồ-đề giả, thuyết chư pháp đoạn diệt tướng. Mạc tác thị niệm. Hà dĩ cố? Phát A-nậu-đa-la Tam-miệu Tam-bồ-đề tâm giả, ư pháp bất thuyết đoạn diệt tướng.</p>
 <p class="viet">Tu-Bồ-Đề! Nếu ông nghĩ như vầy: Người phát tâm Vô-thượng Chánh-đẳng Chánh-giác nói các pháp đều đoạn diệt. Ông đừng nghĩ như thế. Bởi vì sao? Vì nơi các pháp, người phát tâm Vô-thượng Chánh-đẳng Chánh-giác không nói tướng đoạn diệt.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752a22–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752a22–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây có lẽ là đoạn quan trọng nhất để đọc Kim Cang cho đúng. Sau khi nghe đi nghe lại "chẳng phải tướng", "không có pháp", "không có chúng sinh", người nghe rất dễ trượt sang kết luận: **vậy thì không có gì cả**, tu hay không tu cũng vậy, thiện ác cũng như nhau. Kinh chặn đúng chỗ này: người phát tâm Bồ-đề **không nói các pháp đoạn diệt**.
@@ -77,7 +77,7 @@ Ngay sau đó (phần 28), kinh nói Bồ-tát "không nhận phước đức" �
 <p class="han">須菩提！若有人言如來若來若去、若坐若臥，是人不解我所說義。何以故？如來者，無所從來，亦無所去，故名如來。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tu-bồ-đề! Nhược hữu nhân ngôn Như Lai nhược lai nhược khứ, nhược tọa nhược ngọa, thị nhân bất giải ngã sở thuyết nghĩa. Hà dĩ cố? Như Lai giả, vô sở tùng lai, diệc vô sở khứ, cố danh Như Lai.</p>
 <p class="viet">Nầy Tu-Bồ-Đề! Nếu có người nói: Đức Như-Lai hoặc đến, hoặc đi, hoặc ngồi, hoặc nằm, thời người ấy không hiểu nghĩa của Phật nói. Bởi vì sao? Vì Như-Lai đó, không từ nơi nào lại, mà cũng không đi về đâu, nên gọi là Như-Lai!</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752b03–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752b03–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Chữ **Như Lai** (<span class="han">如來</span>, *tathāgata*) thường được giải thích là "người đã đến như vậy" hoặc "người đã đi như vậy" (*tathā-āgata* / *tathā-gata*). Kim Cang chơi chữ một cách nghiêm túc: Như Lai "vô sở tùng lai, diệc vô sở khứ" — không từ đâu đến, cũng không đi về đâu — nên mới gọi là Như Lai.
@@ -94,7 +94,7 @@ Câu này khớp với hình ảnh Bài 1: Đức Phật đi khất thực, ăn,
 <p class="viet">Bởi vì sao?</p>
 <p class="viet">Tất cả những pháp hữu-vi<br>Khác nào mộng, huyễn, khác gì điện, sương.<br>Như bóng nước, như ảnh-tượng.<br>Xét suy như thế cho thường chớ quên!</p>
 <p class="viet">Đức Phật nói kinh nầy xong, ông Trưởng-Lão Tu-Bồ-Đề cùng với các vị Tỳ-kheo, Tỳ-kheo-Ni, Ưu-Bà-Tắc, Ưu-Bà-Di, tất cả Trời, Người, A-Tu-La v.v... trong thế-gian, nghe những lời của Đức Phật dạy, thảy đều rất vui mừng, tin nhận, vâng theo tu hành.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752b23–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 235, p. 752b23–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">CBETA T0235</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh kết lại câu hỏi "giảng kinh cho người khác thế nào?" bằng tám chữ: **bất thủ ư tướng, như như bất động** (<span class="han">不取於相，如如不動</span>) — không nắm lấy tướng, như như không lay động. Người giảng kinh mà còn muốn được khen, muốn hơn người, thì đang "thủ tướng". Người giảng mà tâm yên, không bị lời khen chê lay chuyển, mới là giảng đúng.
@@ -154,5 +154,5 @@ Phần cuối Kim Cang gói toàn bộ giáo lý vào bài kệ sáu ví dụ, v
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 751c05–752c02 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0235_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">linhsontu.com</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">Thư Viện Hoa Sen</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 751c05–752c02 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">Thư Viện Hoa Sen</a>. Chính tả giữ theo nguồn.

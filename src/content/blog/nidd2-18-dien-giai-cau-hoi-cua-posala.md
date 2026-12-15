@@ -13,7 +13,7 @@ faq:
   - { q: "Posāla hỏi về hạng người nào?", a: "Về vị có sắc tưởng đã không còn, đã dứt bỏ toàn bộ về thân, thấy nội phần và ngoại phần là không có gì; ông hỏi vị ấy nên được hướng dẫn thế nào." }
   - { q: "Đức Phật trả lời dựa trên điều gì?", a: "Như Lai biết rõ tất cả các chỗ trú của thức, nên biết vị ấy đang trú ở đâu, thiên về điều gì và lấy điều gì làm mục tiêu." }
   - { q: "Trí như thật của vị ấy là gì?", a: "Biết nguồn sanh khởi của Vô Sở Hữu là sự ràng buộc bởi vui thích, rồi từ đó thấy rõ nơi ấy." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd18). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd18). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd18"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bậc chỉ ra thời quá khứ · Nidd 2.18 Posālamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yo atītaṁ ādisati, (iccāyasmā posālo) Anejo chinnasaṁsayo; Pāraguṁ sabbadhammānaṁ, Atthi pañhena āgaman”ti.</p>
 <p class="viet">"(Tôn giả Posāla nói rằng:) “Với ý định (hỏi) câu hỏi, con đã đi đến gặp bậc đã ngự đến bờ kia của tất cả các pháp, vị chỉ ra thời quá khứ, không còn dục vọng, đã cắt đứt sự nghi ngờ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Posāla mở đầu bằng việc ca ngợi đức Phật là bậc biết rõ quá khứ, không còn dục vọng và đã cắt đứt nghi ngờ.
@@ -57,7 +57,7 @@ Posāla mở đầu bằng việc ca ngợi đức Phật là bậc biết rõ q
 <div class="kinh"><div class="kinh-head">Thấy nội phần và ngoại phần là không có gì · Nidd 2.18 Posālamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Vibhūtarūpasaññissa, sabbakāyappahāyino; Ajjhattañca bahiddhā ca, natthi kiñcīti passato; Ñāṇaṁ sakkānupucchāmi, kathaṁ neyyo tathāvidho”ti.</p>
 <p class="viet">"Đối với vị có sắc tưởng đã không còn, có sự dứt bỏ toàn bộ về thân, đang nhìn thấy nội phần và ngoại phần là ‘không có gì,’ thưa vị dòng Sakya, con hỏi thêm về trí (của vị ấy); vị thuộc hạng như thế ấy nên được hướng dẫn thế nào?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải đây là người đã vượt sắc tưởng và chứng định Vô Sở Hữu; câu hỏi là người ấy còn cần được dẫn dắt gì nữa.
@@ -67,7 +67,7 @@ Diễn Giải giải đây là người đã vượt sắc tưởng và chứng 
 <div class="kinh"><div class="kinh-head">Biết rõ tất cả các chỗ trú của thức · Nidd 2.18 Posālamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Viññāṇaṭṭhitiyo sabbā, (posālāti bhagavā) Abhijānaṁ tathāgato; Tiṭṭhantamenaṁ jānāti, Dhimuttaṁ tapparāyaṇan”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Posāla,) trong khi biết rõ tất cả các chỗ trú của thức, đức Như Lai biết vị ấy đang trú (ở đâu), bị thiên về (điều gì), có điều ấy là mục tiêu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời dựa trên trí của đức Phật về các chỗ trú của [thức](/tra-cuu/thuc-vinnana/): biết người kia đang an trú và thiên về đâu.
@@ -77,7 +77,7 @@ Câu trả lời dựa trên trí của đức Phật về các chỗ trú của
 <div class="kinh"><div class="kinh-head">Sự ràng buộc bởi vui thích · Nidd 2.18 Posālamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Ākiñcaññasambhavaṁ ñatvā, nandisaṁyojanaṁ iti; Evametaṁ abhiññāya, tato tattha vipassati; Etaṁ ñāṇaṁ tathaṁ tassa, brāhmaṇassa vusīmato”ti.</p>
 <p class="viet">"Sau khi biết được nguồn sanh khởi của Vô Sở Hữu, (biết được) rằng: ‘sự ràng buộc bởi vui thích,’ sau khi biết rõ điều ấy như vậy, từ đó nhìn thấy rõ nơi ấy; đây là trí như thật của vị ấy, của vị Bà-la-môn đã sống hoàn hảo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-13-14.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngay cả định cao như Vô Sở Hữu cũng do vui thích ràng buộc; thấy rõ điều ấy là trí như thật của bậc đã sống hoàn hảo.

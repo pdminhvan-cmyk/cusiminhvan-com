@@ -35,12 +35,12 @@ Ngài thuyết pháp, rồi ngâm lên ba bài kệ liền nhau — kệ 87 mở
     <p class="han">斷五陰法，靜思智慧，<br/>不反入淵，棄猗其明。<br/><br/>抑制情欲，絕樂無為，<br/>能自拯濟，使意為慧。<br/><br/>學取正智，意惟正道，<br/>一心受諦，不起為樂，<br/>漏盡習除，是得度世。</p>
     <p class="viet">Kẻ trí bỏ pháp đen,<br/>Tu tập theo pháp trắng.<br/>Bỏ nhà, sống không nhà,<br/>Sống viễn ly khổ lạc.<br/><br/>Hãy cầu vui Niết-Bàn,<br/>Bỏ dục, không sở hữu,<br/>Kẻ trí tự rửa sạch,<br/>Cấu uế từ nội tâm.<br/><br/>Những ai với chánh tâm,<br/>Khéo tu tập giác chi,<br/>Từ bỏ mọi ái nhiễm,<br/>Hoan hỷ không chấp thủ,<br/>Không lậu hoặc, sáng chói,<br/>Sống tịch tịnh ở đời.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Pañcasataāgantukabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcasataāgantukabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a22).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đoạn ngũ ấm pháp, tĩnh tư trí tuệ; bất phản nhập uyên, khí y kỳ minh. Ức chế tình dục, tuyệt lạc vô vi; năng tự chửng tế, sử ý vi tuệ. Học thủ chánh trí, ý duy chánh đạo; nhất tâm thọ đế, bất khởi vi lạc; lậu tận tập trừ, thị đắc độ thế.</em><br/>
 <strong>Nghĩa từ:</strong> 斷 <em>đoạn</em> = chặt dứt · 五陰 <em>ngũ ấm</em> = năm uẩn (sắc, thọ, tưởng, hành, thức) · 靜思 <em>tĩnh tư</em> = lặng lẽ quán chiếu · 情欲 <em>tình dục</em> = lòng ham muốn · 無為 <em>vô vi</em> = không tạo tác, tịch tĩnh · 拯濟 <em>chửng tế</em> = tự cứu vớt mình · 一心受諦 <em>nhất tâm thọ đế</em> = một lòng tiếp nhận chân lý · 漏盡 <em>lậu tận</em> = dứt sạch lậu hoặc · 度世 <em>độ thế</em> = vượt khỏi thế gian (giải thoát).</p>
@@ -74,6 +74,6 @@ Kệ 89 chỉ **đích đến**. Những ai có tâm khéo tu tập (<span class
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hiền Trí (Paṇḍitavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp89/en/sujato](https://suttacentral.net/dhp89/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện năm trăm vị tỳ-kheo khách (Pañcasataāgantukabhikkhuvatthu); bản Việt tham khảo kinhphapcu.vn và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện năm trăm vị tỳ-kheo khách (Pañcasataāgantukabhikkhuvatthu); bản Việt tham khảo  và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

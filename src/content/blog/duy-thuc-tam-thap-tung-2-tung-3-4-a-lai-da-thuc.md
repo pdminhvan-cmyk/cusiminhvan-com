@@ -12,7 +12,7 @@ faq:
   - { q: "Vì sao A-lại-da được gọi là thức dị thục?", a: "Vì nó là quả báo do nghiệp thiện ác đời trước chín muồi, nhưng tự nó thuộc tính vô phú vô ký, không thiện không ác. Nhân và quả khác tính chất, chín vào thời khác, nên gọi là dị thục." }
   - { q: "Hằng chuyển như bộc lưu nghĩa là gì?", a: "Tụng 4 so A-lại-da với dòng thác: liên tục không đứt mà từng sát-na đều đổi mới. Hình ảnh này nói thức A-lại-da không phải một cái ngã thường hằng." }
   - { q: "Khi nào A-lại-da được xả?", a: "Câu cuối tụng 4 nói đến quả vị A-la-hán thì xả. Theo cách giải thích của Thành duy thức luận, cái xả là tên gọi A-lại-da gắn với sự chấp ngã, không phải dòng thức đoạn diệt." }
-source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
+source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa"
 draft: false
 index: false
 ---
@@ -29,7 +29,7 @@ Tụng 1-2 đã nêu tên ba thức năng biến. Từ đây luận bắt đầu
 <p class="han">次二十二行半廣辯唯識相者，由前頌文略標三能變，今廣明三變相。且初能變其相云何？頌曰：初阿賴耶識，異熟一切種，不可知執受，處了常與觸、作意、受、想、思，相應唯捨受。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thứ nhị thập nhị hành bán quảng biện duy thức tướng giả, do tiền tụng văn lược tiêu tam năng biến, kim quảng minh tam biến tướng. Thả sơ năng biến kỳ tướng vân hà? Tụng viết: Sơ A-lại-da thức, dị thục nhất thiết chủng, bất khả tri chấp thọ, xứ liễu thường dữ xúc, tác ý, thọ, tưởng, tư, tương ưng duy xả thọ.</p>
 <p class="viet">Trước là A lại da,<br>Dị thục, Nhứt thế chủng.<br>Không thể biết: giữ, chịu (chấp thọ)<br>Thế giới (xứ) và phân biệt (liễu).<br>Tương ưng năm Biến hành,<br>Năm thọ chỉ Xả thọ</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 60b01-b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chỉ trích phần dịch tụng, chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 60b01-b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chỉ trích phần dịch tụng, chính tả giữ theo nguồn)</span>
 </div></div>
 
 Một tụng rưỡi này nén rất nhiều nội dung. Đọc theo từng cụm chữ Hán:
@@ -53,7 +53,7 @@ Năm tâm sở [xúc](/tra-cuu/xuc/), tác ý, [thọ](/tra-cuu/tho-vedana/), t�
 <p class="han">是無覆無記，觸等亦如是，恒轉如瀑流，阿羅漢位捨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vô phú vô ký, xúc đẳng diệc như thị, hằng chuyển như bộc lưu, A-la-hán vị xả.</p>
 <p class="viet">Thức này và Tâm sở<br>Hằng chuyển như nước thác<br>A la hán mới xả.</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 60b07-b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 60b07-b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Bản Việt của HT. Thiện Hoa dịch gọn: câu đầu chữ Hán <span class="han">是無覆無記</span> <span class="hanviet-inline">(thị vô phú vô ký)</span> không được chuyển thành một câu riêng. Nghĩa là: thức này thuộc tính *vô phú vô ký*, tức không bị phiền não che (vô phú) và không phải thiện hay ác (vô ký). Câu thứ hai nói các tâm sở xúc v.v. đi cùng nó cũng vậy.
@@ -104,6 +104,6 @@ Câu cuối nói đến quả vị [A-la-hán](/tra-cuu/a-la-han/) thì xả. T�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>.
+- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA).
+- **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** MN 38 Mahātaṇhāsaṅkhaya, MN 9 Sammādiṭṭhi.

@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Đêm cuối cùng tiến đến gần ngươi trong lúc ngươi đang đi, đang đứng, thậm chí đang ngồi, hoặc đang nằm; đối với ngươi không phải là thời gian để xao lãng.”</p>
 <p class="viet">Đại đức trưởng lão Sirimanda đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sirimanda.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu là một ẩn dụ gọn: nước mưa thấm vào chỗ đã che đậy, không thấm vào chỗ mở ra; vậy hãy mở cái đã che. Trong [Ud 5.5](/blog/ud5-5-kinh-ngay-trai-gioi/) câu này nói về lỗi lầm giấu kín trong Tăng chúng; đặt ở đầu bài của Tôn giả Sirimaṇḍa, nó mở đường cho phần sau: đừng che giấu, đừng tự lừa mình về cái chết.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Nhảy lên tám ratana · Mil 3.7.9 Uttarakurukādigamanapañha</div><div class="kinh-body">
 <p class="pali">“Ahañhi, bhante, cittaṁ uppādemi ‘ettha nipatissāmī’ti saha cittuppādena kāyo me lahuko hotī”ti. “Evameva kho, mahārāja, iddhimā bhikkhu cetovasippatto kāyaṁ citte samāropetvā cittavasena vehāsaṁ gacchatī”ti.</p>
 <p class="viet">“Thưa ngài, chính vì trẫm lập tâm rằng: ‘Ta sẽ rơi xuống ở chỗ này.’ Với sự lập tâm ấy, thân thể của trẫm trở thành nhẹ. … Tâu đại vương, tương tợ y như thế vị tỳ khưu có thần thông, đã đạt đến năng lực của tâm, sau khi đặt thân vào tâm rồi di chuyển ở không trung bằng năng lực của tâm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua lập tâm “ta sẽ rơi xuống chỗ này” thì thân thấy nhẹ. Vị tỳ khưu có thần thông đặt thân vào tâm mà đi trên không trung. Xem [lục thông](/tra-cuu/luc-thong/).
@@ -60,7 +60,7 @@ Vua lập tâm “ta sẽ rơi xuống chỗ này” thì thân thấy nhẹ. V�
 <div class="kinh"><div class="kinh-head">Tiếng ngáy và hơi thở · Mil 3.7.11 Assāsapassāsanirodhapañha</div><div class="kinh-body">
 <p class="pali">“So hi nāma, mahārāja, saddo abhāvitakāyassa abhāvitasīlassa abhāvitacittassa abhāvitapaññassa kāye namite viramissati, kiṁ pana bhāvitakāyassa bhāvitasīlassa bhāvitacittassa bhāvitapaññassa catutthajjhānaṁ samāpannassa assāsapassāsā na nirujjhissantī”ti.</p>
 <p class="viet">“Tâu đại vương, bởi vì âm thanh ấy có thể ngưng lại khi cơ thể được khom vào là đối với người có thân chưa được tu tập, có giới chưa được tu tập, có định chưa được tu tập, có tuệ chưa được tu tập. Trái lại, đối với người có thân đã được tu tập, có giới đã được tu tập, có định đã được tu tập, có tuệ đã được tu tập, đã chứng đạt tứ thiền, phải chăng hơi thở ra hơi thở vào của người này sẽ không được ngưng lại?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người ngáy khom mình thì tiếng ngáy ngưng; người đã tu tập chứng tứ thiền thì hơi thở lắng hẳn. Xem [tứ thiền](/tra-cuu/tu-thien/), [niệm hơi thở](/tra-cuu/niem-hoi-tho/).
@@ -70,7 +70,7 @@ Người ngáy khom mình thì tiếng ngáy ngưng; người đã tu tập ch�
 <div class="kinh"><div class="kinh-head">Vì sao gọi là biển · Mil 3.7.12 Samuddapañha</div><div class="kinh-body">
 <p class="pali">“yattakaṁ, mahārāja, udakaṁ, tattakaṁ loṇaṁ. Yattakaṁ loṇaṁ, tattakaṁ udakaṁ. Tasmā ‘samuddo’ti vuccatī”ti.</p>
 <p class="viet">“Tâu đại vương, nước chừng nào thì muối chừng ấy, muối chừng nào thì nước chừng ấy; vì thế được gọi là ‘biển’.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lối giải nghĩa theo âm: <span class="pali">samudda</span> được giải là nước (<span class="pali">udaka</span>) và muối (<span class="pali">loṇa</span>) bằng nhau.
@@ -80,7 +80,7 @@ Lối giải nghĩa theo âm: <span class="pali">samudda</span> được giải 
 <div class="kinh"><div class="kinh-head">Cắt vật vi tế bằng tuệ · Mil 3.7.14 Sukhumapañha</div><div class="kinh-body">
 <p class="pali">“Dhammo kho, mahārāja, sabbasukhumo, na kho, mahārāja, dhammā sabbe sukhumā, ‘sukhuman’ti vā ‘thūlan’ti vā dhammānametamadhivacanaṁ. Yaṁ kiñci chinditabbaṁ, sabbaṁ taṁ paññāya chindati, natthi dutiyaṁ paññāya chedanan”ti.</p>
 <p class="viet">“Tâu đại vương, pháp là hoàn toàn vi tế. Tâu đại vương, không phải tất cả các pháp đều là vi tế. Tâu đại vương, ‘vi tế’ hay ‘thô cứng,’ điều này là sự diễn tả đối với các pháp. Bất cứ vật gì có thể cắt được thì cắt toàn thể vật ấy bằng tuệ. Không có việc cắt bằng tuệ lần thứ nhì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tuệ cắt một lần là xong. Xem [tuệ](/tra-cuu/tue-panna/).
@@ -90,7 +90,7 @@ Tuệ cắt một lần là xong. Xem [tuệ](/tra-cuu/tue-panna/).
 <div class="kinh"><div class="kinh-head">Không có linh hồn · Mil 3.7.15 Viññāṇanānatthapañha</div><div class="kinh-body">
 <p class="pali">“Vijānanalakkhaṇaṁ, mahārāja, viññāṇaṁ, pajānanalakkhaṇā paññā, bhūtasmiṁ jīvo nupalabbhatī”ti.</p>
 <p class="viet">“Tâu đại vương, thức có sự nhận thức là tướng trạng, tuệ có sự biết rõ là tướng trạng, mạng sống ở chúng sanh là không có.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua hỏi vậy ai thấy, ai nghe. Nāgasena đáp: nếu có linh hồn nhìn qua mắt thì khi mắt bị hoại nó phải thấy rõ hơn qua khoảng không rộng hơn; không như thế, nên không có linh hồn. Xem [vô ngã](/tra-cuu/vo-nga/).
@@ -100,7 +100,7 @@ Vua hỏi vậy ai thấy, ai nghe. Nāgasena đáp: nếu có linh hồn nhìn 
 <div class="kinh"><div class="kinh-head">Nếm nước biển · Mil 3.7.16 Arūpadhammavavatthānadukkarapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kocideva puriso nāvāya mahāsamuddaṁ ajjhogāhetvā hatthapuṭena udakaṁ gahetvā jivhāya sāyitvā jāneyya nu kho, mahārāja, so puriso ‘idaṁ gaṅgāya udakaṁ, idaṁ yamunāya udakaṁ, idaṁ aciravatiyā udakaṁ, idaṁ sarabhuyā udakaṁ, idaṁ mahiyā udakan’”ti? “Dukkaraṁ, bhante, jānitun”ti. “Ito dukkarataraṁ kho, mahārāja, bhagavatā kataṁ imesaṁ arūpīnaṁ cittacetasikānaṁ dhammānaṁ ekārammaṇe vattamānānaṁ vavatthānaṁ akkhātaṁ ‘ayaṁ phasso, ayaṁ vedanā, ayaṁ saññā, ayaṁ cetanā, idaṁ cittan’”ti.</p>
 <p class="viet">“Tâu đại vương, giống như người nào đó đi vào biển cả bằng thuyền, lấy nước bằng bụm tay, rồi nếm bằng lưỡi. Tâu đại vương, phải chăng người ấy có thể biết được rằng: ‘Đây là nước của sông Gaṅgā, đây là nước của sông Yamunā, đây là nước của sông Aciravatī, đây là nước của sông Sarabhū, đây là nước của sông Mahī’? … Tâu đại vương, việc đã được đức Thế Tôn thực hiện còn khó hơn việc đó nữa là việc xác định các pháp không có hình tướng là tâm và sở hữu tâm đang diễn tiến ở một đối tượng đã được nói ra: ‘Đây là xúc, đây là thọ, đây là tường, đây là tư, đây là tâm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.7.16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.7.16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.7.16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.7.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các tâm sở cùng vận hành ở một đối tượng, vậy mà đức Phật phân định được từng thứ. Đây là lời đáp sâu hơn cho câu hỏi ở [Mil 3.4](/blog/mil3-4-pham-niet-ban/). Xem [tâm sở](/tra-cuu/tam-so-52/).
@@ -110,7 +110,7 @@ Các tâm sở cùng vận hành ở một đối tượng, vậy mà đức Ph�
 <div class="kinh"><div class="kinh-head">Sư tử trong chuồng vàng · Mil 3.8 Milindapañhapucchāvisajjanā</div><div class="kinh-body">
 <p class="pali">“Seyyathāpi, bhante, sīho migarājā suvaṇṇapañjare pakkhittopi bahimukhoyeva hoti; evameva kho ahaṁ, bhante, kiñcāpi agāraṁ ajjhāvasāmi bahimukho yeva pana acchāmi. Sace ahaṁ, bhante, agārasmā anāgāriyaṁ pabbajeyyaṁ, na ciraṁ jīveyyaṁ, bahū me paccatthikā”ti.</p>
 <p class="viet">“Thưa ngài, cũng giống như con sư tử, chúa của loài thú, bị ném vào trong cái chuồng bằng vàng, nhưng khuôn mặt chỉ hướng ra ngoài, thưa ngài, tương tợ y như thế trẫm dầu sống ở gian nhà nào đó, tuy vẫn tồn tại nhưng khuôn mặt chỉ hướng ra ngoài. Thưa ngài, nếu trẫm có thể rời nhà xuất gia sống không nhà, trẫm không thể sống thọ vì trẫm có nhiều kẻ thù.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đã có niềm tin nhưng không thể xuất gia. Câu nói cho thấy lòng vua đã hướng ra ngoài đời sống vương giả.
@@ -120,7 +120,7 @@ Vua đã có niềm tin nhưng không thể xuất gia. Câu nói cho thấy lò
 <div class="kinh"><div class="kinh-head">Hai bậc khổng long cùng tùy hỷ · Mil 3.8 Milindapañhapucchāvisajjanā</div><div class="kinh-body">
 <p class="pali">Theropi evamāha— “mā kho mahārājassa evaṁ ahosi ‘milindassa rañño mayā pañho visajjito’ti teneva somanassena taṁ rattāvasesaṁ vītināmesīti na te evaṁ daṭṭhabbaṁ. Tassa mayhaṁ, mahārāja, taṁ rattāvasesaṁ etadahosi— ‘kiṁ milindena raññā pucchitaṁ, kiṁ mayā visajjitan’ti, ‘sabbaṁ milindena raññā supucchitaṁ, sabbaṁ mayā suvisajjitan’”ti itiha te mahānāgā aññamaññassa subhāsitaṁ samanumodiṁsūti.</p>
 <p class="viet">“Tâu đại vương, trọn đêm qua tôi đây đã khởi ý điều này: ‘Điều gì đã được đức vua Milinda hỏi, điều gì đã được ta trả lời?’ Tất cả đã được đức vua Milinda hỏi đúng đắn, tất cả đã được ta trả lời đúng đắn.” Như thế, hai bậc khổng long ấy đã cùng tùy hỷ về việc đã khéo ăn nói với nhau.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cả hai thức trọn đêm nghĩ lại cuộc đối đáp và đều thấy câu hỏi đúng, câu trả lời đúng. Phần Câu Hỏi của Đức Vua Milinda khép lại ở đây.

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một ông lão quỳ chắp tay trước đức Ph�
 faq:
   - { q: "Bài kệ Ja 354 (Con Rắn) nói gì về cái chết?", a: "Năm lời đáp lần lượt giải thích vì sao không khóc: người chết như rắn bỏ da già, đến không ai gọi, đi không xin phép; khóc chỉ làm mình tiều tụy; người bị thiêu không biết thân quyến than khóc." }
   - { q: "Ja 352 liên quan gì đến Chuyện Ngạ Quỷ?", a: "SuttaCentral ghi Ja 352 có liên hệ với Pv 8, Pv 17, Pv 18, Pv 25 và Vv 83, cùng khuôn chuyện rút mũi tên sầu muộn cho người thân." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja351 đến ja355). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja351 đến ja355). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja351 đến ja355 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Bông Tai Ngọc Ma-ni (<span class="pali">Maṇikuṇḍalavagga</span>) là phẩm thứ nhất của Nhóm Năm Kệ Ngôn (<span class="pali">Pañcakanipāta</span>), gồm Ja 351-360. Từ nhóm này số bài kệ mỗi chuyện không còn đều (năm đến mười kệ), nên trên site mỗi phẩm chia hai bài; bài này gồm Ja 351-355, đủ 33 bài kệ. Trên trang song ngữ của Tỳ khưu Indacanda, phẩm nằm ở phần 32-05 (bài kệ số 708-740 cho năm chuyện đầu). Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-10](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Bông Tai Ngọc Ma-ni trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Bông Tai Ngọc Ma-ni](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Bông Tai Ngọc Ma-ni
 
@@ -49,7 +49,7 @@ Từ Nhóm Năm, mỗi chuyện có từ năm bài kệ trở lên. Dưới đâ
 <p class="viet">(710) "Mặt trăng mọc lên, tròn dần, rồi khuyết, mặt trời sau khi đốt nóng bầu trời rồi rút lui, này kẻ thù địch, các pháp thế gian đã được ta nhận biết, vì thế ta không bực bội vào thời điểm sầu muộn."</p>
 <p class="viet">(711) "Người tại gia biếng nhác có sự thọ hưởng các dục, là không tốt, bậc xuất gia không tự chế ngự, là không tốt, vị vua có hành động không cân nhắc, là không tốt, người sáng suốt có sự phẫn nộ, việc ấy là không tốt."</p>
 <p class="viet">(712) "Vị Sát-đế-lỵ nên hành động sau khi cân nhắc. Bậc chúa tể không thể không cân nhắc. Đối với vị vua có hành động đã được cân nhắc, danh vọng và tiếng tăm tăng trưởng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja351/pli/ms" target="_blank" rel="noopener">ja351:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja351/pli/ms" target="_blank" rel="noopener">ja351:1.1-5.4</a></span>
 </div></div>
 
 Bị tước cỗ xe, ngựa, bông tai, vợ con và mọi của cải, vị vua vẫn không bực bội: của cải bỏ người hoặc người bỏ của cải trước, tài sản không trường tồn; trăng tròn rồi khuyết, mặt trời mọc rồi lặn, các pháp thế gian đã được biết rõ. Hai kệ cuối lặp lại lời khuyên của Ja 332 về hành động sau khi cân nhắc.
@@ -66,7 +66,7 @@ Bị tước cỗ xe, ngựa, bông tai, vợ con và mọi của cải, vị vu
 <p class="viet">(718) "Khi ta bị sầu muộn chế ngự, người nào đã xua đi nỗi sầu muộn về người cha của ta, người ấy quả thật đã rút ra mũi tên sầu muộn đã cắm vào trái tim của ta."</p>
 <p class="viet">(719) "Ta đây, có mũi tên đã được rút ra, có sự sầu muộn đã được xa lìa, không bị vẩn đục. Này người thanh niên, sau khi lắng nghe con, ta không sầu muộn, không khóc lóc."</p>
 <p class="viet">(720) "Những vị có trí tuệ hành động như vậy, họ là những người có lòng bi mẫn, họ giúp cho vượt qua nỗi sầu muộn, giống như Sujāta đã giúp cho người cha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja352/pli/ms" target="_blank" rel="noopener">ja352:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja352/pli/ms" target="_blank" rel="noopener">ja352:1.1-8.4</a></span>
 </div></div>
 
 Người cha hỏi con sao cắt cỏ cho bò già đã chết ăn. Người con đáp: đầu, chân, đuôi, tai bò còn đó, con nghĩ nó sống lại; còn ông nội không còn gì mà cha vẫn khóc ở tháp đất, ai mới điên? Người cha nhận mũi tên sầu muộn đã được rút ra; người trí có lòng bi mẫn giúp người vượt sầu như Sujāta.
@@ -80,7 +80,7 @@ Người cha hỏi con sao cắt cỏ cho bò già đã chết ăn. Người con
 <p class="viet">(723) "Điều này là lời nói của thầy dạy học, thầy Pārāsariya đã nói điều ấy: 'Con chớ làm việc ác, sau này con sẽ hối hận về việc ác đã làm ấy.'"</p>
 <p class="viet">(724) "Này Piṅgiya, chính là cây này, nó có cành cây tỏa rộng, ở nơi này ta đã giết chết một ngàn vị Sát-đế-lỵ, ở nơi này đã được trang hoàng, đã được bôi tinh dầu trầm hương, chính nỗi khổ đau ấy đã quay trở lại với ta."</p>
 <p class="viet">(725) "Nàng có làn da màu vàng, có thân thể được bôi trầm hương, tựa như nhánh non của cây sobhañjana đã được vươn lên, ta sẽ qua đời không được nhìn thấy nàng Ubbarī, điều ấy sẽ làm cho ta đau khổ hơn là cái chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja353/pli/ms" target="_blank" rel="noopener">ja353:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja353/pli/ms" target="_blank" rel="noopener">ja353:1.1-5.4</a></span>
 </div></div>
 
 Lời cảnh tỉnh vua Brahmadatta: an toàn, dễ kiếm ăn không mãi mãi. Người làm gì thấy nấy ở bản thân, làm thiện thấy thiện, làm ác thấy ác, gieo hạt nào gặt quả nấy. Kệ ba nhắc lời thầy Pārāsariya: chớ làm ác để sau hối hận; hai kệ cuối là lời hối hận dưới cây đã giết một ngàn Sát-đế-lỵ. Xem [nghiệp](/tra-cuu/nghiep/).
@@ -99,7 +99,7 @@ Lời cảnh tỉnh vua Brahmadatta: an toàn, dễ kiếm ăn không mãi mãi.
 <p class="viet">(733) "Người đang bị đốt cháy không hay biết việc than khóc của các thân quyến; do đó tôi không sầu muộn về việc này, người ấy đã đi đến cảnh giới dành cho người ấy."</p>
 <p class="viet">(734) "Này người Bà-la-môn, cũng giống như lọ nước đã bị vỡ, không thể hàn gắn lại, người thương tiếc kẻ đã quá vãng có sự thành tựu y như vậy."</p>
 <p class="viet">(735) "Người đang bị đốt cháy không hay biết việc than khóc của các thân quyến; do đó tôi không sầu muộn về việc này, người ấy đã đi đến cảnh giới dành cho người ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja354/pli/ms" target="_blank" rel="noopener">ja354:1.1-10.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja354/pli/ms" target="_blank" rel="noopener">ja354:1.1-10.4</a></span>
 </div></div>
 
 Mười bài kệ là năm lời đáp, lần lượt nói vì sao không khóc người đã chết: như rắn bỏ lớp da già; không được gọi mà đến, không xin phép mà đi; khóc chỉ làm mình tiều tụy; như trẻ đòi mặt trăng; như lọ nước vỡ không hàn được. Mỗi lời được nối bằng điệp khúc "người đang bị đốt cháy không hay biết việc than khóc của các thân quyến".
@@ -113,7 +113,7 @@ Mười bài kệ là năm lời đáp, lần lượt nói vì sao không khóc 
 <p class="viet">(738) "Trong khi sầu muộn thì trở nên vàng vọt, ốm o, đối với người này thức ăn không được ưa thích. Các kẻ thù trở nên mừng rỡ, là điều không được ưa thích đối với người bị mũi tên (sầu muộn) xuyên thủng."</p>
 <p class="viet">(739) "(Sầu muộn) sẽ không xảy đến cho ta dầu ta ở làng hoặc ở rừng, dầu ta ở đất trũng hoặc ở đất bằng, điều căn bản đã được ta nhận thức như vậy."</p>
 <p class="viet">(740) "Bản thân người nào, chỉ một mình, là không đủ khả năng để đem lại mọi hỷ lạc của thiền, thì toàn bộ trái đất cũng sẽ không mang đến hạnh phúc cho người ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja355/pli/ms" target="_blank" rel="noopener">ja355:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja355/pli/ms" target="_blank" rel="noopener">ja355:1.1-5.4</a></span>
 </div></div>
 
 Hỏi: người khác khóc lóc, sao Ghata vẫn trầm tĩnh? Đáp: sầu muộn không đem lại việc đã qua, không mang hạnh phúc tương lai, không phải là bạn; người sầu muộn vàng vọt, ốm o, kẻ thù mừng rỡ. Kệ cuối: người tự mình không đem lại được hỷ lạc thì cả trái đất cũng không làm người ấy hạnh phúc.

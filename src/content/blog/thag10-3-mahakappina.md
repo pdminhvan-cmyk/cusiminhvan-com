@@ -77,7 +77,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Chính vì thế, nên mong mỏi (có được) những người thông minh và luôn cả những người học rộng sống ở trong gia tộc, nhờ vào năng lực trí tuệ của chính những người ấy mà họ hoàn thành phận sự, tựa như nhờ vào chiếc thuyền mà vượt qua dòng sông ngập tràn.”</p>
 <p class="viet">Đại đức trưởng lão Mahākappina đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahākappina.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag10.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag10.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một: người thấy trước lợi và hại thì kẻ thù hay bạn bè tìm mãi cũng không thấy sơ hở. Câu hai: niệm hơi thở vào ra được tu tập tròn đủ, tuần tự như đức Phật dạy, thì chiếu sáng thế gian như trăng thoát mây. Câu ba Tôn giả nói về tâm mình: trong trắng, không hạn lượng, khéo tu tập, chiếu sáng mọi phương.

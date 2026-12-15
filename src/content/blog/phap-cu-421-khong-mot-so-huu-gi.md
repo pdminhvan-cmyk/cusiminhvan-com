@@ -33,12 +33,12 @@ Visākha đến thăm, đảnh lễ, rồi hỏi bà về quả Dự lưu, rồi
     <p class="viet">Ai quá, hiện, vị lai<br/>Không một sở hữu gì,<br/>Không sở hữu không nắm,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">于前、于後，乃中無有，<br/>無操、無捨，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Dhammadinnāttherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dhammadinnāttherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.38 (T 0573a16-18; SC Verse 665).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Vu tiền, vu hậu, nãi trung vô hữu, vô thao, vô xả, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 于前 <em>vu tiền</em> = nơi trước (quá khứ) · 于後 <em>vu hậu</em> = nơi sau (vị lai) · 乃中 <em>nãi trung</em> = đến cả ở giữa (hiện tại) · 無有 <em>vô hữu</em> = không có gì · 無操 <em>vô thao</em> = không nắm giữ · 無捨 <em>vô xả</em> = không có gì phải buông</p>
@@ -67,7 +67,7 @@ Chi tiết đáng giữ lại là sự khiêm cung ở cả hai phía: Visākha 
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
-- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [budsas.org](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp421/en/sujato](https://suttacentral.net/dhp421/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dhammadinnāttherīvatthu" (chuyện Trưởng lão ni Dhammadinnā); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dhammadinnāttherīvatthu" (chuyện Trưởng lão ni Dhammadinnā); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

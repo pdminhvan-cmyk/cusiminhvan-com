@@ -76,7 +76,7 @@ Bài có tám kệ. Dưới đây trích kệ 1, 2, 4, 5, 6 và 8; toàn văn xe
 <p class="viet">Toàn bộ thế giới đều bị đốt cháy, toàn bộ thế giới đều bị rực cháy, toàn bộ thế giới đều bị phát cháy, toàn bộ thế giới đều bị lay động.</p>
 <p class="viet">Đức Phật đã thuyết giảng Giáo Pháp không thể lay động, không thể so sánh, không được thực hành bởi các phàm nhân, tâm của ta đã vô cùng thích thú về Giáo Pháp ấy.</p>
 <p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig8.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig8.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig8.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig8.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig8.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig8.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

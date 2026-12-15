@@ -12,8 +12,8 @@ heroAlt: "Vị ni đứng trên bờ sông phủ sương sớm, phía xa là má
 faq:
   - { q: "Hai trói buộc trong Iti 96 là gì?", a: "Trói buộc của dục (ách dục) và trói buộc của hữu (ách hữu)." }
   - { q: "Iti 96 phân biệt ba hạng người thế nào?", a: "Còn cả hai trói buộc là bậc đến lại; thoát dục nhưng còn hữu là Bất lai; thoát cả hai là A-la-hán." }
-  - { q: "Iti 96 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti96"
+  - { q: "Iti 96 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti96"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Kāmayogayutto, bhikkhave, bhavayogayutto āgāmī hoti āgantā itthattaṁ.<br/>Kāmayogavisaṁyutto, bhikkhave, bhavayogayutto anāgāmī hoti anāgantā itthattaṁ.<br/>Kāmayogavisaṁyutto, bhikkhave, bhavayogavisaṁyutto arahā hoti, khīṇāsavo”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Kāmayogena saṁyuttā, bhavayogena cūbhayaṁ;<br/>Sattā gacchanti saṁsāraṁ, jātimaraṇagāmino.<br/>Ye ca kāme pahantvāna, appattā āsavakkhayaṁ;<br/>Bhavayogena saṁyuttā, anāgāmīti vuccare.<br/>Ye ca kho chinnasaṁsayā, khīṇamānapunabbhavā;<br/>Te ve pāraṅgatā loke, ye pattā āsavakkhayan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Sattamaṁ.<br/>Tatiyabhāṇavāraṁ.</p>
 <p class="viet">Này các Tỷ-kheo, những ai bị trói buộc bởi trói buộc của dục, những ai bị trói buộc bởi trói buộc của hữu là những bậc đến lại, đi đến lại có mặt ở đây. Những ai chế ngự được sự trói buộc của dục, này các Tỷ-kheo, nhưng còn bị trói buộc bởi trói buộc của hữu, những vị ấy là hạng Bất lai, không trở lui lại có mặt ở đây. Những ai chế ngự được sự trói buộc của dục, chế ngự được sự trói buộc của hữu, những vị ấy là bậc A-la-hán, đã đoạn tận các lậu hoặc.</p>
 <p class="viet"><em>Những ai bị nhiếp phục,<br/>Bởi trói buộc của dục,<br/>Bởi trói buộc của hữu,<br/>Bởi trói buộc cả hai,<br/>Chúng sanh ấy đi đến,<br/>Luân chuyển trong luân hồi,<br/>Họ đi đến sanh tử.<br/>Những ai đoạn tận dục,<br/>Nhưng chưa đạt thành được,<br/>Sự diệt tận lậu hoặc,<br/>Họ còn bị nhiếp phục,<br/>Bởi trói buộc của hữu,<br/>Họ được gọi Bất lai.<br/>Những ai chặt đứt được,<br/>Mọi nghi hoặc phân vân,<br/>Ðoạn tận được kiêu mạn,<br/>Ðoạn tận được tái sanh,<br/>Chắc chắn trong đời này,<br/>Họ đi đến bờ kia,<br/>Vì họ đã đạt tới,<br/>Sự đoạn diệt lậu hoặc.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti96/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti96/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti96/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -13,7 +13,7 @@ faq:
   - { q: "Sự liệt kê (otaraṇa) là gì?", a: "Là đưa nội dung một câu kệ vào năm khung: các quyền, sự tùy thuận sanh khởi (duyên khởi), các uẩn, các giới và các xứ." }
   - { q: "\"Bên trên, bên dưới\" trong kệ Phật Tự Thuyết nghĩa là gì?", a: "Bên trên là sắc giới và vô sắc giới, bên dưới là dục giới; giải thoát khắp mọi nơi là giải thoát ở ba giới, sự giải thoát của bậc vô học." }
   - { q: "Nương tựa có mấy loại?", a: "Hai loại: nương tựa tham ái (sự cố ý của người bị luyến ái) và nương tựa tà kiến (sự cố ý của người bị mê muội)." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne15"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Kệ vượt lên dòng lũ · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Uddhaṁ adho sabbadhi vippamutto, Ayaṁ ahasmīti anānupassī; Evaṁ vimutto udatāri oghaṁ, Atiṇṇapubbaṁ apunabbhavāyā”ti.</p>
 <p class="viet">"Bên trên, bên dưới, khắp mọi nơi, vị đã được giải thoát không có sự suy xét rằng: ‘Tôi là cái này.’ Vị được giải thoát như vậy đã vượt lên dòng lũ trước đây chưa vượt qua, đưa đến không còn hiện hữu lại nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ cảm hứng trong Phật Tự Thuyết 7.1, nói về Tôn giả Lakuṇṭaka Bhaddiya.
@@ -56,7 +56,7 @@ Kệ cảm hứng trong Phật Tự Thuyết 7.1, nói về Tôn giả Lakuṇ�
 <div class="kinh"><div class="kinh-head">Liệt kê theo các quyền · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Uddhan”ti rūpadhātu ca arūpadhātu ca. “Adho”ti kāmadhātu. “Sabbadhi vippamutto”ti tedhātuke ayaṁ asekkhāvimutti. Tāniyeva asekkhāni pañcindriyāni, ayaṁ indriyehi otaraṇā.</p>
 <p class="viet">"‘Bên trên’ là sắc giới và vô sắc giới. ‘Bên dưới’ là dục giới. ‘Khắp mọi nơi, vị đã được giải thoát’ là ở tam giới, đây là sự giải thoát của bậc vô học. Chính các điều ấy là năm quyền thuộc về vô học; đây là sự liệt kê theo các quyền."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Tam giới](/tra-cuu/tam-gioi/) được đọc ra từ hai chữ "bên trên, bên dưới"; sự giải thoát ấy được đưa vào khung [năm quyền](/tra-cuu/ngu-can/).
@@ -66,7 +66,7 @@ Kệ cảm hứng trong Phật Tự Thuyết 7.1, nói về Tôn giả Lakuṇ�
 <div class="kinh"><div class="kinh-head">Liệt kê theo các uẩn · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tāniyeva asekkhāni pañcindriyāni tīhi khandhehi saṅgahitāni— sīlakkhandhena samādhikkhandhena paññākkhandhena, ayaṁ khandhehi otaraṇā.</p>
 <p class="viet">"Chính các quyền thuộc về vô học ấy được gom lại theo ba uẩn: theo giới uẩn, theo định uẩn, theo tuệ uẩn; đây là sự liệt kê theo các uẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trước đó năm quyền vô học được gọi là minh, rồi đưa vào chuỗi [duyên khởi](/tra-cuu/duyen-khoi/) chiều diệt: do minh sanh, vô minh diệt, các hành diệt... Sau đó là pháp giới và pháp xứ.
@@ -76,7 +76,7 @@ Trước đó năm quyền vô học được gọi là minh, rồi đưa vào c
 <div class="kinh"><div class="kinh-head">Bứng gốc thân kiến · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Ayaṁ ahasmīti anānupassī”ti ayaṁ sakkāyadiṭṭhiyā samugghāto, sā sekkhāvimutti, tāniyeva sekkhāni pañcindriyāni.</p>
 <p class="viet">"Vị không có suy tưởng rằng: ‘Tôi là cái này,’ đây là sự bứng gốc thân kiến; việc ấy là sự giải thoát của bậc hữu học."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai của kệ được đọc ở tầng bậc hữu học: dứt [thân kiến](/tra-cuu/than-kien/) là năm quyền hữu học, rồi cũng đi qua đủ năm khung.
@@ -86,7 +86,7 @@ Vế thứ hai của kệ được đọc ở tầng bậc hữu học: dứt [t
 <div class="kinh"><div class="kinh-head">Hai loại nương tựa · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Nissitassa calitan”ti nissayo nāma duvidho taṇhānissayo ca diṭṭhinissayo ca. Tattha yā rattassa cetanā, ayaṁ taṇhānissayo; yā mūḷhassa cetanā, ayaṁ diṭṭhinissayo.</p>
 <p class="viet">"Gọi là nương tựa thì có hai loại: nương tựa tham ái và nương tựa tà kiến. Ở đấy, sự cố ý của người bị luyến ái là sự nương tựa tham ái, sự cố ý của người bị mê muội là sự nương tựa tà kiến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giải câu "Đối với người nương tựa thì có dao động" (Ud 8.4). Người không nương tựa tham ái nhờ chỉ tịnh, không nương tựa tà kiến nhờ minh sát ([chỉ quán](/tra-cuu/chi-quan/)).
@@ -96,7 +96,7 @@ Giải câu "Đối với người nương tựa thì có dao động" (Ud 8.4).
 <div class="kinh"><div class="kinh-head">Không ở đây, không ở kia · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Āgatigatīpi na bhavanti, “nevidhā”ti chasu ajjhattikesu āyatanesu. “Na huran”ti chasu bāhiresu āyatanesu. “Na ubhayamantarenā”ti phassasamuditesu dhammesu attānaṁ na passati.</p>
 <p class="viet">"‘Không là ở đây’ là ở sáu nội xứ. ‘Không là ở kia’ là ở sáu ngoại xứ. ‘Không ở khoảng giữa của cả hai’ là không nhìn thấy bản ngã ở các pháp được sanh lên bởi xúc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngay trước đó Cẩm Nang nói đức Như Lai, giải thoát ở sự diệt trừ hoàn toàn đối với sắc, thọ, tưởng, hành, thức, không thể mô tả theo uẩn nào và đi đến danh xưng "uyên thâm, vô lường".
@@ -106,7 +106,7 @@ Ngay trước đó Cẩm Nang nói đức Như Lai, giải thoát ở sự diệ
 <div class="kinh"><div class="kinh-head">Sầu muộn sanh từ đối tượng đáng yêu · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Ye keci sokā paridevitā vā, Dukkhā ca lokasmimanekarūpā; Piyaṁ paṭiccappabhavanti ete, Piye asante na bhavanti ete.</p>
 <p class="viet">"Bất cứ những gì là sầu muộn hoặc than vãn, và những khổ đau ở thế gian với nhiều hình thức, những điều này phát khởi có liên quan đến đối tượng đáng yêu; khi đối tượng đáng yêu không có thì những điều này không có."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ Ud 8.8, nói với bà Visākhā khi mất cháu. Vế đầu là thọ khổ, vế sau là thọ lạc, đưa vào thọ uẩn, rồi chuỗi "thọ duyên cho ái, ái duyên cho thủ..."
@@ -116,7 +116,7 @@ Kệ Ud 8.8, nói với bà Visākhā khi mất cháu. Vế đầu là thọ kh�
 <div class="kinh"><div class="kinh-head">Như bàn chân tránh đầu rắn · Ne 15 Otaraṇahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yo kāme parivajjeti, sappasseva padā siro; Somaṁ visattikaṁ loke, sato samativattatī”ti. Ayaṁ saupādisesā nibbānadhātu, ayaṁ dhātūhi otaraṇā.</p>
 <p class="viet">"Người nào xa lánh các dục tựa như các bàn chân (xa lánh) đầu của con rắn, người ấy, có niệm, băng qua sự vướng mắc này ở thế gian. … Cái này là Niết Bàn giới còn dư sót; đây là sự liệt kê theo các giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ Kinh Tập 4.1 ([Kinh Giảng Về Dục](/blog/snp4-1-kinh-giang-ve-duc/)). Chương khép lại: các sự tùy thuận sanh khởi, quyền, uẩn, giới, xứ nên được liệt kê như vậy.

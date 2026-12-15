@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">素裙練帨迓東風。</p>
 <p class="viet">人間儉素漢文帝，</p>
 <p class="viet">天下英雄唐太宗。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Mai, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Thiết đảm, thạch can lăng hiểu tuyết,</p>
 <p class="viet">Tố quần, luyện thế nhạ đông phong.</p>
 <p class="viet">Nhân gian kiệm tố Hán Văn Đế,</p>
 <p class="viet">Thiên hạ anh hùng Đường Thái Tông.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Mai, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Gan dạ sắt đá vượt lên tuyết buổi sáng,</p>
 <p class="viet">Quần lụa mộc, khăn lụa trắng đón gió đông.</p>
 <p class="viet">Như Hán Văn Đế là người tiết kiệm, mộc mạc trong nhân gian,</p>
 <p class="viet">Và Đường Thái Tông là bậc anh hùng trong thiên hạ.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

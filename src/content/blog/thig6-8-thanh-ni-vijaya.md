@@ -77,7 +77,7 @@ Pali ghi <span class="pali">"Vijayā therī"</span> ([thig6.8/pli/ms](https://su
 <p class="viet">Trưởng lão ni Vijayā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Vijayā.</p>
 <p class="viet">Nhóm Sáu được chấm dứt.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.8/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.8/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.8/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -12,8 +12,8 @@ heroAlt: "Một người nhỏ ôm chiếc bình phát sáng bay giữa núi non
 faq:
   - { q: "Iti 27 so từ tâm với gì?", a: "Mọi phước nghiệp sự đưa đến sanh y đều không bằng một phần mười sáu từ tâm giải thoát, như ánh sao không bằng ánh trăng." }
   - { q: "Iti 27 có vị trí gì trong Phật Thuyết Như Vậy?", a: "Là kinh cuối Phẩm III và cuối Chương Một Pháp (Iti 1-27). Chương Hai bắt đầu từ Iti 28." }
-  - { q: "Iti 27 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti27"
+  - { q: "Iti 27 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti27"
 draft: false
 index: false
 ---
@@ -72,7 +72,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Ai tu tập từ tâm,<br/>Không phóng dật chánh niệm,<br/>Các kiết sử giảm thiểu,<br/>Nhờ thấy sanh y diệt.<br/>Nếu tâm không độc ác,<br/>Ðối với một hữu tình,<br/>Với từ tâm như vậy,<br/>Vị ấy là bậc Thiện,<br/>Với tâm tư từ mẫn,<br/>Ðối tất cả hữu tình,<br/>Bậc Thánh tự tác thành,<br/>Công đức thật vô lượng.<br/>Ai chiến thắng quả đất,<br/>Ðầy dẫy những hữu tình,<br/>Bậc vua chúa chơn chánh,<br/>Như các vị tiên nhân,<br/>Tổ chức khắp mọi nơi,<br/>Ðủ các loại tế đàn,<br/>Lễ tế đàn với ngựa,<br/>Lễ tế đàn với người,<br/>Quăng cọc, rượu chiến thắng,<br/>Lễ chốt cửa dẹp lại,<br/>Họ không tác thành được<br/>Một phần thứ mười sáu,<br/>Với người khéo tu tập,<br/>Tâm ý thật từ mẫn,<br/>Như ánh sáng mặt trăng,<br/>Thắng sáng mọi vì sao,<br/>Ai không có giết hại,<br/>Không khiến người giết hại,<br/>Không có chinh phục người,<br/>Không khiến người chinh phục,<br/>Với tâm tư từ mẫn,<br/>Ðối với mọi chúng sanh,<br/>Vị ấy không hận thù,<br/>Ðối với bất cứ ai.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti27/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti27/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti27/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

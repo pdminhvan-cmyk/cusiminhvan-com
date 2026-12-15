@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Lành thay sự phòng hộ · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">‘Kāyena saṁvaro sādhu, sādhu vācāya saṁvaro; Manasā saṁvaro sādhu, sādhu sabbattha saṁvaro’ti.</p>
 <p class="viet">“Lành thay sự phòng hộ thân! Lành thay sự phòng hộ lời nói! Lành thay sự phòng hộ ý! Lành thay sự phòng hộ tất cả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất của câu hỏi là câu kệ Pháp Cú 361.
@@ -60,7 +60,7 @@ Vế thứ nhất của câu hỏi là câu kệ Pháp Cú 361.
 <div class="kinh"><div class="kinh-head">Trước mặt tứ chúng · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">Puna ca tathāgato catunnaṁ parisānaṁ majjhe nisīditvā purato devamanussānaṁ selassa brāhmaṇassa kosohitaṁ vatthaguyhaṁ dassesi.</p>
 <p class="viet">“Và thêm nữa, đức Như Lai sau khi ngồi xuống ở giữa tứ chúng đã phô bày tướng mã âm tàng cho Bà-la-môn Sela nhìn thấy ở phía trước chư Thiên và nhân loại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai là sự kiện trong Kinh Sela.
@@ -70,7 +70,7 @@ Vế thứ hai là sự kiện trong Kinh Sela.
 <div class="kinh"><div class="kinh-head">Chỉ người có nghi mới thấy · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">Yassa kho, mahārāja, tathāgate kaṅkhā uppannā, tassa bodhanatthāya bhagavā iddhiyā tappaṭibhāgaṁ kāyaṁ dasseti, soyeva taṁ pāṭihāriyaṁ passatī”ti.</p>
 <p class="viet">“Tâu đại vương, đối với người nào có sự hoài nghi sanh khởi về đức Như Lai, vì mục đích giúp cho người ấy giác ngộ mà đức Thế Tôn đã phô bày phần thân thể ấy bằng thần thông. Chỉ có người ấy nhìn thấy thần thông ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thần thông chỉ hướng đến một người, vì mục đích giúp người ấy giác ngộ.
@@ -80,7 +80,7 @@ Thần thông chỉ hướng đến một người, vì mục đích giúp ngư�
 <div class="kinh"><div class="kinh-head">Cảm thọ của người bệnh · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">“Api nu kho sā, mahārāja, parisā passatetaṁ vedanaṁ, yāya so puriso vedanāya vedayatī”ti. “Na hi, bhante, attanā yeva so, bhante, puriso vedayatī”ti.</p>
 <p class="viet">“Tâu đại vương, phải chăng nhóm người nhìn thấy cái cảm thọ ấy, là cái cảm thọ mà người đàn ông ấy cảm nhận? … Thưa ngài, không được. Chỉ có người đàn ông ấy cảm nhận bởi chính bản thân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người xung quanh không thấy được cơn đau mà người bệnh cảm nhận.
@@ -90,7 +90,7 @@ Người xung quanh không thấy được cơn đau mà người bệnh cảm n
 <div class="kinh"><div class="kinh-head">Chỉ là hình bóng · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">“Na, mahārāja, bhagavā guyhaṁ dassesi, iddhiyā pana chāyaṁ dassesī”ti.</p>
 <p class="viet">“Tâu đại vương, đức Thế Tôn không phô bày vật được che giấu, trái lại đã cho nhìn thấy cái hình bóng bằng thần thông.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phân biệt quan trọng: không phải phô bày thân thật, mà là hình bóng tạo bằng thần thông.
@@ -100,7 +100,7 @@ Phân biệt quan trọng: không phải phô bày thân thật, mà là hình b
 <div class="kinh"><div class="kinh-head">Người thầy thuốc phẫu thuật · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, bhisakko sallakatto yena yena bhesajjena āturo arogo hoti, tena tena bhesajjena āturaṁ upasaṅkamati, vamanīyaṁ vameti, virecanīyaṁ vireceti, anulepanīyaṁ anulimpeti, anuvāsanīyaṁ anuvāseti;</p>
 <p class="viet">“Tâu đại vương, giống như người thầy thuốc phẫu thuật, bằng phương thuốc nào khiến người bịnh được lành bệnh thì đi đến người bệnh với phương thuốc ấy, làm cho nôn mửa người cần phải nôn mửa, làm xổ người cần phải xổ, bôi dầu người cần phải bôi dầu, tẩm hương người cần phải tẩm hương”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi người bệnh một phương thuốc; mỗi chúng sanh một phương tiện. Xem [phương tiện](/tra-cuu/phuong-tien/).
@@ -110,7 +110,7 @@ Mỗi người bệnh một phương thuốc; mỗi chúng sanh một phương t
 <div class="kinh"><div class="kinh-head">Miếng vải cho Cullapanthaka · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, tathāgato therassa cūḷapanthakassa bhātarā nikkaḍḍhitassa dukkhitassa dummanassa upagantvā sukhumaṁ coḷakhaṇḍaṁ adāsi ‘imināyaṁ kulaputto bujjhissatī’ti, so ca kulaputto tena kāraṇena jinasāsane vasībhāvaṁ pāpuṇi.</p>
 <p class="viet">“Tâu đại vương, còn có việc khác nữa, vào lúc trưởng lão Cullapanthaka bị người anh đuổi ra (khỏi tu viện), nên có tâm trí buồn bã, đức Như Lai đã đi đến và trao cho miếng vải mềm (nghĩ rằng): ‘Người con trai gia đình danh giá này sẽ được giác ngộ nhờ vào việc này.’ Bởi lý do ấy, vị ấy đã đạt được bản thể năng lực về Giáo Pháp của đấng Chiến Thắng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vị bị anh đuổi vì không thuộc nổi một bài kệ, nhờ xoa miếng vải trắng mà chứng ngộ.
@@ -120,7 +120,7 @@ Vị bị anh đuổi vì không thuộc nổi một bài kệ, nhờ xoa miến
 <div class="kinh"><div class="kinh-head">Im lặng với Mogharāja · Mil 5.3.3 Vatthaguyhanidassanapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, tathāgato brāhmaṇassa mogharājassa yāva tatiyaṁ pañhaṁ puṭṭho na byākāsi ‘evamimassa kulaputtassa māno upasamissati, mānūpasamā abhisamayo bhavissatī’ti, tena ca tassa kulaputtassa māno upasami, mānūpasamā so brāhmaṇo chasu abhiññāsu vasībhāvaṁ pāpuṇi.</p>
 <p class="viet">“Tâu đại vương, còn có việc khác nữa, đức Như Lai đã không trả lời câu hỏi được vị Bà-la-môn Mogharāja hỏi đến lần thứ ba (nghĩ rằng): ‘Như vậy thì sự ngã mạn của người con trai gia đình danh giá này sẽ được lắng xuống, do sự lắng xuống của ngã mạn sẽ có sự chứng ngộ.’ Và nhờ thế, ngã mạn của người con trai gia đình danh giá ấy đã được lắng xuống, do sự lắng xuống của ngã mạn mà vị Bà-la-môn ấy đã đạt được bản thể năng lực về sáu Thắng Trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Có khi không trả lời cũng là một phương tiện. Xem [lục thông](/tra-cuu/luc-thong/).

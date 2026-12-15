@@ -32,12 +32,12 @@ Các tỳ-kheo bạch lại với Đức Phật. Ngài gọi vị ấy lên hỏ
     <p class="pali">Na hi etehi yānehi,<br/>gaccheyya agataṁ disaṁ;<br/>Yathāttanā sudantena,<br/>danto dantena gacchati.</p>
     <p class="viet">Chẳng phải loài cưỡi ấy,<br/>Đưa người đến Niết bàn,<br/>Chỉ có người tự điều,<br/>Đến đích nhờ điều phục.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp320-333/pli/ms</a> (duyên khởi <span class="pali">Hatthācariyapubbakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Hatthācariyapubbakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -64,6 +64,6 @@ Ai cũng có một nghề, một sở trường. Bài kệ không bảo bỏ nó
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp320-333/pli/ms](https://suttacentral.net/dhp320-333/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Voi: [suttacentral.net/dhp320-333/vi/phantuananh](https://suttacentral.net/dhp320-333/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp323/en/sujato](https://suttacentral.net/dhp323/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hatthācariyapubbakabhikkhuvatthu" (chuyện vị tỳ-kheo vốn là quản tượng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hatthācariyapubbakabhikkhuvatthu" (chuyện vị tỳ-kheo vốn là quản tượng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)

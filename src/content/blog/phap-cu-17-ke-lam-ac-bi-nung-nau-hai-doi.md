@@ -35,12 +35,12 @@ Gánh nặng của ngần ấy việc ác cuối cùng quật ngã chính ông. 
     <p class="han">今悔後悔，　　為惡兩悔，<br/>厥為自殃，　　受罪熱惱。</p>
     <p class="viet">Nay than, đời sau than,<br/>Kẻ ác, hai đời than,<br/>Nó than: “Ta làm ác”,<br/>Đọa cõi dữ, than hơn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Devadattavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Devadattavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562b11).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kim hối hậu hối, vi ác lưỡng hối; quyết vi tự ương, thọ tội nhiệt não.</em><br/>
 <strong>Nghĩa từ:</strong> 今 <em>kim</em> = nay, đời này · 悔 <em>hối</em> = ăn năn, hối hận · 後 <em>hậu</em> = về sau, đời sau · 為惡 <em>vi ác</em> = làm điều ác · 兩 <em>lưỡng</em> = cả hai (đời) · 厥 <em>quyết</em> = kẻ ấy, người đó · 自殃 <em>tự ương</em> = tự chuốc tai hoạ · 受罪 <em>thọ tội</em> = chịu lấy quả tội · 熱惱 <em>nhiệt não</em> = nung nấu, bứt rứt nóng bỏng.</p>
@@ -74,6 +74,6 @@ Vế thứ ba chỉ ra ngòi lửa: *"Pāpaṁ me katan"ti* — "'Ta đã làm �
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp17/en/sujato](https://suttacentral.net/dhp17/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đề-bà-đạt-đa" (Devadattavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends* của E. W. Burlingame).

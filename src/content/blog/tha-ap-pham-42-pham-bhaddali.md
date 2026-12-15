@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Mái che phủ hoa sālā · Tha-ap 413 Bhaddāli</div><div class="kinh-body">
 <p class="pali">Sammajjaniṁ gahetvāna, / sammajjitvāna assamaṁ; / Catudaṇḍe ṭhapetvāna, / akāsiṁ maṇḍapaṁ tadā. // Sālapupphaṁ āharitvā, / maṇḍapaṁ chādayiṁ ahaṁ; / Pasannacitto sumano, / abhivandiṁ tathāgataṁ.</p>
 <p class="viet">"Khi ấy, tôi đã cầm lấy cây chổi và đã quét khu ẩn cư. Sau khi dựng lên bốn cây cọc, tôi đã tạo nên cái mái che. … Sau khi mang lại bông hoa sālā, tôi đã che phủ mái che. Với tâm tịnh tín, với ý vui mừng, tôi đã đảnh lễ đức Như Lai."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap413/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap413/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap413/pli/ms" target="_blank" rel="noopener">tha-ap413:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap413/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap413/pli/ms" target="_blank" rel="noopener">tha-ap413:5-6</a></span>
 </div></div>
 
 Pāḷi "Catudaṇḍe ṭhapetvāna, akāsiṁ maṇḍapaṁ tadā; Sālapupphaṁ āharitvā, maṇḍapaṁ chādayiṁ ahaṁ": dựng bốn cây gậy làm mái che, mang hoa sāla lại phủ lên. Lời thọ ký sau đó gọi lại đúng việc này: "người đã giữ mái che phủ hoa sāla cho Ta bảy ngày".
@@ -71,7 +71,7 @@ Pāḷi "Catudaṇḍe ṭhapetvāna, akāsiṁ maṇḍapaṁ tadā; Sālapupph
 <div class="kinh"><div class="kinh-head">Người bán thịt dâng một bát đầy · Tha-ap 416 Madhumaṁsadāyaka</div><div class="kinh-body">
 <p class="pali">“Nagare bandhumatiyā, / sūkariko ahosahaṁ; / Ukkoṭakaṁ randhayitvā, / madhumaṁsamhi okiriṁ. // Sannipātaṁ ahaṁ gantvā, / ekaṁ pattaṁ gahesahaṁ; / Pūrayitvāna taṁ pattaṁ, / bhikkhusaṅghassadāsahaṁ.</p>
 <p class="viet">"Tôi đã là người bán thịt heo ở thành phố Bandhumatī. Sau khi nấu chín phổi và lòng, tôi trộn chung vào món thịt ngọt. … Tôi đã đi đến nơi tụ hội (của các vị tỳ khưu) và đã nhận lấy một bình bát. Sau khi chứa đầy bình bát ấy, tôi đã dâng lên hội chúng tỳ khưu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap416/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap416/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap416/pli/ms" target="_blank" rel="noopener">tha-ap416:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap416/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap416/pli/ms" target="_blank" rel="noopener">tha-ap416:1-2</a></span>
 </div></div>
 
 Pāḷi "Nagare bandhumatiyā, sūkariko ahosahaṁ": tôi là người bán thịt heo ở thành Bandhumatī. Ký sự không phán xét nghề nghiệp, chỉ ghi lại lòng thành khi dâng bát cho Hội Chúng.
@@ -81,7 +81,7 @@ Pāḷi "Nagare bandhumatiyā, sūkariko ahosahaṁ": tôi là người bán th�
 <div class="kinh"><div class="kinh-head">Ngọn đèn cháy đến sáng bên giàn hỏa · Tha-ap 418 Ekadīpiya</div><div class="kinh-body">
 <p class="pali">Avidūre citakassa, / dīpaṁ ujjālayiṁ ahaṁ; / Yāva udeti sūriyo, / dīpaṁ me tāva ujjali.</p>
 <p class="viet">"Tôi đã thắp lên ngọn đèn ở không xa giàn hỏa thiêu cho đến khi mặt trời mọc lên. Ngọn đèn đã chiếu sáng đến tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap418/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap418/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap418/pli/ms" target="_blank" rel="noopener">tha-ap418:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap418/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap418/pli/ms" target="_blank" rel="noopener">tha-ap418:3</a></span>
 </div></div>
 
 Pāḷi "Avidūre citakassa, dīpaṁ ujjālayiṁ ahaṁ; Yāva udeti sūriyo, dīpaṁ me tāva ujjali": tôi thắp ngọn đèn không xa giàn hỏa thiêu; cho đến khi mặt trời mọc, ngọn đèn của tôi vẫn cháy.
@@ -91,7 +91,7 @@ Pāḷi "Avidūre citakassa, dīpaṁ ujjālayiṁ ahaṁ; Yāva udeti sūriyo, 
 <div class="kinh"><div class="kinh-head">Gói cơm của người làm thuê · Tha-ap 421 Patthodanadāyaka</div><div class="kinh-body">
 <p class="pali">Parakammāyane yutto, / puññañca me na vijjati; / Ayaṁ patthodano atthi, / bhojayissāmahaṁ muniṁ. // Patthodanaṁ gahetvāna, / sayambhussa adāsahaṁ; / Mama nijjhāyamānassa, / paribhuñji tadā muni.</p>
 <p class="viet">"Bị vướng bận trong sự quán xuyến công việc của người khác, và phước báu của tôi là không được biết đến. Có gói cơm này, tôi sẽ chăm lo bữa ăn cho bậc Hiền Trí. … Khi ấy, tôi đã cầm lấy gói cơm và đã dâng cúng đến đấng Tự Chủ. Trong khi tôi đang suy tư, bậc Hiền Trí đã thọ dụng (gói cơm)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap421/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap421/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap421/pli/ms" target="_blank" rel="noopener">tha-ap421:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap421/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap421/pli/ms" target="_blank" rel="noopener">tha-ap421:3-4</a></span>
 </div></div>
 
 Pāḷi "Parakammāyane yutto, puññañca me na vijjati": bận làm việc cho người khác, tôi không có phước báu nào. "Patthodana" là phần cơm một pattha (một đơn vị đong), bản Việt dịch là "gói cơm".
@@ -101,7 +101,7 @@ Pāḷi "Parakammāyane yutto, puññañca me na vijjati": bận làm việc cho
 <div class="kinh"><div class="kinh-head">Chiếc ghế của người thợ hạ tiện · Tha-ap 422 Mañcadāyaka</div><div class="kinh-body">
 <p class="pali">Caṇḍālo āsahaṁ tattha, / āsandipīṭhakārako; / Tena kammena jīvāmi, / tena posemi dārake. // Āsandiṁ sukataṁ katvā, / pasanno sehi pāṇibhi; / Sayamevupagantvāna, / bhikkhusaṅghassadāsahaṁ.</p>
 <p class="viet">"Tại nơi ấy, tôi đã là người giai cấp hạ tiện, là người làm ghế dài và ghế đẩu. Tôi sinh sống bằng công việc ấy. Nhờ thế, tôi nuôi dưỡng các đứa trẻ. … Được tịnh tín, tôi đã tự tay mình làm xong chiếc ghế dài khéo được hoàn tất. Rồi tôi đã đích thân đi đến và đã dâng cúng đến hội chúng tỳ khưu"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap422/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap422/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap422/pli/ms" target="_blank" rel="noopener">tha-ap422:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap422/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap422/pli/ms" target="_blank" rel="noopener">tha-ap422:2-3</a></span>
 </div></div>
 
 Pāḷi "Caṇḍālo āsahaṁ tattha, āsandipīṭhakārako": tôi là người caṇḍāla làm ghế dài và ghế đẩu. Việc thiện xảy ra sau khi đức Phật Siddhattha đã Niết Bàn, dâng cho Hội Chúng tỳ khưu.
@@ -125,5 +125,5 @@ Phẩm Bhaddāli đi từ mái che của vị ẩn sĩ trong núi đến chiếc
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap413](https://suttacentral.net/tha-ap413/vi/indacanda), [tha-ap414](https://suttacentral.net/tha-ap414/vi/indacanda), [tha-ap415](https://suttacentral.net/tha-ap415/vi/indacanda), [tha-ap416](https://suttacentral.net/tha-ap416/vi/indacanda), [tha-ap417](https://suttacentral.net/tha-ap417/vi/indacanda), [tha-ap418](https://suttacentral.net/tha-ap418/vi/indacanda), [tha-ap419](https://suttacentral.net/tha-ap419/vi/indacanda), [tha-ap420](https://suttacentral.net/tha-ap420/vi/indacanda), [tha-ap421](https://suttacentral.net/tha-ap421/vi/indacanda), [tha-ap422](https://suttacentral.net/tha-ap422/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap413](https://suttacentral.net/tha-ap413/vi/indacanda), [tha-ap414](https://suttacentral.net/tha-ap414/vi/indacanda), [tha-ap415](https://suttacentral.net/tha-ap415/vi/indacanda), [tha-ap416](https://suttacentral.net/tha-ap416/vi/indacanda), [tha-ap417](https://suttacentral.net/tha-ap417/vi/indacanda), [tha-ap418](https://suttacentral.net/tha-ap418/vi/indacanda), [tha-ap419](https://suttacentral.net/tha-ap419/vi/indacanda), [tha-ap420](https://suttacentral.net/tha-ap420/vi/indacanda), [tha-ap421](https://suttacentral.net/tha-ap421/vi/indacanda), [tha-ap422](https://suttacentral.net/tha-ap422/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap413](https://suttacentral.net/tha-ap413/pli/ms), [tha-ap414](https://suttacentral.net/tha-ap414/pli/ms), [tha-ap415](https://suttacentral.net/tha-ap415/pli/ms), [tha-ap416](https://suttacentral.net/tha-ap416/pli/ms), [tha-ap417](https://suttacentral.net/tha-ap417/pli/ms), [tha-ap418](https://suttacentral.net/tha-ap418/pli/ms), [tha-ap419](https://suttacentral.net/tha-ap419/pli/ms), [tha-ap420](https://suttacentral.net/tha-ap420/pli/ms), [tha-ap421](https://suttacentral.net/tha-ap421/pli/ms), [tha-ap422](https://suttacentral.net/tha-ap422/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

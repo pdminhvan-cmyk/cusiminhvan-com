@@ -79,7 +79,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">‘(Phước báu) này là thuộc về các thân quyến của tôi; mong rằng các thân quyến được an vui.’ Khi được chỉ định thì ngay lập tức các ngạ quỷ đã đi đến bằng cỗ xe.</p>
 <p class="viet">‘Thưa ngài đại đức, chúng tôi đã được thương xót với vật thực, với y phục, với ngôi nhà, với sự bố thí nước uống, với sự bố thí phương tiện di chuyển, và cả hai. Thưa ngài, chúng tôi đi đến để đảnh lễ bậc hiền trí, đấng bi mẫn ở thế gian.’</p>
 <p class="viet">Chuyện Ngạ Quỷ ở Núi Sānuvāsī là thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv27/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv27/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv27/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv27/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv27/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv27/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

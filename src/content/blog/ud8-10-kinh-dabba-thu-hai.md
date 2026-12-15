@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ Ud 8.10 nói gì?", a: "Như tia lửa bắn ra từ búa sắt, nguội dần và không ai biết nó đi đâu; cũng vậy, những bậc đã chân chánh giải thoát, vượt bộc lưu trói buộc bởi dục, đạt an lạc bất động, không có sanh thú nào để chỉ bày." }
   - { q: "Vì sao Ud 8.10 quan trọng?", a: "Đây là kinh cuối của Phật Tự Thuyết. Bài kệ trả lời câu hỏi bậc A-la-hán đi về đâu sau khi chết: không thể chỉ ra một chỗ nào." }
   - { q: "Ud 8.10 có kinh tương đương không?", a: "SuttaCentral ghi Udānavarga 30, bản Hán T212, T213 và một đoạn trong Apadāna của Trưởng lão Ni. Trên site chưa có bài tương đương." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.10"
 draft: false
 index: false
 ---
@@ -63,7 +63,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Này các Tỷ-kheo, Dabbha Mallaputta bay lên hư không, ngồi kiết-già giữa hư không, nhập định hỏa giới, xuất khỏi định và nhập Niết Bàn... hay có tro có thể thấy được. Ví như bơ hay dầu... hay có tro có thể thấy được... không còn có tro có thể thấy được.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>10. Như tia lửa cháy sáng,<br/>Phát từ búa sắt đập,<br/>Dần dần được nguội lạnh,<br/>Sanh thú không biết được,<br/>Cũng vậy là những bậc<br/>Ðã chân chánh giải thoát,<br/>Ðã vượt qua thác nước,<br/>Trói buộc bởi các dục,<br/>Họ đạt được an lạc,<br/>Không có bị dao động,<br/>Họ không có sanh thú,<br/>Ðể có thể chỉ bày.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -13,7 +13,7 @@ faq:
   - { q: "Sự thiết yếu (parikkhāra) trong Cẩm Nang là gì?", a: "Pháp nào sản sinh ra pháp khác thì pháp ấy là sự thiết yếu của pháp kia; sự thiết yếu có tướng trạng của người sinh sản, gồm hai loại: nhân và duyên." }
   - { q: "Nhân khác duyên ở chỗ nào?", a: "Nhân có tướng trạng không phổ biến, duyên có tướng trạng phổ biến. Như mầm cây: hạt giống là nhân, đất và nước là duyên chung cho mọi mầm." }
   - { q: "Vô minh là nhân của gì?", a: "Vô minh trước (vô minh tiềm ẩn) là nhân của vô minh sau (vô minh xâm nhập), còn tác ý không đúng đường lối là duyên." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne18). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne18). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne18"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nhân và duyên · Ne 18 Parikkhārahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yo dhammo yaṁ dhammaṁ janayati, tassa so parikkhāro. Kiṁlakkhaṇo parikkhāro? Janakalakkhaṇo parikkhāro. Dve dhammā janayanti hetu ca paccayo ca. Tattha kiṁlakkhaṇo hetu, kiṁlakkhaṇo paccayo? Asādhāraṇalakkhaṇo hetu, sādhāraṇalakkhaṇo paccayo.</p>
 <p class="viet">"Pháp nào sản sinh ra pháp khác, pháp ấy là sự thiết yếu của pháp kia. Sự thiết yếu có tướng trạng gì? Sự thiết yếu có tướng trạng của người sinh sản. Hai pháp sản sinh ra (pháp khác) là: nhân và duyên. Ở đấy, nhân có tướng trạng gì, duyên có tướng trạng gì? Nhân có tướng trạng không phổ biến, duyên có tướng trạng phổ biến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Không phổ biến" (asādhāraṇa) nghĩa là riêng cho quả ấy; "phổ biến" (sādhāraṇa) nghĩa là dùng chung cho nhiều quả.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hạt giống và mầm cây · Ne 18 Parikkhārahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā kiṁ bhave? Yathā aṅkurassa nibbattiyā bījaṁ asādhāraṇaṁ, pathavī āpo ca sādhāraṇā.</p>
 <p class="viet">"Là giống như cái gì? Giống như ở việc thành tựu của mầm cây, hạt giống là không phổ biến, đất và nước là phổ biến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một mảnh đất, cùng nước tưới, nhưng hạt lúa cho mầm lúa, hạt đậu cho mầm đậu: cái quyết định là nhân.
@@ -66,7 +66,7 @@ Cùng một mảnh đất, cùng nước tưới, nhưng hạt lúa cho mầm l�
 <div class="kinh"><div class="kinh-head">Sữa tươi và sữa đông · Ne 18 Parikkhārahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā vā pana ghaṭe duddhaṁ pakkhittaṁ dadhi bhavati, na catthi ekakālasamavadhānaṁ duddhassa ca dadhissa ca. Evamevaṁ natthi ekakālasamavadhānaṁ hetussa ca paccayassa ca.</p>
 <p class="viet">"Hoặc hơn nữa, giống như sữa tươi được đặt vào hũ thì trở thành sữa đông, và không có sự đồng thời cùng một lúc của sữa tươi và sữa đông, tương tự y như vậy không có sự đồng thời cùng một lúc của nhân và duyên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ nhấn mạnh tính tiếp nối: khi quả đã thành thì trạng thái cũ không còn y nguyên song song với nó.
@@ -76,7 +76,7 @@ Ví dụ nhấn mạnh tính tiếp nối: khi quả đã thành thì trạng th
 <div class="kinh"><div class="kinh-head">Vô minh tiềm ẩn và vô minh xâm nhập · Ne 18 Parikkhārahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Iti avijjā avijjāya hetu ayoniso manasikāro paccayo. Purimikā avijjā pacchimikāya avijjāya hetu. Tattha purimikā avijjā avijjānusayo pacchimikā avijjā avijjāpariyuṭṭhānaṁ, purimiko avijjānusayo pacchimikassa avijjāpariyuṭṭhānassa hetubhūto paribrūhanāya, bījaṅkuro viya samanantarahetutāya.</p>
 <p class="viet">"Như thế, vô minh là nhân của vô minh, tác ý không đúng đường lối là duyên. Vô minh trước là nhân của vô minh sau. Ở đấy, vô minh trước là vô minh tiềm ẩn, vô minh sau là vô minh xâm nhập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Vô minh](/tra-cuu/vo-minh/) ngủ ngầm ([tùy miên](/tra-cuu/tuy-mien/)) gặp tác ý sai thì trỗi dậy thành vô minh hiện hành; Cẩm Nang ví như hạt giống và mầm cây.
@@ -86,7 +86,7 @@ Ví dụ nhấn mạnh tính tiếp nối: khi quả đã thành thì trạng th
 <div class="kinh"><div class="kinh-head">Cây đèn: tự thân là nhân · Ne 18 Parikkhārahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā vā pana thālakañca vaṭṭi ca telañca padīpassa paccayabhūtaṁ na sabhāvahetu, na hi sakkā thālakañca vaṭṭiñca telañca anaggikaṁ dīpetuṁ padīpassa paccayabhūtaṁ. Padīpo viya sabhāvo hetu hoti. Iti sabhāvo hetu, parabhāvo paccayo. Ajjhattiko hetu, bāhiro paccayo. Janako hetu, pariggāhako paccayo. Asādhāraṇo hetu, sādhāraṇo paccayo.</p>
 <p class="viet">"Hoặc hơn nữa, giống như cái chén, sợi bấc, và dầu thắp có trạng thái là duyên của cây đèn, không phải là nhân theo tính chất tự thân, bởi vì không thể nào thắp sáng cái chén, sợi bấc, và dầu thắp ―có trạng thái là duyên của cây đèn― mà không có ngọn lửa. Tương tự cây đèn có tính chất tự thân là nhân. Như thế, tính chất tự thân là nhân, tính chất từ cái khác là duyên; thuộc về nội tại là nhân, ngoại lai là duyên; liên quan đến sinh sản là nhân, liên quan đến trợ giúp là duyên; không phổ biến là nhân, phổ biến là duyên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoạn tóm gọn bốn cặp phân biệt nhân với duyên, dùng được khi đọc mọi bài kinh nói "do cái này có, cái kia có".
@@ -96,7 +96,7 @@ Ví dụ nhấn mạnh tính tiếp nối: khi quả đã thành thì trạng th
 <div class="kinh"><div class="kinh-head">Giới là duyên của định · Ne 18 Parikkhārahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sīlakkhandho samādhikkhandhassa paccayo, samādhikkhandho paññākkhandhassa paccayo, paññākkhandho vimuttikkhandhassa paccayo, vimuttikkhandho vimuttiñāṇadassanakkhandhassa paccayo. Titthaññutā pītaññutāya paccayo, pītaññutā pattaññutāya paccayo, pattaññutā attaññutāya paccayo.</p>
 <p class="viet">"Giới uẩn là duyên của định uẩn, định uẩn là duyên của tuệ uẩn, tuệ uẩn là duyên của giải thoát uẩn, giải thoát uẩn là duyên của tri kiến về giải thoát uẩn. Trạng thái biết về bến nước là duyên của trạng thái biết về việc được uống, trạng thái biết về việc được uống là duyên của trạng thái biết về điều đã đạt được, trạng thái biết về điều đã đạt được là duyên của trạng thái biết về bản thân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi duyên không chỉ dẫn vào luân hồi mà còn dẫn ra: [giới, định, tuệ](/tra-cuu/tam-hoc/) nối tiếp nhau đến [giải thoát](/tra-cuu/giai-thoat/).
@@ -106,7 +106,7 @@ Chuỗi duyên không chỉ dẫn vào luân hồi mà còn dẫn ra: [giới, �
 <div class="kinh"><div class="kinh-head">Nhãn thức và các duyên · Ne 18 Parikkhārahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā vā pana cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṁ. Tattha cakkhu ādhipateyyapaccayatāya paccayo, rūpā ārammaṇapaccayatāya paccayo. Āloko sannissayatāya paccayo, manasikāro sabhāvo hetu.</p>
 <p class="viet">"Hoặc là, giống như tùy thuộc vào mắt và các cảnh sắc, nhãn thức sanh lên; ở đấy, mắt là duyên với tính chất của trưởng duyên, các sắc là duyên với tính chất của cảnh duyên, ánh sáng là duyên với tính chất của đồng y chỉ duyên, tác ý có bản chất là nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sau đó Cẩm Nang đi hết chuỗi [mười hai chi](/tra-cuu/thap-nhi-nhan-duyen/): "thức có các hành là duyên, có bản chất là nhân..." cho đến thất vọng, và kết: "bất cứ thứ nào là sự nâng đỡ, mọi thứ ấy là sự thiết yếu".

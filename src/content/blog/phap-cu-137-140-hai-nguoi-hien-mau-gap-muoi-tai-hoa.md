@@ -35,12 +35,12 @@ Tin dữ lan khắp. Vua A-xà-thế truy lùng, bắt trọn bọn cướp — 
     <p class="han">歐杖良善、　妄讒無罪，<br/>其殃十倍，　災迅無赦：<br/>生受酷痛；　形體毀折；<br/>自然惱病；　失意恍惚；<br/>人所誣咎；　或縣官厄；<br/>財產耗盡；　親戚離別；<br/>舍宅所有，　災火焚燒；<br/>死入地獄。　如是為十。</p>
     <p class="viet">Dùng trượng phạt không trượng,<br/>Làm ác người không ác.<br/>Trong mười loại khổ đau,<br/>Chịu gấp một loại khổ.<br/><br/>Hoặc khổ thọ khốc liệt,<br/>Thân thể bị thương vong,<br/>Hoặc thọ bệnh kịch liệt,<br/>Hay loạn ý tán tâm.<br/><br/>Hoặc tai họa từ vua,<br/>Hay bị vu trọng tội;<br/>Bà con phải ly tán,<br/>Tài sản bị nát tan.<br/><br/>Hoặc phòng ốc nhà cửa<br/>Bị hỏa tai thiêu đốt.<br/>Khi thân hoại mạng chung,<br/>Ác tuệ sanh địa ngục.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Mahāmoggallānattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahāmoggallānattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Bản Hán 法句經 gom cả bốn kệ Pāḷi (Dhp 137-140) thành một mạch liệt kê "mười điều tai họa" (<span class="han">如是為十</span> — "như thế là mười"), nên một đoạn Hán đối ứng với cả bộ bốn kệ.</p>
 
@@ -74,6 +74,6 @@ Tích truyện là phép thử nghiệt ngã nhất cho giáo lý này, vì nó 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hình Phạt (Daṇḍavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp137/en/sujato](https://suttacentral.net/dhp137/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Mahā Moggallāna nhập Niết-bàn (bản Việt; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

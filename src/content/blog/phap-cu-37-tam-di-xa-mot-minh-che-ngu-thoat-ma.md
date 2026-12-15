@@ -38,12 +38,12 @@ Nghe hết câu chuyện từ tấm y cho đến chiếc quạt đập xuống �
     <p class="han">獨行遠逝，覆藏無形，<br/>損意近道，魔繫乃解。</p>
     <p class="viet">Chạy xa, sống một mình,<br/>Không thân, ẩn hang sâu,<br/>Ai điều phục được tâm,<br/>Thoát khỏi Ma trói buộc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Saṅgharakkhitabhāgineyyattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Saṅgharakkhitabhāgineyyattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a08).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Độc hành viễn thệ, phú tàng vô hình; tổn ý cận đạo, ma hệ nãi giải.</em><br/>
 <strong>Nghĩa từ:</strong> 獨行 <em>độc hành</em> = đi một mình · 遠逝 <em>viễn thệ</em> = đi xa, trôi xa · 覆藏 <em>phú tàng</em> = che giấu, ẩn kín · 無形 <em>vô hình</em> = không hình thể · 損意 <em>tổn ý</em> = tiết giảm, chế phục cái ý · 近道 <em>cận đạo</em> = gần với Đạo · 魔繫 <em>ma hệ</em> = dây trói của Ma (Māra) · 解 <em>giải</em> = cởi, tháo, thoát.</p>
@@ -75,6 +75,6 @@ Câu chuyện là phép thử sống động cho bài kệ. Chú tiểu không l
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
-- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp37/en/sujato](https://suttacentral.net/dhp37/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Tăng Hộ" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu Đạo tràng Tu Phật).

@@ -12,8 +12,8 @@ heroAlt: "Đoàn Tỷ-kheo ôm bát đi khất thực trên đường làng, m�
 faq:
   - { q: "Theo Iti 70, người như thế nào sanh vào địa ngục?", a: "Người thân, lời, ý làm ác, chỉ trích các bậc Thánh, có tà kiến và làm theo tà kiến." }
   - { q: "Đức Phật dựa vào đâu để nói điều này trong Iti 70?", a: "Ngài nói điều tự mình biết, tự mình thấy, tự mình tìm ra, không nghe lại từ Sa-môn hay Bà-la-môn nào khác." }
-  - { q: "Iti 70 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti70"
+  - { q: "Iti 70 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti70"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Dẫn ý vào đường tà<br/>Nói những lời tà ngữ,<br/>Với thân làm nghiệp tà,<br/>Người ở đời làm vậy.<br/>Ít nghe, ít học hỏi,<br/>Không làm các công đức,<br/>Ở đây sống trong đời,<br/>Với sanh mạng ít oi,<br/>Khi thân hoại mạng chung,<br/>Người ấy với liệt tuệ,<br/>Bị sanh vào địa ngục.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti70/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti70/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti70/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

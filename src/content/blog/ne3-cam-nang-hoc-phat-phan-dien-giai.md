@@ -13,7 +13,7 @@ faq:
   - { q: "Phần Diễn Giải của Cẩm Nang gồm gì?", a: "Hai mươi sáu câu kệ: mười sáu câu định nghĩa mười sáu cách truyền đạt, năm câu cho năm phương pháp, và các câu về mười hai thuật ngữ văn tự và ý nghĩa." }
   - { q: "Phương pháp xoay vần với sự hoan hỷ là gì?", a: "Là dẫn tham ái và vô minh đến chỉ tịnh và minh sát, rồi kết hợp với bốn Chân Lý." }
   - { q: "Nên dùng các công cụ theo thứ tự nào?", a: "Trước hết xem xét mười sáu cách truyền đạt, rồi định hướng, gom lại bằng móc câu, sau đó diễn giải bài kinh theo ba phương pháp." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne3"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng sự chỉ bảo · Ne 3 Niddesavāra</div><div class="kinh-body">
 <p class="pali">Assādādīnavatā, Nissaraṇampi ca phalaṁ upāyo ca; Āṇattī ca bhagavato, Yogīnaṁ desanāhāro.</p>
 <p class="viet">"Sự hứng thú, tình trạng bất lợi, sự thoát ra, kết quả, cách thức, và chỉ thị của đức Thế Tôn cho các hành giả là cách truyền đạt bằng sự chỉ bảo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sáu điều đức Phật chỉ bảo: vị ngọt, nguy hại, lối thoát, kết quả, phương tiện và lời khuyên. Chương phân tích ở bài kế tiếp.
@@ -56,7 +56,7 @@ Sáu điều đức Phật chỉ bảo: vị ngọt, nguy hại, lối thoát, k
 <div class="kinh"><div class="kinh-head">Sự xoay vần · Ne 3 Niddesavāra</div><div class="kinh-body">
 <p class="pali">Ekamhi padaṭṭhāne, Pariyesati sesakaṁ padaṭṭhānaṁ; Āvaṭṭati paṭipakkhe, Āvaṭṭo nāma so hāro.</p>
 <p class="viet">"Khi có một nền tảng, thì tìm kiếm nền tảng còn lại, rồi xoay vần ở phía đối nghịch; cách truyền đạt ấy gọi là sự xoay vần."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Từ một nền tảng trong câu kinh, người đọc tìm các nền tảng còn lại và lật sang mặt đối nghịch (bất thiện sang thiện) để thấy đủ bốn Chân Lý.
@@ -66,7 +66,7 @@ Từ một nền tảng trong câu kinh, người đọc tìm các nền tảng 
 <div class="kinh"><div class="kinh-head">Từ đồng nghĩa · Ne 3 Niddesavāra</div><div class="kinh-body">
 <p class="pali">Vevacanāni bahūni tu, Sutte vuttāni ekadhammassa; Yo jānāti suttavidū, Vevacano nāma so hāro.</p>
 <p class="viet">"Có nhiều từ đồng nghĩa cho một pháp được nói đến ở Kinh, vị hiểu rõ Kinh biết (điều ấy); cách truyền đạt ấy gọi là từ đồng nghĩa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một pháp, kinh dùng nhiều tên gọi; biết các từ đồng nghĩa giúp không lầm tưởng là nhiều pháp khác nhau.
@@ -76,7 +76,7 @@ Cùng một pháp, kinh dùng nhiều tên gọi; biết các từ đồng nghĩ
 <div class="kinh"><div class="kinh-head">Xoay vần với sự hoan hỷ · Ne 3 Niddesavāra</div><div class="kinh-body">
 <p class="pali">Taṇhañca avijjampi ca, Samathena vipassanāya yo neti; Saccehi yojayitvā, Ayaṁ nayo nandiyāvaṭṭo.</p>
 <p class="viet">"Phương pháp dẫn dắt tham ái và vô minh bằng chỉ tịnh cùng với minh sát sau khi đã kết hợp với bốn Chân Lý, đây là phương pháp xoay vần với sự hoan hỷ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phương pháp thứ nhất ghép cặp: [tham ái](/tra-cuu/ai-tanha/) đối với chỉ tịnh, [vô minh](/tra-cuu/vo-minh/) đối với minh sát, rồi đặt vào khung [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
@@ -86,7 +86,7 @@ Phương pháp thứ nhất ghép cặp: [tham ái](/tra-cuu/ai-tanha/) đối v
 <div class="kinh"><div class="kinh-head">Sự tiêu khiển của các sư tử · Ne 3 Niddesavāra</div><div class="kinh-body">
 <p class="pali">Yo neti vipallāsehi, Kilese indriyehi saddhamme; Etaṁ nayaṁ nayavidū, Sīhavikkīḷitaṁ āhu.</p>
 <p class="viet">"Người nào dẫn dắt các ô nhiễm do những điều trái khuấy và các diệu pháp do các quyền, các bậc biết rõ phương pháp đã gọi phương pháp ấy là sự tiêu khiển của các sư tử."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phương pháp này đặt bốn điều trái khuấy (điên đảo) đối diện với các quyền ([ngũ căn](/tra-cuu/ngu-can/)), phía nào có ô nhiễm thì có pháp đối trị tương ứng.
@@ -96,7 +96,7 @@ Phương pháp này đặt bốn điều trái khuấy (điên đảo) đối di
 <div class="kinh"><div class="kinh-head">Thứ tự dùng các công cụ · Ne 3 Niddesavāra</div><div class="kinh-body">
 <p class="pali">Soḷasa hārā paṭhamaṁ, Disalocanato disā viloketvā; Saṅkhipiya aṅkusena hi, Nayehi tīhi niddise suttaṁ.</p>
 <p class="viet">"Trước tiên nên xem xét kỹ lưỡng mười sáu cách truyền đạt, rồi đến các phương hướng từ việc định hướng, và sau khi gom lại bằng móc câu, nên diễn giải bài Kinh theo ba phương pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ này là lời dặn thực hành: đọc văn tự trước (mười sáu cách), rồi định hướng, gom lại, sau cùng mới diễn giải ý nghĩa.

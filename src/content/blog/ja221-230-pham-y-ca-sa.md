@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: hai vị sư đắp y ca-sa ôm bình bát đi trên
 faq:
   - { q: "Ja 221 và Pháp Cú 9-10 giống nhau thế nào?", a: "SuttaCentral ghi hai bài kệ Ja 221 song song với Pháp Cú 9-10 và Thag 17.1: người còn uế trược, bỏ rèn luyện và chân thật thì không xứng y ca-sa; người đã tẩy trừ uế trược, vững trong giới mới xứng." }
   - { q: "Ja 224 có liên quan Hạnh Tạng không?", a: "Có. SuttaCentral ghi Ja 224 (Bổn sanh Con Cá Sấu) tương ứng với Cp 27, Hạnh của khỉ chúa; bài kệ Ja 224 nêu bốn đức tính chân thật, trí xét đoán, nghị lực và xả thí." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja221 đến ja230). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja221 đến ja230). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja221 đến ja230 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Y Ca-sa (<span class="pali">Kāsāvavagga</span>) là phẩm thứ tám của Nhóm Hai Kệ Ngôn, lấy tên theo Ja 221 (Bổn sanh Y Ca-sa). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở phần 32-02b, bài kệ số 297-316.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Y Ca-sa trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-11.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Y Ca-sa](http://budsas.net/uni/u-kinh-tieubo5/tb5-11.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Y Ca-sa
 
@@ -46,7 +46,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn thường có hai bài kệ. Dưới �
 <p class="pali">“Anikkasāvo kāsāvaṁ, / yo vatthaṁ paridahissati; / Apeto damasaccena, / na so kāsāvamarahati. / Yo ca vantakasāvassa, / Sīlesu susamāhito; / Upeto damasaccena, / Sa ve kāsāvamarahatī”ti.</p>
 <p class="viet">(297) "Kẻ nào có uế trược chưa lìa, sẽ khoác lên tấm vải ca-sa, (mà) bỏ bê việc rèn luyện và sự chân thật, kẻ ấy không xứng với y ca-sa."</p>
 <p class="viet">(298) "Còn vị nào có uế trược đã được tẩy trừ, khéo định tĩnh trong các giới, gắn bó với việc rèn luyện và chân thật, vị ấy quả nhiên xứng với y ca-sa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja221/pli/ms" target="_blank" rel="noopener">ja221:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja221/pli/ms" target="_blank" rel="noopener">ja221:1.1-2.4</a></span>
 </div></div>
 
 Kẻ uế trược chưa lìa mà khoác y ca-sa, bỏ bê rèn luyện và chân thật, không xứng với y ca-sa; người đã tẩy trừ uế trược, khéo định tĩnh trong các giới, gắn bó với rèn luyện và chân thật mới xứng. SuttaCentral ghi hai bài kệ này song song với [Pháp Cú 9-10](/blog/phap-cu-9-10-ai-xung-mac-ao-ca-sa/) và [Thag 17.1](/blog/thag17-1-phussa/), cùng Ja 514.
@@ -57,7 +57,7 @@ Kẻ uế trược chưa lìa mà khoác y ca-sa, bỏ bê rèn luyện và châ
 <p class="pali">“Idaṁ tadācariyavaco, / pārāsariyo yadabravi; / Māsu tvaṁ akari pāpaṁ, / yaṁ tvaṁ pacchā kataṁ tape. / Yāni karoti puriso, / tāni attani passati; / Kalyāṇakārī kalyāṇaṁ, / pāpakārī ca pāpakaṁ; / Yādisaṁ vapate bījaṁ, / tādisaṁ harate phalan”ti.</p>
 <p class="viet">(299) "Điều này là lời nói của vị thầy, Pārāsariya đã nói rằng: 'Ngươi chớ có làm điều ác. Sau này, ngươi sẽ nóng nảy về điều ngươi đã làm.'"</p>
 <p class="viet">(300) "Con người làm những việc nào, thì sẽ thấy những việc ấy ở bản thân. Người làm lành thấy điều lành, và người làm ác thấy điều ác. Gieo hạt giống như thế nào thì mang lại kết quả như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja222/pli/ms" target="_blank" rel="noopener">ja222:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja222/pli/ms" target="_blank" rel="noopener">ja222:1.1-2.6</a></span>
 </div></div>
 
 Lời thầy Pārāsariya: chớ làm điều ác, sau này sẽ nóng nảy về điều đã làm. Bài kệ thứ hai nói thành nguyên tắc: làm việc nào thì thấy việc ấy ở bản thân; làm lành thấy lành, làm ác thấy ác; gieo hạt giống nào mang lại quả nấy. Đây là lời dạy gọn về [nghiệp](/tra-cuu/nghiep/). SuttaCentral ghi song song với Ja 353 (chưa đăng).
@@ -68,7 +68,7 @@ Lời thầy Pārāsariya: chớ làm điều ác, sau này sẽ nóng nảy v�
 <p class="pali">“Name namantassa bhaje bhajantaṁ, / Kiccānukubbassa kareyya kiccaṁ; / Nānatthakāmassa kareyya atthaṁ, / Asambhajantampi na sambhajeyya. / Caje cajantaṁ vanathaṁ na kayirā, / Apetacittena na sambhajeyya; / Dijo dumaṁ khīṇaphalanti ñatvā, / Aññaṁ samekkheyya mahā hi loko”ti.</p>
 <p class="viet">(301) "Nên kính lễ người kính lễ (bản thân), nên hợp tác với người hợp tác, nên thực hành bổn phận với người thực hành theo bổn phận, không nên làm điều lợi ích đối với người không mong muốn điều lợi ích,"</p>
 <p class="viet">(302) "Nên từ bỏ người đang từ bỏ, không nên thể hiện sự tham đắm, không nên gắn bó bằng tâm không chân thành. Loài chim, sau khi biết cây hết trái, còn trông ngóng cây khác, bởi vì thế gian là to lớn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja223/pli/ms" target="_blank" rel="noopener">ja223:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja223/pli/ms" target="_blank" rel="noopener">ja223:1.1-2.4</a></span>
 </div></div>
 
 Hai bài kệ là phép cư xử có qua có lại: kính lễ người kính lễ mình, hợp tác với người hợp tác; không làm lợi cho người không muốn điều lợi; từ bỏ người đang từ bỏ mình, không gắn bó bằng tâm không chân thành. Như chim biết cây hết trái thì tìm cây khác, vì thế gian to lớn. SuttaCentral ghi trùng kệ với Ja 333 (chưa đăng).
@@ -79,7 +79,7 @@ Hai bài kệ là phép cư xử có qua có lại: kính lễ người kính l�
 <p class="pali">“Yassete caturo dhammā, / vānarinda yathā tava; / Saccaṁ dhammo dhiti cāgo, / diṭṭhaṁ so ativattati. / Yassa cete na vijjanti, / guṇā paramabhaddakā; / Saccaṁ dhammo dhiti cāgo, / diṭṭhaṁ so nātivattatī”ti.</p>
 <p class="viet">(303) "Này khỉ chúa, người nào có bốn đức tính này, giống như ngài đã có là: chân thật, trí xét đoán, nghị lực, và xả thí, người ấy vượt trội đối thủ."</p>
 <p class="viet">(304) "Và người nào không có được các đức tính tốt đẹp tối thắng này là: chân thật, trí xét đoán, nghị lực, và xả thí, người ấy không vượt qua đối thủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja224/pli/ms" target="_blank" rel="noopener">ja224:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja224/pli/ms" target="_blank" rel="noopener">ja224:1.1-2.4</a></span>
 </div></div>
 
 Lời nói với khỉ chúa: ai có bốn đức tính chân thật, trí xét đoán, nghị lực và xả thí thì vượt trội đối thủ; ai thiếu chúng thì không vượt qua được đối thủ. SuttaCentral ghi chuyện này tương ứng với [Cp 27, Hạnh của khỉ chúa](/blog/cp27-hanh-cua-khi-chua/).
@@ -90,7 +90,7 @@ Lời nói với khỉ chúa: ai có bốn đức tính chân thật, trí xét 
 <p class="pali">“Atthi me puriso deva, / sabbakiccesu byāvaṭo; / Tassa cekoparādhatthi, / tattha tvaṁ kinti maññasi”. / “Amhākampatthi puriso, / ediso idha vijjati; / Dullabho aṅgasampanno, / khantirasmāka ruccatī”ti.</p>
 <p class="viet">(305) "Tâu bệ hạ, thần có một người giỏi giang về mọi công việc. Và người ấy có một lỗi lầm, trong việc này, bệ hạ nghĩ nên xử lý thế nào?"</p>
 <p class="viet">(306) "Đối với chúng tôi, cũng có một người như vậy được tìm thấy ở đây. Người đầy đủ các yếu tố là khó đạt được, sự kham nhẫn được chúng tôi ưa thích."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja225/pli/ms" target="_blank" rel="noopener">ja225:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja225/pli/ms" target="_blank" rel="noopener">ja225:1.1-2.4</a></span>
 </div></div>
 
 Một người tâu vua: có người giỏi mọi việc mà mắc một lỗi, nên xử sao? Lời đáp: ở đây cũng có một người như vậy; người đầy đủ mọi mặt khó có, chúng tôi ưa sự kham nhẫn. Hai bài kệ đề cao [nhẫn nhục](/tra-cuu/nhan-nhuc/) trước lỗi của người khác.
@@ -101,7 +101,7 @@ Một người tâu vua: có người giỏi mọi việc mà mắc một lỗi,
 <p class="pali">“Kāle nikkhamanā sādhu, / nākāle sādhu nikkhamo; / Akālena hi nikkhamma, / ekakampi bahujjano; / Na kiñci atthaṁ joteti, / dhaṅkasenāva kosiyaṁ. / Dhīro ca vidhividhānaññū, / paresaṁ vivarānugū; / Sabbāmitte vasīkatvā, / kosiyova sukhī siyā”ti.</p>
 <p class="viet">(307) "Việc ra đi lúc hợp thời là tốt đẹp, việc ra đi lúc phi thời là không tốt đẹp, bởi vì kẻ ra đi lúc phi thời không đem lại bất cứ lợi ích gì. Đám đông người sẽ bao vây một người, ví như bầy quạ vây đánh con chim cú."</p>
 <p class="viet">(308) "Và bậc sáng trí, biết được sự xếp đặt của quy luật, khai thác điểm yếu của những kẻ khác, tựa như con chim cú có thể chế ngự mọi kẻ thù và có được sự an lạc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja226/pli/ms" target="_blank" rel="noopener">ja226:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja226/pli/ms" target="_blank" rel="noopener">ja226:1.1-2.4</a></span>
 </div></div>
 
 Ra đi đúng thời là tốt, ra đi phi thời không đem lại lợi ích: một người sẽ bị đám đông vây, như bầy quạ vây đánh chim cú. Bậc sáng trí biết sự xếp đặt của quy luật, nắm điểm yếu của kẻ khác, như chim cú chế ngự mọi kẻ thù. Chọn đúng thời là một phần của trí.
@@ -112,7 +112,7 @@ Ra đi đúng thời là tốt, ra đi phi thời không đem lại lợi ích: 
 <p class="pali">“Sūro sūrena saṅgamma, / vikkantena pahārinā; / Ehi nāga nivattassu, / kiṁ nu bhīto palāyasi; / Passantu aṅgamagadhā, / mama tuyhañca vikkamaṁ”. / “Na taṁ pādā vadhissāmi, / na dantehi na soṇḍiyā; / Mīḷhena taṁ vadhissāmi, / pūti haññatu pūtinā”ti.</p>
 <p class="viet">(309) "Dũng sĩ gặp gỡ với dũng sĩ bằng sức lực, bằng cú đấm. Này voi, hãy đến, hãy quay lại. Chẳng lẽ ngươi bỏ chạy vì khiếp sợ? Hãy cho người dân xứ Aṅga và Magadha xem sức lực của ta và của ngươi."</p>
 <p class="viet">(310) "Ta sẽ giết chết ngươi không bằng bàn chân, không bằng hai ngà, không bằng cái vòi, ta sẽ giết chết ngươi bằng phân. Này kẻ hôi thối, ngươi hãy bị giết chết bởi vật hôi thối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja227/pli/ms" target="_blank" rel="noopener">ja227:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja227/pli/ms" target="_blank" rel="noopener">ja227:1.1-2.4</a></span>
 </div></div>
 
 Kẻ thách đấu: dũng sĩ gặp dũng sĩ, này voi hãy quay lại cho dân Aṅga và Magadha xem sức lực. Lời đáp: ta không giết ngươi bằng chân, ngà hay vòi mà bằng phân; kẻ hôi thối bị giết bởi vật hôi thối. Kẻ nhỏ mà kiêu thì nhận lấy cái kết tương xứng.
@@ -123,7 +123,7 @@ Kẻ thách đấu: dũng sĩ gặp dũng sĩ, này voi hãy quay lại cho dân
 <p class="pali">“Tayo giriṁ antaraṁ kāmayāmi, / Pañcālā kuruyo kekake ca; / Tatuttariṁ brāhmaṇa kāmayāmi, / Tikiccha maṁ brāhmaṇa kāmanītaṁ”. / “Kaṇhāhidaṭṭhassa karonti heke, / Amanussapaviṭṭhassa karonti paṇḍitā; / Na kāmanītassa karoti koci, / Okkantasukkassa hi kā tikicchā”ti.</p>
 <p class="viet">(311) "Trẫm ham muốn ba quốc độ ở trên núi: Pañcālā, Kuruyo, và Kekaka. Này Bà-la-môn, trẫm còn ham muốn hơn thế nữa. Này Bà-la-môn, trẫm đã bị cuốn theo dục vọng, hãy chữa trị cho trẫm."</p>
 <p class="viet">(312) "Một số thầy thuốc chữa trị cho người bị rắn cắn, các bậc sáng suốt chữa trị cho người bị phi nhân hãm hại, không ai chữa trị cho người đã bị cuốn theo dục vọng, phương thức chữa trị nào dành cho kẻ đã bỏ rơi thiện pháp?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja228/pli/ms" target="_blank" rel="noopener">ja228:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja228/pli/ms" target="_blank" rel="noopener">ja228:1.1-2.4</a></span>
 </div></div>
 
 Vua thú nhận: ham muốn ba quốc độ Pañcālā, Kuruyo, Kekaka, còn muốn hơn thế, xin được chữa. Lời đáp: người bị rắn cắn, bị phi nhân hãm hại còn có người chữa; người bị dục vọng cuốn theo, bỏ rơi thiện pháp thì không phương thuốc nào chữa. Bài kệ nói thẳng về [tham](/tra-cuu/tham/).
@@ -134,7 +134,7 @@ Vua thú nhận: ham muốn ba quốc độ Pañcālā, Kuruyo, Kekaka, còn mu�
 <p class="pali">“Gajaggameghehi hayaggamālibhi, / Rathūmijātehi sarābhivassebhi; / Tharuggahāvaṭṭadaḷhappahāribhi, / Parivāritā takkasilā samantato. / Abhidhāvatha cūpadhāvatha ca, / Vividhā vināditā vadantibhi; / Vattatajja tumulo ghoso yathā, / Vijjulatā jaladharassa gajjato”ti.</p>
 <p class="viet">(313) "Thành Takkasilā bị bao vây xung quanh bởi những đám mây gồm các con voi tuyệt hảo, bởi những tràng hoa của những con ngựa tuyệt hảo, bởi những cỗ xe trào lên như làn sóng, bởi những cơn mưa tên, bởi những cú chém mạnh bạo xoay tròn của các chiến binh giơ cao thanh kiếm."</p>
 <p class="viet">(314) "Các khanh hãy xông lên và hãy lao xuống, và nhe răng gào thét bằng nhiều cách. Hôm nay, âm thanh náo động hãy vận hành, giống như những tia chớp của cơn mưa đang gào thét."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja229/pli/ms" target="_blank" rel="noopener">ja229:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja229/pli/ms" target="_blank" rel="noopener">ja229:1.1-2.4</a></span>
 </div></div>
 
 Hai bài kệ tả thành Takkasilā bị vây bởi voi, ngựa, xe, mưa tên và kiếm, rồi ra lệnh xông lên, gào thét như tia chớp của cơn mưa. Bài kệ chỉ ghi khí thế phô trương của đạo binh. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-11.htm)), vua khoe binh lực này rồi phải tháo chạy, nên chuyện có tên Kẻ Đào Thoát.
@@ -145,7 +145,7 @@ Hai bài kệ tả thành Takkasilā bị vây bởi voi, ngựa, xe, mưa tên 
 <p class="pali">“Dhajamaparimitaṁ anantapāraṁ, / Duppasahaṁ dhaṅkehi sāgaraṁva; / Girimiva anilena duppasayho, / Duppasaho ahamajjatādisena”. / “Mā bāliyaṁ vilapi na hissa tādisaṁ, / Viḍayhase na hi labhase nisedhakaṁ; / Āsajjasi gajamiva ekacārinaṁ, / Yo taṁ padā naḷamiva pothayissatī”ti.</p>
 <p class="viet">(315) "Với vô số cờ hiệu không có giới hạn ở phía đối diện, tựa như biển cả là khó vượt qua bởi những con quạ, tựa như ngọn núi là khó lay động bởi cơn gió, với binh lực như thế ấy, hôm nay ta khó bị khuất phục."</p>
 <p class="viet">(316) "Chớ lải nhải điều ngu dốt, bởi vì binh lực của ngươi không là như thế ấy. Ngươi nóng nảy bởi vì ngươi không đạt được thế thượng phong. Ngươi được ví như đang đối đầu với con voi độc hành, nó sẽ dùng bàn chân dẫm đạp ngươi như là dẫm đạp cây sậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja230/pli/ms" target="_blank" rel="noopener">ja230:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja230/pli/ms" target="_blank" rel="noopener">ja230:1.1-2.4</a></span>
 </div></div>
 
 Kẻ kia khoe binh lực vô số cờ hiệu, khó vượt như biển cả với bầy quạ, khó lay như núi với gió. Lời đáp: chớ lải nhải điều ngu dốt, binh lực ngươi không như thế; ngươi như đối đầu với con voi độc hành, sẽ bị dẫm như dẫm cây sậy.

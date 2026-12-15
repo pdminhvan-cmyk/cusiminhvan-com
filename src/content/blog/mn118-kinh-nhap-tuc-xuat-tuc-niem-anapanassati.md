@@ -387,6 +387,6 @@ Cuối cùng, công thức "liên hệ viễn ly, ly tham, đoạn diệt, hư�
 - Pāḷi: [suttacentral.net/mn118/pli/ms](https://suttacentral.net/mn118/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn118/vi/minh_chau](https://suttacentral.net/mn118/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn118/en/sujato](https://suttacentral.net/mn118/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Chú Giải Kinh Niệm Hơi Thở (Thái–Việt): [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/)
+- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Chú Giải Kinh Niệm Hơi Thở (Thái–Việt): [](https://sudhamma.net/chu-giai-thai-viet/)
 - Bài song tạng Hán tương đương: [SA803 - Kinh An-na-ban-na Niệm (Tạp A-hàm 803)](/blog/sa803-kinh-an-na-ban-na-niem/)
 - Trang kinh: [suttacentral.net/mn118](https://suttacentral.net/mn118)

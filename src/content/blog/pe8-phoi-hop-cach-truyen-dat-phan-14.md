@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn hạng người trong bài là ai?", a: "Hạng đi xuôi dòng, hạng đi ngược dòng, hạng có bản thân đã đứng vững, và hạng đã vượt qua, đã đi đến bờ kia, đứng ở đất liền, vị Bà-la-môn. Theo sách, hạng sau cùng là vị A-la-hán." }
   - { q: "\"Ba dòng chảy\" là gì?", a: "Theo sách: sự nhận thức sai trái về thân (thân kiến), sự hoài nghi và sự bám víu vào giới và phận sự. Do ba dòng chảy này, người đi xuôi dòng tái sanh ở dục giới, sắc giới và vô sắc giới." }
   - { q: "Người làm điều ác có phải luôn là hạng đi xuôi dòng không?", a: "Không hẳn. Ở cách truyền đạt bằng sự phân tích, sách nói ngay cả vị Nhập Lưu cũng còn thân cận các dục và làm điều ác liên quan đến điều ấy, nhưng vị ấy không phải là hạng đi xuôi dòng." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bốn hạng người · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Cattāro puggalā— anusotagāmī paṭisotagāmī ṭhitatto, tiṇṇo pāraṅgato thale tiṭṭhati brāhmaṇoti.</p>
 <p class="viet">"Có bốn hạng người: Hạng đi xuôi dòng, hạng đi ngược dòng, hạng có bản thân đã đứng vững, hạng đã vượt qua, đã đi đến bờ kia, đứng ở đất liền, vị Bà-la-môn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh dòng sông: thuận theo dòng thì dễ mà bị cuốn đi; đi ngược thì phải gắng sức; đứng vững là không còn bị cuốn; đến bờ kia là ra hẳn khỏi dòng.
@@ -56,7 +56,7 @@ Hình ảnh dòng sông: thuận theo dòng thì dễ mà bị cuốn đi; đi n
 <div class="kinh"><div class="kinh-head">Ba dòng chảy · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tassa tīṇi sotāni sakkāyadiṭṭhi vicikicchā sīlabbataparāmāso. Imehi tīhi sotehi tividhadhātuyaṁ uppajjati kāmadhātuyaṁ rūpadhātuyaṁ arūpadhātuyaṁ.</p>
 <p class="viet">"Đối với người ấy, có ba dòng chảy: sự nhận thức sai trái về thân (thân kiến), sự hoài nghi, sự bám víu vào giới và phận sự. Do ba dòng chảy này, (người ấy) tái sanh ở Tam Giới: ở dục giới, ở sắc giới, ở vô sắc giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba dòng chảy chính là ba [kiết sử](/tra-cuu/kiet-su/) đầu, mà [thân kiến](/tra-cuu/than-kien/) đứng đầu; dứt ba kiết sử này là quả [Dự lưu](/tra-cuu/du-luu/).
@@ -66,7 +66,7 @@ Ba dòng chảy chính là ba [kiết sử](/tra-cuu/kiet-su/) đầu, mà [thâ
 <div class="kinh"><div class="kinh-head">Bờ kia và đất liền · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha arahaṁ tassa pāraṅgato hoti, pāraṅgatassa thale tiṭṭhati sopādisesā nibbānadhātu.</p>
 <p class="viet">"Ở đấy, vị A-la-hán là vị đã đi đến bờ kia của (dòng chảy) ấy; đối với vị đã đi đến bờ kia, là ‘vị đứng ở đất liền,’ có Niết Bàn giới còn dư sót (Hữu Dư Niết Bàn)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Đứng ở đất liền" được giải là [Niết-bàn](/tra-cuu/niet-ban/) giới còn dư sót: vị [A-la-hán](/tra-cuu/a-la-han/) đã xong việc nhưng thân năm uẩn vẫn còn.
@@ -76,7 +76,7 @@ Ba dòng chảy chính là ba [kiết sử](/tra-cuu/kiet-su/) đầu, mà [thâ
 <div class="kinh"><div class="kinh-head">Sự chỉ bảo của kinh · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Imasmiṁ hi sutte cattāri ariyasaccāni desitāni. Tedhātukalokasamatikkamanañca.</p>
 <p class="viet">"Chính ở Kinh này, bốn Chân Lý Cao Thượng đã được diễn giải và việc vượt qua hẳn các thế gian thuộc Tam Giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn hạng người được đọc thành bốn Chân Lý: xuôi dòng là Khổ và Tập, ngược dòng và đứng vững là Đạo, đến bờ kia là quả của Đạo.
@@ -86,7 +86,7 @@ Bốn hạng người được đọc thành bốn Chân Lý: xuôi dòng là Kh
 <div class="kinh"><div class="kinh-head">Tác động của tham ái · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yo anusotaṁ gacchati taṇhāvasena. Sabbesampi kilesānaṁ vasena gacchati. Yo paṭisotaṁ vāyamati. Taṇhāya sabbesampi so kilesānaṁ vāyamati paṭisotaṁ.</p>
 <p class="viet">"Người đi xuôi dòng do tác động của tham ái thì cũng đi do tác động của tất cả các ô nhiễm. Người ra sức lội ngược dòng đối với tham ái thì cũng ra sức lội ngược dòng đối với tất cả các ô nhiễm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng tướng trạng: nói một điều (tham ái) là bao luôn những điều cùng tướng (mọi ô nhiễm).
@@ -96,7 +96,7 @@ Cách truyền đạt bằng tướng trạng: nói một điều (tham ái) là
 <div class="kinh"><div class="kinh-head">Không trả lời một chiều · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yo kāme paṭisevati pāpañca kammaṁ karoti. So anusotagāmīti na ekaṁsena sotāpannopi kāme paṭisevati. Taṁ bhāgiyañca pāpakammaṁ karoti.</p>
 <p class="viet">"Người nào thân cận các dục và làm hành động ác, người ấy không hẳn là hạng đi xuôi dòng; ngay cả vị Nhập Lưu cũng thân cận các dục và còn làm hành động ác liên quan đến điều ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích: vị Nhập Lưu vẫn còn dục và có thể làm ác, nhưng đã dứt ba dòng chảy nên không còn là hạng xuôi dòng.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng sự phân tích: vị Nhập Lưu vẫn còn dục
 <div class="kinh"><div class="kinh-head">Duyên và nhân của người xuôi dòng · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Parikkhāroti anusotagāmino pāpamittapaccayo kāmapariyuṭṭhānaṁ hetu.</p>
 <p class="viet">"Đối với hạng đi xuôi dòng, bạn ác là duyên, sự thâm nhập của các dục là nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự thiết yếu: điều kiện bên ngoài (bạn ác) và nguyên nhân bên trong (dục chiếm ngự tâm) cùng đẩy người ta xuôi dòng.

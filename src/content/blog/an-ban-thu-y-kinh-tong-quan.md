@@ -11,7 +11,7 @@ heroAlt: "Minh họa An Ban Thủ Ý Kinh, thiền quán hơi thở"
 faq:
   - { q: "An Ban Thủ Ý Kinh do ai dịch?", a: "Truyền thống ghi An Thế Cao dịch thời Hậu Hán; Khương Tăng Hội chú giải và viết tựa." }
   - { q: "Sáu phép của An Ban là gì?", a: "Sổ tức, tương tùy, chỉ, quán, hoàn, tịnh." }
-source: "CBETA T602 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, buddhamountain.ca)"
+source: "CBETA T602 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -30,9 +30,9 @@ Kinh tóm phép tu thành "mười trí" (thập hiệt), trong đó sáu bậc 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> An ban thủ ý hữu thập hiệt, vị số tức, tương tùy, chỉ, quán, hoàn, tịnh, tứ đế, thị vi thập hiệt thành, vị cáp tam thập thất phẩm kinh vi hành thành dã.</p>
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 164a13-a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mười trí của An Ban - Linh Sơn Pháp Bảo Đại Tạng Kinh (buddhamountain.ca)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mười trí của An Ban - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">An ban Thủ ý có mười thông tuệ là Sổ tức, Tương tùy, Chỉ, Quán, Hoàn, Tịnh, Tứ đế. Đó là mười trí thành tựu; nếu hợp với kinh ba mươi bảy phẩm thì hạnh thành tựu.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (buddhamountain.ca) (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">www.buddhamountain.ca</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Chi tiết từng phép xem [Sáu phép trong An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-sau-phep-so-tuc-tuong-tuy-chi-quan-hoan-tinh/).
 
@@ -63,5 +63,5 @@ Vì Khương Tăng Hội sinh trưởng ở Giao Chỉ, giới nghiên cứu Vi�
 ## Nguồn tham khảo
 
 - Hán: Phật Thuyết Đại An Ban Thủ Ý Kinh (佛說大安般守意經), T15 no. 602, bản CBETA.
-- Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại buddhamountain.ca.
+- Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

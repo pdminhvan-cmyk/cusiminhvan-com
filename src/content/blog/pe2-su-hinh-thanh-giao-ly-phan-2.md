@@ -13,7 +13,7 @@ faq:
   - { q: "\"Chỉ thị\", \"kết quả\", \"cách thức\" trong Tam Tạng Chỉ Nam là gì?", a: "Chỉ thị (āṇatti) là lời khuyên bảo nên làm hay không nên làm; kết quả (phala) là quả của việc thực hành; cách thức (upāya) là con đường đưa đến quả. Một câu kệ có thể chứa một, hai hoặc cả ba." }
   - { q: "Câu kệ Mogharāja được phân tích thế nào?", a: "\"Hãy xem xét thế giới là trống không\" là chỉ thị, \"luôn luôn có niệm\" là cách thức, \"nhổ lên tà kiến về bản ngã, vượt qua sự chết\" là kết quả." }
   - { q: "Hứng thú, bất lợi, thoát ra nghĩa là gì?", a: "Hứng thú (assāda) là vị ngọt của dục, bất lợi (ādīnava) là sự nguy hại của nó, thoát ra (nissaraṇa) là lối ra khỏi dục. Câu kệ của Tôn giả Raṭṭhapāla về các dục chứa đủ cả ba." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe2"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Chỉ thị · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamā āṇatti? “Sace bhāyatha dukkhassa, sace vo dukkhamappiyaṁ; Mākattha pāpakaṁ kammaṁ, āvi vā yadi vā raho”. “Atīte, rādha, rūpe anapekkho hohī”ti vitthārena kātabbā. “Sīlavantena, ānanda, puggalena sadā karaṇīyā kintime avippaṭisāro assā”ti. Ayaṁ vuccati āṇatti.</p>
 <p class="viet">"Ở đấy, điều gì là chỉ thị? … “Nếu các ngươi sợ hãi khổ đau, nếu khổ đau không được các ngươi ưa thích, các ngươi chớ làm việc ác dầu là công khai hay kín đáo.” … “Này Ānanda, người có giới sẽ không phải suy tính rằng: ‘Làm thế nào để sự không ăn năn có thể sanh khởi đến tôi?’” Điều này gọi là chỉ thị."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Ud 5.4](/blog/ud5-4-kinh-cac-thieu-nien/). Chỉ thị là lời khuyên trực tiếp: chớ làm ác. Đoạn kinh văn xuôi gửi Tôn giả Ānanda được sách dùng làm ví dụ thứ hai.
@@ -56,7 +56,7 @@ Câu kệ thuộc [Ud 5.4](/blog/ud5-4-kinh-cac-thieu-nien/). Chỉ thị là l�
 <div class="kinh"><div class="kinh-head">Kết quả · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ phalaṁ? “Dhammo have rakkhati dhammacāriṁ, Chattaṁ mahantaṁ yatha vassakāle; Esānisaṁso dhamme suciṇṇe, Na duggatiṁ gacchati dhammacārī”. Idaṁ phalaṁ.</p>
 <p class="viet">"“Thật vậy, thiện pháp hộ trì người có sự thực hành thiện pháp, ví như chiếc lọng to lớn bảo vệ con người vào thời điểm của cơn mưa. Điều này là lợi ích khi thiện pháp khéo được thực hành: Người có sự thực hành thiện pháp không đi đến khổ cảnh.” Điều này là kết quả."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt chú câu kệ có trong Bổn Sanh và Trưởng Lão Kệ. Câu kệ không khuyên làm gì, chỉ nói quả: người sống theo pháp được pháp che chở.
@@ -66,7 +66,7 @@ Bản Việt chú câu kệ có trong Bổn Sanh và Trưởng Lão Kệ. Câu k
 <div class="kinh"><div class="kinh-head">Cách thức · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamo upāyo? “Sabbe dhammā anattāti, yadā paññāya passati; Atha nibbindati dukkhe, esa maggo visuddhiyā”.</p>
 <p class="viet">"Ở đấy, điều gì là cách thức? … “Khi nhận thức bằng trí tuệ rằng: ‘Tất cả các pháp là vô ngã’ thì nhàm chán khổ đau, đây là con đường đưa đến sự thanh tịnh.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 279](/blog/phap-cu-279-tat-ca-phap-vo-nga/): thấy [vô ngã](/tra-cuu/vo-nga/) bằng tuệ là cách thức (upāya) đưa đến thanh tịnh.
@@ -76,7 +76,7 @@ Bản Việt chú câu kệ có trong Bổn Sanh và Trưởng Lão Kệ. Câu k
 <div class="kinh"><div class="kinh-head">Đủ ba: chỉ thị, cách thức, kết quả · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamā āṇatti ca phalañca upāyo ca? “Suññato lokaṁ avekkhassu, mogharāja sadā sato; Attānudiṭṭhiṁ uhacca, evaṁ maccutaro siyā”. “Suññato lokaṁ avekkhassu, mogharājā”ti āṇatti. “Sadā sato”ti upāyo. “Attānudiṭṭhiṁ uhacca, evaṁ maccutaro siyā”ti phalaṁ.</p>
 <p class="viet">"Ở đấy, điều gì là chỉ thị, kết quả, và cách thức? … “Này Mogharāja, ngươi hãy xem xét thế giới là trống không, luôn luôn có niệm. Sau khi nhổ lên tà kiến về bản ngã, như vậy có thể vượt qua sự chết.” … ‘Này Mogharāja, ngươi hãy xem xét thế giới là trống không’ là chỉ thị, ‘luôn luôn có niệm’ là cách thức, ‘sau khi nhổ lên tà kiến về bản ngã, như vậy có thể vượt qua sự chết’ là kết quả."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ là lời Phật đáp Mogharāja trong [Snp 5.16](/blog/snp5-16-kinh-mogharaja/). Sách tách một câu kệ thành ba phần, cho thấy cách đọc từng vế.
@@ -86,7 +86,7 @@ Câu kệ là lời Phật đáp Mogharāja trong [Snp 5.16](/blog/snp5-16-kinh-
 <div class="kinh"><div class="kinh-head">Hứng thú và bất lợi · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamo assādo ca ādīnavo ca? “Yāni karoti puriso, tāni attani passati; Kalyāṇakārī kalyāṇaṁ, pāpakārī ca pāpakaṁ”. Tattha yaṁ pāpakārī paccanubhoti ayaṁ assādo. Lābhālābhaaṭṭhakesu byākaraṇaṁ, tattha alābho ayaso nindā dukkhaṁ, ayaṁ ādīnavo. Lābho yaso sukhaṁ pasaṁsā, ayaṁ assādo.</p>
 <p class="viet">"“Con người làm những việc nào, thì sẽ thấy những việc ấy ở bản thân. Người làm lành thấy điều lành, và người làm ác thấy điều ác.” … Ở đấy, việc người làm ác gánh chịu, điều này là sự bất lợi. Việc người làm lành thọ hưởng, điều này là sự hứng thú."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ văn xuôi kèm theo là tám pháp thế gian: được, mất, danh, không danh, khen, chê, vui, khổ, chia thành hai phía hứng thú và bất lợi.
@@ -96,7 +96,7 @@ Ví dụ văn xuôi kèm theo là tám pháp thế gian: được, mất, danh, 
 <div class="kinh"><div class="kinh-head">Hứng thú, bất lợi và thoát ra · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Yaṁ “kāmā hi citrā vividhā manoramā”ti ayaṁ assādo. Yaṁ “virūparūpehi mathenti cittan”ti ayaṁ ādīnavo. Yaṁ ahaṁ agārasmā pabbajitomhi rāja apaṇṇakaṁ sāmaññameva seyyoti idaṁ nissaraṇaṁ.</p>
 <p class="viet">"‘Bởi vì các dục là đa dạng, ngọt ngào, làm thích ý;’ điều này là sự hứng thú. ‘Khuấy động tâm theo nhiều hình thức;’ điều này là sự bất lợi. ‘Vì thế, tâu đức vua, tôi đã xuất gia, … chỉ riêng hạnh Sa-môn không lỗi lầm là tốt hơn;’ điều này là sự thoát ra."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ (Trưởng Lão Kệ, theo chú thích bản Việt là kệ 787-788) là lời một vị trưởng lão giải thích với nhà vua vì sao mình xuất gia. Một câu kệ chứa đủ vị ngọt, sự nguy hại và lối ra khỏi dục.
@@ -106,7 +106,7 @@ Câu kệ (Trưởng Lão Kệ, theo chú thích bản Việt là kệ 787-788) 
 <div class="kinh"><div class="kinh-head">Hợp thế và xuất thế trong cùng một câu kệ · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Sattiyā viya omaṭṭho, dayhamānova matthake; Kāmarāgappahānāya, sato bhikkhu paribbaje”. “Sattiyā viya omaṭṭho, Dayhamānova matthake”ti lokikaṁ; “Kāmarāgappahānāya, Sato bhikkhu paribbaje”ti lokuttaraṁ. Kabaḷīkāre āhāre atthi chandoti lokikaṁ. Natthi chandoti lokuttaraṁ suttaṁ.</p>
 <p class="viet">"“Tựa như bị chém bởi thanh gươm, tựa như đang bị thiêu đốt ở đỉnh đầu, vị tỳ khưu sống đời du sĩ, có niệm, nhằm dứt bỏ sự luyến ái ở các dục.” … ‘Có sự mong muốn ở đoàn thực’ là hợp thế. ‘Không có sự mong muốn’ là siêu thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nửa đầu câu kệ (hình ảnh khẩn cấp) thuộc hợp thế, nửa sau (dứt luyến ái dục) thuộc xuất thế. Ví dụ đoàn thực lấy từ kinh về bốn loại thức ăn.

@@ -13,7 +13,7 @@ faq:
   - { q: "Upasīva hỏi điều gì?", a: "Một mình không nương tựa, ông không thể vượt qua dòng lũ lớn; ông xin đức Phật chỉ chỗ nương tựa để vượt qua." }
   - { q: "Đức Phật chỉ cho Upasīva nương vào đâu?", a: "Xem xét Vô Sở Hữu Xứ, có niệm, nương vào ý niệm không có gì mà vượt dòng lũ, dứt bỏ các dục và quán sự cạn kiệt của tham ái đêm ngày." }
   - { q: "Bậc hiền trí sau khi giải thoát ra sao?", a: "Như ngọn lửa bị gió dập tắt đi đến chấm dứt, không đạt đến danh xưng; với vị ấy không còn sự ước lượng, đường lối lời nói cũng bị bứng lên." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd10"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nương vào không có gì mà vượt dòng lũ · Nidd 2.10 Upasīvamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Ākiñcaññaṁ pekkhamāno satimā, (upasīvāti bhagavā) Natthīti nissāya tarassu oghaṁ; Kāme pahāya virato kathāhi, Taṇhakkhayaṁ nattamahābhipassā”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Upasīva,) trong khi xem xét về Vô Sở Hữu Xứ, có niệm, nương tựa vào (ý niệm) ‘không có gì,’ ngươi hãy vượt qua dòng lũ. Sau khi dứt bỏ các dục, đã xa lánh hẳn các điều nghi hoặc, ngươi hãy quán sát sự cạn kiệt của tham ái, đêm và ngày."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật dùng chính chứng đắc Vô Sở Hữu Xứ của Upasīva làm chỗ đứng, rồi hướng sang quán sự cạn kiệt của [tham ái](/tra-cuu/ai-tanha/).
@@ -57,7 +57,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Trụ lại nơi ấy không đi tiếp · Nidd 2.10 Upasīvamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Sabbesu kāmesu yo vītarāgo, (upasīvāti bhagavā) Ākiñcaññaṁ nissito hitvā maññaṁ; Saññāvimokkhe paramedhimutto, Tiṭṭheyya so tattha anānuyāyī”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Upasīva,) vị nào đã xa lìa sự luyến ái ở tất cả các dục, đã nương tựa vào Vô Sở Hữu Xứ sau khi từ bỏ pháp (chứng đắc) khác, đã thiên về sự giải-thoát-do-tưởng cao nhất, vị ấy có thể trụ lại ở nơi ấy, không đi tiếp nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "không đi tiếp" là không còn tái sanh xuống cõi thấp hơn từ cõi Vô Sở Hữu Xứ.
@@ -67,7 +67,7 @@ Diễn Giải giải "không đi tiếp" là không còn tái sanh xuống cõi 
 <div class="kinh"><div class="kinh-head">Như ngọn lửa bị gió dập tắt · Nidd 2.10 Upasīvamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Acci yathā vātavegena khittā, (upasīvāti bhagavā) Atthaṁ paleti na upeti saṅkhaṁ; Evaṁ munī nāmakāyā vimutto, Atthaṁ paleti na upeti saṅkhan”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Upasīva,) giống như ngọn lửa đã bị dập tắt bởi lực đẩy của làn gió, thời đi đến sự chấm dứt, không đạt đến danh xưng; tương tự như vậy, vị hiền trí đã được giải thoát khỏi danh thân thời đi đến sự chấm dứt, không đạt đến danh xưng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh ngọn lửa tắt đáp câu hỏi "vị ấy có còn hay không": vị đã giải thoát khỏi danh thân thì không còn gọi được bằng danh xưng nào.
@@ -77,7 +77,7 @@ Hình ảnh ngọn lửa tắt đáp câu hỏi "vị ấy có còn hay không":
 <div class="kinh"><div class="kinh-head">Không có sự ước lượng · Nidd 2.10 Upasīvamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Atthaṅgatassa na pamāṇamatthi, (upasīvāti bhagavā) Yena naṁ vajjuṁ taṁ tassa natthi; Sabbesu dhammesu samūhatesu, Samūhatā vādapathāpi sabbe”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Upasīva,) đối với vị đã đi đến sự chấm dứt, thì không có sự ước lượng. Với điều nào người ta có thể nói về vị ấy, thì điều ấy không còn có đối với vị ấy. Khi tất cả các pháp đã được bứng lên hoàn toàn, ngay cả đường lối của lời nói cũng được bứng lên hoàn toàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi mọi pháp đã được bứng lên, lời nói cũng hết đường mô tả: đây là cách kinh nói về [Niết bàn](/tra-cuu/niet-ban/) mà không rơi vào có hay không.

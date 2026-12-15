@@ -37,12 +37,12 @@ Rồi Ngài kể lại chuyện xưa. Thuở ấy ở một làng biên địa t
     <p class="han">本我所造，　　後我自受，<br/>為惡自更，　　如剛鑽珠。</p>
     <p class="viet">Điều ác tự mình làm,<br/>Tự mình sanh, mình tạo.<br/>Nghiền nát kẻ ngu si,<br/>Như kim cương, ngọc báu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Mahākālaupāsakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākālaupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0566a03).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bản ngã sở tạo, hậu ngã tự thọ; vi ác tự canh, như cương toản châu.</em><br/>
 <strong>Nghĩa từ:</strong> 本 <em>bản</em> = vốn, gốc ban đầu · 我 <em>ngã</em> = ta, chính mình · 所造 <em>sở tạo</em> = điều mình tạo ra · 自受 <em>tự thọ</em> = tự mình nhận lấy · 為惡 <em>vi ác</em> = làm điều ác · 自更 <em>tự canh</em> = tự mình chuốc lấy · 剛 <em>cương</em> = kim cương (金剛) · 鑽 <em>toản</em> = khoan, dùi, nghiền · 珠 <em>châu</em> = hạt ngọc, viên ngọc.</p>
@@ -74,6 +74,6 @@ Câu chuyện Mahākāla làm bài kệ sáng lên theo hai lớp. Lớp bề m�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp161/en/sujato](https://suttacentral.net/dhp161/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cư sĩ Mahākāla" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

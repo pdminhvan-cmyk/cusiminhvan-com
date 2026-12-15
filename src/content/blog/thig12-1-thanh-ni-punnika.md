@@ -78,7 +78,7 @@ Dưới đây trích kệ 1, 2, 5, 6, 8, 10, 14 và 16; toàn văn xem ở link 
 <p class="viet">‘Này cô gái quý mến, cô đã đưa tôi, kẻ đã thực hành đạo lộ sai trái, vào con đường thánh thiện khỏi việc tắm gội bằng nước, tôi biếu cô tấm vải choàng này.’</p>
 <p class="viet">… ông hãy đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng của những vị như thế ấy, hãy thọ trì các giới; việc ấy sẽ đem lại lợi ích cho ông.’</p>
 <p class="viet">Trước đây, tôi đã là thân quyến của Phạm Thiên. Hôm nay, tôi là vị Bà-la-môn thật sự. Có ba Minh, đã đạt được sự hiểu biết, và có các sự tốt lành, tôi là người đã hoàn tất việc tắm.’”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig12.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig12.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig12.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig12.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig12.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig12.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

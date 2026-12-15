@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 3.1 nói gì?", a: "Vị Tỳ-kheo đã bỏ mọi nghiệp, đang rũ sạch bụi đã làm trước kia, không còn ngã sở, vững trú, thì không cần nói gì với người khác." }
   - { q: "Bản Việt và bản Pāli khác nhau ở đâu?", a: "Pāli có chữ tādino, bậc như vậy, tức bậc không lay động; bản Việt không dịch riêng chữ này. Pāli dhunamānassa là đang rũ sạch, bản Việt dịch tẩy sạch." }
   - { q: "Ud 3.1 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (Bhikṣuvarga, bản Phạn) và bản Hán T212, T213. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.1"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Toàn bộ kinh, gồm cảnh vị Tỳ-kheo chịu đau và trọn lời cảm 
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana trong khu vườn ông Anàthapindika. Lúc bấy giờ, một Tỷ-kheo ngồi không xa Thế Tôn, ngồi kiết già, lưng thẳng, chịu đựng sự đau đớn, kết quả của nghiệp về trước, nhói đau, cực khổ, thống khổ, chánh niệm, tỉnh giác, không có sầu não.</p>
 <p class="viet">Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>1. Tỷ-kheo bỏ mọi nghiệp,<br/>Tẩy sạch bụi làm trước,<br/>An trú, không ngã sở,<br/>Không cần nói với người.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

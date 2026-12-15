@@ -316,4 +316,4 @@ Potaliya thốt lên lời tán thán quen thuộc — như người dựng lạ
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn54/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn54/en/sujato)
 - Bài song tạng (Hán): [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA 203 — SuttaCentral](https://suttacentral.net/ma203/lzh/taisho)
-- Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Giải thích Kinh Potaliya (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-54-giai-thich-kinh-potaliya.html).
+- Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Giải thích Kinh Potaliya](https://sudhamma.net/chu-giai-thai-viet/kinh-so-54-giai-thich-kinh-potaliya.html).

@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ một mình đi trên lối mòn vào rừng tre sương m
 faq:
   - { q: "Theo Iti 35, Phạm hạnh được sống vì mục đích gì?", a: "Vì mục đích chế ngự và vì mục đích đoạn tận, không vì lừa dối, nịnh hót quần chúng hay vì lợi dưỡng, cung kính, danh vọng." }
   - { q: "Iti 35 có kinh tương đương không?", a: "Có. SuttaCentral xếp tương đương với Tăng Chi Bộ 4.25, Bản Sự Kinh T765 và Iti 36 ngay sau đó." }
-  - { q: "Iti 35 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti35"
+  - { q: "Iti 35 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti35"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nghe:</p>
 <p class="viet"><em>Với mục đích chế ngự,<br/>Với mục đích đoạn tận,<br/>Không kể người nói gì,<br/>Thế Tôn đã thuyết giảng<br/>Về nếp sống Phạm hạnh,<br/>Một nếp sống đưa đến<br/>Thể nhập vào Niết-bàn,<br/>Ðường này là con đường<br/>Ðược các bậc Ðại nhân,<br/>Ðược các Ðại ẩn sĩ,<br/>Noi theo và thực hiện,<br/>Và những ai dấn bước,<br/>Chính trên con đường ấy,<br/>Như đức Phật đã dạy,<br/>Sẽ làm khổ lắng dịu,<br/>Và thực hành làm đúng,<br/>Như lời Ðạo sư dạy.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti35/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

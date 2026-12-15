@@ -38,12 +38,12 @@ Nghe vậy, vài vị cho là ông nói một đàng làm một nẻo, bèn thu�
     <p class="han">若前放逸，後能自禁；<br/>是炤世間，念定其宜。</p>
     <p class="viet">Ai sống trước buông lung,<br/>Sau sống không phóng dật,<br/>Chói sáng rực đời này,<br/>Như trăng thoát mây che.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Sammajjanattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sammajjanattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c21, SC Verse 183).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược tiền phóng dật, hậu năng tự cấm; thị chiếu thế gian, niệm định kỳ nghi.</em><br/>
 <strong>Nghĩa từ:</strong> 若 <em>nhược</em> = nếu · 前 <em>tiền</em> = trước kia · 放逸 <em>phóng dật</em> = buông lung · 後 <em>hậu</em> = về sau · 能 <em>năng</em> = có thể · 自禁 <em>tự cấm</em> = tự ngăn mình, tự chế ngự · 炤 <em>chiếu</em> (lối viết cổ của 照) = chiếu sáng · 世間 <em>thế gian</em> = cõi đời · 念定 <em>niệm định</em> = chánh niệm và định · 其宜 <em>kỳ nghi</em> = đó mới là điều thích hợp.</p>
@@ -76,7 +76,7 @@ Hình ảnh kết — <span class="pali">abbhā muttova candimā</span>, *như t
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
-- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian (budsas.org, phatphap.com).
-- Hán — Pháp Cú kinh T210, phẩm Phóng Dật 放逸品 (câu đối ứng Dhp 172): [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian .
+- Hán — Pháp Cú kinh T210, phẩm Phóng Dật 放逸品 (câu đối ứng Dhp 172): [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp172/en/sujato](https://suttacentral.net/dhp172/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Sammajjana / Thầy Tỳ-kheo và cây chổi" (bản Việt: "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu daotrangtuphat.com, tapchinghiencuuphathoc.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Sammajjana / Thầy Tỳ-kheo và cây chổi" (bản Việt: "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

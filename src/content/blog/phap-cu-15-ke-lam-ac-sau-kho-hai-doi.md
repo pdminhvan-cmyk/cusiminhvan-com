@@ -35,12 +35,12 @@ Mấy vị tỳ-kheo đi ngang nhà ông, nghe tiếng ồn ào, lại tưởng 
     <p class="han">造憂後憂，　　行惡兩憂，<br/>彼憂惟懼，　　見罪心懅。</p>
     <p class="viet">Nay sầu, đời sau sầu,<br/>Kẻ ác, hai đời sầu;<br/>Nó sầu, nó ưu não,<br/>Thấy nghiệp uế mình làm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Cundasūkarikavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cundasūkarikavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562b08).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tạo ưu hậu ưu, hành ác lưỡng ưu; bỉ ưu duy cụ, kiến tội tâm cự.</em><br/>
 <strong>Nghĩa từ:</strong> 造 <em>tạo</em> = gây tạo · 憂 <em>ưu</em> = buồn lo, sầu · 後 <em>hậu</em> = về sau · 行惡 <em>hành ác</em> = làm điều ác · 兩 <em>lưỡng</em> = cả hai (đời) · 彼 <em>bỉ</em> = kẻ ấy · 惟懼 <em>duy cụ</em> = chỉ những sợ hãi · 見罪 <em>kiến tội</em> = thấy tội mình gây · 懅 <em>cự</em> = bối rối, áy náy, lo sợ.</p>
@@ -72,7 +72,7 @@ Câu chuyện Cunda là một phép thử dữ dội cho câu kệ. Người ta 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp15/en/sujato](https://suttacentral.net/dhp15/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đồ tể Cunda" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).
 *Buddhist Legends* của E. W. Burlingame).

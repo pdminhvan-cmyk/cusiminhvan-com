@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi và câu đáp · Mil 6.3.9 Ekantasukhanibbānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, kiṁ ekantasukhaṁ nibbānaṁ, udāhu dukkhena missan”ti? “Ekantasukhaṁ, mahārāja, nibbānaṁ, dukkhena amissan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, có phải Niết Bàn là thuần lạc, hay bị xen lẫn khổ? … Tâu đại vương, Niết Bàn là thuần lạc, không bị xen lẫn khổ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Thuần lạc" (<span class="pali">ekantasukha</span>) nghĩa là lạc trọn vẹn, không pha khổ.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Vua phản bác · Mil 6.3.9 Ekantasukhanibbānapañha</div><div class="kinh-body">
 <p class="pali">“Na mayaṁ taṁ, bhante nāgasena, vacanaṁ saddahāma ‘ekantasukhaṁ nibbānan’ti, evamettha mayaṁ, bhante nāgasena, paccema ‘nibbānaṁ dukkhena missan’ti, kāraṇañcettha upalabhāma ‘nibbānaṁ dukkhena missan’ti. Katamaṁ ettha kāraṇaṁ?</p>
 <p class="viet">“Thưa ngài, chúng tôi không tin lời nói ấy: ‘Niết Bàn là thuần lạc.’ Thưa ngài Nāgasena, trong trường hợp này chúng tôi đối lập lại như vầy: ‘Niết Bàn bị xen lẫn khổ.’ Và chúng tôi chấp nhận lý do ở đây rằng: ‘Niết Bàn bị xen lẫn khổ.’ Lý do ở đây là điều nào?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua chủ động đặt luận đề ngược lại và hứa đưa lý do.
@@ -70,7 +70,7 @@ Vua chủ động đặt luận đề ngược lại và hứa đưa lý do.
 <div class="kinh"><div class="kinh-head">Lý do của vua: thân tâm bực bội · Mil 6.3.9 Ekantasukhanibbānapañha</div><div class="kinh-body">
 <p class="pali">Tumhe taṁ cakkhusotaghānajivhākāyamanobrūhanaṁ hanatha upahanatha, chindatha upacchindatha, rundhatha uparundhatha. Tena kāyopi paritapati, cittampi paritapati, kāye paritatte kāyikadukkhavedanaṁ vediyati, citte paritatte cetasikadukkhavedanaṁ vedayati. Nanu māgaṇḍiyopi paribbājako bhagavantaṁ garahamāno evamāha ‘bhūnahu samaṇo gotamo’ti. Idamettha kāraṇaṁ, yenāhaṁ kāraṇena brūmi ‘nibbānaṁ dukkhena missan’”ti.</p>
 <p class="viet">“Còn ngài thì tiêu diệt, phá hoại, chặt đứt, bẻ gãy, ngăn chặn, ngưng lại việc làm cho quen thuộc ấy của mắt, tai, mũi, lưỡi, thân, ý. Vì thế, thân cũng bị bực bội, tâm cũng bị bực bội, khi thân bị bực bội thì cảm nhận thọ khổ thuộc thân, khi tâm bị bực bội thì cảm nhận thọ khổ thuộc tâm. Chẳng phải du sĩ ngoại đạo Māgandiya trong lúc chê trách đức Thế Tôn cũng đã nói như vầy: ‘Sa-môn Gotama có sự hành hạ chúng sinh.’ Ở đây, điều này là lý do mà với lý do ấy trẫm nói rằng: ‘Niết Bàn bị xen lẫn khổ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lý lẽ của vua dựa trên kinh nghiệm thật của người tu: chế ngự giác quan là việc khó chịu.
@@ -80,7 +80,7 @@ Lý lẽ của vua dựa trên kinh nghiệm thật của người tu: chế ng�
 <div class="kinh"><div class="kinh-head">Khổ là sự tìm kiếm · Mil 6.3.9 Ekantasukhanibbānapañha</div><div class="kinh-body">
 <p class="pali">“Na hi, mahārāja, nibbānaṁ dukkhena missaṁ, ekantasukhaṁ nibbānaṁ. Yaṁ pana tvaṁ, mahārāja, brūsi ‘nibbānaṁ dukkhan’ti, netaṁ dukkhaṁ nibbānaṁ nāma, nibbānassa pana sacchikiriyāya pubbabhāgo eso, nibbānapariyesanaṁ etaṁ, ekantasukhaṁyeva, mahārāja, nibbānaṁ, na dukkhena missaṁ. Ettha kāraṇaṁ vadāmi. Atthi, mahārāja, rājūnaṁ rajjasukhaṁ nāmā”ti?</p>
 <p class="viet">“Tâu đại vương, Niết Bàn hẳn nhiên không bị xen lẫn khổ. Niết Bàn là thuần lạc. Tâu đại vương, còn điều mà ngài đã nói rằng: ‘Niết Bàn là khổ,’ khổ ấy không gọi là Niết Bàn. Tuy nhiên, điều đó là phần xảy ra trước của việc chứng ngộ Niết Bàn, điều ấy là sự tìm kiếm Niết Bàn. Tâu đại vương, Niết Bàn quả là thuần lạc, không bị xen lẫn khổ. Tôi sẽ nói về lý do của trường hợp ấy. Tâu đại vương, đối với các vị vua, có phải có lạc của vương quyền?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena tách mục tiêu với con đường đi đến mục tiêu.
@@ -90,7 +90,7 @@ Nagasena tách mục tiêu với con đường đi đến mục tiêu.
 <div class="kinh"><div class="kinh-head">Vua tự nói về lạc vương quyền · Mil 6.3.9 Ekantasukhanibbānapañha</div><div class="kinh-body">
 <p class="pali">“Netaṁ, bhante nāgasena, rajjasukhaṁ nāma, rajjasukhassa pariyesanāya pubbabhāgo eso, dukkhena, bhante nāgasena, rājāno rajjaṁ pariyesitvā rajjasukhaṁ anubhavanti, evaṁ, bhante nāgasena, rajjasukhaṁ dukkhena amissaṁ, aññaṁ taṁ rajjasukhaṁ, aññaṁ dukkhan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, điều ấy không gọi là lạc của vương quyền. Điều đó là phần xảy ra trước của việc tầm cầu lạc của vương quyền. Thưa ngài Nāgasena, các vị vua, sau khi tầm cầu vương quyền một cách cực khổ, thì hưởng thụ lạc của vương quyền. Thưa ngài Nāgasena, lạc của vương quyền không bị xen lẫn khổ là như vậy; lạc của vương quyền ấy là cái khác, khổ là cái khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua tự trả lời câu hỏi của mình qua kinh nghiệm làm vua.
@@ -100,7 +100,7 @@ Vua tự trả lời câu hỏi của mình qua kinh nghiệm làm vua.
 <div class="kinh"><div class="kinh-head">Niết-bàn là cái khác, khổ là cái khác · Mil 6.3.9 Ekantasukhanibbānapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, ekantasukhaṁ nibbānaṁ, na dukkhena missaṁ. Ye pana taṁ nibbānaṁ pariyesanti, te kāyañca cittañca ātāpetvā ṭhānacaṅkamanisajjāsayanāhāraṁ pariggahetvā middhaṁ uparundhitvā āyatanāni paṭipīḷetvā kāyañca jīvitañca pariccajitvā dukkhena nibbānaṁ pariyesitvā ekantasukhaṁ nibbānaṁ anubhavanti, nihatapaccāmittā viya rājāno rajjasukhaṁ. Evaṁ, mahārāja, ekantasukhaṁ nibbānaṁ, na dukkhena missaṁ, aññaṁ nibbānaṁ, aññaṁ dukkhanti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế Niết Bàn là thuần lạc, không bị xen lẫn khổ. Tuy nhiên, những người nào tầm cầu Niết Bàn thì họ khiến cho thân và tâm khốn khổ, thận trọng về việc đứng đi ngồi nằm và thức ăn, chống chọi lại cơn buồn ngủ, chế ngự đối với các đối tượng của giác quan, buông bỏ thân xác và mạng sống; sau khi tầm cầu Niết Bàn một cách cực khổ, thì hưởng thụ Niết Bàn, thuần lạc. Ngay khi các kẻ đối nghịch bị tiêu diệt, các vị vua hưởng thụ lạc của vương quyền. Tâu đại vương, Niết Bàn là thuần lạc, không bị xen lẫn khổ, là như vậy; Niết Bàn là cái khác, khổ là cái khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết được lặp lại sau ví dụ thứ hai về lạc của nghề nghiệp.

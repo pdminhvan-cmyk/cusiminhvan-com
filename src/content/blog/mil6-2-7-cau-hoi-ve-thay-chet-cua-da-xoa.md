@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Dạ-xoa có thật và cũng chết · Mil 6.2.7 Yakkhapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, atthi loke yakkhā nāmā”ti? “Āma, mahārāja, atthi loke yakkhā nāmā”ti. “Cavanti pana te, bhante, yakkhā tamhā yoniyā”ti? “Āma, mahārāja, cavanti te yakkhā tamhā yoniyā”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, có phải ở thế gian có hạng gọi là Dạ-xoa? … Tâu đại vương, đúng vậy. Ở thế gian có hạng gọi là Dạ-xoa. … Thưa ngài, phải chăng các Dạ-xoa ấy lìa đời từ sanh chủng ấy? … Tâu đại vương, đúng vậy. Các Dạ-xoa ấy lìa đời từ sanh chủng ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua hỏi từng bước: có Dạ-xoa không, chúng có chết không; Nagasena đều xác nhận.
@@ -60,7 +60,7 @@ Vua hỏi từng bước: có Dạ-xoa không, chúng có chết không; Nagasen
 <div class="kinh"><div class="kinh-head">Câu hỏi về thân xác · Mil 6.2.7 Yakkhapañha</div><div class="kinh-body">
 <p class="pali">“Kissa pana, bhante nāgasena, tesaṁ matānaṁ yakkhānaṁ sarīraṁ na dissati, kuṇapagandhopi na vāyatī”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, vậy thì tại sao thân xác của các Dạ-xoa đã chết ấy không được nhìn thấy, mùi của xác chết cũng không tỏa ra?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nếu chết thì phải có xác; đây là chỗ vua thấy khó hiểu.
@@ -70,7 +70,7 @@ Nếu chết thì phải có xác; đây là chỗ vua thấy khó hiểu.
 <div class="kinh"><div class="kinh-head">Xác trong hình dạng loài khác · Mil 6.2.7 Yakkhapañha</div><div class="kinh-body">
 <p class="pali">“Dissati, mahārāja, matānaṁ yakkhānaṁ sarīraṁ, kuṇapagandhopi tesaṁ vāyati, matānaṁ, mahārāja, yakkhānaṁ sarīraṁ kīṭavaṇṇena vā dissati, kimivaṇṇena vā dissati, kipillikavaṇṇena vā dissati, paṭaṅgavaṇṇena vā dissati, ahivaṇṇena vā dissati, vicchikavaṇṇena vā dissati, satapadivaṇṇena vā dissati, dijavaṇṇena vā dissati, migavaṇṇena vā dissatī”ti.</p>
 <p class="viet">“Tâu đại vương, thân xác của các Dạ-xoa đã chết ấy được nhìn thấy. Mùi xác chết của chúng cũng tỏa ra. Tâu đại vương, thân xác của các Dạ-xoa đã chết với hình dáng của côn trùng được nhìn thấy, với hình dáng của con kiến được nhìn thấy, với hình dáng của con mối được nhìn thấy, với hình dáng của con châu chấu được nhìn thấy, với hình dáng của con rắn được nhìn thấy, với hình dáng của con bọ cạp được nhìn thấy, với hình dáng của con rết được nhìn thấy, với hình dáng của con chim được nhìn thấy, với hình dáng của con thú được nhìn thấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thân xác không biến mất, chỉ là người ta không nhận ra nó là xác Dạ-xoa.
@@ -80,7 +80,7 @@ Thân xác không biến mất, chỉ là người ta không nhận ra nó là x
 <div class="kinh"><div class="kinh-head">Vua tán thán · Mil 6.2.7 Yakkhapañha</div><div class="kinh-body">
 <p class="pali">“Ko hi, bhante nāgasena, añño idaṁ pañhaṁ puṭṭho visajjeyya aññatra tavādisena buddhimatā”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, còn có người nào khác có thể trả lời khi được hỏi câu hỏi này, ngoại trừ bậc có sự giác ngộ như là ngài vậy?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua công nhận chỉ bậc giác ngộ như Nagasena mới trả lời được.

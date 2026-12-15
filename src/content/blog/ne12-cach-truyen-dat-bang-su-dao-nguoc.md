@@ -13,7 +13,7 @@ faq:
   - { q: "Sự đảo ngược (parivattana) là gì?", a: "Là xét phía đối nghịch của pháp được nói: ở người có chánh kiến thì tà kiến cùng các bất thiện pháp do nó trở nên kiệt quệ, còn thiện pháp đi đến đầy đủ." }
   - { q: "Chê trách Bát Chánh Đạo thì đảo ngược ra sao?", a: "Ai chê pháp có chánh kiến thì chính họ tôn vinh, ca ngợi những kẻ có tà kiến; cứ thế với từng chi phần." }
   - { q: "Quán vô thường dứt bỏ tưởng nào?", a: "Quán bất tịnh dứt tịnh tưởng, quán khổ dứt lạc tưởng, quán vô thường dứt thường tưởng, quán vô ngã dứt ngã tưởng." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne12"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Chánh kiến làm tà kiến kiệt quệ · Ne 12 Parivattanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sammādiṭṭhissa purisapuggalassa micchādiṭṭhi nijjiṇṇā bhavati. Ye cassa micchādiṭṭhipaccayā uppajjeyyuṁ aneke pāpakā akusalā dhammā, te cassa nijjiṇṇā honti. Sammādiṭṭhipaccayā cassa aneke kusalā dhammā sambhavanti, te cassa bhāvanāpāripūriṁ gacchanti.</p>
 <p class="viet">"Đối với người có chánh kiến thì tà kiến trở nên kiệt quệ; do duyên tà kiến mà nhiều ác bất thiện pháp có thể sanh lên cho người này, và đối với người này chúng trở nên kiệt quệ; do duyên chánh kiến mà nhiều thiện pháp sanh khởi cho người này, và đối với người này chúng đi đến sự đầy đủ nhờ vào tu tập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khuôn này lặp lại cho từng chi đến chánh tri kiến về giải thoát. [Chánh kiến](/tra-cuu/chanh-kien/) và [tà kiến](/tra-cuu/ta-kien/) là cặp mở đầu.
@@ -56,7 +56,7 @@ Khuôn này lặp lại cho từng chi đến chánh tri kiến về giải tho�
 <div class="kinh"><div class="kinh-head">Tránh xa điều ác thì điều ác được dứt bỏ · Ne 12 Parivattanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yassa vā pāṇātipātā paṭiviratassa pāṇātipāto pahīno hoti. Adinnādānā paṭiviratassa adinnādānaṁ pahīnaṁ hoti. Brahmacārissa abrahmacariyaṁ pahīnaṁ hoti. Saccavādissa musāvādo pahīno hoti.</p>
 <p class="viet">"Hoặc là, đối với người nào đã tránh xa việc sát sanh thì việc sát sanh được dứt bỏ, đã tránh xa việc trộm cắp thì việc trộm cắp được dứt bỏ, có Phạm hạnh thì phi Phạm hạnh được dứt bỏ, có lời nói chân thật thì việc nói dối được dứt bỏ"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đủ mười cặp theo [mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/), kết bằng "có chánh kiến thì tà kiến được dứt bỏ".
@@ -66,7 +66,7 @@ Khuôn này lặp lại cho từng chi đến chánh tri kiến về giải tho�
 <div class="kinh"><div class="kinh-head">Chê điều đúng là tôn vinh điều sai · Ne 12 Parivattanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sammādiṭṭhiñca te bhavanto dhammaṁ garahanti. Tena hi ye micchādiṭṭhikā, tesaṁ bhavantānaṁ pujjā ca pāsaṁsā ca.</p>
 <p class="viet">"Và các vị đại đức ấy chê trách pháp có chánh kiến. Chính vì điều ấy, những kẻ có tà kiến sẽ được tôn vinh và sẽ được ca ngợi bởi các vị đại đức ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự đảo ngược áp cả vào lời người khác: lời chê Thánh Đạo tám chi phần tự nó bộc lộ lập trường ngược lại.
@@ -76,7 +76,7 @@ Sự đảo ngược áp cả vào lời người khác: lời chê Thánh Đạ
 <div class="kinh"><div class="kinh-head">Hưởng dục là pháp thì ly dục là phi pháp · Ne 12 Parivattanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Ye ca kho keci evamāhaṁsu “bhuñjitabbā kāmā, paribhuñjitabbā kāmā, āsevitabbā kāmā, nisevitabbā kāmā, bhāvayitabbā kāmā, bahulīkātabbā kāmā”ti. Kāmehi veramaṇī tesaṁ adhammo.</p>
 <p class="viet">"Các dục nên được thọ dụng, các dục nên được thọ hưởng, các dục nên được phục vụ, các dục nên được phục dịch, các dục nên được phát triển, các dục nên được gia tăng;” đối với những kẻ ấy sự tránh xa các dục là phi pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang đặt cạnh đó hai cực đoan khác: ai cho hành hạ bản thân là pháp thì pháp dẫn ra khỏi thành phi pháp; ai cho khổ hạnh là pháp thì pháp an lạc thành phi pháp.
@@ -86,7 +86,7 @@ Cẩm Nang đặt cạnh đó hai cực đoan khác: ai cho hành hạ bản th�
 <div class="kinh"><div class="kinh-head">Bốn phép quán đảo bốn tưởng · Ne 12 Parivattanahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Dukkhānupassino viharato sukhasaññā pahīyanti. Aniccānupassino viharato niccasaññā pahīyanti. Yaṁ yaṁ vā pana dhammaṁ rocayati vā upagacchati vā, tassa tassa dhammassa yo paṭipakkho, svassa aniṭṭhato ajjhāpanno bhavati.</p>
 <p class="viet">"trong khi sống có sự quan sát về khổ thì lạc tưởng được dứt bỏ, trong khi sống có sự quan sát về vô thường thì thường tưởng được dứt bỏ … mỗi một pháp mà vị ấy ưa thích hoặc tiếp cận, cái nào là phần đối nghịch của mỗi một pháp ấy thì chính cái ấy được xem là không được ưa thích bởi vị này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng với quán bất tịnh và quán [vô ngã](/tra-cuu/vo-nga/), bốn phép quán đảo ngược bốn tưởng điên đảo; quán [vô thường](/tra-cuu/vo-thuong/) dứt thường tưởng.

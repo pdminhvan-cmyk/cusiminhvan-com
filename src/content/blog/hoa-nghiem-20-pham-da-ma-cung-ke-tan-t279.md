@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm dạ ma cung kệ t�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Dạ Ma Cung Trung Kệ Tán (夜摩宮中偈讚品)"
 heroImage: "/images/posts/hoa-nghiem-20-da-ma-ke-tan-hero-v1.webp"
 heroAlt: "Phẩm Dạ Ma Cung Kệ Tán - chữ Hán 夜摩宮中偈讚品"
-source: "CBETA T279 quyển 19 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 19 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -48,7 +48,7 @@ Phẩm này tương ứng với [phẩm Tu Di Đảnh Kệ Tán](/blog/hoa-nghie
 <p class="viet">Khắp cùng mười phương cõi</p>
 <p class="viet">Việc này rất lạ lùng</p>
 <p class="viet">Thế gian rất hi hữu.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 100a03–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 100a03–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Tâm như họa sư
@@ -126,7 +126,7 @@ Phẩm này tương ứng với [phẩm Tu Di Đảnh Kệ Tán](/blog/hoa-nghie
 <p class="viet">Hay vẽ những thế gian</p>
 <p class="viet">Ngũ uẩn từ tâm sanh</p>
 <p class="viet">Không pháp gì chẳng tạo.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a11–a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a11–a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ được xây dựng từng bước. Người họa sĩ dùng màu để vẽ ra vô số hình; màu không nằm trong tâm, tâm không nằm trong màu, nhưng không có tâm thì không có bức tranh. Rồi kinh đẩy xa hơn: người họa sĩ không thấy được chính tâm mình, nhưng mọi nét vẽ đều do tâm mà có. Tâm cũng vậy, vẽ ra năm uẩn, vẽ ra các thế gian.
@@ -184,7 +184,7 @@ Cần đọc đúng tầm của câu này. Hoa Nghiêm không nói rằng thế 
 <p class="viet">Tất cả Phật ba đời</p>
 <p class="viet">Phải quán pháp giới tánh</p>
 <p class="viet">Tất cả duy tâm tạo.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** ở câu thứ sáu của đoạn trên, bản Hán ghi <span class="han">造</span> (tạo), bản Việt nguồn ghi Bảo khắp các thế gian. Chữ Bảo nhiều khả năng là lỗi chép của chữ Tạo; nghĩa đúng là tâm hành tạo ra khắp các thế gian. Bài giữ nguyên văn nguồn và ghi chú tại đây.
@@ -208,6 +208,6 @@ Câu Tâm, Phật và chúng sanh không khác nhau là một mệnh đề nền
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

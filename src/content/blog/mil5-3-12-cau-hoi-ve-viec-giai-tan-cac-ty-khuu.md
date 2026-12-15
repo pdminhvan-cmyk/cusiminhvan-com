@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.3.12 Bhikkhupaṇāmitapañha</div><div class="kinh-body">
 <p class="pali">‘akkodhano vigatakhilohamasmī’ti, puna ca tathāgato there sāriputtamoggallāne saparise paṇāmesi, kiṁ nu kho, bhante nāgasena, tathāgato kupito parisaṁ paṇāmesi, udāhu tuṭṭho paṇāmesi, etaṁ tāva jānāhi imaṁ nāmāti?</p>
 <p class="viet">“Ta không có nổi giận, không có khắt khe.’ Và thêm nữa, đức Như Lai đã giải tán hai vị trưởng lão Sāriputta và Moggallāna cùng với đồ chúng (của hai vị).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất là lời Phật tự nói về mình.
@@ -60,7 +60,7 @@ Vế thứ nhất là lời Phật tự nói về mình.
 <div class="kinh"><div class="kinh-head">Giận hay vui? · Mil 5.3.12 Bhikkhupaṇāmitapañha</div><div class="kinh-body">
 <p class="pali">Yadi, bhante nāgasena, kupito parisaṁ paṇāmesi, tena hi tathāgatassa kodho appaṭivattito, yadi tuṭṭho paṇāmesi, tena hi avatthusmiṁ ajānantena paṇāmitā.</p>
 <p class="viet">“Thưa ngài Nāgasena, nếu đã giải tán đồ chúng khi bị nổi giận, như thế thì đối với đức Thế Tôn sự nổi giận còn chưa được dứt trừ. Nếu đã giải tán đồ chúng khi được vui vẻ, như thế thì (đồ chúng) đã bị giải tán khi không có cớ sự, trong khi không hay biết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đặt hai khả năng và cả hai đều có vẻ bất lợi cho Phật.
@@ -70,7 +70,7 @@ Vua đặt hai khả năng và cả hai đều có vẻ bất lợi cho Phật.
 <div class="kinh"><div class="kinh-head">Người vấp ngã · Mil 5.3.12 Bhikkhupaṇāmitapañha</div><div class="kinh-body">
 <p class="pali">Idha, mahārāja, kocideva puriso mahāpathaviyā mūle vā khāṇuke vā pāsāṇe vā kaṭhale vā visame vā bhūmibhāge khalitvā patati, api nu kho, mahārāja, mahāpathavī kupitā taṁ pātetī”ti?</p>
 <p class="viet">“Tâu đại vương, ở đây có người nam nào đó vấp chân vào rễ cây, gốc cây, cục đá, miểng sành, hoặc chỗ đất không bằng phẳng rồi té ngã. Tâu đại vương, phải chăng đại địa cầu này bị nổi giận rồi làm cho kẻ ấy té ngã?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đất chỉ là đất; người ngã do chính mình lơ đễnh.
@@ -80,7 +80,7 @@ Vua đặt hai khả năng và cả hai đều có vẻ bất lợi cho Phật.
 <div class="kinh"><div class="kinh-head">Đất không giận · Mil 5.3.12 Bhikkhupaṇāmitapañha</div><div class="kinh-body">
 <p class="pali">“Na hi, bhante, natthi mahāpathaviyā kopo vā pasādo vā, anunayappaṭighavippamuttā mahāpathavī, sayameva so alaso khalitvā patito”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, không đúng. Đối với đại địa cầu không có sự nổi giận hay vui thích. Đại địa cầu được thoát khỏi sự ưng ý và ghét bỏ. Kẻ ấy chính tự mình lơ đễnh nên mới bị vấp chân rồi té ngã.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời của chính vua trở thành lời giải.
@@ -90,7 +90,7 @@ Câu trả lời của chính vua trở thành lời giải.
 <div class="kinh"><div class="kinh-head">Biển không sống chung với xác chết · Mil 5.3.12 Bhikkhupaṇāmitapañha</div><div class="kinh-body">
 <p class="pali">Idha pana, mahārāja, mahāsamuddo na matena kuṇapena saṁvasati, yaṁ hoti mahāsamudde mataṁ kuṇapaṁ, taṁ khippameva nicchubhati thalaṁ ussāreti.</p>
 <p class="viet">“Tâu đại vương, hơn nữa ở đây biển cả không sống chung với xác chết. Nghĩa là khi ở trong biển cả có xác chết, nó tức thời đưa xác chết ấy ra khỏi, hoặc hất lên đất liền.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh này cũng có trong kinh về tám điều kỳ diệu của biển cả và của Pháp Luật.
@@ -100,7 +100,7 @@ Hình ảnh này cũng có trong kinh về tám điều kỳ diệu của biển
 <div class="kinh"><div class="kinh-head">Lỗi với lời dạy cao quý · Mil 5.3.12 Bhikkhupaṇāmitapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, pathaviyā khalito patīyati, evaṁ jinasāsanavare khalito paṇāmīyati. Yathā, mahārāja, samudde mataṁ kuṇapaṁ nicchubhīyati, evaṁ jinasāsanavare khalito paṇāmīyati.</p>
 <p class="viet">“Tâu đại vương, giống như người bị lỗi lầm với trái đất rồi té ngã, tương tợ y như thế người bị lỗi lầm với lời dạy cao quý của đấng Chiến Thắng thì bị giải tán. Giống như xác chết ở trong biển cả thì bị đưa ra khỏi, tương tợ y như thế người bị lỗi lầm với lời dạy cao quý của đấng Chiến Thắng thì bị giải tán.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người bị giải tán là người đã phạm lỗi với lời dạy, không phải với cá nhân đức Phật.
@@ -110,7 +110,7 @@ Người bị giải tán là người đã phạm lỗi với lời dạy, khô
 <div class="kinh"><div class="kinh-head">Giải tán vì lợi ích · Mil 5.3.12 Bhikkhupaṇāmitapañha</div><div class="kinh-body">
 <p class="pali">Yaṁ pana te, mahārāja, tathāgato paṇāmesi, tesaṁ atthakāmo hitakāmo sukhakāmo visuddhikāmo ‘evaṁ ime jātijarābyādhimaraṇehi parimuccissantī’ti— paṇāmesī”ti.</p>
 <p class="viet">“Tâu đại vương, hơn nữa việc đức Như Lai đã giải tán các vị ấy với sự mong muốn điều tốt đẹp, mong muốn điều lợi ích, mong muốn sự an lạc, mong muốn sự thanh tịnh cho các vị ấy; Ngài đã giải tán (nghĩ rằng): ‘Như vậy những người này sẽ được hoàn toàn giải thoát khỏi sanh-già-bệnh-chết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Theo MN 67, sau đó Phật nhận các vị trở lại và dạy về bốn mối nguy cho người xuất gia.

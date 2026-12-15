@@ -41,12 +41,12 @@ Các con muốn làm phước cho cha, thỉnh Đức Phật và chư Tăng về
     <p class="viet">Đời ngươi nay sắp tàn,<br/>Tiến gần đến Diêm vương,<br/>Giữa đường không nơi nghỉ,<br/>Đường trường thiếu tư lương.</p>
     <p class="viet">Hãy tự làm hòn đảo,<br/>Tinh cần, gấp sáng suốt,<br/>Trừ cấu uế, thanh tịnh,<br/>Chẳng trở lại sanh già.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Goghātakaputtavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Goghātakaputtavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Trần Cấu 塵垢品 (T04 no210, T 0568b17-19).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sinh vô thiện hạnh, tử đọa ác đạo, trú tật vô gián, đáo vô tư dụng. Đương cầu trí tuệ, dĩ nhiên ý định, khứ cấu vật ô, khả ly khổ hình.</em><br/>
 <strong>Nghĩa từ:</strong> 善行 <em>thiện hạnh</em> = việc lành · 惡道 <em>ác đạo</em> = đường ác · 無間 <em>vô gián</em> = không chỗ dừng giữa chừng · 資用 <em>tư dụng</em> = hành trang, tư lương · 智慧 <em>trí tuệ</em> = hiểu biết sáng suốt · 意定 <em>ý định</em> = tâm an định · 去垢 <em>khứ cấu</em> = gột bỏ cấu uế · 苦形 <em>khổ hình</em> = thân khổ</p>
@@ -78,6 +78,6 @@ Với người đọc hôm nay, chữ "gấp" (<span class="pali">khippaṃ</spa
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế.
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp236/en/sujato](https://suttacentral.net/dhp236/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Goghātakaputtavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Goghātakaputtavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

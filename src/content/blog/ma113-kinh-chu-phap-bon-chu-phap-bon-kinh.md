@@ -133,4 +133,4 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Hán: Trung A-hàm, T26, quyển 28, kinh số 113: [CBETA T0026_028](https://cbetaonline.dila.edu.tw/zh/T0026_028)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma113/vi/tue_sy](https://suttacentral.net/ma113/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma113](https://suttacentral.net/ma113)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia trẻ ngồi thiền, bên cạnh là bóng mộ
 faq:
   - { q: "Iti 6 dạy từ bỏ pháp nào?", a: "Mạn (māna), tức sự so đo mình hơn, bằng hay kém người. Đức Phật bảo đảm người từ bỏ được thì không có tái sanh." }
   - { q: "Iti 6 và Iti 8 liên hệ thế nào?", a: "Cả hai đều nói về mạn. Iti 6 theo khuôn từ bỏ một pháp; Iti 8 theo khuôn liễu tri, nói ai không thắng tri, liễu tri mạn thì không thể diệt khổ." }
-  - { q: "Iti 6 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti6"
+  - { q: "Iti 6 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti6"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Với kiêu mạn kiêu căng,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ kiêu mạn ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
 <p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti6/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

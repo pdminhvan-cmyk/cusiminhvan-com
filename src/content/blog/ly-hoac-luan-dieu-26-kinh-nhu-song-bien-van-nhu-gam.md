@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 26 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Ông nói kinh như sông biển, văn như gấm vóc, sao không dùng kinh Phật để đáp lời tôi hỏi, mà lại dẫn Kinh Thi, Kinh Thư, gộp cái khác làm cái giống nhau?”</p>
 <p class="viet">Mâu Tử đáp: “Người khát không nhất thiết phải đợi sông biển mới uống, người đói không nhất thiết phải đợi kho vựa mới no. Đạo mở cho người trí, biện thông cho người đạt, sách truyền cho người hiểu, việc sáng cho người thấy. Tôi vì biết ông hiểu ý đó nên dẫn việc đó. Nếu nói lời kinh Phật, bàn điều cốt yếu của vô vi, thì ví như đối với người mù mà nói năm màu, vì người điếc mà gảy năm âm vậy.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

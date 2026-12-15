@@ -51,7 +51,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai vật không sanh do nghiệp · Mil 6.2.5 Akammajādipañha</div><div class="kinh-body">
 <p class="pali">“Dveme, mahārāja, lokasmiṁ akammajā ahetujā anutujā. Katame dve? Ākāso, mahārāja, akammajo ahetujo anutujo; nibbānaṁ, mahārāja, akammajaṁ ahetujaṁ anutujaṁ. Ime kho, mahārāja, dve akammajā ahetujā anutujā”ti.</p>
 <p class="viet">“Tâu đại vương, ở thế gian hai vật này không sanh ra do nghiệp, không sanh ra do nhân, không sanh ra do mùa tiết. Hai vật nào? Tâu đại vương, hư không không sanh ra do nghiệp, không sanh ra do nhân, không sanh ra do mùa tiết. Tâu đại vương, Niết Bàn không sanh ra do nghiệp, không sanh ra do nhân, không sanh ra do mùa tiết. Tâu đại vương, đây là hai vật không sanh ra do nghiệp, không sanh ra do nhân, không sanh ra do mùa tiết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hư không và Niết Bàn đứng ngoài chuỗi nhân quả sanh diệt.
@@ -61,7 +61,7 @@ Hư không và Niết Bàn đứng ngoài chuỗi nhân quả sanh diệt.
 <div class="kinh"><div class="kinh-head">Vua phản đối · Mil 6.2.5 Akammajādipañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, yuttamidaṁ tāva vattuṁ ‘ākāso akammajo ahetujo anutujo’ti. Anekasatehi pana, bhante nāgasena, kāraṇehi bhagavatā sāvakānaṁ nibbānassa sacchikiriyāya maggo akkhāto, atha ca pana tvaṁ evaṁ vadesi ‘ahetujaṁ nibbānan’”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, cho đến điều này thì vẫn còn hợp lý để nói rằng: ‘Hư không không sanh ra do nghiệp, không sanh ra do nhân, không sanh ra do mùa tiết.’ Thưa ngài Nāgasena, trái lại đạo lộ đưa đến việc chứng ngộ Niết Bàn đã được đức Thế Tôn nói ra cho các đệ tử bằng hàng trăm cách thức. Vậy mà ngài lại nói như vầy: ‘Niết Bàn không sanh ra do nhân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua lẫn lộn giữa nhân đưa đến việc chứng ngộ và nhân làm sanh ra Niết Bàn.
@@ -71,7 +71,7 @@ Vua lẫn lộn giữa nhân đưa đến việc chứng ngộ và nhân làm sa
 <div class="kinh"><div class="kinh-head">Từ chỗ tối vào chỗ tối hơn · Mil 6.2.5 Akammajādipañha</div><div class="kinh-body">
 <p class="pali">“Ettha mayaṁ, bhante nāgasena, andhakārato andhakārataraṁ pavisāma, vanato vanataraṁ pavisāma, gahanato gahanataraṁ pavisāma, yatra hi nāma nibbānassa sacchikiriyāya hetu atthi, tassa pana dhammassa uppādāya hetu natthi. Yadi, bhante nāgasena, nibbānassa sacchikiriyāya hetu atthi, tena hi nibbānassa uppādāyapi hetu icchitabbo.</p>
 <p class="viet">“Thưa ngài Nāgasena, ở đây chúng ta từ chỗ tối đi vào chỗ tối hơn, từ rừng đi vào rừng sâu hơn, từ bụi rậm đi vào bụi rậm hơn, chính là vì cái điều gọi là có nhân đưa đến việc chứng ngộ Niết Bàn, nhưng nhân làm sanh khởi pháp ấy lại không có. Thưa ngài Nāgasena, nếu có nhân đưa đến việc chứng ngộ Niết Bàn, như thế thì cũng nên mong mỏi về nhân làm sanh khởi Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời than của vua cho thấy câu hỏi khó đến mức nào.
@@ -81,7 +81,7 @@ Lời than của vua cho thấy câu hỏi khó đến mức nào.
 <div class="kinh"><div class="kinh-head">Không thể mang núi về · Mil 6.2.5 Akammajādipañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, sakkā nibbānassa sacchikiriyāya maggo akkhātuṁ, na sakkā nibbānassa uppādāya hetu dassetuṁ.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế có thể nói về đạo lộ đưa đến việc chứng ngộ Niết Bàn, nhưng không thể chỉ cho thấy nhân làm sanh khởi Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con đường dẫn đến núi, nhưng không làm ra núi. Tu tập là đi đến, không phải tạo ra Niết Bàn.
@@ -91,7 +91,7 @@ Con đường dẫn đến núi, nhưng không làm ra núi. Tu tập là đi đ
 <div class="kinh"><div class="kinh-head">Niết Bàn được nhận thức bởi ý · Mil 6.2.5 Akammajādipañha</div><div class="kinh-body">
 <p class="pali">“Atthi, mahārāja, nibbānaṁ, manoviññeyyaṁ nibbānaṁ, visuddhena mānasena paṇītena ujukena anāvaraṇena nirāmisena sammāpaṭipanno ariyasāvako nibbānaṁ passatī”ti.</p>
 <p class="viet">“Tâu đại vương, có Niết Bàn. Niết Bàn được nhận thức bởi ý. Vị đệ tử của bậc Thánh thực hành đúng đắn với tâm ý trong sạch, hướng thượng, ngay thẳng, không bị ngăn che, không liên hệ vật chất thì nhìn thấy Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Niết Bàn không phải hư vô; được thấy bằng tâm trong sạch, ngay thẳng.
@@ -101,7 +101,7 @@ Niết Bàn không phải hư vô; được thấy bằng tâm trong sạch, nga
 <div class="kinh"><div class="kinh-head">Như gió có mà không chỉ ra được · Mil 6.2.5 Akammajādipañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, atthi nibbānaṁ, na ca sakkā nibbānaṁ upadassayituṁ vaṇṇena vā saṇṭhānena vā”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế Niết Bàn là có. Nhưng không thể chỉ cho thấy Niết Bàn qua màu sắc, hoặc qua vị trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ kết thúc giản dị mà thuyết phục.

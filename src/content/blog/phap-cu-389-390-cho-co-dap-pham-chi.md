@@ -36,12 +36,12 @@ Các tỳ-kheo bất bình vì Tôn giả lại đến thọ thực tại nhà n
     <p class="pali">Na brāhmaṇassa pahareyya,<br/>nāssa muñcetha brāhmaṇo;<br/>Dhī brāhmaṇassa hantāraṁ,<br/>tato dhī yassa muñcati.<br/><br/>Na brāhmaṇassetadakiñci seyyo,<br/>Yadā nisedho manaso piyehi;<br/>Yato yato hiṁsamano nivattati,<br/>Tato tato sammatimeva dukkhaṁ.</p>
     <p class="viet">Chớ có đập Phạm chí!<br/>Phạm chí chớ đập lại!<br/>Xấu thay đập Phạm chí<br/>Đập trả lại xấu hơn!<br/><br/>Đối vị Bà-la-môn,<br/>Đây không lợi ích nhỏ.<br/>Khi ý không ái luyến,<br/>Tâm hại được chận đứng,<br/>Chỉ khi ấy khổ diệt,</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Sāriputtattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sāriputtattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -68,6 +68,6 @@ Bài 390 chỉ ra gốc của sự bình thản đó: khi ý được ngăn lạ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp389/en/sujato](https://suttacentral.net/dhp389/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Sāriputtattheravatthu” (chuyện Trưởng lão Sāriputta); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Sāriputtattheravatthu” (chuyện Trưởng lão Sāriputta); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

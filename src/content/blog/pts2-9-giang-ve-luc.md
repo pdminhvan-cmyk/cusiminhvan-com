@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Năm lực và 68 lực · Pts 2.9</div><div class="kinh-body">
 <p class="pali">“Pañcimāni, bhikkhave, balāni. Katamāni pañca? Saddhābalaṁ, vīriyabalaṁ, satibalaṁ, samādhibalaṁ, paññābalaṁ— imāni kho, bhikkhave, pañca balāni. Api ca aṭṭhasaṭṭhi balāni—</p>
 <p class="viet">“Này các tỳ khưu, đây là năm lực. Năm là gì? Tín lực, tấn lực, niệm lực, định lực, tuệ lực. Này các tỳ khưu, đây là năm lực. … Vả lại, có 68 lực là tín lực, tấn lực, niệm lực, định lực, tuệ lực, lực của sự hổ thẹn (tội lỗi), lực của sự ghê sợ (tội lỗi)”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai lực kế tiếp là tàm và quý: hổ thẹn và ghê sợ tội lỗi.
@@ -58,7 +58,7 @@ Hai lực kế tiếp là tàm và quý: hổ thẹn và ghê sợ tội lỗi.
 <div class="kinh"><div class="kinh-head">Tín lực · Pts 2.9</div><div class="kinh-body">
 <p class="pali">Katamaṁ saddhābalaṁ? Assaddhiye na kampatīti—saddhābalaṁ. Sahajātānaṁ dhammānaṁ upatthambhanaṭṭhena saddhābalaṁ, kilesānaṁ pariyādānaṭṭhena saddhābalaṁ, paṭivedhādivisodhanaṭṭhena saddhābalaṁ, cittassa adhiṭṭhānaṭṭhena saddhābalaṁ, cittassa vodānaṭṭhena saddhābalaṁ, visesādhigamaṭṭhena saddhābalaṁ, uttaripaṭivedhaṭṭhena saddhābalaṁ, saccābhisamayaṭṭhena saddhābalaṁ, nirodhe patiṭṭhāpakaṭṭhena saddhābalaṁ.</p>
 <p class="viet">“Tín lực là gì? ‘Không dao động ở sự không có đức tin’ là tín lực. Với ý nghĩa nâng đỡ các pháp đồng sanh là tín lực. Theo ý nghĩa chấm dứt các phiền não là tín lực. Theo ý nghĩa làm trong sạch phần đầu sự thấu triệt là tín lực. Theo ý nghĩa khẳng định của tâm là tín lực. Theo ý nghĩa thanh lọc của tâm là tín lực. Theo ý nghĩa đắc chứng pháp đặc biệt là tín lực. Theo ý nghĩa thấu triệt hướng thượng là tín lực. Theo ý nghĩa chứng ngộ chân lý là tín lực. Theo ý nghĩa thiết lập vào sự diệt tận là tín lực.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [tín](/tra-cuu/tin-saddha/). Bốn lực còn lại đi cùng khuôn, mỗi lực không dao động trước pháp đối nghịch: biếng nhác, buông lung, phóng dật, vô minh.
@@ -68,7 +68,7 @@ Xem [tín](/tra-cuu/tin-saddha/). Bốn lực còn lại đi cùng khuôn, mỗi
 <div class="kinh"><div class="kinh-head">Lực của sự hổ thẹn · Pts 2.9</div><div class="kinh-body">
 <p class="pali">Katamaṁ hiribalaṁ? Nekkhammena kāmacchandaṁ hirīyatīti— hiribalaṁ. Abyāpādena byāpādaṁ hirīyatīti—hiribalaṁ. Ālokasaññāya thinamiddhaṁ hirīyatīti—hiribalaṁ. Avikkhepena uddhaccaṁ hirīyatīti—hiribalaṁ. Dhammavavatthānena vicikicchaṁ hirīyatīti—hiribalaṁ. Ñāṇena avijjaṁ hirīyatīti—hiribalaṁ. Pāmojjena aratiṁ hirīyatīti—hiribalaṁ.</p>
 <p class="viet">“Lực của sự hổ thẹn (tội lỗi) là gì? ‘Do sự thoát ly, (hành giả) hổ thẹn về ước muốn trong các dục’ là lực của sự hổ thẹn. ‘Do không sân độc, hổ thẹn về sự sân độc’ là lực của sự hổ thẹn. ‘Do nghĩ tưởng về ánh sáng, hổ thẹn về sự lờ đờ buồn ngủ’ là lực của sự hổ thẹn. ‘Do không tản mạn, hổ thẹn về sự phóng dật’ là lực của sự hổ thẹn. ‘Do xác định pháp, hổ thẹn về hoài nghi’ là lực của sự hổ thẹn. ‘Do trí, hổ thẹn về vô minh’ là lực của sự hổ thẹn. ‘Do hân hoan, hổ thẹn về sự không hứng thú’ là lực của sự hổ thẹn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự hổ thẹn ở đây không phải mặc cảm, mà là khi có pháp lành thì tự thấy pháp đối nghịch là đáng thẹn.
@@ -78,7 +78,7 @@ Sự hổ thẹn ở đây không phải mặc cảm, mà là khi có pháp làn
 <div class="kinh"><div class="kinh-head">Lực của chỉ tịnh · Pts 2.9</div><div class="kinh-body">
 <p class="pali">Samathabalanti kenaṭṭhena samathabalaṁ? Paṭhamena jhānena nīvaraṇe na kampatīti— samathabalaṁ. Dutiyena jhānena vitakkavicāre na kampatīti—samathabalaṁ. Tatiyena jhānena pītiyā na kampatīti—samathabalaṁ. Catutthena jhānena sukhadukkhe na kampatīti—samathabalaṁ.</p>
 <p class="viet">“Lực của chỉ tịnh: Lực của chỉ tịnh với ý nghĩa gì? ‘Nhờ vào sơ thiền, (hành giả) không rung động đối với các pháp ngăn che’ là lực của chỉ tịnh. ‘Nhờ vào nhị thiền, (hành giả) không rung động đối với tầm và tứ’ là lực của chỉ tịnh. ‘Nhờ vào tam thiền, (hành giả) không rung động đối với hỷ’ là lực của chỉ tịnh. ‘Nhờ vào tứ thiền, (hành giả) không rung động đối với lạc và khổ’ là lực của chỉ tịnh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi tầng [thiền](/tra-cuu/thien-jhana/) là một sức đứng vững trước yếu tố thô hơn mà nó đã vượt qua.
@@ -88,7 +88,7 @@ Mỗi tầng [thiền](/tra-cuu/thien-jhana/) là một sức đứng vững tr�
 <div class="kinh"><div class="kinh-head">Các dục như hố than · Pts 2.9</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ khīṇāsavassa bhikkhuno aṅgārakāsūpamā kāmā yathābhūtaṁ sammappaññāya sudiṭṭhā honti. Yampi khīṇāsavassa bhikkhuno aṅgārakāsūpamā kāmā yathābhūtaṁ sammappaññāya sudiṭṭhā honti, idampi khīṇāsavassa bhikkhuno balaṁ hoti, yaṁ balaṁ āgamma khīṇāsavo bhikkhu āsavānaṁ khayaṁ paṭijānāti—“khīṇā me āsavā”ti.</p>
 <p class="viet">“Hơn nữa, đối với vị tỳ khưu là bậc Lậu Tận, các dục tợ như hố than cháy đỏ được thấy rõ đúng theo thực thể nhờ vào sự nhận biết đúng đắn. Sự việc đối với vị tỳ khưu là bậc Lậu Tận, các dục tợ như hố than cháy đỏ được thấy rõ đúng theo thực thể nhờ vào sự nhận biết đúng đắn; điều này cũng là lực của vị tỳ khưu là bậc Lậu Tận. Sau khi đạt đến lực ấy, vị tỳ khưu là bậc Lậu Tận nhận biết sự đoạn tận của các lậu hoặc rằng: ‘Các lậu hoặc của ta đã cạn kiệt.’”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 SuttaCentral ghi phần này nhắc AN 10.90 và AN 8.28. Xem [lậu hoặc](/tra-cuu/lau-hoac/).
@@ -98,7 +98,7 @@ SuttaCentral ghi phần này nhắc AN 10.90 và AN 8.28. Xem [lậu hoặc](/tr
 <div class="kinh"><div class="kinh-head">Như Lai lực thứ nhất · Pts 2.9</div><div class="kinh-body">
 <p class="pali">Katamāni dasa tathāgatabalāni? Idha tathāgato ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato yathābhūtaṁ pajānāti. Yampi tathāgato ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato yathābhūtaṁ pajānāti, idampi tathāgatassa tathāgatabalaṁ hoti, yaṁ balaṁ āgamma tathāgato āsabhaṁ ṭhānaṁ paṭijānāti parisāsu sīhanādaṁ nadati, brahmacakkaṁ pavatteti.</p>
 <p class="viet">“Mười lực của đức Như Lai là gì? Ở đây, đức Như Lai nhận biết đúng theo thực thể về điều hợp lý là hợp lý và điều phi lý là phi lý. Sự việc đức Như Lai nhận biết đúng theo thực thể về điều hợp lý là hợp lý và điều phi lý là phi lý, điều này cũng là Như Lai lực của đức Như Lai. Sau khi đạt đến lực ấy, đức Như Lai công bố về tư thế tối thượng, rống lên tiếng rống sư tử ở giữa hội chúng, chuyển vận Pháp Luân tối thượng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [tiếng rống sư tử](/tra-cuu/su-tu-hong/) và [Như Lai lực](/tra-cuu/nhu-lai-luc/).

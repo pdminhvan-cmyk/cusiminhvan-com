@@ -70,7 +70,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Trước đây, tôi đã là thân quyến của Phạm Thiên, giờ đây tôi quả thật là dòng dõi Phạm Thiên. Tôi có ba Minh, là người đã được tắm rửa (hoàn toàn trong sạch), tôi có các sự tốt lành, có sự hiểu biết sâu sắc.”</p>
 <p class="viet">Đại đức trưởng lão Aṅgaṇikabhāradvāja đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Aṅgaṇikabhāradvāja.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Aṅgaṇikabhāradvāja trước thờ lửa, khổ hạnh trong rừng mà không biết đạo lộ trong sạch. Nay đạt an lạc bằng con đường an lạc, thành tựu [Tam minh](/tra-cuu/tam-minh/). Trước là thân quyến Phạm Thiên, nay mới thật là dòng dõi Phạm Thiên.
@@ -84,7 +84,7 @@ Tôn giả Aṅgaṇikabhāradvāja trước thờ lửa, khổ hạnh trong r�
 <p class="viet">Trong khi tôi đây sống như vậy, hãy nhìn xem sự tinh tấn và nỗ lực của tôi. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Paccaya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Paccaya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Paccaya xuất gia năm ngày, vào trú xá và quyết: chưa nhổ mũi tên tham ái thì không ăn, không uống, không ra ngoài, không nằm. Với tinh tấn ấy, Ngài thành tựu [Tam minh](/tra-cuu/tam-minh/).
@@ -98,7 +98,7 @@ Tôn giả Paccaya xuất gia năm ngày, vào trú xá và quyết: chưa nhổ
 <p class="viet">Quả thật, Niết Bàn đã được đấng Chánh Đẵng Giác thuyết giảng là vô cùng an lạc, không có sầu muộn, xa lìa sự luyến ái, an toàn, là nơi khổ đau bị hoại diệt.”</p>
 <p class="viet">Đại đức trưởng lão Bakkula đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bakkula.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bakkula nói ai muốn làm sau những việc cần làm trước thì mất an lạc và hối tiếc. Làm được mới nói, không làm thì đừng nói; người trí biết rõ kẻ nói mà không làm. Câu cuối tán thán [Niết-bàn](/tra-cuu/niet-ban/) không sầu muộn.
@@ -112,7 +112,7 @@ Tôn giả Bakkula nói ai muốn làm sau những việc cần làm trước th
 <p class="viet">Người có ước vọng về đời sống Sa-môn, nếu mong muốn sống an lạc, nên hài lòng với vật này vật khác (tùy thuộc vào sự phát sanh), và nên tu tập một pháp (không xao lãng).”</p>
 <p class="viet">Đại đức trưởng lão Dhaniya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Dhaniya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Dhaniya ba lần nhắc người muốn sống an lạc trong đời Sa-môn: đừng chê y áo, thức ăn của hội chúng; dùng chỗ nằm ngồi như rắn dùng hang chuột; hài lòng với cái gì có được và tu tập một pháp.
@@ -126,7 +126,7 @@ Tôn giả Dhaniya ba lần nhắc người muốn sống an lạc trong đời 
 <p class="viet">Trong khi đeo đuổi việc ẩn cư, bằng lồng ngực tôi sẽ đẩy dạt ra các loại cỏ dabba, cỏ kusa, cỏ poṭakila, cỏ usīra, cỏ muñja, và cỏ babbaja.”</p>
 <p class="viet">Đại đức trưởng lão Mātaṅgaputta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mātaṅgaputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Mātaṅgaputta nói người trẻ cứ lấy cớ quá lạnh, quá nóng, quá trễ thì cơ hội trôi qua. Ai coi nóng lạnh như cọng cỏ thì không mất an lạc; Ngài sẽ lấy ngực rẽ cỏ mà vào nơi ẩn cư.
@@ -140,7 +140,7 @@ Tôn giả Mātaṅgaputta nói người trẻ cứ lấy cớ quá lạnh, quá
 <p class="viet">Với sự khéo chiến đấu, với sự đã khéo hy sinh, với sự chiến thắng ở cuộc chiến đấu, với việc đã thực hành Phạm hạnh, chính vị này thành tựu sự an lạc.”</p>
 <p class="viet">Đại đức trưởng lão Khujjasobhita đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Khujjasobhita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Khujjasobhita được giới thiệu là vị Sa-môn lớn tuổi, giảng hay, học rộng, ở Pāṭaliputta, đứng ở cửa. Câu cuối nói nhờ khéo chiến đấu và sống Phạm hạnh, vị này thành tựu an lạc.
@@ -154,7 +154,7 @@ Tôn giả Khujjasobhita được giới thiệu là vị Sa-môn lớn tuổi, 
 <p class="viet">Nên nói năng khéo léo, nên học tập, và nên thân cận các vị Sa-môn, nên ngồi một mình ở nơi thanh vắng, và nên có sự yên lặng ở tâm.”</p>
 <p class="viet">Đại đức trưởng lão Vāraṇa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vāraṇa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vāraṇa nói kẻ hại mạng sống bị tiêu hoại cả đời này lẫn đời sau, còn người có tâm từ với mọi sinh mạng tạo nhiều phước. Nên nói khéo, học tập, gần Sa-môn, ngồi một mình nơi thanh vắng.
@@ -168,7 +168,7 @@ Tôn giả Vāraṇa nói kẻ hại mạng sống bị tiêu hoại cả đời
 <p class="viet">… họ đã trải qua, đã từ trần, đã đạt được hạnh phúc cõi trời. Mẹ và các anh em trai của tôi hoan hỷ, có được các dục theo như ước muốn.”</p>
 <p class="viet">Đại đức trưởng lão Passika đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Passika.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Passika là người duy nhất có đức tin giữa bà con không tin. Vì thương, Ngài quở trách họ; nhờ hộ độ chư tỳ khưu, khi mất họ được sanh cõi trời, mẹ và anh em đều hoan hỷ.
@@ -182,7 +182,7 @@ Tôn giả Passika là người duy nhất có đức tin giữa bà con không 
 <p class="viet">Một vị (tỳ khưu) giống như Phạm Thiên, hai vị (tỳ khưu) giống như chư Thiên, ba vị (tỳ khưu) giống như cái làng, nhiều hơn thế là náo động.”</p>
 <p class="viet">Đại đức trưởng lão Yasoja đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Yasoja.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Yasoja tả người tu tay chân như cành cây đen, gầy gò nổi gân, biết đủ cơm nước, chịu ruồi muỗi trong rừng như voi giữa trận. Rồi câu nổi tiếng: một vị như Phạm Thiên, hai vị như chư Thiên, ba vị như cái làng.
@@ -196,7 +196,7 @@ Tôn giả Yasoja tả người tu tay chân như cành cây đen, gầy gò n�
 <p class="viet">Bữa ăn của vị hiền trí được nấu từng chút từng chút ở nhà này nhà khác, tôi sẽ đi khất thực, tôi có sức mạnh của ống chân.”</p>
 <p class="viet">Đại đức trưởng lão Sāṭimattiya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sāṭimattiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sāṭimattiya nói với người thí chủ đã đổi lòng: đức tin vốn không thường còn và dao động, người ta thương hay ghét thì vị hiền trí mất gì. Ngài sẽ đi khất thực từng nhà, còn sức ống chân.
@@ -210,7 +210,7 @@ Tôn giả Sāṭimattiya nói với người thí chủ đã đổi lòng: đ�
 <p class="viet">Sau khi ra đi vì niềm tin, được xuất gia ở tuổi thanh xuân, vị mới tu, rành rẽ về điều được phép và không được phép, nên sống, không vọng tưởng.”</p>
 <p class="viet">Đại đức trưởng lão Upāli đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Upāli.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Upāli, bậc thông Luật, ba lần khuyên vị mới xuất gia khi còn trẻ: gần bạn lành có nuôi mạng trong sạch, sống trong hội chúng thì học Luật, biết rõ điều được phép và không được phép.
@@ -224,7 +224,7 @@ Tôn giả Upāli, bậc thông Luật, ba lần khuyên vị mới xuất gia k
 <p class="viet">Tất cả các dục đã được dứt bỏ, tất cả các hữu đã được phá vỡ, việc luân hồi tái sanh đã được triệt tiêu, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Uttarapāla đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Uttarapāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Uttarapāla tự nhận là người sáng suốt mà năm dục vẫn làm mình té ngã, rơi vào lãnh vực Ma Vương. Ngài đã thoát khỏi bẫy của Thần Chết, mọi dục và mọi hữu đã dứt.
@@ -238,7 +238,7 @@ Tôn giả Uttarapāla tự nhận là người sáng suốt mà năm dục vẫ
 <p class="viet">Người nào sẽ sống trong Pháp và Luật này, không xao lãng, sau khi dứt bỏ việc luân hồi tái sanh, sẽ thực hiện việc chấm dứt khổ đau.”</p>
 <p class="viet">Đại đức trưởng lão Abhibhūta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Abhibhūta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Abhibhūta nói với bà con: tái sanh lặp lại là khổ, hãy nỗ lực theo lời Phật, dẹp đạo binh Thần Chết như voi phá chòi lau. Hai câu sau trùng với lời kệ trong SN 6.14 và DN 16 (site chưa có bài).
@@ -252,7 +252,7 @@ Tôn giả Abhibhūta nói với bà con: tái sanh lặp lại là khổ, hãy 
 <p class="viet">Các sự hiện hữu đã được biết rõ là không có thực chất, bị tạo tác, bị chao đảo, luôn bị chuyển dịch. Sau khi biết được điều ấy có căn nguyên ở bản thân, là người có niệm, tôi đã tự mình chứng đắc sự tịch tịnh.”</p>
 <p class="viet">Đại đức trưởng lão Gotama đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Gotama.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Gotama (vị thứ hai mang tên này trong Thag) nhìn lại vòng luân hồi qua địa ngục, ngạ quỷ, súc sanh, người, trời, sắc và vô sắc giới. Biết các hữu không thực chất, luôn chuyển dịch, Ngài tự chứng sự tịch tịnh.
@@ -266,7 +266,7 @@ Tôn giả Gotama (vị thứ hai mang tên này trong Thag) nhìn lại vòng l
 <p class="viet">Quả thật, Niết Bàn đã được đấng Chánh Đẳng Giác thuyết giảng là vô cùng an lạc, không có sầu muộn, xa lìa sự luyến ái, an toàn, là nơi khổ đau bị hoại diệt.”</p>
 <p class="viet">Đại đức trưởng lão Hārita đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Hārita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Hārita nói ba câu kệ y hệt Thag 3.3 của Tôn giả Bakkula: làm trước điều cần làm trước, nói được thì làm được, và [Niết-bàn](/tra-cuu/niet-ban/) là an lạc tối thượng.
@@ -284,7 +284,7 @@ Tôn giả Hārita nói ba câu kệ y hệt Thag 3.3 của Tôn giả Bakkula: 
 <p class="viet">Vị Passika, và vị Yasoja, vị Sāṭimattiya và vị Upāli, vị Uttarapāla, vị Abhibhūta, vị Gotama, và vị Hārita nữa.</p>
 <p class="viet">Ở nhóm ba, vị trưởng lão Vimala đã thành tựu ở Niết Bàn. Mười sáu vị trưởng lão đã thuật lại bốn mươi tám câu kệ.”</p>
 <p class="viet">Nhóm Ba được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag3.16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag3.16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag3.16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag3.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vimala khuyên tránh bạn ác, gần bậc tối thượng; ví người tốt đi theo kẻ biếng nhác như leo khúc gỗ nhỏ giữa biển, cùng chìm. Ý này đã gặp ở Thag 2.14 và [Iti 78](/blog/iti78-kinh-hoi-tu-theo-gioi/).

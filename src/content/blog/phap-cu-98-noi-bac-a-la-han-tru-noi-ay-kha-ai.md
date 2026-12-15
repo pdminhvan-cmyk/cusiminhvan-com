@@ -35,12 +35,12 @@ Sau mùa an cư, Đức Phật cùng năm trăm Tỳ-kheo đến thăm. Trưởn
     <p class="han">在聚若野，　　平地高岸，<br/>應真所過，　　莫不蒙祐。</p>
     <p class="viet">Làng mạc hay rừng núi,<br/>Thung lũng hay đồi cao,<br/>La Hán trú chỗ nào,<br/>Đất ấy thật khả ái.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Khadiravaniyarevatattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Khadiravaniyarevatattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm La-hán 羅漢品 (T04 no210, T 0564b13).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tại tụ nhược dã, bình địa cao ngạn; ứng chân sở quá, mạc bất mông hựu.</em><br/>
 <strong>Nghĩa từ:</strong> 聚 <em>tụ</em> = xóm làng, chốn tụ cư · 野 <em>dã</em> = đồng nội, nơi hoang vắng · 平地 <em>bình địa</em> = đất bằng · 高岸 <em>cao ngạn</em> = bờ cao, gò cao · 應真 <em>ứng chân</em> = bậc A-la-hán (dịch ý "ứng cúng, chân nhân") · 所過 <em>sở quá</em> = nơi đi qua, nơi lui tới · 莫不 <em>mạc bất</em> = không đâu không, thảy đều · 蒙祐 <em>mông hựu</em> = được che chở, được phước ân.</p>
@@ -75,8 +75,8 @@ Câu chuyện hai lời tả trái ngược nhau về cùng một khu rừng là
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp98/en/sujato](https://suttacentral.net/dhp98/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Khadiravaniya Revata ở rừng keo" (bản Việt: Tích Truyện Pháp Cú, thuongchieu.net / kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Khadiravaniya Revata ở rừng keo" (bản Việt: Tích Truyện Pháp Cú, / ).
 </content>
 </invoke>

@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Tôn giả Pilindavaccha nói như vậy?", a: "Đức Phật dạy: không phải do trong lòng sân hận, mà vì Tôn giả đã sinh năm trăm đời liên tiếp trong nhà Bà-la-môn, cách gọi ấy đã thành thói quen lâu ngày." }
   - { q: "Lời cảm hứng của Ud 3.6 nói gì?", a: "Ai không man trá, không kiêu mạn, đã hết tham, không ngã sở, không mong cầu, đã trừ phẫn nộ, tự thân mát lạnh, người ấy là Bà-la-môn, là Sa-môn, là Tỳ-kheo." }
   - { q: "Ud 3.6 có kinh tương đương không?", a: "Có. Câu đầu bài kệ cũng có trong Kinh Sundarika-Bhāradvāja (Snp 3.4) trên site; ngoài ra có Udānavarga 33 và các bản Hán." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.6"
 draft: false
 index: false
 ---
@@ -63,7 +63,7 @@ Lời thưa của các Tỳ-kheo, lời hỏi của Đức Phật, lời giải 
 <p class="viet">- Này, các Tỷ-kheo, chớ có bực phiền với Tỷ-kheo Pilindavaccha. Này các Tỷ-kheo, không phải vì trong lòng có sân hận mà Vaccha thường gọi các Tỷ-kheo với danh từ bần tiện. Này các Tỷ-kheo, Tỷ-kheo Vaccha trong năm trăm năm nối tiếp nhau đã sanh trong gia đình Bà-la-môn. Danh từ bần tiện đã lâu ngay được chứa chấp trong vị ấy. Do vậy, Vaccha thường gọi Tỷ-kheo với danh từ bần tiện.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy nói lên lời cảm hứng này:</p>
 <p class="viet"><em>6. Trong ai không man trá,<br/>Không mạn, tham đoạn tận,<br/>Không ngã sở, không dục,<br/>Phẫn nộ được trừ diệt,<br/>Tự ngã thành mát lạnh<br/>Vị ấy là Phạm chí,<br/>Là Sa môn Tỷ-kheo.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

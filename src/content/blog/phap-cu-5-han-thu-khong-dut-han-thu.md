@@ -24,7 +24,7 @@ Lời thề ấy mở ra một vòng xoáy. Người vợ lẽ sinh làm mèo, v
 
 Đứa con thứ ba, thiếu phụ về nhà cha mẹ ruột ở Xá-vệ để sinh. Trên đường trở về, khi đi ngang [tịnh xá Kỳ Viên](/tra-cuu/ky-vien/), nàng thấy dạ-xoa đuổi tới, liền ôm con chạy vào tịnh xá, đặt đứa bé dưới chân [Đức Phật](/tra-cuu/duc-phat/) đang thuyết pháp, xin Ngài cứu mạng con mình. Nàng dạ-xoa bị vị thiên Sumana giữ cổng chặn lại. Đức Phật bảo [Tôn giả Ānanda](/tra-cuu/ananda/) gọi nàng vào, rồi quở trách cả hai: nếu không gặp được một vị Phật, oán thù giữa họ sẽ còn kéo dài mãi như rắn với chồn, như quạ với cú; hận thù chỉ dập tắt được bằng không-hận, chứ không bằng hận thù. Rồi Ngài nói bài kệ. Cuối thời pháp, nàng dạ-xoa chứng quả Dự lưu (Sotāpanna), mối oán lâu đời chấm dứt.
 
-*(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện nàng dạ-xoa Kāḷī (Kāḷayakkhinīvatthu); đối chiếu: [kinhphapcu.vn — Tích truyện Pháp Cú 05](https://www.kinhphapcu.vn/tich-truyen/tich-truyen-kinh-phap-cu-5-nguoi-sanh-lam-nu-da-xoa), [tipitaka.net — Story of Kalayakkhini](https://www.tipitaka.net/tipitaka/dhp/verseload.php?verse=005). Không trích nguyên văn.)*
+*(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện nàng dạ-xoa Kāḷī (Kāḷayakkhinīvatthu); đối chiếu: [ — Tích truyện Pháp Cú 05](https://www.kinhphapcu.vn/tich-truyen/tich-truyen-kinh-phap-cu-5-nguoi-sanh-lam-nu-da-xoa), [ — Story of Kalayakkhini](https://www.tipitaka.net/tipitaka/dhp/verseload.php?verse=005). Không trích nguyên văn.)*
 
 ## Lời kệ — ba lớp nguyên văn
 
@@ -35,12 +35,12 @@ Lời thề ấy mở ra một vòng xoáy. Người vợ lẽ sinh làm mèo, v
     <p class="han">慍於怨者，未甞無怨；<br/>不慍自除，是道可宗。</p>
     <p class="viet">Với hận diệt hận thù,<br/>Đời này không có được.<br/>Không hận diệt hận thù,<br/>Là định luật ngàn thu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Kāḷayakkhinīvatthu</span>) ·
-      Việt: bản dịch Hòa thượng Thích Minh Châu (<a href="https://thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich/" target="_blank" rel="noopener">thienphatgiao.org</a>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kāḷayakkhinīvatthu</span>) ·
+    Việt: bản dịch Hòa thượng Thích Minh Châu (<a href="https://thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich/" target="_blank" rel="noopener">bản gốc</a>) ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562a20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Uấn ư oán giả, vị thường vô oán; bất uấn tự trừ, thị đạo khả tông.</em><br/>
 <strong>Nghĩa từ:</strong> 慍 <em>uấn</em> = ôm giận, hờn · 於 <em>ư</em> = đối với · 怨 <em>oán</em> = oán, thù · 未 <em>vị</em> = chưa · 甞 <em>thường</em> = từng · 自 <em>tự</em> = tự nó · 除 <em>trừ</em> = tiêu trừ, dứt · 道 <em>đạo</em> = đạo, đường · 宗 <em>tông</em> = nương theo, tôn làm gốc.</p>
@@ -75,6 +75,6 @@ Trong câu chuyện, mối oán đã đi qua bốn cặp thân phận mà không
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Song Yếu: [thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich](https://thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich/)
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp5/en/sujato](https://suttacentral.net/dhp5/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng dạ-xoa Kāḷī (bản Việt HT Pháp Minh; *Tích Truyện Pháp Cú*, Thiền viện Viên Chiếu).

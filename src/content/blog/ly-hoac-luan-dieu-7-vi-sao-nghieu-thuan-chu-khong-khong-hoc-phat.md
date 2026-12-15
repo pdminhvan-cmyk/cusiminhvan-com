@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 7 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Phật đạo chí tôn chí đại, tại sao Nghiêu, Thuấn, Chu, Khổng không tu theo? Trong Thất Kinh không thấy lời lẽ nào về Phật. Ông đã say mê Kinh Thi, Kinh Thư, vui thích Kinh Lễ, Kinh Nhạc, cớ sao lại quay sang ưa chuộng Phật đạo, thích học thuật lạ? Há có thể vượt qua kinh truyền, làm đẹp thêm sự nghiệp của Thánh nhân sao? Tôi trộm nghĩ ông không nên theo.”</p>
 <p class="viet">Mâu Tử đáp: “Sách không nhất thiết phải là lời của Khổng Khâu, thuốc không nhất thiết phải là phương của Biển Thước; hợp với nghĩa thì theo, chữa lành bệnh là tốt. Quân tử thu nhận rộng rãi các điều thiện để bổ trợ cho bản thân. Tử Cống nói: ‘Thầy ta có một bậc thầy cố định nào đâu?’.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

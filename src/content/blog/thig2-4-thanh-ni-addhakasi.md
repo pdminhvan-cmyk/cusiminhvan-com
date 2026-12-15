@@ -72,7 +72,7 @@ Pāḷi kết bằng <span class="pali">"Aḍḍhakāsi therī"</span> ([thig2.4
 <p class="viet">Rồi tôi đã nhàm chán sắc đẹp, và trong khi nhàm chán tôi đã không còn luyến ái. Mong sao tôi khỏi phải trải qua việc luân hồi tái sanh lại nữa, lần này lần khác. Ba Minh đã được chứng ngộ, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Trưởng lão ni Aḍḍhakāsī đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Aḍḍhakāsī.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.4/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.4/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -360,5 +360,5 @@ Theo danh mục tương đương của SuttaCentral, MN75 có bản Hán tương
 - Bản Anh — Tỳ-kheo Sujato, *With Māgaṇḍiya*: [SuttaCentral (sujato)](https://suttacentral.net/mn75/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral — mn75 (parallels)](https://suttacentral.net/mn75)
 - Bản Hán tương đương: [MA153 - Kinh Man-nhàn-đề](/blog/ma153-kinh-man-nhan-de-man-nhan-de-kinh/) · [suttacentral.net/ma153](https://suttacentral.net/ma153)
-- Chú giải Kinh Māgaṇḍiya (Papañcasūdanī), bản Việt tham khảo: [sudhamma.net — Chú giải Kinh số 75](https://sudhamma.net/chu-giai-thai-viet/kinh-so-75-giai-thich-kinh-maga%e1%b9%87%e1%b8%8diya.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản web không đánh số trang; bài này chỉ dùng Chú giải cho phần Giải thích/Bối cảnh, không trộn vào khối trích Chánh tạng.
+- Chú giải Kinh Māgaṇḍiya (Papañcasūdanī), bản Việt tham khảo: [ — Chú giải Kinh số 75](https://sudhamma.net/chu-giai-thai-viet/kinh-so-75-giai-thich-kinh-maga%e1%b9%87%e1%b8%8diya.html) · [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản web không đánh số trang; bài này chỉ dùng Chú giải cho phần Giải thích/Bối cảnh, không trộn vào khối trích Chánh tạng.
 o khối trích Chánh tạng.

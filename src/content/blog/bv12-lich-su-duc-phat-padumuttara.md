@@ -89,7 +89,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi đã giúp cho nhiều người vượt qua, sau khi đã cắt đứt tất cả các điều nghi hoặc, vị ấy đã rực cháy như là khối lửa rồi đã Niết Bàn cùng với các vị Thinh Văn.</p>
 <p class="viet">Đức Phật, đấng Chiến Thắng Padumuttara đã Niết Bàn tại tu viện Nandā. Ngôi bảo tháp cao quý dành cho vị ấy có chiều cao mười hai do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Padumuttara là phần thứ mười.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv12/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

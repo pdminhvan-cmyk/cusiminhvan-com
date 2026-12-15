@@ -14,7 +14,7 @@ faq:
   - { q: "Thân hành niệm là gì?", a: "Pāli kāyagatā sati: niệm hướng về thân, như hơi thở, oai nghi, các phần của thân. Đây là phần đầu của Tứ niệm xứ." }
   - { q: "Bài kệ Ud 7.8 nói gì?", a: "Người luôn có niệm, niệm thân an trú liên tục, quán rằng điều gì không có thì không thuộc về tôi, sẽ không có thì sẽ không thuộc về tôi; sống tuần tự như vậy, đúng thời sẽ vượt qua ái." }
   - { q: "Ud 7.8 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T210, T212, T213 và Udānavarga 15. Chưa có bài tương đương trên site." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.8"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ, Tôn giả Mahàkaccàna ngồi không xa Thế Tôn bao nhiêu, ngồi kiết-già, lưng thẳng, với thân hành niệm khéo an trú trước mặt và trong nội tâm. Thế Tôn thấy Tôn giả Mahàkaccàna ngồi không xa bao nhiêu, ngồi kiết già, lưng thẳng, với thân hành niệm khéo an trú trước mặt trong nội tâm.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>8. Với ai thường thường niệm,<br/>Liên tục trú thân hành,<br/>"Trước không thể có được,<br/>Với tôi, nay không có,<br/>Sẽ không thể có được,<br/>Với tôi, nay sẽ không".<br/>Tiếp tục trú như vậy,<br/>Ðúng thời vượt dục ái.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

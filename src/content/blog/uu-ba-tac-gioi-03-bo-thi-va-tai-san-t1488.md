@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "ưu-bà-tắc giới", "t1488", "bố thí", "tài
 work: "Ưu-bà-tắc Giới Kinh (優婆塞戒經)"
 heroImage: "/images/posts/uu-ba-tac-gioi-03-hero-v1.webp"
 heroAlt: "Kinh Ưu-bà-tắc Giới bài 3 - chữ Hán 應作四分"
-source: "CBETA, T24, no. 1488 (Đàm-vô-sấm dịch, đời Bắc Lương) · Bản Việt: Thích Tịnh Nghiêm dịch (Kinh Tại Gia Bồ Tát Giới), trên rongmotamhon.net · Pāli DN 31: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T24, no. 1488 (Đàm-vô-sấm dịch, đời Bắc Lương) · Bản Việt: Thích Tịnh Nghiêm dịch (Kinh Tại Gia Bồ Tát Giới) · Pāli DN 31: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -18,14 +18,14 @@ index: false
 
 ## Bối cảnh
 
-Đây là bài thứ ba về T1488 (xem [bài 2](/blog/uu-ba-tac-gioi-02-sau-gioi-trong-t1488/) về sáu giới trọng). Người hỏi vẫn là trưởng giả **Thiện Sinh**, nhân vật cũng xuất hiện trong Kinh Thi-ca-la-việt (DN 31). Bản Việt là của **Thích Tịnh Nghiêm** (rongmotamhon.net).
+Đây là bài thứ ba về T1488 (xem [bài 2](/blog/uu-ba-tac-gioi-02-sau-gioi-trong-t1488/) về sáu giới trọng). Người hỏi vẫn là trưởng giả **Thiện Sinh**, nhân vật cũng xuất hiện trong Kinh Thi-ca-la-việt (DN 31). Bản Việt là của **Thích Tịnh Nghiêm**.
 
 ## Học nghề, kiếm tiền đúng pháp, chia bốn phần
 
 <div class="kinh"><div class="kinh-head">Chia tài sản làm bốn phần - T1488</div><div class="kinh-body">
 <p class="han">「若言能者，復應語言：『善男子！受優婆塞戒，先學世事，既學通達，如法求財，若得財物，應作四分：一分應供養父母、己身、妻子、眷屬，二分應作如法販博，留餘一分藏積擬用。如是四事，汝能作不？』</p>
 <p class="viet">Nếu trả lời có thể, nên bảo tiếp rằng: Thiện nam tử! Thọ giới Ưu bà tắc, trước hết phải học những kiến thức thế gian, sau khi đã thông đạt, theo đúng pháp mà làm việc kiếm tiền. Nếu có tiền của nên chia làm bốn phần: một phần dùng để nuôi sống cha mẹ, vợ con, quyến thuộc và chiùnh mình, hai phần dùng để kinh doanh, một phần còn lại để dành, nhỡ khi có việc cần dùng. Ông có thể làm được bốn việc như vậy hay không?”</p>
-<span class="kinh-cite">Hán: CBETA, T24, no. 1488, p. 1048c20–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T1488_003" target="_blank" rel="noopener">CBETA T1488_003</a>) · Bản dịch Thích Tịnh Nghiêm (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-tai-gia-bo-tat-gioi_dmtpcpcl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T24, no. 1488, p. 1048c20–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T1488_003" target="_blank" rel="noopener">CBETA T1488_003</a>) · Bản dịch Thích Tịnh Nghiêm (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-tai-gia-bo-tat-gioi_dmtpcpcl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ba bước theo đúng thứ tự trong kinh:
@@ -46,7 +46,7 @@ Ba bước theo đúng thứ tự trong kinh:
 <p class="viet">Thiện nam tử! Người không của cải, tự cho rằng mình không của cải. Điều này không đúng. Vì sao? Tất cả nước, cỏ ngoài đồng, đều là tài sản chung của mọi người. Tuy là nhà vua, chưa chắc có thể bố thí, tuy là người nghèo, chưa chắc là không thể bố thí. Vì sao? Vì người nghèo cũng có phần ăn. Ăn xong rửa bát, nước đó đáng lẽ đem bỏ, thì đem bố thí cho loài khác, cũng được phước đức. Nếu đem chút bột bố thí cho loài kiến, cũng được vô lượng phước đức. Người dù nghèo nhất trong thiên hạ, chẳng lẽ không có được chút bột? Có ai ngày ăn ba vắt cơm, mà mạng sống bị nguy ngập không? Cho nên mọi người nên đem nửa phần ăn của mình bố thí cho người xin.</p>
 <p class="viet">Thiện nam tử! Ai là người nghèo đến độ lõa lồ không có quần áo mặc? Nếu có quần áo, chẳng lẽ không thể bố thí một miếng vải nhỏ để người khác buộc vết thương, hoặc một miếng vải nhỏ chỉ độ ngón tay để làm tim đèn hay sao?</p>
 <p class="viet">Thiện nam tử! Trong thiên hạ, ai là người nghèo đến độ không có thân thể? Nếu như có thân, thấy người khác làm việc phước đức, nên đến giúp đỡ, vui mừng, tận tụy. Đây cũng gọi là người bố thí, cũng được phước đức. Phước đức do sự giúp đỡ ấy, hoặc kém hơn, hoặc bằng, hoặc có khi hơn cả người chủ động. Vì lý do này, khi thọ dụng thức ăn cúng dường của vua Ba Tư Nặc, ta chú nguyện phước đức bố thí của nhà vua và của người bần cùng bằng nhau không khác.</p>
-<span class="kinh-cite">Hán: CBETA, T24, no. 1488, p. 1056a05–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T1488_004" target="_blank" rel="noopener">CBETA T1488_004</a>) · Bản dịch Thích Tịnh Nghiêm (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-tai-gia-bo-tat-gioi_dmtppkmk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T24, no. 1488, p. 1056a05–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T1488_004" target="_blank" rel="noopener">CBETA T1488_004</a>) · Bản dịch Thích Tịnh Nghiêm (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-tai-gia-bo-tat-gioi_dmtppkmk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là đoạn rất gần với người trẻ chưa có nhiều tiền:
@@ -103,6 +103,6 @@ So hai kinh:
 
 ## Nguồn tham khảo
 
-- **Hán văn T1488:** CBETA, T24, no. 1488, 優婆塞戒經, 北涼 曇無讖譯, quyển 3-4 - <a href="https://cbetaonline.dila.edu.tw/zh/T1488_003" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1488_003</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T1488:** Thích Tịnh Nghiêm dịch, "Kinh Tại Gia Bồ Tát Giới" - <a href="https://rongmotamhon.net/xem-kinh_kinh-tai-gia-bo-tat-gioi_dmtmtdcp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
-- **Pāli DN 31:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn31/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn31</a>; bản Việt HT. Thích Minh Châu, Kinh Trường Bộ.
+- **Hán văn T1488:** CBETA, T24, no. 1488, 優婆塞戒經, 北涼 曇無讖譯, quyển 3-4 - <a href="https://cbetaonline.dila.edu.tw/zh/T1488_003" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T1488:** Thích Tịnh Nghiêm dịch, "Kinh Tại Gia Bồ Tát Giới" - <a href="https://rongmotamhon.net/xem-kinh_kinh-tai-gia-bo-tat-gioi_dmtmtdcp_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
+- **Pāli DN 31:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn31/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Trường Bộ.

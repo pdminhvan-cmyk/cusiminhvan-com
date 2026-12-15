@@ -12,7 +12,7 @@ heroAlt: "Tranh màu ấm: một vị thầy ngồi giảng pháp dưới gốc 
 faq:
   - { q: "Ja 121 khuyên kết bạn với ai?", a: "Với người ngang bằng, người tốt hơn, và cả người kém hơn mình, vì lúc bất hạnh ai cũng có thể giúp hết sức, như thần cây cỏ ống Kusa đã giúp thần cây Rucā." }
   - { q: "Vì sao Ja 129 không có số kệ trong bản Việt?", a: "Trang song ngữ của Tỳ khưu Indacanda in lời Việt Ja 129 không kèm số \"129.\" như các bài khác. Bài trên site vẫn trích nguyên văn và ghi chú chỗ này." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja121 đến ja130). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja121 đến ja130). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja121 đến ja130 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Cỏ Ống Kusa (<span class="pali">Kusanāḷivagga</span>) là phẩm thứ mười ba của Nhóm Một Kệ Ngôn, lấy tên theo chuyện đầu phẩm (Ja 121, thần cây cỏ ống Kusa). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm trong phần 32-01c. Trong bản dịch của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, đây là phẩm mở đầu tập II của Chuyện Tiền Thân Đức Phật.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Cỏ Ống Kusa trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Cỏ Ống Kusa](http://budsas.net/uni/u-kinh-tieubo5/tb5-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Cỏ Ống Kusa
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 121 · Kusanāḷijātaka</div><div class="kinh-body">
 <p class="pali">“Kare sarikkho atha vāpi seṭṭho, / Nihīnako vāpi kareyya eko; / Kareyyumete byasane uttamatthaṁ, / Yathā ahaṁ kusanāḷi rucāyan”ti.</p>
 <p class="viet">"Người ngang bằng, hoặc là người tốt hơn, nên kết bạn, và thậm chí một người kém hơn, cũng nên kết bạn. Vào lúc bất hạnh, những người ấy có thể làm hết khả năng, giống như ta, thần cây cỏ ống Kusa, đã làm cho thần cây Rucā."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja121/pli/ms" target="_blank" rel="noopener">ja121:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja121/pli/ms" target="_blank" rel="noopener">ja121:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ không chọn bạn theo thứ bậc: người ngang mình, người hơn mình, cả người kém mình đều đáng kết bạn, vì lúc hoạn nạn ai cũng có thể giúp hết sức. Hình ảnh thần cây cỏ nhỏ giúp thần cây lớn Rucā nói rằng sức giúp đỡ không đo bằng vóc dáng.
@@ -55,7 +55,7 @@ Bài kệ không chọn bạn theo thứ bậc: người ngang mình, người h
 <div class="kinh"><div class="kinh-head">Ja 122 · Dummedhajātaka</div><div class="kinh-body">
 <p class="pali">“Yasaṁ laddhāna dummedho, / anatthaṁ carati attano; / Attano ca paresañca, / hiṁsāya paṭipajjatī”ti.</p>
 <p class="viet">"Kẻ ngu muội, sau khi đạt được danh vọng, thực hành điều vô ích cho bản thân, gây ra tai họa cho bản thân và những người khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja122/pli/ms" target="_blank" rel="noopener">ja122:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja122/pli/ms" target="_blank" rel="noopener">ja122:1.1-1.4</a></span>
 </div></div>
 
 Danh vọng trong tay kẻ ngu không đem lại lợi ích mà thành tai họa cho chính nó và người khác. Cùng ý với [Pháp Cú 72](/blog/phap-cu-72-tai-tri-ke-ngu-chi-de-hai-no/): tài trí của kẻ ngu chỉ sinh ra để hại nó.
@@ -65,7 +65,7 @@ Danh vọng trong tay kẻ ngu không đem lại lợi ích mà thành tai họa
 <div class="kinh"><div class="kinh-head">Ja 123 · Naṅgalīsajātaka</div><div class="kinh-body">
 <p class="pali">“Asabbatthagāmiṁ vācaṁ, / Bālo sabbattha bhāsati; / Nāyaṁ dadhiṁ vedi na naṅgalīsaṁ, / Dadhippayaṁ maññati naṅgalīsan”ti.</p>
 <p class="viet">"Kẻ ngu si nói lời nói không áp dụng được với mọi trường hợp trong tất cả các tình huống. Nó không biết sữa đông, không biết cái cán cày, nó nghĩ rằng sữa đông và sữa là cái cán cày."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja123/pli/ms" target="_blank" rel="noopener">ja123:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja123/pli/ms" target="_blank" rel="noopener">ja123:1.1-1.4</a></span>
 </div></div>
 
 Kẻ ngu học một câu rồi dùng cho mọi chỗ, đến mức nói sữa đông và sữa giống cái cán cày. Bài kệ chê lối nói không phân biệt hoàn cảnh: lời đúng ở chỗ này có thể sai ở chỗ khác.
@@ -75,7 +75,7 @@ Kẻ ngu học một câu rồi dùng cho mọi chỗ, đến mức nói sữa �
 <div class="kinh"><div class="kinh-head">Ja 124 · Ambajātaka</div><div class="kinh-body">
 <p class="pali">“Vāyametheva puriso, / na nibbindeyya paṇḍito; / Vāyāmassa phalaṁ passa, / bhuttā ambā anītihan”ti.</p>
 <p class="viet">"Con người cần phải tinh tấn, bậc sáng suốt không nên chán nản. Ngươi hãy nhìn xem tận mắt kết quả của sự tinh tấn: các quả xoài đã được thọ dụng (một cách thừa thãi)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja124/pli/ms" target="_blank" rel="noopener">ja124:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja124/pli/ms" target="_blank" rel="noopener">ja124:1.1-1.4</a></span>
 </div></div>
 
 Một lời khuyên thẳng về [tinh tấn](/tra-cuu/tinh-tan/): đừng chán nản, kết quả của cố gắng có thể thấy tận mắt, như những quả xoài được hưởng dư dả.
@@ -85,7 +85,7 @@ Một lời khuyên thẳng về [tinh tấn](/tra-cuu/tinh-tan/): đừng chán
 <div class="kinh"><div class="kinh-head">Ja 125 · Kaṭāhakajātaka</div><div class="kinh-body">
 <p class="pali">“Bahumpi so vikattheyya, / aññaṁ janapadaṁ gato; / Anvāgantvāna dūseyya, / bhuñja bhoge kaṭāhakā”ti.</p>
 <p class="viet">"Đi đến xứ sở khác, người ấy có thể khoác lác nhiều, sau khi quay trở về, có thể gây tổn hại. Này Kaṭāhaka, chàng hãy thọ dụng những phần ăn (dành cho chàng)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja125/pli/ms" target="_blank" rel="noopener">ja125:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja125/pli/ms" target="_blank" rel="noopener">ja125:1.1-1.4</a></span>
 </div></div>
 
 Kẻ đi xa thì khoác lác, nhưng người biết gốc gác của nó có thể quay về vạch trần. Lời nhắc Kaṭāhaka hãy dùng phần của mình là lời răn kẻ khoác lác biết giới hạn.
@@ -95,7 +95,7 @@ Kẻ đi xa thì khoác lác, nhưng người biết gốc gác của nó có th
 <div class="kinh"><div class="kinh-head">Ja 126 · Asilakkhaṇajātaka</div><div class="kinh-body">
 <p class="pali">“Tadevekassa kalyāṇaṁ, / tadevekassa pāpakaṁ; / Tasmā sabbaṁ na kalyāṇaṁ, / sabbaṁ vāpi na pāpakan”ti.</p>
 <p class="viet">"Cũng y như thế đối với một người là tốt đẹp; cũng y như thế đối với một người (khác) là xấu xa. Vì thế, mọi thứ không hẳn là tốt đẹp, hoặc mọi thứ cũng không hẳn là xấu xa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja126/pli/ms" target="_blank" rel="noopener">ja126:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja126/pli/ms" target="_blank" rel="noopener">ja126:1.1-1.4</a></span>
 </div></div>
 
 Cùng một sự việc, với người này là tốt, với người kia là xấu. Bài kệ dạy đừng tuyệt đối hóa điềm tốt điềm xấu: không có gì hoàn toàn tốt hay hoàn toàn xấu cho mọi người.
@@ -105,7 +105,7 @@ Cùng một sự việc, với người này là tốt, với người kia là x
 <div class="kinh"><div class="kinh-head">Ja 127 · Kalaṇḍukajātaka</div><div class="kinh-body">
 <p class="pali">“Te desā tāni vatthūni, / ahañca vanagocaro; / Anuvicca kho taṁ gaṇheyyuṁ, / piva khīraṁ kalaṇḍukā”ti.</p>
 <p class="viet">"Các dòng dõi ấy, các nền tảng ấy (của hai người), và ta là chim sống ở rừng (ta biết điều ấy). Đương nhiên, sau khi tìm ra được, họ sẽ bắt lấy ngươi. Này Kalaṇḍuka, ngươi hãy uống sữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja127/pli/ms" target="_blank" rel="noopener">ja127:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja127/pli/ms" target="_blank" rel="noopener">ja127:1.1-1.4</a></span>
 </div></div>
 
 Con chim rừng biết rõ gốc gác của cả hai người, nên nhắc Kalaṇḍuka rằng giấu nguồn gốc thì cũng sẽ bị tìm ra. Cùng chủ đề với Ja 125: kẻ khoe khoang ở xứ lạ.
@@ -115,7 +115,7 @@ Con chim rừng biết rõ gốc gác của cả hai người, nên nhắc Kala�
 <div class="kinh"><div class="kinh-head">Ja 128 · Biḷāravatajātaka</div><div class="kinh-body">
 <p class="pali">“Yo ve dhammaṁ dhajaṁ katvā, / Nigūḷho pāpamācare; / Vissāsayitvā bhūtāni, / Biḷāraṁ nāma taṁ vatan”ti.</p>
 <p class="viet">"Kẻ nào lấy đạo đức làm vỏ bọc, giấu diếm, thực hành việc xấu xa, và đã làm cho các chúng sanh tin tưởng; sự hành trì ấy được gọi là giả dối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja128/pli/ms" target="_blank" rel="noopener">ja128:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja128/pli/ms" target="_blank" rel="noopener">ja128:1.1-1.4</a></span>
 </div></div>
 
 Lấy đạo đức làm vỏ bọc để làm việc xấu sau lưng người đã tin mình: bài kệ gọi đó là hành trì giả dối. Đây là một trong nhiều bài kệ Bổn Sanh chê kẻ tu giả, tiếp theo ở Ja 129 và Ja 138.
@@ -125,7 +125,7 @@ Lấy đạo đức làm vỏ bọc để làm việc xấu sau lưng người �
 <div class="kinh"><div class="kinh-head">Ja 129 · Aggikabhāradvājajātaka</div><div class="kinh-body">
 <p class="pali">“Nāyaṁ sikhā puññahetu, / ghāsahetu ayaṁ sikhā; / Nāguṭṭhigaṇanaṁ yāti, / alaṁ te hotu aggikā”ti.</p>
 <p class="viet">"Cái búi tóc này không do nguyên nhân phước thiện, cái búi tóc này do nguyên nhân vật thực, việc đếm ngón tay không cần nữa, đối với ngươi đã là đủ rồi, này kẻ thờ lửa!"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja129/pli/ms" target="_blank" rel="noopener">ja129:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja129/pli/ms" target="_blank" rel="noopener">ja129:1.1-1.4</a></span>
 </div></div>
 
 Búi tóc của người tu ở đây không vì phước thiện mà vì miếng ăn. Lời kệ vạch mặt kẻ mượn hình tướng tu hành để kiếm sống, cùng ý với Ja 128.
@@ -135,7 +135,7 @@ Búi tóc của người tu ở đây không vì phước thiện mà vì miến
 <div class="kinh"><div class="kinh-head">Ja 130 · Kosiyajātaka</div><div class="kinh-body">
 <p class="pali">“Yathā vācā ca bhuñjassu, / yathā bhuttañca byāhara; / Ubhayaṁ te na sameti, / vācā bhuttañca kosiye”ti.</p>
 <p class="viet">"Lời nói (khai bệnh) như thế nào, thì nàng hãy ăn như thế ấy; và vật đã ăn vào như thế nào, thì nàng hãy nói rõ (về bệnh tình) như thế ấy. Cả hai việc, lời nói và vật đã ăn vào, đều không phù hợp với nàng, này Kosiyā."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja130/pli/ms" target="_blank" rel="noopener">ja130:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja130/pli/ms" target="_blank" rel="noopener">ja130:1.1-1.4</a></span>
 </div></div>
 
 Lời nói và việc làm phải khớp nhau: khai bệnh thế nào thì ăn thế ấy. Kosiyā nói một đằng làm một nẻo, nên bài kệ khép phẩm bằng chuyện giả dối trong đời thường.

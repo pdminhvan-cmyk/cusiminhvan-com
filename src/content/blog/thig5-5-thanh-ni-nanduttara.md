@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Nanduttarā therī"</span> ([thig5.5/pli/m
 <p class="viet">Tất cả các hữu, các sự ước muốn, và các điều mong mỏi đã được trừ tuyệt. Không còn bị ràng buộc bởi tất cả các điều ràng buộc, tôi đã đạt được sự an tịnh của tâm.”</p>
 <p class="viet">Trưởng lão ni Nanduttarā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Nanduttarā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.5/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.5/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

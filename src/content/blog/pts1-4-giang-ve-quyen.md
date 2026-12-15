@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Năm quyền · Pts 1.4</div><div class="kinh-body">
 <p class="pali">“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ, paññindriyaṁ— imāni kho, bhikkhave, pañcindriyāni”.</p>
 <p class="viet">“Này các tỳ khưu, đây là năm quyền. Những gì là năm? Tín quyền, tấn quyền, niệm quyền, định quyền, tuệ quyền. Này các tỳ khưu, đây là năm quyền.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời kinh gốc được luận giải. Xem [ngũ căn](/tra-cuu/ngu-can/).
@@ -58,7 +58,7 @@ Lời kinh gốc được luận giải. Xem [ngũ căn](/tra-cuu/ngu-can/).
 <div class="kinh"><div class="kinh-head">Làm thanh tịnh tín quyền · Pts 1.4</div><div class="kinh-body">
 <p class="pali">Assaddhe puggale parivajjayato, saddhe puggale sevato bhajato payirupāsato, pasādanīye suttante paccavekkhato— imehi tīhākārehi saddhindriyaṁ visujjhati.</p>
 <p class="viet">“Đối với vị đang xa lánh các kẻ không có đức tin, đang xu hướng theo tiếp cận gần gũi những người có đức tin, đang quán xét lại các bài kinh khơi dậy đức tin; tín quyền được thanh tịnh bằng ba cách này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba cách: tránh người thiếu, gần người có, và quán xét lại. Một phương pháp rất thực tế về ảnh hưởng của bạn bè. Xem [tín (saddhā)](/tra-cuu/tin-saddha/).
@@ -68,7 +68,7 @@ Ba cách: tránh người thiếu, gần người có, và quán xét lại. M�
 <div class="kinh"><div class="kinh-head">Làm thanh tịnh tuệ quyền · Pts 1.4</div><div class="kinh-body">
 <p class="pali">Duppaññe puggale parivajjayato, paññavante puggale sevato bhajato payirupāsato, gambhīrañāṇacariyaṁ paccavekkhato— imehi tīhākārehi paññindriyaṁ visujjhati.</p>
 <p class="viet">“Đối với vị đang xa lánh các kẻ có tuệ kém, đang xu hướng theo tiếp cận gần gũi những người có tuệ, đang quán xét lại hành vi của trí thâm sâu; tuệ quyền được thanh tịnh bằng ba cách này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khuôn ba cách lặp cho cả năm quyền, cộng lại thành 15 cách.
@@ -78,7 +78,7 @@ Khuôn ba cách lặp cho cả năm quyền, cộng lại thành 15 cách.
 <div class="kinh"><div class="kinh-head">Phát triển ở Đạo và Quả · Pts 1.4</div><div class="kinh-body">
 <p class="pali">Sotāpattimaggakkhaṇe pañcindriyāni bhāviyanti;</p>
 <p class="viet">“Ở sát-na Đạo Nhập Lưu, năm quyền được phát triển”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ở sát-na Đạo, quyền đang được phát triển; ở sát-na Quả, quyền đã được phát triển tốt đẹp và tịnh lặng.
@@ -88,7 +88,7 @@ Khuôn ba cách lặp cho cả năm quyền, cộng lại thành 15 cách.
 <div class="kinh"><div class="kinh-head">Lời kinh thứ hai · Pts 1.4</div><div class="kinh-body">
 <p class="pali">Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā imesaṁ pañcannaṁ indriyānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti, na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā, brāhmaṇesu vā brāhmaṇasammatā;</p>
 <p class="viet">“Này các tỳ khưu, chính các vị Sa-môn hoặc Bà-la-môn nào không nhận biết đúng theo thực thể về sự sanh khởi, về sự biến mất, về sự khoái lạc, về sự tai hại, và về sự xuất ly của năm quyền này”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm phương diện sanh khởi, biến mất, vị ngọt, tai hại, xuất ly là khuôn quen của Tương Ưng Bộ. Xem [vị ngọt, nguy hiểm, xuất ly](/tra-cuu/assada-adinava-nissarana/).
@@ -98,7 +98,7 @@ Năm phương diện sanh khởi, biến mất, vị ngọt, tai hại, xuất l
 <div class="kinh"><div class="kinh-head">Sáu ý nghĩa · Pts 1.4</div><div class="kinh-body">
 <p class="pali">Imāni pañcindriyāni chahākārehi tenaṭṭhena daṭṭhabbāni— ādhipateyyaṭṭhena ādivisodhanaṭṭhena adhimattaṭṭhena, adhiṭṭhānaṭṭhena, pariyādānaṭṭhena, patiṭṭhāpakaṭṭhena”.</p>
 <p class="viet">“Năm quyền này nên được quan sát theo ý nghĩa ấy với sáu biểu hiện: theo ý nghĩa của pháp chủ đạo, theo ý nghĩa của việc làm trong sạch phần đầu, theo ý nghĩa vượt trội, theo ý nghĩa khẳng định, theo ý nghĩa chấm dứt, theo ý nghĩa tạo lập.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ quyền (<span class="pali">indriya</span>) được hiểu trước hết là pháp chủ đạo, làm chủ trong phạm vi của mình.

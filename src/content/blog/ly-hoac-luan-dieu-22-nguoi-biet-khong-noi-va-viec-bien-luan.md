@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 22 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Lão Tử nói: ‘Người biết không nói, người nói không biết’. Lại nói: ‘Khéo biện như nói ngọng, khéo léo như vụng về’. Quân tử hổ thẹn vì lời nói quá hành vi, giả sử Sa-môn có chí đạo, sao không ngồi đó mà hành trì? Sao lại còn bàn luận thị phi phân định cong thẳng? Tôi cho rằng, đây là kẻ tặc hại đức hạnh.”</p>
 <p class="viet">Mâu Tử đáp: “Mùa xuân tới gặp năm đói lớn, mùa thu này không ăn; tiết Hoàng chung đáng lạnh, tiết Nhuy tân lại mặc áo lông dày. Đề phòng tuy sớm nhưng không tránh khỏi ngu xuẩn. Lời Lão Tử nói là chỉ người đắc đạo vậy. Người chưa đắc đạo thì biết gì mà nói! Đại đạo một lời mà thiên hạ vui mừng, há chẳng phải đại biện sao? Lão Tử há chẳng nói: ‘Công toại thân thoái, đạo trời vậy’ đó sao.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

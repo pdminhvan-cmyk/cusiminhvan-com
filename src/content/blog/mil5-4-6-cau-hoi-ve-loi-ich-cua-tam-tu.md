@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mười một lợi ích · Mil 5.4.6 Mettābhāvanānisaṁsapañha</div><div class="kinh-body">
 <p class="pali">‘mettāya, bhikkhave, cetovimuttiyā āsevitāya bhāvitāya bahulīkatāya yānīkatāya vatthukatāya anuṭṭhitāya paricitāya susamāraddhāya ekādasānisaṁsā pāṭikaṅkhā. Katame ekādasa? Sukhaṁ supati, sukhaṁ paṭibujjhati, na pāpakaṁ supinaṁ passati, manussānaṁ piyo hoti, amanussānaṁ piyo hoti, devatā rakkhanti, nāssa aggi vā visaṁ vā satthaṁ vā kamati, tuvaṭaṁ cittaṁ samādhiyati, mukhavaṇṇo vippasīdati, asammūḷho kālaṁ karoti, uttariṁ appaṭivijjhanto brahmalokūpago hotī’ti.</p>
 <p class="viet">“Này các tỳ khưu, với từ tâm giải thoát đã được rèn luyện, được tu tập, được thực hành thường xuyên, được tạo thành phương tiện, được tạo thành nền tảng, được thiết lập, được tích lũy, được khởi đầu tốt đẹp, mười một điều lợi ích này là điều mong đợi. Mười một điều nào? (Vị ấy) ngủ an lạc, thức dậy an lạc, không nhìn thấy mộng mị xấu xa, được loài người thương mến, được phi nhân thương mến, chư Thiên hộ trì, lửa hoặc thuốc độc hoặc dao gươm không hại được vị ấy, tâm được định nhanh chóng, sắc mặt trầm tĩnh, từ trần không mê mờ, (nếu) chưa thấu triệt pháp cao hơn thì được sanh về thế giới Phạm thiên.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất: lời Phật về lợi ích của tâm từ.
@@ -60,7 +60,7 @@ Vế thứ nhất: lời Phật về lợi ích của tâm từ.
 <div class="kinh"><div class="kinh-head">Bé Sāma trúng tên · Mil 5.4.6 Mettābhāvanānisaṁsapañha</div><div class="kinh-body">
 <p class="pali">‘sāmo kumāro mettāvihārī migasaṅghena parivuto pavane vicaranto pīḷiyakkhena raññā viddho visapītena sallena tattheva mucchito patito’ti.</p>
 <p class="viet">“Bé trai Sāma, có sự an trú tâm từ, được vây quanh bởi bầy nai, trong khi đi lang thang ở khu rừng bị đức vua Piliyakkha bắn bằng mũi tên tẩm độc, đã bị bất tỉnh và ngã xuống ngay tại chỗ ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai: chuyện tiền thân, Sāma vẫn bị hại.
@@ -70,7 +70,7 @@ Vế thứ hai: chuyện tiền thân, Sāma vẫn bị hại.
 <div class="kinh"><div class="kinh-head">Giây phút xao lãng · Mil 5.4.6 Mettābhāvanānisaṁsapañha</div><div class="kinh-body">
 <p class="pali">Nete, mahārāja, guṇā puggalassa, mettābhāvanāyete guṇā, sāmo, mahārāja, kumāro ghaṭaṁ ukkhipanto tasmiṁ khaṇe mettābhāvanāya pamatto ahosi. Yasmiṁ, mahārāja, khaṇe puggalo mettaṁ samāpanno hoti, na tassa puggalassa tasmiṁ khaṇe aggi vā visaṁ vā satthaṁ vā kamati. Tassa ye keci ahitakāmā upagantvā taṁ na passanti, na tasmiṁ okāsaṁ labhanti. Nete, mahārāja, guṇā puggalassa, mettābhāvanāyete guṇā.</p>
 <p class="viet">“Tâu đại vương, các đức tính này không thuộc về cá nhân, các đức tính này do sự phát triển tâm từ. Tâu đại vương, bé trai Sāma trong khi đang nâng lên vò nước, vào giây phút ấy đã bị xao lãng về sự phát triển tâm từ. Tâu đại vương, vào giây phút nào con người thể nhập tâm từ thì vào giây phút ấy lửa hoặc thuốc độc hoặc dao gươm không hại được người ấy. Những ai có ý định không tốt đối với người ấy đi đến gần thì không nhìn thấy người ấy, không đạt được cơ hội ở nơi người ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tâm từ không phải bùa hộ mạng gắn với một người, mà là một trạng thái tâm phải đang có mặt.
@@ -80,7 +80,7 @@ Tâm từ không phải bùa hộ mạng gắn với một người, mà là m�
 <div class="kinh"><div class="kinh-head">Áo giáp lưới sắt · Mil 5.4.6 Mettābhāvanānisaṁsapañha</div><div class="kinh-body">
 <p class="pali">Idha, mahārāja, puriso saṅgāmasūro abhejjakavacajālikaṁ sannayhitvā saṅgāmaṁ otareyya, tassa sarā khittā upagantvā patanti vikiranti, na tasmiṁ okāsaṁ labhanti, neso, mahārāja, guṇo saṅgāmasūrassa, abhejjakavacajālikāyeso guṇo, yassa sarā khittā upagantvā patanti vikiranti.</p>
 <p class="viet">“Tâu đại vương, ở đây người nam, là anh hùng chiến trận, khoác lên chiếc áo giáp lưới sắt không thể xuyên thủng rồi xông vào chiến trường, những mũi tên được bắn ra hướng đến người ấy đều bị rơi xuống tung tóe, không đạt được cơ hội ở nơi người ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Công năng thuộc về áo giáp, không thuộc về người mặc.
@@ -90,7 +90,7 @@ Công năng thuộc về áo giáp, không thuộc về người mặc.
 <div class="kinh"><div class="kinh-head">Hang lớn che mưa · Mil 5.4.6 Mettābhāvanānisaṁsapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, purisaṁ sukataṁ mahāleṇamanuppaviṭṭhaṁ mahatimahāmegho abhivassanto na sakkoti temayituṁ, neso, mahārāja, guṇo purisassa, mahāleṇasseso guṇo, yaṁ mahāmegho abhivassamāno na taṁ temeti.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như cơn mưa to lớn khổng lồ đang đổ mưa không thể làm ướt con người đã đi vào trong hang lớn khéo được tạo lập. Tâu đại vương, đức tính ấy không thuộc về người ấy, đức tính ấy thuộc về cái hang lớn, khiến cơn mưa to lớn khổng lồ đang đổ mưa không thể làm ướt người ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ra khỏi hang thì mưa lại làm ướt.
@@ -100,7 +100,7 @@ Ra khỏi hang thì mưa lại làm ướt.
 <div class="kinh"><div class="kinh-head">Nên phân phát đến tất cả · Mil 5.4.6 Mettābhāvanānisaṁsapañha</div><div class="kinh-body">
 <p class="pali">“Sabbakusalaguṇāvahā, mahārāja, mettābhāvanā hitānampi ahitānampi, ye te sattā viññāṇabaddhā, sabbesaṁ mahānisaṁsā mettābhāvanā saṁvibhajitabbā”ti.</p>
 <p class="viet">“Tâu đại vương, sự phát triển tâm từ có sự vận chuyển mọi đức tính tốt đẹp đến những người tốt và luôn cả những người xấu. Sự phát triển tâm từ có lợi ích lớn lao nên được phân phát đến tất cả những chúng sanh đã gắn liền với sự nhận thức.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời kết của Nāgasena là một lời khuyến khích tu tâm từ. Xem [bốn vô lượng tâm](/tra-cuu/tu-vo-luong-tam/).

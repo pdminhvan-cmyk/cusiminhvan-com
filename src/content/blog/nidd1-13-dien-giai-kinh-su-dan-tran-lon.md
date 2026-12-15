@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh Sự Dàn Trận Lớn nói về ai?", a: "Về những người chủ trương giới và phận sự là tối thượng, nói sự trong sạch là do tự chế ngự, và về các phe tranh cãi tự cho pháp của mình là hoàn hảo." }
   - { q: "Người lìa khỏi giới và phận sự được ví như gì?", a: "Như người bị thất lạc với đoàn lữ hành khi sống xa nhà: run rẩy, tham muốn và ước nguyện sự trong sạch." }
   - { q: "Vị đã buông bỏ thì sống thế nào?", a: "Sau khi dứt bỏ tất cả giới và phận sự, không ước nguyện trong sạch hay không trong sạch, vị ấy sống không nắm bắt sự an tịnh do tà kiến." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd13"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Như người lạc đoàn lữ hành · Nidd 1.13 Mahābyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sace cuto sīlavatato hoti, Pavedhatī kamma virādhayitvā; Pajappatī patthayatī ca suddhiṁ, Satthāva hīno pavasaṁ gharamhā.</p>
 <p class="viet">"Nếu đã lìa khỏi giới và phận sự, kẻ ấy run rẩy sau khi thất bại về hành động, kẻ ấy tham muốn và ước nguyện sự trong sạch, ví như người bị thất lạc với đoàn lữ hành trong khi sống xa nhà."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ai đặt sự trong sạch vào giới và phận sự thì khi lỡ phạm sẽ hoảng sợ, như người lạc đoàn giữa đường xa.
@@ -57,7 +57,7 @@ Ai đặt sự trong sạch vào giới và phận sự thì khi lỡ phạm s�
 <div class="kinh"><div class="kinh-head">Dứt bỏ tất cả giới và phận sự · Nidd 1.13 Mahābyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sīlabbataṁ vāpi pahāya sabbaṁ, Kammañca sāvajjanavajjametaṁ; Suddhiṁ asuddhinti apatthayāno, Virato care santimanuggahāya.</p>
 <p class="viet">"Và sau khi đã dứt bỏ tất cả giới và phận sự, cùng hành động có tội hoặc không có tội ấy, trong khi không ước nguyện ‘sự trong sạch hay không trong sạch,’ đã lìa bỏ, vị ấy sống, không nắm bắt sự an tịnh (do tà kiến)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Dứt bỏ" ở đây là buông sự chấp thủ giới và phận sự như con đường thanh tịnh, không phải bỏ giới luật.
@@ -67,7 +67,7 @@ Ai đặt sự trong sạch vào giới và phận sự thì khi lỡ phạm s�
 <div class="kinh"><div class="kinh-head">Chưa xa lìa tham ái ở hữu và phi hữu · Nidd 1.13 Mahābyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Tamūpanissāya jigucchitaṁ vā, Atha vāpi diṭṭhaṁ va sutaṁ mutaṁ vā; Uddhaṁsarā suddhimanutthunanti, Avītataṇhāse bhavābhavesu.</p>
 <p class="viet">"Sau khi nương tựa vào điều đã bị chán ghét ấy (khổ hạnh), hoặc vào điều gì đã được thấy, đã được nghe, hoặc đã được cảm giác, những kẻ chủ trương luân hồi hướng thượng nói về sự trong sạch, chúng chưa xa lìa tham ái ở hữu và phi hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khổ hạnh hay điều đã thấy, đã nghe đều có thể thành chỗ nương; ai nương vào đó thì [ái](/tra-cuu/ai-tanha/) đối với [hữu](/tra-cuu/huu-bhava/) vẫn còn.
@@ -77,7 +77,7 @@ Khổ hạnh hay điều đã thấy, đã nghe đều có thể thành chỗ n�
 <div class="kinh"><div class="kinh-head">Vị không có tử và sanh · Nidd 1.13 Mahābyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Patthayamānassa hi jappitāni, Pavedhitaṁ vāpi pakappitesu; Cutūpapāto idha yassa natthi, Sa kena vedheyya kuhiṁ va jappe.</p>
 <p class="viet">"Bởi vì người, trong khi ước nguyện, có các sự tham muốn thậm chí còn có sự run sợ về các điều đã được xếp đặt. Ở đây, đối với vị nào tử và sanh là không có, vị ấy có thế run rẩy vì cái gì, có thể tham muốn về cái gì?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Run rẩy và tham muốn đi cùng nhau; với bậc đã chấm dứt tử sanh thì không còn gì để sợ, không còn gì để muốn.
@@ -87,7 +87,7 @@ Run rẩy và tham muốn đi cùng nhau; với bậc đã chấm dứt tử san
 <div class="kinh"><div class="kinh-head">Pháp của chính mình là hoàn hảo · Nidd 1.13 Mahābyūhasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sakañhi dhammaṁ paripuṇṇamāhu, Aññassa dhammaṁ pana hīnamāhu; Evampi viggayha vivādayanti, Sakaṁ sakaṁ sammutimāhu saccaṁ.</p>
 <p class="viet">"Chúng đã tuyên bố pháp của chính mình là hoàn hảo, hơn nữa, chúng đã tuyên bố pháp của người khác là thấp kém. Sau khi giữ khư khư (quan điểm của mình) như vậy, chúng tranh cãi, và đã tuyên bố quan điểm riêng của từng cá nhân là sự thật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-13.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là hình ảnh "dàn trận" của các phe [tà kiến](/tra-cuu/ta-kien/): mỗi bên tự khen pháp mình, chê pháp người.

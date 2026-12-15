@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 11 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Hoàng Đế buông vạt áo làm xiêm xướng, chế định phục sức; Cơ Tử bày ra Hồng Phạm, tướng mạo đứng đầu năm việc; Khổng Tử làm Hiếu Kinh, trang phục là khởi đầu của ba đức. Lại nói: sửa sang y quan, tôn nghiêm tầm nhìn. Nguyên Hiến tuy nghèo nhưng không rời mũ hoa; Tử Lộ gặp nạn không quên thắt dải mũ.</p>
 <p class="viet">Mâu Tử đáp: “Lão Tử nói: ‘Bậc thượng đức không hiển lộ đức, cho nên có đức; bậc hạ đức không rời bỏ đức, cho nên không có đức’. Thời Tam Hoàng, ăn thịt mặc da, ở tổ trong hang để tôn sùng chất phác; há lại cần đến mũ chương phủ, áo lông cừu cong để trang sức sao? Thế nhưng người thời đó được khen là có đức, thuần hậu, thành thực và vô vi.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

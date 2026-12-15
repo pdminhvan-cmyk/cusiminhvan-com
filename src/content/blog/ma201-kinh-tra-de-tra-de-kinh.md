@@ -329,4 +329,4 @@ Bản **Chú giải** của Trung A-hàm (Hán) hiện **chưa có trong kho tư
 - Nguyên văn Hán: [Trung A-hàm 201 — SuttaCentral (Taishō T26)](https://suttacentral.net/ma201/lzh/taisho)
 - Bản Việt: [HT. Thích Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma201/vi/tue_sy)
 - Song tạng (Pāḷi): [MN38 - Đại Kinh Đoạn Tận Ái](/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/)
-- Chú giải Pāḷi (tham khảo — bài này không trích nội dung Chú giải): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải Pāḷi (tham khảo — bài này không trích nội dung Chú giải): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

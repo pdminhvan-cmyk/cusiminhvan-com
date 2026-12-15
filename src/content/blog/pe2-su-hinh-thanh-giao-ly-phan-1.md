@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn loại Kinh chính trong Sự Hình Thành Giáo Lý là gì?", a: "Kinh liên quan đến phiền não, liên quan đến huân tập (thiện nghiệp đưa đến quả tốt), liên quan đến thấu triệt, và liên quan đến bậc Vô Học." }
   - { q: "Ba hạng người theo khả năng hiểu là ai?", a: "Người hiểu nhanh (ugghaṭitaññū), người hiểu chậm (vipañcitaññū) và người cần được dẫn dắt (neyya); khi chứng Nhập Lưu họ lần lượt là Nhất Chủng, Gia Gia, Tối Đa Bảy Lần." }
   - { q: "Mười lực Như Lai liên quan gì đến giáo lý?", a: "Sách nói đứng vững ở mười lực, đức Như Lai chỉ bảo giáo lý theo năm loại: liên quan đến phiền não, huân tập, nhận thức, tu tập và bậc Vô Học." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe2"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bốn loại Kinh căn bản · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ sāsanappaṭṭhānaṁ? Saṅkilesabhāgiyaṁ suttaṁ, vāsanābhāgiyaṁ suttaṁ, nibbedhabhāgiyaṁ suttaṁ, asekkhabhāgiyaṁ suttaṁ, saṅkilesabhāgiyañca vāsanābhāgiyañca, saṅkilesabhāgiyañca nibbedhabhāgiyañca, saṅkilesabhāgiyañca nibbedhabhāgiyañca asekkhabhāgiyañca, vāsanābhāgiyañca nibbedhabhāgiyañca.</p>
 <p class="viet">"Ở đấy, sự hình thành giáo lý là gì? 1. Kinh liên quan đến phiền não, 2. Kinh liên quan đến huân tập, 3. Kinh liên quan đến thấu triệt, 4. Kinh liên quan đến bậc Vô Học"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn loại này và các tổ hợp của chúng (5-8) là tám loại Kinh đầu tiên; danh mục còn tiếp với chỉ thị, kết quả, cách thức, sự hứng thú, sự bất lợi, sự thoát ra, v.v.
@@ -56,7 +56,7 @@ Bốn loại này và các tổ hợp của chúng (5-8) là tám loại Kinh đ
 <div class="kinh"><div class="kinh-head">Kinh liên quan đến phiền não · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ saṅkilesabhāgiyaṁ suttaṁ? Kāmandhā jālasañchannā, Taṇhāchadanachāditā; Pamattabandhunā baddhā, Macchāva kumināmukhe; Jarāmaraṇamanventi, Vaccho khīrapakova mātaraṁ. Pañcime, bhikkhave, nīvaraṇā.</p>
 <p class="viet">"Ở đấy, Kinh liên quan đến phiền não là Kinh nào? … “Bị mù quáng bởi dục vọng, bị bao trùm bởi tấm lưới, bị che đậy bởi tấm choàng tham ái, bị trói buộc bởi sự trói buộc của xao lãng, tựa như những con cá ở nơi cửa miệng của tấm lưới, chúng đi theo sau già và chết, tựa như con bê bú sữa đi theo sau bò mẹ.” … “Này các tỳ khưu, đây là năm pháp che lấp.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/): tham ái che phủ chúng sanh như lưới che cá. Năm triền cái cũng thuộc loại kinh nói về phiền não.
@@ -66,7 +66,7 @@ Câu kệ thuộc [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/): tham ái che ph
 <div class="kinh"><div class="kinh-head">Kinh liên quan đến huân tập · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ vāsanābhāgiyaṁ suttaṁ? Manopubbaṅgamā dhammā, manoseṭṭhā manomayā; Manasā ce pasannena, bhāsati vā karoti vā; Tato naṁ sukhamanveti, chāyāva anapāyinī.</p>
 <p class="viet">"Ở đấy, Kinh liên quan đến huân tập là Kinh nào? … Các pháp (sở hữu tâm) có tâm là sự dẫn đầu, có tâm là chủ đạo, được tạo ra bởi tâm. Nếu (người nào) nói hay làm với tâm trong sạch, do điều ấy hạnh phúc đi theo người ấy, ví như bóng có sự không lìa khỏi (hình)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 2](/blog/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien/) là ví dụ của kinh "huân tập": việc thiện làm với tâm trong sạch đem lại an vui về sau.
@@ -76,7 +76,7 @@ Câu kệ thuộc [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/): tham ái che ph
 <div class="kinh"><div class="kinh-head">Kinh liên quan đến thấu triệt · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ nibbedhabhāgiyaṁ suttaṁ? Uddhaṁ adho sabbadhi vippamutto, Ayaṁ ahasmīti anānupassī; Evaṁ vimutto udatāri oghaṁ, Atiṇṇapubbaṁ apunabbhavāya.</p>
 <p class="viet">"Ở đấy, Kinh liên quan đến thấu triệt là Kinh nào? … “Bên trên, bên dưới, khắp mọi nơi, vị đã được giải thoát không có sự suy xét rằng: ‘Tôi là cái này.’ Vị được giải thoát như vậy đã vượt lên dòng lũ trước đây chưa vượt qua, ngõ hầu không còn hiện hữu lại nữa.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Ud 7.1](/blog/ud7-1-kinh-lakundakabhaddiya-thu-nhat/), nói về sự thấu triệt vô ngã đưa đến vượt dòng lũ.
@@ -86,7 +86,7 @@ Câu kệ thuộc [Ud 7.1](/blog/ud7-1-kinh-lakundakabhaddiya-thu-nhat/), nói v
 <div class="kinh"><div class="kinh-head">Kinh liên quan đến bậc Vô Học · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ asekkhabhāgiyaṁ suttaṁ? “Yassa selūpamaṁ cittaṁ, ṭhitaṁ nānupakampati; Virattaṁ rajanīyesu, kopaneyye na kuppati; Yassevaṁ bhāvitaṁ cittaṁ, kuto taṁ dukkhamessatī”ti.</p>
 <p class="viet">"Ở đấy, Kinh liên quan đến bậc Vô Học là Kinh nào? … “Tâm của người nào giống như tảng đá, đứng yên, không rung động, không luyến ái ở các vật đáng bị luyến ái, không bị bực tức đối với việc đáng bị bực tức, tâm của người nào được tu tập như vậy, do đâu khổ đau sẽ đến với người ấy?”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc [Ud 4.4](/blog/ud4-4-kinh-da-xoa-danh/), mô tả tâm bậc [A-la-hán](/tra-cuu/a-la-han/) không lay động; sách kèm câu chuyện Tôn giả Sāriputta bị vu cáo.
@@ -96,7 +96,7 @@ Câu kệ thuộc [Ud 4.4](/blog/ud4-4-kinh-da-xoa-danh/), mô tả tâm bậc [
 <div class="kinh"><div class="kinh-head">Phiền não và huân tập: mưa rơi vào vật che đậy · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Channamativassati, vivaṭaṁ nātivassati; Tasmā channaṁ vivaretha, evaṁ taṁ nātivassati. Channamativassatīti saṅkileso. Vivaṭaṁ nātivassatīti vāsanā.</p>
 <p class="viet">"Mưa rơi nhiều ở vật đã được che đậy, mưa không rơi nhiều ở vật đã được mở ra. Vì thế, hãy mở ra vật đã được che đậy, như vậy mưa không rơi nhiều ở vật ấy. … “Mưa rơi nhiều ở vật đã được che đậy” là phiền não. “Mưa không rơi nhiều ở vật đã được mở ra” là huân tập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ thuộc Ud 5.5; bản Việt chú: che giấu lỗi thì tiếp tục phạm, bày tỏ lỗi thì không phạm nữa. Một câu kệ chứa cả hai loại.
@@ -106,7 +106,7 @@ Câu kệ thuộc Ud 5.5; bản Việt chú: che giấu lỗi thì tiếp tục 
 <div class="kinh"><div class="kinh-head">Ba hạng Nhập Lưu theo căn tánh · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Ugghaṭitaññū ekabījī hoti, vipañcitaññū kolaṅkolo hoti, neyyo sattakkhattuparamo hoti. Idaṁ nibbedhabhāgiyaṁ suttaṁ.</p>
 <p class="viet">"Người hiểu nhanh là Nhất Chủng, người hiểu chậm là Gia Gia, người cần-được-dẫn-dắt là Tối Đa Bảy Lần. Đây là Kinh liên quan đến thấu triệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách xếp các hạng Thánh theo khả năng hiểu và độ sắc bén của các quyền: ba hạng Nhập Lưu, một [Nhất lai](/tra-cuu/nhat-lai/), năm hạng [Bất lai](/tra-cuu/bat-lai/) (chín hạng Hữu Học), rồi chín hạng A-la-hán.
@@ -116,7 +116,7 @@ Sách xếp các hạng Thánh theo khả năng hiểu và độ sắc bén củ
 <div class="kinh"><div class="kinh-head">Mười lực và năm loại giáo lý · Pe 2 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Imesu dasasu balesu ṭhito tathāgato pañcavidhaṁ sāsanaṁ deseti saṅkilesabhāgiyaṁ vāsanābhāgiyaṁ dassanabhāgiyaṁ bhāvanābhāgiyaṁ asekkhabhāgiyaṁ. Tattha yo taṇhāsaṅkileso, imassa alobho nissaraṇaṁ. Yo diṭṭhisaṅkileso, imassa amoho nissaraṇaṁ. Yo duccaritasaṅkileso, imassa tīṇi kusalāni nissaraṇaṁ.</p>
 <p class="viet">"Đứng vững ở mười lực này, đức Như Lai chỉ bảo Giáo Lý theo năm loại: liên quan đến phiền não, liên quan đến huân tập, liên quan đến nhận thức, liên quan đến tu tập, liên quan đến bậc Vô Học. … Ở đấy, vô tham là sự thoát ra của ô nhiễm tham ái, vô si là sự thoát ra của ô nhiễm tà kiến, ba thiện hạnh là sự thoát ra của ô nhiễm uế hạnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Mười lực Như Lai](/tra-cuu/nhu-lai-luc/) được trình bày ngay trước đoạn này, bắt đầu từ trí biết sự kiện và phi sự kiện. Ba loại ô nhiễm (tham ái, tà kiến, uế hạnh) có ba lối thoát tương ứng.

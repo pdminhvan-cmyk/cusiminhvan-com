@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bảo tọa sư tử · Tha-ap 13 Sīhāsanadāyaka</div><div class="kinh-body">
 <p class="pali">Pasannacitto sumano, / sīhāsanamakāsahaṁ; / Sīhāsanaṁ karitvāna, / pādapīṭhamakāsahaṁ.</p>
 <p class="viet">"Với tâm tịnh tín, với ý vui mừng, tôi đã thực hiện bảo tọa sư tử. Sau khi làm xong bảo tọa sư tử, tôi đã thực hiện ghế kê chân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap13/pli/ms" target="_blank" rel="noopener">tha-ap13:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap13/pli/ms" target="_blank" rel="noopener">tha-ap13:2</a></span>
 </div></div>
 
 Đức Phật Siddhattha đã Niết Bàn, nhưng Giáo Pháp vẫn được nhiều người hiểu biết. Chỗ ngồi được làm cho một vị Phật không còn hiện diện; ký sự xem đó vẫn là việc cúng dường đến Ngài.
@@ -71,7 +71,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Một cây cột trụ · Tha-ap 14 Ekatthambhika</div><div class="kinh-body">
 <p class="pali">Ekatthambhaṁ mamaṁ detha, / ahaṁ dassāmi satthuno; / Āharissāmahaṁ thambhaṁ, / appossukkā bhavantu te.</p>
 <p class="viet">"“Xin các vị hãy giao cho tôi, tôi sẽ dâng đến bậc Đạo Sư một cây cột trụ. Tôi sẽ mang cây cột trụ đến, các vị không phải bận tâm.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap14/pli/ms" target="_blank" rel="noopener">tha-ap14:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap14/pli/ms" target="_blank" rel="noopener">tha-ap14:5</a></span>
 </div></div>
 
 Các cư sĩ muốn dựng hội trường mà thiếu một cây cột. Người tìm thấy họ trong rừng nhận lấy phần việc còn thiếu. Một việc nhỏ làm đúng lúc hoàn tất cả một công trình chung.
@@ -81,7 +81,7 @@ Các cư sĩ muốn dựng hội trường mà thiếu một cây cột. Ngườ
 <div class="kinh"><div class="kinh-head">Nanda: được Phật thúc đẩy xuất gia · Tha-ap 15 Nanda</div><div class="kinh-body">
 <p class="pali">Dve sampattī anubhotvā, / kusalamūlehi codito; / Gotamassa bhagavato, / kaniṭṭho tvaṁ bhavissasi. // Rāgaratto sukhasīlo, / kāmesu gedhamāyuto; / Buddhena codito santo, / tadā tvaṁ pabbajissasi.</p>
 <p class="viet">"Được thúc đẩy bởi các nhân tố trong sạch, sau khi thọ hưởng hai sự thành tựu (trời và người), ngươi sẽ trở thành người em trai của đức Thế Tôn Gotama. … Là người say mê ái dục, thiên về khoái lạc, bám víu vào sự tham đắm trong các dục, khi ấy bị thúc đẩy bởi đức Phật, ngươi sẽ xuất gia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap15/pli/ms" target="_blank" rel="noopener">tha-ap15:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap15/pli/ms" target="_blank" rel="noopener">tha-ap15:3-4</a></span>
 </div></div>
 
 Tôn giả Nanda dâng tấm vải lanh lên đức Phật Padumuttara và được thọ ký có màu da vàng chói. Lời thọ ký không giấu điểm yếu của Ngài: say mê ái dục, phải "bị thúc đẩy bởi đức Phật" mới xuất gia. [Tham](/tra-cuu/tham/) không ngăn được việc chứng quả về sau.
@@ -91,7 +91,7 @@ Tôn giả Nanda dâng tấm vải lanh lên đức Phật Padumuttara và đư�
 <div class="kinh"><div class="kinh-head">Cullapanthaka: bị đuổi ở cổng tu viện · Tha-ap 16 Cullapanthaka</div><div class="kinh-body">
 <p class="pali">Dandhā mayhaṁ gatī āsi, / paribhūto pure ahuṁ; / Bhātā ca maṁ paṇāmesi, / gaccha dāni sakaṁ gharaṁ.</p>
 <p class="viet">"Bản chất của tôi đã là đần độn, trước đây tôi đã bị khi dễ. Và người anh trai đã xua đuổi tôi rằng: “Bây giờ ngươi hãy đi về nhà của mình đi.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap16/pli/ms" target="_blank" rel="noopener">tha-ap16:14</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap16/pli/ms" target="_blank" rel="noopener">tha-ap16:14</a></span>
 </div></div>
 
 Người anh là Tôn giả Mahāpanthaka. Ký sự tự kể không che giấu: bốn tháng không thuộc nổi một bài kệ (theo chú giải), bị chê là đần, bị đuổi.
@@ -101,7 +101,7 @@ Người anh là Tôn giả Mahāpanthaka. Ký sự tự kể không che giấu:
 <div class="kinh"><div class="kinh-head">Miếng giẻ chùi chân và đóa sen hồng · Tha-ap 16 Cullapanthaka</div><div class="kinh-body">
 <p class="pali">Bhagavā tattha āgacchi, / sīsaṁ mayhaṁ parāmasi; / Bāhāya maṁ gahetvāna, / saṅghārāmaṁ pavesayi. // Anukampāya me satthā, / adāsi pādapuñchaniṁ; / Evaṁ suddhaṁ adhiṭṭhehi, / ekamantamadhiṭṭhahaṁ. // Hatthehi tamahaṁ gayha, / sariṁ kokanadaṁ ahaṁ; / Tattha cittaṁ vimucci me, / arahattaṁ apāpuṇiṁ.</p>
 <p class="viet">"Đức Thế Tôn đã đi đến nơi ấy. Ngài đã xoa đầu tôi. Sau khi nắm lấy cánh tay của tôi, Ngài đã dẫn tôi đi vào tu viện dành cho Hội Chúng. … Với lòng thương tưởng, bậc Đạo Sư đã đưa cho tôi miếng giẻ chùi chân (và nói rằng): “Ngươi hãy chú nguyện cho được trong sạch như vầy theo một hướng đã được xác định đúng đắn.” … Sau khi cầm lấy vật ấy bằng hai tay, tôi đã nhớ lại đóa sen hồng. Tại nơi ấy tâm của tôi đã được giải thoát, tôi đã đạt được phẩm vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap16/pli/ms" target="_blank" rel="noopener">tha-ap16:16-18</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap16/pli/ms" target="_blank" rel="noopener">tha-ap16:16-18</a></span>
 </div></div>
 
 Ký sự nối hai đầu câu chuyện: đóa sen hồng dâng lên đức Phật Padumuttara và miếng giẻ trong tay đức Phật Gotama. Người bị xem là đần nhất chứng [A-la-hán](/tra-cuu/a-la-han/) nhờ một vật tầm thường nhất. Chú giải Pháp Cú kể chi tiết hơn (miếng vải trắng bị tay làm dơ), ký sự chỉ giữ ý chính.
@@ -111,7 +111,7 @@ Ký sự nối hai đầu câu chuyện: đóa sen hồng dâng lên đức Ph�
 <div class="kinh"><div class="kinh-head">Piḷindivaccha: được mọi loài quý mến · Tha-ap 17 Piḷindivaccha</div><div class="kinh-body">
 <p class="pali">Na maṁ mittā amittā vā, / hiṁsanti sabbapāṇino; / Sabbesampi piyo homi, / puññakammassidaṁ phalaṁ.</p>
 <p class="viet">"Tất cả sanh linh, là bạn hay không phải là bạn, đều không hãm hại tôi. Thậm chí tôi được tất cả yêu quý; điều này là quả báu của nghiệp phước thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap17/pli/ms" target="_blank" rel="noopener">tha-ap17:9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap17/pli/ms" target="_blank" rel="noopener">tha-ap17:9</a></span>
 </div></div>
 
 Thời đức Phật Sumedha đã Niết Bàn, Ngài cúng dường bảo tháp và mời các bậc lậu tận đến dâng trai phạn. Tôn giả Piḷindivaccha về sau được biết là vị được chư Thiên quý mến; ký sự cũng kết bằng câu "tôi đã được chư Thiên yêu quý".
@@ -121,7 +121,7 @@ Thời đức Phật Sumedha đã Niết Bàn, Ngài cúng dường bảo tháp 
 <div class="kinh"><div class="kinh-head">Rāhula: những tấm gương · Tha-ap 18 Rāhula</div><div class="kinh-body">
 <p class="pali">Soṇṇamayā rūpimayā, / atho veḷuriyāmayā; / Nibbattissanti pāsādā, / ye keci manaso piyā.</p>
 <p class="viet">"Có các tấm gương làm bằng vàng, làm bằng bạc, và làm bằng ngọc bích. Từ tấm gương sẽ hiện ra bất cứ những gì được yêu thích ở trong tâm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap18/pli/ms" target="_blank" rel="noopener">tha-ap18:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap18/pli/ms" target="_blank" rel="noopener">tha-ap18:5</a></span>
 </div></div>
 
 Tiền thân của [Tôn giả Rāhula](/tra-cuu/rahula/) lắp đặt gương soi ở lâu đài bảy tầng của đức Phật Padumuttara, và lời thọ ký hứa những tấm gương ở cõi trời. Bản Pāḷi Mahāsaṅgīti ở kệ này lại nói về các lâu đài (xem mục chỗ khác nhau).
@@ -131,7 +131,7 @@ Tiền thân của [Tôn giả Rāhula](/tra-cuu/rahula/) lắp đặt gương s
 <div class="kinh"><div class="kinh-head">Như chim kikī giữ trứng · Tha-ap 18 Rāhula</div><div class="kinh-body">
 <p class="pali">Kikīva aṇḍaṁ rakkheyya, / cāmarī viya vāladhiṁ; / Nipako sīlasampanno, / evaṁ rakkhiṁ mahāmuni.</p>
 <p class="viet">"Bạch đấng Đại Hiền Triết, giống như loài chim kikī bảo vệ trứng, giống như loài bò mộng bảo vệ cái đuôi, con là người cẩn trọng, được tròn đủ về giới, con đã hộ trì như vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap18/pli/ms" target="_blank" rel="noopener">tha-ap18:16</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap18/pli/ms" target="_blank" rel="noopener">tha-ap18:16</a></span>
 </div></div>
 
 Tôn giả Rāhula được biết là vị đứng đầu về ham học. Ký sự chọn một nét khác: sự cẩn trọng trong [giữ giới](/tra-cuu/tri-gioi/), như loài vật giữ thứ quý nhất của mình.
@@ -141,7 +141,7 @@ Tôn giả Rāhula được biết là vị đứng đầu về ham học. Ký s
 <div class="kinh"><div class="kinh-head">Raṭṭhapāla: của cải như bãi nước bọt · Tha-ap 20 Raṭṭhapāla</div><div class="kinh-body">
 <p class="pali">Uṭṭhāya abhinikkhamma, / jahitā bhogasampadā; / Kheḷapiṇḍeva bhogamhi, / pemaṁ mayhaṁ na vijjati.</p>
 <p class="viet">"Tôi đã vươn dậy, đã ra đi, đã từ bỏ sự thành đạt về của cải. Của cải ví như bãi nước bọt, sự yêu thương đối với của cải không được tìm thấy ở nơi tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap20/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap20/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap20/pli/ms" target="_blank" rel="noopener">tha-ap20:13</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap20/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap20/pli/ms" target="_blank" rel="noopener">tha-ap20:13</a></span>
 </div></div>
 
 Người từng dâng voi báu và xây năm mươi bốn ngàn lâu đài đời cuối sinh vào gia tộc giàu có, rồi bỏ tất cả. [Tôn giả Raṭṭhapāla](/tra-cuu/ratthapala/) là vị đã tuyệt thực để được cha mẹ cho xuất gia (MN 82).
@@ -151,7 +151,7 @@ Người từng dâng voi báu và xây năm mươi bốn ngàn lâu đài đờ
 <div class="kinh"><div class="kinh-head">Sopāka: một ngày tu tưởng vô thường · Tha-ap 21 Sopāka</div><div class="kinh-body">
 <p class="pali">‘Aniccā vata saṅkhārā, / uppādavayadhammino; / Uppajjitvā nirujjhanti, / tesaṁ vūpasamo sukho’.</p>
 <p class="viet">"“Quả vậy, các pháp hữu vi là vô thường, có pháp sanh và diệt, sau khi sanh lên chúng hoại diệt, sự tịnh lặng của chúng là an lạc.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap21/pli/ms" target="_blank" rel="noopener">tha-ap21:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap21/pli/ms" target="_blank" rel="noopener">tha-ap21:4</a></span>
 </div></div>
 
 Đây là bài kệ quen thuộc mà Thiên chủ Sakka nói khi đức Phật nhập diệt (DN 16). Trong ký sự, đức Phật Siddhattha nói kệ này cho người dọn hang trên núi. Người ấy tu tưởng [vô thường](/tra-cuu/vo-thuong/) một ngày rồi mệnh chung; đời cuối, Ngài chứng A-la-hán lúc bảy tuổi.
@@ -161,7 +161,7 @@ Người từng dâng voi báu và xây năm mươi bốn ngàn lâu đài đờ
 <div class="kinh"><div class="kinh-head">Sumaṅgala: rừng có cọp · Tha-ap 22 Sumaṅgala</div><div class="kinh-body">
 <p class="pali">Araññavanamoggayha, / kānanaṁ byagghasevitaṁ; / Padhānaṁ padahitvāna, / kilesā jhāpitā mayā.</p>
 <p class="viet">"Sau khi đã đi sâu vào trong khu vườn cây, khu rừng thưa, khu rừng rậm được lai vãng bởi loài cọp, và sau khi đã ra sức nỗ lực, các phiền não đã được thiêu đốt bởi tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap22/pli/ms" target="_blank" rel="noopener">tha-ap22:15</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap22/pli/ms" target="_blank" rel="noopener">tha-ap22:15</a></span>
 </div></div>
 
 Người chuẩn bị lễ vật cho các Bà-la-môn lại gặp đức Phật Piyadassī đi qua và thỉnh Ngài vào nhà. Đời cuối, việc dâng cúng dẫn đến [tinh tấn](/tra-cuu/tinh-tan/) nơi rừng sâu.
@@ -186,5 +186,5 @@ Phẩm này cho thấy ký sự không chỉ kể chuyện vinh quang. Nanda đ�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap13](https://suttacentral.net/tha-ap13/vi/indacanda), [tha-ap14](https://suttacentral.net/tha-ap14/vi/indacanda), [tha-ap15](https://suttacentral.net/tha-ap15/vi/indacanda), [tha-ap16](https://suttacentral.net/tha-ap16/vi/indacanda), [tha-ap17](https://suttacentral.net/tha-ap17/vi/indacanda), [tha-ap18](https://suttacentral.net/tha-ap18/vi/indacanda), [tha-ap19](https://suttacentral.net/tha-ap19/vi/indacanda), [tha-ap20](https://suttacentral.net/tha-ap20/vi/indacanda), [tha-ap21](https://suttacentral.net/tha-ap21/vi/indacanda), [tha-ap22](https://suttacentral.net/tha-ap22/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap13](https://suttacentral.net/tha-ap13/vi/indacanda), [tha-ap14](https://suttacentral.net/tha-ap14/vi/indacanda), [tha-ap15](https://suttacentral.net/tha-ap15/vi/indacanda), [tha-ap16](https://suttacentral.net/tha-ap16/vi/indacanda), [tha-ap17](https://suttacentral.net/tha-ap17/vi/indacanda), [tha-ap18](https://suttacentral.net/tha-ap18/vi/indacanda), [tha-ap19](https://suttacentral.net/tha-ap19/vi/indacanda), [tha-ap20](https://suttacentral.net/tha-ap20/vi/indacanda), [tha-ap21](https://suttacentral.net/tha-ap21/vi/indacanda), [tha-ap22](https://suttacentral.net/tha-ap22/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap13](https://suttacentral.net/tha-ap13/pli/ms), [tha-ap14](https://suttacentral.net/tha-ap14/pli/ms), [tha-ap15](https://suttacentral.net/tha-ap15/pli/ms), [tha-ap16](https://suttacentral.net/tha-ap16/pli/ms), [tha-ap17](https://suttacentral.net/tha-ap17/pli/ms), [tha-ap18](https://suttacentral.net/tha-ap18/pli/ms), [tha-ap19](https://suttacentral.net/tha-ap19/pli/ms), [tha-ap20](https://suttacentral.net/tha-ap20/pli/ms), [tha-ap21](https://suttacentral.net/tha-ap21/pli/ms), [tha-ap22](https://suttacentral.net/tha-ap22/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.3.2 Sabbasattahitapharaṇapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘tathāgato sabbasattānaṁ ahitamapanetvā hitamupadahatī’ti. Puna ca bhaṇatha aggikkhandhūpame dhammapariyāye bhaññamāne ‘saṭṭhimattānaṁ bhikkhūnaṁ uṇhaṁ lohitaṁ mukhato uggatan’ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Đức Như Lai xua đi điều bất lợi và đem lại điều lợi ích cho tất cả chúng sanh.’ Và thêm nữa, ngài còn nói rằng: ‘Trong khi bài Pháp Ví Dụ Về Đống Lửađang được thuyết giảng, máu nóng đã trào ra từ miệng của các tỳ khưu có số lượng sáu mươi vị.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đặt danh hiệu “đem lợi ích cho tất cả” cạnh một sự kiện có người bị hại.
@@ -60,7 +60,7 @@ Vua đặt danh hiệu “đem lợi ích cho tất cả” cạnh một sự ki
 <div class="kinh"><div class="kinh-head">Do việc làm của chính các vị ấy · Mil 5.3.2 Sabbasattahitapharaṇapañha</div><div class="kinh-body">
 <p class="pali">“Tathāgato, mahārāja, sabbasattānaṁ ahitamapanetvā hitamupadahati, aggikkhandhūpame dhammapariyāye bhaññamāne saṭṭhimattānaṁ bhikkhūnaṁ uṇhaṁ lohitaṁ mukhato uggataṁ, tañca pana na tathāgatassa katena, tesaṁyeva attano katenā”ti.</p>
 <p class="viet">“Tuy nhiên, điều ấy không phải do việc đã làm của đức Như Lai, mà do việc đã làm của bản thân chính các vị ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời ngắn đặt trách nhiệm về phía người nghe.
@@ -70,7 +70,7 @@ Câu trả lời ngắn đặt trách nhiệm về phía người nghe.
 <div class="kinh"><div class="kinh-head">Con rắn trong gò mối · Mil 5.3.2 Sabbasattahitapharaṇapañha</div><div class="kinh-body">
 <p class="pali">“Tena hi, bhante nāgasena, tathāgatasseva katena tesaṁ uṇhaṁ lohitaṁ mukhato uggataṁ, tathāgatoyeva tattha adhikāro tesaṁ nāsanāya, yathā nāma, bhante nāgasena, ahi vammikaṁ paviseyya, athaññataro paṁsukāmo puriso vammikaṁ bhinditvā paṁsuṁ hareyya, tassa paṁsuharaṇena vammikassa susiraṁ pidaheyya, atha tattheva so assāsaṁ alabhamāno mareyya, nanu so, bhante, ahi tassa purisassa katena maraṇappatto”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, giống như câu chuyện con rắn đi vào hang mối, rồi có người đàn ông nọ cần dùng đất nên phá vỡ gò mối rồi đem đất đi. Do việc đem đất đi của người ấy làm lấp lại các lỗ hổng của gò mối. Và con rắn, ở ngay tại chỗ ấy, trong khi không đạt được hơi thở vào nên bị chết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua phản bác: người đào đất vô tình vẫn là nguyên nhân cái chết của con rắn.
@@ -80,7 +80,7 @@ Vua phản bác: người đào đất vô tình vẫn là nguyên nhân cái ch
 <div class="kinh"><div class="kinh-head">Rung cây xoài · Mil 5.3.2 Sabbasattahitapharaṇapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, purisassa ambaṁ vā jambuṁ vā madhukaṁ vā cālayamānassa yāni tattha phalāni sārāni daḷhabandhanāni, tāni tattheva accutāni tiṭṭhanti, yāni tattha phalāni pūtivaṇṭamūlāni dubbalabandhanāni, tāni patanti;</p>
 <p class="viet">“Tâu đại vương, giống như người đàn ông trong lúc làm lay động cây xoài, cây mận, hoặc cây cam thảo, thì ở nơi ấy những trái nào có phẩm chất, có sự gắn bó chắc chắn, thì còn tồn tại ở chính nơi ấy không bị tổn hại; trái lại, ở nơi ấy những trái nào có cuống hay cọng bị thối rữa thì rơi xuống.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một cơn rung, trái chắc còn lại, trái cuống thối rơi.
@@ -90,7 +90,7 @@ Cùng một cơn rung, trái chắc còn lại, trái cuống thối rơi.
 <div class="kinh"><div class="kinh-head">Người thợ đẽo gỗ · Mil 5.3.2 Sabbasattahitapharaṇapañha</div><div class="kinh-body">
 <p class="pali">“Api nu kho, mahārāja, tacchako rukkhaṁ tacchanto ujukaṁ parisuddhaṁ karotī”ti? “Na hi, bhante, vajjanīyaṁ apanetvā tacchako rukkhaṁ ujukaṁ parisuddhaṁ karotī”ti.</p>
 <p class="viet">“Tâu đại vương, phải chăng người thợ đẽo gỗ trong khi bảo vệ khúc cây thì làm cho ngay thẳng và hoàn toàn trơn tru? … Thưa ngài, không đúng. Người thợ đẽo gỗ sau khi bỏ đi chỗ hư hỏng rồi mới làm cho khúc cây ngay thẳng và hoàn toàn trơn tru.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Muốn khúc gỗ thẳng thì phải bỏ phần hư; muốn giác ngộ người có khả năng thì không thể chỉ lo giữ hội chúng.
@@ -100,7 +100,7 @@ Muốn khúc gỗ thẳng thì phải bỏ phần hư; muốn giác ngộ ngư�
 <div class="kinh"><div class="kinh-head">Thuốc bất tử · Mil 5.3.2 Sabbasattahitapharaṇapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, puriso sabbajanassa amataṁ dadeyya, te taṁ amataṁ asitvā arogā dīghāyukā sabbītito parimucceyyuṁ, athaññataro puriso durupacārena taṁ asitvā maraṇaṁ pāpuṇeyya, api nu kho so, mahārāja, amatadāyako puriso tatonidānaṁ kiñci apuññaṁ āpajjeyyā”ti?</p>
 <p class="viet">“Tâu đại vương, giống như người ban bố thuốc bất tử cho tất cả dân chúng, những người ấy sau khi ăn vào thuốc bất tử trở thành vô bệnh, sống lâu, có thể thoát khỏi tất cả các tai họa. Rồi có người nam khác sau khi ăn vào thuốc ấy theo cách hành xử ẩu tả có thể gánh lấy cái chết. Tâu đại vương, phải chăng người cho thuốc bất tử do nguyên cớ ấy có thể đạt đến tội lỗi nào đó?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người cho thuốc không có lỗi khi người dùng sai cách.
@@ -110,7 +110,7 @@ Người cho thuốc không có lỗi khi người dùng sai cách.
 <div class="kinh"><div class="kinh-head">Món quà Giáo Pháp Bất Tử · Mil 5.3.2 Sabbasattahitapharaṇapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, tathāgato dasasahassiyā lokadhātuyā devamanussānaṁ amataṁ dhammadānaṁ deti, ye te sattā bhabbā, te dhammāmatena bujjhanti. Ye pana te sattā abhabbā, te dhammāmatena haññanti patanti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế đức Như Lai ban bố món quà Giáo Pháp là sự Bất Tử đến cho chư Thiên và nhân loại ở mười ngàn thế giới. Những chúng sanh nào có khả năng thì được giác ngộ nhờ vào Giáo Pháp Bất Tử, trái lại những chúng sanh nào không có khả năng thì chúng bị chết, bị rơi xuống bởi vì Giáo Pháp Bất Tử.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pháp là thuốc bất tử; người không có khả năng tiếp nhận thì bị hại do chính cách tiếp nhận của mình.

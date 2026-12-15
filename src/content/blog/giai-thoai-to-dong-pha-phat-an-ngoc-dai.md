@@ -94,4 +94,4 @@ Một giai thoại truyền khẩu khác, cũng không thấy trong sách sử: 
 ## Nguồn tham khảo
 
 - Phổ Tế (biên), *Ngũ đăng hội nguyên*, q.16, CBETA X80n1565 (kiểm 28/11/2026 qua CBETA Online và API CBETA).
-- Bản kể giai thoại bát phong: Trung Đài Thế Giới (ctworld.org.tw). Chỉ để đối chiếu lời kể, không phải sử liệu.
+- Bản kể giai thoại bát phong: Trung Đài Thế Giới. Chỉ để đối chiếu lời kể, không phải sử liệu.

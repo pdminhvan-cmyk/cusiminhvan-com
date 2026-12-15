@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Con lừa nằm bất cứ nơi đâu · Mil 7.2.1 Gadrabhaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, gadrabho nāma saṅkārakūṭepi catukkepi siṅghāṭakepi gāmadvārepi thusarāsimhipi yattha katthaci sayati, na sayanabahulo hoti; evameva kho, mahārāja, yoginā yogāvacarena tiṇasanthārepi paṇṇasanthārepi kaṭṭhamañcakepi chamāyapi yattha katthaci cammakhaṇḍaṁ pattharitvā yattha katthaci sayitabbaṁ, na sayanabahulena bhavitabbaṁ. Idaṁ, mahārāja, gadrabhassa ekaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như loài lừa nằm ở bất cứ nơi đâu: ở đỉnh đống rác, ở ngã tư đường, ở giao lộ, ở cổng làng, ở đống trấu, và không nằm nhiều. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập có thể nằm sau khi đã trải xuống mảnh da ở bất cứ nơi đâu: ở tấm trải bằng cỏ, ở tấm trải bằng lá, ở chiếc giường nhỏ bằng cây gỗ, ở nền đất, không nên nằm nhiều. Tâu đại vương, điều này là một tính chất của con vật có tiếng kêu ghê rợn (loài lừa) nên được hành trì. Tâu đại vương, điều này cũng đã được đức Thế Tôn, vị Trời vượt trội các vị Trời, nói đến:”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bài học về sự dễ nuôi và ít ngủ, gần với hạnh [đầu-đà](/tra-cuu/dau-da/).
@@ -60,7 +60,7 @@ Bài học về sự dễ nuôi và ít ngủ, gần với hạnh [đầu-đà](
 <div class="kinh"><div class="kinh-head">Kệ của Trưởng lão Sāriputta · Mil 7.2.1 Gadrabhaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Pallaṅkena nisinnassa, jaṇṇuke nābhivassati; Alaṁ phāsuvihārāya, pahitattassa bhikkhuno’”ti.</p>
 <p class="viet">“Đối với vị đang ngồi với thế kiết già, trời mưa còn chưa làm ướt đầu gối, vậy là quá đủ cho sự an trú thoải mái của vị tỳ khưu có bản tánh cương quyết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Sāriputta](/tra-cuu/sariputta/) nói: chỗ ngồi kiết già không bị mưa ướt đầu gối là đủ cho vị tỳ khưu cương quyết.
@@ -70,7 +70,7 @@ Bài học về sự dễ nuôi và ít ngủ, gần với hạnh [đầu-đà](
 <div class="kinh"><div class="kinh-head">Gà trống nghỉ đúng thời · Mil 7.2.2 Kukkuṭaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kukkuṭo kālena samayena paṭisallīyati; evameva kho, mahārāja, yoginā yogāvacarena kālena samayeneva cetiyaṅgaṇaṁ sammajjitvā pānīyaṁ paribhojanīyaṁ upaṭṭhapetvā sarīraṁ paṭijaggitvā nahāyitvā cetiyaṁ vanditvā vuḍḍhānaṁ bhikkhūnaṁ dassanāya gantvā kālena samayena suññāgāraṁ pavisitabbaṁ. Idaṁ, mahārāja, kukkuṭassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như loài gà trống đi nghỉ ngơi đúng lúc đúng thời. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên quét dọn sân của bảo tháp đúng lúc đúng thời, rồi nên cung cấp nước uống nước rửa, nên chăm sóc cơ thể, nên tắm rửa, nên đảnh lễ bảo tháp, nên đi đến thăm viếng các tỳ khưu trưởng thượng, rồi nên đi vào nơi trống vắng đúng lúc đúng thời. Tâu đại vương, điều này là tính chất thứ nhất của loài gà trống nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.2.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.2.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tính chất đầu tiên của gà trống: làm mọi việc đúng lúc, từ quét sân tháp đến chăm sóc thân.
@@ -80,7 +80,7 @@ Tính chất đầu tiên của gà trống: làm mọi việc đúng lúc, từ
 <div class="kinh"><div class="kinh-head">Con rùa sống trong nước · Mil 7.2.6 Kummaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kummo udakacaro udakeyeva vāsaṁ kappeti; evameva kho, mahārāja, yoginā yogāvacarena sabbapāṇabhūtapuggalānaṁ hitānukampinā mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena sabbāvantaṁ lokaṁ pharitvā viharitabbaṁ. Idaṁ, mahārāja, kummassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như loài rùa là loài sống ở nước, sắp xếp chỗ trú ngụ ở ngay trong nước. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên lan tỏa toàn thể thế gian với tâm ý bao la, vĩ đại, không đo lường được, không thù oán, không hãm hại, đồng hành với từ ái, có lòng thương tưởng đến sự lợi ích của tất cả các cá nhân có mạng sống và đang hiện hữu, rồi an trú. Tâu đại vương, điều này là tính chất thứ nhất của loài rùa nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nước của rùa là [tâm từ](/tra-cuu/tu-metta/): hành giả nên an trú trong đó như rùa ở trong nước.
@@ -90,7 +90,7 @@ Nước của rùa là [tâm từ](/tra-cuu/tu-metta/): hành giả nên an trú
 <div class="kinh"><div class="kinh-head">Con quạ dè dặt · Mil 7.2.9 Vāyasaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, vāyaso āsaṅkitaparisaṅkito yattappayatto carati; evameva kho, mahārāja, yoginā yogāvacarena āsaṅkitaparisaṅkitena yattapayattena upaṭṭhitāya satiyā saṁvutehi indriyehi caritabbaṁ. Idaṁ, mahārāja, vāyasassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như loài quạ đi lang thang, dè dặt và e ngại, cẩn thận và đề phòng. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên đi lại, dè dặt và e ngại, cẩn thận và đề phòng, với niệm được thiết lập, với các giác quan được thu thúc. Tâu đại vương, điều này là tính chất thứ nhất của loài quạ nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự cẩn trọng của quạ được chuyển thành [chánh niệm](/tra-cuu/chanh-niem/) và [hộ trì các căn](/tra-cuu/ho-tri-cac-can/).
@@ -100,7 +100,7 @@ Sự cẩn trọng của quạ được chuyển thành [chánh niệm](/tra-cuu
 <div class="kinh"><div class="kinh-head">Con khỉ chọn chỗ trú · Mil 7.2.10 Makkaṭaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, makkaṭo vāsamupagacchanto tathārūpe okāse mahatimahārukkhe pavivitte sabbaṭṭhakasākhe bhīruttāṇe vāsamupagacchati; evameva kho, mahārāja, yoginā yogāvacarena lajjiṁ pesalaṁ sīlavantaṁ kalyāṇadhammaṁ bahussutaṁ dhammadharaṁ vinayadharaṁ piyaṁ garubhāvanīyaṁ vattāraṁ vacanakkhamaṁ ovādakaṁ viññāpakaṁ sandassakaṁ samādapakaṁ samuttejakaṁ sampahaṁsakaṁ evarūpaṁ kalyāṇamittaṁ ācariyaṁ nissāya viharitabbaṁ. Idaṁ, mahārāja, makkaṭassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như loài khỉ, trong khi đi đến chỗ trú, thì đi đến chỗ trú ở khoảng trống có hình thức như thế: là ở thân cây to lớn vĩ đại, được tách biệt, có cành lá ở mọi nơi, là chốn nương nhờ cho kẻ bị sợ hãi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khỉ chọn cây lớn có cành lá khắp nơi; hành giả nên chọn nương tựa nơi bậc thầy đáng tin cậy.

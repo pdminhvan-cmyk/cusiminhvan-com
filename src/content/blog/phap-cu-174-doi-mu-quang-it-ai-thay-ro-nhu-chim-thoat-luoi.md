@@ -39,12 +39,12 @@ Cô ôm giỏ tơ trở về nhà. Người cha đang ngồi ngủ gục bên kh
     <p class="han">世俗無眼，莫見道真；<br/>如少見明，當養善意。<br/>如鴈將群，避羅高翔；<br/>明人導世，度脫邪眾。</p>
     <p class="viet">Đời này thật mù quáng,<br/>Ít kẻ thấy rõ ràng.<br/>Như chim thoát khỏi lưới,<br/>Rất ít đi thiên giới.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Pesakāradhītāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pesakāradhītāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210, T 0566b01).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thế tục vô nhãn, mạc kiến đạo chân; như thiểu kiến minh, đương dưỡng thiện ý. Như nhạn tương quần, tị la cao tường; minh nhân đạo thế, độ thoát tà chúng.</em><br/>
 <strong>Nghĩa từ:</strong> 世俗 <em>thế tục</em> = người đời, cõi tục · 無眼 <em>vô nhãn</em> = không có mắt (tuệ nhãn) · 莫見 <em>mạc kiến</em> = chẳng thấy · 道真 <em>đạo chân</em> = chân lý của đạo · 少見明 <em>thiểu kiến minh</em> = ít người thấy được ánh sáng · 鴈 <em>nhạn</em> = chim nhạn, ngỗng trời · 避羅 <em>tị la</em> = tránh lưới (羅 = lưới bẫy chim) · 高翔 <em>cao tường</em> = bay cao · 明人 <em>minh nhân</em> = người sáng trí · 度脫 <em>độ thoát</em> = cứu độ, giải thoát · 邪眾 <em>tà chúng</em> = đám người mê lầm.</p>
@@ -75,6 +75,6 @@ Cả câu chuyện là phép thử cho bài kệ. Giữa một hội chúng "mù
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp174/en/sujato](https://suttacentral.net/dhp174/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Con gái người thợ dệt" (Pesakāradhītāvatthu); bản Việt tham khảo kinhphapcu.vn, phatgiao.org.vn, thuvienhoasen.org.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Con gái người thợ dệt" (Pesakāradhītāvatthu); bản Việt tham khảo .

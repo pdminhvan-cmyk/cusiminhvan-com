@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Bị cắn bởi những con ruồi, bởi những con muỗi trong khu rừng, ở trảng cây rộng lớn, tựa như con voi luôn dẫn đầu trong chiến trận, vị có niệm nên chịu đựng tại nơi ấy.”</p>
 <p class="viet">Đại đức trưởng lão Gabbharatīriya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Gabbharatīriya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.31/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.31/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.31/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.31/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.31/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.31/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Gabbharatīriya nói về muỗi, ruồi trong rừng: hãy chịu đựng với chánh niệm như con voi đi đầu trận. Kham nhẫn được trình bày như một việc của chiến binh.
@@ -80,7 +80,7 @@ Tôn giả Gabbharatīriya nói về muỗi, ruồi trong rừng: hãy chịu đ
 <p class="viet">“Tôi sẽ đánh đổi trạng thái đang già lấy sự không già, trạng thái đang bị đốt nóng lấy sự tịch diệt, sự an tịnh tối thượng, sự an toàn vô thượng khỏi các ràng buộc.”</p>
 <p class="viet">Đại đức trưởng lão Suppiya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Suppiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.32/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.32/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.32/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.32/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.32/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.32/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Suppiya muốn đổi cái đang già lấy cái không già, cái đang nóng bỏng lấy sự tịch diệt, an ổn vô thượng khỏi các ràng buộc. Đây là một cách nói về [Niết-bàn](/tra-cuu/niet-ban/).
@@ -92,7 +92,7 @@ Tôn giả Suppiya muốn đổi cái đang già lấy cái không già, cái đ
 <p class="viet">“Cũng giống như (bậc cha mẹ) tầm cầu sự tốt lành cho đứa con trai yêu quý độc nhất, tương tự như thế nên là người tốt lành đối với tất cả sinh mạng ở khắp mọi nơi.”</p>
 <p class="viet">Đại đức trưởng lão Sopāka đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sopāka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.33/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.33/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.33/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.33/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.33/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.33/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sopāka nói câu kệ từ bi: như cha mẹ mong điều tốt cho đứa con trai duy nhất, hãy tốt lành với mọi sinh mạng. Hình ảnh này gần với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/).
@@ -104,7 +104,7 @@ Tôn giả Sopāka nói câu kệ từ bi: như cha mẹ mong điều tốt cho 
 <p class="viet">“Những người nữ ấy tốt nhất là không bao giờ ở gần, do biết như vậy, từ ngôi làng tôi đã đi đến khu rừng, từ đó tôi đã đi vào căn nhà. Từ nơi ấy, Posiya tôi đã đứng dậy và bỏ đi, không nói năng.”</p>
 <p class="viet">Đại đức trưởng lão Posiya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Posiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.34/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.34/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.34/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.34/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.34/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.34/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Posiya kể việc rời làng vào rừng, rồi khi về nhà thì đứng dậy bỏ đi không nói năng, biết rằng không nên ở gần những người nữ ấy.
@@ -116,7 +116,7 @@ Tôn giả Posiya kể việc rời làng vào rừng, rồi khi về nhà thì 
 <p class="viet">“Người tầm cầu an lạc, trong khi thực hành điều ấy, nhận được sự an lạc và đạt được tiếng tăm; danh vọng tăng trưởng cho người tu tập Thánh Đạo tám chi phần, con đường trực chỉ đưa đến sự chứng đạt về Bất Tử.”</p>
 <p class="viet">Đại đức trưởng lão Sāmaññakāni đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sāmaññakāni.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.35/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.35/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.35/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.35/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sāmaññakāni nói người tìm an lạc sẽ được an lạc và danh tiếng khi tu tập [Bát chánh đạo](/tra-cuu/bat-chanh-dao/), con đường thẳng đến Bất Tử.
@@ -128,7 +128,7 @@ Tôn giả Sāmaññakāni nói người tìm an lạc sẽ được an lạc v�
 <p class="viet">“Điều đã được nghe là tốt đẹp, điều đã thực hành là tốt đẹp, cuộc sống không nhà luôn luôn là tốt đẹp, việc học hỏi về ý nghĩa, hành động cung kính, điều ấy là đời sống Sa-môn của vị không sở hữu vật gì.”</p>
 <p class="viet">Đại đức trưởng lão Kumāputta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kumāputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.36/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.36/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.36/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.36/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kumāputta liệt kê những điều tốt đẹp: nghe, thực hành, sống không nhà, học nghĩa, cung kính. Đó là đời sống Sa-môn của người không sở hữu gì.
@@ -140,7 +140,7 @@ Tôn giả Kumāputta liệt kê những điều tốt đẹp: nghe, thực hàn
 <p class="viet">“Bọn họ đi đến nhiều xứ sở khác nhau, trong khi du hành không kiềm chế bản thân, và chúng lơ là thiền định, vậy thì việc du hành các quốc độ sẽ làm được việc gì? Vì thế, nên dẹp bỏ điều chướng ngại, nên tham thiền, không vọng tưởng.”</p>
 <p class="viet">Đại đức trưởng lão đồng hành với trưởng lão Kumāputta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của vị trưởng lão đồng hành với vị Kumāputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.37/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.37/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.37/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.37/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vị trưởng lão đồng hành với Tôn giả Kumāputta (tên bài Pāḷi: Kumāputtasahāyaka) nói về những người du hành khắp xứ mà không chế ngự mình, bỏ thiền định; du hành như vậy để làm gì.
@@ -152,7 +152,7 @@ Vị trưởng lão đồng hành với Tôn giả Kumāputta (tên bài Pāḷi
 <p class="viet">“Người đã dựng đứng dòng sông Sarabhū bằng thần thông là vị Gavampati, không bị vướng bận, không còn dục vọng. Chư Thiên cúi chào vị ấy, bậc hiền trí vĩ đại đã vượt lên trên năm điều bám víu, đã đi đến bờ kia của hiện hữu.”</p>
 <p class="viet">Đại đức trưởng lão Gavampati đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Gavampati.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.38/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.38/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.38/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.38/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.38/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.38/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là lời ca ngợi Tôn giả Gavampati, người đã chặn dòng sông Sarabhū bằng thần thông; chư Thiên cúi chào Ngài vì đã vượt mọi bám víu, đến bờ kia của hiện hữu.
@@ -164,7 +164,7 @@ Vị trưởng lão đồng hành với Tôn giả Kumāputta (tên bài Pāḷi
 <p class="viet">“Tựa như bị chém bởi thanh gươm, tựa như đang bị thiêu đốt ở đỉnh đầu, vị tỳ khưu sống đời du sĩ, có niệm, nhằm dứt bỏ sự luyến ái ở các dục.”</p>
 <p class="viet">Đại đức trưởng lão Tissa đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Tissa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.39/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.39/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.39/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.39/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.39/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.39/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Tissa: như bị gươm chém, như lửa cháy trên đầu, vị tỳ khưu sống với chánh niệm để dứt bỏ ái dục. Hình ảnh lửa trên đầu chỉ sự gấp gáp của việc tu.
@@ -178,7 +178,7 @@ Tôn giả Tissa: như bị gươm chém, như lửa cháy trên đầu, vị t�
 <p class="viet">Kệ ngôn của trưởng lão Vaḍḍhamāna.</p>
 <p class="viet">Phẩm thứ tư.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Gabbharatīriya, vị Suppiya, vị Sopāka và luôn cả vị Posiya nữa, vị Sāmaññakāni, vị Kumāputta, vị đồng hành với Kumāputta, vị Gavampati, trưởng lão Tissa, vị Vaḍḍhamāna có danh tiếng lớn lao.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.40/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.40/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.40/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.40/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.40/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.40/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Vaḍḍhamāna gần như trùng câu của Tôn giả Tissa, chỉ đổi đối tượng: dứt bỏ luyến ái ở hiện hữu. Sau đó là bài tóm lược phẩm thứ tư.

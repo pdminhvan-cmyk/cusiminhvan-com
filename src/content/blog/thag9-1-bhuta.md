@@ -77,7 +77,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Bhūta.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị trưởng lão Bhūta đã được thấy như vậy, một mình, như sừng của loài tê giác; ở nhóm chín cũng chỉ có chín câu kệ này.”</p>
 <p class="viet">Nhóm Chín được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag9.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag9.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag9.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag9.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag9.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag9.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn câu đầu nói về nội tâm: biết toàn diện khổ của già và chết; trừ tuyệt tham ái mang lại khổ đau; thấy bằng tuệ đạo lộ tám chi, tức [Bát chánh đạo](/tra-cuu/bat-chanh-dao/); tu tập vị thế không sầu muộn, không bị tạo tác, an tịnh, tức [Niết-bàn](/tra-cuu/niet-ban/). Mỗi câu đều kết bằng điệp khúc: không còn tìm thấy sự thích thú nào tối thắng hơn điều ấy.

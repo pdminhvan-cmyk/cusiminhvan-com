@@ -59,7 +59,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lọng chồng trên bảo tháp · Tha-ap 143 Atichattiya</div><div class="kinh-body">
 <p class="pali">“Parinibbute bhagavati, / atthadassīnaruttame; / Chattātichattaṁ kāretvā, / thūpamhi abhiropayiṁ. // Kālena kālamāgantvā, / namassiṁ lokanāyakaṁ; / Pupphacchadanaṁ katvāna, / chattamhi abhiropayiṁ.</p>
 <p class="viet">"Khi đức Thế Tôn, bậc Tối Thượng Nhân Atthadassī viên tịch đã Niết Bàn, tôi đã cho thực hiện chiếc lọng che ở thượng tầng và đã dâng lên ở ngôi bảo tháp. … Tôi đã nhiều lần đi đến và đã lễ bái ngôi bảo tháp của bậc Đạo Sư. Tôi đã thực hiện mái che bằng bông hoa và tôi đã đặt ở phía trên chiếc lọng che."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap143/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap143/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap143/pli/ms" target="_blank" rel="noopener">tha-ap143:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap143/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap143/pli/ms" target="_blank" rel="noopener">tha-ap143:1-2</a></span>
 </div></div>
 
 Pāḷi "chattātichattaṁ" là lọng chồng lên lọng, kiểu lọng nhiều tầng trên đỉnh tháp. Tên ký sự và tên phẩm (Chattavagga) đều lấy từ chiếc lọng này.
@@ -69,7 +69,7 @@ Pāḷi "chattātichattaṁ" là lọng chồng lên lọng, kiểu lọng nhi�
 <div class="kinh"><div class="kinh-head">Ôi đức Phật! Ôi Giáo Pháp! · Tha-ap 144 Thambhāropaka</div><div class="kinh-body">
 <p class="pali">“Nibbute lokanāthamhi, / dhammadassīnarāsabhe; / Āropesiṁ dhajatthambhaṁ, / buddhaseṭṭhassa cetiye. // Nisseṇiṁ māpayitvāna, / thūpaseṭṭhaṁ samāruhiṁ; / Jātipupphaṁ gahetvāna, / thūpamhi abhiropayiṁ. // Aho buddhā aho dhammā, / aho no satthu sampadā; / Duggatiṁ nābhijānāmi, / thūpapūjāyidaṁ phalaṁ.</p>
 <p class="viet">"Khi đấng Bảo Hộ Thế Gian, bậc Nhân Ngưu Dhammadassī đã Niết Bàn, tôi đã dựng lên cột cờ ở ngôi bảo tháp của đức Phật tối thượng. … Ôi đức Phật! Ôi Giáo Pháp! Ôi sự thành tựu của bậc Đạo Sư của chúng ta! Tôi không còn biết đến khổ cảnh; điều này là quả báu của việc cúng dường ngôi bảo tháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap144/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap144/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap144/pli/ms" target="_blank" rel="noopener">tha-ap144:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap144/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap144/pli/ms" target="_blank" rel="noopener">tha-ap144:1-3</a></span>
 </div></div>
 
 Giữa hai câu, người kể còn bắc cầu thang trèo lên bảo tháp dâng hoa nhài. Pāḷi "Aho buddhā aho dhammā, aho no satthu sampadā" là câu cảm thán lặp lại ở nhiều ký sự khác của Apadāna.
@@ -79,7 +79,7 @@ Giữa hai câu, người kể còn bắc cầu thang trèo lên bảo tháp dâ
 <div class="kinh"><div class="kinh-head">Viền rào bằng ngọc trai · Tha-ap 145 Vedikāraka</div><div class="kinh-body">
 <p class="pali">“Nibbute lokanāthamhi, / piyadassīnaruttame; / Pasannacitto sumano, / muttāvedimakāsahaṁ. // Maṇīhi parivāretvā, / akāsiṁ vedimuttamaṁ; / Vedikāya mahaṁ katvā, / tattha kālaṅkato ahaṁ. // Yaṁ yaṁ yonupapajjāmi, / devattaṁ atha mānusaṁ; / Maṇī dhārenti ākāse, / puññakammassidaṁ phalaṁ.</p>
 <p class="viet">"Khi đấng Bảo Hộ Thế Gian bậc Tối Thượng Nhân Piyadassī đã Niết Bàn, với tâm tịnh tín, với ý vui mừng, tôi đã thực hiện viền rào bằng ngọc trai. … Nơi chốn nào tôi đi tái sanh dầu là bản thể Thiên nhân hay nhân loại, có các người cầm giữ những viên ngọc ma-ni ở trên không trung; điều này là quả báu của nghiệp phước thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap145/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap145/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap145/pli/ms" target="_blank" rel="noopener">tha-ap145:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap145/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap145/pli/ms" target="_blank" rel="noopener">tha-ap145:1-3</a></span>
 </div></div>
 
 Lối quả báu tương ứng quen thuộc: làm rào có ngọc ma-ni thì đời đời có người cầm ngọc ma-ni trên không; tên đời vua về sau là Maṇippabhā ("ánh sáng ngọc ma-ni").
@@ -89,7 +89,7 @@ Lối quả báu tương ứng quen thuộc: làm rào có ngọc ma-ni thì đ�
 <div class="kinh"><div class="kinh-head">Trát vôi rào cội Bồ Đề · Tha-ap 148 Anulepadāyaka</div><div class="kinh-body">
 <p class="pali">“Anomadassīmunino, / bodhivedimakāsahaṁ; / Sudhāya piṇḍaṁ datvāna, / pāṇikammaṁ akāsahaṁ. // Disvā taṁ sukataṁ kammaṁ, / anomadassī naruttamo; / Bhikkhusaṅghe ṭhito satthā, / imaṁ gāthaṁ abhāsatha. // ‘Iminā sudhakammena, / cetanāpaṇidhīhi ca; / Sampattiṁ anubhotvāna, / dukkhassantaṁ karissati’.</p>
 <p class="viet">"Tôi đã thực hiện vòng rào chắn ở cội Bồ Đề của bậc Hiền Trí Anomadassī. Tôi đã dâng cúng khối vôi bột và đã làm công việc tô trét. … “Do việc làm về vôi bột này và do các nguyện lực của tác ý, (người này) sẽ thọ hưởng sự thành đạt và sẽ chấm dứt khổ đau.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap148/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap148/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap148/pli/ms" target="_blank" rel="noopener">tha-ap148:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap148/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap148/pli/ms" target="_blank" rel="noopener">tha-ap148:1-3</a></span>
 </div></div>
 
 Đức Phật Anomadassī thấy "hành động đã được thực hiện khéo léo" và nói lời thọ ký giữa Hội Chúng. Pāḷi "pāṇikammaṁ" là việc làm bằng tay, công việc của người thợ.
@@ -99,7 +99,7 @@ Lối quả báu tương ứng quen thuộc: làm rào có ngọc ma-ni thì đ�
 <div class="kinh"><div class="kinh-head">Cuốc xẻng san bằng con đường · Tha-ap 149 Maggadāyaka</div><div class="kinh-body">
 <p class="pali">Kudāla piṭakamādāya, / samaṁ katvāna taṁ pathaṁ; / Satthāraṁ abhivādetvā, / sakaṁ cittaṁ pasādayiṁ.</p>
 <p class="viet">"Tôi đã cầm lấy cuốc xẻng và cái giỏ rồi đã san bằng con đường ấy. Tôi đã đảnh lễ bậc Đạo Sư và đã làm cho tâm của mình được tịnh tín."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap149/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap149/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap149/pli/ms" target="_blank" rel="noopener">tha-ap149:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap149/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap149/pli/ms" target="_blank" rel="noopener">tha-ap149:2</a></span>
 </div></div>
 
 Đức Phật Siddhattha vừa vượt qua con sông nhỏ đi vào rừng; người kể không có lễ vật, chỉ có cuốc xẻng (Pāḷi "kudāla piṭakamādāya"). Ký sự gọi quả báu là "quả báu của việc dâng cúng đường đi".
@@ -109,7 +109,7 @@ Lối quả báu tương ứng quen thuộc: làm rào có ngọc ma-ni thì đ�
 <div class="kinh"><div class="kinh-head">Tấm ván gỗ trầm của người thợ · Tha-ap 150 Phalakadāyaka</div><div class="kinh-body">
 <p class="pali">“Yānakāro pure āsiṁ, / dārukamme susikkhito; / Candanaṁ phalakaṁ katvā, / adāsiṁ lokabandhuno.</p>
 <p class="viet">"Trong thời quá khứ, tôi đã là thợ đóng xe thuyền khéo được học tập về nghề mộc. Tôi đã thực hiện tấm ván bằng gỗ trầm hương và đã dâng cúng đến đấng quyến thuộc của thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap150/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap150/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap150/pli/ms" target="_blank" rel="noopener">tha-ap150:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap150/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap150/pli/ms" target="_blank" rel="noopener">tha-ap150:1</a></span>
 </div></div>
 
 Pāḷi "yānakāro" là người đóng xe cộ, "dārukamme susikkhito" là giỏi nghề mộc. Người thợ dâng chính sản phẩm của nghề mình; quả báu kể lại là cung điện, xe voi, xe ngựa sanh lên theo ý muốn.
@@ -119,7 +119,7 @@ Pāḷi "yānakāro" là người đóng xe cộ, "dārukamme susikkhito" là gi
 <div class="kinh"><div class="kinh-head">Vòng hoa đội đầu đặt trước đức Phật · Tha-ap 151 Vaṭaṁsakiya</div><div class="kinh-body">
 <p class="pali">Saḷalaṁ pupphitaṁ disvā, / ganthitvāna vaṭaṁsakaṁ; / Buddhassa abhiropesiṁ, / sammukhā lokanāyakaṁ.</p>
 <p class="viet">"Sau khi nhìn thấy cây salala đã được trổ hoa, tôi đã buộc thành vòng hoa đội đầu. Tôi đã dâng lên đức Phật bằng cách đặt ở trước mặt đấng Lãnh Đạo Thế Gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap151/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap151/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap151/pli/ms" target="_blank" rel="noopener">tha-ap151:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap151/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap151/pli/ms" target="_blank" rel="noopener">tha-ap151:2</a></span>
 </div></div>
 
 Đức Phật Sumedha đang "thực hành hạnh độc cư" đi sâu vào rừng lớn. Pāḷi "vaṭaṁsaka" là vòng hoa đội đầu, tên ký sự lấy từ đó.
@@ -143,5 +143,5 @@ Phẩm Atichattiya cho thấy hai hướng của việc cúng dường trong Apa
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap143](https://suttacentral.net/tha-ap143/vi/indacanda), [tha-ap144](https://suttacentral.net/tha-ap144/vi/indacanda), [tha-ap145](https://suttacentral.net/tha-ap145/vi/indacanda), [tha-ap146](https://suttacentral.net/tha-ap146/vi/indacanda), [tha-ap147](https://suttacentral.net/tha-ap147/vi/indacanda), [tha-ap148](https://suttacentral.net/tha-ap148/vi/indacanda), [tha-ap149](https://suttacentral.net/tha-ap149/vi/indacanda), [tha-ap150](https://suttacentral.net/tha-ap150/vi/indacanda), [tha-ap151](https://suttacentral.net/tha-ap151/vi/indacanda), [tha-ap152](https://suttacentral.net/tha-ap152/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap143](https://suttacentral.net/tha-ap143/vi/indacanda), [tha-ap144](https://suttacentral.net/tha-ap144/vi/indacanda), [tha-ap145](https://suttacentral.net/tha-ap145/vi/indacanda), [tha-ap146](https://suttacentral.net/tha-ap146/vi/indacanda), [tha-ap147](https://suttacentral.net/tha-ap147/vi/indacanda), [tha-ap148](https://suttacentral.net/tha-ap148/vi/indacanda), [tha-ap149](https://suttacentral.net/tha-ap149/vi/indacanda), [tha-ap150](https://suttacentral.net/tha-ap150/vi/indacanda), [tha-ap151](https://suttacentral.net/tha-ap151/vi/indacanda), [tha-ap152](https://suttacentral.net/tha-ap152/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap143](https://suttacentral.net/tha-ap143/pli/ms), [tha-ap144](https://suttacentral.net/tha-ap144/pli/ms), [tha-ap145](https://suttacentral.net/tha-ap145/pli/ms), [tha-ap146](https://suttacentral.net/tha-ap146/pli/ms), [tha-ap147](https://suttacentral.net/tha-ap147/pli/ms), [tha-ap148](https://suttacentral.net/tha-ap148/pli/ms), [tha-ap149](https://suttacentral.net/tha-ap149/pli/ms), [tha-ap150](https://suttacentral.net/tha-ap150/pli/ms), [tha-ap151](https://suttacentral.net/tha-ap151/pli/ms), [tha-ap152](https://suttacentral.net/tha-ap152/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

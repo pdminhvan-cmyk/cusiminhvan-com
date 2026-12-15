@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Tôn giả có tên Kaṅkhārevata?", a: "Kaṅkhā nghĩa là nghi ngờ; tên này phân biệt vị Revata này với các vị Revata khác. Trong kinh, chủ đề chính của Tôn giả là sự thanh tịnh do vượt qua nghi ngờ (kaṅkhāvitaraṇavisuddhi)." }
   - { q: "Bài kệ nói gì?", a: "Mọi nghi hoặc về đời này hay đời sau, do chính mình hay người khác cảm thọ, người hành thiền nhiệt tâm sống Phạm hạnh đều từ bỏ hết." }
   - { q: "Ud 5.7 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong bản Hán T212, T213 và Udānavarga 29; Tôn giả được nhắc trong Kathāvatthu 2.3 và Apadāna 544." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.7"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn của ông Anàthapindika. Lúc bấy giờ, Tôn giả Kankharevata ngồi không xa Thế Tôn bao nhiêu, ngồi kiết-già, lưng thẳng, tự mình quán sát sự thanh tịnh do vượt qua được nghi ngờ. Thế Tôn thấy Tôn giả Kankharevata ngồi không xa bao nhiêu, ngồi kiết-già, lưng thẳng tự mình quán sát sự thanh tịnh do vượt qua được nghi ngờ.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>7. Phàm những nghi hoặc gì,<br/>Ðời này hay đời sau,<br/>Tự mình chưa cảm thọ,<br/>Hay người khác cảm thọ,<br/>Người hành thiền từ bỏ,<br/>Hoàn toàn tất cả chúng,<br/>Nhiệt tâm hành Phạm hạnh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -80,7 +80,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Nhờ vào vật thí đã được cô dâng cúng, tôi vui sướng, không có sự sợ hãi từ bất cứ đâu. Này em gái, mong rằng cô sống thọ cùng với tất cả thân quyến.</p>
 <p class="viet">Nơi chốn không sầu muộn, xa lìa luyến ái, là chỗ trú ngụ của các vị có quyền lực. Này người đẹp, ở đây sau khi thực hành Giáo Pháp, sau khi dâng cúng vật thí, sau khi loại trừ ô nhiễm của sự bỏn xẻn luôn cả gốc rễ, không bị chê trách, mong rằng cô đi đến nơi chốn cõi Trời.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Mattā là thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv15/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

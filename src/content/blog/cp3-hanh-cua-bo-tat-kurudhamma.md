@@ -58,7 +58,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Con voi là tối ưu trong việc chiến thắng ở trận tiền, được thành tựu sự thịnh vượng và may mắn. Khi con voi ấy đã được cho đi thì cái gì sẽ vận hành vương quốc của ngài?”</p>
 <p class="viet">Ta có thể bố thí luôn cả toàn bộ vương quốc của ta. Ta có thể bố thí cả thân mạng của mình. Ðối với ta, quả vị Toàn Tri là yêu quý; vì thế ta đã bố thí con long tượng.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Kurudhamma là phần thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp3/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -350,4 +350,4 @@ Nghe xong, Bà-la-môn Jānussoṇi tán thán bằng ví dụ quen thuộc — 
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn27/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn27/en/sujato)
 - Bài song tạng (Hán): [MA146 - Kinh Tượng Tích Dụ (Trung A-hàm 146)](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/)
-- Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 588–623.
+- Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 588–623.

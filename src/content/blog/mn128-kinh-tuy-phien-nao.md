@@ -516,4 +516,4 @@ Chi tiết từng điểm bên bản Hán: xem bài [MA72](/blog/ma72-dai-nghiep
 - English — Bhikkhu Sujato: [mn128/en/sujato (SuttaCentral)](https://suttacentral.net/mn128/en/sujato)
 - Hán — Trung A-hàm 72 (bản song tạng): [ma72 (SuttaCentral)](https://suttacentral.net/ma72) · bài trên site: [MA72 — Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/)
 - Danh mục tương đương: [parallels mn128 (SuttaCentral)](https://suttacentral.net/mn128)
-- [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của site hiện chỉ có MN1–50; bài này **không** trích nội dung Chú giải.
+- [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của site hiện chỉ có MN1–50; bài này **không** trích nội dung Chú giải.

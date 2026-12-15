@@ -21,7 +21,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là phần 4/4 của đợt đầu loạt Trung luận, ở quyển 4 của T1564. Câu hỏi mở đầu phẩm (T30n1564, q.4, p.36b18-b19) cho biết người hỏi đã nghe pháp đệ nhất nghĩa theo Đại thừa, nay muốn nghe pháp Thanh văn để vào đạo đệ nhất nghĩa. Vì vậy phẩm này không tranh luận mà trình bày. Bản dịch Thiền sư Nhất Hạnh trên langmai.org không có phẩm này, nên bản Việt dưới đây là **bản dịch của trang**, dịch sát chữ Hán. Bản Hán có 9 kệ, bản Phạn có 12; hai bản không khớp từng câu.
+Đây là phần 4/4 của đợt đầu loạt Trung luận, ở quyển 4 của T1564. Câu hỏi mở đầu phẩm (T30n1564, q.4, p.36b18-b19) cho biết người hỏi đã nghe pháp đệ nhất nghĩa theo Đại thừa, nay muốn nghe pháp Thanh văn để vào đạo đệ nhất nghĩa. Vì vậy phẩm này không tranh luận mà trình bày. Bản dịch Thiền sư Nhất Hạnh không có phẩm này, nên bản Việt dưới đây là **bản dịch của trang**, dịch sát chữ Hán. Bản Hán có 9 kệ, bản Phạn có 12; hai bản không khớp từng câu.
 
 ## Kệ 1-2: vô minh, hành, thức, danh sắc
 
@@ -124,6 +124,6 @@ Bản Phạn 26.10 nói người không biết (*avidvān*) là kẻ tạo tác 
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 4 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** bản dịch của trang Cư sĩ Minh Vân, dịch sát chữ Hán T1564 (bản Thiền sư Nhất Hạnh trên langmai.org không có phẩm 26).
+- **Bản Việt:** bản dịch của trang Cư sĩ Minh Vân, dịch sát chữ Hán T1564 (bản Thiền sư Nhất Hạnh không có phẩm 26).
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** MN 38 Mahātaṇhāsaṅkhaya, MN 9 Sammādiṭṭhi.

@@ -12,8 +12,8 @@ heroAlt: "Vị sư ngồi thiền một mình dưới gốc cây cổ thụ tron
 faq:
   - { q: "Iti 45 khuyên Tỷ-kheo sống thế nào?", a: "Ưa ẩn dật thiền định, chuyên chú nội tâm tịnh chỉ, không gián đoạn thiền, thành tựu quán, và thường đến các ngôi nhà trống." }
   - { q: "Hai quả chờ đợi trong Iti 45 là gì?", a: "Hoặc được chánh trí (A-la-hán) ngay trong hiện tại, hoặc nếu còn dư y thì được quả Bất Lai." }
-  - { q: "Iti 45 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti45"
+  - { q: "Iti 45 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti45"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Những ai tâm an tịnh,<br/>Thông minh và thận trọng,<br/>Chánh niệm tu thiền định,<br/>Quán nhìn pháp chơn chánh,<br/>Không chờ đợi ham muốn,<br/>Ðối với các loại dục,<br/>Ưa muốn không phóng dật,<br/>Sống an tịnh có mặt,<br/>Thấy được sự sợ hãi,<br/>Trong nếp sống phóng dật,<br/>Họ không bị thối đọa,<br/>Họ đến gần Niết bàn.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti45/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti45/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti45/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

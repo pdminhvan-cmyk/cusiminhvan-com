@@ -143,7 +143,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Nhóm Lớn được chấm dứt.</p>
 <p class="viet">TÓM LƯỢC TÁC PHẨM NÀY<br/>“Các kệ ngôn ấy là một ngàn hai trăm chín mươi mốt câu và các trưởng lão là hai trăm sáu mươi bốn vị đã được biết tiếng. Những người con trai của đức Phật, không còn lậu hoặc, sau khi rống lên tiếng rống của loài sư tử, sau khi đạt được sự an toàn ấy, đã Niết Bàn, tựa như đống lửa đã được diệt tắt.”</p>
 <p class="viet">TRƯỞNG LÃO KỆ ĐƯỢC CHẤM DỨT.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag21.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag21.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag21.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag21.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag21.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag21.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến năm: vừa rời nhà, những suy tầm táo bạo đeo đuổi tôi; dù cả ngàn cung thủ bắn tên, dù nhiều phụ nữ hơn thế đến, cũng không làm tôi nao núng; tôi đã nghe Đạo Lộ đến Niết Bàn từ đức Phật; này Thần Chết, ngươi sẽ không thấy đường đi của ta. Câu sáu đến mười: bỏ ghét, bỏ ưa, bỏ suy tầm về gia đình, không tham ái, vị ấy là tỳ khưu; mọi thứ ở đất và trời đều vô thường; chúng sanh bị trói vào mầm tái sanh, ai không bị lấm lem thì gọi là hiền trí. Câu mười một đến mười bốn: này vị dòng Gotama, hãy dứt [Kiêu mạn](/tra-cuu/kieu-man/), bị ngã mạn hãm hại thì rơi vào địa ngục; vị tỳ khưu thắng nhờ Đạo Lộ không bao giờ sầu muộn.

@@ -82,7 +82,7 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <p class="viet">“- Này Khanh, Khanh hãy đi đến chỗ Bà la môn Mahà Govinda, khi đến xong hãy nói với Bà la môn Govinda: “Này Thiện hữu, vua Renu cho gọi Thiện hữu.”</p>
 <p class="viet">“- Xin vâng, tâu đại vương!</p>
 <p class="viet">“ Người ấy vâng theo lời của vua Renu, đến tại chỗ của Bà la môn Ma hà Govinda ở, khi đến xong liền nói với Bà la môn Mahà Govinda::”—Thiện hữu, vua Renu cho gọi Thiện hữu.</p>
-<p class="viet">“- Xin vâng, Thiện hữu!</p>
+<p class="viet">“-Xin vâng, Thiện hữu!</p>
 <p class="viet">“Bà-la-môn Mahà Govinda vâng theo lời nói của người ấy, đến tại chỗ vua Renu ở, khi đến xong liền nói lên những lời thăm viếng và những lời khen tặng xã giao với vua Renu rồi ngồi xuống một bên. Và vua Renu nói với Bà-la-môn Govinda đang ngồi xuống một bên như sau:</p>
 <p class="viet">“- Này Thiện hữu Govinda, hãy đến và phân chia đại địa này thành bảy phần đồng đều, đại địa này phía Bắc thời rộng, phía Nam như bộ phận trước của cỗ xe.</p>
 <p class="viet">“Bà-la-môn Mahà Govinda vâng theo lời nói của vua Renu phân chia đại địa này thành bảy phần đồng đều, đại địa này phía Bắc rộng, phía Nam như bộ phận trước của cỗ xe, tất cả phần như hình phần trước của cỗ xe.</p>
@@ -370,5 +370,5 @@ Phạm thiên kể ra các thứ xú uế: phẫn nộ, nói dối, gian lận, 
 
 ## Nguồn tham khảo
 
-- **Pāli DN 19:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn19/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn19</a>.
-- **Bản Việt DN 19:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn19/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn19/vi/minh_chau</a>.
+- **Pāli DN 19:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn19/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 19:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn19/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

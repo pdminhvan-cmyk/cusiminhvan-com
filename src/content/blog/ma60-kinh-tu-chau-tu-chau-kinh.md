@@ -141,4 +141,4 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 - Hán: Trung A-hàm, T26, quyển 11, kinh số 60: [CBETA T0026_011](https://cbetaonline.dila.edu.tw/zh/T0026_011)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma60/vi/tue_sy](https://suttacentral.net/ma60/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma60](https://suttacentral.net/ma60)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

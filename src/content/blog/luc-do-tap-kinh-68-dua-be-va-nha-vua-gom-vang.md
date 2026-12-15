@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 68 Lục Độ Tập Kinh: Đứa bé và nhà vua
 faq:
   - { q: "Chuyện 68 Lục Độ Tập Kinh kể gì?", a: "Một vị vua tham tàn sợ địa ngục nên gom hết vàng của dân để dâng vua ngục Thái Sơn, ai giấu vàng phải chết." }
   - { q: "Chuyện 68 thuộc ba-la-mật nào?", a: "Thuộc chương Tinh tấn độ vô cực (chuyện 55–73), minh họa hạnh tinh tấn của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 68 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa, có Bồ-tát làm con một người mẹ góa, sớm tìm đến chùa, bỏ tà, chuộng chân, đảnh lễ Sa-môn, thọ nhận sự thần hóa của Đức Phật, sáng học hỏi, chiều lo tu tập. Bình minh, mặt trời mọc, tìm hiểu các kinh, những gương Hiền thánh, hiếu hạnh xưa luôn tinh thành ngưỡng mộ, như người đói mơ thấy được ăn. Nước của Bồ-tát sống có quốc vương vô đạo, tham tài, trọng sắc, bạc đãi người hiền, khinh rẻ dân chúng. Nhà vua nhớ đến vô thường, nên tự nghĩ:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 68 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Khi vua muốn lấy vàng còn trong dân mà giết hại người vô tội, Bồ-tát thấy dân khóc than, kêu ca, do vậy gạt lệ, lao mình vào chốn việc nước hà khắc, để cứu dân khỏi nạn lầm than. Dân cảm ân nhuần ấy mà thờ Phật, giữ giới, đất nước trở nên no đủ giàu có. Đứa bé khi ấy là thân Ta. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Sự can đảm và trí khôn của một đứa trẻ trước quyền lực v
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_006).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 6).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
+- Việt: Kinh Lục Độ Tập. (quyển 6).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

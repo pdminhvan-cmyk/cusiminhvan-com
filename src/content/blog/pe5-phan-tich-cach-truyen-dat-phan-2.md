@@ -13,7 +13,7 @@ faq:
   - { q: "Năm cách truyền đạt trong bài này là gì?", a: "Sự kết nối (xét lời giải có khớp với kinh), nền tảng (pháp nào là chỗ dựa cho pháp nào), tướng trạng (nói một pháp là nói các pháp cùng tướng), bốn sự dàn trận (ngôn ngữ, chủ tâm, văn tự, kết nối theo tuần tự) và xoay vần (từ một nền tảng tìm ra các pháp còn lại và phía đối nghịch)." }
   - { q: "Ví dụ về nền tảng trong sách là gì?", a: "Như người bước đi: có chỗ đặt bàn chân trước thì mới nhấc bàn chân sau. Pháp thiện, bất thiện hay vô ký cũng vậy, không có nền tảng thì không vận hành." }
   - { q: "Bốn lậu hoặc được dứt bỏ bằng gì?", a: "Theo sách: dục lậu dứt nhờ quán thân, hữu lậu nhờ quán thọ, tà kiến lậu nhờ quán pháp, vô minh lậu nhờ quán tâm." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng sự kết nối · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Sabbesaṁ hārānaṁ, Yā bhūmī yo ca gocaro tesaṁ; Yuttāyutti parikkhā, Hāro yuttīti niddiṭṭho”.</p>
 <p class="viet">"Trong số tất cả các cách truyền đạt, việc tìm hiểu về sự chính xác hay không chính xác của lãnh vực (văn tự) và hành xứ (ý nghĩa), cách truyền đạt đã được diễn giải là ‘sự kết nối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xét lời giải có khớp với kinh hay không.
@@ -56,7 +56,7 @@ Xét lời giải có khớp với kinh hay không.
 <div class="kinh"><div class="kinh-head">Nhân và duyên của giới xuất thế · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yaṁ pana lokuttaraṁ sīlaṁ, tassa tīṇi indriyāni paccayo— saddhindriyaṁ vīriyindriyaṁ samādhindriyaṁ— ayaṁ paccayo. Satindriyañca paññindriyañca hetu.</p>
 <p class="viet">"Trái lại, giới xuất thế có ba quyền là duyên: tín quyền, tấn quyền, định quyền; đây là duyên. Niệm quyền và tuệ quyền là nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ của sự kết nối: giới, định, tuệ đều "có nhân, có duyên". Năm quyền ([ngũ căn](/tra-cuu/ngu-can/)) được chia vai nhân và duyên.
@@ -66,7 +66,7 @@ Ví dụ của sự kết nối: giới, định, tuệ đều "có nhân, có d
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng nền tảng · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Dhammaṁ deseti jino, Tassa ca dhammassa yaṁ padaṭṭhānaṁ; Iti yāva sabbadhammā, Eso hāro padaṭṭhāno”.</p>
 <p class="viet">"Đấng Chiến Thắng chỉ bảo Giáo Pháp và nền tảng của Giáo Pháp ấy, như thế cho đến toàn bộ Giáo Pháp; cách truyền đạt này (gọi) là nền tảng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi pháp có chỗ dựa (padaṭṭhāna) của nó.
@@ -76,7 +76,7 @@ Mỗi pháp có chỗ dựa (padaṭṭhāna) của nó.
 <div class="kinh"><div class="kinh-head">Ba thọ là nền tảng của ba tiềm ẩn · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sukhā vedanā rāgānusayassa padaṭṭhānaṁ. Dukkhā vedanā paṭighānusayassa padaṭṭhānaṁ. Adukkhamasukhā vedanā avijjānusayassa padaṭṭhānaṁ.</p>
 <p class="viet">"cảm thọ lạc là nền tảng của sự tiềm ẩn về luyến ái, cảm thọ khổ là nền tảng của sự tiềm ẩn về bất bình, cảm thọ không khổ không lạc là nền tảng của sự tiềm ẩn về vô minh,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một mắt xích trong danh sách dài các nền tảng ([thọ niệm xứ](/tra-cuu/tho-niem-xu/) là nơi quán sát chúng).
@@ -86,7 +86,7 @@ Một mắt xích trong danh sách dài các nền tảng ([thọ niệm xứ](/
 <div class="kinh"><div class="kinh-head">Ví dụ bước chân · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā manusso purimassa padassa padaṭṭhānaṁ alabhanto dutiyaṁ padaṁ uddharati, so pacchānupadaṁ saṁharati. Yadi pana yo na dutiyapadassa padaṭṭhānaṁ labhati, aparaṁ padaṁ uddharati. Tassa yo ceso paccayo bhavati. Evaṁ dhammo kusalo vā akusalo vā abyākato vā padaṭṭhānaṁ alabhanto na pavattati.</p>
 <p class="viet">"Giống như người nam trong khi đạt được nền tảng cho bàn chân trước thì nâng lên bàn chân thứ hai. … Tương tự như vậy, pháp thiện hoặc bất thiện hoặc vô ký, trong khi không đạt được nền tảng, thì không vận hành,"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh dễ nhớ nhất của lãnh vực này: không có chỗ đặt chân thì không bước được.
@@ -96,7 +96,7 @@ Hình ảnh dễ nhớ nhất của lãnh vực này: không có chỗ đặt ch
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng tướng trạng · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Vuttamhi ekadhamme, Ye dhammā ekalakkhaṇā tena; Sabbe bhavanti vuttā, So hāro lakkhaṇo nāma”.</p>
 <p class="viet">"Khi một pháp được nói đến, các pháp nào có chung tướng trạng với nó, tất cả chúng đều được nói đến; cách truyền đạt ấy gọi là tướng trạng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách lấy ví dụ: nói niệm thân là đã nói cả bốn [niệm xứ](/tra-cuu/tu-niem-xu/).
@@ -106,7 +106,7 @@ Sách lấy ví dụ: nói niệm thân là đã nói cả bốn [niệm xứ](/
 <div class="kinh"><div class="kinh-head">Chủ tâm của lời dạy · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā kiṁ appamādo amataṁ padaṁ, pamādo maccuno padanti gāthā. Ettha bhagavato ko adhippāyo? Ye asītimeva ākaṅkhanti te appamattā viharissanti, ayaṁ adhippāyo.</p>
 <p class="viet">"Sự không xao lãng là đạo lộ Bất Tử (Niết Bàn), sự xao lãng là con đường đưa đến sự chết. … ‘Những người nào mong muốn Bất Tử, những người ấy sẽ sống không xao lãng.’ Đây là sự chủ tâm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 21](/blog/phap-cu-21-khong-phong-dat-duong-bat-tu/). Thiện xảo về chủ tâm là thấy điều đức Phật muốn người nghe làm.
@@ -116,7 +116,7 @@ Sách lấy ví dụ: nói niệm thân là đã nói cả bốn [niệm xứ](/
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng sự xoay vần · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Ekamhi padaṭṭhāne, Pariyesati sesakaṁ padaṭṭhānaṁ; Āvaṭṭati paṭipakkhe, Āvaṭṭo nāma so hāro”.</p>
 <p class="viet">"Khi có một nền tảng, thì tìm kiếm nền tảng còn lại, rồi xoay vần ở phía đối nghịch; cách truyền đạt ấy gọi là sự xoay vần."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ trong sách bắt đầu từ câu kệ về "những kẻ cao ngạo, bị xao lãng" ([Pháp Cú 292](/blog/phap-cu-292-293-viec-dang-lam-khong-lam/)).
@@ -126,7 +126,7 @@ Ví dụ trong sách bắt đầu từ câu kệ về "những kẻ cao ngạo, 
 <div class="kinh"><div class="kinh-head">Bốn lậu hoặc và bốn niệm xứ · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha avijjāsavo citte pahātabbo, so citte cittānupassissa pahīyati. Diṭṭhāsavo dhammesu pahātabbo, so dhammesu dhammānupassissa pahīyati. Bhavāsavo āsattiyā pahātabbo, so vedanāsu vedanānupassissa pahīyati. Kāmāsavo pañcasu kāmaguṇesu pahātabbo, so kāye kāyānupassissa pahīyati.</p>
 <p class="viet">"Ở đấy, vô minh lậu sẽ được dứt bỏ ở tâm; nó được dứt bỏ ở vị có sự quan sát tâm trên tâm. … Dục lậu sẽ được dứt bỏ ở năm loại dục; nó được dứt bỏ ở vị có sự quan sát thân trên thân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn [lậu hoặc](/tra-cuu/lau-hoac/) ghép với bốn niệm xứ: vô minh lậu - tâm, tà kiến lậu - pháp, hữu lậu - thọ, dục lậu - thân.

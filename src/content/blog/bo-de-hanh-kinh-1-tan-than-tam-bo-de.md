@@ -13,7 +13,7 @@ faq:
   - { q: "Bồ-đề hành kinh có phải là Nhập Bồ-tát hạnh của Tịch Thiên không?", a: "Nội dung bốn quyển T1662 tương ứng với Bodhicaryāvatāra, tác phẩm truyền thống gán cho Tịch Thiên (Śāntideva). Tuy vậy bản Hán ghi tác giả là Thánh Long Thọ Bồ-tát tập tụng, do Thiên Tức Tai dịch, chia tám phẩm thay vì mười chương như bản Phạn." }
   - { q: "Hai loại tâm Bồ-đề là gì?", a: "Bản Phạn (tụng 1.15-16) phân biệt tâm nguyện Bồ-đề và tâm hành Bồ-đề, giống như người muốn đi và người đang đi. Bản Hán diễn lại ý này bằng hai chữ thệ nguyện tâm và hành Bồ-đề hạnh." }
   - { q: "Vì sao ví tâm Bồ-đề với cây không bao giờ hết quả?", a: "Vì cây chuối cho quả xong thì thân tàn, còn các điều thiện khác cũng cạn khi đã cho quả. Theo cả bản Phạn và bản Hán, cây tâm Bồ-đề thì luôn sinh quả mà không cùng tận." }
-source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
+source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu"
 draft: false
 index: false
 ---

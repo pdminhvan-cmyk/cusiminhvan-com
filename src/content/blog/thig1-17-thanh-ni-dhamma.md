@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Dhammā đã nói lời kệ như thế" ([
 <p class="viet">“Sau khi đi khất thực, yếu sức, tựa vào cây gậy, với tay chân đang run rẩy, tôi đã ngã xuống trên mặt đất ngay tại chỗ ấy. Sau khi nhìn thấy điều bất lợi ở thân thể, tâm của tôi đã được giải thoát.”</p>
 <p class="viet">Trưởng lão ni Dhammā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Dhammā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.17/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.17/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.17/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.17/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

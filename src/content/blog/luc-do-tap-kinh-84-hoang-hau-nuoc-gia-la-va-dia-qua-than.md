@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 84 Lục Độ Tập Kinh: Hoàng hậu nước Gi
 faq:
   - { q: "Chuyện 84 Lục Độ Tập Kinh kể gì?", a: "Hoàng hậu nước Già-la không con, được Đế Thích cho đĩa quả rồi sinh thái tử dung mạo xấu xí nhưng thông minh, sức mạnh." }
   - { q: "Chuyện 84 thuộc ba-la-mật nào?", a: "Thuộc chương Minh độ vô cực (chuyện 83–91), minh họa hạnh trí tuệ của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -41,7 +41,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Thuở xưa, vua nước Già-la, vì người chánh hậu không con nối dối, nên rất buồn rầu, ra lệnh:</p>
 <p class="viet">-Bà về bên nhà cha mẹ, tìm phép gì cho có con nối dõi, trở lại đây ta sẽ không làm tội.</p>
 <p class="viet">Hoàng hậu khóc lóc từ giã, thề sẽ quyên sinh, bèn gieo mình xuống núi sâu, rớt vào rừng rậm. Trời Đế Thích cảm động, nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -54,7 +54,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 84 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Nếu trước lấy đi mà sau ban cho thì đời sau thọ báo trước nghèo hèn mà sau lớn lên thì giàu sang. Thái tử ấy là thân Ta, người vợ là Câu-di, phụ vương là vua Bạch Tịnh, người mẹ nay là Xá Diệu, mẹ ta; trời Đế Thích là Di-lặc. Bậc Khai sĩ đời đời thương nhớ chúng sinh, dốc cứu vớt họ ra khỏi cảnh lầm than. Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -75,6 +75,6 @@ Tương đương truyện Kusa; trí tuệ và đức hạnh quý hơn dung mạ
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_008).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 8).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
+- Việt: Kinh Lục Độ Tập. (quyển 8).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

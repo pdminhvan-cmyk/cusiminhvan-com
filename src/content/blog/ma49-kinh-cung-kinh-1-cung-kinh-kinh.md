@@ -106,4 +106,4 @@ Chuỗi đi tiếp: không đủ định thân thì không đủ tuệ thân, r�
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma49/vi/tue_sy](https://suttacentral.net/ma49/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma49](https://suttacentral.net/ma49)
 - Pāḷi tương đương: [suttacentral.net/an5.21](https://suttacentral.net/an5.21) · [suttacentral.net/an5.22](https://suttacentral.net/an5.22)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

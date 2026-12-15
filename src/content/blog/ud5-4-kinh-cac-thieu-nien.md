@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng nói gì?", a: "Nếu các em sợ khổ, không ưa khổ, thì chớ làm nghiệp ác dù công khai hay kín đáo; nếu đã làm hay sẽ làm nghiệp ác, các em không thoát khổ dù có chạy trốn." }
   - { q: "Cách dạy của Đức Phật ở đây có gì đặc biệt?", a: "Ngài không quở trách mà hỏi các em về chính nỗi sợ khổ của các em, rồi từ đó nói rằng làm ác thì không tránh được khổ." }
   - { q: "Ud 5.4 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 9; được nhắc trong Nettippakaraṇa và Peṭakopadesa." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.4"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.4"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Thưa vâng, bạch Thế Tôn, chúng con sợ đau khổ. Chúng con không ưa thích khổ.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>4. Nếu con không ưa khổ,<br/>Dầu bất cứ chỗ nào,<br/>Chớ làm các nghiệp ác,<br/>Trước mặt hay sau lưng<br/>Nếu Con làm, sẽ làm,<br/>Các nghiệp ác, bất thiện,<br/>Con không giải thoát khổ,<br/>Dầu nhảy vọt và chạy.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -269,7 +269,7 @@ Hai bản khớp nhau về cấu trúc và lõi giáo lý; khác chủ yếu ở
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán (Taishō T26, Madhyamāgama <span class="han">中阿含經</span> <span class="hanviet-inline">(Trung A-hàm kinh)</span>, số 91): [MA 91 — SuttaCentral (suttacentral.net)](https://suttacentral.net/ma91/zh/taisho)
+- Nguyên văn Hán (Taishō T26, Madhyamāgama <span class="han">中阿含經</span> <span class="hanviet-inline">(Trung A-hàm kinh)</span>, số 91): [MA 91 — SuttaCentral](https://suttacentral.net/ma91/zh/taisho)
 - Bản Việt — HT. Tuệ Sỹ: [suttacentral.net/ma91/vi/tue_sy](https://suttacentral.net/ma91/vi/tue_sy)
 - Bài song tạng (Pāḷi): [MN8 - Kinh Đoạn Giảm (Sallekha Sutta)](/blog/mn8-kinh-doan-giam-sallekha/)
-- Chú Giải Trung Bộ Kinh của bản Pāḷi MN8 (bài này không trích nội dung Chú giải): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh của bản Pāḷi MN8 (bài này không trích nội dung Chú giải): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 88 Lục Độ Tập Kinh: A-ly-niệm-di: mạng 
 faq:
   - { q: "Chuyện 88 Lục Độ Tập Kinh kể gì?", a: "Các Tỳ-kheo bàn về mạng người ngắn ngủi." }
   - { q: "Chuyện 88 thuộc ba-la-mật nào?", a: "Thuộc chương Minh độ vô cực (chuyện 83–91), minh họa hạnh trí tuệ của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -41,7 +41,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại xóm Ưu-lê thuộc Xá-vệ. Lúc ấy, sau bữa ngọ trai, các Tỳ-kheo ngồi lại ở giảng đường, riêng cùng bàn luận:</p>
 <p class="viet">-Mạng người ngắn ngủi, thân yên ổn không được bao lâu, sẽ phải đến đời sau rồi! Trời, người, các vật…</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -54,7 +54,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 88 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Những điều Ta phải vì các thầy Tỳ-kheo thuyết giảng đều đã thuyết giảng rồi, những sở cầu của chí Ta đều đã thành tựu. Còn Tỳ-kheo các vị sở cầu, chí nguyện rồi cũng sẽ thành tựu, ở nơi núi đầm hay chốn tông miếu đều phải giảng kinh, nhớ đạo, không được biếng trễ. Kẻ sĩ đã quyết tâm sau này, không có gì phải hối. Đức Phật nói kinh xong, các vị Tỳ-kheo không ai là không hoan hỷ, lễ Phật mà lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -75,6 +75,6 @@ Gần với kinh Araka trong Tăng Chi Bộ; một bài giảng vô thường b�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_008).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 8).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
+- Việt: Kinh Lục Độ Tập. (quyển 8).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

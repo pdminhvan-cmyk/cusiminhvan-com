@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Việc ác nào đã được tạo ra bởi tôi trong các kiếp sống khác trước đây, ngay tại đây (trong kiếp này) việc ấy sẽ chịu cảm thọ, sự việc khác không tìm thấy.”</p>
 <p class="viet">Đại đức trưởng lão Samitigutta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Samitigutta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.81/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.81/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.81/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.81/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.81/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.81/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Samitigutta nói việc ác đã làm trong các kiếp trước sẽ được cảm thọ ngay tại đây, không còn điều gì khác. Đây là cách nói của bậc đã dứt tái sanh: quả nghiệp cũ chỉ còn trả nốt trong thân này.
@@ -80,7 +80,7 @@ Tôn giả Samitigutta nói việc ác đã làm trong các kiếp trước sẽ
 <p class="viet">“Này con thơ, bất cứ nơi nào mà các việc khất thực dễ dàng, có các sự an toàn, và không có các nỗi sợ hãi, con hãy đi đến nơi ấy. Con chớ bị tác động bởi sầu muộn.”</p>
 <p class="viet">Đại đức trưởng lão Kassapa đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kassapa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.82/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.82/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.82/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.82/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.82/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.82/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Kassapa là lời gọi con thơ: hãy đến nơi dễ khất thực, an toàn, không sợ hãi, và đừng để sầu muộn chi phối. Câu kệ có dạng lời dặn dò một người con, được ghi dưới tên Tôn giả.
@@ -92,7 +92,7 @@ Câu kệ của Tôn giả Kassapa là lời gọi con thơ: hãy đến nơi d�
 <p class="viet">“Này Sīha, hãy sống, không xao lãng, không biếng nhác, cả ngày lẫn đêm. Hãy phát triển thiện pháp, hãy mau mau buông bỏ xác thân.”</p>
 <p class="viet">Đại đức trưởng lão Sīha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sīha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.83/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.83/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.83/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.83/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.83/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.83/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sīha tự nhắc mình (hoặc được nhắc): hãy sống không xao lãng ngày đêm, phát triển thiện pháp, mau buông bỏ thân này.
@@ -104,7 +104,7 @@ Tôn giả Sīha tự nhắc mình (hoặc được nhắc): hãy sống không 
 <p class="viet">“Sau khi ngủ trọn đêm, ban ngày thích thú trong việc tụ hội, vậy thì khi nào kẻ có trí tồi sẽ thực hiện việc chấm dứt khổ đau?”</p>
 <p class="viet">Đại đức trưởng lão Nīta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nīta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.84/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.84/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.84/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.84/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.84/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.84/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nīta hỏi thẳng: ngủ trọn đêm, ngày vui tụ hội, thì bao giờ kẻ kém trí mới chấm dứt khổ đau?
@@ -116,7 +116,7 @@ Tôn giả Nīta hỏi thẳng: ngủ trọn đêm, ngày vui tụ hội, thì b
 <p class="viet">“Vị rành rẽ về biểu hiện của tâm, sau khi biết được vị của sự tách ly, trong khi tham thiền, thận trọng, có niệm, có thể chứng đạt sự an lạc không liên hệ vật chất.”</p>
 <p class="viet">Đại đức trưởng lão Sunāga đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sunāga.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.85/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.85/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.85/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.85/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.85/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.85/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sunāga nói người rành tướng của tâm, nếm được vị viễn ly, thiền định có niệm, sẽ đạt an lạc không dựa vào vật chất.
@@ -128,7 +128,7 @@ Tôn giả Sunāga nói người rành tướng của tâm, nếm được vị 
 <p class="viet">“Bên ngoài đây (Giáo Pháp này), đạo lộ của các vị thuyết giáo khác, đủ các hạng, không dẫn đến Niết Bàn giống như cái này, đức Thế Tôn chỉ dạy hội chúng như vậy, bậc Đạo Sư chỉ cho thấy chính lòng bàn tay của mình.”</p>
 <p class="viet">Đại đức trưởng lão Nāgita đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nāgita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.86/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.86/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.86/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.86/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.86/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.86/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nāgita khẳng định con đường của các vị thầy khác không dẫn đến [Niết-bàn](/tra-cuu/niet-ban/) như con đường này; bậc Đạo Sư chỉ dạy rõ như chỉ lòng bàn tay.
@@ -140,7 +140,7 @@ Tôn giả Nāgita khẳng định con đường của các vị thầy khác kh
 <p class="viet">“Các uẩn đã được thấy đúng theo bản thể, tất cả các hữu đã được phá tan, việc luân hồi tái sanh đã được triệt tiêu, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Đại đức trưởng lão Paviṭṭha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Paviṭṭha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.87/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.87/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.87/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.87/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.87/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.87/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Paviṭṭha đã thấy các uẩn đúng như thật, phá tan các hữu, không còn tái sanh.
@@ -152,7 +152,7 @@ Tôn giả Paviṭṭha đã thấy các uẩn đúng như thật, phá tan các
 <p class="viet">“Quả thật, tôi đã có thể nâng bản thân ra khỏi nước đưa vào đất liền. Trong khi đang bị cuốn trôi ngay ở trong dòng nước lũ, tôi đã thấu triệt các Sự Thật.”</p>
 <p class="viet">Đại đức trưởng lão Ajjuna đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ajjuna.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.88/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.88/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.88/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.88/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.88/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.88/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ajjuna kể đã tự kéo mình từ nước lên đất liền, thấu triệt các [Sự Thật](/tra-cuu/tu-dieu-de/) ngay khi đang bị dòng lũ cuốn trôi. Dòng lũ vừa là thật vừa là hình ảnh của luân hồi.
@@ -164,7 +164,7 @@ Tôn giả Ajjuna kể đã tự kéo mình từ nước lên đất liền, th�
 <p class="viet">“Các bãi bùn và đầm lầy đã được vượt qua, các vực thẳm đã được tránh xa, các dòng nước lũ và các mối buộc thắt đã được thoát khỏi, tất cả các sự ngã mạn đã được diệt trừ.”</p>
 <p class="viet">Đại đức trưởng lão Devasabha thứ nhất đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Devasabha thứ nhất.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.89/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.89/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.89/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.89/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.89/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.89/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Devasabha (vị thứ nhất) đã vượt bùn lầy, tránh vực thẳm, thoát dòng lũ và mối buộc, diệt mọi ngã mạn.
@@ -178,7 +178,7 @@ Tôn giả Devasabha (vị thứ nhất) đã vượt bùn lầy, tránh vực t
 <p class="viet">Kệ ngôn của trưởng lão Sāmidatta.</p>
 <p class="viet">Phẩm thứ chín.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị trưởng lão Samitigutta, vị Kassapa, vị có tên Sīha, vị Nīta, vị Sunāga, vị Nāgita, vị Paviṭṭha, vị ẩn sĩ Ajjuna, vị Devasabha, và vị trưởng lão Sāmidatta có năng lực vĩ đại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.90/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.90/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.90/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.90/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.90/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.90/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sāmidatta đã biết toàn diện năm uẩn, gốc rễ đã cắt, không còn tái sanh. Sau câu kệ là bài tóm lược của phẩm.

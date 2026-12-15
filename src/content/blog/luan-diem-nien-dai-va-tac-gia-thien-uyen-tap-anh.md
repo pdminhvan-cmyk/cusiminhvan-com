@@ -20,15 +20,15 @@ index: false
 
 ## Bối cảnh
 
-Bản in đầu năm 1976, tái bản 1999 có bổ sung; lời tựa còn lưu trên trang Tu viện Quảng Đức.
+Bản in đầu năm 1976, tái bản 1999 có bổ sung.
 
 ## Tác giả Kim Sơn
 
 Tác giả dùng văn bia đời Mạc để gắn tên Kim Sơn với một ngôi tháp cụ thể, từ đó suy về người biên soạn hoặc san định sách.
 
-<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (tuvienquangduc.com.au)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa</div><div class="kinh-body">
 <p class="viet">Trong lần tái bản này, do tìm hiểu các văn bia đời Mạc, chúng tôi có một số dẫn chứng để suy được thiền sư Kim Sơn có thể đã sống tại tháp Kim Sơn trên núi Nguyệt áng, tức núi chè ở vùng Hải dương.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (tuvienquangduc.com.au) (<a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">www.tuvienquangduc.com.au</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (<a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Truyền bản
 
@@ -51,6 +51,6 @@ Bài trên Văn hóa Nghệ An đánh giá đây là công trình khảo cứu c
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (tuvienquangduc.com.au): <a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">www.tuvienquangduc.com.au</a>
-- Văn hóa Nghệ An, Mấy vấn đề đặt ra từ Nghiên cứu về Thiền uyển tập anh: <a href="http://vanhoanghean.com.vn/chi-tiet-tin-tuc/4972-may-van-de-dat-ra-tu-nghien-cuu-ve-thien-uyen-tap-anh-1" target="_blank" rel="noopener">vanhoanghean.com.vn</a>
+- Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa: <a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">bản gốc</a>
+- Văn hóa Nghệ An, Mấy vấn đề đặt ra từ Nghiên cứu về Thiền uyển tập anh: <a href="http://vanhoanghean.com.vn/chi-tiet-tin-tuc/4972-may-van-de-dat-ra-tu-nghien-cuu-ve-thien-uyen-tap-anh-1" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

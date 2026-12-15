@@ -35,12 +35,12 @@ Tin ấy bay vào cung. Vua Tịnh Phạn vội vàng, áo còn chưa khoác nga
     <p class="han">順行正道，勿隨邪業，<br/>行住臥安，世世無患。</p>
     <p class="viet">Nỗ lực, chớ phóng dật!<br/>Hãy sống theo chánh hạnh.<br/>Người chánh hạnh hưởng lạc,<br/>Cả đời này, đời sau.<br/><br/>Hãy khéo sống chánh hạnh,<br/>Chớ sống theo tà hạnh!<br/>Người chánh hạnh hưởng lạc,<br/>Cả đời này đời sau.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Suddhodanavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Suddhodanavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210, T 0566a24).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thuận hành chánh đạo, vật tùy tà nghiệp; hành trụ ngọa an, thế thế vô hoạn.</em><br/>
 <strong>Nghĩa từ:</strong> 順 <em>thuận</em> = thuận theo · 正道 <em>chánh đạo</em> = con đường ngay chính · 勿 <em>vật</em> = chớ, đừng · 隨 <em>tùy</em> = đi theo, chạy theo · 邪業 <em>tà nghiệp</em> = việc làm tà vạy · 行住臥 <em>hành trụ ngọa</em> = đi, đứng/ở, nằm · 安 <em>an</em> = yên ổn · 世世 <em>thế thế</em> = đời đời · 無患 <em>vô hoạn</em> = không tai hoạn.</p>
@@ -75,6 +75,6 @@ Tích truyện làm cho lời kệ thành một "phép thử" rất cụ thể. 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp169/en/sujato](https://suttacentral.net/dhp169/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện vua Tịnh Phạn (Suddhodanavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

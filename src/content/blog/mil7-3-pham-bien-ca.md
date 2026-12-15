@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Cây sen không bị lấm nước · Mil 7.3.2 Padumaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, padumaṁ udake jātaṁ udake saṁvaddhaṁ anupalittaṁ udakena; evameva kho, mahārāja, yoginā yogāvacarena kule gaṇe lābhe yase sakkāre sammānanāya paribhogapaccayesu ca sabbattha anupalittena bhavitabbaṁ. Idaṁ, mahārāja, padumassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như cây sen được sanh ra ở nước, được phát triển ở nước, không bị lấm lem bởi nước. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập không nên bị lấm lem trong mọi trường hợp, ở gia đình, ở nhóm, về lợi lộc, về danh vọng, về sự tôn vinh, về sự nể vì, về các nhu cầu vật dụng. Tâu đại vương, điều này là tính chất thứ nhất của cây sen nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh quen thuộc nhất của văn học Phật giáo: sống giữa đời mà không nhiễm đời.
@@ -60,7 +60,7 @@ Hình ảnh quen thuộc nhất của văn học Phật giáo: sống giữa đ�
 <div class="kinh"><div class="kinh-head">Chiếc thuyền · Mil 7.3.5 Nāvaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, nāvā bahuvidhadārusaṅghāṭasamavāyena bahumpi janaṁ tārayati; evameva kho, mahārāja, yoginā yogāvacarena ācārasīlaguṇavattappaṭivattabahuvidhadhammasaṅghāṭasamavāyena sadevako loko tārayitabbo. Idaṁ, mahārāja, nāvāya paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như chiếc thuyền giúp cho nhiều người vượt qua nhờ vào sự tập hợp đã được kết nối lại bằng nhiều loại cây gỗ. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập sẽ vượt qua thế gian luôn cả chư Thiên nhờ vào sự tập hợp đã được kết nối lại bằng nhiều hình thức Giáo Pháp như là cách cư xử, giới, đức hạnh, phận sự, và công việc. Tâu đại vương, điều này là tính chất thứ nhất của chiếc thuyền nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thuyền ghép từ nhiều loại gỗ; hành giả vượt qua thế gian nhờ nhiều pháp hợp lại.
@@ -70,7 +70,7 @@ Thuyền ghép từ nhiều loại gỗ; hành giả vượt qua thế gian nh�
 <div class="kinh"><div class="kinh-head">Cột buồm · Mil 7.3.7 Kūpaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kūpo rajjuñca varattañca laṅkārañca dhāreti; evameva kho, mahārāja, yoginā yogāvacarena satisampajaññasamannāgatena bhavitabbaṁ, abhikkante paṭikkante ālokite vilokite samiñjite pasārite saṅghāṭipattacīvaradhāraṇe asite pīte khāyite sāyite uccārapassāvakamme gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārinā bhavitabbaṁ. Idaṁ, mahārāja, kūpassa ekaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như cột buồm chịu đựng dây thừng, dây đai, và cánh buồm. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên có đầy đủ niệm và sự nhận biết rõ, nên có sự thực hành việc nhận biết rõ trong khi đi tới trong khi đi lui, khi nhìn qua khi nhìn lại, khi co tay khi duỗi tay, trong việc mang y hai lớp, bình bát, và y phục, khi ăn, khi uống, khi nhai, khi nếm, ở hành động đại tiện tiểu tiện, khi đi, khi đứng, khi ngồi, khi ngủ, khi thức, khi nói, khi im lặng. Tâu đại vương, điều này là một tính chất của cột buồm nên được hành trì. Tâu đại vương, điều này cũng đã được đức Thế Tôn, vị Trời vượt trội các vị Trời, nói đến:”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cột buồm chịu dây và buồm; người tu cần [chánh niệm](/tra-cuu/chanh-niem/) và [tỉnh giác](/tra-cuu/tinh-giac/) trong mọi cử động.
@@ -80,7 +80,7 @@ Cột buồm chịu dây và buồm; người tu cần [chánh niệm](/tra-cuu/
 <div class="kinh"><div class="kinh-head">Người thuyền trưởng · Mil 7.3.8 Niyāmakaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, niyāmako rattindivaṁ satataṁ samitaṁ appamatto yattappayatto nāvaṁ sāreti; evameva kho, mahārāja, yoginā yogāvacarena cittaṁ niyāmayamānena rattindivaṁ satataṁ samitaṁ appamattena yattappayattena yoniso manasikārena cittaṁ niyāmetabbaṁ. Idaṁ, mahārāja, niyāmakassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như người thuyền trưởng, ngày đêm, thường xuyên, liên tục, không xao lãng, gắng sức, ra sức, điều khiển con tàu di chuyển. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập, trong khi kiểm soát tâm, nên kiểm soát tâm bằng sự tác ý đúng đường lối, ngày đêm, thường xuyên, liên tục, không xao lãng. Tâu đại vương, điều này là tính chất thứ nhất của người thuyền trưởng nên được hành trì. Tâu đại vương, điều này cũng đã được đức Thế Tôn, vị Trời vượt trội các vị Trời, nói đến ở Pháp Cú:”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.3.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thuyền trưởng điều khiển tàu ngày đêm không xao lãng; hành giả kiểm soát tâm bằng sự [như lý tác ý](/tra-cuu/nhu-ly-tac-y/).
@@ -90,7 +90,7 @@ Thuyền trưởng điều khiển tàu ngày đêm không xao lãng; hành gi�
 <div class="kinh"><div class="kinh-head">Biển cả không chứa xác chết · Mil 7.3.10 Samuddaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, mahāsamuddo matena kuṇapena saddhiṁ na saṁvasati; evameva kho, mahārāja, yoginā yogāvacarena rāgadosamohamānadiṭṭhimakkhapaḷāsaissāmacchariyamāyāsāṭheyyakuṭilavisamaduccaritakilesamalehi saddhiṁ na saṁvasitabbaṁ. Idaṁ, mahārāja, samuddassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như biển cả không sống chung với xác chết. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập không nên sống chung với luyến ái, sân hận, si mê, ngã mạn, tà kiến, gièm pha, thù oán, ganh tỵ, bỏn xẻn, gian trá, xảo quyệt, lừa đảo, không hài hòa, hạnh kiểm xấu, và các bợn nhơ phiền não. Tâu đại vương, điều này là tính chất thứ nhất của biển cả nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách dài các [tùy phiền não](/tra-cuu/tuy-phien-nao/) được ví như xác chết mà biển tự đẩy lên bờ.

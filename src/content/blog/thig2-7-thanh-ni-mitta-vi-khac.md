@@ -72,7 +72,7 @@ Pāḷi đề <span class="pali">"Mittātherīgāthā"</span> và kết bằng <
 <p class="viet">Hôm nay, tôi đây, với một bữa ăn, đầu cạo, trùm lên y hai lớp, không còn mong mỏi tập thể chư Thiên sau khi đã dẹp bỏ sự buồn bực ở tâm.”</p>
 <p class="viet">Trưởng lão ni Mettā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Mettā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.7/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

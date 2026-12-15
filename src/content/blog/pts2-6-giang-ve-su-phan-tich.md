@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai cực đoan · Pts 2.6</div><div class="kinh-body">
 <p class="pali">“Dveme, bhikkhave, antā pabbajitena na sevitabbā. Katame dve? Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito; yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito. Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati.</p>
 <p class="viet">“Này các tỳ khưu, đây là hai cực đoan mà bậc xuất gia không nên thực hành. Hai là gì? Đây là sự say đắm về dục lạc trong các dục, kém cỏi, thô thiển, tầm thường, không cao thượng, không đem lại lợi ích, và đây là sự gắn bó với việc hành hạ bản thân, đau khổ, không cao thượng, không đem lại lợi ích. Này các tỳ khưu, sau khi không tiếp cận cả hai cực đoan ấy, lối thực hành trung hòa đã được đức Như lai tự mình giác ngộ khiến cho mắt được thấy, khiến cho trí được sáng, dẫn đến tịch tịnh, thắng trí, hoàn toàn giác ngộ, Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lối thực hành trung hòa là [Trung đạo](/tra-cuu/trung-dao/), mà kinh liền đó giải là [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
@@ -58,7 +58,7 @@ Lối thực hành trung hòa là [Trung đạo](/tra-cuu/trung-dao/), mà kinh 
 <div class="kinh"><div class="kinh-head">Pháp nhãn của Koṇḍañña · Pts 2.6</div><div class="kinh-body">
 <p class="pali">Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi— “yaṁ kiñci samudayadhammaṁ, sabbaṁ taṁ nirodhadhamman”ti.</p>
 <p class="viet">“Và trong khi bài kinh này được thuyết giảng, Pháp nhãn không nhiễm bụi trần, không vết nhơ đã sanh khởi đến đại đức Koṇḍañña: ‘Điều gì có bản tánh được sanh lên, toàn bộ điều ấy đều có bản tánh hoại diệt.’”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là câu kinh mô tả sự chứng quả [Dự lưu](/tra-cuu/du-luu/) quen thuộc.
@@ -68,7 +68,7 @@ Lối thực hành trung hòa là [Trung đạo](/tra-cuu/trung-dao/), mà kinh 
 <div class="kinh"><div class="kinh-head">Nhãn, trí, tuệ, minh, ánh sáng · Pts 2.6</div><div class="kinh-body">
 <p class="pali">Cakkhuṁ udapādīti— dassanaṭṭhena. Ñāṇaṁ udapādīti— ñātaṭṭhena. Paññā udapādīti— pajānanaṭṭhena. Vijjā udapādīti— paṭivedhaṭṭhena. Āloko udapādīti— obhāsaṭṭhena.</p>
 <p class="viet">“‘(Pháp) nhãn đã sanh khởi’ theo ý nghĩa nhận thức. ‘Trí đã sanh khởi’ theo ý nghĩa đã được biết. ‘Tuệ đã sanh khởi’ theo ý nghĩa nhận biết. ‘Minh đã sanh khởi’ theo ý nghĩa thấu triệt. ‘Ánh sáng đã sanh khởi’ theo ý nghĩa chiếu sáng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm chữ trong kinh được luận xem như năm pháp riêng, mỗi pháp có một ý nghĩa riêng.
@@ -78,7 +78,7 @@ Năm chữ trong kinh được luận xem như năm pháp riêng, mỗi pháp c�
 <div class="kinh"><div class="kinh-head">Phân tích pháp · Pts 2.6</div><div class="kinh-body">
 <p class="pali">Cakkhuṁ dhammo, ñāṇaṁ dhammo, paññā dhammo, vijjā dhammo, āloko dhammo. Ime pañca dhammā dhammapaṭisambhidāya ārammaṇā ceva honti gocarā ca. Ye tassā ārammaṇā te tassā gocarā. Ye tassā gocarā te tassā ārammaṇā. Tena vuccati— “dhammesu ñāṇaṁ dhammapaṭisambhidā”.</p>
 <p class="viet">“(Pháp) nhãn là pháp, trí là pháp, tuệ là pháp, minh là pháp, ánh sáng là pháp. Năm pháp này vừa là đối tượng vừa là hành xứ của sự phân tích các pháp. Các đối tượng của việc ấy cũng là các hành xứ của việc ấy, các hành xứ của việc ấy cũng là các đối tượng của việc ấy. Vì thế, được nói rằng: “Trí về các pháp là sự phân tích các pháp.””</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng khuôn này, năm ý nghĩa là đối tượng của phân tích ý nghĩa, mười ngôn từ là đối tượng của phân tích ngôn từ, và hai mươi trí là đối tượng của phân tích biện giải.
@@ -88,7 +88,7 @@ Cùng khuôn này, năm ý nghĩa là đối tượng của phân tích ý nghĩ
 <div class="kinh"><div class="kinh-head">Ở bốn chân lý · Pts 2.6</div><div class="kinh-body">
 <p class="pali">Catūsu ariyasaccesu saṭṭhi dhammā, saṭṭhi atthā, vīsatisataniruttiyo, cattālīsañca dve ca ñāṇasatāni.</p>
 <p class="viet">“Ở bốn chân lý cao thượng có 60 pháp, 60 ý nghĩa, 120 ngôn từ, và 240 trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi chân lý có ba vòng (biết là Khổ, cần biết toàn diện, đã biết toàn diện), mỗi vòng năm pháp, nên được 15 pháp cho một chân lý.
@@ -98,7 +98,7 @@ Mỗi chân lý có ba vòng (biết là Khổ, cần biết toàn diện, đã 
 <div class="kinh"><div class="kinh-head">Tổng số · Pts 2.6</div><div class="kinh-body">
 <p class="pali">Paṭisambhidādhikaraṇe aḍḍhanavadhammasatāni, aḍḍhanavaatthasatāni, niruttisahassañca satta ca niruttisatāni, tīṇi ca ñāṇasahassāni, cattāri ca ñāṇasatānīti.</p>
 <p class="viet">“Ở trường hợp về phân tích có 850 pháp, 850 ý nghĩa, 1700 ngôn từ, và 3400 trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con số tổng gồm bốn chân lý, bốn niệm xứ, bốn nền tảng thần thông, bảy vị Bồ Tát, các ý nghĩa thắng trí và sáu pháp riêng của đức Phật.

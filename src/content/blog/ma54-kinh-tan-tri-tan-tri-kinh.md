@@ -121,4 +121,4 @@ Chiều thuận nói ngược lại: phụng sự thiện tri thức thì có t�
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 54: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma54/vi/tue_sy](https://suttacentral.net/ma54/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma54](https://suttacentral.net/ma54)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

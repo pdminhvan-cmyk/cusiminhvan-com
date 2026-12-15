@@ -127,5 +127,5 @@ Thân không bệnh theo ý mình, cảm xúc không đến đi theo ý mình, �
 
 ## Nguồn tham khảo
 
-- **Pāli SN 22.59:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.59/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn22.59</a>.
-- **Bản Việt SN 22.59:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn22.59/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn22.59/vi/minh_chau</a>.
+- **Pāli SN 22.59:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.59/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 22.59:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn22.59/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

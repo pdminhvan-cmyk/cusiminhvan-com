@@ -411,4 +411,4 @@ Phần **lõi giáo lý** (hữu thân = năm thủ uẩn, hai mươi thân ki�
 - Danh mục kinh tương đương: [suttacentral.net/ma210](https://suttacentral.net/ma210) (API parallels, tra ngày 01/11/2026)
 - Bản Pāḷi tương đương — [MN44 - Tiểu Kinh Phương Quảng (Cūḷavedalla Sutta)](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/); nguyên văn [suttacentral.net/mn44/pli/ms](https://suttacentral.net/mn44/pli/ms)
 - Âm Hán-Việt tên kinh (<span class="han">法樂比丘尼經</span> → "Pháp Lạc Tỳ-kheo-ni kinh") chuyển bằng máy theo bảng `kit/tools/hanviet.json` (bảng Hán-Việt tự soạn).
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–851 (hậu cảnh Visākha – Dhammadinnā của bản Pāḷi; bài này **không** trích nội dung Chú giải, và **chưa đối chiếu** Chú giải với bản Hán).
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh —](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–851 (hậu cảnh Visākha – Dhammadinnā của bản Pāḷi; bài này **không** trích nội dung Chú giải, và **chưa đối chiếu** Chú giải với bản Hán).

@@ -37,12 +37,12 @@ Chuyện tới tai chư tăng. Trong giảng đường, có vị nhắc lại r�
     <p class="han">大賢無世事，不願子財國，<br/>常守戒慧道，不貪邪富貴。</p>
     <p class="viet">Không vì mình, vì người,<br/>Không cầu được con cái,<br/>Không tài sản quốc độ,<br/>Không cầu mình thành tựu,<br/>Với việc làm phi pháp.<br/>Vị ấy thật trì giới,<br/>Có trí tuệ, đúng pháp.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Dhammikattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dhammikattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a15).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đại hiền vô thế sự, bất nguyện tử tài quốc; thường thủ giới tuệ đạo, bất tham tà phú quý.</em><br/>
 <strong>Nghĩa từ:</strong> 大賢 <em>đại hiền</em> = bậc đại hiền, người trí · 世事 <em>thế sự</em> = việc đời, chuyện thế tục · 願 <em>nguyện</em> = mong cầu · 子財國 <em>tử tài quốc</em> = con cái · tài sản · vương quốc (ứng với <span class="pali">putta · dhana · raṭṭha</span>) · 守 <em>thủ</em> = gìn giữ · 戒慧道 <em>giới tuệ đạo</em> = giới · trí tuệ · đạo (ứng với <span class="pali">sīlavā paññavā dhammiko</span>) · 邪 <em>tà</em> = tà vạy, phi pháp (ứng với <span class="pali">adhamma</span>) · 富貴 <em>phú quý</em> = giàu sang, thành đạt.</p>
@@ -73,8 +73,8 @@ Chính câu chuyện Trưởng lão Dhammika là phép thử cho chữ "không v
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hiền Trí.
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết 明哲品: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết 明哲品: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp84/en/sujato](https://suttacentral.net/dhp84/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Dhammika ("Đại đức Hợp Pháp"; nguồn Việt: kinhphapcu.vn — Tích Truyện Kinh Pháp Cú 84).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Dhammika ("Đại đức Hợp Pháp"; nguồn Việt: — Tích Truyện Kinh Pháp Cú 84).
 </content>
 </invoke>

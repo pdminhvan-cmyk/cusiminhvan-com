@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Vị ẩn sĩ giữ lửa trên sườn núi · Tha-ap 403 Tissametteyya</div><div class="kinh-body">
 <p class="pali">“Pabbhārakūṭaṁ nissāya, / sobhito nāma tāpaso; / Pavattaphalaṁ bhuñjitvā, / vasati pabbatantare. // Aggiṁ dāruṁ āharitvā, / ujjālesiṁ ahaṁ tadā; / Uttamatthaṁ gavesanto, / brahmalokūpapattiyā.</p>
 <p class="viet">"Ở gần đỉnh của sườn núi, (tôi là) vị đạo sĩ khổ hạnh tên Sobhita (chỉ) ăn trái cây đã được rụng xuống và cư ngụ ở trong vùng đồi núi. … Khi ấy, trong lúc tầm cầu mục đích tối thượng về việc đạt đến thế giới Phạm Thiên, tôi đã mang lửa và củi lại rồi nhóm lửa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap403/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap403/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap403/pli/ms" target="_blank" rel="noopener">tha-ap403:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap403/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap403/pli/ms" target="_blank" rel="noopener">tha-ap403:1-2</a></span>
 </div></div>
 
 Pāḷi "sobhito nāma tāpaso ... Uttamatthaṁ gavesanto, brahmalokūpapattiyā": vị ẩn sĩ tên Sobhita, tìm mục đích tối thượng là sanh lên cõi Phạm Thiên. Ở kệ kế, đức Phật Padumuttara đến xin lửa và củi; truyện đặt vị thờ lửa trước một cách "thờ lửa" khác. DPPN cũng ghi ẩn sĩ Sobhita này là tiền thân của Tissametteyya.
@@ -71,7 +71,7 @@ Pāḷi "sobhito nāma tāpaso ... Uttamatthaṁ gavesanto, brahmalokūpapattiy�
 <div class="kinh"><div class="kinh-head">Bỏ sáu mươi koṭi để đến với Bāvarī · Tha-ap 405 Mettagū</div><div class="kinh-body">
 <p class="pali">Saṭṭhikoṭī hiraññassa, / cajitvā pabbajiṁ ahaṁ; / Kiṁ kusalaṁ gavesanto, / bāvariṁ upasaṅkamiṁ.</p>
 <p class="viet">"Sau khi từ bỏ sáu mươi koṭi(600 triệu) tiền vàng, tôi đã xuất gia. Trong khi tầm cầu điều tốt đẹp gì mà tôi đã đi đến với Bāvarī?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap405/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap405/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap405/pli/ms" target="_blank" rel="noopener">tha-ap405:14</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap405/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap405/pli/ms" target="_blank" rel="noopener">tha-ap405:14</a></span>
 </div></div>
 
 Pāḷi "Kiṁ kusalaṁ gavesanto, bāvariṁ upasaṅkamiṁ": tìm điều thiện nào mà tôi đã đến với Bāvarī. Đây là chỗ Apadāna nối thẳng vị trưởng lão với nhóm học trò Bāvarī trong Kinh Tập.
@@ -81,7 +81,7 @@ Pāḷi "Kiṁ kusalaṁ gavesanto, bāvariṁ upasaṅkamiṁ": tìm điều th
 <div class="kinh"><div class="kinh-head">Cây cầu bắc qua sông Gaṅgā · Tha-ap 406 Dhotaka</div><div class="kinh-body">
 <p class="pali">Sadevakassa lokassa, / buddho aggo pavuccati; / Natthi me dakkhiṇe kāraṁ, / gatimaggavisodhanaṁ. // Yannūna buddhaseṭṭhassa, / setuṁ gaṅgāya kāraye; / Kārāpetvā imaṁ kammaṁ, / santarāmi imaṁ bhavaṁ’.</p>
 <p class="viet">"Đức Phật được gọi là vị Cao Cả của thế gian luôn cả chư Thiên, (vậy mà) ta không có hành động cúng dường là việc làm trong sạch con đường đi đến các cảnh giới tái sanh. … Hay là ta nên cho thực hiện cây cầu ở sông Gaṅgā (dâng) đến đức Phật Tối Thượng? Sau khi cho thực hiện việc làm này, ta (sẽ) vượt qua sự hiện hữu này.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap406/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap406/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap406/pli/ms" target="_blank" rel="noopener">tha-ap406:8-9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap406/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap406/pli/ms" target="_blank" rel="noopener">tha-ap406:8-9</a></span>
 </div></div>
 
 Pāḷi "Yannūna buddhaseṭṭhassa, setuṁ gaṅgāya kāraye": hay là ta cho làm cây cầu ở sông Gaṅgā (dâng) đức Phật tối thượng. Kệ sau đó nói ông bỏ ra một trăm ngàn (satasahassaṁ) để làm cầu.
@@ -91,7 +91,7 @@ Pāḷi "Yannūna buddhaseṭṭhassa, setuṁ gaṅgāya kāraye": hay là ta c
 <div class="kinh"><div class="kinh-head">Hỏi về con đường đi đến bờ kia · Tha-ap 408 Nandaka</div><div class="kinh-body">
 <p class="pali">Upaṭṭhitvāna sambuddhaṁ, / gotamaṁ sakyapuṅgavaṁ; / Pāraṅgamaniyaṁ maggaṁ, / apucchiṁ lokanāyakaṁ.</p>
 <p class="viet">"Tôi đã hầu cận đấng Toàn Giác Gotama bậc Cao Quý của dòng Sakya và đã hỏi đấng Lãnh Đạo Thế Gian về Đạo Lộ đi đến bờ kia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap408/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap408/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap408/pli/ms" target="_blank" rel="noopener">tha-ap408:17</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap408/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap408/pli/ms" target="_blank" rel="noopener">tha-ap408:17</a></span>
 </div></div>
 
 Pāḷi "Pāraṅgamaniyaṁ maggaṁ, apucchiṁ lokanāyakaṁ": tôi đã hỏi đấng Lãnh Đạo Thế Gian về con đường đi đến bờ kia. Chữ "bờ kia" (pāra) gợi đúng tên Phẩm Đi Đến Bờ Kia (Pārāyana) của Kinh Tập.
@@ -101,7 +101,7 @@ Pāḷi "Pāraṅgamaniyaṁ maggaṁ, apucchiṁ lokanāyakaṁ": tôi đã h�
 <div class="kinh"><div class="kinh-head">Lời thọ ký về Bà-la-môn Bāvarī · Tha-ap 410 Todeyya</div><div class="kinh-body">
 <p class="pali">Ajjhāyako mantadharo, / tiṇṇaṁ vedāna pāragū; / Tilakkhaṇena sampanno, / bāvarī nāma brāhmaṇo. // Tassa sisso bhavitvāna, / hessati mantapāragū; / Upagantvāna sambuddhaṁ, / gotamaṁ sakyapuṅgavaṁ. // Pucchitvā nipuṇe pañhe, / bhāvayitvāna añjasaṁ; / Sabbāsave pariññāya, / viharissatināsavo’.</p>
 <p class="viet">"(Sẽ có) người Bà-la-môn tên Bāvarī là vị giảng huấn, thông thạo về chú thuật, thông suốt ba tập Vệ-đà, hội đủ ba tướng mạo. … Sau khi trở thành đệ tử của vị ấy, (người này) sẽ thông thạo về chú thuật và sẽ đi đến với đấng Toàn Giác Gotama, bậc cao quý dòng Sakya. … Người này sẽ hỏi các câu hỏi khôn khéo, sẽ tu tập Đạo Lộ, sẽ biết toàn diện về tất cả các lậu hoặc, và sẽ Niết Bàn không còn lậu hoặc.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap410/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap410/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap410/pli/ms" target="_blank" rel="noopener">tha-ap410:46-48</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap410/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap410/pli/ms" target="_blank" rel="noopener">tha-ap410:46-48</a></span>
 </div></div>
 
 Pāḷi "Tilakkhaṇena sampanno, bāvarī nāma brāhmaṇo ... Pucchitvā nipuṇe pañhe": Bà-la-môn tên Bāvarī, đủ ba tướng; (người này) sẽ hỏi những câu hỏi tinh tế. Lời thọ ký tóm gọn câu chuyện mở đầu Phẩm Đi Đến Bờ Kia.
@@ -125,5 +125,5 @@ Phẩm Metteyya cho thấy truyền thống Apadāna muốn kể "đời trướ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap403](https://suttacentral.net/tha-ap403/vi/indacanda), [tha-ap404](https://suttacentral.net/tha-ap404/vi/indacanda), [tha-ap405](https://suttacentral.net/tha-ap405/vi/indacanda), [tha-ap406](https://suttacentral.net/tha-ap406/vi/indacanda), [tha-ap407](https://suttacentral.net/tha-ap407/vi/indacanda), [tha-ap408](https://suttacentral.net/tha-ap408/vi/indacanda), [tha-ap409](https://suttacentral.net/tha-ap409/vi/indacanda), [tha-ap410](https://suttacentral.net/tha-ap410/vi/indacanda), [tha-ap411](https://suttacentral.net/tha-ap411/vi/indacanda), [tha-ap412](https://suttacentral.net/tha-ap412/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap403](https://suttacentral.net/tha-ap403/vi/indacanda), [tha-ap404](https://suttacentral.net/tha-ap404/vi/indacanda), [tha-ap405](https://suttacentral.net/tha-ap405/vi/indacanda), [tha-ap406](https://suttacentral.net/tha-ap406/vi/indacanda), [tha-ap407](https://suttacentral.net/tha-ap407/vi/indacanda), [tha-ap408](https://suttacentral.net/tha-ap408/vi/indacanda), [tha-ap409](https://suttacentral.net/tha-ap409/vi/indacanda), [tha-ap410](https://suttacentral.net/tha-ap410/vi/indacanda), [tha-ap411](https://suttacentral.net/tha-ap411/vi/indacanda), [tha-ap412](https://suttacentral.net/tha-ap412/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap403](https://suttacentral.net/tha-ap403/pli/ms), [tha-ap404](https://suttacentral.net/tha-ap404/pli/ms), [tha-ap405](https://suttacentral.net/tha-ap405/pli/ms), [tha-ap406](https://suttacentral.net/tha-ap406/pli/ms), [tha-ap407](https://suttacentral.net/tha-ap407/pli/ms), [tha-ap408](https://suttacentral.net/tha-ap408/pli/ms), [tha-ap409](https://suttacentral.net/tha-ap409/pli/ms), [tha-ap410](https://suttacentral.net/tha-ap410/pli/ms), [tha-ap411](https://suttacentral.net/tha-ap411/pli/ms), [tha-ap412](https://suttacentral.net/tha-ap412/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

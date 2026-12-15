@@ -35,12 +35,12 @@ Tôn giả A-nan ngắm ánh mặt trời hoàng hôn, ánh trăng đang lên, v
     <p class="viet">Mặt trời sáng ban ngày,<br/>Mặt trăng sáng ban đêm.<br/>Khí giới sáng Sát-lỵ,<br/>Thiền định sáng Phạm chí.<br/>Còn hào quang đức Phật,<br/>Chói sáng cả ngày đêm.</p>
     <p class="han">日照於晝、月照於夜、<br/>甲兵照軍、禪照道人；<br/>佛出天下，照一切冥。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Ānandattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ānandattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.5 (T 0572b27-29; SC Verse 632).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhật chiếu ư trú, nguyệt chiếu ư dạ, giáp binh chiếu quân, thiền chiếu đạo nhân; Phật xuất thiên hạ, chiếu nhất thiết minh.</em><br/>
 <strong>Nghĩa từ:</strong> 日照於晝 <em>nhật chiếu ư trú</em> = mặt trời soi ban ngày · 月照於夜 <em>nguyệt chiếu ư dạ</em> = mặt trăng soi ban đêm · 甲兵 <em>giáp binh</em> = áo giáp, binh khí · 照軍 <em>chiếu quân</em> = làm sáng quân đội · 禪 <em>thiền</em> = thiền định · 道人 <em>đạo nhân</em> = người tu đạo · 佛出天下 <em>Phật xuất thiên hạ</em> = Phật ra đời · 一切冥 <em>nhất thiết minh</em> = mọi chốn tối tăm</p>
@@ -70,6 +70,6 @@ Câu chuyện cho bài kệ một khung cảnh thật: cùng một buổi chiề
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp387/en/sujato](https://suttacentral.net/dhp387/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Ānandattheravatthu” (chuyện Trưởng lão Ānanda); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Ānandattheravatthu” (chuyện Trưởng lão Ānanda); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

@@ -37,12 +37,12 @@ Sáng sớm hôm sau, Puṇṇā lấy ít cám, nhồi với nước, nắn th�
     <p class="han">意常覺寤，<br/>明慕勤學，<br/>漏盡意解，<br/>可致泥洹。</p>
     <p class="viet">Những người thường giác tỉnh,<br/>Ngày đêm siêng tu học,<br/>Chuyên tâm hướng Niết Bàn,<br/>Mọi lậu hoặc được tiêu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Puṇṇadāsīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Puṇṇadāsīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a13-14).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ý thường giác ngụ, minh mộ cần học, lậu tận ý giải, khả trí Nê-hoàn.</em><br/>
 <strong>Nghĩa từ:</strong> 覺寤 <em>giác ngụ</em> = thức tỉnh · 明慕 <em>minh mộ</em> = sáng suốt ưa cầu · 勤學 <em>cần học</em> = siêng học · 漏盡 <em>lậu tận</em> = lậu hoặc dứt sạch · 意解 <em>ý giải</em> = tâm giải thoát · 可致 <em>khả trí</em> = có thể đạt đến · 泥洹 <em>Nê-hoàn</em> = Niết-bàn</p>
@@ -72,6 +72,6 @@ Chi tiết chiếc bánh cám cũng nói nhiều. Puṇṇā nghi rằng món qu
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ.
-- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp226/en/sujato](https://suttacentral.net/dhp226/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Puṇṇadāsīvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Puṇṇadāsīvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).

@@ -101,7 +101,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Những người ấy, sau khi đi về đến căn nhà của mình, có sự an toàn, được gần gũi với những người con và những người vợ, có sự vui thích, hớn hở, có tâm ý vui vẻ, trở nên mừng rỡ, đã làm lễ hội cao sang cho Serissa.</p>
 <p class="viet">Những người ấy đã cho xây dựng tòa nhà Serissakā. Sự thân cận với những người tốt lành là như thế ấy, sự thân cận với những đức tính của Giáo Pháp là có lợi ích lớn, nhờ vào sự lợi ích của một cận sự nam, hết thảy tất cả chúng sanh đã có trạng thái hạnh phúc.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Serissaka là thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv37/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv37/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv37/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv37/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -274,5 +274,5 @@ Những điểm **khác nhau** chính giữa hai bản: bản Hán đặt cảnh
 - English — Bhikkhu Sujato, *With Esukārī*: [suttacentral.net/mn96/en/sujato](https://suttacentral.net/mn96/en/sujato)
 - Bài song tạng (Hán): [MA150 - Kinh Uất-sấu-ca-la (Trung A-hàm 150)](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/)
 - Danh mục kinh tương đương: [suttacentral.net/mn96](https://suttacentral.net/mn96) (API parallels, tra ngày 25/10/2026)
-- Chú giải (Papañcasūdanī) — bản Thái-Việt tham khảo tại [sudhamma.net — Giải thích Kinh Esukārī](https://sudhamma.net/chu-giai-thai-viet/kinh-so-96-giai-thich-kinh-esukari.html) (dùng để soi bối cảnh ảnh dụ miếng thịt theo tục người dẫn buôn; bài **không** trích nội dung Chú giải vào khối chánh tạng).
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có MN1–50; phần MN96 **chưa đối chiếu** bản gốc).
+- Chú giải (Papañcasūdanī) — bản Thái-Việt tham khảo tại [ — Giải thích Kinh Esukārī](https://sudhamma.net/chu-giai-thai-viet/kinh-so-96-giai-thich-kinh-esukari.html) (dùng để soi bối cảnh ảnh dụ miếng thịt theo tục người dẫn buôn; bài **không** trích nội dung Chú giải vào khối chánh tạng).
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có MN1–50; phần MN96 **chưa đối chiếu** bản gốc).

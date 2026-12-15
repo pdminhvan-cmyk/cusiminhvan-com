@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thập nhẫn", "nh�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thập Nhẫn (十忍品)"
 heroImage: "/images/posts/hoa-nghiem-29-thap-nhan-2-hero-v1.webp"
 heroAlt: "Phẩm Thập Nhẫn phần 2 - chữ Hán 如夢"
-source: "CBETA T279 quyển 44 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 44 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -29,7 +29,7 @@ index: false
 <p class="viet">Tất cả đều như mộng</p>
 <p class="viet">Chẳng chỗ, chẳng không chỗ</p>
 <p class="viet">Thể tánh hằng tịch diệt.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 236a03–a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 236a03–a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 44: thể của mộng - T0279</div><div class="kinh-body">
@@ -39,7 +39,7 @@ index: false
 <p class="viet">Cũng không có phương sở</p>
 <p class="viet">Ba cõi đều như vậy</p>
 <p class="viet">Người thấy tâm giải thoát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 236a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 236a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ai cũng biết cảm giác này: trong mộng mọi thứ rất thật, có vui có sợ; tỉnh rồi mới thấy cảnh ấy không nằm ở đâu cả. Kinh không nói thế gian là không có. Kinh nói thế gian giống mộng ở chỗ không có tự tính cố định, không có chỗ ở riêng. Câu cuối là trọng tâm: người thấy được điều này thì tâm được giải thoát (<span class="han">見者心解脫</span>). Thấy như mộng không làm ta thờ ơ, mà làm ta bớt bám chặt.
@@ -55,7 +55,7 @@ Ai cũng biết cảm giác này: trong mộng mọi thứ rất thật, có vui
 <p class="viet">Cũng chẳng phải đoạn diệt</p>
 <p class="viet">Cũng không những sai khác</p>
 <p class="viet">Trí lực cũng như vậy</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 237a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 237a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 44: không đầu, giữa, cuối - T0279</div><div class="kinh-body">
@@ -65,7 +65,7 @@ Ai cũng biết cảm giác này: trong mộng mọi thứ rất thật, có vui
 <p class="viet">Cũng không có trung, hậu</p>
 <p class="viet">Lượng đó bất khả đắc</p>
 <p class="viet">Trí Bồ Tát cũng vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 237a04–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 237a04–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hư không (<span class="han">虛空</span>) không có thể tính, nhưng cũng không phải là đoạn diệt, chính nhờ khoảng trống mà mọi vật có chỗ hiện ra. Kinh so trí của Bồ-tát với hư không: không đo được, không có điểm bắt đầu hay kết thúc. Đây là cách nói về một trí tuệ không bị giới hạn bởi định kiến, không phải một mô tả vật lý về không gian.
@@ -87,6 +87,6 @@ Hư không (<span class="han">虛空</span>) không có thể tính, nhưng cũn
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

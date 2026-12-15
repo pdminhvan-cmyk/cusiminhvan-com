@@ -36,12 +36,12 @@ Nói cách khác, bậc trí như một viên ngọc hiếm: không rơi vãi đ
     <p class="han">明人難值，　　亦不比有，<br/>其所生處，　　族親蒙慶。</p>
     <p class="viet">Khó gặp bậc Thánh nhơn,<br/>Không phải đâu cũng có.<br/>Chỗ nào bậc trí sanh,<br/>Gia đình tất an lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Ānandattherapañhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ānandattherapañhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phật Đà 述佛品 (T04 no210, T 0567b13).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Minh nhân nan trị, diệc bất tỉ hữu; kỳ sở sanh xứ, tộc thân mông khánh.</em><br/>
 <strong>Nghĩa từ:</strong> 明人 <em>minh nhân</em> = người sáng trí, bậc trí · 難值 <em>nan trị</em> = khó gặp được · 亦 <em>diệc</em> = cũng · 不比有 <em>bất tỉ hữu</em> = chẳng phải nơi nào cũng sẵn có · 所生處 <em>sở sanh xứ</em> = nơi vị ấy sinh ra · 族親 <em>tộc thân</em> = họ hàng, gia tộc · 蒙慶 <em>mông khánh</em> = được đội ơn phúc, hưởng điều lành.</p>
@@ -70,7 +70,7 @@ Vế sau của kệ chuyển từ cái hiếm sang cái phúc: <span class="pali
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Phật Đà.
-- Hán — Pháp Cú kinh T 210, phẩm Phật Đà 述佛品: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phật Đà 述佛品: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp193/en/sujato](https://suttacentral.net/dhp193/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Câu hỏi của Trưởng lão Ānanda" (bản Việt tại kinhphapcu.vn; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu — "Người Cao Quý Sinh Ở Đâu").
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Câu hỏi của Trưởng lão Ānanda" (bản Việt; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu — "Người Cao Quý Sinh Ở Đâu").
  viện Viên Chiếu — "Người Cao Quý Sinh Ở Đâu").

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một con gà mái ấp trong ổ rơm bên hiên nh
 faq:
   - { q: "Ja 357 (Chim Cút) dạy điều gì?", a: "Kệ cuối nói quạ, chim cút, ếch và nhặng xanh đã giết voi chúa; người có thù hận đưa đến thù hận, vì thế không nên tạo ra thù hận với bất cứ ai." }
   - { q: "Trong Ja 356, việc san phẳng trái đất ví cho điều gì?", a: "Người học trò nói: một người không thể san phẳng trái đất bằng tay, cũng vậy người thầy không thể hướng dẫn được những người có quan điểm khác biệt." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja356 đến ja360). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja356 đến ja360). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja356 đến ja360 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Phẩm Bông Tai Ngọc Ma-ni (<span class="pali">Maṇikuṇḍalavagga</span>), phẩm thứ nhất của Nhóm Năm Kệ Ngôn (<span class="pali">Pañcakanipāta</span>), gồm Ja 356-360 (phần đầu: [Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/)). Trên trang song ngữ của Tỳ khưu Indacanda, năm chuyện này là bài kệ số 741-766 ở phần 32-05. Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-10](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm) (Ja 356-358) và [tb6-11](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm) (Ja 359-360).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Bông Tai Ngọc Ma-ni trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Bông Tai Ngọc Ma-ni](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Bông Tai Ngọc Ma-ni
 
@@ -49,7 +49,7 @@ Dưới đây là đủ hai mươi sáu bài kệ của Ja 356-360 (5 + 5 + 6 + 
 <p class="viet">(743) "Một người sử dụng bàn tay không đủ khả năng để làm công việc san bằng trái đất này. Này Kāraṇḍiya, ta nghĩ rằng trong lúc cố gắng lấp đầy chỉ một hang động này, con sẽ từ bỏ mạng sống."</p>
 <p class="viet">(744) "Nếu một người không có thể làm công việc san bằng quả địa cầu này, thưa Bà-la-môn, tương tự y như vậy, với những người này là những người có quan điểm khác biệt, thầy sẽ không hướng dẫn được họ."</p>
 <p class="viet">(745) "Thưa ngài, ngài đã nói ý nghĩa cho ta bằng hình thức tóm tắt. Này Kāraṇḍiya, điều ấy là như vậy. Giống như trái đất này bằng phẳng là không thể được, những con người với con người là tương tự như thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja356/pli/ms" target="_blank" rel="noopener">ja356:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja356/pli/ms" target="_blank" rel="noopener">ja356:1.1-5.4</a></span>
 </div></div>
 
 Người thầy hỏi vì sao học trò khuân đá bỏ vào hang. Học trò đáp muốn san phẳng trái đất như bàn tay. Thầy nói một người không làm nổi, sẽ bỏ mạng trước khi lấp xong một hang. Học trò đáp lại: cũng vậy, thầy không thể hướng dẫn được mọi người có quan điểm khác nhau; thầy nhận lời ấy là đúng.
@@ -63,7 +63,7 @@ Người thầy hỏi vì sao học trò khuân đá bỏ vào hang. Học trò 
 <p class="viet">(748) "Ta sẽ giết hại những chim cút con của ngươi. Ngươi là loài yếu ớt, ngươi sẽ làm gì ta? Đối với một trăm ngàn chim cút như thế ấy, ta có thể dẫm nát với bàn chân trái."</p>
 <p class="viet">(749) "Không hẳn ở mọi nơi đều có việc phải làm với sức mạnh, chính sức mạnh đem lại sự chết chóc cho kẻ ngu. Này voi chúa, ta sẽ làm điều bất lợi đối với ngươi, kẻ đã giết hại những chim con yếu ớt của ta."</p>
 <p class="viet">(750) "Hãy nhìn xem con quạ, con chim cút, con ếch, và con nhặng xanh. Những con vật này đã giết chết con voi. Hãy nhìn xem người có thù hận đưa đến sự thù hận, vì thế không nên tạo ra sự thù hận với kẻ không yêu mến và với bất cứ người nào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja357/pli/ms" target="_blank" rel="noopener">ja357:1.1-5.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja357/pli/ms" target="_blank" rel="noopener">ja357:1.1-5.6</a></span>
 </div></div>
 
 Chim cút chắp cánh xin voi chúa tha cho chim con; voi đáp có thể dẫm nát trăm ngàn chim cút bằng chân trái. Chim cút đáp sức mạnh không phải lúc nào cũng dùng được, và nó sẽ báo thù. Kệ cuối: quạ, chim cút, ếch, nhặng xanh đã giết voi; người có thù hận đưa đến thù hận, vậy chớ gây thù với bất cứ ai.
@@ -78,7 +78,7 @@ Chim cút chắp cánh xin voi chúa tha cho chim con; voi đáp có thể dẫm
 <p class="viet">(754) "Chẳng lẽ vị vua này không có các bạn bè, các quan cố vấn, và các thân hữu? Và họ không nói với đức vua rằng: 'Xin bệ hạ chớ giết chết đứa con trai chính thống của mình.'"</p>
 <p class="viet">(755) "Chẳng lẽ vị vua này không có các bạn bè, các bà con, và các thân hữu? Và họ không nói với đức vua rằng: 'Xin bệ hạ chớ giết chết đứa con trai ruột của mình.'"</p>
 <p class="viet">(756) "Hai cánh tay được bôi tinh dầu trầm hương của Dhammapāla, người thừa kế lãnh thổ, bị chặt đứt, tâu bệ hạ, hơi thở của thiếp bị tắc nghẹn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja358/pli/ms" target="_blank" rel="noopener">ja358:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja358/pli/ms" target="_blank" rel="noopener">ja358:1.1-6.4</a></span>
 </div></div>
 
 Người phụ nữ xưng "thiếp" ba lần xin vua Mahāpatāpa chặt tay, chân, đầu của mình thay cho đứa bé Dhammapāla. Hai kệ kế hỏi: vua không có bạn bè, quan cố vấn, bà con nào can ngăn việc giết con ruột sao? Kệ cuối: hai cánh tay của người thừa kế đã bị chặt, hơi thở của người thiếp tắc nghẹn.
@@ -92,7 +92,7 @@ Người phụ nữ xưng "thiếp" ba lần xin vua Mahāpatāpa chặt tay, ch
 <p class="viet">(759) "Này người thợ săn, ông hãy trải rộng các lá cây, rồi hãy rút gươm ra. Ông hãy giết chết tôi trước, rồi giết chết con nai lớn sau."</p>
 <p class="viet">(760) "Ta chưa từng được nghe hay được thấy con nai cái nói tiếng người. Này nai hiền, cầu cho ngươi và luôn cả con nai lớn ấy được an lành.."</p>
 <p class="viet">(761) "Này người thợ săn, mong rằng ông cùng với tất cả thân quyến được vui mừng như vầy, giống như tôi hôm nay được vui mừng, sau khi nhìn thấy con nai lớn được cứu thoát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja359/pli/ms" target="_blank" rel="noopener">ja359:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja359/pli/ms" target="_blank" rel="noopener">ja359:1.1-5.4</a></span>
 </div></div>
 
 Nai cái giục nai chồng "chân vàng" cố giựt đứt bẫy; nai chồng nói dây da cứa đứt chân. Nai cái xin người thợ săn giết mình trước. Người thợ săn chưa từng nghe nai nói tiếng người, chúc cả hai được an lành; nai cái chúc người thợ săn cùng thân quyến được vui như mình hôm nay.
@@ -106,7 +106,7 @@ Nai cái giục nai chồng "chân vàng" cố giựt đứt bẫy; nai chồng 
 <p class="viet">(764) "Chiếc thuyền của các thương buôn tầm cầu tài sản khởi hành từ Bharukaccha đã bị vỡ tan bởi các con hải quái, tôi đã trôi nổi nhờ vào tấm ván gỗ."</p>
 <p class="viet">(765) "Công nương ấy, luôn có mùi thơm trầm hương, đã nâng tôi dậy bằng cơ thể mịn màng, mềm mại, tựa như người mẹ bồng ẵm đứa con trai ruột."</p>
 <p class="viet">(766) "Nàng ấy đã làm tôi thỏa mãn với cơm, nước, y phục, và chỗ nằm, và đích thân nàng cũng đã chăm sóc tôi. Tâu đức vua Tam ba, ngài hãy nhận biết như vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja360/pli/ms" target="_blank" rel="noopener">ja360:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja360/pli/ms" target="_blank" rel="noopener">ja360:1.1-5.4</a></span>
 </div></div>
 
 Kệ đầu nói mùi hoa timira, nàng Susandhi ở xa, sự mong muốn của vua Tamba. Kệ hai hỏi Sagga làm sao vượt biển đến đảo Seruma. Sagga đáp (với vua Tamba) thuyền buôn từ Bharukaccha bị hải quái phá, trôi trên ván gỗ, được nàng nâng dậy như mẹ ẵm con, cho cơm nước, y phục, chỗ nằm.

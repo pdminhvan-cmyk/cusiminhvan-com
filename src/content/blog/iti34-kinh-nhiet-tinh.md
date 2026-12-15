@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ mỉm cười ngồi thiền trên tấm tọa cụ bên h
 faq:
   - { q: "Iti 34 nói Tỷ-kheo cần hai đức tính nào?", a: "Nhiệt tình (ātāpī) và biết sợ hãi (ottāpī). Thiếu hai đức tính này thì không thể chứng giác ngộ, Niết-bàn và an ổn vô thượng." }
   - { q: "Sợ hãi trong Iti 34 nghĩa là gì?", a: "Chữ Pāḷi ottappa chỉ sự ghê sợ việc ác, thường đi cặp với hiri là biết hổ thẹn, chứ không phải nỗi sợ thông thường." }
-  - { q: "Iti 34 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti34"
+  - { q: "Iti 34 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti34"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Người không có nhiệt tình,<br/>Không có biết sợ hãi,<br/>Biếng nhác, không tinh cần,<br/>Nhiều hôn trầm thụy miên,<br/>Không biết đến xấu hổ,<br/>Không có lòng tôn kính,<br/>Vị Tỷ-kheo như vậy,<br/>Không có thể đạt tới,<br/>Tối thượng Chánh-Ðẳng-Giác.<br/>Ai giữ được chánh niệm,<br/>Thông minh, tu thiền định,<br/>Nhiệt tình, biết sợ hãi,<br/>Và không có phóng dật,<br/>Sau khi chặt đứt được<br/>Kiết sử sanh và già,<br/>Ở đây có thể đạt,<br/>Chánh Ðẳng Giác vô thượng.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti34/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti34/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti34/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

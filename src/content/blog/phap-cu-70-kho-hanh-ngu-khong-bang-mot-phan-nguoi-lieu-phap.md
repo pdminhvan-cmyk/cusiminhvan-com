@@ -38,12 +38,12 @@ Nghe lại chuyện cũ, Jambuka xúc động, phủ phục xuống đất. Ph�
     <p class="han">愚好美食，月月滋甚；<br/>於十六分，未一思法。</p>
     <p class="viet">Kẻ ngu sống hằng tháng,<br/>Nhờ ngọn cỏ cô-xa,<br/>Chưa bằng phần mười sáu,<br/>Người hiểu Chánh Pháp mà!</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Jambukattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Jambukattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c10, SC Verse 232).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu hiếu mỹ thực, nguyệt nguyệt tư thậm; ư thập lục phần, vị nhất tư pháp.</em><br/>
 <strong>Nghĩa từ:</strong> 愚 <em>ngu</em> = kẻ ngu · 好 <em>hiếu</em> = ưa thích · 美食 <em>mỹ thực</em> = món ngon · 月月 <em>nguyệt nguyệt</em> = tháng lại tháng · 滋甚 <em>tư thậm</em> = càng thêm nhiều · 十六分 <em>thập lục phần</em> = mười sáu phần · 未一 <em>vị nhất</em> = chưa được một (phần) · 思法 <em>tư pháp</em> = suy xét Chánh pháp.</p>
@@ -74,6 +74,6 @@ Khoảnh khắc xoay chuyển không nằm ở chỗ ông tu khắc nghiệt hơ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp70/en/sujato](https://suttacentral.net/dhp70/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện đạo sĩ lõa thể Jambuka (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu daotrangtuphat.com, thuongchieu.net).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện đạo sĩ lõa thể Jambuka (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

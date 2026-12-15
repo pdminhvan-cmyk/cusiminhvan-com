@@ -74,7 +74,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Những hạnh này là những phần cơ bản của sự bố thí. Những hạnh này là các sự toàn hảo của sự bố thí. Sau khi bố thí mạng sống đến người cầu xin, ta đã làm đầy đủ sự toàn hảo (về bố thí) này.</p>
 <p class="viet">Sau khi nhìn thấy người đi đến gần để khất thực, ta đã xả bỏ bản thân mình. Không có ai bằng ta về sự bố thí; đây là sự toàn hảo về bố thí của ta.</p>
 <p class="viet">Dứt sự toàn hảo về bố thí.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp10/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

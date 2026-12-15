@@ -14,7 +14,7 @@ faq:
   - { q: "Phá hòa hợp Tăng là gì?", a: "Là chia rẽ Tăng chúng thành nhóm riêng làm lễ Uposatha và Tăng sự riêng. Trong kinh, Tôn giả Ānanda nhận định: hôm nay Devadatta sẽ phá hòa hợp Tăng." }
   - { q: "Bài kệ có ý gì?", a: "Việc lành dễ với người lành, khó với kẻ ác; việc ác dễ với kẻ ác, khó với bậc Thánh. Đức Phật không quở Devadatta mà nói về tính quen thuộc của thiện và ác." }
   - { q: "Ud 5.8 có kinh tương đương không?", a: "Theo SuttaCentral: Luật tạng Cūḷavagga, phần Phá Tăng (Saṅghabhedakkhandhaka); bài kệ có trong bản Hán T212, T213 và Udānavarga 28." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.8"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.8"
 draft: false
 index: false
 ---
@@ -62,7 +62,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Ở đây, bạch Thế Tôn, con vào buổi sáng đắp y, cầm bát, vào Ràjagaha để khất thực. Bạch Thế Tôn, Devadatta thấy con đi khất thực ở Ràjagaha, thấy vậy liền đi đến con và nói: "Bắt đầu từ hôm nay, Hiền giả Ananda.. khác với chúng Tỷ-kheo!". Hôm nay, bạch Thế Tôn, Devadatta sẽ phá hòa hợp Tăng, làm lễ trai giới và hành các tăng sự.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>8. Dễ làm là việc lành,<br/>Ðối với kẻ làm lành;<br/>Khó làm là việc ác,<br/>Ðối với kẻ làm lành;<br/>Dễ làm là việc ác,<br/>Ðối với kẻ làm ác;<br/>Khó làm là việc ác,<br/>Ðối với các bậc Thánh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

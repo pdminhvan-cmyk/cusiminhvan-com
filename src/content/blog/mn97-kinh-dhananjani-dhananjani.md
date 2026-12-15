@@ -306,4 +306,4 @@ Khi Sāriputta về đến nơi và thuật lại lời đảnh lễ của Dhana
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn97/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn97/en/sujato)
 - Bài song tạng: [MA27 - Kinh Phạm Chí Đà-nhiên (Trung A-hàm 27)](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/)
-- Chú giải: [Papañcasūdanī — Chú giải Kinh Dhanañjāni (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-97-giai-thich-kinh-dhananjani.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Papañcasūdanī — Chú giải Kinh Dhanañjāni](https://sudhamma.net/chu-giai-thai-viet/kinh-so-97-giai-thich-kinh-dhananjani.html) · [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

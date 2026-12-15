@@ -12,8 +12,8 @@ heroAlt: "Các vị tu sĩ nhuộm y bên những chum vại lớn giữa sân t
 faq:
   - { q: "Bốn chỗ ái sanh khởi trong Iti 105 là gì?", a: "Do y áo, do đồ ăn khất thực, do sàng tọa, và do mong sanh hữu hay không sanh hữu." }
   - { q: "Bài kệ của Iti 105 có xuất hiện ở đâu khác?", a: "Bài kệ giống kệ của Iti 15, và Snp 3.12 cũng có kệ tương đương." }
-  - { q: "Iti 105 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti105"
+  - { q: "Iti 105 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti105"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Cattārome, bhikkhave, taṇhuppādā, yattha bhikkhuno taṇhā uppajjamānā uppajjati.<br/>Katame cattāro?<br/>Cīvarahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; piṇḍapātahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; senāsanahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; itibhavābhavahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati.<br/>Ime kho, bhikkhave, cattāro taṇhuppādā yattha bhikkhuno taṇhā uppajjamānā uppajjatī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Taṇhādutiyo puriso, dīghamaddhāna saṁsaraṁ;<br/>Itthabhāvaññathābhāvaṁ, saṁsaraṁ nātivattati.<br/>Etamādīnavaṁ ñatvā, taṇhaṁ dukkhassa sambhavaṁ;<br/>Vītataṇho anādāno, sato bhikkhu paribbaje”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Chaṭṭhaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, có bốn sự sanh khởi này của ái, ở đây ái sanh khởi lên cho Tỷ-kheo. Thế nào là bốn? Do nhân y áo, này các Tỷ-kheo, ái sanh khởi cho Tỷ-kheo. Do nhân đồ ăn khất thực, này các Tỷ-kheo, ái khởi sanh cho Tỷ-kheo. Do nhân sàng tọa, này các Tỷ-kheo, ái khởi sanh cho Tỷ-kheo. Do nhân sanh hữu, không sanh hữu, này các Tỷ-kheo, ái sanh khởi cho Tỷ-kheo. Này các Tỷ-kheo, có bốn sự sanh khởi này của ái. Ở đây, ái sanh khởi lên cho Tỷ-kheo.</p>
 <p class="viet"><em>Người có ái làm bạn,<br/>Bị luân hồi dài dài,<br/>Nó không vượt luân hồi,<br/>Ðời này qua đời khác.<br/>Do biết nguy hại vậy,<br/>Ái tác thành ra khổ,<br/>Không còn có khát ái,<br/>Không còn có chấp trước,<br/>Vị Tỷ-kheo chánh niệm<br/>Du hành khắp đó đây.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti105/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti105/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti105/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

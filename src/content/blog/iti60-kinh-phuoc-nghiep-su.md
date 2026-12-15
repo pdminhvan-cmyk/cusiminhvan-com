@@ -12,8 +12,8 @@ heroAlt: "Đoàn tu sĩ xếp hàng trước ngôi đình lớn, người dân d
 faq:
   - { q: "Ba phước nghiệp sự trong Iti 60 là gì?", a: "Phước nghiệp sự do bố thí, do giới và do tu tập tác thành." }
   - { q: "Iti 60 liên quan gì đến Iti 22?", a: "Theo SuttaCentral, bài kệ của Iti 60 cũng có trong Iti 22, kinh dạy chớ sợ hãi các công đức." }
-  - { q: "Iti 60 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti60"
+  - { q: "Iti 60 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti60"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Hãy để cho người ấy,<br/>Học tập làm công đức,<br/>Hướng dẫn đến tương lai<br/>Ðem lại căn an lạc.<br/>Hãy tu tập bố thí,<br/>Tập sở hành an tịnh,<br/>Và tu tập từ tâm,<br/>Tu xong ba pháp ấy,<br/>Những pháp khởi lạc thọ.<br/>Bậc Hiền trí được sanh,<br/>Tại thế giới an lạc,<br/>Không phiền não hận thù.</em></p>
 <p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti60/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti60/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti60/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

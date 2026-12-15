@@ -13,7 +13,7 @@ faq:
   - { q: "Jatukaṇṇī xin đức Phật nói điều gì?", a: "Xin Ngài nói về vị thế an tịnh đúng theo sự thật, và chỉ bảo Giáo Pháp để người có tuệ nhỏ nhoi như ông nhận thức sự lìa bỏ sanh và già." }
   - { q: "Đức Phật dạy Jatukaṇṇī về quá khứ, vị lai, hiện tại thế nào?", a: "Làm khô héo ô nhiễm thuộc quá khứ, không để ô nhiễm nào sanh khởi về sau, và không nắm lấy điều gì ở khoảng giữa thì sẽ sống an tịnh." }
   - { q: "Vì sao vị xa lìa thèm khát ở danh sắc không rơi vào tay Tử thần?", a: "Vì nơi vị ấy các lậu hoặc không còn hiện hữu, mà chính các lậu hoặc là cái khiến con người rơi vào sự thống trị của Tử thần." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd15"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Xin chỉ bảo Giáo Pháp để lìa bỏ sanh và già · Nidd 2.15 Jatukaṇṇimāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Bhagavā hi kāme abhibhuyya iriyati, Ādiccova pathaviṁ tejī tejasā; Parittapaññassa me bhūripañña, Ācikkha dhammaṁ yamahaṁ vijaññaṁ; Jātijarāya idha vippahānan”ti.</p>
 <p class="viet">"Bởi vì sau khi đã chế ngự các dục, đức Thế Tôn hành xử (các oai nghi) ví như thái dương có sức nóng (chế ngự) trái đất bằng sức nóng. Thưa bậc có tuệ bao la, đối với con là người có tuệ nhỏ nhoi, xin ngài hãy chỉ bảo về Giáo Pháp để con có thể nhận thức sự lìa bỏ đối với sanh và già ở nơi đây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Jatukaṇṇī tự nhận mình có tuệ nhỏ nhoi; hình ảnh mặt trời cho thấy niềm tin của ông vào sức chế ngự các dục của đức Phật.
@@ -57,7 +57,7 @@ Jatukaṇṇī tự nhận mình có tuệ nhỏ nhoi; hình ảnh mặt trời 
 <div class="kinh"><div class="kinh-head">Thấy sự xuất ly là an toàn · Nidd 2.15 Jatukaṇṇimāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Kāmesu vinaya gedhaṁ, (jatukaṇṇīti bhagavā) Nekkhammaṁ daṭṭhu khemato; Uggahitaṁ nirattaṁ vā, Mā te vijjittha kiñcanan”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Jatukaṇṇī,) ngươi hãy dẹp bỏ sự thèm khát ở các dục để nhìn thấy sự xuất ly là an toàn. Dầu đã được nắm bắt hay đã được vứt bỏ, sự vướng bận chớ có hiện diện đối với ngươi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Xuất ly](/tra-cuu/xuat-ly/) được trình bày như chỗ an toàn chứ không như sự mất mát; dù nắm hay buông, đừng để vướng bận khởi lên.
@@ -67,7 +67,7 @@ Jatukaṇṇī tự nhận mình có tuệ nhỏ nhoi; hình ảnh mặt trời 
 <div class="kinh"><div class="kinh-head">Làm khô héo điều trước đây · Nidd 2.15 Jatukaṇṇimāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yaṁ pubbe taṁ visosehi, pacchā te māhu kiñcanaṁ; Majjhe ce no gahessasi, upasanto carissasī”ti.</p>
 <p class="viet">"Điều (ô nhiễm) nào trước đây (quá khứ), ngươi hãy làm khô héo điều ấy. Chớ có bất cứ điều (ô nhiễm) gì sanh khởi đến ngươi sau này (vị lai). Nếu ngươi sẽ không nắm lấy (điều gì) ở khoảng giữa (hiện tại), ngươi sẽ sống, được an tịnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải quá khứ, vị lai và hiện tại theo các uẩn; ý tương tự trong [Pháp Cú 348](/blog/phap-cu-348-buong-ca-hai-bo/).
@@ -77,7 +77,7 @@ Diễn Giải giải quá khứ, vị lai và hiện tại theo các uẩn; ý t
 <div class="kinh"><div class="kinh-head">Các lậu hoặc không hiện hữu · Nidd 2.15 Jatukaṇṇimāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Sabbaso nāmarūpasmiṁ, vītagedhassa brāhmaṇa; Āsavāssa na vijjanti, yehi maccuvasaṁ vaje”ti.</p>
 <p class="viet">"Này Bà-la-môn, đối với vị đã xa lìa sự thèm khát ở danh và sắc về mọi phương diện, đối với vị này các lậu hoặc không hiện hữu, bởi vì chúng, con người rơi vào sự thống trị của Tử thần."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không còn thèm khát ở [danh sắc](/tra-cuu/danh-sac/) thì không còn [lậu hoặc](/tra-cuu/lau-hoac/), và Tử thần không còn chỗ bám.

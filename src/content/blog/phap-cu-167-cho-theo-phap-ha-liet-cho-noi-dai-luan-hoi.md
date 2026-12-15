@@ -35,12 +35,12 @@ Sau cùng, chính Bậc Đạo Sư ngự đến nhà bà Visākhā. Nghe lại �
     <p class="han">(đối chiếu Hán — đang bổ sung)</p>
     <p class="viet">Chớ theo pháp hạ liệt,<br/>Chớ sống mặc, buông lung,<br/>Chớ tin theo tà kiến,<br/>Chớ tăng trưởng tục trần.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Daharabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Daharabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210) — câu đối ứng đang bổ sung.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Bản Hán <em>Pháp Cú kinh</em> 法句經 có phẩm <strong>Thế Tục</strong> 世俗品 tương ứng phẩm Thế Gian (Lokavagga) của Pāḷi, nhưng thứ tự và cách gộp kệ của bản Hán khác bản Pāḷi, nên câu Hán đối ứng chính xác với kệ 167 còn đang được tra cứu, đối chiếu. Phần phiên âm Hán-Việt sẽ bổ sung khi xác định đúng câu Hán — ở đây tạm để trống thay vì ghép một câu chưa chắc chắn.</p>
 
@@ -68,6 +68,6 @@ Chữ <span class="pali">lokavaḍḍhano</span> dễ bị đọc lướt. Nó k
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T210, phẩm Thế Tục 世俗品: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T210, phẩm Thế Tục 世俗品: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp167/en/sujato](https://suttacentral.net/dhp167/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo trẻ" (Daharabhikkhuvatthu); bản Việt: kinhphapcu.vn (Chú giải, HT Pháp Minh) · "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo trẻ" (Daharabhikkhuvatthu); bản Việt: (Chú giải, HT Pháp Minh) · "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

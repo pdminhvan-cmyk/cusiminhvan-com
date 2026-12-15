@@ -14,7 +14,7 @@ faq:
   - { q: "Vị Bà-la-môn hỏi gì?", a: "Ông hỏi Đức Phật: cho đến như thế nào là Bà-la-môn, và những pháp nào tác thành Bà-la-môn." }
   - { q: "Đức Phật trả lời thế nào?", a: "Bằng lời cảm hứng: người loại trừ ác pháp, không kiêu, không uế nhiễm, tự chế ngự, thông đạt, phạm hạnh viên thành, không có mạn tâm ở đâu cả, mới đáng gọi là Bà-la-môn." }
   - { q: "Ud 1.4 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1) và Udānavarga 33 (Phạn, Tạng); Nettippakaraṇa có nhắc đến kệ này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.4"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.4"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Vẫn trong những tuần đầu sau giác ngộ, nhưng địa điểm chuyể
 <p class="viet">- Tôn giả Gotama, cho đến như thế nào là Bà-la-môn, và những pháp nào tác thành Bà-la-môn?</p>
 <p class="viet">Thế Tôn sau khi biết được ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>4. Vị Bà-la-môn nào,<br/>Loại trừ các ác pháp,<br/>Không kiêu, không uế nhiễm,<br/>Tự ngã khéo chế ngự,<br/>Vệ-đà được thông đạt,<br/>Phạm hạnh được viên thành,<br/>Vị Bà-la-môn ấy,<br/>Có thể nói lên được,<br/>Lời Phạm ngữ đúng pháp,<br/>Vị ấy ở đời này,<br/>Không hề có mạn tâm<br/>Bất cứ ở nơi nào.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thập địa", "nan
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thập Địa (十地品)"
 heroImage: "/images/posts/hoa-nghiem-26-thap-dia-5-hero-v1.webp"
 heroAlt: "Phẩm Thập Địa phần 5 - chữ Hán 難勝"
-source: "CBETA T279 quyển 36 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 36 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -37,7 +37,7 @@ Bản Hán tương ứng nói Bồ-tát biết như thật đây là khổ thán
 <p class="han">此菩薩摩訶薩為利益眾生故，世間技藝靡不該習。所謂：文字、算數、圖書、印璽；地、水、火、風，種種諸論，咸所通達；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bồ tát ma ha tát vi lợi ích chúng sanh cố, thế gian kỹ nghệ my bất cai tập. Sở vị: văn tự, toán số, đồ thư, ấn tỷ; địa, thủy, hoả, phong, chủng chủng chư luận, hàm sở thông đạt;</p>
 <p class="viet">Ðại Bồ Tát này vì lợi ích chúng sanh nên gồm học tập tất cả kỹ nghệ thế gian , thông đạt cả những môn văn tự , toán số , đồ thơ , ấn loát , các sách luận về địa , thuỷ , hoả phong.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 192b08–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">CBETA T0279_036</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 192b08–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">CBETA T0279_036</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: các môn học vì lợi ích chúng sinh - Daśabhūmikasūtra DBh5.6</div><div class="kinh-body">
@@ -73,8 +73,8 @@ Ba bản cùng kể chữ viết (lipi, <span class="han">文字</span>, writing
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Phạn văn:** ed. P. L. Vaidya, DSBC - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dazabhUmikasUtra.txt" target="_blank" rel="noopener">GRETIL Daśabhūmika</a>.
 - **Bản Anh:** The Ten Bhūmis (Toh 44-31), 84000 - <a href="https://84000.co/translation/toh44-31" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

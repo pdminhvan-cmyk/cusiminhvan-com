@@ -26,10 +26,10 @@ Luận điểm trình bày trong Nghiên cứu về Mâu Tử (1982), khảo lu�
 
 Tác giả lập luận theo chuỗi: một phong trào Phật giáo ở Giao Châu thế kỷ II phải có lý luận, và lý luận ấy phải dựa trên kinh sách do người Giao Châu viết. Ông nhắc lời Đàm Thiên về việc Giao Châu có 15 bộ kinh.
 
-<div class="kinh"><div class="kinh-head">Chương 4 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 4 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Không thể có một phong trào Phật giáo ở Giao Châu vào thế kỷ thứ II sdl, mà không có lý luận Phật giáo.</p>
 <p class="viet">Và không thể có lý luận Phật giáo, mà không có kinh sách Phật giáo được viết do người Giao Châu.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn4.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn4.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Bối cảnh văn hóa
 
@@ -52,7 +52,7 @@ Niên đại và tác giả Lý Hoặc Luận từng gây tranh luận lâu dài
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn4.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
-- Lê Mạnh Thát, Mâu Tử Lý hoặc luận: khảo luận (thuviengdpt.info): <a href="https://thuviengdpt.info/mau-tu-ly-hoac-luan-khao-luan-ts-le-manh-that/" target="_blank" rel="noopener">thuviengdpt.info</a>
-- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát (thuvienphatviet.com): <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">thuvienphatviet.com</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn4.htm" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Mâu Tử Lý hoặc luận: khảo luận: <a href="https://thuviengdpt.info/mau-tu-ly-hoac-luan-khao-luan-ts-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

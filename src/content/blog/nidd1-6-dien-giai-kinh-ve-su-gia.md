@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh về Sự Già nói mạng sống dài bao lâu?", a: "Mạng sống này ít ỏi; chưa đến trăm tuổi người ta đã chết, và nếu sống quá hạn ấy thì rồi cũng chết vì già." }
   - { q: "Vì sao người đời sầu muộn?", a: "Vì sầu muộn về vật đã chấp là của ta, trong khi các sự bám giữ không trường tồn và sự chia lìa luôn có mặt." }
   - { q: "Giọt nước trên lá sen ví cho điều gì?", a: "Như giọt nước không thấm lá sen, bậc hiền trí không bị vấy bẩn bởi điều đã thấy, đã nghe, đã cảm giác." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd6"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Mạng sống này là ít ỏi · Nidd 1.6 Jarāsuttaniddesa</div><div class="kinh-body">
 <p class="pali">Appaṁ vata jīvitaṁ idaṁ, Oraṁ vassasatāpi miyyati; Yo cepi aticca jīvati, Atha kho so jarasāpi miyyati.</p>
 <p class="viet">"Quả thật, mạng sống này là ít ỏi, thậm chí kém hơn trăm tuổi cũng chết rồi. Nếu người nào vượt qua (hạn tuổi ấy) vẫn còn sống, người ấy rồi cũng chết vì già."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mở đầu, rất gần với lời dạy về [vô thường](/tra-cuu/vo-thuong/) trong Kinh Pháp Cú.
@@ -57,7 +57,7 @@ Câu kệ mở đầu, rất gần với lời dạy về [vô thường](/tra-c
 <div class="kinh"><div class="kinh-head">Sầu muộn về cái của ta · Nidd 1.6 Jarāsuttaniddesa</div><div class="kinh-body">
 <p class="pali">Socanti janā mamāyite, Na hi santi niccā pariggahā; Vinābhāvaṁ santamevidaṁ, Iti disvā nāgāramāvase.</p>
 <p class="viet">"Loài người sầu muộn về vật đã được chấp là của ta, bởi vì các sự bám giữ được trường tồn là không có, sự chia lìa này thật sự đang hiện hữu, sau khi nhìn thấy như thế thì không nên sống đời tại gia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Gốc của sầu muộn là [ái](/tra-cuu/ai-tanha/) đối với những gì ta gọi là "của tôi".
@@ -67,7 +67,7 @@ Gốc của sầu muộn là [ái](/tra-cuu/ai-tanha/) đối với những gì 
 <div class="kinh"><div class="kinh-head">Cái chết lấy đi cái của tôi · Nidd 1.6 Jarāsuttaniddesa</div><div class="kinh-body">
 <p class="pali">Maraṇenapi taṁ pahīyati, Yaṁ puriso mamidanti maññati;</p>
 <p class="viet">"Cái nào mà người suy nghĩ rằng: ‘Cái này là của tôi,’ cái ấy cũng bị dứt bỏ bởi sự chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nửa đầu câu kệ: thứ gì ta nghĩ là của mình cũng bị dứt bỏ bởi sự chết.
@@ -77,7 +77,7 @@ Nửa đầu câu kệ: thứ gì ta nghĩ là của mình cũng bị dứt bỏ
 <div class="kinh"><div class="kinh-head">Như giấc chiêm bao · Nidd 1.6 Jarāsuttaniddesa</div><div class="kinh-body">
 <p class="pali">Supinena yathāpi saṅgataṁ, Paṭibuddho puriso na passati; Evampi piyāyitaṁ janaṁ, Petaṁ kālaṅkataṁ na passati.</p>
 <p class="viet">"Cũng giống như sự việc đã được gặp gỡ qua giấc chiêm bao, khi thức giấc, người không còn nhìn thấy, tương tự như thế, với người được yêu mến đã từ trần, đã quá vãng, thì không nhìn thấy nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người thân đã mất giống cảnh gặp trong mơ: tỉnh dậy thì không còn thấy.
@@ -87,7 +87,7 @@ Người thân đã mất giống cảnh gặp trong mơ: tỉnh dậy thì khô
 <div class="kinh"><div class="kinh-head">Từ bỏ sự bám giữ · Nidd 1.6 Jarāsuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sokapparidevamaccharaṁ, Na pajahanti giddhā mamāyite; Tasmā munayo pariggahaṁ, Hitvā acariṁsu khemadassino.</p>
 <p class="viet">"Những người bị thèm khát ở vật đã được chấp là của ta không buông bỏ sầu muộn, than vãn, và bỏn xẻn. Do đó, các bậc hiền trí, với việc nhìn thấy sự an toàn, đã từ bỏ sự bám giữ, đã sống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các bậc hiền trí thấy sự an toàn nên buông, chứ không phải vì chán đời.
@@ -97,7 +97,7 @@ Các bậc hiền trí thấy sự an toàn nên buông, chứ không phải vì
 <div class="kinh"><div class="kinh-head">Như giọt nước trên lá sen · Nidd 1.6 Jarāsuttaniddesa</div><div class="kinh-body">
 <p class="pali">Udabindu yathāpi pokkhare, Padume vāri yathā na limpati; Evaṁ muni nopalimpati, Yadidaṁ diṭṭhasutaṁ mutesu vā.</p>
 <p class="viet">"Cũng giống như giọt nước ở lá sen, giống như nước không gây bẩn ở hoa sen, tương tự như thế bậc hiền trí không vấy bẩn ở những điều đã được thấy, đã được nghe, đã được cảm giác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh hoa sen không nhiễm nước là ví dụ quen thuộc cho người sống giữa đời mà không bị đời vấy bẩn.

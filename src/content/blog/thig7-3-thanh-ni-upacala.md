@@ -78,7 +78,7 @@ Pali ghi <span class="pali">"Upacālā therī"</span> ([thig7.3/pli/ms](https://
 <p class="viet">Trưởng lão ni Upacālā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Upacālā.</p>
 <p class="viet">Nhóm Bảy được chấm dứt.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig7.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig7.3/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig7.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig7.3/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig7.3/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig7.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

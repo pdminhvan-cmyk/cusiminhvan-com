@@ -35,12 +35,12 @@ Về lại Kỳ Viên, [Đức Phật](/tra-cuu/duc-phat/) ân cần hỏi các 
     <p class="han">學先自正，然後正人，<br/>調身入慧，必遷為上。</p>
     <p class="viet">Hãy tự làm cho mình,<br/>Như điều mình dạy người.<br/>Khéo tự điều, điều người,<br/>Khó thay, tự điều phục!</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Padhānikatissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Padhānikatissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0566a01).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Học tiên tự chính, nhiên hậu chính nhân; điều thân nhập tuệ, tất thiên vi thượng.</em><br/>
 <strong>Nghĩa từ:</strong> 學 <em>học</em> = học, tu học · 先 <em>tiên</em> = trước hết · 自正 <em>tự chính</em> = tự sửa mình cho ngay · 然後 <em>nhiên hậu</em> = rồi sau đó · 正人 <em>chính nhân</em> = sửa người khác · 調身 <em>điều thân</em> = điều phục thân · 入慧 <em>nhập tuệ</em> = bước vào trí tuệ · 遷 <em>thiên</em> = chuyển dời, tiến lên · 為上 <em>vi thượng</em> = thành bậc trên.</p>
@@ -71,6 +71,6 @@ Chữ cuối cùng, <span class="pali">duddamo</span>, giải thích vì sao chu
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tự Ngã (Attavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp159/en/sujato](https://suttacentral.net/dhp159/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Padhānikatissa (bản Việt; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

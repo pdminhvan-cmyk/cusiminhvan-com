@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 4.7 nói gì?", a: "Bậc ẩn sĩ có tâm tăng thượng, không phóng dật, tu tập trên con đường của bậc hiền trí, thì không sầu muộn, luôn an tịnh và giữ chánh niệm." }
   - { q: "Ud 4.7 khác Ud 4.6 ở chỗ nào?", a: "Phần văn xuôi gần như cùng khuôn với Ud 4.6 (Kinh Piṇḍola), nhưng nhân vật là Tôn giả Sāriputta và không có chuỗi hạnh đầu đà; bài kệ cũng khác." }
   - { q: "Ud 4.7 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong Trưởng Lão Tăng Kệ 1.68, trong giới bổn (Pātimokkha) nhiều bộ phái, bản Hán T210, T212, T213 và Udānavarga 4." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.7"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ Tôn giả Sàriputta ngồi không xa Thế Tôn bao nhiêu, kiết-già lưng thẳng, ít dục, biết đủ, viễn ly, không ưa hội họp, tinh cần tinh tấn, chú tâm vào tăng thượng tâm. Thế Tôn thấy Tôn giả Sàriputta ngồi không xa bao nhiêu, kiết già lưng thẳng, ít dục, biết đủ, viễn ly, không ưa hội họp, tinh cần tinh tấn, chú tâm vào tăng thượng tâm.</p>
 <p class="viet">Rồi Thế Tôn sau khi biết ý nghĩa này, ngay lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>7. Tâm tăng thượng ẩn sĩ,<br/>Không phóng dật, tu tập,<br/>Trên con đường chánh trí,<br/>Vị ấy không cầu muộn,<br/>Luôn luôn được an tịnh,<br/>Thường nắm giữ chánh niệm.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

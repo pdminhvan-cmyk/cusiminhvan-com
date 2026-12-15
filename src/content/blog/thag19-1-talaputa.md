@@ -123,7 +123,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Tālapuṭa.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Ở nhóm Năm Mươi có một vị Tālapuṭa trong sạch, ở đó các câu kệ là năm mươi và còn thêm năm nữa.”</p>
 <p class="viet">Nhóm Năm Mươi được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag19.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag19.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag19.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag19.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag19.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag19.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến mười sáu là chuỗi ước nguyện, mỗi câu mở bằng khi nào và khép bằng khi nào điều ấy sẽ thành hiện thực: sống một mình trong hang núi, thấy mọi hiện hữu là [Vô thường](/tra-cuu/vo-thuong/); mặc y vá, không sở hữu, diệt tham sân si rồi vào rừng; cầm gươm trí tuệ cắt dây leo tham ái; đánh tan [Ma Vương](/tra-cuu/ma-vuong/) cùng đạo binh; không bị mệt, đói, khát, gió, nóng, rắn rết quấy rối ở Giribbaja; thấu triệt bốn Sự Thật; bị nói lời thô không phật ý, được khen không hớn hở; mưa mùa đổ xuống trong lúc đi trên đường của các bậc ẩn sĩ; nghe tiếng chim công trong hang núi mà thức dậy suy nghiệm về Bất Tử; vui như người nghèo mắc nợ tìm ra kho báu.

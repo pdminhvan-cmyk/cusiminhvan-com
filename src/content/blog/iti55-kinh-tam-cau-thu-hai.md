@@ -12,8 +12,8 @@ heroAlt: "Dãy núi trùng điệp chìm trong mây, đàn chim bay ngang bầu 
 faq:
   - { q: "Iti 55 khác Iti 54 ở chỗ nào?", a: "Đoạn văn xuôi giống nhau, đều nói ba tầm cầu; bài kệ Iti 55 nói việc chấp tầm cầu là sự thật làm chất chứa các kiến xứ." }
   - { q: "Theo Iti 55, kiến xứ được nhổ lên nhờ đâu?", a: "Nhờ ly tham đối với mọi tham và giải thoát do diệt khát ái; khi đó tầm cầu được từ bỏ." }
-  - { q: "Iti 55 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti55"
+  - { q: "Iti 55 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti55"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Dục và hữu tầm cầu,<br/>Cùng Phạm hạnh tầm cầu<br/>Nếu chấp trước nắm giữ<br/>Chính đây là sự thật,<br/>Như vậy là chất chứa,<br/>Ðủ mọi loại kiến xứ,<br/>Với ai không ham muốn<br/>Ðối với các loại tham,<br/>Vị ấy được giải thoát,<br/>Nhờ diệt được khả ái,<br/>Tầm cầu được từ bỏ,<br/>Kiến xứ được nhổ lên,<br/>Tỷ-kheo do diệt tận<br/>Các loại tầm cầu ấy,<br/>Không còn có mong cầu,<br/>Không còn có nghi hoặc.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti55/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti55/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti55/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

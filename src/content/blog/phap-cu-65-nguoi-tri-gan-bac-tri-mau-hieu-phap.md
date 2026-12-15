@@ -35,12 +35,12 @@ Rồi Thế Tôn nói lên bài kệ — không phải để khen sự nhanh nh�
     <p class="han">開達近智，　　如舌甞味，<br/>雖須臾習，　　即解道要。</p>
     <p class="viet">Người trí, dầu một khắc,<br/>Thân cận người có trí,<br/>Biết ngay chân diệu pháp,<br/>Như lưỡi với vị canh.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Tiṁsapāveyyakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tiṁsapāveyyakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c01, SC Verse 225).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khai đạt cận trí, như thiệt thường vị; tuy tu du tập, tức giải đạo yếu.</em><br/>
 <strong>Nghĩa từ:</strong> 開達 <em>khai đạt</em> = cởi mở, thông tuệ · 近 <em>cận</em> = thân cận, gần gũi · 智 <em>trí</em> = bậc có trí · 舌 <em>thiệt</em> = cái lưỡi · 甞 <em>thường</em> = nếm · 味 <em>vị</em> = mùi vị · 須臾 <em>tu du</em> = khoảnh khắc, chốc lát · 習 <em>tập</em> = gần gũi, huân tập · 即 <em>tức</em> = liền, ngay · 解 <em>giải</em> = hiểu thấu · 道要 <em>đạo yếu</em> = chỗ cốt yếu của đạo.</p>
@@ -71,6 +71,6 @@ Tích truyện là phép thử cho câu kệ. Ba mươi vị tỳ-kheo ấy ch�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp65/en/sujato](https://suttacentral.net/dhp65/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện ba mươi vị tỳ-kheo xứ Pàtheyyaka; bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

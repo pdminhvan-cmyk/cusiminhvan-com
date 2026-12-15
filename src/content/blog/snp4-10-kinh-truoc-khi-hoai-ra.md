@@ -62,7 +62,7 @@ Kinh không có văn xuôi; gồm kệ 852-865 theo TTPV (số SuttaCentral 848-
 <p class="viet">864. Có sự thèm khát đã được xa lìa, không bỏn xẻn, bậc hiền trí không mô tả (bản thân) là trong số những người ưu việt, không trong số những người ngang bằng, không trong số những người thấp kém, là vị không bị sắp đặt, không đi đến sự sắp đặt (bởi tham ái và tà kiến).</p>
 <p class="viet">865. Đối với vị nào, vật sở hữu ở thế gian là không có, vị không sầu muộn do tình trạng không có, và không đi đến (sự lầm lẫn) trong mọi pháp; thật vậy vị ấy được gọi là ‘bậc an tịnh.’”</p>
 <p class="viet">Dứt Kinh Trước Khi Hoại Rã.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#10" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.10/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

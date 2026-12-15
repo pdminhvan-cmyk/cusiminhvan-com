@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Toàn tri gắn liền với hướng tâm · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">“Āma, mahārāja, bhagavā sabbaññū, na ca bhagavato satataṁ samitaṁ ñāṇadassanaṁ paccupaṭṭhitaṁ, āvajjanapaṭibaddhaṁ bhagavato sabbaññutañāṇaṁ, āvajjitvā yadicchakaṁ jānātī”ti.</p>
 <p class="viet">“Tâu đại vương, đúng vậy. Đức Thế Tôn là đấng Toàn Tri. Tuy nhiên đối với đức Thế Tôn, sự biết và thấy không hiện diện một cách thường xuyên, liên tục. Trí Toàn Tri của đức Thế Tôn gắn liền vào sự hướng tâm. Sau khi hướng tâm thì Ngài biết theo như ý muốn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là lời giải quan trọng của truyền thống: toàn tri không phải là một màn hình luôn bật, mà là khả năng biết bất cứ điều gì khi hướng tâm đến.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Tâm chưa được tu tập · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">Tatrime sattavidhā cittā pavattanti— ye te, mahārāja, sarāgā sadosā samohā sakilesā abhāvitakāyā abhāvitasīlā abhāvitacittā abhāvitapaññā, tesaṁ taṁ cittaṁ garukaṁ uppajjati dandhaṁ pavattati. Kiṁ kāraṇā? Abhāvitattā cittassa.</p>
 <p class="viet">“Ở đây, có bảy loại tâm này vận hành: Tâu đại vương, những người nào còn luyến ái, còn sân hận, còn si mê, còn phiền não, có thân chưa được tu tập, có giới chưa được tu tập, có tâm chưa được tu tập, có tuệ chưa được tu tập, tâm ấy của những người ấy sanh lên một cách trì trệ, vận hành một cách chậm chạp. Vì lý do gì? Vì tính chất chưa được tu tập của tâm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như cành tre rậm rạp kết chùm, kéo đi thì vướng víu. Xem [tâm](/tra-cuu/tam-citta/).
@@ -70,7 +70,7 @@ Như cành tre rậm rạp kết chùm, kéo đi thì vướng víu. Xem [tâm](
 <div class="kinh"><div class="kinh-head">Tâm của đức Phật · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">ye te, mahārāja, sammāsambuddhā sabbaññuno dasabaladharā catuvesārajjavisāradā aṭṭhārasahi buddhadhammehi samannāgatā anantajinā anāvaraṇañāṇā, tesaṁ taṁ cittaṁ sabbattha lahukaṁ uppajjati lahukaṁ pavattati. Kiṁ kāraṇā? Sabbattha parisuddhattā.</p>
 <p class="viet">“Tâu đại vương, những người nào là Phật Chánh Đẳng Giác, đấng Toàn Tri, bậc nắm giữ mười Lực, có sự tự tin ở bốn pháp tự tin, hội đủ mười tám pháp của vị Phật, là đấng Chiến Thắng vô biên, có trí không bị che lấp, tâm ấy của những người ấy sanh lên một cách nhẹ nhàng, vận hành một cách nhẹ nhàng ở mọi nơi. Vì lý do gì? Vì tính chất đã được trong sạch ở mọi nơi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ mũi tên sạch, thẳng, bắn từ cung chắc vào tấm vải mềm: không có gì cản. Xem [Như Lai lực](/tra-cuu/nhu-lai-luc/).
@@ -80,7 +80,7 @@ Ví dụ mũi tên sạch, thẳng, bắn từ cung chắc vào tấm vải mề
 <div class="kinh"><div class="kinh-head">Song thông · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">Tatra, mahārāja, yadidaṁ sabbaññubuddhānaṁ cittaṁ, taṁ channampi cittānaṁ gaṇanaṁ atikkamitvā asaṅkhyeyyena guṇena parisuddhañca lahukañca. Yasmā ca bhagavato cittaṁ parisuddhañca lahukañca, tasmā, mahārāja, bhagavā yamakapāṭihīraṁ dasseti. Yamakapāṭihīre, mahārāja, ñātabbaṁ buddhānaṁ bhagavantānaṁ cittaṁ evaṁ lahuparivattanti, na tattha sakkā uttariṁ kāraṇaṁ vattuṁ, tepi, mahārāja, pāṭihīrā sabbaññubuddhānaṁ cittaṁ upādāya gaṇanampi saṅkhampi kalampi kalabhāgampi na upenti, āvajjanapaṭibaddhaṁ, mahārāja, bhagavato sabbaññutañāṇaṁ, āvajjetvā yadicchakaṁ jānāti.</p>
 <p class="viet">“Và tâu đại vương, bởi vì tâm của đức Thế Tôn được trong sạch và nhẹ nhàng nên đức Thế Tôn mới phô diễn song thông. Tâu đại vương, về song thông nên được biết rằng: ‘Tâm của chư Phật Thế Tôn có sự chuyển dịch nhẹ nhàng như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Song thông (lửa và nước cùng phát ra từ thân) được dùng làm chứng cho tốc độ chuyển dịch của tâm Phật.
@@ -90,7 +90,7 @@ Song thông (lửa và nước cùng phát ra từ thân) được dùng làm ch
 <div class="kinh"><div class="kinh-head">Nhà giàu và cây trĩu trái · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">“Na hi, bhante, cakkavattirañño gharepi, bhante, akāle bhojanavekallaṁ hoti, kiṁ pana gahapatikassā”ti? “Evameva kho, mahārāja, tathāgatassa āvajjanavikalamattakaṁ sabbaññutañāṇaṁ āvajjetvā yadicchakaṁ jānāti. “Na hi, bhante, patanapaṭibaddhāni tāni rukkhaphalāni, patite yadicchakaṁ labhatī”ti. “Evameva kho, mahārāja, tathāgatassa āvajjanapaṭibaddhaṁ sabbaññutañāṇaṁ āvajjetvā yadicchakaṁ jānātī”ti.</p>
 <p class="viet">“Thưa ngài, không đúng. Thưa ngài, ngay cả ở nhà của đức Chuyển Luân Vương cũng có sự thiếu hụt thức ăn vào lúc không đúng thời điểm, thì có điều gì đối với gia chủ. … Thưa ngài, không đúng. Những trái cây ấy được gắn liền với sự rơi rụng. Khi được rơi rụng thì đạt được theo như ý muốn. … Tâu đại vương, tương tợ y như thế là trí Toàn Tri của đức Như Lai trong trường hợp không có sự hướng tâm, sau khi hướng tâm thì biết được theo như ý muốn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thiếu một bữa cơm sẵn không làm nhà giàu thành nghèo; trái chưa rụng không làm cây thành không trái.
@@ -100,7 +100,7 @@ Thiếu một bữa cơm sẵn không làm nhà giàu thành nghèo; trái chưa
 <div class="kinh"><div class="kinh-head">Chấp nhận đức Phật là đấng Toàn Tri · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">“Daḷhaṁ, bhante nāgasena, kāraṇaṁ, buddho sabbaññū, sampaṭicchāma buddho sabbaññū”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, lý do là vững chãi. Đức Phật là đấng Toàn Tri. Chúng tôi chấp nhận đức Phật là đấng Toàn Tri.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua chấp nhận sau ví dụ bánh xe báu của Chuyển Luân Vương: nhớ đến thì bánh xe đến. Xem [Chuyển Luân Thánh Vương](/tra-cuu/chuyen-luan-thanh-vuong/).

@@ -29,17 +29,17 @@ Trong Lĩnh Nam chích quái, Chử Đồng Tử theo thuyền buôn ra nước 
 
 Tác giả dẫn các ghi chép về tháp vua A Dục tại nước ta và xem đó là một trong những thông tin sớm nhất về Phật giáo ở Đông Nam Á.
 
-<div class="kinh"><div class="kinh-head">Chương 1 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 1 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Dẫu thế, cũng cần lưu ý việc đề cập đến sự có mặt của Chùa Tháp liên hệ đến vua A Dục tại Việt Nam có thể coi là một trong những thông tin sớm nhất thuộc loại ấy ở vùng Đông Nam Á.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn1.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn1.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Kinh tiếng Việt thế kỷ II
 
 Ở chương 2, tác giả lập luận rằng đến năm 138 đã có ít nhất ba bộ kinh bằng tiếng Việt lưu hành trong dân gian, nghĩa là Phật giáo đã bén rễ trong người Việt trước khi các nhà sư từ phương Bắc tới.
 
-<div class="kinh"><div class="kinh-head">Chương 2 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 2 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Như vậy, ta được biết vào năm 138 sdl ít nhất có ba bộ kinh bằng tiếng Việt đã được lưu hành trong dân gian.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
@@ -58,7 +58,7 @@ Truyện Chử Đồng Tử chép trong Lĩnh Nam chích quái, một văn bản
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn1.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn1.htm" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">bản gốc</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

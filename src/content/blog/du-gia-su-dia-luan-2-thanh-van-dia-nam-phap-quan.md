@@ -14,7 +14,7 @@ faq:
   - { q: "Mỗi pháp quán trị tâm nào?", a: "Theo Thanh văn địa, người nặng tham quán bất tịnh, nặng sân quán từ mẫn, nặng si quán duyên khởi, nặng mạn quán giới sai biệt, nhiều tầm tư quán hơi thở." }
   - { q: "Luận chia bất tịnh làm mấy loại?", a: "Sáu loại: thối rữa dơ uế, khổ não, hạ liệt, quán đãi, phiền não và hư hoại nhanh chóng." }
   - { q: "Các pháp quán này có trong kinh Pāḷi không?", a: "Có. Kinh MN 62 dạy Rāhula tu từ, bi, bất tịnh, các giới và niệm hơi thở; MN 118 nói riêng về niệm hơi thở; MN 140 phân tích sáu giới." }
-source: "CBETA, T30, no. 1579, q.26-27 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch (kinh.viengiac.info); Pāḷi: SuttaCentral"
+source: "CBETA, T30, no. 1579, q.26-27 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch; Pāḷi: SuttaCentral"
 draft: false
 index: false
 ---

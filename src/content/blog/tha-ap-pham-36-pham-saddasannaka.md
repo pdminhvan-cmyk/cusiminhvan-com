@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Giọng nói như tiếng chim karavīka · Tha-ap 353 Saddasaññaka</div><div class="kinh-body">
 <p class="pali">Catusaccaṁ pakāsentaṁ, / uddharantaṁ mahājanaṁ; / Assosiṁ madhuraṁ vācaṁ, / karavīkarudopamaṁ. // Brahmasarassa munino, / sikhino lokabandhuno; / Ghose cittaṁ pasādetvā, / pattomhi āsavakkhayaṁ.</p>
 <p class="viet">"Trong lúc Ngài đang công bố về bốn Sự Thật (và) đang tiếp độ đám đông dân chúng, tôi đã lắng nghe lời nói ngọt ngào tương tợ tiếng hót của loài chim karavīka. … Sau khi làm cho tâm được tịnh tín vào âm vang giọng nói Phạm Thiên của bậc Hiền Trí Sikhī, đấng quyến thuộc của thế gian, tôi đạt được sự đoạn tận các lậu hoặc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap353/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap353/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap353/pli/ms" target="_blank" rel="noopener">tha-ap353:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap353/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap353/pli/ms" target="_blank" rel="noopener">tha-ap353:2-3</a></span>
 </div></div>
 
 Pāḷi "Assosiṁ madhuraṁ vācaṁ, karavīkarudopamaṁ": tôi nghe lời nói ngọt ngào như tiếng hót chim karavīka; "Brahmasarassa munino" (bậc Hiền Trí có Phạm âm). Giọng như chim karavīka là một trong các đặc điểm giọng nói của đức Phật được kinh điển nhắc nhiều lần.
@@ -71,7 +71,7 @@ Pāḷi "Assosiṁ madhuraṁ vācaṁ, karavīkarudopamaṁ": tôi nghe lời n
 <div class="kinh"><div class="kinh-head">Bó rơm lúa mạch trải trên đường · Tha-ap 354 Yavakalāpiya</div><div class="kinh-body">
 <p class="pali">“Nagare aruṇavatiyā, / āsiṁ yavasiko tadā; / Panthe disvāna sambuddhaṁ, / yavakalāpaṁ santhariṁ. // Anukampako kāruṇiko, / sikhī lokagganāyako; / Mama saṅkappamaññāya, / nisīdi yavasanthare.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là người trồng lúa mạch ở thành phố Aruṇavatī. Sau khi nhìn thấy bậc Toàn Giác ở đường lộ, tôi đã trải xuống bó rơm lúa mạch. … Biết được ý định của tôi, bậc có lòng thương tưởng, đấng Bi Mẫn, bậc Lãnh Đạo cao cả của thế gian Sikhī, đã ngồi xuống ở tấm trải bằng rơm lúa mạch."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap354/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap354/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap354/pli/ms" target="_blank" rel="noopener">tha-ap354:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap354/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap354/pli/ms" target="_blank" rel="noopener">tha-ap354:1-2</a></span>
 </div></div>
 
 Pāḷi "Mama saṅkappamaññāya, nisīdi yavasanthare": biết ý định của tôi, Ngài ngồi xuống trên tấm trải bằng rơm lúa mạch. Đức Phật Sikhī nhận vật dâng bằng cách dùng ngay.
@@ -81,7 +81,7 @@ Pāḷi "Mama saṅkappamaññāya, nisīdi yavasanthare": biết ý định c�
 <div class="kinh"><div class="kinh-head">Món cháo xoài dâng Phật Độc Giác · Tha-ap 358 Ambayāgudāyaka</div><div class="kinh-body">
 <p class="pali">“Sataraṁsī nāma sambuddho, / sayambhū aparājito; / Vuṭṭhahitvā samādhimhā, / bhikkhāya mamupāgami. // Paccekabuddhaṁ disvāna, / ambayāguṁ adāsahaṁ; / Vippasannamanaṁ tassa, / vippasannena cetasā.</p>
 <p class="viet">"Bậc Giác Ngộ tên Sataraṁsī, đấng Tự Chủ, bậc không bị đánh bại, sau khi xuất khỏi định đã đi đến tôi về việc khất thực. … Sau khi nhìn thấy vị Phật Độc Giác có tâm thanh tịnh, tôi đã dâng cúng món cháo xoài đến Ngài với tâm ý trong sạch."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap358/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap358/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap358/pli/ms" target="_blank" rel="noopener">tha-ap358:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap358/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap358/pli/ms" target="_blank" rel="noopener">tha-ap358:1-2</a></span>
 </div></div>
 
 Pāḷi "Paccekabuddhaṁ disvāna, ambayāguṁ adāsahaṁ": thấy vị Phật Độc Giác, tôi dâng cháo xoài. Ở đây văn bản gọi rõ Sataraṁsī là Phật Độc Giác (paccekabuddha), cùng với danh xưng Tự Chủ (sayambhū).
@@ -91,7 +91,7 @@ Pāḷi "Paccekabuddhaṁ disvāna, ambayāguṁ adāsahaṁ": thấy vị Phậ
 <div class="kinh"><div class="kinh-head">Quy y trên chiếc thuyền đang đắm · Tha-ap 361 Saraṇagamaniya</div><div class="kinh-body">
 <p class="pali">“Āruhimha tadā nāvaṁ, / bhikkhu cājīvako cahaṁ; / Nāvāya bhijjamānāya, / bhikkhu me saraṇaṁ adā.</p>
 <p class="viet">"Lúc bấy giờ, tôi là đạo sĩ lõa thể. Vị tỳ khưu và tôi đã bước lên chiếc thuyền. Trong khi chiếc thuyền đang bị đắm, vị tỳ khưu đã ban cho tôi sự nương nhờ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap361/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap361/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap361/pli/ms" target="_blank" rel="noopener">tha-ap361:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap361/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap361/pli/ms" target="_blank" rel="noopener">tha-ap361:1</a></span>
 </div></div>
 
 Pāḷi "Nāvāya bhijjamānāya, bhikkhu me saraṇaṁ adā": khi chiếc thuyền đang vỡ, vị tỳ khưu ban cho tôi sự nương nhờ. Quả báu được gọi là "saraṇāgamane phalaṁ" (quả của việc đi đến nương nhờ).
@@ -115,5 +115,5 @@ Phẩm Saddasaññaka khép lại bằng những ký sự rất ngắn: một l�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap353](https://suttacentral.net/tha-ap353/vi/indacanda), [tha-ap354](https://suttacentral.net/tha-ap354/vi/indacanda), [tha-ap355](https://suttacentral.net/tha-ap355/vi/indacanda), [tha-ap356](https://suttacentral.net/tha-ap356/vi/indacanda), [tha-ap357](https://suttacentral.net/tha-ap357/vi/indacanda), [tha-ap358](https://suttacentral.net/tha-ap358/vi/indacanda), [tha-ap359](https://suttacentral.net/tha-ap359/vi/indacanda), [tha-ap360](https://suttacentral.net/tha-ap360/vi/indacanda), [tha-ap361](https://suttacentral.net/tha-ap361/vi/indacanda), [tha-ap362](https://suttacentral.net/tha-ap362/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap353](https://suttacentral.net/tha-ap353/vi/indacanda), [tha-ap354](https://suttacentral.net/tha-ap354/vi/indacanda), [tha-ap355](https://suttacentral.net/tha-ap355/vi/indacanda), [tha-ap356](https://suttacentral.net/tha-ap356/vi/indacanda), [tha-ap357](https://suttacentral.net/tha-ap357/vi/indacanda), [tha-ap358](https://suttacentral.net/tha-ap358/vi/indacanda), [tha-ap359](https://suttacentral.net/tha-ap359/vi/indacanda), [tha-ap360](https://suttacentral.net/tha-ap360/vi/indacanda), [tha-ap361](https://suttacentral.net/tha-ap361/vi/indacanda), [tha-ap362](https://suttacentral.net/tha-ap362/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap353](https://suttacentral.net/tha-ap353/pli/ms), [tha-ap354](https://suttacentral.net/tha-ap354/pli/ms), [tha-ap355](https://suttacentral.net/tha-ap355/pli/ms), [tha-ap356](https://suttacentral.net/tha-ap356/pli/ms), [tha-ap357](https://suttacentral.net/tha-ap357/pli/ms), [tha-ap358](https://suttacentral.net/tha-ap358/pli/ms), [tha-ap359](https://suttacentral.net/tha-ap359/pli/ms), [tha-ap360](https://suttacentral.net/tha-ap360/pli/ms), [tha-ap361](https://suttacentral.net/tha-ap361/pli/ms), [tha-ap362](https://suttacentral.net/tha-ap362/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

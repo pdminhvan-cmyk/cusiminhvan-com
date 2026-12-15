@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi và câu đáp · Mil 6.3.3 Kusalākusalabalavatarapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, katamaṁ adhimattaṁ balavataraṁ kusalaṁ vā akusalaṁ vā”ti? “Kusalaṁ, mahārāja, adhimattaṁ balavataraṁ, no tathā akusalan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, cái nào trội hơn, mạnh hơn, thiện hay là bất thiện? … Tâu đại vương, thiện là trội hơn, mạnh hơn, bất thiện thì không như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena khẳng định ngay: thiện mạnh hơn. Phần còn lại là để giải thích vì sao bề ngoài có vẻ ngược lại.
@@ -60,7 +60,7 @@ Nagasena khẳng định ngay: thiện mạnh hơn. Phần còn lại là để 
 <div class="kinh"><div class="kinh-head">Bốn người lên cõi trời bằng thân này · Mil 6.3.3 Kusalākusalabalavatarapañha</div><div class="kinh-body">
 <p class="pali">“Atthi, mahārāja, cattāro purisā dānaṁ datvā sīlaṁ samādiyitvā uposathakammaṁ katvā diṭṭheva dhamme teneva sarīradehena tidasapure samanuppattā”ti. “Mandhātā, mahārāja, rājā, nimi rājā, sādhīno rājā, guttilo ca gandhabbo”ti.</p>
 <p class="viet">“Tâu đại vương, có bốn người sau khi bố thí vật thí, sau khi thọ trì giới, sau khi thực hiện việc hành trai giới thì đạt đến danh vọng ở thành phố của chư Thiên bằng chính cơ thể thân xác ấy ngay trong thời hiện tại. … Tâu đại vương, đức vua Mandhātā, đức vua Nimi, đức vua Sādhīna, và Càn-thát-bà Guttila.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ đầu toàn là chuyện đời xưa, nên vua đòi ví dụ trong thời có Phật.
@@ -70,7 +70,7 @@ Ví dụ đầu toàn là chuyện đời xưa, nên vua đòi ví dụ trong th
 <div class="kinh"><div class="kinh-head">Vua phản bác · Mil 6.3.3 Kusalākusalabalavatarapañha</div><div class="kinh-body">
 <p class="pali">“Tena hi, bhante nāgasena, akusalaṁyeva adhimattaṁ balavataraṁ, no tathā kusalaṁ.</p>
 <p class="viet">“Thưa ngài Nāgasena, như thế thì chính bất thiện là trội hơn, mạnh hơn, thiện thì không như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua lấy số đông làm chứng cứ: mỗi ngày thấy hàng chục kẻ ác bị xử, còn người được quả thiện ngay thì hiếm.
@@ -80,7 +80,7 @@ Vua lấy số đông làm chứng cứ: mỗi ngày thấy hàng chục kẻ á
 <div class="kinh"><div class="kinh-head">Lúa một tháng và lúa sáu tháng · Mil 6.3.3 Kusalākusalabalavatarapañha</div><div class="kinh-body">
 <p class="pali">“Parittattā, mahārāja, akusalaṁ khippaṁ pariṇamati, vipulattā kusalaṁ dīghena kālena pariṇamati, upamāyapi, mahārāja, etaṁ upaparikkhitabbaṁ. Yathā, mahārāja, aparante janapade kumudabhaṇḍikā nāma dhaññajāti māsalūnā antogehagatā hoti, sālayo chappañcamāsehi pariṇamanti, kiṁ panettha, mahārāja, antaraṁ ko viseso kumudabhaṇḍikāya ca sālīnañcā”ti?</p>
 <p class="viet">“Tâu đại vương, vì tính chất nhỏ nhoi nên bất thiện chuyển biến mau chóng. Do tính chất rộng lớn nên thiện chuyển biến cần thời gian dài. … Tâu đại vương, giống như ở xứ sở Aparanta, có giống lúa tên là kumudabhaṇḍikā sau một tháng thì được gặt rồi đem vào trong nhà. Các lúa sāli chín sau năm sáu tháng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chín nhanh không có nghĩa là quý hơn: lúa sāli chín chậm nhưng là thức ăn của vua.
@@ -90,7 +90,7 @@ Chín nhanh không có nghĩa là quý hơn: lúa sāli chín chậm nhưng là 
 <div class="kinh"><div class="kinh-head">Cả hai đều cảm thọ trong tương lai · Mil 6.3.3 Kusalākusalabalavatarapañha</div><div class="kinh-body">
 <p class="pali">“Ubhayampi taṁ, mahārāja, kammaṁ samparāyavedanīyameva, api ca kho akusalaṁ sāvajjatāya khaṇena diṭṭhadhammavedanīyaṁ hoti, pubbakehi, mahārāja, khattiyehi ṭhapito eso niyamo ‘yo pāṇaṁ hanati, so daṇḍāraho … yo adinnaṁ ādiyati … yo paradāraṁ gacchati … yo musā bhaṇati … yo gāmaṁ ghāteti … yo panthaṁ dūseti … yo nikatiṁ karoti … yo vañcanaṁ karoti, so daṇḍāraho vadhitabbo chettabbo bhettabbo hantabbo’ti.</p>
 <p class="viet">“Tâu đại vương, luôn cả hai nghiệp ấy đều được cảm thọ trong tương lai. Tuy nhiên, bất thiện do có tội lỗi nên lập tức chịu cảm thọ trong thời hiện tại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cái "quả ngay" mà vua thấy phần lớn là hình phạt của xã hội, không phải toàn bộ quả của nghiệp.
@@ -100,7 +100,7 @@ Cái "quả ngay" mà vua thấy phần lớn là hình phạt của xã hội, 
 <div class="kinh"><div class="kinh-head">Vua tán thán · Mil 6.3.3 Kusalākusalabalavatarapañha</div><div class="kinh-body">
 <p class="pali">“Sādhu, bhante nāgasena, tavādisena buddhimantena vinā neso pañho sunibbeṭhiyo, lokikaṁ, bhante nāgasena, lokuttarena viññāpitan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, tốt lắm! Thiếu vắng bậc có sự giác ngộ như là ngài, câu hỏi này đã không khéo được tháo gỡ. Thưa ngài Nāgasena, việc thuộc về thế gian đã được giảng giải bằng cách vượt trên thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu cuối tóm cách Nagasena trả lời: việc thế gian được giảng bằng cái nhìn vượt trên thế gian.

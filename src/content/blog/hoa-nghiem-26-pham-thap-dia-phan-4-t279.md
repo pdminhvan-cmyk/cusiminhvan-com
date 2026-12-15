@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thập địa", "ph�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thập Địa (十地品)"
 heroImage: "/images/posts/hoa-nghiem-26-thap-dia-4-hero-v1.webp"
 heroAlt: "Phẩm Thập Địa phần 4 - chữ Hán 發光"
-source: "CBETA T279 quyển 35-36 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 35-36 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -26,7 +26,7 @@ index: false
 <p class="han">若聞一句未曾聞法，生大歡喜，勝得三千大千世界滿中珍寶；若聞一偈未聞正法，生大歡喜，勝得轉輪聖王位；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược văn nhất câu vị tằng văn pháp, sanh đại hoan hỷ, thắng đắc tam thiên đại thiên thế giới mãn trung trân bảo; nhược văn nhất kệ vị văn chánh pháp, sanh đại hoan hỷ, thắng đắc chuyển luân thánh vương vị;</p>
 <p class="viet">Nếu được nghe một câu chánh pháp chưa từng nghe, lòng Bồ Tát rất vui mừng hơn là được trân bửu đầy cả cõi Ðại Thiên. Nếu nghe được một kệ chánh pháp chưa từng nghe thời Bồ Tát rất vui mừng hơn là được ngôi Chuyển Luân Vương.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 187b18–a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 187b18–a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: địa thứ ba - Daśabhūmikasūtra DBh3.4</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Ba bản cùng một cấu trúc so sánh: một câu, một kệ được nghe 
 <p class="han">佛子！菩薩住此第四地，觀內身循身觀，勤勇念知，除世間貪憂；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tử! Bồ tát trú thử đệ tứ địa, quán nội thân tuần thân quán, cần dũng niệm tri, trừ thế gian tham ưu;</p>
 <p class="viet">Chư Phật tử! Bồ Tát trụ bực đệ Tứ địa này quán nội thân, theo thân quán niệm siêng năng dũng mãnh trừ sự tham lo của thế gian.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 189c11–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">CBETA T0279_036</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 189c11–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">CBETA T0279_036</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: địa thứ tư - Daśabhūmikasūtra DBh4.2</div><div class="kinh-body">
@@ -81,8 +81,8 @@ Ba bản cùng một cấu trúc so sánh: một câu, một kệ được nghe 
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Phạn văn:** ed. P. L. Vaidya, DSBC - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dazabhUmikasUtra.txt" target="_blank" rel="noopener">GRETIL Daśabhūmika</a>.
 - **Bản Anh:** The Ten Bhūmis (Toh 44-31), 84000 - <a href="https://84000.co/translation/toh44-31" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

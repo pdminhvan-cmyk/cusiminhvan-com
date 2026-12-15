@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 20 Lục Độ Tập Kinh: Chúa Khổng tước v
 faq:
   - { q: "Chuyện 20 Lục Độ Tập Kinh kể gì?", a: "Phu nhân của vua nằm mộng thấy thịt khổng tước chữa được bệnh; thợ săn bắt được chúa Khổng tước bằng mồi mật." }
   - { q: "Chuyện 20 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Xưa, Bồ-tát làm chúa Khổng tước, vợ hầu có đến năm trăm, nhưng đã bỏ hết vợ cũ để ham theo cô vợ Thanh tước. Cô Thanh tước này chỉ thích uống nước ngọt và ăn quả ngon. Khổng tước vì vợ nên ngày ngày phải đi kiếm lấy. Phu nhân của vua nước ấy có bệnh, nằm mơ thấy Khổng tước nói:</p>
 <p class="viet">-Thịt nó có thể làm thuốc.</p>
 <p class="viet">Thức dậy, bèn tâu lên. Nhà vua liền ra lệnh cho thợ săn mau tìm bắt. Phu nhân nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 20 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Chúa Khổng tước từ đó về sau, đi khắp tám phương, với tấm lòng lành đem thần dược bố thí, chữa khỏi bệnh tật cho chúng sinh. Chúa Khổng tước chính là thân Ta, quốc vương là Xá-lợi-phất, người thợ săn là Điều-đạt, phu nhân của vua ấy nay là vợ của Điều- đạt. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Kinh chuyển một câu chuyện săn bắt thành câu chuyện chữa lành; 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

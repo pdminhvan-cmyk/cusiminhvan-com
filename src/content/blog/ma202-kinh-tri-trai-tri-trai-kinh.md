@@ -148,4 +148,4 @@ Bảy chi còn lại cùng khuôn: xa lìa lấy của không cho, phi phạm h�
 - Hán: Trung A-hàm, T26, quyển 55, kinh số 202: [CBETA T0026_055](https://cbetaonline.dila.edu.tw/zh/T0026_055)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma202/vi/tue_sy](https://suttacentral.net/ma202/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma202](https://suttacentral.net/ma202)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

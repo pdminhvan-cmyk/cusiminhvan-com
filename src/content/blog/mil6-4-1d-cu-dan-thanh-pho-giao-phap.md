@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Những người sống trong thành · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Bhagavato kho, mahārāja, dhammanagare evarūpā janā paṭivasanti, suttantikā venayikā ābhidhammikā dhammakathikā jātakabhāṇakā dīghabhāṇakā majjhimabhāṇakā saṁyuttabhāṇakā aṅguttarabhāṇakā khuddakabhāṇakā sīlasampannā samādhisampannā paññāsampannā bojjhaṅgabhāvanāratā vipassakā sadatthamanuyuttā āraññikā rukkhamūlikā abbhokāsikā palālapuñjikā sosānikā nesajjikā paṭipannakā phalaṭṭhā sekkhā phalasamaṅgino sotāpannā sakadāgāmino anāgāmino arahanto tevijjā chaḷabhiññā iddhimanto paññāya pāramiṅgatā satipaṭṭhānasammappadhānaiddhipādaindriyabalabojjhaṅgamaggavarajhānavimokkharūpārūpasantasukhasamāpattikusalā, tehi arahantehi ākulaṁ samākulaṁ ākiṇṇaṁ samākiṇṇaṁ naḷavanasaravanamiva dhammanagaraṁ ahosi.</p>
 <p class="viet">“Tâu đại vương, ở thành phố Giáo Pháp của đức Thế Tôn có những người như thế này sinh sống: Các vị chuyên về Kinh, các vị chuyên về Luật, các vị chuyên về Vi Diệu Pháp, các vị thuyết giảng về Pháp, các vị trì tụng Bổn Sanh”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách mở đầu bằng những người giữ gìn lời dạy.
@@ -60,7 +60,7 @@ Danh sách mở đầu bằng những người giữ gìn lời dạy.
 <div class="kinh"><div class="kinh-head">Kệ về các bậc ly tham · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">‘Vītarāgā vītadosā, vītamohā anāsavā; Vītataṇhā anādānā, dhammanagare vasanti te. Āraññikā dhutadharā, jhāyino lūkhacīvarā; Vivekābhiratā dhīrā, dhammanagare vasanti te.</p>
 <p class="viet">“Các vị có luyến ái đã lìa, có sân đã lìa, có si đã lìa, không còn lậu hoặc, có tham ái đã lìa, không còn chấp thủ, các vị ấy sống ở thành phố Giáo Pháp. … Các vị ngụ ở rừng, duy trì pháp từ khước, chứng thiền, có y thô xấu, thỏa thích sự cô độc, sáng suốt, các vị ấy sống ở thành phố Giáo Pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu điệp khúc "sống ở thành phố Giáo Pháp" lặp lại suốt mười ba bài kệ; người ngụ rừng, y thô là các hạnh [đầu-đà](/tra-cuu/dau-da/).
@@ -70,7 +70,7 @@ Câu điệp khúc "sống ở thành phố Giáo Pháp" lặp lại suốt mư�
 <div class="kinh"><div class="kinh-head">Kệ về các bậc Thánh · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Sotāpannā ca vimalā, sakadāgāmino ca ye; Anāgāmī ca arahanto, dhammanagare vasanti te.</p>
 <p class="viet">“Các vị Nhập Lưu, không vết nhơ, và các vị Nhất Lai, các vị Bất Lai, và các vị A-la-hán, các vị ấy sống ở thành phố Giáo Pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn bậc Thánh: Nhập Lưu, [Nhất Lai](/tra-cuu/nhat-lai/), [Bất Lai](/tra-cuu/bat-lai/), [A-la-hán](/tra-cuu/a-la-han/).
@@ -80,7 +80,7 @@ Bốn bậc Thánh: Nhập Lưu, [Nhất Lai](/tra-cuu/nhat-lai/), [Bất Lai](/
 <div class="kinh"><div class="kinh-head">Ba minh và sáu thông · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Tevijjā chaḷabhiññā ca, Iddhiyā pāramiṁ gatā; Paññāya pāramippattā, Dhammanagare vasanti te’ti.</p>
 <p class="viet">“Các vị có ba Minh, và sáu Thắng Trí, đã đi đến sự toàn hảo của thần thông, đã đạt được sự toàn hảo về tuệ, các vị ấy sống ở thành phố Giáo Pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [Ba minh](/tra-cuu/tam-minh/) và [Lục thông](/tra-cuu/luc-thong/).
@@ -90,7 +90,7 @@ Xem [Ba minh](/tra-cuu/tam-minh/) và [Lục thông](/tra-cuu/luc-thong/).
 <div class="kinh"><div class="kinh-head">Thấy thành phố biết người xây · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">‘Yathāpi nagaraṁ disvā, suvibhattaṁ manoramaṁ; Anumānena jānanti, vaḍḍhakissa mahattanaṁ. Tatheva lokanāthassa, disvā dhammapuraṁ varaṁ; Anumānena jānanti, atthi so bhagavā iti.</p>
 <p class="viet">“Cũng giống như sau khi nhìn thấy thành phố khéo được bố trí, làm thích ý, bằng suy luận họ nhận biết sự vĩ đại của nhà kiến trúc. … Y như thế ấy, sau khi nhìn thấy thành phố Giáo Pháp cao quý của đấng Bảo Hộ Thế Gian, bằng suy luận họ biết rằng: ‘Có đức Thế Tôn ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ trở lại ví dụ nhà kiến trúc ở phần 1.
@@ -100,7 +100,7 @@ Kệ trở lại ví dụ nhà kiến trúc ở phần 1.
 <div class="kinh"><div class="kinh-head">Dấu chân voi chúa · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Yathāpi gajarājassa, padaṁ disvāna mānusā; Anumānena jānanti, mahā eso gajo iti. Tatheva buddhanāgassa, padaṁ disvā vibhāvino; Anumānena jānanti, uḷāro so bhavissati.</p>
 <p class="viet">“Cũng giống như sau khi nhìn thấy bàn chân của con voi chúa, bằng suy luận mọi người biết được rằng: ‘Con voi ấy là to lớn. … Y như thế ấy, sau khi nhìn thấy dấu chân của đức Phật vĩ đại, bậc có sự thông suốt, bằng suy luận họ biết rằng vị ấy sẽ là tột bực.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thấy dấu chân lớn thì biết voi lớn, dù chưa thấy con voi.
@@ -110,7 +110,7 @@ Thấy dấu chân lớn thì biết voi lớn, dù chưa thấy con voi.
 <div class="kinh"><div class="kinh-head">Hương giới đức · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Anumānena jānanti, ghāyitvā gandhamuttamaṁ; Yathāyaṁ vāyate gandho, hessanti pupphitā dumā. Tathevāyaṁ sīlagandho, pavāyati sadevake; Anumānena ñātabbaṁ, atthi buddho anuttaro’ti.</p>
 <p class="viet">“Sau khi ngửi mùi hương tối thượng, bằng suy luận họ biết rằng là theo như mùi hương này thổi đến thì sẽ có những cây đã được trổ hoa. … Y như thế ấy, mùi hương giới đức này thổi ở thế gian luôn cả chư Thiên, bằng suy luận có thể biết được là có đức Phật vô thượng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ cuối cùng, nối với hương giới ở cửa tiệm hương (phần 2).

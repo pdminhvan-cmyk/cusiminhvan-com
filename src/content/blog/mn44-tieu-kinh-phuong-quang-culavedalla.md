@@ -291,4 +291,4 @@ Phần **lõi giáo lý** (tự thân = năm thủ uẩn, hai mươi thân kiế
 - English — Bhikkhu Sujato, *The Shorter Elaboration*: [suttacentral.net/mn44/en/sujato](https://suttacentral.net/mn44/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn44](https://suttacentral.net/mn44) (API parallels, tra ngày 24/10/2026)
 - Hán tạng tương đương — Trung A-hàm 210 (Kinh Tỳ-kheo-ni Pháp Lạc): bài trên site [MA210 — Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/); nguyên văn [suttacentral.net/ma210/vi/tue_sy](https://suttacentral.net/ma210/vi/tue_sy)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–869 (phần hậu cảnh Visākha – Dhammadinnā; bài không trích nội dung Chú giải vào khối Chánh tạng).
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh —](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–869 (phần hậu cảnh Visākha – Dhammadinnā; bài không trích nội dung Chú giải vào khối Chánh tạng).

@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 78 Lục Độ Tập Kinh: Cung điện ba mùa v�
 faq:
   - { q: "Chuyện 78 Lục Độ Tập Kinh kể gì?", a: "Thầy tướng đoán thái tử hoặc làm Chuyển luân vương hoặc làm thầy trời người." }
   - { q: "Chuyện 78 thuộc ba-la-mật nào?", a: "Thuộc chương Thiền độ vô cực (chuyện 74–82), minh họa hạnh thiền định của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Lúc thái tử mới sinh, vua bảo thầy xem tướng. Thầy tướngtâu:</p>
 <p class="viet">-Ở lại trị nước ắt sẽ làm Phi hành hoàng đế, nếu bỏ nước đi làm Sa-môn thì sẽ làm bậc thầy của trời người.</p>
 <p class="viet">Vua cho xây dựng cung điện ba mùa, xuân, hạ, đông, mỗi mùa có một cung điện khác nhau. Mỗi cung điện có năm trăm kỹ nữ, không mập, không gầy, cao thấp hài hòa, nhan sắc tươi sáng đều như đào mận. Mỗi cô đều rành một ít môn nhạc, dáng vẻ dịu hiền, để làm vui thái tử.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 78 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Ngựa vừa ra khỏi cửa, cửa liền phát ra tiếng động, ngựa nghẹn ngào kêu đau thương, nước mắt chảy quanh má. Chư Thiên giấu vua, cả nước không hay biết, sở dĩ như vậy là muốn cho thái tử sớm được đắc đạo. Thái tử bỏ ngôi vị Kim luân vương bảy báu, chịu các khổ sở để cứu độ chúng sinh. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Phiên bản Hán sớm của câu chuyện xuất gia.
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_007).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 7).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
+- Việt: Kinh Lục Độ Tập. (quyển 7).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

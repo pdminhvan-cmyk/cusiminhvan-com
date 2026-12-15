@@ -434,5 +434,5 @@ Hai bản khớp nhau ở khung chính: chuyện Phagguna, chuyện các Tỷ-kh
 - Danh mục kinh tương đương: [SuttaCentral — MN 21](https://suttacentral.net/mn21) (API parallels, tra ngày 20/10/2026)
 - Hán tạng tương đương — Trung A-hàm 193: [MA 193 — SuttaCentral (Taishō)](https://suttacentral.net/ma193/lzh/taisho) · bản Việt [HT. Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma193/vi/tue_sy)
 - Bài song tạng trên site: [MA193 - Kinh Mâu-lê-phá-quần-na (cusiminhvan.com)](https://cusiminhvan.com/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), bài 21 <span class="deva" lang="pi-Deva">ककचूपमसुत्तवण्णना</span> *Kakacūpamasuttavaṇṇanā*, tr. 441–448 (số trang theo tệp PDF)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), bài 21 <span class="deva" lang="pi-Deva">ककचूपमसुत्तवण्णना</span> *Kakacūpamasuttavaṇṇanā*, tr. 441–448 (số trang theo tệp PDF)
 - Nghiên cứu đối chiếu (thứ cấp): Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, Dharma Drum, 2011, tr. 145–147

@@ -195,7 +195,7 @@ Bài kinh có cấu trúc hai lớp. **Lớp Thế Tôn** (§1–3) nêu nguyên
 - Pāḷi: [suttacentral.net/mn3/pli/ms](https://suttacentral.net/mn3/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn3/vi/minh_chau](https://suttacentral.net/mn3/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn3/en/sujato](https://suttacentral.net/mn3/en/sujato)
-- Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 99–121: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Bài này chỉ dùng Chú giải cho phần bối cảnh và giải thích, không trích nội dung Chú giải vào khối chánh tạng.
+- Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 99–121: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Bài này chỉ dùng Chú giải cho phần bối cảnh và giải thích, không trích nội dung Chú giải vào khối chánh tạng.
 - Hán — Trung A-hàm 88 (<span class="han">求法經</span>): [suttacentral.net/ma88/lzh/taisho](https://suttacentral.net/ma88/lzh/taisho)
 - Bản Hán tương đương trên trang này: [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/)
 - Trang kinh: [suttacentral.net/mn3](https://suttacentral.net/mn3)

@@ -69,7 +69,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Trong khi vị Phạm Thiên (đức Phật) xem xét, nhờ thế tâm của tôi đã được giải thoát, ‘sự giải thoát của tôi là không bị chuyển dịch,’ nhờ vào sự cạn kiệt tất cả các điều ràng buộc.”</p>
 <p class="viet">Đại đức trưởng lão Migasira đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Migasira.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.31/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.31/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.31/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.31/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.31/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.31/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Migasira từ khi xuất gia đã vươn lên, vượt khỏi dục giới; khi Đức Phật xem xét, tâm Ngài giải thoát, sự giải thoát không lay chuyển.
@@ -82,7 +82,7 @@ Tôn giả Migasira từ khi xuất gia đã vươn lên, vượt khỏi dục g
 <p class="viet">Hỡi người thợ làm nhà, ngươi đã bị nhìn thấy, ngươi sẽ không xây dựng nhà nữa. Tất cả các rường cột của ngươi đã bị gãy đổ, và mái nhà đã bị tan hoang. Tâm đã được cởi trói, sẽ tiêu tan ngay trong kiếp này.”</p>
 <p class="viet">Đại đức trưởng lão Sīvaka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sīvaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.32/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.32/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.32/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.32/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.32/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.32/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sivaka nói với người thợ làm nhà (tham ái): ngươi đã bị thấy, sẽ không xây nhà nữa, rường cột đã gãy, mái nhà tan hoang. Cùng hình ảnh với [Pháp Cú 153-154](/blog/phap-cu-153-154-loi-khai-hoan-nguoi-lam-nha/).
@@ -95,7 +95,7 @@ Tôn giả Sivaka nói với người thợ làm nhà (tham ái): ngươi đã b
 <p class="viet">Là vị được cúng dường bởi những bậc xứng đáng được cúng dường, được trọng vọng bởi những bậc xứng đáng được trọng vọng, được nể nang bởi những bậc xứng đáng được nể nang, tôi muốn được đem đến cho vị ấy.”</p>
 <p class="viet">Đại đức trưởng lão Upavāna đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Upavāna.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.33/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.33/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.33/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.33/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.33/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.33/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Upavāṇa xin nước nóng cho Đức Phật đang bệnh vì gió. Câu kệ cho thấy vị thị giả chăm sóc bậc Đạo Sư bằng những việc rất cụ thể.
@@ -108,7 +108,7 @@ Tôn giả Upavāṇa xin nước nóng cho Đức Phật đang bệnh vì gió.
 <p class="viet">Quả thật, họ không hiểu Giáo Pháp đúng y theo bản thể. Mặc dầu, họ đã nói rằng: ‘‘Các dục là vô thường,’ nhưng họ không có năng lực để cắt đứt sự luyến ái, vì thế họ bị vướng mắc với vợ, con, và tài sản.”</p>
 <p class="viet">Đại đức trưởng lão Isidinna đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Isidinna.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.34/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.34/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.34/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.34/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.34/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.34/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Isidinna thấy những cận sự nam miệng nói các dục là vô thường mà vẫn đắm bông tai ngọc, vợ con, tài sản. Họ không hiểu Pháp đúng như thật nên không cắt được luyến ái. Gần ý [Pháp Cú 345-346](/blog/phap-cu-345-346-troi-buoc-that-ben/).
@@ -121,7 +121,7 @@ Tôn giả Isidinna thấy những cận sự nam miệng nói các dục là v�
 <p class="viet">Điều ấy là bản thể tự nhiên của tôi, tôi đây trong khi đơn độc một mình sống ở hang động ghê rợn, không có sợ hãi, hoặc khiếp đảm, hoặc nổi ốc ở lông.”</p>
 <p class="viet">Đại đức trưởng lão Sambulakaccāna đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sambulakaccāna.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.35/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.35/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.35/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.35/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sambulakaccāna sống một mình trong hang đáng sợ giữa trời mưa sấm mà không sợ hãi, không nổi da gà, và nói đó là bản tính tự nhiên của mình.
@@ -134,7 +134,7 @@ Tôn giả Sambulakaccāna sống một mình trong hang đáng sợ giữa tr�
 <p class="viet">Tâm của tôi giống như tảng đá, đứng yên, không rung chuyển, không còn luyến ái ở các vật đáng bị luyến ái, không bị bực tức đối với việc đáng bị bực tức? Tâm của tôi được tu tập như vậy, do đâu khổ đau sẽ đến với tôi?”</p>
 <p class="viet">Đại đức trưởng lão Khitaka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Khitaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.36/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.36/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.36/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.36/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nitaka (bản Việt ghi Khitaka) hỏi tâm ai như tảng đá, không lay chuyển trước điều đáng luyến hay đáng giận, rồi tự trả lời: tâm của tôi như thế, khổ từ đâu đến? Cùng câu kệ với [Ud 4.4](/blog/ud4-4-kinh-da-xoa-danh/).
@@ -147,7 +147,7 @@ Tôn giả Nitaka (bản Việt ghi Khitaka) hỏi tâm ai như tảng đá, kh�
 <p class="viet">Khi bị rơi xuống từ lưng voi, nếu con voi lao tới, đối với tôi cái chết ở chiến trường còn tốt hơn nếu tôi có thể sống sót, bị bại trận.”</p>
 <p class="viet">Đại đức trưởng lão Selissariya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Selissariya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.37/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.37/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.37/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.37/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Soṇa Poṭiriya (bản Việt ghi Selissariya) nói đêm đầy sao là để tỉnh thức, không phải để ngủ; và ví mình như người lính rơi từ lưng voi: thà chết ngoài trận còn hơn sống bại trận.
@@ -161,7 +161,7 @@ Tôn giả Soṇa Poṭiriya (bản Việt ghi Selissariya) nói đêm đầy sa
 <p class="viet">Đại đức trưởng lão Nisabha đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nisabha.</p>
 <p class="viet">Vaggo catuttho.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.38/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.38/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.38/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.38/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.38/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.38/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nisabha bỏ năm dục, xuất gia vì niềm tin để chấm dứt khổ. Ngài không vui thích chết, không vui thích sống, chờ thời điểm, tỉnh giác và có niệm.
@@ -174,7 +174,7 @@ Tôn giả Nisabha bỏ năm dục, xuất gia vì niềm tin để chấm dứt
 <p class="viet">Sau khi leo xuống từ thân voi, khi ấy tôi đã cảm nhận sự chấn động, khi ấy tôi đây đã hãnh diện, rồi an tịnh, tôi đã đạt được sự cạn kiệt của các lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Usabha đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Usabha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.39/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.39/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.39/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.39/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.39/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.39/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Usabha kể có lần đắp y màu chồi xoài, ngồi trên cổ voi vào làng khất thực; khi leo xuống thì chấn động, thấy mình kiêu hãnh, rồi lắng xuống và đạt sự cạn kiệt các lậu hoặc.
@@ -189,7 +189,7 @@ Tôn giả Usabha kể có lần đắp y màu chồi xoài, ngồi trên cổ v
 <p class="viet">Kệ ngôn của trưởng lão Kappaṭakura.</p>
 <p class="viet">Phẩm thứ tư.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Migasira, vị Sīvaka, và vị Upavāna sáng suốt, vị Isidinna, vị Kaccāna, và vị Khitaka có năng lực lớn lao, vị Selissariya, và vị Nisabha, vị Usabha, vị Kappaṭakura.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.40/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag2.40/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.40/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag2.40/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag2.40/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag2.40/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kappaṭakura chán thực hành vì nghĩ tấm áo rách là của mình. Câu kệ thứ hai là lời nhắc đừng ngủ gật giữa hội chúng, đừng để phải gõ vào tai.

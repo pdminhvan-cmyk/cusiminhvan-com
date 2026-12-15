@@ -32,12 +32,12 @@ Citta là một nam cư sĩ giàu tâm đạo, mỗi lần đến hầu Phật �
     <p class="pali">Saddho sīlena sampanno,<br/>yasobhogasamappito;<br/>Yaṁ yaṁ padesaṁ bhajati,<br/>tattha tattheva pūjito.</p>
     <p class="viet">Tín tâm, sống giới hạnh<br/>Đủ danh xưng tài sản,<br/>Chỗ nào người ấy đến,<br/>Chỗ ấy được cung kính.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp290-305/pli/ms</a> (duyên khởi <span class="pali">Cittagahapativatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cittagahapativatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -64,6 +64,6 @@ Với người tại gia, đây là một lời khích lệ thực tế. Không 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp290-305/pli/ms](https://suttacentral.net/dhp290-305/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tạp Lục: [suttacentral.net/dhp290-305/vi/phantuananh](https://suttacentral.net/dhp290-305/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp303/en/sujato](https://suttacentral.net/dhp303/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cittagahapativatthu" (cư sĩ Citta); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cittagahapativatthu" (cư sĩ Citta); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)

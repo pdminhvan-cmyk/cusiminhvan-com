@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một vị sư ngồi thiền trên tảng đá gi�
 faq:
   - { q: "Bài kệ \"việc cần làm trước lại để sau\" có ở đâu khác?", a: "Có. Ja 71 (Bổn sanh Cây Varaṇa) cũng có trong Trưởng Lão Tăng Kệ, Thag 3.3 và 3.15, theo SuttaCentral." }
   - { q: "Chuyện con cá cầu mưa liên hệ gì với Hạnh Tạng?", a: "Hạnh Tạng 30, Hạnh của Vua Cá, kể lại chuyện Ja 75: Bồ-tát làm cá chúa, dùng lời chân thật cầu mưa cứu đàn cá khi ao cạn." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja71 đến ja80). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja71 đến ja80). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja71 đến ja80 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Cây Varaṇa (<span class="pali">Varuṇavagga</span>; bản Việt theo BJT ghi Varaṇa) là phẩm thứ tám của Nhóm Một Kệ Ngôn. Tên phẩm lấy theo chuyện đầu, gã bẻ củi cây varaṇa. Bài kệ Ja 71 cũng có trong Trưởng Lão Tăng Kệ (Thag 3.3 và 3.15). Ja 75 là lời cầu mưa của con cá, chuyện mà Hạnh Tạng 30 kể lại như một hạnh chân thật; Ja 77 tóm mười sáu giấc mộng lớn của vua Kosala trong một bài kệ dài hai khổ.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Cây Varaṇa trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-08.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Cây Varaṇa](http://budsas.net/uni/u-kinh-tieubo4/tb4-08.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Cây Varaṇa
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 71 · Varuṇajātaka</div><div class="kinh-body">
 <p class="pali">“Yo pubbe karaṇīyāni, / pacchā so kātumicchati; / Varuṇakaṭṭhabhañjova, / sa pacchā manutappatī”ti.</p>
 <p class="viet">"Kẻ nào có những công việc cần phải làm trước, kẻ ấy lại muốn làm sau, tựa như gã bẻ củi ở cây varaṇa, kẻ ấy hối hận về sau này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja71/pli/ms" target="_blank" rel="noopener">ja71:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja71/pli/ms" target="_blank" rel="noopener">ja71:1.1-1.4</a></span>
 </div></div>
 
 Việc cần làm trước mà để sau thì về sau hối hận (<span class="pali">pacchā anutappati</span>). Cùng bài kệ có trong Trưởng Lão Tăng Kệ (Thag 3.3 và 3.15), nơi nó được dùng như lời tự nhắc của người tu: đừng trì hoãn việc tu tập.
@@ -55,7 +55,7 @@ Việc cần làm trước mà để sau thì về sau hối hận (<span class=
 <div class="kinh"><div class="kinh-head">Ja 72 · Sīlavahatthijātaka</div><div class="kinh-body">
 <p class="pali">“Akataññussa posassa, / niccaṁ vivaradassino; / Sabbañce pathaviṁ dajjā, / neva naṁ abhirādhaye”ti.</p>
 <p class="viet">"Đối với người không biết ơn, thường xuyên nhìn khe hở, nếu cho toàn thể trái đất, cũng không làm vừa lòng kẻ ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja72/pli/ms" target="_blank" rel="noopener">ja72:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja72/pli/ms" target="_blank" rel="noopener">ja72:1.1-1.4</a></span>
 </div></div>
 
 Kẻ vô ơn (<span class="pali">akataññū</span>) và luôn rình lỗi người khác thì cho cả quả đất cũng không vừa lòng. Bài kệ ngắn gọn về cái đáy không cùng của lòng vô ơn.
@@ -65,7 +65,7 @@ Kẻ vô ơn (<span class="pali">akataññū</span>) và luôn rình lỗi ngư�
 <div class="kinh"><div class="kinh-head">Ja 73 · Saccaṅkirajātaka</div><div class="kinh-body">
 <p class="pali">“Saccaṁ kirevamāhaṁsu, / narā ekacciyā idha; / Kaṭṭhaṁ niplavitaṁ seyyo, / na tvevekacciyo naro”ti.</p>
 <p class="viet">"Ở đây, nghe rằng một số người đã nói sự thật như vầy: (Vớt lên) khúc gỗ bị trôi nổi còn tốt hơn, một số người quả thật không tốt bằng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja73/pli/ms" target="_blank" rel="noopener">ja73:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja73/pli/ms" target="_blank" rel="noopener">ja73:1.1-1.4</a></span>
 </div></div>
 
 Lời than của người đã cứu một kẻ vô ơn: vớt khúc gỗ trôi còn hơn vớt một số người. Bài kệ nối ý với Ja 72 về lòng vô ơn.
@@ -75,7 +75,7 @@ Lời than của người đã cứu một kẻ vô ơn: vớt khúc gỗ trôi 
 <div class="kinh"><div class="kinh-head">Ja 74 · Rukkhadhammajātaka</div><div class="kinh-body">
 <p class="pali">“Sādhū sambahulā ñātī, / api rukkhā araññajā; / Vāto vahati ekaṭṭhaṁ, / brahantampi vanappatin”ti.</p>
 <p class="viet">"Tốt thay có nhiều bà con, các cây sanh trưởng ở rừng cũng vậy. Gió quật ngã cây đứng đơn độc một mình, mặc dầu to lớn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja74/pli/ms" target="_blank" rel="noopener">ja74:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja74/pli/ms" target="_blank" rel="noopener">ja74:1.1-1.4</a></span>
 </div></div>
 
 Cây đứng một mình dù to vẫn bị gió quật ngã; cây trong rừng nương nhau mà đứng vững. Bài kệ khen sự đoàn kết của bà con, quyến thuộc (<span class="pali">sambahulā ñātī</span>).
@@ -85,7 +85,7 @@ Cây đứng một mình dù to vẫn bị gió quật ngã; cây trong rừng n
 <div class="kinh"><div class="kinh-head">Ja 75 · Macchajātaka</div><div class="kinh-body">
 <p class="pali">“Abhitthanaya pajjunna, / nidhiṁ kākassa nāsaya; / Kākaṁ sokāya randhehi, / mañca sokā pamocayā”ti.</p>
 <p class="viet">"Này Thần Mưa, hãy nổi sấm lên, hãy tiêu hủy đồ dự trữ của loài quạ, hãy nung nấu loài quạ bằng sầu muộn, và hãy giải thoát ta khỏi sầu muộn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja75/pli/ms" target="_blank" rel="noopener">ja75:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja75/pli/ms" target="_blank" rel="noopener">ja75:1.1-1.4</a></span>
 </div></div>
 
 Lời con cá cầu thần mưa Pajjunna khi ao cạn và bầy quạ chực ăn cá. [Hạnh Tạng 30, Hạnh của Vua Cá](/blog/cp30-hanh-cua-vua-ca/) kể lại chuyện này như một hạnh chân thật (<span class="pali">sacca</span>) của Bồ-tát: nhờ lời chân thật mà mưa xuống.
@@ -95,7 +95,7 @@ Lời con cá cầu thần mưa Pajjunna khi ao cạn và bầy quạ chực ăn
 <div class="kinh"><div class="kinh-head">Ja 76 · Asaṅkiyajātaka</div><div class="kinh-body">
 <p class="pali">“Asaṅkiyomhi gāmamhi, / araññe natthi me bhayaṁ; / Ujuṁ maggaṁ samārūḷho, / mettāya karuṇāya cā”ti.</p>
 <p class="viet">"Ta không sợ sệt khi ở trong làng, ta không có sự sợ hãi khi ở trong rừng. Ta đã bước lên đạo lộ ngay thẳng với tâm từ ái và với lòng bi mẫn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja76/pli/ms" target="_blank" rel="noopener">ja76:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja76/pli/ms" target="_blank" rel="noopener">ja76:1.1-1.4</a></span>
 </div></div>
 
 Người sống với tâm từ (<span class="pali">mettā</span>) và bi (<span class="pali">karuṇā</span>) thì ở làng hay ở rừng đều không sợ. Đây là một trong những bài kệ rõ nhất về sức bảo hộ của [từ bi](/tra-cuu/tu-bi/), cùng ý với lợi ích của [tâm từ](/tra-cuu/tu-metta/) trong các kinh.
@@ -105,7 +105,7 @@ Người sống với tâm từ (<span class="pali">mettā</span>) và bi (<span
 <div class="kinh"><div class="kinh-head">Ja 77 · Mahāsupinajātaka</div><div class="kinh-body">
 <p class="pali">“Usabhā rukkhā gāviyo gavā ca, / Asso kaṁso siṅgālī ca kumbho; / Pokkharaṇī ca apākacandanaṁ, / Lābūni sīdanti silā plavan”ti. / Maṇḍūkiyo kaṇhasappe gilanti, / Kākaṁ supaṇṇā parivārayanti; / Tasā vakā eḷakānaṁ bhayāhi, / Vipariyāso vattati nayidha matthīti.</p>
 <p class="viet">"(Bốn) con bò mộng, các cây (nhỏ), các con bò cái, và các con bò tơ, con ngựa (hai miệng), cái bát vàng, chó rừng cái, và cái chum nước, hồ sen, (cơm) chưa chín, và gỗ trầm hương, các trái bầu bí chìm xuống, các tảng đá lớn nổi trôi, những con ếch (nhỏ) nuốt chửng các con rắn độc màu đen, những con chim lông vàng theo hầu con quạ, những con chó sói run rẩy chính vì nỗi sợ hãi đối với các con dê rừng, sự việc đảo ngược xảy ra chẳng phải ở nơi này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja77/pli/ms" target="_blank" rel="noopener">ja77:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja77/pli/ms" target="_blank" rel="noopener">ja77:1.1-2.4</a></span>
 </div></div>
 
 Một bài kệ dài hai khổ, liệt kê mười sáu giấc mộng: bầu bí chìm, đá nổi, ếch nuốt rắn, chim vàng hầu quạ, sói sợ dê. Câu kết nói những sự đảo ngược ấy "chẳng phải ở nơi này" (<span class="pali">nayidha matthi</span>); theo Chú giải đó là điềm về những thời suy đồi sau này, không phải tai họa cho người nằm mộng.
@@ -115,7 +115,7 @@ Một bài kệ dài hai khổ, liệt kê mười sáu giấc mộng: bầu bí
 <div class="kinh"><div class="kinh-head">Ja 78 · Illisajātaka</div><div class="kinh-body">
 <p class="pali">“Ubho khañjā ubho kuṇī, / ubho visamacakkhukā; / Ubhinnaṁ piḷakā jātā, / nāhaṁ passāmi illisan”ti.</p>
 <p class="viet">"Cả hai đều què, cả hai đều gù, cả hai đều có mắt lé, mụt cóc mọc ở (đầu của) cả hai, tôi không nhìn ra được (ai là) Illīsa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja78/pli/ms" target="_blank" rel="noopener">ja78:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja78/pli/ms" target="_blank" rel="noopener">ja78:1.1-1.4</a></span>
 </div></div>
 
 Hai người giống hệt nhau đến mức không ai nhận ra đâu là Illīsa thật. Lời kệ chỉ là một câu đố vui; chuyện kể theo Chú giải (về một triệu phú keo kiệt) mới cho thấy bài học về lòng bỏn xẻn.
@@ -125,7 +125,7 @@ Hai người giống hệt nhau đến mức không ai nhận ra đâu là Illī
 <div class="kinh"><div class="kinh-head">Ja 79 · Kharassarajātaka</div><div class="kinh-body">
 <p class="pali">“Yato viluttā ca hatā ca gāvo, / Daḍḍhāni gehāni jano ca nīto; / Athāgamā puttahatāya putto, / Kharassaraṁ ḍiṇḍimaṁ vādayanto”ti.</p>
 <p class="viet">"Vào lúc đã cướp bóc xong, và trâu bò đã bị giết thịt, các ngôi nhà đã bị đốt cháy, và người làng đã bị dẫn đi, khi ấy, người con trai không có liêm sỉ đã trở về, (vừa đi vừa) vỗ vào chiếc trống con vang lên âm thanh inh ỏi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja79/pli/ms" target="_blank" rel="noopener">ja79:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja79/pli/ms" target="_blank" rel="noopener">ja79:1.1-1.4</a></span>
 </div></div>
 
 Kẻ có trách nhiệm chỉ xuất hiện sau khi tai họa đã xong, lại còn đánh trống ầm ĩ. Bài kệ chế giễu sự vô trách nhiệm và thiếu liêm sỉ.
@@ -135,7 +135,7 @@ Kẻ có trách nhiệm chỉ xuất hiện sau khi tai họa đã xong, lại c
 <div class="kinh"><div class="kinh-head">Ja 80 · Bhīmasenajātaka</div><div class="kinh-body">
 <p class="pali">“Yaṁ te pavikatthitaṁ pure, / Atha te pūtisarā sajanti pacchā; / Ubhayaṁ na sameti bhīmasena, / Yuddhakathā ca idañca te vihaññan”ti.</p>
 <p class="viet">"Sự khoác lác của ngươi lúc trước đây, rồi sau này, các chất hôi thối của ngươi tuôn chảy, này Bhīmasena, hai điều này không tương xứng, lời nói về chiến trận và việc gây phiền toái này của ngươi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja80/pli/ms" target="_blank" rel="noopener">ja80:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja80/pli/ms" target="_blank" rel="noopener">ja80:1.1-1.4</a></span>
 </div></div>
 
 Lời chế giễu kẻ khoác lác: trước nói chuyện chiến trận, đến khi lâm trận thì sợ đến mất kiểm soát. Lời nói và việc làm "không tương xứng" (<span class="pali">ubhayaṁ na sameti</span>) là điểm chính của bài kệ.

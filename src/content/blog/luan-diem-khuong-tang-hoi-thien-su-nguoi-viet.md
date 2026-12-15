@@ -26,17 +26,17 @@ Luận điểm trong Khương Tăng Hội toàn tập và chương 5 Lịch sử
 
 Từ chi tiết cha buôn bán lâu năm ở Giao Chỉ, tác giả đặt câu hỏi người cha có lập gia đình tại chỗ và cưới vợ người Việt hay không, rồi dựa vào các dấu vết gián tiếp để giả thiết mẹ Hội là người Việt.
 
-<div class="kinh"><div class="kinh-head">Chương 5 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 5 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Vậy thì, qua những dấu vết gián tiếp vừa nêu, ta có thể giả thiết mẹ Hội có khả năng là một cô gái người Việt.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Tư tưởng
 
 Tác giả nhận thấy trong trước tác Khương Tăng Hội có những đoạn không chỉ phê bình Nho giáo mà còn phủ nhận quan niệm Trung Quốc là trung tâm thiên hạ.
 
-<div class="kinh"><div class="kinh-head">Chương 5 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 5 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Điều thú vị ở chỗ không chỉ xác định Nho giáo thiếu sót, mà còn đi xa hơn tới việc phủ nhận Trung Quốc không còn là "trung tâm" của thiên hạ, là cái rốn của trời đất.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
@@ -55,6 +55,6 @@ Chính tác giả dùng chữ giả thiết cho xuất thân người mẹ. Cao 
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
-- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa (chuabuuminh.vn): <a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">chuabuuminh.vn</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa: <a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

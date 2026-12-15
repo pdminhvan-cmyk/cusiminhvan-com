@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Trí do nghe: các pháp cần được biết rõ · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">“Ime dhammā abhiññeyyā”ti sotāvadhānaṁ, taṁpajānanā paññā sutamaye ñāṇaṁ.</p>
 <p class="viet">“Sự nhận định ở tai là ‘Các pháp này cần được biết rõ,’* tuệ do sự nhận biết điều ấy là trí về yếu tố tạo thành điều đã được nghe.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nghe Pháp ở đây không phải nghe suông: người nghe nhận ra pháp nào cần biết rõ, pháp nào cần dứt bỏ, pháp nào cần tu tập, pháp nào cần tác chứng.
@@ -58,7 +58,7 @@ Nghe Pháp ở đây không phải nghe suông: người nghe nhận ra pháp n�
 <div class="kinh"><div class="kinh-head">Một pháp cần được biết rõ · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Eko dhammo abhiññeyyo— sabbe sattā āhāraṭṭhitikā.</p>
 <p class="viet">“Một pháp cần được biết rõ là: Tất cả chúng sanh được tồn tại nhờ vật thực.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu này trùng với câu đáp đầu tiên trong [Câu Hỏi Của Vị Sa-di](/blog/khp4-nam-tu-hoi-dao/) ở Tiểu Tụng. Danh sách tiếp tục lên hai, ba, cho đến mười pháp.
@@ -68,7 +68,7 @@ Câu này trùng với câu đáp đầu tiên trong [Câu Hỏi Của Vị Sa-d
 <div class="kinh"><div class="kinh-head">Năm loại giới · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Pañca sīlāni— pariyantapārisuddhisīlaṁ, apariyantapārisuddhisīlaṁ, paripuṇṇapārisuddhisīlaṁ, aparāmaṭṭhapārisuddhisīlaṁ, paṭippassaddhipārisuddhisīlanti.</p>
 <p class="viet">“Có năm loại giới: giới có sự thanh tịnh giới hạn, giới có sự thanh tịnh không giới hạn, giới có sự thanh tịnh toàn vẹn, giới có sự thanh tịnh chưa được tuyệt đối, giới có sự thanh tịnh tĩnh lặng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trí thứ hai xếp giới theo mức thanh tịnh: từ giới có giới hạn của người chưa thọ cụ túc đến giới đã tĩnh lặng của bậc thánh. Xem thêm [trì giới](/tra-cuu/tri-gioi/).
@@ -78,7 +78,7 @@ Trí thứ hai xếp giới theo mức thanh tịnh: từ giới có giới hạ
 <div class="kinh"><div class="kinh-head">Một loại định, hai loại định · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Eko samādhi— cittassa ekaggatā. … Dve samādhī— lokiyo samādhi, lokuttaro samādhi.</p>
 <p class="viet">“Một loại định: là trạng thái chuyên nhất của tâm. … Hai loại định: là định thuộc thế gian và định vượt trên thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách giải định cũng đi theo số đếm tăng dần, giống cách Tăng Chi Bộ xếp pháp.
@@ -88,7 +88,7 @@ Cách giải định cũng đi theo số đếm tăng dần, giống cách Tăng
 <div class="kinh"><div class="kinh-head">Quán sanh diệt · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Jātaṁ rūpaṁ paccuppannaṁ, tassa nibbattilakkhaṇaṁ udayo, vipariṇāmalakkhaṇaṁ vayo, anupassanā ñāṇaṁ.</p>
 <p class="viet">“Sắc được sanh lên là đang hiện hữu, hiện tướng tái tạo của pháp ấy là sự sanh, hiện tướng chuyển biến là sự diệt, sự quán xét là trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khuôn này lặp lại cho thọ, tưởng, hành, thức, mắt và các pháp khác. Đây là trí quán sanh diệt, mốc quen thuộc của tuệ minh sát.
@@ -98,7 +98,7 @@ Khuôn này lặp lại cho thọ, tưởng, hành, thức, mắt và các pháp
 <div class="kinh"><div class="kinh-head">Quán tan rã · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Aniccato anupassati, no niccato. Dukkhato anupassati, no sukhato. Anattato anupassati, no attato. Nibbindati, no nandati, virajjati, no rajjati. Nirodheti, no samudeti. Paṭinissajjati, no ādiyati.</p>
 <p class="viet">“Quán xét là vô thường, không phải là thường. Quán xét là khổ não, không phải là lạc. Quán xét là vô ngã, không phải là ngã. (Hành giả) nhàm chán, không vui thích. (Hành giả) ly tham ái, không tham ái. (Hành giả) làm cho diệt tận, không làm cho sanh khởi. (Hành giả) từ bỏ, không nắm giữ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bảy phép quán này gói [ba tướng](/tra-cuu/tam-phap-an/) vô thường, khổ, vô ngã cùng bốn bước nhàm chán, ly tham, diệt, xả bỏ.
@@ -108,7 +108,7 @@ Bảy phép quán này gói [ba tướng](/tra-cuu/tam-phap-an/) vô thường, 
 <div class="kinh"><div class="kinh-head">Trí về điều tai hại · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Anuppādo khemanti— santipade ñāṇaṁ.</p>
 <p class="viet">“Trí về trạng thái bình yên rằng: ‘Sự không tái sanh là an ổn.’”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đi đôi với thấy sự sanh lên là kinh hãi, hành giả thấy sự không sanh lên là an ổn: mặt kia của trí tai hại là trí về trạng thái bình yên.
@@ -118,7 +118,7 @@ Bảy phép quán này gói [ba tướng](/tra-cuu/tam-phap-an/) vô thường, 
 <div class="kinh"><div class="kinh-head">Trí về Đạo · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Sotāpattimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi micchādiṭṭhiyā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti.</p>
 <p class="viet">“Vào sát-na Đạo Nhập Lưu: Chánh kiến, theo ý nghĩa nhận thức, thoát ra khỏi tà kiến, thoát ra khỏi các phiền não xu hướng theo điều ấy và (ra khỏi) các uẩn, thoát ra khỏi tất cả các hiện tướng ngoại phần”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ thoát ra cả hai trong định nghĩa Đạo được giải: thoát khỏi phiền não cùng các uẩn bên trong, và khỏi mọi hiện tướng bên ngoài. Luận lặp khuôn này cho tám chi của [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).
@@ -128,7 +128,7 @@ Chữ thoát ra cả hai trong định nghĩa Đạo được giải: thoát kh�
 <div class="kinh"><div class="kinh-head">Trí về giải thoát · Pts 1.1 (phần 1)</div><div class="kinh-body">
 <p class="pali">Sotāpattimaggena sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso, diṭṭhānusayo, vicikicchānusayo attano cittassa upakkilesā sammā samucchinnā honti.</p>
 <p class="viet">“Nhờ vào Đạo Nhập Lưu, sự nhận thức sai trái về thân, sự hoài nghi, sự bám víu vào giới và nghi thức, tà kiến ngủ ngầm, hoài nghi ngủ ngầm là các tùy phiền não thuộc tâm của hành giả được đoạn trừ hoàn toàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm tùy phiền não được Đạo Nhập Lưu cắt lìa; luận lặp lại cho Nhất Lai, Bất Lai, A-la-hán. Xem [Dự lưu](/tra-cuu/du-luu/), [kiết sử](/tra-cuu/kiet-su/).

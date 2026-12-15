@@ -34,12 +34,12 @@ Bà thưa không tìm thấy, vì trong làng người chết còn nhiều hơn 
     <p class="pali">Taṁ puttapasusammattaṁ,<br/>byāsattamanasaṁ naraṁ;<br/>Suttaṁ gāmaṁ mahoghova,<br/>maccu ādāya gacchati.</p>
     <p class="viet">Người tâm ý đắm say<br/>Con cái và súc vật,<br/>Tử thần bắt người ấy,<br/>Như lụt trôi hàng ngủ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Kisāgotamīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kisāgotamīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -66,6 +66,6 @@ Bài kệ không bảo đừng thương con. Nó chỉ nhắc rằng tình thư�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp273-289/pli/ms](https://suttacentral.net/dhp273-289/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Đạo: [suttacentral.net/dhp273-289/vi/phantuananh](https://suttacentral.net/dhp273-289/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp287/en/sujato](https://suttacentral.net/dhp287/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Kisāgotamīvatthu" (nàng Kisāgotamī); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [tapchinghiencuuphathoc.vn](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Kisāgotamīvatthu" (nàng Kisāgotamī); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)

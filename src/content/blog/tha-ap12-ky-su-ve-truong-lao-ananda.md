@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Thấy đức Phật từ trên mình voi · Tha-ap 12 Ānandattherāpadāna</div><div class="kinh-body">
 <p class="pali">Hatthikkhandhagato āsiṁ, / setacchattaṁ varuttamaṁ; / Sucārurūpaṁ disvāna, / vitti me udapajjatha.</p>
 <p class="viet">"Tôi đã ngồi trên mình voi (nắm giữ) chiếc lọng trắng cao quý tối thượng. Sau khi nhìn thấy hình dáng vô cùng lịch sự, tôi đã có niềm hạnh phúc sanh khởi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:3</a></span>
 </div></div>
 
 Câu trước tả đức Phật Padumuttara đi ra khỏi cổng tu viện, "đổ mưa cơn mưa Bất Tử", có một trăm ngàn vị A-la-hán tháp tùng.
@@ -56,7 +56,7 @@ Câu trước tả đức Phật Padumuttara đi ra khỏi cổng tu viện, "đ
 <div class="kinh"><div class="kinh-head">Xuống voi, dâng lọng · Tha-ap 12 Ānandattherāpadāna</div><div class="kinh-body">
 <p class="pali">Oruyha hatthikhandhamhā, / upagacchiṁ narāsabhaṁ; / Ratanāmayachattaṁ me, / buddhaseṭṭhassa dhārayiṁ.</p>
 <p class="viet">"Leo xuống từ mình voi, tôi đã đi đến gần bậc Nhân Ngưu. Tôi đã cầm lấy chiếc lọng làm bằng châu báu của tôi che cho đức Phật Tối Thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:4</a></span>
 </div></div>
 
 Việc làm nhỏ nhưng là một cử chỉ khiêm hạ: người đang được che lọng trên lưng voi bước xuống để che lọng cho người khác.
@@ -66,7 +66,7 @@ Việc làm nhỏ nhưng là một cử chỉ khiêm hạ: người đang đư�
 <div class="kinh"><div class="kinh-head">Thọ ký: thị giả của đức Phật Gotama · Tha-ap 12 Ānandattherāpadāna</div><div class="kinh-body">
 <p class="pali">Sakyānaṁ kulaketussa, / ñātibandhu bhavissati; / Ānando nāma nāmena, / upaṭṭhāko mahesino.</p>
 <p class="viet">"Có tên là Ānanda (người này) sẽ là thân bằng quyến thuộc, sẽ trở thành người thị giả của bậc Đại Ẩn Sĩ là biểu tượng của gia tộc dòng Sakya."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:11</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:11</a></span>
 </div></div>
 
 Vai trò được báo trước từ trăm ngàn kiếp: không phải vị thuyết pháp hay vị thần thông, mà là người hầu cận.
@@ -76,7 +76,7 @@ Vai trò được báo trước từ trăm ngàn kiếp: không phải vị thuy
 <div class="kinh"><div class="kinh-head">Bậc nghe nhiều, trì tụng toàn bộ · Tha-ap 12 Ānandattherāpadāna</div><div class="kinh-body">
 <p class="pali">Ātāpī nipako cāpi, / bāhusacce sukovido; / Nivātavutti atthaddho, / sabbapāṭhī bhavissati.</p>
 <p class="viet">"(Người này) sẽ có sự nhiệt tâm, và cẩn trọng nữa, được rành rẽ về nhiều chân lý, có hành vi khiêm nhường, không nhẫn tâm, có sự trì tụng toàn bộ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:12</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:12</a></span>
 </div></div>
 
 "Rành rẽ về nhiều chân lý" dịch bāhusacca, tức [đa văn](/tra-cuu/da-van/); "trì tụng toàn bộ" (sabbapāṭhī) gợi vai trò của Ngài trong kỳ kết tập kinh điển.
@@ -86,7 +86,7 @@ Vai trò được báo trước từ trăm ngàn kiếp: không phải vị thuy
 <div class="kinh"><div class="kinh-head">Hầu đức Phật suốt ba canh · Tha-ap 12 Ānandattherāpadāna</div><div class="kinh-body">
 <p class="pali">Ādiyāme namassāmi, / majjhime atha pacchime; / Pasannacitto sumano, / buddhaseṭṭhaṁ upaṭṭhahiṁ. // Ātāpī nipako cāpi, / sampajāno patissato; / Sotāpattiphalaṁ patto, / sekhabhūmīsu kovido.</p>
 <p class="viet">"Tôi lễ bái vào canh đầu, vào canh giữa, và vào canh cuối. Với tâm tịnh tín, với ý vui mừng, tôi đã phục vụ đức Phật Tối Thượng. … Tôi có sự nhiệt tâm, và cẩn trọng nữa, có sự nhận biết mình, có niệm (đầy đủ), đã đạt đến Quả vị Nhập Lưu, và rành rẽ về các nền tảng của bậc Hữu Học."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:16-17</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap12/pli/ms" target="_blank" rel="noopener">tha-ap12:16-17</a></span>
 </div></div>
 
 Ký sự ghi nhận Ngài là bậc [Dự lưu](/tra-cuu/du-luu/), còn ở địa vị Hữu Học trong thời gian hầu đức Phật; các kệ cuối mới nói đến sự diệt tận lậu hoặc.
@@ -110,5 +110,5 @@ Ký sự của Tôn giả Ānanda nói về giá trị của sự phục vụ. M
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap12/vi/indacanda](https://suttacentral.net/tha-ap12/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap12/vi/indacanda](https://suttacentral.net/tha-ap12/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/tha-ap12/pli/ms](https://suttacentral.net/tha-ap12/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

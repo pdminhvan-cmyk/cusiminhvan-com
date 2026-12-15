@@ -173,4 +173,4 @@ Kinh kể thêm hai lần xin nữa, lần thứ ba ở tinh xá Na-ma-đề Ki�
 - Hán: Trung A-hàm, T26, quyển 28, kinh số 116: [CBETA T0026_028](https://cbetaonline.dila.edu.tw/zh/T0026_028)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma116/vi/tue_sy](https://suttacentral.net/ma116/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma116](https://suttacentral.net/ma116)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

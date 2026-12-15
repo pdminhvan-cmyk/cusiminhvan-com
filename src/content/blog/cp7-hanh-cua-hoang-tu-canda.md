@@ -56,7 +56,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Tương tợ y như thế, ngay cả việc bố thí đến người khác vật đã được thọ dụng bởi bản thân cũng có quả báu lớn; vì thế nên bố thí đến tha nhân, sẽ có được (kết quả) gấp trăm lần.</p>
 <p class="viet">Biết được năng lực của chân lý ấy, ta đã ban phát vật bố thí kiếp này đến kiếp khác. Ta không suy giảm việc bố thí nhằm thành tựu quả vị Toàn Giác.</p>
 <p class="viet">Hạnh của Hoàng Tử Canda là phần thứ bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp7/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

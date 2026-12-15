@@ -35,12 +35,12 @@ Rồi Ngài nói bài kệ này.
     <p class="viet">Tất cả hành khổ đau<br/>Với Tuệ, quán thấy vậy,<br/>Đau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
     <p class="han">知眾行苦，是為慧見，<br/>罷厭世苦，從是道除；</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Dukkhalakkhaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dukkhalakkhaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Đạo Hành 道行品, b. 28.20 (T 0569b21-22; SC Verse 487).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tri chúng hành khổ, thị vi tuệ kiến, bãi yếm thế khổ, tùng thị đạo trừ.</em><br/>
 <strong>Nghĩa từ:</strong> 眾行 <em>chúng hành</em> = các hành (pháp hữu vi) · 苦 <em>khổ</em> = khổ · 慧見 <em>tuệ kiến</em> = cái thấy bằng tuệ · 罷厭 <em>bãi yếm</em> = nhàm chán, buông bỏ · 世苦 <em>thế khổ</em> = khổ của đời · 道除 <em>đạo trừ</em> = nhờ đạo mà trừ</p>
@@ -73,6 +73,6 @@ Năm trăm vị tỳ-kheo trong truyện không thiếu cố gắng; điều cá
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp273-289/pli/ms](https://suttacentral.net/dhp273-289/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Đạo: [suttacentral.net/dhp273-289/vi/phantuananh](https://suttacentral.net/dhp273-289/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: [suttacentral.net/t210.28/lzh](https://suttacentral.net/t210.28/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: [suttacentral.net/t210.28/lzh](https://suttacentral.net/t210.28/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp278/en/sujato](https://suttacentral.net/dhp278/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dukkhalakkhaṇavatthu" (quán khổ tướng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [tapchinghiencuuphathoc.vn](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dukkhalakkhaṇavatthu" (quán khổ tướng); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)

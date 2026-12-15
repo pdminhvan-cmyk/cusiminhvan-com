@@ -307,4 +307,4 @@ Như Lai thừa nhận vị này quả có **tuyên bố con đường thích h�
 - Nguyên văn Pāḷi: [MN 102 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn102/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn102/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn102/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-101-giai-thich-kinh-nam-va-ba.html)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-101-giai-thich-kinh-nam-va-ba.html)

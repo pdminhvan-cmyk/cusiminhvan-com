@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Sanh ở Ujjenī, con vị tế sư · Tha-ap 533 Mahākaccāna</div><div class="kinh-body">
 <p class="pali">Pacchime ca bhave dāni, / jāto ujjeniyaṁ pure; / Pajjotassa ca caṇḍassa, / purohitadijādhino.</p>
 <p class="viet">"Chính ở kiếp sống cuối cùng hiện nay, tôi đã được sanh ra ở thành phố Ujjenī, (con trai) của vị Bà-la-môn là viên quan tế tự của vua Caṇḍapajjota."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap533/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap533/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap533/pli/ms" target="_blank" rel="noopener">tha-ap533:20</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap533/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap533/pli/ms" target="_blank" rel="noopener">tha-ap533:20</a></span>
 </div></div>
 
 Pāḷi "Pacchime ca bhave dāni, jāto ujjeniyaṁ pure; Pajjotassa ca caṇḍassa, purohitadijādhino": và trong kiếp sau cùng này, tôi sanh ở thành Ujjenī, (con của) vị Bà-la-môn tế sư của vua Caṇḍapajjota.
@@ -71,7 +71,7 @@ Pāḷi "Pacchime ca bhave dāni, jāto ujjeniyaṁ pure; Pajjotassa ca caṇḍ
 <div class="kinh"><div class="kinh-head">"Người nào nhìn thấy Chánh Pháp, người ấy nhìn thấy Ta" · Tha-ap 534 Vakkali</div><div class="kinh-body">
 <p class="pali">Yo hi passati saddhammaṁ, / so maṁ passati paṇḍito; / Apassamāno saddhammaṁ, / maṁ passampi na passati.</p>
 <p class="viet">"Chỉ người nào nhìn thấy Chánh Pháp, người trí tuệ ấy nhìn thấy Ta. Trong khi không nhìn thấy Chánh Pháp, dầu đang nhìn Ta cũng vẫn không thấy được."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap534/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap534/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap534/pli/ms" target="_blank" rel="noopener">tha-ap534:27</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap534/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap534/pli/ms" target="_blank" rel="noopener">tha-ap534:27</a></span>
 </div></div>
 
 Pāḷi "Yo hi passati saddhammaṁ, so maṁ passati paṇḍito; Apassamāno saddhammaṁ, maṁ passampi na passati". Ký sự kể Vakkali xuất gia vì không muốn rời mắt khỏi đức Phật; sau lời dạy này, vị ấy lên núi Gijjhakūṭa tham thiền và về sau được tuyên bố là đứng đầu các vị có khuynh hướng đức tin (Pāḷi "Aggaṁ saddhādhimuttānaṁ").
@@ -81,7 +81,7 @@ Pāḷi "Yo hi passati saddhammaṁ, so maṁ passati paṇḍito; Apassamāno s
 <div class="kinh"><div class="kinh-head">Hoàng tử Kappina ở thành Kukkuṭa · Tha-ap 535 Mahākappina</div><div class="kinh-body">
 <p class="pali">Puno sabbe manussattaṁ, / agamimha tato cutā; / Kukkuṭamhi pure jātā, / himavantassa passato. // Kappino nāmahaṁ āsiṁ, / rājaputto mahāyaso; / Sesāmaccakule jātā, / mameva parivārayuṁ.</p>
 <p class="viet">"Mệnh chung từ nơi ấy, tất cả chúng tôi đã đi đến bản thể loài người lần nữa. Chúng tôi đã được sanh ra ở trong thành Kukkuṭa, cạnh sườn núi Hi-mã-lạp. … Tôi đã là vị hoàng tử có danh vọng lớn lao tên là Kappina. Những người còn lại, được sanh ra ở gia đình các quan cận thần, đã tháp tùng bản thân tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap535/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap535/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap535/pli/ms" target="_blank" rel="noopener">tha-ap535:19-20</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap535/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap535/pli/ms" target="_blank" rel="noopener">tha-ap535:19-20</a></span>
 </div></div>
 
 Pāḷi "Kukkuṭamhi pure jātā, himavantassa passato; Kappino nāmahaṁ āsiṁ, rājaputto mahāyaso": chúng tôi sanh ở thành Kukkuṭa cạnh núi Hi-mã-lạp; tôi là hoàng tử tên Kappina có danh vọng lớn. Ký sự kết bằng việc đức Phật đặt vị này "đứng đầu các vị giáo giới tỳ khưu" (Pāḷi "Bhikkhuovādakānaggo").
@@ -91,7 +91,7 @@ Pāḷi "Kukkuṭamhi pure jātā, himavantassa passato; Kappino nāmahaṁ āsi
 <div class="kinh"><div class="kinh-head">Rơi xuống từ giàn hỏa thiêu của mẹ · Tha-ap 536 Dabba</div><div class="kinh-body">
 <p class="pali">Mallesu kusinārāyaṁ, / jāto gabbheva me sato; / Mātā matā citāruḷhā, / tato nippatito ahaṁ.</p>
 <p class="viet">"Tôi đã được sanh ra ở thành Kusinārā giữa những người Mallā. Ngay khi tôi còn ở trong bào thai, mẹ của tôi bị chết và đã được đưa lên giàn hỏa thiêu. Từ nơi ấy tôi đã được rơi xuống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap536/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap536/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap536/pli/ms" target="_blank" rel="noopener">tha-ap536:35</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap536/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap536/pli/ms" target="_blank" rel="noopener">tha-ap536:35</a></span>
 </div></div>
 
 Pāḷi "Mallesu kusinārāyaṁ, jāto gabbheva me sato; Mātā matā citāruḷhā, tato nippatito ahaṁ": giữa người Malla ở Kusinārā, khi tôi còn trong bào thai thì mẹ mất và được đặt lên giàn hỏa; từ đó tôi rơi ra. Ký sự cũng ghi lời thọ ký vị này sẽ là "vị phân bố chỗ trú ngụ hàng đầu".
@@ -101,7 +101,7 @@ Pāḷi "Mallesu kusinārāyaṁ, jāto gabbheva me sato; Mātā matā citāru�
 <div class="kinh"><div class="kinh-head">Người mẹ mang thai và lời phán của Devadatta · Tha-ap 537 Kumārakassapa</div><div class="kinh-body">
 <p class="pali">Idānāhaṁ rājagahe, / jāto seṭṭhikule ahuṁ; / Āpannasattā me mātā, / pabbaji anagāriyaṁ. // Sagabbhaṁ taṁ viditvāna, / devadattamupānayuṁ; / So avoca ‘vināsetha, / pāpikaṁ bhikkhuniṁ imaṁ’.</p>
 <p class="viet">"Giờ đây, tôi đã được sanh vào gia tộc triệu phú ở thành Rājagaha. Mẹ của tôi đã xuất gia vào đời sống không gia đình khi đã mang thai. … Biết được mẹ tôi có thai, các vị đã đưa mẹ tôi đến gặp Devadatta. Vị ấy đã nói rằng: “Các người hãy trục xuất cô tỳ khưu ni xấu xa này.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap537/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap537/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap537/pli/ms" target="_blank" rel="noopener">tha-ap537:20-21</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap537/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap537/pli/ms" target="_blank" rel="noopener">tha-ap537:20-21</a></span>
 </div></div>
 
 Pāḷi "Āpannasattā me mātā, pabbaji anagāriyaṁ; Sagabbhaṁ taṁ viditvāna, devadattamupānayuṁ; So avoca vināsetha, pāpikaṁ bhikkhuniṁ imaṁ": mẹ tôi xuất gia khi đang mang thai; biết bà có thai, người ta đưa bà đến Devadatta, và vị ấy bảo trục xuất "cô tỳ khưu ni xấu xa này". Kệ kế tiếp kể bà được đức Phật thương xót và sanh con an toàn tại tu viện ni.
@@ -111,7 +111,7 @@ Pāḷi "Āpannasattā me mātā, pabbaji anagāriyaṁ; Sagabbhaṁ taṁ vidit
 <div class="kinh"><div class="kinh-head">Được Upatissa hỏi, giải thích không lầm lẫn · Tha-ap 539 Koṭṭhita</div><div class="kinh-body">
 <p class="pali">Asandiṭṭhaṁ viyākāsiṁ, / upatissena pucchito; / Paṭisambhidāsu tenāhaṁ, / aggo sambuddhasāsane.</p>
 <p class="viet">"Được vị Upatissa hỏi, tôi đã giải thích không bị lầm lẫn. Vì thế tôi đã là vị đứng đầu về các pháp phân tích trong Giáo Pháp của đấng Toàn Giác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap539/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap539/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap539/pli/ms" target="_blank" rel="noopener">tha-ap539:27</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap539/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap539/pli/ms" target="_blank" rel="noopener">tha-ap539:27</a></span>
 </div></div>
 
 Pāḷi "Asandiṭṭhaṁ viyākāsiṁ, upatissena pucchito; Paṭisambhidāsu tenāhaṁ, aggo sambuddhasāsane": được Upatissa (Sāriputta) hỏi, tôi giải đáp không lầm lẫn; vì thế tôi đứng đầu về các pháp phân tích trong giáo pháp đấng Toàn Giác.
@@ -121,7 +121,7 @@ Pāḷi "Asandiṭṭhaṁ viyākāsiṁ, upatissena pucchito; Paṭisambhidāsu
 <div class="kinh"><div class="kinh-head">Vương quốc rỗng không · Tha-ap 542 Mogharāja</div><div class="kinh-body">
 <p class="pali">Kuṭṭharogādhibhūtohaṁ, / na ratiṁ na sukhaṁ labhe; / Moghaṁ rajjaṁ sukhaṁ yasmā, / mogharājā tato ahaṁ. // Kāyassa dosaṁ disvāna, / pabbajiṁ anagāriyaṁ; / Bāvarissa dijaggassa, / sissattaṁ ajjhupāgamiṁ.</p>
 <p class="viet">"Bị bệnh phong cùi chế ngự, tôi không đạt được sự vui sướng và sự an lạc. Vì sự sung sướng về vương quốc là rỗng không, cho nên tôi là Mogharājā. … Sau khi nhìn thấy sự xấu xa của thân thể, tôi đã xuất gia vào đời sống không gia đình. Tôi đã đi đến làm học trò của vị Bà-la-môn cao cả tên Bāvarī."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap542/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap542/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap542/pli/ms" target="_blank" rel="noopener">tha-ap542:22-23</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap542/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap542/pli/ms" target="_blank" rel="noopener">tha-ap542:22-23</a></span>
 </div></div>
 
 Pāḷi "Moghaṁ rajjaṁ sukhaṁ yasmā, mogharājā tato ahaṁ; Kāyassa dosaṁ disvāna, pabbajiṁ anagāriyaṁ; Bāvarissa dijaggassa, sissattaṁ ajjhupāgamiṁ": vì niềm vui làm vua là rỗng không nên tôi là Mogharāja; thấy cái xấu của thân, tôi xuất gia, làm học trò Bà-la-môn Bāvarī. Ký sự kết bằng việc nhặt vải ở đống rác và bãi tha ma may y, được đặt "đứng đầu các vị mặc y thô xấu".
@@ -146,5 +146,5 @@ Phẩm Kaccāyana cho thấy cách Apadāna giải thích danh hiệu "đứng �
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap533](https://suttacentral.net/tha-ap533/vi/indacanda), [tha-ap534](https://suttacentral.net/tha-ap534/vi/indacanda), [tha-ap535](https://suttacentral.net/tha-ap535/vi/indacanda), [tha-ap536](https://suttacentral.net/tha-ap536/vi/indacanda), [tha-ap537](https://suttacentral.net/tha-ap537/vi/indacanda), [tha-ap538](https://suttacentral.net/tha-ap538/vi/indacanda), [tha-ap539](https://suttacentral.net/tha-ap539/vi/indacanda), [tha-ap540](https://suttacentral.net/tha-ap540/vi/indacanda), [tha-ap541](https://suttacentral.net/tha-ap541/vi/indacanda), [tha-ap542](https://suttacentral.net/tha-ap542/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap533](https://suttacentral.net/tha-ap533/vi/indacanda), [tha-ap534](https://suttacentral.net/tha-ap534/vi/indacanda), [tha-ap535](https://suttacentral.net/tha-ap535/vi/indacanda), [tha-ap536](https://suttacentral.net/tha-ap536/vi/indacanda), [tha-ap537](https://suttacentral.net/tha-ap537/vi/indacanda), [tha-ap538](https://suttacentral.net/tha-ap538/vi/indacanda), [tha-ap539](https://suttacentral.net/tha-ap539/vi/indacanda), [tha-ap540](https://suttacentral.net/tha-ap540/vi/indacanda), [tha-ap541](https://suttacentral.net/tha-ap541/vi/indacanda), [tha-ap542](https://suttacentral.net/tha-ap542/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap533](https://suttacentral.net/tha-ap533/pli/ms), [tha-ap534](https://suttacentral.net/tha-ap534/pli/ms), [tha-ap535](https://suttacentral.net/tha-ap535/pli/ms), [tha-ap536](https://suttacentral.net/tha-ap536/pli/ms), [tha-ap537](https://suttacentral.net/tha-ap537/pli/ms), [tha-ap538](https://suttacentral.net/tha-ap538/pli/ms), [tha-ap539](https://suttacentral.net/tha-ap539/pli/ms), [tha-ap540](https://suttacentral.net/tha-ap540/pli/ms), [tha-ap541](https://suttacentral.net/tha-ap541/pli/ms), [tha-ap542](https://suttacentral.net/tha-ap542/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

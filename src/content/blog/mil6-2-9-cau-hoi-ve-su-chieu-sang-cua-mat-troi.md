@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.2.9 Sūriyatapanapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, ayaṁ sūriyo sabbakālaṁ kaṭhinaṁ tapati, udāhu kiñcikālaṁ mandaṁ tapatī”ti? “Sabbakālaṁ, mahārāja, sūriyo kaṭhinaṁ tapati, na kiñcikālaṁ mandaṁ tapatī”ti. “Yadi, bhante nāgasena, sūriyo sabbakālaṁ kaṭhinaṁ tapati, kissa pana appekadā sūriyo kaṭhinaṁ tapati, appekadā mandaṁ tapatī”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, mặt trời này luôn luôn chiếu sáng thô tháo, hay là vào lúc nào đó thì chiếu sáng yếu ớt? … Tâu đại vương, mặt trời luôn luôn chiếu sáng thô tháo, và không lúc nào chiếu sáng yếu ớt. … Thưa ngài Nāgasena, nếu mặt trời luôn luôn chiếu sáng thô tháo, vậy thì tại sao mặt trời một đôi khi chiếu sáng thô tháo, một đôi khi chiếu sáng yếu ớt?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời đầu của Nagasena như mâu thuẫn với điều ai cũng thấy.
@@ -60,7 +60,7 @@ Câu trả lời đầu của Nagasena như mâu thuẫn với điều ai cũng 
 <div class="kinh"><div class="kinh-head">Bốn bệnh của mặt trời · Mil 6.2.9 Sūriyatapanapañha</div><div class="kinh-body">
 <p class="pali">“Cattārome, mahārāja, sūriyassa rogā, yesaṁ aññatarena rogena paṭipīḷito sūriyo mandaṁ tapati. Katame cattāro? Abbhaṁ, mahārāja, sūriyassa rogo, tena rogena paṭipīḷito sūriyo mandaṁ tapati. Mahikā, mahārāja, sūriyassa rogo, tena rogena paṭipīḷito sūriyo mandaṁ tapati. Megho, mahārāja, sūriyassa rogo, tena rogena paṭipīḷito sūriyo mandaṁ tapati. Rāhu, mahārāja, sūriyassa rogo, tena rogena paṭipīḷito sūriyo mandaṁ tapati. Ime kho, mahārāja, cattāro sūriyassa rogā, yesaṁ aññatarena rogena paṭipīḷito sūriyo mandaṁ tapatī”ti.</p>
 <p class="viet">“Tâu đại vương, bốn điều này là bệnh của mặt trời, bị quấy nhiễu bởi một bệnh nào đó trong bốn bệnh ấy, mặt trời chiếu sáng yếu ớt. Bốn bệnh nào? Tâu đại vương, mây là bệnh của mặt trời, bị quấy nhiễu bởi bệnh ấy, mặt trời chiếu sáng yếu ớt. Tâu đại vương, sương mù là bệnh của mặt trời, bị quấy nhiễu bởi bệnh ấy, mặt trời chiếu sáng yếu ớt. Tâu đại vương, mưa là bệnh của mặt trời, bị quấy nhiễu bởi bệnh ấy, mặt trời chiếu sáng yếu ớt. Tâu đại vương, nhật thực là bệnh của mặt trời, bị quấy nhiễu bởi bệnh ấy, mặt trời chiếu sáng yếu ớt. Tâu đại vương, bốn điều này là bệnh của mặt trời, bị quấy nhiễu bởi một bệnh nào đó trong bốn bệnh ấy, mặt trời chiếu sáng yếu ớt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mặt trời tự nó vẫn chiếu gắt; cái yếu đi là ánh sáng đến được với người ở dưới.
@@ -70,7 +70,7 @@ Mặt trời tự nó vẫn chiếu gắt; cái yếu đi là ánh sáng đến 
 <div class="kinh"><div class="kinh-head">Đến mặt trời cũng có bệnh · Mil 6.2.9 Sūriyatapanapañha</div><div class="kinh-body">
 <p class="pali">“Acchariyaṁ, bhante nāgasena, abbhutaṁ, bhante nāgasena, sūriyassapi tāva tejosampannassa rogo uppajjissati, kimaṅgaṁ pana aññesaṁ sattānaṁ, natthi, bhante, esā vibhatti aññassa aññatra tavādisena buddhimatā”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, thật là kỳ diệu! Thưa ngài Nāgasena, thật là phi thường! Đối với vật có năng lượng thậm chí cho đến mặt trời mà bệnh còn sanh khởi, vậy thì có điều gì đối với những chúng sanh khác? Thưa ngài, cách phân loại này không có ở người khác, ngoại trừ bậc có sự giác ngộ như là ngài vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua tự rút ra bài học về khổ của mọi chúng sanh.

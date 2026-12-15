@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.2.10 Kaṭhinatapanapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, kissa hemante sūriyo kaṭhinaṁ tapati, no tathā gimhe”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, tại sao mặt trời chiếu sáng thô tháo vào mùa lạnh, nhưng không như thế vào mùa nắng?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điều nghe như trái ngược: mùa lạnh mà nắng lại gắt hơn.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mùa nắng: bụi, mây, gió che lấp · Mil 6.2.10 Kaṭhinatapanapañha</div><div class="kinh-body">
 <p class="pali">“Gimhe, mahārāja, anupahataṁ hoti rajojallaṁ, vātakkhubhitā reṇū gaganānugatā honti, ākāsepi abbhā subahalā honti, mahāvāto ca adhimattaṁ vāyati, te sabbe nānākulā samāyutā sūriyaraṁsiyo pidahanti, tena gimhe sūriyo mandaṁ tapati.</p>
 <p class="viet">“Tâu đại vương, vào mùa nắng bụi bặm không bị tiêu hoại. Các bụi phấn, bị khuấy động bởi gió, đi vào không trung, thậm chí ở không trung mây là vô cùng dày đặc, và gió lớn thổi mạnh hơn. Tất cả các điều ấy với nhiều nguồn khác nhau, được tổng hợp lại, che chắn các tia sáng của mặt trời. Vì thế, vào mùa nắng mặt trời chiếu sáng yếu ớt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nhiều thứ nhỏ cộng lại đủ để che ánh sáng lớn.
@@ -70,7 +70,7 @@ Nhiều thứ nhỏ cộng lại đủ để che ánh sáng lớn.
 <div class="kinh"><div class="kinh-head">Mùa lạnh: mọi thứ lắng xuống · Mil 6.2.10 Kaṭhinatapanapañha</div><div class="kinh-body">
 <p class="pali">Hemante pana, mahārāja, heṭṭhā pathavī nibbutā hoti, upari mahāmegho upaṭṭhito hoti, upasantaṁ hoti rajojallaṁ, reṇu ca santasantaṁ gagane carati, vigatavalāhako ca hoti ākāso, vāto ca mandamandaṁ vāyati, etesaṁ uparatiyā visuddhā honti sūriyaraṁsiyo, upaghātavimuttassa sūriyassa tāpo ativiya tapati. Idamettha, mahārāja, kāraṇaṁ, yena kāraṇena sūriyo hemante kaṭhinaṁ tapati, no tathā gimhe”ti.</p>
 <p class="viet">“Tâu đại vương, trái lại vào mùa lạnh, ở phía bên dưới, trái đất thì lạnh. Ở phía bên trên, đám mây lớn được lắng đọng lại, bụi bặm thì yên tịnh. Và bụi phấn di chuyển vô cùng êm ả ở không trung, bầu trời không có mây đen, và gió thổi vô cùng yếu ớt. Do sự lắng đọng của những việc này, các tia sáng của mặt trời là trong trẻo, khi mặt trời được thoát khỏi việc bị tổn hại, ánh sáng của nó chiếu sáng cực kỳ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi những gì che lấp lắng xuống, ánh sáng tự hiện ra trọn vẹn.
@@ -80,7 +80,7 @@ Khi những gì che lấp lắng xuống, ánh sáng tự hiện ra trọn vẹn
 <div class="kinh"><div class="kinh-head">Vua tóm lại · Mil 6.2.10 Kaṭhinatapanapañha</div><div class="kinh-body">
 <p class="pali">“Sabbītimutto, bhante, sūriyo kaṭhinaṁ tapati, meghādisahagato kaṭhinaṁ na tapatī”ti.</p>
 <p class="viet">“Thưa ngài, mặt trời, khi được thoát khỏi tất cả các tai ương thì chiếu sáng thô tháo, khi đồng hành cùng các đám mây, v.v… thì không chiếu sáng thô tháo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một câu kết gọn, dễ đọc như một ẩn dụ về tâm.

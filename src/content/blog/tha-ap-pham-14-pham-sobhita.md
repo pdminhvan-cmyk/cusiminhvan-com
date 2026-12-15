@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Như biển cả, như núi Neru · Tha-ap 133 Sobhita</div><div class="kinh-body">
 <p class="pali">‘Yathā samuddo udadhīnamaggo, / Nerū nagānaṁ pavaro siluccayo; / Tatheva ye cittavasena vattare’, / Na buddhañāṇassa kalaṁ upenti te.</p>
 <p class="viet">"“Giống như biển cả là đứng đầu trong số các nguồn nước, núi đá Neru là cao quý trong số các ngọn núi, tương tợ y như thế những người nào vận hành năng lực của tâm những người ấy không đạt được một phần trí tuệ của đức Phật.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap133/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap133/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap133/pli/ms" target="_blank" rel="noopener">tha-ap133:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap133/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap133/pli/ms" target="_blank" rel="noopener">tha-ap133:3</a></span>
 </div></div>
 
 Pāḷi "Na buddhañāṇassa kalaṁ upenti te": không đạt được dù một phần nhỏ (kalā) trí tuệ đức Phật. Đây là kệ dài hơn các kệ bốn câu thông thường của Apadāna.
@@ -71,7 +71,7 @@ Pāḷi "Na buddhañāṇassa kalaṁ upenti te": không đạt được dù m�
 <div class="kinh"><div class="kinh-head">Lời thọ ký tên Sobhita · Tha-ap 133 Sobhita</div><div class="kinh-body">
 <p class="pali">‘Yo so ñāṇaṁ pakittesi, / buddhamhi lokanāyake; / Kappānaṁ satasahassaṁ, / duggatiṁ na gamissati. // Kilese jhāpayitvāna, / ekaggo susamāhito; / Sobhito nāma nāmena, / hessati satthu sāvako’.</p>
 <p class="viet">"“Người nào đã ca ngợi trí tuệ về đức Phật, đấng Lãnh Đạo Thế Gian, người ấy sẽ không đi đến khổ cảnh trong một trăm ngàn kiếp. … (Người ấy) sẽ thiêu đốt các phiền não, có sự chăm chú, khéo được định tĩnh, sẽ trở thành Thinh Văn của bậc Đạo Sư, với tên là Sobhita.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap133/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap133/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap133/pli/ms" target="_blank" rel="noopener">tha-ap133:5-6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap133/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap133/pli/ms" target="_blank" rel="noopener">tha-ap133:5-6</a></span>
 </div></div>
 
 Đức Phật Padumuttara ngồi giữa Hội Chúng tỳ khưu nói lời thọ ký. Theo DPPN (G. P. Malalasekera), ký sự "Sobhita" ở Tha-ap 133 (Ap.i.163) được Chú giải Trưởng Lão Kệ xem là tiền thân của Tôn giả Rakkhita, còn Tôn giả Sobhita của Thag 2.23 được xem là vị Ñāṇatthavika trong Apadāna (Ap.ii.421); hai vị chỉ trùng tên.
@@ -81,7 +81,7 @@ Pāḷi "Na buddhañāṇassa kalaṁ upenti te": không đạt được dù m�
 <div class="kinh"><div class="kinh-head">Con xin cúng dường trí tuệ ấy · Tha-ap 134 Sudassana</div><div class="kinh-body">
 <p class="pali">Yena ñāṇena pattosi, / accutaṁ amataṁ padaṁ; / Taṁ ñāṇaṁ abhipūjemi, / buddhaseṭṭha mahāmuni. // Ñāṇamhi pūjaṁ katvāna, / pilakkhumaddasaṁ ahaṁ; / Paṭiladdhomhi taṁ paññaṁ, / ñāṇapūjāyidaṁ phalaṁ.</p>
 <p class="viet">"“Bạch đức Phật tối thượng, bạch bậc Đại Hiền Trí, với trí tuệ nào Ngài đã đạt được vị thế trường tồn Bất Tử, con xin cúng dường trí tuệ ấy.” … Sau khi cúng dường trí tuệ, tôi đã nhìn thấy cây pilakkha, tôi đã được chứng đạt tuệ ấy; điều này là quả báu của việc cúng dường trí tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap134/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap134/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap134/pli/ms" target="_blank" rel="noopener">tha-ap134:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap134/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap134/pli/ms" target="_blank" rel="noopener">tha-ap134:3-4</a></span>
 </div></div>
 
 Người đi tìm cây pilakkha (một loại cây sung) bên bờ sông Vitatthā gặp đức Phật Sikhī, dâng hoa ketaka, nhưng lời nguyện hướng về trí tuệ chứ không về thân. Pāḷi "Taṁ ñāṇaṁ abhipūjemi".
@@ -91,7 +91,7 @@ Người đi tìm cây pilakkha (một loại cây sung) bên bờ sông Vitatth
 <div class="kinh"><div class="kinh-head">Kim-sỉ-điểu dâng trầm hương · Tha-ap 135 Candanapūjaka</div><div class="kinh-body">
 <p class="pali">“Candabhāgānadītīre, / ahosiṁ kinnaro tadā; / Pupphabhakkho cahaṁ āsiṁ, / pupphānivasano tathā.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là loài kim-sỉ-điểu ở bờ sông Candabhāgā. Và tôi đã có thức ăn là bông hoa, tương tợ như vậy có y phục là bông hoa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap135/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap135/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap135/pli/ms" target="_blank" rel="noopener">tha-ap135:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap135/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap135/pli/ms" target="_blank" rel="noopener">tha-ap135:1</a></span>
 </div></div>
 
 "Kim-sỉ-điểu" là cách bản Việt dịch Pāḷi "kinnaro", loài nửa người nửa chim trong thần thoại Ấn Độ. Vị này thấy đức Phật Atthadassī bay qua rừng "tợ như chim thiên nga chúa", rồi dâng trầm hương hòa tan.
@@ -101,7 +101,7 @@ Người đi tìm cây pilakkha (một loại cây sung) bên bờ sông Vitatth
 <div class="kinh"><div class="kinh-head">Ngồi kiết già trên thảm lá · Tha-ap 137 Rahosaññaka</div><div class="kinh-body">
 <p class="pali">Tattha cittaṁ pasādetvā, / nisīdiṁ paṇṇasanthare; / Pallaṅkaṁ ābhujitvāna, / tattha kālaṅkato ahaṁ.</p>
 <p class="viet">"Tại nơi ấy, sau khi làm cho tâm được tịnh tín, tôi đã ngồi xuống ở tấm thảm bằng lá. Sau khi xếp vào tư thế kiết già, tôi đã mệnh chung ở tại nơi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap137/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap137/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap137/pli/ms" target="_blank" rel="noopener">tha-ap137:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap137/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap137/pli/ms" target="_blank" rel="noopener">tha-ap137:4</a></span>
 </div></div>
 
 Vị thầy có ba ngàn học trò ở chân núi Vasabha "tầm cầu về sự hiểu biết của đức Phật" và làm cho tâm tịnh tín ở trí tuệ Ngài, một mình nơi thanh vắng (raho), không có đức Phật hiện diện.
@@ -111,7 +111,7 @@ Vị thầy có ba ngàn học trò ở chân núi Vasabha "tầm cầu về s�
 <div class="kinh"><div class="kinh-head">Ai nhìn thấy mà không tịnh tín? · Tha-ap 139 Atthasandassaka</div><div class="kinh-body">
 <p class="pali">Satasahassā tevijjā, / chaḷabhiññā mahiddhikā; / Parivārenti sambuddhaṁ, / ko disvā nappasīdati. // Ñāṇe upanidhā yassa, / na vijjati sadevake; / Anantañāṇaṁ sambuddhaṁ, / ko disvā nappasīdati.</p>
 <p class="viet">"“Một trăm ngàn vị có ba minh, có sáu thắng trí, có đại thần lực quây quanh bậc Toàn Giác, ai là người nhìn thấy mà không tịnh tín? … Ở (thế gian) gồm cả chư Thiên, người có sự tương đương về trí tuệ không tìm thấy, ai là người nhìn thấy bậc Toàn Giác có trí tuệ vô biên mà không tịnh tín?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap139/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap139/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap139/pli/ms" target="_blank" rel="noopener">tha-ap139:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap139/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap139/pli/ms" target="_blank" rel="noopener">tha-ap139:2-3</a></span>
 </div></div>
 
 Ba câu kệ cùng kết bằng điệp khúc "ko disvā nappasīdati". Câu thứ ba ví Pháp Thân (Pāḷi "dhammakāya") đang chiếu sáng như "toàn bộ hầm mỏ châu ngọc".
@@ -121,7 +121,7 @@ Ba câu kệ cùng kết bằng điệp khúc "ko disvā nappasīdati". Câu th�
 <div class="kinh"><div class="kinh-head">Không có vật xứng đáng để dâng · Tha-ap 142 Piyālaphaladāyaka</div><div class="kinh-body">
 <p class="pali">“Pārāvato tadā āsiṁ, / paraṁ anuparodhako; / Pabbhāre seyyaṁ kappemi, / avidūre sikhisatthuno. // Sāyaṁ pātañca passāmi, / buddhaṁ lokagganāyakaṁ; / Deyyadhammo ca me natthi, / dvipadindassa tādino.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là kẻ đồ tể, là kẻ giết hại các sanh mạng khác. Tôi nằm ngủ ở sườn núi không xa bậc Đạo Sư Sikhī. … Tôi nhìn thấy đức Phật, bậc Lãnh Đạo cao cả của thế gian vào ban đêm và ban ngày. Nhưng vật xứng đáng để dâng cúng đến đấng Chúa Tể của loài người thì tôi không có."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap142/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap142/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap142/pli/ms" target="_blank" rel="noopener">tha-ap142:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap142/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap142/pli/ms" target="_blank" rel="noopener">tha-ap142:1-2</a></span>
 </div></div>
 
 Pāḷi "Deyyadhammo ca me natthi" lặp lại đúng hoàn cảnh người phục dịch ở phẩm Sudhāpiṇḍiya. Người kể cuối cùng dâng một trái piyāla rồi theo phục vụ đức Phật. Xem mục bên dưới về chữ "pārāvato" trong Pāḷi.
@@ -145,5 +145,5 @@ Phẩm Sobhita xoay quanh trí tuệ của đức Phật: người ngợi ca b�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap133](https://suttacentral.net/tha-ap133/vi/indacanda), [tha-ap134](https://suttacentral.net/tha-ap134/vi/indacanda), [tha-ap135](https://suttacentral.net/tha-ap135/vi/indacanda), [tha-ap136](https://suttacentral.net/tha-ap136/vi/indacanda), [tha-ap137](https://suttacentral.net/tha-ap137/vi/indacanda), [tha-ap138](https://suttacentral.net/tha-ap138/vi/indacanda), [tha-ap139](https://suttacentral.net/tha-ap139/vi/indacanda), [tha-ap140](https://suttacentral.net/tha-ap140/vi/indacanda), [tha-ap141](https://suttacentral.net/tha-ap141/vi/indacanda), [tha-ap142](https://suttacentral.net/tha-ap142/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap133](https://suttacentral.net/tha-ap133/vi/indacanda), [tha-ap134](https://suttacentral.net/tha-ap134/vi/indacanda), [tha-ap135](https://suttacentral.net/tha-ap135/vi/indacanda), [tha-ap136](https://suttacentral.net/tha-ap136/vi/indacanda), [tha-ap137](https://suttacentral.net/tha-ap137/vi/indacanda), [tha-ap138](https://suttacentral.net/tha-ap138/vi/indacanda), [tha-ap139](https://suttacentral.net/tha-ap139/vi/indacanda), [tha-ap140](https://suttacentral.net/tha-ap140/vi/indacanda), [tha-ap141](https://suttacentral.net/tha-ap141/vi/indacanda), [tha-ap142](https://suttacentral.net/tha-ap142/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap133](https://suttacentral.net/tha-ap133/pli/ms), [tha-ap134](https://suttacentral.net/tha-ap134/pli/ms), [tha-ap135](https://suttacentral.net/tha-ap135/pli/ms), [tha-ap136](https://suttacentral.net/tha-ap136/pli/ms), [tha-ap137](https://suttacentral.net/tha-ap137/pli/ms), [tha-ap138](https://suttacentral.net/tha-ap138/pli/ms), [tha-ap139](https://suttacentral.net/tha-ap139/pli/ms), [tha-ap140](https://suttacentral.net/tha-ap140/pli/ms), [tha-ap141](https://suttacentral.net/tha-ap141/pli/ms), [tha-ap142](https://suttacentral.net/tha-ap142/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

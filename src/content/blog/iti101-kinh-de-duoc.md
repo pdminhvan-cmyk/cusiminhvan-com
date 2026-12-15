@@ -12,8 +12,8 @@ heroAlt: "Hai vị ni ôm bát đi khất thực trên đường làng, một b�
 faq:
   - { q: "Bốn vật ít oi, dễ được trong Iti 101 là gì?", a: "Y phấn tảo lượm từ đống rác, đồ ăn khất thực, gốc cây làm chỗ ở và nước tiểu hôi làm thuốc." }
   - { q: "Vì sao Iti 101 khen biết đủ?", a: "Vì biết đủ với các vật ít oi, dễ được, không lỗi là một chi phần Sa-môn hạnh; tâm không bị phiền nhiễu về y, đồ ăn và chỗ ở." }
-  - { q: "Iti 101 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti101"
+  - { q: "Iti 101 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti101"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Cattārimāni, bhikkhave, appāni ceva sulabhāni ca, tāni ca anavajjāni.<br/>Katamāni cattāri?<br/>Paṁsukūlaṁ, bhikkhave, cīvarānaṁ appañca sulabhañca, tañca anavajjaṁ.<br/>Piṇḍiyālopo, bhikkhave, bhojanānaṁ appañca sulabhañca, tañca anavajjaṁ.<br/>Rukkhamūlaṁ, bhikkhave, senāsanānaṁ appañca sulabhañca, tañca anavajjaṁ.<br/>Pūtimuttaṁ, bhikkhave, bhesajjānaṁ appañca sulabhañca tañca anavajjaṁ.<br/>Imāni kho, bhikkhave, cattāri appāni ceva sulabhāni ca, tāni ca anavajjāni.<br/>Yato kho, bhikkhave, bhikkhu appena ca tuṭṭho hoti sulabhena ca anavajjena ca, idamassāhaṁ aññataraṁ sāmaññaṅganti vadāmī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Anavajjena tuṭṭhassa, appena sulabhena ca;<br/>Na senāsanamārabbha, cīvaraṁ pānabhojanaṁ;<br/>Vighāto hoti cittassa, disā nappaṭihaññati.<br/>Ye cassa dhammā akkhātā, sāmaññassānulomikā;<br/>Adhiggahitā tuṭṭhassa, appamattassa bhikkhuno”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Dutiyaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, có bốn pháp này ít oi, dễ được và không có phạm lỗi. Thế nào là bốn? Trong các loại y, này các Tỷ-kheo, y phấn tảo lượm từ đống rác là ít oi, dễ được và không phạm lỗi. Trong các loại, để ăn, này các Tỷ-kheo, đi khất thực từng miếng là ít oi, dễ được và không có phạm lỗi. Trong các sàng tọa, này các Tỷ-kheo, gốc cây là ít oi, dễ được và không có phạm lỗi. Trong các loại dược phẩm, này các Tỷ-kheo, nước tiểu hôi là ít oi, dễ được, không có phạm lỗi. Này các Tỷ-kheo, có bốn loại ít oi, dễ được, không có phạm lỗi nào. Này các Tỷ-kheo, nếu Tỷ-kheo biết đủ, với các loại ít oi, dễ được này, Ta tuyên bố rằng đây là một chi phần Sa-môn hạnh của vị ấy.</p>
 <p class="viet"><em>Biết đủ với sự vật,<br/>Ít oi, dễ tìm được,<br/>Lại không có phạm tội,<br/>Tâm không bị phiền nhiễu,<br/>Về vấn đề sàng tọa,<br/>Y áo và ăn uống;<br/>Tâm không bị lo lắng,<br/>Về phương hướng phải đi,<br/>Các pháp được tuyên bố,<br/>Thuận lợi Sa-môn hạnh,<br/>Họ được có đầy đủ,<br/>Với Tỷ-kheo biết đủ,<br/>Với vị không phóng dật.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti101/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti101/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti101/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

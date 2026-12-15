@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm nhập pháp giới"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Nhập Pháp Giới (入法界品)"
 heroImage: "/images/posts/hoa-nghiem-39-nhap-phap-gioi-12-hero-v1.webp"
 heroAlt: "Phẩm Nhập Pháp Giới phần 12 - chữ Hán 入法界"
-source: "CBETA T279 quyển 71 - Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net) - Phạn Gaṇḍavyūha (GRETIL) - Anh 84000 Toh 44-45"
+source: "CBETA T279 quyển 71 - Bản Việt HT. Thích Trí Tịnh - Phạn Gaṇḍavyūha (GRETIL) - Anh 84000 Toh 44-45"
 draft: false
 index: false
 ---
@@ -28,7 +28,7 @@ index: false
 <p class="viet">Nếu thấy chúng sanh nhiều sân hận, thời ta vì họ mà thuyết pháp, làm cho họ được Như Lai nhẫn nhục ba la mật.</p>
 <p class="viet">Nếu thấy chúng sanh có lòng giải đãi, thời ta vì họ mà thuyết pháp, cho họ được thanh tịnh tinh tấn ba la mật.</p>
 <p class="viet">Nếu thấy chúng sanh tâm tán loạn, thời ta vì họ mà thuyết pháp, làm cho họ được Như Lai thiền ba la mật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Praśāntarutasāgaravatī - Gaṇḍavyūhasūtra GV38.2</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Cách dạy này rất thực tế: không ai được trao một bài giảng c
 <p class="han">若見眾生住自利行，我為說法，令其發起利益一切諸眾生願</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược kiến chúng sanh trú tự lợi hành, ngã vi thuyết pháp, lệnh kỳ phát khởi lợi ích nhất thiết chư chúng sanh nguyện</p>
 <p class="viet">Nếu thấy chúng sanh an trụ hạnh tự lợi, thời ta vì họ mà thuyết pháp, cho họ phát khởi tâm nguyện lợi ích tất cả chúng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bản Việt dịch sát bản Hán. Câu Phạn và Anh tương ứng chưa xác định đủ chắc nên không đặt cạnh.
@@ -75,8 +75,8 @@ Dạ thần không chê người chỉ lo cho mình. Vị ấy thuyết pháp đ
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Phạn văn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - **Bản Anh:** 84000, <em>A Multitude of Buddhas</em> - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.3.5 Supinapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, imasmiṁ loke naranāriyo supinaṁ passanti kalyāṇampi pāpakampi, diṭṭhapubbampi adiṭṭhapubbampi, katapubbampi akatapubbampi, khemampi sabhayampi, dūrepi santikepi, bahuvidhānipi anekavaṇṇasahassāni dissanti, kiñcetaṁ supinaṁ nāma, ko cetaṁ passatī”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, những người nam và nữ ở thế gian này nhìn thấy giấc mơ, tốt đẹp, xấu xa, đã thấy trước đây, chưa thấy trước đây, đã làm trước đây, chưa làm trước đây, bình yên, có sự sợ hãi, ở xa, ở gần. Họ nhìn thấy nhiều loại, hàng ngàn hình dáng. Và cái gọi là giấc mơ ấy là cái gì? Và ai nhìn thấy điều này?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua liệt kê đủ loại giấc mơ: tốt, xấu, đã thấy, chưa thấy, an ổn, đáng sợ.
@@ -60,7 +60,7 @@ Vua liệt kê đủ loại giấc mơ: tốt, xấu, đã thấy, chưa thấy,
 <div class="kinh"><div class="kinh-head">Sáu hạng người thấy giấc mơ · Mil 6.3.5 Supinapañha</div><div class="kinh-body">
 <p class="pali">“Nimittametaṁ, mahārāja, supinaṁ nāma, yaṁ cittassa āpātamupagacchati. Chayime, mahārāja, supinaṁ passanti, vātiko supinaṁ passati, pittiko supinaṁ passati, semhiko supinaṁ passati, devatūpasaṁhārato supinaṁ passati, samudāciṇṇato supinaṁ passati, pubbanimittato supinaṁ passati, tatra, mahārāja, yaṁ pubbanimittato supinaṁ passati, taṁyeva saccaṁ, avasesaṁ micchā”ti.</p>
 <p class="viet">“Tâu đại vương, cái gọi là giấc mơ ấy là điềm báo hiệu, là cái tiến đến gần lãnh vực của tâm. Tâu đại vương, sáu hạng này nhìn thấy giấc mơ: hạng nhìn thấy giấc mơ liên quan đến gió, hạng nhìn thấy giấc mơ liên quan đến mật, hạng nhìn thấy giấc mơ liên quan đến đờm, hạng nhìn thấy giấc mơ do chư Thiên đem lại, hạng nhìn thấy giấc mơ do đã được làm thường xuyên, hạng nhìn thấy giấc mơ do điềm báo hiệu. Tâu đại vương, ở đây nhìn thấy giấc mơ nào do điềm báo hiệu, thì chính cái ấy là thật, phần còn lại là giả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba loại đầu là do thân thể, theo y học Ấn cổ; chỉ loại do điềm báo được xem là thật.
@@ -70,7 +70,7 @@ Ba loại đầu là do thân thể, theo y học Ấn cổ; chỉ loại do đi
 <div class="kinh"><div class="kinh-head">Tâm không tự đi tìm điềm · Mil 6.3.5 Supinapañha</div><div class="kinh-body">
 <p class="pali">“Na, mahārāja, tassa cittaṁ sayaṁ gantvā taṁ nimittaṁ vicināti, nāpi añño koci āgantvā tassa āroceti, atha kho taṁyeva nimittaṁ cittassa āpātamupagacchati.</p>
 <p class="viet">“Tâu đại vương, không phải tâm của người ấy tự đi đến và xem xét điềm báo hiệu ấy, cũng không phải cái nào nào khác đi đến và thông báo cho người ấy. Khi ấy, chính điềm báo hiệu ấy tiến đến gần lãnh vực của tâm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena so với tấm gương: gương không đi đâu tìm bóng, bóng tự hiện trong gương.
@@ -80,7 +80,7 @@ Nagasena so với tấm gương: gương không đi đâu tìm bóng, bóng tự
 <div class="kinh"><div class="kinh-head">Như thầy tướng xem mụt nhọt · Mil 6.3.5 Supinapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, sarīre tilakā pīḷakā daddūni uṭṭhahanti lābhāya vā alābhāya vā, yasāya vā ayasāya vā, nindāya vā pasaṁsāya vā, sukhāya vā dukkhāya vā, api nu tā, mahārāja, pīḷakā jānitvā uppajjanti ‘imaṁ nāma mayaṁ atthaṁ nipphādessāmā’”ti?</p>
 <p class="viet">“Tâu đại vương, giống như các nốt ruồi, mụt nhọt, ghẻ lở xuất hiện ở cơ thể là đưa đến việc có lợi lộc hay không có lợi lộc, có danh tiếng hay không có danh tiếng, chê trách hay khen ngợi, an lạc hay khổ đau. Tâu đại vương, phải chăng các nốt ruồi, mụt nhọt, ghẻ lở sanh lên sau khi biết được rằng: ‘Chúng tôi sẽ tạo ra sự việc này’?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điềm báo chỉ là dấu hiệu; ý nghĩa là do người khác đọc ra.
@@ -90,7 +90,7 @@ Nagasena so với tấm gương: gương không đi đâu tìm bóng, bóng tự
 <div class="kinh"><div class="kinh-head">Mơ ở khoảng giữa · Mil 6.3.5 Supinapañha</div><div class="kinh-body">
 <p class="pali">“Yo so, mahārāja, supinaṁ passati, na so niddāyanto passati, nāpi jāgaranto passati. Api ca okkante middhe asampatte bhavaṅge etthantare supinaṁ passati.</p>
 <p class="viet">“Tâu đại vương, người nào nhìn thấy giấc mơ, thì không phải người ấy nhìn thấy trong lúc đang ngủ, cũng không phải nhìn thấy trong khi còn thức, tuy nhiên nhìn thấy giấc mơ ở vào khoảng giữa của giai đoạn đang rơi vào trạng thái ngủ mơ màng nhưng chưa đạt đến luồng tâm hộ kiếp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngủ say thì tâm chìm vào hộ kiếp, không nhận biết gì; thức thì tâm bận với đối tượng thật; giấc mơ nằm giữa hai bên.
@@ -100,7 +100,7 @@ Ngủ say thì tâm chìm vào hộ kiếp, không nhận biết gì; thức th�
 <div class="kinh"><div class="kinh-head">Ví dụ tấm gương trong bóng tối · Mil 6.3.5 Supinapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, timire andhakāre appabhāse suparisuddhepi ādāse chāyā na dissati; evameva kho, mahārāja, middhasamārūḷhe citte bhavaṅgagate tiṭṭhamānepi sarīre cittaṁ appavattaṁ hoti, appavatte citte supinaṁ na passati. Yathā, mahārāja, ādāso, evaṁ sarīraṁ daṭṭhabbaṁ; yathā andhakāro, evaṁ middhaṁ daṭṭhabbaṁ; yathā āloko, evaṁ cittaṁ daṭṭhabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như ở nơi mờ mịt, tối tăm, không có ánh sáng, thì bóng phản chiếu không được nhìn thấy ở gương soi, dầu là vô cùng trong sạch. Tâu đại vương, tương tợ y như thế khi tâm đã đạt đến trạng thái ngủ mơ màng, đã đi vào luồng tâm hộ kiếp, và đang được duy trì, thì tâm là không vận hành ở cơ thể; tâm không vận hành thì không nhìn thấy giấc mơ. Tâu đại vương, tấm gương soi là như thế nào thì cơ thể nên được xem xét như vậy. Sự tối tăm là như thế nào thì trạng thái ngủ mơ màng nên được xem xét như vậy. Ánh sáng là như thế nào thì tâm nên được xem xét như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Gương là thân, bóng tối là cơn buồn ngủ, ánh sáng là tâm.

@@ -55,7 +55,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">1133. Được hài lòng với đức Phật, bậc Hữu Nhãn, thân quyến của mặt trời, các vị ấy đã thực hành Phạm hạnh ở sự hiện diện của bậc có tuệ cao quý.</p>
 <p class="viet">1134. Theo như điều đã được thuyết giảng bởi đức Phật đối với từng câu hỏi một, người nào thực hành theo như thế có thể từ bờ bên này đi đến bờ kia.</p>
 <p class="viet">1135. Người tu tập đạo lộ tối thượng có thể từ bờ bên này đi đến bờ kia. Đạo lộ ấy đưa đến việc đi đến bờ kia, vì thế gọi là ‘Đi Đến Bờ Kia.’”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.18/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.18/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

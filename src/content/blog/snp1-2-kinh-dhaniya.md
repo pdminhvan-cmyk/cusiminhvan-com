@@ -64,7 +64,7 @@ Kinh không có văn xuôi mở đầu. Người chăn bò Dhaniya sống bên b
 <p class="viet">33. (Ma Vương ác độc nói)<br/>“Người có con trai vui vẻ với các con trai,<br/>tương tự y như thế, người chủ bầy bò vui vẻ với bầy bò.<br/>Bởi vì mầm tái sanh là niềm vui vẻ của con người,<br/>bởi vì người nào không có mầm tái sanh, người ấy không vui vẻ.”</p>
 <p class="viet">34. (Đức Thế Tôn nói)<br/>“Người có con trai sầu muộn với các con trai,<br/>tương tự y như thế, người chủ bầy bò sầu muộn với bầy bò.<br/>Bởi vì mầm tái sanh là nỗi sầu muộn của con người,<br/>bởi vì người nào không có mầm tái sanh, người ấy không sầu muộn.”</p>
 <p class="viet">Dứt Kinh Dhaniya.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#02" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.2/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

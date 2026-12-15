@@ -76,7 +76,7 @@ Pali ghi <span class="pali">"Khemā therī"</span> ([thig6.3/pli/ms](https://sut
 <p class="viet">Còn ta, ngay trong khi lễ bái đấng Toàn Giác, bậc Tối Thượng Nhân, ta đã được hoàn toàn giải thoát khỏi tất cả các khổ đau, ta là người thực hành Giáo Pháp của đấng Đạo Sư.’”</p>
 <p class="viet">Trưởng lão ni Khemā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Khemā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.3/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.3/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.3/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

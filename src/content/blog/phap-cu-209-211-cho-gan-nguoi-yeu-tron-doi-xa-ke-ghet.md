@@ -35,12 +35,12 @@ Nhưng dù đã rời nhà, ba người vẫn không thể xa nhau: ở tăng x�
     <p class="viet">Tự chuyên, không đáng chuyên<br/>Không chuyên, việc đáng chuyên.<br/>Bỏ đích, theo hỷ ái,<br/>Ganh tị bậc tự chuyên.<br/><br/>Chớ gần gũi người yêu,<br/>Trọn đời xa kẻ ghét.<br/>Yêu không gặp là khổ,<br/>Oán phải gặp cũng đau.<br/><br/>Do vậy chớ yêu ai,<br/>Ái biệt ly là ác;<br/>Những ai không yêu ghét,<br/>Không thể có buộc ràng.</p>
     <p class="han">違道則自順，順道則自違，<br/>捨義取所好，是為順愛欲。<br/>不當趣所愛，亦莫有不愛，<br/>愛之不見憂，不愛見亦憂；<br/>是以莫造愛，愛憎惡所由，<br/>已除縛結者，無愛無所憎。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Tayojanapabbajitavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tayojanapabbajitavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Hảo Hỷ 好喜品 thứ 24, k. 1-3.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> Vi đạo tắc tự thuận, thuận đạo tắc tự vi, / xả nghĩa thủ sở hảo, thị vi thuận ái dục. / Bất đương thú sở ái, diệc mạc hữu bất ái, / ái chi bất kiến ưu, bất ái kiến diệc ưu; / thị dĩ mạc tạo ái, ái tăng ác sở do, / dĩ trừ phược kết giả, vô ái vô sở tăng.<br/>
 <strong>Nghĩa từ:</strong> 違道 <em>vi đạo</em> = trái đạo · 捨義 <em>xả nghĩa</em> = bỏ mục đích chân thật · 所愛 <em>sở ái</em> = người/điều mình yêu · 不見憂 <em>bất kiến ưu</em> = không gặp thì khổ · 愛憎 <em>ái tăng</em> = yêu và ghét · 縛結 <em>phược kết</em> = trói buộc, kiết sử</p>
@@ -70,6 +70,6 @@ Hai bài kệ sau nói gọn một sự thật ai cũng từng nếm: không g�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp209/en/sujato](https://suttacentral.net/dhp209/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tayojanapabbajitavatthu" (Ba người xuất gia); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

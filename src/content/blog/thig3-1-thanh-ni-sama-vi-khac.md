@@ -73,7 +73,7 @@ Pāḷi đặt tên kệ là <span class="pali">"Aparāsāmātherīgāthā"</spa
 <p class="viet">Do nhiều hiện tượng khổ đau, tôi đã thích thú ở sự không xao lãng; sự cạn kiệt của tham ái đã được tôi thành tựu, lời dạy của đức Phật đã được tôi thực hành. Hôm nay, đối với tôi là đêm thứ bảy, kể từ lúc ấy tham ái đã được làm khô héo.”</p>
 <p class="viet">Trưởng lão ni Sāmā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sāmā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig3.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig3.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

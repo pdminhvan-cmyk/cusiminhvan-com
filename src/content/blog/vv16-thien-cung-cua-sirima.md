@@ -62,7 +62,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Với sự tôn kính đối với đấng Pháp Vương vinh quang, tôi đây đã đi đến để đảnh lễ đấng Cao Quý Tối Thượng và để lễ bái các vị tỳ khưu, những vị vui thích thiện pháp, tạo nên niềm tin, tập hợp tốt lành của các Sa-môn.</p>
 <p class="viet">Sau khi nhìn thấy bậc Hiền Trí, đức Như Lai, đấng Điều Ngự Trượng Phu cao quý, vị cắt đứt tham ái, bậc vui thích thiện pháp, đấng Hướng Đạo, tôi được hài lòng, có tâm ý hoan hỷ. Tôi đảnh lễ bậc có lòng thương tưởng đến điều lợi ích tối thượng (cho tất cả chúng sanh).”</p>
 <p class="viet">Thiên Cung của Sirimā.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv16/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

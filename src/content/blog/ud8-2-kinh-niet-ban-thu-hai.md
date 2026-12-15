@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ Ud 8.2 nói gì?", a: "Điều ấy khó thấy, sự thật không dễ thấy; với người biết, người thấy, ái đã bị xuyên thấu thì không còn có vật gì." }
   - { q: "Vì sao bản Việt dịch là vô ngã?", a: "Bản Mahāsaṅgīti đọc anataṁ, nghĩa là không nghiêng về, không bị ái kéo. Bản Việt Khó thấy là vô ngã có lẽ theo một bản đọc khác là anattaṁ. Bài ghi cả hai để đối chiếu." }
   - { q: "Ud 8.2 có kinh tương đương không?", a: "SuttaCentral ghi Udānavarga 26 và Hán tạng T210, T212, T213. Trên site chưa có bài tương đương." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.2"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.2"
 draft: false
 index: false
 ---
@@ -57,7 +57,7 @@ Lời cảm hứng ngữ (bản Pāli có đủ phần khung):
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṁyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti.<br/>Tedha bhikkhū aṭṭhiṁ katvā manasi katvā sabbaṁ cetaso samannāharitvā ohitasotā dhammaṁ suṇanti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Duddasaṁ anataṁ nāma, na hi saccaṁ sudassanaṁ;<br/>Paṭividdhā taṇhā jānato, passato natthi kiñcanan”ti.<br/>Dutiyaṁ.</p>
 <p class="viet"><em>(Như kinh trên (I), chỉ khác lời cảm hứng)</em></p>
 <p class="viet"><em>1. Khó thấy là vô ngã,<br/>Không dễ thấy, sự thật,<br/>Với bậc có hiểu biết,<br/>Khéo xâm nhập được ái,<br/>Với vị ấy thấy rõ,<br/>Ðâu còn có vật gì.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -37,12 +37,12 @@ Trong khi ấy Tiểu Hắc vẫn lăng xăng bận lòng, nhớ nhà nhớ vợ
     <p class="han">行見身淨，不攝諸根，<br/>飲食不節，慢墮怯弱，<br/>為邪所制，如風靡草；<br/><br/>觀身不淨，能攝諸根，<br/>食知節度，常樂精進，<br/>不為邪動，如風大山。</p>
     <p class="viet">Ai sống nhìn tịnh tướng,<br/>Không hộ trì các căn,<br/>Ăn uống thiếu tiết độ,<br/>Biếng nhác, chẳng tinh cần.<br/>Ma uy hiếp kẻ ấy,<br/>Như cây yếu trước gió.<br/><br/>Ai sống quán bất tịnh,<br/>Khéo hộ trì các căn,<br/>Ăn uống có tiết độ,<br/>Có lòng tin, tinh cần,<br/>Ma không uy hiếp được,<br/>Như núi đá, trước gió.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Mahākāḷattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākāḷattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562a23–a26).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hành kiến thân tịnh, bất nhiếp chư căn, ẩm thực bất tiết, mạn đọa khiếp nhược, vi tà sở chế, như phong mĩ thảo; Quán thân bất tịnh, năng nhiếp chư căn, thực tri tiết độ, thường lạc tinh tấn, bất vi tà động, như phong đại sơn.</em><br/>
 <strong>Nghĩa từ:</strong> 淨 <em>tịnh</em> = trong sạch, tịnh tướng (cái đẹp khả ái) · 攝 <em>nhiếp</em> = thu nhiếp, hộ trì · 諸根 <em>chư căn</em> = các căn (mắt tai mũi lưỡi thân ý) · 節 <em>tiết</em> = tiết độ, chừng mực · 邪 <em>tà</em> = tà/Ma (māra) · 靡 <em>mĩ</em> = rạp xuống, làm ngã (gió rạp cỏ) · 精進 <em>tinh tấn</em> = siêng năng tu tập · 大山 <em>đại sơn</em> = núi lớn, núi đá.</p>
@@ -74,6 +74,6 @@ Chính hai anh em trong truyện là phép thử cho bài kệ. Tiểu Hắc "nh
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp7/en/sujato](https://suttacentral.net/dhp7/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đại Hắc và Tiểu Hắc" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu Tạp chí Nghiên cứu Phật học).

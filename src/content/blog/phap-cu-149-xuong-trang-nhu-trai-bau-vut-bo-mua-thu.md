@@ -35,12 +35,12 @@ Thế Tôn ngồi trong hương thất, phóng một quang ảnh của Ngài đ�
     <p class="han">身死神徙，如御棄車，<br/>肉消骨散，身何可怙？</p>
     <p class="viet">Như trái bầu mùa thu,<br/>Bị vất bỏ quăng đi,<br/>Nhóm xương trắng bồ câu,<br/>Thấy chúng còn vui gì?</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp146-156/pli/ms</a> (duyên khởi <span class="pali">Sambahulaadhimānikabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp146-156/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sambahulaadhimānikabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Lão Hao 老耗品 (T04 no210, T 0565c02).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thân tử thần tỉ, như ngự khí xa; nhục tiêu cốt tán, thân hà khả hỗ?</em><br/>
 <strong>Nghĩa từ:</strong> 身 <em>thân</em> = thân xác · 死 <em>tử</em> = chết · 神 <em>thần</em> = thần thức · 徙 <em>tỉ</em> = dời đi · 御 <em>ngự</em> = người đánh xe · 棄 <em>khí</em> = vứt bỏ · 車 <em>xa</em> = cỗ xe · 肉 <em>nhục</em> = thịt · 消 <em>tiêu</em> = rã, tan · 骨 <em>cốt</em> = xương · 散 <em>tán</em> = tản mác · 怙 <em>hỗ</em> = nương cậy.</p>
@@ -72,6 +72,6 @@ Tích truyện là phép thử sắc bén cho câu kệ. Năm trăm vị không 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp146-156/pli/ms](https://suttacentral.net/dhp146-156/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Già.
-- Hán — Pháp Cú kinh T 210, phẩm Lão Hao: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Lão Hao: [suttacentral.net/t210.19/lzh/taisho](https://suttacentral.net/t210.19/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp149/en/sujato](https://suttacentral.net/dhp149/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Nhóm tỳ-kheo tăng thượng mạn" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

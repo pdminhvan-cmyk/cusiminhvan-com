@@ -33,12 +33,12 @@ Vào đầu hôm, trời Đế Thích ([Sakka](/tra-cuu/sakka/)) cùng chư thi�
     <p class="viet">Người mặc áo đống rác,<br/>Gầy ốm, lộ mạch gân,<br/>Độc thân thiền trong rừng.<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">被服弊惡，躬承法行，<br/>閑居思惟，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Kisāgotamīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kisāgotamīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.13 (T 0572c11-12; SC Verse 640).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bị phục tệ ác, cung thừa pháp hành, nhàn cư tư duy, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 被服 <em>bị phục</em> = mặc áo · 弊惡 <em>tệ ác</em> = rách xấu · 躬承 <em>cung thừa</em> = tự thân vâng làm · 法行 <em>pháp hành</em> = hạnh đúng pháp · 閑居 <em>nhàn cư</em> = ở chỗ vắng · 思惟 <em>tư duy</em> = thiền tư · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -68,6 +68,6 @@ Chữ <span class="pali">kisaṁ</span> (gầy) trong kệ cũng là chữ trong
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp395/en/sujato](https://suttacentral.net/dhp395/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Kisāgotamīvatthu” (chuyện Kisā Gotamī); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Kisāgotamīvatthu” (chuyện Kisā Gotamī); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

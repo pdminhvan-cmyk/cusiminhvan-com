@@ -37,12 +37,12 @@ Trở về [Kỳ Viên](/tra-cuu/ky-vien/), đi đâu Ngài cũng buột miệng
     <p class="han">喜法臥安，心悅意清，<br/>聖人演法，慧常樂行。</p>
     <p class="viet">Pháp hỷ đem an lạc,<br/>Với tâm tư thuần tịnh;<br/>Người trí thường hoan hỷ,<br/>Với pháp bậc Thánh thuyết.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Mahākappinattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākappinattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a07).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hỷ pháp ngọa an, tâm duyệt ý thanh; thánh nhân diễn pháp, tuệ thường lạc hành.</em><br/>
 <strong>Nghĩa từ:</strong> 喜法 <em>hỷ pháp</em> = vui thích nơi Pháp · 臥 <em>ngọa</em> = nằm, ngủ · 安 <em>an</em> = yên ổn, an lạc · 心悅 <em>tâm duyệt</em> = lòng vui · 意清 <em>ý thanh</em> = ý trong sạch, thanh tịnh · 聖人 <em>thánh nhân</em> = bậc Thánh · 演法 <em>diễn pháp</em> = diễn giảng, thuyết pháp · 慧 <em>tuệ</em> = người trí · 樂行 <em>lạc hành</em> = vui thích thực hành.</p>
@@ -72,6 +72,6 @@ Câu chuyện Kappina là phép thử sống động cho bài kệ. Một ngư�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hiền Trí.
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp79/en/sujato](https://suttacentral.net/dhp79/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Đại Kappina" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

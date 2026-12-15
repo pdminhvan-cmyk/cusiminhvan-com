@@ -264,5 +264,5 @@ Khác biệt đáng kể giữa hai bản:
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 276 — SuttaCentral](https://suttacentral.net/sa276/vi/tue_sy-thang)
 - Bài song tạng Pāḷi tương đương: [MN146 - Kinh Giáo Giới Nandaka (Nandakovāda Sutta)](/blog/mn146-kinh-giao-gioi-nandaka-nandakovada/)
 - Danh mục kinh tương đương: [suttacentral.net/sa276](https://suttacentral.net/sa276) (API parallels, tra ngày 11/11/2026)
-- Chú giải: bài này **không trích** nội dung Chú giải; duyên đời trước của Nan-đà và các ni (theo *Papañcasūdanī*) nằm ở [bài MN146](/blog/mn146-kinh-giao-gioi-nandaka-nandakovada/#giải-thích) — xem [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không trích** nội dung Chú giải; duyên đời trước của Nan-đà và các ni (theo *Papañcasūdanī*) nằm ở [bài MN146](/blog/mn146-kinh-giao-gioi-nandaka-nandakovada/#giải-thích) — xem [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
 - Âm Hán-Việt tên kinh/nhân vật do chuyển tự (nguồn chuyển: `kit/tools/hanviet.json`); <span class="han">難陀</span> = Nan-đà, <span class="han">摩訶波闍波提</span> = Ma-ha Ba-xà-ba-đề.

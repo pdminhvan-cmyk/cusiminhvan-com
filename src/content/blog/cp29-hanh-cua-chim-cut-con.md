@@ -61,7 +61,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">“Có cánh không thể bay, có chân không thể đi. Mẹ cha đã lìa khỏi, lửa ơi hãy lui đi.”</p>
 <p class="viet">Với sự chân thật đã được thực hiện bởi ta, ngọn lửa cháy rực to lớn đã lùi trở lại mười sáu karīsa, giống như ngọn lửa đã gặp phải nước. Không có ai bằng (ta) về sự chân thật, điều này là sự toàn hảo về chân thật của ta.</p>
 <p class="viet">Hạnh của chim cút con là phần thứ chín.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp29/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp29/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp29/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp29/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp29/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp29/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

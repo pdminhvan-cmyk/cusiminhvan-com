@@ -88,7 +88,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Những người ấy, sau khi đã xuất gia trong Giáo Pháp của đấng Thiện Thệ, sau khi đã tu tập các chi phần đưa đến giác ngộ và các lực, được sáng suốt, có tâm hướng thượng, có ý tốt đẹp, có các quyền đã được thực hành, đã chạm đến nền tảng của Niết Bàn, pháp vô vi.”</p>
 <p class="viet">Đại đức trưởng lão Adhimutta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Adhimutta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai là lời tên cầm đầu: những kẻ chúng tôi giết trước đây để tế lễ hay lấy của đều run rẩy, than khóc; sao ngươi không sợ, sắc mặt còn tươi hơn. Câu ba đến tám là lời đáp: người không trông mong thì không khổ tâm, đã cạn ràng buộc thì vượt mọi sợ hãi; khi lối dẫn đến hiện hữu đã cạn, không sợ chết như đặt gánh nặng xuống; Phạm hạnh đã khéo sống, Thánh đạo đã khéo tu, như hết bệnh, như phun bỏ thuốc độc; vui khi tuổi thọ cạn như thoát nơi hành quyết, như thoát nhà đang cháy.

@@ -50,7 +50,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">1044. (Tôn giả Tissametteyya hỏi:) “Ở đây, người nào được hài lòng ở thế gian? Đối với người nào các sự dao động không hiện hữu? Người nào, sau khi biết rõ cả hai đầu, nhờ vào trí tuệ không bị nhiễm bẩn ở khoảng giữa? Ngài nói ai là ‘bậc đại nhân’? Ở đây, người nào vượt qua thợ may (tham ái)?”</p>
 <p class="viet">1045. (Đức Thế Tôn nói: “Này Metteyya,) vị có Phạm hạnh về các dục, đã xa lìa tham ái, luôn luôn có niệm, sau khi đã suy xét, vị tỳ khưu được tịch tịnh. Đối với vị ấy các sự dao động không hiện hữu.</p>
 <p class="viet">1046. Vị ấy, sau khi biết rõ cả hai đầu, nhờ vào trí tuệ không bị nhiễm bẩn ở khoảng giữa. Ta nói vị ấy là ‘bậc đại nhân.’ Ở đây, vị ấy vượt qua thợ may (tham ái).”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#02" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.3/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -72,7 +72,7 @@ Bản Việt ghi: "Trưởng lão ni Jentā đã nói những lời kệ như th
 <p class="viet">Bởi vì đức Thế Tôn ấy đã được tôi nhìn thấy, đây là xác thân sau chót (của tôi); việc luân hồi tái sanh đã được triệt tiêu, giờ đây không còn tái sanh nữa.”</p>
 <p class="viet">Trưởng lão ni Jentā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Jentā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.2/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

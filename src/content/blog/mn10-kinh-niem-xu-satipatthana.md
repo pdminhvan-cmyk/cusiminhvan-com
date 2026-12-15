@@ -332,5 +332,5 @@ Bản Hán **[MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/)** 
 - English — Bhikkhu Sujato, *Mindfulness Meditation*: [suttacentral.net/mn10/en/sujato](https://suttacentral.net/mn10/en/sujato)
 - Bản khai triển Trường Bộ — DN22 (Đại Kinh Niệm Xứ): [suttacentral.net/dn22](https://suttacentral.net/dn22)
 - Bản Hán tương đương — [MA98 - Kinh Niệm Xứ (Trung A-hàm 98)](/blog/ma98-kinh-niem-xu-niem-xu-kinh/)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Satipaṭṭhānasuttavaṇṇanā, tr. 264–343 (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Satipaṭṭhānasuttavaṇṇanā, tr. 264–343](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 okinh.pdf)

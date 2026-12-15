@@ -86,5 +86,5 @@ Sáu căn được trình bày cùng một khuôn: căn, đối tượng, thức
 
 ## Nguồn tham khảo
 
-- **Pali SN 35.28:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn35.28/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn35.28</a>.
-- **Bản Việt SN 35.28:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn35.28/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn35.28/vi/minh_chau</a>.
+- **Pali SN 35.28:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn35.28/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 35.28:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn35.28/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

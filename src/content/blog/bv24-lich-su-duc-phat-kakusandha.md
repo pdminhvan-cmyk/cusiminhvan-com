@@ -84,7 +84,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">(Đức Phật) đã thành tựu tám chi phần về lời nói, những phẩm chất không bao giờ khiếm khuyết, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đấng Chiến Thắng cao quý Kakusandha đã Niết Bàn tại tu viện Khemā. Ngôi bảo tháp cao quý dành cho vị ấy đã vươn lên bầu trời một gāvuta ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Kakusandha là phần thứ hai mươi hai.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv24/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

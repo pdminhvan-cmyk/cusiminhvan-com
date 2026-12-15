@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 13 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Khổng Tử nói: 'Chưa biết thờ người, sao biết thờ quỷ?', 'Chưa biết việc sống, sao biết việc chết?'. Đây là những điều Thánh nhân ghi chép. Nay nhà Phật lại hay nói chuyện sống chết, việc quỷ thần, đây hẳn không phải lời của bậc Thánh triết. Người hành đạo nên hư vô điềm đạm, giữ chí chất phác. Cớ sao lại bàn chuyện sống chết làm loạn tâm chí, thuyết chuyện quỷ thần là việc dư thừa?"</p>
 <p class="viet">Mâu Tử đáp: "Lời ông nói là thấy vẻ ngoài mà chưa hiểu bên trong. Khổng Tử ghét Tử Lộ không hỏi gốc ngọn nên mới dùng lời đó ức chế mà thôi. Hiếu Kinh nói: 'Lập tông miếu để quỷ hưởng tế; xuân thu cúng tế theo thời mà tưởng nhớ'. Lại nói: 'Lúc sống thờ bằng lòng yêu kính, khi chết thờ bằng nỗi đau buồn'. Há chẳng phải dạy người thờ quỷ thần, biết chuyện sống chết sao!</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

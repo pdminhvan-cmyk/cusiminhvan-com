@@ -28,28 +28,28 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">水流初起不多涼。</p>
 <p class="viet">老榕影裡僧關閉，</p>
 <p class="viet">第一蟬聲秋思長。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đề Phổ Minh tự thủy tạ, Phiên âm Hán Việt - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Huân tận thiên đầu mãn tọa hương,</p>
 <p class="viet">Thủy lưu sơ khởi bất đa lương.</p>
 <p class="viet">Lão dung ảnh lý tăng quan bế,</p>
 <p class="viet">Đệ nhất thiền thanh thu tứ trường.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đề Phổ Minh tự thủy tạ, Dịch nghĩa - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Xông hết nghìn nén hương, khắp nhà thủy tạ thơm ngào ngạt,</p>
 <p class="viet">Dòng nước mới dâng không lạnh lắm.</p>
 <p class="viet">Dưới bóng đa già, cổng chùa đóng im ỉm,</p>
 <p class="viet">Một tiếng ve đầu tiên, tứ thu man mác.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đề Phổ Minh tự thủy tạ, Dịch thơ của Ngô Tất Tố - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Nghìn hương thắp hết ngát đầy nhà,</p>
 <p class="viet">Làn nước hiu hiu gió lạnh qua.</p>
 <p class="viet">Dưới bóng đa già chùa vắng vẻ,</p>
 <p class="viet">Tiếng ve khơi động tứ thu xa.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%E1%BB%81_Ph%E1%BB%95_Minh_t%E1%BB%B1_th%E1%BB%A7y_t%E1%BA%A1" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -67,5 +67,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -12,8 +12,8 @@ heroAlt: "Vị lão tăng ngồi trên bệ đá trước sân chùa, khói từ
 faq:
   - { q: "Bốn cặp trong Iti 100 là gì?", a: "Bố thí, phân phát, nhiêu ích và tế tự, mỗi cặp gồm tài vật và Pháp; phần Pháp là tối thượng." }
   - { q: "Đức Phật tự gọi mình thế nào trong Iti 100?", a: "Là Bà-la-môn, tay luôn thanh tịnh, mang thân cuối cùng, vô thượng y sĩ chữa trị, y sĩ giải phẫu." }
-  - { q: "Iti 100 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti100"
+  - { q: "Iti 100 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti100"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, có hai nhiêu ích này, nhiêu ích tài vật và nhiêu ích Pháp. Này các Tỷ-kheo, đây là tối thượng trong hai nhiêu ích này, tức là nhiêu ích Pháp. Này các Tỷ-kheo, có hai loại tế tự này. Tế tự tài vật và tế tự Pháp. Này các Tỷ-kheo, đây là tối thượng trong hai tế tự này, tức là tế tự Pháp.</p>
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ai tế tự Chánh pháp,<br/>Tế tự, không xan tham,<br/>Như Lai có lòng từ,<br/>Ðối tất cả sinh vật,<br/>Bậc tối thắng như vậy,<br/>Giữa chư Thiên loài Người,<br/>Chúng sanh kính đảnh lễ,<br/>Vị đã vượt qua được,<br/>Vượt qua dòng sanh hữu,<br/>Ðến được bờ bên kia.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti100/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti100/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti100/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

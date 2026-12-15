@@ -13,7 +13,7 @@ faq:
   - { q: "Câu hỏi được giải trong bài là gì?", a: "Câu hỏi của Ānanda: \"Bạch Ngài, các giới có những mục đích gì, có những lợi ích gì?\" và lời đáp \"các giới có mục đích là không ăn năn … cho đến … sự giải thoát.\" Câu này trùng với phần mở đầu AN 10.1 (Kinh Mục Đích Gì); việc nhận ra nguồn là của bài này, bản Việt không ghi chú ở đây." }
   - { q: "Sách chia \"mục đích\" thành mấy loại?", a: "Hai loại: mục đích của con người (điều người tu mong đạt, như không bị cắn rứt về sau) và mục đích của lời nói (ý nghĩa của từng pháp mà đức Thế Tôn chỉ bảo)." }
   - { q: "Chuỗi giới đến giải thoát được nối với giáo lý nào?", a: "Sách nối với ba uẩn giới, định, tuệ, bốn chánh cần, bốn thiền, bốn quả vị và bảy giác chi: hỷ do duyên không ăn năn, thân yên tịnh, tâm có lạc được định, rồi nhận biết đúng theo thực thể." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hai loại mục đích · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha duvidho attho— purisattho ca vacanattho ca.</p>
 <p class="viet">"Ở đấy, mục đích có hai loại: mục đích của con người và mục đích của lời nói."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mở đầu phần giải: "mục đích" (attha) vừa là cái người tu nhắm tới, vừa là ý nghĩa của lời dạy.
@@ -56,7 +56,7 @@ Mở đầu phần giải: "mục đích" (attha) vừa là cái người tu nh�
 <div class="kinh"><div class="kinh-head">Không ăn năn là gì · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yāyaṁ na pacchānutāpitā ayaṁ avippaṭisāro, ayaṁ purisattho.</p>
 <p class="viet">"Việc không bị cắn rứt về sau, đây là sự không ăn năn, đây là mục đích của con người."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người giữ giới không phải hối hận về việc mình đã làm; đó là kết quả đầu tiên, gần nhất của giới.
@@ -66,7 +66,7 @@ Người giữ giới không phải hối hận về việc mình đã làm; đ�
 <div class="kinh"><div class="kinh-head">Lợi ích: không đi đến khổ cảnh · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ayaṁ attho, tattha sīlānaṁ avippaṭisāro atthopi ānisaṁsopi. Eso ca ānisaṁso yaṁ duggatiṁ na gacchati. Yathā taṁ bhagavatā esānisaṁso dhamme suciṇṇe na duggatiṁ gacchati dhammacārī, ayaṁ attho.</p>
 <p class="viet">"Ở đấy, đối với các giới, sự không ăn năn là mục đích, cũng là sự lợi ích. Và sự lợi ích này là không đi đến khổ cảnh"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách dẫn tiếp câu "người có sự thực hành pháp không đi đến khổ cảnh" để làm chứng cho lợi ích của giới.
@@ -76,7 +76,7 @@ Sách dẫn tiếp câu "người có sự thực hành pháp không đi đến 
 <div class="kinh"><div class="kinh-head">Ba uẩn: giới, định, tuệ · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha yo ca avippaṭisāro anusayavasena niddiṭṭho, tañca sīlaṁ ayaṁ sīlakkhandho. Pāmojjapītipassaddhīti ca samādhindriyena, ayaṁ samādhikkhandho. Yaṁ samāhito yathābhūtaṁ pajānāti, ayaṁ paññākkhandho.</p>
 <p class="viet">"Ở đấy, sự không ăn năn được diễn giải theo tác động của sự tiềm ẩn là giới; đây là giới uẩn. Và ‘sự hân hoan, hỷ, tịnh’ bởi định quyền; đây là định uẩn. Vị đã được định tĩnh nhận biết đúng theo thực thể; đây là tuệ uẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi mười một bước được chia vào [ba học](/tra-cuu/tam-hoc/): không ăn năn thuộc giới, hân hoan đến định thuộc định, biết như thật trở đi thuộc tuệ.
@@ -86,7 +86,7 @@ Chuỗi mười một bước được chia vào [ba học](/tra-cuu/tam-hoc/): 
 <div class="kinh"><div class="kinh-head">Bất Lai và A-la-hán · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kāmarāgabyāpādaṁ sakadāgāmiphalañca yaṁ nibbindati virajjati, ayaṁ paṭhamajjhānabhāvanābhūmi ca rāgavirāgā cetovimutti anāgāmiphalañca. Yaṁ vimutti vimuccati, ayaṁ avijjāvirāgā paññāvimutti arahattañca.</p>
 <p class="viet">"Sự giải thoát của tâm do xa lìa luyến ái là quả vị Bất Lai. Việc được gọi là giải thoát là sự giải thoát của tuệ do xa lìa vô minh và là phẩm vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các bước cuối của chuỗi được gắn với bốn quả: biết như thật là Nhập Lưu, nhàm chán là Nhất Lai, ly tham là [Bất Lai](/tra-cuu/bat-lai/), giải thoát là [A-la-hán](/tra-cuu/a-la-han/).
@@ -96,7 +96,7 @@ Các bước cuối của chuỗi được gắn với bốn quả: biết như 
 <div class="kinh"><div class="kinh-head">Hỷ, tịnh, định giác chi · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Iminā vīriyena dve dhammā ādito avippaṭisāro pāmojjañca yā puna pīti avippaṭisārapaccayā pāmojjapaccayā, ayaṁ pītisambojjhaṅgo. Yaṁ pītimanassa kāyo passambhati. Ayaṁ passaddhisambojjhaṅgo. Tena kāyikasukhamānitaṁ yaṁ sukhino cittaṁ samādhiyati, ayaṁ samādhisambojjhaṅgo.</p>
 <p class="viet">"Thêm nữa, hỷ nào do duyên không ăn năn, do duyên hân hoan; đây là hỷ giác chi. Đối với vị có hỷ ở ý, thân được yên tịnh; đây là tịnh giác chi. Vì thế, với lạc thuộc thân được đem lại, tâm của vị có lạc được định; đây là định giác chi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng chuỗi ấy được đọc lại theo [bảy giác chi](/tra-cuu/that-giac-chi/). "Tịnh giác chi" trong bản Việt là passaddhi, thường gọi là [khinh an giác chi](/tra-cuu/khinh-an-giac-chi/).
@@ -106,7 +106,7 @@ Cùng chuỗi ấy được đọc lại theo [bảy giác chi](/tra-cuu/that-gi
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Imamhi sutte bhagavato ko adhippāyo? Ye avippaṭisārena chandikā, te sīlapāripūrī bhavanti pāmojjachandikā avippaṭisārīpāripūrī, ayamettha bhagavato adhippāyo …pe…</p>
 <p class="viet">"Những người nào mong muốn sự không ăn năn, những người ấy là có sự làm cho đầy đủ về giới; những người mong muốn sự hân hoan, những người ấy có sự làm cho đầy đủ về không ăn năn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận: muốn có bước sau thì làm đủ bước trước.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng bốn sự dàn trận: muốn có bước sau thì
 <div class="kinh"><div class="kinh-head">Không trả lời một chiều · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Sīlavato avippaṭisāroti vibhajjabyākaraṇīyaṁ, parāmasantassa natthi avippaṭisāro yāva dosakataṁ kāyena vā vācāya vā akusalaṁ ārabhati.</p>
 <p class="viet">"“Sự không ăn năn hiện hữu ở người có giới” là nên được giải đáp sau khi phân tích."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự phân tích: người bám víu vào giới và phận sự (giới cấm thủ) không có được sự không ăn năn ấy; câu "có giới thì không ăn năn" phải phân tích rồi mới đáp.

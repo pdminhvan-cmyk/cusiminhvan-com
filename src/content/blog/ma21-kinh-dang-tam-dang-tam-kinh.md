@@ -123,4 +123,4 @@ Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma21/vi/tue_sy](https://suttacentral.net/ma21/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma21](https://suttacentral.net/ma21)
 - Pāḷi tương đương: AN2.36, [suttacentral.net/an2.32-41](https://suttacentral.net/an2.32-41)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

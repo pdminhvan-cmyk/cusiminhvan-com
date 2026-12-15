@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Sumanā đã nói lời kệ như thế" ([
 <p class="viet">“Sau khi nhìn thấy các giới (uẩn-xứ-giới) là khổ đau, chớ đi đến sự sanh lần nữa. Sau khi buông bỏ ước muốn ở hiện hữu, cô sẽ sống, được an tịnh.”</p>
 <p class="viet">Trưởng lão ni Sumanā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sumanā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.14/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.14/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.14/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

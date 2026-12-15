@@ -13,7 +13,7 @@ faq:
   - { q: "Câu kinh được giải trong bài là gì?", a: "Câu \"Suy tính về điều gì, xếp đặt điều gì, tiềm ẩn điều gì…\", tức là điều ấy trở thành đối tượng cho sự tồn tại của thức. Câu này trùng với kinh Tương Ưng SN 12.38 (Cetanāsutta); việc nhận ra nguồn là của bài này, bản Việt không ghi nguồn ở đây." }
   - { q: "Không suy tính, không ước nguyện mà vẫn còn tái sanh được không?", a: "Có. Sách nêu nhiều hạng không suy tính, không ước nguyện nhưng vẫn luân hồi do trạng thái tiềm ẩn: các bậc Hữu Học, các sanh mạng nhỏ bé, các vị ngoại đạo và tỳ khưu ngã mạn quá mức. Chỉ khi không suy tính, không sắp xếp và không tiềm ẩn thì đối tượng cho thức mới không còn." }
   - { q: "Ba vế \"không suy tính, không ước nguyện, không tiềm ẩn\" được nối với gì?", a: "Với nhiều bộ ba: dứt ô nhiễm thô và vi tế; Bất Lai, Nhất Lai và A-la-hán; giới, định, tuệ uẩn; phi phúc hành, phúc hành, bất động hành; ba quyền vị tri, dĩ tri, cụ tri; và ba mức tu tập quyền yếu, trung bình, vượt trội." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Suy tính là ý nghiệp · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Cetasikā hi cetanā manokammāti vuccate, sā cetanākammaṁ, yaṁ cetasikaṁ imaṁ kāyikañca vācasikañca imāni tīṇi kammāni niddiṭṭhāni.</p>
 <p class="viet">"Bởi vì sự suy tính thuộc tâm được gọi là ‘ý nghiệp,’ hành động của sự suy tính là thuộc tâm, còn cái này là thuộc thân và thuộc khẩu; đây là ba nghiệp đã được diễn giải."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Suy tính" (cetanā) được hiểu là tác ý, chính là nghiệp; từ đó mở ra cả ba nghiệp thân, khẩu, ý.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba loại hành · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Saṅkappanā te tividhā saṅkhārā puññamayā apuññamayā āneñjamayā, tappaccayā viññāṇaṁ te ārammaṇametaṁ hoti viññāṇassa ṭhitiyā.</p>
 <p class="viet">"Suy tư là các sự tạo tác (các hành) gồm ba loại: có yếu tố phước thiện, có yếu tố phi phước thiện, có yếu tố bất động;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba hành này (phúc hành, phi phúc hành, bất động hành) là chi "hành" trong [thập nhị nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/), làm duyên cho thức.
@@ -66,7 +66,7 @@ Ba hành này (phúc hành, phi phúc hành, bất động hành) là chi "hành
 <div class="kinh"><div class="kinh-head">Hai loại tồn tại của thức · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ekamekassa ceteti ca pakappeti ca viññāṇassa ṭhiti yā hoti, sā ca ṭhiti dvidhā ārammaṇaṭṭhiti ca āhāraṭṭhiti ca. Tattha yā ārammaṇaṭṭhiti, ayaṁ nāmarūpassa paccayo.</p>
 <p class="viet">"Và sự tồn tại ấy có hai loại: sự tồn tại của đối tượng và sự tồn tại của yếu tố nuôi dưỡng. Ở đấy, sự tồn tại của đối tượng là duyên cho danh sắc;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thức "đứng" được là nhờ có đối tượng để bám và có vật thực nuôi dưỡng; đây là chỗ nối với chuỗi duyên khởi phía sau.
@@ -76,7 +76,7 @@ Thức "đứng" được là nhờ có đối tượng để bám và có vật
 <div class="kinh"><div class="kinh-head">Hữu Học vẫn còn tiềm ẩn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Aparo pariyāyo. Ye ariyapuggalā sekkhā, tattha te na ca cetenti, na ca saṅkappenti, anusayena puna uppajjanti.</p>
 <p class="viet">"Một cách thức khác: Các Thánh nhân Hữu Học, ở đấy các vị ấy không suy tính và không suy tư, vẫn còn sanh lên do trạng thái tiềm ẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không cố ý suy tính chưa đủ: [tùy miên](/tra-cuu/tuy-mien/) chưa nhổ thì vẫn còn tái sanh.
@@ -86,7 +86,7 @@ Không cố ý suy tính chưa đủ: [tùy miên](/tra-cuu/tuy-mien/) chưa nh�
 <div class="kinh"><div class="kinh-head">Thô và vi tế · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Na ca cetetīti pariyuṭṭhānasamugghātaṁ dasseti. Na ca anusetīti anusayasamugghātaṁ dasseti. Na ca cetetīti oḷārikānaṁ kilesānaṁ pahānaṁ dasseti. Na ca anusetīti sukhumānaṁ kilesānaṁ pahānaṁ dasseti.</p>
 <p class="viet">"Và không suy tính: giúp cho thấy việc thủ tiêu sự thâm nhập. Và không tiềm ẩn: giúp cho thấy việc thủ tiêu sự tiềm ẩn. Và không suy tính: giúp cho thấy sự dứt bỏ các ô nhiễm thô thiển. Và không tiềm ẩn: giúp cho thấy sự dứt bỏ các ô nhiễm vi tế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Sự thâm nhập" ở bản Việt ứng với pariyuṭṭhāna, phiền não đang bộc phát; tùy miên là phiền não ngủ ngầm, vi tế hơn.
@@ -96,7 +96,7 @@ Không cố ý suy tính chưa đủ: [tùy miên](/tra-cuu/tuy-mien/) chưa nh�
 <div class="kinh"><div class="kinh-head">Ba mức tu tập quyền · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Na ca cetetīti mudukā indriyabhāvanā, na ca patthayatīti majjhaindriyabhāvanā, na ca anusetīti adhimattā indriyabhāvanā.</p>
 <p class="viet">"Và không suy tính: là sự tu tập quyền bị yếu kém. Và không ước nguyện: là sự tu tập quyền một cách trung bình. Và không tiềm ẩn: là sự tu tập quyền được vượt trội."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngay trước đó, ba vế được gắn với ba quả: không ước nguyện là Bất Lai, Nhất Lai; không tiềm ẩn là [A-la-hán](/tra-cuu/a-la-han/).
@@ -106,7 +106,7 @@ Ngay trước đó, ba vế được gắn với ba quả: không ước nguyệ
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Idha sutte bhagavato ko adhippāyo? Ye punabbhavaṁ na icchanti, te na cetayissanti na ca patthayissantīti, ayaṁ adhippāyo.</p>
 <p class="viet">"“Những người nào không ước muốn sự hiện hữu lần nữa, những người ấy sẽ không suy tính và sẽ không ước nguyện;” đây là chủ tâm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng bốn sự dàn trận.
 <div class="kinh"><div class="kinh-head">Khi thức không còn chỗ trụ · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ārammaṇametaṁ na hoti viññāṇassa ṭhitiyā, viññāṇanirodhā nāmarūpanirodho, nāmarūpanirodhā yāva jarāmaraṇanirodho.</p>
 <p class="viet">"Đối tượng này không hiện diện để đưa đến sự tồn tại của thức. Do sự diệt tận của thức, có sự diệt tận của danh sắc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết của sự xếp loại: chiều diệt của duyên khởi, từ thức đến lão tử.

@@ -72,7 +72,7 @@ Từ kệ này, mỗi vị ni nói hai kệ. Bản Việt ghi: "Đức Thế Tô
 <p class="viet">Cô hãy tu tập về vô tướng, hãy dẹp bỏ sự tiềm ẩn của ngã mạn; sau đó, nhờ vào sự lãnh hội về ngã mạn, cô sẽ sống, được an tịnh.”</p>
 <p class="viet">Đức Thế Tôn thường xuyên giáo huấn vị ni tu tập sự Abhirūpanandā bằng những lời kệ này như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Abhirūpanandā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

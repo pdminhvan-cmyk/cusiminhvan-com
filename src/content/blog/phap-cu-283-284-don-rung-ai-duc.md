@@ -34,12 +34,12 @@ Ngài dạy: "Khi nào còn rừng rậm tham, sân, si, các ông còn chịu �
     <p class="pali">Vanaṁ chindatha mā rukkhaṁ,<br/>vanato jāyate bhayaṁ;<br/>Chetvā vanañca vanathañca,<br/>nibbanā hotha bhikkhavo.<br/><br/>Yāva hi vanatho na chijjati,<br/>Aṇumattopi narassa nārisu;<br/>Paṭibaddhamanova tāva so,<br/>Vaccho khīrapakova mātari.</p>
     <p class="viet">Đốn rừng không đốn cây<br/>Từ rừng, sinh sợ hãi;<br/>Đốn rừng và ái dục,<br/>Tỷ kheo, hãy tịch mịch.<br/><br/>Khi nào chưa cắt tiệt,<br/>Ái dục giữa gái trai,<br/>Tâm ý vẫn buộc ràng,<br/>Như bò con vú mẹ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Pañcamahallakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcamahallakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -66,6 +66,6 @@ Kệ 284 nói rõ hơn: chỉ cần còn một chút ái nhỏ như hạt bụi 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp273-289/pli/ms](https://suttacentral.net/dhp273-289/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Đạo: [suttacentral.net/dhp273-289/vi/phantuananh](https://suttacentral.net/dhp273-289/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp283/en/sujato](https://suttacentral.net/dhp283/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcamahallakabhikkhuvatthu" (các vị tỳ-kheo già); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [tapchinghiencuuphathoc.vn](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcamahallakabhikkhuvatthu" (các vị tỳ-kheo già); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)

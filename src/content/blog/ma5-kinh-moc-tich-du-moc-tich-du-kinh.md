@@ -146,4 +146,4 @@ Thứ tự ấy đi từ thân thể đến bốn vật dụng của người xu
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma5/vi/tue_sy](https://suttacentral.net/ma5/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma5](https://suttacentral.net/ma5)
 - Pāḷi tương đương: AN7.72, [suttacentral.net/an7.72](https://suttacentral.net/an7.72)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

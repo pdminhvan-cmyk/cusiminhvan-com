@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 1 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Có người hỏi: "Phật sinh ra từ đâu? Có tổ tiên và quốc ấp không? Hành trạng thế nào? Hình dáng ra sao?".</p>
 <p class="viet">Mâu Tử đáp: "Câu hỏi phong phú thay! Xin lấy sự kém cỏi này mà nói lược điểm chính. Nghe rằng sự hóa hiện của Phật tích lũy đạo đức qua nghìn ức năm không thể ghi chép hết. Lúc sắp đắc quả Phật, Ngài sinh tại Thiên Trúc, mượn thân nơi phu nhân vua Bạch Tịnh. Bà nằm ngủ trưa mơ thấy cưỡi voi trắng sáu ngà, lòng vui mừng rồi cảm ứng thụ thai. Ngày mồng tám tháng tư, Ngài từ sườn phải mẹ sinh ra.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

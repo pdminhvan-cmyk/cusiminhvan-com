@@ -33,12 +33,12 @@ Các Tỳ-kheo đem chuyện bạch Phật. Ngài dạy: người làm tròn b�
     <p class="viet">Ai thấy lỗi của người,<br/>Thường sanh lòng chỉ trích,<br/>Người ấy lậu hoặc tăng,<br/>Rất xa lậu hoặc diệt.</p>
     <p class="han">見彼自侵，常內自省，<br/>行漏自欺，漏盡無垢。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Ujjhānasaññittheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ujjhānasaññittheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Trần Cấu 塵垢品, b. 26.16 (T 0568c10-11; SC Verse 447).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến bỉ tự xâm, thường nội tự tỉnh, hành lậu tự khi, lậu tận vô cấu.</em><br/>
 <strong>Nghĩa từ:</strong> 見彼 <em>kiến bỉ</em> = thấy người kia · 自侵 <em>tự xâm</em> = tự làm hại mình · 內自省 <em>nội tự tỉnh</em> = tự xét bên trong · 漏 <em>lậu</em> = lậu hoặc, rỉ chảy phiền não · 自欺 <em>tự khi</em> = tự dối mình · 漏盡 <em>lậu tận</em> = lậu hoặc đã hết · 無垢 <em>vô cấu</em> = không nhơ</p>
@@ -68,6 +68,6 @@ Vị Trưởng lão trong chuyện có lẽ nói đúng về từng tấm y. Nh�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế: [suttacentral.net/dhp235-255/vi/phantuananh](https://suttacentral.net/dhp235-255/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu 塵垢品: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu 塵垢品: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp253/en/sujato](https://suttacentral.net/dhp253/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ujjhānasaññittheravatthu" (Trưởng lão Hay Bắt Lỗi); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ujjhānasaññittheravatthu" (Trưởng lão Hay Bắt Lỗi); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html)

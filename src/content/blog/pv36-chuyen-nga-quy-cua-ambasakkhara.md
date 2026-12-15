@@ -132,7 +132,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Còn người bị cắm ở cọc nhọn, sau khi hết bệnh, có sự chọn lựa, có sự an vui, đã đi đến việc xuất gia. Và nhờ vào vị tỳ khưu Kappinaka tối thượng, cả hai cũng đã chứng đạt các quả vị của Sa-môn.</p>
 <p class="viet">Việc thân cận với những bậc chân nhân như thế ấy, các bậc tốt lành có sự nhận thức, thì có quả báo lớn lao: Người bị cắm ở cọc nhọn đã chạm đến quả vị cao tột (A-la-hán), còn Ambasakkhara quả vị thấp nhất (Nhập Lưu).”</p>
 <p class="viet">Chuyện Ngạ Quỷ của Ambasakkhara là thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv36/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv36/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv36/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv36/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv36/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv36/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

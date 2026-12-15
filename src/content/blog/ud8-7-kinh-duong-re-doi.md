@@ -14,7 +14,7 @@ faq:
   - { q: "Tôn giả Nāgasamāla quay lại không?", a: "Có. Với bát vỡ và y rách, Tôn giả trở về đảnh lễ Đức Phật, ngồi xuống một bên và kể lại chuyện bị cướp." }
   - { q: "Bài kệ Ud 8.7 nói gì?", a: "Bậc trí dù phải đi chung, ở chung với kẻ ngu, khi biết điều ác thì lập tức từ bỏ, như loài chim (Pāli koñca) uống sữa bỏ nước." }
   - { q: "Ud 8.7 có kinh tương đương không?", a: "SuttaCentral ghi Udānavarga 28 và các bản Hán T212, T213. Trên site chưa có bài tương đương." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.7"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Ở đây, bạch Thế Tôn, con đi con đường ấy các tên cướp xuất hiện, đánh con bằng tay hay bằng chân, đập vỡ bình bát và xé rách thượng y.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>7. Cùng đi với kẻ ngu,<br/>Kẻ trí phải chen vai,<br/>Khi biết nó là ác,<br/>Lập tức từ bỏ nó,<br/>Như con bò bỏ nước,<br/>Ðược nuôi ăn với sữa.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

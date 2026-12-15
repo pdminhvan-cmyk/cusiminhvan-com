@@ -14,7 +14,7 @@ faq:
   - { q: "Thân Tôn giả Dabba ra sao sau khi nhập Niết-bàn?", a: "Thân cháy sạch, không còn than hay tro có thể thấy được, như bơ hay dầu khi cháy hết." }
   - { q: "Bài kệ Ud 8.9 nói gì?", a: "Thân đã hoại, tưởng đã diệt, mọi thọ đã nguội lạnh, các hành đã lắng dịu, thức đã đi đến chỗ chấm dứt." }
   - { q: "Ud 8.9 có kinh tương đương không?", a: "SuttaCentral ghi Tạp A-hàm 1076 và bản Biệt dịch, cùng Udānavarga 26, T210, T212, T213. Trên site chưa có SA 1076." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.9"
 draft: false
 index: false
 ---
@@ -62,7 +62,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Rồi Tôn giả Dabha Mallaputta từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân phía hữu hướng về Ngài, bay lên hư không, ngồi kiết-già giữa hư không, nhập định hỏa giới, xuất khỏi định và nhập Niết-bàn. Khi Tôn giả Dabha Mallaputta bay lên hư không, ngồi kiết-già giữa hư không, nhập định hỏa giới, xuất khỏi định và nhập Niết Bàn, thân của Tôn giả được cháy sạch, đốt sạch, không còn có than hay có tro có thể thấy được. Ví như bơ hay dầu được cháy, được đốt, không còn có than hay có tro có thể thấy được. Cũng vậy, khi Tôn giả Dabha Mallaputta bay lên hư không, ngồi kiết già giữa hư không, nhập định hỏa giới, xuất khỏi định và nhập Niết-bàn, thân của Tôn giả được cháy sạch, đốt sạch, không còn có than hay có tro có thể thấy được.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>9. Thân bị hoại, tưởng diệt,<br/>Mọi thọ được nguội lạnh,<br/>Các hành được lắng dịu,<br/>Thức đạt được mục đích.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

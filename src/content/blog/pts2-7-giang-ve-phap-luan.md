@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Pháp gắn với ý nghĩa · Pts 2.7</div><div class="kinh-body">
 <p class="pali">Cakkhuṁ dhammo, dassanaṭṭho attho. Ñāṇaṁ dhammo, ñātaṭṭho attho. Paññā dhammo, pajānanaṭṭho attho. Vijjā dhammo, paṭivedhaṭṭho attho. Āloko dhammo, obhāsaṭṭho attho.</p>
 <p class="viet">“(Pháp) nhãn là pháp, ý nghĩa của sự nhận thức là ý nghĩa. Trí là pháp, ý nghĩa của điều đã được biết là ý nghĩa. Tuệ là pháp, ý nghĩa của sự nhận biết là ý nghĩa. Minh là pháp, ý nghĩa của sự thấu triệt là ý nghĩa. Ánh sáng là pháp, ý nghĩa của chiếu sáng là ý nghĩa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khác Pts 2.6, ở đây mỗi pháp được ghép ngay với ý nghĩa của nó thành từng cặp.
@@ -58,7 +58,7 @@ Khác Pts 2.6, ở đây mỗi pháp được ghép ngay với ý nghĩa của n
 <div class="kinh"><div class="kinh-head">Bánh xe Pháp với ý nghĩa gì · Pts 2.7</div><div class="kinh-body">
 <p class="pali">Dhammacakkanti kenaṭṭhena dhammacakkaṁ? Dhammañca pavatteti cakkañcāti—dhammacakkaṁ. Cakkañca pavatteti dhammañcāti—dhammacakkaṁ. Dhammena pavattetīti—dhammacakkaṁ.</p>
 <p class="viet">“Pháp luân: Pháp Luân với ý nghĩa gì? ‘Chuyển vận Pháp và bánh xe’ là Pháp luân. ‘Chuyển vận bánh xe và Pháp’ là Pháp luân. ‘Chuyển vận theo Pháp’ là Pháp luân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai nghĩa đầu chơi chữ trên hợp từ <span class="pali">dhamma-cakka</span>: Pháp và bánh xe cùng được chuyển vận.
@@ -68,7 +68,7 @@ Hai nghĩa đầu chơi chữ trên hợp từ <span class="pali">dhamma-cakka</
 <div class="kinh"><div class="kinh-head">Thiết lập người khác ở Pháp · Pts 2.7</div><div class="kinh-body">
 <p class="pali">Dhamme ṭhito pavattetīti—dhammacakkaṁ. Dhamme patiṭṭhito pavattetīti—dhammacakkaṁ. Dhamme patiṭṭhāpento pavattetīti—dhammacakkaṁ. Dhamme vasippatto pavattetīti—dhammacakkaṁ. Dhamme vasiṁ pāpento pavattetīti—dhammacakkaṁ.</p>
 <p class="viet">“‘Chuyển vận khi tồn tại ở Pháp’ là Pháp Luân. ‘Chuyển vận khi được thiết lập ở Pháp’ là Pháp Luân. ‘Chuyển vận trong khi thiết lập (người khác) ở Pháp’ là Pháp Luân. ‘Chuyển vận khi đạt được năng lực’ là Pháp Luân. ‘Chuyển vận trong khi tạo cho (người khác) đạt được năng lực ở Pháp’ là Pháp Luân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi nghĩa đi từ tự thân đến người khác: tự đứng vững ở Pháp rồi giúp người khác đứng vững.
@@ -78,7 +78,7 @@ Chuỗi nghĩa đi từ tự thân đến người khác: tự đứng vững �
 <div class="kinh"><div class="kinh-head">Không ai chuyển ngược lại · Pts 2.7</div><div class="kinh-body">
 <p class="pali">Dhammaddhajo pavattetīti—dhammacakkaṁ. Dhammaketu pavattetīti—dhammacakkaṁ. Dhammādhipateyyo pavattetīti—dhammacakkaṁ. Taṁ kho pana dhammacakkaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasminti—dhammacakkaṁ.</p>
 <p class="viet">“‘Chuyển vận có Pháp là ngọn cờ’ là Pháp Luân. ‘Chuyển vận có Pháp là biểu hiệu’ là Pháp Luân. ‘Chuyển vận có Pháp là chủ đạo’ là Pháp Luân. ‘Hơn nữa, Pháp luân ấy là không thể bị chuyển vận nghịch lại bởi Sa-môn, Bà-la-môn, Thiên nhân, Ma Vương, Phạm thiên, hoặc bất cứ ai ở trên đời’ là Pháp Luân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu cuối lấy từ chính lời chư thiên trong kinh, khi bánh xe Pháp vừa được chuyển.
@@ -88,7 +88,7 @@ Câu cuối lấy từ chính lời chư thiên trong kinh, khi bánh xe Pháp v
 <div class="kinh"><div class="kinh-head">Năm quyền là Pháp luân · Pts 2.7</div><div class="kinh-body">
 <p class="pali">Saddhindriyaṁ dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ. Vīriyindriyaṁ dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ. Satindriyaṁ dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ. Samādhindriyaṁ dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ. Paññindriyaṁ dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ.</p>
 <p class="viet">“‘Tín quyền là pháp, chuyển vận pháp ấy’ là Pháp luân. ‘Tấn quyền là pháp, chuyển vận pháp ấy’ là Pháp luân. ‘Niệm quyền là pháp, chuyển vận pháp ấy’ là Pháp luân. ‘Định quyền là pháp, chuyển vận pháp ấy’ là Pháp luân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng khuôn ấy áp dụng cho [năm lực](/tra-cuu/ngu-luc/), [bảy giác chi](/tra-cuu/that-giac-chi/), [tám chi đạo](/tra-cuu/bat-chanh-dao/).
@@ -98,7 +98,7 @@ Cùng khuôn ấy áp dụng cho [năm lực](/tra-cuu/ngu-luc/), [bảy giác c
 <div class="kinh"><div class="kinh-head">Từ quyền đến Niết Bàn · Pts 2.7</div><div class="kinh-body">
 <p class="pali">Ādhipateyyaṭṭhena indriyaṁ dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ. Akampiyaṭṭhena balaṁ dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ. Niyyānikaṭṭhena bojjhaṅgo dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ. Hetuṭṭhena maggo dhammo taṁ dhammaṁ pavattetīti—dhammacakkaṁ.</p>
 <p class="viet">“‘Quyền theo ý nghĩa chủ đạo là pháp, chuyển vận pháp ấy’ là Pháp luân. ‘Lực theo ý nghĩa không thể bị lay chuyển là pháp, chuyển vận pháp ấy’ là Pháp luân. ‘Giác chi theo ý nghĩa dẫn xuất (ra khỏi luân hồi) là pháp, chuyển vận pháp ấy’ là Pháp luân. ‘Đạo theo ý nghĩa chủng tử là pháp, chuyển vận pháp ấy’ là Pháp luân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách kéo dài đến [Niết Bàn](/tra-cuu/niet-ban/) liên quan đến bất tử theo ý nghĩa kết thúc. Chữ trong ngoặc là chú của dịch giả.

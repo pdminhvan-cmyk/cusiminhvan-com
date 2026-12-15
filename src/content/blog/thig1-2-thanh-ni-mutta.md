@@ -71,7 +71,7 @@ Bản Pāḷi kết bằng <span class="pali">"Itthaṁ sudaṁ bhagavā mutta�
 <p class="viet">“Này Muttā, cô hãy tự thoát ra khỏi các sự ràng buộc, ví như mặt trăng thoát ra khỏi sự nắm giữ của Rāhu (hiện tượng nguyệt thực); với tâm đã được giải thoát, không còn nợ nần, cô hãy thọ dụng đồ ăn khất thực.”</p>
 <p class="viet">Đức Thế Tôn thường xuyên giáo huấn vị ni tu tập sự Muttā bằng lời kệ này như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Muttā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.2/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -13,7 +13,7 @@ faq:
   - { q: "Hồi tránh luận là gì?", a: "Là luận một quyển, bản Hán ghi Long Thọ tạo, Tỳ-mục-trí-tiên cùng Cù-đàm-lưu-chi dịch (T1631). Luận gồm phần kệ và phần giải thích, trả lời những người phản bác chủ trương mọi pháp không có tự thể." }
   - { q: "Vấn nạn đầu tiên của đối phương là gì?", a: "Nếu mọi pháp đều không có tự thể thì lời nói tuyên bố điều ấy cũng không có tự thể; lời nói không có tự thể thì làm sao ngăn bác được tự thể của các pháp." }
   - { q: "Bốn lượng trong luận là gì?", a: "Là bốn phương tiện nhận biết mà đối phương nêu: hiện lượng (thấy trực tiếp), tỉ lượng (suy luận), A-hàm hay thánh ngôn, và thí dụ (so sánh). Đối phương cho rằng các pháp được xác lập nhờ bốn lượng này." }
-source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng và bản dịch của site"
 draft: false
 index: false
 ---
@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-*Hồi tránh luận* (T1631) là luận một quyển, CBETA ghi Bồ-tát Long Thọ tạo. Tên luận có nghĩa là xoay ngược lại các lời tranh cãi. Bản Phạn còn với tên *Vigrahavyāvartanī*, có trên GRETIL (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Theo lời người dịch cư sĩ Đỗ Đình Đồng (<a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>), bản Phạn gồm bảy mươi tụng: hai mươi tụng đầu là phản luận của đối phương, năm mươi tụng sau là lời đáp, và phần giải thích cũng do chính Bồ-tát Long Thọ viết.
+*Hồi tránh luận* (T1631) là luận một quyển, CBETA ghi Bồ-tát Long Thọ tạo. Tên luận có nghĩa là xoay ngược lại các lời tranh cãi. Bản Phạn còn với tên *Vigrahavyāvartanī*, có trên GRETIL (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Theo lời người dịch cư sĩ Đỗ Đình Đồng (<a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">bản gốc</a>), bản Phạn gồm bảy mươi tụng: hai mươi tụng đầu là phản luận của đối phương, năm mươi tụng sau là lời đáp, và phần giải thích cũng do chính Bồ-tát Long Thọ viết.
 
 Bản Hán chia bốn phần: kệ phần đầu (vấn nạn), kệ phần trên (lời đáp), rồi hai phần giải thích lặp lại từng kệ. Bài này là bài 1/4 trên trang. Phần Việt các kệ trích bản của cư sĩ Đỗ Đình Đồng; ông dịch từ bản Anh, mà bản Anh dịch từ Phạn, nên câu chữ khác bản Hán. Những đoạn văn xuôi chỉ có trong bản Hán là bản dịch của site.
 
@@ -43,7 +43,7 @@ Bài ghi chép này đứng trước luận (p.13b12-b21). Ngay trước đoạn
 <p class="han">若一切無體，言語是一切，言語自無體，何能遮彼體？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược nhất thiết vô thể, ngôn ngữ thị nhất thiết, ngôn ngữ tự vô thể, hà năng già bỉ thể?</p>
 <p class="viet">Nếu tự tánh các pháp, / Không tìm thấy chỗ nào. / Lời ông không tự tánh. / Chẳng chối được tự tánh.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.13b28-b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 1 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.13b28-b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 1 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn của tụng này trên GRETIL: *"sarveṣāṃ bhāvānāṃ sarvatra na vidyate svabhāvaś cet / tvadvacanam asvabhāvaṃ na nivartayitum svabhāvam alaṃ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Bản Hán diễn khác: nếu tất cả không có thể, mà lời nói cũng thuộc về tất cả, thì lời nói tự nó không có thể, làm sao ngăn được thể kia. Phần giải thích (p.15b03-b24) nói rõ: lời nói không ở trong cổ họng, môi, lưỡi, răng, cũng không ở trong sự hợp lại của chúng; không có lửa thì không đốt được, không có dao thì không cắt được, không có lời thì cũng không ngăn được gì.
@@ -54,7 +54,7 @@ Bản Phạn của tụng này trên GRETIL: *"sarveṣāṃ bhāvānāṃ sarva
 <p class="han">若語有自體，前所立宗壞，如是則有過，應更說勝因。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngữ hữu tự thể, tiền sở lập tông hoại, như thị tắc hữu quá, ưng cánh thuyết thắng nhân.</p>
 <p class="viet">Nếu lời ông có tánh, / Lời kia bị hủy diệt. / Trừ phi ông nói rõ, / Hai trường hợp khác nhau, / Lý luận ông khiếm khuyết.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.13c01-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 2 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.13c01-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 2 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là mặt kia của thế kẹt. Nếu nói lời mình là ngoại lệ, có tự thể, thì mệnh đề mọi pháp đều không đã tự phá. Khi ấy phải chỉ ra lý do đặc biệt vì sao lời nói khác với mọi pháp còn lại. Bản Hán gọi lý do ấy là <span class="han">勝因</span> (thắng nhân).
@@ -65,7 +65,7 @@ Bản Phạn của tụng này trên GRETIL: *"sarveṣāṃ bhāvānāṃ sarva
 <p class="han">汝謂如勿聲，是義則不然，聲有能遮聲，無聲何能遮？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ vị như vật thanh, thị nghĩa tắc bất nhiên, thanh hữu năng già thanh, vô thanh hà năng già?</p>
 <p class="viet">Lời phủ định của ông, / Giống như có người nói, / "Chớ gây ra tiếng động." / Như vậy không thể được. / Vì khi người ấy nói, / "Chớ gây ra tiếng động," / Là dùng tiếng hiện có / Ngăn tiếng động vị lai.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.13c03-c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 3 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.13c03-c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 3 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đối phương đoán trước một cách gỡ: người nói chớ làm ồn thì chính mình cũng đang phát ra tiếng, mà vẫn ngăn được tiếng khác. Họ bác luôn: trong ví dụ ấy tiếng nói là có thật, còn theo chủ trương tánh không thì lời nói không có. Bồ-tát Long Thọ sẽ đáp rằng đây không phải ví dụ của ông ([bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/)).
@@ -76,7 +76,7 @@ Bản Phạn của tụng này trên GRETIL: *"sarveṣāṃ bhāvānāṃ sarva
 <p class="han">若彼現是有，汝可得有迴；彼現亦是無，云何得取迴？說現比阿含、譬喻等四量，現彼阿含成，譬喻亦能成。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược bỉ hiện thị hữu, nhữ khả đắc hữu hồi; bỉ hiện diệc thị vô, vân hà đắc thủ hồi? Thuyết hiện tỉ (tỳ) A-hàm, thí dụ đẳng tứ lượng, hiện bỉ A-hàm thành, thí dụ diệc năng thành.</p>
 <p class="viet">Nếu bây giờ ông nói / Ông phủ nhận vật thực, / Sau khi nhận thức chúng. / Chúng tôi trả lời rằng, / Theo như ông đã nói, / Không có sự nhận thức / Mà vật được nhận thức. Hơn nữa đối với ông, / Suy lý và ngôn chứng, / Lý luận theo loại suy, / Cũng như các đối tượng, / Nhờ đó mà được thành; / Chung phận như nhận thức.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.13c07-c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 5-6 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.13c07-c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 5-6 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Hán nêu tên bốn lượng: <span class="han">現、比、阿含、譬喻</span> (hiện, tỉ, A-hàm, thí dụ). Đỗ Đình Đồng dịch là nhận thức, suy lý, ngôn chứng và loại suy. Lý lẽ của đối phương: muốn bác một vật thì trước hết phải biết nó qua một lượng nào đó; nhưng nếu mọi pháp đều không thì chính các lượng cũng không, nên không có gì để biết và cũng không có gì để bác. Phần lời đáp về lượng ở [bài 3](/blog/hoi-tranh-luan-3-phe-phan-luong-lua-va-cha-con/).
@@ -117,5 +117,5 @@ Các kệ tiếp theo (p.13c11-14a11) thêm những vấn nạn khác: pháp là
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">bản gốc</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

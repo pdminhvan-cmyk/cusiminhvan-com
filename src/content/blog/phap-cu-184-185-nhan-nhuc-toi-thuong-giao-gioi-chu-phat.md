@@ -36,12 +36,12 @@ Nhịp thì mỗi thời mỗi khác. Nhưng khi nói đến **lời** mà chư 
     <p class="han">觀行忍第一，　　佛說泥洹最，<br/>捨罪作沙門，　　無嬈害於彼。<br/><br/>不嬈亦不惱，　　如戒一切持，<br/>少食捨身貪，　　有行幽隱處，<br/>意諦以有黠，　　是能奉佛教。</p>
     <p class="viet">Chư Phật thường giảng dạy;<br/>Nhẫn, khổ hạnh tối thượng;<br/>Niết bàn, quả tối thượng;<br/>Xuất gia không phá người;<br/>Sa môn không hại người.<br/><br/>Không phỉ báng, phá hoại,<br/>Hộ trì giới căn bản,<br/>Ăn uống có tiết độ,<br/>Sàng tọa chỗ nhàn tịnh,<br/>Chuyên chú tăng thượng tâm,<br/>Chính lời chư Phật dạy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Ānandattherapañhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ānandattherapañhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210, T 0567a26-b01).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Quán hạnh nhẫn đệ nhất, Phật thuyết nê-hoàn tối; xả tội tác sa-môn, vô nhiễu hại ư bỉ. Bất nhiễu diệc bất não, như giới nhất thiết trì; thiểu thực xả thân tham, hữu hạnh u ẩn xứ; ý đế dĩ hữu hiệt, thị năng phụng Phật giáo.</em><br/>
 <strong>Nghĩa từ:</strong> 忍 <em>nhẫn</em> = nhẫn nhục, kham chịu · 第一 <em>đệ nhất</em> = bậc nhất, tối thượng · 泥洹 <em>nê-hoàn</em> = phiên âm Nibbāna / Niết-bàn · 沙門 <em>sa-môn</em> = người xuất gia tu đạo · 嬈害 <em>nhiễu hại</em> = quấy nhiễu, làm hại · 持戒 <em>trì giới</em> = giữ gìn giới luật · 少食 <em>thiểu thực</em> = ăn ít, tiết độ · 幽隱處 <em>u ẩn xứ</em> = chỗ thanh vắng, viễn ly · 奉佛教 <em>phụng Phật giáo</em> = vâng theo lời dạy của chư Phật.</p>
@@ -79,6 +79,6 @@ Kệ 185 cụ thể hoá nếp sống đó thành một chuỗi hành vi có th�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phật Đà.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp184/en/sujato](https://suttacentral.net/dhp184/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Về câu hỏi của Tôn giả Ānanda"; bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

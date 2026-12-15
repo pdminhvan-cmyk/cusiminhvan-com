@@ -499,4 +499,4 @@ Lưu ý: bản Pāḷi MN85 **không** kể chi tiết bữa cháo sữa của S
 - English — Bhikkhu Sujato, *With Prince Bodhi*: [suttacentral.net/mn85/en/sujato](https://suttacentral.net/mn85/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn85](https://suttacentral.net/mn85) (API parallels, tra ngày 25/10/2026)
 - Hán tạng tương đương (chưa đối chiếu): Trung A-hàm 204 — [suttacentral.net/ma204/lzh/taisho](https://suttacentral.net/ma204/lzh/taisho)
-- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site hiện có MN1–50; bài này dẫn Chú giải theo bản Thái-Việt sudhamma.net cho chi tiết tấm vải trắng và nghề cưỡi voi)
+- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site hiện có MN1–50; bài này dẫn Chú giải theo bản Thái-Việt  cho chi tiết tấm vải trắng và nghề cưỡi voi)

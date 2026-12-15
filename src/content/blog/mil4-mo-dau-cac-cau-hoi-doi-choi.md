@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Ba lối thuyết giảng · Mil 4.1 Aṭṭhamantaparivajjanīyaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Pariyāyabhāsitaṁ atthi, atthi sandhāyabhāsitaṁ; Sabhāvabhāsitaṁ atthi, dhammarājassa sāsane. Tesamatthaṁ aviññāya, meṇḍake jinabhāsite; Anāgatamhi addhāne, viggaho tattha hessati.</p>
 <p class="viet">“Trong Giáo Pháp của đấng Pháp Vương, có lời nói có tính giảng giải, có lời nói về sự liên hệ, có lời nói về bản chất. … Do không hiểu được ý nghĩa của chúng, về những vấn đề đối chọi trong lời dạy của đấng Chiến Thắng, vào thời vị lai xa xôi, sẽ có sự tranh cãi về chúng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba lối là: nói theo phương tiện (<span class="pali">pariyāya</span>), nói có liên hệ ngữ cảnh (<span class="pali">sandhāya</span>) và nói theo bản chất (<span class="pali">sabhāva</span>). Hiểu lầm lối nói là gốc của tranh cãi. Xem [liễu nghĩa](/tra-cuu/lieu-nghia/).
@@ -60,7 +60,7 @@ Ba lối là: nói theo phương tiện (<span class="pali">pariyāya</span>), n
 <div class="kinh"><div class="kinh-head">Để người đời sau giải thích · Mil 4.1 Aṭṭhamantaparivajjanīyaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Handa kathiṁ pasādetvā, chejjāpessāmi meṇḍake; Tassa niddiṭṭhamaggena, niddisissantyanāgate”ti.</p>
 <p class="viet">“Vậy thì sau khi đã có niềm tin vào vị thuyết giảng, ta sẽ khiến cho các vấn đề đối chọi được chia chẻ. Trong ngày vị lai, người ta sẽ giải thích theo đường lối đã được giải thích của vị ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mục đích của cả phần: Nāgasena giải trước để đời sau có đường lối mà theo.
@@ -70,7 +70,7 @@ Mục đích của cả phần: Nāgasena giải trước để đời sau có �
 <div class="kinh"><div class="kinh-head">Tám nơi nên tránh · Mil 4.3 Navaguyhamantavidhaṁsaka</div><div class="kinh-body">
 <p class="pali">“Visame, bhante nāgasena, mantito attho vikirati vidhamati paggharati na sambhavati, sabhaye mano santassati, santassito na sammā atthaṁ samanupassati, ativāte saddo avibhūto hoti, paṭicchanne upassutiṁ tiṭṭhanti, devaṭṭhāne mantito attho garukaṁ pariṇamati, panthe mantito attho tuccho bhavati, saṅgāme cañcalo bhavati, udakatitthe pākaṭo bhavati.</p>
 <p class="viet">“Thưa ngài Nāgasena, vấn đề được thảo luận ở nơi không bằng phẳng sẽ tản mạn, tiêu tan, nhỏ giọt, không thành tựu. … Ở nơi được che kín thì nhiều người đứng nghe lén.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi nơi có một lỗi: nơi có gió mạnh thì nghe không rõ, nơi che kín thì có người nghe lén, đường lộ thì việc bàn trở nên vô bổ. Vì thế vua chọn rừng vắng.
@@ -80,7 +80,7 @@ Mỗi nơi có một lỗi: nơi có gió mạnh thì nghe không rõ, nơi che 
 <div class="kinh"><div class="kinh-head">Chín hạng người làm lộ bí mật · Mil 4.5 Ācariyaguṇa</div><div class="kinh-body">
 <p class="pali">Navete puggalā loke, ittarā calitā calā; Etehi mantitaṁ guyhaṁ, khippaṁ bhavati pākaṭan’”ti.</p>
 <p class="viet">“Chín hạng người này ở trên đời là hay thay đổi, bị dao động, chao đảo, vì những người này điều bí mật đã được thảo luận mau chóng trở thành phổ biến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách gồm người theo tham, sân, si, người hèn nhát, người trọng vật chất, người nghiện rượu, trẻ con… Đây là kinh nghiệm xử thế của một vị vua.
@@ -90,7 +90,7 @@ Danh sách gồm người theo tham, sân, si, người hèn nhát, người tr�
 <div class="kinh"><div class="kinh-head">Tám nhân làm trí chín muồi · Mil 4.5 Ācariyaguṇa</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, aṭṭhahi kāraṇehi buddhi pariṇamati paripākaṁ gacchati. Katamehi aṭṭhahi? Vayapariṇāmena buddhi pariṇamati paripākaṁ gacchati, yasapariṇāmena buddhi pariṇamati paripākaṁ gacchati, paripucchāya buddhi pariṇamati paripākaṁ gacchati, titthasaṁvāsena buddhi pariṇamati paripākaṁ gacchati, yoniso manasikārena buddhi pariṇamati paripākaṁ gacchati, sākacchāya buddhi pariṇamati paripākaṁ gacchati, snehūpasevanena buddhi pariṇamati paripākaṁ gacchati, patirūpadesavāsena buddhi pariṇamati paripākaṁ gacchati. Bhavatīha— ‘Vayena yasapucchāhi, titthavāsena yoniso; Sākacchā snehasaṁsevā, patirūpavasena ca.</p>
 <p class="viet">“Do sự sống gần gũi với vị lãnh đạo tinh thần, tánh giác tiến triển, đi đến chín muồi. … Do sự chú tâm đúng đắn, tánh giác tiến triển, đi đến chín muồi. … Do sự bàn luận, tánh giác tiến triển, đi đến chín muồi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trí lớn lên nhờ tuổi tác, danh tiếng, học hỏi, gần bậc thầy, chú tâm đúng đắn (<span class="pali">yoniso</span>), bàn luận, phục vụ với lòng thương, và sống ở xứ thích hợp. Xem [như lý tác ý](/tra-cuu/nhu-ly-tac-y/).
@@ -100,7 +100,7 @@ Trí lớn lên nhờ tuổi tác, danh tiếng, học hỏi, gần bậc thầy
 <div class="kinh"><div class="kinh-head">Hai mươi lăm đức tính của thầy · Mil 4.6 Upāsakaguṇa</div><div class="kinh-body">
 <p class="pali">Idha, bhante nāgasena, ācariyena antevāsimhi satataṁ samitaṁ ārakkhā upaṭṭhapetabbā, asevanasevanā jānitabbā, pamattāppamattā jānitabbā, seyyāvakāso jānitabbo, gelaññaṁ jānitabbaṁ, bhojanassa laddhāladdhaṁ jānitabbaṁ, viseso jānitabbo, pattagataṁ saṁvibhajitabbaṁ, assāsitabbo ‘mā bhāyi, attho te abhikkamatī’ti, ‘iminā puggalena paṭicaratī’ti paṭicāro jānitabbo, gāme paṭicāro jānitabbo, vihāre paṭicāro jānitabbo, na tena hāso davo kātabbo, tena saha ālāpo kātabbo, chiddaṁ disvā adhivāsetabbaṁ, sakkaccakārinā bhavitabbaṁ, akhaṇḍakārinā bhavitabbaṁ, arahassakārinā bhavitabbaṁ, niravasesakārinā bhavitabbaṁ, ‘janemimaṁ sippesū’ti janakacittaṁ upaṭṭhapetabbaṁ, ‘kathaṁ ayaṁ na parihāyeyyā’ti vaḍḍhicittaṁ upaṭṭhapetabbaṁ, ‘balavaṁ imaṁ karomi sikkhābalenā’ti cittaṁ upaṭṭhapetabbaṁ, mettacittaṁ upaṭṭhapetabbaṁ, āpadāsu na vijahitabbaṁ, karaṇīye nappamajjitabbaṁ, khalite dhammena paggahetabboti.</p>
 <p class="viet">“nên an ủi rằng: ‘Chớ lo sợ, điều tốt lành sẽ đến cho con, … sau khi nhìn thấy yếu điểm nên nhẫn nại,”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua liệt kê những gì người thầy nên làm cho học trò: che chở, biết lúc gần lúc xa, nhẫn nại với yếu điểm, không bỏ rơi khi bất hạnh. Đó là cách vua xin Nāgasena nhận mình làm học trò.
@@ -110,7 +110,7 @@ Vua liệt kê những gì người thầy nên làm cho học trò: che chở, 
 <div class="kinh"><div class="kinh-head">Mười đức tính cư sĩ · Mil 4.6 Upāsakaguṇa</div><div class="kinh-body">
 <p class="pali">Katame dasa, idha, mahārāja, upāsako saṅghena samānasukhadukkho hoti, dhammādhipateyyo hoti, yathābalaṁ saṁvibhāgarato hoti, jinasāsanaparihāniṁ disvā abhivaḍḍhiyā vāyamati. Sammādiṭṭhiko hoti, apagatakotūhalamaṅgaliko jīvitahetupi na aññaṁ satthāraṁ uddisati, kāyikavācasikañcassa rakkhitaṁ hoti, samaggārāmo hoti samaggarato, anusūyako hoti, na ca kuhanavasena sāsane carati, buddhaṁ saraṇaṁ gato hoti, dhammaṁ saraṇaṁ gato hoti, saṅghaṁ saraṇaṁ gato hoti.</p>
 <p class="viet">“là cùng vui cùng khổ với hội chúng, … sau khi nhìn thấy sự suy đồi ở Giáo Pháp của đấng Chiến Thắng thì nỗ lực cho sự phát triển, … là người có chánh kiến, xa rời lễ hội náo nhiệt, không tuyên bố theo giáo chủ khác thậm chí vì nguyên nhân mạng sống,”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena đáp lễ bằng mười đức tính của người cư sĩ, kết thúc bằng [tam quy](/tra-cuu/tam-quy/), và nói vua có đủ cả mười. Xem [cư sĩ](/tra-cuu/cu-si/), [chánh kiến](/tra-cuu/chanh-kien/).
@@ -120,7 +120,7 @@ Nāgasena đáp lễ bằng mười đức tính của người cư sĩ, kết t
 <div class="kinh"><div class="kinh-head">Hãy hỏi một cách thoải mái · Mil 4.6 Upāsakaguṇa</div><div class="kinh-body">
 <p class="pali">Ime kho, mahārāja, dasa upāsakassa upāsakaguṇā, te sabbe guṇā tayi saṁvijjanti, taṁ te yuttaṁ pattaṁ anucchavikaṁ patirūpaṁ yaṁ tvaṁ jinasāsanaparihāniṁ disvā abhivaḍḍhiṁ icchasi, karomi te okāsaṁ, puccha maṁ tvaṁ yathāsukhan”ti.</p>
 <p class="viet">“Tôi cho phép đại vương. Đại vương hãy hỏi tôi một cách thoải mái.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời cho phép mở đầu chuỗi câu hỏi đối chọi ở các bài kế tiếp.

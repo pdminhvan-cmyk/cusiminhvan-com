@@ -82,7 +82,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Thiên Cung của Rajjumālā.</p>
 <p class="viet">Phẩm Mañjeṭṭhaka là thứ tư.</p>
 <p class="viet">Thiên Cung Nữ Giới được đầy đủ.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv50/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv50/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv50/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv50/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv50/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv50/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

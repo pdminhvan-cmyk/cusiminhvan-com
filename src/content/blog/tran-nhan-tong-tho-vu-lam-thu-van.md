@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">一抹斜陽水外明。</p>
 <p class="viet">寂寂千山紅葉落，</p>
 <p class="viet">濕雲和露送鐘聲。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/V%C5%A9_L%C3%A2m_thu_v%C3%A3n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/V%C5%A9_L%C3%A2m_thu_v%C3%A3n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Vũ Lâm thu vãn, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Họa kiều đảo ảnh trám khê hoành,</p>
 <p class="viet">Nhất mạt tà dương thủy ngoại minh.</p>
 <p class="viet">Tịch tịch thiên sơn hồng diệp lạc,</p>
 <p class="viet">Thấp vân hoà lộ tống chung thanh.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/V%C5%A9_L%C3%A2m_thu_v%C3%A3n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/V%C5%A9_L%C3%A2m_thu_v%C3%A3n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Vũ Lâm thu vãn, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Chiếc cầu chạm vẽ đảo bóng vắt ngang dòng suối,</p>
 <p class="viet">Một vệt nắng chiều rực sáng bên ngoài ngấn nước.</p>
 <p class="viet">Nghìn núi lặng tờ, lá đỏ rơi,</p>
 <p class="viet">Mây ướt giăng như mộng, tiếng chuông xa vẳng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/V%C5%A9_L%C3%A2m_thu_v%C3%A3n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/V%C5%A9_L%C3%A2m_thu_v%C3%A3n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

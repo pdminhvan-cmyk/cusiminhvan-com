@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Hỡi nàng tiên có tâm tịnh tín đối với Đức Phật, Giáo Pháp, và Hội Chúng, đã đi đến sự dứt khoát, không còn hoài nghi, có các điều học không sứt mẻ, đã đạt đến Quả vị, đã được vững chắc ở trong Giáo Pháp của đấng Toàn Giác, và không bệnh tật, chúng tôi vui mừng về việc đi đến tốt đẹp ấy của nàng. Và thông qua Giáo Pháp, nàng chói sáng nhờ vào danh tiếng.”</p>
 <p class="viet">Thiên Cung của Kesakārī.</p>
 <p class="viet">Phẩm Chiếc Ghế là thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv17/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

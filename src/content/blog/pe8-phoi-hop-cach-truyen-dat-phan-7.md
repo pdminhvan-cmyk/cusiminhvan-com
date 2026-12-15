@@ -13,7 +13,7 @@ faq:
   - { q: "Câu kệ được giải trong bài nằm ở đâu?", a: "Câu kệ \"Tâm của người nào giống như tảng đá…\" thuộc Phật Tự Thuyết (Udāna), theo chú thích của bản Việt; trên site là Ud 4.4 Kinh Dạ-xoa Đánh. Bản Việt chú vị đại đức trong chuyện là ngài Sāriputta." }
   - { q: "Tâm như tảng đá nghĩa là gì?", a: "Theo sách: không rung động bởi mọi ô nhiễm là vô si, không luyến ái ở vật đáng luyến ái là vô tham, không bực tức với điều đáng bực tức là vô sân; tức ba thiện căn." }
   - { q: "Bốn sự tu tập trong bài là gì?", a: "Tu tập về giới, thân, tâm và tuệ, được nối với tám chi Thánh Đạo; tu tập về tâm là chỉ tịnh, tu tập về tuệ là minh sát." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Giống như tảng đá · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yassa selopamaṁ cittanti gāthā, selopamanti upamā yathā selo vātena na kampati na uṇhena na sītena saṅkampati.</p>
 <p class="viet">"Giống như tảng đá: như thế là ví dụ. Giống như tảng đá không rung động bởi gió, không bởi nóng, không bởi lạnh mà run rẩy;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách đối chiếu tảng đá với các vật vô tri khác: chúng khô héo vì nóng, co quắp vì lạnh, tơi tả vì gió, còn tảng đá thì không.
@@ -56,7 +56,7 @@ Sách đối chiếu tảng đá với các vật vô tri khác: chúng khô hé
 <div class="kinh"><div class="kinh-head">Ba thiện căn trong một hình ảnh · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Sīlakkhandhe vutte sabbe tayo khandhā vuttā bhavanti, sīlameva hi selopamatā yathā selo sabbapaccatthikehi akaraṇīyo evaṁ taṁ cittaṁ sabbakilesehi na kampatīti, ayaṁ amoho. Virattaṁ rajanīyesūti ayaṁ alobho. Kopaneyye na kuppatīti ayaṁ adoso.</p>
 <p class="viet">"tương tự như vậy tâm ấy “không rung động bởi tất cả ô nhiễm,” đây là vô si; “không luyến ái ở các vật đáng bị luyến ái,” đây là vô tham; “không bị bực tức đối với việc đáng bị bực tức,” đây là vô sân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba vế của câu kệ ứng với ba [thiện căn](/tra-cuu/thien-can/). Xem mục "Chỗ khác nhau" về vị trí của đoạn này trong bản Mahāsaṅgīti.
@@ -66,7 +66,7 @@ Ba vế của câu kệ ứng với ba [thiện căn](/tra-cuu/thien-can/). Xem 
 <div class="kinh"><div class="kinh-head">Từ Hữu Học đến Vô Học · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Imehi tīhi kusalamūlehi sekkhabhūmiyaṁ ṭhito asekkhamaggaṁ uppādeti.</p>
 <p class="viet">"Với ba thiện căn này, vị đứng ở lãnh vực Hữu Học làm sanh khởi đạo lộ Vô Học."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kế liệt kê mười pháp Vô Học: tám chi Thánh Đạo cùng chánh giải thoát và tri kiến về giải thoát, tức các pháp của bậc [A-la-hán](/tra-cuu/a-la-han/).
@@ -76,7 +76,7 @@ Câu kế liệt kê mười pháp Vô Học: tám chi Thánh Đạo cùng chán
 <div class="kinh"><div class="kinh-head">Bốn sự tu tập · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha aṭṭhaṅgikena maggena catubbidhā bhāvanāpi labbhati. Sīlabhāvanā kāyabhāvanā cittabhāvanā paññābhāvanā ca.</p>
 <p class="viet">"Ở đấy, với Đạo tám chi phần, sự tu tập gồm bốn loại cũng được đạt đến: sự tu tập về giới, sự tu tập về thân, sự tu tập về tâm, và sự tu tập về tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách chia tám chi [Thánh Đạo](/tra-cuu/bat-chanh-dao/) vào bốn sự tu tập: chánh nghiệp, chánh mạng cho thân; chánh ngữ, chánh tinh tấn cho giới; chánh tư duy, chánh định cho tâm; chánh kiến, chánh niệm cho tuệ.
@@ -86,7 +86,7 @@ Sách chia tám chi [Thánh Đạo](/tra-cuu/bat-chanh-dao/) vào bốn sự tu 
 <div class="kinh"><div class="kinh-head">Chỉ tịnh và minh sát · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Imāya catubbidhāya bhāvanāya dve dhammā bhāvanāpāripūriṁ gacchanti cittaṁ paññañca. Cittaṁ bhāvanāya samatho, paññā bhāvanāya vipassanā.</p>
 <p class="viet">"Với sự tu tập gồm bốn loại này, hai pháp đi đến sự viên mãn do tu tập là: tâm và tuệ, với sự tu tập về tâm là chỉ tịnh, với sự tu tập về tuệ là minh sát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn sự tu tập rốt cuộc quy về hai: tâm (chỉ, samatha) và tuệ (quán, vipassanā).
@@ -96,7 +96,7 @@ Bốn sự tu tập rốt cuộc quy về hai: tâm (chỉ, samatha) và tuệ (
 <div class="kinh"><div class="kinh-head">Khổ đau đến từ đâu · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Evaṁ yassa subhāvitaṁ cittaṁ kuto taṁ dukkhamessatīti.</p>
 <p class="viet">"“Tâm của người nào khéo được tu tập như vậy, do đâu khổ đau sẽ đến với người ấy?”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách giải tiếp: vị đại đức đã an trú vững trong trạng thái không oán hận, nên dù bị Dạ-xoa giáng cú đánh, khổ (thân) không được cảm thọ.
@@ -106,7 +106,7 @@ Sách giải tiếp: vị đại đức đã an trú vững trong trạng thái 
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Idha bhagavato ko adhippāyo? Ye dukkhena adhikā bhavissanti, te evarūpāhi samāpattīhi virahissanti. Ayamettha bhagavato adhippāyo.</p>
 <p class="viet">"Những ai sẽ vượt lên khổ đau, họ sẽ sống với các sự thể nhập có hình thức như thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận. Câu Pāḷi ở đây có dị bản, xem mục "Chỗ khác nhau".
@@ -116,7 +116,7 @@ Cách truyền đạt bằng bốn sự dàn trận. Câu Pāḷi ở đây có 
 <div class="kinh"><div class="kinh-head">Các tên gọi của tâm · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Cittanti mano viññāṇaṁ manindriyaṁ manoviññāṇadhātu.</p>
 <p class="viet">"Tâm: ý, thức, ý quyền, ý thức giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng từ đồng nghĩa, giống danh sách đã gặp ở Pe 8 phần 3.

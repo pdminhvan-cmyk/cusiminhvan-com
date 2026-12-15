@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Itthaṁ sudaṁ tiṁsamattā therī bhik
 <p class="viet">Sau khi đứng lên, họ đã (đi đến gặp và đã) đảnh lễ các bàn chân (của vị ni Paṭācārā và thưa rằng): ‘Các lời chỉ dạy của ni sư đã được thực hành. Chúng tôi sẽ tôn vinh và sẽ sống (với ni sư), tựa như chư Thiên cõi Ba Mươi đối với vị Trời Inda không bị đánh bại ở chiến trường. Chúng tôi có ba Minh, không còn lậu hoặc.’”</p>
 <p class="viet">Các tỳ khưu ni trưởng lão số lượng ba mươi vị đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của ba mươi vị tỳ khưu ni trưởng lão.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.11/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.11/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

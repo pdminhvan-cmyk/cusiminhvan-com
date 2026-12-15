@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Niết-bàn được mô tả bằng toàn chữ không?", a: "Mọi thứ được kể ra đều là những gì thuộc thế gian: bốn đại, các tầng thiền vô sắc, đời này đời sau, mặt trăng mặt trời. Kinh phủ định từng thứ để chỉ ra Niết-bàn không thuộc về bất cứ cái nào trong đó." }
   - { q: "Câu kết của Ud 8.1 là gì?", a: "Bản Việt kết bằng câu: đây là sự đoạn tận khổ đau. Pāli là Esevanto dukkhassa." }
   - { q: "Ud 8.1 có bài liên quan trên site không?", a: "SuttaCentral ghi các bản tương đương trong Udānavarga 26 và Hán tạng T210, T213. Trên site, Pháp Cú 203 nói Niết-bàn là lạc tối thượng, có thể đọc cùng." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.1"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana ngôi vườn ông Anàthapindika. Lúc bấy giờ, Thế Tôn đang thuyết giảng pháp thoại liên tưởng đến Niết-bàn cho các Tỷ-kheo, khích lệ làm cho phấn khởi, làm cho hoan hỷ. Các Tỷ-kheo ấy chú tâm, tác ý, dồn tất cả tâm tư lắng nghe pháp.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet">- Này các Tỷ-kheo, có xứ này, tại đây không có đất, không có nước, không có lửa, không có gió; không có Hư không vô biên, không có Thức vô biên xứ, không có Vô sở hữu xứ, không có Phi tưởng phi phi tưởng xứ; không có đời này, không có đời sau, không có cả hai mặt trăng mặt trời. Do vậy, này các Tỷ-kheo, Ta tuyên bố không có đến, không có đi, không có trú, không có diệt, không có sanh; không có an trú, không có chuyện vận, không có sở duyên, đây là sự đoạn tận khổ đau.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

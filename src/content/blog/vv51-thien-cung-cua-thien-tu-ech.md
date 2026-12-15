@@ -53,7 +53,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Xin Ngài hãy nhìn xem thần lực và danh tiếng của con, xin Ngài hãy nhìn xem năng lực của con, và xin Ngài hãy nhìn xem màu da và sự sáng chói của con, kẻ có niềm tịnh tín ở tâm trong chốc lát.</p>
 <p class="viet">Bạch đức Gotama, còn những người nào đã lắng nghe Giáo Pháp trong thời gian lâu dài, những người ấy đã đạt đến vị thế không bị dao động, là nơi không sầu muộn sau khi đi đến.”</p>
 <p class="viet">Thiên Cung của Thiên tử Ếch.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv51/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv51/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv51/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv51/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv51/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv51/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

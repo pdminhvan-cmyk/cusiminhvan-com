@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: con voi bị xích chân đứng cạnh máng đá t
 faq:
   - { q: "Ja 166 liên quan gì đến Pháp Cú 260-261?", a: "SuttaCentral ghi bài kệ thứ hai của Ja 166 song song với Pháp Cú 260-261: cùng các chữ chân thật, pháp, không hãm hại, chế ngự, rèn luyện. Ở Pháp Cú đó là phẩm chất của bậc trưởng lão; ở Ja 166 là \"nơi không có người chết\"." }
   - { q: "Ja 167 có phải là kinh Samiddhi trong Tương Ưng Bộ?", a: "SuttaCentral ghi Ja 167 tương ứng với SN 1.20 (kinh Samiddhi): một vị thiên khuyên vị tỳ khưu trẻ hưởng dục trước rồi mới tu. Kinh SN 1.20 chưa có trên site." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja161 đến ja170). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja161 đến ja170). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja161 đến ja170 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Thân Thiết (<span class="pali">Santhavavagga</span>) là phẩm thứ hai của Nhóm Hai Kệ Ngôn (<span class="pali">Dukanipāta</span>), lấy tên theo chữ <span class="pali">santhava</span> ("sự thân thiết, giao du") lặp lại trong Ja 161 và Ja 162. Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở phần 32-02a, bài kệ số 173-192: Ja 161 gồm bài kệ 173-174, Ja 162 gồm 175-176, cứ thế đến Ja 170 gồm 191-192.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Thân Thiết trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Thân Thiết](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Thân Thiết
 
@@ -46,7 +46,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn có hai bài kệ. Dưới đây là �
 <p class="pali">“Na santhavaṁ kāpurisena kayirā, / Ariyo anariyena pajānamatthaṁ; / Cirānuvutthopi karoti pāpaṁ, / Gajo yathā indasamānagottaṁ. / Yaṁ tveva jaññā sadiso mamanti, / Sīlena paññāya sutena cāpi; / Teneva mettiṁ kayirātha saddhiṁ, / Sukho have sappurisena saṅgamo”ti.</p>
 <p class="viet">(173) "Không nên thể hiện sự thân thiết với người đê tiện, nhưng người cao thượng, trong khi nhận biết mục đích, (thể hiện sự thân thiết) với người cao thượng. Kẻ đê tiện, mặc dầu sống chung thời gian dài, vẫn làm điều ác độc, giống như con voi (đã làm điều ác độc) với ẩn sĩ Indasamānagotta."</p>
 <p class="viet">(174) "Nên biết người nào tương đương với mình về giới, về tuệ, và luôn cả về học thức. Nên thực hiện tình thân hữu với chính người ấy, sự kết giao với bậc chân nhân là nguồn dem lại sự an lạc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja161/pli/ms" target="_blank" rel="noopener">ja161:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja161/pli/ms" target="_blank" rel="noopener">ja161:1.1-2.4</a></span>
 </div></div>
 
 Kẻ đê tiện dù sống chung lâu vẫn làm điều ác, như con voi đã làm điều ác độc với ẩn sĩ Indasamānagotta. Bài kệ thứ hai chỉ cách chọn bạn: người tương đương mình về giới, tuệ và học thức; kết giao với bậc chân nhân thì an lạc.
@@ -57,7 +57,7 @@ Kẻ đê tiện dù sống chung lâu vẫn làm điều ác, như con voi đã
 <p class="pali">“Na santhavasmā paramatthi pāpiyo, / Yo santhavo kāpurisena hoti; / Santappito sappinā pāyasena, / Kicchākataṁ paṇṇakuṭiṁ adayhi. / Na santhavasmā paramatthi seyyo, / Yo santhavo sappurisena hoti; / Sīhassa byagghassa ca dīpino ca, / Sāmā mukhaṁ lehati santhavenā”ti.</p>
 <p class="viet">(175) "Không có điều nào khác tai hại hơn sự thân thiết, là sự thân thiết với người đê tiện, Đã được thỏa mãn với bơ lỏng, với sữa, ngươi đã đốt cháy cái chòi lá đã được tạo nên một cách khó nhọc."</p>
 <p class="viet">(176) "Không có điều nào khác tốt đẹp hơn sự thân thiết, là sự thân thiết với bậc chân nhân. Con nai cái liếm một cách thân mật khuôn mặt của con sư tử, của con cọp, và của con báo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja162/pli/ms" target="_blank" rel="noopener">ja162:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja162/pli/ms" target="_blank" rel="noopener">ja162:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu nói với một kẻ "đã được thỏa mãn với bơ lỏng, với sữa" mà lại đốt cháy chiếc chòi lá dựng nên khó nhọc; bài kệ thứ hai đặt đối lại hình ảnh con nai cái thân mật liếm mặt sư tử, cọp, báo. Thân với người đê tiện thì không gì tai hại hơn, thân với bậc chân nhân thì không gì tốt đẹp hơn. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm)), kẻ được nói đến trong bài kệ đầu là ngọn lửa thờ.
@@ -68,7 +68,7 @@ Bài kệ đầu nói với một kẻ "đã được thỏa mãn với bơ lỏ
 <p class="pali">“Kāḷā migā setadantā tavīme, / Parosataṁ hemajālābhichannā; / Te te dadāmīti susīma brūsi, / Anussaraṁ pettipitāmahānaṁ”. / “Kāḷā migā setadantā mamīme, / Parosataṁ hemajālābhichannā; / Te te dadāmīti vadāmi māṇava, / Anussaraṁ pettipitāmahānan”ti.</p>
 <p class="viet">(177) "Những con thú màu đen, có ngà trắng này của bệ hạ, có hơn một trăm con, được phủ lên bằng những tấm lưới bằng vàng. Tâu Susīma, có phải bệ hạ nói rằng: 'Trẫm ban chúng cho khanh, trong lúc nhớ đến các cha ông (của khanh)?'"</p>
 <p class="viet">(178) "Những con thú màu đen, có ngà trắng này của trẫm, có hơn một trăm con, được phủ lên bằng những tấm lưới bằng vàng. Này người thanh niên, trẫm nói rằng: 'Trẫm ban chúng cho khanh, trong lúc nhớ đến các cha ông (của khanh).'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja163/pli/ms" target="_blank" rel="noopener">ja163:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja163/pli/ms" target="_blank" rel="noopener">ja163:1.1-2.4</a></span>
 </div></div>
 
 Hai bài kệ gần như lặp lời nhau: người thanh niên hỏi vua có thật ban bầy voi phủ lưới vàng vì nhớ đến cha ông mình, và vua xác nhận lời ban ấy.
@@ -79,7 +79,7 @@ Hai bài kệ gần như lặp lời nhau: người thanh niên hỏi vua có th
 <p class="pali">“Yannu gijjho yojanasataṁ, / kuṇapāni avekkhati; / Kasmā jālañca pāsañca, / āsajjāpi na bujjhasi”. / “Yadā parābhavo hoti, / poso jīvitasaṅkhaye; / Atha jālañca pāsañca, / āsajjāpi na bujjhatī”ti.</p>
 <p class="viet">(179) "Chim kên kên nhìn thấy các tử thi cách xa một trăm do-tuần, tại sao sau khi đã chạm vào lưới và bẫy sập, mà ngươi vẫn không hay biết?"</p>
 <p class="viet">(180) "Trong lúc có nạn tai, vào thời kỳ tiêu hoại mạng sống, khi ấy, chúng sanh dầu đã chạm vào lưới và bẫy sập, thì cũng không hay biết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja164/pli/ms" target="_blank" rel="noopener">ja164:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja164/pli/ms" target="_blank" rel="noopener">ja164:1.1-2.4</a></span>
 </div></div>
 
 Chim tinh mắt nhìn thấy xác chết xa trăm do-tuần mà vẫn sa lưới. Câu đáp: khi đến lúc mạng sống tiêu hoại thì dù chạm vào lưới cũng không hay biết. Bài kệ nói chữ "kên kên", tên chuyện trong bản Việt là "Chim Diều Hâu".
@@ -90,7 +90,7 @@ Chim tinh mắt nhìn thấy xác chết xa trăm do-tuần mà vẫn sa lưới
 <p class="pali">“Sandhiṁ katvā amittena, / aṇḍajena jalābuja; / Vivariya dāṭhaṁ sesi, / kuto te bhayamāgataṁ”. / “Saṅketheva amittasmiṁ, / mittasmimpi na vissase; / Abhayā bhayamuppannaṁ, / api mūlāni kantatī”ti.</p>
 <p class="viet">(181) "Này kẻ thai sanh, sau khi đã kết tình thân với kẻ thù là loài noãn sanh, ngươi nằm ngủ nhe cả răng nanh; sự sợ hãi ấy đã từ đâu đến?"</p>
 <p class="viet">(182) "Phải nên ngờ vực kẻ thù, cũng không nên tin tưởng bạn bè. Sự sợ hãi được sanh lên từ sự không sợ hãi, cũng nên cắt lìa các gốc rễ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja165/pli/ms" target="_blank" rel="noopener">ja165:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja165/pli/ms" target="_blank" rel="noopener">ja165:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu hỏi kẻ thai sanh đã kết thân với kẻ thù loài noãn sanh sao còn nằm ngủ nhe cả răng nanh. Lời đáp là bài học cảnh giác: phải ngờ vực kẻ thù, cũng không nên tin tưởng bạn bè; sự sợ hãi sanh lên từ sự không sợ hãi, nên cắt lìa các gốc rễ.
@@ -101,7 +101,7 @@ Bài kệ đầu hỏi kẻ thai sanh đã kết thân với kẻ thù loài no�
 <p class="pali">“Upasāḷakanāmāni, / sahassāni catuddasa; / Asmiṁ padese daḍḍhāni, / natthi loke anāmataṁ. / Yamhi saccañca dhammo ca, / ahiṁsā saṁyamo damo; / Etaṁ ariyā sevanti, / etaṁ loke anāmatan”ti.</p>
 <p class="viet">(183) "Mười bốn ngàn người có tên là Upasāḷhaka đã được thiêu đốt ở khu vực này. Không có chỗ nào ở trên thế gian là không có người chết."</p>
 <p class="viet">(184) "Ở nơi nào có sự chân thật, có pháp (vô thượng), có sự không hãm hại, có sự chế ngự, có sự rèn luyện, nơi ấy được các Thánh nhân thân cận, nơi ấy ở trên thế gian là không có người chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja166/pli/ms" target="_blank" rel="noopener">ja166:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja166/pli/ms" target="_blank" rel="noopener">ja166:1.1-2.4</a></span>
 </div></div>
 
 Mười bốn ngàn người tên Upasāḷhaka đã được thiêu ở chính khu vực ấy: trên thế gian không có chỗ nào là không có người chết. Chỗ "không có người chết" theo bài kệ thứ hai là nơi có chân thật, có pháp, không hãm hại, có chế ngự và rèn luyện, nơi được các Thánh nhân thân cận. SuttaCentral ghi bài kệ này song song với [Pháp Cú 260-261](/blog/phap-cu-260-261-bac-dau-chua-phai-truong-lao/) (bậc trưởng lão là người có chân thật, có pháp, không hại, chế ngự, rèn luyện).
@@ -112,7 +112,7 @@ Mười bốn ngàn người tên Upasāḷhaka đã được thiêu ở chính 
 <p class="pali">“Abhutvā bhikkhasi bhikkhu, / Na hi bhutvāna bhikkhasi; / Bhutvāna bhikkhu bhikkhassu, / Mā taṁ kālo upaccagā. / Kālaṁ vohaṁ na jānāmi, / channo kālo na dissati; / Tasmā abhutvā bhikkhāmi, / mā maṁ kālo upaccagā”ti.</p>
 <p class="viet">(185) "Này vị tỳ khưu, ngài hành pháp khất thực khi chưa thọ hưởng dục. Chẳng phải ngài nên thọ hưởng dục rồi mới hành pháp khất thực? Này vị tỳ khưu, ngài hãy thọ hưởng dục rồi hãy hành pháp khất thực, chớ để thời gian (hưởng dục) bỏ ngài mà đi!"</p>
 <p class="viet">(186) "Quả thật ta không biết thời điểm (chết); thời điểm (chết) bị che đậy, không thấy được. Vì thế, ta không thọ hưởng dục và ta hành pháp khất thực, chớ để thời gian (hành pháp) bỏ ta mà đi!"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja167/pli/ms" target="_blank" rel="noopener">ja167:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja167/pli/ms" target="_blank" rel="noopener">ja167:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu khuyên vị tỳ khưu hãy thọ hưởng dục rồi mới hành pháp khất thực, chớ để thời gian bỏ đi. Vị ấy đáp: không ai biết thời điểm chết, thời điểm ấy bị che đậy, nên không hưởng dục mà hành pháp, chớ để thời gian hành pháp trôi mất. Theo Chú giải (xem [bản kể của HT Thích Minh Châu và GS Trần Phương Lan](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm)), người khuyên là một nữ thần. SuttaCentral ghi chuyện này tương ứng với kinh Samiddhi trong Tương Ưng Bộ (SN 1.20), bài này chưa có trên site.
@@ -123,7 +123,7 @@ Bài kệ đầu khuyên vị tỳ khưu hãy thọ hưởng dục rồi mới h
 <p class="pali">“Seno balasā patamāno, / lāpaṁ gocaraṭhāyinaṁ; / Sahasā ajjhappattova, / maraṇaṁ tenupāgami. / Sohaṁ nayena sampanno, / pettike gocare rato; / Apetasattu modāmi, / sampassaṁ atthamattano”ti.</p>
 <p class="viet">(187) "Con diều hâu, trong khi mạnh bạo lao xuống con chim cút đang đứng ở khu vực kiếm ăn, chính vì đã phóng đến một cách vội vã, vì thế, nó đã đi đến cái chết."</p>
 <p class="viet">(188) "Đã thành tựu kế hoạch, ta đây thích thú ở khu vực kiếm ăn của cha ông. Với kẻ thù đã đi xa, ta vui thích, trong khi nhìn thấy sự lợi ích của mình."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja168/pli/ms" target="_blank" rel="noopener">ja168:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja168/pli/ms" target="_blank" rel="noopener">ja168:1.1-2.4</a></span>
 </div></div>
 
 Con diều hâu mạnh bạo lao xuống bắt chim cút đang ở khu vực kiếm ăn, vì phóng đến vội vã mà đi đến cái chết. Chim cút thì vui ở khu vực kiếm ăn của cha ông, thấy được lợi ích của mình: ở đúng chỗ của mình là sức mạnh.
@@ -134,7 +134,7 @@ Con diều hâu mạnh bạo lao xuống bắt chim cút đang ở khu vực ki�
 <p class="pali">“Yo ve mettena cittena, / sabbalokānukampati; / Uddhaṁ adho ca tiriyaṁ, / appamāṇena sabbaso. / Appamāṇaṁ hitaṁ cittaṁ, / paripuṇṇaṁ subhāvitaṁ; / Yaṁ pamāṇakataṁ kammaṁ, / na taṁ tatrāvasissatī”ti.</p>
 <p class="viet">(189) "Thật vậy, người nào có lòng thương tưởng đối với toàn thể thế gian–ở bên trên, ở bên dưới, và ở chiều ngang (loài người)–với tâm từ ái vô lượng về mọi mặt,"</p>
 <p class="viet">(190) "– tâm vô lượng, hữu ích, tròn đủ, khéo được phát triển ấy sẽ không trú vào nơi ấy, vào hành động được làm có tính chất hạn lượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja169/pli/ms" target="_blank" rel="noopener">ja169:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja169/pli/ms" target="_blank" rel="noopener">ja169:1.1-2.4</a></span>
 </div></div>
 
 Hai bài kệ về [tâm từ](/tra-cuu/tu-vo-luong-tam/) vô lượng: thương tưởng toàn thế gian, trên, dưới và chiều ngang; tâm ấy tu tập tròn đủ thì nghiệp có hạn lượng không còn đọng lại. Ý này gần với các kinh nói về từ tâm giải thoát.
@@ -145,7 +145,7 @@ Hai bài kệ về [tâm từ](/tra-cuu/tu-vo-luong-tam/) vô lượng: thương
 <p class="pali">“Nāyaṁ pure uṇṇamati, / toraṇagge kakaṇṭako; / Mahosadha vijānāhi, / kena thaddho kakaṇṭako”. / “Aladdhapubbaṁ laddhāna, / aḍḍhamāsaṁ kakaṇṭako; / Atimaññati rājānaṁ, / vedehaṁ mithilaggahan”ti.</p>
 <p class="viet">(191) "Con tắc kè này ở trên đỉnh cổng chào, trước đây nó không ngước lên. Này Mahosadha, khanh có biết được vì sao con tắc kè lại ương ngạnh?"</p>
 <p class="viet">(192) "Sau khi nhận được nửa đồng tiền chưa từng nhận được trước đây, con tắc kè khinh khi vị vua cai trị thành Mithilā, xứ Videha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja170/pli/ms" target="_blank" rel="noopener">ja170:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja170/pli/ms" target="_blank" rel="noopener">ja170:1.1-2.4</a></span>
 </div></div>
 
 Con tắc kè trên đỉnh cổng chào trước đây không ngước lên, nay ương ngạnh. Lời đáp: nhận được nửa đồng tiền chưa từng có, nó khinh khi vị vua cai trị Mithilā xứ Videha. Chút lợi nhỏ đủ làm kẻ hèn kém sinh kiêu mạn.
@@ -155,7 +155,7 @@ Con tắc kè trên đỉnh cổng chào trước đây không ngước lên, na
 - Từ Nhóm Hai Kệ Ngôn, bản Việt đánh số bài kệ liên tục, không theo số chuyện; bài trên site ghi số kệ trong ngoặc.
 - Ja 161, bài kệ 173: Pāḷi Mahāsaṅgīti ghi "ariyo anariyena pajānamatthaṁ" (người cao thượng, khi hiểu lẽ, không thân với kẻ không cao thượng), còn bản Việt theo BJT "ariyo hi ariyena" nên dịch "người cao thượng... (thể hiện sự thân thiết) với người cao thượng". Ý chung không đổi: chớ thân kẻ đê tiện.
 - Ja 166: tên Pāḷi Mahāsaṅgīti là Upasāḷakajātaka (bài kệ: Upasāḷakanāmāni), bản Việt ghi Upasāḷha / Upasāḷhaka.
-- Ja 161, bài kệ 174: nguyên văn bản Việt trên tamtangpaliviet.net ghi "nguồn dem lại sự an lạc" (thiếu dấu, nên là "đem"); bài giữ nguyên câu trích.
+- Ja 161, bài kệ 174: nguyên văn bản Việt ghi "nguồn dem lại sự an lạc" (thiếu dấu, nên là "đem"); bài giữ nguyên câu trích.
 - Ja 164: tên chuyện bản Việt là "Chim Diều Hâu", nhưng Pāḷi là Gijjhajātaka và bài kệ dịch "chim kên kên" (gijjha); Ja 168 (Sakuṇagghijātaka) cũng mang tên Việt "Chim Diều Hâu".
 - Ja 169: bài kệ 189 và 190 là một câu liền, bản Việt nối bằng dấu gạch "–" ở cuối kệ 189 và đầu kệ 190.
 

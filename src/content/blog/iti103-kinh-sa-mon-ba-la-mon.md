@@ -12,8 +12,8 @@ heroAlt: "Các vị tu sĩ ngồi trước tượng Phật trong ngôi điện g
 faq:
   - { q: "Theo Iti 103, ai được gọi là Sa-môn thật sự?", a: "Người như thật quán tri khổ, khổ tập, khổ diệt và con đường đưa đến khổ diệt." }
   - { q: "Người không quán tri Bốn đế thì sao theo Iti 103?", a: "Không được Phật chấp nhận là Sa-môn hay Bà-la-môn, không có tâm giải thoát và tuệ giải thoát, phải đi đến sanh già." }
-  - { q: "Iti 103 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti103"
+  - { q: "Iti 103 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti103"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, những Sa-môn hay Bà-la-môn nào không như thật quán tri: "Ðây là Khổ", không như thật quán tri: "Ðây là Khổ tập", không như thật quán tri: "Ðây là Khổ diệt", không như thật quán tri: "Ðây là Con đường đưa đến khổ diệt". Những Sa-môn, Bà-la-môn ấy, này các Tỷ-kheo, không được Ta chấp nhận là Sa-môn trong các hàng Sa-môn, hay là Bà-la-môn trong các Bà-la-môn. Và các vị Tôn giả ấy, ngay trong hiện tại cũng không tự mình với thắng trí, chứng ngộ, chứng đạt và an trú mục đích Sa-môn hạnh hay mục đích Bà-la-môn hạnh.</p>
 <p class="viet">Những Sa-môn hay Bà-la-môn nào, này các Tỷ-kheo, như thật quán tri: "Ðây là Khổ", như thật quán tri: "Ðây là Khổ tập", như thật quán tri: "Ðây là Khổ diệt", như thật quán tri: "Ðây là Con đường đưa đến khổ diệt", thời này các Tỷ-kheo, các Sa-môn hay Bà-la-môn ấy được Ta chấp nhận là Sa-môn trong các hàng Sa-môn, hay Bà-la-môn trong các hàng Bà-la-môn. Và các vị Tôn giả ấy ngay trong hiện tại, tự mình với thắng trí chứng ngộ, chứng đạt và an trú mục đích Sa-môn hạnh hay mục đích Bà-la-môn hạnh.</p>
 <p class="viet"><em>Những ai không quán tri,<br/>Khổ và khổ hiện hữu,<br/>Ở đấy, khổ hoàn toàn,<br/>Ðược đoạn tận, không dư,<br/>Và không biết đường ấy,<br/>Ðưa đến chỉ tịnh khổ,<br/>Những vị ấy không có<br/>Tâm và tuệ giải thoát,<br/>Họ không thể chấm dứt,<br/>Phải đi đến sanh già.<br/>Những vị nào quán tri,<br/>Khổ và khổ tập khởi,<br/>Ở đấy, khổ hoàn toàn,<br/>Ðược đoạn tận, không dư;<br/>Rõ biết con đường ấy,<br/>Ðưa đến chỉ tịnh khổ,<br/>Tâm giải thoát thành tựu,<br/>Và cả tuệ giải thoát,<br/>Họ có thể chấm dứt,<br/>Không đi đến sanh già.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti103/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti103/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti103/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

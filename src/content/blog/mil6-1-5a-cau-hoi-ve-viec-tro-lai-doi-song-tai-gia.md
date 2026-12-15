@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Đề nghị của vua · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, mahantaṁ idaṁ tathāgatasāsanaṁ sāraṁ varaṁ seṭṭhaṁ pavaraṁ anupamaṁ parisuddhaṁ vimalaṁ paṇḍaraṁ anavajjaṁ, na yuttaṁ gihiṁ tāvatakaṁ pabbajetuṁ, gihīyeva ekasmiṁ phale vinetvā yadā apunarāvattī hoti tadā so pabbājetabbo. Kiṁ kāraṇā? Ime dujjanā tāva tattha sāsane visuddhe pabbajitvā paṭinivattitvā hīnāyāvattanti, tesaṁ paccāgamanena ayaṁ mahājano evaṁ vicinteti ‘tucchakaṁ vata bho etaṁ samaṇassa gotamassa sāsanaṁ bhavissati, yaṁ ime paṭinivattantī’ti, idamettha kāraṇan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, Giáo Pháp này của đức Như Lai là vĩ đại, có lõi, cao quý, tối thượng, ưu tú, không thể sánh bằng, thanh thịnh, vô nhiễm, trong trắng, không chê trách được, không thích hợp để cho người vẫn còn tại gia xuất gia. Người tại gia sau khi đã hướng dẫn đến một quả vị, khi nào có sự không quay trở lại nữa, khi ấy mới nên cho người ấy xuất gia. Vì lý do gì? Những người này vẫn còn là người xấu, sau khi xuất gia ở đây, trong Giáo Pháp trong sạch, sẽ quay lui, trở lại đời sống tại gia tầm thường. Với việc đi ngược trở lại của những người này, đám đông dân chúng này suy nghĩ như vầy: ‘Giáo Pháp này của Sa-môn Gotama quả là rỗng không, khiến những người này quay lui.’ Ở đây, điều này là lý do.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mối lo của vua rất thực tế: người hoàn tục làm dân chúng nghi ngờ Giáo Pháp.
@@ -60,7 +60,7 @@ Mối lo của vua rất thực tế: người hoàn tục làm dân chúng nghi
 <div class="kinh"><div class="kinh-head">Hồ nước Chánh Pháp · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, tathāgato vimuttivarasalilasampuṇṇaṁ saddhammavarataḷākaṁ māpesi ‘ye keci kilesamalakiliṭṭhā sacetanā budhā, te idha nahāyitvā sabbakilese pavāhayissantī’ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế đức Như Lai đã tạo ra hồ nước cao quý là Chánh Pháp, được tràn đầy nước cao quý là sự giải thoát (nghĩ rằng): ‘Những người nào đó bị lấm lem bụi bặm phiền não, có suy tư, có trí tuệ, những người ấy sau khi tắm rửa ở đây sẽ tẩy sạch tất cả các phiền não.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hồ nước là [Chánh Pháp](/tra-cuu/chanh-phap/), nước là [giải thoát](/tra-cuu/giai-thoat/); người phải tự bước xuống tắm.
@@ -70,7 +70,7 @@ Hồ nước là [Chánh Pháp](/tra-cuu/chanh-phap/), nước là [giải thoá
 <div class="kinh"><div class="kinh-head">Phương thuốc Bất Tử · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, tathāgato antosāsanasamugge kevalaṁ sakalakilesabyādhivūpasamanasamatthaṁ amatosadhaṁ pakkhipi, ‘ye keci kilesabyādhipīḷitā sacetanā budhā, te imaṁ amatosadhaṁ pivitvā sabbakilesabyādhiṁ vūpasamessantī’ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế đức Như Lai đã bỏ vào bên trong cái hộp Giáo Pháp phương thuốc Bất Tử có khả năng làm yên lặng toàn bộ tất cả căn bệnh phiền não (nghĩ rằng): ‘Những người nào đó bị hành hạ bởi căn bệnh phiền não, có suy tư, có trí tuệ, những người ấy sau khi uống vào phương thuốc Bất Tử này sẽ làm yên lặng mọi căn bệnh phiền não.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thuốc hay đến đâu cũng phải uống mới có tác dụng.
@@ -80,7 +80,7 @@ Thuốc hay đến đâu cũng phải uống mới có tác dụng.
 <div class="kinh"><div class="kinh-head">Món ăn Niệm Đặt Ở Thân · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, tathāgato antosāsanasamugge paramapavaraṁ santaṁ sivaṁ paṇītaṁ amataṁ paramamadhuraṁ kāyagatāsatibhojanaṁ ṭhapesi ‘ye keci kilesachātajjhattā taṇhāparetamānasā sacetanā budhā, te imaṁ bhojanaṁ bhuñjitvā kāmarūpārūpabhavesu sabbaṁ taṇhamapanessantī’ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế đức Như Lai đã để vào bên trong cái hộp Giáo Pháp món vật thực Niệm Đặt Ở Thân cao quý tột bậc, yên tịnh, an toàn, hảo hạng, bất tử, ngọt ngào tột bậc (nghĩ rằng): ‘Những người nào đó bị đói ở nội phần do phiền não, có tâm bị chế ngự bởi tham ái, có suy tư, có trí tuệ, những người ấy sau khi thọ dụng vật thực này sẽ xa lìa tất cả tham ái ở dục giới, sắc giới, và vô sắc giới.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena chọn [thân niệm xứ](/tra-cuu/than-niem-xu/) làm món ăn tiêu biểu: thực tập nuôi dưỡng tâm, dứt [ái](/tra-cuu/ai-tanha/) ở ba cõi.
@@ -90,7 +90,7 @@ Nagasena chọn [thân niệm xứ](/tra-cuu/than-niem-xu/) làm món ăn tiêu 
 <div class="kinh"><div class="kinh-head">Nếu chỉ nhận người đã chứng quả · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">Yadi, mahārāja, tathāgato gihiṁyeva ekasmiṁ phale vinītaṁ pabbājeyya, na nāmāyaṁ pabbajjā kilesappahānāya visuddhiyā vā, natthi pabbajjāya karaṇīyaṁ.</p>
 <p class="viet">“Tâu đại vương, nếu đức Như Lai cho xuất gia chỉ riêng người tại gia (nào) đã được hướng dẫn đến một quả vị, thế chẳng phải việc xuất gia này nhằm đưa đến việc dứt bỏ phiền não hay đưa đến sự thanh tịnh? Và không có việc gì cần phải làm với việc xuất gia?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phản đề: [xuất gia](/tra-cuu/xuat-gia/) có mặt chính là để thanh tịnh hóa, không phải phần thưởng cho người đã thanh tịnh.
@@ -100,7 +100,7 @@ Phản đề: [xuất gia](/tra-cuu/xuat-gia/) có mặt chính là để thanh 
 <div class="kinh"><div class="kinh-head">Việc cần làm đã làm ở nơi khác · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">“Na hi, bhante, yassatthāya te taṁ taḷākaṁ upagaccheyyuṁ, taṁ aññatreva tesaṁ kataṁ karaṇīyaṁ, kiṁ tesaṁ tena taḷākenā”ti?</p>
 <p class="viet">“Thưa ngài, không đúng. Với mục đích nào mà những người ấy đi đến hồ nước ấy, việc cần làm ấy của những người ấy đã được làm ở tại nơi khác rồi. Họ còn có việc gì với hồ nước ấy?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời vua tự thừa nhận: người đã sạch thì không còn việc gì với hồ nước.

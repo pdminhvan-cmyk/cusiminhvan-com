@@ -37,12 +37,12 @@ Trong khoảnh khắc trời người giao hòa đó, lòng đại chúng dấy 
     <p class="pali">Ye jhānapasutā dhīrā,<br/>nekkhammūpasame ratā;<br/>Devāpi tesaṁ pihayanti,<br/>sambuddhānaṁ satīmataṁ.</p>
     <p class="viet">Người trí chuyên thiền định,<br/>Thích an tịnh viễn ly,<br/>Chư thiên đều ái kính,<br/>Bậc chánh giác, chánh niệm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Devorohaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Devorohaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210) — xem ghi chú bên dưới.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Đối chiếu Hán:</strong> Bản Hán <span class="han">法句經</span> (T210) thuộc một tụng bản khác, phẩm Thuật Phật <span class="han">述佛品</span> không có câu chữ trùng khít với kệ Pāḷi 181 (SuttaCentral hiện không liệt một câu T210 nào là parallel của Dhp 181). Vì thế lớp chữ Hán và phần phiên âm Hán-Việt của riêng kệ này <strong>đang được bổ sung</strong> — không chép tạm một câu Hán gần nghĩa để tránh đối chiếu sai.</p>
 
@@ -71,6 +71,6 @@ Chính cảnh Phật hạ phàm ở Saṅkassa là phép thử cho câu kệ. Gi
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Phật Đà.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp181/en/sujato](https://suttacentral.net/dhp181/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Devorohaṇavatthu"; bản Việt tại daotrangtuphat.com (Phẩm Phật Đà – Pháp Cú 181) và kinhphapcu.vn ("Thể hiện Song thông nhiếp ngoại đạo").
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Devorohaṇavatthu"; bản Việt (Phẩm Phật Đà – Pháp Cú 181) ("Thể hiện Song thông nhiếp ngoại đạo").

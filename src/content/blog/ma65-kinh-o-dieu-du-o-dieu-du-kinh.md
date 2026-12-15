@@ -137,4 +137,4 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 - Hán: Trung A-hàm, T26, quyển 13, kinh số 65: [CBETA T0026_013](https://cbetaonline.dila.edu.tw/zh/T0026_013)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma65/vi/tue_sy](https://suttacentral.net/ma65/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma65](https://suttacentral.net/ma65)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

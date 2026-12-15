@@ -390,4 +390,4 @@ Bảng dưới nêu những điểm khác lớn giữa hai bản (phần nào ch
 - Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma67/vi/tue_sy](https://suttacentral.net/ma67/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma67](https://suttacentral.net/ma67) (API parallels, tra ngày 01/11/2026)
 - Bản Pāḷi tương đương: [MN83 - Kinh Makhàdeva (Maghadeva Sutta)](/blog/mn83-kinh-makhadeva-maghadeva/) · [suttacentral.net/mn83](https://suttacentral.net/mn83)
-- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf): bài này **không** trích nội dung Chú giải; các chi tiết Chú giải nêu ở mục Đối chiếu là của bản song tạng MN83, dẫn để tham khảo.
+- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf): bài này **không** trích nội dung Chú giải; các chi tiết Chú giải nêu ở mục Đối chiếu là của bản song tạng MN83, dẫn để tham khảo.

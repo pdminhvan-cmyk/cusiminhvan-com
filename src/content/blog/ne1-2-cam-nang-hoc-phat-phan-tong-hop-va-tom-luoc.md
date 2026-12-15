@@ -13,7 +13,7 @@ faq:
   - { q: "Cẩm Nang Học Phật (Netti) là sách gì?", a: "Là sách hướng dẫn cách đọc và giải thích lời Phật dạy, gồm mười sáu cách truyền đạt về văn tự và năm phương pháp về ý nghĩa; truyền thống gán cho Tôn giả Mahākaccāna." }
   - { q: "Mười tám thuật ngữ căn bản là gì?", a: "Chín thuật ngữ bất thiện (tham ái, vô minh, tham, sân, si và bốn tưởng điên đảo) và chín thuật ngữ thiện (chỉ tịnh, minh sát, vô tham, vô sân, vô si và bốn tưởng đối trị)." }
   - { q: "Năm phương pháp gồm những gì?", a: "Sự xoay vần với sự hoan hỷ, ba trình tự, sự tiêu khiển của các sư tử, việc định hướng và cái móc câu." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne1, ne2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne1, ne2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne1, ne2"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Giáo Pháp cao quý có thể hiểu được · Ne 1-2 Saṅgahavāra, Uddesavāra</div><div class="kinh-body">
 <p class="pali">Yaṁ loko pūjayate, Salokapālo sadā namassati ca; Tasseta sāsanavaraṁ, Vidūhi ñeyyaṁ naravarassa.</p>
 <p class="viet">"Giáo Pháp cao quý này của con người cao quý ấy là có thể hiểu được bởi những người có sự hiểu biết; thế gian cùng với (các) đấng hộ trì thế gian luôn luôn cung kính và lễ bái đến Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mở đầu nói rõ đối tượng của sách: Giáo Pháp của đức Phật, thứ mà người có hiểu biết có thể hiểu được nếu có phương pháp.
@@ -56,7 +56,7 @@ Câu kệ mở đầu nói rõ đối tượng của sách: Giáo Pháp của đ
 <div class="kinh"><div class="kinh-head">Mười sáu cách truyền đạt, năm phương pháp · Ne 1-2 Saṅgahavāra, Uddesavāra</div><div class="kinh-body">
 <p class="pali">Soḷasahārā netti, Pañcanayā sāsanassa pariyeṭṭhi; Aṭṭhārasamūlapadā, Mahakaccānena niddiṭṭhā.</p>
 <p class="viet">"Mười sáu cách truyền đạt là sự hướng dẫn, năm phương pháp là sự tầm cầu về giáo lý, mười tám thuật ngữ căn bản đã được diễn giải bởi ngài Mahākaccāna."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là câu kệ nêu tên tác giả theo truyền thống, Tôn giả [Mahākaccāna](/tra-cuu/mahakaccana/), và ba nhóm công cụ của cả bộ sách.
@@ -66,7 +66,7 @@ Câu kệ mở đầu nói rõ đối tượng của sách: Giáo Pháp của đ
 <div class="kinh"><div class="kinh-head">Kinh đúng theo ý Kinh · Ne 1-2 Saṅgahavāra, Uddesavāra</div><div class="kinh-body">
 <p class="pali">Hārā byañjanavicayo, Suttassa nayā tayo ca suttattho; Ubhayaṁ pariggahītaṁ, Vuccati suttaṁ yathāsuttaṁ.</p>
 <p class="viet">"Các cách truyền đạt là sự tìm hiểu về văn tự của Kinh, và ba phương pháp là (sự đạt được) ý nghĩa của Kinh; cả hai khi được nắm vững thì được gọi là Kinh đúng theo ý Kinh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang chia việc đọc kinh làm hai mặt: văn tự (byañjana) và ý nghĩa (attha). Nắm cả hai mới là hiểu kinh "đúng theo ý kinh".
@@ -76,7 +76,7 @@ Cẩm Nang chia việc đọc kinh làm hai mặt: văn tự (byañjana) và ý 
 <div class="kinh"><div class="kinh-head">Mười sáu cách truyền đạt · Ne 1-2 Saṅgahavāra, Uddesavāra</div><div class="kinh-body">
 <p class="pali">Tattha katame soḷasa hārā? Desanā vicayo yutti padaṭṭhāno lakkhaṇo catubyūho āvaṭṭo vibhatti parivattano vevacano paññatti otaraṇo sodhano adhiṭṭhāno parikkhāro samāropano iti.</p>
 <p class="viet">"Ở đấy, mười sáu cách truyền đạt là những gì? Sự chỉ bảo, sự tìm hiểu, sự kết nối, nền tảng, tướng trạng, bốn sự dàn trận, sự xoay vần, sự phân tích, sự đảo ngược, từ đồng nghĩa, sự mô tả, sự liệt kê, sự làm rõ, sự xác định, sự thiết yếu, sự xếp loại."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách này là mục lục của Phần Diễn Giải Trực Tiếp phía sau: mỗi cách truyền đạt được phân tích thành một chương riêng (ne4-ne19).
@@ -86,7 +86,7 @@ Danh sách này là mục lục của Phần Diễn Giải Trực Tiếp phía s
 <div class="kinh"><div class="kinh-head">Năm phương pháp · Ne 1-2 Saṅgahavāra, Uddesavāra</div><div class="kinh-body">
 <p class="pali">Tattha katame pañca nayā? Nandiyāvaṭṭo tipukkhalo sīhavikkīḷito disālocano aṅkuso iti.</p>
 <p class="viet">"Ở đấy, năm phương pháp là những gì? Sự xoay vần với sự hoan hỷ, ba trình tự, sự tiêu khiển của các sư tử, việc định hướng, cái móc câu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm phương pháp (naya) là cách gom nội dung kinh về hai phía thiện và bất thiện rồi dẫn về bốn Chân Lý.
@@ -96,7 +96,7 @@ Năm phương pháp (naya) là cách gom nội dung kinh về hai phía thiện 
 <div class="kinh"><div class="kinh-head">Mười tám thuật ngữ căn bản · Ne 1-2 Saṅgahavāra, Uddesavāra</div><div class="kinh-body">
 <p class="pali">Taṇhā ca avijjāpi ca, Lobho doso tatheva moho ca; Caturo ca vipallāsā, Kilesabhūmī nava padāni. Samatho ca vipassanā ca, Kusalāni ca yāni tīṇi mūlāni; Caturo satipaṭṭhānā, Indriyabhūmī nava padāni.</p>
 <p class="viet">"Tham ái và luôn cả vô minh, tham, sân, và tương tự như thế là si, và bốn điều trái khuấy; chín thuật ngữ (này) là phạm vi của ô nhiễm. … Chỉ tịnh và minh sát, và ba gốc rễ thuộc về thiện, thêm bốn sự thiết lập niệm; chín thuật ngữ (này) là phạm vi của các quyền."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phía ô nhiễm: [tham ái](/tra-cuu/ai-tanha/), [vô minh](/tra-cuu/vo-minh/), ba bất thiện căn và bốn điều trái khuấy (điên đảo). Phía thiện: [chỉ và quán](/tra-cuu/chi-quan/), ba thiện căn và [bốn niệm xứ](/tra-cuu/tu-niem-xu/).

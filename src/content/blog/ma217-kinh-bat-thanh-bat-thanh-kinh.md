@@ -227,4 +227,4 @@ Hai bản **trùng phần cốt lõi**: cùng câu hỏi "một pháp", cùng kh
 - Bản Pāḷi tương đương: [MN52 — Kinh Bát Thành](/blog/mn52-kinh-bat-thanh-atthakanagara/) · [mn52 (SuttaCentral)](https://suttacentral.net/mn52)
 - Tăng Chi Bộ tương đương — AN 11.16: [an11.16 (SuttaCentral)](https://suttacentral.net/an11.16)
 - Danh mục tương đương: [parallels ma217 (SuttaCentral)](https://suttacentral.net/ma217)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf): tham khảo cho bối cảnh; bài này **không** trích nội dung Chú giải vào khối chánh tạng.
+- Chú giải Trung Bộ (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf): tham khảo cho bối cảnh; bài này **không** trích nội dung Chú giải vào khối chánh tạng.

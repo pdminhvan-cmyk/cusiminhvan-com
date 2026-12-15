@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Được tịnh tín, tôi đã tự tay hiến dâng đến đức Phật vòng hoa đội đầu làm bằng bông hoa sālā và đã được làm khéo léo.</p>
 <p class="viet">Sau khi đã thực hiện việc làm ấy, là việc tốt lành đã được đức Phật khen ngợi, với nỗi sầu muộn đã được xa lìa, được an vui, tôi khởi tâm hoan hỷ, không có tật bệnh.”</p>
 <p class="viet">Thiên Cung Màu Đỏ Tía.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv39/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv39/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv39/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv39/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv39/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv39/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

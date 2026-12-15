@@ -336,6 +336,6 @@ Bài kinh khép lại bằng chính lời Tôn giả Aṅgulimāla xác nhận c
 - Pāḷi: [suttacentral.net/mn86/pli/ms](https://suttacentral.net/mn86/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn86/vi/minh_chau](https://suttacentral.net/mn86/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn86/en/sujato](https://suttacentral.net/mn86/en/sujato)
-- Chú giải (Papañcasūdanī), bản Thái–Việt (sudhamma.net) và [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Thái–Việt và [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Bài song tạng Hán tương đương: [SA1077 - Kinh Giặc (Tạp A-hàm 1077)](/blog/sa1077-kinh-giac/)
 - Trang kinh: [suttacentral.net/mn86](https://suttacentral.net/mn86)

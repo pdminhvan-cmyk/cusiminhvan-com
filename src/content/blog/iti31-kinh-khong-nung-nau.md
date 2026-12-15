@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi thiền trên tòa sen tỏa hào quang, chuỗi 
 faq:
   - { q: "Iti 31 nói hai pháp nào không làm cho nung nấu?", a: "Làm điều lành và không làm điều ác. Người ấy không bị nung nấu vì nghĩ ta đã làm điều lành, ta không làm điều ác." }
   - { q: "Iti 31 liên hệ thế nào với Iti 30?", a: "Iti 31 là mặt ngược của Iti 30: làm ác thì bị nung nấu và đọa địa ngục, làm lành thì không nung nấu và sanh cõi trời." }
-  - { q: "Iti 31 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti31"
+  - { q: "Iti 31 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti31"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Từ bỏ thân làm ác,<br/>Hay nói các lời ác,<br/>Từ bỏ ý ác hành,<br/>Hay bất cứ gì khác<br/>Có liên hệ lỗi lầm.<br/>Không làm các nghiệp ác,<br/>Làm nhiều điều thiện sự,<br/>Khi thân hoại mạng chung,<br/>Người có thiện trí tuệ,<br/>Ðược sanh lên cõi trời.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti31/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti31/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti31/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

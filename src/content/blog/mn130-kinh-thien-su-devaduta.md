@@ -330,9 +330,9 @@ Một ghi chú về bản dịch: ở dấu hiệu thiên sứ thứ tư, bản 
 
 ## Nguồn tham khảo
 
-- Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 130 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn130/pli/ms)
-- Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn130/vi/minh_chau (suttacentral.net)](https://suttacentral.net/mn130/vi/minh_chau)
-- Bản Anh — Bhikkhu Sujato, *Messengers of the Gods*: [mn130/en/sujato (suttacentral.net)](https://suttacentral.net/mn130/en/sujato)
-- Danh mục kinh tương đương: [suttacentral.net/mn130 (suttacentral.net)](https://suttacentral.net/mn130) (API parallels, tra ngày 26/10/2026)
-- Bản Hán song tạng: [MA 64 — Thiên sứ kinh (suttacentral.net)](https://suttacentral.net/ma64/lzh/taisho); bài trên site: [MA64 — Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/)
-- Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Thiên Sứ (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-130-giai-thich-kinh-thien-su.html); bản Việt tham chiếu: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 130 — SuttaCentral](https://suttacentral.net/mn130/pli/ms)
+- Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn130/vi/minh_chau](https://suttacentral.net/mn130/vi/minh_chau)
+- Bản Anh — Bhikkhu Sujato, *Messengers of the Gods*: [mn130/en/sujato](https://suttacentral.net/mn130/en/sujato)
+- Danh mục kinh tương đương: [suttacentral.net/mn130](https://suttacentral.net/mn130) (API parallels, tra ngày 26/10/2026)
+- Bản Hán song tạng: [MA 64 — Thiên sứ kinh](https://suttacentral.net/ma64/lzh/taisho); bài trên site: [MA64 — Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/)
+- Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Thiên Sứ](https://sudhamma.net/chu-giai-thai-viet/kinh-so-130-giai-thich-kinh-thien-su.html); bản Việt tham chiếu: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

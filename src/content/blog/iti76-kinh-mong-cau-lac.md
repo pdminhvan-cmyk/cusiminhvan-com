@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ cao tuổi ngồi giảng bên bếp lò có nồi canh b�
 faq:
   - { q: "Ba lạc trong Iti 76 là gì?", a: "Được tán thán, được tài sản, và sau khi chết sanh lên cõi trời." }
   - { q: "Iti 76 ví việc gần kẻ ngu và bậc trí ra sao?", a: "Gần kẻ ngu như gói cá thối bằng cỏ kusa, cỏ cũng hôi; gần bậc trí như gói hương tagara bằng lá, lá cũng thơm." }
-  - { q: "Iti 76 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti76"
+  - { q: "Iti 76 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti76"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, ý nghĩa này được nói đến.</p>
 <p class="viet"><em>Bậc trí hộ trì giới,<br/>Hy vọng được ba lạc,<br/>Ðược khen, được tài sản,<br/>Ðời sau sống hoan hỷ,<br/>Trong cảnh giới chư Thiên.<br/>Nếu không làm điều ác,<br/>Nhưng theo kẻ làm ác,<br/>Thì bị nghi làm ác,<br/>Và bị tăng tiếng xấu.<br/>Giống như người làm bạn,<br/>Giống như người làm theo,<br/>Người này giống người ấy<br/>Giống như người cộng trú.<br/>Người theo, người được theo,<br/>Xúc chạm, được xúc chạm,<br/>Như cây tên nhiễm độc<br/>Nhiễm bó tên chưa nhiễm,<br/>Bậc Trí vì sợ nhiễm,<br/>Nên không bạn kẻ ác.<br/>Với ngọn cỏ kusa,<br/>Dùng gói đồ cá thúi,<br/>Kusa hay mùi thúi,<br/>Cũng vậy, gần kẻ ngu.<br/>Còn người dùng ngọn lá,<br/>Gói hương Ta-ga-ra,<br/>Ngọn lá bay mùi thơm<br/>Cũng vậy, gần bậc Trí.<br/>Do vậy, nhờ nghĩ đến<br/>Cái giỏ bằng lá ấy,<br/>Biết được những cái gì<br/>Sẽ rơi vào tự mình,<br/>Bậc Hiền trí không theo,<br/>Những hạng người bất thiện,<br/>Chỉ biết làm bạn thân,<br/>Những người lành hiền thiện.<br/>Những kẻ ác, bất thiện,<br/>Dắt dẫn đến địa ngục,<br/>Còn những kẻ tốt lành,<br/>Ðạt đến cảnh thiện thú.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti76/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti76/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti76/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

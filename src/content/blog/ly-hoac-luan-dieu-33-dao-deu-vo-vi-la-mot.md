@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 33 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Đạo đều vô vi là một. Sao ông lại phân biệt sắp đặt, nói là có khác biệt? Lại khiến người học đâm ra hồ nghi, tôi cho là tốn công mà không có ích.”</p>
 <p class="viet">Mâu Tử đáp: “Đều gọi là cỏ nhưng tính của muôn cỏ không thể nói hết; đều gọi là kim loại nhưng tính của các kim loại không thể nói hết. Cùng loài khác tính, vạn vật đều như vậy, há chỉ có đạo đâu? Xưa Dương, Mặc chắn đường của quần nho, xe không thể tiến trước, người không thể bước đi. Mạnh Kha bác bỏ họ, người ta mới biết chỗ theo.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

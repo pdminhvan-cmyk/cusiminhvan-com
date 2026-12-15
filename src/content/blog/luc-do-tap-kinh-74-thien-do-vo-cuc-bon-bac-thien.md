@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 74 Lục Độ Tập Kinh: Thiền độ vô cực
 faq:
   - { q: "Chuyện 74 Lục Độ Tập Kinh kể gì?", a: "Mở đầu chương Thiền, kinh giảng thiền độ vô cực là giữ tâm ngay thẳng, ý chuyên nhất." }
   - { q: "Chuyện 74 thuộc ba-la-mật nào?", a: "Thuộc chương Thiền độ vô cực (chuyện 74–82), minh họa hạnh thiền định của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 74 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thiền độ vô cực là gì?</p>
 <p class="viet">Đó là lòng ngay thẳng, ý chuyên nhất, gồm thâu các lành, mang lấy trong lòng, dùng thiện để tiêu trừ các ý xấu nhơ. Thiền có bốn bậc. Hành Thiền thứ nhất bỏ chỗ tham ái, năm việc yêu tà. Mắt thấy sắc đẹp, lòng dại vì dâm, bỏ tai nghe tiếng…, mũi ngửi hương…, miệng nếm vị…, thân ưa tốt… Người có chí hành đạo ắt phải xa lìa chúng.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 74 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Quần sinh ở đời, dù cho có được trí của các bậc Thiên đế,Tiên thánh tuệ thông, mà không gặp kinh này thì cũng không đạt được cái định dứt lìa bốn thứ, khác nào người ngu tối. Đã có trí tuệ, mà lại nhất tâm, là gần với việc độ đời. Đấy là Thiền độ vô cực của Bồ-tát, nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_007).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 7).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
+- Việt: Kinh Lục Độ Tập. (quyển 7).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

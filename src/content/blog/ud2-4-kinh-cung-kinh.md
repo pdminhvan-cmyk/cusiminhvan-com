@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật đáp lại thế nào?", a: "Ngài không bảo đáp trả, mà nói lời cảm hứng: khổ hay lạc chạm đến, chớ quy về mình, chớ quy về người; các xúc chạm đến là do sanh y, người không còn sanh y thì xúc nào chạm được." }
   - { q: "Sanh y (upadhi) là gì?", a: "Bản Việt dịch upadhi là sanh y: những gì làm chỗ dựa cho tái sanh và khổ, như thân, dục, phiền não. Lời cảm hứng nói xúc khổ lạc chỉ có khi còn chỗ dựa ấy." }
   - { q: "Ud 2.4 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (Phạn, Tạng), T 212.31, T 213.30; trong Phật Tự Thuyết, Ud 4.8 cũng kể chuyện ngoại đạo ganh tị vì cúng dường." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.4"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.4"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Lời bạch của chư Tỳ-kheo và trọn lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ, Thế Tôn được cung kính, tôn trọng đảnh lễ, cúng dường, tôn kính, nhận được các vật dụng như y, đồ ăn khất thực, sàng tọa, dược phẩm trị bệnh. Chúng Tăng cũng được cung kính, tôn trọng, đảnh lễ cúng dường, tôn kính, nhận được các vật dụng như y, đồ ăn khất thực, sàng tọa, dược phẩm trị bệnh. Nhưng các du sĩ ngoại đạo không được cung kính, tôn trọng, đảnh lễ, cúng dường, tôn kính, không nhận được các vật dụng như y, đồ ăn khất thực, sàng tọa, dược phẩm trị bệnh. Các du sĩ ấy không kham nhẫn được việc ấy Thế Tôn và chúng Tỷ-kheo được kính trọng. Khi nào gặp các Tỷ-kheo ở làng và ở trong rừng, họ dùng những lời nói không tốt lành, thô ác, mắng nhiếc, phỉ báng, công kích não hại các Tỷ-kheo. Rồi một số đông Tỷ-kheo, đi đến Thế Tôn, sau khi đến đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, các Tỳ-kheo ấy bạch Thế Tôn:</p>
 <p class="viet">Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay lúc ấy, nói lên lời cảm hứng này.</p>
 <p class="viet"><em>4. Giữa làng, tại núi rừng,<br/>Cảm thọ khổ và lạc,<br/>Chớ quy về tự mình,<br/>Chớ quy về người khác,<br/>Các xúc được cảm thọ,<br/>Là do duyên sanh y,<br/>Với vị không sanh y,<br/>Do đâu, xúc cảm thọ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

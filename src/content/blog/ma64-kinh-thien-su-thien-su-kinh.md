@@ -389,7 +389,7 @@ Cả hai bản đều chốt cùng một điểm: vua Diêm **chỉ tra hỏi**,
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán <span class="han">天使經</span> <span class="hanviet-inline">(thiên sử kinh)</span> (Taishō T26, tr. 503a–506b): [MA 64 — SuttaCentral (suttacentral.net)](https://suttacentral.net/ma64/lzh/taisho)
-- Bản Việt — HT. Tuệ Sỹ dịch: [ma64/vi/tue_sy (suttacentral.net)](https://suttacentral.net/ma64/vi/tue_sy)
-- Bản Pāḷi song tạng: [MN 130 — Devadūtasutta (suttacentral.net)](https://suttacentral.net/mn130/pli/ms); bài trên site: [MN130 — Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/)
-- Danh mục kinh tương đương: [suttacentral.net/ma64 (suttacentral.net)](https://suttacentral.net/ma64) (API parallels, tra ngày 07/11/2026)
+- Nguyên văn Hán <span class="han">天使經</span> <span class="hanviet-inline">(thiên sử kinh)</span> (Taishō T26, tr. 503a–506b): [MA 64 — SuttaCentral](https://suttacentral.net/ma64/lzh/taisho)
+- Bản Việt — HT. Tuệ Sỹ dịch: [ma64/vi/tue_sy](https://suttacentral.net/ma64/vi/tue_sy)
+- Bản Pāḷi song tạng: [MN 130 — Devadūtasutta](https://suttacentral.net/mn130/pli/ms); bài trên site: [MN130 — Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/)
+- Danh mục kinh tương đương: [suttacentral.net/ma64](https://suttacentral.net/ma64) (API parallels, tra ngày 07/11/2026)

@@ -60,7 +60,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Nếu như ta có được một vị xứng đáng để cúng dường thì ta có thể dâng cúng vật thí tối thượng luôn cả một tháng, hai tháng, mà không dao động, không lưỡng lự.</p>
 <p class="viet">Trong khi bố thí phẩm vật cho vị ấy, ta đã không mong cầu danh và lợi. Ta đã thực hiện những hành động ấy trong khi ước mong phẩm vị Toàn Tri.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Akitti là phần thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp1/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

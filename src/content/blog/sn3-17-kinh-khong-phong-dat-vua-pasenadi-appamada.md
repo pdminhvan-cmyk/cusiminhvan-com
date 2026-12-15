@@ -95,5 +95,5 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 ## Nguồn tham khảo
 
-- **Pāli SN 3.17:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn3.17/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn3.17</a>.
-- **Bản Việt SN 3.17:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn3.17/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn3.17/vi/minh_chau</a>.
+- **Pāli SN 3.17:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn3.17/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 3.17:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn3.17/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

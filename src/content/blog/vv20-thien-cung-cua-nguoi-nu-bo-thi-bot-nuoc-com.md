@@ -59,7 +59,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Một trăm con long tượng thuộc vùng núi Hi-mã-lạp, có các ngà như càng xe, vạm vỡ, là loài voi mātaṅga có áo giáp bằng vàng, có yên cương bằng vàng, (vẫn) không giá trị bằng một phần mười sáu của sự bố thí bọt nước cơm ấy.</p>
 <p class="viet">Ở đây, người nào có thể hành xử vương quyền đối với cả bốn châu lục cũng không giá trị bằng một phần mười sáu của sự bố thí bọt nước cơm ấy.”</p>
 <p class="viet">Thiên Cung của Người Nữ Bố Thí Bọt Nước Cơm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv20/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv20/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv20/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv20/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

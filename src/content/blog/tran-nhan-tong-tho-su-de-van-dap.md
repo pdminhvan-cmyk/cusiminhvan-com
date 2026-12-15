@@ -36,7 +36,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">如何是過去佛家風？</p>
 <p class="viet">曰：</p>
 <p class="viet">園林寂寞無人管，</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%B0_%C4%91%E1%BB%87_v%E1%BA%A5n_%C4%91%C3%A1p" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%B0_%C4%91%E1%BB%87_v%E1%BA%A5n_%C4%91%C3%A1p" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Sư đệ vấn đáp, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Vấn:</p>
@@ -51,7 +51,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Như hà thị quá khứ Phật gia phong?</p>
 <p class="viet">Viết:</p>
 <p class="viet">Viên lâm tịch mịch vô nhân quản,</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%B0_%C4%91%E1%BB%87_v%E1%BA%A5n_%C4%91%C3%A1p" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/S%C6%B0_%C4%91%E1%BB%87_v%E1%BA%A5n_%C4%91%C3%A1p" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -69,5 +69,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

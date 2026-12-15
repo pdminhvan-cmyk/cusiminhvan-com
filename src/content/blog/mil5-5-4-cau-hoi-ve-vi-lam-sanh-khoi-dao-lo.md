@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘tathāgato bhikkhave, arahaṁ sammāsambuddho anuppannassa maggassa uppādetā’ti. Puna ca bhaṇitaṁ— ‘addasaṁ khvāhaṁ, bhikkhave, purāṇaṁ maggaṁ purāṇaṁ añjasaṁ pubbakehi sammāsambuddhehi anuyātan’ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, điều này cũng đã được đức Thế Tôn nói đến: ‘Này các tỳ khưu, đức Như Lai, bậc A-la-hán, đấng Chánh Đẳng Giác là người làm sanh khởi Đạo Lộ chưa được sanh khởi.’ Và thêm nữa, Ngài đã nói rằng: ‘Này các tỳ khưu, Ta đã nhìn thấy Đạo Lộ cổ xưa, con đường cổ xưa đã được các bậc Chánh Đẳng Giác trước đây đi theo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một bên nhấn mạnh cái mới, một bên nhấn mạnh cái cũ.
@@ -60,7 +60,7 @@ Một bên nhấn mạnh cái mới, một bên nhấn mạnh cái cũ.
 <div class="kinh"><div class="kinh-head">Thấy con đường cổ xưa · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
 <p class="pali">‘addasaṁ khvāhaṁ, bhikkhave, purāṇaṁ maggaṁ purāṇaṁ añjasaṁ pubbakehi sammāsambuddhehi anuyātan’ti, taṁ dvayampi sabhāvavacanameva, pubbakānaṁ, mahārāja, tathāgatānaṁ antaradhānena asati anusāsake maggo antaradhāyi, taṁ tathāgato maggaṁ luggaṁ paluggaṁ gūḷhaṁ pihitaṁ paṭicchannaṁ asañcaraṇaṁ paññācakkhunā sampassamāno addasa pubbakehi sammāsambuddhehi anuyātaṁ, taṅkāraṇā āha—</p>
 <p class="viet">“Tâu đại vương, với sự biến mất của các đức Như Lai trước đây, trong khi không có người chỉ dạy, Đạo Lộ đã biến mất. Đức Như Lai ấy, trong khi quán sát bằng tuệ nhãn về Đạo Lộ đã bị tiêu hoại, đã bị đổ nát, đã bị phủ lấp, đã bị đóng lại, đã bị che kín, không còn có sự thực hành hoàn mãn ấy, đã nhìn thấy rằng Đạo Lộ ấy đã được các bậc Chánh Đẳng Giác trước đây đi theo. Bởi lý do ấy, Ngài đã nói rằng: ‘Này các tỳ khưu, Ta đã nhìn thấy Đạo Lộ cổ xưa, con đường cổ xưa đã được các bậc Chánh Đẳng Giác trước đây đi theo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con đường không mất đi; chỉ có người đi trên đó là không còn.
@@ -70,7 +70,7 @@ Con đường không mất đi; chỉ có người đi trên đó là không cò
 <div class="kinh"><div class="kinh-head">Làm cho con đường được đi lại · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
 <p class="pali">Pubbakānaṁ, mahārāja, tathāgatānaṁ antaradhānena asati anusāsake luggaṁ paluggaṁ gūḷhaṁ pihitaṁ paṭicchannaṁ asañcaraṇaṁ maggaṁ yaṁ dāni tathāgato sañcaraṇaṁ akāsi, taṅkāraṇā āha— ‘tathāgato, bhikkhave, arahaṁ sammāsambuddho anuppannassa maggassa uppādetā’ti.</p>
 <p class="viet">“Tâu đại vương, với sự biến mất của các đức Như Lai trước đây, trong khi không có người chỉ dạy, Đạo Lộ đã bị tiêu hoại, đã bị đổ nát, đã bị phủ lấp, đã bị đóng lại, đã bị che kín, không còn có sự thực hành hoàn mãn ấy; giờ đây đức Như Lai đã thể hiện việc thực hành hoàn mãn. Bởi lý do ấy, Ngài đã nói rằng: ‘Này các tỳ khưu, đức Như Lai là người làm sanh khởi Đạo Lộ chưa được sanh khởi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Làm sanh khởi" ở đây là làm cho có lại sự thực hành, không phải bịa ra một con đường.
@@ -80,7 +80,7 @@ Con đường không mất đi; chỉ có người đi trên đó là không cò
 <div class="kinh"><div class="kinh-head">Viên ngọc ma-ni trên đỉnh núi · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
 <p class="pali">Idha, mahārāja, rañño cakkavattissa antaradhānena maṇiratanaṁ girisikhantare nilīyati, aparassa cakkavattissa sammāpaṭipattiyā upagacchati, api nu kho taṁ, mahārāja, maṇiratanaṁ tassa pakatan”ti? “Na hi, bhante, pākatikaṁyeva taṁ maṇiratanaṁ, tena pana nibbattitan”ti.</p>
 <p class="viet">“Tâu đại vương, ở đây do sự biến mất của đức Chuyển Luân Vương, viên ngọc quý ma-ni ẩn tàng ở nơi đỉnh núi. Rồi do việc hành xử chính trực của đức Chuyển Luân Vương khác, nó lại hiện đến. Tâu đại vương, phải chăng viên ngọc quý ma-ni ấy là được tạo ra cho vị ấy? … Thưa ngài, không đúng. Thưa ngài, viên ngọc quý ma-ni vốn là vật hiển nhiên, tuy nhiên do vị ấy mà nó lại hiện ra.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Viên ngọc vốn có, nhưng chỉ hiện ra với bậc có đủ đức. Xem [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/).
@@ -90,7 +90,7 @@ Viên ngọc vốn có, nhưng chỉ hiện ra với bậc có đủ đức. Xem
 <div class="kinh"><div class="kinh-head">Người mẹ sanh con · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, santaṁyeva puttaṁ yoniyā janayitvā mātā ‘janikā’ti vuccati; evameva kho, mahārāja, tathāgato santaṁyeva maggaṁ luggaṁ paluggaṁ gūḷhaṁ pihitaṁ paṭicchannaṁ asañcaraṇaṁ paññācakkhunā sampassamāno uppādesi, sañcaraṇaṁ akāsi, taṅkāraṇā āha— ‘tathāgato, bhikkhave, arahaṁ sammāsambuddho anuppannassa maggassa uppādetā’ti.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như với việc sanh ra đứa con trai qua đường tử cung và đứa con—đang hiện hữu—thì người mẹ được gọi là ‘sanh mẫu.’ Tâu đại vương, tương tợ y như thế trong khi quán sát bằng tuệ nhãn về Đạo Lộ—vốn luôn hiện hữu—nhưng đã bị tiêu hoại, đã bị đổ nát, đã bị phủ lấp, đã bị đóng lại, đã bị che kín, không còn có sự thực hành hoàn mãn, đức Như Lai đã làm sanh khởi, đã thể hiện việc thực hành hoàn mãn (Đạo Lộ ấy). Bởi lý do ấy, Ngài đã nói rằng: ‘Này các tỳ khưu, đức Như Lai là người làm sanh khởi Đạo Lộ chưa được sanh khởi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đứa con có thật, nhưng người mẹ vẫn được gọi là người sanh ra.

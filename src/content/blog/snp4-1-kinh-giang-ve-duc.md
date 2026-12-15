@@ -54,7 +54,7 @@ Phẩm Nhóm Tám (Aṭṭhakavagga) được xem là một trong những lớp 
 <p class="viet">774. ... các (ô nhiễm) yếu ớt thống trị người ấy, các hiểm họa chà đạp người ấy; do việc ấy khổ đau đi theo người ấy tựa như nước (tràn vào) chiếc thuyền đã bị vỡ.</p>
 <p class="viet">775. Do đó, người luôn luôn có niệm có thể xa lánh các dục, sau khi dứt bỏ chúng thì có thể vượt dòng nước lũ, tựa như sau khi tát cạn chiếc thuyền, là người đi đến bờ kia.</p>
 <p class="viet">Dứt Kinh Giảng về Dục.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#01" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.1/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

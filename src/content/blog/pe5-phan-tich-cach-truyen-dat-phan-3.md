@@ -13,7 +13,7 @@ faq:
   - { q: "Năm cách truyền đạt trong bài này là gì?", a: "Sự phân tích (giải đáp sau khi phân tích), sự đảo ngược (diễn giải phía đối nghịch), từ đồng nghĩa (một pháp được nói bằng nhiều tên), sự mô tả (cách đức Phật trình bày một pháp) và sự liệt kê (đưa lời dạy về sáu nhóm: uẩn, giới, xứ, quyền, Chân Lý, tùy thuận sanh khởi)." }
   - { q: "Ví dụ về từ đồng nghĩa trong sách là gì?", a: "Lời khen Ngài Sāriputta \"có tuệ vĩ đại, có tuệ vi tiếu, có tuệ tốc hành\": ba từ cùng chỉ tuệ. Các dục cũng được gọi là \"bãi lầy\", \"bụi bặm\"." }
   - { q: "Ví dụ tia sét nói điều gì?", a: "Tia sét nóng giáng xuống thì phá vỡ và đốt cháy; người còn luyến ái suy tính với sự cố ý thì tạo tác (nghiệp). Tia sét lạnh không phá, không đốt; người đã xa lìa luyến ái suy tính mà không tạo tác." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Cách truyền đạt bằng sự đảo ngược · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yaṁ kiñci paṭipakkhaniddeso, ayaṁ vuccati parivattano hāro. Yathā vuttaṁ bhagavatā sammādiṭṭhikassa purisapuggalassa micchādiṭṭhi nijjiṇṇā hotīti vitthārena sabbāni maggaṅgāni.</p>
 <p class="viet">"Bất cứ sự diễn giải đối nghịch nào, điều này được gọi là cách truyền đạt bằng sự đảo ngược. Giống như điều đã được nói bởi đức Thế Tôn: “Đối với người có chánh kiến, tà kiến bị kiệt quệ,” như thế với chi tiết về tất cả các chi phần của Đạo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi chi Đạo được nói kèm mặt đối nghịch mà nó làm cạn kiệt.
@@ -56,7 +56,7 @@ Mỗi chi Đạo được nói kèm mặt đối nghịch mà nó làm cạn ki�
 <div class="kinh"><div class="kinh-head">Câu kệ về từ đồng nghĩa · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Vevacanehi anekehi, Ekaṁ dhammaṁ pakāsitaṁ; Sutte yo jānāti suttavidū, Vevacano nāma so hāro”.</p>
 <p class="viet">"Vị hiểu rõ các Kinh là người biết một pháp ở Kinh được trình bày bằng nhiều từ đồng nghĩa; cách truyền đạt ấy có tên là từ đồng nghĩa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ định nghĩa gần giống câu tương ứng trong Cẩm Nang Học Phật.
@@ -66,7 +66,7 @@ Câu kệ định nghĩa gần giống câu tương ứng trong Cẩm Nang Học
 <div class="kinh"><div class="kinh-head">Ba tên gọi của tuệ · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā āyasmā sāriputto ekamhi vatthumhi vevacanena nānāvuttena bhagavatā pasaṁsito “mahāpañño sāriputto hāsapañño javanapañño”ti idaṁ paññāya vevacanaṁ.</p>
 <p class="viet">"Giống như đại đức Sāriputta đã được đức Thế Tôn ca ngợi về một sự việc bằng từ đồng nghĩa với cách nói khác nhau: “Sāriputta có tuệ vĩ đại, có tuệ vi tiếu, có tuệ tốc hành;” đây là từ đồng nghĩa của tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba từ khác nhau (mahāpañña, hāsapañña, javanapañña) cùng chỉ tuệ của Ngài [Sāriputta](/tra-cuu/sariputta/).
@@ -76,7 +76,7 @@ Ba từ khác nhau (mahāpañña, hāsapañña, javanapañña) cùng chỉ tuệ
 <div class="kinh"><div class="kinh-head">Các dục: bãi lầy · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sabbakāmajahassa bhikkhunoti kāmā ālapitā. Yassa nitthiṇṇo saṅkoti teyeva kāme saṅkāti ālapati.</p>
 <p class="viet">"‘Đối với vị tỳ khưu từ bỏ tất cả các dục,’ các dục được nói đến. ‘Đối với người nào, bãi lầy đã được vượt qua khỏi,’ Ngài gọi chính các dục ấy là ‘bãi lầy.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một pháp (các dục) mang nhiều tên tùy câu kệ.
@@ -86,7 +86,7 @@ Cùng một pháp (các dục) mang nhiều tên tùy câu kệ.
 <div class="kinh"><div class="kinh-head">Mỗi xứ sở một cách gọi · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sabbaññū hi yesaṁ yesaṁ yā nirutti hoti, yathā gāmi tena tena desetīti tassa vevacanaṁ pariyesitabbaṁ.</p>
 <p class="viet">"Bởi vì ‘ngôn ngữ của những nhóm người này khác, đấng Toàn Tri chỉ bảo theo từng loại ngôn ngữ ấy tùy theo người đi đến,’ như thế từ đồng nghĩa của nó nên được tìm kiếm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lý do phải tìm từ đồng nghĩa: đức Phật dạy theo ngôn ngữ của người nghe.
@@ -96,7 +96,7 @@ Lý do phải tìm từ đồng nghĩa: đức Phật dạy theo ngôn ngữ c�
 <div class="kinh"><div class="kinh-head">Mô tả dựa vào chính nó · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Samādhiṁ, bhikkhave, bhāvetha, samāhito, bhikkhave, bhikkhu yathābhūtaṁ pajānāti. “Rūpaṁ aniccan”ti yathābhūtaṁ pajānāti, ayaṁ sādhīnapaññatti parādhīnapaññatti ca, sā paññatti paññāya ca sīlassa ca, yathā cattāri jhānāni bhāvetha.</p>
 <p class="viet">"Này các tỳ khưu, hãy tu tập về định. Này các tỳ khưu, được định tĩnh, vị tỳ khưu nhận biết đúng theo thực thể."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ của sự mô tả: câu này mô tả định ở chính địa bàn của định, còn tuệ và giới được mô tả "dựa vào cái khác".
@@ -106,7 +106,7 @@ Ví dụ của sự mô tả: câu này mô tả định ở chính địa bàn 
 <div class="kinh"><div class="kinh-head">Sáu chỗ để liệt kê · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Chasu dhammesu otāretabbaṁ. Katamesu chasu? Khandhesu dhātūsu āyatanesu indriyesu saccesu paṭiccasamuppādesu.</p>
 <p class="viet">"Nên liệt kê ở sáu pháp. Ở sáu pháp nào? Ở các uẩn, ở các giới, ở các xứ, ở các quyền, ở các Chân Lý, ở các sự tùy thuận sanh khởi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mọi kinh, kệ đều đưa về được một trong sáu nhóm: [năm uẩn](/tra-cuu/ngu-uan/), [giới](/tra-cuu/gioi-dhatu/), xứ, quyền, [Chân Lý](/tra-cuu/tu-dieu-de/), [duyên khởi](/tra-cuu/duyen-khoi/).
@@ -116,7 +116,7 @@ Mọi kinh, kệ đều đưa về được một trong sáu nhóm: [năm uẩn]
 <div class="kinh"><div class="kinh-head">Tia sét lạnh · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā sataṁ vajiraṁ na bhindati na ca ḍahati, evaṁ vītarāgacetanā ceteti na ca abhisaṅkharoti.</p>
 <p class="viet">"giống như tia sét lạnh không phá vỡ và không đốt cháy, tương tự như vậy người đã xa lìa luyến ái suy tính với sự cố ý và không tạo tác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trước đó nói tia sét nóng thì phá vỡ và đốt cháy, như người còn luyến ái suy tính và tạo tác.
@@ -126,7 +126,7 @@ Câu trước đó nói tia sét nóng thì phá vỡ và đốt cháy, như ng�
 <div class="kinh"><div class="kinh-head">Pháp giới và pháp xứ · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yāyeva hi dhammadhātu tadeva dhammāyatanaṁ anūnaṁ anadhikaṁ.</p>
 <p class="viet">"Bởi vì cái nào là pháp giới thì chính cái ấy là pháp xứ, không kém không hơn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai cách gọi cho cùng một nhóm pháp khi liệt kê.
@@ -136,7 +136,7 @@ Hai cách gọi cho cùng một nhóm pháp khi liệt kê.
 <div class="kinh"><div class="kinh-head">Duyên khởi hai loại · Pe 5 Hāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Avijjā saṅkhārā taṇhā upādānaṁ— ayaṁ samudayo. Viññāṇaṁ nāmarūpaṁ saḷāyatanaṁ phasso vedanā bhavo jāti maraṇañca— idaṁ dukkhaṁ.</p>
 <p class="viet">"Vô minh, các hành, ái, thủ là Tập; thức, danh sắc, sáu xứ, xúc, thọ, hữu, sanh, (lão,) và tử là Khổ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mười hai chi [duyên khởi](/tra-cuu/thap-nhi-nhan-duyen/) được xếp vào hai Chân Lý; chiều diệt tận ứng với hai Chân Lý còn lại.

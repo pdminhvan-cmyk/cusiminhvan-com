@@ -33,7 +33,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="viet">Bấy giờ trong tháp báu vang tiếng lớn ra khen rằng:</p>
 <p class="viet">Hay thay! Hay thay! Đức Thích Ca Mâu Ni Thế Tôn! Có thể dùng huệ lớn bình đẳng vì đại chúng nói kinh Diệu Pháp Liên Hoa là pháp giáo hóa Bồ tát được chư Phật hộ niệm.</p>
 <p class="viet">Đúng thế! Đức Thích Ca Mâu Ni Thế Tôn! Như lời Phật nói đó, đều chân thật.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 32b17-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 32b17-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Có thể đọc cảnh này như một sự chứng minh: điều Đức Phật nói "đều chân thật" (<span class="han">皆是真實</span>), và chân lý ấy không thuộc riêng một thời. Kinh Pali có cùng ý dưới dạng giản dị hơn: dù Như Lai có xuất hiện hay không, tính chất [duyên khởi](/tra-cuu/duyen-khoi/) vẫn an trụ - "pháp trú, pháp định" (SN 12.20). Phật quá khứ và Phật hiện tại cùng chứng một Pháp. Không nên hiểu tháp báu như vật linh thiêng để cầu xin; trong kinh, tháp xuất hiện **vì Pháp được nói**, không vì lễ vật.
@@ -52,7 +52,7 @@ Có thể đọc cảnh này như một sự chứng minh: điều Đức Phật
 <p class="viet">Đức Phật ngồi trên cao xa, cúi mong Đức Như Lai dùng sức thần thông làm cho bọn chúng con đều được ở trên hư không.</p>
 <p class="viet">Tức thời Đức Thích Ca Mâu Ni Phật dùng sức thần thông tiếp hàng đại chúng đều ở hư không, rồi dùng tiếng lớn mà khắp bảo đó rằng:</p>
 <p class="viet">Ai có thể ở trong cõi Ta Bà này rộng nói kinh Diệu Pháp Liên Hoa nay chính phải lúc. Như Lai không bao lâu sẽ vào Niết bàn, Phật muốn đem kinh Pháp Hoa này phó chúc cho có người.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 33b26-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 33b26-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hình ảnh hai Đức Phật ngồi chung một tòa (<span class="han">二佛並坐</span>) được khắc rất nhiều trong nghệ thuật Phật giáo Trung Hoa, đặc biệt ở các hang đá Bắc Ngụy. Ý nghĩa thường được nêu: quá khứ và hiện tại không tách rời; giác ngộ không có "của tôi" hay "của ngài". Chi tiết Phật Đa Bảo "toàn thân không rã, như vào thiền định" gợi đến trạng thái định sâu - sự an tĩnh không bị thời gian bào mòn.
@@ -115,6 +115,6 @@ Phần kệ cuối phẩm (không trích ở đây) nêu một loạt "việc d�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 見寶塔品, quyển 4, phẩm 11 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_004</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 11 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 見寶塔品, quyển 4, phẩm 11 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 11 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
 - **Đối chiếu:** SN 12.20 (Paccaya), DN 16 (Mahāparinibbāna).

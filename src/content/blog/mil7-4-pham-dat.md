@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Nước khéo được ổn định · Mil 7.4.2 Āpaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, āpo susaṇṭhitamakampitamaluḷitasabhāvaparisuddho; evameva kho, mahārāja, yoginā yogāvacarena kuhanalapananemittakanippesikataṁ apanetvā susaṇṭhitamakampitamaluḷitasabhāvaparisuddhācārena bhavitabbaṁ. Idaṁ, mahārāja, āpassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như nước khéo được ổn định, không bị lay chuyển, không bị khuấy động, được hoàn toàn trong sạch từ bản thể. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên loại trừ sự gạt gẫm, tán phét, gợi ý, lừa bịp, nên khéo được ổn định, không bị lay chuyển, không bị khuấy động, được hoàn toàn trong sạch từ bản thể. Tâu đại vương, điều này là tính chất thứ nhất của nước nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nước lặng thì trong; hành giả bỏ lối sống gạt gẫm, tán phét, gợi ý để giữ mình trong sạch.
@@ -60,7 +60,7 @@ Nước lặng thì trong; hành giả bỏ lối sống gạt gẫm, tán phét
 <div class="kinh"><div class="kinh-head">Lửa thiêu cỏ củi · Mil 7.4.3 Tejaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, tejo tiṇakaṭṭhasākhāpalāsaṁ ḍahati; evameva kho, mahārāja, yoginā yogāvacarena ye te abbhantarā vā bāhirā vā kilesā iṭṭhāniṭṭhārammaṇānubhavanā, sabbe te ñāṇagginā ḍahitabbā. Idaṁ, mahārāja, tejassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như lửa thiêu đốt cỏ, củi, cành, lá. Tâu đại vương, tương tợ y như thế với vị hành giả thiết tha tu tập, những phiền não nào, ở bên trong hoặc bên ngoài, do sự tiếp nhận (của giác quan) ở đối tượng được ưa thích hay không được ưa thích, tất cả các phiền não ấy nên được thiêu đốt bằng ngọn lửa trí tuệ. Tâu đại vương, điều này là tính chất thứ nhất của lửa nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Trí tuệ](/tra-cuu/tue-panna/) như lửa, thiêu đốt phiền não khởi lên qua các căn.
@@ -70,7 +70,7 @@ Nước lặng thì trong; hành giả bỏ lối sống gạt gẫm, tán phét
 <div class="kinh"><div class="kinh-head">Núi không dao động · Mil 7.4.5 Pabbataṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, pabbato acalo akampito asampavedhī; evameva kho, mahārāja, yoginā yogāvacarena sammānane vimānane sakkāre asakkāre garukāre agarukāre yase ayase nindāya pasaṁsāya sukhe dukkhe iṭṭhāniṭṭhesu sabbattha rūpasaddagandharasaphoṭṭhabbadhammesu rajanīyesu na rajjitabbaṁ, dussanīyesu na dussitabbaṁ, muyhanīyesu na muyhitabbaṁ, na kampitabbaṁ na calitabbaṁ, pabbatena viya acalena bhavitabbaṁ. Idaṁ, mahārāja, pabbatassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như núi không bị dao động, không thể bị lay động, không có sự rúng động. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập về việc kính nể (hay) không kính nể, tôn vinh (hay) không tôn vinh, cung kính (hay) không cung kính, có danh tiếng (hay) không có danh tiếng, sự chê trách hay khen ngợi, an lạc hay khổ đau, được ưa thích hay không được ưa thích, trong mọi trường hợp, không nên luyến ái ở các vật gây luyến ái là các sắc-thinh-hương-vị-xúc-pháp, không nên sân ở các vật gây sân, không nên si mê ở các vật gây si mê, không bị lay động, không bị dao động, tợ như núi là không dao động. Tâu đại vương, điều này là tính chất thứ nhất của núi nên được hành trì. Tâu đại vương, điều này cũng đã được đức Thế Tôn, vị Trời vượt trội các vị Trời, nói đến:”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh gần với tám pháp thế gian: được và mất, khen và chê không làm lay động người tu.
@@ -80,7 +80,7 @@ Hình ảnh gần với tám pháp thế gian: được và mất, khen và chê
 <div class="kinh"><div class="kinh-head">Hư không không thể nắm · Mil 7.4.6 Ākāsaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, ākāso sabbaso agayho; evameva kho, mahārāja, yoginā yogāvacarena sabbaso kilesehi agayhena bhavitabbaṁ. Idaṁ, mahārāja, ākāsassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như hư không là hoàn toàn không thể nắm được. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên là hoàn toàn không bị nắm được bởi các phiền não. Tâu đại vương, điều này là tính chất thứ nhất của hư không nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ ngắn nhất mà sâu nhất: tâm không để phiền não bám vào được.
@@ -90,7 +90,7 @@ Ví dụ ngắn nhất mà sâu nhất: tâm không để phiền não bám vào
 <div class="kinh"><div class="kinh-head">Mặt trời làm khô nước · Mil 7.4.8 Sūriyaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, sūriyo sabbaṁ udakaṁ parisoseti; evameva kho, mahārāja, yoginā yogāvacarena sabbakilesā anavasesaṁ parisosetabbā. Idaṁ, mahārāja, sūriyassa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như mặt trời khiến cho tất cả nước khô kiệt. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên làm cho tất cả phiền não khô kiệt, không còn dư sót. Tâu đại vương, điều này là tính chất thứ nhất của mặt trời nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mục tiêu là đoạn tận, không còn dư sót: điều chỉ trọn ở bậc [A-la-hán](/tra-cuu/a-la-han/).
@@ -100,7 +100,7 @@ Mục tiêu là đoạn tận, không còn dư sót: điều chỉ trọn ở b�
 <div class="kinh"><div class="kinh-head">Chuyển Luân Vương thu phục người · Mil 7.4.10 Cakkavattiṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, cakkavattī catūhi saṅgahavatthūhi janaṁ saṅgaṇhāti; evameva kho, mahārāja, yoginā yogāvacarena catassannaṁ parisānaṁ mānasaṁ saṅgahetabbaṁ anuggahetabbaṁ sampahaṁsetabbaṁ. Idaṁ, mahārāja, cakkavattissa paṭhamaṁ aṅgaṁ gahetabbaṁ.</p>
 <p class="viet">“Tâu đại vương, giống như vị Chuyển Luân thu phục người bằng bốn việc thu phục. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập nên thu phục, nên hỗ trợ, nên làm hài lòng tâm của bốn tập thể. Tâu đại vương, điều này là tính chất thứ nhất của vị Chuyển Luân nên được hành trì.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn việc thu phục là [tứ nhiếp pháp](/tra-cuu/tu-nhiep-phap/); hình mẫu [Chuyển Luân Vương](/tra-cuu/chuyen-luan-thanh-vuong/) được dùng cho đời sống trong Tăng chúng.

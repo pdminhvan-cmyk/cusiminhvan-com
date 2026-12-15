@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Tám hành vi · Pts 3.5</div><div class="kinh-body">
 <p class="pali">Cariyāti, aṭṭha cariyāyo— iriyāpathacariyā, āyatanacariyā, saticariyā, samādhicariyā, ñāṇacariyā, maggacariyā, patticariyā, lokatthacariyāti.</p>
 <p class="viet">“Hành vi: Có tám hành vi: hành vi của oai nghi, hành vi của xứ, hành vi của niệm, hành vi của định, hành vi của trí, hành vi của Đạo, hành vi của sự đạt đến, và hành vi vì lợi ích của thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tám mục đi từ thân (oai nghi) đến tâm, rồi đến Đạo, Quả và lòng vị tha.
@@ -58,7 +58,7 @@ Tám mục đi từ thân (oai nghi) đến tâm, rồi đến Đạo, Quả và
 <div class="kinh"><div class="kinh-head">Mỗi hành vi liên quan đến gì · Pts 3.5</div><div class="kinh-body">
 <p class="pali">Saticariyāti catūsu satipaṭṭhānesu.</p>
 <p class="viet">“Hành vi của niệm: liên quan đến bốn sự thiết lập niệm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tương tự: định liên quan bốn thiền, trí liên quan bốn chân lý, Đạo liên quan bốn Thánh Đạo, sự đạt đến liên quan bốn Quả Sa-môn.
@@ -68,7 +68,7 @@ Tương tự: định liên quan bốn thiền, trí liên quan bốn chân lý,
 <div class="kinh"><div class="kinh-head">Lợi ích của thế gian · Pts 3.5</div><div class="kinh-body">
 <p class="pali">Lokatthacariyāti tathāgatesu arahantesu sammāsambuddhesu padese paccekabuddhesu padese sāvakesu.</p>
 <p class="viet">“Hành vi vì lợi ích của thế gian: liên quan đến các đức Như Lai, bậc A-la-hán, đấng Chánh Đẳng Giác, liên quan một phần đến các vị Phật Độc Giác, liên quan một phần đến các vị Thinh Văn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ một phần (<span class="pali">padese</span>) cho thấy chỉ chư Phật làm lợi ích thế gian trọn vẹn. Xem [Độc Giác Phật](/tra-cuu/doc-giac-phat/), [Thanh văn](/tra-cuu/thanh-van/).
@@ -78,7 +78,7 @@ Chữ một phần (<span class="pali">padese</span>) cho thấy chỉ chư Ph�
 <div class="kinh"><div class="kinh-head">Hành vi của ai · Pts 3.5</div><div class="kinh-body">
 <p class="pali">Iriyāpathacariyā ca paṇidhisampannānaṁ. Āyatanacariyā ca indriyesu guttadvārānaṁ. Saticariyā ca appamādavihārīnaṁ. Samādhicariyā ca adhicittamanuyuttānaṁ. Ñāṇacariyā ca buddhisampannānaṁ. Maggacariyā ca sammāpaṭipannānaṁ.</p>
 <p class="viet">“Hành vi của oai nghi là của các vị đã thành tựu ước nguyện. Hành vi của xứ là của các vị có sự hộ trì các căn. Hành vi của niệm là của các vị an trú vào sự không buông lung. Hành vi của định là của các vị gắn bó vào thắng tâm. Hành vi của trí là của các vị đã thành tựu sự giác ngộ. Hành vi của Đạo là của các vị thực hành đúng đắn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), [không phóng dật](/tra-cuu/bat-phong-dat/).
@@ -88,7 +88,7 @@ Xem [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), [không phóng dật](/tra-
 <div class="kinh"><div class="kinh-head">Tám hành vi khác · Pts 3.5</div><div class="kinh-body">
 <p class="pali">Aparāpi aṭṭha cariyāyo. Adhimuccanto saddhāya carati, paggaṇhanto vīriyena carati, upaṭṭhāpento satiyā carati, avikkhepaṁ karonto samādhinā carati, pajānanto paññāya carati, vijānanto viññāṇacariyāya carati, evaṁ paṭipannassa kusalā dhammā āyāpentīti āyatanacariyāya carati, evaṁ paṭipanno visesamadhigacchatīti visesacariyāya carati.</p>
 <p class="viet">“Có tám hành vi khác nữa: Trong khi cương quyết là hành xử với tín, trong khi ra sức là hành xử với tấn, trong khi thiết lập là hành xử với niệm, trong khi hành động không tản mạn là hành xử với định, trong khi là nhận biết là hành xử với tuệ, trong khi nhận thức là hành xử với thức.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai hành vi còn lại của nhóm này là hành vi của xứ (các thiện pháp được thể hiện) và hành vi của sự thù thắng.
@@ -98,7 +98,7 @@ Hai hành vi còn lại của nhóm này là hành vi của xứ (các thiện p
 <div class="kinh"><div class="kinh-head">Hành vi của tám chi đạo · Pts 3.5</div><div class="kinh-body">
 <p class="pali">Aparāpi aṭṭha cariyāyo. Dassanacariyā ca sammādiṭṭhiyā, abhiniropanacariyā ca sammāsaṅkappassa, pariggahacariyā ca sammāvācāya, samuṭṭhānacariyā ca sammākammantassa, vodānacariyā ca sammāājīvassa, paggahacariyā ca sammāvāyāmassa, upaṭṭhānacariyā ca sammāsatiyā, avikkhepacariyā ca sammāsamādhissa.</p>
 <p class="viet">“Có tám hành vi khác nữa: Hành vi nhận thấy của chánh kiến, hành vi gắn chặt (tâm vào cảnh) của chánh tư duy, hành vi gìn giữ của chánh ngữ, hành vi nguồn sanh khởi của chánh nghiệp, hành vi trong sạch của chánh mạng”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách đi tiếp với ra sức (chánh tinh tấn), thiết lập (chánh niệm), không tản mạn (chánh định). Xem [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).

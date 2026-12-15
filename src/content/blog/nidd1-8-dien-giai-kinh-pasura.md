@@ -13,7 +13,7 @@ faq:
   - { q: "Pasūra là ai?", a: "Là một du sĩ thích tranh luận, đi tìm đối thủ để thử tài; kinh dùng hình ảnh dũng sĩ được vua nuôi đi tìm người đấu." }
   - { q: "Tranh luận giữa hội chúng đem lại gì?", a: "Kẻ muốn được khen thì lo lắng trước khi nói; thắng thì kiêu hãnh, mà sự kiêu hãnh ấy là vùng đất tiêu diệt của chính người ấy." }
   - { q: "Vì sao Pasūra không tìm được đối thủ?", a: "Vì bậc đã diệt đạo binh ô nhiễm không còn gì để chiến đấu, không đem quan điểm chống quan điểm." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd8"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Chính ở đây là trong sạch · Nidd 1.8 Pasūrasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Idheva suddhiṁ iti vādayanti, Nāññesu dhammesu visuddhimāhu; Yaṁ nissitā tattha subhaṁ vadānā, Paccekasaccesu puthū niviṭṭhā.</p>
 <p class="viet">"Họ nói rằng: ‘Chính ở đây là trong sạch.’ Họ đã nói sự thanh tịnh không có ở các giáo pháp khác. Điều mà họ nương tựa, họ nói điều ấy là tốt đẹp, Phần đông đã đi theo những chân lý riêng biệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mở đầu: mỗi phái tự cho mình nắm chân lý; đây là cửa ngõ của [tà kiến](/tra-cuu/ta-kien/).
@@ -57,7 +57,7 @@ Câu kệ mở đầu: mỗi phái tự cho mình nắm chân lý; đây là c�
 <div class="kinh"><div class="kinh-head">Chen vào hội chúng · Nidd 1.8 Pasūrasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Te vādakāmā parisaṁ vigayha, Bālaṁ dahantī mithu aññamaññaṁ;</p>
 <p class="viet">"Mong muốn tranh luận, những kẻ ấy sau khi chen vào hội chúng, từng đôi, chúng đánh giá qua lại lẫn nhau là ngu dốt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Những người ham tranh luận gọi nhau là ngu dốt.
@@ -67,7 +67,7 @@ Những người ham tranh luận gọi nhau là ngu dốt.
 <div class="kinh"><div class="kinh-head">Ước muốn lời ca ngợi · Nidd 1.8 Pasūrasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yutto kathāyaṁ parisāya majjhe, Pasaṁsamicchaṁ vinighāti hoti;</p>
 <p class="viet">"Kẻ gắn bó với sự phát biểu ở giữa hội chúng, trong khi ước muốn lời ca ngợi, thì trở nên lo lắng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Muốn được khen thì lo trước khi nói; lo lắng là cái giá của sự ham thắng.
@@ -77,7 +77,7 @@ Muốn được khen thì lo trước khi nói; lo lắng là cái giá của s�
 <div class="kinh"><div class="kinh-head">Kiêu hãnh là vùng đất tiêu diệt · Nidd 1.8 Pasūrasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yā unnatī sāssa vighātabhūmi, Mānātimānaṁ vadate paneso;</p>
 <p class="viet">"Cái nào là sự kiêu hãnh, cái ấy đối với kẻ này là vùng đất tiêu diệt. Hơn nữa, kẻ này nói một cách ngã mạn và ngã mạn thái quá."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thắng cuộc tranh luận nuôi [mạn](/tra-cuu/kieu-man/), mà mạn lại là chỗ người ấy tự hại mình.
@@ -87,7 +87,7 @@ Thắng cuộc tranh luận nuôi [mạn](/tra-cuu/kieu-man/), mà mạn lại l
 <div class="kinh"><div class="kinh-head">Dũng sĩ tìm đối thủ · Nidd 1.8 Pasūrasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sūro yathā rājakhādāya puṭṭho, Abhigajjameti paṭisūramicchaṁ; Yeneva so tena palehi sūra, Pubbeva natthi yadidaṁ yudhāya.</p>
 <p class="viet">"Giống như vị dũng sĩ, được chu cấp với thức ăn của nhà vua, đi đến, la hét, ước muốn có dũng sĩ đối địch, này dũng sĩ, ngươi hãy đi đến nơi kẻ (dũng sĩ đối địch) ấy, quả thật trước đây đã không còn (ô nhiễm) gì để mà chiến đấu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pasūra như dũng sĩ được vua nuôi, la hét tìm người đấu; nhưng ở bậc đã sạch ô nhiễm, không còn gì để đấu.
@@ -97,7 +97,7 @@ Pasūra như dũng sĩ được vua nuôi, la hét tìm người đấu; nhưng 
 <div class="kinh"><div class="kinh-head">Không đem quan điểm chống quan điểm · Nidd 1.8 Pasūrasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Visenikatvā pana ye caranti, Diṭṭhīhi diṭṭhiṁ avirujjhamānā; Tesu tvaṁ kiṁ labhetho pasūra, Yesīdha natthi paramuggahītaṁ.</p>
 <p class="viet">"Hơn nữa, sau khi tiêu diệt đạo binh (ô nhiễm), những vị nào sống không chống đối quan điểm (này) bằng các quan điểm (khác), này Pasūra, ngươi có thể đạt được cái gì ở những vị ấy, ở đây là đối với những vị mà điều được ôm giữ là tối thắng (hoàn toàn)"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ gần cuối: ở những vị không còn ôm giữ điều gì là tối thắng, người thích tranh luận không đạt được gì.

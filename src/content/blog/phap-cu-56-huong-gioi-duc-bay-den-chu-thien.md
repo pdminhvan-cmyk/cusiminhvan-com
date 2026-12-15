@@ -37,12 +37,12 @@ Chính Đế Thích cũng thèm được đặt bát vào tay vị trưởng lã
     <p class="han">華香氣微，不可謂真；<br/>持戒之香，到天殊勝。</p>
     <p class="viet">Ít giá trị hương này,<br/>Hương già-la, chiên-đàn;<br/>Chỉ hương người đức hạnh,<br/>Tối thượng tỏa thiên giới.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Mahākassapattherapiṇḍapātadinnavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākassapattherapiṇḍapātadinnavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b11).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hoa hương khí vi, bất khả vị chân; trì giới chi hương, đáo thiên thù thắng.</em><br/>
 <strong>Nghĩa từ:</strong> 華香 <em>hoa hương</em> = hương của hoa · 氣 <em>khí</em> = hơi, mùi tỏa ra · 微 <em>vi</em> = nhỏ nhoi, mỏng manh · 不可 <em>bất khả</em> = không thể · 謂 <em>vị</em> = gọi là, kể là · 真 <em>chân</em> = (hương) thật, bậc nhất · 持戒 <em>trì giới</em> = giữ gìn giới hạnh · 香 <em>hương</em> = hương thơm · 到天 <em>đáo thiên</em> = bay đến cõi trời · 殊勝 <em>thù thắng</em> = vượt trội, tối thắng.</p>
@@ -72,6 +72,6 @@ Hãy thử đặt tích truyện làm phép thử. Điều gì khiến một v�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hoa.
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp56/en/sujato](https://suttacentral.net/dhp56/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đế Thích cúng dường Đại Ca-diếp" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

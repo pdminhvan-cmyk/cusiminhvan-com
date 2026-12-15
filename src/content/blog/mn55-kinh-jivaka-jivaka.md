@@ -214,5 +214,5 @@ Vì không có bản Hán để so từng câu, phần đối chiếu ở đây 
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn55/vi/minh_chau](https://suttacentral.net/mn55/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Jīvaka*: [suttacentral.net/mn55/en/sujato](https://suttacentral.net/mn55/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn55](https://suttacentral.net/mn55)
-- Chú giải <span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī* (Jīvakasuttavaṇṇanā), bản Thái–Việt: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-55-giai-thich-kinh-jivaka.html) (dùng cho phần Bối cảnh, Giải thích; bài **không** đặt lời Chú giải vào khối trích Chánh tạng).
-- [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản Việt tham chiếu của Chú giải Trung Bộ.
+- Chú giải <span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī* (Jīvakasuttavaṇṇanā), bản Thái–Việt: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-55-giai-thich-kinh-jivaka.html) (dùng cho phần Bối cảnh, Giải thích; bài **không** đặt lời Chú giải vào khối trích Chánh tạng).
+- [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản Việt tham chiếu của Chú giải Trung Bộ.

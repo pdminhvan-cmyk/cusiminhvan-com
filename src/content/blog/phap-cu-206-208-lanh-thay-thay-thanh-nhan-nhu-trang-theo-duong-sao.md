@@ -36,12 +36,12 @@ Các Tỳ-kheo bàn tán về lòng tôn kính lớn lao ấy. Đức Phật d�
     <p class="han">見聖人快，得依附快，<br/>得離愚人，為善獨快。<br/><br/>依賢居快，如親親會，<br/>近仁智者，多聞高遠。</p>
     <p class="viet">Lành thay, thấy thánh nhân,<br/>Sống chung thường hưởng lạc.<br/>Không thấy những người ngu,<br/>Thường thường được an lạc.<br/><br/>Sống chung với người ngu,<br/>Lâu dài bị lo buồn.<br/>Khổ thay gần người ngu,<br/>Như thường sống kẻ thù.<br/>Vui thay, gần người trí,<br/>Như chung sống bà con.<br/><br/>Do vậy:<br/>Bậc hiền sĩ, trí tuệ<br/>Bậc nghe nhiều, trì giới,<br/>Bậc tự chế, Thánh nhân;<br/>Hãy gần gũi, thân cận<br/>Thiện nhân, trí giả ấy,<br/>Như trăng theo đường sao.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Sakkavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sakkavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm An Ninh 安寧品 (T04 no210, T 0567c02–c05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Bản Hán không có ba kệ tách bạch như Pāḷi: câu thứ nhất (見聖人快…) tương ứng Dhp 206; câu thứ hai (依賢居快…) gom ý cuối Dhp 207 ("như gặp bà con") với Dhp 208 ("gần bậc trí, nghe nhiều"). Phần "sống với kẻ ngu như sống với kẻ thù" của Dhp 207 không có câu Hán riêng.</p>
 
@@ -73,6 +73,6 @@ Câu chuyện Đế Thích cho thấy "gần bậc thánh" trông ra sao trong t
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp206/en/sujato](https://suttacentral.net/dhp206/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sakkavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

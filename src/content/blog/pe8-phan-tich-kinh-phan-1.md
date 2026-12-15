@@ -13,7 +13,7 @@ faq:
   - { q: "Lãnh Vực Phân Tích Kinh có trên SuttaCentral không?", a: "Không. Bản Mahāsaṅgīti trên SuttaCentral dừng ở pe8:313 (hết Lãnh Vực Phối Hợp Cách Truyền Đạt). Pāḷi trong bài lấy từ bản BJT in song ngữ trong PDF của Tam Tạng Pāḷi - Việt tập 44." }
   - { q: "Bốn lối thực hành là gì?", a: "Thoải mái với thắng trí mau chóng, thoải mái với thắng trí chậm chạp, khó khăn với thắng trí mau chóng, khó khăn với thắng trí chậm chạp. Theo sách, người có tánh tà kiến buông bỏ dễ dàng, người có tánh tham ái buông bỏ khó khăn; căn nhạy bén thì chứng ngộ mau." }
   - { q: "Mười nhóm bốn được nối với nhau thế nào?", a: "Bốn thực, bốn điều trái khuấy, bốn chấp thủ, bốn gắn bó, bốn trói buộc, bốn lậu hoặc, bốn dòng lũ, bốn mũi tên, bốn chỗ trụ của thức, bốn sự thiên vị. Sách xếp chúng thành bốn \"hướng\", hướng thứ nhất bắt đầu từ đoàn thực và điều trái khuấy \"tịnh ở bất tịnh\"." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi bản BJT in song ngữ trong cùng PDF (SuttaCentral không có Lãnh Vực VIII). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi bản BJT in song ngữ trong cùng PDF (SuttaCentral không có Lãnh Vực VIII). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi BJT in song ngữ trong PDF; SuttaCentral không có Lãnh Vực VIII"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Điểm khởi đầu không được biết · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Pubbākoṭi na paññāyati avijjāya ca bhavataṇhāya ca.</p>
 <p class="viet">"Điểm khởi đầu của vô minh và hữu ái không được nhận biết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Câu mở đầu đặt hai gốc: [vô minh](/tra-cuu/vo-minh/) và ái. Từ hai gốc này chúng sanh chia hai tánh: nghiêng về ái hay nghiêng về kiến.
@@ -56,7 +56,7 @@ Câu mở đầu đặt hai gốc: [vô minh](/tra-cuu/vo-minh/) và ái. Từ h
 <div class="kinh"><div class="kinh-head">Tánh tham ái chấp vào "chúng sanh" · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Tattha taṇhācaritā sattā sattasaññābhiniviṭṭhā anuppādavayadassino.</p>
 <p class="viet">"Ở đấy, các chúng sanh có tánh tham ái bị chấp chặt vào tưởng về chúng sanh, không nhìn thấy sự sanh và diệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Người nặng về ái thì bám vào "người, vật" như có thật; người nặng về kiến thì nhận các uẩn trực tiếp là tự ngã.
@@ -66,7 +66,7 @@ Người nặng về ái thì bám vào "người, vật" như có thật; ngư�
 <div class="kinh"><div class="kinh-head">Lối thực hành thoải mái, mau chóng · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Tattha ye diṭṭhicaritā sattā tikkhindriyā sukhena paṭinissajanti, khippaṃ ca abhisamenti, tena vuccati ‘khippābhiññā sukhā paṭipadā ’ti.</p>
 <p class="viet">"Ở đấy, những chúng sanh có tánh tà kiến, có quyền nhạy bén thì buông bỏ một cách dễ dàng và chứng ngộ mau chóng; vì thế, được gọi là ‘lối thực hành thoải mái với thắng trí mau chóng.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Ba lối còn lại theo cùng cách: tà kiến căn yếu là thoải mái mà chậm; tham ái căn bén là khó khăn mà mau; tham ái căn yếu là khó khăn mà chậm.
@@ -76,7 +76,7 @@ Ba lối còn lại theo cùng cách: tà kiến căn yếu là thoải mái mà
 <div class="kinh"><div class="kinh-head">Không có lối thứ năm · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">apañcamā achaṭṭhā. Ye hi keci nibbutā nibbāyissanti vā imāhi catūhi paṭipadāhi anaññāhi.</p>
 <p class="viet">"Đây là bốn lối thực hành, không có lối thứ năm, không có lối thứ sáu. Bởi vì bất cứ những vị nào đã Niết Bàn hoặc sẽ Niết Bàn bằng bốn lối thực hành này, không phải bằng những cách khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Câu kế gọi tên: "Đây được gọi là phương pháp có tên ‘sự tiêu khiển của các sư tử.’" (sīhavikkīḷita).
@@ -86,7 +86,7 @@ Câu kế gọi tên: "Đây được gọi là phương pháp có tên ‘sự 
 <div class="kinh"><div class="kinh-head">Lậu hoặc thành dòng lũ · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Te cattāro āsavā vepullabhāvaṃ gatā oghā honti, tena vuccanti ‘oghā ’ti.</p>
 <p class="viet">"Bốn lậu hoặc ấy khi đã đi đến sự lớn mạnh thì trở thành dòng lũ, vì thế được gọi là ‘dòng lũ.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Chuỗi ô nhiễm lớn dần: điên đảo sanh chấp thủ, chấp thủ thành trói buộc, trói buộc rỉ ra thành [lậu hoặc](/tra-cuu/lau-hoac/), lậu hoặc lớn thành dòng lũ, dòng lũ ăn sâu thành mũi tên.
@@ -96,7 +96,7 @@ Chuỗi ô nhiễm lớn dần: điên đảo sanh chấp thủ, chấp thủ th
 <div class="kinh"><div class="kinh-head">Bốn chỗ trụ của thức · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Imehi catūhi sallehi pariyādinnaṃ viññāṇaṃ catusu dhammesu tiṭṭhati, rūpe vedanāya saññāya saṅkhāresu.</p>
 <p class="viet">"Bị khống chế bởi bốn mũi tên này, thức tồn tại ở bốn pháp: ở sắc, ở thọ, ở tưởng, ở các hành."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Mũi tên luyến ái khiến thức bám vào sắc, mũi tên sân hận bám vào thọ, si mê bám vào tưởng, tà kiến bám vào các hành.
@@ -106,7 +106,7 @@ Mũi tên luyến ái khiến thức bám vào sắc, mũi tên sân hận bám 
 <div class="kinh"><div class="kinh-head">Nhân của luân hồi · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Iti idaṃ ca kammaṃ ime ca kilesā, ayaṃ saṃsārassa hetu.</p>
 <p class="viet">"Nghiệp này và các ô nhiễm này là như thế, đây là nhân của luân hồi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Kết lại cả chuỗi bất thiện: nghiệp và ô nhiễm là nhân của [luân hồi](/tra-cuu/luan-hoi/).
@@ -116,7 +116,7 @@ Kết lại cả chuỗi bất thiện: nghiệp và ô nhiễm là nhân của 
 <div class="kinh"><div class="kinh-head">Bốn quả là đoạn cuối · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Tassa cattāri sāmaññaphalāni pariyosānaṃ</p>
 <p class="viet">"Bốn quả vị của hạnh Sa-môn là đoạn cuối của nó"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Phía thiện, mười nhóm bốn (lối thực hành, thiền, [niệm xứ](/tra-cuu/tu-niem-xu/), …, [vô lượng tâm](/tra-cuu/tu-vo-luong-tam/)) xếp thành bốn hướng đối nghịch; mỗi hướng kết thúc ở một trong [bốn quả](/tra-cuu/tu-thanh-qua/).

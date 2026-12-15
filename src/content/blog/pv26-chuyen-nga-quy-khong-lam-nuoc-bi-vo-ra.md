@@ -67,7 +67,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Đối với những người đã không làm việc phước thiện, thì không có sự an lạc ở đời này và đời sau; còn đối với những người đã làm việc phước thiện, thì có sự an lạc ở đời này và luôn cả đời sau nữa.</p>
 <p class="viet">Những người có ước muốn được cộng sự với các vị (chư Thiên) ấy cần phải làm nhiều việc thiện, bởi vì những người đã làm việc phước thiện vui sướng ở cõi Trời, có đầy đủ của cải.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Không Làm (Mặt) Nước Bị Vỡ Ra là thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv26/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv26/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv26/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

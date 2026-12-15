@@ -337,4 +337,4 @@ Tôn giả Đại Mục-kiền-liên thuyết như vậy. Ma Ba-tuần nghe xong
 - Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma131/vi/tue_sy](https://suttacentral.net/ma131/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma131](https://suttacentral.net/ma131)
 - Bản Pāḷi tương đương: [MN50 - Kinh Hàng Ma](/blog/mn50-kinh-hang-ma-maratajjaniya/) · [suttacentral.net/mn50](https://suttacentral.net/mn50)
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; phần đối chiếu Chú giải Pāḷi của MN50 chưa đối chiếu ở đây).
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; phần đối chiếu Chú giải Pāḷi của MN50 chưa đối chiếu ở đây).

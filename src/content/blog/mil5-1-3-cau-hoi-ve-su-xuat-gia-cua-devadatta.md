@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bảy người xuất gia cùng lúc · Mil 5.1.3 Devadattapabbajjapañha</div><div class="kinh-body">
 <p class="pali">“Chayime, mahārāja, khattiyakumārā bhaddiyo ca anuruddho ca ānando ca bhagu ca kimilo ca devadatto ca upālikappako sattamo abhisambuddhe satthari sakyakulānandajanane bhagavantaṁ anupabbajantā nikkhamiṁsu, te bhagavā pabbājesī”ti.</p>
 <p class="viet">“Tâu đại vương, sáu vương tử dòng Sát-đế-lỵ này là Bhaddiya, Anuruddha, Ānanda, Bhagu, Kimbila, Devadatta, và người thợ cạo Upāli là thứ bảy. Khi bậc Đạo Sư đã đắc thành Chánh Đẳng Giác, trong việc đem lại nỗi vui mừng cho dòng họ Sakya những vị ấy đã ra đi xuất gia theo đức Thế Tôn. Đức Thế Tôn đã cho những vị ấy xuất gia.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách các vương tử Sakya theo đức Phật: Bhaddiya, [Anuruddha](/tra-cuu/anuruddha/), [Ānanda](/tra-cuu/ananda/), Bhagu, [Kimbila](/tra-cuu/kimbila/), Devadatta và thợ cạo Upāli.
@@ -60,7 +60,7 @@ Danh sách các vương tử Sakya theo đức Phật: Bhaddiya, [Anuruddha](/tr
 <div class="kinh"><div class="kinh-head">Chỉ tỳ khưu mới phá được Tăng · Mil 5.1.3 Devadattapabbajjapañha</div><div class="kinh-body">
 <p class="pali">“Āma, mahārāja, devadattena pabbajitvā saṅgho bhinno, na gihī saṅghaṁ bhindati, na bhikkhunī, na sikkhamānā, na sāmaṇero, na sāmaṇerī saṅghaṁ bhindati, bhikkhu pakatatto samānasaṁvāsako samānasīmāyaṁ ṭhito saṅghaṁ bhindatī”ti.</p>
 <p class="viet">“Không phải người tại gia chia rẽ hội chúng, không phải tỳ khưu ni, không phải vị ni tu tập sự, không phải vị sa di, không phải vị sa di ni chia rẽ hội chúng. Vị tỳ khưu bình thường, cùng chung sự đồng cộng trú, đứng cùng chung ranh giới, chia rẽ hội chúng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phá hòa hợp Tăng là một trong năm nghiệp vô gián. Xem [Tăng già](/tra-cuu/tang-gia/).
@@ -70,7 +70,7 @@ Phá hòa hợp Tăng là một trong năm nghiệp vô gián. Xem [Tăng già](
 <div class="kinh"><div class="kinh-head">Câu hỏi hai đầu · Mil 5.1.3 Devadattapabbajjapañha</div><div class="kinh-body">
 <p class="pali">“Yadi, bhante nāgasena, buddho jānāti ‘devadatto pabbajitvā saṅghaṁ bhindissati, saṅghaṁ bhinditvā kappaṁ niraye paccissatī’ti, tena hi, bhante nāgasena, buddho kāruṇiko anukampako hitesī sabbasattānaṁ ahitaṁ apanetvā hitamupadahatīti yaṁ vacanaṁ, taṁ micchā. Yadi taṁ ajānitvā pabbājesi, tena hi buddho asabbaññūti, ayampi ubhato koṭiko pañho tavānuppatto, vijaṭehi etaṁ mahājaṭaṁ, bhinda parāpavādaṁ, anāgate addhāne tayā sadisā buddhimanto bhikkhū dullabhā bhavissanti, ettha tava balaṁ pakāsehī”ti.</p>
 <p class="viet">“Nếu Ngài không biết điều ấy rồi đã cho xuất gia, như thế thì đức Phật là không Toàn Tri.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi đặt lòng bi và trí toàn tri vào thế đối chọi.
@@ -80,7 +80,7 @@ Câu hỏi đặt lòng bi và trí toàn tri vào thế đối chọi.
 <div class="kinh"><div class="kinh-head">Khổ trở thành có giới hạn · Mil 5.1.3 Devadattapabbajjapañha</div><div class="kinh-body">
 <p class="pali">“Kāruṇiko, mahārāja, bhagavā sabbaññū ca, kāruññena, mahārāja, bhagavā sabbaññutañāṇena devadattassa gatiṁ olokento addasa devadattaṁ āpāyikaṁ kammaṁ āyūhitvā anekāni kappakoṭisatasahassāni nirayena nirayaṁ vinipātena vinipātaṁ gacchantaṁ, taṁ bhagavā sabbaññutañāṇena jānitvā imassa apariyantakataṁ kammaṁ mama sāsane pabbajitassa pariyantakataṁ bhavissati, purimaṁ upādāya pariyantakataṁ dukkhaṁ bhavissati, apabbajitopi ayaṁ moghapuriso kappaṭṭhiyameva kammaṁ āyūhissatīti kāruññena devadattaṁ pabbājesī”ti.</p>
 <p class="viet">“Đức Thế Tôn, sau khi biết được điều ấy bằng trí Toàn Tri rằng: ‘Nghiệp đã được làm không có giới hạn của người này, nếu được xuất gia trong Giáo Pháp của Ta, sẽ trở thành có giới hạn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ý chính của câu trả lời: Phật không tạo ra khổ cho Devadatta mà rút ngắn nó. Xem [bi](/tra-cuu/bi-karuna/).
@@ -90,7 +90,7 @@ Câu hỏi đặt lòng bi và trí toàn tri vào thế đối chọi.
 <div class="kinh"><div class="kinh-head">Người xin tha cho tử tù · Mil 5.1.3 Devadattapabbajjapañha</div><div class="kinh-body">
 <p class="pali">“Attano katena so, bhante, coro dukkhavedanaṁ vedayati, jīvitadāyako pana puriso na kiñci apuññaṁ āpajjeyyā”ti.</p>
 <p class="viet">“Thưa ngài, kẻ trộm ấy cảm nhận cảm thọ khổ đau do việc đã làm của mình. Còn người đàn ông, là người ban cho mạng sống, không tạo ra điều vô phước nào cả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kẻ trộm được tha chết nhưng chịu chặt tay chân; người xin tha không tạo tội. Khổ của Devadatta là do việc chính ông làm.
@@ -100,7 +100,7 @@ Kẻ trộm được tha chết nhưng chịu chặt tay chân; người xin tha
 <div class="kinh"><div class="kinh-head">Thành Độc Giác Phật · Mil 5.1.3 Devadattapabbajjapañha</div><div class="kinh-body">
 <p class="pali">Devadatto, mahārāja, cha koṭṭhāse kate kappe atikkante paṭhamakoṭṭhāse saṅghaṁ bhindi, pañca koṭṭhāse niraye paccitvā tato muccitvā aṭṭhissaro nāma paccekabuddho bhavissati.</p>
 <p class="viet">“Tâu đại vương, trong kiếp (trái đất) gồm sáu giai đoạn, thì Devadatta đã chia rẽ hội chúng khi giai đoạn thứ nhất đã trôi qua, sau khi bị nung nấu trong năm giai đoạn còn lại rồi từ đó sẽ được giải thoát, và sẽ trở thành vị Độc Giác Phật tên Aṭṭhissara.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trước khi chết, Devadatta quy y đức Phật. Đây là chi tiết riêng của Milinda Vấn Đạo. Xem [Độc Giác Phật](/tra-cuu/doc-giac-phat/), [kiếp](/tra-cuu/kiep/).
@@ -110,7 +110,7 @@ Trước khi chết, Devadatta quy y đức Phật. Đây là chi tiết riêng 
 <div class="kinh"><div class="kinh-head">Thầy thuốc có tâm tốt · Mil 5.1.3 Devadattapabbajjapañha</div><div class="kinh-body">
 <p class="pali">“Hitacitto, bhante, sotthikāmo bhisakko sallakatto tāni kiriyāni karoti, kiṁ so tatonidānaṁ apuññaṁ āpajjeyya, saggagāmī so, bhante, bhisakko sallakatto”ti.</p>
 <p class="viet">“Thưa ngài, người thầy thuốc phẫu thuật có tâm tốt, có lòng mong mỏi điều tốt lành, nên mới làm những hành động ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thầy thuốc mổ vết thương làm người bệnh đau nhưng vì muốn lành. Ví dụ người rút gai khép lại lời đáp.

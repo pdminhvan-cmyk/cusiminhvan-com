@@ -75,7 +75,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Những người nào dâng cúng vật thí xác định dành cho Hội Chúng, sự bố thí của những người ấy là đã khéo được dâng cúng, khéo được hiến dâng, khéo được hiến cúng. Sự cúng dường ấy, đã đi đến Hội Chúng, đã được tạo lập, có quả báo lớn lao, đã được các đấng Hiểu Biết Thế Gian khen ngợi.</p>
 <p class="viet">Những người nào đi lang thang ở thế gian với niềm vui đã được sanh khởi trong khi nhớ lại sự hiến cúng như thế ấy, (những người ấy) sau khi loại bỏ bợn nhơ của sự bỏn xẻn luôn cả gốc rễ, không bị quở trách, và đi đến địa vị cõi Trời.”</p>
 <p class="viet">Thiên Cung Trú Xá.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv44/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv44/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv44/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv44/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv44/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv44/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

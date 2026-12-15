@@ -56,7 +56,7 @@ Cùng với Snp 4.4 và 4.5, đây là nhóm kinh tám kệ bàn về chấp ki�
 <p class="viet">790. Quả thật, đối với vị đã rũ sạch thì không có quan điểm được xếp đặt liên quan đến hữu và phi hữu ở bất cứ đâu ở thế gian. Vị đã rũ sạch sau khi dứt bỏ xảo quyệt và ngã mạn, thì bởi điều gì mà vị ấy có thể đi (tái sanh) khi vị ấy không có sự vướng bận?</p>
 <p class="viet">791. Quả thật, người vướng bận tiếp cận sự tranh luận về các pháp. Với điều gì, bằng cách nào có thể nói về người không vướng bận? Bởi vì điều được nắm lấy và được rời bỏ là không có đối với vị ấy; vị ấy đã rũ bỏ mọi tà kiến ở ngay tại nơi đây.</p>
 <p class="viet">Dứt Kinh Nhóm Tám về Xấu Xa.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#03" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.3/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -72,7 +72,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Nếu tâm của ngươi chạy theo các dục và các hữu, ngươi hãy tức thời khống chế bằng niệm, tựa như khống chế con thú hư ăn phá cây trồng.”</p>
 <p class="viet">Đại đức trưởng lão Brahmadatta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Brahmadatta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu là câu hỏi tu từ: với vị không còn giận, đã thuần phục, sống bình lặng, giải thoát nhờ chánh trí, an tịnh như thế, thì [sân](/tra-cuu/san/) từ đâu ra? Ý này gần [Pháp Cú 96](/blog/phap-cu-96-y-loi-nghiep-an-tinh-nho-chanh-tri/).

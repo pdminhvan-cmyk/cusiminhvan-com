@@ -35,12 +35,12 @@ Nghe xong, Đức Phật xác nhận điều cốt lõi mà chư Tăng chưa th�
     <p class="han">譬如厚石，風不能移，<br/>智者意重，毀譽不傾。</p>
     <p class="viet">Như tảng đá kiên cố,<br/>Không gió nào lay động,<br/>Cũng vậy, giữa khen chê,<br/>Người trí không giao động.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Lakuṇḍakabhaddiyattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Lakuṇḍakabhaddiyattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a10).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thí như hậu thạch, phong bất năng di; trí giả ý trọng, hủy dự bất khuynh.</em><br/>
 <strong>Nghĩa từ:</strong> 譬如 <em>thí như</em> = ví như · 厚石 <em>hậu thạch</em> = tảng đá dày, đặc ruột · 風 <em>phong</em> = gió · 不能移 <em>bất năng di</em> = không thể lay chuyển · 智者 <em>trí giả</em> = người trí · 意重 <em>ý trọng</em> = tâm ý vững nặng, kiên định · 毀 <em>hủy</em> = chê bai, phỉ báng · 譽 <em>dự</em> = khen ngợi · 不傾 <em>bất khuynh</em> = không nghiêng ngả.</p>
@@ -70,6 +70,6 @@ Tích truyện làm rõ nền tảng của sự bất động ấy. Tôn giả B
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hiền Trí (Paṇḍitavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp81/en/sujato](https://suttacentral.net/dhp81/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đại đức Bhaddiya lùn" (Lakuṇḍakabhaddiyattheravatthu); bản Việt tại kinhphapcu.vn / "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đại đức Bhaddiya lùn" (Lakuṇḍakabhaddiyattheravatthu); bản Việt / "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

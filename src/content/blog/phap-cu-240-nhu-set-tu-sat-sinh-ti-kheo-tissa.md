@@ -36,12 +36,12 @@ Tấm y may xong rất đẹp. Tissa rất thích và định ngày mai sẽ đ�
     <p class="han">惡生於心，還自壞形，<br/>如鐵生垢，反食其身。</p>
     <p class="viet">Như sét từ sắt sinh,<br/>Sắt sinh lại ăn sắt,<br/>Cũng vậy, quá lợi dưỡng,<br/>Tự nghiệp dẫn cõi ác.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Tissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Trần Cấu 塵垢品 (T04 no210, T 0568b21-22).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ác sinh ư tâm, hoàn tự hoại hình, như thiết sinh cấu, phản thực kỳ thân.</em><br/>
 <strong>Nghĩa từ:</strong> 惡 <em>ác</em> = điều xấu · 生於心 <em>sinh ư tâm</em> = sinh ra từ tâm · 還 <em>hoàn</em> = trở lại · 壞形 <em>hoại hình</em> = hủy hoại thân · 鐵 <em>thiết</em> = sắt · 垢 <em>cấu</em> = gỉ, vết nhơ · 反食 <em>phản thực</em> = quay lại ăn mòn</p>
@@ -73,6 +73,6 @@ Với người đọc hôm nay, câu hỏi bài kệ đặt ra không phải "m�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế.
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp240/en/sujato](https://suttacentral.net/dhp240/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tissattheravatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tissattheravatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một đóa sen trắng vươn cao trên đống rá
 faq:
   - { q: "Vì sao vị tỳ khưu trong Ja 392 bị gọi là \"kẻ trộm hương thơm\"?", a: "Vì hít hương hoa sen chưa được cho. Theo kệ, với người không ô nhiễm, thường tầm cầu thanh tịnh, lỗi nhỏ như đầu sợi lông cũng được xem như đám mây đen lớn; SuttaCentral ghi kệ này song song Thag 14.1, Thag 17.2 và SN 9.14." }
   - { q: "Theo Ja 393, ai là \"người ăn vật thực còn thừa\"?", a: "Là người cho Bà-la-môn, Sa-môn và người ăn xin trước, rồi mới ăn phần còn lại; không phải người ăn đồ bỏ lại của thú dữ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja391 đến ja395). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja391 đến ja395). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja391 đến ja395 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Phẩm Vua Senaka (<span class="pali">Senakavagga</span>), phẩm cuối của Nhóm Sáu Kệ Ngôn, gồm Ja 391-395 (phần đầu: [Ja 386-390, Phẩm Vua Senaka](/blog/ja386-390-pham-vua-senaka/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 956-987 ở phần 32-06; trang nguồn kết bằng "Nhóm Sáu Kệ Ngôn được chấm dứt". Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-14](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Vua Senaka trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Vua Senaka](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Vua Senaka
 
@@ -51,7 +51,7 @@ Dưới đây là đủ ba mươi hai bài kệ của Ja 391-395 (7 + 7 + 6 + 6 
 <p class="viet">(960) "May mắn quả thật đã sanh khởi đến trẫm hôm nay, là việc chúng tôi đã nhìn thấy vị Thiên Chủ, chúa của các Thiên thần. Và thưa Sakka, hôm nay sau khi nhìn thấy vị tỳ khưu của ngài, trẫm sẽ làm các việc phước thiện không phải là ít."</p>
 <p class="viet">(961) "Quả thật, đúng vậy, nên thân cận các bậc có trí tuệ, các bậc đa văn, là những vị có những suy nghĩ bao quát. Và tâu bệ hạ, sau khi nhìn thấy vị tỳ khưu của ta, bệ hạ hãy làm các việc phước thiện không phải là ít."</p>
 <p class="viet">(962) "Thưa vị Chúa của chư Thiên, sau khi lắng nghe những lời khéo nói, trẫm sẽ không có sự giận dữ, thường xuyên có tâm tịnh tín, sau khi đáp ứng sự yêu cầu của tất cả những người khách lạ, trẫm sẽ dẹp bỏ sự ngã mạn, và sẽ chí thành đảnh lễ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja391/pli/ms" target="_blank" rel="noopener">ja391:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja391/pli/ms" target="_blank" rel="noopener">ja391:1.1-7.4</a></span>
 </div></div>
 
 Nhà vua thấy một vị có vóc dáng cao cả lại lễ bái vị tỳ khưu xấu xí, bèn hỏi. Vị ấy xưng là Thiên chủ Sakka và nói: người lễ bái vị tỳ khưu có giới thì đời này được khen, chết sanh cõi trời. Vua hứa sẽ bỏ giận dữ, bỏ ngã mạn, làm nhiều phước thiện.
@@ -67,7 +67,7 @@ Nhà vua thấy một vị có vóc dáng cao cả lại lễ bái vị tỳ kh�
 <p class="viet">(967) "Đối với người không có ô nhiễm, thường xuyên tầm cầu sự thanh tịnh, thì việc xấu xa bằng đầu cọng lông được xem như là đám mây đen lớn."</p>
 <p class="viet">(968) "Thật vậy, này Dạ-xoa, ngài hiểu biết về tôi, vậy xin ngài hãy thương xót đến tôi. Thêm nữa, này Dạ-xoa, khi nào ngài nhìn thấy việc như thế này, xin ngài hãy lên tiếng."</p>
 <p class="viet">(969) "Chúng tôi không sống gần ông, và cũng không phải là người làm thuê cho ông. Này tỳ khưu, chính ông nên biết lối nào có thể đi đến chốn an vui."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja392/pli/ms" target="_blank" rel="noopener">ja392:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja392/pli/ms" target="_blank" rel="noopener">ja392:1.1-7.4</a></span>
 </div></div>
 
 Vị tỳ khưu hít hương hoa sen bị Dạ-xoa gọi là kẻ trộm hương. Vị ấy hỏi sao người đào củ, bẻ hoa thì không bị nói. Dạ-xoa đáp: kẻ dẫy đầy tội lỗi thì không cần nói; với người không ô nhiễm, tầm cầu thanh tịnh, lỗi nhỏ bằng đầu sợi lông cũng như đám mây đen lớn. Kệ cuối: chính ông phải tự biết lối đến chốn an vui.
@@ -82,7 +82,7 @@ Vị tỳ khưu hít hương hoa sen bị Dạ-xoa gọi là kẻ trộm hương
 <p class="viet">(973) "Là những người đã xuất gia bảy năm, ở giữa rừng, có để chỏm tóc, đang nuôi sống chỉ bằng vật thực còn thừa, nếu chúng tôi đáng bị chê trách đối với ngài, vậy thì đối với ngài, những ai đáng được khen ngợi?"</p>
 <p class="viet">(974) "Các người ăn vật còn sót lại của các con sư tử, của các con hổ, và của các loài thú dữ, trong khi nuôi sống chỉ bằng thức ăn bị bỏ đi, các người tưởng rằng mình là những người ăn vật thực còn thừa."</p>
 <p class="viet">(975) "Những người nào sau khi cho đến vị Bà-la-môn, đến vị Sa-môn, và đến người ăn xin khác rồi ăn phần còn lại, những người ấy là những người ăn vật thực còn thừa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja393/pli/ms" target="_blank" rel="noopener">ja393:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja393/pli/ms" target="_blank" rel="noopener">ja393:1.1-6.4</a></span>
 </div></div>
 
 Con két khen "người ăn vật thực còn thừa" và các vị xuất gia tưởng được khen. Két giải thích: các ông chỉ ăn đồ bỏ lại của sư tử, hổ; người ăn vật thực còn thừa thật sự là người cho Bà-la-môn, Sa-môn và người xin trước, rồi mới ăn phần còn lại.
@@ -97,7 +97,7 @@ Con két khen "người ăn vật thực còn thừa" và các vị xuất gia t
 <p class="viet">(979) "Này chim cút, ngươi ăn cỏ và các hạt giống thô cứng, có ít chất béo, vậy thì vì lý do gì ngươi lại mập bự?"</p>
 <p class="viet">(980) "Do ít ham muốn, d0 ít suy nghĩ, và do việc không phải đi xa, trong khi nuôi sống với bất cứ vật gì đã kiếm được, thưa cậu quạ, vì thế, tôi mập bự."</p>
 <p class="viet">(981) "Bởi vì đối với người có ít ham muốn và có sự an lạc do ít suy nghĩ, đối với người có sự chừng mực đã khéo được duy trì, sinh kế của người ấy là dễ dàng đạt được."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja394/pli/ms" target="_blank" rel="noopener">ja394:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja394/pli/ms" target="_blank" rel="noopener">ja394:1.1-6.4</a></span>
 </div></div>
 
 Chim cút hỏi quạ ăn bơ dầu sao lại gầy; quạ đáp sống giữa kẻ thù, tâm luôn hoảng hốt. Quạ hỏi cút ăn cỏ hạt sao mập; cút đáp: do ít ham muốn, ít suy nghĩ, không đi xa, sống với cái gì kiếm được. Kệ cuối: người ít ham muốn, có chừng mực thì sinh kế dễ dàng.
@@ -112,7 +112,7 @@ Chim cút hỏi quạ ăn bơ dầu sao lại gầy; quạ đáp sống giữa k
 <p class="viet">(985) "Ngọc ma-ni được đeo ở cổ của những người thanh lịch. Ta học theo bọn họ. Bạn chớ nghĩ rằng việc đã làm là việc đùa giỡn."</p>
 <p class="viet">(986) "Nếu bạn cũng thích chòm râu khéo tỉa này, này bạn, ta sẽ bảo làm cho bạn, và ta cũng sẽ cho bạn ngọc ma-ni nữa."</p>
 <p class="viet">(987) "Chính bạn mới phù hợp với ngọc ma-ni và với chòm râu khéo tỉa. Sau khi trình bày với bạn thì ta ra đi. Ta ưa thích việc không nhìn thấy bạn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja395/pli/ms" target="_blank" rel="noopener">ja395:1.1-6.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja395/pli/ms" target="_blank" rel="noopener">ja395:1.1-6.4</a></span>
 </div></div>
 
 Một con chim khen bạn mang ngọc ma-ni, râu tỉa đẹp; bạn khoe đã học theo người thanh lịch và mời làm cho giống. Kệ cuối là lời từ chối: chỉ bạn mới hợp với ngọc và râu ấy; ta ra đi, ta ưa không nhìn thấy bạn.

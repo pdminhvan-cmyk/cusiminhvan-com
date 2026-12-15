@@ -36,12 +36,12 @@ Hôm sau họ thỉnh thầy thuyết pháp. Thầy ngồi lên ghế, phe phẩ
     <p class="han">不誦為言垢、不勤為家垢、<br/>不嚴為色垢、放逸為事垢、</p>
     <p class="viet">Không tụng làm nhớp kinh,<br/>Không đứng dậy, bẩn nhà,<br/>Biếng nhác làm nhơ sắc,<br/>Phóng dật uế người canh.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Lāḷudāyīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Lāḷudāyīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Trần Cấu 塵垢品 (T04 no210, T 0568b23-24).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất tụng vi ngôn cấu, bất cần vi gia cấu, bất nghiêm vi sắc cấu, phóng dật vi sự cấu.</em><br/>
 <strong>Nghĩa từ:</strong> 不誦 <em>bất tụng</em> = không tụng đọc · 言垢 <em>ngôn cấu</em> = vết nhơ của lời (kinh) · 不勤 <em>bất cần</em> = không siêng năng · 家垢 <em>gia cấu</em> = vết nhơ của nhà · 不嚴 <em>bất nghiêm</em> = không chăm chút · 色垢 <em>sắc cấu</em> = vết nhơ của dung sắc · 放逸 <em>phóng dật</em> = buông lung</p>
@@ -73,6 +73,6 @@ Với người đọc hôm nay, bài kệ là lời nhắc thực tế: những 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế.
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp241/en/sujato](https://suttacentral.net/dhp241/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Lāḷudāyīvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Lāḷudāyīvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

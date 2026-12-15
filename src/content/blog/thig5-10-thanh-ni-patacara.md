@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Paṭācārā therī"</span> ([thig5.10/pl
 <p class="viet">Sau khi xem xét chỗ nằm, tôi đã ngồi xuống chiếc giường nhỏ. Sau đó, tôi cầm lấy cây kim khều cái tim đèn. Sự giải thoát của tâm đã xảy ra, tựa như sự lụi tàn của cây đèn.”</p>
 <p class="viet">Trưởng lão ni Paṭācārā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Paṭācārā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.10/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.10/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.10/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

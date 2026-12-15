@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bốn đạo lộ · Pts 2.1</div><div class="kinh-body">
 <p class="pali">“Yo hi koci, āvuso, bhikkhu vā bhikkhunī vā mama santike arahattappattaṁ byākaroti, sabbaso catūhi maggehi etesaṁ vā aññatarena. Katamehi catūhi?</p>
 <p class="viet">“Này các đại đức, bất cứ vị tỳ khưu hoặc tỳ khưu ni nào tuyên bố về phẩm vị A-la-hán ở sự hiện diện của tôi, tất cả đều do bốn đạo lộ hoặc do một đạo lộ nào đó của bốn đạo lộ này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời Tôn giả Ānanda; Pāḷi gọi là bốn đạo (<span class="pali">catūhi maggehi</span>).
@@ -58,7 +58,7 @@ Lời Tôn giả Ānanda; Pāḷi gọi là bốn đạo (<span class="pali">cat
 <div class="kinh"><div class="kinh-head">Chỉ trước, quán sau · Pts 2.1</div><div class="kinh-body">
 <p class="pali">Idhāvuso, bhikkhu samathapubbaṅgamaṁ vipassanaṁ bhāveti. Tassa samathapubbaṅgamaṁ vipassanaṁ bhāvayato maggo sañjāyati.</p>
 <p class="viet">“Này các đại đức, ở đây vị tỳ khưu tu tập minh sát có chỉ tịnh đi trước. Trong khi vị ấy tu tập minh sát có chỉ tịnh đi trước, đạo lộ được hình thành (cho vị ấy).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đạo lộ thứ nhất: lấy định làm nền rồi quán.
@@ -68,7 +68,7 @@ Lời Tôn giả Ānanda; Pāḷi gọi là bốn đạo (<span class="pali">cat
 <div class="kinh"><div class="kinh-head">Kết hợp chung · Pts 2.1</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, āvuso, bhikkhu samathavipassanaṁ yuganaddhaṁ bhāveti.</p>
 <p class="viet">“Này các đại đức, còn có điều khác nữa là vị tỳ khưu tu tập chỉ tịnh và minh sát kết hợp chung.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đạo lộ thứ ba, tên của cả chuyên luận.
@@ -78,7 +78,7 @@ Lời Tôn giả Ānanda; Pāḷi gọi là bốn đạo (<span class="pali">cat
 <div class="kinh"><div class="kinh-head">Phóng dật về pháp · Pts 2.1</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, āvuso, bhikkhuno dhammuddhaccaviggahitaṁ mānasaṁ hoti; hoti so, āvuso, samayo yaṁ taṁ cittaṁ ajjhattameva santiṭṭhati sannisīdati ekodi hoti samādhiyati. Tassa maggo sañjāyati.</p>
 <p class="viet">“Này các đại đức, còn có điều khác nữa là (trường hợp) tâm của vị tỳ khưu bị khuấy động bởi sự phóng dật đối với các pháp. Này các đại đức, lúc tâm ấy trụ lại, tập trung lại, được chuyên nhất, được định ở chính nội phần, lúc ấy là thời điểm; đạo lộ được hình thành cho vị ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [trạo cử](/tra-cuu/trao-cu/).
@@ -88,7 +88,7 @@ Xem [trạo cử](/tra-cuu/trao-cu/).
 <div class="kinh"><div class="kinh-head">Luận giải đạo lộ thứ nhất · Pts 2.1</div><div class="kinh-body">
 <p class="pali">Nekkhammavasena cittassa ekaggatā avikkhepo samādhi. Tattha jāte dhamme aniccato anupassanaṭṭhena vipassanā, dukkhato anupassanaṭṭhena vipassanā, anattato anupassanaṭṭhena vipassanā. Iti paṭhamaṁ samatho, pacchā vipassanā.</p>
 <p class="viet">“Do tác động của sự thoát ly, trạng thái chuyên nhất không tán loạn của tâm là định. Về các pháp đã được sanh lên trong trường hợp ấy, theo ý nghĩa của sự quán xét là vô thường là minh sát, theo ý nghĩa của sự quán xét là khổ não là minh sát, theo ý nghĩa của sự quán xét là vô ngã là minh sát. Như thế là chỉ tịnh trước, minh sát sau.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định trước, rồi quán chính các pháp sanh lên trong định ấy là vô thường, khổ, vô ngã. Xem [tam pháp ấn](/tra-cuu/tam-phap-an/).
@@ -98,7 +98,7 @@ Xem [trạo cử](/tra-cuu/trao-cu/).
 <div class="kinh"><div class="kinh-head">Mười sáu biểu hiện · Pts 2.1</div><div class="kinh-body">
 <p class="pali">Soḷasahi ākārehi samathavipassanaṁ yuganaddhaṁ bhāveti. Ārammaṇaṭṭhena gocaraṭṭhena pahānaṭṭhena pariccāgaṭṭhena vuṭṭhānaṭṭhena vivaṭṭanaṭṭhena santaṭṭhena paṇītaṭṭhena vimuttaṭṭhena anāsavaṭṭhena taraṇaṭṭhena animittaṭṭhena appaṇihitaṭṭhena suññataṭṭhena ekarasaṭṭhena anativattanaṭṭhena yuganaddhaṭṭhena.</p>
 <p class="viet">“Tu tập chỉ tịnh và minh sát kết hợp chung theo 16 biểu hiện: theo ý nghĩa đối tượng, theo ý nghĩa hành xứ, theo ý nghĩa dứt bỏ, theo ý nghĩa buông bỏ”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ở mỗi biểu hiện, định lấy sự diệt tận làm hành xứ, còn minh sát dứt bỏ vô minh: hai bên cùng một đối tượng.
@@ -108,7 +108,7 @@ Xem [trạo cử](/tra-cuu/trao-cu/).
 <div class="kinh"><div class="kinh-head">Ánh sáng là pháp · Pts 2.1</div><div class="kinh-body">
 <p class="pali">Aniccato manasikaroto obhāso uppajjati, obhāso dhammoti obhāsaṁ āvajjati, tato vikkhepo uddhaccaṁ.</p>
 <p class="viet">“Đối với vị đang tác ý vô thường, có ánh sáng sanh lên. (Hành giả) hướng tâm đến ánh sáng rằng: ‘Ánh sáng là pháp;’ sự tản mạn do việc ấy là phóng dật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ánh sáng, trí, hỷ, tịnh, lạc... sanh lên khi quán là dấu hiệu tốt, nhưng bám vào chúng thì thành chướng ngại.
@@ -118,7 +118,7 @@ Xem [trạo cử](/tra-cuu/trao-cu/).
 <div class="kinh"><div class="kinh-head">Kệ: mười trường hợp · Pts 2.1</div><div class="kinh-body">
 <p class="pali">Imāni dasa ṭhānāni, paññā yassa pariccitā; Dhammuddhaccakusalo hoti, na ca sammoha gacchati.</p>
 <p class="viet">“(3) Vị nào huân tập tuệ về mười trường hợp này / biết phóng dật do pháp không sa vào lầm lẫn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người khéo biết mười trường hợp ấy không bị lầm khi chúng sanh lên.

@@ -197,5 +197,5 @@ Những điều cao hơn là các quả Thánh: dứt ba kiết sử thành bậ
 
 ## Nguồn tham khảo
 
-- **Pāli DN 6:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn6/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn6</a>.
-- **Bản Việt DN 6:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn6/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn6/vi/minh_chau</a>.
+- **Pāli DN 6:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn6/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 6:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn6/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

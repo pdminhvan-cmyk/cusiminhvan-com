@@ -38,12 +38,12 @@ Bình minh ngày thứ tám, đứa bé được đặt trước Thế Tôn đ�
     <p class="han">能善行禮節，常敬長老者，<br/>四福自然增，色力壽而安。</p>
     <p class="viet">Thường tôn trọng, kính lễ<br/>Bậc kỳ lão trưởng thượng,<br/>Bốn pháp được tăng trưởng :<br/>Thọ, sắc, lạc, sức mạnh.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Āyuvaḍḍhanakumāravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Āyuvaḍḍhanakumāravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Thiên 述千品 (T04 no210, T 0564c05, SC Verse 275).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Năng thiện hành lễ tiết, thường kính trưởng lão giả; tứ phúc tự nhiên tăng, sắc lực thọ nhi an.</em><br/>
 <strong>Nghĩa từ:</strong> 能 <em>năng</em> = hay, biết · 善 <em>thiện</em> = khéo, tốt · 禮節 <em>lễ tiết</em> = lễ nghĩa, phép kính lễ · 常敬 <em>thường kính</em> = luôn tôn kính · 長老 <em>trưởng lão</em> = bậc lớn tuổi, trưởng thượng · 四福 <em>tứ phúc</em> = bốn phước (bốn pháp) · 自然增 <em>tự nhiên tăng</em> = tự nhiên tăng thêm · 色 <em>sắc</em> = sắc đẹp · 力 <em>lực</em> = sức mạnh · 壽 <em>thọ</em> = tuổi thọ · 安 <em>an</em> = an ổn, an lạc.</p>
@@ -74,6 +74,6 @@ Tích truyện là phép thử cho điều đó. Đứa bé Āyuvaḍḍhana tho
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngàn (Sahassavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp109/en/sujato](https://suttacentral.net/dhp109/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Chàng trai tăng tuổi thọ" Āyuvaḍḍhana (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

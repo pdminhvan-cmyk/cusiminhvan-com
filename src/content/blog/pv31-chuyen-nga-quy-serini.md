@@ -62,7 +62,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Và sau khi ban phát vật thí, mẹ tôi hãy chỉ định sự cúng dường là dành cho tôi. Khi ấy, tôi sẽ được hạnh phúc, có sự thành tựu tất cả các dục.”</p>
 <p class="viet">Chính vì thế, bà ấy đã ban phát vật thí, và sau khi ban phát đã chỉ định sự cúng dường là dành cho cô ấy. Và nữ ngạ quỷ đã được hạnh phúc, có thân xác, có dáng vẻ dễ mến.</p>
 <p class="viet">Chuyện Ngạ Quỷ Seriṇī là thứ sáu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv31/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv31/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv31/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv31/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv31/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv31/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

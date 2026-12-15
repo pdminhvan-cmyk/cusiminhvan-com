@@ -266,6 +266,6 @@ Năm pháp thật mà Ngài nêu dựng theo trục quen thuộc **giới – đ
 - Pāḷi: [MN 77 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn77/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [SuttaCentral](https://suttacentral.net/mn77/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn77/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Hán tạng song tạng — [MA207 - Kinh Tiễn Mao](/blog/ma207-kinh-tien-mao-tien-mao-kinh/); nguyên văn: [MA 207 — SuttaCentral](https://suttacentral.net/ma207/lzh/taisho)
 - Trang kinh: [MN 77 — SuttaCentral](https://suttacentral.net/mn77)

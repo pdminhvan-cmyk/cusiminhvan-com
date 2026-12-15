@@ -13,7 +13,7 @@ faq:
   - { q: "Bậc hiền trí đối với lời nói xấu thế nào?", a: "Có người nói xấu vì tâm ác, có người vì tin là thật. Bậc hiền trí không tiếp cận lời nói xấu đã khởi lên, nên không có bợn nhơ ở đâu cả." }
   - { q: "Vì sao không nên tự khoe giới hạnh?", a: "Người không được hỏi mà nói về giới và phận sự của mình, các bậc thiện xảo nói người ấy không có Thánh pháp." }
   - { q: "Người không vướng bận khác gì người vướng bận?", a: "Người vướng bận lao vào tranh luận về các pháp. Người không vướng bận không còn gì để nắm hay bỏ, đã rũ mọi tà kiến." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd3"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời nói xấu · Nidd 1.3 Duṭṭhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Vadanti ve duṭṭhamanāpi eke, Athopi ve saccamanā vadanti; Vādañca jātaṁ muni no upeti, Tasmā munī natthi khilo kuhiñci.</p>
 <p class="viet">"Thật vậy, một số người nói xấu với tâm ý xấu xa. Quả vậy, một số người có tâm ý chân thật cũng nói xấu. Bậc hiền trí không tiếp cận lời nói xấu đã khởi lên, bởi vậy bậc hiền trí không có bợn nhơ ở bất cứ đâu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mở đầu: bậc hiền trí không lao vào cãi lại lời nói xấu, nên không vướng bợn nhơ.
@@ -57,7 +57,7 @@ Câu kệ mở đầu: bậc hiền trí không lao vào cãi lại lời nói x
 <div class="kinh"><div class="kinh-head">Vượt qua quan điểm của chính mình · Nidd 1.3 Duṭṭhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sakañhi diṭṭhiṁ kathamaccayeyya, Chandānunīto ruciyā niviṭṭho; Sayaṁ samattāni pakubbamāno, Yathā hi jāneyya tathā vadeyya.</p>
 <p class="viet">"Bị dẫn dắt bởi lòng mong muốn, đã đi theo sự ưa thích, trong khi tự mình làm cho (các quan điểm trở nên) đầy đủ, làm thế nào có thể vượt quá quan điểm của chính mình? Bởi vì biết như thế nào thì nên nói như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ chỉ ra gốc của [tà kiến](/tra-cuu/ta-kien/): mong muốn và sự ưa thích dẫn người ta tự làm cho quan điểm của mình thêm đầy đủ.
@@ -67,7 +67,7 @@ Câu kệ chỉ ra gốc của [tà kiến](/tra-cuu/ta-kien/): mong muốn và 
 <div class="kinh"><div class="kinh-head">Tự khoe giới và phận sự · Nidd 1.3 Duṭṭhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yo attano sīlavatāni jantu, Anānupuṭṭhova paresa pāva; Anariyadhammaṁ kusalā tamāhu, Yo ātumānaṁ sayameva pāva.</p>
 <p class="viet">"Người nào, dầu không được hỏi đến, mà nói với những người khác về giới và phận sự của bản thân, người nào tự chính mình nói về bản thân, các bậc thiện xảo đã nói vị ấy là không có Thánh pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bám vào giới và phận sự như phương tiện thanh tịnh là [giới cấm thủ](/tra-cuu/gioi-cam-thu/); khoe ra lại càng xa Thánh pháp.
@@ -77,7 +77,7 @@ Bám vào giới và phận sự như phương tiện thanh tịnh là [giới c
 <div class="kinh"><div class="kinh-head">Vị tỳ khưu an tịnh · Nidd 1.3 Duṭṭhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Santo ca bhikkhu abhinibbutatto, Itihanti sīlesu akatthamāno; Tamariyadhammaṁ kusalā vadanti, Yassussadā natthi kuhiñci loke.</p>
 <p class="viet">"Và vị tỳ khưu an tịnh, có trạng thái đã được hoàn toàn diệt tắt, không khoe khoang về các giới rằng: ‘Tôi là thế này,’ đối với vị nào không có sự tích tụ ở bất cứ đâu ở thế gian, các bậc thiện xảo nói vị ấy là có Thánh pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đối lại với người tự khoe: vị đã an tịnh không nói "tôi là thế này".
@@ -87,7 +87,7 @@ Bám vào giới và phận sự như phương tiện thanh tịnh là [giới c
 <div class="kinh"><div class="kinh-head">Rũ bỏ mọi tà kiến · Nidd 1.3 Duṭṭhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Upayo hi dhammesu upeti vādaṁ, Anūpayaṁ kena kathaṁ vadeyya; Attā nirattā na hi tassa atthi, Adhosi so diṭṭhimidheva sabbaṁ.</p>
 <p class="viet">"Quả thật, người vướng bận tiếp cận sự tranh luận về các pháp, vì điều gì, bằng cách nào có thể nói về người không vướng bận? Bởi vì điều được nắm lấy và được rời bỏ là không có đối với vị ấy; vị ấy đã rũ bỏ mọi tà kiến ở ngay tại nơi đây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: người không còn nắm lấy hay rời bỏ thì không còn gì để tranh luận.

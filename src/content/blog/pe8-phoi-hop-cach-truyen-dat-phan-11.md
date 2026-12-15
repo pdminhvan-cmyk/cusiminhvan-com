@@ -13,7 +13,7 @@ faq:
   - { q: "Câu kệ được giải trong bài là gì?", a: "Hai câu kệ Pháp Cú 345-346 (theo chú thích của bản Việt, cũng có ở Bổn Sanh): sự trói buộc bằng sắt, gỗ, dây gai là không chắc chắn; sự mong muốn, luyến ái ở bông tai ngọc ma-ni, con và vợ mới là trói buộc chắc chắn, khó tháo gỡ." }
   - { q: "Vì sao trói buộc của luyến ái khó thoát?", a: "Theo sách, trói buộc thường có thể thoát nhờ uy quyền, tài sản, người khác, sự cầu xin hay sự nâng đỡ; còn trói buộc về tâm thì không thể thoát bằng những cách ấy, không ai bảo lãnh được, chỉ thoát nhờ Thánh Pháp." }
   - { q: "Chủ tâm của đức Thế Tôn khi nói câu kệ là gì?", a: "Theo sách: các chúng sanh có tánh luyến ái sẽ dứt bỏ các dục; những người mong muốn Niết Bàn sẽ dứt bỏ tham ái ở con và vợ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Năm cách thoát, không cách nào dùng được · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Kena kāraṇena taṁ bandhanaṁ daḷhaṁ? Catūhi kāraṇehi issariyena sakkā mocetuṁ dhanena vā aññena vā yācanāya vā parāyanena vā.</p>
 <p class="viet">"Bởi lý do nào sự trói buộc ấy là không chắc chắn? Bởi bốn lý do: có thể thoát ra nhờ vào uy quyền, hoặc nhờ tài sản, hoặc nhờ người khác, hoặc nhờ sự cầu xin, hoặc nhờ sự nâng đỡ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xiềng sắt, cùm gỗ còn có thể được tháo nhờ quyền, nhờ tiền, nhờ người khác. Câu chữ ở đây có hai chỗ lệch, xem mục "Chỗ khác nhau".
@@ -56,7 +56,7 @@ Xiềng sắt, cùm gỗ còn có thể được tháo nhờ quyền, nhờ ti�
 <div class="kinh"><div class="kinh-head">Trói buộc về tâm · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yesu ca ayaṁ rāgo maṇikuṇḍalesu puttesu dāresu ca yā apekkhā, idamassa cetasikabandhanaṁ.</p>
 <p class="viet">"Và sự mong muốn, sự luyến ái ở các bông tai gắn ngọc ma-ni, ở những người con, và ở những người vợ là sự trói buộc về tâm của người này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách giải tiếp: đó là sự trói buộc bởi tùy miên luyến ái vào sáu ngoại xứ, tham ái về sắc trói vào các sắc… cho đến tham ái về pháp. Xem [Ái](/tra-cuu/ai-tanha/).
@@ -66,7 +66,7 @@ Sách giải tiếp: đó là sự trói buộc bởi tùy miên luyến ái và
 <div class="kinh"><div class="kinh-head">Trói buộc theo qua đời sau · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yo idha loke bandho paralokasmiṁ bandho nīyati. So bandho jāyati, bandho mīyati. Bandho asmā lokā paraṁ lokaṁ gacchati. Na sakkā mocetuṁ aññatra ariyamaggena imañca bandhanaṁ.</p>
 <p class="viet">"Người nào ở đời này bị trói buộc được dẫn dắt đi ở đời khác (cũng) bị trói buộc, người ấy sanh ra bị trói buộc, chết đi bị trói buộc, từ đời này đi đến đời khác bị trói buộc, không có thể thoát ra ngoại trừ nhờ vào Thánh Pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là chỗ trói buộc của luyến ái "chắc" hơn xiềng sắt: cái chết tháo được xiềng nhưng không tháo được ái.
@@ -76,7 +76,7 @@ Sách giải tiếp: đó là sự trói buộc bởi tùy miên luyến ái và
 <div class="kinh"><div class="kinh-head">Không mong ước đời này, đời khác · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Na idhalokaṁ nissitaṁ, piyarūpaṁ sātarūpaṁ ākaṅkhati. Nāpi paralokaṁ nissitaṁ piyarūpaṁ sātarūpaṁ ākaṅkhati, tena vuccate “nāsīsate lokamimaṁ paraṁ lokañcā”ti.</p>
 <p class="viet">"không mong mỏi cái gì có vẻ đáng yêu, có vẻ vừa lòng phụ thuộc vào đời này, cũng không mong mỏi cái gì có vẻ đáng yêu, có vẻ vừa lòng phụ thuộc vào đời khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người đã nhổ "mũi tên" tham ái thì không còn chỗ trú cho sự xao lãng, sống thích thú [xuất ly](/tra-cuu/xuat-ly/).
@@ -86,7 +86,7 @@ Người đã nhổ "mũi tên" tham ái thì không còn chỗ trú cho sự xa
 <div class="kinh"><div class="kinh-head">Chủ tâm khi chỉ bảo · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ye rāgacaritā sattā, te kāme pajahissantīti ayaṁ tattha bhagavato adhippāyo.</p>
 <p class="viet">"Các chúng sanh nào có tánh luyến ái, chúng sẽ dứt bỏ các dục. Ở đấy, đây là chủ tâm của đức Thế Tôn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự chỉ bảo: câu kệ nhắm đến người có tánh tham (rāgacarita).
@@ -96,7 +96,7 @@ Cách truyền đạt bằng sự chỉ bảo: câu kệ nhắm đến người 
 <div class="kinh"><div class="kinh-head">Mong muốn Niết Bàn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ye nibbānena chandikā bhavissanti, te puttadāre taṇhaṁ pajahissanti.</p>
 <p class="viet">"Những người nào sẽ có sự mong muốn với Niết Bàn, những người ấy sẽ dứt bỏ tham ái ở những người con và vợ;"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận. Lưu ý: cái được dứt bỏ là tham ái ở con và vợ, không phải bỏ mặc con và vợ.
@@ -106,7 +106,7 @@ Cách truyền đạt bằng bốn sự dàn trận. Lưu ý: cái được dứ
 <div class="kinh"><div class="kinh-head">Bốn Chân Lý trong một câu kệ · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yā puttadāre taṇhā, ayaṁ samudayo. Ye upādinnakkhandhā, te ye ca bāhiresu rūpesu rūpapariggaho, idaṁ dukkhaṁ, yaṁ tattha chedanīyaṁ, ayaṁ nirodho.</p>
 <p class="viet">"Tham ái ở những người con và vợ là Tập. Các thủ uẩn và sự bám víu vào các sắc bên ngoài là Khổ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự xoay vần; câu kế: cái sẽ bị cắt đứt là Diệt, cái nhờ đó trói buộc bị phá vỡ là Đạo.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng sự xoay vần; câu kế: cái sẽ bị cắt đ
 <div class="kinh"><div class="kinh-head">Tịnh tưởng là nhân · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yesaṁ rāgo maṇikuṇḍalesu tassa subhasaññā hetu, anubyañjanaso ca nimittaggāhitā paccayo.</p>
 <p class="viet">"Đối với những người có sự luyến ái ở các bông tai gắn ngọc ma-ni, việc ấy có tịnh tưởng là nhân và sự nắm giữ hình tướng theo chi tiết là duyên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự thiết yếu: thấy đẹp và nắm giữ tướng, chi tiết là gốc của luyến ái; đối trị là bất tịnh tưởng và gạt bỏ việc nắm giữ tướng, chi tiết.

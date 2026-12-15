@@ -36,12 +36,12 @@ Sáng ra cả thành lùng kẻ trộm dĩa vàng, tìm thấy chiếc dĩa trê
     <p class="pali">Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ buddhagatā sati.<br/><br/>Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ dhammagatā sati.<br/><br/>Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ saṅghagatā sati.<br/><br/>Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ kāyagatā sati.<br/><br/>Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>ahiṁsāya rato mano.<br/><br/>Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>bhāvanāya rato mano.</p>
     <p class="viet">Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm Phật-đà.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm Chánh Pháp.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm Tăng già.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm sắc thân.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Ý vui niềm bất hại.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Ý vui tu thiền quán.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp290-305/pli/ms</a> (duyên khởi <span class="pali">Dārusākaṭikaputtavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Dārusākaṭikaputtavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -68,6 +68,6 @@ Lời Đức Phật với nhà vua đáng chú ý: không chỉ niệm Phật m�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp290-305/pli/ms](https://suttacentral.net/dhp290-305/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tạp Lục: [suttacentral.net/dhp290-305/vi/phantuananh](https://suttacentral.net/dhp290-305/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp296/en/sujato](https://suttacentral.net/dhp296/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dārusākaṭikaputtavatthu" (con trai người bán củi); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Dārusākaṭikaputtavatthu" (con trai người bán củi); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)

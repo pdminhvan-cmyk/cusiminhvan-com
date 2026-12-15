@@ -13,7 +13,7 @@ faq:
   - { q: "Sự Tìm Hiểu Kinh là gì?", a: "Là việc khảo sát kỹ một bài kinh theo thứ tự trước sau: kinh nêu những ô nhiễm nào, những Thánh pháp nào, và các Thánh pháp ấy có thật sự đối trị các ô nhiễm ấy hay không." }
   - { q: "Vì sao không phải Thánh pháp nào cũng dứt bỏ mọi ô nhiễm?", a: "Mỗi Thánh pháp đối trị ô nhiễm đối nghịch với nó. Sách lấy ví dụ: từ ái là thiện, luyến ái là bất thiện, nhưng từ ái dứt bỏ oán hận chứ không dứt bỏ luyến ái." }
   - { q: "Thế nào là sự nhầm lẫn kinh?", a: "Là đem ý nghĩa của kinh này gán cho kinh khác, như giải ý nghĩa của các kiết sử hạ phần cho kiết sử thượng phần, hay dạy kinh dành cho quyền vượt trội cho người có quyền yếu kém." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe4). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe4). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe4"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Khảo sát theo thứ tự trước sau · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Tattha katamo suttavicayo? Tattha kusalehi dhammehi akusalehi dhammehi pubbāparaso sādhukaṁ upaparikkhiyati.</p>
 <p class="viet">"Ở đấy, sự tìm hiểu Kinh là gì? … Ở đấy, Kinh được khảo sát một cách kỹ lưỡng theo thứ tự trước sau với các thiện pháp, với các bất thiện pháp"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Định nghĩa mở đầu: đọc kinh cẩn thận, so pháp thiện và bất thiện ở phần trước với phần sau.
@@ -56,7 +56,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Từ ái không dứt bỏ luyến ái · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Yathā kusalā mettā akusalo rāgo na tu kusalā mettāti kāretvā akusalassa rāgassa pahānāya sambhavati byāpādo mettāya pahānaṁ gacchati. Tasmā ubho kilesā upaparikkhitabbā.</p>
 <p class="viet">"Giống như từ ái là thiện, luyến ái là bất thiện; nhưng thực hành ‘thiện–từ ái’ nhằm dứt bỏ bất thiện–luyến ái thì lại không hiệu quả. Oán hận đi đến sự dứt bỏ nhờ vào từ ái."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ then chốt của lãnh vực: [từ](/tra-cuu/tu-metta/) đối trị sân, không đối trị [tham](/tra-cuu/tham/).
@@ -66,7 +66,7 @@ Ví dụ then chốt của lãnh vực: [từ](/tra-cuu/tu-metta/) đối trị 
 <div class="kinh"><div class="kinh-head">Thánh pháp đối nghịch · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Evaṁ kilesoti kāretvā suttena pahānaṁ gacchati. Na sutto dhammoti kāretvā sabbaṁ kilesassa pahānāya saṁvattati. Yaṁ tu suttassa ariyadhammo saṅkilesapaṭipakkho, so tena pahānaṁ gacchatīti.</p>
 <p class="viet">"nhưng (khi) Thánh pháp của Kinh là đối nghịch của phiền não, thì (phiền não) ấy đi đến sự dứt bỏ bởi (Thánh pháp) ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nguyên tắc: phải tìm đúng cặp ô nhiễm và pháp đối trị.
@@ -76,7 +76,7 @@ Nguyên tắc: phải tìm đúng cặp ô nhiễm và pháp đối trị.
 <div class="kinh"><div class="kinh-head">Dứt bỏ do thấy và do tu tập · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Ye dassanena pahātabbā kilesā dassanākārena ariyadhammo desito, bhāvanāya pahātabbā bhāvanākārena ariyadhammo desito, patisevanā pahātabbā patisevanākārena ariyadhammo desito, evaṁ vinodanapahātabbā yāva satta āsavā kātabbā, yāvaññathā.</p>
 <p class="viet">"Những ô nhiễm nào được dứt bỏ do thấy thì Thánh pháp được chỉ bảo theo phương thức thấy, được dứt bỏ do tu tập thì Thánh pháp được chỉ bảo theo phương thức tu tập"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phương thức dứt bỏ phải khớp với loại ô nhiễm; bản Việt chú dẫn đến Kinh Tất Cả [Lậu Hoặc](/tra-cuu/lau-hoac/) (MN 2) với bảy cách.
@@ -86,7 +86,7 @@ Phương thức dứt bỏ phải khớp với loại ô nhiễm; bản Việt c
 <div class="kinh"><div class="kinh-head">Ba mức của duyên · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Tattha tathārūpaṁ sahetu sappaccayaṁ soyaṁ dhammo vuttoti idaṁ vīmaṁsitabbaṁ. So ca paccayo tividho— mudu majjho adhimatto.</p>
 <p class="viet">"Và duyên ấy là có ba loại: yếu kém, trung bình, vượt trội."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách nói tiếp: không có hệ quả vượt trội từ pháp yếu kém; yếu kém đi với yếu kém, vượt trội đi với vượt trội (xem [duyên khởi](/tra-cuu/duyen-khoi/)).
@@ -96,7 +96,7 @@ Sách nói tiếp: không có hệ quả vượt trội từ pháp yếu kém; y
 <div class="kinh"><div class="kinh-head">Pháp ở đầu là pháp ở giữa và cuối · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Yañca bhagavā ārabhati dhammaṁ desetuṁ, taṁyeva dhammaṁ majjhantapariyosānaṁ deseti, yathā suttādhiṭṭhāne dhammā ādimhi niddisati, taṁyeva bahu tassa suttassa pariyosānaṁ.</p>
 <p class="viet">"Chính điều nào đức Thế Tôn bắt đầu để chỉ bảo Giáo Pháp, thì chính điều ấy Ngài chỉ bảo ở phần giữa, chính điều ấy ở phần cuối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nhắc lại nguyên tắc của Lãnh Vực Thứ Ba.
@@ -106,7 +106,7 @@ Nhắc lại nguyên tắc của Lãnh Vực Thứ Ba.
 <div class="kinh"><div class="kinh-head">Mười cây đèn · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Yathāva āyasmā mahākassapo bhāgineyyaṁ ovadati anantariyasamannāgato iddhipāṭihīrena aṅguliyo adīpetvā yaṁ sabbesaṁ dhammānaṁ kammasamādānānaṁ hetuso ṭhānaso yathābhūtaṁ ñāṇaṁ, tassa āyasmato saṁvijjate, tena naṁ ovadati, taṁ bhagavā karoti. “Sacepi dasa pajjote, dhārayissasi kassapa; Neva dakkhati rūpāni, cakkhu tassa na vijjatī”ti.</p>
 <p class="viet">"Hoặc giống như đại đức Kassapagotta, được thành tựu (trí về định) không bị gián đoạn, đã thắp sáng các ngón tay bằng sự kỳ diệu của thần thông và giáo huấn người săn thú. … “Này Kassapa, dẫu cho ngươi sẽ cầm mười cây đèn, gã cũng sẽ không nhìn thấy các sắc, bởi vì mắt của gã này không có.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ về người dạy vượt quá hiểu biết của mình: người nghe chưa đủ duyên thì dù thắp mười cây đèn cũng không thấy.
@@ -116,7 +116,7 @@ Ví dụ về người dạy vượt quá hiểu biết của mình: người ng
 <div class="kinh"><div class="kinh-head">Sứ giả truyền lời vua · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Api ca kho yathā dūto rājavacanena sattamanusāsati, evaṁ sesānugo aññātakaṁ ghosaṁ paresaṁ deseti. Anuññātakhamasuttaṁ gahetabbaṁ. Ananuññātakhamaṁ na gahetabbaṁ.</p>
 <p class="viet">"Hơn nữa, giống như viên sứ giả nhắc nhở chúng sanh về lời nói của đức vua, tương tự như vậy kẻ bắt chước chỉ bảo cho những người khác câu nói mà (bản thân) không biết. … Kinh được cho phép thông qua thì nên được nắm giữ, Kinh không được cho phép thông qua thì không nên được nắm giữ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dạy lặp lại mà không tự biết chỉ như sứ giả đọc chiếu vua; tiêu chuẩn là kinh có được đức Thế Tôn cho phép thông qua hay không.
@@ -126,7 +126,7 @@ Lời dạy lặp lại mà không tự biết chỉ như sứ giả đọc chi�
 <div class="kinh"><div class="kinh-head">Năm loại kinh và sự nhầm lẫn · Pe 4 Suttavicaya</div><div class="kinh-body">
 <p class="pali">Tattha katamo suttasaṅkaro? Pañcavidhaṁ suttaṁ, saṅkilesabhāgiyaṁ vāsanābhāgiyaṁ dassanabhāgiyaṁ bhāvanābhāgiyaṁ asekkhabhāgiyaṁ. Yo asambhedo, ayaṁ vuccati suttavicayo.</p>
 <p class="viet">"Ở đấy, sự nhầm lẫn Kinh là gì? Có năm loại Kinh: liên quan đến phiền não, liên quan đến huân tập, liên quan đến nhận thức, liên quan đến tu tập, liên quan đến bậc Vô Học. … Sự lẫn lộn gọi là sự nhầm lẫn Kinh, sự không lẫn lộn gọi là sự tìm hiểu Kinh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm loại kinh này là khung phân loại xuyên suốt sách. "Huân tập" ở đây là thiện nghiệp tích lũy (vāsanā), không phải tập khí theo nghĩa Duy Thức.

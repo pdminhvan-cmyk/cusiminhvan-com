@@ -58,7 +58,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Sự bố thí của tôi là không có, tôi không có gì để bố thí. Tuy nhiên, tại nơi ấy tôi đã khuyến khích những người khác rằng: ‘Quý vị hãy cúng dường xá-lợi ấy của bậc xứng đáng cúng dường, như vậy nghe nói quý vị sẽ từ nơi đây đi đến cõi Trời.’</p>
 <p class="viet">Chính nghiệp thiện ấy đã được tạo ra bởi tôi. Và tôi thụ hưởng sự an lạc thuộc cõi Trời bởi chính bản thân. Tôi vui sướng giữa nhóm (chư Thiên) ở cõi Ba Mươi (Ba). Tôi còn chưa đi đến sự cạn kiệt của phước báu ấy.”</p>
 <p class="viet">Thiên Cung Nhiều Màu Sắc.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv82/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv82/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv82/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv82/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv82/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv82/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

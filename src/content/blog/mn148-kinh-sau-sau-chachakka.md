@@ -304,4 +304,4 @@ Theo SuttaCentral, MN148 có bản tương đương trong Hán tạng thuộc **
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn148/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn148/en/sujato)
 - Bài song tạng Hán tương đương: [SA304 - Kinh Lục Lục (Tạp A-hàm 304)](/blog/sa304-kinh-luc-luc/)
-- Chú giải Trung Bộ (Papañcasūdanī): bản Việt [Chú giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần MN148 tham khảo bản Thái–Việt [Giải thích Kinh Chachakka (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-148-giai-thich-kinh-chachakka.html)
+- Chú giải Trung Bộ (Papañcasūdanī): bản Việt [Chú giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần MN148 tham khảo bản Thái–Việt [Giải thích Kinh Chachakka](https://sudhamma.net/chu-giai-thai-viet/kinh-so-148-giai-thich-kinh-chachakka.html)

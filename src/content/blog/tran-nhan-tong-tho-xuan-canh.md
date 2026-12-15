@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">畫堂簷影暮雲飛。</p>
 <p class="viet">客來不問人間事，</p>
 <p class="viet">共倚欄杆看翠微。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_c%E1%BA%A3nh" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_c%E1%BA%A3nh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân cảnh, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Dương liễu hoa thâm điểu ngữ trì,</p>
 <p class="viet">Hoạ đường thiềm ảnh mộ vân phi.</p>
 <p class="viet">Khách lai bất vấn nhân gian sự,</p>
 <p class="viet">Cộng ỷ lan can khán thuý vi.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_c%E1%BA%A3nh" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_c%E1%BA%A3nh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân cảnh, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Trong khóm hoa dương liễu rậm, chim hót chậm rãi,</p>
 <p class="viet">Dưới bóng thềm ngôi nhà chạm vẽ, mây chiều lướt bay.</p>
 <p class="viet">Khách đến chơi không hỏi việc đời,</p>
 <p class="viet">Cùng đứng tựa lan can ngắm màu xanh mờ mịt ở chân trời.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_c%E1%BA%A3nh" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_c%E1%BA%A3nh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -13,7 +13,7 @@ faq:
   - { q: "Cách truyền đạt bằng sự tìm hiểu là gì?", a: "Là nghiên cứu điều đã được hỏi, điều đã được trả lời, sự tuần tự và kệ tóm lược của kinh; Cẩm Nang lấy câu hỏi của Ajita trong Kinh Tập làm ví dụ." }
   - { q: "Vì sao bốn đoạn kệ hỏi chỉ là một câu hỏi?", a: "Vì cả bốn đoạn cùng bao gồm một sự kiện là thế giới: hỏi về cái bao trùm, sự không tỏa sáng, vật làm uế nhiễm và mối nguy lớn của thế giới." }
   - { q: "Niệm và tuệ chặn dòng chảy thế nào?", a: "Niệm hộ trì các quyền nên các dòng chảy không xâm nhập; tuệ dứt bỏ các pháp tiềm ẩn, như nhổ cả gốc cây thì hoa, trái, chồi không còn." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne5"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Câu hỏi của Ajita · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Kenassu nivuto loko, (iccāyasmā ajito) Kenassu nappakāsati; Kissābhilepanaṁ brūsi,</p>
 <p class="viet">"Thế giới bị bao trùm bởi cái gì? Không tỏa sáng bởi điều gì? Ngài hãy nói cái gì là vật làm uế nhiễm đối với (thế giới) này? Cái gì là sự nguy hiểm lớn lao đối với nó (thế giới)?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang nhận xét bốn đoạn kệ này chỉ là một câu hỏi vì cùng nói về một sự kiện là thế giới.
@@ -56,7 +56,7 @@ Cẩm Nang nhận xét bốn đoạn kệ này chỉ là một câu hỏi vì c�
 <div class="kinh"><div class="kinh-head">Thế giới bị bao trùm bởi vô minh · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Avijjāya nivuto loko, (ajitāti bhagavā) Vivicchā pamādā nappakāsati; Jappābhilepanaṁ brūmi, Dukkhamassa mahabbhayan”ti.</p>
 <p class="viet">"thế giới bị bao trùm bởi vô minh, không tỏa sáng bởi hoài nghi, bởi xao lãng. Ta nói tham muốn là thứ làm uế nhiễm, khổ là sự nguy hiểm lớn lao đối với nó (thế giới)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn đoạn trả lời khớp bốn đoạn hỏi theo thứ tự: [vô minh](/tra-cuu/vo-minh/), hoài nghi và xao lãng, tham muốn, [khổ](/tra-cuu/kho/).
@@ -66,7 +66,7 @@ Bốn đoạn trả lời khớp bốn đoạn hỏi theo thứ tự: [vô minh]
 <div class="kinh"><div class="kinh-head">Một sự che lấp cho mọi chúng sanh · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathāha bhagavā “sabbasattānaṁ, bhikkhave, sabbapāṇānaṁ sabbabhūtānaṁ pariyāyato ekameva nīvaraṇaṁ vadāmi yadidaṁ avijjā, avijjānīvaraṇā hi sabbe sattā.</p>
 <p class="viet">"Này các tỳ khưu, Ta nói một cách khái quát rằng, chỉ có một sự che lấp đối với tất cả chúng sanh, đối với tất cả sanh mạng, đối với tất cả sanh linh, tức là vô minh, bởi vì tất cả chúng sanh có vô minh là sự che lấp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Để chứng minh câu trả lời thứ nhất là thích đáng, Cẩm Nang dẫn một lời Phật khác: đó là cách "tìm hiểu" một câu trả lời bằng kinh.
@@ -76,7 +76,7 @@ Bốn đoạn trả lời khớp bốn đoạn hỏi theo thứ tự: [vô minh]
 <div class="kinh"><div class="kinh-head">Ba trạng thái khổ · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tisso dukkhatā— dukkhadukkhatā saṅkhāradukkhatā vipariṇāmadukkhatā.</p>
 <p class="viet">"Có ba trạng thái khổ: trạng thái khổ do (thọ) khổ, trạng thái khổ do sự biến đổi, trạng thái khổ do pháp tạo tác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang giải thích vì sao khổ do pháp tạo tác là mối nguy lớn của thế giới: chỉ ra khỏi nó khi đạt [Niết Bàn](/tra-cuu/niet-ban/) giới không còn dư sót.
@@ -86,7 +86,7 @@ Cẩm Nang giải thích vì sao khổ do pháp tạo tác là mối nguy lớn 
 <div class="kinh"><div class="kinh-head">Dòng chảy và sự ngăn cản · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Savanti sabbadhi sotā, (iccāyasmā ajito) Sotānaṁ kiṁ nivāraṇaṁ; Sotānaṁ saṁvaraṁ brūhi, Kena sotā pidhīyare”. “Yāni sotāni lokasmiṁ, (ajitāti bhagavā) Sati tesaṁ nivāraṇaṁ; Sotānaṁ saṁvaraṁ brūmi, Paññāyete pidhīyare”ti.</p>
 <p class="viet">"Các dòng chảy tuôn tràn khắp mọi nơi, cái gì là sự ngăn cản các dòng chảy? Ngài hãy nói về sự ngăn chặn các dòng chảy, các dòng chảy được chặn đứng bởi cái gì? … những dòng chảy nào hiện diện ở thế gian, niệm là sự ngăn cản chúng. Ta nói về sự ngăn chặn các dòng chảy, chúng được chặn đứng bởi tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dòng chảy là [tham ái](/tra-cuu/ai-tanha/) ở sáu xứ. Cẩm Nang phân biệt: hỏi về sự ngăn cản là hỏi về sự thanh lọc, hỏi về sự chặn đứng là hỏi về sự xuất ra.
@@ -96,7 +96,7 @@ Dòng chảy là [tham ái](/tra-cuu/ai-tanha/) ở sáu xứ. Cẩm Nang phân 
 <div class="kinh"><div class="kinh-head">Nhổ cả gốc cây · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Taṁ yathā khandhavantassa rukkhassa anavasesamūluddharaṇe kate pupphaphalapallavaṅkurasantati samucchinnā bhavati. Evaṁ anusayesu pahīnesu pariyuṭṭhānasantati samucchinnā bhavati pidahitā paṭicchannā.</p>
 <p class="viet">"Điều ấy giống như khi việc nhổ lên toàn bộ gốc rễ của thân cây đã được thực hiện thì sự tiếp tục của hoa, trái, chồi, nụ đều bị cắt lìa. Tương tự như vậy, khi các pháp tiềm ẩn được dứt bỏ thì sự liên tục của sự xâm nhập bị cắt lìa, bị che lại, bị đậy lại."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Chánh niệm](/tra-cuu/chanh-niem/) giữ cửa các quyền; [tuệ](/tra-cuu/tue-panna/) nhổ gốc các pháp tiềm ẩn, nên các sự xâm nhập không còn mọc lại.

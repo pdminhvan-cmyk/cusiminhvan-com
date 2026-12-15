@@ -13,7 +13,7 @@ faq:
   - { q: "Theo kinh, cãi cọ và tranh cãi phát khởi từ đâu?", a: "Từ vật được yêu mến; kèm theo là than vãn, sầu muộn, bỏn xẻn, ngã mạn và nói đâm thọc." }
   - { q: "Khoái lạc và không khoái lạc có căn nguyên từ đâu?", a: "Có xúc là căn nguyên; khi xúc không có mặt thì hai pháp này không có mặt." }
   - { q: "Xúc tùy thuộc vào gì?", a: "Xúc tùy thuộc vào danh và sắc; các sự bám giữ có ước muốn là căn nguyên." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd11"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Từ vật được yêu mến · Nidd 1.11 Kalahavivādasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Piyappahūtā kalahā vivādā, Paridevasokā sahamaccharā ca; Mānātimānā sahapesuṇā ca, Maccherayuttā kalahā vivādā; Vivādajātesu ca pesuṇāni.</p>
 <p class="viet">"Từ vật được yêu mến, phát khởi các sự cãi cọ, các sự tranh cãi, các sự than vãn, các nỗi sầu muộn, và thêm các sự bỏn xẻn, các sự ngã mạn, và ngã mạn thái quá, rồi thêm các việc nói đâm thọc. Các sự cãi cọ, các sự tranh cãi là có liên quan đến sự bỏn xẻn. Và ở các cuộc tranh cãi đã được sanh ra, có các việc nói đâm thọc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời đầu tiên: gốc của tranh cãi không ở người kia, mà ở vật mình yêu mến và muốn giữ.
@@ -57,7 +57,7 @@ Câu trả lời đầu tiên: gốc của tranh cãi không ở người kia, m
 <div class="kinh"><div class="kinh-head">Khi cặp đôi có mặt · Nidd 1.11 Kalahavivādasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Kodho mosavajjañca kathaṅkathā ca, Etepi dhammā dvayameva sante; Kathaṅkathī ñāṇapathāya sikkhe, Ñatvā pavuttā samaṇena dhammā.</p>
 <p class="viet">"Sự giận dữ, lời nói giả dối, và sự nghi ngờ, các pháp này (sanh lên) trong khi cặp đôi có mặt. Kẻ có sự nghi ngờ nên học tập theo đường lối của trí. Sau khi đã nhận biết, các pháp đã được bậc Sa-môn nói lên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Cặp đôi" là khoái lạc và không khoái lạc; giận dữ, nói dối và [nghi](/tra-cuu/nghi/) nảy sinh khi tâm còn chạy theo cặp đối đãi ấy.
@@ -67,7 +67,7 @@ Câu trả lời đầu tiên: gốc của tranh cãi không ở người kia, m
 <div class="kinh"><div class="kinh-head">Có xúc là căn nguyên · Nidd 1.11 Kalahavivādasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Phassanidānaṁ sātaṁ asātaṁ, Phasse asante na bhavanti hete; Vibhavaṁ bhavañcāpi yametamatthaṁ, Etaṁ te pabrūmi itonidānaṁ.</p>
 <p class="viet">"Khoái lạc và không khoái lạc có xúc là căn nguyên. Khi xúc không có mặt, hai pháp này không có mặt. Về sự hiện hữu và không hiện hữu, điều nào là ý nghĩa, Ta nói cho ngươi điều ấy có căn nguyên từ đây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khoái lạc và không khoái lạc là [thọ](/tra-cuu/tho-vedana/); thọ sinh từ [xúc](/tra-cuu/xuc/).
@@ -77,7 +77,7 @@ Khoái lạc và không khoái lạc là [thọ](/tra-cuu/tho-vedana/); thọ si
 <div class="kinh"><div class="kinh-head">Xúc tùy thuộc vào danh và sắc · Nidd 1.11 Kalahavivādasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Nāmañca rūpañca paṭicca phasso, Icchānidānāni pariggahāni; Icchāyasantyā na mamattamatthi, Rūpe vibhūte na phusanti phassā.</p>
 <p class="viet">"Xúc tùy thuộc vào danh và sắc. Và các sự bám giữ có ước muốn là căn nguyên. Khi ước muốn không có mặt thì không có trạng thái chấp là của ta. Khi sắc không hiện hữu, thì các xúc không xúc chạm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đến đây chuỗi nguyên nhân chạm tới [danh sắc](/tra-cuu/danh-sac/), tương ứng các chi trong giáo lý duyên khởi.
@@ -87,7 +87,7 @@ Khoái lạc và không khoái lạc là [thọ](/tra-cuu/tho-vedana/); thọ si
 <div class="kinh"><div class="kinh-head">Không đi đến tranh cãi · Nidd 1.11 Kalahavivādasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Ete ca ñatvā upanissitāti, Ñatvā munī nissaye so vimaṁsī; Ñatvā vimutto na vivādameti, Bhavābhavāya na sameti dhīro.</p>
 <p class="viet">"Và sau khi nhận biết những người này là ‘những kẻ nương tựa,’ sau khi nhận biết, bậc hiền trí ấy có sự cân nhắc về các sự nương tựa, sau khi nhận biết, bậc đã được giải thoát không đi đến tranh cãi, bậc sáng trí không đi đến tái sanh ở hữu và phi hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-11.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: hiểu rõ các chỗ nương tựa thì bậc hiền trí không tranh cãi và không tái sanh ở [hữu](/tra-cuu/huu-bhava/) và phi hữu.

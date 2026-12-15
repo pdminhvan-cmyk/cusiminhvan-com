@@ -340,4 +340,4 @@ Phần **Chú giải** (Papañcasūdanī) có giải thích bối cảnh và t�
 - English — Bhikkhu Sujato, *With Subha*: [suttacentral.net/mn99/en/sujato](https://suttacentral.net/mn99/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn99](https://suttacentral.net/mn99) (API parallels, tra ngày 26/10/2026)
 - Hán tạng tương đương — [MA152 - Kinh Anh Vũ (1)](/blog/ma152-kinh-anh-vu-anh-vu-kinh/) · [suttacentral.net/ma152](https://suttacentral.net/ma152)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [sudhamma.net — Giải thích Kinh Subha](https://sudhamma.net/chu-giai-thai-viet/kinh-so-99-giai-thich-kinh-subha.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài chỉ dùng Chú giải để nói rõ nghĩa, chưa đối chiếu đầy đủ bản gốc).
+- Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [ — Giải thích Kinh Subha](https://sudhamma.net/chu-giai-thai-viet/kinh-so-99-giai-thich-kinh-subha.html) · [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài chỉ dùng Chú giải để nói rõ nghĩa, chưa đối chiếu đầy đủ bản gốc).

@@ -12,8 +12,8 @@ heroAlt: "Đức Phật đứng giữa bậc thang lớn bên thành quách, hai
 faq:
   - { q: "Ba tiếng chư Thiên trong Iti 82 vang lên khi nào?", a: "Khi Thánh đệ tử nghĩ đến xuất gia, khi chuyên tu Bảy Bồ-đề phần, và khi diệt tận lậu hoặc." }
   - { q: "Iti 82 ví việc tu hành như gì?", a: "Như cuộc chiến với Ác ma; người lậu tận là người đã thắng trận." }
-  - { q: "Iti 82 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti82"
+  - { q: "Iti 82 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti82"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Lại nữa, này các Tỷ-kheo, khi nào bậc Thánh đệ tử, với sự diệt tận các lậu hoặc, ngay trong hiện tại, tự mình với thắng trí chứng ngộ, chứng đạt và an trú vô lậu tâm giải thoát, tuệ giải thoát, trong khi ấy, này các Tỷ-kheo, tiếng chư Thiên vang lên: "Vị Thánh đệ tử này đã chiến thắng trong chiến trận. Ðứng đầu trong chiến trận, sau khi chiến thắng, vị ấy an trú". Này các Tỷ-kheo, đây là tiếng chư Thiên thứ ba, thỉnh thoảng được vang lên giữa chư Thiên, tùy thời được khởi lên.</p>
 <p class="viet">Này các Tỷ-kheo, giữa chư Thiên có tiếng chư Thiên này, thỉnh thoảng được vang lên, tuỳ thời được khởi lên.</p>
 <p class="viet"><em>Thấy đệ tử chánh giác<br/>Chiến thắng trong chiến trận,<br/>Chư Thiên cũng đảnh lễ,<br/>Bậc vĩ đại như vậy,<br/>Bậc trí tuệ chín muồi.<br/>Chúng tôi đảnh lễ Ngài,<br/>Người được luyện thuần thục,<br/>Vì Ngài đã chiến thắng,<br/>Trận đánh rất khó thắng.<br/>Ngài đã chiến thắng được<br/>Quân đội của thần chết,<br/>Không còn trở ngại gì,<br/>Nhờ giải thoát của Ngài.<br/>Như vậy các Thiên nhân,<br/>Ðảnh lễ vị như vậy,<br/>Vị đạt được mục đích,<br/>Chắc chắn các Thiên nhân,<br/>Ðảnh lễ trong vị ấy,<br/>Pháp gì giúp thoát được,<br/>Khỏi thần chết chi phối.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti82/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti82/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti82/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

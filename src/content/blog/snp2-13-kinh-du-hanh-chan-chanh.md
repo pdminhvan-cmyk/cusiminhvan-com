@@ -64,7 +64,7 @@ Kinh gồm mười bảy kệ (361-377). Lời kệ không nêu tên người h�
 <p class="viet">376. Sau khi hiểu biết nền tảng (Tứ Đế), sau khi hiểu rõ Giáo Pháp,<br/>sau khi nhìn thấy sự dứt bỏ của các lậu hoặc một cách rõ rệt,<br/>nhờ vào sự diệt tận của tất cả các mầm tái sanh,<br/>vị ấy có thể du hành chân chánh ở thế gian.</p>
 <p class="viet">377. “Bạch đức Thế Tôn, thật vậy, bởi vì điều ấy đúng y như thế,<br/>vị tỳ khưu ấy đã sống như vậy, đã được huấn luyện<br/>và đã vượt qua khỏi tất cả các sự trói buộc,<br/>vị ấy có thể du hành chân chánh ở thế gian.”</p>
 <p class="viet">Dứt Kinh Du Hành Chân Chánh.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#13" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.13/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#13" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

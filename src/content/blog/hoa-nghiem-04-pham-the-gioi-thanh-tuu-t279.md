@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thế giới thành 
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thế Giới Thành Tựu (世界成就品)"
 heroImage: "/images/posts/hoa-nghiem-04-the-gioi-thanh-tuu-hero-v1.webp"
 heroAlt: "Phẩm Thế Giới Thành Tựu - chữ Hán 隨心造業不思議"
-source: "CBETA T279 quyển 7 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 7 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -27,7 +27,7 @@ Sau khi xuất định ở phẩm 3, Phổ Hiền bắt đầu trả lời câu 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Phật tử! Lược thuyết dĩ thập chủng nhân duyên cố, nhất thiết thế giới hải dĩ thành, hiện thành, đương thành. Hà giả vi thập? Sở vị: Như Lai thần lực cố, pháp ưng như thị cố, nhất thiết chúng sanh hành nghiệp cố, nhất thiết bồ tát thành nhất thiết trí sở đắc cố, nhất thiết chúng sanh cập chư bồ tát đồng tập thiện căn cố, nhất thiết bồ tát nghiêm tịnh quốc thổ nguyện lực cố, nhất thiết bồ tát thành tựu bất thoái hành nguyện cố, nhất thiết bồ tát thanh tịnh thắng giải tự tại cố, nhất thiết Như Lai thiện căn sở lưu cập nhất thiết chư Phật thành đạo thời tự tại thế lực cố, phổ hiền bồ tát tự tại nguyện lực cố. Chư Phật tử! Thị vi lược thuyết thập chủng nhân duyên; nhược quảng thuyết giả, hữu thế giới hải vi trần số.”</p>
 <p class="viet">Chư Phật tử! Lược nói do mười thứ nhơn duyên mà tất cả thế giới hải đã thành, hiện thành và sẽ thành. Chính là do vì thần lực của Như Lai, vì pháp phải như vậy, vì hạnh nghiệp của tất cả chúng sanh, vì chỗ sở đắc của tất cả Bồ Tát thành nhứt thiết trí, vì các chúng sanh và chư Bồ Tát đồng chứa nhóm thiện căn, vì nguyện lực nghiêm tịnh Phật độ của chư Bồ Tát, vì hạnh nguyện thành tựu bất thối của chư Bồ Tát, vì thắng giải tự tại thanh tịnh của chư Bồ Tát, vì chỗ lưu xuất do thiện căn của chư Như Lai và thế lực tự tại lúc chư Phật thành đạo, vì nguyện lực tự tại của Phổ Hiền Bồ Tát.</p>
 <p class="viet">Chư Phật tử! Ðó là lược nói mười thứ nhơn duyên. Nếu rộng nói thời có thế giới hải vi trần số.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 035a25–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 035a25–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trong mười nhân duyên, có thần lực của Như Lai, có pháp vốn như vậy, có **hạnh nghiệp của tất cả chúng sinh**, có thiện căn chung của chúng sinh và Bồ-tát, có nguyện lực của Bồ-tát. Nghĩa là thế giới ta sống là kết quả của rất nhiều yếu tố đan xen, trong đó hành động của chính chúng sinh là một phần. Đây là cách nói của Hoa Nghiêm về [duyên khởi](/tra-cuu/duyen-khoi/): không có một đấng tạo hóa duy nhất, cũng không có gì tự sinh.
@@ -110,7 +110,7 @@ Trong mười nhân duyên, có thần lực của Như Lai, có pháp vốn nh�
 <p class="viet">Ly cấu quang minh báu làm thành</p>
 <p class="viet">Ðây do rộng lớn tâm tín hải</p>
 <p class="viet">Chỗ ở mười phương đều như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 035b05–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 035b05–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Khổ then chốt là: chúng sinh phiền não làm rối đục, phân biệt ưa thích chẳng phải một, **tùy tâm tạo nghiệp** (<span class="han">隨心造業不思議</span>), tất cả biển cõi do đó thành lập. Khổ kế tiếp nói cõi trang nghiêm trong sạch là do tâm tin hiểu rộng lớn. Hai khổ đặt cạnh nhau cho thấy: tâm phiền não tạo ra thế giới phiền não, tâm tin hiểu rộng lớn tạo ra cõi trong sạch. Ý này rất gần với bài kệ tâm như họa sư ở phẩm 20.
@@ -121,7 +121,7 @@ Khổ then chốt là: chúng sinh phiền não làm rối đục, phân biệt 
 <p class="han">爾時，普賢菩薩復告大眾言：「諸佛子！世界海有種種差別形相。所謂：或圓，或方，或非圓方，無量差別；或如水漩形，或如山焰形，或如樹形，或如華形，或如宮殿形，或如眾生形，或如佛形……。如是等，有世界海微塵數。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, phổ hiền bồ tát phục cáo đại chúng ngôn: “Chư Phật tử! Thế giới hải hữu chủng chủng sai biệt hình tương. Sở vị: hoặc viên, hoặc phương, hoặc phi viên phương, vô lượng sai biệt; hoặc như thủy tuyền hình, hoặc như sơn diễm hình, hoặc như thụ hình, hoặc như hoa hình, hoặc như cung điện hình, hoặc như chúng sanh hình, hoặc như Phật hình … …. Như thị đẳng, hữu thế giới hải vi trần số.”</p>
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát lại bảo đại chúng rằng: "Chư Phật tử! Thế giới hải có nhiều hình tướng sai khác, hoặc tròn, hoặc vuông, hoặc chẳng phải tròn vuông, hoặc hình như nước xoáy, hoặc hình như núi, hoặc hình như cây, hình như bông, hoặc hình như cung điện, như hình chúng sanh, như hình Phật, có thế giới vi trần số hình sai khác như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 036a21–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 036a21–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Danh sách hình dạng (tròn, vuông, như xoáy nước, như núi, như cây, như hoa, như cung điện, như chúng sinh, như Phật) không nên đọc như bản đồ. Ý chính là sự **đa dạng không cùng tận**: không có một khuôn mẫu duy nhất cho thế giới, cũng như không có một khuôn mẫu duy nhất cho chúng sinh.
@@ -144,6 +144,6 @@ Danh sách hình dạng (tròn, vuông, như xoáy nước, như núi, như cây
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

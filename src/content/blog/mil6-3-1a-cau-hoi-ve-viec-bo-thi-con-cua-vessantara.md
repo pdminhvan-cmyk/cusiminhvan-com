@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mọi Bồ Tát đều bố thí vợ con · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, sabbeva bodhisattā puttadāraṁ denti, udāhu vessantareneva raññā puttadāraṁ dinnan”ti? “Sabbepi, mahārāja, bodhisattā puttadāraṁ denti, na vessantareneva raññā puttadāraṁ dinnan”ti. “Api ca kho, bhante nāgasena, tesaṁ anumatena dentī”ti. “Bhariyā, mahārāja, anumatā, dārakā pana bālatāya vilapiṁsu, yadi te atthato jāneyyuṁ, tepi anumodeyyuṁ, na te vilapeyyun”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, có phải hết thảy tất cả các đức Bồ Tát đều bố thí con và vợ, hay là chỉ riêng đức vua Vessantara đã bố thí con và vợ? … Tâu đại vương, tất cả các đức Bồ Tát cũng đều bố thí con và vợ, không phải chỉ riêng đức vua Vessantara đã bố thí con và vợ. … Thưa ngài, phải chăng các vị ấy bố thí với sự đồng ý của những người ấy? … Tâu đại vương, người vợ thì đồng ý. Trái lại, hai đứa bé đã than vãn do bản chất trẻ thơ. Nếu chúng có thể biết được mục đích, chúng cũng có thể tùy hỷ, chúng có thể không than vãn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena không xem Vessantara là trường hợp lạ, mà là một phần của con đường Bồ Tát.
@@ -60,7 +60,7 @@ Nagasena không xem Vessantara là trường hợp lạ, mà là một phần c�
 <div class="kinh"><div class="kinh-head">Việc khó làm thứ nhất và thứ hai · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">“Dukkaraṁ, bhante nāgasena, bodhisattena kataṁ, yaṁ so attano orase piye putte brāhmaṇassa dāsatthāya adāsi. Idampi dutiyaṁ dukkarato dukkarataraṁ, yaṁ so attano orase piye putte bālake taruṇake latāya bandhitvā tena brāhmaṇena latāya anumajjīyante disvā ajjhupekkhi.</p>
 <p class="viet">“Thưa ngài Nāgasena, hành động khó làm đã được làm bởi đức Bồ Tát là việc vị ấy đã bố thí những đứa con ruột thịt yêu quý của chính mình để làm nô lệ cho người Bà-la-môn. … Việc thứ nhì này còn là hành động khó làm hơn hành động khó làm, là việc vị ấy đã dửng dưng sau khi nhìn thấy người Bà-la-môn ấy trói lại những đứa con ruột thịt yêu quý dại khờ thơ ấu của chính mình bằng dây rừng và đang đánh đập bằng dây rừng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua kể từng việc, mỗi việc "khó làm hơn việc khó làm" trước.
@@ -70,7 +70,7 @@ Vua kể từng việc, mỗi việc "khó làm hơn việc khó làm" trước.
 <div class="kinh"><div class="kinh-head">Câu chất vấn · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">Idampi sattamaṁ dukkarato dukkarataraṁ, yaṁ tassa ruḷaruḷassa bhīmabhīmassa nīte dārake adassanaṁ gamite na phali hadayaṁ satadhā vā sahassadhā vā, puññakāmena manujena kiṁ paradukkhāpanena, nanu nāma sakadānaṁ dātabbaṁ hotī”ti?</p>
 <p class="viet">“Con người mong mỏi phước thiện được cái gì với việc gây khổ đau cho kẻ khác? Không lẽ có thể đem cho thân quyến như là vật thí?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là cốt lõi đạo đức của câu hỏi: phước của mình có thể dựng trên khổ của người khác không?
@@ -80,7 +80,7 @@ Vua kể từng việc, mỗi việc "khó làm hơn việc khó làm" trước.
 <div class="kinh"><div class="kinh-head">Mười đức tính của Bồ Tát · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">Katame dasa? Agedhatā nirālayatā cāgo pahānaṁ apunarāvattitā sukhumatā mahantatā duranubodhatā dullabhatā asadisatā buddhadhammassa, so kho panāyaṁ, mahārāja, kittisaddo nipuṇānaṁ viññūnaṁ vidūnaṁ vibhāvīnaṁ bodhisattānaṁ ime dasa guṇe anudassatī”ti.</p>
 <p class="viet">“Mười đức tính nào? Bản chất không tham muốn, không mong cầu, buông xả, dứt bỏ, không quay trở lại, có sự tinh tế, vĩ đại, khó hiểu thấu, khó đạt được, không sánh bằng, thuộc về pháp của vị Phật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena chuyển trọng tâm từ hành động sang phẩm chất buông xả của người làm.
@@ -90,7 +90,7 @@ Nagasena chuyển trọng tâm từ hành động sang phẩm chất buông xả
 <div class="kinh"><div class="kinh-head">Ví dụ người chở tu sĩ bệnh · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">“Idha, mahārāja, koci samaṇo vā brāhmaṇo vā sīlavā hoti kalyāṇadhammo, so bhaveyya pakkhahato vā pīṭhasappī vā aññataraṁ vā byādhiṁ āpanno, tamenaṁ yo koci puññakāmo yānaṁ āropetvā patthitaṁ desamanupāpeyya, api nu kho, mahārāja, tassa purisassa tatonidānaṁ kiñci sukhaṁ nibbatteyya saggasaṁvattanikaṁ taṁ kamman”ti?</p>
 <p class="viet">“Tâu đại vương, ở đây có vị Sa-môn hoặc Bà-la-môn nào đó là người có giới, có thiện pháp, vị ấy có thể bị liệt một bên, hoặc què quặt, hoặc mắc phải cơn bệnh nào đó. Rồi một người nào đó, mong mỏi phước báu, mới đặt người kia vào chiếc xe rồi đưa đi đến xứ sở đã được ao ước. Tâu đại vương, phải chăng do nhân ấy có thể có sự an lạc nào đó sanh khởi cho người nam ấy? Có phải việc làm ấy có thể đưa đến cõi trời?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con bò kéo chịu khổ, nhưng việc làm vẫn là thiện vì mục đích của nó.
@@ -100,7 +100,7 @@ Con bò kéo chịu khổ, nhưng việc làm vẫn là thiện vì mục đích
 <div class="kinh"><div class="kinh-head">Ví dụ vị vua thu thuế · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
 <p class="pali">“Tena hi, mahārāja, paradukkhāpanena dinnadānaṁ sukhavipākaṁ hoti saggasaṁvattanikaṁ, yaṁ so rājā balinā janaṁ pīḷetvā dinnadānena evarūpaṁ uttariṁ yasasukhaṁ anubhavatī”ti.</p>
 <p class="viet">“Tâu đại vương, như thế thì vật thí đã được bố thí cùng với việc làm kẻ khác khổ đau lại có quả thành tựu là sự an lạc, có thể đưa đến cõi trời, là việc vị vua ấy sau khi áp bức dân chúng bằng thuế má rồi với tặng phẩm đã được ban phát thì thọ hưởng sự an lạc về danh vọng có hình thức như thế thêm hơn nữa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai ví dụ cùng một ý: cái khổ đi kèm không xóa được phước của việc thí.

@@ -210,4 +210,4 @@ Các pháp mà bản Pāḷi có nhưng bản Hán không tách thành mục ri�
 - Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma26/vi/tue_sy](https://suttacentral.net/ma26/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma26](https://suttacentral.net/ma26) (API parallels, tra ngày 01/11/2026)
 - Bản Pāḷi tương đương: [MN69 - Kinh Gulisāni (Goliyāni Sutta)](/blog/mn69-kinh-gulisani-goliyani/) · [suttacentral.net/mn69](https://suttacentral.net/mn69)
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; Chú giải của bản Hán Trung A-hàm **chưa đối chiếu**).
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; Chú giải của bản Hán Trung A-hàm **chưa đối chiếu**).

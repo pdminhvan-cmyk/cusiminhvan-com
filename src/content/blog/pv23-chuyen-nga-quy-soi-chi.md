@@ -53,7 +53,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Sau khi đã nắm lấy nàng một cách chắc chắn ở cánh tay, vị ấy đã đưa nàng, (nay là) bà lão vô cùng yếu ớt, trở về (dặn rằng): “Nàng hãy nói với những người khác nữa đã đi đến nơi này rằng: ‘Quý vị hãy làm các việc phước thiện, sự an lạc (sẽ) được thành tựu.</p>
 <p class="viet">Tôi đã nhìn thấy các ngạ quỷ bị sầu khổ do không làm việc tốt lành, loài người cũng tương tự như vậy. Và sau khi tạo nghiệp đưa đến cảm thọ an lạc, chư Thiên và nhân loại là dòng dõi trụ vững trong sự an lạc.’”</p>
 <p class="viet">Chuyện Ngạ Quỷ Sợi Chỉ là thứ mười một.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv23/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

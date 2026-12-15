@@ -82,7 +82,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi thị hiện hào quang tuyệt vời và giúp cho các môn đồ đơm hoa kết trái. Sau khi đã được rạng rỡ với sự chứng ngộ, vị ấy cùng với các Thinh Văn đã Niết Bàn.</p>
 <p class="viet">Đức Phật Siddhattha, đấng Hiền Triết cao quý đã Niết Bàn tại tu viện Anoma. Ngôi bảo tháp cao quý dành cho vị ấy đã được dựng lên cao bốn do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Siddhattha là phần thứ mười sáu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv18/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

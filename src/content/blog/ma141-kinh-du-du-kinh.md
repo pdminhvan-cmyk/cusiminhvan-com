@@ -110,7 +110,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA141 tương đương SN45.141 ([suttacentral.net/sn45.141]([SN 45.141 (suttacentral.net)](https://suttacentral.net/sn45.141))), SN3.17 ([suttacentral.net/sn3.17]([SN 3.17 (suttacentral.net)](https://suttacentral.net/sn3.17))), Iti14, SA1239, T765.1 và SF100. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
-- **Phật Thuyết Như Vậy:** [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/): SuttaCentral xếp làm kinh tương đương; không có triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh (Pāli: [ITI 14 (suttacentral.net)](https://suttacentral.net/iti14)).
+- **Phật Thuyết Như Vậy:** [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/): SuttaCentral xếp làm kinh tương đương; không có triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh (Pāli: [ITI 14](https://suttacentral.net/iti14)).
 
 ## Tra cứu trong bài
 
@@ -128,4 +128,4 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Hán: Trung A-hàm, T26, quyển 34, kinh số 141: [CBETA T0026_034](https://cbetaonline.dila.edu.tw/zh/T0026_034)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma141/vi/tue_sy](https://suttacentral.net/ma141/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma141]([MA 141 (suttacentral.net)](https://suttacentral.net/ma141))
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

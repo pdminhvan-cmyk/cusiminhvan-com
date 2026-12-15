@@ -35,12 +35,12 @@ Chuyện được bạch lên Đức Phật. Ngài phóng hào quang đến nơi
     <p class="viet">Lìa rừng lại hướng rừng<br/>Thoát rừng chạy theo rừng.<br/>Nên xem người như vậy,<br/>Được thoát khỏi buộc ràng.<br/>Lại chạy theo ràng buộc.</p>
     <p class="han">猨猴得離樹，得脫復趣樹，<br/>眾人亦如是，出獄復入獄。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Vibbhantabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Vibbhantabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.9 (T 0571a06-07; SC Verse 552).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Viên hầu đắc ly thụ, đắc thoát phục thú thụ, chúng nhân diệc như thị, xuất ngục phục nhập ngục.</em><br/>
 <strong>Nghĩa từ:</strong> 猨猴 <em>viên hầu</em> = con vượn, con khỉ · 離樹 <em>ly thụ</em> = rời cây · 得脫 <em>đắc thoát</em> = được thoát · 復趣 <em>phục thú</em> = lại hướng về · 眾人 <em>chúng nhân</em> = mọi người · 出獄 <em>xuất ngục</em> = ra khỏi ngục · 入獄 <em>nhập ngục</em> = vào ngục</p>
@@ -70,6 +70,6 @@ Nhưng chuyện không dừng ở trách móc. Thiền định cũ vẫn còn đ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp344/en/sujato](https://suttacentral.net/dhp344/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vibbhantabhikkhuvatthu" (chuyện vị tỳ-kheo hoàn tục); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vibbhantabhikkhuvatthu" (chuyện vị tỳ-kheo hoàn tục); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

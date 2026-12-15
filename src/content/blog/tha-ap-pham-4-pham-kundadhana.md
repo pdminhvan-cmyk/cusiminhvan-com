@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời báo trước về một biệt danh · Tha-ap 33 Kuṇḍadhāna</div><div class="kinh-body">
 <p class="pali">Akkositvāna samaṇe, / sīlavante anāsave; / Pāpakammavipākena, / nāmadheyyaṁ labhissati.</p>
 <p class="viet">"Người này sẽ mắng nhiếc các vị sa-môn có giới hạnh không còn lậu hoặc, và sẽ nhận lấy biệt danh do quả thành tựu của ác nghiệp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap33/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap33/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap33/pli/ms" target="_blank" rel="noopener">tha-ap33:9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap33/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap33/pli/ms" target="_blank" rel="noopener">tha-ap33:9</a></span>
 </div></div>
 
 Hiếm có ký sự nào để chính lời thọ ký nói ra một lỗi lầm của người được thọ ký. Ở đây, cùng một người vừa dâng nải chuối lên đức Phật Padumuttara, vừa (trong một đời khác) mắng nhiếc các bậc giới hạnh; cả hai đều trổ quả.
@@ -71,7 +71,7 @@ Hiếm có ký sự nào để chính lời thọ ký nói ra một lỗi lầm 
 <div class="kinh"><div class="kinh-head">Thẻ bốc thăm đầu tiên · Tha-ap 33 Kuṇḍadhāna</div><div class="kinh-body">
 <p class="pali">Ekaṁsaṁ cīvaraṁ katvā, / vanditvā lokanāyakaṁ; / Vadataṁ varassa purato, / paṭhamaṁ aggahesahaṁ.</p>
 <p class="viet">"Sau khi đắp y một bên vai, tôi đã đảnh lễ đấng Lãnh Đạo Thế Gian, và ở trước bậc Cao Quý trong số các vị đang thuyết giảng tôi đã rút được (thẻ bốc thăm) đầu tiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap33/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap33/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap33/pli/ms" target="_blank" rel="noopener">tha-ap33:13</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap33/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap33/pli/ms" target="_blank" rel="noopener">tha-ap33:13</a></span>
 </div></div>
 
 Đây là lý do Tôn giả được xếp "hàng đầu": vị rút thẻ (salākā) đầu tiên. Ký sự gắn danh vị ấy với một cử chỉ rất cụ thể trước Hội Chúng.
@@ -81,7 +81,7 @@ Hiếm có ký sự nào để chính lời thọ ký nói ra một lỗi lầm 
 <div class="kinh"><div class="kinh-head">Sāgata: cây cỏ mọc lên từ đất · Tha-ap 34 Sāgata</div><div class="kinh-body">
 <p class="pali">Ye keci pādapā sabbe, / mahiyā te virūhare; / Buddhimanto tathā sattā, / ruhanti jinasāsane.</p>
 <p class="viet">"“Những loại nào là thảo mộc, tất cả các loại ấy đều tăng trưởng ở trên đất. Tương tợ như thế, các chúng sanh có sự giác ngộ được phát triển ở trong Giáo Pháp của đấng Chiến Thắng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap34/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap34/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap34/pli/ms" target="_blank" rel="noopener">tha-ap34:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap34/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap34/pli/ms" target="_blank" rel="noopener">tha-ap34:4</a></span>
 </div></div>
 
 Bà-la-môn Sobhita dẫn học trò đến tu viện và ngợi ca đức Phật bằng hình ảnh mặt đất nuôi cây cỏ. Toàn bộ việc thiện của ký sự chỉ là lời ngợi ca này.
@@ -91,7 +91,7 @@ Bà-la-môn Sobhita dẫn học trò đến tu viện và ngợi ca đức Phậ
 <div class="kinh"><div class="kinh-head">Mahākaccāna: giảng rộng điều được hỏi tóm tắt · Tha-ap 35 Mahākaccāna</div><div class="kinh-body">
 <p class="pali">Saṅkhittenapi pucchante, / vitthārena kathemahaṁ; / Ajjhāsayaṁ tesaṁ pūremi, / tosemi dvipaduttamaṁ.</p>
 <p class="viet">"Tôi giảng giải một cách chi tiết cho những người đang hỏi cho dầu (hỏi) một cách tóm tắt. Tôi làm thỏa mãn tâm tư của những người ấy, tôi làm cho bậc Tối Thượng Nhân hoan hỷ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap35/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap35/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap35/pli/ms" target="_blank" rel="noopener">tha-ap35:15</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap35/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap35/pli/ms" target="_blank" rel="noopener">tha-ap35:15</a></span>
 </div></div>
 
 Câu kệ khớp với hình ảnh [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) trong Trung Bộ: các tỳ khưu nghe đức Phật nói vắn tắt rồi đến nhờ Ngài giảng rộng, và đức Phật tán thành lời giảng ấy.
@@ -101,7 +101,7 @@ Câu kệ khớp với hình ảnh [Tôn giả Mahākaccāna](/tra-cuu/mahakacca
 <div class="kinh"><div class="kinh-head">Kāḷudāyī: đóa sen trao cho dân chúng xem · Tha-ap 36 Kāḷudāyī</div><div class="kinh-body">
 <p class="pali">Iṭṭhaṁ kantaṁ piyaṁ loke, / jalajaṁ pupphamuttamaṁ; / Sudukkaraṁ kataṁ tena, / yo me pupphaṁ adāsidaṁ.</p>
 <p class="viet">"“Hoa sen là là loài hoa tối thượng, đáng quý, đáng mến, đáng yêu ở thế gian. Người nào đã dâng cúng bông hoa này đến Ta, người ấy đã làm được việc làm vô cùng khó khăn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap36/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap36/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap36/pli/ms" target="_blank" rel="noopener">tha-ap36:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap36/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap36/pli/ms" target="_blank" rel="noopener">tha-ap36:4</a></span>
 </div></div>
 
 Đức Phật Padumuttara cầm đóa sen đưa cho dân chúng xem rồi mới nói lời thọ ký. Lời thọ ký nói người này sẽ là "nguồn đem lại niềm hoan hỷ cho dòng họ Sakya", hợp với Tôn giả Kāḷudāyī, người bạn thuở nhỏ của Thái tử (xem Thag 10.1).
@@ -111,7 +111,7 @@ Câu kệ khớp với hình ảnh [Tôn giả Mahākaccāna](/tra-cuu/mahakacca
 <div class="kinh"><div class="kinh-head">Mogharāja: trí tuệ như tấm lưới mắt nhỏ · Tha-ap 37 Mogharāja</div><div class="kinh-body">
 <p class="pali">Sukhumacchikajālena, / udakaṁ yo parikkhipe; / Ye keci udake pāṇā, / antojāle bhavanti te.</p>
 <p class="viet">"Người nào dùng tấm lưới lỗ nhỏ vây quanh nước, bất cứ loài sinh vật nào ở trong nước chúng đều ở trong tấm lưới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap37/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap37/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap37/pli/ms" target="_blank" rel="noopener">tha-ap37:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap37/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap37/pli/ms" target="_blank" rel="noopener">tha-ap37:5</a></span>
 </div></div>
 
 Ví dụ tấm lưới mắt nhỏ để nói trí tuệ đức Phật bao trùm mọi loài, kể cả cõi sắc, vô sắc và vô tưởng. Kinh Phạm Võng (DN 1) cũng dùng hình ảnh người đánh cá với tấm lưới mắt nhỏ, nhưng để nói về sáu mươi hai tà kiến.
@@ -121,7 +121,7 @@ Ví dụ tấm lưới mắt nhỏ để nói trí tuệ đức Phật bao trùm
 <div class="kinh"><div class="kinh-head">Ẩn sĩ sống bằng củ tỏi · Tha-ap 39 Lasuṇadāyaka</div><div class="kinh-body">
 <p class="pali">“Himavantassāvidūre, / tāpaso āsahaṁ tadā; / Lasuṇaṁ upajīvāmi, / lasuṇaṁ mayhabhojanaṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là vị đạo sĩ khổ hạnh ở không xa núi Hi-mã-lạp. Tôi sống bằng củ tỏi, củ tỏi là thực phẩm của tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap39/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap39/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap39/pli/ms" target="_blank" rel="noopener">tha-ap39:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap39/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap39/pli/ms" target="_blank" rel="noopener">tha-ap39:1</a></span>
 </div></div>
 
 Vị ẩn sĩ đem chính thức ăn của mình, những túi tỏi, đến tu viện dâng Hội Chúng thời đức Phật Vipassī. Lễ vật bình thường đến mức gần như buồn cười, nhưng ký sự vẫn kể quả báu chín mươi mốt kiếp.
@@ -131,7 +131,7 @@ Vị ẩn sĩ đem chính thức ăn của mình, những túi tỏi, đến tu 
 <div class="kinh"><div class="kinh-head">Quả báu của một sảnh đường · Tha-ap 40 Āyāgadāyaka</div><div class="kinh-body">
 <p class="pali">Kāye visaṁ na kamati, / satthāni na ca hanti me; / Udakehaṁ na miyyāmi, / āyāgassa idaṁ phalaṁ.</p>
 <p class="viet">"Chất độc không ngấm vào cơ thể, các loại vũ khí không hãm hại được tôi, tôi không bị chết đuối ở trong nước; điều này là quả báu của ngôi sảnh đường dài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap40/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap40/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap40/pli/ms" target="_blank" rel="noopener">tha-ap40:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap40/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap40/pli/ms" target="_blank" rel="noopener">tha-ap40:4</a></span>
 </div></div>
 
 Người kể đã bàn với thợ mộc và bỏ tiền xây sảnh đường sau khi đức Phật Sikhī Niết Bàn. Quả báu được kể theo lối "được che chở": như sảnh đường che mưa nắng cho người khác.
@@ -141,7 +141,7 @@ Người kể đã bàn với thợ mộc và bỏ tiền xây sảnh đường 
 <div class="kinh"><div class="kinh-head">Cây như ý trước bảo tháp · Tha-ap 42 Kapparukkhiya</div><div class="kinh-body">
 <p class="pali">Ahañca parisā ceva, / ye keci mama vassitā; / Tamhā dussaṁ gahetvāna, / nivāsema mayaṁ sadā.</p>
 <p class="viet">"Tôi và luôn cả nhóm tùy tùng là những người sống nương tựa vào tôi, chúng tôi luôn luôn lấy vải từ cây như ý ấy rồi mặc vào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap42/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap42/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap42/pli/ms" target="_blank" rel="noopener">tha-ap42:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap42/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap42/pli/ms" target="_blank" rel="noopener">tha-ap42:3</a></span>
 </div></div>
 
 Người kể treo vải nhiều màu lên một "cây như ý" trước bảo tháp đức Phật Siddhattha. Đời sau, cây như ý mọc ở cửa nhà, cho vải mặc: quả báu lặp lại đúng hình dạng việc làm.
@@ -165,5 +165,5 @@ Phẩm Kuṇḍadhāna đặt cạnh nhau những vị Thánh nổi tiếng và 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap33](https://suttacentral.net/tha-ap33/vi/indacanda), [tha-ap34](https://suttacentral.net/tha-ap34/vi/indacanda), [tha-ap35](https://suttacentral.net/tha-ap35/vi/indacanda), [tha-ap36](https://suttacentral.net/tha-ap36/vi/indacanda), [tha-ap37](https://suttacentral.net/tha-ap37/vi/indacanda), [tha-ap38](https://suttacentral.net/tha-ap38/vi/indacanda), [tha-ap39](https://suttacentral.net/tha-ap39/vi/indacanda), [tha-ap40](https://suttacentral.net/tha-ap40/vi/indacanda), [tha-ap41](https://suttacentral.net/tha-ap41/vi/indacanda), [tha-ap42](https://suttacentral.net/tha-ap42/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap33](https://suttacentral.net/tha-ap33/vi/indacanda), [tha-ap34](https://suttacentral.net/tha-ap34/vi/indacanda), [tha-ap35](https://suttacentral.net/tha-ap35/vi/indacanda), [tha-ap36](https://suttacentral.net/tha-ap36/vi/indacanda), [tha-ap37](https://suttacentral.net/tha-ap37/vi/indacanda), [tha-ap38](https://suttacentral.net/tha-ap38/vi/indacanda), [tha-ap39](https://suttacentral.net/tha-ap39/vi/indacanda), [tha-ap40](https://suttacentral.net/tha-ap40/vi/indacanda), [tha-ap41](https://suttacentral.net/tha-ap41/vi/indacanda), [tha-ap42](https://suttacentral.net/tha-ap42/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap33](https://suttacentral.net/tha-ap33/pli/ms), [tha-ap34](https://suttacentral.net/tha-ap34/pli/ms), [tha-ap35](https://suttacentral.net/tha-ap35/pli/ms), [tha-ap36](https://suttacentral.net/tha-ap36/pli/ms), [tha-ap37](https://suttacentral.net/tha-ap37/pli/ms), [tha-ap38](https://suttacentral.net/tha-ap38/pli/ms), [tha-ap39](https://suttacentral.net/tha-ap39/pli/ms), [tha-ap40](https://suttacentral.net/tha-ap40/pli/ms), [tha-ap41](https://suttacentral.net/tha-ap41/pli/ms), [tha-ap42](https://suttacentral.net/tha-ap42/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

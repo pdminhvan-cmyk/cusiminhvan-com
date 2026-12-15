@@ -71,7 +71,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Cái cốc nhỏ của tôi đã được lợp, thoải mái, kín gió. Này ông Trời, ông hãy mưa một cách thoải mái. Tâm của tôi khéo được định tĩnh, được giải thoát. Tôi sống có sự tinh cần. Này ông Trời, ông hãy mưa.”</p>
 <p class="viet">Đại đức trưởng lão Subhūti đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Subhūti.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba câu đầu là kệ dẫn nhập của toàn tập, giới thiệu những vị sẽ nói kệ: có trí tuệ, đã chạm đến Đạo Lộ Bất Tử, quán xét lại việc đã làm xong. Câu kệ của Tôn giả [Subhūti](/tra-cuu/subhuti/) dùng hình ảnh rất đời thường: mái cốc đã lợp kín, nên mưa không còn là điều phải lo; tâm đã định và giải thoát cũng vậy. Tôn giả Subhūti được nhắc ở cuối [MA169 - Kinh Câu-lâu-sấu vô tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) như người hành theo đường vô tránh.
@@ -83,7 +83,7 @@ Ba câu đầu là kệ dẫn nhập của toàn tập, giới thiệu những v
 <p class="viet">“Vị an tịnh, tự chế, có lời nói đúng đắn, không tự kiêu, rũ bỏ các ác pháp tựa như gió làm rụng lá cây.”</p>
 <p class="viet">Đại đức trưởng lão Mahākoṭṭhita đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahākoṭṭhita.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả [Mahākoṭṭhita](/tra-cuu/mahakotthita/) tả vị đã an tịnh qua bốn nét: tự chế, lời nói đúng đắn, không tự kiêu, và rũ bỏ ác pháp nhẹ nhàng như gió làm rụng lá. Ngài là người hỏi đạo với Tôn giả Xá-lợi-phất trong [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/).
@@ -95,7 +95,7 @@ Tôn giả [Mahākoṭṭhita](/tra-cuu/mahakotthita/) tả vị đã an tịnh 
 <p class="viet">“Hãy nhìn xem trí tuệ này của các đức Như Lai giống như ngọn lửa cháy sáng lúc nửa đêm. Là những người cho ánh sáng, cho con mắt, các đức Như Lai xua tan điều nghi hoặc của những người đến gặp.”</p>
 <p class="viet">Đại đức trưởng lão Kaṅkhārevata đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kaṅkhārevata.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kaṅkhārevata, tên gọi gắn với sự nghi hoặc (<span class="pali">kaṅkhā</span>), lại nói về việc nghi hoặc được xua tan: trí tuệ của các đức Như Lai như lửa sáng giữa đêm, cho người đến gặp con mắt để thấy. Đức Phật nói lời cảm hứng về Ngài trong [Ud 5.7 - Kinh Kaṅkhārevata](/blog/ud5-7-kinh-kankharevata/).
@@ -107,7 +107,7 @@ Tôn giả Kaṅkhārevata, tên gọi gắn với sự nghi hoặc (<span class
 <p class="viet">“Chỉ nên giao thiệp với các bậc đức hạnh, sáng trí, thấy được mục đích. Các bậc thông minh, không xao lãng, có nhận thức rõ ràng, chứng đạt được mục đích lớn lao, thâm sâu, khó thấy, tế nhị, tinh vi.”</p>
 <p class="viet">Đại đức trưởng lão Puṇṇa Mantāṇiputta đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Puṇṇa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bài tóm lược cuối phẩm gọi vị này là Mantāṇiputta, tức Tôn giả [Puṇṇa Mantāṇiputta](/tra-cuu/puna-mantaniputta/), người giảng ví dụ bảy trạm xe cho Tôn giả Xá-lợi-phất trong [MN24 - Kinh Trạm Xe](/blog/mn24-kinh-tram-xe-rathavinita/). Câu kệ khuyên chỉ nên gần gũi bậc sáng trí, những người đã đạt mục đích sâu xa, khó thấy.
@@ -119,7 +119,7 @@ Bài tóm lược cuối phẩm gọi vị này là Mantāṇiputta, tức Tôn 
 <p class="viet">“Là người khó huấn luyện, đã được huấn luyện với sự huấn luyện (tối thượng), có khả năng, tự biết đủ, có nỗi hoài nghi đã được vượt qua, có sự chiến thắng, có sự kinh sợ đã được xa lìa, Dabba ấy vì thế đã được hoàn toàn giải thoát, có nội tâm ổn định.”</p>
 <p class="viet">Đại đức trưởng lão Dabba đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Dabba.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Dabba tự gọi mình là người khó huấn luyện mà đã được huấn luyện, đã vượt nghi, lìa sợ hãi và được giải thoát hoàn toàn. Sự nhập diệt kỳ lạ của Ngài được kể trong [Ud 8.9 - Kinh Dabba Thứ Nhất](/blog/ud8-9-kinh-dabba-thu-nhat/) và [Ud 8.10 - Kinh Dabba Thứ Hai](/blog/ud8-10-kinh-dabba-thu-hai/).
@@ -131,7 +131,7 @@ Tôn giả Dabba tự gọi mình là người khó huấn luyện mà đã đư
 <p class="viet">“Vị tỳ khưu đi đến (bãi tha ma) Sītavana, một mình, tự biết đủ, có bản thân định tĩnh, có sự chiến thắng, có sự lông rởn ốc đã xa lìa, đang hộ trì niệm đặt ở thân, có sự quả quyết.”</p>
 <p class="viet">Đại đức trưởng lão Sītavaniya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sītavaniya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sītavaniya được gọi theo khu Sītavana mà bản Việt chú là bãi tha ma. Câu kệ tả một vị sống một mình, biết đủ, giữ niệm trên thân, đã lìa sự rởn ốc, tức không còn sợ hãi ở nơi đáng sợ.
@@ -143,7 +143,7 @@ Tôn giả Sītavaniya được gọi theo khu Sītavana mà bản Việt chú l
 <p class="viet">“Tựa như dòng nước lũ mạnh mẽ cuốn trôi chiếc cầu bằng cây sậy vô cùng yếu ớt, vị nào xua tan đạo binh của Thần Chết, có sự chiến thắng, có sự kinh sợ đã được xa lìa, vị ấy đã được huấn luyện, vì thế đã được hoàn toàn giải thoát, có nội tâm ổn định.”</p>
 <p class="viet">Đại đức trưởng lão Bhalliya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bhalliya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bhalliya dùng hình ảnh dòng lũ cuốn trôi chiếc cầu sậy yếu ớt để nói việc đẩy lui đạo binh của Thần Chết. Nửa sau câu kệ gần giống các câu của Tôn giả Dabba và Vīra trong cùng phẩm.
@@ -155,7 +155,7 @@ Tôn giả Bhalliya dùng hình ảnh dòng lũ cuốn trôi chiếc cầu sậy
 <p class="viet">“Là người khó huấn luyện, đã được huấn luyện với sự huấn luyện (tối thượng), là vị anh hùng, tự biết đủ, có nỗi hoài nghi đã được vượt qua, có sự chiến thắng, có sự lông rởn ốc đã được xa lìa, vị Vīra ấy đã được hoàn toàn giải thoát, có nội tâm ổn định.”</p>
 <p class="viet">Đại đức trưởng lão Vīra đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vīra.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Vīra gần như trùng với câu của Tôn giả Dabba; điểm khác là chữ Vīra (anh hùng) vừa là tên Ngài vừa là phẩm chất được nêu.
@@ -167,7 +167,7 @@ Câu kệ của Tôn giả Vīra gần như trùng với câu của Tôn giả D
 <p class="viet">“Việc đi đến (gặp đức Phật) của tôi là tốt đẹp, không phải là việc đi đến sai trái; điều này đã được khuyên bảo một cách sái quấy đến tôi là không đúng, trong số các pháp được phân hạng, tôi đã đạt đến pháp cao nhất.”</p>
 <p class="viet">Đại đức trưởng lão Piḷindavaccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Piḷindavaccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Piḷindavaccha khẳng định việc đến với Đức Phật là đúng, và trong các pháp được phân biệt, Ngài đã đạt pháp cao nhất. Nửa đầu câu kệ cũng có trong lời kệ của Tôn giả Aṅgulimāla ở [MN86](/blog/mn86-kinh-angulimala-angulimala/). Thói quen gọi người khác là kẻ hèn hạ của Ngài được kể trong [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/).
@@ -181,7 +181,7 @@ Tôn giả Piḷindavaccha khẳng định việc đến với Đức Phật là
 <p class="viet">Kệ ngôn của trưởng lão Puṇṇamāsa.</p>
 <p class="viet">Phẩm thứ nhất.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Subhūti, vị trưởng lão Koṭṭhita, vị được đặt tên là Kaṅkhārevata, vị Mantāṇiputta và vị Dabba, vị Sītavaniya và vị Bhalliya, vị Vīra và vị Piḷindavaccha, vị Puṇṇamāsa là vị xua đi đêm tối.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Puṇṇamāsa nói về vị không còn trông mong đời này hay đời sau, thấy rõ sinh diệt của thân nên không bị vấy bẩn bởi pháp nào. Sau câu kệ là bài tóm lược liệt kê mười vị của phẩm.

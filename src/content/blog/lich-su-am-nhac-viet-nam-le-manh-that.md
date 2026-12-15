@@ -18,15 +18,15 @@ index: false
 
 ## Bối cảnh
 
-Bản 2001 (Nxb TP. Hồ Chí Minh, 305 trang). Lời nói đầu và mục lục còn lưu trên thuvienphatgiao.com.
+Bản 2001 (Nxb TP. Hồ Chí Minh, 305 trang).
 
 ## Lần tái bản 2001
 
 Tác giả cho biết sau gần một phần ba thế kỷ, phát hiện khảo cổ đáng kể nhất là chuông Thanh Mai đúc năm 798 (tìm thấy năm 1986) có khắc bài kệ thỉnh chuông; nhưng với giai đoạn sách bàn tới thì chưa có phát hiện làm thay đổi nhận định cũ, nên tập 1 giữ gần nguyên.
 
-<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Tập sách này là một tái bản của Lịch sử âm nhạc Việt Nam 1 in lần thứ nhất vào năm 1970</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-268/Lich-Su-Am-Nhac-Viet-Nam.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-268/Lich-Su-Am-Nhac-Viet-Nam.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Sáu chương
 
@@ -45,6 +45,6 @@ I. Trống Đông Sơn và âm nhạc thời Hùng Vương (hoa văn, tang trố
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-268/Lich-Su-Am-Nhac-Viet-Nam.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-268/Lich-Su-Am-Nhac-Viet-Nam.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

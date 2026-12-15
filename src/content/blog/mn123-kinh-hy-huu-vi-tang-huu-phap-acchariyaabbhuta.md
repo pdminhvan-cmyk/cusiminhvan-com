@@ -303,4 +303,4 @@ Nội dung mười chín điềm cũng vang vọng phần mô tả Bồ-tát Vip
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn123/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn123/en/sujato)
 - Song tạng Hán: [MA32 - Kinh Vị Tằng Hữu Pháp (Trung A-hàm 32)](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · [Papañcasūdanī — Kinh Hy Hữu Vị Tằng Hữu Pháp (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-123-giai-thich-kinh-hy-huu-vi-tang-huu-phap.html)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · [Papañcasūdanī — Kinh Hy Hữu Vị Tằng Hữu Pháp](https://sudhamma.net/chu-giai-thai-viet/kinh-so-123-giai-thich-kinh-hy-huu-vi-tang-huu-phap.html)

@@ -58,7 +58,7 @@ Kinh có dạng hỏi đáp: kệ đầu là lời thỉnh cầu của Tôn gi�
 <p class="viet">826. Nên học tập mỗi hạnh viễn ly, điều này đối với các bậc Thánh là tối thượng, với điều ấy không nên nghĩ (bản thân) là hạng nhất; vị ấy quả nhiên ở gần Niết Bàn.</p>
 <p class="viet">827. Đối với bậc hiền trí đang sống, trống vắng (mọi ô nhiễm), không có sự trông mong các dục, đã vượt qua (bốn) dòng nước lũ, người đời, bị buộc trói ở các dục, mong cầu (được như vị ấy)."</p>
 <p class="viet">Dứt Kinh về Tissametteyya.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#07" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.7/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#07" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

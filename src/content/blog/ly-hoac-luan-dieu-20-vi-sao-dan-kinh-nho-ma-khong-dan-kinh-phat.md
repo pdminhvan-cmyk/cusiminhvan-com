@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 20 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Nếu kinh Phật sâu nhiệm đẹp đẽ như thế, sao ông không bàn luận nơi triều đình, luận bàn với quân phụ, sửa trị nơi khuê môn, tiếp đãi nơi bạn bè? Sao lại còn học kinh truyền, đọc chư tử làm gì?”</p>
 <p class="viet">Mâu Tử đáp: “Chưa thấu nguồn của nó mà đã hỏi dòng của nó vậy. Kế bày thớt cúng nơi cửa lũy, dựng cờ xí nơi triều đường, mặc áo lông cáo để đón tiết Nhuy tân, khoác vải thưa để chống tiết Hoàng chung, không phải là không đẹp, nhưng trái chỗ sai thời vậy. Cho nên giữ thuật của Khổng Tử vào cửa Thương Ưởng, mang thuyết của Mạnh Kha đến sân Tô Trương, công không được phân tấc mà tội có trượng xích vậy.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

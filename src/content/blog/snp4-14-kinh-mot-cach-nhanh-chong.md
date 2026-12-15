@@ -68,7 +68,7 @@ Kinh không có văn xuôi; gồm kệ 919-938 theo TTPV (số SuttaCentral 915-
 <p class="viet">937. Và sau khi hiểu thông Giáo Pháp này,<br/>trong khi chọn lựa, vị tỳ khưu nên học tập, luôn luôn có niệm,<br/>sau khi biết được sự diệt tắt là ‘an tịnh,’<br/>không nên xao lãng về lời giáo huấn của đức Gotama.</p>
 <p class="viet">938. Bởi vì, vị ấy là đấng Chiến Thắng, bậc không bị chế ngự, vị đã nhìn thấy pháp thực chứng, không do nghe nói lại theo truyền thống. Chính vì thế, luôn luôn không xao lãng, trong lúc kính lễ, nên học tập theo lời giáo huấn của đức Thế Tôn ấy.”</p>
 <p class="viet">Dứt Kinh Một Cách Nhanh Chóng.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#14" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.14/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#14" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

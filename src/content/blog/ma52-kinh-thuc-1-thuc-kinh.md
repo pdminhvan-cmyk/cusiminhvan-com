@@ -121,4 +121,4 @@ Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hàn
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma52/vi/tue_sy](https://suttacentral.net/ma52/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma52](https://suttacentral.net/ma52)
 - Pāḷi tương đương: [suttacentral.net/an10.62](https://suttacentral.net/an10.62) · [suttacentral.net/an10.61](https://suttacentral.net/an10.61)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

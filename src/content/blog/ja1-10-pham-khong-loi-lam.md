@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: đoàn xe bò mui cong đi trên con đường đấ
 faq:
   - { q: "Tam Tạng có chép câu chuyện Bổn Sanh không?", a: "Không. Phần Bổn Sanh trong Tam Tạng (Jātakapāḷi) chỉ gồm các bài kệ; câu chuyện văn xuôi nằm trong Chú giải Jātakaṭṭhakathā. Bài này chỉ trích kệ." }
   - { q: "Vì sao tóc bạc được gọi là sứ giả của cõi trời?", a: "Trong kệ Ja 9, sợi tóc bạc báo tuổi già đã đến, nhắc người thấy nó rằng đã đến thời xuất gia. Cùng hình ảnh có trong Kinh Makhādeva (MN 83)." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja1 đến ja10). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja1 đến ja10). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja1 đến ja10 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Không Lỗi Lầm (<span class="pali">Apaṇṇakavagga</span>) là phẩm thứ nhất của Nhóm Một Kệ Ngôn (<span class="pali">Ekakanipāta</span>), nhóm gồm 150 chuyện chia làm 15 phẩm. Tên phẩm lấy theo chuyện đầu, Bổn sanh Không Lỗi Lầm (<span class="pali">Apaṇṇakajātaka</span>). Trong bản Mahāsaṅgīti, bài kệ Ja 1 được mở đầu bằng lời kính lễ "Namo tassa Bhagavato Arahato Sammāsambuddhassa", là lời mở đầu của cả tập.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Không Lỗi Lầm trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Không Lỗi Lầm](http://budsas.net/uni/u-kinh-tieubo4/tb4-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Không Lỗi Lầm
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 1 · Apaṇṇakajātaka</div><div class="kinh-body">
 <p class="pali">“Apaṇṇakaṁ ṭhānameke, / Dutiyaṁ āhu takkikā; / Etadaññāya medhāvī, / Taṁ gaṇhe yadapaṇṇakan”ti.</p>
 <p class="viet">"Một số người đã nói về sự việc không lỗi lầm, những kẻ ngụy biện đã nói cách khác. Sau khi đã hiểu được điều này, người thông minh nên nắm lấy điều không lỗi lầm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja1/pli/ms" target="_blank" rel="noopener">ja1:2.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja1/pli/ms" target="_blank" rel="noopener">ja1:2.1-2.4</a></span>
 </div></div>
 
 Chữ <span class="pali">apaṇṇaka</span> nghĩa là "chắc chắn, không thể sai". Bài kệ đặt hai lối đối diện nhau: một bên là điều không lỗi lầm, một bên là lời của "kẻ ngụy biện" (<span class="pali">takkikā</span>, người lý luận suông). Lời khuyên rất ngắn: hiểu rõ rồi thì chọn điều không lỗi lầm.
@@ -55,7 +55,7 @@ Chữ <span class="pali">apaṇṇaka</span> nghĩa là "chắc chắn, không t
 <div class="kinh"><div class="kinh-head">Ja 2 · Vaṇṇupathajātaka</div><div class="kinh-body">
 <p class="pali">“Akilāsuno vaṇṇupathe khaṇantā, / Udaṅgaṇe tattha papaṁ avinduṁ; / Evaṁ munī viriyabalūpapanno, / Akilāsu vinde hadayassa santin”ti.</p>
 <p class="viet">"Trong khi đào ở bãi cát, những người không biếng nhác đã tìm được nước uống tại nơi ấy trong sa mạc, tương tự như vậy bậc hiền trí, có được sự tinh tấn và sức lực, không biếng nhác, có thể tìm thấy sự an tịnh của tâm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja2/pli/ms" target="_blank" rel="noopener">ja2:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja2/pli/ms" target="_blank" rel="noopener">ja2:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ là một ví dụ so sánh: người đào giếng giữa sa mạc không bỏ cuộc thì gặp nước, người tu có [tinh tấn](/tra-cuu/tinh-tan/) và sức lực thì gặp sự an tịnh của tâm (<span class="pali">hadayassa santi</span>). Chữ "không biếng nhác" (<span class="pali">akilāsu</span>) xuất hiện hai lần, ở đầu và ở cuối bài kệ.
@@ -65,7 +65,7 @@ Bài kệ là một ví dụ so sánh: người đào giếng giữa sa mạc kh
 <div class="kinh"><div class="kinh-head">Ja 3 · Serivavāṇijajātaka</div><div class="kinh-body">
 <p class="pali">“Idha ce naṁ virādhesi, / saddhammassa niyāmataṁ; / Ciraṁ tvaṁ anutappesi, / serivāyaṁva vāṇijo”ti.</p>
 <p class="viet">"Ở đây (trong Giáo Pháp này), nếu ngươi để vuột mất tính chất bảo đảm của Diệu Pháp (Thánh quả Nhập Lưu), ngươi sẽ ân hận lâu dài như thương buôn tên Serivā này vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja3/pli/ms" target="_blank" rel="noopener">ja3:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja3/pli/ms" target="_blank" rel="noopener">ja3:1.1-1.4</a></span>
 </div></div>
 
 Lời kệ dùng tên một người buôn để cảnh tỉnh: đã gặp [Chánh Pháp](/tra-cuu/chanh-phap/) mà để lỡ thì sẽ ân hận lâu dài. Phần trong ngoặc là chú thích của dịch giả theo Chú giải, hiểu "tính chất bảo đảm của Diệu Pháp" (<span class="pali">saddhammassa niyāmataṁ</span>) là quả [Nhập Lưu](/tra-cuu/du-luu/).
@@ -75,7 +75,7 @@ Lời kệ dùng tên một người buôn để cảnh tỉnh: đã gặp [Chá
 <div class="kinh"><div class="kinh-head">Ja 4 · Cūḷaseṭṭhijātaka</div><div class="kinh-body">
 <p class="pali">“Appakenapi medhāvī, / pābhatena vicakkhaṇo; / Samuṭṭhāpeti attānaṁ, / aṇuṁ aggiṁva sandhaman”ti.</p>
 <p class="viet">"Bậc thông minh, khéo léo (về kinh doanh), tự tạo lập bản thân dầu với vốn liếng ít ỏi, giống như đang thổi bùng lên ngọn lửa nhỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja4/pli/ms" target="_blank" rel="noopener">ja4:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja4/pli/ms" target="_blank" rel="noopener">ja4:1.1-1.4</a></span>
 </div></div>
 
 Hình ảnh trong kệ: một đốm lửa nhỏ, được thổi đúng cách, thành ngọn lửa lớn. Người có trí và biết nhìn xa (<span class="pali">vicakkhaṇo</span>) không cần vốn lớn, chỉ cần biết dùng cái nhỏ đang có.
@@ -85,7 +85,7 @@ Hình ảnh trong kệ: một đốm lửa nhỏ, được thổi đúng cách, 
 <div class="kinh"><div class="kinh-head">Ja 5 · Taṇḍulanāḷijātaka</div><div class="kinh-body">
 <p class="pali">“Kimagghati taṇḍulanāḷikāyaṁ, / Assāna mūlāya vadehi rāja; / Bārāṇasiṁ santarabāhirantaṁ, / Ayamagghati taṇḍulanāḷikā”ti.</p>
 <p class="viet">"Tâu đức vua, xin ngài hãy hỏi về giá tiền của những con ngựa, về trị giá của một đấu gạo là bao nhiêu? - Đấu gạo này trị giá bằng thành bārāṇasī gồm cả nội thành và ngoại thành."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja5/pli/ms" target="_blank" rel="noopener">ja5:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja5/pli/ms" target="_blank" rel="noopener">ja5:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ là một câu hỏi và một câu đáp nghe như chuyện cười: một đấu gạo được định giá bằng cả thành [Bārāṇasī](/tra-cuu/ba-la-nai/). Chính lời kệ đã cho thấy sự định giá sai lệch đến mức vô lý; chi tiết vì sao có lời định giá ấy thuộc phần chuyện kể trong Chú giải.
@@ -95,7 +95,7 @@ Bài kệ là một câu hỏi và một câu đáp nghe như chuyện cười: 
 <div class="kinh"><div class="kinh-head">Ja 6 · Devadhammajātaka</div><div class="kinh-body">
 <p class="pali">“Hiriottappasampannā, / sukkadhammasamāhitā; / Santo sappurisā loke, / devadhammāti vuccare”ti.</p>
 <p class="viet">"Những người thành tựu pháp tàm và quý, chuyên chú về các pháp thiện, tốt lành, các hiền nhân ở thế gian, được gọi là 'các bậc có Thiên pháp.'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja6/pli/ms" target="_blank" rel="noopener">ja6:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja6/pli/ms" target="_blank" rel="noopener">ja6:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ định nghĩa "Thiên pháp" (<span class="pali">devadhamma</span>, pháp của chư thiên) không bằng thần lực mà bằng đức hạnh: [tàm và quý](/tra-cuu/tam-quy/) (<span class="pali">hiri-ottappa</span>), cùng sự chuyên chú vào các pháp thiện. Người hiền ở thế gian có hai đức ấy được gọi là có Thiên pháp.
@@ -105,7 +105,7 @@ Bài kệ định nghĩa "Thiên pháp" (<span class="pali">devadhamma</span>, p
 <div class="kinh"><div class="kinh-head">Ja 7 · Kaṭṭhahārijātaka</div><div class="kinh-body">
 <p class="pali">“Putto tyāhaṁ mahārāja, / tvaṁ maṁ posa janādhipa; / Aññepi devo poseti, / kiñca devo sakaṁ pajan”ti.</p>
 <p class="viet">"Thưa Đại Vương, tôi là con trai của ngài. Thưa Quân Vương, ngài hãy nuôi dưỡng tôi. Đức vua nuôi dưỡng những kẻ khác nữa, tại sao đức vua (không nuôi) người con của chính mình?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja7/pli/ms" target="_blank" rel="noopener">ja7:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja7/pli/ms" target="_blank" rel="noopener">ja7:1.1-1.4</a></span>
 </div></div>
 
 Đây là lời một người con nói với vua cha, xin được nhận và nuôi dưỡng. Lý lẽ của bài kệ đơn giản: vua còn nuôi người khác, lẽ nào không nuôi chính con mình.
@@ -115,7 +115,7 @@ Bài kệ định nghĩa "Thiên pháp" (<span class="pali">devadhamma</span>, p
 <div class="kinh"><div class="kinh-head">Ja 8 · Gāmaṇijātaka</div><div class="kinh-body">
 <p class="pali">“Api ataramānānaṁ, / phalāsāva samijjhati; / Vipakkabrahmacariyosmi, / evaṁ jānāhi gāmaṇī”ti.</p>
 <p class="viet">"Kết quả mong muốn được thành tựu cho những người không vội vã. Ta có Phạm hạnh đã được thuần thục, này Gāmaṇi ngươi hãy biết như thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja8/pli/ms" target="_blank" rel="noopener">ja8:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja8/pli/ms" target="_blank" rel="noopener">ja8:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ dạy sự kiên nhẫn: điều mong cầu thành tựu với người không nóng vội. Người nói kệ tự xác nhận Phạm hạnh của mình đã chín muồi (<span class="pali">vipakkabrahmacariya</span>).
@@ -125,7 +125,7 @@ Bài kệ dạy sự kiên nhẫn: điều mong cầu thành tựu với ngườ
 <div class="kinh"><div class="kinh-head">Ja 9 · Maghadevajātaka</div><div class="kinh-body">
 <p class="pali">“Uttamaṅgaruhā mayhaṁ, / ime jātā vayoharā; / Pātubhūtā devadūtā, / pabbajjāsamayo mamā”ti.</p>
 <p class="viet">"Các sợi tóc bạc này của ta, những vật lấy đi tuổi thọ, đã xuất hiện. Các vị sứ giả của cỏi trời đã hiện ra, là thời điểm xuất gia của ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja9/pli/ms" target="_blank" rel="noopener">ja9:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja9/pli/ms" target="_blank" rel="noopener">ja9:1.1-1.4</a></span>
 </div></div>
 
 Sợi tóc bạc được gọi là "sứ giả của cõi trời" (<span class="pali">devadūtā</span>, xem [thiên sứ](/tra-cuu/thien-su/)): dấu hiệu tuổi già báo rằng đã đến lúc [xuất gia](/tra-cuu/xuat-gia/). Cùng hình ảnh này có trong [MN 83](/blog/mn83-kinh-makhadeva-maghadeva/), nơi vua Maghadeva thấy tóc bạc thì trao ngôi cho con và xuất gia.
@@ -135,7 +135,7 @@ Sợi tóc bạc được gọi là "sứ giả của cõi trời" (<span class=
 <div class="kinh"><div class="kinh-head">Ja 10 · Sukhavihārijātaka</div><div class="kinh-body">
 <p class="pali">“Yañca aññe na rakkhanti, / yo ca aññe na rakkhati; / Sa ve rāja sukhaṁ seti, / kāmesu anapekkhavā”ti.</p>
 <p class="viet">"Người không được những người khác bảo vệ, và người không bảo vệ những người khác, tâu đức vua, người ấy quả nhiên ngủ một cách an lạc, không có sự trông mong về các dục."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja10/pli/ms" target="_blank" rel="noopener">ja10:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja10/pli/ms" target="_blank" rel="noopener">ja10:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ khen người không có gì phải canh giữ và không cần ai canh giữ: không trông mong các dục (<span class="pali">kāmesu anapekkhavā</span>) thì ngủ an lạc. Ý này gần với lời khen đời sống [ít muốn biết đủ](/tra-cuu/thieu-duc-tri-tuc/).

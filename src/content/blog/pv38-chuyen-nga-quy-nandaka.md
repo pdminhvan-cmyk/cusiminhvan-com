@@ -102,7 +102,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Trẫm (sẽ) sàng lọc ở trong cơn gió mạnh, hoặc ở dòng sông chảy xiết, rồi loại bỏ tà kiến ác xấu; trẫm (sẽ) vui thích trong lời dạy của chư Phật.”</p>
 <p class="viet">Sau khi nói điều này, sau khi loại bỏ quan điểm ác xấu, sau khi thực hiện việc kính lễ đến đức Thế Tôn, vị vua xứ Suraṭṭha đã bước lên xe, mặt nhìn hướng đông.</p>
 <p class="viet">Chuyện Ngạ Quỷ Nandaka là thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv38/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv38/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv38/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv38/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv38/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv38/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

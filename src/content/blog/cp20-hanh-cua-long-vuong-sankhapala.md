@@ -61,7 +61,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Tất cả (chín) hạnh này đều có năng lực của giới, là những phần thiết yếu, là những yếu tố góp phần (vào sự toàn hảo về giới); (tuy nhiên), ta còn bảo tồn mạng sống rồi mới gìn giữ các giới.</p>
 <p class="viet">(Trái lại), mạng sống của ta khi là Saṅkhapāla luôn luôn được ban phát đến bất cứ người nào; do đó, điều ấy là sự toàn hảo về giới.</p>
 <p class="viet">Dứt phần giảng giải sự toàn hảo về giới.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp20/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp20/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp20/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp20/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

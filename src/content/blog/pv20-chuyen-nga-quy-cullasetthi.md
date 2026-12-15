@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Được cúng dường, ngạ quỷ ấy đã hiện ra phía trước vị lãnh đạo dân chúng, chói sáng vô cùng (nói rằng): ‘Tôi trở thành vị Dạ-xoa, đạt được thần thông tối thắng; loài người không sánh bằng hay tương đương với thần thông của tôi.</p>
 <p class="viet">Xin đức vua hãy nhìn xem năng lực vô lượng này của tôi do ngài đã chỉ định sau khi dâng cúng vật vô song đến Hội Chúng; tôi thường xuyên được toại ý vào mọi lúc nhờ vào nhiều (vật thí của ngài). Thưa vị chúa của loài người, đã được hạnh phúc, tôi xin ra đi.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Cullaseṭṭhi là thứ tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv20/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv20/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv20/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv20/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

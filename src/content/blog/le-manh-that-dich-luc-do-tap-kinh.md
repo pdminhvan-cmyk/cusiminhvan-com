@@ -25,9 +25,9 @@ Lục Độ Tập Kinh (T152) gồm 91 truyện xếp theo sáu ba-la-mật: b�
 
 Mục lục cho biết phần nghiên cứu gồm: vấn đề truyền bản, tên gọi và niên đại; vấn đề bản đáy; những vấn đề ngôn ngữ; về sự tồn tại của nguyên bản tiếng Việt; phân tích xuất xứ; nội dung tư tưởng; Lục Độ Tập Kinh và văn học Việt Nam; tổng kết.
 
-<div class="kinh"><div class="kinh-head">Phần nghiên cứu - Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam; thuvienphatviet.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Phần nghiên cứu - Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Lục độ tập kinh như nhan để chỉ ra, là một tập kinh trình bày sáu hạnh vượt bờ của Bồ tát, tức bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định và trí tuệ.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam; thuvienphatviet.com) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Đặc điểm bản dịch
 
@@ -50,7 +50,7 @@ Bắt đầu từ [Lục Độ Tập Kinh: tổng quan](/blog/luc-do-tap-kinh-to
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam; thuvienphatviet.com): <a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">thuvienphatviet.com</a>
-- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
+- Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam): <a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

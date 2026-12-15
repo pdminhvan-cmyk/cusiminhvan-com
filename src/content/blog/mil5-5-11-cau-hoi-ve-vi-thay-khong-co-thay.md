@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bài kệ không có thầy · Mil 5.5.11 Ācariyānācariyapañha</div><div class="kinh-body">
 <p class="pali">‘Na me ācariyo atthi, sadiso me na vijjati; Sadevakasmiṁ lokasmiṁ, natthi me paṭipuggalo’ti.</p>
 <p class="viet">“Không có ai là thầy của ta, người tương đương với ta không tìm thấy. Ở thế gian luôn cả cõi trời, không có ai là đối thủ của ta.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời tuyên bố của bậc vừa giác ngộ, nói với du sĩ Upaka.
@@ -60,7 +60,7 @@ Lời tuyên bố của bậc vừa giác ngộ, nói với du sĩ Upaka.
 <div class="kinh"><div class="kinh-head">Āḷāra Kālāma tôn vinh Bồ Tát · Mil 5.5.11 Ācariyānācariyapañha</div><div class="kinh-body">
 <p class="pali">Puna ca bhaṇitaṁ— ‘iti kho, bhikkhave, āḷāro kālāmo ācariyo me samāno antevāsiṁ maṁ samānaṁ attanā samasamaṁ ṭhapesi, uḷārāya ca maṁ pūjāya pūjesī’ti.</p>
 <p class="viet">“Và thêm nữa, Ngài đã nói rằng: ‘Này các tỳ khưu, như vậy Āḷāra Kālāma, trong khi đang là thầy của Ta, đã đặt Ta, đang là người đệ tử, ngang hàng với mình, và đã tôn vinh Ta với sự tôn vinh tột bực.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chính Phật gọi Āḷāra là "thầy của Ta", nên vua thấy mâu thuẫn.
@@ -70,7 +70,7 @@ Chính Phật gọi Āḷāra là "thầy của Ta", nên vua thấy mâu thuẫ
 <div class="kinh"><div class="kinh-head">Lời nói về thời trước khi giác ngộ · Mil 5.5.11 Ācariyānācariyapañha</div><div class="kinh-body">
 <p class="pali">Tañca pana vacanaṁ pubbeva sambodhā anabhisambuddhassa bodhisattasseva sato ācariyabhāvaṁ sandhāya bhāsitaṁ.</p>
 <p class="viet">“Tuy nhiên, lời nói ấy đã được nói liên quan đến bản thân vị thầy của chính đức Bồ Tát lúc chưa là bậc Chánh Đẳng Giác, trước khi giác ngộ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai lời thuộc về hai thời điểm khác nhau.
@@ -80,7 +80,7 @@ Hai lời thuộc về hai thời điểm khác nhau.
 <div class="kinh"><div class="kinh-head">Tám vị Bà-la-môn xem tướng · Mil 5.5.11 Ācariyānācariyapañha</div><div class="kinh-body">
 <p class="pali">Ye te, mahārāja, aṭṭha brāhmaṇā jātamatte bodhisatte lakkhaṇāni pariggaṇhiṁsu, seyyathidaṁ— rāmo dhajo lakkhaṇo mantī yañño suyāmo subhojo sudattoti. Te tassa sotthiṁ pavedayitvā rakkhākammaṁ akaṁsu, te ca paṭhamaṁ ācariyā.</p>
 <p class="viet">“Tâu đại vương, khi đức Bồ Tát ở giai đoạn đã được sanh ra, các vị ấy là tám vị Bà-la-môn đã xét đoán các tướng tốt, tức là các vị Rāma, Dhaja, Lakkhaṇa, Mantī, Yañña, Suyāma, Subhoja, Sudatta. Các vị ấy đã tuyên bố về điềm lành của đức Bồ Tát và đã thực hiện công việc bảo hộ; các vị ấy là những vị thầy đầu tiên.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Những vị thầy đầu tiên là những người đoán tướng và làm lễ hộ trì cho Bồ Tát sơ sanh.
@@ -90,7 +90,7 @@ Những vị thầy đầu tiên là những người đoán tướng và làm l
 <div class="kinh"><div class="kinh-head">Vị Thiên nhân làm chấn động tâm · Mil 5.5.11 Ācariyānācariyapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, yā sā devatā bodhisattaṁ saṁvejesi, yassā vacanaṁ sutvā bodhisatto saṁviggo ubbiggo tasmiṁyeva khaṇe nekkhammaṁ nikkhamitvā pabbaji, ayaṁ tatiyo ācariyo.</p>
 <p class="viet">“Tâu đại vương, còn có vị khác nữa là vị Thiên nhân đã khiến cho đức Bồ Tát chấn động tâm. Sau khi lắng nghe lời nói của vị ấy, đức Bồ Tát đã bị chấn động, kinh hoàng, rồi vào chính thời khắc ấy đã ra đi xuất ly và đã xuất gia; đây là vị thầy thứ ba.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một lời nói đúng lúc cũng là một vị thầy: nó khiến Bồ Tát rời bỏ cung điện. Xem [xuất gia](/tra-cuu/xuat-gia/).
@@ -100,7 +100,7 @@ Một lời nói đúng lúc cũng là một vị thầy: nó khiến Bồ Tát 
 <div class="kinh"><div class="kinh-head">Thầy về pháp thế gian · Mil 5.5.11 Ācariyānācariyapañha</div><div class="kinh-body">
 <p class="pali">Ime kho, mahārāja, pubbeva sambodhā anabhisambuddhassa bodhisattassa sato pañca ācariyā. Te ca pana ācariyā lokiye dhamme. Imasmiñca pana, mahārāja, lokuttare dhamme sabbaññutañāṇappaṭivedhāya natthi tathāgatassa anuttaro anusāsako, sayambhū, mahārāja, tathāgato anācariyako, tasmā kāraṇā tathāgatena bhaṇitaṁ—</p>
 <p class="viet">“Tâu đại vương, đây là năm vị thầy của đức Bồ Tát lúc chưa là bậc Chánh Đẳng Giác, trước khi giác ngộ. Tuy nhiên, các vị này là những người thầy về pháp thế gian. Tâu đại vương, trái lại trong việc thấu triệt trí Toàn Tri về các pháp xuất thế gian này, thì không có vị hướng dẫn nào trội hơn đức Như Lai. Tâu đại vương, đức Như Lai là đấng Tự Chủ, bậc không có thầy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là chìa khóa: các vị thầy dạy pháp thế gian; pháp xuất thế gian thì Như Lai tự chứng.

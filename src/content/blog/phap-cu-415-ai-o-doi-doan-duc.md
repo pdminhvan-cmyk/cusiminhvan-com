@@ -34,11 +34,11 @@ Tôn giả chợt tỉnh, biết mình đã hành động thiếu suy nghĩ. Ở
     <p class="pali">Yodha kāme pahantvāna,<br/>anāgāro paribbaje;<br/>Kāmabhavaparikkhīṇaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
     <p class="viet">Ai ở đời, đoạn dục,<br/>Bỏ nhà, sống xuất gia,<br/>Dục hữu được đoạn tận,<br/>Ta gọi Bà-la-môn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Sundarasamuddattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sundarasamuddattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -65,4 +65,4 @@ Chỗ đáng học là từng bước nhỏ ấy, bước nào cũng có lý do 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp415/en/sujato](https://suttacentral.net/dhp415/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sundarasamuddattheravatthu" (chuyện Trưởng lão Sundarasamudda); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sundarasamuddattheravatthu" (chuyện Trưởng lão Sundarasamudda); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

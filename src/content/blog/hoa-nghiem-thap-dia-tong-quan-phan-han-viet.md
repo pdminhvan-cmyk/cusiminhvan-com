@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thập địa", "th�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thập Địa (十地品)"
 heroImage: "/images/posts/hoa-nghiem-thap-dia-tong-quan-hero-v1.webp"
 heroAlt: "Thập Địa tổng quan - chữ Hán 十地"
-source: "CBETA T279 quyển 34, T278 quyển 23, T287 quyển 1 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 34, T278 quyển 23, T287 quyển 1 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -27,7 +27,7 @@ Mười địa là khung sườn tu tập của Bồ-tát trong Đại thừa. C
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà đẳng vi thập? Nhất giả hoan hỷ địa, nhị giả ly cấu địa, tam giả phát quang địa, tứ giả diễm tuệ địa, ngũ giả nan thắng địa, lục giả hiện tiền địa, thất giả viễn hành địa, bát giả bất động địa, cửu giả thiện tuệ địa, thập giả pháp vân địa.</p>
 <p class="viet">Ðây là mười trí địa:</p>
 <p class="viet">Một là hồi hướng địa. Hai là Ly Cấu địa. Ba là Phát Quang địa. Bốn là Diệm Huệ địa. Năm là Nan Thắng địa. Sáu là hiện Tiền địa. Bảy là Viễn Hành địa. Tám là Bất Ðộng địa. Chín là Thiện Huệ địa. Mười là Pháp Vân địa.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 179b14–b30 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 179b14–b30 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Bản Hán ghi địa thứ nhất là Hoan Hỷ (<span class="han">歡喜地</span>); bản Việt nguồn chép là hồi hướng địa. Đây là chỗ lệch của bản Việt trên trang nguồn, đã ghi trong danh mục lệch bản Việt của loạt bài; tên đúng theo Hán và Phạn là Hoan Hỷ địa.
@@ -97,7 +97,7 @@ Cột Anh chỉ điền hai địa có trong đoạn trích ở trên; tên các
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279, T09 no. 278, T10 no. 287 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Hán văn:** CBETA T10 no. 279, T09 no. 278, T10 no. 287 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Bản Việt:** HT. Thích Trí Tịnh dịch - nguồn ghi trong khối trích. Chính tả giữ theo nguồn.
 - **Phạn:** Daśabhūmikasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dazabhUmikasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - **Anh:** 84000, A Multitude of Buddhas, chương 31 - <a href="https://84000.co/translation/toh44-31" target="_blank" rel="noopener">84000.co</a>.

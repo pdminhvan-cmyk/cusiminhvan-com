@@ -70,7 +70,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Các oai lực vô song ấy,1 mười lực và các thần thông này, và đây là cơ thể chứa đựng các đức hạnh được tô điểm với ba hai tướng trạng cao quý.</p>
 <p class="viet">Sau khi chiếu sáng khắp mười phương tợ như mặt trời với các hào quang sáu loại, tất cả sẽ hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Lịch sử đức Phật Gotama là phần thứ hai mươi lăm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv27/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv27/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv27/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv27/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv27/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv27/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

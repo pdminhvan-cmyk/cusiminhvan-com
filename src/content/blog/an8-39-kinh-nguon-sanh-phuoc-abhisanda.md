@@ -66,5 +66,5 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 ## Nguồn tham khảo
 
-- **Pāli AN 8.39:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an8.39/pli/ms" target="_blank" rel="noopener">suttacentral.net/an8.39</a>.
-- **Bản Việt AN 8.39:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an8.39/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/an8.39/vi/minh_chau</a>.
+- **Pāli AN 8.39:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an8.39/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt AN 8.39:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an8.39/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

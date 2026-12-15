@@ -122,7 +122,7 @@ Do công đức thù thắng,
 Vì thế kẻ tinh cần,
 Và những người có trí,
 Đã tạo nện kho tàng. Công đức nhờ phước nghiệp.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp8/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp8/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp8/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp8/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp8/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp8/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

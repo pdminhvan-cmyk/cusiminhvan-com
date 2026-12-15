@@ -13,7 +13,7 @@ faq:
   - { q: "Năm phương pháp là gì?", a: "Theo sách: \"sự tiêu khiển của các sư tử\" (nhóm bốn), \"ba trình tự\" (nhóm ba), \"xoay vần với sự hoan hỷ\" (nhóm hai), \"việc định hướng\" (xem xét các thuật ngữ căn bản) và \"cái móc câu\" (gom các pháp thiện và bất thiện lại)." }
   - { q: "Mỗi phương pháp kết thúc ở đâu?", a: "Sư tử kết thúc ở bốn quả vị; ba trình tự kết thúc ở ba lối vào giải thoát (vô nguyện, không tánh, vô tướng); xoay vần với sự hoan hỷ kết thúc ở tâm giải thoát do xa lìa luyến ái và tuệ giải thoát do xa lìa vô minh." }
   - { q: "Sách kết thúc thế nào?", a: "Bằng \"sự đo lường\": như mọi định đều thuộc ba loại định, mọi tuệ đều thuộc tuệ văn, tư, tu, không có loại thứ tư. Lời cuối: tác phẩm Peṭakopadesa của Trưởng Lão Mahākaccāyana trú tại Jambuvana đã được đầy đủ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi bản BJT in song ngữ trong cùng PDF (SuttaCentral không có Lãnh Vực VIII). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi bản BJT in song ngữ trong cùng PDF (SuttaCentral không có Lãnh Vực VIII). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi BJT in song ngữ trong PDF; SuttaCentral không có Lãnh Vực VIII"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba cách chỉ bảo cho ba hạng người · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Ugghaṭitaññussa mudukā desanā, neyyassa tikkhā desanā, vipañcitaññussa tikkhamudukā desanā.</p>
 <p class="viet">"Sự chỉ bảo mềm mỏng là dành cho người hiểu nhanh, sự chỉ bảo sắc bén là dành cho người cần-được-dẫn-dắt, sự chỉ bảo sắc bén và mềm mỏng là dành cho người hiểu chậm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Câu trước đó cũng chia: minh sát có chỉ tịnh đi trước cho người hiểu nhanh, chỉ tịnh có minh sát đi trước cho người cần được dẫn dắt, [chỉ và quán](/tra-cuu/chi-quan/) kết hợp cho người hiểu chậm.
@@ -56,7 +56,7 @@ Câu trước đó cũng chia: minh sát có chỉ tịnh đi trước cho ngư�
 <div class="kinh"><div class="kinh-head">Tham khởi lên từ đâu · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Tattha manāpikena ārammaṇena lobho akusalamūlaṃ samuṭṭhahati</p>
 <p class="viet">"Ở đấy, với đối tượng hợp ý, bất thiện căn tham khởi lên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Sách nối thành chuỗi: đối tượng hợp ý, xúc, thọ lạc, hỷ, luyến ái, suy tầm về dục, sự bực bội, rồi khổ do biến hoại. Sân và si có chuỗi tương tự với đối tượng không hợp ý và đối tượng trung tính ([thiện căn và bất thiện căn](/tra-cuu/thien-can/)).
@@ -66,7 +66,7 @@ Sách nối thành chuỗi: đối tượng hợp ý, xúc, thọ lạc, hỷ, l
 <div class="kinh"><div class="kinh-head">Ba lối vào giải thoát · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Tattha paṭhamena appaṇihitaṃ dutiyena suññataṃ, tatiyena animittaṃ</p>
 <p class="viet">"Ở đấy, với lối thứ nhất là Vô nguyện, với lối thứ hai là Không tánh, với lối thứ ba là Vô tướng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Phương pháp ba trình tự ở nhóm thiện kết thúc ở [ba cửa giải thoát](/tra-cuu/tam-giai-thoat-mon/); ba thiện căn vô tham, vô sân, vô si lần lượt làm viên mãn ba tuệ, ba định, ba sự học tập.
@@ -76,7 +76,7 @@ Phương pháp ba trình tự ở nhóm thiện kết thúc ở [ba cửa giải
 <div class="kinh"><div class="kinh-head">Tập và Khổ · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Yaṃ taṃ dhammaṃ ajjhāvasati nāmaṃ ca rūpaṃ ca, idaṃ dukkhaṃ.</p>
 <p class="viet">"Pháp trú ngụ là danh và sắc, đây là Khổ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Trong phương pháp xoay vần với sự hoan hỷ, các cặp bất thiện (vô minh và tham ái, không hổ thẹn và không ghê sợ, …) là Tập; danh sắc mà chúng trú ngụ là Khổ.
@@ -86,7 +86,7 @@ Trong phương pháp xoay vần với sự hoan hỷ, các cặp bất thiện (
 <div class="kinh"><div class="kinh-head">Câu kệ tóm phương pháp xoay vần · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Taṇhā ceva avijjā ca - samatho ca vipassanā, yo neti saccesu yogayutto - ayaṃ nayo nandiyāvaṭṭo.</p>
 <p class="viet">"Tham ái và vô minh, chỉ tịnh và minh sát, (phương pháp) –được kết nối với sự gắn bó– dẫn dắt vào bốn Chân Lý là phương pháp ‘xoay vần với sự hoan hỷ.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Hai pháp bất thiện gốc ([ái](/tra-cuu/ai-tanha/), [vô minh](/tra-cuu/vo-minh/)) và hai pháp thiện đối trị (chỉ, quán) đủ để dẫn vào bốn Chân Lý.
@@ -96,7 +96,7 @@ Hai pháp bất thiện gốc ([ái](/tra-cuu/ai-tanha/), [vô minh](/tra-cuu/vo
 <div class="kinh"><div class="kinh-head">Cái móc câu · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Oloketvā disālocanena - ukkhipiya yaṃ samāneti, sabbe kusalākusale - ayaṃ nayo aṃkuso nāma.</p>
 <p class="viet">"Sau khi xem xét tất cả các pháp thiện và bất thiện bằng việc định hướng, rồi lấy ra và gom chung lại; phương pháp này gọi là ‘cái móc câu.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 Câu kệ thứ tám, câu cuối của phần tóm lược năm phương pháp: định hướng là nhìn khắp, móc câu là kéo các pháp đúng loại về một chỗ.
@@ -106,7 +106,7 @@ Câu kệ thứ tám, câu cuối của phần tóm lược năm phương pháp:
 <div class="kinh"><div class="kinh-head">Không có định thứ tư · Pe 8 Suttavebhaṅgiya</div><div class="kinh-body">
 <p class="pali">Yathā sabbe samādhayo tīsu samādhīsu pariyesitabbā: savitakkasavicāre avitakkavicāramatte avitakkaavicāre, idaṃ pamāṇaṃ. Natthi catuttho samādhi.</p>
 <p class="viet">"Giống như tất cả định có thể được tầm cầu ở ba loại định: ở (định) có tầm có tứ, ở (định) không có tầm chỉ có tứ, ở (định) không có tầm không có tứ; đây là sự đo lường. Không có định thứ tư."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi: bản BJT in song ngữ trong PDF Tam Tạng Pāḷi - Việt tập 44 (SuttaCentral không có phần này)</span>
 </div></div>
 
 "Sự đo lường" ở cuối sách: các phân loại đã nêu là bao trọn, không còn loại nào nằm ngoài. Câu kế áp dụng cho [ba tuệ](/tra-cuu/tam-tue/).

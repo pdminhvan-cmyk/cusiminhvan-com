@@ -35,12 +35,12 @@ Vị Thánh Thinh Văn nghe xong chỉ nghĩ thầm một câu: *"Anh này thậ
     <p class="han">愚曚愚極，自謂我智，<br/>愚而勝智，是謂極愚。</p>
     <p class="viet">Người ngu nghĩ mình ngu,<br/>Nhờ vậy thành có trí.<br/>Người ngu tưởng có trí,<br/>Thật xứng gọi chí ngu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Gaṇṭhibhedakacoravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Gaṇṭhibhedakacoravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563b27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu mông ngu cực, tự vị ngã trí; ngu nhi thắng trí, thị vị cực ngu.</em><br/>
 <strong>Nghĩa từ:</strong> 愚 <em>ngu</em> = ngu, dại · 曚 <em>mông</em> = mờ tối, u mê · 極 <em>cực</em> = đến cùng cực · 自謂 <em>tự vị</em> = tự cho rằng · 智 <em>trí</em> = khôn, trí tuệ · 勝 <em>thắng</em> = (tự nhận) hơn, trội · 是謂 <em>thị vị</em> = ấy gọi là.</p>
@@ -72,6 +72,6 @@ Câu chuyện hai người bạn là phép thử sắc nét cho cả hai vế. V
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp63/en/sujato](https://suttacentral.net/dhp63/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Người điếm móc túi" (Gaṇṭhibhedakacoravatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

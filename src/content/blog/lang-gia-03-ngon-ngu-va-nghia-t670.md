@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "lăng-già", "t670", ngón tay chỉ trăng, "tôn
 work: "Lăng-già A-bạt-đa-la Bảo Kinh (楞伽阿跋多羅寶經)"
 heroImage: "/images/posts/lang-gia-03-hero-v1.webp"
 heroAlt: "Kinh Lăng-già bài 3 - chữ Hán 觀指不觀月"
-source: "CBETA, T16, no. 670 (Cầu-na-bạt-đà-la dịch, đời Lưu Tống) · Bản Việt: Thích Duy Lực dịch, trên rongmotamhon.net · Pāli MN 22: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+source: "CBETA, T16, no. 670 (Cầu-na-bạt-đà-la dịch, đời Lưu Tống) · Bản Việt: Thích Duy Lực dịch · Pāli MN 22: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là bài 3 về Kinh Lăng-già (xem [bài 2](/blog/lang-gia-02-tang-thuc-t670/)). Chủ đề "lời nói và nghĩa" xuất hiện nhiều lần trong kinh; bài chọn ba đoạn rõ nhất. Bản Việt là của **Thích Duy Lực** (rongmotamhon.net); bản dịch có chỗ chèn chú thích trong ngoặc, như "(ngón tay)".
+Đây là bài 3 về Kinh Lăng-già (xem [bài 2](/blog/lang-gia-02-tang-thuc-t670/)). Chủ đề "lời nói và nghĩa" xuất hiện nhiều lần trong kinh; bài chọn ba đoạn rõ nhất. Bản Việt là của **Thích Duy Lực**; bản dịch có chỗ chèn chú thích trong ngoặc, như "(ngón tay)".
 
 ## Tông thông và thuyết thông
 
@@ -27,7 +27,7 @@ index: false
 <p class="viet">- Tất cả Thanh Văn, Duyên Giác và Bồ Tát có hai thứ tướng thông là Tông Thông và Thuyết Thông.</p>
 <p class="viet">- Đại Huệ! Nói TÔNG THÔNG, là tướng duyên Tự Đắc Thắng Tiến, xa lìa vọng tưởng ngôn thuyết và văn tự, tiến vào tự tướng Tự Giác Địa của hàng Vô Lậu, xa lìa tất cả giác tưởng hư vọng, hàng phục tất cả chúng ma ngoại đạo, phát huy ánh sáng của Duyên Tự Giác, ấy là tướng Tông Thông.</p>
 <p class="viet">- Thế nào là tướng THUYẾT THÔNG? Là nói mỗi mỗi giáo pháp trong chín bộ kinh, lìa những tướng khác hay chẳng khác, hữu và vô v.v.. , dùng phương tiện khéo léo tùy thuận căn tánh của chúng sanh mà ứng cơ thuyết pháp, khiến họ được độ thoát, gọi là tướng Thuyết Thông. Đại Huệ! Đối với hai tướng thông này, ngươi và các Bồ Tát cần nên tu học.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 499b27–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_003" target="_blank" rel="noopener">CBETA T0670_003</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkssmgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 499b27–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_003" target="_blank" rel="noopener">CBETA T0670_003</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkssmgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai chữ "thông" là hai khả năng:
@@ -44,7 +44,7 @@ Hai chữ "thông" là hai khả năng:
 <p class="viet">- Đại Huệ! Nếu có ai nói Như Lai thuyết pháp đọavăn tự, ấy là vọng ngữ, vì pháp lìa văn tự. Cho nên Đại Huệ! Ta cùng chư Phật và các Bồ Tát chẳng thuyết một chữ, chẳng đáp môt chữ. Tại sao? Vì pháp lìa văn tự chứ chẳng phải Ta thuyết cái nghĩa không lợi ích cho chúng sanh. Ta chỉ nói ngôn thuyết là vọng tưởng cuả chúngsanh. Đại Huệ! Nếu ta chẳng thuyết tất cả pháp thì giáo pháp sẽ hoại, nếu giáo pháp hoại thì chẳng có chư Phật, Bồ Tát và ThanhVăn, Duyên Giác,vậy còn ai thuyết pháp cho ai?</p>
 <p class="viet">- Cho nên, Đại Huệ! Đại Bồ Tát chớ chấp ngôn thuyết mà phương tiện tùy nghi rộng thuyết kinh pháp. Do chúng sanh phiền não hy vọng chẳng đồng, nên Ta và chư Phật vì mỗi mỗi hiểu biết khác nhau của chúng sanh mà thuyết các pháp, khiến họ lìa tâm, ý, ý thức, chẳng thuyết chỗ đắc Tự Giác Thánh Trí.</p>
 <p class="viet">- Đại Huệ! Nơi tất cả pháp vốn Vô Sở Hữu, nếu giác được tự tâm hiện lượng thì lìa được hai thứ vọng tưởng, chư Đại Bồ Tát dựa theo nghĩa này mà chẳng dựa theo văn tự. Nếu thiện nam, tín nữ dựa theo văn tự, là tự hoại Đệ Nhất Nghĩa, chẳng thể tự giác cũng chẳng thể giác tha, đọa nơi ác kiến tương tục mà vì chúng thuyết pháp, chẳng khéo liễu tri tất cả pháp tất cả địa tất cả tướng, cũng chẳng biết nghĩa cú. Nếu khéo biết tất cả Pháp, tất cả Địa, tất cả Tướng, thông đạt nghĩa cú, tánh nghĩa đầy đủ thì họ được dùng sự vui vô tướng của chánh Pháp mà tự thọ sự vui, kiến lập Đại thừa bình đẳng cho chúng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 506a26–507a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 506a26–507a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn Hán văn rất dài, bản Việt chia thành nhiều đoạn. Hai ý cần giữ cùng lúc:
@@ -55,7 +55,7 @@ Hai chữ "thông" là hai khả năng:
 <div class="kinh"><div class="kinh-head">Ngón tay chỉ vật, trẻ nhỏ ăn đồ chín, người đa văn - T0670</div><div class="kinh-body">
 <p class="viet">- Đại Huệ! Cũng như phàm phu dùng ngón tay chỉ vật, mà chỉ quán theo ngón tay thì chẳng được nghĩa thật. Cũng thế, nếu phàm phu tùy theo ngôn thuyết của ngón tay mà nhiếp thọ chấp trước thì rốt cuộc chẳng thể đắc Đệ Nhất Nghĩa thật lìa ngón tay ngôn thuyết. Đại Huệ! Ví như nuôi trẻ nhỏ, nên cho ăn đồ chín, không nên cho ăn đồ sống, nếu cho ăn đồ sống thì có thể khiến nó phát bệnh. Người đuổi theo ngôn thuyết vì chẳng biết thứ lớp phương tiện cuả nghĩa pháp chín mùi cũng như thế. Do đó, Đại Huệ! Đối với pháp Bất sanh Bất diệt, người tu chẳng biết phương tiện là chẳng khéo tu, cho nên hành giả phải khéo tu phương tiện, chớ tùy theo ngôn thuyết như xem ngón tay mà chẳng thấy chỗ ngón tay chỉ. Cho nên, Đại Huệ! Người tu nên khéo biết phương tiện nơi nghĩa chơn thật, nghĩa chơn thật là nhân của Niết Bàn vi diệu tịch tịnh, ngôn thuyết là vọng tưởng hòa hợp, vọng tưởng là tích tụ sanh tử.</p>
 <p class="viet">- Đại Huệ! Nghĩa chơn thật là từ người đa văn mà đắc. Đại Hụê! Nói ĐA VĂN là thấu nơi nghĩa, chẳng phải ở nơi ngôn thuyết. Nói THẤU NGHĨA thì chẳng theo kinh luận của tất cả ngoại đạo, tự thân chẳng theo, cũng chẳng khiến người khác theo, ấy gọi là Đại Đức Đa Văn. Cho nên người muốn cầu nghĩa nên thân cận bậc đa văn thì thấu được nghĩa. Trái với nghĩa này tức là chấp trước ngôn thuyết, nên phải xa lìa.</p>
-<span class="kinh-cite">Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ **trẻ nhỏ nên ăn đồ chín, không nên ăn đồ sống** nhắc rằng học pháp cần đúng thứ tự, đúng sức. Và câu về người "đa văn": đa văn là "**thấu nơi nghĩa, chẳng phải ở nơi ngôn thuyết**".
@@ -79,7 +79,7 @@ Ví dụ **trẻ nhỏ nên ăn đồ chín, không nên ăn đồ sống** nh�
 <p class="viet">Quán chỉ (ngón tay) chẳng quán trăng.</p>
 <p class="viet">Chấp trước theo văn tự.</p>
 <p class="viet">Chẳng thấy nghĩa chơn thật.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 510c15–c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 510c15–c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_004" target="_blank" rel="noopener">CBETA T0670_004</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmltlgps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đặt cạnh MN 22: bắt rắn đúng cách
@@ -124,7 +124,7 @@ So hai kinh:
 
 ## Nguồn tham khảo
 
-- **Hán văn T670:** CBETA, T16, no. 670, 楞伽阿跋多羅寶經, 劉宋 求那跋陀羅譯, quyển 3-4 - <a href="https://cbetaonline.dila.edu.tw/zh/T0670_003" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0670_003</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T670:** Thích Duy Lực dịch, "Lăng Già A Bạt Đa La Bảo Kinh" - <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn; lời trong ngoặc là chú giải của dịch giả.
-- **Pāli MN 22:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/mn22/pli/ms" target="_blank" rel="noopener">suttacentral.net/mn22</a>; bản Việt HT. Thích Minh Châu, Kinh Trung Bộ.
+- **Hán văn T670:** CBETA, T16, no. 670, 楞伽阿跋多羅寶經, 劉宋 求那跋陀羅譯, quyển 3-4 - <a href="https://cbetaonline.dila.edu.tw/zh/T0670_003" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T670:** Thích Duy Lực dịch, "Lăng Già A Bạt Đa La Bảo Kinh" - <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn; lời trong ngoặc là chú giải của dịch giả.
+- **Pāli MN 22:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/mn22/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Trung Bộ.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

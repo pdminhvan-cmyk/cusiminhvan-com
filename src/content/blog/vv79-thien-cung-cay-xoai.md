@@ -62,7 +62,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Trong kiếp sống ấy, tôi đã tạo chính nghiệp ấy chỉ có bấy nhiêu. Sau khi lìa bỏ xác thân nhân loại, tôi được sanh lên (khu vườn) Nandana.</p>
 <p class="viet">Ở khu vườn Nandana đáng yêu, được những bầy chim khác nhau gắn bó, được tôn vinh bởi các tiên nữ, tôi thích thú với những điệu múa lời ca.”</p>
 <p class="viet">Thiên Cung Cây Xoài.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv79/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv79/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv79/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv79/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv79/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv79/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

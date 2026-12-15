@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 3 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Thế nào gọi là Đạo? Đạo thuộc loại nào?”</p>
 <p class="viet">Mâu Tử đáp: “Chữ Đạo nghĩa là dẫn dắt. Dẫn dắt con người đạt đến vô vi. Kéo đi thì không thấy phía trước, dắt đi thì không thấy phía sau; nâng lên thì không thấy phía trên, ấn xuống thì không thấy phía dưới; nhìn thì không thấy hình, nghe thì không thấy tiếng; bao la ngoài bốn cõi là lớn, len lỏi trong mảy may là nhỏ.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

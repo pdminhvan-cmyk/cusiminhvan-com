@@ -163,4 +163,4 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma23/vi/tue_sy](https://suttacentral.net/ma23/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma23](https://suttacentral.net/ma23)
 - Pāḷi tương đương: SN12.32, [suttacentral.net/sn12.32](https://suttacentral.net/sn12.32)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

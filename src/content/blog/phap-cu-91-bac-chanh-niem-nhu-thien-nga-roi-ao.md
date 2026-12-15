@@ -35,12 +35,12 @@ Khi chuyện đến tai Đức Phật, Ngài gọi họ lại và dạy: *"Này 
     <p class="han">心淨得念，無所貪樂，<br/>已度癡淵，如鴈棄池。</p>
     <p class="viet">Tự sách tấn, chánh niệm,<br/>Không thích cư xá nào,<br/>Như ngỗng trời rời ao,<br/>Bỏ sau mọi trú ẩn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Mahākassapattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākassapattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm La-hán 羅漢品 (T04 no210, T 0564b02).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm tịnh đắc niệm, vô sở tham lạc; dĩ độ si uyên, như nhạn khí trì.</em><br/>
 <strong>Nghĩa từ:</strong> 心淨 <em>tâm tịnh</em> = tâm trong sạch · 得念 <em>đắc niệm</em> = giữ được chánh niệm · 無所貪樂 <em>vô sở tham lạc</em> = không tham đắm chốn vui nào · 已度 <em>dĩ độ</em> = đã vượt qua · 癡淵 <em>si uyên</em> = vực sâu si mê · 如鴈棄池 <em>như nhạn khí trì</em> = như con nhạn (chim trời) bỏ lại cái ao.</p>
@@ -72,6 +72,6 @@ Chính câu chuyện Trưởng lão Ca-diếp là phép thử cho câu kệ. B�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm La-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp91/en/sujato](https://suttacentral.net/dhp91/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Mahākassapa" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu *Thi Kệ Pháp Cú Kinh*, Tịnh Minh).

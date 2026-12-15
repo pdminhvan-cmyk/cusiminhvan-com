@@ -277,4 +277,4 @@ Theo danh mục tương đương của SuttaCentral, MN46 có bản Hán tạng 
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn46/vi/minh_chau](https://suttacentral.net/mn46/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Great Discourse on Taking Up Practices*: [suttacentral.net/mn46/en/sujato](https://suttacentral.net/mn46/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn46](https://suttacentral.net/mn46) (API parallels, tra ngày 24/10/2026)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net (chugiaitrungbokinh.pdf), tr. 876–883](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [ (chugiaitrungbokinh.pdf), tr. 876–883](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

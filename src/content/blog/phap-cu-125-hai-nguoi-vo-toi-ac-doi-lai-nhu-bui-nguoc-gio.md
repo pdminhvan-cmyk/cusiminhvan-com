@@ -35,12 +35,12 @@ Lòng bất an vì một người đã chết dưới tấm y của mình, vị 
     <p class="han">加惡誣罔人，清白猶不污；<br/>愚殃反自及，如塵逆風坌。</p>
     <p class="viet">Hại người không ác tâm,<br/>Người thanh tịnh, không uế,<br/>Tội ác đến kẻ ngu,<br/>Như ngược gió tung bụi.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Kokasunakhaluddakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kokasunakhaluddakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0565a17).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Gia ác vu võng nhân, thanh bạch do bất ô; ngu ương phản tự cập, như trần nghịch phong bộn.</em><br/>
 <strong>Nghĩa từ:</strong> 加惡 <em>gia ác</em> = giáng điều ác (lên người) · 誣罔 <em>vu võng</em> = vu khống, bịa đặt hãm hại · 清白 <em>thanh bạch</em> = trong trắng, trong sạch · 猶 <em>do</em> = vẫn, còn · 污 <em>ô</em> = nhiễm bẩn, vấy · 殃 <em>ương</em> = tai ương, hoạ · 反自及 <em>phản tự cập</em> = quay lại tự chuốc lấy mình · 塵 <em>trần</em> = bụi · 逆風坌 <em>nghịch phong bộn</em> = tung (bụi) ngược chiều gió.</p>
@@ -74,8 +74,8 @@ Tích truyện cho hình ảnh ấy một thân xác. Koka mong đẩy cái kh�
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
-- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ác: [budsas.org](https://www.budsas.org/uni/u-kinh-phapcu-ev/dhp-mc02.htm)
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ác: [](https://www.budsas.org/uni/u-kinh-phapcu-ev/dhp-mc02.htm)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp125/en/sujato](https://suttacentral.net/dhp125/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện thợ săn Koka ("Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; Tạp chí Nghiên cứu Phật học).
 </content>

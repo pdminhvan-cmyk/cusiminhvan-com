@@ -39,12 +39,12 @@ Nơi giảng đường, các tỳ-kheo bàn tán: một người nghe pháp ch�
     <p class="han">千千為敵，一夫勝之，<br/>未若自勝，為戰中上。</p>
     <p class="viet">Dầu tại bãi chiến trường<br/>Thắng ngàn ngàn quân địch,<br/>Tự thắng mình tốt hơn,<br/>Thật chiến thắng tối thượng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Kuṇḍalakesītherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kuṇḍalakesītherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngàn 述千品 (T04 no210, T 0564b23).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thiên thiên vi địch, nhất phu thắng chi, vị nhược tự thắng, vi chiến trung thượng.</em><br/>
 <strong>Nghĩa từ:</strong> 千千 <em>thiên thiên</em> = ngàn ngàn (vô số) · 為敵 <em>vi địch</em> = làm kẻ địch · 一夫 <em>nhất phu</em> = một người · 勝之 <em>thắng chi</em> = thắng được chúng · 未若 <em>vị nhược</em> = chẳng bằng · 自勝 <em>tự thắng</em> = tự thắng chính mình · 戰中上 <em>chiến trung thượng</em> = bậc nhất trong chiến trận.</p>
@@ -74,8 +74,8 @@ Chính đời Kuṇḍalakesī là phép thử sắc bén cho câu kệ. Nàng �
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp103/en/sujato](https://suttacentral.net/dhp103/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-kheo-ni Kuṇḍalakesī" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-kheo-ni Kuṇḍalakesī" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản ).
 </content>
 </invoke>

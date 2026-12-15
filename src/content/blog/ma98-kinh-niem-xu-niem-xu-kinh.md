@@ -457,5 +457,5 @@ Nhìn chung hai bản cùng một bài giảng và cùng khung "con đường du
 - Nguyên văn Hán (Taishō): [MA 98 — SuttaCentral (Hán tạng, T26 tr. 582b–584b)](https://suttacentral.net/ma98/lzh/taisho)
 - Bản Việt — HT. Tuệ Sỹ dịch: [ma98/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma98/vi/tue_sy)
 - Bản Pāḷi tương đương — [MN10 Satipaṭṭhāna Sutta — SuttaCentral](https://suttacentral.net/mn10/pli/ms); bản Việt HT. Thích Minh Châu trên trang này: [MN10 - Kinh Niệm Xứ](/blog/mn10-kinh-niem-xu-satipatthana/)
-- Chú giải: bài này **không** trích nội dung Chú giải; bản Hán MA98 hiện **chưa có** Chú giải riêng trong kho của trang. Tham khảo Chú Giải Trung Bộ (Pāḷi) cho phần niệm xứ tại [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Chú giải: bài này **không** trích nội dung Chú giải; bản Hán MA98 hiện **chưa có** Chú giải riêng trong kho của trang. Tham khảo Chú Giải Trung Bộ (Pāḷi) cho phần niệm xứ tại [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
 - Âm Hán-Việt tên kinh và địa danh chuyển theo bảng `kit/tools/hanviet.json`.

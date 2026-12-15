@@ -54,7 +54,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Con cá sấu đã thông báo với ta rằng: “Cứ việc đi đến.” Ta đã nói với nó rằng: “Tôi đang đi đến,” rồi đã bước lên đầu của nó và đã đứng vững bờ bên kia.</p>
 <p class="viet">Điều đã được nói với con cá sấu không phải là không đúng sự thật (vì) ta đã hành động đúng theo lời nói. Không có ai bằng (ta) về sự chân thật, điều này là sự toàn hảo về chân thật của ta.</p>
 <p class="viet">Hạnh của con khỉ chúa là phần thứ bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp27/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp27/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp27/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp27/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp27/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp27/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

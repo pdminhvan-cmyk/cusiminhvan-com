@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "lưới đế thích", "duy
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), bản 80 quyển (T279)"
 heroImage: "/images/posts/hoa-nghiem-an-du-luoi-de-thich-hero-v1.webp"
 heroAlt: "Lưới Đế Thích trong Kinh Hoa Nghiêm - chữ Hán 天帝網"
-source: "CBETA T279 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -39,7 +39,7 @@ Hình ảnh lưới của trời Đế Thích (Phạn *Indra*) xuất hiện tro
 <p class="viet">Hình sắc không bợn nhơ</p>
 <p class="viet">Ví như lưới Thiên đế</p>
 <p class="viet">Quang minh thường chiếu sáng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 052b14–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 052b14–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh chỉ nói ngắn gọn: có cõi bằng châu báu, sáng sạch, ví như lưới của trời Đế, ánh sáng luôn chiếu rực. Phần mô tả chi tiết mà nhiều người biết, rằng ở mỗi mắt lưới có một viên ngọc, mỗi viên phản chiếu tất cả các viên khác, rồi bóng trong bóng nối nhau không cùng, là phần **diễn giải của các nhà Hoa Nghiêm tông** về sau, dựa trên hình ảnh này. Khi đọc, nên phân biệt: phép so sánh có trong kinh, còn hình ảnh ngọc phản chiếu trùng trùng là cách các vị tổ dùng để giảng.
@@ -67,7 +67,7 @@ Kinh chỉ nói ngắn gọn: có cõi bằng châu báu, sáng sạch, ví như
 <p class="viet">Trong vô lượng: hiểu một</p>
 <p class="viet">Rõ kia sanh lẫn nhau</p>
 <p class="viet">Sẽ thành vô sở úy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 062c29–063a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 062c29–063a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn câu giữa là then chốt: trong một hiểu được vô lượng, trong vô lượng hiểu được một, thấy rõ chúng **sinh khởi lẫn nhau** (<span class="han">互生起</span>). Đây không phải phép tính số học. Một sự vật bất kỳ, nhìn kỹ, đều do vô số điều kiện hợp thành; và chính nó lại góp mặt làm điều kiện cho vô số sự vật khác.
@@ -93,7 +93,7 @@ Phẩm Thập Trụ nói lại ý này gọn hơn nữa:
 <p class="viet">Văn tùy nơi nghĩa, nghĩa tùy văn</p>
 <p class="viet">Như vậy tất cả xoay vần thành</p>
 <p class="viet">Bực bất thối nên vì chúng nói.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 087c01–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 087c01–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu <span class="han">一即是多多即一</span> (một tức là nhiều, nhiều tức là một) về sau trở thành câu tiêu biểu nhất của tư tưởng Hoa Nghiêm.
@@ -139,7 +139,7 @@ Nếu lưới Đế Thích nói về quan hệ giữa các sự vật, thì bài
 <p class="viet">Bảo khắp các thế gian</p>
 <p class="viet">Người này thời thấy Phật</p>
 <p class="viet">Rõ Phật chơn thật tánh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a21–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a21–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** ở câu thứ mười, bản Việt nguồn ghi Bảo khắp các thế gian, trong khi chữ Hán là <span class="han">普造</span> (tạo khắp). Nhiều khả năng đây là lỗi chép của chữ Tạo; bài giữ nguyên văn nguồn và ghi chú tại đây.
@@ -172,6 +172,6 @@ Một vài gợi ý để đọc các hình ảnh lớn của kinh mà không r�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
 <p class="pali">‘dhammo hi, vāseṭṭha, seṭṭho janetasmiṁ diṭṭhe ceva dhamme abhisamparāye cā’ti. Puna ca ‘upāsako gihī sotāpanno pihitāpāyo diṭṭhippatto viññātasāsano bhikkhuṁ vā sāmaṇeraṁ vā puthujjanaṁ abhivādeti paccuṭṭhetī’ti.</p>
 <p class="viet">“Này Vāseṭṭha, chính Giáo Pháp là tối thượng ở đời này ngay trong thời hiện tại và thời vị lai.’ Và thêm nữa, ‘người cư sĩ tại gia là bậc Nhập Lưu, có các đọa xứ đã được đóng lại, đã đạt chánh kiến, đã hiểu Giáo Pháp, vẫn đảnh lễ, vẫn đứng dậy đối với vị tỳ khưu hoặc sa-di phàm nhân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bậc Nhập Lưu đã có chánh kiến, đã đóng cửa ác đạo, mà vẫn lễ người chưa chứng gì.
@@ -60,7 +60,7 @@ Bậc Nhập Lưu đã có chánh kiến, đã đóng cửa ác đạo, mà vẫ
 <div class="kinh"><div class="kinh-head">Hai mươi pháp và hai đặc điểm · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
 <p class="pali">Vīsati kho panime, mahārāja, samaṇassa samaṇakaraṇā dhammā dve ca liṅgāni, yehi samaṇo abhivādanapaccuṭṭhānasammānanapūjanāraho hoti.</p>
 <p class="viet">“Tâu đại vương, đây là hai mươi pháp tạo thành Sa-môn và hai đặc điểm của vị Sa-môn, do những điều ấy vị Sa-môn là xứng đáng với sự đảnh lễ, đứng dậy, kính nể, cúng dường.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự kính lễ hướng về những pháp và tướng của Sa-môn, không phải về cá nhân.
@@ -70,7 +70,7 @@ Sự kính lễ hướng về những pháp và tướng của Sa-môn, không p
 <div class="kinh"><div class="kinh-head">Danh sách các pháp · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
 <p class="pali">Seṭṭho dhammārāmo, aggo niyamo, cāro vihāro saṁyamo saṁvaro khanti soraccaṁ ekattacariyā ekattābhirati paṭisallānaṁ hiriottappaṁ vīriyaṁ appamādo sikkhāsamādānaṁ uddeso paripucchā sīlādiabhirati nirālayatā sikkhāpadapāripūritā, kāsāvadhāraṇaṁ, bhaṇḍubhāvo.</p>
 <p class="viet">“Sự đặt để ở địa vị tối thượng, sự kềm chế tột đỉnh, sự thực hành, sự an trú (tứ vô lượng tâm), sự thu thúc (giác quan), sự phòng hộ (trong giới bổn), sự kham nhẫn, hiền hòa, thực hành sự đơn độc, thích thú sự đơn độc, ẩn cư thiền tịnh, tàm quý, tinh tấn, không xao lãng, thọ trì việc học tập, việc đọc tụng (Chánh Tạng), học hỏi (Chú Giải), thỏa thích Giới-Định-Tuệ, không mong cầu, có sự tròn đủ các điều học, việc mặc y ca-sa, và hình thức cạo tóc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai mươi pháp gồm giới, sự thu thúc, kham nhẫn, độc cư, tàm quý, tinh tấn, học tụng; hai đặc điểm là y ca-sa và đầu cạo.
@@ -80,7 +80,7 @@ Hai mươi pháp gồm giới, sự thu thúc, kham nhẫn, độc cư, tàm qu�
 <div class="kinh"><div class="kinh-head">Vị ấy đã đến chỗ ta chưa đến · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
 <p class="pali">‘Khīṇāsavehi so sāmaññaṁ upagato, natthi me so samayo’ti arahati upāsako sotāpanno bhikkhuṁ puthujjanaṁ abhivādetuṁ paccuṭṭhātuṁ.</p>
 <p class="viet">“(Nghĩ rằng): ‘Vị ấy chính là bậc có lậu hoặc đã được cạn kiệt, đã tiến đến bản thể Sa-môn, cơ hội ấy chưa có đối với ta,’ người nam cư sĩ là bậc Nhập Lưu cần phải đảnh lễ, đứng dậy đối với vị tỳ khưu phàm nhân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena kể tiếp: vị tỳ khưu ở trong hội chúng cao nhất, được nghe giới bổn, được truyền giới cho người khác.
@@ -90,7 +90,7 @@ Nāgasena kể tiếp: vị tỳ khưu ở trong hội chúng cao nhất, đư�
 <div class="kinh"><div class="kinh-head">Vị vua lễ vị thầy · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, rājakumāro purohitassa santike vijjaṁ adhīyati, khattiyadhammaṁ sikkhati, so aparena samayena abhisitto ācariyaṁ abhivādeti paccuṭṭheti ‘sikkhāpako me ayan’ti;</p>
 <p class="viet">“Tâu đại vương, giống như vị hoàng tử thu thập kiến thức và học tập lề lối của dòng dõi Sát-đế-lỵ nơi vị quân sư. Vị ấy, về sau này, đã được đăng quang, vẫn đảnh lễ, vẫn đứng dậy đối với vị thầy (nghĩ rằng): ‘Người này là vị tạo điều kiện cho ta việc học tập.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lên ngôi rồi vẫn lễ thầy, vì thầy là người đã trao cho mình sự học.
@@ -100,7 +100,7 @@ Lên ngôi rồi vẫn lễ thầy, vì thầy là người đã trao cho mình 
 <div class="kinh"><div class="kinh-head">Hai lối đi của bậc A-la-hán tại gia · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
 <p class="pali">Yadi, mahārāja, upāsako sotāpanno arahattaṁ sacchikaroti, dveva tassa gatiyo bhavanti anaññā tasmiṁyeva divase parinibbāyeyya vā, bhikkhubhāvaṁ vā upagaccheyya. Acalā hi sā, mahārāja, pabbajjā, mahatī accuggatā, yadidaṁ bhikkhubhūmī”ti.</p>
 <p class="viet">“Tâu đại vương, nếu người nam cư sĩ là bậc Nhập Lưu chứng ngộ phẩm vị A-la-hán, đối với người ấy chỉ có hai lối đi, không có lối khác: Hoặc là vô dư Niết Bàn nội trong ngày hôm ấy, hoặc là tiến đến trạng thái tỳ khưu. Tâu đại vương, bởi vì sự xuất gia ấy là không bị dao động, vĩ đại, vươn lên cao tột đỉnh, tức là địa vị tỳ khưu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là quan niệm của truyền thống Pāḷi: người tại gia chứng A-la-hán không tiếp tục đời sống gia đình. Xem [A-la-hán](/tra-cuu/a-la-han/).

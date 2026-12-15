@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi trên ghế gỗ trước am tranh, nghiêng bình nư�
 faq:
   - { q: "Iti 111 dạy gì sau khi đã đầy đủ giới?", a: "Từ bỏ tham, sân, hôn trầm thụy miên, trạo hối, nghi; tinh tấn, an trú niệm, thân khinh an, tâm định tĩnh nhất tâm." }
   - { q: "Bài kệ Iti 111 nói về điều gì?", a: "Về sự tự chế trong mọi oai nghi và quán sát sự sanh diệt của các uẩn." }
-  - { q: "Iti 111 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti111"
+  - { q: "Iti 111 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti111"
 draft: false
 index: false
 ---
@@ -67,7 +67,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Nếu Tỷ-kheo trong khi đi, tham, sân được từ bỏ, hôn trầm thụy miên được từ bỏ, trạo hối được từ bỏ, nghi được đoạn tận, tinh cần tinh tấn, không có thụ động, niệm được an trú không có thất niệm, thân được khinh an không có cuồng nhiệt, tâm được định tĩnh nhất tâm. Này các Tỷ-kheo, nếu Tỷ-kheo trong khi đi có sở hành như vậy, vị ấy được gọi là người có nhiệt tâm, có sợ hãi liên tục thường hằng tinh tấn, siêng năng.</p>
 <p class="viet">Nếu Tỷ-kheo trong khi đứng... nếu Tỷ-kheo trong khi ngồi... nếu Tỷ-kheo trong khi nằm, thức, tham được trừ bỏ, sân được từ bỏ, hôn trầm thụy miên được từ bỏ, trạo hối được từ bỏ, nghi được đoạn tận, tinh cần tinh tấn, không có thụ động, niệm được an trú, không có thất niệm, thân được khinh an, không có cuồng nhiệt, tâm được định tĩnh, nhất tâm. Này các Tỷ-kheo, nếu Tỷ-kheo trong khi đang nằm thức có sở hành như vậy, vị ấy được gọi là người nhiệt tâm, có sợ hãi, liên tục thường hằng, tinh tấn, siêng năng.</p>
 <p class="viet"><em>Ði đứng biết tự chế,<br/>Ngồi nằm biết tự chế,<br/>Tỷ-kheo biết tự chế,<br/>Khi co tay, duỗi tay.<br/>Phía trên, ngang, cùng khắp,<br/>Xa cho đến cùng tột,<br/>Bất cứ sanh thú nào,<br/>Ở tại thế giới này,<br/>Khéo quán sát sanh diệt,<br/>Của tất cả pháp uẩn,<br/>Sống như vậy nhiệt tâm,<br/>Tâm chỉ tịnh, đúng pháp,<br/>Tâm an tịnh, không động,<br/>Thường xuyên chuyên học tập,<br/>Liên tục, thường siêng năng,<br/>Tỷ-kheo được gọi vậy.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti111/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti111/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti111/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

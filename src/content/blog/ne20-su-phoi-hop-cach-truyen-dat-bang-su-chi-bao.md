@@ -13,7 +13,7 @@ faq:
   - { q: "Sự phối hợp cách truyền đạt (hārasampāta) là gì?", a: "Là phần áp dụng lần lượt mười sáu cách truyền đạt vào cùng một câu kệ cụ thể, để thấy mỗi cách làm việc thế nào trên một bài kinh thật." }
   - { q: "Câu kệ được dùng làm ví dụ là câu nào?", a: "Kệ trong Phật Tự Thuyết: \"Do tâm không được phòng hộ, và do đã bị hành hạ bởi tà kiến, do bị ngự trị bởi dã dượi và buồn ngủ, người sa vào quyền lực của Ma Vương.\"" }
   - { q: "Bốn sự trái khuấy ứng với năm uẩn thế nào?", a: "Sắc là chỗ nghĩ \"tịnh\" ở bất tịnh, thọ là \"lạc\" ở khổ, tưởng và các hành là \"ngã\" ở vô ngã, thức là \"thường\" ở vô thường." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne20). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne20). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne20"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Kệ mở phần phối hợp · Ne 20 Desanāhārasampāta</div><div class="kinh-body">
 <p class="pali">“Soḷasa hārā paṭhamaṁ, Disalocanato disā viloketvā; Saṅkhipiya aṅkusena hi, Nayehi tīhi niddise suttan”ti.</p>
 <p class="viet">"Sau khi xem xét mười sáu cách truyền đạt trước tiên, rồi các phương hướng từ việc xem hướng, và sau khi gom lại bằng móc câu, hãy diễn giải bài Kinh theo ba phương pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ này đã xuất hiện trong [Phần Tổng Hợp và Tóm Lược](/blog/ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc/); phần phối hợp là chỗ kệ ấy được diễn giải.
@@ -56,7 +56,7 @@ Kệ này đã xuất hiện trong [Phần Tổng Hợp và Tóm Lược](/blog/
 <div class="kinh"><div class="kinh-head">Câu kệ được đem ra phối hợp · Ne 20 Desanāhārasampāta</div><div class="kinh-body">
 <p class="pali">“Arakkhitena cittena, micchādiṭṭhihatena ca; Thinamiddhābhibhūtena, vasaṁ mārassa gacchatī”ti.</p>
 <p class="viet">"Do tâm không được phòng hộ, và do đã bị hành hạ bởi tà kiến, do bị ngự trị bởi dã dượi và buồn ngủ, người sa vào quyền lực của Ma Vương."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ Phật Tự Thuyết 4.2, đức Phật nói khi thấy nhóm tỳ khưu sống tháo động, lơ là chánh niệm.
@@ -66,7 +66,7 @@ Kệ Phật Tự Thuyết 4.2, đức Phật nói khi thấy nhóm tỳ khưu s�
 <div class="kinh"><div class="kinh-head">Xao lãng và sự trái khuấy · Ne 20 Desanāhārasampāta</div><div class="kinh-body">
 <p class="pali">Arakkhitena cittenāti kiṁ desayati, pamādaṁ taṁ maccuno padaṁ. Micchādiṭṭhihatena cāti micchādiṭṭhihataṁ nāma vuccati yadā “anicce niccan”ti passati, so vipallāso. So pana vipallāso kiṁlakkhaṇo? Viparītaggāhalakkhaṇo vipallāso. So kiṁ vipallāsayati? Tayo dhamme saññaṁ cittaṁ diṭṭhimiti.</p>
 <p class="viet">"‘Do tâm không được phòng hộ’ là chỉ bảo điều gì? Sự xao lãng. Việc ấy là con đường đưa đến sự chết. ‘Và do đã bị hành hạ bởi tà kiến’: Gọi là đã bị hành hạ bởi tà kiến nói đến lúc nhìn thấy là ‘thường’ ở vô thường. Việc ấy là sự trái khuấy. Vậy thì sự trái khuấy ấy có tướng trạng gì? Sự trái khuấy có tướng trạng nắm lấy điều sai lệch. Nó làm trái khuấy điều gì? (Nó làm trái khuấy) ba pháp: ‘Tưởng, tâm, kiến.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Sự trái khuấy" là chữ của bản Việt cho vipallāsa, thường gọi là [điên đảo](/tra-cuu/dien-dao/); nó xảy ra ở bốn trường hợp về bản ngã đối với mỗi uẩn, tức hai mươi [thân kiến](/tra-cuu/than-kien/).
@@ -76,7 +76,7 @@ Kệ Phật Tự Thuyết 4.2, đức Phật nói khi thấy nhóm tỳ khưu s�
 <div class="kinh"><div class="kinh-head">Bốn trường hợp trái khuấy · Ne 20 Desanāhārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha rūpaṁ paṭhamaṁ vipallāsavatthu “asubhe subhan”ti. Vedanā dutiyaṁ vipallāsavatthu “dukkhe sukhan”ti. Saññā saṅkhārā ca tatiyaṁ vipallāsavatthu “anattani attā”ti. Viññāṇaṁ catutthaṁ vipallāsavatthu “anicce niccan”ti.</p>
 <p class="viet">"Ở đấy, sắc là trường hợp trái khuấy thứ nhất: (nghĩ là) ‘tịnh’ ở bất tịnh, thọ là trường hợp trái khuấy thứ hai: (nghĩ là) ‘lạc’ ở khổ, tưởng và các hành là trường hợp trái khuấy thứ ba: (nghĩ là) ‘ngã’ ở vô ngã, thức là trường hợp trái khuấy thứ tư: (nghĩ là) ‘thường’ ở vô thường."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn điên đảo được gắn với [năm uẩn](/tra-cuu/ngu-uan/), cùng thứ tự với bốn niệm xứ ở cuối chương Xếp Loại.
@@ -86,7 +86,7 @@ Bốn điên đảo được gắn với [năm uẩn](/tra-cuu/ngu-uan/), cùng 
 <div class="kinh"><div class="kinh-head">Tham ái và vô minh làm tâm trái khuấy · Ne 20 Desanāhārasampāta</div><div class="kinh-body">
 <p class="pali">Dve dhammā cittassa saṅkilesā— taṇhā ca avijjā ca. Taṇhānivutaṁ cittaṁ dvīhi vipallāsehi vipallāsīyati “asubhe subhan”ti “dukkhe sukhan”ti. Diṭṭhinivutaṁ cittaṁ dvīhi vipallāsehi vipallāsīyati “anicce niccan”ti “anattani attā”ti.</p>
 <p class="viet">"Hai pháp là phiền não của tâm: tham ái và vô minh. Bị bao trùm bởi tham ái, tâm bị trái khuấy bởi hai sự trái khuấy: (nghĩ là) ‘tịnh’ ở bất tịnh, (nghĩ là) ‘lạc’ ở khổ. Bị bao trùm bởi tà kiến, tâm bị trái khuấy bởi hai sự trái khuấy: (nghĩ là) ‘thường’ ở vô thường, (nghĩ là) ‘ngã’ ở vô ngã."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Tham ái](/tra-cuu/ai-tanha/) hướng về tương lai (thích thú sắc vị lai...), tà kiến dựa trên [vô minh](/tra-cuu/vo-minh/) hướng về quá khứ (thấy sắc quá khứ là tự ngã).
@@ -96,7 +96,7 @@ Bốn điên đảo được gắn với [năm uẩn](/tra-cuu/ngu-uan/), cùng 
 <div class="kinh"><div class="kinh-head">Dã dượi, buồn ngủ và Ma Vương · Ne 20 Desanāhārasampāta</div><div class="kinh-body">
 <p class="pali">Thinamiddhābhibhūtenāti. Thinaṁ nāma yā cittassa akallatā akammaniyatā; middhaṁ nāma yaṁ kāyassa līnattaṁ. Vasaṁ mārassa gacchatīti kilesamārassa ca sattamārassa ca vasaṁ gacchati, so hi nivuto saṁsārābhimukho hoti.</p>
 <p class="viet">"Gọi là ‘dã dượi’ (nói đến) trạng thái không sẵn sàng, trạng thái không có thể sử dụng của tâm. Gọi là ‘buồn ngủ’ (nói đến) trạng thái lười biếng của thân. ‘Người sa vào quyền lực của Ma Vương’ là sa vào quyền lực của phiền não ma vương và chúng sanh ma vương, bởi vì người ấy bị bao trùm và đối diện với luân hồi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Dã dượi và buồn ngủ" là [hôn trầm thụy miên](/tra-cuu/hon-tram-thuy-mien/); "[Ma Vương](/tra-cuu/ma-vuong/)" ở đây được hiểu là phiền não và chúng sanh ma, không chỉ một nhân vật.
@@ -106,7 +106,7 @@ Bốn điên đảo được gắn với [năm uẩn](/tra-cuu/ngu-uan/), cùng 
 <div class="kinh"><div class="kinh-head">Kệ được quy về bốn Chân Lý · Ne 20 Desanāhārasampāta</div><div class="kinh-body">
 <p class="pali">Imāni bhagavatā dve saccāni desitāni dukkhaṁ samudayo ca. Tesaṁ bhagavā pariññāya ca pahānāya ca dhammaṁ deseti dukkhassa pariññāya samudayassa pahānāya. Yena ca parijānāti yena ca pajahati, ayaṁ maggo. Yaṁ taṇhāya avijjāya ca pahānaṁ, ayaṁ nirodho. Imāni cattāri saccāni.</p>
 <p class="viet">"Hai Chân Lý này đã được đức Thế Tôn chỉ bảo: Khổ và Tập. Đức Thế Tôn chỉ bảo Giáo Pháp nhằm hiểu rõ và nhằm dứt bỏ chúng: nhằm hiểu rõ Khổ, nhằm dứt bỏ Tập. Hiểu rõ nhờ vào cái nào và dứt bỏ nhờ vào cái nào, cái này là Đạo. Sự dứt bỏ tham ái và vô minh là Diệt. Đây là bốn Chân Lý."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ chỉ nói hai Chân Lý (Khổ và Tập), cách chỉ bảo bổ sung hai Chân Lý còn lại. Xem [Tứ diệu đế](/tra-cuu/tu-dieu-de/).

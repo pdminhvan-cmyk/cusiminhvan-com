@@ -381,5 +381,5 @@ Các bản khác được SuttaCentral liệt kê (riêng phần "pháp cao thư
 - Âm Hán-Việt của tên kinh (<span class="han">箭毛經</span> = Tiễn Mao kinh) và các tên riêng do chuyển âm; nguồn chuyển: bảng `kit/tools/hanviet.json`.
 - Bản Pāḷi song tạng — [MN79 - Tiểu Kinh Sakuludāyī](/blog/mn79-tieu-kinh-sakuludayi-thien-sanh-uu-da-di-culasakuludayi/) (Cūḷasakuludāyi Sutta): [suttacentral.net/mn79](https://suttacentral.net/mn79)
 - Danh mục kinh tương đương: [suttacentral.net/ma208](https://suttacentral.net/ma208) (API parallels, tra ngày 01/11/2026)
-- Chú Giải Trung Bộ Kinh, bản Việt — [vietheravada.net (Chú giải Trung Bộ)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site hiện chỉ có Trung Bộ nên chưa đối chiếu Chú giải cho bản Hán).
+- Chú Giải Trung Bộ Kinh, bản Việt — [ (Chú giải Trung Bộ)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site hiện chỉ có Trung Bộ nên chưa đối chiếu Chú giải cho bản Hán).
 nên chưa đối chiếu Chú giải cho bản Hán).

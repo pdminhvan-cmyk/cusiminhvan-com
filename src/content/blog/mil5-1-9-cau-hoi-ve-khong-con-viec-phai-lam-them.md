@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mọi việc đã hoàn tất · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘yaṁ kiñci karaṇīyaṁ tathāgatassa, sabbaṁ taṁ bodhiyāyeva mūle pariniṭṭhitaṁ, natthi tathāgatassa uttariṁ karaṇīyaṁ, katassa vā paticayo’ti, idañca temāsaṁ paṭisallānaṁ dissati.</p>
 <p class="viet">“Bất cứ việc gì cần phải làm đối với đức Như Lai, tất cả các việc ấy đã được hoàn tất ở ngay tại gốc cây Bồ Đề. Đối với đức Như Lai, không có việc gì cần phải làm thêm nữa, hoặc sự tích lũy thêm đối với việc đã làm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là lời Nāgasena từng nói, nay vua dùng lại để đặt câu hỏi.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Thuốc cho người bệnh · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Natthi katakaraṇīyassa paṭisallānaṁ, sakaraṇīyasseva paṭisallānaṁ yathā nāma byādhitasseva bhesajjena karaṇīyaṁ hoti, abyādhitassa kiṁ bhesajjena. Chātasseva bhojanena karaṇīyaṁ hoti, achātassa kiṁ bhojanena.</p>
 <p class="viet">“Không có thiền tịnh đối với người có việc cần phải làm đã được làm xong, thiền tịnh là chỉ riêng đối với người có việc cần phải làm. Giống như chỉ riêng đối với người bị bệnh thì có việc cần phải làm với thuốc men, còn đối với người không bị bệnh thì có việc gì với thuốc men? Chỉ riêng đối với người đói thì có việc cần phải làm với thức ăn, còn đối với người không đói thì có việc gì với thức ăn?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lập luận của vua: phương tiện chỉ cần khi còn mục đích chưa đạt.
@@ -70,7 +70,7 @@ Lập luận của vua: phương tiện chỉ cần khi còn mục đích chưa 
 <div class="kinh"><div class="kinh-head">Người được vua ban ân · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, puriso rañño santikā laddhavaro paṭiladdhabhogo taṁ sukataguṇamanussaranto aparāparaṁ rañño upaṭṭhānaṁ eti;</p>
 <p class="viet">“Tâu đại vương, giống như người nam đã nhận được ân huệ, đã đạt được của cải nhờ vào sự thân cận đức vua. Trong khi nhớ lại đức tính đã được thực hiện tốt đẹp ấy, gã liên tục đi đến phục vụ đức vua.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thiền tịnh là điều đã đưa chư Phật đến Toàn Tri; các Ngài trở lại với nó vì nhớ ơn, không vì thiếu.
@@ -80,7 +80,7 @@ Thiền tịnh là điều đã đưa chư Phật đến Toàn Tri; các Ngài t
 <div class="kinh"><div class="kinh-head">Hai mươi tám đức tính · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Idha, mahārāja, paṭisallānaṁ paṭisallīyamānaṁ attānaṁ rakkhati, āyuṁ vaḍḍheti, balaṁ deti, vajjaṁ pidahati, ayasamapaneti, yasamupaneti, aratiṁ vinodeti, ratimupadahati, bhayamapaneti, vesārajjaṁ karoti, kosajjamapaneti, vīriyamabhijaneti, rāgamapaneti, dosamapaneti, mohamapaneti, mānaṁ nihanti, vitakkaṁ bhañjati, cittaṁ ekaggaṁ karoti, mānasaṁ snehayati, hāsaṁ janeti, garukaṁ karoti, lābhamuppādayati, namassiyaṁ karoti, pītiṁ pāpeti, pāmojjaṁ karoti, saṅkhārānaṁ sabhāvaṁ dassayati, bhavappaṭisandhiṁ ugghāṭeti, sabbasāmaññaṁ deti.</p>
 <p class="viet">“Tâu đại vương, ở đây thiền tịnh hộ trì bản thân người đang thiền tịnh, làm tăng trưởng tuổi thọ, ban cho sức mạnh, lấp lại tội lỗi, loại trừ điều tai tiếng, đem lại danh tiếng, xua đi sự không hứng thú, cung cấp sự hứng thú, loại trừ sự sợ hãi, làm sanh lên sự tự tin, loại trừ sự lười biếng, tạo ra sự tinh tấn, loại trừ sự tham đắm, loại trừ sự sân hận, loại trừ sự si mê, tiêu diệt sự ngã mạn, phá vỡ sự suy tư, làm cho tâm chuyên nhất, làm cho tâm được trong sáng, sanh ra sự tươi vui, tạo sự kính trọng, làm cho đạt được sự lợi ích, tạo sự cung kính, khiến cho thành tựu hỷ, tạo sự hân hoan, làm cho thấy được bản thể của các sự tạo tác, diệt trừ sự nối liền với việc tái sanh, ban cho toàn bộ Sa-môn hạnh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách đi từ lợi ích thân thể (tuổi thọ, sức mạnh) đến lợi ích tâm (đoạn [tam độc](/tra-cuu/tam-doc/), tâm chuyên nhất) và cuối cùng là đoạn tái sanh. Xem [Sa-môn](/tra-cuu/sa-mon/).
@@ -90,7 +90,7 @@ Danh sách đi từ lợi ích thân thể (tuổi thọ, sức mạnh) đến l
 <div class="kinh"><div class="kinh-head">Bốn lý do · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Vihāraphāsutāyapi, mahārāja, tathāgatā paṭisallānaṁ sevanti, anavajjaguṇabahulatāyapi tathāgatā paṭisallānaṁ sevanti, asesaariyavīthitopi tathāgatā paṭisallānaṁ sevanti, sabbabuddhānaṁ thutathomitavaṇṇitapasatthatopi tathāgatā paṭisallānaṁ sevanti.</p>
 <p class="viet">“Tâu đại vương, các đức Như Lai tiến hành thiền tịnh vì tính chất an lạc của việc cư trú, các đức Như Lai tiến hành thiền tịnh nhằm sự gia tăng đức hạnh của việc không phạm lỗi lầm, các đức Như Lai tiến hành thiền tịnh vì đường lối trọn vẹn của bậc Thánh, các đức Như Lai tiến hành thiền tịnh vì đã được tán dương, khen ngợi, ca tụng của tất cả chư Phật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lý do thứ nhất là “an trú lạc trong hiện tại”, điều kinh thường nói về bậc đã xong việc.
@@ -100,7 +100,7 @@ Lý do thứ nhất là “an trú lạc trong hiện tại”, điều kinh th�
 <div class="kinh"><div class="kinh-head">Không phải vì còn việc phải làm · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
 <p class="pali">Iti kho, mahārāja, tathāgatā paṭisallānaṁ sevanti na sakaraṇīyatāya, na katassa vā paticayāya, atha kho guṇavisesadassāvitāya tathāgatā paṭisallānaṁ sevantī”ti.</p>
 <p class="viet">“Tâu đại vương, như thế các đức Như Lai tiến hành thiền tịnh không phải vì có việc gì cần phải làm, không phải vì sự tích lũy thêm đối với việc đã làm. Quả vậy, các đức Như Lai tiến hành thiền tịnh vì thấy được tính chất đặc biệt về đức tính (của thiền tịnh).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết của Nāgasena tách rời thiền tịnh khỏi ý niệm “còn thiếu”. Xem [thiền](/tra-cuu/thien-jhana/).

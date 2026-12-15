@@ -12,8 +12,8 @@ heroAlt: "Vị Tỷ-kheo chắp tay đứng trước Đức Phật ngồi trên 
 faq:
   - { q: "Iti 46 khuyên an trú vì những điều gì?", a: "Vì lợi ích của học tập, vì trí tuệ tối thượng, vì giải thoát là lõi cây, và vì niệm được tăng thượng." }
   - { q: "Ma quân trong kệ Iti 46 là gì?", a: "Kệ khuyên Tỷ-kheo vui trong thiền, nhiệt tâm, nhiếp phục ma quân để vượt qua sanh già chết; Pāḷi là Māra cùng đạo binh." }
-  - { q: "Iti 46 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti46"
+  - { q: "Iti 46 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti46"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Bậc hữu học viên mãn,<br/>Không còn bị thối đọa,<br/>Ðạt tối thượng trí tuệ,<br/>Thấy sanh được diệt tận.<br/>Ta nói chắc chắn rằng,<br/>Ẩn sĩ Mâu-ni ấy,<br/>Mang sắc thân cuối cùng.<br/>Ðã từ bỏ kiêu mạn,<br/>Ðã vượt qua bờ kia,<br/>Thoát khỏi sự già yếu.<br/>Do vậy hãy luôn luôn,<br/>Vui trong thiền, thiền định,<br/>Nhiệt tâm và nỗ lực,<br/>Thấy sanh được diệt tận,<br/>Hỡi này các Tỷ-kheo,<br/>Hãy nhiếp phục ma quân,<br/>Tu tập vượt qua được,<br/>Thoát khỏi sự già chết.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti46/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti46/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti46/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

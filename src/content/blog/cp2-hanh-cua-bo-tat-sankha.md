@@ -59,7 +59,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi suy nghĩ như thế, ta đã cởi ra đôi dép, rồi đảnh lễ ở hai bàn chân của vị ấy, và đã cúng dường dù và dép.</p>
 <p class="viet">Mặc dầu ta có cơ thể mảnh mai và được nuôi dưỡng cẩn thận gấp trăm lần so với vị ấy, tuy nhiên trong khi làm tròn đủ hạnh bố thí, ta cũng đã cúng dường đến vị ấy như thế.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Saṅkha là phần thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp2/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -11,7 +11,7 @@ heroAlt: "Minh họa sáu phép thiền hơi thở"
 faq:
   - { q: "Sổ tức là gì?", a: "Là đếm hơi thở, thường từ một đến mười, để ngăn ý tán loạn." }
   - { q: "Tịnh là bậc nào?", a: "Bậc thứ sáu, khi tâm lắng sạch, được kinh gọi là giữ ý." }
-source: "CBETA T602 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, buddhamountain.ca)"
+source: "CBETA T602 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -28,9 +28,9 @@ Sáu phép (lục sự) là khung sườn của [An Ban Thủ Ý Kinh](/blog/an-
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Số tức vi thiện, tương tùy vi phức, chỉ vi nhất ý, quán vi tri ý, hoàn vi hành đạo, tịnh vi nhập đạo dã</p>
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 165a19-b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Sáu phép - Linh Sơn Pháp Bảo Đại Tạng Kinh (buddhamountain.ca)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Sáu phép - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Sổ tức là ngăn chận ý, tương tùy là thâu ý, chỉ là định ý, quán là lìa ý, hoàn là nhất ý, tịnh là giữ ý. Do con người chẳng thể chế ngự ý nên hành sáu việc này.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (buddhamountain.ca) (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">www.buddhamountain.ca</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Hai đoạn trên không phải cùng một câu: đoạn Hán là một cách định nghĩa, đoạn Việt dịch một đoạn khác gần đó, nêu chức năng đối trị của từng phép. Đặt cạnh nhau để thấy kinh mô tả sáu phép theo nhiều cách.
 
@@ -57,5 +57,5 @@ Người mới tu đếm từ một đến mười; đếm quá mười hay chư
 ## Nguồn tham khảo
 
 - Hán: T15 no. 602, bản CBETA.
-- Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại buddhamountain.ca.
+- Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

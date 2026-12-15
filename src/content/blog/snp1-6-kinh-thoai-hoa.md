@@ -63,7 +63,7 @@ Trích văn xuôi mở đầu, câu hỏi đầu tiên, rồi các câu trả l�
 <p class="viet">112. “Kẻ thiết lập nữ nhân tham đắm, hoang phí, hoặc ngay cả nam nhân có cùng cá tánh vào vị thế uy quyền, việc ấy là tiền đề của hạng người thoái hóa.”</p>
 <p class="viet">114. “Sanh ra ở gia tộc Sát-đế-lỵ, có ít của cải, có tham vọng lớn, kẻ ấy ước muốn quyền cai trị ở nơi này, việc ấy là tiền đề của hạng người thoái hóa.</p>
 <p class="viet">115. Bậc sáng trí, sau khi xem xét kỹ lưỡng các hạng người thoái hóa này ở thế gian, bậc thánh thiện ấy, đầy đủ nhận thức, thân cận với thế giới hạnh phúc (cõi trời).”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.6/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

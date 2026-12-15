@@ -216,7 +216,7 @@ Hãy đảnh lễ chúng Tăng,
 Đảnh lễ và cúng dường,
 Mong rằng với hạnh này,
 Mọi loài được hạnh phúc.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp6/pli/ms" target="_blank" rel="noopener">suttacentral.net/kp6/pli/ms</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp6/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/kp6/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/kp6/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/kp6/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn sự dàn trận (catubyūha) là bốn mặt nào?", a: "Ngữ pháp (nerutta), chủ tâm (adhippāya), căn nguyên (nidāna) và sự kết hợp điều trước với điều sau (pubbāparasandhi) của bài kinh, tìm thông qua văn tự." }
   - { q: "Chủ tâm của đức Thế Tôn trong một câu kệ là gì?", a: "Là điều Ngài muốn người nghe làm theo; ví dụ kệ \"sự không xao lãng là đạo lộ Bất Tử\" có chủ tâm: ai muốn tìm Bất Tử thì sẽ sống không xao lãng." }
   - { q: "Vì sao Ma Vương không tìm thấy thức của Godhika?", a: "Vì vị ấy đã vượt qua chướng ngại nhờ dứt bỏ tham ái và không còn nương vào tà kiến; tâm không nương tựa thì thế gian không nhận biết được." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne9"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bốn mặt cần tìm · Ne 9 Catubyūhahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Byañjanena suttassa neruttañca adhippāyo ca nidānañca pubbāparasandhi ca gavesitabbo.</p>
 <p class="viet">"Thông qua văn tự, nên tìm tòi về ngữ pháp, về chủ tâm, về căn nguyên, và về sự kết hợp điều trước và điều sau của Kinh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở đầu chương nêu đủ bốn "thế trận" để vây lấy ý nghĩa một bài kinh; các phần sau lần lượt giải từng thế.
@@ -56,7 +56,7 @@ Câu mở đầu chương nêu đủ bốn "thế trận" để vây lấy ý ng
 <div class="kinh"><div class="kinh-head">Ngữ pháp là biết tên gọi · Ne 9 Catubyūhahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ neruttaṁ, yā niruttipadasaṁhitā, yaṁ dhammānaṁ nāmaso ñāṇaṁ.</p>
 <p class="viet">"Ngôn ngữ là sự kết hợp các từ, là sự hiểu biết về tên gọi của các pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang kể tiếp các mặt thiện xảo: về ý nghĩa, về pháp, về văn tự, về thì quá khứ, vị lai, hiện tại, về giống và số của từ.
@@ -66,7 +66,7 @@ Cẩm Nang kể tiếp các mặt thiện xảo: về ý nghĩa, về pháp, v�
 <div class="kinh"><div class="kinh-head">Chủ tâm của kệ không xao lãng · Ne 9 Catubyūhahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Appamādo amatapadaṁ, Pamādo maccuno padaṁ; Appamattā na mīyanti, Ye pamattā yathā matā”ti. Ye amatapariyesanaṁ pariyesitukāmā bhavissanti, te appamattā viharissantīti ayaṁ ettha bhagavato adhippāyo.</p>
 <p class="viet">"Sự không xao lãng là đạo lộ Bất Tử (Niết Bàn), sự xao lãng là con đường đưa đến sự chết. Những người không xao lãng không chết, những người nào xao lãng giống như đã chết. … “Những người có sự mong muốn tầm cầu sự tầm cầu về Bất Tử, những người ấy sẽ sống không xao lãng;” ở đây, điều này là chủ tâm của đức Thế Tôn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chủ tâm là điều đức Phật muốn người nghe rút ra để làm theo. Kệ này là Pháp Cú 21 về [không phóng dật](/tra-cuu/bat-phong-dat/).
@@ -76,7 +76,7 @@ Chủ tâm là điều đức Phật muốn người nghe rút ra để làm the
 <div class="kinh"><div class="kinh-head">Căn nguyên: chuyện người chăn bò · Ne 9 Catubyūhahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Socati puttehi puttimā, Gopiko gohi tatheva socati; Upadhī hi narassa socanā, Na hi so socati yo nirūpadhī”ti. Iminā vatthunā iminā nidānena evaṁ ñāyati “idha bhagavā bāhiraṁ pariggahaṁ upadhiṁ āhā”ti.</p>
 <p class="viet">"Người có con sầu muộn với những đứa con, tương tự y như thế, người chủ bầy bò sầu muộn với bầy bò. Chính mầm tái sanh là nỗi sầu muộn của con người, người nào không có mầm tái sanh, người ấy (sẽ) không sầu muộn. … Với câu chuyện này, với căn nguyên này, điều được biết là như vầy: “Ở đây, đức Thế Tôn đã nói vật sở hữu bên ngoài là mầm tái sanh.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng chữ "mầm tái sanh" (upadhi), nhờ biết câu chuyện gốc mà hiểu lúc là vật sở hữu bên ngoài, lúc là thân xác.
@@ -86,7 +86,7 @@ Cùng chữ "mầm tái sanh" (upadhi), nhờ biết câu chuyện gốc mà hi�
 <div class="kinh"><div class="kinh-head">Sợi dây trói chắc nhất · Ne 9 Catubyūhahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Na taṁ daḷhaṁ bandhanamāhu dhīrā, Yadāyasaṁ dārujapabbajañca; Sārattarattā maṇikuṇḍalesu, Puttesu dāresu ca yā apekkhā”ti.</p>
 <p class="viet">"Các bậc sáng trí đã nói rằng sự trói buộc làm bằng sắt, bằng gỗ, và bằng dây gai là không chắc chắn, (mà là) sự mong muốn, bị luyến ái dính mắc ở các bông tai gắn ngọc ma-ni, ở những người con, và ở những người vợ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ Pháp Cú 345; căn nguyên cho biết đây là [tham ái](/tra-cuu/ai-tanha/) ở các vật bên ngoài. Kệ kế tiếp (346) nói về sự dứt bỏ nó.
@@ -96,7 +96,7 @@ Kệ Pháp Cú 345; căn nguyên cho biết đây là [tham ái](/tra-cuu/ai-tan
 <div class="kinh"><div class="kinh-head">Vị hiền trí không còn tham ái · Ne 9 Catubyūhahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Yassa papañcā ṭhitī ca natthi, Sandānaṁ palighañca vītivatto; Taṁ nittaṇhaṁ muniṁ carantaṁ, Na vijānāti sadevakopi loko”ti. Papañcā nāma taṇhādiṭṭhimānā, tadabhisaṅkhatā ca saṅkhārā. Ṭhiti nāma anusayā.</p>
 <p class="viet">"Đối với vị nào, các chướng ngại và sự tồn tại (ở luân hồi) là không có, vị đã vượt lên trên sợi xích (tham ái) và thanh chắn (tà kiến), thế gian luôn cả chư Thiên không nhận biết được vị hiền trí ấy, vị đang sống không còn tham ái. … Các chướng ngại là: tham ái, tà kiến, ngã mạn, và các hành đã được tạo tác từ đó. Sự tồn tại là pháp tiềm ẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Sự tồn tại" ở đây là [tùy miên](/tra-cuu/tuy-mien/), các pháp tiềm ẩn. Cẩm Nang nối kệ này với lời Phật dạy Tôn giả Rādha về sắc quá khứ, vị lai, hiện tại để cho thấy các bài kinh kết hợp với nhau.
@@ -106,7 +106,7 @@ Kệ Pháp Cú 345; căn nguyên cho biết đây là [tham ái](/tra-cuu/ai-tan
 <div class="kinh"><div class="kinh-head">Ma Vương không tìm thấy Godhika · Ne 9 Catubyūhahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā māro pāpimā godhikassa kulaputtassa viññāṇaṁ samanvesanto na jānāti na passati. So hi papañcātīto taṇhāpahānena diṭṭhinissayopissa natthi.</p>
 <p class="viet">"Giống như Ma Vương ác độc, trong khi tìm kiếm, vẫn không biết được, không thấy được thức của vị Godhika Kulaputta. Bởi vì vị ấy đã vượt qua chướng ngại nhờ vào sự dứt bỏ tham ái, luôn cả sự nương vào tà kiến của vị này cũng không có."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là ví dụ cho "kết hợp về sự chỉ bảo": vị tham thiền với tâm không nương tựa thì [Ma Vương](/tra-cuu/ma-vuong/) không nhận biết được; Vakkali cũng thế. Phần kết hợp về sự diễn giải xếp tâm có nương tựa vào tham ái và [vô minh](/tra-cuu/vo-minh/), tâm không nương tựa vào [chỉ và quán](/tra-cuu/chi-quan/).

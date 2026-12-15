@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 13 Lục Độ Tập Kinh: Vua Tát-hòa-đàn: b�
 faq:
   - { q: "Chuyện 13 Lục Độ Tập Kinh kể gì?", a: "Vua Tát-hòa-đàn, tên có nghĩa là Bố thí tất cả, được Văn-thù-sư-lợi hóa làm Bà-la-môn trẻ đến thử." }
   - { q: "Chuyện 13 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Kinh Vua Tát-hòa-đàn.</p>
 <p class="viet">Xưa có vị quốc vương hiệu là Tát-hòa-đàn, có nghĩa là Bố thí khắp tất cả. Ai có điều cầu xin đều không trái ý. Do bố thí như thế nên tên tuổi vua ấy vang khắp tám phương, không ai là không nghe biết.</p>
 <p class="viet">Bấy giờn đức Văn-thù-sư-lợi muốn đến xem thử, nên hóa làm một người Bà-la-môn trẻ tuổi, từ nước khác đến thẳng cửa vương cung, nói với quan giữ cửa:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">– Này A-nan, Ta kiếp trước đã từng bố thí như thế, vì tất cả mọi người nên không tiếc thân mạng, trải qua vô số kiếp không hề hối hận, không hề mong cầu danh lợi, tự đạt đến Chánh giác. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Bản Hán gắn chuyện với Văn-thù, một dấu vết Đại thừa đán
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_002).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 2).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (.tw/zh/T0152_002).
+- Việt: Kinh Lục Độ Tập. (quyển 2).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 2.9 nói gì?", a: "Mọi sự lệ thuộc người khác là khổ, mọi sự tự chủ là lạc; người ta khổ vì những việc chung, vì các trói buộc thật khó vượt qua." }
   - { q: "Bản Việt và bản Pāli khác nhau ở đâu?", a: "Pāli sādhāraṇe vihaññanti là bị khổ vì việc chung, bản Việt dịch chung dùng làm não hại. Pāli yogā là các ách buộc, bản Việt dịch trói buộc. Lời thưa của bà được bản Việt rút gọn bằng dấu ba chấm." }
   - { q: "Ud 2.9 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (Sukhavarga) và các bản Hán, Tạng. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.9"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh, gồm câu hỏi của Đức Phật, lời thưa của bà và
 <p class="viet">- Bạch Thế Tôn con có công việc liên hệ đến vua Pasenadi nước Kosala... về việc ấy.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>9. Mọi tùng thuộc là khổ,<br/>Mọi chủ quyền là lạc,<br/>Chung dùng làm não hại,<br/>Trói buộc khó vượt qua.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

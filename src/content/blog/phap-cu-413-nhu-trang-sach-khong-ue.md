@@ -35,12 +35,12 @@ Nguyệt Quang xin Phật truyền "chú thuật", được dạy rằng chú th
     <p class="viet">Như trăng, sạch không uế<br/>Sáng trong và tịnh lặng,<br/>Hữu ái, được đoạn tận,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">心喜無垢，如月盛滿，<br/>謗毀已除，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Candābhattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Candābhattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.31 (T 0573a06-08; SC Verse 658).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm hỷ vô cấu, như nguyệt thịnh mãn, báng hủy dĩ trừ, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 心喜 <em>tâm hỷ</em> = tâm hoan hỷ · 無垢 <em>vô cấu</em> = không nhơ · 如月 <em>như nguyệt</em> = như mặt trăng · 盛滿 <em>thịnh mãn</em> = tròn đầy · 謗毀 <em>báng hủy</em> = chê bai, hủy báng · 已除 <em>dĩ trừ</em> = đã dứt · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -70,6 +70,6 @@ Chi tiết dễ thương là Nguyệt Quang xuất gia vì muốn học mẹo l�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp413/en/sujato](https://suttacentral.net/dhp413/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Candābhattheravatthu" (chuyện Trưởng lão Candābha); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Candābhattheravatthu" (chuyện Trưởng lão Candābha); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

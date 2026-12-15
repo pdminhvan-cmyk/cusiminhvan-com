@@ -35,12 +35,12 @@ Về đến tu viện, các Tỳ-kheo thấy thân Ngài đầy vết roi, hỏi
     <p class="viet">Bỏ trượng, đối chúng sanh,<br/>Yếu kém hay kiên cường,<br/>Không giết, không bảo giết,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">棄放活生，無賊害心，<br/>無所嬈惱，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.23 (T 0572c25-26; SC Verse 650).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khí phóng hoạt sanh, vô tặc hại tâm, vô sở nhiễu não, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 棄放 <em>khí phóng</em> = buông tha · 活生 <em>hoạt sanh</em> = sinh mạng, loài sống · 無 <em>vô</em> = không có · 賊害心 <em>tặc hại tâm</em> = tâm làm hại · 嬈惱 <em>nhiễu não</em> = quấy nhiễu, làm khổ · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -70,6 +70,6 @@ Có lẽ cây gậy khó buông nhất là cây gậy mình giữ trong ý nghĩ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp405/en/sujato](https://suttacentral.net/dhp405/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Aññatarabhikkhuvatthu” (chuyện một vị Tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Aññatarabhikkhuvatthu” (chuyện một vị Tỳ-kheo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

@@ -12,8 +12,8 @@ heroAlt: "Vị sư ngồi kiết già bình thản giữa đám binh lính cầm
 faq:
   - { q: "Iti 57 khác Iti 56 ở chỗ nào?", a: "Đoạn văn xuôi giống nhau về ba lậu hoặc; bài kệ Iti 57 tả người đã đoạn trừ ba lậu hoặc, mang thân cuối cùng, thắng Ma quân." }
   - { q: "Thân cuối cùng trong Iti 57 nghĩa là gì?", a: "Là thân của bậc đã đoạn trừ lậu hoặc, giải thoát khỏi sanh y, nên không còn tái sanh nữa." }
-  - { q: "Iti 57 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti57"
+  - { q: "Iti 57 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti57"
 draft: false
 index: false
 ---
@@ -67,7 +67,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, có ba loại lậu hoặc này. Thế nào là ba? Dục lậu, hữu lậu và vô minh lậu. Này các Tỷ-kheo, có ba lậu hoặc này. Thế Tôn đã nói lên ý nghĩa này. Ở đây, ý nghĩa này được nói đến.</p>
 <p class="viet"><em>Ai đoạn trừ dục lậu,<br/>Ly tham thoát vô minh,<br/>Hữu lậu được đoạn trừ,<br/>Giải thoát khỏi sanh y,<br/>Mang cái thân cuối cùng,<br/>Dẹp tan cỗ xe ma.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti57/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti57/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti57/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

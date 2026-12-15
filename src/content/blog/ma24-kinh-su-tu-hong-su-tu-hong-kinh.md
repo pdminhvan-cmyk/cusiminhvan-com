@@ -149,4 +149,4 @@ Rồi Xá-lợi-phất nói tiếp các ví dụ, mỗi ví dụ khép bằng c�
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma24/vi/tue_sy](https://suttacentral.net/ma24/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma24](https://suttacentral.net/ma24)
 - Pāḷi tương đương: AN9.11, [suttacentral.net/an9.11](https://suttacentral.net/an9.11)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

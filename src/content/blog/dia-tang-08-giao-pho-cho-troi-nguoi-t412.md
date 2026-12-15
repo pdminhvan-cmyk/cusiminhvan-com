@@ -30,7 +30,7 @@ index: false
 <p class="viet">Này Địa Tạng! Chúng sanh ở cõi Nam Diêm Phù Đề này chí tánh không định, kẻ quen theo thói ác thì nhiều.”</p>
 <p class="viet">“Dầu phát thiện tâm nhưng chốc lát liền thối thất; nếu gặp ác duyên thì niệm niệm tăng trưởng. Vì thế cho nên, Ta phải phân thân này ra làm trăm ngàn ức để hóa độ, tùy theo căn tánh mà độ thoát cho họ.”</p>
 <p class="viet">“Này Địa Tạng! Nay Ta ân cần đem chúng trời, người giao phó cho ông. Vào đời vị lai, nếu có hàng trời, người cùng thiện nam thiện nữ nào, ở trong Phật Pháp mà trồng chút thiện căn chừng bằng một mảy lông, một hạt bụi, một hạt cát, một giọt nước, thì ông nên dùng Đạo lực mà ủng hộ người đó, làm cho lần lần tu Đạo Vô Thượng, chớ để thối thất.”</p>
-<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789a25-b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789a25-b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 "Tánh thức không định, quen ác thì nhiều; dù phát thiện tâm, chốc lát liền thối." Đây là một nhận xét rất thật về tâm người, gần với kinh Pali so sánh tâm như con khỉ chuyền cành (SN 12.61). Đức Phật không trách những người như vậy; Ngài giao họ cho người có nguyện lực. Ở mức tu tập, mỗi người tự là "Địa Tạng" của chính mình: giữ gìn từng niệm thiện vừa khởi, đừng để nó tắt. Đó là [Chánh tinh tấn](/tra-cuu/bat-chanh-dao/): làm cho thiện pháp đã sinh được tăng trưởng (SN 45.8).
@@ -46,7 +46,7 @@ index: false
 <p class="viet">Nay Ta ân cần dặn bảo ông:</p>
 <p class="viet">Dùng đại thần thông phương tiện độ,</p>
 <p class="viet">Chớ để đọa vào các ác đạo.”</p>
-<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789b13-b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789b13-b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ai "trồng chút căn lành, một sợi lông, một hạt bụi, một giọt nước", Địa Tạng hãy dùng đạo lực ủng hộ. Kinh lặp lại ý ở phần 2 và [Pháp Cú 122](/blog/phap-cu-122-cho-khinh-lanh-nho-tung-giot-lam-day-chum/). Bài kệ ngắn khép lại lời dặn: "dùng đại thần thông phương tiện độ, chớ để đọa vào các ác đạo".
@@ -58,7 +58,7 @@ Ai "trồng chút căn lành, một sợi lông, một hạt bụi, một giọt
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Địa-tạng Bồ-tát ma-ha-tát hồ quỵ hợp chưởng, bạch Phật ngôn: Thế Tôn! Duy nguyện Thế Tôn, bất dĩ vi lự. Vị lai thế trung, nhược hữu thiện nam tử, thiện nữ nhân, ư Phật pháp trung, nhất niệm cung kính, ngã diệc bách thiên phương tiện, độ thoát thị nhân, ư sinh tử trung, tốc đắc giải thoát. Hà huống văn chư thiện sự, niệm niệm tu hành? Tự nhiên ư vô thượng đạo, vĩnh bất thoái chuyển. Thuyết thị ngữ thời, hội trung hữu nhất Bồ-tát, danh hư không tàng, bạch Phật ngôn: Thế Tôn! Ngã tự chí Đao-lợi, văn ư Như Lai tán thán Địa-tạng Bồ-tát uy thần thế lực, bất khả tư nghị. Vị lai thế trung, nhược hữu thiện nam tử, thiện nữ nhân, nãi cập nhất thiết thiên long, văn thử kinh điển, cập Địa-tạng danh tự, hoặc chiêm lễ hình tượng, đắc kỷ chủng phúc lợi? Duy nguyện Thế Tôn, vi vị lai hiện tại nhất thiết chúng đẳng, lược nhi thuyết chi.</p>
 <p class="viet">Bấy giờ Địa Tạng Bồ Tát Ma Ha Tát quỳ gối, chắp tay bạch cùng Đức Phật rằng: “Bạch Đức Thế Tôn! Cúi xin Đức Thế Tôn chớ lo! Trong đời vị lai, nếu có người thiện nam kẻ thiện nữ nào đối với trong Phật Pháp mà có một niệm cung kính, con cũng dùng trăm ngàn phương tiện để độ thoát người đó, làm cho mau được giải thoát trong đường sanh tử; huống nữa là nghe các thiện sự rồi niệm niệm tu hành, thì sẽ tự nhiên ở nơi Đạo Vô Thượng vĩnh viễn được không còn thối chuyển.”</p>
 <p class="viet">Lúc nói lời ấy xong, trong Pháp Hội có một vị Bồ Tát tên là Hư Không Tạng bạch cùng Đức Phật rằng: “Bạch Đức Thế Tôn! Con đến cung trời Đao Lợi nghe Đức Như Lai ngợi khen oai thần thế lực không thể nghĩ bàn của Bồ Tát Địa Tạng. Trong đời vị lai, nếu có người thiện nam kẻ thiện nữ nào, cho đến tất cả hàng trời, rồng, nghe kinh điển này cùng danh tự của Ngài Địa Tạng, hoặc chiêm lễ hình tượng, thì sẽ được bao nhiêu điều phước lợi? Cúi mong Đức Thế Tôn vì tất cả chúng sanh ở hiện tại và vị lai mà lược nói việc ấy cho.”</p>
-<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789b22-c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789b22-c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Hai mươi tám điều lợi
@@ -95,7 +95,7 @@ Ai "trồng chút căn lành, một sợi lông, một hạt bụi, một giọt
 <p class="viet">Hai mươi sáu là căn tánh thông minh, lanh lợi;</p>
 <p class="viet">Hai mươi bảy là giàu lòng từ mẫn;</p>
 <p class="viet">Hai mươi tám là rốt ráo thành Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789c03-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789c03-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Danh sách hai mươi tám điều lợi, từ "thiên long hộ niệm" đến "rốt ráo thành Phật", đi theo một trật tự đáng chú ý: bắt đầu bằng những điều an ổn trong đời, đi qua "tâm Bồ-đề không thối chuyển", "biết rõ việc đời trước", "giàu lòng từ mẫn", và kết bằng giác ngộ. Lợi ích thật nhất nằm ở cuối danh sách: một tâm không thối lui và đầy lòng thương.
@@ -115,7 +115,7 @@ Danh sách hai mươi tám điều lợi, từ "thiên long hộ niệm" đến 
 <p class="viet">Bảy là rốt ráo thành Phật.”</p>
 <p class="viet">Bấy giờ không thể nói hết không thể nói hết tất cả chư Phật Như Lai cùng Đại Bồ Tát, Thiên Long Bát Bộ ở mười phương nghe Đức Phật Thích Ca Mâu Ni ngợi khen tuyên bày sức đại oai thần không thể nghĩ bàn của Địa Tạng Bồ Tát, đều khen là việc chưa từng có.</p>
 <p class="viet">Lúc đó, tại cung trời Đao Lợi mưa xuống vô lượng hương hoa, thiên y, châu báu để cúng dường Đức Phật Thích Ca Mâu Ni và Bồ Tát Địa Tạng. Xong rồi, tất cả đại chúng trong Pháp Hội đều lại chiêm lễ, chắp tay mà lui ra.</p>
-<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789c19-c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 789c19-c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Nhìn lại toàn kinh
@@ -157,6 +157,6 @@ Qua tám phần, Kinh Địa Tạng có thể đọc như một kinh về **ba s
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T13, no. 412, 地藏菩薩本願經, Thực-xoa-nan-đà dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0412_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Địa Tạng Bồ Tát Bổn Nguyện - trích từ <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T13, no. 412, 地藏菩薩本願經, Thực-xoa-nan-đà dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Địa Tạng Bồ Tát Bổn Nguyện - trích từ <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Đối chiếu:** MN 129, MN 130, MN 135, SN 12.61 Assutavā, SN 45.8 Vibhaṅga, AN 2.32, DN 31 Siṅgālaka, Pháp Cú 122.

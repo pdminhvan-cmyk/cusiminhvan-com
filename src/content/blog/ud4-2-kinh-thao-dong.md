@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 4.2 nói gì?", a: "Thân không hộ trì, bị tà kiến và hôn trầm thụy miên chế ngự thì rơi vào quyền lực của Ma vương. Vì vậy hãy hộ trì tâm, lấy chánh tư duy làm chỗ đi, đặt chánh kiến hàng đầu, biết sinh diệt, thắng hôn trầm thụy miên thì bỏ mọi ác thú." }
   - { q: "Bản Việt và bản Pāli khác nhau ở đâu?", a: "Pāli sālavane là rừng cây sāla; bản Việt in rừng Pàla. Pāli upavattana, bản Việt in Upavatama. Bài kệ Pāli hai đoạn, bản Việt dịch thành mười bốn câu." }
   - { q: "Ud 4.2 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 31 (bản Phạn), bản Hán T212, T213 và Nettippakaraṇa. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.2"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.2"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Toàn bộ kinh và trọn lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Kusinàra, tại Upavatama, trong ngôi rừng Pàla của dân chúng Mallà. Lúc bấy giờ nhiều Tỷ-kheo, đang sống trong những cốc ở trong rừng không xa Thế Tôn bao nhiêu, tháo động, kiêu căng, dao động, lắm mồm, lắm miệng, lắm lời, thất niệm, không tỉnh giấc, không định tĩnh, tâm tán loạn, các căn thả lỏng. Thế Tôn thấy số đông các Tỷ-kheo ấy, đang sống trong những cốc ở trong rừng, tháo động, kiêu căng, dao động, lắm mồm, lắm miệng, lắm lời, thất niệm, không tỉnh giác, không định tĩnh, tâm tán loạn, các căn thả lỏng.</p>
 <p class="viet">Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>2. Với thân không hộ trì,<br/>Với tà kiến chi phối,<br/>Bị hôn trầm thụy miên,<br/>Nhiếp phục và chế ngự,<br/>Kẻ ấy bị rơi vào<br/>Uy lực của Ma vương<br/>Do vậy hộ trì tâm,<br/>Sở hành chánh tư duy,<br/>Ðặt chánh kiến hàng đầu,<br/>Rõ biết tánh sanh diệt,<br/>Nhiếp phục và chế ngự,<br/>Hôn trầm và thụy miên<br/>Vị Tỷ-kheo như vậy,<br/>Từ bỏ mọi ác thú.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

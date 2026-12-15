@@ -111,5 +111,5 @@ Bản Việt dịch bài kệ thành ba khổ mười hai câu; bản Pali có h
 
 ## Nguồn tham khảo
 
-- **Pali SN 2.26:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn2.26/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn2.26</a>.
-- **Bản Việt SN 2.26:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn2.26/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn2.26/vi/minh_chau</a>.
+- **Pali SN 2.26:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn2.26/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 2.26:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn2.26/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

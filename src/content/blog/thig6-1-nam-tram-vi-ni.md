@@ -76,7 +76,7 @@ Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập 
 <p class="viet">Hôm nay, tôi đây, có mũi tên đã được rút ra, không còn cơn đói, đã chứng Niết Bàn. Tôi đi đến nương nhờ đức Phật, bậc Hiền Trí, Giáo Pháp, và Hội Chúng.”</p>
 <p class="viet">Các tỳ khưu ni trưởng lão số lượng 500 vị đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của năm trăm vị trưởng lão ni.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.1/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

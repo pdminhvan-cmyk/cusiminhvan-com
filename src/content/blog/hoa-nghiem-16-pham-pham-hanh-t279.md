@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm phạm hạnh", "ph�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Phạm Hạnh (梵行品)"
 heroImage: "/images/posts/hoa-nghiem-16-pham-hanh-hero-v1.webp"
 heroAlt: "Phẩm Phạm Hạnh - chữ Hán 梵行品"
-source: "CBETA T279 quyển 17 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 17 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -26,7 +26,7 @@ Sau [phẩm Thập Trụ](/blog/hoa-nghiem-15-pham-thap-tru-phan-2-t279/), phẩ
 <p class="han">爾時，正念天子白法慧菩薩言：「佛子！一切世界諸菩薩眾，依如來教，染衣出家。云何而得梵行清淨，從菩薩位逮於無上菩提之道？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, chánh niệm thiên tử bạch pháp tuệ bồ tát ngôn: “Phật tử! Nhất thiết thế giới chư bồ tát chúng, y Như Lai giáo, nhiễm y xuất gia. Vân hà nhi đắc phạm hạnh thanh tịnh, tòng bồ tát vị đãi ư vô thướng bồ đề chi đạo?”</p>
 <p class="viet">Lúc bấy giờ Chánh Niệm Thiên Tử bạch Pháp Huệ Bồ Tát rằng: Thưa Phật tử! Trong tất cả thế giới, chư Bồ Tát y theo giáo pháp của Như Lai nhuộm y xuất gia, thế nào mà được phạm hạnh thanh tịnh, từ địa vị Bồ Tát đến đạo vô thượng bồ đề?"</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088b06–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088b06–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Mười đối tượng quán sát
@@ -51,7 +51,7 @@ Sau [phẩm Thập Trụ](/blog/hoa-nghiem-15-pham-thap-tru-phan-2-t279/), phẩ
 <p class="viet">Nếu giới là phạm hạnh, thời đàn tràng là giới, hay hỏi thanh tịnh là giới? Dạy oai nghi hay tam yết ma là giới? Hoà Thượng hay A Xà Lê là giới? Thế phát là giới, hay đắp y ca sa, hay khất thực, hay chánh mạng là giới?</p>
 <p class="viet">Quan sát như vậy, nơi thân không sở thủ, nơi tu không sở trước, nơi pháp không sở trụ, quá khứ đã diệt, vị lai chưa đến, hiện tại không tịch, không người tác nghiệp, không kẻ thọ báo, đời nầy chẳng dời động, đời kia chẳng cải đổi. Như vậy, trong đây pháp nào gọi là phạm hạnh? Phạm hạnh từ chỗ nào đến? Là sở hữu của ai? Thể là gì? Do ai làm? Là có? Là không? Là Sắc? Là phi sắc? Là thọ? Là phi thọ? Là tướng? Là phi tướng? Là hành? Là phi hành? Là thức? Là phi thức?</p>
 <p class="viet">Quan sát như vậy, vì pháp phạm hạnh bất khả đắc, vì pháp tam thế đều không tịch, vì ý không thủ trước, vì tâm không chướng ngại, vì sở hành vô nhị, vì phương tiện tự tại, vì thọ pháp vô tướng, vì quán pháp vô tướng, vì biết Phật pháp bình đẳng, vì đủ tất cả Phật pháp. Như đây gọi là phạm hạnh thanh tịnh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088b08–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088b08–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Phép quán đi qua từng đối tượng và hỏi một câu đơn giản. Nếu thân là phạm hạnh thì phạm hạnh là thứ bất tịnh, đáng nhàm. Nếu lời nói là phạm hạnh thì phạm hạnh là hơi thở, môi lưỡi, cuống họng. Đến cả Phật, Pháp, Tăng, giới cũng được hỏi như vậy: giới là đàn tràng, là y ca-sa, là cạo tóc chăng? Câu hỏi không nhằm phủ nhận giới luật hay Tam bảo, mà để thấy rằng **hình thức bên ngoài không tự nó là sự thanh tịnh**. Khi tâm không bám vào thân, vào việc tu, vào pháp, thì đó mới là phạm hạnh trong sạch.
@@ -63,7 +63,7 @@ Phép quán đi qua từng đối tượng và hỏi một câu đơn giản. N�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục ưng tu tập thập chủng pháp. Hà giả vi thập? Sở vị: xử phi xử trí, quá hiện vị lai nghiệp báo trí, chư thiền giải thoát tam muội trí, chư căn thắng liệt trí, chủng chủng giải trí, chủng chủng giới trí, nhất thiết chí xử đạo trí, thiên nhãn vô ngại trí, túc mạng vô ngại trí, vĩnh đoạn tập khí trí. Ư Như Lai thập lực, nhất nhất quán sát; nhất nhất lực trung, hữu vô lượng nghĩa, tất ưng tư vấn. Văn dĩ, ưng khởi đại từ bi tâm, quán sát chúng sanh nhi bất xả ly; tư duy chư pháp, vô hữu hưu tức; hành vô thướng nghiệp, bất cầu quả báo; liễu tri cảnh giới như huyễn như mộng, như ảnh như hưởng, diệc như biến hoa. Nhược chư bồ tát năng dữ như thị quán hành tương ưng, ư chư pháp trung bất sanh nhị giải, nhất thiết Phật pháp tật đắc hiện tiền, sơ phát tâm thời tức đắc a nậu đa la tam miểu tam bồ đề, tri nhất thiết pháp tức tâm tự tính, thành tựu tuệ thân, bất do tha ngộ.”</p>
 <p class="viet">Lại phải tu tập mười pháp, chính là mười trí lực của Như Lai. Phải quan sát mỗi trí lực. Trong mỗi trí lực có vô lượng nghĩa đều phải hạn hỏi. Sau khi nghe phải khởi tâm đại từ bi, quan sát chúng sanh mà chẳng bỏ lìa, tư duy các pháp không có thôi dứt, thật hành nghiệp vô thượng không cần quả báo, rõ biết cảnh giới như ảo mộng, như bóng vang, như biến hóa.</p>
 <p class="viet">Nếu Bồ Tát nào được tương ứng với quán hạnh như vậy, ở trong các pháp chẳng sanh hai kiến giải, tất cả Phật pháp mau được hiện tiền. Lúc sơ phát tâm liền được a nậu đa la tam miệu tam bồ đề. Biết tất cả pháp tức là tâm tự tánh, thành tựu huệ thân giác ngộ chẳng do người khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088c21–089a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088c21–089a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn kết khuyên học [mười trí lực của Như Lai](/tra-cuu/nhu-lai/), khởi tâm đại từ bi, không bỏ chúng sanh, làm việc thiện mà không cầu quả báo. Câu cuối là một trong những câu được nhắc nhiều nhất của Hoa Nghiêm: lúc sơ phát tâm liền được vô thượng bồ-đề. Theo cách đọc của truyền thống Hoa Nghiêm, đây là cách nói **nhân và quả không tách rời**: hạt giống giác ngộ đã chứa trọn hướng đi của nó. Câu này không có nghĩa là phát tâm một lần thì xong việc; chính phẩm này vừa đòi hỏi quán sát và tu tập không thôi dứt.
@@ -85,6 +85,6 @@ Phép quán đi qua từng đối tượng và hỏi một câu đơn giản. N�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -28,28 +28,28 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">半無半有夕陽邊。</p>
 <p class="viet">牧童笛裡歸牛盡，</p>
 <p class="viet">白鷺雙雙飛下田。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên Trường vãn vọng, Phiên âm Hán Việt - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Thôn hậu, thôn tiền đạm tự yên,</p>
 <p class="viet">Bán vô bán hữu tịch dương biên.</p>
 <p class="viet">Mục đồng địch lí quy ngưu tận,</p>
 <p class="viet">Bạch lộ song song phi hạ điền.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên Trường vãn vọng, Dịch nghĩa - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Sau thôn, trước thôn đều mờ mờ như khói phủ</p>
 <p class="viet">Bên bóng chiều (cảnh vật) nửa như có nửa như không</p>
 <p class="viet">Trong tiếng sáo mục đồng dẫn trâu về hết</p>
 <p class="viet">Từng đôi cò trắng hạ cánh xuống đồng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên Trường vãn vọng, Dịch thơ của Ngô Tất Tố - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Trước xóm sau thôn tựa khói lồng</p>
 <p class="viet">Bóng chiều man mác có dường không.</p>
 <p class="viet">Mục đồng sáo vẳngtrâu về hết,</p>
 <p class="viet">Cò trắng từng đôi liệng xuống đồng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng_v%C3%A3n_v%E1%BB%8Dng" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -67,5 +67,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Đạo theo ý nghĩa gì · Pts 1.9</div><div class="kinh-body">
 <p class="pali">Maggoti kenaṭṭhena maggo? Sotāpattimaggakkhaṇe dassanaṭṭhena sammādiṭṭhi micchādiṭṭhiyā pahānāya maggo ceva hetu ca, sahajātānaṁ dhammānaṁ upatthambhanāya maggo ceva hetu ca, kilesānaṁ pariyādānāya maggo ceva hetu ca, paṭivedhādivisodhanāya maggo ceva hetu ca, cittassa adhiṭṭhānāya maggo ceva hetu ca, cittassa vodānāya maggo ceva hetu ca, visesādhigamāya maggo ceva hetu ca, uttaripaṭivedhāya maggo ceva hetu ca, saccābhisamayāya maggo ceva hetu ca, nirodhe patiṭṭhāpanāya maggo ceva hetu ca.</p>
 <p class="viet">“Đạo: Đạo theo ý nghĩa gì? Vào sát-na Đạo Nhập Lưu, chánh kiến theo ý nghĩa nhận thức: là đạo vừa là nhân của việc dứt bỏ tà kiến, là đạo vừa là nhân của việc hổ trợ các pháp đồng sanh”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ vừa là đạo vừa là nhân (<span class="pali">maggo ceva hetu ca</span>) là điệp khúc của chuyên luận. Xem [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).
@@ -58,7 +58,7 @@ Chữ vừa là đạo vừa là nhân (<span class="pali">maggo ceva hetu ca</s
 <div class="kinh"><div class="kinh-head">Đường lối của tám chi · Pts 1.9</div><div class="kinh-body">
 <p class="pali">Dassanamaggo sammādiṭṭhi, abhiniropanamaggo sammāsaṅkappo, pariggahamaggo sammāvācā, samuṭṭhānamaggo sammākammanto, vodānamaggo sammāājīvo, paggahamaggo sammāvāyāmo, upaṭṭhānamaggo sammāsati, avikkhepamaggo sammāsamādhi.</p>
 <p class="viet">“Đường lối (Đạo) của nhận thức là chánh kiến, đường lối của sự gắn chặt (tâm vào cảnh) là chánh tư duy, đường lối của sự gìn giữ là chánh ngữ, đường lối của nguồn sanh khởi là chánh nghiệp, đường lối của sự trong sạch là chánh mạng, đường lối của sự ra sức là chánh tinh tấn, đường lối của sự thiết lập là chánh niệm”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi chi được định nghĩa bằng chức năng của nó: nhận thức, gắn tâm, gìn giữ, khởi sinh, trong sạch, ra sức, thiết lập, không tản mạn.
@@ -68,7 +68,7 @@ Mỗi chi được định nghĩa bằng chức năng của nó: nhận thức, 
 <div class="kinh"><div class="kinh-head">Bảy giác chi · Pts 1.9</div><div class="kinh-body">
 <p class="pali">Upaṭṭhānamaggo satisambojjhaṅgo, pavicayamaggo dhammavicayasambojjhaṅgo, paggahamaggo vīriyasambojjhaṅgo, pharaṇamaggo pītisambojjhaṅgo, upasamamaggo passaddhisambojjhaṅgo, avikkhepamaggo samādhisambojjhaṅgo, paṭisaṅkhānamaggo upekkhāsambojjhaṅgo.</p>
 <p class="viet">“Đường lối của sự thiết lập là niệm giác chi, đường lối của sự suy xét là trạch pháp giác chi, đường lối của sự ra sức là cần giác chi”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khuôn đường lối áp dụng cho [thất giác chi](/tra-cuu/that-giac-chi/), rồi ngũ lực, ngũ quyền.
@@ -78,7 +78,7 @@ Khuôn đường lối áp dụng cho [thất giác chi](/tra-cuu/that-giac-chi/
 <div class="kinh"><div class="kinh-head">Mọi pháp trợ đạo là Đạo · Pts 1.9</div><div class="kinh-body">
 <p class="pali">Ādhipateyyaṭṭhena indriyā maggo, akampiyaṭṭhena balā maggo, niyyānaṭṭhena bojjhaṅgā maggo, hetuṭṭhena maggaṅgā maggo, upaṭṭhānaṭṭhena satipaṭṭhānā maggo, padahanaṭṭhena sammappadhānā maggo, ijjhanaṭṭhena iddhipādā maggo, tathaṭṭhena saccāni maggo, avikkhepaṭṭhena samatho maggo, anupassanaṭṭhena vipassanā maggo, ekarasaṭṭhena samathavipassanā maggo, anativattanaṭṭhena yuganaddhā maggo, saṁvaraṭṭhena sīlavisuddhi maggo, avikkhepaṭṭhena cittavisuddhi maggo, dassanaṭṭhena diṭṭhivisuddhi maggo, muttaṭṭhena vimokkho maggo, paṭivedhaṭṭhena vijjā maggo, pariccāgaṭṭhena vimutti maggo, samucchedaṭṭhena khaye ñāṇaṁ maggo, chando mūlaṭṭhena maggo, manasikāro samuṭṭhānaṭṭhena maggo, phasso samodhānaṭṭhena maggo, vedanā samosaraṇaṭṭhena maggo, samādhi pamukhaṭṭhena maggo, sati ādhipateyyaṭṭhena maggo, paññā taduttaraṭṭhena maggo, vimutti sāraṭṭhena maggo, amatogadhaṁ nibbānaṁ pariyosānaṭṭhena maggoti.</p>
 <p class="viet">“Theo ý nghĩa pháp chủ đạo, quyền là Đạo; theo ý nghĩa không dao động, lực là Đạo; theo ý nghĩa dẫn xuất (ra khỏi luân hồi), giác chi là Đạo; theo ý nghĩa chủng tử, chi phần của Đạo là Đạo”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời kết nối Giảng Về Đạo với [Giảng Về Quyền](/blog/pts1-4-giang-ve-quyen/): mỗi nhóm pháp là Đạo theo một ý nghĩa riêng.

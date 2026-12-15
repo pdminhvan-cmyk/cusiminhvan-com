@@ -26,9 +26,9 @@ Toàn tập hoàn thành cơ bản năm 1977, công bố trọn năm 2000; gồm
 
 Tác giả nhấn mạnh Trúc Lâm không phải chi nhánh của một tông phái ngoại lai, mà do một vị vua Việt sáng lập, gắn với đời sống và vận mệnh dân tộc.
 
-<div class="kinh"><div class="kinh-head">Tựa - Lê Mạnh Thát, Toàn tập Trần Nhân Tông (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tựa - Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Sự kiện thứ hai là vua Trần Nhân Tông đã thành lập dòng thiền Trúc Lâm Yên Tử thuần túy Việt Nam vơí chủ trương Cư trần lạc đạo.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Nhân Tông (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Nối với tập 3
 
@@ -51,7 +51,7 @@ Thích Nguyên Siêu, khi giới thiệu các công trình của tác giả, cũ
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Toàn tập Trần Nhân Tông (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát (thuvienphatviet.com): <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">thuvienphatviet.com</a>
+- Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">bản gốc</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">bản gốc</a>
+- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

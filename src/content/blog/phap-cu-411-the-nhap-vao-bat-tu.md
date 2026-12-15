@@ -33,12 +33,12 @@ Với Tôn giả Mục-kiền-liên, kết cuộc cũng vậy: biết Tôn giả
     <p class="viet">Người không còn tham ái,<br/>Có trí, không nghi hoặc,<br/>Thể nhập vào bất tử,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">棄身無猗，不誦異行，<br/>行甘露滅，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Mahāmoggallānattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahāmoggallānattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.29 (T 0573a04-05; SC Verse 656).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khí thân vô y, bất tụng dị hành, hành cam lộ diệt, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 棄身 <em>khí thân</em> = buông bỏ thân · 無猗 <em>vô y</em> = không nương tựa, không bám víu · 不誦異行 <em>bất tụng dị hành</em> = không theo hạnh khác lạ · 甘露 <em>cam lộ</em> = nước cam lộ, chỉ sự bất tử · 滅 <em>diệt</em> = tịch diệt · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -68,6 +68,6 @@ Câu chuyện đi kèm rất ngắn, nhưng nhắc lại một điều quen thu�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp411/en/sujato](https://suttacentral.net/dhp411/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Mahāmoggallānattheravatthu" (chuyện Trưởng lão Mahā Moggallāna); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Mahāmoggallānattheravatthu" (chuyện Trưởng lão Mahā Moggallāna); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

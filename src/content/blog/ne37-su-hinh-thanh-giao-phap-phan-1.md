@@ -13,7 +13,7 @@ faq:
   - { q: "Sự Hình Thành Giáo Pháp chia kinh thành mấy loại?", a: "Bốn loại gốc (liên quan đến phiền não, huân tập, thấu triệt, bậc Vô Học), kết hợp thành tám rồi mười sáu loại." }
   - { q: "Kinh liên quan đến huân tập là gì?", a: "Là lời dạy về phước thiện, bố thí, giới, cõi trời, niềm tin bất động, dẫn đến tái sanh tốt đẹp và tích lũy cho sự giải thoát về sau." }
   - { q: "Vì sao Pháp Cú 1 và 2 được xếp vào hai loại khác nhau?", a: "Kệ 1 nói tâm xấu xa đưa đến khổ nên thuộc phiền não; kệ 2 nói tâm trong sạch đưa đến hạnh phúc nên thuộc huân tập." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne37"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Mười sáu loại kinh · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha aṭṭhārasa mūlapadā kuhiṁ daṭṭhabbā? Sāsanapaṭṭhāne. Tattha katamaṁ sāsanapaṭṭhānaṁ? Saṅkilesabhāgiyaṁ suttaṁ, vāsanābhāgiyaṁ suttaṁ, nibbedhabhāgiyaṁ suttaṁ, asekkhabhāgiyaṁ suttaṁ, saṅkilesabhāgiyañca vāsanābhāgiyañca suttaṁ, saṅkilesabhāgiyañca nibbedhabhāgiyañca suttaṁ, saṅkilesabhāgiyañca asekkhabhāgiyañca suttaṁ, saṅkilesabhāgiyañca nibbedhabhāgiyañca asekkhabhāgiyañca suttaṁ, saṅkilesabhāgiyañca vāsanābhāgiyañca nibbedhabhāgiyañca suttaṁ, vāsanābhāgiyañca nibbedhabhāgiyañca suttaṁ, taṇhāsaṅkilesabhāgiyaṁ suttaṁ, diṭṭhisaṅkilesabhāgiyaṁ suttaṁ, duccaritasaṅkilesabhāgiyaṁ suttaṁ, taṇhāvodānabhāgiyaṁ suttaṁ, diṭṭhivodānabhāgiyaṁ suttaṁ, duccaritavodānabhāgiyaṁ suttaṁ.</p>
 <p class="viet">"Ở đấy, 18 thuật ngữ căn bản có thể được thấy ở đâu? Ở sự hình thành giáo pháp. Ở đấy, cái nào là sự hình thành giáo pháp? Kinh liên quan đến phiền não, kinh liên quan đến huân tập, kinh liên quan đến thấu triệt, kinh liên quan đến bậc Vô Học, … kinh liên quan đến thanh lọc tham ái, kinh liên quan đến thanh lọc tà kiến, kinh liên quan đến thanh lọc uế hạnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn loại gốc, sáu loại kết hợp, ba loại phiền não và ba loại thanh lọc, cộng là mười sáu.
@@ -56,7 +56,7 @@ Bốn loại gốc, sáu loại kết hợp, ba loại phiền não và ba loạ
 <div class="kinh"><div class="kinh-head">Ba loại phiền não, ba cách thanh lọc · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha saṅkileso tividho— taṇhāsaṅkileso diṭṭhisaṅkileso duccaritasaṅkileso. Tattha taṇhāsaṅkileso samathena visujjhati, so samatho samādhikkhandho. Diṭṭhisaṅkileso vipassanāya visujjhati, sā vipassanā paññākkhandho. Duccaritasaṅkileso sucaritena visujjhati, taṁ sucaritaṁ sīlakkhandho.</p>
 <p class="viet">"Ở đấy, phiền não có ba loại: phiền não tham ái, phiền não tà kiến, phiền não uế hạnh. Ở đấy, phiền não tham ái được thanh tịnh nhờ vào chỉ tịnh; chỉ tịnh ấy là định uẩn. Phiền não tà kiến được thanh tịnh nhờ vào minh sát; minh sát ấy là tuệ uẩn. Phiền não uế hạnh được thanh tịnh nhờ vào thiện hạnh; thiện hạnh ấy là giới uẩn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba cách thanh lọc ứng với [tam học](/tra-cuu/tam-hoc/) giới, định, tuệ.
@@ -66,7 +66,7 @@ Ba cách thanh lọc ứng với [tam học](/tra-cuu/tam-hoc/) giới, định,
 <div class="kinh"><div class="kinh-head">Bốn thành tám, tám thành mười sáu · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Imāni cattāri suttāni, sādhāraṇāni katāni aṭṭha bhavanti, tāniyeva aṭṭha suttāni sādhāraṇāni katāni soḷasa bhavanti.</p>
 <p class="viet">"Bốn kinh này đã được kết hợp chung lại trở thành tám. Chính tám kinh ấy đã được kết hợp chung lại trở thành mười sáu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mười sáu loại này rồi được đối chiếu với chín thể loại kinh (navaṅga): gāthā, veyyākaraṇa, sutta...
@@ -76,7 +76,7 @@ Mười sáu loại này rồi được đối chiếu với chín thể loại 
 <div class="kinh"><div class="kinh-head">Như cá trong miệng lưới · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Kāmandhā jālasañchannā, Taṇhāchadanachāditā; Pamattabandhanā baddhā, Macchāva kumināmukhe; Jarāmaraṇamanventi, Vaccho khīrapakova mātaran”ti. Idaṁ saṅkilesabhāgiyaṁ suttaṁ.</p>
 <p class="viet">"Bị mù quáng bởi dục vọng, bị bao trùm bởi tấm lưới, bị che đậy bởi tấm choàng tham ái, bị trói buộc bởi sự trói buộc của xao lãng, tựa như những con cá ở nơi cửa miệng của tấm lưới, chúng đi theo sau già và chết, tựa như con bê bú sữa đi theo sau bò mẹ. … Đây là kinh liên quan đến phiền não."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ đầu tiên: kệ [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/).
@@ -86,7 +86,7 @@ Ví dụ đầu tiên: kệ [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/).
 <div class="kinh"><div class="kinh-head">Tâm xấu xa và tâm trong sạch · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Manopubbaṅgamā dhammā, Manoseṭṭhā manomayā; Manasā ce paduṭṭhena, Bhāsati vā karoti vā; Tato naṁ dukkhamanveti, Cakkaṁva vahato padan”ti. “Manopubbaṅgamā dhammā, Manoseṭṭhā manomayā; Manasā ce pasannena, Bhāsati vā karoti vā; Tato naṁ sukhamanveti, Chāyāva anapāyinī”ti.</p>
 <p class="viet">"Các pháp (sở hữu tâm) có tâm là sự dẫn đầu, có tâm là chủ đạo, được tạo ra bởi tâm. Nếu (người nào) nói hay làm với tâm xấu xa, do điều ấy khổ đau đi theo người ấy ví như bánh xe (đi theo) bước chân của con vật đang kéo xe. … Nếu (người nào) nói hay làm với tâm trong sạch, do điều ấy hạnh phúc đi theo người ấy ví như bóng có sự không lìa khỏi (hình)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Pháp Cú 1](/blog/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac/) là kinh liên quan đến phiền não; [Pháp Cú 2](/blog/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien/) mở đầu danh sách kinh liên quan đến huân tập.
@@ -96,7 +96,7 @@ Ví dụ đầu tiên: kệ [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/).
 <div class="kinh"><div class="kinh-head">Rỉ sét ăn mòn chính mảnh sắt · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Ayasāva malaṁ samuṭṭhitaṁ, Tatuṭṭhāya tameva khādati; Evaṁ atidhonacārinaṁ, Sāni kammāni nayanti duggatin”ti.</p>
 <p class="viet">"Ví như chất rỉ sét đã được sanh lên từ mảnh sắt, sau khi sanh lên từ mảnh sắt nó ăn mòn chính mảnh sắt ấy, tương tự như thế các việc làm của bản thân dẫn dắt kẻ có sự thọ dụng bốn món vật dụng thiếu sự quán xét"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Pháp Cú 240](/blog/phap-cu-240-nhu-set-tu-sat-sinh-ti-kheo-tissa/); bản Việt dịch atidhonacārinaṁ theo Chú Giải.
@@ -106,7 +106,7 @@ Kệ [Pháp Cú 240](/blog/phap-cu-240-nhu-set-tu-sat-sinh-ti-kheo-tissa/); bả
 <div class="kinh"><div class="kinh-head">Con bò đầu đàn · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Gunnañce taramānānaṁ, Jimhaṁ gacchati puṅgavo; Sabbā tā jimhaṁ gacchanti, Nette jimhaṁ gate sati. “Gunnañce taramānānaṁ, ujuṁ gacchati puṅgavo; Sabbā tā ujuṁ gacchanti, nette ujuṁ gate sati.</p>
 <p class="viet">"Trong khi đàn bò vượt qua (sông), nếu con bò đực đi quanh co, tất cả các con bò cái sẽ đi quanh co khi con bò dẫn đường đi quanh co. … Trong khi đàn bò vượt qua (sông), nếu con bò đực đi ngay thẳng, tất cả các con bò cái sẽ đi ngay thẳng khi con bò dẫn đường đi ngay thẳng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một hình ảnh, đổi một chữ (quanh co, ngay thẳng) là đổi từ phiền não sang huân tập; so với kệ Bổn Sanh.
@@ -116,7 +116,7 @@ Cùng một hình ảnh, đổi một chữ (quanh co, ngay thẳng) là đổi 
 <div class="kinh"><div class="kinh-head">Thân cây nghiêng về hướng đông · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Seyyathāpi, mahānāma, rukkho pācīnaninno pācīnapoṇo pācīnapabbhāro, so mūlacchinno katamena papateyyā”ti? “Yena, bhante, ninno yena poṇo yena pabbhāro”ti.</p>
 <p class="viet">"Này Mahānāma, cũng giống như thân cây thì thiên về hướng đông, nghiêng về hướng đông, xuôi về hướng đông; thân cây ấy khi bị chặt đứt các rễ thì có thể ngã theo hướng nào? … Bạch Ngài, theo hướng nó thiên về, theo hướng nó nghiêng về, theo hướng nó xuôi về."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời an ủi [Mahānāma](/tra-cuu/mahanama/): người có [bốn niềm tin bất động](/tra-cuu/tu-bat-hoai-tin/) và giới được bậc Thánh ưa thích thì nghiêng về Niết Bàn, chết không có gì đáng sợ.
@@ -126,7 +126,7 @@ Lời an ủi [Mahānāma](/tra-cuu/mahanama/): người có [bốn niềm tin b
 <div class="kinh"><div class="kinh-head">Đời sống tại gia chật hẹp · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Tasmātiha, thapatayo, sambādho gharāvāso rajāpatho, abbhokāso pabbajjā.</p>
 <p class="viet">"Vì thế, ở đây, này hai người thợ mộc, cuộc sống tại gia là khó chịu, là con đường lấm bụi, đời sống xuất gia là khoảng không (bao la)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dạy hai người thợ mộc Isidatta và Purāṇa, những người Nhập Lưu có tâm bố thí không hạn chế; xem [bố thí](/tra-cuu/bo-thi/).
@@ -136,7 +136,7 @@ Lời dạy hai người thợ mộc Isidatta và Purāṇa, những người Nh
 <div class="kinh"><div class="kinh-head">Không có cúng dường nào nhỏ nhoi · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Natthi citte pasannamhi, appakā nāma dakkhiṇā; Tathāgate vā sambuddhe, atha vā tassa sāvake.</p>
 <p class="viet">"Không có sự cúng dường nào gọi là nhỏ nhoi khi tâm đã được tịnh tín ở đức Như Lai, đấng Chánh Đẳng Giác, hoặc ở vị đệ tử của Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trích từ chuyện người dâng vòng hoa được thọ ký thành Phật Độc Giác Vaṭaṃsaka.
@@ -146,7 +146,7 @@ Trích từ chuyện người dâng vòng hoa được thọ ký thành Phật �
 <div class="kinh"><div class="kinh-head">Bài thuyết tuần tự · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Dānakathā sīlakathā saggakathā puññakathā puññavipākakathā”ti.</p>
 <p class="viet">"Bài thuyết về bố thí, bài thuyết về giới, bài thuyết về cõi trời, bài thuyết về phước thiện, bài thuyết về quả thành tựu của phước thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi đề tài mà đức Phật thường giảng cho người cư sĩ trước khi nói Tứ Đế; tất cả thuộc loại huân tập.

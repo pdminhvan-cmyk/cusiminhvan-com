@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh liên quan đến thấu triệt nói về điều gì?", a: "Về việc thấy rõ và đoạn trừ phiền não: tâm không ý niệm \"tôi là cái này\", cắt đứt giận dữ, dứt bỏ thân kiến, các pháp hiện rõ đến người tham thiền." }
   - { q: "Kinh liên quan đến bậc Vô Học là gì?", a: "Kinh mô tả bậc A-la-hán đã xong việc: tâm như tảng đá không lay động, vượt khỏi sắc và vô sắc, trong sạch không nhờ nước." }
   - { q: "Bốn loại nghiệp được xếp thế nào?", a: "Nghiệp đen và nghiệp đen trắng là phiền não; nghiệp trắng là huân tập; nghiệp không đen không trắng, đưa đến diệt trừ nghiệp, là thấu triệt." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne37"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Vượt dòng chưa từng vượt · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Uddhaṁ adho sabbadhi vippamutto, Ayaṁ ahasmīti anānupassī; Evaṁ vimutto udatāri oghaṁ, Atiṇṇapubbaṁ apunabbhavāyā”ti. Idaṁ nibbedhabhāgiyaṁ suttaṁ.</p>
 <p class="viet">"Bên trên, bên dưới, tất cả các nơi, vị đã được giải thoát không có sự suy xét rằng: ‘Tôi là cái này.’ Vị được giải thoát như vậy đã vượt lên dòng chảy trước đây chưa vượt qua, do việc không còn hiện hữu lại nữa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ mở danh sách kinh liên quan đến thấu triệt (Phật Tự Thuyết 7.1).
@@ -56,7 +56,7 @@ Kệ mở danh sách kinh liên quan đến thấu triệt (Phật Tự Thuyết
 <div class="kinh"><div class="kinh-head">Pháp tự nhiên, không cần ý định · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Sīlavato, ānanda, na cetanā karaṇīyā ‘kinti me avippaṭisāro jāyeyyā’ti. Dhammatā esā, ānanda, yaṁ sīlavato avippaṭisāro jāyeyya.</p>
 <p class="viet">"Này Ānanda, đối với vị có giới, sẽ không có ý định rằng: ‘Làm thế nào để sự không hối hận có thể sanh khởi đến tôi?’ Này Ānanda, pháp tự nhiên là sự không hối hận có thể sanh khởi đến vị có giới."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi mười một bước từ giới đến giải thoát tri kiến (Tăng Chi, Chương Mười Pháp) nói với Tôn giả [Ānanda](/tra-cuu/ananda/).
@@ -66,7 +66,7 @@ Chuỗi mười một bước từ giới đến giải thoát tri kiến (Tăng
 <div class="kinh"><div class="kinh-head">Khi các pháp hiện rõ · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Yadā have pātubhavanti dhammā, Ātāpino jhāyato brāhmaṇassa; Athassa kaṅkhā vapayanti sabbā, Yato pajānāti sahetudhamman”ti.</p>
 <p class="viet">"Quả vậy, khi các pháp hiện rõ đến vị Bà-la-môn có nhiệt tâm đang tham thiền thì mọi điều nghi ngờ của vị này được tiêu diệt, từ đó vị ấy nhận biết rằng (mọi) việc là có nguyên nhân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Ud 1.1](/blog/ud1-1-kinh-giac-ngo-thu-nhat/), đêm đức Phật quán duyên khởi chiều thuận.
@@ -76,7 +76,7 @@ Kệ [Ud 1.1](/blog/ud1-1-kinh-giac-ngo-thu-nhat/), đêm đức Phật quán du
 <div class="kinh"><div class="kinh-head">Cắt đứt giận dữ · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Kodhaṁ chetvā sukhaṁ seti, kodhaṁ chetvā na socati; Kodhassa visamūlassa, madhuraggassa brāhmaṇa; Vadhaṁ ariyā pasaṁsanti, taṁ hi chetvā na socatī”ti.</p>
 <p class="viet">"Sau khi cắt đứt giận dữ, ngủ an lạc. Sau khi cắt đứt sự giận dữ, không sầu muộn. Này Thiên nhân, sự giận dữ có độc tố là rễ, có mật ngọt là ngọn, các bậc Thánh ca ngợi việc sát hại đối với nó, bởi vì sau khi cắt đứt nó, không sầu muộn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ đáp này có trong Tương Ưng Bộ; cắt đứt một pháp là sân thì hết sầu.
@@ -86,7 +86,7 @@ Kệ đáp này có trong Tương Ưng Bộ; cắt đứt một pháp là sân t
 <div class="kinh"><div class="kinh-head">Như bị cây thương đâm · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Sattiyā viya omaṭṭho, ḍayhamānova matthake; Kāmarāgappahānāya, sato bhikkhu paribbaje. Sattiyā viya omaṭṭho, ḍayhamānova matthake; Sakkāyadiṭṭhippahānāya, sato bhikkhu paribbaje”ti.</p>
 <p class="viet">"Tựa như người bị đâm bởi cây thương, tựa như người đang bị cháy ở đầu, nhằm dứt bỏ sự ái luyến về dục, vị tỳ khưu, có niệm, nên du hành. … Tựa như người bị đâm bởi cây thương, tựa như người đang bị cháy ở đầu, nhằm dứt bỏ thân kiến, vị tỳ khưu, có niệm, nên du hành."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai kệ song đôi: dục ái và [thân kiến](/tra-cuu/than-kien/) phải dứt gấp như rút mũi thương.
@@ -96,7 +96,7 @@ Hai kệ song đôi: dục ái và [thân kiến](/tra-cuu/than-kien/) phải d�
 <div class="kinh"><div class="kinh-head">Tâm như tảng đá · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Yassa selūpamaṁ cittaṁ, Ṭhitaṁ nānupakampati; Virattaṁ rajanīyesu, Kopaneyye na kuppati; Yassevaṁ bhāvitaṁ cittaṁ, Kuto naṁ dukkhamessatī”ti.</p>
 <p class="viet">"Tâm của người nào giống như tảng đá, đứng yên, không rung động, không luyến ái ở các vật đáng bị luyến ái, không bị bực tức đối với việc đáng bị bực tức, tâm của người nào được tu tập như vậy, do đâu khổ đau sẽ đến với người ấy?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ mở danh sách kinh liên quan đến bậc Vô Học: [Ud 4.4](/blog/ud4-4-kinh-da-xoa-danh/), Tôn giả Sāriputta bị dạ xoa đánh mà không hề hấn.
@@ -106,7 +106,7 @@ Kệ mở danh sách kinh liên quan đến bậc Vô Học: [Ud 4.4](/blog/ud4-
 <div class="kinh"><div class="kinh-head">Nơi đất nước lửa gió không đứng được · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Yattha āpo ca pathavī, tejo vāyo na gādhati; Na tattha sukkā jotanti, ādicco nappakāsati; Na tattha candimā bhāti, tamo tattha na vijjati.</p>
 <p class="viet">"Nơi nào nước và đất, lửa, gió không được thiết lập, nơi ấy các vì sao không lấp lánh, mặt trời không chói sáng, nơi ấy mặt trăng không chiếu sáng, nơi ấy sự tối tăm không tìm thấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Ud 1.10](/blog/ud1-10-kinh-bahiya/) sau khi Bāhiya viên tịch; chỉ [Niết Bàn](/tra-cuu/niet-ban/) của bậc [A-la-hán](/tra-cuu/a-la-han/).
@@ -116,7 +116,7 @@ Kệ [Ud 1.10](/blog/ud1-10-kinh-bahiya/) sau khi Bāhiya viên tịch; chỉ [N
 <div class="kinh"><div class="kinh-head">Không do nước mà trong sạch · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Na udakena sucī hoti, bahvettha nhāyatī jano; Yamhi saccañca dhammo ca, so sucī so ca brāhmaṇo”ti.</p>
 <p class="viet">"Không do nước mà trở nên trong sạch. Nhiều người tắm ở nơi này. Ở người nào có sự chân thật và có Giáo Pháp, người ấy là trong sạch, và người ấy là Bà-la-môn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ [Ud 1.9](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) nói với các đạo sĩ bện tóc tắm sông Gayā giữa mùa đông.
@@ -126,7 +126,7 @@ Kệ [Ud 1.9](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) nói với các đạo sĩ 
 <div class="kinh"><div class="kinh-head">Bốn loại nghiệp · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha yañca kammaṁ kaṇhaṁ kaṇhavipākaṁ, yañca kammaṁ kaṇhasukkaṁ kaṇhasukkavipākaṁ, ayaṁ saṅkileso. Yañca kammaṁ sukkaṁ sukkavipākaṁ, ayaṁ vāsanā. Yañca kammaṁ akaṇhaṁ asukkaṁ akaṇhaasukkavipākaṁ kammuttamaṁ kammaseṭṭhaṁ kammakkhayāya saṁvattati, ayaṁ nibbedho.</p>
 <p class="viet">"Ở đấy, nghiệp đen với quả thành tựu đen và nghiệp đen trắng với quả thành tựu đen trắng là phiền não. Nghiệp trắng với quả thành tựu trắng là huân tập. Nghiệp không đen không trắng với quả thành tựu không đen không trắng là nghiệp tối thượng trong các nghiệp, tốt nhất trong các nghiệp, vận hành đưa đến sự diệt trừ nghiệp, điều này là thấu triệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một kinh mà gồm ba loại: phiền não, huân tập và thấu triệt; xem [nghiệp](/tra-cuu/nghiep/).
@@ -136,7 +136,7 @@ Một kinh mà gồm ba loại: phiền não, huân tập và thấu triệt; xe
 <div class="kinh"><div class="kinh-head">Từ cõi Trời đến cõi Trời, hay thoát già chết · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">“Puññāni karitvāna, Saggā saggaṁ vajanti katapuññā; Saṁyojanappahānā, Jarāmaraṇā vippamuccantī”ti.</p>
 <p class="viet">"Sau khi làm các việc phước thiện, những người đã làm việc phước thiện đi từ cõi Trời đến cõi Trời. Những người có sự dứt bỏ các mối ràng buộc được giải thoát khỏi già và chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế đầu là huân tập, vế sau là thấu triệt: ví dụ cho kinh liên quan đến huân tập và thấu triệt.
@@ -146,7 +146,7 @@ Vế đầu là huân tập, vế sau là thấu triệt: ví dụ cho kinh liê
 <div class="kinh"><div class="kinh-head">Cách diễn giải từng loại kinh · Ne 37 Sāsanapaṭṭhāna</div><div class="kinh-body">
 <p class="pali">Tattha taṇhāsaṅkilesabhāgiyaṁ suttaṁ taṇhāpakkheneva niddisitabbaṁ tīhi taṇhāhi— kāmataṇhāya bhavataṇhāya vibhavataṇhāya. Yena yena vā pana vatthunā ajjhositā, tena teneva niddisitabbaṁ, tassā vitthāro chattiṁsataṇhājāliniyā vicaritāni. Vāsanābhāgiyaṁ suttaṁ tīhi sucaritehi niddisitabbaṁ, nibbedhabhāgiyaṁ suttaṁ catūhi saccehi niddisitabbaṁ, asekkhabhāgiyaṁ suttaṁ tīhi dhammehi niddisitabbaṁ—</p>
 <p class="viet">"Ở đấy, kinh liên quan đến phiền não tham ái nên được diễn giải chỉ với nhóm tham ái, với ba tham ái: với tham ái về dục, với tham ái về hữu, với tham ái về phi hữu, hoặc hơn nữa (tham ái) đã bám chặt vào bất cứ nền tảng nào thì nên diễn giải theo chính (nền tảng) ấy. Chi tiết của tham ái ấy là ba mươi sáu hành vi của mạng lưới tham ái. … Kinh liên quan đến huân tập nên được diễn giải với ba thiện hạnh. Kinh liên quan đến thấu triệt nên được diễn giải với bốn Chân Lý."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba [ái](/tra-cuu/ai-tanha/); thấu triệt diễn giải bằng [Tứ diệu đế](/tra-cuu/tu-dieu-de/); bậc Vô Học bằng các pháp của chư Phật, Phật Độc Giác và lãnh vực của Thinh Văn.

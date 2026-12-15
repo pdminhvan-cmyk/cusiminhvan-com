@@ -13,7 +13,7 @@ faq:
   - { q: "Long Thọ đáp thế nào khi bị hỏi lời nói không tự thể thì bác được gì?", a: "Ông nhận lời mình cũng do duyên sinh và không có tự thể. Nhưng vật do duyên sinh như xe, bình, vải vẫn làm được việc của nó, nên lời nói không có tự thể vẫn có thể chỉ ra rằng các pháp không có tự thể." }
   - { q: "Ví dụ người huyễn ngăn người huyễn nói gì?", a: "Một người do phép biến hóa tạo ra có thể ngăn một người biến hóa khác. Cả hai đều không thật mà việc ngăn vẫn diễn ra. Lời nói về tánh không cũng thế: người nói, lời nói và cái bị bác đều không có tự thể." }
   - { q: "Câu tôi không có tông có nghĩa gì?", a: "Long Thọ nói nếu ông có một tông (mệnh đề) có tự thể thì lỗi đối phương nêu sẽ thuộc về ông. Vì các pháp vốn tịch tĩnh, bản tánh không, nên không có chỗ nào để lập tông như vậy, và lỗi ấy không áp vào ông." }
-source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng và bản dịch của site"
 draft: false
 index: false
 ---
@@ -30,7 +30,7 @@ Bài 2/4 về *Hồi tránh luận* (T1631). Ở [bài 1](/blog/hoi-tranh-luan-1
 <p class="han">我語言若離，因緣和合法，是則空義成，諸法無自體。若因緣法空，我今說此義，何人有因緣？彼因緣無體。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã ngữ ngôn nhược ly, nhân duyên hòa hợp pháp, thị tắc không nghĩa thành, chư pháp vô tự thể. Nhược nhân duyên pháp không, ngã kim thuyết thử nghĩa, hà nhân hữu nhân duyên? Bỉ nhân duyên vô thể.</p>
 <p class="viet">Nếu lời tôi tuyên bố / Không ở trong hay ngoài / Sự hòa hợp nhân duyên, / Thì tánh không các pháp / Thành vì không tự tánh. Do tùy thuộc mà có, / Nên gọi là tánh không. / Do tùy thuộc mà có, / Nên nói không có tánh.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a13-a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 21-22 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a13-a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 21-22 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bồ-tát Long Thọ chấp nhận tiền đề của đối phương: lời ông cũng không có tự thể. Điều ông bác là bước suy tiếp theo, rằng không có tự thể thì không làm được gì. Trong phần giải thích theo bản cư sĩ Đỗ Đình Đồng (bình 22), cái xe, cái bình, tấm vải tuy không có tự tánh vẫn chở được củi, đựng được nước, che được lạnh. Lời nói cũng vậy. Đây là cùng một tinh thần với kệ 24.18 của [Trung luận phẩm 24](/blog/trung-luan-pham-24-quan-tu-de/): cái do duyên sinh thì gọi là không.
@@ -41,7 +41,7 @@ Bồ-tát Long Thọ chấp nhận tiền đề của đối phương: lời ôn
 <p class="han">化人於化人，幻人於幻人，如是遮所遮，其義亦如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hóa nhân ư hóa nhân, huyễn nhân ư huyễn nhân, như thị già sở già, kỳ nghĩa diệc như thị.</p>
 <p class="viet">Giống như một người ảo / Phủ nhận người ảo khác; / Hoặc như một người huyễn / Phủ nhận người huyễn khác / Do huyễn sư tạo ra. / Lời phủ định của tôi / Là trong trường hợp đó.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a17-a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 23 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a17-a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 23 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn trên GRETIL: *"nirmitako nirmitakaṃ māyāpuruṣa svamāyayā sṛṣṭam / pratiṣedhayati yadvat pratiṣedho yaṃ tathaiva syāt"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Ví dụ này đáp thẳng vấn nạn về tiếng chớ ở bài 1: trong ví dụ của đối phương, một tiếng có thật ngăn một tiếng có thật; trong ví dụ của Bồ-tát Long Thọ, cả cái ngăn lẫn cái bị ngăn đều không thật. Kệ kế tiếp (p.14a23-a24) thêm ví dụ người đàn ông thấy người nữ do huyễn hóa mà sinh lòng tham; theo phần giải thích trong bản cư sĩ Đỗ Đình Đồng (bình 27), Như Lai hoặc đệ tử của Như Lai tạo ra một người huyễn để gỡ cái thấy sai ấy.
@@ -52,7 +52,7 @@ Bản Phạn trên GRETIL: *"nirmitako nirmitakaṃ māyāpuruṣa svamāyayā s
 <p class="han">同所成不然，響中無因故，我依於世諦，故作如是說。若不依世諦，不得證真諦，若不證真諦，不得涅槃證。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đồng sở thành bất nhiên, hưởng trung vô nhân cố, ngã y ư thế đế, cố tác như thị thuyết. Nhược bất y thế đế, bất đắc chứng chân đế, nhược bất chứng chân đế, bất đắc Niết-bàn chứng.</p>
 <p class="viet">Bây giờ, lý do này / Thì tương tự với điều / Cần phải được chứng minh. / Vì thực ra âm thanh / Là cái không hiện hữu. / Nhưng chúng tôi không nói / Mà không theo tục đế. ... Nếu không nương tục đế / Không đạt đệ nhất nghĩa. / Không đạt đệ nhất nghĩa / Ắt không đạt niết-bàn.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a25-a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 28 và đoạn trích trong bình 28 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a25-a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 28 và đoạn trích trong bình 28 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn của tụng 28: *"atha vā sādhyasamo yaṃ hetur na hi vidyate dhvaneḥ sattā / saṃvyavahārañ ca vayaṃ nānabhyupagamya kathayāmaḥ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Trong bản Phạn và bản cư sĩ Đỗ Đình Đồng, bốn câu về tục đế và đệ nhất nghĩa là đoạn trích trong phần giải thích; bản Hán đưa nó vào ngay phần kệ. Cư sĩ Đỗ Đình Đồng ghi đây là Trung luận chương 24, tụng 10. Lời nói về tánh không là lời nói trong khuôn khổ quy ước thế gian, không phải lời nói từ một chỗ đứng ngoài thế gian.
@@ -63,7 +63,7 @@ Bản Phạn của tụng 28: *"atha vā sādhyasamo yaṃ hetur na hi vidyate d
 <p class="han">若我宗有者，我則是有過；我宗無物故，如是不得過。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngã tông hữu giả, ngã tắc thị hữu quá; ngã tông vô vật cố, như thị bất đắc quá.</p>
 <p class="viet">Nếu tôi có mệnh đề, / Khuyết điểm ấy về tôi. / Nhưng tôi không hề có, / Nên tôi không có lỗi.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a29-b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 29 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.14a29-b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 29 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn trên GRETIL: "yadi kācana pratijñā tatra syān na me tat\* eṣa me bhaved doṣaḥ / nāsti ca mama pratijñā tasmān naivāsti me doṣaḥ" (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>; dấu sao có sẵn trong bản điện tử). Chữ *pratijñā*, Đỗ Đình Đồng dịch là mệnh đề và chú là *tôn* trong Nhân minh; bản Hán dịch là <span class="han">宗</span> (tông). Phần giải thích trong bản Hán:
@@ -112,5 +112,5 @@ Câu này về sau được bàn rất nhiều. Theo chú thích của cư sĩ �
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">bản gốc</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

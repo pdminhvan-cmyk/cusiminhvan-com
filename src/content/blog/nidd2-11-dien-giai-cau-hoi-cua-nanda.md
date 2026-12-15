@@ -13,7 +13,7 @@ faq:
   - { q: "Nanda hỏi điều gì?", a: "Người ta gọi các vị là hiền trí vì trí hiểu biết hay vì lối sống; rồi hỏi các Sa-môn, Bà-la-môn nói trong sạch do thấy, nghe, giới và phận sự có vượt qua sanh già không." }
   - { q: "Theo đức Phật, ai là bậc hiền trí?", a: "Không phải do thấy, nghe hay trí; những người đã tiêu diệt đạo binh ô nhiễm, sống không phiền muộn, không mong cầu mới là hiền trí." }
   - { q: "Có phải mọi Sa-môn, Bà-la-môn đều bị sanh già bao trùm?", a: "Không. Những ai đã dứt bỏ điều thấy, nghe, cảm giác, giới và phận sự, biết toàn diện tham ái, không còn lậu hoặc thì đã vượt qua dòng lũ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd11"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hiền trí không do thấy, nghe hay trí · Nidd 2.11 Nandamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Na diṭṭhiyā na sutiyā na ñāṇena, Munīdha nanda kusalā vadanti; Visenikatvā anīghā nirāsā, Caranti ye te munayoti brūmī”ti.</p>
 <p class="viet">"Không phải do thấy, không phải do nghe, không phải do trí, mà các bậc thiện xảo ở nơi đây gọi là bậc hiền trí. Những người nào sau khi tiêu diệt đạo binh (ô nhiễm), sống không phiền muộn, không mong cầu, Ta nói rằng những người ấy là các bậc hiền trí."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh hiệu hiền trí dựa vào sự đoạn trừ ô nhiễm, không dựa vào kiến thức hay kinh nghiệm thu nhận.
@@ -57,7 +57,7 @@ Danh hiệu hiền trí dựa vào sự đoạn trừ ô nhiễm, không dựa v
 <div class="kinh"><div class="kinh-head">Trong sạch do giới và phận sự? · Nidd 2.11 Nandamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Ye kecime samaṇabrāhmaṇāse, (nandāti bhagavā) Diṭṭhassutenāpi vadanti suddhiṁ; Sīlabbatenāpi vadanti suddhiṁ, Anekarūpena vadanti suddhiṁ; Kiñcāpi te tattha yatā caranti, Nātariṁsu jātijaranti brūmī”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Nanda,) bất cứ những vị Sa-môn và Bà-la-môn nào nói rằng sự trong sạch là do thấy và do nghe, nói rằng sự trong sạch là do giới và phận sự, nói rằng sự trong sạch là do nhiều hình thức, mặc dầu những vị ấy, trong khi sống kiềm chế ở nơi ấy, Ta nói rằng: ‘Họ đã không vượt qua sanh và già.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dù sống kiềm chế, nếu xem [giới cấm thủ](/tra-cuu/gioi-cam-thu/) và quan điểm là con đường thanh tịnh thì vẫn chưa vượt qua sanh già.
@@ -67,7 +67,7 @@ Dù sống kiềm chế, nếu xem [giới cấm thủ](/tra-cuu/gioi-cam-thu/) 
 <div class="kinh"><div class="kinh-head">Biết toàn diện tham ái thì vượt dòng lũ · Nidd 2.11 Nandamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Nāhaṁ sabbe samaṇabrāhmaṇāse, (nandāti bhagavā) Jātijarāya nivutāti brūmi; Ye sīdha diṭṭhaṁ va sutaṁ mutaṁ vā, Sīlabbataṁ vāpi pahāya sabbaṁ. Anekarūpampi pahāya sabbaṁ, Taṇhaṁ pariññāya anāsavāse; Te ve narā oghatiṇṇāti brūmī”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Nanda,) Ta không nói rằng tất cả các vị Sa-môn và Bà-la-môn đều bị bao trùm bởi sanh và già. Ở đây, những vị nào đã dứt bỏ điều đã được thấy, hoặc đã được nghe, hoặc đã được cảm giác, hoặc thậm chí tất cả giới và phận sự, hoặc đã dứt bỏ mọi hình thức nhiều loại, đã biết toàn diện về tham ái, không còn lậu hoặc, Ta nói rằng ‘những con người ấy thật sự đã vượt qua dòng lũ.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd11/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật không phủ nhận mọi Sa-môn: ai dứt bỏ chỗ bám và biết toàn diện [tham ái](/tra-cuu/ai-tanha/) thì thật sự đã vượt qua.

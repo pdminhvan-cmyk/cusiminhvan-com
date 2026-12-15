@@ -35,12 +35,12 @@ Nhiều người nghe xong chứng các quả thánh. Ma vương biết Đức P
     <p class="viet">Ai tới đích không sợ,<br/>Ly ái, không nhiễm ô<br/>Nhổ mũi tên sanh tử,<br/>Thân này thân cuối cùng.<br/><br/>Ái lìa, không chấp thủ<br/>Cú pháp khéo biện tài<br/>Thấu suốt từ vô ngại,<br/>Hiểu thứ lớp trước sau.<br/>Thân này thân cuối cùng<br/>Vị như vậy được gọi,<br/>Bậc Đại trí, đại nhân.</p>
     <p class="han">離欲滅愛迹，出網無所弊。<br/>盡道除獄縛，一切此彼解，<br/>已得度邊行，是為大智士。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Māravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.21 (T 0571b02-04; SC Verse 564).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ly dục diệt ái tích, xuất võng vô sở tệ. Tận đạo trừ ngục phược, nhất thiết thử bỉ giải, dĩ đắc độ biên hành, thị vi đại trí sĩ.</em><br/>
 <strong>Nghĩa từ:</strong> 離欲 <em>ly dục</em> = lìa dục · 愛迹 <em>ái tích</em> = dấu vết của ái · 出網 <em>xuất võng</em> = ra khỏi lưới · 獄縛 <em>ngục phược</em> = trói buộc như ngục · 此彼 <em>thử bỉ</em> = bờ này bờ kia · 邊行 <em>biên hành</em> = hành ở bờ mé · 大智士 <em>đại trí sĩ</em> = bậc đại trí</p>
@@ -70,6 +70,6 @@ Bài sau thêm phần trí: thông chữ nghĩa, hiểu thứ lớp trước sau
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp351/en/sujato](https://suttacentral.net/dhp351/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Māravatthu" (chuyện Ma vương); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Māravatthu" (chuyện Ma vương); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

@@ -73,7 +73,7 @@ Pāḷi kết bằng <span class="pali">"Ubbirī therī"</span> ([thig3.5/pli/ms
 <p class="viet">Hôm nay, tôi đây, có mũi tên đã được rút ra, không còn cơn đói, đã chứng Niết Bàn. Tôi đi đến nương nhờ đức Phật bậc Hiền Trí, Giáo Pháp, và Hội Chúng.’”</p>
 <p class="viet">Trưởng lão ni Ubbirī đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Ubbirī.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig3.5/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig3.5/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

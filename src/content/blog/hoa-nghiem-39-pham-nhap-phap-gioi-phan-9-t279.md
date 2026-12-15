@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm nhập pháp giới"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Nhập Pháp Giới (入法界品)"
 heroImage: "/images/posts/hoa-nghiem-39-nhap-phap-gioi-9-hero-v1.webp"
 heroAlt: "Phẩm Nhập Pháp Giới phần 9 - chữ Hán 入法界"
-source: "CBETA T279 quyển 69 - Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net) - Phạn Gaṇḍavyūha (GRETIL) - Anh 84000 Toh 44-45"
+source: "CBETA T279 quyển 69 - Bản Việt HT. Thích Trí Tịnh - Phạn Gaṇḍavyūha (GRETIL) - Anh 84000 Toh 44-45"
 draft: false
 index: false
 ---
@@ -28,7 +28,7 @@ index: false
 <p class="han">我得菩薩破一切眾生癡暗法光明解脫。善男子！我於惡慧眾生，起大慈心；於不善業眾生，起大悲心；於作善業眾生，起於喜心</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã đắc bồ tát phá nhất thiết chúng sanh si ám pháp quang minh giải thoát. Thiện nam tử! Ngã ư ác tuệ chúng sanh, khởi đại từ tâm; ư bất thiện nghiệp chúng sanh, khởi đại bi tâm; ư tác thiện nghiệp chúng sanh, khởi ư hỷ tâm</p>
 <p class="viet">Ta được môn giải thoát Bồ Tát pháp quang minh phá tất cả chúng sanh si ám. Này Thiện Nam Tử! Ta ở nơi ác huệ chúng sanh khởi tâm đại từ, nơi chúng sanh bất thiện khởi tâm đại bi, nơi chúng sanh làm lành khởi tâm đại hỷ</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 369b17–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 369b17–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Như Lai không đến, không đi
@@ -40,7 +40,7 @@ index: false
 <p class="viet">Vì biết Ðức Như Lai chẳng phải đến, vì thể tánh vô sanh.</p>
 <p class="viet">Ðức Như Lai chẳng phải sanh, vì pháp thân bình đẳng.</p>
 <p class="viet">Ðức Như Lai chẳng phải diệt, vì không có tướng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 372b05–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 372b05–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Anh (84000, dịch từ Tạng), chương 70 - Toh 44, Chapter 45: The Stem Array</div><div class="kinh-body">
@@ -61,7 +61,7 @@ index: false
 <p class="viet">Tu đệ Nhị thiền, tư duy tất cả chúng sanh tự tánh, nhàm lìa sanh tử.</p>
 <p class="viet">Tu đệ Tam thiền, đều có thể dứt diệt những khổ nhiệt não của tất cả chúng sanh.</p>
 <p class="viet">Tu đệ Tứ thiền</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 372b14–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 372b14–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Samantagambhīraśrīvimalaprabhā - Gaṇḍavyūhasūtra GV35.3</div><div class="kinh-body">
@@ -95,8 +95,8 @@ index: false
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Phạn văn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - **Bản Anh:** 84000, <em>A Multitude of Buddhas</em> - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -35,12 +35,12 @@ Các tỳ-kheo quyết định trở về Xá-vệ. Về đến nơi, họ vào 
     <p class="han">伴少而貨多，商人怵惕懼，<br/>嗜欲賊害命，故慧不貪欲。</p>
     <p class="viet">Ít bạn đường, nhiều tiền,<br/>Người buôn tránh đường hiểm.<br/>Muốn sống, tránh thuốc độc,<br/>Hãy tránh ác như vậy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Mahādhanavāṇijavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahādhanavāṇijavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Dục 愛欲品 (T04 no210, T 0571b15).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bạn thiểu nhi hóa đa, thương nhân truật dịch cụ; thị dục tặc hại mạng, cố tuệ bất tham dục.</em><br/>
 <strong>Nghĩa từ:</strong> 伴少 <em>bạn thiểu</em> = ít người đồng hành · 貨多 <em>hóa đa</em> = nhiều hàng, nhiều của · 商人 <em>thương nhân</em> = người lái buôn · 怵惕懼 <em>truật dịch cụ</em> = nơm nớp lo sợ · 嗜欲 <em>thị dục</em> = lòng tham dục · 賊害命 <em>tặc hại mạng</em> = cướp hại tính mạng · 慧 <em>tuệ</em> = người trí · 不貪欲 <em>bất tham dục</em> = không tham đắm dục.</p>
@@ -72,6 +72,6 @@ Tích truyện Đại Phú làm rõ cả hai vế. Ông là người "nhiều c�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Dục: [suttacentral.net/t210.32/lzh/taisho](https://suttacentral.net/t210.32/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Dục: [suttacentral.net/t210.32/lzh/taisho](https://suttacentral.net/t210.32/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp123/en/sujato](https://suttacentral.net/dhp123/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Thương gia Đại Phú" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản daotrangtuphat.com).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Thương gia Đại Phú" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản ).

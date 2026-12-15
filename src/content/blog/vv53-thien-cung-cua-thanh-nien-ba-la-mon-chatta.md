@@ -73,7 +73,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Và bậc Đạo Sư, với nhiều sự tiếp độ, bậc có lòng thương tưởng, đã đi đến với tôi vào lúc sáng sớm, khi tôi còn sống, tôi đây đã đi đến gặp bậc có tên là Sự Thật (nói rằng): ‘Xin Ngài hãy thương tưởng, hãy để chúng tôi nghe Giáo Pháp thêm lần nữa.’</p>
 <p class="viet">Và ở đây, những vị nào dứt bỏ sự luyến ái ở các dục, sau khi dứt bỏ sự tiềm ẩn về hữu ái, và si mê, các vị ấy không đi đến thai bào lần nữa, bởi vì các vị đã ngự đến cảnh giới Niết Bàn, có trạng thái mát mẻ.”</p>
 <p class="viet">Thiên Cung của Thanh Niên Bà-la-môn Chatta.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv53/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv53/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv53/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv53/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv53/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv53/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

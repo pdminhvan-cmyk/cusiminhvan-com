@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Cái ghế và cái gối · Tha-ap 273 Suvaṇṇabimbohaniya</div><div class="kinh-body">
 <p class="pali">“Ekāsanaṁ ahamadaṁ, / pasanno sehi pāṇibhi; / Bibbohanañca pādāsiṁ, / uttamatthassa pattiyā.</p>
 <p class="viet">"Được tịnh tín, tôi đã tự tay mình dâng cúng một cái ghế. Và tôi đã dâng lên cái gối nhằm đạt đến mục đích tối thượng"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap273/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap273/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap273/pli/ms" target="_blank" rel="noopener">tha-ap273:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap273/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap273/pli/ms" target="_blank" rel="noopener">tha-ap273:1</a></span>
 </div></div>
 
 Pāḷi "ekāsanaṁ ahamadaṁ ... bibbohanañca pādāsiṁ": dâng một chỗ ngồi và cái gối, "nhằm đạt đến mục đích tối thượng" (uttamatthassa pattiyā). Chữ "suvaṇṇa" (vàng) trong tên ký sự không xuất hiện trong kệ.
@@ -71,7 +71,7 @@ Pāḷi "ekāsanaṁ ahamadaṁ ... bibbohanañca pādāsiṁ": dâng một ch�
 <div class="kinh"><div class="kinh-head">Một nắm hạt mè · Tha-ap 274 Tilamuṭṭhidāyaka</div><div class="kinh-body">
 <p class="pali">“Mama saṅkappamaññāya, / satthā lokagganāyako; / Manomayena kāyena, / iddhiyā upasaṅkami. // Satthāraṁ upasaṅkantaṁ, / vanditvā purisuttamaṁ; / Pasannacitto sumano, / tilamuṭṭhimadāsahaṁ.</p>
 <p class="viet">"Biết được ý định của tôi, bậc Đạo Sư, đấng Lãnh Đạo cao cả của thế gian, đã đi đến bằng thần thông với thân được tạo thành bởi ý. … Khi Ngài đang đi đến gần, tôi đã đảnh lễ bậc Đạo Sư, đấng Tối Thượng Nhân. Với tâm tịnh tín, với ý vui mừng, tôi đã dâng cúng (một) nắm hạt mè."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap274/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap274/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap274/pli/ms" target="_blank" rel="noopener">tha-ap274:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap274/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap274/pli/ms" target="_blank" rel="noopener">tha-ap274:1-2</a></span>
 </div></div>
 
 Đức Phật biết ý định của người kể (mama saṅkappamaññāya) và tự đến bằng "thân do ý tạo" (manomayena kāyena). Vật dâng chỉ là một nắm hạt mè (tilamuṭṭhi), nhưng được dâng "với tâm tịnh tín, với ý vui mừng".
@@ -81,7 +81,7 @@ Pāḷi "ekāsanaṁ ahamadaṁ ... bibbohanañca pādāsiṁ": dâng một ch�
 <div class="kinh"><div class="kinh-head">Thuốc thoa dâng đức Phật Koṇḍañña · Tha-ap 276 Abbhañjanadāyaka</div><div class="kinh-body">
 <p class="pali">“Koṇḍaññassa bhagavato, / vītarāgassa tādino; / Ākāsasamacittassa, / nippapañcassa jhāyino. // Sabbamohātivattassa, / sabbalokahitesino; / Abbhañjanaṁ mayā dinnaṁ, / dvipadindassa tādino.</p>
 <p class="viet">"Đức Thế Tôn Koṇḍañña là vị có tâm bình đẳng như hư không, có thiền chứng không bị chướng ngại, có tham ái đã được lìa bỏ như thế ấy. … Bậc Đạo Sư, đấng Chúa Tể của loài người, là vị vượt qua tất cả si mê, là bậc có sự tầm cầu lợi ích cho tất cả thế gian, tôi đã dâng cúng thuốc cao đến Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap276/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap276/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap276/pli/ms" target="_blank" rel="noopener">tha-ap276:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap276/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap276/pli/ms" target="_blank" rel="noopener">tha-ap276:1-2</a></span>
 </div></div>
 
 Hai kệ là chuỗi danh xưng: tâm bình đẳng như hư không (ākāsasamacitta), không còn hý luận (nippapañca), vượt qua mọi si mê. Vật dâng là abbhañjana, dầu hay thuốc thoa lên thân, bản Việt dịch "thuốc cao".
@@ -91,7 +91,7 @@ Hai kệ là chuỗi danh xưng: tâm bình đẳng như hư không (ākāsasama
 <div class="kinh"><div class="kinh-head">Bảy hoa māluva trên giàn hỏa · Tha-ap 279 Citakapūjaka</div><div class="kinh-body">
 <p class="pali">“Candabhāgānadītīre, / anusotaṁ vajāmahaṁ; / Satta māluvapupphāni, / citamāropayiṁ ahaṁ.</p>
 <p class="viet">"Tôi đi xuôi theo dòng nước ở bờ sông Candabhāgā. Tôi đã đặt ở giàn hỏa thiêu bảy bông hoa māluva."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap279/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap279/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap279/pli/ms" target="_blank" rel="noopener">tha-ap279:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap279/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap279/pli/ms" target="_blank" rel="noopener">tha-ap279:1</a></span>
 </div></div>
 
 Người kể đang đi xuôi dòng sông Candabhāgā, đặt bảy bông hoa lên giàn hỏa (citaṁ). Văn bản không nói giàn hỏa của ai; tên Citakapūjaka trùng với Tha-ap 255 (hỏa táng đấng Tự Chủ Ānanda), hai vị khác nhau.
@@ -101,7 +101,7 @@ Người kể đang đi xuôi dòng sông Candabhāgā, đặt bảy bông hoa l
 <div class="kinh"><div class="kinh-head">Cây cầu cho mọi người qua đường · Tha-ap 282 Taraṇīya</div><div class="kinh-body">
 <p class="pali">“Mahāpathamhi visame, / setu kārāpito mayā; / Taraṇatthāya lokassa, / pasanno sehi pāṇibhi.</p>
 <p class="viet">"Được tịnh tín, tôi đã tự tay mình cho xây dựng cây cầu ở đường lộ lớn gập ghềnh để giúp cho mọi người vượt qua (đoạn đường ấy)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap282/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap282/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap282/pli/ms" target="_blank" rel="noopener">tha-ap282:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap282/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap282/pli/ms" target="_blank" rel="noopener">tha-ap282:1</a></span>
 </div></div>
 
 Pāḷi "taraṇatthāya lokassa": để thế gian (mọi người) vượt qua. Đây là ký sự duy nhất trong phẩm mà người nhận là mọi người chứ không phải đức Phật hay Hội Chúng; tên Taraṇīya liên quan đến "vượt qua".
@@ -125,5 +125,5 @@ Phẩm Suvaṇṇabimbohana khép lại tụng phẩm thứ mười một bằng
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap273](https://suttacentral.net/tha-ap273/vi/indacanda), [tha-ap274](https://suttacentral.net/tha-ap274/vi/indacanda), [tha-ap275](https://suttacentral.net/tha-ap275/vi/indacanda), [tha-ap276](https://suttacentral.net/tha-ap276/vi/indacanda), [tha-ap277](https://suttacentral.net/tha-ap277/vi/indacanda), [tha-ap278](https://suttacentral.net/tha-ap278/vi/indacanda), [tha-ap279](https://suttacentral.net/tha-ap279/vi/indacanda), [tha-ap280](https://suttacentral.net/tha-ap280/vi/indacanda), [tha-ap281](https://suttacentral.net/tha-ap281/vi/indacanda), [tha-ap282](https://suttacentral.net/tha-ap282/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap273](https://suttacentral.net/tha-ap273/vi/indacanda), [tha-ap274](https://suttacentral.net/tha-ap274/vi/indacanda), [tha-ap275](https://suttacentral.net/tha-ap275/vi/indacanda), [tha-ap276](https://suttacentral.net/tha-ap276/vi/indacanda), [tha-ap277](https://suttacentral.net/tha-ap277/vi/indacanda), [tha-ap278](https://suttacentral.net/tha-ap278/vi/indacanda), [tha-ap279](https://suttacentral.net/tha-ap279/vi/indacanda), [tha-ap280](https://suttacentral.net/tha-ap280/vi/indacanda), [tha-ap281](https://suttacentral.net/tha-ap281/vi/indacanda), [tha-ap282](https://suttacentral.net/tha-ap282/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap273](https://suttacentral.net/tha-ap273/pli/ms), [tha-ap274](https://suttacentral.net/tha-ap274/pli/ms), [tha-ap275](https://suttacentral.net/tha-ap275/pli/ms), [tha-ap276](https://suttacentral.net/tha-ap276/pli/ms), [tha-ap277](https://suttacentral.net/tha-ap277/pli/ms), [tha-ap278](https://suttacentral.net/tha-ap278/pli/ms), [tha-ap279](https://suttacentral.net/tha-ap279/pli/ms), [tha-ap280](https://suttacentral.net/tha-ap280/pli/ms), [tha-ap281](https://suttacentral.net/tha-ap281/pli/ms), [tha-ap282](https://suttacentral.net/tha-ap282/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

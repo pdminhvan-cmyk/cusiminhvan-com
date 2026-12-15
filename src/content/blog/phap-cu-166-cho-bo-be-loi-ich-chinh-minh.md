@@ -35,12 +35,12 @@ Các vị khác thấy thế lại sinh nghi. Giữa lúc ai nấy đều quây 
     <p class="han">(đối chiếu Hán: đang bổ sung)</p>
     <p class="viet">Dầu lợi người bao nhiêu,<br/>Chớ quên phần tư lợi,<br/>Nhờ thắng trí tư lợi,<br/>Hãy chuyên tâm lợi mình.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Attadatthattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Attadatthattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210) — chưa có câu đối ứng sát từng dòng cho kệ này.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Bản Hán 法句經 không có câu dịch tương ứng từng dòng với Dhp 166, nên lớp Hán tạm để trống; câu <strong>gần nghĩa nhất</strong> trong cùng phẩm Ái Thân được nêu ở mục "Đối chiếu các tạng" bên dưới, kèm ghi chú rõ đây chỉ là tương đồng chủ đề.</p>
 
@@ -69,6 +69,6 @@ Câu chuyện Attadattha là phép thử sống động. Giữa biển người 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp166/en/sujato](https://suttacentral.net/dhp166/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Attadattha (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu Đạo Tràng Tu Phật).

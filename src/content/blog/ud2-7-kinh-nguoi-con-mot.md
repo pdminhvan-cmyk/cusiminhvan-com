@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 2.7 nói gì?", a: "Chư Thiên và loài người bị cái khả ái trói buộc nên đau khổ, héo mòn và rơi vào quyền lực của thần chết; ai ngày đêm không phóng dật, từ bỏ cái khả ái, người ấy đào được gốc khổ." }
   - { q: "Bản Việt và bản Pāli khác nhau ở đâu?", a: "Pāli piyarūpaṁ là cái có dáng khả ái; bản Việt dịch câu từ bỏ là từ bỏ dung sắc đẹp, nghĩa hẹp hơn. Pāli divā divassa là giữa ban ngày, bản Việt dịch là quá sớm." }
   - { q: "Ud 2.7 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga phẩm 5 (Priyavarga, bản Phạn) và các bản Hán tương ứng. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.7"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh, gồm câu hỏi của Đức Phật, lời người cha và tr
 <p class="viet">- Bạch Thế Tôn, người con trai độc nhất của con khả ái, khả ý đã mệnh chung. Do vậy chúng con với áo ướt đẫm, với tóc ướt đẫm đã đến đây trong lúc quá sớm!</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy nói lên lời cảm hứng này:</p>
 <p class="viet"><em>7. Bị khả ái, dễ thương<br/>Trói buộc và chi phối,<br/>Rất nhiều chư Thiên chúng,<br/>Và nhiều hạng con người<br/>Ðau khổ và héo mòn,<br/>Bị thần chết nhiếp phục.<br/>Ngày đêm không phóng dật,<br/>Từ bỏ dung sắc đẹp,<br/>Vị ấy đào gốc khổ,<br/>Mồi nhử của ác ma,<br/>Thật khó vượt qua được.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

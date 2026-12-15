@@ -68,7 +68,7 @@ Kinh không có văn xuôi; gồm kệ 939-958 theo TTPV (số SuttaCentral 935-
 <p class="viet">957. Đối với vị không dục vọng, đang nhận thức, không có bất cứ sự tạo tác nào. Đã tránh xa khỏi sự tạo tác, vị ấy nhìn thấy an toàn ở mọi nơi.</p>
 <p class="viet">958. Bậc hiền trí không mô tả (bản thân) là trong số những người ngang bằng, không trong số những người thấp kém, không trong số những người ưu việt. Được an tịnh, đã xa lìa sự bỏn xẻn, vị ấy không nắm giữ, không buông bỏ.”</p>
 <p class="viet">Dứt Kinh Uế Hạnh của Bản Thân.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#15" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.15/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#15" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

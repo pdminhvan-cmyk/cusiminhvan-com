@@ -33,12 +33,12 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
     <p class="viet">Hoàn toàn, đối danh sắc,<br/>Không chấp Ta, của Ta.<br/>Không chấp, không sầu não.<br/>Thật xứng danh Tỳ-kheo.</p>
     <p class="han">一切名色，非有莫惑，<br/>不近不憂，乃為比丘。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Pañcaggadāyakabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcaggadāyakabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.8 (T 0572a13-14; SC Verse 603).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhất thiết danh sắc, phi hữu mạc hoặc, bất cận bất ưu, nãi vi tỳ-kheo.</em><br/>
 <strong>Nghĩa từ:</strong> 一切 <em>nhất thiết</em> = tất cả · 名色 <em>danh sắc</em> = tâm và thân · 非有 <em>phi hữu</em> = không phải là có (của mình) · 莫惑 <em>mạc hoặc</em> = chớ mê lầm · 不近 <em>bất cận</em> = không gần, không bám · 不憂 <em>bất ưu</em> = không lo buồn · 乃為 <em>nãi vi</em> = mới là</p>
@@ -68,6 +68,6 @@ Câu ba có một chữ đáng chú ý: không sầu vì cái không có (<span 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp360-382/pli/ms](https://suttacentral.net/dhp360-382/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tỳ-kheo: [suttacentral.net/dhp360-382/vi/phantuananh](https://suttacentral.net/dhp360-382/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp367/en/sujato](https://suttacentral.net/dhp367/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcaggadāyakabrāhmaṇavatthu" (chuyện Bà-la-môn cúng dường năm phần đầu tiên); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcaggadāyakabrāhmaṇavatthu" (chuyện Bà-la-môn cúng dường năm phần đầu tiên); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm tu di đảnh kệ t
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Tu Di Đảnh Thượng Kệ Tán (須彌頂上偈讚品)"
 heroImage: "/images/posts/hoa-nghiem-14-tu-di-ke-tan-hero-v1.webp"
 heroAlt: "Phẩm Tu Di Đảnh Kệ Tán - chữ Hán 須彌頂上偈讚品"
-source: "CBETA T279 quyển 16 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 16 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ index: false
 <p class="viet">Bỏ lìa lòng tưởng sắc</p>
 <p class="viet">Chẳng thấy nơi các pháp</p>
 <p class="viet">Thời thấy được Như Lai.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 082a12–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 082a12–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ đơn giản: mặt trời vẫn sáng, người mù không thấy; màu sắc vẫn đẹp, mắt lòa không thấy. Vấn đề không nằm ở chỗ Phật pháp ẩn giấu, mà ở tâm chưa trong sáng. Chữa được bệnh mắt, bỏ lối nhìn bám vào hình sắc, thì thấy được Như Lai.
@@ -91,7 +91,7 @@ Ví dụ đơn giản: mặt trời vẫn sáng, người mù không thấy; mà
 <p class="viet">Chỉ có danh tự giả</p>
 <p class="viet">Nếu chấp có ngã nhơn</p>
 <p class="viet">Thời là vào đường hiểm.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 083a01–a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 083a01–a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bồ-tát Trí Huệ nói thẳng: trong đây không có chút vật nào, chỉ có tên gọi tạm đặt; chấp có ngã, có nhơn là đi vào đường hiểm. Đây là giáo lý [vô ngã](/tra-cuu/vo-nga/) diễn đạt bằng ngôn ngữ Đại thừa: những gì ta gọi là cái tôi, cái của tôi là sự kết hợp của nhiều điều kiện, được gắn một cái tên cho tiện.
@@ -109,7 +109,7 @@ Bồ-tát Trí Huệ nói thẳng: trong đây không có chút vật nào, ch�
 <p class="viet">Vô tránh là Niết Bàn</p>
 <p class="viet">Sanh tử và Niết Bàn</p>
 <p class="viet">Cả hai chẳng nói được.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 083a09–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 083a09–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** câu thứ tư, bản Hán ghi <span class="han">二俱不可得</span> (cả hai đều không thể nắm bắt), bản Việt nguồn ghi cả hai chẳng nói được. Nghĩa gần nhau nhưng bản Hán nhấn vào việc không thể nắm giữ như một vật có thật. Bài giữ nguyên văn nguồn và ghi chú tại đây.
@@ -153,7 +153,7 @@ Bồ-tát Trí Huệ nói thẳng: trong đây không có chút vật nào, ch�
 <p class="viet">Chẳng hiển được thiệt tướng</p>
 <p class="viet">Bình đẳng mới thấy được</p>
 <p class="viet">Như pháp, Phật cũng vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 083a13–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 083a13–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này rất tinh tế: ngay cả ý nghĩ đây là Phật, đây là tối thắng, nếu bị nắm chặt như một khái niệm, cũng thành điên đảo. Ngôn ngữ không hiển bày được thật tướng; chỉ khi tâm bình đẳng, không phân biệt, mới thấy. Điều này nhắc người học đừng biến cả giáo pháp thành một đối tượng để bám víu.
@@ -175,6 +175,6 @@ Bồ-tát Trí Huệ nói thẳng: trong đây không có chút vật nào, ch�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

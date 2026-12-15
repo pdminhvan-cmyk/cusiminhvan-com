@@ -37,12 +37,12 @@ Giải rõ gốc rễ ấy xong, Đức Phật dạy: *"Này các Tỳ-khưu, h�
     <p class="han">凡人為惡，不能自覺，<br/>愚癡快意，令後欝毒。</p>
     <p class="viet">Người ngu làm điều ác,<br/>Không ý thức việc làm.<br/>Do tự nghiệp, người ngu<br/>Bị nung nấu, như lửa.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Ajagarapetavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ajagarapetavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0564c23) — câu gần nghĩa nhất, xem ghi chú.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phàm nhân vi ác, bất năng tự giác; ngu si khoái ý, linh hậu uất độc.</em><br/>
 <strong>Nghĩa từ:</strong> 凡人 <em>phàm nhân</em> = người thường · 為惡 <em>vi ác</em> = làm điều ác · 自覺 <em>tự giác</em> = tự hay biết · 愚癡 <em>ngu si</em> = ngu si, mê mờ · 快意 <em>khoái ý</em> = hả hê theo ý thích · 令後 <em>linh hậu</em> = khiến về sau · 欝毒 <em>uất độc</em> = nỗi khổ độc hại hun đốt (欝 = 鬱, uất kết).</p>
@@ -76,6 +76,6 @@ Tích truyện còn làm sáng một điểm tinh tế: vị bá hộ đã **tha
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hình Phạt.
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp136/en/sujato](https://suttacentral.net/dhp136/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ngạ quỷ mình trăn" (Ajagarapetavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends* của E. W. Burlingame).

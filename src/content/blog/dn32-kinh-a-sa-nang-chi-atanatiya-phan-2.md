@@ -264,5 +264,5 @@ Hình ảnh so sánh rất đời thường: trong nước có kẻ cướp khô
 
 ## Nguồn tham khảo
 
-- **Pāli DN 32:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn32</a>.
-- **Bản Việt DN 32:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn32/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn32/vi/minh_chau</a>.
+- **Pāli DN 32:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn32/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 32:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn32/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

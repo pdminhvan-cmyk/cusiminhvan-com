@@ -35,12 +35,12 @@ Thứ hương ấy không mọc trên cây. Ở bất cứ làng mạc hay phố
     <p class="han">奇草芳花，不逆風熏；<br/>近道敷開，德人逼香。<br/><br/>旃檀多香，青蓮芳花；<br/>雖曰是真，不如戒香。</p>
     <p class="viet">Hương các loại hoa thơm<br/>Không ngược bay chiều gió<br/>Nhưng hương người đức hạnh<br/>Ngược gió khắp tung bay<br/>Chỉ có bậc chân nhân<br/>Tỏa khắp mọi phương trời.<br/><br/>Hoa chiên đàn, già la,<br/>Hoa sen, hoa vũ quý,<br/>Giữa những hương hoa ấy,<br/>Giới hương là vô thượng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Ānandattherapañhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Ānandattherapañhavatthu</span>) ·
       Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kỳ thảo phương hoa, bất nghịch phong huân; cận đạo phu khai, đức nhân bức hương. Chiên đàn đa hương, thanh liên phương hoa; tuy viết thị chân, bất như giới hương.</em><br/>
 <strong>Nghĩa từ:</strong> 奇草 <em>kỳ thảo</em> = cỏ thơm quý · 芳花 <em>phương hoa</em> = hoa thơm · 逆風 <em>nghịch phong</em> = ngược gió · 熏 <em>huân</em> = xông, tỏa hương · 德人 <em>đức nhân</em> = người có đức · 逼香 <em>bức hương</em> = hương lan tỏa tới (逼 <em>bức</em> = áp sát, lan đến) · 旃檀 <em>chiên đàn</em> = gỗ chiên đàn (candana) · 青蓮 <em>thanh liên</em> = sen xanh (uppala) · 不如 <em>bất như</em> = không bằng · 戒香 <em>giới hương</em> = hương của giới đức.</p>
@@ -71,6 +71,6 @@ Kệ 55 chốt lại bằng một chữ dứt khoát: <span class="pali">anuttar
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa (Pupphavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp54/en/sujato](https://suttacentral.net/dhp54/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ānandattherapañhavatthu — Đại đức Ānanda vấn đạo" (bản Việt: kinhphapcu.vn; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Ānandattherapañhavatthu — Đại đức Ānanda vấn đạo" (bản Việt:; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

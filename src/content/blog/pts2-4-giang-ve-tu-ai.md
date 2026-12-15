@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Mười một lợi ích · Pts 2.4</div><div class="kinh-body">
 <p class="pali">“Mettāya, bhikkhave, cetovimuttiyā āsevitāya bhāvitāya bahulīkatāya yānīkatāya vatthukatāya anuṭṭhitāya paricitāya susamāraddhāya ekādasānisaṁsā pāṭikaṅkhā. Katame ekādasa? Sukhaṁ supati, sukhaṁ paṭibujjhati, na pāpakaṁ supinaṁ passati, manussānaṁ piyo hoti, amanussānaṁ piyo hoti, devatā rakkhanti, nāssa aggi vā visaṁ vā satthaṁ vā kamati, tuvaṭaṁ cittaṁ samādhiyati, mukhavaṇṇo vippasīdati, asammūḷho kālaṁ karoti, uttari appaṭivijjhanto brahmalokūpago hoti.</p>
 <p class="viet">“Này các tỳ khưu, khi từ tâm giải thoát* là được rèn luyện, được tu tập, được làm cho sung mãn, được tạo thành phương tiện, được tạo thành nền tảng, được thiết lập, được tích lũy, được khởi đầu tốt đẹp và tĩnh lặng, mười một điều lợi ích là có thể mong mỏi. Mười một là gì? (Vị ấy) ngủ an lạc, thức dậy an lạc, không nhìn thấy mộng mị xấu xa, được loài người thương mến, được phi nhân thương mến, chư Thiên hộ trì, lửa hoặc thuốc độc hoặc dao gươm không hại được vị ấy, tâm được định nhanh chóng, sắc mặt trầm tỉnh, từ trần không mê mờ, (nếu) chưa thấu triệt pháp tối thượng thì được sanh về thế giới Phạm thiên.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dấu * trong bản Việt đánh dấu chú thích của dịch giả trên SuttaCentral. SuttaCentral ghi đây là đoạn của AN 11.15. Chữ "sanh về thế giới [Phạm thiên](/tra-cuu/pham-thien/)" chỉ dành cho người chưa chứng quả cao hơn.
@@ -58,7 +58,7 @@ Dấu * trong bản Việt đánh dấu chú thích của dịch giả trên Sut
 <div class="kinh"><div class="kinh-head">Ba cách lan tỏa · Pts 2.4</div><div class="kinh-body">
 <p class="pali">Atthi anodhiso pharaṇā mettācetovimutti, atthi odhiso pharaṇā mettācetovimutti, atthi disāpharaṇā mettācetovimutti. Pañcahākārehi anodhiso pharaṇā mettācetovimutti, sattahākārehi odhiso pharaṇā mettācetovimutti, dasahākārehi disāpharaṇā mettācetovimutti.</p>
 <p class="viet">“Có (loại) từ tâm giải thoát có sự lan tỏa không giới hạn, có (loại) từ tâm giải thoát có sự lan tỏa giới hạn, có (loại) từ tâm giải thoát có sự lan tỏa khắp các phương. … Từ tâm giải thoát có sự lan tỏa không giới hạn là với năm biểu hiện. Từ tâm giải thoát có sự lan tỏa giới hạn là với bảy biểu hiện. Từ tâm giải thoát có sự lan tỏa khắp các phương là với mười biểu hiện.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba cách này là khung của cả chuyên luận: không phân biệt đối tượng, phân theo hạng người, và phân theo mười phương.
@@ -68,7 +68,7 @@ Ba cách này là khung của cả chuyên luận: không phân biệt đối t�
 <div class="kinh"><div class="kinh-head">Năm biểu hiện không giới hạn · Pts 2.4</div><div class="kinh-body">
 <p class="pali">Katamehi pañcahākārehi anodhiso pharaṇā mettācetovimutti? Sabbe sattā averā abyāpajjā anīghā sukhī attānaṁ pariharantu.</p>
 <p class="viet">“Từ tâm giải thoát có sự lan tỏa không giới hạn là với năm biểu hiện gì? ‘Tất cả chúng sanh hãy là không thù nghịch, không độc hại, không khổ sở, hãy sống được an lạc cho bản thân.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn biểu hiện còn lại chỉ thay chữ chúng sanh bằng sinh mạng, hiện hữu, cá nhân, hạng có bản ngã: cùng một ý, nói bằng năm tên gọi.
@@ -78,7 +78,7 @@ Bốn biểu hiện còn lại chỉ thay chữ chúng sanh bằng sinh mạng, 
 <div class="kinh"><div class="kinh-head">Giải nghĩa từ tâm giải thoát · Pts 2.4</div><div class="kinh-body">
 <p class="pali">imehi aṭṭhahākārehi sabbe satte mettāyatīti—mettā. Taṁ dhammaṁ cetayatīti—ceto. Sabbabyāpādapariyuṭṭhānehi vimuccatīti—vimutti. Mettā ca ceto ca vimutti cāti—mettācetovimutti.</p>
 <p class="viet">“‘Thể hiện từ ái đến tất cả chúng sanh với tám biểu hiện này’ là từ ái. ‘Suy xét về pháp ấy’ là tâm. ‘Được giải thoát khỏi sự xâm nhập của tất cả các độc hại’ là giải thoát. ‘Từ ái và tâm và giải thoát’ là từ tâm giải thoát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tám biểu hiện là năm cặp xua đi (áp bức, hãm hại, bực bội, hủy hoại, quấy rối) cùng ba lời chúc ngay trước câu này. Chữ <span class="pali">byāpāda</span> bản Việt dịch là độc hại.
@@ -88,7 +88,7 @@ Tám biểu hiện là năm cặp xua đi (áp bức, hãm hại, bực bội, h
 <div class="kinh"><div class="kinh-head">Tín quyền nâng đỡ tâm từ · Pts 2.4</div><div class="kinh-body">
 <p class="pali">Sabbe sattā averino hontu, khemino hontu, sukhino hontūti— saddhāya adhimuccati. Saddhindriyaparibhāvitā hoti mettācetovimutti.</p>
 <p class="viet">“Cương quyết với đức tin rằng: ‘Tất cả chúng sanh hãy là không thù nghịch, được yên ổn, được an lạc;’ như thế từ tâm giải thoát là được tăng cường bởi tín quyền.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng khuôn này, tinh tấn, niệm, định, tuệ lần lượt nâng đỡ tâm từ. Xem [tín](/tra-cuu/tin-saddha/), [tuệ](/tra-cuu/tue-panna/).
@@ -98,7 +98,7 @@ Cùng khuôn này, tinh tấn, niệm, định, tuệ lần lượt nâng đỡ 
 <div class="kinh"><div class="kinh-head">Hỷ và tịnh giác chi · Pts 2.4</div><div class="kinh-body">
 <p class="pali">Sabbe sattā averino hontu, khemino hontu, sukhino hontūti— pariḷāhaṁ paṭippassambheti. Pītisambojjhaṅgaparibhāvitā hoti mettācetovimutti. Sabbe sattā averino hontu, khemino hontu, sukhino hontūti— duṭṭhullaṁ paṭippassambheti. Passaddhisambojjhaṅgaparibhāvitā hoti mettācetovimutti.</p>
 <p class="viet">“Làm an tịnh sự bực bội rằng: ‘Tất cả chúng sanh hãy là không thù nghịch, được yên ổn, được an lạc;’ như thế từ tâm giải thoát là được tăng cường bởi hỷ giác chi. … Làm an tịnh sự thô xấu rằng: ‘Tất cả chúng sanh hãy là không thù nghịch, được yên ổn, được an lạc;’ như thế từ tâm giải thoát là được tăng cường bởi tịnh giác chi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ở đây tâm từ không chỉ là lời chúc: nó dập tắt sự bực bội (<span class="pali">pariḷāha</span>) và làm lắng sự thô xấu (<span class="pali">duṭṭhulla</span>). Xem [hỷ giác chi](/tra-cuu/hy-giac-chi/), [khinh an giác chi](/tra-cuu/khinh-an-giac-chi/).

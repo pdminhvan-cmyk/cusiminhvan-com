@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 76 Lục Độ Tập Kinh: Những cảnh khiến 
 faq:
   - { q: "Chuyện 76 Lục Độ Tập Kinh kể gì?", a: "Kinh liệt kê những cảnh khiến tâm chuyên nhất: thấy người già, người bệnh, người chết, thân thể phân rã nơi bãi tha ma, rồi niệm hơi thở dài ngắn như người thợ biết đường nạo sâu cạn." }
   - { q: "Chuyện 76 thuộc ba-la-mật nào?", a: "Thuộc chương Thiền độ vô cực (chuyện 74–82), minh họa hạnh thiền định của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 76 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Chí đạo của Bồ-tát, thường dùng mấy sự việc có thể khiến cho trong tâm thanh tịnh chuyên nhất, chứng đắc thiền. Khi thấy người già đầu bạc, răng rụng, hình thể đổi khác, thấy thế thì lòng hiểu rằng: “Ta sau này ắt như vậy”. Một lòng hiểu vậy thì đạt được thiền.</p>
 <p class="viet">Hoặc thấy người bệnh, thân tâm khôn đốn, đau đớn như bị đánh gậy, bùi ngùi hiểu ra: “Ta sau này cũng như thế”. Một lòng hiểu như vậy thì đạt được thiền.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 76 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Người học đạo biết được hơi thở dài ngắn, chậm mau, lớn nhỏ. Thảy đều phân biệt biết rõ. Giống như người nạo đồ vật thì sâu cạn tự biết, nhớ nghĩ về hơi thở cũng như thế. Một lòng nghĩ vậy thì đạt được thiền. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Liên hệ với niệm thân và niệm hơi thở; cũng gần với An Ban Th
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_007).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 7).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
+- Việt: Kinh Lục Độ Tập. (quyển 7).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

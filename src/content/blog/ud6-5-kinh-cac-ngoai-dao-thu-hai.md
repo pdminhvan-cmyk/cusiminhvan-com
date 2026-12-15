@@ -14,7 +14,7 @@ faq:
   - { q: "Bài kệ Ud 6.5 nói gì?", a: "Một số Sa-môn, Bà-la-môn bám vào các quan điểm ấy nên chìm xuống ngay giữa chừng, chưa đến được chỗ đứng vững." }
   - { q: "Tại sao gọi các ngoại đạo là người mù?", a: "Vì theo lời Đức Phật trong kinh, họ không biết điều lợi ích và không lợi ích, không biết pháp và phi pháp, nên cãi nhau ai đúng ai sai." }
   - { q: "Ud 6.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 33 (bản tiếng Phạn, bản Kanjur và bản Subashi)." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.5"
 draft: false
 index: false
 ---
@@ -62,7 +62,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Này các Tỷ-kheo, các du sĩ ngoại đạo là những người mù, không có mắt, không biết mục đích, không biết không phải mục đích, không biết pháp, không biết phi pháp. Do họ không biết mục đích, do họ không biết không phải mục đích, do không biết pháp, do không biết phi pháp, họ sống cạnh tranh, luận tranh, đấu tranh, đã thương nhau bằng binh khí miệng lưỡi: "Như thế này là pháp. Như thế này không phải pháp. Như thế này không phải pháp. Như thế này là pháp".</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>5. Có một số Sa-môn,<br/>Cùng với Bà-la-môn,<br/>Họ chấp trước giành giật,<br/>Trong các luận thuyết này,<br/>Họ bị chìm đắm xuống,<br/>Khi đang còn giữa dòng,<br/>Họ không đạt đến được,<br/>Ðất cứng trên bờ kia.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

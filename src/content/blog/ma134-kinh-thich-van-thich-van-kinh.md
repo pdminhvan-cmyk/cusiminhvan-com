@@ -119,4 +119,4 @@ Thiên vương Thích hỏi tiếp từng bậc: bỏn sẻn, ganh tị do đâu
 - Hán: Trung A-hàm, T26, quyển 33, kinh số 134: [CBETA T0026_033](https://cbetaonline.dila.edu.tw/zh/T0026_033)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma134/vi/tue_sy](https://suttacentral.net/ma134/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma134](https://suttacentral.net/ma134)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

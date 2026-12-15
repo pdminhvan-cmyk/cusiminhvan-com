@@ -77,7 +77,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Những người nào tránh né thân xác này, tựa như tránh né con rắn bị lấm lem bởi phẩn, (những người ấy) sau khi ói mửa ra gốc rễ của hữu, thành tựu Niết Bàn, không còn lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Kappa đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kappa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag10.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag10.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag10.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag10.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến bốn tả thân: chứa đầy vật ghê tởm, nguồn gốc từ hầm phân, như ao tù, mụt nhọt, vết thương; đầy mủ máu, rỉ nước, tuôn chất hôi; buộc bằng sáu mươi dây chằng, trét thịt, bọc da; nối bằng xương, buộc bằng gân, nhờ nhiều thứ hợp lại mà cử động.

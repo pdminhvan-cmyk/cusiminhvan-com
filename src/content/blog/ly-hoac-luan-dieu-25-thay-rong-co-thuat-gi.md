@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 25 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Thấy rộng có phương thuật gì chăng?”</p>
 <p class="viet">Mâu Tử đáp: “Nhờ vào kinh Phật vậy. Khi tôi chưa hiểu kinh Phật, lòng còn mê muội hơn ông. Tuy tụng Ngũ Kinh nhưng chỉ coi đó là hoa mỹ, chưa thành quả thực. Từ khi tôi xem lời thuyết của kinh Phật, duyệt qua điều cốt yếu của Lão Tử, giữ tính khí điềm đạm, xem hành vi vô vi, nhìn lại việc đời như đứng bên giếng trời mà nhìn xuống khe núi, lên núi Tung núi Thái mà nhìn xuống gò đống vậy.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

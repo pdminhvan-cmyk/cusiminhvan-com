@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 14 Lục Độ Tập Kinh: Thái tử Tu-đại-no
 faq:
   - { q: "Chuyện 14 Lục Độ Tập Kinh kể gì?", a: "Chuyện dài nhất quyển 2: thái tử Tu-đại-noa (Vessantara) bố thí voi quý của nước nên bị vua cha đuổi vào núi; ở đó ngài còn cho cả hai con và vợ." }
   - { q: "Chuyện 14 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh Tu-đại-noa.</p>
 <p class="viet">Xưa, vua nước Diệp-ba hiệu là Thấp Tùy, tên là Tát-xà dùng pháp chân chánh trị nước, dân chúng không oán. Nhà vua có vị thái tử tên là Tu-đại-noa, dung mạo tươi sáng hơn đời, lòng nhân đức hiếu khó sánh, luôn đem bốn tâm vô lượng cứu giúp khắp, lời nói không tổn thương người. Vua chỉ có một người con nên vô cùng thương quý.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thân mạng ta từ xưa đến nay luôn chuyên cần, thọ khổ không lường, nhưng trọn không hề sợ hãi mà trái với lời thề lớn, đem pháp bố thí vì các đệ tử mà thuyết giảng rõ. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Chuyện bố thí gây tranh luận nhất trong văn học Phật giáo; nên 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_002).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 2).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (.tw/zh/T0152_002).
+- Việt: Kinh Lục Độ Tập. (quyển 2).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

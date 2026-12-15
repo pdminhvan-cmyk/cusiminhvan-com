@@ -55,7 +55,7 @@ Câu hỏi thứ sáu của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 <p class="viet">1078. (Đức Thế Tôn nói: “Này Upasīva,) giống như ngọn lửa đã bị dập tắt bởi lực đẩy của ngọn gió thời đi đến sự chấm dứt, không đạt đến danh xưng; tương tự như vậy, vị hiền trí đã được giải thoát khỏi danh thân (tập hợp các yếu tố thuộc về tâm) thời đi đến sự chấm dứt, không đạt đến danh xưng.</p>
 <p class="viet">1079. (Tôn giả Upasīva nói:) “Có phải vị ấy đi đến sự chấm dứt hay vị ấy không có (hiện hữu), hay là vị ấy thật sự ở vào trạng thái trường tồn, vô bệnh? Thưa bậc hiền trí, xin ngài hãy khéo léo giảng rõ điều ấy cho con, bởi vì pháp này đã được ngài biết đúng theo bản thể.”</p>
 <p class="viet">1080. (Đức Thế Tôn nói: “Này Upasīva,) đối với vị đã đi đến sự chấm dứt, thì không có sự ước lượng (phỏng đoán). Với điều nào người ta có thể nói về vị ấy, thì điều ấy không còn có đối với vị ấy. Khi tất cả các pháp đã được bứng lên, các nền tảng cho việc nói đến cũng được bứng lên.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#06" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.7/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

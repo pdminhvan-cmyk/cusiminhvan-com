@@ -61,7 +61,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">455. Quả vậy, chân thật là lời nói bất tử. Điều này là quy luật muôn đời, Người ta đã nói rằng các bậc đức độ được thiết lập ở sự chân thật, ở mục đích, và ở sự chính trực.</p>
 <p class="viet">456. Lời nói nào đức Phật nói về sự an toàn đưa đến sự chứng đạt Niết Bàn, đưa đến việc làm chấm dứt khổ đau, lời nói ấy quả là tối thượng trong số các lời nói.</p>
 <p class="viet">Dứt Kinh Khéo Nói.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.3/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

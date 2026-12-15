@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.4.10 Buddhasabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">‘tathāgato sabbaññū’ti. Puna ca bhaṇatha— ‘tathāgatena sāriputtamoggallānappamukhe bhikkhusaṅghe paṇāmite cātumeyyakā ca sakyā brahmā ca sahampati bījūpamañca vacchataruṇūpamañca upadassetvā bhagavantaṁ pasādesuṁ khamāpesuṁ nijjhattaṁ akaṁsū’ti.</p>
 <p class="viet">“Đức Như Lai là đấng Toàn Tri.’ Và thêm nữa, ngài nói rằng: ‘Khi hội chúng tỳ khưu đứng đầu là Sāriputta và Moggallāna bị đức Như Lai giải tán, các vị dòng Sakya ở tại Cātumā và Phạm Thiên Sahampati đã nhắc đến ví dụ về hạt giống và ví dụ về con bê nhỏ khiến cho đức Thế Tôn tin tưởng, tha thứ, và đã tỏ vẻ hài lòng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai là sự kiện trong MN 67.
@@ -60,7 +60,7 @@ Vế thứ hai là sự kiện trong MN 67.
 <div class="kinh"><div class="kinh-head">Thế lưỡng nan · Mil 5.4.10 Buddhasabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">Yadi, bhante nāgasena, tathāgatassa tā upamā aññātā, tena hi buddho asabbaññū, yadi ñātā, tena hi okassa pasayha vīmaṁsāpekkho paṇāmesi, tena hi tassa akāruññatā sambhavati.</p>
 <p class="viet">“Thưa ngài Nāgasena, nếu đức Như Lai đã không biết đến các ví dụ ấy, như thế thì đức Phật không là đấng Toàn Tri. Nếu biết, như thế thì Ngài đã ép buộc dời đi, đã giải tán, không có ý định tìm hiểu, như thế thì lòng thương xót không hiện hữu ở Ngài.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đặt câu hỏi sao cho cả hai đường đều bất lợi: hoặc mất toàn tri, hoặc mất bi mẫn.
@@ -70,7 +70,7 @@ Vua đặt câu hỏi sao cho cả hai đường đều bất lợi: hoặc mấ
 <div class="kinh"><div class="kinh-head">Như Lai là Pháp Chủ · Mil 5.4.10 Buddhasabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">“Sabbaññū, mahārāja, tathāgato, tāhi ca upamāhi bhagavā pasanno orato khamito upasanto nijjhattaṁ gato. Dhammassāmī, mahārāja, tathāgato, tathāgatappavediteheva te opammehi tathāgataṁ ārādhesuṁ tosesuṁ pasādesuṁ, tesañca tathāgato pasanno ‘sādhū’ti abbhānumodi.</p>
 <p class="viet">“Tâu đại vương, đức Như Lai là đấng Toàn Tri. Và nhờ vào các ví dụ ấy mà đức Thế Tôn đã tin tưởng, thích thú, tha thứ, an tịnh, và đã tỏ vẻ hài lòng. Tâu đại vương, đức Như Lai là đấng Pháp Chủ. Nhờ vào các ví dụ đã được chính đức Như Lai công bố ấy mà các vị đã làm cho đức Như Lai được vừa ý, vui vẻ, tin tưởng. Và tin tưởng vào các vị ấy, đức Như Lai đã nói lời tùy hỷ rằng: ‘Tốt lắm!”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena giữ cả hai: Phật toàn tri và vẫn thật sự hoan hỷ.
@@ -80,7 +80,7 @@ Nāgasena giữ cả hai: Phật toàn tri và vẫn thật sự hoan hỷ.
 <div class="kinh"><div class="kinh-head">Người vợ và tài sản của chồng · Mil 5.4.10 Buddhasabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, itthī sāmikassa santakeneva dhanena sāmikaṁ ārādheti toseti pasādeti, tañca sāmiko ‘sādhū’ti abbhānumodati;</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như người đàn bà nhờ vào tài sản của chính mình dành cho người chồng mà làm cho chồng được vừa ý, vui vẻ, tin tưởng. Và người chồng nói với cô ấy lời tùy hỷ rằng: ‘Tốt lắm!”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Món quà làm người nhận vui dù vốn là của người nhận.
@@ -90,7 +90,7 @@ Món quà làm người nhận vui dù vốn là của người nhận.
 <div class="kinh"><div class="kinh-head">Người đệ tử dâng vật thực · Mil 5.4.10 Buddhasabbaññubhāvapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, saddhivihāriko upajjhāyābhataṁ piṇḍapātaṁ gahetvā upajjhāyassa upanāmento upajjhāyaṁ ārādheti toseti pasādeti, tañca upajjhāyo pasanno ‘sādhū’ti abbhānumodati; evameva kho, mahārāja, cātumeyyakā ca sakyā brahmā ca sahampati tathāgatappavediteheva opammehi tathāgataṁ ārādhesuṁ tosesuṁ pasādesuṁ, tesañca tathāgato pasanno ‘sādhū’ti abbhānumoditvā sabbadukkhaparimuttiyā dhammaṁ desesī”ti.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như người đệ tử sau khi nhận lấy đồ ăn khất thực đã được mang lại cho thầy tế độ, trong khi dâng lên cho thầy tế độ mà làm cho thầy tế độ được vừa ý, vui vẻ, tin tưởng. Và tin tưởng vào người ấy, thầy tế độ nói lời tùy hỷ rằng: ‘Tốt lắm!”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như Lai hoan hỷ không vì nghe điều mới, mà vì thấy người khác đã thấm lời dạy.

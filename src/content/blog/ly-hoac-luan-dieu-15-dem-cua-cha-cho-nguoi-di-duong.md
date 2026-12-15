@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 15 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Lấy của cải của cha cho người đi đường thì không thể gọi là ban ơn; cha mẹ còn sống mà giết mình thay người thì không thể gọi là nhân. Nay kinh Phật chép: Thái tử Tu Đại lấy của cải của cha bố thí cho người phương xa; lấy voi báu của nước tặng kẻ thù; đem cả vợ con cho người khác. Không kính cha mẹ mà kính người ngoài gọi là nghịch lễ; không yêu cha mẹ mà yêu người ngoài gọi là nghịch đức.</p>
 <p class="viet">Mâu Tử đáp: "Nghĩa trong Ngũ Kinh là lập con trưởng. Văn Vương thấy chí của Cơ Xương nên chuyển ngôi đích cho con thứ, rốt cuộc thành nghiệp nhà Chu, đạt đến thái bình. Nghĩa cưới vợ là phải thưa cha mẹ; vua Thuấn không thưa mà cưới để thành đại luân.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

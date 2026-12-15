@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Sông Ūhā chưa thấy vẫn có · Mil 3.5.1 Buddhassaatthinatthibhāvapañha</div><div class="kinh-body">
 <p class="pali">“Atthi, bhante, kiñcāpi mayā ūhā nadī na diṭṭhā, pitarāpi me ūhā nadī na diṭṭhā, api ca atthi ūhā nadī”ti. “Evameva kho, mahārāja, kiñcāpi mayā bhagavā na diṭṭho, ācariyehipi me bhagavā na diṭṭho, api ca atthi bhagavā”ti.</p>
 <p class="viet">“Thưa ngài, có mà. Mặc dầu sông Ūhā không được trẫm nhìn thấy, sông Ūhā cũng không được cha của trẫm nhìn thấy, nhưng mà có sông Ūhā. … Tâu đại vương, tương tợ y như thế mặc dầu đức Thế Tôn không được tôi nhìn thấy, đức Thế Tôn cũng không được các vị thầy của tôi nhìn thấy, nhưng mà có đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không thấy tận mắt chưa phải là bằng chứng của sự không có. Lý lẽ này dùng chính kinh nghiệm của vua.
@@ -60,7 +60,7 @@ Không thấy tận mắt chưa phải là bằng chứng của sự không có.
 <div class="kinh"><div class="kinh-head">Biết biển cả qua các dòng sông · Mil 3.5.2 Buddhassaanuttarabhāvapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, sāvake mahante parinibbute passitvā jānāmi ‘bhagavā anuttaro’”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế sau khi nhìn thấy các vị Thinh Văn vĩ đại viên tịch Niết Bàn, tôi biết được ‘Đức Thế Tôn là vô thượng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm con sông lớn đổ vào biển mà biển không vơi không đầy; thấy các vị đệ tử lớn viên tịch Niết Bàn thì biết bậc Thầy của họ là vô thượng.
@@ -70,7 +70,7 @@ Năm con sông lớn đổ vào biển mà biển không vơi không đầy; th�
 <div class="kinh"><div class="kinh-head">Thấy Pháp là thấy đức Thế Tôn · Mil 3.5.3 Buddhassaanuttarabhāvajānanapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, yo dhammaṁ passati, so bhagavantaṁ passati, dhammo hi, mahārāja, bhagavatā desito”ti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế người nào thấy Pháp người ấy thấy đức Thế Tôn. Tâu đại vương, bởi vì Pháp đã được thuyết giảng bởi đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trưởng Lão Tissa, thầy dạy chữ, mất đã lâu vẫn được biết qua chữ viết; đức Phật được biết qua Pháp. Xem [Chánh Pháp](/tra-cuu/chanh-phap/).
@@ -80,7 +80,7 @@ Trưởng Lão Tissa, thầy dạy chữ, mất đã lâu vẫn được biết 
 <div class="kinh"><div class="kinh-head">Thắp đèn từ cây đèn khác · Mil 3.5.5 Asaṅkamanapaṭisandahanapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kocideva puriso padīpato padīpaṁ padīpeyya, kiṁ nu kho so, mahārāja, padīpo padīpamhā saṅkanto”ti? “Evameva kho, mahārāja, na ca saṅkamati paṭisandahati cā”ti.</p>
 <p class="viet">“Tâu đại vương, giống như người nào đó thắp sáng cây đèn từ cây đèn (khác), tâu đại vương, phải chăng cây đèn ấy được chuyển sang từ cây đèn (kia)? … Tâu đại vương, tương tợ y như thế tái sanh không phải là chuyển sang.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ thứ hai: câu thơ học từ thầy không phải được dời từ thầy sang trò. Tái sanh là nối tiếp có điều kiện, không có linh hồn dời chỗ. Xem [luân hồi](/tra-cuu/luan-hoi/), [vô ngã](/tra-cuu/vo-nga/).
@@ -90,7 +90,7 @@ Ví dụ thứ hai: câu thơ học từ thầy không phải được dời t�
 <div class="kinh"><div class="kinh-head">Không có “người hiểu biết” · Mil 3.5.6 Vedagūpañha</div><div class="kinh-body">
 <p class="pali">Thero āha— “paramatthena kho, mahārāja, vedagū nupalabbhatī”ti.</p>
 <p class="viet">“Tâu đại vương, theo ý nghĩa tuyệt đối sự hiểu biết không thể đạt được.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pāḷi <span class="pali">vedagū</span> ở đây chỉ một chủ thể biết thường còn. Theo ý nghĩa tuyệt đối (<span class="pali">paramattha</span>) không có chủ thể ấy, nối tiếp câu hỏi ở [Mil 3.3a](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/).
@@ -100,7 +100,7 @@ Pāḷi <span class="pali">vedagū</span> ở đây chỉ một chủ thể bi�
 <div class="kinh"><div class="kinh-head">Trái xoài bị trộm · Mil 3.5.7 Aññakāyasaṅkamanapañha</div><div class="kinh-body">
 <p class="pali">“Āma, mahārāja, yadi na paṭisandaheyya, mutto bhavissati pāpakehi kammehīti, yasmā ca kho, mahārāja, paṭisandahati, tasmā na parimutto pāpakehi kammehī”ti.</p>
 <p class="viet">“Tâu đại vương, đúng vậy. Nếu không tái sanh thì sẽ được thoát khỏi các ngiệp ác. Tâu đại vương, chính vì tái sanh mà không được hoàn toàn thoát khỏi các nghiệp ác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không có ai chuyển thân, nhưng vì có tái sanh nên không thoát nghiệp ác. Ví dụ trái xoài đã gặp ở [Mil 3.2](/blog/mil3-2-pham-hanh-trinh/). Xem [nghiệp](/tra-cuu/nghiep/).
@@ -110,7 +110,7 @@ Không có ai chuyển thân, nhưng vì có tái sanh nên không thoát nghi�
 <div class="kinh"><div class="kinh-head">Nghiệp theo như bóng · Mil 3.5.8 Kammaphalaatthibhāvapañha</div><div class="kinh-body">
 <p class="pali">“Anubandheyyuṁ kho, mahārāja, tāni kammāni chāyāva anapāyinī”ti. “Evameva kho, mahārāja, abbocchinnāya santatiyā na sakkā tāni kammāni dassetuṁ ‘idha vā idha vā tāni kammāni tiṭṭhantī’”ti.</p>
 <p class="viet">“Tâu đại vương, các nghiệp ấy theo sau tợ như bóng có sự không xa lìa (hình) vậy. … Tâu đại vương, tương tợ y như thế khi sự diễn tiến còn chưa bị cắt đứt thì không thể nào chỉ cho thấy các nghiệp ấy là: ‘Các nghiệp ấy trú ở chỗ này hay ở chỗ này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trái chưa trổ thì không chỉ ra được nó nằm ở đâu trong cây; nghiệp chưa trổ quả cũng vậy.
@@ -120,7 +120,7 @@ Trái chưa trổ thì không chỉ ra được nó nằm ở đâu trong cây; 
 <div class="kinh"><div class="kinh-head">Ngọn lửa đã tắt · Mil 3.5.10 Buddhanidassanapañha</div><div class="kinh-body">
 <p class="pali">“Parinibbuto, mahārāja, bhagavā anupādisesāya nibbānadhātuyā, na sakkā bhagavā nidassetuṁ ‘idha vā idha vā’”ti. “Evameva kho, mahārāja, bhagavā anupādisesāya nibbānadhātuyā parinibbuto atthaṅgato, na sakkā bhagavā nidassetuṁ ‘idha vā idha vā’ti, dhammakāyena pana kho, mahārāja, sakkā bhagavā nidassetuṁ. Dhammo hi, mahārāja, bhagavatā desito”ti.</p>
 <p class="viet">“Tâu đại vương, đức Thế Tôn đã viên tịch Niết Bàn ở cảnh giới Niết Bàn không còn dư sót. Không thể nào chỉ cho thấy đức Thế Tôn là ‘chỗ này hay chỗ này. … Tâu đại vương, tuy nhiên có thể chỉ cho thấy đức Thế Tôn bởi tổng thể các Pháp. Tâu đại vương, bởi vì Pháp đã được thuyết giảng bởi đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.5.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.5.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.5.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.5.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kết phẩm: đức Phật sau khi nhập Niết Bàn không còn ở một nơi chốn nào, nhưng vẫn được chỉ ra qua tổng thể Pháp. Xem [Niết Bàn](/tra-cuu/niet-ban/).

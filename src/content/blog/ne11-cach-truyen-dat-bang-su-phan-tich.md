@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh liên quan đến huân tập và kinh liên quan đến thấu triệt khác nhau ở đâu?", a: "Kinh huân tập giảng bố thí, giới, cõi Trời, sự bất lợi của dục và lợi ích của xuất ly, không có Đạo Quả; kinh thấu triệt bày tỏ bốn Chân Lý, có sự nhận biết, có Đạo, có Quả." }
   - { q: "Pháp phổ biến là gì?", a: "Là pháp chung cho nhiều hạng người, như luyến ái về dục và sân hận chung cho phàm nhân và vị Nhập Lưu; pháp không phổ biến là bản chất riêng của mỗi bậc." }
   - { q: "Bố thí, trì giới, tham thiền làm nền tảng cho gì?", a: "Bố thí là nền tảng của tuệ văn, trì giới của tuệ tư và tác ý đúng đường lối, tham thiền của tuệ tu và chánh kiến." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne11"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hai loại kinh, hai lối thực hành, hai loại giới · Ne 11 Vibhattihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Dve suttāni vāsanābhāgiyañca nibbedhabhāgiyañca. Dve paṭipadā puññabhāgiyā ca phalabhāgiyā ca. Dve sīlāni saṁvarasīlañca pahānasīlañca, tattha bhagavā vāsanābhāgiyaṁ suttaṁ puññabhāgiyāya paṭipadāya desayati, so saṁvarasīle ṭhito tena brahmacariyena brahmacārī bhavati, tattha bhagavā nibbedhabhāgiyaṁ suttaṁ phalabhāgiyāya paṭipadāya desayati, so pahānasīle ṭhito tena brahmacariyena brahmacārī bhavati.</p>
 <p class="viet">"Hai loại Kinh: liên quan đến huân tập và liên quan đến thấu triệt. Hai lối thực hành: liên quan đến phước thiện và liên quan đến quả báo. Hai loại giới: giới thu thúc và giới dứt bỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kinh huân tập đi với thực hành phước thiện và giới thu thúc; kinh thấu triệt đi với thực hành dẫn đến quả và giới dứt bỏ.
@@ -56,7 +56,7 @@ Kinh huân tập đi với thực hành phước thiện và giới thu thúc; k
 <div class="kinh"><div class="kinh-head">Kinh huân tập · Ne 11 Vibhattihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Vāsanābhāgiyaṁ nāma suttaṁ dānakathā sīlakathā saggakathā kāmānaṁ ādīnavo nekkhamme ānisaṁsoti.</p>
 <p class="viet">"Kinh liên quan đến huân tập là: “Giảng về bố thí, giảng về giới, giảng về cõi Trời, sự bất lợi của các dục, sự lợi ích trong việc xuất ly.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây chính là "pháp thoại tuần tự" đức Phật thường giảng trước: [bố thí](/tra-cuu/bo-thi/), [giới](/tra-cuu/tri-gioi/), cõi Trời, rồi mới đến bốn Chân Lý.
@@ -66,7 +66,7 @@ Kinh huân tập đi với thực hành phước thiện và giới thu thúc; k
 <div class="kinh"><div class="kinh-head">Có Đạo hay không có Đạo · Ne 11 Vibhattihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Nibbedhabhāgiyaṁ nāma suttaṁ yā catusaccappakāsanā, vāsanābhāgiye sutte natthi pajānanā, natthi maggo, natthi phalaṁ. Nibbedhabhāgiye sutte atthi pajānanā, atthi maggo, atthi phalaṁ.</p>
 <p class="viet">"Ở kinh liên quan đến huân tập thì không có sự nhận biết, không có Đạo, không có Quả. Ở kinh liên quan đến thấu triệt thì có sự nhận biết, có Đạo, có Quả."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kinh thấu triệt là kinh bày tỏ [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/). Cẩm Nang dặn xét bốn loại kinh này bằng cách tìm hiểu (Ne 5) và cách kết nối (Ne 6).
@@ -76,7 +76,7 @@ Kinh thấu triệt là kinh bày tỏ [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/)
 <div class="kinh"><div class="kinh-head">Pháp phổ biến · Ne 11 Vibhattihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Dve dhammā sādhāraṇā nāmasādhāraṇā vatthusādhāraṇā ca. Yaṁ vā pana kiñci aññampi evaṁ jātiyaṁ, micchattaniyatānaṁ sattānaṁ aniyatānañca sattānaṁ dassanappahātabbā kilesā sādhāraṇā, puthujjanassa sotāpannassa ca kāmarāgabyāpādā sādhāraṇā, puthujjanassa anāgāmissa ca uddhambhāgiyā saṁyojanā sādhāraṇā, yaṁ kiñci ariyasāvako lokiyaṁ samāpattiṁ samāpajjati, sabbā sā avītarāgehi sādhāraṇā, sādhāraṇā hi dhammā evaṁ aññamaññaṁ paraṁ paraṁ sakaṁ sakaṁ visayaṁ nātivattanti.</p>
 <p class="viet">"Có hai pháp là phổ biến: phổ biến về tên gọi và phổ biến về sự việc … Đối với phàm nhân và vị Nhập Lưu, sự luyến ái về dục và sân hận là phổ biến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vị Nhập Lưu chưa dứt dục ái và sân, nên điểm này chung với phàm nhân; còn vị [Bất Lai](/tra-cuu/bat-lai/) chung với phàm nhân ở các [kiết sử](/tra-cuu/kiet-su/) thuộc phần trên.
@@ -86,7 +86,7 @@ Vị Nhập Lưu chưa dứt dục ái và sân, nên điểm này chung với p
 <div class="kinh"><div class="kinh-head">Tên chung, bản chất riêng · Ne 11 Vibhattihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Sabbesaṁ sekkhānaṁ nāmaṁ sādhāraṇaṁ dhammatā asādhāraṇā.</p>
 <p class="viet">"Đối với tất cả các vị Hữu Học, tên gọi là phổ biến, bản chất (của sự việc) là không phổ biến."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mọi bậc [Hữu Học](/tra-cuu/sekha/) cùng mang một tên, nhưng mỗi bậc đứng ở một chỗ riêng trên lộ trình.
@@ -96,7 +96,7 @@ Mọi bậc [Hữu Học](/tra-cuu/sekha/) cùng mang một tên, nhưng mỗi b
 <div class="kinh"><div class="kinh-head">Nền tảng của từng phạm vi · Ne 11 Vibhattihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Dassanabhūmi niyāmāvakkantiyā padaṭṭhānaṁ, bhāvanābhūmi uttarikānaṁ phalānaṁ pattiyā padaṭṭhānaṁ, dukkhā paṭipadā dandhābhiññā samathassa padaṭṭhānaṁ, sukhā paṭipadā khippābhiññā vipassanāya padaṭṭhānaṁ, dānamayaṁ puññakiriyavatthu parato ghosassa sādhāraṇaṁ padaṭṭhānaṁ, sīlamayaṁ puññakiriyavatthu cintāmayiyā paññāya sādhāraṇaṁ padaṭṭhānaṁ, bhāvanāmayaṁ puññakiriyavatthu bhāvanāmayiyā paññāya sādhāraṇaṁ padaṭṭhānaṁ. Patirūpadesavāso vivekassa ca samādhissa ca sādhāraṇaṁ padaṭṭhānaṁ, sappurisūpanissayo tiṇṇañca aveccappasādānaṁ samathassa ca sādhāraṇaṁ padaṭṭhānaṁ, attasammāpaṇidhānaṁ hiriyā ca vipassanāya ca sādhāraṇaṁ padaṭṭhānaṁ, akusalapariccāgo kusalavīmaṁsāya ca samādhindriyassa ca sādhāraṇaṁ padaṭṭhānaṁ, dhammasvākkhātatā kusalamūlaropanāya ca phalasamāpattiyā ca sādhāraṇaṁ padaṭṭhānaṁ, saṅghasuppaṭipannatā saṅghasuṭṭhutāya sādhāraṇaṁ padaṭṭhānaṁ, satthusampadā appasannānañca pasādāya pasannānañca bhiyyobhāvāya sādhāraṇaṁ padaṭṭhānaṁ, appaṭihatapātimokkhatā dummaṅkūnañca puggalānaṁ niggahāya pesalānañca puggalānaṁ phāsuvihārāya sādhāraṇaṁ padaṭṭhānaṁ.</p>
 <p class="viet">"Phạm vi nhìn thấy là nền tảng bước vào vị thế cố định. Phạm vi tu tập là nền tảng đạt đến các Quả vượt trội. … Việc cư ngụ ở địa phương thích hợp là nền tảng phổ biến của việc tách ly và của định."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách tiếp tục với nương nhờ bậc chân nhân, Giáo Pháp khéo thuyết, Hội Chúng thực hành tốt và giới bổn Pātimokkha.

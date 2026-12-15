@@ -59,7 +59,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Đồng lúc với sự chân thật cao quý được thể hiện, Thần Mây đã gầm lên tiếng sấm và trong giây lát đã đổ mưa xuống, làm tràn ngập vùng đất liền và trũng thấp.</p>
 <p class="viet">Sau khi thể hiện sự tinh tấn tột đỉnh là pháp chân thật cao quý có hình thức như thế, (có sự) tin cậy vào năng lực và uy quyền của sự chân thật, ta đã làm cho đám mây lớn đổ mưa xuống. Không có ai bằng (ta) về sự chân thật, điều này là sự toàn hảo về chân thật của ta.</p>
 <p class="viet">Hạnh của vua cá là phần thứ mười.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp30/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp30/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp30/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp30/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp30/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp30/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -50,7 +50,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Chúng tôi đã sống cuộc sống tồi tệ, chúng tôi đã không bố thí các vật đang có. Trong khi các vật bố thí đang hiện hữu, chúng tôi đã không tạo lập hòn đảo (nương nhờ) cho bản thân.</p>
 <p class="viet">Chắc chắn rằng tôi đây, sau khi đi khỏi nơi này, sau khi đạt được sự xuất thân thuộc loài người, sẽ là người nhân từ, đầy đủ giới hạnh, sẽ thực hiện nhiều điều tốt đẹp.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Các Con Trai Nhà Triệu Phú là thứ mười lăm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv50/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv50/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv50/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv50/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv50/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv50/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

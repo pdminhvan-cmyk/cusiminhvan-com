@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Câu hỏi mở đầu · Tha-ap 1 Buddhāpadāna</div><div class="kinh-body">
 <p class="pali">Tathāgataṁ jetavane vasantaṁ, / Apucchi vedehamunī nataṅgo; / “Sabbaññubuddhā kira nāma honti, / Bhavanti te hetubhi kehi vīra”.</p>
 <p class="viet">"Trong khi đức Như lai ngự tại Jetavana, bậc hiền trí xứ Videha đã cúi mình hỏi Ngài rằng: “Bạch đấng Anh Hùng, nghe nói có các vị được gọi là đức Phật Toàn Tri, các vị ấy được thành tựu là do các nguyên nhân nào?”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:2</a></span>
 </div></div>
 
 Toàn bộ ký sự là câu trả lời cho một câu hỏi về nhân: quả Toàn Giác không tự nhiên mà có.
@@ -56,7 +56,7 @@ Toàn bộ ký sự là câu trả lời cho một câu hỏi về nhân: quả 
 <div class="kinh"><div class="kinh-head">Nhân của quả Toàn Tri · Tha-ap 1 Buddhāpadāna</div><div class="kinh-body">
 <p class="pali">Teneva sambodhimukhena dhīrā, / Ajjhāsayenāpi mahābalena; / Paññāya tejena sutikkhapaññā, / Sabbaññubhāvaṁ anupāpuṇanti.</p>
 <p class="viet">"Chính nhờ vào yếu tố đầu tiên ấy đối với phẩm vị giác ngộ, đồng thời nhờ vào sự quyết định, nhờ vào năng lực lớn lao, và nhờ vào quyền lực của tuệ, những vị sáng suốt có trí tuệ vô cùng sắc bén thành tựu phẩm vị Toàn Tri."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:4</a></span>
 </div></div>
 
 Câu kệ trước nói các vị này đã có "hành động hướng thượng" đối với chư Phật quá khứ nhưng chưa giải thoát trong giáo pháp của các Ngài; ở đây kể thêm sự quyết định, năng lực và tuệ.
@@ -66,7 +66,7 @@ Câu kệ trước nói các vị này đã có "hành động hướng thượn
 <div class="kinh"><div class="kinh-head">Cúng dường bằng tâm ý · Tha-ap 1 Buddhāpadāna</div><div class="kinh-body">
 <p class="pali">Manasā dānaṁ mayā dinnaṁ, / manasā pasādamāvahiṁ; / Pūjitā sabbasambuddhā, / paccekā jinasāvakā.</p>
 <p class="viet">"Vật cúng dường đã được Ta cúng dường bằng tâm ý, Ta đã làm hóa hiện ra tòa lâu đài bằng tâm ý. Tất cả chư Phật Toàn Giác, chư Phật Độc Giác, chư Thinh Văn của các đấng Chiến Thắng đã được cúng dường."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:54</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:54</a></span>
 </div></div>
 
 Câu tóm lại toàn bộ cảnh lâu đài châu báu được tả dài ở các kệ trước: tất cả đều do tâm. Quả báu được kể ngay sau: chỉ biết đến hai cõi tái sanh là trời và người.
@@ -76,7 +76,7 @@ Câu tóm lại toàn bộ cảnh lâu đài châu báu được tả dài ở c
 <div class="kinh"><div class="kinh-head">Làm tròn các pháp toàn hảo · Tha-ap 1 Buddhāpadāna</div><div class="kinh-body">
 <p class="pali">Datvā dātabbakaṁ dānaṁ, / sīlaṁ pūretvā asesato; / Nekkhammapāramiṁ gantvā, / patto sambodhimuttamaṁ. // Paṇḍite paripucchitvā, / katvā vīriyamuttamaṁ; / Khantiyā pāramiṁ gantvā, / patto sambodhimuttamaṁ.</p>
 <p class="viet">"Sau khi bố thí những gì cần được bố thí, sau khi làm viên mãn giới hạnh không thiếu sót, sau khi đi đến sự toàn hảo về pháp xuất ly, Ta đã đạt đến phẩm vị Toàn Giác tối thượng. … Sau khi đã vấn hỏi các bậc trí tuệ, sau khi đã thể hiện sự tinh tấn tối thượng, sau khi đã đi đến sự toàn hảo về pháp nhẫn nại, Ta đã đạt đến phẩm vị Toàn Giác tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:75-76</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:75-76</a></span>
 </div></div>
 
 Bốn kệ liên tiếp nêu đủ mười [pháp toàn hảo](/tra-cuu/ba-la-mat/): bố thí, giới, xuất ly, trí tuệ (vấn hỏi bậc trí), tinh tấn, nhẫn nại, quyết định, chân thật, từ ái và xả (bình đẳng trước được mất, khen chê).
@@ -86,7 +86,7 @@ Bốn kệ liên tiếp nêu đủ mười [pháp toàn hảo](/tra-cuu/ba-la-ma
 <div class="kinh"><div class="kinh-head">Lời giáo huấn của chư Phật · Tha-ap 1 Buddhāpadāna</div><div class="kinh-body">
 <p class="pali">Kosajjaṁ bhayato disvā, / vīriyañcāpi khemato; / Āraddhavīriyā hotha, / esā buddhānusāsanī. // Vivādaṁ bhayato disvā, / avivādañca khemato; / Samaggā sakhilā hotha, / esā buddhānusāsanī. // Pamādaṁ bhayato disvā, / appamādañca khemato; / Bhāvethaṭṭhaṅgikaṁ maggaṁ, / esā buddhānusāsanī.</p>
 <p class="viet">"Sau khi thấy được sự biếng nhác là nguy hiểm và thậm chí (thấy được) sự tinh tấn là an toàn, các ngươi hãy có sự nỗ lực tinh tấn; điều này là lời giáo huấn của chư Phật. … Sau khi thấy được sự tranh cãi là nguy hiểm và sự không tranh cãi là an toàn, các ngươi hãy có sự hợp nhất, thân thiện; điều này là lời giáo huấn của chư Phật. … Sau khi thấy được sự xao lãng là nguy hiểm và sự không xao lãng là an toàn, các ngươi hãy tu tập Đạo Lộ có tám chi phần; điều này là lời giáo huấn của chư Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:79-81</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:79-81</a></span>
 </div></div>
 
 Sau cảnh lâu đài huy hoàng, lời dạy rút lại rất giản dị: [tinh tấn](/tra-cuu/tinh-tan/), [hòa hợp](/tra-cuu/hoa-hop/) và tu tập [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
@@ -96,7 +96,7 @@ Sau cảnh lâu đài huy hoàng, lời dạy rút lại rất giản dị: [tin
 <div class="kinh"><div class="kinh-head">Không thể nghĩ bàn · Tha-ap 1 Buddhāpadāna</div><div class="kinh-body">
 <p class="pali">Evaṁ acintiyā buddhā, / buddhadhammā acintiyā; / Acintiye pasannānaṁ, / vipāko hoti acintiyo”.</p>
 <p class="viet">"Như vậy, chư Phật là không thể nghĩ bàn. Giáo Pháp của chư Phật là không thể nghĩ bàn. Đối với những ai tịnh tín vào những điều không thể nghĩ bàn, quả thành tựu cho những người ấy là không thể nghĩ bàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:83</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap1/pli/ms" target="_blank" rel="noopener">tha-ap1:83</a></span>
 </div></div>
 
 Bốn câu kết khép lại ký sự: điều được kể không nhằm để suy lường, mà để khởi niềm tịnh tín.
@@ -120,5 +120,5 @@ Ký sự này đặt nền cho cả tập: mọi quả lớn đều có nhân, v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap1/vi/indacanda](https://suttacentral.net/tha-ap1/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap1/vi/indacanda](https://suttacentral.net/tha-ap1/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/tha-ap1/pli/ms](https://suttacentral.net/tha-ap1/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -36,12 +36,12 @@ Hôm sau, các Tỳ-kheo vào làng, đến hội đường thì không còn ai 
     <p class="han">身病則萎，若華零落；<br/>死命來至，如水湍驟。</p>
     <p class="viet">Người nhặt các loại hoa,<br/>Ý đắm say, tham nhiễm,<br/>Các dục chưa thỏa mãn,<br/>Đã bị chết chinh phục.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Patipūjikakumārivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Patipūjikakumārivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563a29).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thân bệnh tắc uy, nhược hoa linh lạc; tử mệnh lai chí, như thủy thoan sậu.</em><br/>
 <strong>Nghĩa từ:</strong> 身病 <em>thân bệnh</em> = thân mang bệnh · 則 <em>tắc</em> = thì liền · 萎 <em>uy</em> = héo, tàn úa · 華 <em>hoa</em> = bông hoa (= 花) · 零落 <em>linh lạc</em> = rụng rơi, tàn tạ · 死命 <em>tử mệnh</em> = cái chết, mạng chung · 來至 <em>lai chí</em> = kéo đến, ập tới · 湍 <em>thoan</em> = dòng nước chảy xiết · 驟 <em>sậu</em> = dồn dập, gấp gáp, đột ngột.</p>
@@ -72,6 +72,6 @@ Câu chuyện nàng Patipūjikā là phép thử sống động cho câu kệ. C
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa (Pupphavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp48/en/sujato](https://suttacentral.net/dhp48/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng Patipūjikā; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu).

@@ -51,7 +51,7 @@ Câu hỏi thứ mười sáu của các học trò Bà-la-môn Bāvarī (xem [S
 <p class="viet">1126. (Đức Thế Tôn nói: “Này Piṅgiya,) sau khi nhìn thấy những người bị sầu khổ ở các sắc, các hạng người xao lãng bị khổ sở ở các sắc, này Piṅgiya, vì thế, (là người) không xao lãng, ngươi hãy từ bỏ sắc để không còn hiện hữu lại nữa.”</p>
 <p class="viet">1127. “Bốn hướng chính, bốn hướng phụ, bên trên, bên dưới, đây là mười phương. Đối với ngài, không có điều gì ở thế gian là không được thấy, không được nghe, không được cảm giác, và không được nhận thức (bởi ngài). Xin ngài hãy chỉ bảo về Giáo Pháp để tôi có thể nhận thức sự lìa bỏ đối với sanh và già ở nơi đây.”</p>
 <p class="viet">1128. (Đức Thế Tôn nói: “Này Piṅgiya,) trong khi nhìn xem những người theo đuổi tham ái bị chế ngự bởi sự già, những con người ấy bị mệt mỏi, này Piṅgiya, vì thế, (là người) không xao lãng, ngươi hãy từ bỏ tham ái để không còn hiện hữu lại nữa.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.17/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.17/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

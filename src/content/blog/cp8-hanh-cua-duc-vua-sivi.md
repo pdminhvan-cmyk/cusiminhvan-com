@@ -66,7 +66,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Trong khi chuẩn bị bố thí, khi đang bố thí, khi tặng vật đã được ta bố thí, tâm không có thay đổi với lý do chỉ là vì quả vị giác ngộ.</p>
 <p class="viet">Hai con mắt không có bị ta ghét bỏ, bản thân không có bị ta ghét bỏ, đối với ta quả vị Toàn Giác là yêu quý; vì thế ta đã bố thí con mắt.</p>
 <p class="viet">Hạnh của Đức Vua Sivi là phần thứ tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp8/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

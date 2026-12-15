@@ -37,12 +37,12 @@ Về sau các tỳ-kheo hỏi Phật những người trong chuyện tái sinh v
     <p class="han">有識墮胞胎，　惡者入地獄，<br/>行善上昇天，　無為得泥洹。</p>
     <p class="viet">Một số sinh bào thai,<br/>Kẻ ác sinh địa ngục,<br/>Người thiện lên cõi trời,<br/>Vô lậu chứng Niết Bàn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Maṇikārakulūpakatissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Maṇikārakulūpakatissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hạnh 惡行品 (T04 no210, T 0565a23).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hữu thức đọa bào thai, ác giả nhập địa ngục; hành thiện thượng thăng thiên, vô vi đắc nê-hoàn.</em><br/>
 <strong>Nghĩa từ:</strong> 有識 <em>hữu thức</em> = loài có thức, chúng sinh · 墮 <em>đọa</em> = rơi vào · 胞胎 <em>bào thai</em> = thai bào, bụng mẹ · 惡者 <em>ác giả</em> = kẻ làm ác · 地獄 <em>địa ngục</em> = địa ngục · 昇天 <em>thăng thiên</em> = lên cõi trời · 無為 <em>vô vi</em> = bậc đã dứt pháp hữu vi (tương đương "vô lậu") · 泥洹 <em>nê-hoàn</em> = Niết-bàn (phiên âm cổ của Nibbāna).</p>
@@ -72,6 +72,6 @@ Câu chuyện Trưởng lão Tissa là phép thử sống động cho cả bốn
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp126/en/sujato](https://suttacentral.net/dhp126/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Tissa và anh thợ ngọc" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Tissa và anh thợ ngọc" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản ).

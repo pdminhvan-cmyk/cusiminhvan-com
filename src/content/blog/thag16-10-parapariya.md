@@ -98,7 +98,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Pārāsariya.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị Adhimutta, vị Pārāsariya, vị Telakāni, vị Raṭṭhapāla, vị Māluṅkya, vị Sela, vị Bhaddiya, vị Aṅgulimāla, vị có Thiên nhãn (Anuruddha), vị Pārāsariya, mười vị này đã thuật lại ở nhóm hai mươi. Có hai trăm và thêm vào bốn mươi lăm câu kệ.”</p>
 <p class="viet">Nhóm Hai Mươi được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến chín là ký ức về chư tỳ khưu thời trước: khi đấng Bảo Hộ Thế Gian còn hiện tiền, y chỉ để che gió lạnh và chỗ kín, thọ dụng vừa đủ, biết đủ với bất cứ gì; dù ngon hay dở, ít hay nhiều, ăn để duy trì mạng sống, không tham đắm; không năng nổ với vật dụng như năng nổ cho sự cạn kiệt [Lậu hoặc](/tra-cuu/lau-hoac/); ở rừng, gốc cây, khe núi, hang động; khiêm tốn, dễ nuôi, mềm mỏng, không lắm lời; uy nghi trơn tru như dòng nước dầu. Nay các vị ấy đã tịch diệt, người như thế ít ỏi.

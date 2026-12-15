@@ -301,7 +301,7 @@ Về **bản Hán** (theo Anālayo, chưa đối chiếu nguyên văn): hai bả
 - Nguyên văn Pāḷi: [MN 42 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn42/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu dịch, Bình Anson hiệu đính — SuttaCentral](https://suttacentral.net/mn42/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato, *The People of Verañjā* — SuttaCentral](https://suttacentral.net/mn42/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Giải Thích Kinh Verañjaka (<span class="deva" lang="pi-Deva">वेरञ्जकसुत्तवण्णना</span> *Verañjakasuttavaṇṇanā*), tr. 811–812 (số trang theo mốc trang của tệp trong kho nguồn).
+- Chú giải: [Chú Giải Trung Bộ Kinh, bản Việt](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Giải Thích Kinh Verañjaka (<span class="deva" lang="pi-Deva">वेरञ्जकसुत्तवण्णना</span> *Verañjakasuttavaṇṇanā*), tr. 811–812 (số trang theo mốc trang của tệp trong kho nguồn).
 - Kinh sinh đôi: [MN 41 — Sāleyyaka Sutta (SuttaCentral)](https://suttacentral.net/mn41/pli/ms)
 - Bài song tạng Hán trên site: [SA1043 - Kinh Bề-la-ma (Tạp A-hàm)](/blog/sa1043-kinh-be-la-ma/) — nguyên văn Hán: [SĀ 1042](https://suttacentral.net/sa1042/lzh/taisho) · [SĀ 1043](https://suttacentral.net/sa1043/lzh/taisho) (SuttaCentral)
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, tập 1, Dharma Drum, 2011, tr. 263–268 (chương MN 41 & MN 42) — thứ cấp.

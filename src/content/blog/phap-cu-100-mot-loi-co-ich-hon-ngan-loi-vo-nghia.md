@@ -37,12 +37,12 @@ Trưởng lão hỏi một câu rất gọn: *"Ông tự ý giết người, hay
     <p class="han">雖誦千言，句義不正，<br/>不如一要，聞可滅意。</p>
     <p class="viet">Dầu nói ngàn ngàn lời,<br/>Nhưng không gì lợi ích,<br/>Tốt hơn một câu nghĩa,<br/>Nghe xong, được tịnh lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Tambadāṭhikacoraghātakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tambadāṭhikacoraghātakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngàn 述千品 (T04 no210, T 0564b19).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy tụng thiên ngôn, cú nghĩa bất chính, bất như nhất yếu, văn khả diệt ý.</em><br/>
 <strong>Nghĩa từ:</strong> 雖 <em>tuy</em> = dù, mặc dù · 誦 <em>tụng</em> = đọc tụng · 千言 <em>thiên ngôn</em> = ngàn lời · 句義 <em>cú nghĩa</em> = nghĩa của câu · 不正 <em>bất chính</em> = không chính đáng, không đúng · 一要 <em>nhất yếu</em> = một điều cốt yếu · 聞 <em>văn</em> = nghe · 滅意 <em>diệt ý</em> = dứt [loạn] ý, lắng tâm.</p>
@@ -74,6 +74,6 @@ Câu chuyện đao phủ chính là phép thử sắc bén cho điều đó. Tô
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Ngàn 述千品: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngàn 述千品: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp100/en/sujato](https://suttacentral.net/dhp100/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đao phủ Tambadāṭhika" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản lược giảng Thích Phước Thái).

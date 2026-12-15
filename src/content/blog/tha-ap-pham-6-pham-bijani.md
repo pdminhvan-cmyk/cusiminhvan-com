@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời kệ về chiếc quạt · Tha-ap 53 Vidhūpanadāyaka</div><div class="kinh-body">
 <p class="pali">‘Iminā bījanidānena, / cittassa paṇidhīhi ca; / Kappānaṁ satasahassaṁ, / vinipātaṁ na gacchati’.</p>
 <p class="viet">"“Do sự dâng cúng chiếc quạt này và do các nguyện lực của tâm, (người ấy) không sa vào đọa xứ trong một trăm ngàn kiếp.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap53/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap53/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap53/pli/ms" target="_blank" rel="noopener">tha-ap53:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap53/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap53/pli/ms" target="_blank" rel="noopener">tha-ap53:4</a></span>
 </div></div>
 
 Lời thọ ký nhắc hai yếu tố: vật dâng và "các nguyện lực của tâm". Câu này lặp lại nhiều lần trong Apadāna: tâm nguyện đi kèm mới làm nên quả báu.
@@ -71,7 +71,7 @@ Lời thọ ký nhắc hai yếu tố: vật dâng và "các nguyện lực củ
 <div class="kinh"><div class="kinh-head">Sataraṁsī: trăm tia sáng · Tha-ap 54 Sataraṁsika</div><div class="kinh-body">
 <p class="pali">Jātiyā sattavassohaṁ, / pabbajiṁ anagāriyaṁ; / Sataraṁsimhi nāmena, / pabhā niddhāvate mama.</p>
 <p class="viet">"Vào lúc bảy tuổi tính từ khi sanh, tôi đã xuất gia vào đời sống không gia đình. Tôi có ánh sáng tỏa ra, (cho nên) tôi có tên là Sataraṁsī (trăm tia sáng)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap54/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap54/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap54/pli/ms" target="_blank" rel="noopener">tha-ap54:9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap54/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap54/pli/ms" target="_blank" rel="noopener">tha-ap54:9</a></span>
 </div></div>
 
 Vị Bà-la-môn thông thạo chú thuật chỉ chắp tay ngợi ca đức Phật "chói sáng như là đống lửa"; quả báu là chính thân mình tỏa sáng. Lời thọ ký trong ký sự gọi đức Phật Gotama là Aṅgīrasa.
@@ -81,7 +81,7 @@ Vị Bà-la-môn thông thạo chú thuật chỉ chắp tay ngợi ca đức Ph
 <div class="kinh"><div class="kinh-head">Chết trong tiếng sét, tái sanh lên trời · Tha-ap 56 Gandhodakiya</div><div class="kinh-body">
 <p class="pali">‘Aho buddhā aho dhammā, / aho no satthusampadā; / Kaḷevaraṁ me patitaṁ, / devaloke ramāmahaṁ.</p>
 <p class="viet">"“Ôi đức Phật! Ôi Giáo Pháp! Ôi sự thành tựu của bậc Đạo Sư của chúng ta! (Khi) thân thể của tôi bị ngã xuống thì tôi sướng vui ở thế giới chư Thiên.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap56/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap56/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap56/pli/ms" target="_blank" rel="noopener">tha-ap56:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap56/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap56/pli/ms" target="_blank" rel="noopener">tha-ap56:4</a></span>
 </div></div>
 
 Người kể đang tưới nước thơm trong lễ hội cội Bồ Đề thì trời đổ mưa lớn, sấm sét nổ, và người ấy mệnh chung "tợ như tốc độ của tia sét". Lời cảm thán được nói khi đã đứng ở cõi trời.
@@ -91,7 +91,7 @@ Người kể đang tưới nước thơm trong lễ hội cội Bồ Đề thì
 <div class="kinh"><div class="kinh-head">Con ngựa không thích hợp · Tha-ap 57 Opavayha</div><div class="kinh-body">
 <p class="pali">Sapattabhāro bhagavā, / ājāneyyo na kappati; / Tava saṅkappamaññāya, / adhivāsesi cakkhumā.</p>
 <p class="viet">"“Đức Thế Tôn chỉ sử dụng bình bát và vật dụng thiết yếu của mình, con ngựa thuần chủng là không thích hợp. Biết được ý định của ngươi nên bậc Hữu Nhãn đã chấp thuận.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap57/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap57/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap57/pli/ms" target="_blank" rel="noopener">tha-ap57:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap57/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap57/pli/ms" target="_blank" rel="noopener">tha-ap57:3</a></span>
 </div></div>
 
 Một ký sự cho thấy cả giới luật lẫn lòng tốt: đức Phật nhận để người dâng vui, còn vị Thinh Văn Devala đến giải thích để lễ vật được đổi thành thứ thích hợp với người xuất gia.
@@ -101,7 +101,7 @@ Một ký sự cho thấy cả giới luật lẫn lòng tốt: đức Phật nh
 <div class="kinh"><div class="kinh-head">Hạt giống trên ruộng tốt · Tha-ap 58 Saparivārāsana</div><div class="kinh-body">
 <p class="pali">Yathāpi bhaddake khette, / bījaṁ appampi ropitaṁ; / Sammā dhāraṁ pavecchante, / phalaṁ toseti kassakaṁ.</p>
 <p class="viet">"Cũng giống như chỉ một ít hạt giống được gieo xuống cánh đồng màu mỡ, khi có mưa rào thích hợp đổ xuống, kết quả làm vui lòng người nông phu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap58/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap58/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap58/pli/ms" target="_blank" rel="noopener">tha-ap58:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap58/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap58/pli/ms" target="_blank" rel="noopener">tha-ap58:3</a></span>
 </div></div>
 
 Ví dụ quen thuộc về [phước điền](/tra-cuu/phuoc-dien/): hạt giống ít mà ruộng tốt, mưa thuận, thì quả nhiều. Đây là lời đức Phật Padumuttara tán dương phần vật thực.
@@ -111,7 +111,7 @@ Ví dụ quen thuộc về [phước điền](/tra-cuu/phuoc-dien/): hạt giố
 <div class="kinh"><div class="kinh-head">Thấy xuyên tường, xuyên núi · Tha-ap 59 Pañcadīpaka</div><div class="kinh-body">
 <p class="pali">Tirokuṭṭaṁ tiroselaṁ, / samatiggayha pabbataṁ; / Samantā yojanasataṁ, / dassanaṁ anubhomahaṁ.</p>
 <p class="viet">"Tôi thể nghiệm được sự nhìn thấy ở xung quanh một trăm do-tuần, sau khi đã vượt xuyên qua bức tường, xuyên qua tảng đá, và ngọn núi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap59/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap59/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap59/pli/ms" target="_blank" rel="noopener">tha-ap59:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap59/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap59/pli/ms" target="_blank" rel="noopener">tha-ap59:4</a></span>
 </div></div>
 
 Người thắp đèn quanh cội Bồ Đề nhận quả báu về sự thấy: có người cầm đuốc đi theo trên không trung, và mắt nhìn xuyên qua mọi vật cản.
@@ -121,7 +121,7 @@ Người thắp đèn quanh cội Bồ Đề nhận quả báu về sự thấy:
 <div class="kinh"><div class="kinh-head">Nhặt lá rụng ở cội Bồ Đề · Tha-ap 60 Dhajadāyaka</div><div class="kinh-body">
 <p class="pali">Patitapattāni gaṇhitvā, / bahiddhā chaḍḍayiṁ ahaṁ; / Antosuddhaṁ bahisuddhaṁ, / adhimuttamanāsavaṁ.</p>
 <p class="viet">"Tôi đã nhặt các lá cây bị rụng xuống rồi đã đổ bỏ ở bên ngoài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap60/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap60/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap60/pli/ms" target="_blank" rel="noopener">tha-ap60:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap60/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap60/pli/ms" target="_blank" rel="noopener">tha-ap60:2</a></span>
 </div></div>
 
 Bên cạnh việc treo cờ, việc quét lá rụng được đức Phật Padumuttara gọi là "sự phục vụ" và tán dương ngang với lễ vật. Người kể đảnh lễ cội Bồ Đề "tợ như (đảnh lễ) bậc Toàn Giác".
@@ -131,7 +131,7 @@ Bên cạnh việc treo cờ, việc quét lá rụng được đức Phật Pad
 <div class="kinh"><div class="kinh-head">Mỗi cánh hoa một đời Chuyển Luân Vương · Tha-ap 61 Paduma</div><div class="kinh-body">
 <p class="pali">Tattha pattaṁ gaṇetvāna, / cakkavattī bhavissati; / Ākāsato pupphavuṭṭhi, / abhivassissatī tadā.</p>
 <p class="viet">"Sau khi tính đếm số lượng cánh hoa ở tại nơi ấy, (người ấy) sẽ trở thành đấng Chuyển Luân Vương (bấy nhiêu lần), khi ấy sẽ có trận mưa bông hoa đổ xuống từ không trung."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap61/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap61/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap61/pli/ms" target="_blank" rel="noopener">tha-ap61:7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap61/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap61/pli/ms" target="_blank" rel="noopener">tha-ap61:7</a></span>
 </div></div>
 
 Đóa sen hồng ném lên không trung được đức Phật Padumuttara đưa tay bắt lấy. Lối tính quả báu bằng số cánh hoa là kiểu cường điệu đặc trưng của Apadāna.
@@ -141,7 +141,7 @@ Bên cạnh việc treo cờ, việc quét lá rụng được đức Phật Pad
 <div class="kinh"><div class="kinh-head">Cây Asana, cội Bồ Đề của đức Phật Tissa · Tha-ap 62 Asanabodhiya</div><div class="kinh-body">
 <p class="pali">Asano nāmadheyyena, / dharaṇīruhapādapo; / Pañcavasse paricariṁ, / asanaṁ bodhimuttamaṁ.</p>
 <p class="viet">"(Cội Bồ Đề) là giống cây mọc ở trên mặt đất có tên là Asana. Tôi đã chăm sóc cội Bồ Đề tối thượng Asana năm năm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap62/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap62/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap62/pli/ms" target="_blank" rel="noopener">tha-ap62:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap62/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap62/pli/ms" target="_blank" rel="noopener">tha-ap62:3</a></span>
 </div></div>
 
 Mỗi vị Phật có một loài cây Bồ Đề riêng; của đức Phật Tissa là cây Asana. Người kể gặp đức Phật lúc bảy tuổi, trồng cây và chăm sóc năm năm đến khi cây trổ hoa.
@@ -165,5 +165,5 @@ Phẩm Bījanī cho thấy lòng tôn kính trong Apadāna hướng cả về đ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap53](https://suttacentral.net/tha-ap53/vi/indacanda), [tha-ap54](https://suttacentral.net/tha-ap54/vi/indacanda), [tha-ap55](https://suttacentral.net/tha-ap55/vi/indacanda), [tha-ap56](https://suttacentral.net/tha-ap56/vi/indacanda), [tha-ap57](https://suttacentral.net/tha-ap57/vi/indacanda), [tha-ap58](https://suttacentral.net/tha-ap58/vi/indacanda), [tha-ap59](https://suttacentral.net/tha-ap59/vi/indacanda), [tha-ap60](https://suttacentral.net/tha-ap60/vi/indacanda), [tha-ap61](https://suttacentral.net/tha-ap61/vi/indacanda), [tha-ap62](https://suttacentral.net/tha-ap62/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap53](https://suttacentral.net/tha-ap53/vi/indacanda), [tha-ap54](https://suttacentral.net/tha-ap54/vi/indacanda), [tha-ap55](https://suttacentral.net/tha-ap55/vi/indacanda), [tha-ap56](https://suttacentral.net/tha-ap56/vi/indacanda), [tha-ap57](https://suttacentral.net/tha-ap57/vi/indacanda), [tha-ap58](https://suttacentral.net/tha-ap58/vi/indacanda), [tha-ap59](https://suttacentral.net/tha-ap59/vi/indacanda), [tha-ap60](https://suttacentral.net/tha-ap60/vi/indacanda), [tha-ap61](https://suttacentral.net/tha-ap61/vi/indacanda), [tha-ap62](https://suttacentral.net/tha-ap62/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap53](https://suttacentral.net/tha-ap53/pli/ms), [tha-ap54](https://suttacentral.net/tha-ap54/pli/ms), [tha-ap55](https://suttacentral.net/tha-ap55/pli/ms), [tha-ap56](https://suttacentral.net/tha-ap56/pli/ms), [tha-ap57](https://suttacentral.net/tha-ap57/pli/ms), [tha-ap58](https://suttacentral.net/tha-ap58/pli/ms), [tha-ap59](https://suttacentral.net/tha-ap59/pli/ms), [tha-ap60](https://suttacentral.net/tha-ap60/pli/ms), [tha-ap61](https://suttacentral.net/tha-ap61/pli/ms), [tha-ap62](https://suttacentral.net/tha-ap62/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

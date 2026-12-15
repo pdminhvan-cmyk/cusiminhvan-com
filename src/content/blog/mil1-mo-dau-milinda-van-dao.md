@@ -49,7 +49,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Kính lễ và kệ mở đầu · Mil 1 Ārambhakathā</div><div class="kinh-body">
 <p class="pali">Namo tassa Bhagavato Arahato Sammāsambuddhassa. Milindo nāma so rājā, sāgalāyaṁ puruttame; Upagañchi nāgasenaṁ, gaṅgā ca yathā sāgaraṁ.</p>
 <p class="viet">“Kính lễ đức Thế Tôn, bậc A-la-hán, đấng Chánh Biến Tri! … Vị vua ấy tên là Milinda ở kinh thành Sāgalā đã đi đến gặp Nāgasena, ví như dòng sông Gaṅgā đi đến với biển cả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh sông về biển cho thấy cuộc gặp là sự quy về: nhà vua thông minh, lắm câu hỏi, cuối cùng tìm được người giải đáp. Xem [Đức Phật](/tra-cuu/duc-phat/).
@@ -59,7 +59,7 @@ Hình ảnh sông về biển cho thấy cuộc gặp là sự quy về: nhà vu
 <div class="kinh"><div class="kinh-head">Những câu hỏi khôn khéo · Mil 1 Ārambhakathā</div><div class="kinh-body">
 <p class="pali">Āsajja rājā citrakathiṁ, ukkādhāraṁ tamonudaṁ; Apucchi nipuṇe pañhe, ṭhānāṭṭhānagate puthū.</p>
 <p class="viet">“Sau khi đi đến gần vị có sự thuyết giảng tài hoa, vị đang cầm ngọn đuốc xua tan bóng tối, đức vua đã hỏi những câu hỏi khôn khéo, đa dạng, đưa đến sự xác quyết hay phủ nhận.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena được ví như người cầm đuốc: câu trả lời của ngài soi sáng chỗ tối của nghi ngờ.
@@ -69,7 +69,7 @@ Nāgasena được ví như người cầm đuốc: câu trả lời của ngài
 <div class="kinh"><div class="kinh-head">Câu hỏi đi vào trái tim · Mil 1 Ārambhakathā</div><div class="kinh-body">
 <p class="pali">Pucchā visajjanā ceva, gambhīratthūpanissitā; Hadayaṅgamā kaṇṇasukhā, abbhutā lomahaṁsanā.</p>
 <p class="viet">“Các câu hỏi và luôn cả các câu trả lời được gắn liền với ý nghĩa thâm sâu. Chúng đi vào trái tim, làm thoải mái lỗ tai, là phi thường, khiến nổi da gà.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bộ sách tự giới thiệu mình không chỉ là lý luận khô khan mà là những đối đáp làm người nghe xúc động.
@@ -79,7 +79,7 @@ Bộ sách tự giới thiệu mình không chỉ là lý luận khô khan mà l
 <div class="kinh"><div class="kinh-head">Dựa trên Vi Diệu Pháp, Luật và Kinh · Mil 1 Ārambhakathā</div><div class="kinh-body">
 <p class="pali">Abhidhammavinayogāḷhā, suttajālasamattitā; Nāgasenakathā citrā, opammehi nayehi ca.</p>
 <p class="viet">“Được thâm nhập vào Vi Diệu Pháp và Luật, được tồn tại ở mạng lưới của Kinh, các lời giảng giải của ngài Nāgasena là đa dạng với các ví dụ và các cách suy luận.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba tạng là nền của mọi câu trả lời; ví dụ và suy luận là phương tiện. Xem [Tam Tạng](/tra-cuu/tam-tang/).
@@ -89,7 +89,7 @@ Ba tạng là nền của mọi câu trả lời; ví dụ và suy luận là ph
 <div class="kinh"><div class="kinh-head">Lời mời lắng nghe · Mil 1 Ārambhakathā</div><div class="kinh-body">
 <p class="pali">Tattha ñāṇaṁ paṇidhāya, hāsayitvāna mānasaṁ; Suṇātha nipuṇe pañhe, kaṅkhāṭṭhānavidālaneti.</p>
 <p class="viet">“Xin quý vị hãy gom trí tuệ vào đây, hãy làm tâm ý được vui vẻ, và hãy lắng nghe những câu hỏi khôn khéo khơi dậy những chỗ có sự nghi ngờ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người đọc được mời đến với tâm vui và trí tập trung, đúng tinh thần của một cuộc học hỏi.
@@ -99,7 +99,7 @@ Người đọc được mời đến với tâm vui và trí tập trung, đún
 <div class="kinh"><div class="kinh-head">Thành Sāgala · Mil 1 Ārambhakathā</div><div class="kinh-body">
 <p class="pali">Taṁ yathānusūyate— atthi yonakānaṁ nānāpuṭabhedanaṁ sāgalaṁ nāma nagaraṁ nadīpabbatasobhitaṁ ramaṇīyabhūmippadesabhāgaṁ ārāmuyyānopavanataḷākapokkharaṇisampannaṁ nadīpabbatavanarāmaṇeyyakaṁ sutavantanimmitaṁ nihatapaccatthikaṁ paccāmittānupapīḷitaṁ vividhavicitradaḷhamaṭṭālakoṭṭhakaṁ varapavaragopuratoraṇaṁ gambhīraparikhāpaṇḍarapākāraparikkhittantepuraṁ.</p>
 <p class="viet">“Việc ấy được nghe như thế này: Có thành phố tên Sāgalā, trung tâm thương mãi của những người xứ Yonaka, được lộng lẫy với sông và núi”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đoạn tả thành rất dài, liệt kê phố xá, cửa hàng, châu báu, lúa gạo. Yonaka là cách người Ấn gọi người Hy Lạp. Xem [Sāgala](/tra-cuu/sagala/).
@@ -109,7 +109,7 @@ Người đọc được mời đến với tâm vui và trí tập trung, đún
 <div class="kinh"><div class="kinh-head">Sáu phần của bộ sách · Mil 1 Ārambhakathā</div><div class="kinh-body">
 <p class="pali">Ettha ṭhatvā tesaṁ pubbakammaṁ kathetabbaṁ, kathentena ca chadhā vibhajitvā kathetabbaṁ. Seyyathidaṁ— pubbayogo milindapañhaṁ lakkhaṇapañhaṁ meṇḍakapañhaṁ anumānapañhaṁ opammakathāpañhanti. Tattha milindapañho lakkhaṇapañho, vimaticchedanapañhoti duvidho. Meṇḍakapañhopi mahāvaggo, yogikathāpañhoti duvidho.</p>
 <p class="viet">“Nên dừng ở đây và nói đến nghiệp quá khứ của hai người họ. Và trong khi thuyết giảng, nên phân chia và thuyết giảng thành sáu phần, tức là: Sự Liên Hệ Trong Quá Khứ, Câu Hỏi của Đức Vua Milinda, Câu Hỏi về Hành Tướng, Câu Hỏi Đối Chọi, Câu Hỏi (giảng bằng sự) Suy Luận, Câu Hỏi Giảng về Các Ví Dụ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dàn ý này là khung của cả bộ; mục lục trên site đi theo các nhóm lớn của SuttaCentral.

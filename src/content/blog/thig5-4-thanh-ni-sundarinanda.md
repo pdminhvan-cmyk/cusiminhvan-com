@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Sundarīnandā therī"</span> ([thig5.4/pl
 <p class="viet">Rồi tôi đã nhàm chán xác thân, và tôi đã không còn luyến ái ở nội phần. Không bị xao lãng, không còn bị ràng buộc, tôi có được trạng thái an tịnh, chứng được Niết Bàn.”</p>
 <p class="viet">Trưởng lão ni Sundarīnandā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sundarīnandā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.4/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.4/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

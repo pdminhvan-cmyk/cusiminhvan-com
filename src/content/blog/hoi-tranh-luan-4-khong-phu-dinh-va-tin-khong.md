@@ -13,7 +13,7 @@ faq:
   - { q: "Long Thọ nói tôi không phủ định gì nghĩa là sao?", a: "Đối phương cho rằng ông đang phủ định tự thể của các pháp. Ông đáp ông không có vật gì để phủ định, nên cũng không phủ định; nói ông phủ định là gán cho ông. Lời nói về tánh không chỉ giúp người ta biết rằng tự thể không có." }
   - { q: "Ví dụ ánh nắng tưởng là nước được dùng thế nào?", a: "Đối phương dùng ví dụ này để nói phải có cái thấy sai thật thì mới có việc gỡ bỏ. Long Thọ đáp rằng nếu cái thấy ấy có tự thể thì nó không cần nhân duyên; vì nó cần nhân duyên nên nó cũng là không, và ví dụ ấy lại hợp với chủ trương của ông." }
   - { q: "Câu tin không là tin tất cả có nghĩa gì?", a: "Theo phần giải thích bản Hán: tin không thì tin pháp do nhân duyên hòa hợp mà sinh; tin điều đó thì tin bốn đế, tin các quả chứng và Tam bảo. Bản Phạn dùng chữ có hiệu lực thay cho chữ tin." }
-source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng và bản dịch của site"
 draft: false
 index: false
 ---
@@ -30,7 +30,7 @@ Bài 4/4 về *Hồi tránh luận* (T1631). Sau phần về lượng ở [bài 
 <p class="han">我無有少物，是故我不遮，如是汝無理，抂橫而難我。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã vô hữu thiểu vật, thị cố ngã bất già, như thị nhữ vô lý, 抂 (chưa rõ âm Hán Việt) hoành nhi nan ngã.</p>
 <p class="viet">Tôi không phủ nhận gì, / Có gì để phủ nhận? / Ông nói oan cho tôi, / Trình bày tôi sai lầm, / Nói rằng tôi phủ nhận / Bất cứ một pháp nào.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a10-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 63 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a10-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 63 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là lời đáp cho vấn nạn chỉ có thể bác cái đang có, như nói trong nhà không có bình. Trong bản cư sĩ Đỗ Đình Đồng, tụng 64 nói thêm: lời tuyên bố ở đây khiến người ta biết đến tự tánh không hiện hữu, không phải phủ nhận nó. Câu này đi đôi với câu tôi không có tông ở [bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/).
@@ -41,7 +41,7 @@ Bài 4/4 về *Hồi tránh luận* (T1631). Sau phần về lượng ở [bài 
 <p class="han">汝說鹿愛喻，以明於大義，汝聽我能說，如譬喻相應。若彼有自體，不須因緣生，若須因緣者，如是得言空。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ thuyết lộc ái dụ, dĩ minh ư đại nghĩa, nhữ thính ngã năng thuyết, như thí dụ tương ưng. Nhược bỉ hữu tự thể, bất tu nhân duyên sinh, nhược tu nhân duyên giả, như thị đắc ngôn không.</p>
 <p class="viet">Ông cũng đã đưa ra / Như một vấn nạn lớn / Với thí dụ bóng nước: / Hãy lắng nghe phán định / Và xem thí dụ ấy / Thích hợp như thế nào? Nếu nhận thức bóng nước / Là do tự tánh nó, / Thì nó không hiện hữu / Tuỳ thuộc [vào vật khác]. / Nếu chính nhận thức ấy / Mà hiện hữu tùy thuộc / Thì chỉ là tánh không.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a14-a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 65-66 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a14-a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 65-66 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Hán gọi ví dụ này là <span class="han">鹿愛喻</span> (lộc ái dụ), tức ví dụ con nai khát thấy ánh nắng tưởng là nước. Ở bài 1, đối phương dùng nó để nói phải có một cái thấy sai có thật thì mới có việc gỡ bỏ. Long Thọ lật lại; theo phần giải thích trong bản Đỗ Đình Đồng (bình 66), cái thấy sai ấy sinh do ánh nắng, do cái thấy lệch và sự chú ý bị đánh lạc, nên chính nó do duyên sinh và không có tự thể. Ví dụ của đối phương lại là ví dụ cho tánh không.
@@ -52,7 +52,7 @@ Bản Hán gọi ví dụ này là <span class="han">鹿愛喻</span> (lộc ái
 <p class="han">若人信於空，彼人信一切；若人不信空，彼不信一切。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược nhân tín ư không, bỉ nhân tín nhất thiết; nhược nhân bất tín không, bỉ bất tín nhất thiết.</p>
 <p class="viet">Mọi sự đều thù thắng / Cho người nào tánh không / Thù thắng nơi người ấy. / Tất cả không thù thắng / Cho người nào tánh không / Không thắng nơi người ấy.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a24-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 70 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a24-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 70 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn trên GRETIL: *"prabhavati ca śūnyateyaṃ yasya prabhavanti tasya sarvārthāḥ / prabhavati na tasya kinna prabhavati śūnyatā yasyeti"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Chữ *prabhavati* (có hiệu lực, đứng được), Đỗ Đình Đồng dịch là thù thắng; bản Hán dịch là <span class="han">信</span> (tín), tin. Phần giải thích trong bản Hán:
@@ -72,7 +72,7 @@ Chuỗi này đi từ tánh không đến duyên sinh, rồi [bốn đế](/blog
 <p class="han">空自體因緣，三一中道說，我歸命禮彼，無上大智慧！</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Không tự thể nhân duyên, tam nhất trung đạo thuyết, ngã quy mạng lễ bỉ, vô thượng đại trí tuệ!</p>
 <p class="viet">Nơi đây, con đảnh lễ / Đức Phật, đấng vô song, / Người dạy thuyết Tánh không, / Duyên khởi cùng Trung đạo, / Cả ba bình đẳng nhau.</p>
-<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a26-a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, kệ cuối phần bình 70 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T32n1631, p.15a26-a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, kệ cuối phần bình 70 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Hán nói không, tự thể, nhân duyên rồi gọi là <span class="han">三一中道</span> (tam nhất trung đạo), tức ba điều là một, là trung đạo. Bản Đỗ Đình Đồng nói tánh không, duyên khởi và trung đạo có cùng một nghĩa. Ý ấy gần với kệ 24.18 của [Trung luận](/blog/trung-luan-pham-24-quan-tu-de/).
@@ -111,5 +111,5 @@ Bản Hán nói không, tự thể, nhân duyên rồi gọi là <span class="ha
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">bản gốc</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

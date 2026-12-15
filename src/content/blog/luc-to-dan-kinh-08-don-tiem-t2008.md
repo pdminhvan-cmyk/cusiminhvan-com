@@ -9,7 +9,7 @@ tags: ["lục tổ đàn kinh", "kinh pháp bảo đàn", "đốn tiệm", "chí
 work: "Lục Tổ Đại Sư Pháp Bảo Đàn Kinh (T2008), phẩm Đốn Tiệm"
 heroImage: "/images/posts/luc-to-dan-kinh-08-don-tiem-hero-v1.webp"
 heroAlt: "Lục Tổ Đàn Kinh phẩm Đốn Tiệm - hai lối mòn lên núi gặp nhau ở một đỉnh"
-source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch, trên rongmotamhon.net"
+source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch"
 draft: false
 index: false
 ---
@@ -35,7 +35,7 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 <p class="viet">Khi chết nằm không ngồi,</p>
 <p class="viet">Vốn là đầu xương thúi,</p>
 <p class="viet">Vì sao lập công khóa.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358b24–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358b24–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Giới định tuệ nơi đất tâm
@@ -56,7 +56,7 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 <p class="viet">Đất tâm không loạn tự tánh định.</p>
 <p class="viet">Chẳng tăng chẳng giảm tự kim cang,</p>
 <p class="viet">Thân đến thân đi vốn tam-muội.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358c12–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358c12–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: kệ trình của Chí Thành - T2008</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 <p class="viet">Huyễn làm sao cứu kính,</p>
 <p class="viet">Xoay lại tìm chân như,</p>
 <p class="viet">Pháp trở thành bất tịnh.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358c16–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358c16–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Chí Triệt: thường và vô thường
@@ -102,13 +102,13 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 <p class="viet">Mà Phật tánh hiện tiền,</p>
 <p class="viet">Không phải Thầy trao cho,</p>
 <p class="viet">Tôi cũng không sở đắc.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359b07–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359b07–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: đặt tên Chí Triệt - T2008</div><div class="kinh-body">
 <p class="han">師曰：「汝今徹也，宜名志徹。」徹禮謝而退。</p>
 <p class="viet">Tổ bảo: “Nay ông mới triệt vậy, nên đặt tên ông là Chí Triệt.” Chí Triệt lễ tạ mà lui.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Dẹp tâm hơn thua
@@ -117,7 +117,7 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 <p class="han">師見諸宗難問咸起惡心，多集座下愍而謂曰：「學道之人，一切善念惡念應當盡除。無名可名，名於自性，無二之性，是名實性。於實性上建立一切教門，言下便須自見。」諸人聞說，總皆作禮，請事為師。</p>
 <p class="viet">Tổ thấy các tông nạn vấn nhau, đều khởi tâm ác, phần nhiều nhóm ở dưới tòa của Tổ, Ngài thương xót mới bảo rằng: “Người học đạo, tất cả niệm thiện, niệm ác nên phải dẹp sạch, không tên có thể gọi, ấy gọi là tự tánh, tánh không hai ấy gọi là thật tánh, trên thật tánh dựng lập tất cả giáo môn, ngay lời nói liền phải tự thấy.”</p>
 <p class="viet">Các người nghe nói, thảy đều làm lễ, xin thờ Ngài làm Thầy.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359c07–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359c07–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa
@@ -139,6 +139,6 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 
 ## Nguồn tham khảo
 
-- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/T2008</a>.
-- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>.
+- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>.
 - **Phiên âm Hán Việt** trong các khối trích: do máy sinh, chỉ để tham khảo.

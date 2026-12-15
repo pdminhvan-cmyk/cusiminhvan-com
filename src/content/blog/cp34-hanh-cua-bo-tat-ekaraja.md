@@ -56,7 +56,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">(Vị ấy) đã chiếm đoạt quần thần, vương quốc thịnh vượng, và hậu cung của ta. Ta đã nhìn thấy chính đứa con trai yêu dấu đang bị bắt đi. Không có ai bằng (ta) về từ ái, điều này là sự toàn hảo về từ ái của ta.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Ekarāja là phần thứ mười bốn.</p>
 <p class="viet">Dứt sự toàn hảo về từ ái.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp34/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp34/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp34/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp34/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp34/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp34/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

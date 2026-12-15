@@ -14,7 +14,7 @@ faq:
   - { q: "Định không tầm là gì?", a: "Pāli avitakka samādhi: định trong đó không còn tầm, tức sự hướng tâm và suy nghĩ đến đối tượng. Theo cách phân loại thiền thường gặp, từ nhị thiền trở lên là không tầm." }
   - { q: "Bốn ách trong bài kệ là gì?", a: "Pāli catuyoga: bốn ách buộc chúng sinh, thường kể là dục, hữu, kiến và vô minh, cùng nhóm với bốn bộc lưu." }
   - { q: "Ud 6.7 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 29." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.7"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Như vầy tôi nghe:</p>
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn của ông Anàthapindika. Lúc bấy giờ, Tôn Giả Subhùti ngồi không xa Thế Tôn bao nhiêu, ngồi kiết-già lưng thẳng, nhập định không tầm. Thế Tôn thấy Tôn giả Subhùti ngồi không xa bao nhiêu, ngồi kiết-già lưng thẳng, nhập định không tầm. Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy nỗi lên lời cảm hứng:</p>
 <p class="viet"><em>7. Với ai, tầm quét sạch,<br/>Nội tâm khéo cắt đứt,<br/>Không còn chút dư tàn<br/>Vượt qua ái nhiễm ấy,<br/>Ðạt được tưởng vô sắc,<br/>Vượt khỏi bốn ách nạn,<br/>Không đi đến thọ sanh.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

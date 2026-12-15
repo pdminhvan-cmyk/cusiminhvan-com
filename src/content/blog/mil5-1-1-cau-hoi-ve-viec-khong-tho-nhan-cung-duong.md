@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi hai đầu · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
 <p class="pali">‘yadi buddho pūjaṁ sādiyati, na parinibbuto buddho saṁyutto lokena antobhaviko lokasmiṁ lokasādhāraṇo, tasmā tassa kato adhikāro avañjho bhavati saphalo. Yadi parinibbuto visaṁyutto lokena nissaṭo sabbabhavehi, tassa pūjā nuppajjati, parinibbuto na kiñci sādiyati, asādiyantassa kato adhikāro vañjho bhavati aphalo’ti ubhato koṭiko eso pañho, neso visayo appattamānasānaṁ, mahantānaṁ yeveso visayo, bhindetaṁ diṭṭhijālaṁ ekaṁse ṭhapaya, taveso pañho anuppatto, anāgatānaṁ jinaputtānaṁ cakkhuṁ dehi paravādaniggahāyā”ti.</p>
 <p class="viet">“Nếu đức Phật ưng thuận sự cúng dường thì đức Phật chưa đạt Niết Bàn, còn bị gắn bó với đời, còn ở trong đời, còn chung chạ với đời. Vì thế hành động hướng thượng được làm đến Ngài là vô ích, không có quả báu. Nếu đã đạt Niết Bàn thì Ngài không còn gắn bó với đời, đã tách rời khỏi tất cả các hữu, sự cúng dường đến Ngài không phát sanh nữa. Người đã đạt Niết Bàn không ưng thuận điều gì. Hành động hướng thượng được làm đến người không ưng thuận là vô ích, không có quả báu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là kiểu câu hỏi đối chọi điển hình: cả hai lựa chọn đều dẫn đến kết luận bất lợi.
@@ -60,7 +60,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Sự ưng thuận đã dứt dưới cội Bồ Đề · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
 <p class="pali">“parinibbuto, mahārāja, bhagavā, na ca bhagavā pūjaṁ sādiyati, bodhimūleyeva tathāgatassa sādiyanā pahīnā, kiṁ pana anupādisesāya nibbānadhātuyā parinibbutassa.</p>
 <p class="viet">“Tâu đại vương, đức Thế Tôn đã đạt Niết Bàn, và đức Thế Tôn không ưng thuận sự cúng dường. Ngay tại cội cây Bồ Đề, sự ưng thuận của đức Như Lai đã được dứt bỏ, vậy thì còn điều gì nữa đối với vị đã Viên Tịch Niết Bàn ở cảnh giới Niết Bàn không còn dư sót?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena nhận cả hai vế: Phật đã Niết Bàn và không nhận cúng dường. Điều cần chứng minh là cúng dường vẫn có quả. Xem [Niết Bàn](/tra-cuu/niet-ban/).
@@ -70,7 +70,7 @@ Nāgasena nhận cả hai vế: Phật đã Niết Bàn và không nhận cúng 
 <div class="kinh"><div class="kinh-head">Khối lửa lớn đã tắt · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
 <p class="pali">“Jalamānopi so, bhante, mahāaggikkhandho tiṇakaṭṭhupādānaṁ na sādiyati, kiṁ pana nibbuto upasanto acetano sādiya”ti? Yathā, mahārāja, mahatimahāaggikkhandho pajjali; evameva bhagavā dasasahassiyā lokadhātuyā buddhasiriyā pajjali.</p>
 <p class="viet">“Thưa ngài, ngay cả trong khi đang cháy, khối lửa lớn ấy cũng không ưng thuận việc bám víu vào cỏ và củi, vậy thì việc gì lại ưng thuận khi đã tắt ngấm, được yên lặng, không còn tâm thức? … Tâu đại vương, giống như khối lửa lớn đã bốc cháy, tương tợ y như thế đức Thế Tôn đã bốc cháy với vẻ rực rỡ của vị Phật trong mười ngàn thế giới.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lửa tắt không ưng thuận gì, nhưng người cần lửa cọ củi mà có lửa. Ở đây củi là xá-lợi và Pháp đức Phật để lại.
@@ -80,7 +80,7 @@ Lửa tắt không ưng thuận gì, nhưng người cần lửa cọ củi mà 
 <div class="kinh"><div class="kinh-head">Pháp và Luật là bậc Đạo Sư · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
 <p class="pali">Diṭṭhañcetaṁ, mahārāja, bhagavatā anāgatamaddhānaṁ. Kathitañca bhaṇitañca ācikkhitañca ‘siyā kho panānanda, tumhākaṁ evamassa atītasatthukaṁ pāvacanaṁ natthi no satthāti, na kho panetaṁ, ānanda, evaṁ daṭṭhabbaṁ, yo vo, ānanda, mayā dhammo ca vinayo ca desito paññatto, so vo mamaccayena satthā’ti.</p>
 <p class="viet">“Này Ānanda, nếu các ngươi khởi ý như vầy: Có lời dạy của đấng Đạo Sư trong quá khứ, còn (hiện nay) chúng ta không có bậc Đạo Sư. Này Ānanda, điều này không nên được nhận thức như thế. Này Ānanda, Pháp và Luật nào đã được thuyết giảng, đã được quy định bởi Ta, Pháp và Luật ấy, sau khi Ta tịch diệt, là bậc Đạo Sư của các ngươi.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời Phật dặn Ānanda trước khi nhập diệt (Đại Kinh Bát-niết-bàn). Ví dụ tiếng trống: âm thanh đã dứt nhưng cái trống vẫn còn để đánh. Xem [Chánh Pháp](/tra-cuu/chanh-phap/).
@@ -90,7 +90,7 @@ Lời Phật dặn Ānanda trước khi nhập diệt (Đại Kinh Bát-niết-b
 <div class="kinh"><div class="kinh-head">Đại địa không ưng thuận · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
 <p class="pali">“Asādiyantīpi, bhante, mahāpathavī tesaṁ bījānaṁ vatthu hoti paccayaṁ deti viruhanāya, tāni bījāni taṁ vatthuṁ nissāya tena paccayena saṁviruhitvā daḷhamūlajaṭāpatiṭṭhitā khandhasārasākhāparivitthiṇṇā pupphaphaladharā hontī”ti.</p>
 <p class="viet">“Thưa ngài, mặc dầu không ưng thuận đại địa cầu vẫn là nền tảng và tạo điều kiện cho sự phát triển của các hột giống ấy. Các hột giống ấy nương vào nền tảng ấy, nhờ vào điều kiện ấy mọc lên, tạo lập chùm rễ vững chãi, có thân cây, lõi cây, và cành cây tỏa rộng xung quanh, có mang hoa và quả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đất không ưng thuận vẫn là nền cho hạt giống mọc. Như Lai đã Niết Bàn vẫn là nền tảng cho thiện pháp của người cúng dường.
@@ -100,7 +100,7 @@ Lời Phật dặn Ānanda trước khi nhập diệt (Đại Kinh Bát-niết-b
 <div class="kinh"><div class="kinh-head">Dạ-xoa Nandaka · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
 <p class="pali">“Akusalassa, bhante, kammassa balavatāyā”ti. “Yadi, mahārāja, akusalassa kammassa balavatāya nandako yakkho pathaviṁ paviṭṭho, asādiyantassāpi kato aparādho avañjho bhavati saphalo.</p>
 <p class="viet">“Thưa ngài, do năng lực của nghiệp bất thiện. … Tâu đại vương, nếu do năng lực của nghiệp bất thiện mà Dạ-xoa Nandaka rơi vào trong trái đất, thì sự xúc phạm đã làm đến người dầu là không ưng thuận cũng là không vô ích, có quả báu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lập luận ngược: hành động ác đối với người không ưng thuận vẫn có quả, thì hành động thiện cũng vậy. Xem [Sāriputta](/tra-cuu/sariputta/), [nghiệp](/tra-cuu/nghiep/).
@@ -110,7 +110,7 @@ Lập luận ngược: hành động ác đối với người không ưng thu�
 <div class="kinh"><div class="kinh-head">Năm người bị đất nuốt · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
 <p class="pali">“Ciñcamāṇavikā, bhante, suppabuddho ca sakko, devadatto ca thero, nandako ca yakkho, nando ca māṇavakoti. Sutametaṁ, bhante, ime pañca janā mahāpathaviṁ paviṭṭhā”ti.</p>
 <p class="viet">“Thưa ngài, là ‘thiếu nữ Ciñcā, Suppabuddha dòng Sakya, trưởng lão Devadatta, Dạ-xoa Nandaka, và thanh niên Nanda.’ Thưa ngài, điều này trẫm đã được nghe, năm người này đã rơi vào trong trái đất.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ciñcā, Suppabuddha, [Devadatta](/tra-cuu/devadatta/), Dạ-xoa Nandaka và thanh niên Nanda đều xúc phạm đức Phật hoặc các vị Thinh Văn.

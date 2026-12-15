@@ -61,7 +61,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Nếu người nào tịnh tín dâng cúng chỗ ngồi đến các vị hành Phạm hạnh, thanh tịnh, đã được chân chánh giải thoát, sẽ được vui sướng như thế giống như tôi vậy.</p>
 <p class="viet">Chính vì điều đó, những người mong mỏi lợi ích, ao ước quả báo lớn lao thì nên dâng cúng chỗ ngồi đến những vị đang mang thân mạng cuối cùng.”</p>
 <p class="viet">Thiên Cung Voi.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv5/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

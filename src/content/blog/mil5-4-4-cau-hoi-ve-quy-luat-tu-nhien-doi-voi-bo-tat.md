@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Đã được xác định từ trước · Mil 5.4.4 Bodhisattadhammatāpañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā dhammatādhammapariyāye ‘pubbeva bodhisattānaṁ mātāpitaro niyatā honti, bodhi niyatā hoti, aggasāvakā niyatā honti, putto niyato hoti, upaṭṭhāko niyato hotī’ti.</p>
 <p class="viet">“Ngay trong thời quá khứ, mẹ cha của các đức Bồ Tát là được xác định, cội cây Bồ Đề là được xác định, các vị Thinh Văn hàng đầu là được xác định, người con trai là được xác định, vị thị giả là được xác định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất: những điều cố định trong đời cuối của mọi vị Bồ Tát.
@@ -60,7 +60,7 @@ Vế thứ nhất: những điều cố định trong đời cuối của mọi 
 <div class="kinh"><div class="kinh-head">Tám điều quán xét · Mil 5.4.4 Bodhisattadhammatāpañha</div><div class="kinh-body">
 <p class="pali">‘tusite kāye ṭhito bodhisatto aṭṭha mahāvilokanāni viloketi, kālaṁ viloketi, dīpaṁ viloketi, desaṁ viloketi, kulaṁ viloketi, janettiṁ viloketi, āyuṁ viloketi, māsaṁ viloketi, nekkhammaṁ viloketī’ti.</p>
 <p class="viet">“Khi ngự ở tập thể Chư Thiên Tusitā, đức Bồ Tát quán xét tám điều quán xét chánh yếu: Quán xét về thởi điểm, quán xét về châu lục, quán xét về xứ sở, quán xét về gia tộc, quán xét về người mẹ, quán xét về tuổi thọ, quán xét về tháng (thời gian trụ thai), quán xét về việc xuất ly.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai: Bồ Tát chủ động xem xét trước khi tái sanh.
@@ -70,7 +70,7 @@ Vế thứ hai: Bồ Tát chủ động xem xét trước khi tái sanh.
 <div class="kinh"><div class="kinh-head">Trí đã chín muồi · Mil 5.4.4 Bodhisattadhammatāpañha</div><div class="kinh-body">
 <p class="pali">Bhante nāgasena, aparipakke ñāṇe bujjhanaṁ natthi, paripakke ñāṇe na sakkā nimesantarampi āgametuṁ, anatikkamanīyaṁ paripakkamānasaṁ.</p>
 <p class="viet">“Thưa ngài Nāgasena, khi trí chưa được chín muồi thì không có sự giác ngộ. Khi trí đã chín muồi thì không thể chờ đợi dầu chỉ trong nháy mắt. Trí đã chín muồi sẽ không bị vượt qua.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua còn thêm một lý lẽ: nếu trí đã chín thì không thể chờ, vậy quán xét thời điểm để làm gì.
@@ -80,7 +80,7 @@ Vua còn thêm một lý lẽ: nếu trí đã chín thì không thể chờ, v�
 <div class="kinh"><div class="kinh-head">Quán xét gia tộc như thế nào · Mil 5.4.4 Bodhisattadhammatāpañha</div><div class="kinh-body">
 <p class="pali">“Niyatā, mahārāja, pubbeva bodhisattassa mātāpitaro, kulañca bodhisatto viloketi. Kinti pana kulaṁ viloketi ‘ye me mātāpitaro, te khattiyā udāhu brāhmaṇā’ti. Evaṁ kulaṁ viloketi.</p>
 <p class="viet">“Tâu đại vương, mẹ cha của các đức Bồ Tát là được xác định ngay trong thời quá khứ, và đức Bồ Tát quán xét về gia tộc. Nhưng quán xét về gia tộc như thế nào? Quán xét về gia tộc như vầy: ‘Những người nào là mẹ cha của ta, có phải những người ấy là Sát-đế-lỵ hay là Bà-la-môn?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Quán xét không thay đổi điều đã định, chỉ là nhìn rõ điều ấy.
@@ -90,7 +90,7 @@ Quán xét không thay đổi điều đã định, chỉ là nhìn rõ điều 
 <div class="kinh"><div class="kinh-head">Tám hạng nên xem xét trước · Mil 5.4.4 Bodhisattadhammatāpañha</div><div class="kinh-body">
 <p class="pali">Aṭṭhannaṁ, mahārāja, pubbeva anāgataṁ oloketabbaṁ hoti. Katamesaṁ aṭṭhannaṁ? Vāṇijassa, mahārāja, pubbeva vikkayabhaṇḍaṁ oloketabbaṁ hoti, hatthināgassa pubbeva soṇḍāya anāgato maggo oloketabbo hoti, sākaṭikassa pubbeva anāgataṁ titthaṁ oloketabbaṁ hoti, niyāmakassa pubbeva anāgataṁ tīraṁ oloketvā nāvā pesetabbā hoti, bhisakkassa pubbeva āyuṁ oloketvā āturo upasaṅkamitabbo hoti, uttarasetussa pubbeva thirāthirabhāvaṁ jānitvā abhiruhitabbaṁ hoti, bhikkhussa pubbeva anāgataṁ kālaṁ paccavekkhitvā bhojanaṁ bhuñjitabbaṁ hoti, bodhisattānaṁ pubbeva kulaṁ oloketabbaṁ hoti ‘khattiyakulaṁ vā brāhmaṇakulaṁ vā’ti. Imesaṁ kho, mahārāja, aṭṭhannaṁ pubbeva anāgataṁ oloketabbaṁ hotī”ti.</p>
 <p class="viet">“Tâu đại vương, sự việc chưa xảy đến nên được xem xét trước đối với tám hạng. Đối với tám hạng nào? Tâu đại vương, đối với thương buôn, hàng hóa mua bán nên được xem xét trước. Đối với con voi chúa, con đường chưa đi đến nên được xem xét trước bằng vòi. Đối với người đánh xe bò, bến nước cạn chưa đi đến nên được xem xét trước. Đối với người thuyền trưởng, bến tàu chưa đi đến nên được xem xét trước rồi mới nên cho thuyền tiến vào.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Danh sách tiếp tục với thầy thuốc, người qua cầu, vị tỳ khưu xem giờ thọ thực, và Bồ Tát. Xem [giai cấp](/tra-cuu/giai-cap/).

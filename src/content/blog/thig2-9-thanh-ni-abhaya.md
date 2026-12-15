@@ -72,7 +72,7 @@ Pāḷi kết bằng <span class="pali">"Abhayā therī"</span> ([thig2.9/pli/ms
 <p class="viet">Do nhiều hiện tượng khổ đau, tôi đã thích thú trong sự không xao lãng. Sự cạn kiệt của tham ái đã được tôi thành tựu, lời dạy của đức Phật đã được tôi thực hành.”</p>
 <p class="viet">Trưởng lão ni Abhayā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Abhayā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.9/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.9/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

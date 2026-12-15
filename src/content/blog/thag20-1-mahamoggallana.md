@@ -137,7 +137,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Mahāmoggallāna.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Ở nhóm Sáu Mươi, vị Moggallāna có đại thần lực là vị trưởng lão độc nhất, các câu kệ ấy là sáu mươi tám.”</p>
 <p class="viet">Nhóm Sáu Mươi được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag20.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag20.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag20.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag20.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag20.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag20.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến bốn: là những vị ở rừng, khất thực, ở gốc cây, chúng ta hãy phá tan đạo binh của Thần Chết như con voi phá căn chòi lau sậy. Câu năm đến tám là lời Tôn giả nói với một người nữ: cái chòi nhỏ khung xương, khâu bằng thịt và gân, chín dòng chảy luôn tuôn trào; vị tỳ khưu tránh xa như tránh cục phân. Câu chín là lời đáp: thưa ngài Sa-môn, điều ấy là như vậy. Câu mười, mười một: kẻ muốn tô màu bầu trời chỉ chuốc phiền muộn; tâm này như bầu trời, chớ công kích như bướm đêm lao vào lửa. Câu mười hai đến mười tám là các câu bóng dáng vẽ màu và bẫy nai, giống bài của Tôn giả Ānanda và Raṭṭhapāla.

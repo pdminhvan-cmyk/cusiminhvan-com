@@ -59,7 +59,7 @@ Câu hỏi thứ tư của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](/
 <p class="viet">1062. Và thưa bậc hiền trí, những người nào được ngài giáo huấn không ngừng nghỉ, những người ấy chắc chắn có thể dứt bỏ khổ đau. Vì thế, thưa bậc long tượng, sau khi gặp ngài, con xin kính lễ ngài. Mong sao đức Thế Tôn sẽ giáo huấn con không ngừng nghỉ.”</p>
 <p class="viet">1063. (Đức Thế Tôn nói: “Này Mettagū,) vị Bà-la-môn nào mà ngươi có thể biết rõ là người hiểu biết sâu sắc, không sở hữu gì, không dính mắc ở dục và hữu, vị ấy đương nhiên đã băng qua dòng lũ này, và đã được vượt đến bờ kia, không còn cọc nhọn (ô nhiễm), không còn hoài nghi.”</p>
 <p class="viet">1064. Và sau khi đã hiểu, vị ấy trở thành người hiểu biết sâu sắc ở nơi đây. Sau khi tháo gỡ sự quyến luyến này ở hữu và phi hữu, vị ấy có tham ái đã được xa lìa, không còn phiền muộn, không có mong cầu, Ta nói rằng: ‘Vị ấy đã vượt qua sanh và già.’”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#04" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.5/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#04" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

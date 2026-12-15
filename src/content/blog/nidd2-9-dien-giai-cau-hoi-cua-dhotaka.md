@@ -13,7 +13,7 @@ faq:
   - { q: "Dhotaka xin đức Phật điều gì?", a: "Xin được nghe lời Ngài để học tập sự diệt tắt cho bản thân, rồi xin Ngài giải thoát mình khỏi các nỗi nghi hoặc." }
   - { q: "Vì sao đức Phật nói Ngài không thể giải thoát cho Dhotaka?", a: "Vì không ai có thể giải thoát thay cho người còn nghi hoặc; chỉ khi tự biết rõ Giáo Pháp tối thượng thì người ấy mới vượt qua dòng lũ." }
   - { q: "Đức Phật dạy Dhotaka về sự an tịnh thế nào?", a: "Ngài giải thích sự an tịnh thuộc về pháp đã được thấy, không phải do nghe nói lại; hiểu pháp ấy và sống có niệm thì vượt qua vướng mắc." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd9"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hãy thực hiện sự nhiệt tâm · Nidd 2.9 Dhotakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Tenahātappaṁ karohi, (dhotakāti bhagavā) Idheva nipako sato; Ito sutvāna nigghosaṁ, Sikkhe nibbānamattano”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Dhotaka,) chính vì điều ấy ngươi hãy thực hiện sự nhiệt tâm, ngay tại nơi này, hãy là người có sự chín chắn, có niệm. Sau khi lắng nghe lời tuyên bố từ nơi đây, nên học tập về sự diệt tắt cho bản thân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời đầu tiên không phải là một giáo lý mà là một thái độ: nhiệt tâm, chín chắn, có [niệm](/tra-cuu/chanh-niem/), rồi tự học sự diệt tắt.
@@ -57,7 +57,7 @@ Lời đầu tiên không phải là một giáo lý mà là một thái độ: 
 <div class="kinh"><div class="kinh-head">Ta không thể giải thoát cho người nghi hoặc · Nidd 2.9 Dhotakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Nāhaṁ sahissāmi pamocanāya, Kathaṅkathiṁ dhotaka kañci loke; Dhammañca seṭṭhaṁ abhijānamāno, Evaṁ tuvaṁ oghamimaṁ taresī”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Dhotaka,) Ta sẽ không có khả năng về việc giúp cho giải thoát bất cứ người nào ở thế gian có nỗi nghi hoặc, này Dhotaka. Nhưng trong khi biết rõ Giáo Pháp tối thượng, như vậy ngươi có thể vượt qua dòng lũ này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải rằng không ai có thể làm cho người khác thanh tịnh; người tự biết Giáo Pháp tối thượng thì tự vượt dòng lũ.
@@ -67,7 +67,7 @@ Diễn Giải giải rằng không ai có thể làm cho người khác thanh t�
 <div class="kinh"><div class="kinh-head">Pháp đã được thấy, không do nghe nói lại · Nidd 2.9 Dhotakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Kittayissāmi te santiṁ, (dhotakāti bhagavā) Diṭṭhe dhamme anītihaṁ; Yaṁ viditvā sato caraṁ, Tare loke visattikan”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Dhotaka,) Ta sẽ giải thích cho ngươi về sự an tịnh, về pháp đã được thấy, không phải do nghe nói lại; sau khi hiểu pháp ấy, vị có niệm, trong khi sống, có thể vượt qua sự vướng mắc ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự an tịnh ở đây là [Niết bàn](/tra-cuu/niet-ban/), được thấy ngay trong hiện tại chứ không dựa vào truyền thống.
@@ -77,7 +77,7 @@ Sự an tịnh ở đây là [Niết bàn](/tra-cuu/niet-ban/), được thấy 
 <div class="kinh"><div class="kinh-head">Chớ tạo tham ái ở hữu và phi hữu · Nidd 2.9 Dhotakamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Yaṁ kiñci sampajānāsi, (dhotakāti bhagavā) Uddhaṁ adho tiriyañcāpi majjhe; Etaṁ viditvā saṅgoti loke, Bhavābhavāya mākāsi taṇhan”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Dhotaka,) bất cứ điều gì mà ngươi tự mình nhận biết, ở bên trên, bên dưới, luôn cả bề ngang và khoảng giữa, sau khi hiểu điều này là ‘sự quyến luyến’ ở thế gian, ngươi chớ tạo ra tham ái ở hữu và phi hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-05-06.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết gần giống lời dạy Mettagū: thấy mọi hướng kinh nghiệm là sự quyến luyến thì không tạo [ái](/tra-cuu/ai-tanha/) đối với [hữu](/tra-cuu/huu-bhava/).

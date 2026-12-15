@@ -311,4 +311,4 @@ Phần Chú giải (Papañcasūdanī, bản Thái–Việt) được dùng ở m
 - Bản Anh — Bhikkhu Sujato, <span class="deva" lang="pi-Deva">अत् कीटागिरि</span> *At Kīṭāgiri*: [SuttaCentral](https://suttacentral.net/mn70/en/sujato)
 - Danh mục kinh tương đương: [MN 70 — parallels](https://suttacentral.net/mn70) (tra ngày 25/10/2026; Hán tạng tương đương MA195)
 - Bài song tạng (Hán) đã đăng: [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/)
-- Chú Giải Trung Bộ Kinh, bản Việt: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 70](https://sudhamma.net/chu-giai-thai-viet/kinh-so-70-giai-thich-kinh-ki%e1%b9%adagiri.html)
+- Chú Giải Trung Bộ Kinh, bản Việt: [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [ — Kinh số 70](https://sudhamma.net/chu-giai-thai-viet/kinh-so-70-giai-thich-kinh-ki%e1%b9%adagiri.html)

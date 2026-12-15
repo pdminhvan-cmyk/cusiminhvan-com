@@ -35,12 +35,12 @@ Tàn sát xong, đoàn quân kéo về, đến đêm thì dừng nghỉ, cắm t
     <p class="han">身病則萎，若華零落；<br/>死命來至，如水湍驟。</p>
     <p class="viet">Người nhặt các loại hoa,<br/>Ý đắm say, tham nhiễm,<br/>Bị thần chết mang đi,<br/>Như lụt trôi làng ngủ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Viṭaṭūbhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Viṭaṭūbhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563a29).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thân bệnh tắc uy, nhược hoa linh lạc; tử mệnh lai chí, như thuỷ thoan sậu.</em><br/>
 <strong>Nghĩa từ:</strong> 身 <em>thân</em> = thân thể · 病 <em>bệnh</em> = bệnh tật · 則 <em>tắc</em> = thì, liền · 萎 <em>uy</em> = héo úa, tàn · 若 <em>nhược</em> = như, giống như · 華 <em>hoa</em> = hoa (= 花) · 零落 <em>linh lạc</em> = rơi rụng, tàn tạ · 死命 <em>tử mệnh</em> = cái chết, mệnh chết · 來至 <em>lai chí</em> = kéo đến, ập tới · 水 <em>thuỷ</em> = nước · 湍 <em>thoan</em> = dòng nước xoáy xiết · 驟 <em>sậu</em> = gấp gáp, dồn dập.</p>
@@ -73,8 +73,8 @@ Tích vua Tỳ-lưu-ly là phép thử lạnh người cho câu kệ. Một đ�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa.
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp47/en/sujato](https://suttacentral.net/dhp47/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện vua Tỳ-lưu-ly (Viḍūḍabha); bản Việt tại daotrangtuphat.com và kinhphapcu.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện vua Tỳ-lưu-ly (Viḍūḍabha); bản Việt.
 </content>
 </invoke>

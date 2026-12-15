@@ -62,7 +62,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Nhờ vào vật thí đã được chàng dâng cúng, tôi vui sướng, không có sự sợ hãi từ bất cứ đâu. Này gia chủ, mong rằng chàng sống thọ cùng với tất cả thân quyến.</p>
 <p class="viet">Nơi chốn không sầu muộn, xa lìa luyến ái, là chỗ trú ngụ của các vị có quyền lực. Này gia chủ, ở đây sau khi thực hành Giáo Pháp, sau khi dâng cúng vật thí, sau khi loại trừ ô nhiễm của sự bỏn xẻn luôn cả gốc rễ, không bị chê trách, mong rằng chàng đi đến nơi chốn cõi Trời.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Nandā là thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv16/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

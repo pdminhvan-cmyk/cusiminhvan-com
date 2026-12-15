@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.2.8 Abhejjaparisapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘tathāgato abhejjapariso’ti, puna ca bhaṇatha— ‘devadattena ekappahāraṁ pañca bhikkhusatāni bhinnānī’ti.</p>
 <p class="viet">“Đức Như Lai có hội chúng không bị chia rẽ.’ Và còn có nói rằng: ‘Năm trăm tỳ khưu đã bị chia rẽ cùng một lúc bởi Devadatta.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua dùng chính sự kiện phá Tăng để thử danh hiệu “có hội chúng không bị chia rẽ”.
@@ -60,7 +60,7 @@ Vua dùng chính sự kiện phá Tăng để thử danh hiệu “có hội ch�
 <div class="kinh"><div class="kinh-head">Sức của kẻ chia rẽ · Mil 5.2.8 Abhejjaparisapañha</div><div class="kinh-body">
 <p class="pali">“Abhejjapariso, mahārāja, tathāgato, devadattena ca ekappahāraṁ pañca bhikkhusatāni bhinnāni, tañca pana bhedakassa balena, bhedake vijjamāne natthi, mahārāja, abhejjaṁ nāma. Bhedake sati mātāpi puttena bhijjati, puttopi mātarā bhijjati, pitāpi puttena bhijjati, puttopi pitarā bhijjati, bhātāpi bhaginiyā bhijjati, bhaginīpi bhātarā bhijjati, sahāyopi sahāyena bhijjati, nāvāpi nānādārusaṅghaṭitā ūmivegasampahārena bhijjati, rukkhopi madhukappasampannaphalo anilabalavegābhihato bhijjati, suvaṇṇampi jātimantaṁ lohena bhijjati.</p>
 <p class="viet">“Tuy nhiên, việc ấy là do năng lực của người chia rẽ. Khi người chia rẽ đang hiện hữu, tâu đại vương, không có việc không bị chia rẽ. Khi có người chia rẽ, mẹ cũng bị chia rẽ với con, con cũng bị chia rẽ với mẹ, cha cũng bị chia rẽ với con, con cũng bị chia rẽ với cha, anh em trai cũng bị chia rẽ với chị em gái, chị em gái cũng bị chia rẽ với anh em trai, bạn bè cũng bị chia rẽ với bạn bè, thậm chí con thuyền được kết hợp bởi nhiều thanh gỗ cũng bị chia rẽ bởi tốc độ và sự đập vỗ của sóng nước, cây cối có trái đầy đủ chất mật ngọt bị va chạm với sức mạnh và tốc độ của gió cũng bị chia rẽ, vàng có phẩm chất tự nhiên cũng bị chia rẽ bởi đồng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mẹ con, anh em, bạn bè, con thuyền, cây trái, vàng ròng đều có thể bị chia tách khi có lực tác động.
@@ -70,7 +70,7 @@ Mẹ con, anh em, bạn bè, con thuyền, cây trái, vàng ròng đều có th
 <div class="kinh"><div class="kinh-head">Không do lỗi của Như Lai · Mil 5.2.8 Abhejjaparisapañha</div><div class="kinh-body">
 <p class="pali">Tathāgatassa, mahārāja, katena adānena vā appiyavacanena vā anatthacariyāya vā asamānattatāya vā yato kutoci cariyaṁ carantassapi parisā bhinnāti na sutapubbaṁ, tena kāraṇena tathāgato vuccati ‘abhejjapariso’ti.</p>
 <p class="viet">“Tâu đại vương, ‘hội chúng bị chia rẽ’ do sự không bố thí đã làm, hoặc do lời nói không trìu mến, hoặc do việc thực hành điều không lợi ích, hoặc do tính cách không bình đẳng của đức Như Lai trong lúc Ngài đang thực hành đức hạnh về bất cứ việc nào ở bất cứ nơi đâu là điều chưa từng được nghe trước đây.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn điều được phủ định là mặt trái của [tứ nhiếp pháp](/tra-cuu/tu-nhiep-phap/).
@@ -80,7 +80,7 @@ Bốn điều được phủ định là mặt trái của [tứ nhiếp pháp](
 <div class="kinh"><div class="kinh-head">Chín thể loại lời Phật · Mil 5.2.8 Abhejjaparisapañha</div><div class="kinh-body">
 <p class="pali">Tayāpetaṁ, mahārāja, ñātabbaṁ ‘atthi kiñci navaṅge buddhavacane suttāgataṁ, iminā nāma kāraṇena bodhisattassa katena tathāgatassa parisā bhinnā’”ti? “Natthi, bhante, no cetaṁ loke dissati nopi suyyati.</p>
 <p class="viet">“Tâu đại vương, đại vương cũng nên biết điều này: Trong lời dạy của đức Phật gồm chín thể loại, có bài Kinh được truyền thừa nào gọi là với lý do này, (nghĩa là) với việc đã làm của Bồ Tát, mà hội chúng của đức Như Lai bị chia rẽ?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trong toàn bộ giáo pháp chín thể loại, không có chuyện nào kể hội chúng tan rã vì việc làm của Bồ Tát. Xem [Bồ Tát](/tra-cuu/bo-tat/).

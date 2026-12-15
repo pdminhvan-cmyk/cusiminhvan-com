@@ -142,4 +142,4 @@ Vì bản Hán không có danh sách này, những câu trích Kinh Kālāma que
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma16/vi/tue_sy](https://suttacentral.net/ma16/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma16](https://suttacentral.net/ma16)
 - Pāḷi tương đương: AN3.65, [suttacentral.net/an3.65](https://suttacentral.net/an3.65)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -53,7 +53,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Họ đã là những người chủ ở nơi đây, và không còn là những người chủ ở nơi khác. Lúc là loài người, họ đã được nâng cao, và (giờ đây) bị hạ thấp, họ lang thang trong sự đói khát.</p>
 <p class="viet">Sau khi biết được điều bất lợi ấy có nguồn sanh khởi là sự say đắm quyền lực, sau khi dứt bỏ sự say đắm quyền lực, con người có thể đi đến cõi Trời; do sự tan rã của thân xác, người có trí tuệ ấy được sanh lên cõi Trời.</p>
 <p class="viet">Chuyện Ngạ Quỷ Hai Người Thanh Niên là thứ sáu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv41/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv41/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv41/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv41/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv41/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv41/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm như lai xuất hi�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Như Lai Xuất Hiện (如來出現品)"
 heroImage: "/images/posts/hoa-nghiem-37-xuat-hien-2-hero-v1.webp"
 heroAlt: "Phẩm Như Lai Xuất Hiện phần 2 - chữ Hán 經卷"
-source: "CBETA T279 quyển 51 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 51 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -31,7 +31,7 @@ index: false
 <p class="viet">Cũng vậy, trí huệ của Ðức Như Lai vô lượng vô ngại có thể lợi ích khắp tất cả chúng sanh, đầy đủ ở trong thân chúng sanh. Chỉ vì hàng phàm phu vọng tưởng chấp trước nên chẳng biết chẳng hay, chẳng được lợi ích.</p>
 <p class="viet">Bấy giờ Ðức Như Lai do trí nhãn thanh tịnh vô ngại xem khắp pháp giới tất cả chúng sanh mà nói rằng: Lạ thay! Lạ thay! Tại sao các chúng sanh này có đủ trí huệ Như Lai, mà ngu si mê lầm chẳng hay chẳng thấy. Ta nên đem thánh đạo dạy cho họ lìa hẳn vọng tưởng chấp trước. Từ trong thân, họ thấy được trí huệ Như Lai quảng đại, như Phật không khác. Nói xong, Ðức Như Lai liền đem thánh đạo dạy chúng sanh cho họ lìa vọng tưởng. Lìa vọng tưởng rồi thời chứng được Như Lai vô lượng trí huệ lợi ích an lạc tất cả chúng sanh.</p>
 <p class="viet">Ðây là tướng thứ mười của tâm Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 272c04–273a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 272c04–273a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Hán là <span class="han">大經卷</span> (quyển kinh lớn); bản Việt nguồn dịch là quyển sách lớn.
@@ -95,7 +95,7 @@ Lời Phật nói lạ thay, lạ thay (<span class="han">奇哉奇哉</span>) k
 <p class="viet">Khiến họ trừ vọng tưởng</p>
 <p class="viet">Phật trí bèn xuất hiện</p>
 <p class="viet">Lợi ích chư Bồ Tát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 273b15–b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 273b15–b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa
@@ -115,6 +115,6 @@ Lời Phật nói lạ thay, lạ thay (<span class="han">奇哉奇哉</span>) k
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

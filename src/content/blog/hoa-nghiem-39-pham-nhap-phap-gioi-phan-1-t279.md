@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm nhập pháp giới"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Nhập Pháp Giới (入法界品)"
 heroImage: "/images/posts/hoa-nghiem-39-nhap-phap-gioi-1-hero-v1.webp"
 heroAlt: "Phẩm Nhập Pháp Giới phần 1 - chữ Hán 逝多林"
-source: "CBETA T279 quyển 60 – Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net) – Phạn Gaṇḍavyūha (GRETIL) – Anh 84000 Toh 44-45"
+source: "CBETA T279 quyển 60 – Bản Việt HT. Thích Trí Tịnh – Phạn Gaṇḍavyūha (GRETIL) – Anh 84000 Toh 44-45"
 draft: false
 index: false
 ---
@@ -25,7 +25,7 @@ Sau [Phẩm Ly Thế Gian](/blog/hoa-nghiem-38-pham-ly-the-gian-phan-5-t279/), h
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại thất la phiệt quốc thệ đa lâm Cấp Cô Độc viên đại trang nghiêm trùng các, dữ bồ tát ma ha tát ngũ bách nhân câu, phổ hiền bồ tát, văn thù sư lợi bồ tát nhi vi thướng thủ</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ở nước Thất La Phiệt, trong trùng các Ðại Trang Nghiêm, tại rừng Thệ Ða, vườn Cấp Cô Ðộc.</p>
 <p class="viet">Câu hội với năm trăm đại Bồ Tát, Phổ Hiền Bồ Tát và Văn Thù Sư Lợi Bồ Tát làm thượng thủ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 319a06–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 319a06–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ngồi đó mà không thấy
@@ -34,7 +34,7 @@ Sau [Phẩm Ly Thế Gian](/blog/hoa-nghiem-38-pham-ly-the-gian-phan-5-t279/), h
 <p class="han">菩薩具見，聲聞莫覩</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát cụ kiến, thanh văn mạc đổ</p>
 <p class="viet">Cũng vậy, Ðức Như Lai hiện Phật cảnh giới bất tư nghì, Bồ Tát thấy cả, Thanh Văn chẳng thấy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 323b08–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 323b08–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây không phải chuyện chê bai các vị Thanh văn. Kinh nói rõ lý do ở đoạn trước: các vị ấy chưa gieo thiện căn và chưa phát nguyện như các Bồ-tát, nên không có trí nhãn tương ứng. Thấy hay không thấy tùy vào cái nhìn, không tùy vào chỗ ngồi gần hay xa. Đây là ý dẫn đường cho cả phẩm: pháp giới không ở nơi khác, cái cần đổi là cách nhìn.
@@ -46,7 +46,7 @@ Sau [Phẩm Ly Thế Gian](/blog/hoa-nghiem-38-pham-ly-the-gian-phan-5-t279/), h
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như hữu nhân dĩ ế hình dược tự đồ kỳ nhãn, tại ư chúng hội khứ, lai, tọa, lập vô năng kiến giả, nhi năng tất đổ chúng hội trung sự. Ưng tri Như Lai diệc phục như thị, siêu quá ư thế, phổ kiến thế gian, phi chư thanh văn sở năng đắc kiến, duy trừ thú hướng nhất thiết trí cảnh chư đại bồ tát</p>
 <p class="viet">Ví có người dùng thuốc ẩn thân tự thoa lên mắt, ở trong chúng hội tới lui ngồi đứng, không ai thấy được. Người này thời thấy tất cả những sự trong đại chúng.</p>
 <p class="viet">Cũng vậy, Ðức Như Lai siêu quá thế gian, thấy khắp thế gian. Chẳng phải hàng Thanh Văn thấy được. Chỉ trừ chư đại Bồ Tát xu hướng cảnh giới Nhứt thiết trí.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 323b08–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 323b08–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: ví dụ thuốc thoa mắt - Gaṇḍavyūhasūtra GV1.24</div><div class="kinh-body">
@@ -78,8 +78,8 @@ Bốn bản cùng một hình ảnh: người thoa thuốc lên mắt thì ngư�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chánh tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chánh tả giữ theo nguồn.
 - **Phạn văn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - **Bản Anh:** 84000, <em>A Multitude of Buddhas</em>, chương 45 - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Chum đầy không kêu · Mil 7.8.1 Kumbhaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kumbho sampuṇṇo na saṇati; evameva kho, mahārāja, yoginā yogāvacarena āgame adhigame pariyattiyaṁ sāmaññe pāramiṁ patvā na saṇitabbaṁ, na tena māno karaṇīyo, na dabbo dassetabbo, nihatamānena nihatadabbena bhavitabbaṁ, ujukena amukharena avikatthinā.</p>
 <p class="viet">“Tâu đại vương, giống như chum nước đầy thì không làm thành tiếng vang. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập sau khi đạt đến sự toàn hảo về Kinh điển, về sự chứng đắc, về pháp học, về bản thể Sa-môn thì không nên làm thành tiếng vang, không nên thể hiện sự ngã mạn vì điều ấy, không nên phô bày sự kiêu ngạo, nên có sự ngã mạn được lắng xuống, nên có sự kiêu ngạo được lắng xuống, nên thẳng thắn, không nói nhiều, không có sự khoe khoang.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.8.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.8.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Càng học nhiều, càng chứng sâu thì càng lặng lẽ.
@@ -60,7 +60,7 @@ Càng học nhiều, càng chứng sâu thì càng lặng lẽ.
 <div class="kinh"><div class="kinh-head">Kệ trong Kinh Tập · Mil 7.8.1 Kumbhaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Yadūnakaṁ taṁ saṇati, Yaṁ pūraṁ santameva taṁ; Aḍḍhakumbhūpamo bālo, Rahado pūrova paṇḍito’”ti.</p>
 <p class="viet">“Cái gì thiếu kém cái ấy làm thành tiếng vang, cái gì được đầy cái ấy thật yên tịnh. Kẻ ngu tương tợ cái chum rỗng, bậc sáng trí tợ như hồ nước đầy tràn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.8.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.8.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ trích từ Kinh Tập (Sn 3.11, Nālakasutta): kẻ ngu như chum vơi, bậc trí như hồ đầy.
@@ -70,7 +70,7 @@ Kệ trích từ Kinh Tập (Sn 3.11, Nālakasutta): kẻ ngu như chum vơi, b�
 <div class="kinh"><div class="kinh-head">Lọng che là giới · Mil 7.8.3 Chattaṅgapañha</div><div class="kinh-body">
 <p class="pali">Tatheva buddhaputtopi, sīlachattadharo suci; Kilesavuṭṭhiṁ vāreti, santāpatividhaggayo’”ti.</p>
 <p class="viet">“Y như thế ấy, người con trai của đức Phật, được trong sạch, cầm chiếc lọng che là giới, cản lại cơn mưa phiền não và ngọn lửa gồm ba loại có sự đốt nóng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.8.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.8.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba thứ nóng bức thường được hiểu là lửa [tham, sân, si](/tra-cuu/tam-doc/).
@@ -80,7 +80,7 @@ Ba thứ nóng bức thường được hiểu là lửa [tham, sân, si](/tra-c
 <div class="kinh"><div class="kinh-head">Thửa ruộng cao quý · Mil 7.8.4 Khettaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Khettūpamena bhavitabbaṁ, Uṭṭhānavipuladāyinā; Esa khettavaro nāma, Yo dadāti vipulaṁ phalan’”ti.</p>
 <p class="viet">“Nên giống như thửa ruộng có sự ban cho lớn lao về khả năng sản xuất, vị nào ban cho quả báu lớn lao, vị ấy gọi là thửa ruộng cao quý.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.8.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.8.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh "ruộng phước": người tu xứng đáng thì sự cúng dường cho vị ấy đem lại quả lớn.
@@ -90,7 +90,7 @@ Hình ảnh "ruộng phước": người tu xứng đáng thì sự cúng dườ
 <div class="kinh"><div class="kinh-head">Thuốc giải độc phiền não · Mil 7.8.5 Agadaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Saṅkhārānaṁ sabhāvatthaṁ, daṭṭhukāmena yoginā; Agadeneva hotabbaṁ, kilesavisanāsane’”ti.</p>
 <p class="viet">“Với ước muốn nhìn thấy bản thể và ý nghĩa của các pháp tạo tác, vị hành giả nên giống như thuốc giải độc trong việc tiêu trừ chất độc phiền não.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.8.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.8.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Quán các pháp hữu vi đúng như thật là thuốc giải chất độc phiền não.
@@ -100,7 +100,7 @@ Quán các pháp hữu vi đúng như thật là thuốc giải chất độc ph
 <div class="kinh"><div class="kinh-head">Người cung thủ tập sáng chiều · Mil 7.8.7 Issāsaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Yathā issāsako nāma, sāyaṁ pātaṁ upāsati; Upāsanaṁ ariñcanto, labhate bhattavetanaṁ. Tatheva buddhaputtopi, Karoti kāyupāsanaṁ; Kāyupāsanaṁ ariñcanto, Arahattamadhigacchatī’”ti.</p>
 <p class="viet">“Giống như người cung thủ chuyên chú sáng chiều, trong khi không bê trễ việc chuyên chú, đạt được bữa ăn và tiền lương. … Tương tợ y như thế, người con trai của đức Phật thực hành sự chuyên chú ở thân, trong khi không bê trễ việc chuyên chú ở thân, chứng đắc phẩm vị A-la-hán.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.8.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.8.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.8.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.8.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ cuối cùng của cả phần: chuyên chú bền bỉ ở thân dẫn đến quả [A-la-hán](/tra-cuu/a-la-han/).

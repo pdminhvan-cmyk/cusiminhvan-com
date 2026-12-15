@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 27 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Tôi xưa ở kinh sư, vào Đông Quán chơi Thái Học, xem điều các bậc tuấn sĩ quy định, nghe điều chốn nho lâm luận bàn. Chưa từng nghe việc tu Phật đạo là quý, tự hủy hoại dung mạo là cao thượng. Ông cớ sao lại say mê thế? Phải chăng đi lầm đường thì đổi lối, học thuật cùng thì quay về cội cũ, há không thể nghĩ lại sao?”</p>
 <p class="viet">Mâu Tử đáp: “Kẻ giỏi biến hóa không thể cho xem sự dối trá, người thông suốt đạo không thể làm kinh hãi bằng sự quái dị, kẻ xét kỹ lời không thể làm mê hoặc bằng ngôn từ, người đạt thấu nghĩa không thể làm lay động bằng lợi lộc vậy. Lão Tử nói: ‘Danh là cái hại của thân, lợi là cái uế của hạnh’. Lại nói: ‘Bày dối trá lập quyền biến, hư vô tự làm quý’.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

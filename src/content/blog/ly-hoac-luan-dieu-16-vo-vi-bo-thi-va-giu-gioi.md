@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 16 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Phật đạo trọng vô vi, vui bố thí, giữ giới luật, nơm nớp như đứng bên vực sâu. Nay Sa-môn ham mê rượu chè, hoặc nuôi vợ con, mua rẻ bán đắt, chuyên làm việc dối trá, đó là sự giả dối lớn trong đời, mà Phật đạo gọi là vô vi sao?"</p>
 <p class="viet">Mâu Tử đáp: "Công Thâu Ban có thể cho người ta rìu đục dây mực, nhưng không thể khiến người ta thành thợ giỏi; Thánh nhân có thể truyền đạo cho người, nhưng không thể bắt họ phải thực hành đúng. Cao Dao có thể trị tội kẻ trộm, nhưng không thể khiến kẻ tham thành như Bá Di, Thúc Tề; ngũ hình có thể giết kẻ vô đạo, nhưng không thể khiến đứa con ác thành như Tăng Sâm, Mân Tử Khiên.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

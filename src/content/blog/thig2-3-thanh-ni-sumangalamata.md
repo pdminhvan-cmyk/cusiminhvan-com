@@ -72,7 +72,7 @@ Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập 
 <p class="viet">Tôi tiêu diệt sự luyến ái và sân hận với âm thanh ‘tí ta tí tách.’ Sau khi đi đến gốc cây, nhờ vào sự an lạc, tôi đây tham thiền (nghĩ rằng:) ‘Ôi, an lạc thay!’”</p>
 <p class="viet">Trưởng lão ni Sumaṅgalamātā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sumaṅgalamātā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.3/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.3/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

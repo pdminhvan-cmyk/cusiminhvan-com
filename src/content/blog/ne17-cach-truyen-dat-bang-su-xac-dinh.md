@@ -13,7 +13,7 @@ faq:
   - { q: "Cách truyền đạt bằng sự xác định (adhiṭṭhāna) là gì?", a: "Là xác định mỗi pháp theo tính trạng đồng nhất (một tên chung như \"Khổ\") và tính trạng khác biệt (các chi tiết như sanh, già, bệnh, chết...), rồi ghi nhận đúng như đã được diễn giải." }
   - { q: "Nguyên tố đất được nắm vững theo chi tiết với bao nhiêu biểu hiện?", a: "Hai mươi biểu hiện: tóc, lông, móng, răng, da... cho đến não bộ ở đầu; nước mười hai, lửa bốn, gió sáu, cộng là bốn mươi hai biểu hiện." }
   - { q: "Khi được hỏi, nên trả lời theo cách nào?", a: "Hỏi về tính trạng đồng nhất thì trả lời theo đồng nhất, hỏi về khác biệt thì trả lời theo khác biệt; hỏi về chúng sanh hay về pháp cũng vậy: được hỏi như thế nào thì trả lời như thế ấy." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne17). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne17). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne17"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Khổ: một tên chung, nhiều chi tiết · Ne 17 Adhiṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Dukkhan”ti ekattatā. Tattha katamaṁ dukkhaṁ? Jāti dukkhā, jarā dukkhā, byādhi dukkho, maraṇaṁ dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ, saṅkhittena pañcupādānakkhandhā dukkhā, rūpā dukkhā, vedanā dukkhā, saññā dukkhā, saṅkhārā dukkhā, viññāṇaṁ dukkhaṁ. Ayaṁ vemattatā.</p>
 <p class="viet">"‘Khổ’ là có tính trạng đồng nhất. Ở đấy, cái nào là Khổ? Sanh là khổ, già là khổ, bệnh là khổ, chết là khổ, sự gắn bó với những gì không ưa thích là khổ, sự chia lìa với những gì ưa thích là khổ, không đạt được điều ước muốn là khổ, một cách tóm tắt năm thủ uẩn là khổ: các sắc là khổ, thọ là khổ, tưởng là khổ, các hành là khổ, thức là khổ; đây là tính trạng khác biệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba Chân Lý còn lại được xác định cùng một khuôn: một tên chung rồi các chi tiết (tham ái ba loại, sự diệt tận tham ái, [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/)). Xem [Tứ diệu đế](/tra-cuu/tu-dieu-de/).
@@ -56,7 +56,7 @@ Ba Chân Lý còn lại được xác định cùng một khuôn: một tên chu
 <div class="kinh"><div class="kinh-head">Đạo lộ có bảy nẻo · Ne 17 Adhiṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Maggo”ti ekattatā. Tattha katamo maggo? Nirayagāmī maggo tiracchānayonigāmī maggo pettivisayagāmī maggo asurayoniyo maggo saggagāmiyo maggo manussagāmī maggo nibbānagāmī maggo. Ayaṁ vemattatā.</p>
 <p class="viet">"‘Đạo lộ’ là có tính trạng đồng nhất. Ở đấy, cái nào là đạo lộ? Đạo lộ đưa đến địa ngục, đạo lộ đưa đến loài thú, đạo lộ đưa đến thân phận ngạ quỷ, đạo lộ đưa đến loài A-tu-la, đạo lộ đưa đến cõi Trời, đạo lộ đưa đến loài người, đạo lộ đưa đến Niết Bàn; đây là tính trạng khác biệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một chữ "đạo lộ" (maggo) nhưng có thể dẫn về bảy hướng khác nhau; người đọc kinh phải xác định chữ ấy đang chỉ con đường nào.
@@ -66,7 +66,7 @@ Cùng một chữ "đạo lộ" (maggo) nhưng có thể dẫn về bảy hướ
 <div class="kinh"><div class="kinh-head">Nguyên tố lửa với bốn biểu hiện · Ne 17 Adhiṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Katamehi catūhi ākārehi tejodhātuṁ vitthārena pariggaṇhāti? Yena ca santappati, yena ca jīrīyati, yena ca pariḍayhati, yena ca asitapītakhāyitasāyitaṁ sammā pariṇāmaṁ gacchati, imehi catūhi ākārehi tejodhātuṁ vitthārena pariggaṇhāti.</p>
 <p class="viet">"Nắm vững nguyên tố lửa theo chi tiết với bốn biểu hiện nào? “Bị nung nóng do nó, bị già nua do nó, bị thiêu đốt do nó, và do nó mà vật được ăn vào, được uống vào, được nhai, được nếm đi đến sự tiêu hóa đúng đắn,” như thế là nắm vững nguyên tố lửa theo chi tiết với bốn biểu hiện này."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đất hai mươi, nước mười hai, lửa bốn, gió sáu: bốn mươi hai biểu hiện của [tứ đại](/tra-cuu/tu-dai/) trong thân, giống cách quán trong kinh Giới Phân Biệt.
@@ -76,7 +76,7 @@ Cùng một chữ "đạo lộ" (maggo) nhưng có thể dẫn về bảy hướ
 <div class="kinh"><div class="kinh-head">Quán xét không thấy gì đáng nắm giữ · Ne 17 Adhiṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Evaṁ imehi dvācattālīsāya ākārehi vitthārena dhātuyo sabhāvato upalakkhayanto tulayanto parivīmaṁsanto pariyogāhanto paccavekkhanto na kiñci gayhūpagaṁ passati kāyaṁ vā kāyapadesaṁ vā, yathā candanikaṁ pavicinanto na kiñci gayhūpagaṁ passeyya, yathā saṅkāraṭṭhānaṁ pavicinanto na kiñci gayhūpagaṁ passeyya, yathā vaccakuṭiṁ pavicinanto na kiñci gayhūpagaṁ passeyya, yathā sivathikaṁ pavicinanto na kiñci gayhūpagaṁ passeyya.</p>
 <p class="viet">"Như vậy, trong khi phân định, trong khi cân nhắc, trong khi thâm nhập, trong khi suy xét toàn diện, trong khi quán xét các nguyên tố theo chi tiết với bốn mươi hai biểu hiện này về tính chất của bản thể thì không nhìn thấy bất cứ điều gì đáng được nắm giữ, dầu là toàn thân hay là một phần của thân thể."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngay sau đó Cẩm Nang so sánh với việc khảo sát bãi rác, nhà vệ sinh, bãi tha ma, rồi dẫn lời Phật: mỗi nguyên tố, trong hay ngoài thân, nên thấy là "cái này không phải là của ta, cái này không phải là ta, cái này không phải là tự ngã của ta". Xem [Vô ngã](/tra-cuu/vo-nga/).
@@ -86,7 +86,7 @@ Ngay sau đó Cẩm Nang so sánh với việc khảo sát bãi rác, nhà vệ 
 <div class="kinh"><div class="kinh-head">Tám hạng người có thiền chứng · Ne 17 Adhiṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Jhāyī”ti ekattatā. Tattha katamo jhāyī? Atthi sekkho jhāyī, atthi asekkho jhāyī, nevasekkhanāsekkho jhāyī, ājāniyo jhāyī, assakhaluṅko jhāyī, diṭṭhuttaro jhāyī, taṇhuttaro jhāyī, paññuttaro jhāyī. Ayaṁ vemattatā.</p>
 <p class="viet">"‘Có thiền chứng’ là có tính trạng đồng nhất. Ở đấy, vị nào là có thiền chứng? Có bậc hữu học có thiền chứng, có bậc vô học có thiền chứng, có vị không phải hữu học không phải vô học có thiền chứng, vị thuần chủng có thiền chứng, vị ‘bất kham (như ngựa)’ có thiền chứng, vị vượt trội về tà kiến có thiền chứng, vị vượt trội về tham ái có thiền chứng, vị vượt trội về tuệ có thiền chứng;’ đây là tính trạng khác biệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người "có thiền" (jhāyī) không phải ai cũng như nhau: có người tu thiền mà vẫn bị tà kiến hay tham ái chi phối. Xem [Thiền (jhāna)](/tra-cuu/thien-jhana/).
@@ -96,7 +96,7 @@ Người "có thiền" (jhāyī) không phải ai cũng như nhau: có người 
 <div class="kinh"><div class="kinh-head">Được hỏi thế nào thì trả lời thế ấy · Ne 17 Adhiṭṭhānahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Evaṁ sutte vā veyyākaraṇe vā gāthāyaṁ vā pucchitena vīmaṁsayitabbaṁ, kiṁ ekattatāya pucchati, udāhu vemattatāyāti. Yadi ekattatāya pucchitaṁ, ekattatāya visajjayitabbaṁ. Yadi vemattatāya pucchitaṁ, vemattatāya visajjayitabbaṁ. Yadi sattādhiṭṭhānena pucchitaṁ, sattādhiṭṭhānena visajjayitabbaṁ. Yadi dhammādhiṭṭhānena pucchitaṁ, dhammādhiṭṭhānena visajjayitabbaṁ. Yathā yathā vā pana pucchitaṁ tathā tathā visajjayitabbaṁ.</p>
 <p class="viet">"Như vậy, với người hỏi về thể loại sutta (kinh), hoặc thể loại veyyākaraṇa, hoặc thể loại gāthā (kệ ngôn), thì nên được kiểm tra kỹ rằng: “Hỏi về tính trạng đồng nhất hay về tính trạng khác biệt?” Nếu được hỏi về tính trạng đồng nhất, thì nên trả lời theo tính trạng đồng nhất. Nếu được hỏi về tính trạng khác biệt, thì nên trả lời theo tính trạng khác biệt. Nếu được hỏi về việc xác định chúng sanh, thì nên trả lời theo việc xác định chúng sanh. Nếu được hỏi về việc xác định pháp, thì nên trả lời theo việc xác định pháp. Hoặc hơn nữa, được hỏi như thế nào thì nên trả lời như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là chỗ dùng thực tế của cách truyền đạt: trước khi giải đáp, xem người hỏi muốn tên chung hay chi tiết, muốn nói về người hay về pháp.

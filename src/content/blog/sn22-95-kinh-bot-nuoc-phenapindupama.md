@@ -147,5 +147,5 @@ Người đi tìm lõi gỗ chặt cây chuối, bóc từng lớp mà không th
 
 ## Nguồn tham khảo
 
-- **Pāli SN 22.95:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.95/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn22.95</a>.
-- **Bản Việt SN 22.95:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn22.95/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn22.95/vi/minh_chau</a>.
+- **Pāli SN 22.95:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.95/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 22.95:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn22.95/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

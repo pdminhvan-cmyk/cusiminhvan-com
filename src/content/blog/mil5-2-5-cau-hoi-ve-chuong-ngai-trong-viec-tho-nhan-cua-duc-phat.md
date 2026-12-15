@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bình bát rửa sạch · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
 <p class="pali">‘lābhī tathāgato cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānan’ti. Puna ca tathāgato pañcasālaṁ brāhmaṇagāmaṁ piṇḍāya pavisitvā kiñcideva alabhitvā yathādhotena pattena nikkhantoti.</p>
 <p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Đức Thế Tôn có được sự thọ nhận về các vật dụng là y phục, vật thực, chỗ nằm ngồi, và thuốc chữa bệnh.’ Và thêm nữa, ‘Đức Thế Tôn sau khi đi vào khất thực ở ngôi làng Bà-la-môn Pañcasālā đã không nhận được bất cứ vật gì, rồi đã trở ra với bình bát đã được rửa sạch như thế.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai lời đặt cạnh nhau: Phật được cúng dường đầy đủ, nhưng có lần không nhận được gì.
@@ -60,7 +60,7 @@ Hai lời đặt cạnh nhau: Phật được cúng dường đầy đủ, nhưn
 <div class="kinh"><div class="kinh-head">Ngọn nặng hơn rễ? · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
 <p class="pali">tena hi, bhante nāgasena, tasmiṁ vatthusmiṁ dvīsu ṭhānesu upavādo āgacchati, kusalatopi akusalaṁ balavataraṁ hoti, buddhabalatopi mārabalaṁ balavataraṁ hotīti; tena hi rukkhassa mūlatopi aggaṁ bhārataraṁ hoti, guṇasamparikiṇṇatopi pāpiyaṁ balavataraṁ hotī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, như thế thì trong việc này sự chỉ trích tiếp cận dựa trên hai cơ sở: Bất thiện pháp có sức mạnh hơn cả thiện pháp, năng lực của Ma Vương có sức mạnh hơn cả năng lực của đức Phật. Vì lý do gì mà cây cối lại có ngọn mang nặng hơn cả rễ? Và điều ác lại có sức mạnh hơn cả đức hạnh đã được tích tụ?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua đặt câu hỏi về sức mạnh tương đối của thiện và bất thiện.
@@ -70,7 +70,7 @@ Vua đặt câu hỏi về sức mạnh tương đối của thiện và bất t
 <div class="kinh"><div class="kinh-head">Người gác cổng ganh ghét · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
 <p class="pali">“Na hi, bhante, issāpakato so, bhante, dvārapālo upāyanaṁ nivāresi, aññena pana dvārena satasahassaguṇampi rañño upāyanaṁ upetī”ti. “Evameva kho, mahārāja, issāpakato māro pāpimā pañcasālake brāhmaṇagahapatike anvāvisi, aññāni pana anekāni devatāsatasahassāni amataṁ dibbaṁ ojaṁ gahetvā upagatāni ‘bhagavato kāye ojaṁ odahissāmā’ti bhagavantaṁ namassamānāni pañjalikāni ṭhitānī”ti.</p>
 <p class="viet">“Do bản chất ganh ghét mà người gác cổng ấy ngăn chặn tặng phẩm. Tuy nhiên tặng phẩm của đức vua, thậm chí có phẩm chất cả trăm ngàn lần, đi đến bằng cánh cửa khác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một món quà bị chặn không làm nhà vua yếu hơn người gác cổng.
@@ -80,7 +80,7 @@ Một món quà bị chặn không làm nhà vua yếu hơn người gác cổng
 <div class="kinh"><div class="kinh-head">Bốn sự chướng ngại · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
 <p class="pali">“Cattāro kho, mahārāja, antarāyā adiṭṭhantarāyo uddissa katantarāyo upakkhaṭantarāyo paribhogantarāyoti.</p>
 <p class="viet">“Tâu đại vương, quả là có bốn sự chướng ngại: Chướng ngại do chưa được nhìn thấy, chướng ngại khi đã chỉ định (người nhận), chướng ngại khi đã được chuẩn bị xong, chướng ngại về sự thọ dụng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ma Vương chỉ chặn được vật thực khi chưa có ai chỉ định dâng cho Phật.
@@ -90,7 +90,7 @@ Ma Vương chỉ chặn được vật thực khi chưa có ai chỉ định dâ
 <div class="kinh"><div class="kinh-head">Không riêng đức Thế Tôn · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
 <p class="pali">Yaṁ pana māro pāpimā pañcasālake brāhmaṇagahapatike anvāvisi, taṁ neva bhagavato paribhogaṁ na upakkhaṭaṁ na uddissakataṁ, anāgataṁ asampattaṁ adassanena antarāyaṁ kataṁ, taṁ pana nekassa bhagavatoyeva, atha kho ye te tena samayena nikkhantā abbhāgatā, sabbepi te taṁ divasaṁ bhojanaṁ na labhiṁsu, nāhaṁ taṁ, mahārāja, passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya, yo tassa bhagavato uddissa kataṁ upakkhaṭaṁ paribhogaṁ antarāyaṁ kareyya.</p>
 <p class="viet">“Hơn nữa, việc ấy không phải chỉ riêng một mình đức Thế Tôn. Vào thời điểm ấy, thậm chí tất cả những người đã rời khỏi, đã đi đến vào ngày hôm ấy cũng đã không nhận được vật thực.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hôm ấy là ngày lễ hội của dân làng; mọi người đi khất thực đều về tay không.
@@ -100,7 +100,7 @@ Hôm ấy là ngày lễ hội của dân làng; mọi người đi khất thự
 <div class="kinh"><div class="kinh-head">Bốn đức tính không thể che lấp · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
 <p class="pali">Cattārome, mahārāja, tathāgatassa kenaci anāvaraṇīyā guṇā. Katame cattāro? Lābho, mahārāja, bhagavato uddissa kato upakkhaṭo na sakkā kenaci antarāyaṁ kātuṁ; sarīrānugatā, mahārāja, bhagavato byāmappabhā na sakkā kenaci antarāyaṁ kātuṁ; sabbaññutaṁ, mahārāja, bhagavato ñāṇaratanaṁ na sakkā kenaci antarāyaṁ kātuṁ; jīvitaṁ, mahārāja, bhagavato na sakkā kenaci antarāyaṁ kātuṁ. Ime kho, mahārāja, cattāro tathāgatassa kenaci anāvaraṇīyā guṇā, sabbepete, mahārāja, guṇā ekarasā arogā akuppā aparūpakkamā aphusāni kiriyāni.</p>
 <p class="viet">“Tâu đại vương, đây là bốn đức tính không thể bị che lấp bởi bất cứ người nào của đức Như Lai. Bốn đức tính gì? Tâu đại vương, lợi lộc đã được chỉ định dành cho đức Thế Tôn, đã được chuẩn bị xong, thì không người nào có thể tạo ra chướng ngại cho Ngài. Tâu đại vương, ánh sáng hào quang của đức Thế Tôn là di chuyển dọc theo thân, không người nào có thể tạo ra chướng ngại. Tâu đại vương, bản thể Toàn Tri là vật báu trí tuệ của đức Thế Tôn, không người nào có thể tạo ra chướng ngại cho Ngài. Tâu đại vương, không người nào có thể tạo ra chướng ngại đến mạng sống của đức Thế Tôn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lợi lộc đã chỉ định, hào quang quanh thân, trí Toàn Tri và mạng sống của đức Phật không ai ngăn được.
@@ -110,7 +110,7 @@ Lợi lộc đã chỉ định, hào quang quanh thân, trí Toàn Tri và mạn
 <div class="kinh"><div class="kinh-head">Kẻ cướp nơi biên địa · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, rañño paccante dese visame adassanena nilīyitvā corā panthaṁ dūsenti. Yadi pana rājā te core passeyya, api nu kho te corā sotthiṁ labheyyun”ti? “Na hi, bhante, pharasunā phālāpeyya satadhā vā sahassadhā vā”ti.</p>
 <p class="viet">“Tâu đại vương, giống như ở các vùng biên địa không bằng phẳng của đức vua, nhờ vào việc không nhìn thấy, các kẻ cướp đã ẩn nấp rồi làm hư hỏng con đường. Tuy nhiên, nếu đức vua nhìn thấy các kẻ cướp ấy, phải chăng những kẻ cướp ấy có thể đạt được sự bình yên?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ma Vương hành động như kẻ cướp nấp trong chỗ khuất, không dám đối mặt.

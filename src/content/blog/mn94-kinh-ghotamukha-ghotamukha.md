@@ -365,6 +365,6 @@ Theo danh mục song hành của SuttaCentral, **MN94 không có bản Hán tư�
 ## Nguồn tham khảo
 
 - Nguyên văn Pāḷi: [MN 94 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn94/pli/ms)
-- Bản Việt: [HT. Thích Minh Châu (suttacentral.net)](https://suttacentral.net/mn94/vi/minh_chau)
-- Bản Anh: [Bhikkhu Sujato (suttacentral.net)](https://suttacentral.net/mn94/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bản Việt: [HT. Thích Minh Châu](https://suttacentral.net/mn94/vi/minh_chau)
+- Bản Anh: [Bhikkhu Sujato](https://suttacentral.net/mn94/en/sujato)
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

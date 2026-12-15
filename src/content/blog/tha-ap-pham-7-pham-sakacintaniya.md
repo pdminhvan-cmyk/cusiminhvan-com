@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bảo tháp đắp bằng cát · Tha-ap 63 Sakacintaniya</div><div class="kinh-body">
 <p class="pali">Thūpaṁ katvāna pulinaṁ, / nānāpupphaṁ samokiriṁ; / Sammukhā viya sambuddhaṁ, / nimmitaṁ abhivandahaṁ.</p>
 <p class="viet">"Sau khi thực hiện ngôi bảo tháp bằng cát, tôi đã rải rắc nhiều bông hoa khác loại. Tôi đã đảnh lễ (ngôi bảo tháp) đã được tạo nên như là (đảnh lễ) bậc Toàn Giác đang ở trước mặt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap63/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap63/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap63/pli/ms" target="_blank" rel="noopener">tha-ap63:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap63/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap63/pli/ms" target="_blank" rel="noopener">tha-ap63:2</a></span>
 </div></div>
 
 Không có đức Phật nào hiện diện, chỉ có một gò cát giữa rừng vắng. Ký sự cho thấy quan niệm của Apadāna: tâm cung kính đối với một biểu tượng của đức Phật cũng là phước như trước mặt Ngài.
@@ -71,7 +71,7 @@ Không có đức Phật nào hiện diện, chỉ có một gò cát giữa r�
 <div class="kinh"><div class="kinh-head">Con ngỗng đỏ ngậm hoa · Tha-ap 65 Paccāgamaniya</div><div class="kinh-body">
 <p class="pali">Addasaṁ virajaṁ buddhaṁ, / gacchantaṁ anilañjase; / Tuṇḍena sālaṁ paggayha, / vipassissābhiropayiṁ.</p>
 <p class="viet">"Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm đang di chuyển ở trên không trung. Tôi đã dùng mỏ ngắt lấy bông hoa sālā và đã dâng lên (đức Phật) Vipassī."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap65/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap65/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap65/pli/ms" target="_blank" rel="noopener">tha-ap65:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap65/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap65/pli/ms" target="_blank" rel="noopener">tha-ap65:2</a></span>
 </div></div>
 
 Người kể nhớ lại đời mình là một con ngỗng đỏ (cakkavāka) ở bờ sông Sindhu, chỉ ăn rong rêu. Ký sự lặp lại ý "hạt giống tốt" được gieo cả khi còn là loài chim.
@@ -81,7 +81,7 @@ Người kể nhớ lại đời mình là một con ngỗng đỏ (cakkavāka) 
 <div class="kinh"><div class="kinh-head">Thiền của đức Phật như núi Hi-mã-lạp · Tha-ap 66 Parappasādaka</div><div class="kinh-body">
 <p class="pali">Himavāvāparimeyyo, / sāgarova duruttaro; / Tatheva jhānaṁ buddhassa, / ko disvā nappasīdati.</p>
 <p class="viet">"Tợ như núi Hi-mã-lạp là không thể đo lường được, tợ như biển cả là khó mà vượt qua, tương tợ y như thế về thiền của đức Phật, ai là người nhìn thấy mà không tịnh tín?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap66/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap66/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap66/pli/ms" target="_blank" rel="noopener">tha-ap66:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap66/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap66/pli/ms" target="_blank" rel="noopener">tha-ap66:2</a></span>
 </div></div>
 
 Bốn câu kệ của Bà-la-môn Sena lần lượt nói về thân sắc, thiền, giới và trí của đức Phật Siddhattha, mỗi câu kết bằng một câu hỏi tu từ. Tên ký sự (Parappasādaka) có nghĩa là "người làm cho kẻ khác tịnh tín".
@@ -91,7 +91,7 @@ Bốn câu kệ của Bà-la-môn Sena lần lượt nói về thân sắc, thi�
 <div class="kinh"><div class="kinh-head">Con voi được đức Phật chạm vòi · Tha-ap 67 Bhisadāyaka</div><div class="kinh-body">
 <p class="pali">Karena ca parāmaṭṭho, / vessabhūvarabuddhinā; / Sukhāhaṁ nābhijānāmi, / samaṁ tena kutottariṁ.</p>
 <p class="viet">"Và bằng cái vòi tôi đã được va chạm với bậc có sự Giác Ngộ cao quý Vessabhū. Tôi chưa biết đến sự sung sướng nào bằng hoặc hơn điều ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap67/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap67/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap67/pli/ms" target="_blank" rel="noopener">tha-ap67:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap67/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap67/pli/ms" target="_blank" rel="noopener">tha-ap67:3</a></span>
 </div></div>
 
 Người kể là một con voi trong rừng đã dâng củ và rễ sen. Câu kệ giữ lại một chi tiết rất cảm động: niềm vui lớn nhất của con voi là lúc chạm được vào đức Phật.
@@ -101,7 +101,7 @@ Người kể là một con voi trong rừng đã dâng củ và rễ sen. Câu 
 <div class="kinh"><div class="kinh-head">Người thợ săn dâng thịt · Tha-ap 68 Sucintita</div><div class="kinh-body">
 <p class="pali">Varamaṁsāni paggayha, / adāsiṁ tassa satthuno; / Anumodi mahāvīro, / nibbāpento mamaṁ tadā.</p>
 <p class="viet">"Tôi đã cầm lấy những miếng thịt ngon và đã dâng cúng đến bậc Đạo Sư ấy. Khi ấy, trong lúc giúp cho tôi chứng đạt Niết Bàn, đấng Đại Hùng đã nói lời tùy hỷ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap68/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap68/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap68/pli/ms" target="_blank" rel="noopener">tha-ap68:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap68/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap68/pli/ms" target="_blank" rel="noopener">tha-ap68:4</a></span>
 </div></div>
 
 Người kể là thợ săn ở vùng núi, vừa giết một con nai đốm thì đức Phật Atthadassī đi khất thực đến. Ký sự không né chi tiết người dâng là kẻ sát sinh và lễ vật là thịt; trọng tâm là tâm tịnh tín lúc dâng.
@@ -111,7 +111,7 @@ Người kể là thợ săn ở vùng núi, vừa giết một con nai đốm t
 <div class="kinh"><div class="kinh-head">Nhân điểu hóa thành thanh niên · Tha-ap 69 Vatthadāyaka</div><div class="kinh-body">
 <p class="pali">Jahitvā garuḷavaṇṇaṁ, / māṇavakaṁ adhārayiṁ; / Ekaṁ vatthaṁ mayā dinnaṁ, / dvipadindassa tādino.</p>
 <p class="viet">"Sau khi bỏ đi dáng vóc của loài nhân điểu, tôi đã mang lốt người thanh niên. Tôi đã dâng cúng một tấm vải đến đấng Chúa Tể của loài người như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap69/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap69/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap69/pli/ms" target="_blank" rel="noopener">tha-ap69:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap69/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap69/pli/ms" target="_blank" rel="noopener">tha-ap69:2</a></span>
 </div></div>
 
 Vị chúa loài nhân điểu (garuḷa, supaṇṇa) thấy đức Phật đi trên núi Gandhamādana, đổi hình dạng người để dâng vải. Đức Phật đứng giữa không trung nói lời thọ ký: người này sẽ bỏ nguồn gốc nhân điểu mà sinh lên cõi trời.
@@ -121,7 +121,7 @@ Vị chúa loài nhân điểu (garuḷa, supaṇṇa) thấy đức Phật đi 
 <div class="kinh"><div class="kinh-head">Con khỉ dâng xoài với mật ong · Tha-ap 70 Ambadāyaka</div><div class="kinh-body">
 <p class="pali">Avidūre himavantassa, / ambāsuṁ phalino tadā; / Tato pakkaṁ gahetvāna, / ambaṁ samadhukaṁ adaṁ.</p>
 <p class="viet">"Lúc bấy giờ, ở không xa núi Hi-mã-lạp có những cây xoài đã được kết trái. Tôi đã hái trái chín từ nơi ấy và đã dâng cúng trái xoài cùng với mật ong."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap70/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap70/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap70/pli/ms" target="_blank" rel="noopener">tha-ap70:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap70/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap70/pli/ms" target="_blank" rel="noopener">tha-ap70:3</a></span>
 </div></div>
 
 Người kể là một con khỉ ở núi Hi-mã-lạp. Hình ảnh con khỉ dâng mật ong quen thuộc với truyện con khỉ ở rừng Pārileyya; ở đây lễ vật là xoài kèm mật, người nhận là đức Phật Anomadassī.
@@ -131,7 +131,7 @@ Người kể là một con khỉ ở núi Hi-mã-lạp. Hình ảnh con khỉ d
 <div class="kinh"><div class="kinh-head">Dâng hoa cả chiếc rương · Tha-ap 72 Pupphacaṅgoṭiya</div><div class="kinh-body">
 <p class="pali">Caṅkoṭake ṭhapetvāna, / anojaṁ pupphamuttamaṁ; / Saha caṅkoṭakeneva, / buddhaseṭṭhaṁ samokiriṁ.</p>
 <p class="viet">"Tôi đã đặt để bông hoa anojā thượng hạng ở trong cái rương. Với chính cái rương ấy, tôi đã đâng đến đức Phật tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap72/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap72/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap72/pli/ms" target="_blank" rel="noopener">tha-ap72:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap72/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap72/pli/ms" target="_blank" rel="noopener">tha-ap72:3</a></span>
 </div></div>
 
 Tên ký sự lấy từ chiếc rương (caṅkoṭaka). Người kể không chỉ dâng hoa mà dâng luôn vật đựng hoa, một cử chỉ trọn vẹn không giữ lại gì.
@@ -156,5 +156,5 @@ Phẩm Sakacintaniya cho thấy rõ nhất một nét của Apadāna: phước �
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap63](https://suttacentral.net/tha-ap63/vi/indacanda), [tha-ap64](https://suttacentral.net/tha-ap64/vi/indacanda), [tha-ap65](https://suttacentral.net/tha-ap65/vi/indacanda), [tha-ap66](https://suttacentral.net/tha-ap66/vi/indacanda), [tha-ap67](https://suttacentral.net/tha-ap67/vi/indacanda), [tha-ap68](https://suttacentral.net/tha-ap68/vi/indacanda), [tha-ap69](https://suttacentral.net/tha-ap69/vi/indacanda), [tha-ap70](https://suttacentral.net/tha-ap70/vi/indacanda), [tha-ap71](https://suttacentral.net/tha-ap71/vi/indacanda), [tha-ap72](https://suttacentral.net/tha-ap72/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap63](https://suttacentral.net/tha-ap63/vi/indacanda), [tha-ap64](https://suttacentral.net/tha-ap64/vi/indacanda), [tha-ap65](https://suttacentral.net/tha-ap65/vi/indacanda), [tha-ap66](https://suttacentral.net/tha-ap66/vi/indacanda), [tha-ap67](https://suttacentral.net/tha-ap67/vi/indacanda), [tha-ap68](https://suttacentral.net/tha-ap68/vi/indacanda), [tha-ap69](https://suttacentral.net/tha-ap69/vi/indacanda), [tha-ap70](https://suttacentral.net/tha-ap70/vi/indacanda), [tha-ap71](https://suttacentral.net/tha-ap71/vi/indacanda), [tha-ap72](https://suttacentral.net/tha-ap72/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap63](https://suttacentral.net/tha-ap63/pli/ms), [tha-ap64](https://suttacentral.net/tha-ap64/pli/ms), [tha-ap65](https://suttacentral.net/tha-ap65/pli/ms), [tha-ap66](https://suttacentral.net/tha-ap66/pli/ms), [tha-ap67](https://suttacentral.net/tha-ap67/pli/ms), [tha-ap68](https://suttacentral.net/tha-ap68/pli/ms), [tha-ap69](https://suttacentral.net/tha-ap69/pli/ms), [tha-ap70](https://suttacentral.net/tha-ap70/pli/ms), [tha-ap71](https://suttacentral.net/tha-ap71/pli/ms), [tha-ap72](https://suttacentral.net/tha-ap72/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Vô minh là cội nguồn · Mil 3.3.1 Addhānamūlapañha</div><div class="kinh-body">
 <p class="pali">“Atītassa ca, mahārāja, addhānassa anāgatassa ca addhānassa paccuppannassa ca addhānassa avijjā mūlaṁ. Avijjāpaccayā saṅkhārā, saṅkhārapaccayā viññāṇaṁ, viññāṇapaccayā nāmarūpaṁ, nāmarūpapaccayā saḷāyatanaṁ, saḷāyatanapaccayā phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṁ, upādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā sambhavanti. Evametassa kevalassa dukkhakkhandhassa addhānassa purimā koṭi na paññāyatī”ti.</p>
 <p class="viet">“Tâu đại vương, vô minh là cội nguồn của hành trình quá khứ, của hành trình vị lai, và của hành trình hiện tại. … Như thế điểm mốc đầu tiên của toàn bộ hành trình khổ uẩn này không được nhận biết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nāgasena đọc trọn mười hai chi [duyên khởi](/tra-cuu/thap-nhi-nhan-duyen/), bắt đầu từ [vô minh](/tra-cuu/vo-minh/).
@@ -60,7 +60,7 @@ Nāgasena đọc trọn mười hai chi [duyên khởi](/tra-cuu/thap-nhi-nhan-d
 <div class="kinh"><div class="kinh-head">Gà và trứng, vòng tròn trên đất · Mil 3.3.2 Purimakoṭipañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, kukkuṭiyā aṇḍaṁ bhaveyya, aṇḍato kukkuṭī kukkuṭiyā aṇḍanti. Thero pathaviyā cakkaṁ likhitvā milindaṁ rājānaṁ etadavoca— “atthi, mahārāja, imassa cakkassa anto”ti? “Natthi, bhante”ti.</p>
 <p class="viet">“Tâu đại vương, giống như ‘từ con gà mái có quả trứng, từ quả trứng có con gà mái, từ con gà mái có quả trứng.’ … Vị trưởng lão đã vạch vòng tròn ở mặt đất rồi nói với đức vua Milinda điều này: … Tâu đại vương, có điểm chấm dứt của vòng tròn này chăng? … Thưa ngài, không có.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba ví dụ (hạt và cây, gà và trứng, vòng tròn) cùng chỉ một điều: một dòng nhân quả tự tiếp nối thì không có điểm đầu để chỉ ra.
@@ -70,7 +70,7 @@ Ba ví dụ (hạt và cây, gà và trứng, vòng tròn) cùng chỉ một đi
 <div class="kinh"><div class="kinh-head">Vòng quay của sáu căn · Mil 3.3.2 Purimakoṭipañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, imāni cakkāni vuttāni bhagavatā ‘cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṁ, tiṇṇaṁ saṅgati phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṁ, upādānapaccayā kammaṁ, kammato puna cakkhuṁ jāyatī’ti.</p>
 <p class="viet">“Tùy thuận vào mắt và các cảnh sắc mà nhãn thức sanh lên. Sự hội tụ của ba điều này là xúc, do duyên xúc có thọ, do duyên thọ có ái, do duyên ái có nghiệp, từ nghiệp mắt lại được sanh ra.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu dẫn lời Phật nối xúc, thọ, ái với nghiệp, và nghiệp lại tạo ra con mắt đời sau: vòng tròn khép kín. Xem [xúc](/tra-cuu/xuc/).
@@ -80,7 +80,7 @@ Câu dẫn lời Phật nối xúc, thọ, ái với nghiệp, và nghiệp lạ
 <div class="kinh"><div class="kinh-head">Điểm mốc nào được nhận biết · Mil 3.3.3 Koṭipaññāyanapañha</div><div class="kinh-body">
 <p class="pali">“Ito pubbe, mahārāja, sabbena sabbaṁ sabbathā sabbaṁ avijjā nāhosīti esā purimā koṭi na paññāyati, yaṁ ahutvā sambhoti, hutvā paṭivigacchati, esā purimā koṭi paññāyatī”ti.</p>
 <p class="viet">“Tâu đại vương, từ đây trở về trước, với mọi hình thức, bằng mọi cách, vô minh đã không hiện hữu, điểm mốc đầu tiên ấy không được nhận biết. Còn (hành trình) nào từ không hiện hữu rồi được hình thành, sau khi hiện hữu rồi phân tán, thì điểm mốc đầu tiên ấy được nhận biết.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điểm đầu của toàn bộ luân hồi thì không thấy; điểm đầu của từng sự việc riêng lẻ (có rồi tan) thì thấy được. Nāgasena kết bằng ví dụ cái cây: các uẩn là mầm của khổ uẩn.
@@ -90,7 +90,7 @@ Câu dẫn lời Phật nối xúc, thọ, ái với nghiệp, và nghiệp lạ
 <div class="kinh"><div class="kinh-head">Ngôi nhà từ gỗ và đất sét · Mil 3.3.5 Bhavantasaṅkhārajāyamānapañha</div><div class="kinh-body">
 <p class="pali">“Natthi, mahārāja, keci saṅkhārā, ye abhavantā jāyanti, bhavantāyeva kho, mahārāja, saṅkhārā jāyantī”ti. “Natthi kiñci, bhante, idha abhavantaṁ jātaṁ, bhavantaṁyeva jātaṁ, imāni kho, bhante, dārūni vane ahesuṁ, ayañca mattikā pathaviyaṁ ahosi, itthīnañca purisānañca tajjena vāyāmena evamidaṁ gehaṁ nibbattan”ti.</p>
 <p class="viet">“Tâu đại vương, không có các pháp hữu vi nào đó chưa từng hiện hữu mà được sanh ra cả. Tâu đại vương, chính các pháp hữu vi từng hiện hữu mà được sanh ra. … Thưa ngài, những cây gỗ này quả đã có ở trong rừng. Và đất sét này đã có ở trong đất. Và do sự ra sức đúng đắn của những người đàn bà và đàn ông mà cái nhà này đã được hình thành như vầy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không có gì sanh ra từ hư không: ngôi nhà, cây đàn vīṇā, ngọn lửa từ que cọ, hình bóng trong gương đều do đủ duyên mà có.
@@ -100,7 +100,7 @@ Không có gì sanh ra từ hư không: ngôi nhà, cây đàn vīṇā, ngọn 
 <div class="kinh"><div class="kinh-head">Có “người hiểu biết” bên trong không? · Mil 3.3.6 Vedagūpañha</div><div class="kinh-body">
 <p class="pali">“Ko panesa, mahārāja, vedagū nāmā”ti? “Yo, bhante, abbhantare jīvo cakkhunā rūpaṁ passati, sotena saddaṁ suṇāti, ghānena gandhaṁ ghāyati, jivhāya rasaṁ sāyati, kāyena phoṭṭhabbaṁ phusati, manasā dhammaṁ vijānāti, yathā mayaṁ idha pāsāde nisinnā yena yena vātapānena iccheyyāma passituṁ, tena tena vātapānena passeyyāma, puratthimenapi vātapānena passeyyāma, pacchimenapi vātapānena passeyyāma, uttarenapi vātapānena passeyyāma, dakkhiṇenapi vātapānena passeyyāma.</p>
 <p class="viet">“Tâu đại vương, sự hiểu biết ấy là cái gì? … Thưa ngài, sự sống bên trong nhìn thấy cảnh sắc bằng mắt, nghe âm thanh bằng tai, ngửi mùi bằng mũi, nếm vị bằng lưỡi, chạm cảnh xúc bằng thân, nhận thức cảnh pháp bằng ý”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua hình dung một linh hồn ngồi trong thân như người ngồi trong lâu đài nhìn qua cửa sổ. Nāgasena hỏi lại: nếu vậy sao nó không nhìn bằng tai, không nếm được khi vị đã vào cổ họng, không biết mật khi miệng bị bịt? Kết luận: nhãn thức sanh do mắt và sắc, cùng các pháp đồng sanh; không có người hiểu biết nào được tìm thấy. Xem [vô ngã](/tra-cuu/vo-nga/).
@@ -110,7 +110,7 @@ Vua hình dung một linh hồn ngồi trong thân như người ngồi trong l�
 <div class="kinh"><div class="kinh-head">Nước mưa chảy theo lối cũ · Mil 3.3.7 Cakkhuviññāṇādipañha</div><div class="kinh-body">
 <p class="pali">“Ninnattā ca, mahārāja, dvārattā ca ciṇṇattā ca samudācaritattā cā”ti. “Yena, bhante, purimaṁ udakaṁ gataṁ, tampi tena gaccheyyā”ti.</p>
 <p class="viet">“Tâu đại vương, là tính chất xuôi chiều, tính chất cửa lớn, tính chất tập quán, và tính chất thực hành. … Thưa ngài, nước lúc trước đã di chuyển theo lối nào thì nó cũng di chuyển theo lối đó.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nhãn thức và ý thức không “ra lệnh” cho nhau; chúng nối tiếp theo khuynh hướng, như nước chảy chỗ trũng, người ra cùng một cổng, xe hàng nối đuôi, người thợ quen tay. Xem [thức](/tra-cuu/thuc-vinnana/).

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm nhập pháp giới"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Nhập Pháp Giới (入法界品)"
 heroImage: "/images/posts/hoa-nghiem-39-nhap-phap-gioi-20-hero-v1.webp"
 heroAlt: "Phẩm Nhập Pháp Giới phần 20 - chữ Hán 字母"
-source: "CBETA T279 quyển 76 - Bản Việt HT. Thích Trí Tịnh (buddhamountain.ca)"
+source: "CBETA T279 quyển 76 - Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -28,7 +28,7 @@ Trước khi đến Ca Tỳ La, Thiện Tài lên cung trời Đao Lợi gặp t
 <p class="han">善男子！我得菩薩解脫，名：無礙念清淨莊嚴</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Ngã đắc bồ tát giải thoát, danh: vô ngại niệm thanh tịnh trang nghiêm</p>
 <p class="viet">Nầy Thiện nam tử ! ta được Bồ tát giải thoát môn tên là vô ngại niệm thanh tịnh trang nghiêm.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 417b20–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 417b20–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Mỗi chữ cái là một cửa
@@ -38,14 +38,14 @@ Trước khi đến Ca Tỳ La, Thiện Tài lên cung trời Đao Lợi gặp t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Ngã đắc bồ tát giải thoát, danh: thiện tri chúng nghệ. Ngã hằng xướng trì thử chi tự mẫu</p>
 <p class="viet">Nầy Thiện nam tử ! Ta được Bồ tát giải thoát môn tên là Thiện Tri Chúng Nghệ.</p>
 <p class="viet">Ta hằng xướng trì những tự mẫu nầy :</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 418a07–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 418a07–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 76: chữ A - T0279</div><div class="kinh-body">
 <p class="han">唱阿字時，入般若波羅蜜門，名：以菩薩威力入無差別境界</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xướng a tự thời, nhập ban nhược ba la mật môn, danh: dĩ bồ tát uy lực nhập vô sai biệt cảnh giới</p>
 <p class="viet">Lúc xướng chữ A, thời nhập Bát Nhã Ba la mật môn tên là Bồ tát oai lực nhập vô sai biệt cảnh giới.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 418a07–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 418a07–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Phạn - Gaṇḍavyūhasūtra GV47.2</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Trước khi đến Ca Tỳ La, Thiện Tài lên cung trời Đao Lợi gặp t
 <p class="han">善男子！我唱如是字母時，此四十二般若波羅蜜門為首，入無量無數般若波羅蜜門</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Ngã xướng như thị tự mẫu thời, thử tứ thập nhị ban nhược ba la mật môn vi thủ, nhập vô lượng vô số ban nhược ba la mật môn</p>
 <p class="viet">Nầy Thiện nam tử ! Lúc ta xướng những tự mẫu như vậy, thời trước tiên ta nhập bốn mươi hai môn Bát Nhã Ba la mật đây cùng với vô lượng vô số môn Bát Nhã Ba la mật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 418a07–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 418a07–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Một đứa trẻ đang học bảng chữ cái lại là bậc thầy của Thiện Tài. Ý kinh rất gần đời sống: không có việc học nào là tầm thường. Học chữ, học nghề, học một kỹ năng, nếu làm với tâm tỉnh thức, đều có thể mở ra trí tuệ.
@@ -76,7 +76,7 @@ Một đứa trẻ đang học bảng chữ cái lại là bậc thầy của Th
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Ngã đắc bồ tát giải thoát, danh: thành nguyện ngữ; quá khứ, hiện tại, vị lai bồ tát, dĩ thị ngữ cố, nãi chí ư a nậu đa la tam miểu tam bồ đề, vô hữu thoái chuyển, vô dĩ thoái, vô hiện thoái, vô đương thoái</p>
 <p class="viet">Nầy Thiện nam tử ! Ta được môn bồ tát giải thoát tên là Thành Nguyện Ngữ.</p>
 <p class="viet">Chư Bồ Tát quá khứ hiện tại và vị lai do dùng lời nói chơn thành nầy nên được không thối chuyển đạo vô thượng Bồ đề, không đã thối, không hiện thối, không sẽ thối.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419b24–b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419b24–b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Phạn - Gaṇḍavyūhasūtra GV52.2</div><div class="kinh-body">
@@ -115,8 +115,8 @@ Các vị ở phần này là thầy giáo, đứa trẻ đi học, một ưu-b�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">buddhamountain.ca</a>. Trang gốc mã hoá cp1252, đã chuyển sang Unicode, chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>. Trang gốc mã hoá cp1252, đã chuyển sang Unicode, chính tả giữ theo nguồn.
 - **Phạn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - **Anh:** 84000, The Stem Array - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co</a>.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

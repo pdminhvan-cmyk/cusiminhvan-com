@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Năm đức tính không thể so sánh · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">Api ca, mahārāja, ye hīnāyāvattanti, te jinasāsanassa pañca atuliye guṇe dassenti. Katame pañca? Bhūmimahantabhāvaṁ dassenti, parisuddhavimalabhāvaṁ dassenti, pāpehi asaṁvāsiyabhāvaṁ dassenti, duppaṭivedhabhāvaṁ dassenti, bahusaṁvararakkhiyabhāvaṁ dassenti.</p>
 <p class="viet">“Tâu đại vương, phải chăng những người nào trở lại đời sống tại gia tầm thường, những người ấy phô bày năm đức tính không thể so sánh ở Giáo Pháp của đấng Chiến Thắng. Năm đức tính nào? Họ phô bày tính chất vĩ đại của lãnh địa, phô bày tính chất thanh tịnh không ô nhiễm, phô bày tính chất không sống chung với những kẻ ác, phô bày tính chất khó thấu triệt, phô bày tính chất cần được bảo vệ với nhiều sự thu thúc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thay vì xem hoàn tục là vết nhơ, Nagasena xem đó là phép thử cho thấy Giáo Pháp cao vời đến đâu.
@@ -60,7 +60,7 @@ Thay vì xem hoàn tục là vết nhơ, Nagasena xem đó là phép thử cho t
 <div class="kinh"><div class="kinh-head">Như nước trên lá sen · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, vāri pokkharapatte vikirati vidhamati vidhaṁseti, na ṭhānamupagacchati nūpalimpati. Kiṅkāraṇaṁ? Parisuddhavimalattā padumassa.</p>
 <p class="viet">“Tâu đại vương, giống như nước ở lá sen sẽ phân tán, tiêu tan, tiêu hoại, rồi mất dạng, không bám níu. Vì lý do gì? Vì tính chất thanh tịnh không ô nhiễm của loài sen.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự gian trá không bám được vào chỗ thanh tịnh.
@@ -70,7 +70,7 @@ Sự gian trá không bám được vào chỗ thanh tịnh.
 <div class="kinh"><div class="kinh-head">Biển cả không chứa xác chết · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, mahāsamuddo na matena kuṇapena saṁvasati, yaṁ hoti mahāsamudde mataṁ kuṇapaṁ, taṁ khippameva tīraṁ upaneti thalaṁ vā ussāreti.</p>
 <p class="viet">“Tâu đại vương, giống như biển cả không sống chung với xác chết, nghĩa là khi ở trong biển cả có xác chết, nó tức thời đưa xác chết ấy vào bờ hoặc hất lên đất liền.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Biển là nơi ở của các bậc [A-la-hán](/tra-cuu/a-la-han/) "chúng sanh to lớn"; kẻ ác tự bị đẩy ra.
@@ -80,7 +80,7 @@ Biển là nơi ở của các bậc [A-la-hán](/tra-cuu/a-la-han/) "chúng san
 <div class="kinh"><div class="kinh-head">Khó thấu triệt như đầu sợi tóc · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">Evameva kho, mahārāja, ye keci duppaññā jaḷā eḷamūgā mūḷhā dandhagatikā janā jinasāsane pabbajanti, te taṁ paramasaṇhasukhumacatusaccappaṭivedhaṁ paṭivijjhituṁ avisahantā jinasāsanā vigaḷitvā pakkamitvā na cirasseva hīnāyāvattanti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế những người nào đó có tuệ tồi, ngu xuẩn, ngớ ngẩn, si mê, điệu bộ chậm chạp, xuất gia trong Giáo Pháp của đấng Chiến Thắng, những người ấy trong khi không thể xuyên thủng việc thấu triệt ấy đối với bốn Chân Lý vô cùng tinh vi, tế nhị, buông rơi Giáo Pháp của đấng Chiến Thắng, bỏ đi, không bao lâu sau trở lại đời sống tại gia tầm thường.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Bốn Chân Lý](/tra-cuu/tu-dieu-de/) tinh tế như bắn xuyên đầu sợi tóc; người thiếu trí bỏ cung giữa chừng.
@@ -90,7 +90,7 @@ Biển là nơi ở của các bậc [A-la-hán](/tra-cuu/a-la-han/) "chúng san
 <div class="kinh"><div class="kinh-head">Như hoa nhài bị sâu · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">Evameva kho, mahārāja, ye te jinasāsane pabbajitvā hīnāyāvattanti, te jinasāsane kimividdhāni vassikāpupphāni viya vaṇṇagandharahitā nibbaṇṇākārasīlā abhabbā vepullāya, na ca tesaṁ hīnāyāvattanena jinasāsanaṁ hīḷitaṁ nāma hoti. Ye tattha ṭhitā bhikkhū, te sadevakaṁ lokaṁ sīlavaragandhena abhibyāpenti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế những người nào sau khi xuất gia trong Giáo Pháp của đấng Chiến Thắng rồi trở lại đời sống tại gia tầm thường, những người ấy trong Giáo Pháp của đấng Chiến Thắng có giới không còn phẩm chất và hình tướng, ví như những bông hoa nhài bị sâu ăn, mất đi màu sắc và hương thơm, không thể đưa đến sự phát triển trọn vẹn. Nhưng không vì việc trở lại đời sống tại gia tầm thường của những người ấy mà Giáo Pháp của đấng Chiến Thắng bị xem thường. Các vị tỳ khưu nào còn tồn tại ở nơi ấy, các vị ấy tỏa khắp thế gian luôn cả cõi Trời với hương thơm cao quý của giới.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Những vị [tỳ khưu](/tra-cuu/ty-kheo/) ở lại tỏa hương [giới](/tra-cuu/tri-gioi/), đó mới là thước đo của Giáo Pháp.
@@ -100,7 +100,7 @@ Những vị [tỳ khưu](/tra-cuu/ty-kheo/) ở lại tỏa hương [giới](/t
 <div class="kinh"><div class="kinh-head">Vua tán thán · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
 <p class="pali">“Sādhu, bhante nāgasena, tena tena anucchavikena tena tena sadisena kāraṇena niravajjamanupāpitaṁ jinasāsanaṁ seṭṭhabhāvena paridīpitaṁ, hīnāyāvattamānāpi te jinasāsanassa seṭṭhabhāvaṁyeva paridīpentī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, tốt lắm! Bằng lý lẽ thích đáng với mỗi một trường hợp, tương xứng với mỗi một trường hợp, sự không có lỗi lầm đã được ghi nhận, Giáo Pháp của đấng Chiến Thắng với bản thể tối thượng đã được làm sáng tỏ. Thậm chí trong khi trở lại đời sống tại gia tầm thường, những người ấy cũng làm sáng tỏ chính bản thể tối thượng thuộc về Giáo Pháp của đấng Chiến Thắng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua kết luận: ngay cả người hoàn tục cũng làm sáng tỏ bản thể tối thượng của Giáo Pháp.

@@ -26,17 +26,17 @@ Chương 3 Lịch sử Phật giáo Việt Nam tập 1 khảo truyện Phật Ph
 
 Tác giả xem Cổ châu Pháp vân Phật bản hạnh ngữ lục là văn bản sớm nhất còn lại về vị Phật này; Lĩnh Nam chích quái cũng chép lại dưới tên Man Nương truyện. Ông đặt sự kiện vào thời Mâu Tử và Sĩ Nhiếp.
 
-<div class="kinh"><div class="kinh-head">Chương 3 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 3 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Và vị Phật có quyền năng này đã xuất hiện ngay vào thời Mâu Tử tại ngôi chùa nổi tiếng Pháp Vân, tương truyền là do Sĩ Nhiếp (137 - 226) dựng nên.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn3.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn3.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Bản địa hóa
 
 Theo tác giả, để tồn tại, Phật giáo đã nhận lấy những yếu tố Việt, nhất là tín ngưỡng cầu mưa của nhà nông, rồi từ đó dần cải tạo và truyền bá tư tưởng Phật giáo.
 
-<div class="kinh"><div class="kinh-head">Chương 3 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Chương 3 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Về đức Phật Pháp Vân này, chắc chắn là Phật giáo đã tiếp thu những yếu tố Việt Nam để có thể tồn tại và thâm nhập vào tâm tư và nguyện vọng của người Việt Nam và từ đó dần dần cải tạo và truyền bá tư tưởng theo hướng Phật giáo.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com) (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn3.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn3.htm" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
@@ -55,5 +55,5 @@ Theo tác giả, để tồn tại, Phật giáo đã nhận lấy những yếu
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (buddhismtoday.com): <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn3.htm" target="_blank" rel="noopener">www.buddhismtoday.com</a>
+- Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn3.htm" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

@@ -113,4 +113,4 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma46/vi/tue_sy](https://suttacentral.net/ma46/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma46](https://suttacentral.net/ma46)
 - Pāḷi tương đương: [suttacentral.net/an7.65](https://suttacentral.net/an7.65), [suttacentral.net/an5.168](https://suttacentral.net/an5.168)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

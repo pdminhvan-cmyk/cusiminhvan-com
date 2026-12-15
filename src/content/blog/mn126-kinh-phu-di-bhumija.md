@@ -276,4 +276,4 @@ Ghi chú tên gọi: cả hai truyền thống đều lấy tên vị trưởng 
 - English — Bhikkhu Sujato, *With Bhūmija*: [suttacentral.net/mn126/en/sujato](https://suttacentral.net/mn126/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn126](https://suttacentral.net/mn126) (API parallels, tra ngày 26/10/2026)
 - Bài song tạng (Hán) — [MA173 - Kinh Phù-di (Trung A-hàm 173)](/blog/ma173-kinh-phu-di-phu-di-kinh/) <span class="han">浮彌經</span>; nguyên văn Taishō [suttacentral.net/ma173/lzh/taisho](https://suttacentral.net/ma173/lzh/taisho), bản Việt HT. Thích Tuệ Sỹ
-- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài có dẫn vài ý ngắn của Chú giải: Phù-di là cậu vương tử, nghĩa *āsā/anāsā*, <span class="deva" lang="pi-Deva">थालिपाक</span> *thālipāka*)
+- Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài có dẫn vài ý ngắn của Chú giải: Phù-di là cậu vương tử, nghĩa *āsā/anāsā*, <span class="deva" lang="pi-Deva">थालिपाक</span> *thālipāka*)

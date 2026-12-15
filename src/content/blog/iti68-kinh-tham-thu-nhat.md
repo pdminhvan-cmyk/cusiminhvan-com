@@ -12,8 +12,8 @@ heroAlt: "Hai vị Tỷ-kheo ở cổng chùa giữa rừng tre, một vị cúi
 faq:
   - { q: "Theo Iti 68, ai bị trói buộc với Ác ma?", a: "Người tham, sân, si chưa đoạn tận: bị bẫy lưới Ác ma bao trùm, bị làm theo ý Ác ma muốn." }
   - { q: "Theo Iti 68, làm sao thoát khỏi bẫy lưới Ác ma?", a: "Đoạn tận tham, sân, si; người ấy không còn bị trói buộc với Ác ma." }
-  - { q: "Iti 68 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti68"
+  - { q: "Iti 68 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti68"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến</p>
 <p class="viet"><em>Với ai đã từ bỏ<br/>Tham, sân và vô minh,<br/>Vị ấy được gọi là<br/>Ðã tu tập tự ngã,<br/>Ðã trở thành Phạm Thiên<br/>Bậc Như Lai, Phật-đà,<br/>Bậc đã vượt qua được,<br/>Hận thù và sợ hãi,<br/>Bậc đoạn tận tất cả,<br/>Ðược gọi danh như vậy.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti68/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti68/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti68/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

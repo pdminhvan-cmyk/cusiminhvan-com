@@ -37,12 +37,12 @@ Chư tỳ-kheo đem chuyện bạch lên Đức Phật. Ngài dạy rằng Cū�
     <p class="han">行惡得惡，如種苦種，<br/>惡自受罪，善自受福，<br/>亦各須熟，彼不自代。</p>
     <p class="viet">Tự mình, làm điều ác,<br/>Tự mình làm nhiễm ô,<br/>Tự mình không làm ác,<br/>Tự mình làm thanh tịnh.<br/>Tịnh, không tịnh tự mình,<br/>Không ai thanh tịnh ai!</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Cūḷakālaupāsakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cūḷakālaupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0566a09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hành ác đắc ác, như chủng khổ chủng, ác tự thọ tội, thiện tự thọ phúc, diệc các tu thục, bỉ bất tự đại.</em><br/>
 <strong>Nghĩa từ:</strong> 行 <em>hành</em> = làm · 惡 <em>ác</em> = điều ác · 得 <em>đắc</em> = được, gặt lấy · 種 <em>chủng</em> = gieo/giống · 苦 <em>khổ</em> = đắng, khổ · 受 <em>thọ</em> = nhận, chịu · 熟 <em>thục</em> = chín (quả nghiệp) · 代 <em>đại</em> = thay thế.</p>
@@ -74,8 +74,8 @@ Tích truyện Cūḷakāla là một phép thử nhẹ mà sắc cho câu kệ.
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp165/en/sujato](https://suttacentral.net/dhp165/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cư sĩ Cūḷakāla"; đối chiếu bản Việt tại kinhphapcu.vn và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends* của E. W. Burlingame).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cư sĩ Cūḷakāla"; đối chiếu bản Việt và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends* của E. W. Burlingame).
 </content>
 </invoke>

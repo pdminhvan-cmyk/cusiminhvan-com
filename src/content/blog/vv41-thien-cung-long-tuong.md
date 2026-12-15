@@ -55,7 +55,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Và đức Phật, có làn da tựa như vàng, đã thuyết giảng cho tôi về Nhân (của Khổ), về Khổ, về vô thường, về sự không tạo tác, về sự Diệt Khổ có tính chất trường tồn. Ngài đã thuyết giảng về Đạo Lộ, nhờ đó tôi đã nhận thức được.</p>
 <p class="viet">Là người nữ có tuổi thọ ít ỏi, tôi đã qua đời. Đã chết từ nơi ấy, tôi được sanh lên hội chúng cõi Ba Mươi (Ba), có danh tiếng. Tôi đã là người vợ chánh khác nữa của (Thiên Chủ) Sakka, có tên là Yasuttarā, được nổi tiếng ở các phương.”</p>
 <p class="viet">Thiên Cung Long Tượng.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv41/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv41/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv41/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv41/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv41/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv41/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -13,7 +13,7 @@ faq:
   - { q: "Danh sắc được hoại diệt ở đâu theo lời Phật đáp Ajita?", a: "Do sự diệt tận của thức, danh và sắc được hoại diệt không dư sót; Cẩm Nang giải thích đây là hỏi về Niết Bàn giới không còn dư sót." }
   - { q: "Vì sao Cẩm Nang nói câu kệ thứ ba của Ajita gồm ba câu hỏi?", a: "Vì nó hỏi về bậc A-la-hán (đã hiểu rõ Giáo Pháp), về bậc Hữu Học, và về việc dứt bỏ có minh sát đi trước." }
   - { q: "Cuối chương, Cẩm Nang dặn đọc kinh thế nào?", a: "So sánh kệ tóm lược với ý nghĩa và văn tự, vì văn tự xa lìa ý nghĩa là nói nhảm nhí; rồi xét bốn Chân Lý hiện ở đoạn đầu, giữa hay kết của bài kinh." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne5"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Danh sắc diệt ở đâu · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Paññā ceva sati ca, (iccāyasmā ajito) Nāmarūpañca mārisa; Etaṁ me puṭṭho pabrūhi, Katthetaṁ uparujjhatī”ti. “Yametaṁ pañhaṁ apucchi, ajita taṁ vadāmi te; Yattha nāmañca rūpañca, asesaṁ uparujjhati; Viññāṇassa nirodhena, etthetaṁ uparujjhatī”ti.</p>
 <p class="viet">"Tuệ và luôn cả niệm, danh và sắc, thưa Ngài, được tôi hỏi điều này, xin Ngài hãy nói lên, ở đâu điều này được hoại diệt? … Ngươi đã hỏi câu hỏi về điều nào, này Ajita, Ta trả lời cho ngươi về điều ấy, về việc danh và sắc được hoại diệt không dư sót. Do sự diệt tận của thức, ở đây, điều này (danh và sắc) được hoại diệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang xếp câu này là "hỏi về sự tiếp nối", tức hỏi về [Niết Bàn](/tra-cuu/niet-ban/) giới không còn dư sót. [Danh sắc](/tra-cuu/danh-sac/) có [thức](/tra-cuu/thuc-vinnana/) làm duyên; nhân của thức bị Đạo cắt đứt thì danh sắc không còn sanh ra.
@@ -56,7 +56,7 @@ Cẩm Nang xếp câu này là "hỏi về sự tiếp nối", tức hỏi về 
 <div class="kinh"><div class="kinh-head">Hai trí của bậc A-la-hán · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yaṁ pana evaṁ jānāti “khīṇā me jātī”ti, idaṁ khaye ñāṇaṁ. “Nāparaṁ itthattāyā”ti pajānāti, idaṁ anuppāde ñāṇaṁ. Imāni dve ñāṇāni aññātāvindriyaṁ.</p>
 <p class="viet">"Hơn nữa, việc vị ấy biết rằng: “Sự tái sanh của ta đã cạn kiệt” là trí về sự diệt trừ, nhận biết rằng: “Không còn gì khác (phải làm) đối với bản thể (A-la-hán) này nữa” là trí về sự không còn tái sanh; hai trí này là cụ tri quyền"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trước đó Cẩm Nang kể mười sự ràng buộc ([kiết sử](/tra-cuu/kiet-su/)): ba sự dứt bỏ do thấy, bảy sự dứt bỏ do tu tập. Hai trí này cùng một sự nhận biết, chỉ khác tên theo đối tượng ghi nhận.
@@ -66,7 +66,7 @@ Trước đó Cẩm Nang kể mười sự ràng buộc ([kiết sử](/tra-cuu/
 <div class="kinh"><div class="kinh-head">Câu hỏi về Hữu Học và Vô Học · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Ye ca saṅkhātadhammāse, (iccāyasmā ajito) Ye ca sekkhā puthū idha; Tesaṁ me nipako iriyaṁ, Puṭṭho pabrūhi mārisā”ti.</p>
 <p class="viet">"Những vị nào đã hiểu rõ Giáo Pháp (các bậc A-la-hán) và những vị nào là các bậc Hữu Học đông đảo ở nơi này, tôi hỏi bậc Chín Chắn về oai nghi của những vị ấy, thưa Ngài, xin Ngài hãy nói lên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba đoạn kệ là ba câu hỏi: về [A-la-hán](/tra-cuu/a-la-han/), về [bậc Hữu Học](/tra-cuu/sekha/), và về việc dứt bỏ có minh sát đi trước.
@@ -76,7 +76,7 @@ Ba đoạn kệ là ba câu hỏi: về [A-la-hán](/tra-cuu/a-la-han/), về [b
 <div class="kinh"><div class="kinh-head">Không nên khát khao ở các dục · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Kāmesu nābhigijjheyya, (ajitāti bhagavā) Manasānāvilo siyā; Kusalo sabbadhammānaṁ, Sato bhikkhu paribbaje”ti.</p>
 <p class="viet">"không nên khát khao ở các dục, không nên bị khuấy động bởi tâm, thiện xảo đối với tất cả các pháp, có niệm, vị tỳ khưu ra đi du phương."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang giảng từng câu: vị Hữu Học hộ trì tâm khỏi ham muốn và sân hận; "không bị khuấy động" là [bốn chánh cần](/tra-cuu/tu-chanh-can/) và năm quyền; "có niệm" là đi tới, đi lui với sự nhận biết rõ rệt.
@@ -86,7 +86,7 @@ Cẩm Nang giảng từng câu: vị Hữu Học hộ trì tâm khỏi ham muố
 <div class="kinh"><div class="kinh-head">Thấy sao mà không biết đếm · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Ko ca ñāṇadassanassa paṭighāto? Yaṁ anicce dukkhe anattani ca aññāṇaṁ adassanaṁ, ayaṁ ñāṇadassanassa paṭighāto. Yathā idha puriso tārakarūpāni passeyya, no ca gaṇanasaṅketena jāneyya, ayaṁ ñāṇadassanassa paṭighāto.</p>
 <p class="viet">"Và cái gì là chướng ngại đối với sự biết và sự thấy? Việc không biết không thấy về vô thường, về khổ não, và về vô ngã; đây là chướng ngại đối với sự biết và sự thấy. Giống như ở nơi này, một người có thể nhìn thấy các hình dạng của các ngôi sao, nhưng không thể biết về cách thức tính đếm; đây là chướng ngại đối với sự biết và sự thấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ cho thấy cái thấy bề ngoài khác với hiểu biết thật: chưa thấy [vô thường](/tra-cuu/vo-thuong/), khổ và [vô ngã](/tra-cuu/vo-nga/) thì sự biết và thấy còn bị chướng ngại. Cái biết và thấy của đức Phật thì không bị ngăn trở ở cả ba thời.
@@ -96,7 +96,7 @@ Ví dụ cho thấy cái thấy bề ngoài khác với hiểu biết thật: ch
 <div class="kinh"><div class="kinh-head">Văn tự xa lìa ý nghĩa · Ne 5 Vicayahāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Evaṁ pucchitabbaṁ, evaṁ visajjitabbaṁ. Suttassa ca anugīti atthato ca byañjanato ca samānetabbā. Atthāpagataṁ hi byañjanaṁ samphappalāpaṁ bhavati. Dunnikkhittassa padabyañjanassa atthopi dunnayo bhavati, tasmā atthabyañjanūpetaṁ saṅgāyitabbaṁ.</p>
 <p class="viet">"Nên được hỏi như vậy, nên được trả lời như vậy. Và kệ tóm lược của Kinh nên được so sánh về ý nghĩa và về văn tự, bởi vì văn tự mà bị xa lìa ý nghĩa sẽ là việc nói nhảm nhí. Thậm chí ý nghĩa của thuật ngữ và văn tự được sắp xếp vụng về sẽ là sự hướng dẫn sai trái."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dặn kết chương: tụng kinh đủ văn tự, rồi hỏi bài kinh thuộc loại nào và bốn Chân Lý hiện ở đoạn đầu, đoạn giữa hay đoạn kết.

@@ -36,12 +36,12 @@ Các Tỳ-kheo phật lòng: mấy người này thiên vị, chẳng cúng Th�
     <p class="han">貪法戒成，<br/>至誠知慚，<br/>行身近道，<br/>為眾所愛。</p>
     <p class="viet">Đủ giới đức, chánh kiến;<br/>Trú pháp, chứng chân lý,<br/>Tự làm công việc mình,<br/>Được quần chúng ái kính.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp209-220/pli/ms</a> (duyên khởi <span class="pali">Pañcasatadārakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp209-220/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pañcasatadārakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hảo Hỷ 好喜品 (T04 no210, T 0567c22-23).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tham pháp giới thành, chí thành tri tàm, hành thân cận đạo, vi chúng sở ái.</em><br/>
 <strong>Nghĩa từ:</strong> 貪法 <em>tham pháp</em> = ham mến Chánh pháp · 戒成 <em>giới thành</em> = giới hạnh thành tựu · 至誠 <em>chí thành</em> = hết lòng chân thật · 知慚 <em>tri tàm</em> = biết hổ thẹn · 行身 <em>hành thân</em> = tự thân thực hành · 近道 <em>cận đạo</em> = gần với đạo · 為眾所愛 <em>vi chúng sở ái</em> = được mọi người yêu mến</p>
@@ -71,6 +71,6 @@ Lời phàn nàn "thiên vị" của các Tỳ-kheo cũng là một tấm gươn
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp209-220/pli/ms](https://suttacentral.net/dhp209-220/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hỷ Ái.
-- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ: [suttacentral.net/t210.24/lzh](https://suttacentral.net/t210.24/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Hảo Hỷ: [suttacentral.net/t210.24/lzh](https://suttacentral.net/t210.24/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp217/en/sujato](https://suttacentral.net/dhp217/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pañcasatadārakavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

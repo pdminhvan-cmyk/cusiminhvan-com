@@ -11,7 +11,7 @@ heroAlt: "Minh họa tổng quan Lục Độ Tập Kinh và sáu ba-la-mật"
 faq:
   - { q: "Lục Độ Tập Kinh có bao nhiêu chuyện?", a: "91 chuyện, chia 6 chương theo sáu ba-la-mật, trong 8 quyển." }
   - { q: "Ai dịch Lục Độ Tập Kinh?", a: "Truyền thống ghi Khương Tăng Hội, vị tăng sinh trưởng ở Giao Chỉ, dịch/biên tập ở Kiến Nghiệp thế kỷ 3." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -41,7 +41,7 @@ Kinh mở bằng khung cảnh Đức Phật ở núi Linh Thứu (bản Hán g�
 <p class="viet">Đức Phật vì chúng hội, thuyết giảng về sáu pháp Độ vô cực (sáu pháp Ba-la-mật) hạnh cao khó đạt của Bồ-tát, là con đường mau chóng để thành Phật.</p>
 <p class="viet">Sáu hạnh cao độ vô cực là những gì?</p>
 <p class="viet">Một là Bố thí. Hai là Trì giới. Ba là Nhẫn nhục. Bốn là Tinh tấn. Năm là Thiền định. Sáu là Trí tuệ (minh).</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Cấu trúc 6 chương, 8 quyển
 
@@ -90,6 +90,6 @@ Truyện tiền thân mang tính biểu tượng: nhân vật là vua, thương 
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, bản CBETA.
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, thienphatgiao.org.
-- Lê Mạnh Thát dịch, Lục Độ Tập Kinh (quyển 1), thuvienphatviet.com.
+- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh.
+- Lê Mạnh Thát dịch, Lục Độ Tập Kinh (quyển 1).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

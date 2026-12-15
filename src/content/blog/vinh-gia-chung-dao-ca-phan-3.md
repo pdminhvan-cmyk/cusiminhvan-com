@@ -11,7 +11,7 @@ heroAlt: "Minh họa Chứng Đạo Ca phần 3"
 faq:
   - { q: "Phần 3 gồm những câu nào?", a: "Các câu 92 đến 135 theo dòng bản CBETA T2014." }
   - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản dịch thơ của Trúc Thiên." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch (phatphapungdung.com)"
+source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
 index: false
 ---
 
@@ -28,14 +28,14 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Giáo tức liễu, bất thí công, nhất thiết hữu vi pháp bất đồng; trú tương bố thí sanh thiên phúc, do như ngưỡng tiễn xạ hư không. Thế lực tận, tiễn hoàn truỵ, chiêu đắc lai sanh bất như ý;</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396a16-a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 92–97 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 92–97 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Biết là xong tất chẳng cần công,</p>
 <p class="viet">Thảy thảy hữu vi pháp chẳng đồng.</p>
 <p class="viet">Của cho trụ tướng phước trời hưởng,</p>
 <p class="viet">Ví như tên bắn nhắm hư không.</p>
 <p class="viet">Ðà bắn hết mũi tên rơi,</p>
 <p class="viet">Kiếp sau hận cũ lại bời bời,</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết phần
 
@@ -44,12 +44,12 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại trượng phu, bỉnh tuệ kiếm, ban nhược phong hề kim cương diễm; phi đãn không tồi ngoại đạo tâm, tảo tằng lạc 却 thiên ma đảm.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396b03-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 132–135 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 132–135 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Ðại truợng phu cầm kiếm huệ,</p>
 <p class="viet">Ánh Bát-nhã hề kim cương lóe.</p>
 <p class="viet">Ðã hay ngoại đạo bạt tâm mê,</p>
 <p class="viet">Lại khiến thiên ma lùi khiếp vía.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc phần này thế nào
 
@@ -70,5 +70,5 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 ## Nguồn tham khảo
 
 - Hán: Vĩnh Gia Chứng Đạo Ca (永嘉證道歌), T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch, đăng tại phatphapungdung.com (trích một phần).
+- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

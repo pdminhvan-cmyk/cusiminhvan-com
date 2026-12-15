@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Màu da hoa sen · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">Uppalasseva me vaṇṇo, / nāmenuppalanāmikā; / Sāvikā te mahāvīra, / pāde vandāmi cakkhuma.</p>
 <p class="viet">"Màu da của con chính là màu của hoa sen, tên gọi Uppala là theo tên gọi của hoa sen. Bạch đấng Đại Hùng, con là nữ Thinh Văn của Ngài. Bạch đấng Hữu Nhãn, con xin đảnh lễ ở bàn chân (của Ngài)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:7</a></span>
 </div></div>
 
 Câu tự giới thiệu đầu tiên. Toàn ký sự xoay quanh hoa sen: dâng hoa sen, nguyện màu da sen, sinh trong lòng hoa sen.
@@ -56,7 +56,7 @@ Câu tự giới thiệu đầu tiên. Toàn ký sự xoay quanh hoa sen: dâng 
 <div class="kinh"><div class="kinh-head">Cùng gia tộc với Rāhula · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">Rāhulo ca ahañceva, / nekajātisate bahū; / Ekasmiṁ sambhave jātā, / samānachandamānasā.</p>
 <p class="viet">"Trong nhiều trăm lần tái sanh, Rāhula và luôn cả con nữa đã được sanh ra trong cùng một dòng tộc do ý muốn tương tợ nhau."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:8</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:8</a></span>
 </div></div>
 
 Một chi tiết hiếm: Tôn giả [Rāhula](/tra-cuu/rahula/), con trai đức Phật, được nhắc như người đồng hành của bà qua nhiều đời.
@@ -66,7 +66,7 @@ Một chi tiết hiếm: Tôn giả [Rāhula](/tra-cuu/rahula/), con trai đức
 <div class="kinh"><div class="kinh-head">Bốn đại dương trong lòng bàn tay · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">Mahāsamudde caturo, / pakkhipi hatthapātiyaṁ; / Telaṁ hatthagatañceva, / khiḍḍo komārako yathā.</p>
 <p class="viet">"Vị ni đã đặt bốn đại dương ở trong lòng bàn tay, tương tợ như vị y sĩ Jīvaka Komārabhacca đã đổ dầu vào bàn tay."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:11</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:11</a></span>
 </div></div>
 
 Thần thông trong Thánh Nhân Ký Sự thường được phóng đại theo lối truyền kỳ. Điều văn bản nhấn mạnh là mục đích: "cắt đứt sự hoài nghi cho cả tứ chúng".
@@ -76,7 +76,7 @@ Thần thông trong Thánh Nhân Ký Sự thường được phóng đại theo 
 <div class="kinh"><div class="kinh-head">Đóa sen Aruṇa · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">Nāgānaṁ pavaraṁ pupphaṁ, / aruṇaṁ nāma uppalaṁ; / ‘Vaṇṇaṁ me īdisaṁ hotu’, / pūjesiṁ lokanāyakaṁ.</p>
 <p class="viet">"Tôi đã cúng dường đấng Lãnh Đạo Thế Gian đóa hoa sen xanh cao quý của loài rồng tên là Aruṇa (nguyện rằng): “Mong sao cho tôi có được màu da như thế này.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:40</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:40</a></span>
 </div></div>
 
 Thời đức Phật Padumuttara, bà là Vimalā, con gái Long Vương. Thấy một vị ni thị hiện thần thông, bà ước nguyện được như vậy, và dâng hoa sen với lời nguyện về màu da.
@@ -86,7 +86,7 @@ Thời đức Phật Padumuttara, bà là Vimalā, con gái Long Vương. Thấy
 <div class="kinh"><div class="kinh-head">Mẹ của năm trăm vị Độc Giác · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">Yadā te yobbanappattā, / kīḷantā jalakīḷitaṁ; / Disvā opattapadumaṁ, / āsuṁ paccekanāyakā.</p>
 <p class="viet">"Khi đạt được tuổi thanh niên, những người con trai ấy trong lúc chơi giỡn cuộc vui ở trong nước đã nhìn thấy đóa hoa sen bị rụng cánh, họ đã trở thành các vị Lãnh Đạo Độc Giác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:60</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:60</a></span>
 </div></div>
 
 Một đời bà sinh trong lòng hoa sen, làm chánh hậu vua Kāsi và sinh năm trăm hoàng tử; các con thấy hoa sen rụng cánh mà giác ngộ, thành [Phật Độc Giác](/tra-cuu/doc-giac-phat/). Bà ở lại với nỗi sầu muộn: ký sự không giấu mặt khổ của đời người mẹ.
@@ -96,7 +96,7 @@ Một đời bà sinh trong lòng hoa sen, làm chánh hậu vua Kāsi và sinh 
 <div class="kinh"><div class="kinh-head">Xuất gia · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">Agāraṁ pajahitvāna, / pabbajiṁ anagāriyaṁ; / Aḍḍhamāse asampatte, / catusaccamapāpuṇiṁ.</p>
 <p class="viet">"Sau khi từ bỏ gia đình, tôi đã xuất gia vào đời sống không gia đình. Không đầy nửa tháng, tôi đã đạt được phẩm vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:70</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:70</a></span>
 </div></div>
 
 Đời cuối, bà là con gái nhà triệu phú ở Sāvatthī, được hàng trăm con trai nhà triệu phú cầu hôn. Bà chọn xuất gia và chứng quả rất nhanh.
@@ -106,7 +106,7 @@ Một đời bà sinh trong lòng hoa sen, làm chánh hậu vua Kāsi và sinh 
 <div class="kinh"><div class="kinh-head">Lời đáp Ma Vương · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">‘Sataṁ sahassānipi dhuttakānaṁ, / Samāgatā edisakā bhaveyyuṁ; / Lomaṁ na iñje na sampavedhe, / Kiṁ me tuvaṁ māra karissaseko.</p>
 <p class="viet">"“Cho dầu là trăm ngàn kẻ tồi bại như ngươi có đi đến nơi đây, ta cũng không chao động sợi lông, ta cũng không bối rối. Này Ma Vương, ngươi chỉ một mình, ta không hãi sợ ngươi.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:73</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:73</a></span>
 </div></div>
 
 [Ma Vương](/tra-cuu/ma-vuong/) dọa người nữ đứng một mình dưới gốc cây. Bà đáp bằng sự tự tại của tâm: "Các dục như là gươm giáo, các uẩn như là cái thớt của chúng."
@@ -116,7 +116,7 @@ Một đời bà sinh trong lòng hoa sen, làm chánh hậu vua Kāsi và sinh 
 <div class="kinh"><div class="kinh-head">Đứng đầu về thần thông · Thi-ap 19 Uppalavaṇṇātherīapadāna</div><div class="kinh-body">
 <p class="pali">Jino tamhi guṇe tuṭṭho, / etadagge ṭhapesi maṁ; / Aggā iddhimatīnanti, / parisāsu vināyako.</p>
 <p class="viet">"Hoan hỷ về đức hạnh ấy, đấng Chiến Thắng, bậc Lãnh Đạo, ở giữa các chúng đã thiết lập tôi vào vị thế tối thắng là “Vị đứng đầu trong số các vị ni có thần thông.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:78</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap19/pli/ms" target="_blank" rel="noopener">thi-ap19:78</a></span>
 </div></div>
 
 Lời nguyện của cô con gái Long Vương thời đức Phật Padumuttara được thành tựu.
@@ -140,5 +140,5 @@ Ký sự Uppalavaṇṇā là ký sự của hoa sen: một lời nguyện nhỏ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap19/vi/indacanda](https://suttacentral.net/thi-ap19/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap19/vi/indacanda](https://suttacentral.net/thi-ap19/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/thi-ap19/pli/ms](https://suttacentral.net/thi-ap19/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

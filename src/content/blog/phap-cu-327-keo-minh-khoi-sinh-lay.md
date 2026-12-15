@@ -34,12 +34,12 @@ Các tỳ-kheo chứng kiến chuyện ấy, về bạch Phật. Ngài dạy: co
     <p class="pali">Appamādaratā hotha,<br/>sacittamanurakkhatha;<br/>Duggā uddharathattānaṁ,<br/>paṅke sannova kuñjaro.</p>
     <p class="viet">Hãy vui không phóng dật,<br/>Khéo phòng hộ tâm ý.<br/>Kéo mình khỏi ác đạo,<br/>Như voi bị sa lầy.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp320-333/pli/ms</a> (duyên khởi <span class="pali">Pāveyyakahatthivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pāveyyakahatthivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -66,6 +66,6 @@ Kệ có ba lời khuyên liền nhau: hãy vui trong không phóng dật (<span
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp320-333/pli/ms](https://suttacentral.net/dhp320-333/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Voi: [suttacentral.net/dhp320-333/vi/phantuananh](https://suttacentral.net/dhp320-333/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Tượng Dụ 象喻品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp327/en/sujato](https://suttacentral.net/dhp327/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pāveyyakahatthivatthu" (chuyện con voi Pāveyyaka); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pāveyyakahatthivatthu" (chuyện con voi Pāveyyaka); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 23: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-23-voi.html)

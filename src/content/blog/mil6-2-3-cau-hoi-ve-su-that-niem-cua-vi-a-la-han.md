@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">A-la-hán vẫn có thể phạm tội · Mil 6.2.3 Khīṇāsavasatisammosapañha</div><div class="kinh-body">
 <p class="pali">“Āpajjeyya pana, bhante, arahā āpattin”ti? “Āma, mahārājā”ti. “Kismiṁ vatthusmin”ti? “Kuṭikāre, mahārāja, sañcaritte, vikāle kālasaññāya, pavārite appavāritasaññāya, anatiritte atirittasaññāyā”ti.</p>
 <p class="viet">“Thưa ngài, phải chăng vị A-la-hán có thể vi phạm tội? … Tâu đại vương, về việc làm cốc liêu, về việc mai mối, vào lúc sái thời (lầm) tưởng là lúc đúng thời, về vị đã ngăn (lầm) tưởng là chưa ngăn (vật thực dâng thêm), không phải thức ăn thừa (lầm) tưởng là thức ăn thừa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Các ví dụ đều là điều học của tỳ khưu: làm cốc liêu, mai mối, ăn sái giờ, nhận thức ăn sau khi đã từ chối.
@@ -60,7 +60,7 @@ Các ví dụ đều là điều học của tỳ khưu: làm cốc liêu, mai m
 <div class="kinh"><div class="kinh-head">Không thất niệm mà vẫn phạm · Mil 6.2.3 Khīṇāsavasatisammosapañha</div><div class="kinh-body">
 <p class="pali">“Natthi, mahārāja, arahato satisammoso, āpattiñca arahā āpajjatī”ti.</p>
 <p class="viet">“Tâu đại vương, không có sự thất niệm ở vị A-la-hán, và có việc vị A-la-hán phạm tội.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời có vẻ nghịch lý, Nagasena sẽ gỡ bằng sự phân biệt hai loại lỗi.
@@ -70,7 +70,7 @@ Câu trả lời có vẻ nghịch lý, Nagasena sẽ gỡ bằng sự phân bi�
 <div class="kinh"><div class="kinh-head">Hai loại lỗi · Mil 6.2.3 Khīṇāsavasatisammosapañha</div><div class="kinh-body">
 <p class="pali">“Dveme, mahārāja, kilesā lokavajjaṁ paṇṇattivajjañcāti. Katamaṁ, mahārāja, lokavajjaṁ? Dasa akusalakammapathā, idaṁ vuccati lokavajjaṁ.</p>
 <p class="viet">“Tâu đại vương, đây là hai loại ô nhiễm: ‘Tội lỗi đối với thế gian và tội lỗi do sự quy định.’ Tâu đại vương, tội lỗi đối với thế gian là việc nào? Mười loại nghiệp bất thiện. Việc này được gọi là tội lỗi đối với thế gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mười nghiệp bất thiện là ngược với [thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/): ai làm cũng là ác.
@@ -80,7 +80,7 @@ Mười nghiệp bất thiện là ngược với [thập thiện nghiệp đạ
 <div class="kinh"><div class="kinh-head">Bậc lậu tận không phạm lỗi thế gian · Mil 6.2.3 Khīṇāsavasatisammosapañha</div><div class="kinh-body">
 <p class="pali">Lokavajjaṁ abhabbo khīṇāsavo taṁ ajjhācarituṁ. Yaṁ kilesaṁ paṇṇattivajjaṁ, taṁ ajānanto āpajjeyya. Avisayo, mahārāja, ekaccassa arahato sabbaṁ jānituṁ, na hi tassa balaṁ atthi sabbaṁ jānituṁ.</p>
 <p class="viet">“Loại ô nhiễm nào là tội lỗi đối với thế gian, bậc Lậu Tận không thể vi phạm việc ấy; còn loại ô nhiễm nào là tội lỗi do sự quy định, trong khi không biết, có thể vi phạm việc ấy. Tâu đại vương, đối với một vị A-la-hán thì không có trình độ để biết tất cả, bởi vì đối với vị ấy không có năng lực để biết tất cả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự không biết ở đây là không biết sự việc, không phải [vô minh](/tra-cuu/vo-minh/) phiền não.
@@ -90,7 +90,7 @@ Sự không biết ở đây là không biết sự việc, không phải [vô m
 <div class="kinh"><div class="kinh-head">Chỉ Như Lai biết tất cả · Mil 6.2.3 Khīṇāsavasatisammosapañha</div><div class="kinh-body">
 <p class="pali">Anaññātaṁ, mahārāja, arahato itthipurisānaṁ nāmampi gottampi, maggopi tassa mahiyā anaññāto; vimuttiṁyeva, mahārāja, ekacco arahā jāneyya; chaḷabhiñño arahā sakavisayaṁ jāneyya; sabbaññū, mahārāja, tathāgatova sabbaṁ jānātī”ti.</p>
 <p class="viet">“Tâu đại vương, đối với vị A-la-hán tên họ của những người nữ người nam là không được biết; đối với vị ấy đường xá ở trái đất là không được biết. Tâu đại vương, một vị A-la-hán có thể chỉ biết về sự giải thoát. Vị A-la-hán có sáu Thắng Trí có thể biết về lãnh vực của mình. Tâu đại vương, chỉ có đức Như Lai, đấng Toàn Tri, là biết tất cả.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vị A-la-hán có [sáu thông](/tra-cuu/luc-thong/) biết lãnh vực của mình; toàn tri chỉ thuộc về [Như Lai](/tra-cuu/nhu-lai/).

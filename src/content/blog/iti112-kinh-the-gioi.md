@@ -12,8 +12,8 @@ heroAlt: "Đức Phật có vầng hào quang ôm bát đi trên con đường �
 faq:
   - { q: "Vì sao Đức Phật được gọi là Như Lai theo Iti 112?", a: "Vì Ngài giác ngộ toàn thế giới, lời nói từ đêm thành đạo đến đêm nhập Niết-bàn đều như vậy không khác, nói gì làm vậy, và là bậc chiến thắng." }
   - { q: "Iti 112 có kinh tương đương nào?", a: "SuttaCentral ghi AN 4.23 và MA 137 (Kinh Thế Gian, Trung A-hàm); MA 137 đã có trên site." }
-  - { q: "Iti 112 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti112"
+  - { q: "Iti 112 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti112"
 draft: false
 index: false
 ---
@@ -69,7 +69,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, trong toàn thể thế giới, Thiên giới, Ma giới, Phạm thiên giới, cùng với quần chúng Sa-môn, Bà-la-môn, chư Thiên và loài Người, Như Lai là bậc chiến thắng, không bị ai chiến bại, toàn tri, toàn kiến, đại tự tại, do vậy Ngài được gọi là Như Lai.</p>
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây điều này được nói đến:</p>
 <p class="viet"><em>Thắng tri mọi thế giới,<br/>Mọi thế giới như thật,<br/>Ly hệ mọi thế giới,<br/>Không giống mọi thế giới.<br/>Thắng tất cả bậc trí,<br/>Giải thoát mọi buộc ràng.<br/>Cảm thọ tối thắng tịnh,<br/>Niết-bàn, không sợ hãi,<br/>Vị này đoạn lậu hoặc,<br/>Bậc giác ngộ trí giả,<br/>Không dao động nhiễu loạn,<br/>Nghi ngờ được chặt đứt,<br/>Ðạt diệt tận mọi nghiệp<br/>Giải thoát diệt sanh y,<br/>Là Thế Tôn, là Phật<br/>Bậc Sư tử vô thượng,<br/>Trong thế giới thiên giới<br/>Chuyển bánh xe Phạm luân.<br/>Như vậy loài Trời, Người,<br/>Ðến quy y đức Phật,<br/>Gặp nhau, đảnh lễ Ngài,<br/>Vĩ đại không sanh hữu,<br/>Ðiều phục, bậc Tối thượng,<br/>Trong người được điều phục<br/>An tịnh, bậc ẩn sĩ,<br/>Những người được an tịnh.<br/>Giải thoát bậc tối thượng,<br/>Những người được giải thoát<br/>Vượt qua bậc tối thắng,<br/>Những người được vượt qua.<br/>Như vậy họ lễ Ngài<br/>Vĩ đại, không sanh hữu,<br/>Thiên giới, thế giới này,<br/>Không ai được bằng Ngài.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti112/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti112/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti112/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

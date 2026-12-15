@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn y cứ chính (mahāpadesa) là gì?", a: "Y cứ vào đức Phật, vào hội chúng, vào nhiều vị trưởng lão, vào một vị trưởng lão; lời được dẫn phải đối chiếu ở Kinh, xem xét ở Luật và xếp theo đặc tính của pháp." }
   - { q: "Sự chỉ bảo \"không được kết nối\" là gì?", a: "Là lời nói trái với cách Pháp vận hành, như nói người trú tâm từ thì sân hận nắm giữ tâm; nói sân hận đi đến dứt bỏ mới là chỉ bảo được kết nối." }
   - { q: "Vì sao già và chết khác nghĩa nhau?", a: "Vì chúng sanh trong bào thai có thể chết mà chưa già, chư thiên có chết mà thân không già; có thể đối phó với già nhưng không đối phó được với chết." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne6"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bốn y cứ chính · Ne 6 Yuttihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Cattāro mahāpadesā buddhāpadeso saṅghāpadeso sambahulattherāpadeso ekattherāpadeso. Ime cattāro mahāpadesā, tāni padabyañjanāni sutte otārayitabbāni, vinaye sandassayitabbāni, dhammatāyaṁ upanikkhipitabbāni.</p>
 <p class="viet">"Bốn y cứ chính: y cứ vào đức Phật, y cứ vào hội chúng, y cứ vào nhiều vị trưởng lão, y cứ vào một vị trưởng lão; đây là bốn y cứ chính. Các thuật ngữ và văn tự ấy nên được đối chiếu ở Kinh, nên được xem xét ở Luật, nên được xếp theo các đặc tính của pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cẩm Nang giải thích: đối chiếu ở Kinh là ở [bốn Chân Lý](/tra-cuu/tu-dieu-de/); xem xét ở Luật là ở sự trừ diệt tham, sân, si; xếp theo đặc tính của pháp là ở sự tùy thuận sanh khởi.
@@ -56,7 +56,7 @@ Cẩm Nang giải thích: đối chiếu ở Kinh là ở [bốn Chân Lý](/tra
 <div class="kinh"><div class="kinh-head">Câu hỏi của vị Thiên nhân · Ne 6 Yuttihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">“Kenassubbhāhato loko, kenassu parivārito; Kena sallena otiṇṇo, kissa dhūpāyito sadā”ti. “Maccunābbhāhato loko, jarāya parivārito; Taṇhāsallena otiṇṇo, icchādhūpāyito sadā”ti.</p>
 <p class="viet">"Thế gian bị hành hạ bởi điều gì, bị vây quanh bởi điều gì, bị áp chế bởi điều gì, luôn luôn bị thiêu đốt bởi điều gì? … Thế gian bị hành hạ bởi sự chết, bị vây quanh bởi sự già, bị áp chế bởi mũi tên tham ái, luôn luôn bị thiêu đốt bởi ước muốn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn đoạn kệ nhưng chỉ ba câu hỏi, vì "mũi tên" và "sự thiêu đốt" cùng chỉ [tham ái](/tra-cuu/ai-tanha/), không khác nghĩa.
@@ -66,7 +66,7 @@ Bốn đoạn kệ nhưng chỉ ba câu hỏi, vì "mũi tên" và "sự thiêu 
 <div class="kinh"><div class="kinh-head">Già và chết khác nghĩa · Ne 6 Yuttihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Kena kāraṇena, gabbhagatāpi hi mīyanti, na ca te jiṇṇā bhavanti. Atthi ca devānaṁ maraṇaṁ, na ca tesaṁ sarīrāni jīranti.</p>
 <p class="viet">"Bởi vì các chúng sanh ở bào thai bị chết nhưng chúng chưa bị già, và có cái chết đối với các vị Thiên nhân nhưng thân thể của các vị ấy không già."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách kết nối thử đặt hai pháp ngang nhau rồi xem có vô lý không: nếu già chết giống tham ái thì người trẻ đều đã ly tham, điều đó không đúng.
@@ -76,7 +76,7 @@ Cách kết nối thử đặt hai pháp ngang nhau rồi xem có vô lý không
 <div class="kinh"><div class="kinh-head">Lửa nhiều tên, một tướng · Ne 6 Yuttihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā sabbo aggi uṇhattalakkhaṇena ekalakkhaṇo, api ca upādānavasena aññamaññāni nāmāni labhati, kaṭṭhaggītipi tiṇaggītipi sakalikaggītipi gomayaggītipi thusaggītipi saṅkāraggītipi, sabbo hi aggi uṇhattalakkhaṇova. Evaṁ sabbā taṇhā ajjhosānalakkhaṇena ekalakkhaṇā, api tu ārammaṇaupādānavasena aññamaññehi nāmehi abhilapitā icchāitipi taṇhāitipi salloitipi dhūpāyanāitipi saritāitipi visattikāitipi sinehoitipi kilamathoitipi latāitipi maññanāitipi bandhoitipi āsāitipi pipāsāitipi abhinandanāitipi, iti sabbā taṇhā ajjhosānalakkhaṇena ekalakkhaṇā.</p>
 <p class="viet">"Giống như mọi ngọn lửa có cùng một tướng trạng với tướng trạng là trạng thái nóng nực, tuy nhiên nó nhận được các tên gọi tương đương theo theo tác động về nhiên liệu là: “lửa củi,” “lửa cỏ,” “lửa than đá,” “lửa phân bò,” “lửa trấu,” “lửa rác,” bởi vì mọi ngọn lửa đều có tướng trạng là trạng thái nóng nực, tương tự như vậy, mọi tham ái đều có cùng một tướng trạng với tướng trạng là sự bám chặt"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ước muốn, tham ái, mũi tên, sự thiêu đốt... là tên khác nhau theo đối tượng, nhưng cùng một tướng trạng là sự bám chặt.
@@ -86,7 +86,7 @@ Cách kết nối thử đặt hai pháp ngang nhau rồi xem có vô lý không
 <div class="kinh"><div class="kinh-head">Pháp môn hợp với căn tánh · Ne 6 Yuttihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Yathā hi bhagavā rāgacaritassa puggalassa asubhaṁ desayati, dosacaritassa bhagavā puggalassa mettaṁ desayati.</p>
 <p class="viet">"Giống như đức Thế Tôn chỉ bảo về đề mục tử thi cho người có tánh luyến ái, đức Thế Tôn chỉ bảo về từ ái cho người có tánh sân hận"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nếu dạy ngược lại, như dạy pháp từ ái cho người nặng luyến ái, thì lời dạy "không được kết nối".
@@ -96,7 +96,7 @@ Nếu dạy ngược lại, như dạy pháp từ ái cho người nặng luyế
 <div class="kinh"><div class="kinh-head">Trú tâm từ mà sân còn · Ne 6 Yuttihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Mettāvihārissa sato byāpādo cittaṁ pariyādāya ṭhassatīti na yujjati desanā, byāpādo pahānaṁ abbhatthaṁ gacchatīti yujjati desanā.</p>
 <p class="viet">"“Đối với vị đang trú tâm từ, sân hận sẽ nắm giữ tâm của vị ấy và tồn tại” là sự chỉ bảo không được kết nối, “sân hận đi đến sự dứt bỏ và biến mất” là sự chỉ bảo được kết nối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng khuôn ấy áp cho bi với hãm hại, hỷ với bất mãn, xả với luyến ái, rồi cho chín tầng [thiền](/tra-cuu/thien-jhana/) và định, từ sơ thiền đến [không vô biên xứ](/tra-cuu/khong-vo-bien-xu/) và cao hơn.
@@ -106,7 +106,7 @@ Cùng khuôn ấy áp cho bi với hãm hại, hỷ với bất mãn, xả với
 <div class="kinh"><div class="kinh-head">Gắn bó với sự kết nối · Ne 6 Yuttihāravibhaṅga</div><div class="kinh-body">
 <p class="pali">Evaṁ sabbe navasuttantā yathādhammaṁ yathāvinayaṁ yathāsatthusāsanaṁ sabbato vicayena hārena vicinitvā yuttihārena yojetabbāti.</p>
 <p class="viet">"Như vậy, sau khi tìm hiểu toàn bộ chín thể loại của Kinh đúng theo Pháp, đúng theo Luật, đúng theo lời dạy của bậc Đạo Sư một cách toàn diện với cách truyền đạt bằng sự tìm hiểu, nên gắn bó với cách truyền đạt bằng sự kết nối."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ne6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật (<a href="https://tamtangpaliviet.net/TTPV/43_Net.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ne6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tìm hiểu (Ne 5) đi trước, kết nối đi sau: hiểu câu hỏi rồi mới thử xem câu trả lời có hợp lý.

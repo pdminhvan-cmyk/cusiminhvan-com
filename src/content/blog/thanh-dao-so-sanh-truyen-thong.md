@@ -97,7 +97,7 @@ Luật Đại Phẩm Pāli chỉ có **bốn chặng bảy ngày**: cội Bồ-�
 
 <div class="kinh"><div class="kinh-head">Nidānakathā: đủ bảy tuần - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">Ettāvatā satta sattāhāni paripuṇṇāni.</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 Lalitavistara cũng có bảy tuần, nhưng **thứ tự khác** chú giải Pāli: tuần hai là kinh hành dài khắp đại thiên thế giới, tuần ba mới là nhìn cội Bồ-đề không chớp mắt, tuần bốn kinh hành ngắn từ biển đông sang biển tây, tuần năm ở cung rồng Mucilinda, tuần sáu ở cây Ajapāla, tuần bảy ở cây Tārāyaṇa.
 
@@ -187,7 +187,7 @@ Dấu "–" nghĩa là bài này chưa kiểm hoặc nguồn không kể, không
 
 ## Nguồn tham khảo
 
-- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1); Udāna 1.1; Majjhima Nikāya 4, 26; Saṃyutta Nikāya 6.1: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato / Bhikkhu Brahmali, bản Việt HT. Thích Minh Châu (suttacentral.net). Phần chưa có bản Việt là diễn ý, không phải bản dịch.
+- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1); Udāna 1.1; Majjhima Nikāya 4, 26; Saṃyutta Nikāya 6.1: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato / Bhikkhu Brahmali, bản Việt HT. Thích Minh Châu. Phần chưa có bản Việt là diễn ý, không phải bản dịch.
 - Tứ Phần Luật (T1428) quyển 31-32; Ngũ Phần Luật (T1421) quyển 15; Phương Quảng Đại Trang Nghiêm Kinh (T187); Tăng Nhất A-hàm (T125) quyển 10; Trung A-hàm (T26) kinh 204: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.
 - Lalitavistara (ed. P. L. Vaidya); Buddhacarita (ed. E. H. Johnston): GRETIL.
 - Jātaka-aṭṭhakathā, Nidānakathā: bản Chaṭṭha Saṅgāyana của VRI.

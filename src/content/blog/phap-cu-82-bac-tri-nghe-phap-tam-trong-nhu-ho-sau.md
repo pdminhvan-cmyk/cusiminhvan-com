@@ -37,12 +37,12 @@ Ngay lúc tâm đã lắng lại, Đức Phật tuần tự thuyết pháp cho n
     <p class="han">譬如深淵，澄靜清明，<br/>慧人聞道，心淨歡然。</p>
     <p class="viet">Như hồ nước sâu thẳm,<br/>Trong sáng, không khuấy đục,<br/>Cũng vậy, nghe chánh pháp,<br/>Người trí hưởng tịnh lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Kāṇamātāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kāṇamātāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a12).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thí như thâm uyên, trừng tĩnh thanh minh; tuệ nhân văn đạo, tâm tịnh hoan nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 譬如 <em>thí như</em> = ví như · 深淵 <em>thâm uyên</em> = vực/hồ sâu · 澄 <em>trừng</em> = lắng trong · 靜 <em>tĩnh</em> = yên lặng · 清明 <em>thanh minh</em> = trong trẻo sáng rõ · 慧人 <em>tuệ nhân</em> = người có trí · 聞道 <em>văn đạo</em> = nghe đạo (chánh pháp) · 心淨 <em>tâm tịnh</em> = tâm thanh tịnh · 歡然 <em>hoan nhiên</em> = an vui thư thái.</p>
@@ -71,6 +71,6 @@ Chữ bản lề nằm ở hai trạng thái của nước. Nước đục là t
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hiền Trí.
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp82/en/sujato](https://suttacentral.net/dhp82/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Mẹ nàng Kāṇā" (Kāṇamātāvatthu); bản Việt tham khảo kinhphapcu.vn và Tích Truyện Pháp Cú (Thiền viện Viên Chiếu).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Mẹ nàng Kāṇā" (Kāṇamātāvatthu); bản Việt tham khảo  và Tích Truyện Pháp Cú (Thiền viện Viên Chiếu).

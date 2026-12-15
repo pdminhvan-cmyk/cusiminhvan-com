@@ -50,7 +50,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Sự khóc lóc, và sầu muộn, hay sự than vãn khác là không nên, bởi vì điều ấy không đem lại lợi ích cho người đã quá vãng, (cho dầu) các thân quyến duy trì (hành động) như vậy.</p>
 <p class="viet">Và thêm nữa, việc cúng dường này được dâng cúng, được khéo thiết lập ở Hội Chúng, thì lập tức thành tựu lợi ích dài lâu cho người đã quá vãng ấy.</p>
 <p class="viet">Chuyện Ngạ Quỷ Hình Nộm Bằng Bột là thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

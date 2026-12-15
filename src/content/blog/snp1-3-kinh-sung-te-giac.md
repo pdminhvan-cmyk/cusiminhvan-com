@@ -59,7 +59,7 @@ Kinh không có duyên khởi. Bản Pāḷi đánh số kệ 35 đến 75 (đá
 <p class="viet">73. Vào thời điểm đang rèn luyện từ, bi, hỷ, xả, và giải thoát, trong khi không bị tất cả thế gian gây trở ngại, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
 <p class="viet">75. Người ta thân cận và phục vụ có động cơ và chủ đích (lợi lộc),<br/>ngày nay những người bạn không có động cơ (lợi lộc) là khó đạt được,<br/>những người (chỉ) biết đến lợi ích của bản thân là người không trong sạch,<br/>nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
 <p class="viet">Dứt Kinh Sừng Tê Giác.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#03" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.3/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

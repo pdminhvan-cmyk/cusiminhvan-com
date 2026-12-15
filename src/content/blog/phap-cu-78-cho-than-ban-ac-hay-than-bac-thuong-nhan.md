@@ -35,12 +35,12 @@ Từ chỗ tự cao đó, ông buông lời nhục mạ hai vị Đại đệ t�
     <p class="han">常避無義，　　不親愚人，<br/>思從賢友，　　押附上士。</p>
     <p class="viet">Chớ thân với bạn ác,<br/>Chớ thân kẻ tiểu nhân.<br/>Hãy thân người bạn lành,<br/>Hãy thân bậc thượng nhân.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Channattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Channattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0564a05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thường tị vô nghĩa, bất thân ngu nhân; tư tùng hiền hữu, áp phụ thượng sĩ.</em><br/>
 <strong>Nghĩa từ:</strong> 常 <em>thường</em> = luôn luôn · 避 <em>tị</em> = tránh xa · 無義 <em>vô nghĩa</em> = kẻ bất nghĩa, không đạo lý · 不親 <em>bất thân</em> = chớ thân cận · 愚人 <em>ngu nhân</em> = kẻ ngu si, tiểu nhân · 思從 <em>tư tùng</em> = nên theo, nương theo · 賢友 <em>hiền hữu</em> = bạn hiền, bạn lành · 押附 <em>áp phụ</em> = gần gũi nương tựa · 上士 <em>thượng sĩ</em> = bậc thượng nhân, người cao thượng.</p>
@@ -72,6 +72,6 @@ Câu chuyện Xa-nặc là một phép thử ngược rất sắc. Ông ở ngay
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hiền Trí.
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp78/en/sujato](https://suttacentral.net/dhp78/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Xa-nặc; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu) và "Thi Kệ Pháp Cú Kinh" (Tịnh Minh).

@@ -38,12 +38,12 @@ Lòng kiêu hãnh của dòng dõi chiến sĩ trong Tissa trỗi dậy. Ông g�
     <p class="han">慍於怨者，未甞無怨；<br/>不慍自除，是道可宗。</p>
     <p class="viet">Nó mắng tôi, đánh tôi,<br/>Nó thắng tôi, cướp tôi,<br/>Ai ôm hiềm hận ấy,<br/>Hận thù không thể nguôi.<br/><br/>Nó mắng tôi, đánh tôi,<br/>Nó thắng tôi, cướp tôi,<br/>Không ôm hiềm hận ấy,<br/>Hận thù được tự nguôi.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Tissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562a20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Uấn ư oán giả, vị thường vô oán; bất uấn tự trừ, thị đạo khả tông.</em><br/>
 <strong>Nghĩa từ:</strong> 慍 <em>uấn</em> = ôm giận, hờn · 於 <em>ư</em> = đối với · 怨 <em>oán</em> = oán, thù · 未 <em>vị</em> = chưa · 甞 <em>thường</em> = từng · 除 <em>trừ</em> = tiêu trừ, dứt · 道 <em>đạo</em> = đạo, đường · 宗 <em>tông</em> = nương theo, tôn làm gốc.</p>
@@ -78,7 +78,7 @@ Câu chuyện Tissa là phép thử sống động. Ông bị khiển trách —
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp3/en/sujato](https://suttacentral.net/dhp3/en/sujato) · [dhp4](https://suttacentral.net/dhp4/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Tissa" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).
 </content>

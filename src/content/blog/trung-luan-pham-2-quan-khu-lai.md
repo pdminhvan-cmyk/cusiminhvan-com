@@ -12,7 +12,7 @@ faq:
   - { q: "Phẩm Quán khứ lai bàn về điều gì?", a: "Phẩm 2 xét hành động đi. Long Thọ chia con đường thành chỗ đã đi, chỗ chưa đi và chỗ đang đi, rồi cho thấy không chỗ nào có một cái đi tự có. Người đi và cái đi cũng không thể là một, mà cũng không thể là hai." }
   - { q: "Long Thọ có phủ nhận việc người ta đi lại không?", a: "Không. Phẩm này không nói không ai bước đi. Điều bị bác bỏ là quan niệm cái đi, người đi và nơi đi mỗi thứ có tự tánh riêng. Theo quy ước thế gian vẫn nói có người đi; xét theo tự tánh thì không tìm được." }
   - { q: "Vì sao phẩm 2 đứng ngay sau phẩm Nhân duyên?", a: "Phẩm 1 nêu tám cái không, trong đó có không đến không đi (bất lai bất xuất). Phẩm 2 triển khai cặp đến và đi bằng một ví dụ cụ thể nhất là bước chân trên đường." }
-source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh · Phạn văn GRETIL"
 draft: false
 index: false
 ---
@@ -21,7 +21,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là phần 1/4 của đợt hai loạt Trung luận. Phẩm 2, tên Hán là <span class="han">觀去來品</span> <span class="hanviet-inline">(Quán khứ lai phẩm)</span>, nằm ở quyển 1 của T1564, gồm 25 kệ. Phẩm 1 vừa nêu tám cái không, trong đó có *không đến không đi*; phẩm 2 đem cặp đến và đi ra phân tích cụ thể. Bản Việt các kệ là của Thiền sư Nhất Hạnh (langmai.org); chữ Hán theo CBETA, âm Hán Việt do trang biên soạn.
+Đây là phần 1/4 của đợt hai loạt Trung luận. Phẩm 2, tên Hán là <span class="han">觀去來品</span> <span class="hanviet-inline">(Quán khứ lai phẩm)</span>, nằm ở quyển 1 của T1564, gồm 25 kệ. Phẩm 1 vừa nêu tám cái không, trong đó có *không đến không đi*; phẩm 2 đem cặp đến và đi ra phân tích cụ thể. Bản Việt các kệ là của Thiền sư Nhất Hạnh; chữ Hán theo CBETA, âm Hán Việt do trang biên soạn.
 
 ## Kệ 1: ba thời của con đường
 
@@ -30,7 +30,7 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ khứ vô hữu khứ, vị khứ diệc vô khứ, ly dĩ khứ vị khứ, khứ thời diệc vô khứ.</p>
 <p class="pali" lang="sa-Latn">gataṃ na gamyate tāvad agataṃ naiva gamyate /<br>gatāgatavinirmuktaṃ gamyamānaṃ na gamyate // (2.1)</p>
 <p class="viet">Đi rồi không phải đi<br>Chưa đi không phải đi<br>Ngoài đi rồi, chưa đi<br>Đang đi cũng không đi.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.1, p.3c08-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a>) · Phạn: Mūlamadhyamakakārikā 2.1 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán khứ lai (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.1, p.3c08-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a>) · Phạn: Mūlamadhyamakakārikā 2.1 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán khứ lai (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Bản Phạn dùng động từ *gamyate* (được đi qua): chỗ đã đi qua thì không còn đang được đi, chỗ chưa đi qua thì chưa được đi, ngoài hai chỗ ấy không có chỗ *đang đi* nào riêng biệt. Lập luận không nhắm vào việc bước chân, mà nhắm vào ý nghĩ rằng có một cái đi có thật nằm sẵn ở một điểm nào đó trên đường.
@@ -44,7 +44,7 @@ Các kệ 2 đến 7 trả lời người phản biện rằng *chỗ có chuy�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khứ giả tắc bất khứ, bất khứ giả bất khứ; ly khứ bất khứ giả, vô đệ tam khứ giả.</p>
 <p class="pali" lang="sa-Latn">gantā na gacchati tāvad agantā naiva gacchati /<br>anyo gantur agantuś ca kas tṛtīyo 'tha gacchati // (2.8)</p>
 <p class="viet">Kẻ đi đành không đi<br>Kẻ không đi không đi<br>Ngoài đi và không đi<br>Làm gì còn có đi?</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.1, p.4a28-a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a>) · Phạn: Mūlamadhyamakakārikā 2.8 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.1, p.4a28-a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a>) · Phạn: Mūlamadhyamakakārikā 2.8 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Nếu *người đi* là người đã mang sẵn cái đi thì gán thêm hành động đi cho họ là thừa; nếu là người không đi thì càng không đi được. Ngoài hai loại ấy không có loại người thứ ba. Từ đây Long Thọ xét tiếp quan hệ giữa cái đi (<span class="han">去法</span> <span class="hanviet-inline">khứ pháp</span>) và người đi (<span class="han">去者</span> <span class="hanviet-inline">khứ giả</span>): nếu là một thì tác giả và hành động là một; nếu khác nhau thì có thể có người đi mà không đi, có cái đi mà không ai đi. Cả hai đều không đứng được.
@@ -57,7 +57,7 @@ Nếu *người đi* là người đã mang sẵn cái đi thì gán thêm hành
 <p class="pali" lang="sa-Latn">gamanaṃ sadasadbhūtaḥ triprakāraṃ na gacchati /<br>tasmād gatiś ca gantā ca gantavyaṃ ca na vidyate // (2.25)</p>
 <p class="viet">Kẻ đi nếu có thật<br>Không dùng ba thời đi<br>Kẻ đi nếu không thật<br>Cũng không dùng ba đi</p>
 <p class="viet">Cái đi có hay không<br>Kẻ đi cũng không đi<br>Vậy nên đi kẻ đi<br>Và nơi đi đều không</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.1, p.5b25-b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a>) · Phạn: Mūlamadhyamakakārikā 2.25 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh, kệ 24 và 25 (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.1, p.5b25-b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a>) · Phạn: Mūlamadhyamakakārikā 2.25 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh, kệ 24 và 25 (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Bản Phạn 2.25 nói gọn: cái đi (*gati*), người đi (*gantā*) và nơi được đi tới (*gantavyaṃ*) đều *na vidyate*, không tìm thấy. Chữ <span class="han">三</span> <span class="hanviet-inline">(tam)</span> trong bản Hán là ba cách: có, không, vừa có vừa không. Điều bị phủ định là tự tánh của ba yếu tố, không phải sự đi lại hằng ngày. Đó là lý do phẩm 24 về sau phải nói đến [nhị đế](/blog/trung-luan-pham-24-quan-tu-de/): theo tục đế vẫn có người đi đường.
@@ -107,6 +107,6 @@ Bản Phạn 2.25 nói gọn: cái đi (*gati*), người đi (*gantā*) và nơ
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 1 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán khứ lai - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">langmai.org</a>.
+- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán khứ lai - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">bản gốc</a>.
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** MN 72 Aggivacchagotta, SA 962, SN 12.15.

@@ -47,7 +47,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="pali">“Mayaṁ bhoge saṁharimhā,<br/>samena visamena ca;<br/>Te aññe paribhuñjanti,<br/>mayaṁ dukkhassa bhāginī”ti.<br/>Bhogasaṁharaṇapetavatthu cuddasamaṁ.</p>
 <p class="viet">“Chúng tôi gom góp các của cải theo cách đúng đắn và không đúng đắn; những người khác thọ hưởng các của cải ấy, còn chúng tôi chịu phần khổ đau.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Gom Góp Của Cải là thứ mười bốn.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv49/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv49/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv49/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv49/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv49/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv49/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

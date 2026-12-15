@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Lời kinh · Pts 1.8</div><div class="kinh-body">
 <p class="pali">“Cattārome, bhikkhave, saññāvipallāsā cittavipallāsā diṭṭhivipallāsā. Katame cattāro? Anicce, bhikkhave, niccanti saññāvipallāso cittavipallāso diṭṭhivipallāso.</p>
 <p class="viet">“Này các tỳ khưu, đây là bốn sự lầm lạc của tưởng, lầm lạc của tâm, lầm lạc của kiến. Bốn là gì? Này các tỳ khưu, về vô thường (quan niệm) là ‘Thường’ là sự lầm lạc của tưởng, lầm lạc của tâm, lầm lạc của kiến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi lầm lạc có ba tầng: tưởng (nhận biết), tâm (suy nghĩ), kiến (quan điểm). Xem [điên đảo](/tra-cuu/dien-dao/).
@@ -58,7 +58,7 @@ Mỗi lầm lạc có ba tầng: tưởng (nhận biết), tâm (suy nghĩ), ki�
 <div class="kinh"><div class="kinh-head">Bài kệ · Pts 1.8</div><div class="kinh-body">
 <p class="pali">“Anicce niccasaññino, dukkhe ca sukhasaññino; Anattani ca attāti, asubhe subhasaññino; Micchādiṭṭhihatā sattā, khittacittā visaññino.</p>
 <p class="viet">“Vô thường tưởng là thường → khổ não tưởng là lạc, / vô ngã cho là ngã, bất tịnh tưởng là tịnh, / tà kiến đánh bại chúng tưởng quấy, tâm rối loạn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt dịch kệ thành thơ; ký hiệu → là dấu ngắt của bản trình bày.
@@ -68,7 +68,7 @@ Bản Việt dịch kệ thành thơ; ký hiệu → là dấu ngắt của bả
 <div class="kinh"><div class="kinh-head">Thấy đúng · Pts 1.8</div><div class="kinh-body">
 <p class="pali">Aniccaṁ aniccato dakkhuṁ, dukkhamaddakkhu dukkhato. Anattani anattāti, asubhaṁ asubhataddasuṁ; Sammādiṭṭhisamādānā, sabbaṁ dukkhaṁ upaccagun”ti.</p>
 <p class="viet">“vô thường là vô thường, khổ não là khổ não, / Vô ngã là vô ngã, → bất tịnh là bất tịnh, / nắm giữ chánh tri kiến, xa lìa tất cả khổ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nửa sau bài kệ: người nghe Phật thấy đúng như thật và vượt qua khổ. Xem [tam pháp ấn](/tra-cuu/tam-phap-an/).
@@ -78,7 +78,7 @@ Nửa sau bài kệ: người nghe Phật thấy đúng như thật và vượt 
 <div class="kinh"><div class="kinh-head">Cái gì đã dứt · Pts 1.8</div><div class="kinh-body">
 <p class="pali">Ime cattāro vipallāsā diṭṭhisampannassa puggalassa pahīnā, appahīnāti. Keci pahīnā, keci appahīnā?</p>
 <p class="viet">“Đối với người được thành tựu về kiến, bốn sự lầm lạc này được dứt bỏ hay chưa được dứt bỏ? Một số được dứt bỏ, một số chưa được dứt bỏ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bậc Nhập Lưu không còn tin rằng khổ là lạc, nhưng tưởng và tâm xem khổ là lạc, bất tịnh là tịnh vẫn còn sanh lên. Đó là lý do còn phải tu tiếp. Xem [Dự lưu](/tra-cuu/du-luu/).

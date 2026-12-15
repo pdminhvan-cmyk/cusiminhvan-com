@@ -75,7 +75,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Vị (Thiên tử) ấy có sự tri ân, có sự hiểu biết về việc đã được làm, đã đi đến gặp bậc Đạo Sư. Sau khi lắng nghe lời nói của đấng Hữu Nhãn, vị ấy đã làm trong sạch Pháp nhãn.</p>
 <p class="viet">Sau khi đã làm trong sạch việc sa vào (tà) kiến, hoài nghi, và (sự cố chấp vào) các nghi thức, vị ấy đã đảnh lễ hai bàn chân của bậc Đạo Sư rồi đã biến mất ngay tại chỗ ấy.</p>
 <p class="viet">Thiên Cung của Kanthaka.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv81/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv81/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv81/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv81/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv81/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv81/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

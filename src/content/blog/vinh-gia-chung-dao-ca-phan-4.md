@@ -11,7 +11,7 @@ heroAlt: "Minh họa Chứng Đạo Ca phần 4"
 faq:
   - { q: "Phần 4 gồm những câu nào?", a: "Các câu 136 đến 179 theo dòng bản CBETA T2014." }
   - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản dịch thơ của Trúc Thiên." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch (phatphapungdung.com)"
+source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
 index: false
 ---
 
@@ -28,14 +28,14 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chấn pháp lôi, kích pháp cổ, bố từ vân hề sái cam lộ; long tượng xúc đạp nhuận vô biên, tam thừa ngũ tính giai tỉnh ngộ. Tuyết sơn phì nhị canh vô tạp, thuần xuất đề hồ ngã thường nạp.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396b04-b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 136–141 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 136–141 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Nổi pháp lôi, đánh pháp cổ,</p>
 <p class="viet">Bủa mây từ hề rưới cam lồ.</p>
 <p class="viet">Voi rồng dẫm bước nhuận ân sâu,</p>
 <p class="viet">Năm tánh ba thừa đều tỉnh ngộ.</p>
 <p class="viet">Cỏ phì-nhị đơm ròng đỉnh Tuyết,</p>
 <p class="viet">Vị đề-hồ ta từng nếm biết.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết phần
 
@@ -44,12 +44,12 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chân bất lập, vọng bản không, hữu vô câu khiển bất không không; nhị thập không môn nguyên bất trước, nhất tính Như Lai thể tự đồng.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396b20-b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 176–179 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 176–179 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Chân chẳng lập, vọng vốn không,</p>
 <p class="viet">Hữu vô dứt trọn chẳng không không.</p>
 <p class="viet">Hai chục cửa không nguyên chẳng chấp,</p>
 <p class="viet">Một tánh Như Lai vốn thể đồng.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc phần này thế nào
 
@@ -70,5 +70,5 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 ## Nguồn tham khảo
 
 - Hán: Vĩnh Gia Chứng Đạo Ca (永嘉證道歌), T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch, đăng tại phatphapungdung.com (trích một phần).
+- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

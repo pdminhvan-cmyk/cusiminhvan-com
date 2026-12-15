@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Lưới nhện ở sáu cửa · Mil 7.7.1 Panthamakkaṭakaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, panthamakkaṭako panthe makkaṭajālavitānaṁ katvā yadi tattha jālake laggati kimi vā makkhikā vā paṭaṅgo vā, taṁ gahetvā bhakkhayati; evameva kho, mahārāja, yoginā yogāvacarena chasu dvāresu satipaṭṭhānajālavitānaṁ katvā yadi tattha kilesamakkhikā bajjhanti, tattheva ghātetabbā.</p>
 <p class="viet">“Tâu đại vương, giống như loài nhện đường sau khi thực hiện tấm che bằng màng lưới nhện ở đường lộ, nếu ở tại nơi ấy có con sâu, hoặc con ruồi, hoặc con bọ rầy bị vướng vào mạng lưới, thì nó tóm lấy con vật ấy và ăn ngấu nghiến. Tâu đại vương, tương tợ y như thế vị hành giả thiết tha tu tập sau khi thực hiện tấm che bằng màng lưới của sự thiết lập niệm ở sáu cánh cửa, nếu ở tại nơi ấy có những con ruồi phiền não bị bắt giữ, thì nên bị tiêu diệt ngay tại chỗ ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.7.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.7.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sáu cửa là [sáu căn](/tra-cuu/luc-can/); lưới là sự thiết lập niệm, tức [tứ niệm xứ](/tra-cuu/tu-niem-xu/).
@@ -60,7 +60,7 @@ Sáu cửa là [sáu căn](/tra-cuu/luc-can/); lưới là sự thiết lập ni
 <div class="kinh"><div class="kinh-head">Rùa sợ nước mà vẫn thọ · Mil 7.7.3 Cittakadharakummaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Appamādarato bhikkhu, pamāde bhayadassi vā; Abhabbo parihānāya, nibbānasseva santike’”ti.</p>
 <p class="viet">“Vị tỳ khưu thích thú trong việc không xao lãng, hoặc có sự nhìn thấy nỗi sợ hãi ở việc xao lãng, không thể bị hư hỏng, và ở kề cận chính Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.7.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.7.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây chính là [Pháp Cú 32](/blog/phap-cu-32-ty-kheo-khong-phong-dat-gan-ke-niet-ban/): người thấy sợ trong sự xao lãng thì ở gần Niết Bàn.
@@ -70,7 +70,7 @@ Sáu cửa là [sáu căn](/tra-cuu/luc-can/); lưới là sự thiết lập ni
 <div class="kinh"><div class="kinh-head">Cây cho bóng không phân biệt · Mil 7.7.5 Rukkhaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Vadhake devadattamhi, core aṅgulimālake; Dhanapāle rāhule ca, sabbattha samako munī’”ti.</p>
 <p class="viet">“Trong trường hợp kẻ phá hoại Devadatta, kẻ cướp có xâu chuỗi bằng ngón tay, con voi Dhanapāla, và luôn cả (người con trai) Rāhula, bậc Hiền Trí là bình đẳng trong mọi trường hợp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.7.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.7.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn nhân vật: [Devadatta](/tra-cuu/devadatta/) mưu hại Phật, [Aṅgulimāla](/tra-cuu/angulimala/) từng là kẻ cướp, voi Dhanapāla bị thả ra để giết Phật, và [Rāhula](/tra-cuu/rahula/) là con ruột của Ngài.
@@ -80,7 +80,7 @@ Bốn nhân vật: [Devadatta](/tra-cuu/devadatta/) mưu hại Phật, [Aṅguli
 <div class="kinh"><div class="kinh-head">Mưa đến khắp nơi · Mil 7.7.6 Meghaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Bodhaneyyaṁ janaṁ disvā, satasahassepi yojane; Khaṇena upagantvāna, bodheti taṁ mahāmunī’”ti.</p>
 <p class="viet">“Sau khi nhìn thấy chúng sanh có thể giác ngộ dầu ở cách trăm ngàn do-tuần, bậc Đại Hiền Triết đi đến trong khoảnh khắc và giác ngộ người ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.7.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.7.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Như mưa làm đầy sông hồ, Đức Phật đến với người có duyên giác ngộ dù ở xa.
@@ -90,7 +90,7 @@ Như mưa làm đầy sông hồ, Đức Phật đến với người có duyên
 <div class="kinh"><div class="kinh-head">Thợ săn vui khi thấy thú · Mil 7.7.8 Māgavikaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Ārammaṇe labhitvāna, Pahitattena bhikkhunā; Bhiyyo hāso janetabbo, Adhigacchissāmi uttarin’”ti.</p>
 <p class="viet">“Sau khi đạt được các đối tượng (của đề mục thiền), vị tỳ khưu có bản tánh cương quyết nên sanh khởi sự vui mừng hơn nữa rằng: ‘Ta sẽ chứng đắc hơn nữa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.7.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.7.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Niềm vui khi được đối tượng thiền là động lực để [tinh tấn](/tra-cuu/tinh-tan/) đi xa hơn.
@@ -100,7 +100,7 @@ Niềm vui khi được đối tượng thiền là động lực để [tinh t�
 <div class="kinh"><div class="kinh-head">Mồi nhỏ, cá lớn · Mil 7.7.9 Bāḷisikaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Suññatañcānimittañca, Vimokkhañcāppaṇihitaṁ; Caturo phale chaḷabhiññā, Cajitvā lokāmisaṁ labhe’”ti.</p>
 <p class="viet">“Sau khi từ bỏ vật chất thế gian, ngươi hãy đạt được không tánh, vô tướng, và vô nguyện giải thoát, bốn Quả, và sáu Thắng Trí.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil7.7.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil7.7.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil7.7.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil7.7.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba giải thoát là [không, vô tướng, vô nguyện](/tra-cuu/tam-giai-thoat-mon/); bốn quả là [tứ thánh quả](/tra-cuu/tu-thanh-qua/); sáu thắng trí là [lục thông](/tra-cuu/luc-thong/).

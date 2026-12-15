@@ -76,7 +76,7 @@ Pali ghi <span class="pali">"Vāseṭṭhī therī"</span> ([thig6.2/pli/ms](htt
 <p class="viet">Tất cả các nỗi sầu muộn đã được trừ tuyệt, đã được dứt bỏ, có sự tận cùng ở vị thế này; bởi vì tôi đã biết toàn diện các nền tảng, từ nơi ấy có sự sanh khởi các nỗi sầu muộn.”</p>
 <p class="viet">Trưởng lão ni Vāseṭṭhī đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Vāseṭṭhī.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.2/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

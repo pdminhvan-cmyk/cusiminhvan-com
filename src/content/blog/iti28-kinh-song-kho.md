@@ -12,8 +12,8 @@ heroAlt: "Túp lều tranh dột nát giữa rừng cây trong cơn mưa đêm, 
 faq:
   - { q: "Iti 28 nói hai pháp nào làm Tỷ-kheo sống khổ?", a: "Không hộ trì các căn và không tiết độ trong ăn uống. Người ấy sống khổ ngay hiện tại và sau khi chết bị đọa ác thú." }
   - { q: "Iti 28 thuộc phần nào của Phật Thuyết Như Vậy?", a: "Là kinh đầu của Chương Hai Pháp (Iti 28-49), Phẩm I. Kinh tiếp theo, Iti 29, là mặt ngược lại: hộ trì các căn và tiết độ trong ăn uống." }
-  - { q: "Iti 28 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti28"
+  - { q: "Iti 28 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti28"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Mắt, tai, mũi và lưỡi,<br/>Kể cả thân và ý,<br/>Những cửa này ở đây,<br/>Tỷ-kheo không hộ trì,<br/>Ăn uống không tiết độ,<br/>Ðau khổ về thân thể,<br/>Các căn không hộ trì,<br/>Ðau khổ về tâm tư<br/>Vị ấy phải thọ lãnh<br/>Những đau khổ như vậy,<br/>Thân thể bị thiêu đốt,<br/>Tâm tư bị thiêu đốt,<br/>Dầu là đêm hay ngày,<br/>An trú khổ như vậy.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti28/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti28/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti28/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

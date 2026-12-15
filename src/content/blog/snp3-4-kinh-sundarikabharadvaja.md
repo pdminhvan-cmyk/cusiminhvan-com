@@ -92,7 +92,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">“Bạch ngài Gotama, thật là tuyệt vời! Bạch ngài Gotama, thật là tuyệt vời! Bạch ngài Gotama, cũng giống như người có thể lật ngửa vật đã được úp lại, mở ra vật đã bị che kín, chỉ đường cho kẻ lạc lối, đem lại cây đèn dầu nơi bóng tối (nghĩ rằng): ‘Những người có mắt sẽ nhìn thấy được các hình dáng;’ tương tự như thế Pháp đã được ngài Gotama giảng rõ bằng nhiều phương tiện. Tôi đây xin đi đến nương nhờ ngài Gotama, Giáo Pháp, và Hội Chúng tỳ khưu. Tôi có thể xuất gia trong sự hiện diện của ngài Gotama không? Tôi có thể tu lên bậc trên không?”</p>
 <p class="viet">Rồi Bà-la-môn Sundarikabhāradvāja đã đạt được —như trên— đã trở thành vị A-la-hán.</p>
 <p class="viet">Dứt Kinh Sundarikabhāradvāja.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#04" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.4/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#04" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

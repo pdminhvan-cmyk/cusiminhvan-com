@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Những tia sét đánh xuống khe núi ở giữa hai ngọn núi Vebhāra và Paṇḍava, nhưng người con trai của bậc Vô Tỷ như thế ấy, đã đi đến khe núi, tham thiền.”</p>
 <p class="viet">Đại đức trưởng lão Sirivaḍḍha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sirivaḍḍha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.41/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.41/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.41/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.41/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.41/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.41/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sét đánh xuống khe núi giữa Vebhāra và Paṇḍava, mà người con của bậc Vô Tỷ vẫn vào khe núi ngồi thiền. Câu kệ của Tôn giả Sirivaḍḍha đặt sự an định bên cạnh cảnh dữ dội nhất của thiên nhiên.
@@ -80,7 +80,7 @@ Sét đánh xuống khe núi giữa Vebhāra và Paṇḍava, mà người con c
 <p class="viet">“Này (các cháu) Cālā, Upacālā, Sīsūpacālā, các con hãy sống, có niệm. Vị đi đến với các con (có trí tuệ) tựa như người xuyên thủng sợi tóc.”</p>
 <p class="viet">Đại đức trưởng lão Khadiravaniyarevata đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Khadiravaniyarevata.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.42/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.42/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.42/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.42/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.42/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.42/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Khadiravaniyarevata nhắc ba vị Cālā, Upacālā, Sīsūpacālā (bản Việt chú là các cháu) hãy sống có niệm. Tích Ngài ở rừng keo được kể trong [Pháp Cú 98](/blog/phap-cu-98-noi-bac-a-la-han-tru-noi-ay-kha-ai/).
@@ -92,7 +92,7 @@ Tôn giả Khadiravaniyarevata nhắc ba vị Cālā, Upacālā, Sīsūpacālā 
 <p class="viet">“Khéo được giải thoát! Khéo được giải thoát! Lành thay, tôi khéo được giải thoát khỏi ba vật cong queo; tôi được giải thoát khỏi những cái liềm, tôi được giải thoát khỏi những cái cày, tôi được giải thoát khỏi những cái cuốc. Nếu chúng ở ngay đây, ở ngay đây, thì cũng quá đủ rồi, quá đủ rồi. Này Sumaṅgala, hãy tham thiền. Này Sumaṅgala, hãy tham thiền. Này Sumaṅgala, hãy sống, không xao lãng.”</p>
 <p class="viet">Đại đức trưởng lão Sumaṅgala đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sumaṅgala.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.43/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.43/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.43/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.43/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.43/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.43/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sumaṅgala reo lên ba lần khéo được giải thoát: khỏi liềm, cày, cuốc. Nỗi mừng thoát khỏi đời làm ruộng chuyển thành lời tự nhắc: hãy tham thiền, hãy sống không xao lãng.
@@ -104,7 +104,7 @@ Tôn giả Sumaṅgala reo lên ba lần khéo được giải thoát: khỏi li
 <p class="viet">“Mẹ ơi, họ khóc người đã chết, hoặc người đang sống mà không được thấy. Mẹ ơi, trong khi mẹ nhìn thấy con đang còn sống, tại sao mẹ lại khóc cho con?”</p>
 <p class="viet">Đại đức trưởng lão Sānu đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sānu.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.44/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.44/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.44/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.44/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.44/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.44/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sānu hỏi mẹ: người ta khóc người chết hay người sống mà không gặp, mẹ đang thấy con sống sao lại khóc. Tích sa-di Sānu muốn hoàn tục và được mẹ khuyên ở lại có trong [Pháp Cú 326](/blog/phap-cu-326-cam-moc-dieu-tam/).
@@ -116,7 +116,7 @@ Tôn giả Sānu hỏi mẹ: người ta khóc người chết hay người số
 <p class="viet">“Cũng giống như con bò giống tốt lành, sau khi sẩy chân, nó đứng lên lại. Tương tự như thế, (xin các ngài hãy ghi nhận tôi là thuần chủng, là người con trai chính thống của đức Phật) đã đạt được sự nhận thức, là đệ tử của đấng Chánh Đẳng Giác.”</p>
 <p class="viet">Đại đức trưởng lão Ramaṇīyavihārī đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ramaṇīyavihārī.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.45/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.45/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.45/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.45/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.45/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.45/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ramaṇīyavihārī so mình với con bò tốt vấp ngã rồi đứng lên: đã từng sẩy chân, nay là đệ tử của bậc Chánh Đẳng Giác. Bản Việt thêm một đoạn trong ngoặc cho rõ ý.
@@ -128,7 +128,7 @@ Tôn giả Ramaṇīyavihārī so mình với con bò tốt vấp ngã rồi đ�
 <p class="viet">“Vì lòng tin, tôi đã xuất gia, rời nhà sống không nhà. Niệm và tuệ của tôi được tăng trưởng, và tâm khéo được định tĩnh. (Này Ác Ma,) ngươi hãy tự tạo ra các hình dáng theo ý muốn, ngươi sẽ không bao giờ khiến ta run sợ.”</p>
 <p class="viet">Đại đức trưởng lão Samiddhi đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Samiddhi.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.46/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.46/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.46/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.46/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.46/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.46/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Samiddhi xuất gia vì lòng tin, niệm và tuệ tăng trưởng; Ngài nói với Ác Ma cứ hiện hình gì tùy ý, cũng không làm Ngài run sợ.
@@ -140,7 +140,7 @@ Tôn giả Samiddhi xuất gia vì lòng tin, niệm và tuệ tăng trưởng; 
 <p class="viet">“Kính lễ Ngài, đức Phật anh hùng. Ngài đã được giải thoát về mọi mặt. Trong khi sống trong sự ban bố của Ngài, con sống, không có lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Ujjaya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Ujjaya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.47/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.47/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.47/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.47/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.47/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.47/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Ujjaya là lời đảnh lễ Đức Phật: sống trong lời dạy của Ngài, con sống không còn [lậu hoặc](/tra-cuu/lau-hoac/).
@@ -152,7 +152,7 @@ Câu kệ của Tôn giả Ujjaya là lời đảnh lễ Đức Phật: sống t
 <p class="viet">“Kể từ khi tôi đã xuất gia, rời nhà sống không nhà, tôi không biết đến sự suy tư không thánh thiện, gắn liền với sân hận.”</p>
 <p class="viet">Đại đức trưởng lão Sañjaya đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sañjaya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.48/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.48/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.48/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.48/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.48/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.48/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Từ khi xuất gia, Tôn giả Sañjaya chưa từng biết đến suy tư bất thiện gắn với sân hận. Đây là một câu tự thuật rất giản dị về tâm không sân.
@@ -164,7 +164,7 @@ Từ khi xuất gia, Tôn giả Sañjaya chưa từng biết đến suy tư bấ
 <p class="viet">“Dẫu cho những tiếng kêu inh ỏi của loài chim và những tiếng động của loài khỉ, tâm ấy của tôi không xao động, bởi vì sự ưa thích cô độc của tôi.”</p>
 <p class="viet">Đại đức trưởng lão Rāmaṇeyyaka đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Rāmaṇeyyaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.49/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.49/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.49/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.49/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.49/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.49/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tiếng chim, tiếng khỉ ồn ào không làm tâm Tôn giả Rāmaṇeyyaka xao động, vì Ngài ưa sống cô độc.
@@ -178,7 +178,7 @@ Tiếng chim, tiếng khỉ ồn ào không làm tâm Tôn giả Rāmaṇeyyaka 
 <p class="viet">Kệ ngôn của trưởng lão Vimala.</p>
 <p class="viet">Phẩm thứ năm.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Sirivaḍḍha, trưởng lão Revata, vị Sumaṅgala, vị có tên Sānu, và vị Ramaṇīyavihārī, vị Samiddhi, vị Ujjaya, vị Sañjaya, vị trưởng lão Rāmaṇeyya ấy, và vị Vimala có sự từ bỏ ô nhiễm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.50/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.50/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.50/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.50/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.50/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.50/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đất đẫm nước, gió thổi, chớp lóe trên trời; suy nghĩ của Tôn giả Vimala lắng xuống và tâm định tĩnh. Sau câu kệ là bài tóm lược của phẩm.

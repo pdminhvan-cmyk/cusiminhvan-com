@@ -154,4 +154,4 @@ Phần sau của bản Pāḷi (cúng dường Ni-kiền, bữa trai) không có
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma18/vi/tue_sy](https://suttacentral.net/ma18/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma18](https://suttacentral.net/ma18)
 - Pāḷi tương đương: AN8.12, [suttacentral.net/an8.12](https://suttacentral.net/an8.12)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

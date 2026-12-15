@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sự thích thú đối với nhạc cụ gồm năm loại là không được giống như (sự thích thú) của vị có tâm chuyên nhất đang nhìn thấy rõ Giáo Pháp một cách đúng đắn.”</p>
 <p class="viet">Đại đức trưởng lão Kulla đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kulla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu kể sự việc: Kulla đến bãi tha ma, thấy thây người nữ bị vứt bỏ, bị gặm nhấm, đầy dòi. Câu hai Ngài tự gọi tên mình: này Kulla, hãy nhìn thân bệnh hoạn, không trong sạch, hôi thối, rò rỉ, thứ mà kẻ ngu ưa thích.

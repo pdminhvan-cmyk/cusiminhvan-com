@@ -208,7 +208,7 @@ Khi Tôn giả Xá-lợi-phất nói xong, [Tôn giả Mục-kiền-liên (Mahā
 
 **5. Câu hỏi của Tôn giả Mục-kiền-liên khép lại ý tưởng dễ hiểu lầm.** Nghe cả chuỗi "Tỷ-kheo sống ở rừng núi…", người ta có thể tưởng đây là luật riêng cho hạnh đầu-đà. Tôn giả Mục-kiền-liên hỏi thẳng, và câu đáp của Tôn giả Xá-lợi-phất lật ngược: các pháp ấy **cả vị ở rừng cũng phải giữ, huống chi vị ở gần làng** — nơi tiếp xúc nhiều, cám dỗ nhiều, lại càng cần giữ. Giới hạnh và tu tập không phải "đặc sản" của người ở rừng.
 
-**6. Ghi chú về bản dịch.** Hai chỗ bản Việt lệch nguyên văn Pāḷi, đã nêu ngay cạnh khối: (a) ở §4, Pāḷi tách thành hai pháp (chỗ ngồi và pháp tế hạnh <span class="deva" lang="pi-Deva">आभिसमाचारिक</span> *ābhisamācārika*) nhưng bản Việt gộp còn một; (b) ở §19, lời chê trong Pāḷi là "không biết mục đích mình đã xuất gia", còn bản Việt dịch theo khuôn "được hỏi mà không trả lời được". Các điểm Chú giải nêu trên dẫn theo bản Việt Chú giải Trung Bộ (Papañcasūdanī) trên sudhamma.net; **bản web không có số trang** nên chỉ ghi "theo Chú giải".
+**6. Ghi chú về bản dịch.** Hai chỗ bản Việt lệch nguyên văn Pāḷi, đã nêu ngay cạnh khối: (a) ở §4, Pāḷi tách thành hai pháp (chỗ ngồi và pháp tế hạnh <span class="deva" lang="pi-Deva">आभिसमाचारिक</span> *ābhisamācārika*) nhưng bản Việt gộp còn một; (b) ở §19, lời chê trong Pāḷi là "không biết mục đích mình đã xuất gia", còn bản Việt dịch theo khuôn "được hỏi mà không trả lời được". Các điểm Chú giải nêu trên dẫn theo bản Việt Chú giải Trung Bộ (Papañcasūdanī); **bản web không có số trang** nên chỉ ghi "theo Chú giải".
 
 ## Đối chiếu các tạng
 
@@ -234,4 +234,4 @@ Theo các mô tả thứ cấp, bản Hán MA26 cũng đặt tại Vương Xá v
 - English — Bhikkhu Sujato, *With Gulissāni*: [suttacentral.net/mn69/en/sujato](https://suttacentral.net/mn69/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn69](https://suttacentral.net/mn69) (API parallels, tra ngày 24/10/2026)
 - Hán tạng tương đương — Trung A-hàm 26 (<span class="han">瞿尼師經</span>): [suttacentral.net/ma26/lzh/taisho](https://suttacentral.net/ma26/lzh/taisho) (chưa đối chiếu)
-- Chú giải Trung Bộ Kinh (Papañcasūdanī), bản Việt (tham khảo): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bài này dẫn Chú giải theo bản Thái–Việt — Kinh số 69, [Giải thích Kinh Goliyāni (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-69-giai-thich-kinh-goliyani.html) (bản web không có số trang)
+- Chú giải Trung Bộ Kinh (Papañcasūdanī), bản Việt (tham khảo): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bài này dẫn Chú giải theo bản Thái–Việt — Kinh số 69, [Giải thích Kinh Goliyāni](https://sudhamma.net/chu-giai-thai-viet/kinh-so-69-giai-thich-kinh-goliyani.html) (bản web không có số trang)

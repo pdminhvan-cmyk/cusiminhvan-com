@@ -242,4 +242,4 @@ Một điểm cần lưu ý ngay trong nội bộ bản Pāḷi–Việt: ở c�
 - English — Bhikkhu Sujato, *A Summary Recital and its Analysis*: [suttacentral.net/mn138/en/sujato](https://suttacentral.net/mn138/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn138](https://suttacentral.net/mn138)
 - Bản Hán tương đương (song tạng): [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [suttacentral.net/ma164](https://suttacentral.net/ma164)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [vietheravada.net — Chú giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt kinh số 138: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-138-giai-thich-kinh-tong-thuyet-va-biet-thuyet.html)
+- Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [ — Chú giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt kinh số 138: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-138-giai-thich-kinh-tong-thuyet-va-biet-thuyet.html)

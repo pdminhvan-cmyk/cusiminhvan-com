@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao kinh có tên Uế Hạnh của Bản Thân?", a: "Vì câu mở đầu: sự sợ hãi sanh lên do uế hạnh của bản thân; đức Phật kể lại sự chấn động của chính Ngài khi thấy loài người gây gổ." }
   - { q: "Hình ảnh cá ở chỗ ít nước nói gì?", a: "Nói loài người chao động và chống đối lẫn nhau như cá giành chỗ trong vũng nước cạn; thấy vậy, sự sợ hãi xâm nhập đức Phật." }
   - { q: "Bậc hiền trí cần có những phẩm chất nào?", a: "Chân thật, không xấc xược, không xảo trá, không nói đâm thọc, không giận dữ, vượt qua tham và keo kiệt." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd15"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Sợ hãi sanh từ uế hạnh · Nidd 1.15 Attadaṇḍasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Attadaṇḍā bhayaṁ jātaṁ, janaṁ passatha medhagaṁ; Saṁvegaṁ kittayissāmi, yathā saṁvijitaṁ mayā.</p>
 <p class="viet">"Sự sợ hãi sanh lên do uế hạnh của bản thân. Các ngươi hãy nhìn xem loài người đang gây gổ. Ta sẽ thuật lại trạng thái chấn động đúng theo sự việc đã làm cho Ta bị chấn động."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở đầu đặt nguyên nhân của sợ hãi vào chính hành vi xấu của mình, không phải vào người khác.
@@ -57,7 +57,7 @@ Câu mở đầu đặt nguyên nhân của sợ hãi vào chính hành vi xấu
 <div class="kinh"><div class="kinh-head">Như cá ở chỗ ít nước · Nidd 1.15 Attadaṇḍasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Phandamānaṁ pajaṁ disvā, macche appodake yathā; Aññamaññehi byāruddhe, disvā maṁ bhayamāvisi.</p>
 <p class="viet">"Sau khi nhìn thấy nhân loại đang chao động tựa như những con cá ở chỗ ít nước, sau khi nhìn thấy chúng chống đối lẫn nhau, sự sợ hãi đã xâm nhập Ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh đức Phật tự thuật: thấy chúng sanh giành giật nhau, Ngài khởi tâm sợ hãi và tìm lối ra.
@@ -67,7 +67,7 @@ Hình ảnh đức Phật tự thuật: thấy chúng sanh giành giật nhau, N
 <div class="kinh"><div class="kinh-head">Thế giới không có cốt lõi · Nidd 1.15 Attadaṇḍasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Samantamasāro loko, disā sabbā sameritā; Icchaṁ bhavanamattano, nāddasāsiṁ anositaṁ.</p>
 <p class="viet">"Toàn bộ thế giới là không có cốt lõi, tất cả các phương đều bị chuyển động. Trong khi ước muốn chỗ trú ngụ cho bản thân, Ta đã không nhìn thấy (một nơi nào là) không bị áp chế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không tìm được chỗ trú nào không bị áp chế: đây là cái thấy về [vô thường](/tra-cuu/vo-thuong/) dẫn tới xuất ly.
@@ -77,7 +77,7 @@ Không tìm được chỗ trú nào không bị áp chế: đây là cái thấ
 <div class="kinh"><div class="kinh-head">Phẩm chất của bậc hiền trí · Nidd 1.15 Attadaṇḍasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Sacco siyā appagabbho, amāyo rittapesuṇo; Akkodhano lobhapāpaṁ, vevicchaṁ vitare muni.</p>
 <p class="viet">"Nên chân thật, không xấc xược, không xảo trá, việc nói đâm thọc không còn nữa, không giận dữ, bậc hiền trí có thể vượt qua sự xấu xa của tham (và) sự keo kiệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chân thật và không [sân](/tra-cuu/san/) đứng cạnh việc vượt qua [tham](/tra-cuu/tham/) và keo kiệt.
@@ -87,7 +87,7 @@ Chân thật và không [sân](/tra-cuu/san/) đứng cạnh việc vượt qua 
 <div class="kinh"><div class="kinh-head">Không nói dối, không yêu mến sắc · Nidd 1.15 Attadaṇḍasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Mosavajje na niyyetha, rūpe snehaṁ na kubbaye; Mānañca parijāneyya, sāhasā virato care.</p>
 <p class="viet">"Không nên bị lôi kéo vào việc nói lời dối trá, không nên tạo ra sự yêu mến ở sắc, và nên biết toàn diện về ngã mạn, nên hành xử tránh xa sự vội vàng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-15.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời dạy gọn: không dối trá, không đắm sắc, hiểu rõ ngã mạn, không vội vàng.

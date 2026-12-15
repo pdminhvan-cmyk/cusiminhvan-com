@@ -35,12 +35,12 @@ Mãn mùa an cư, cả hai về [Kỳ Viên](/tra-cuu/ky-vien/) đảnh lễ Đ�
     <p class="han">居亂而身正，　　彼為獨覺悟，<br/>是力過師子，　　棄惡為大智。</p>
     <p class="viet">Tinh cần giữa phóng dật,<br/>Tỉnh thức giữa quần mê,<br/>Người trí như ngựa phi,<br/>Bỏ sau con ngựa hèn.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Pamattāpamattadvesahāyakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pamattāpamattadvesahāyakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Cư loạn nhi thân chính, bỉ vi độc giác ngộ; thị lực quá sư tử, khí ác vi đại trí.</em><br/>
 <strong>Nghĩa từ:</strong> 居 <em>cư</em> = ở, sống giữa · 亂 <em>loạn</em> = rối loạn, buông lung · 身正 <em>thân chính</em> = tự mình ngay thẳng · 彼 <em>bỉ</em> = người ấy · 獨 <em>độc</em> = một mình, riêng · 覺悟 <em>giác ngộ</em> = tỉnh thức, bừng ngộ · 過 <em>quá</em> = vượt hơn · 師子 <em>sư tử</em> = sư tử (= 獅子) · 棄惡 <em>khí ác</em> = bỏ điều ác · 大智 <em>đại trí</em> = trí lớn.</p>
@@ -71,6 +71,6 @@ Câu chuyện làm phép thử cho ý ấy rất rõ. Người lười không th
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp29/en/sujato](https://suttacentral.net/dhp29/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hai huynh đệ"; bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends*, E. W. Burlingame).

@@ -12,8 +12,8 @@ heroAlt: "Đức Phật cùng một vị Tỷ-kheo bước đi giữa đám đô
 faq:
   - { q: "Ba căn trong Iti 62 là gì?", a: "Vị tri đương tri căn, tri căn và cụ tri căn: căn của người sẽ biết điều chưa biết, căn của sự biết, và căn của người đã biết." }
   - { q: "Ba căn này có phải là sáu căn giác quan không?", a: "Không. Đây là ba căn của sự hiểu biết theo các tầng tu chứng, từ hữu học đến bậc đã giải thoát." }
-  - { q: "Iti 62 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti62"
+  - { q: "Iti 62 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti62"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Vị hữu học học tập,<br/>Ði theo con đường thẳng,<br/>Ở trong sự diệt tận,<br/>Trí thứ nhất khởi lên,<br/>Từ đó không gián đoạn,<br/>Tiếp theo là chơn trí,<br/>Chính từ chơn trí ấy,<br/>Ðạt được sự giải thoát<br/>Chắc chắn vị như vậy,<br/>Là vị có chánh trí,<br/>Giải thoát ta bất động,<br/>Nhờ diệt hữu kiết sử,<br/>Vị đầy đủ các căn<br/>Chắc chắn được an tịnh,<br/>Và ưa thích con đường,<br/>Ðưa đến sự an tịnh,<br/>Mang thân thể cuối cùng,<br/>Sau khi đánh bại được<br/>Ác ma với con voi<br/>Ðược cỡi khi lâm trận.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti62/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti62/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti62/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

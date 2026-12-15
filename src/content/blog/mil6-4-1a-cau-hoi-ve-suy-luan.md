@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Không ai thấy Đức Phật · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“bhante nāgasena, kiṁ pana buddho tayā diṭṭho”ti. “Na hi, mahārājā”ti. “Kiṁ pana te ācariyehi buddho diṭṭho”ti? “Na hi, mahārājā”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, có phải đức Phật đã được ngài nhìn thấy? … Tâu đại vương, không có. … Có phải đức Phật đã được các vị thầy của ngài nhìn thấy? … Tâu đại vương, không có.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi đặt thẳng vào chỗ không có nhân chứng.
@@ -60,7 +60,7 @@ Câu hỏi đặt thẳng vào chỗ không có nhân chứng.
 <div class="kinh"><div class="kinh-head">Kết luận của vua · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, na kira tayā buddho diṭṭho, nāpi kira te ācariyehi buddho diṭṭho. Tena hi, bhante nāgasena, natthi buddho, na hettha buddho paññāyatī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, nghe nói đức Phật đã không được ngài nhìn thấy, cũng nghe nói đức Phật đã không được các vị thầy của ngài nhìn thấy. Thưa ngài Nāgasena, như thế thì không có đức Phật. Bởi vì ở đây đức Phật không được biết đến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lập luận của vua: không thấy, không biết thì không có.
@@ -70,7 +70,7 @@ Lập luận của vua: không thấy, không biết thì không có.
 <div class="kinh"><div class="kinh-head">Đồ dùng của các vua tiền bối · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Dissanti, bhante nāgasena, pubbakānaṁ khattiyānaṁ anubhūtāni paribhogabhaṇḍāni. Seyyathidaṁ— setacchattaṁ uṇhīsaṁ pādukā vālabījanī khaggaratanaṁ mahārahāni ca sayanāni. Yehi mayaṁ jāneyyāma saddaheyyāma ‘atthi pubbakā khattiyā’”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, những đồ dùng đã được các vị Sát-đế-lỵ tiền bối sử dụng được nhìn thấy như là: chiếc lọng màu trắng, khăn bịt đầu, đôi giày, quạt phất trần, viên ngọc ở thanh gươm, và các giường nằm vô cùng giá trị, nhờ chúng mà chúng tôi có thể biết được, có thể tin tưởng là: ‘Có các vị Sát-đế-lỵ tiền bối.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua tự thừa nhận rằng không thấy vẫn có thể biết, nhờ dấu vết để lại.
@@ -80,7 +80,7 @@ Vua tự thừa nhận rằng không thấy vẫn có thể biết, nhờ dấu 
 <div class="kinh"><div class="kinh-head">Có lý do để tin · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, mayampetaṁ bhagavantaṁ jāneyyāma saddaheyyāma. Atthi taṁ kāraṇaṁ, yena mayaṁ kāraṇena jāneyyāma saddaheyyāma ‘atthi so bhagavā’ti. Katamaṁ taṁ kāraṇaṁ?</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế chúng tôi cũng có thể biết được, có thể tin tưởng về đức Thế Tôn ấy. Có lý do mà với lý do ấy chúng tôi có thể biết được, có thể tin tưởng là: ‘Có đức Thế Tôn ấy.’ Lý do ấy là điều nào?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phần sau đoạn này kể ba mươi bảy pháp giác ngộ như [Tứ niệm xứ](/tra-cuu/tu-niem-xu/), [Tứ chánh cần](/tra-cuu/tu-chanh-can/): đó là "đồ dùng" Đức Phật để lại.
@@ -90,7 +90,7 @@ Phần sau đoạn này kể ba mươi bảy pháp giác ngộ như [Tứ niệm
 <div class="kinh"><div class="kinh-head">Kệ suy luận · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">‘Bahū jane tārayitvā, nibbuto upadhikkhaye; Anumānena ñātabbaṁ, atthi so dvipaduttamo’”ti.</p>
 <p class="viet">“Sau khi đã giúp cho nhiều người vượt qua, Ngài đã tịch diệt ở sự đoạn tận mầm mống tái sanh. Nhờ vào sự suy luận, có thể biết được rằng: ‘Có bậc Tối Thượng Nhân ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 "Suy luận" (<span class="pali">anumāna</span>): biết điều không thấy nhờ điều đang thấy.
@@ -100,7 +100,7 @@ Phần sau đoạn này kể ba mươi bảy pháp giác ngộ như [Tứ niệm
 <div class="kinh"><div class="kinh-head">Nhà kiến trúc chọn đất · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, nagaravaḍḍhakī nagaraṁ māpetukāmo paṭhamaṁ tāva samaṁ anunnatamanonataṁ asakkharapāsāṇaṁ nirupaddavamanavajjaṁ ramaṇīyaṁ bhūmibhāgaṁ anuviloketvā yaṁ tattha visamaṁ, taṁ samaṁ kārāpetvā khāṇukaṇṭakaṁ visodhāpetvā tattha nagaraṁ māpeyya sobhanaṁ vibhattaṁ bhāgaso mitaṁ ukkiṇṇaparikhāpākāraṁ daḷhagopuraṭṭālakoṭṭakaṁ puthucaccaracatukkasandhisiṅghāṭakaṁ sucisamatalarājamaggaṁ suvibhattaantarāpaṇaṁ ārāmuyyānataḷākapokkharaṇiudapānasampannaṁ bahuvidhadevaṭṭhānappaṭimaṇḍitaṁ sabbadosavirahitaṁ, so tasmiṁ nagare sabbathā vepullattaṁ patte aññaṁ desaṁ upagaccheyya, atha taṁ nagaraṁ aparena samayena iddhaṁ bhaveyya phītaṁ subhikkhaṁ khemaṁ samiddhaṁ sivaṁ anītikaṁ nirupaddavaṁ nānājanasamākulaṁ, puthū khattiyā brāhmaṇā vessā suddā hatthārohā assārohā rathikā pattikā dhanuggahā tharuggahā celakā calakā piṇḍadāyakā uggā rājaputtā pakkhandino mahānāgā sūrā vammino yodhino dāsikaputtā bhaṭiputtā mallakā gaṇakā āḷārikā sūdā kappakā nahāpakā cundā mālākārā suvaṇṇakārā sajjhukārā sīsakārā tipukārā lohakārā vaṭṭakārā ayokārā maṇikārā pesakārā kumbhakārā veṇukārā loṇakārā cammakārā rathakārā dantakārā rajjukārā kocchakārā suttakārā vilīvakārā dhanukārā jiyakārā usukārā cittakārā raṅgakārā rajakā tantavāyā tunnavāyā heraññikā dussikā gandhikā tiṇahārakā kaṭṭhahārakā bhatakā paṇṇikā phalikā mūlikā odanikā pūvikā macchikā maṁsikā majjikā naṭakā naccakā laṅghakā indajālikā vetālikā mallā chavaḍāhakā pupphachaḍḍakā venā nesādā gaṇikā lāsikā kumbhadāsiyo sakkayavanacīnavilātā ujjenakā bhārukacchakā kāsikosalā parantakā māgadhakā sāketakā soreyyakā pāveyyakā koṭumbaramāthurakā alasandakasmīragandhārā taṁ nagaraṁ vāsāya upagatā nānāvisayino janā navaṁ suvibhattaṁ adosamanavajjaṁ ramaṇīyaṁ taṁ nagaraṁ passitvā anumānena jānanti ‘cheko vata bho so nagaravaḍḍhakī, yo imassa nagarassa māpetā’ti.</p>
 <p class="viet">“Tâu đại vương, giống như nhà kiến trúc đô thị có ý định xây dựng thành phố thì trước tiên hết xem qua khoảnh đất bằng phẳng, không bị nhô lên không bị lõm xuống, không sạn sỏi và đá tảng”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mở đầu ví dụ dài nhất: người xây thành phố chọn đất, chia khu, lập chợ.
@@ -110,7 +110,7 @@ Mở đầu ví dụ dài nhất: người xây thành phố chọn đất, chia
 <div class="kinh"><div class="kinh-head">Thành phố Giáo Pháp · Mil 6.4.1 Anumānapañha</div><div class="kinh-body">
 <p class="pali">Bhagavato kho, mahārāja, dhammanagaraṁ sīlapākāraṁ hiriparikhaṁ ñāṇadvārakoṭṭhakaṁ vīriyaaṭṭālakaṁ saddhāesikaṁ satidovārikaṁ paññāpāsādaṁ suttantacaccaraṁ abhidhammasiṅghāṭakaṁ vinayavinicchayaṁ satipaṭṭhānavīthikaṁ, tassa kho pana, mahārāja, satipaṭṭhānavīthiyaṁ evarūpā āpaṇā pasāritā honti.</p>
 <p class="viet">“Tâu đại vương, thành phố Giáo Pháp của đức Thế Tôn có thành lũy là giới, có đường hào là sự hổ thẹn tội lỗi, có cổng thành là trí, có tháp canh là sự tinh tấn, có trụ chống là đức tin, có người gác cổng là niệm”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi bộ phận của thành ứng với một pháp: [giới](/tra-cuu/tri-gioi/), hổ thẹn, trí, tinh tấn, đức tin, niệm.

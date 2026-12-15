@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Vị nào có sự kính trọng đối với các vị đồng Phạm hạnh, (vị ấy) là gần Niết Bàn trong Giáo Pháp của đấng Pháp Vương.”</p>
 <p class="viet">Đại đức trưởng lão Mahānāga đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahānāga.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba câu đầu cùng mở bằng kẻ nào không có sự kính trọng đối với các vị đồng Phạm hạnh: kẻ ấy suy giảm về Chánh Pháp như cá ở nơi ít nước; không tiến triển như hạt giống thối ngoài đồng; cách xa [Niết-bàn](/tra-cuu/niet-ban/) trong Giáo Pháp của đấng Pháp Vương.

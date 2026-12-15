@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi và câu đáp · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, ye te sattā maranti, sabbe te kāleyeva maranti, udāhu akālepi marantī”ti? “Atthi, mahārāja, kālepi maraṇaṁ, atthi akālepi maraṇan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, các chúng sanh chết đi, tất cả bọn họ đều chết đúng thời, hay là cũng có chết không đúng thời? … Tâu đại vương, có cái chết đúng thời, cũng có cái chết không đúng thời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời ngắn gọn; phần còn lại là chứng minh.
@@ -60,7 +60,7 @@ Câu trả lời ngắn gọn; phần còn lại là chứng minh.
 <div class="kinh"><div class="kinh-head">Ví dụ trái cây rụng · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Yāni tāni, bhante nāgasena, phalāni paripakkāni vilīnāni patanti, sabbāni tāni kāle patanti. Yāni pana tāni avasesāni phalāni tesu kānici kimividdhāni patanti, kānici laguḷahatāni patanti, kānici vātappahatāni patanti, kānici antopūtikāni hutvā patanti, sabbāni tāni akāle patantī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, những trái cây nào là chín muồi, được phát triển đầy đủ, rồi rụng xuống, tất cả những trái ấy rụng xuống đúng thời. Trái lại, những trái cây nào còn lại, trong số đó những trái nào bị sâu đục rồi rụng xuống, những trái nào bị thọc bởi gậy gộc rồi rụng xuống, những trái nào bị cuốn đi bởi gió rồi rụng xuống, những trái nào bị thối ở bên trong rồi rụng xuống, tất cả những trái ấy rụng xuống không đúng thời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua tự trả lời: trái chín rụng là đúng thời, trái bị sâu đục, bị gậy, bị gió làm rụng là không đúng thời.
@@ -70,7 +70,7 @@ Vua tự trả lời: trái chín rụng là đúng thời, trái bị sâu đ�
 <div class="kinh"><div class="kinh-head">Bảy hạng chết khi tuổi thọ còn · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">“Sattime, mahārāja, vijjamānepi uttariṁ āyusmiṁ akāle maranti. Katame satta? Jighacchito, mahārāja, bhojanaṁ alabhamāno upahatabbhantaro vijjamānepi uttariṁ āyusmiṁ akāle marati;</p>
 <p class="viet">“Tâu đại vương, bảy hạng người này chết không đúng thời, ngay trong khi tuổi thọ vẫn đang còn. Bảy hạng nào? … Tâu đại vương, người bị thèm ăn, trong khi không nhận được vật thực, có nội tạng bị tổn thương, chết không đúng thời, ngay trong khi tuổi thọ vẫn đang còn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điểm chung của bảy hạng: thiếu một điều kiện cứu giúp (thức ăn, nước, thầy chữa, thuốc giải...).
@@ -80,7 +80,7 @@ Vua tự trả lời: trái chín rụng là đúng thời, trái bị sâu đ�
 <div class="kinh"><div class="kinh-head">Tám cách tử vong · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">Aṭṭhavidhena, mahārāja, sattānaṁ kālaṅkiriyā hoti, vātasamuṭṭhānena pittasamuṭṭhānena semhasamuṭṭhānena sannipātikena utuvipariṇāmena visamaparihārena opakkamikena kammavipākena, mahārāja, sattānaṁ kālaṅkiriyā hoti. Tatra, mahārāja, yadidaṁ kammavipākena kālaṅkiriyā, sāyeva tattha sāmayikā kālaṅkiriyā, avasesā asāmayikā kālaṅkiriyāti.</p>
 <p class="viet">“Tâu đại vương, ở đây tôi cũng vẫn nói một cách khẳng định. Tâu đại vương, việc tử vong của các chúng sanh là theo tám cách thức: Với nguồn sanh khởi là gió, với nguồn sanh khởi là mật, với nguồn sanh khởi là đàm, do sự hội tụ (của các dịch chất trong cơ thể), do sự chuyển biến của mùa tiết, do sự bảo dưỡng không đều đặn, do sự đột ngột, do quả thành tựu của nghiệp, tâu đại vương là việc tử vong của các chúng sanh. Tâu đại vương, ở đây tức là sự tử vong do quả thành tựu của nghiệp, ở đây chính việc ấy là sự tử vong phù hợp thời gian, các việc còn lại là sự tử vong không phù hợp thời gian.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chỉ cái chết do quả của nghiệp mới được gọi là đúng thời.
@@ -90,7 +90,7 @@ Chỉ cái chết do quả của nghiệp mới được gọi là đúng thời
 <div class="kinh"><div class="kinh-head">Bài kệ tóm tắt · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">‘Jighacchāya pipāsāya, ahidaṭṭhā visena ca; Aggiudakasattīhi, akāle tattha mīyati; Vātapittena semhena, sannipātenutūhi ca; Visamopakkamakammehi, akāle tattha mīyatī’ti.</p>
 <p class="viet">“Do bị thèm ăn, do bị thèm uống, bị rắn cắn, và do chất độc, do lửa, nước, và gươm đao, ở đây là bị chết không đúng thời. … Do gió, và mật, do đàm, do sự hội tụ, và do các mùa tiết, do không đều đặn, do sự đột ngột, và do nghiệp, ở đây là bị chết không đúng thời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu kệ gom lại bảy hạng và tám cách đã nói.
@@ -100,7 +100,7 @@ Hai câu kệ gom lại bảy hạng và tám cách đã nói.
 <div class="kinh"><div class="kinh-head">Quả của việc giết bằng đói · Mil 6.3.6 Akālamaraṇapañha</div><div class="kinh-body">
 <p class="pali">Keci, mahārāja, sattā pubbe katena tena tena akusalakammavipākena maranti. Idha, mahārāja, yo pubbe pare jighacchāya māreti, so bahūni vassasatasahassāni jighacchāya paripīḷito chāto parikilanto sukkhamilātahadayo bubhukkhito visukkhito jhāyanto abbhantaraṁ pariḍayhanto jighacchāyayeva marati daharopi majjhimopi mahallakopi, idampi tassa sāmayikamaraṇaṁ.</p>
 <p class="viet">“Tâu đại vương, các chúng sanh nào đó chết do quả thành tựu của nghiệp bất thiện vì đã làm việc này việc nọ trong thời quá khứ. Tâu đại vương, ở đây kẻ nào trước đây làm những người khác bị chết vì thèm ăn, kẻ ấy trong nhiều trăm ngàn năm, (sẽ) bị hành hạ bởi sự thèm ăn, bị đói, bị kiệt sức, trái tim bị khô héo tàn tạ, muốn được ăn, bị co quắp, đang bị thiêu đốt, đang bị đốt cháy ở nội tạng, chết chính vì sự thèm ăn ngay cả lúc còn nhỏ, trung niên, già cả. Đây cũng là sự tử vong phù hợp thời gian đối với kẻ ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cái chết vì đói ở đây là quả của nghiệp cũ, nên với người ấy lại là chết "đúng thời"; các đoạn sau lặp lại cho khát, rắn, độc, lửa, nước, gươm.

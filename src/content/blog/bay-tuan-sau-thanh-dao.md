@@ -93,19 +93,19 @@ Nidānakathā (phần mở đầu của chú giải Jātaka) sắp xếp lại t
 
 <div class="kinh"><div class="kinh-head">Tuần 2: nhìn không chớp mắt (Animisa) - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">pallaṅkaṃ bodhirukkhañca animisehi akkhīhi olokayamāno sattāhaṃ vītināmesi, taṃ ṭhānaṃ animisacetiyaṃ nāma jātaṃ.</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 **Tuần thứ ba: kinh hành châu báu.**
 
 <div class="kinh"><div class="kinh-head">Tuần 3: đường kinh hành châu báu - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">Atha pallaṅkassa ca ṭhitaṭṭhānassa ca antarā caṅkamaṃ māpetvā puratthimapacchimato āyate ratanacaṅkame caṅkamanto sattāhaṃ vītināmesi, taṃ ṭhānaṃ ratanacaṅkamacetiyaṃ nāma jātaṃ.</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 **Tuần thứ tư: nhà châu báu.** Đây là chi tiết thú vị nhất, vì chính chú giải ghi lại hai cách hiểu:
 
 <div class="kinh"><div class="kinh-head">Tuần 4: nhà châu báu và ý kiến của các luận sư - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">Catutthe pana sattāhe bodhito pacchimuttaradisābhāge devatā ratanagharaṃ māpayiṃsu, tattha pallaṅkena nisīditvā abhidhammapiṭakaṃ visesato cettha anantanayaṃ samantapaṭṭhānaṃ vicinanto sattāhaṃ vītināmesi. Ābhidhammikā panāhu ‘‘ratanagharaṃ nāma na sattaratanamayaṃ gehaṃ, sattannaṃ pana pakaraṇānaṃ sammasitaṭṭhānaṃ ‘ratanaghara’nti vuccatī’’ti.</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 Diễn ý: tuần thứ tư, chư thiên hóa một ngôi nhà châu báu ở phía tây bắc cây Bồ-đề; Ngài ngồi đó quán Tạng Abhidhamma, đặc biệt bộ Paṭṭhāna vô biên. Nhưng các vị chuyên Abhidhamma nói: nhà châu báu không phải căn nhà làm bằng bảy thứ báu, mà là chỗ Ngài quán xét bảy bộ luận. Chú giải kết rằng cả hai cách hiểu đều dùng được. Như vậy ngay trong truyền thống chú giải đã có cách đọc **biểu tượng**: "châu báu" là giáo pháp.
 
@@ -113,7 +113,7 @@ Diễn ý: tuần thứ tư, chư thiên hóa một ngôi nhà châu báu ở ph
 
 <div class="kinh"><div class="kinh-head">Đủ bảy tuần, không ăn uống - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">Ettāvatā satta sattāhāni paripuṇṇāni. Etthantare neva mukhadhovanaṃ, na sarīrapaṭijagganaṃ, na āhārakiccaṃ ahosi, jhānasukhaphalasukheneva vītināmesi.</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 Diễn ý: như vậy đủ bảy tuần; trong thời gian ấy không rửa mặt, không chăm sóc thân, không ăn uống, chỉ sống bằng an lạc của thiền và quả. Ngày thứ 49, Đế Thích dâng quả a-lê-lặc và nước rửa mặt; sau đó hai thương nhân đến dâng thức ăn. Luật Đại Phẩm không nói Đức Phật nhịn ăn suốt thời gian ấy.
 
@@ -170,8 +170,8 @@ Ngũ Phần Luật (T1421) cũng kể sau bảy ngày an lạc giải thoát th�
 
 ## Nguồn tham khảo
 
-- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1) 1-5: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali (suttacentral.net).
-- Udāna 1.4, 2.1, 3.10: Pāli, bản Anh Bhikkhu Sujato (suttacentral.net). Chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý không phải bản dịch.
+- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1) 1-5: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali.
+- Udāna 1.4, 2.1, 3.10: Pāli, bản Anh Bhikkhu Sujato. Chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý không phải bản dịch.
 - Jātaka-aṭṭhakathā, Nidānakathā (Avidūrenidāna, phần Santikenidāna mở đầu): bản Chaṭṭha Saṅgāyana của VRI. Chưa có bản Việt; diễn ý không phải bản dịch.
 - Lalitavistara ch. 24 (ed. P. L. Vaidya): GRETIL.
 - Tứ Phần Luật (T1428) quyển 31, Ngũ Phần Luật (T1421) quyển 15: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.

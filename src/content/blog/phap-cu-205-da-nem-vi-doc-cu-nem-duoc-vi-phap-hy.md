@@ -34,12 +34,12 @@ Các Tỳ-kheo hỏi: *"Huynh Tissa, sao huynh làm vậy?"* Ông không để t
     <p class="pali">Pavivekarasaṁ pitvā,<br/>rasaṁ upasamassa ca;<br/>Niddaro hoti nippāpo,<br/>dhammapītirasaṁ pivaṁ.</p>
     <p class="viet">Đã nếm vị độc cư,<br/>Được hưởng vị nhàn tịnh,<br/>Không sợ hãi, không ác,<br/>Nếm được vị pháp hỷ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp197-208/pli/ms</a> (duyên khởi <span class="pali">Tissattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp197-208/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>(đang bổ sung — phẩm An Ninh 安寧品 của Pháp Cú kinh T 210 không có câu tương ứng rõ ràng với Dhp 205; chưa xác định được câu Hán nên tạm để trống, không suy đoán.)</em><br/>
 <strong>Nghĩa từ (thuật ngữ Hán-Việt dùng trong bản dịch):</strong> 獨居 <em>độc cư</em> = sống một mình · 閑靜 <em>nhàn tịnh</em> = thanh nhàn, an tịnh · 法喜 <em>pháp hỷ</em> = niềm vui do Pháp · 無畏 <em>vô úy</em> = không sợ hãi.</p>
@@ -71,6 +71,6 @@ Lời Ngài khen cũng là một tiêu chuẩn: tôn kính thật không đo b�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm An Lạc.
-- Hán — Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210 (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp205/en/sujato](https://suttacentral.net/dhp205/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tissattheravatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

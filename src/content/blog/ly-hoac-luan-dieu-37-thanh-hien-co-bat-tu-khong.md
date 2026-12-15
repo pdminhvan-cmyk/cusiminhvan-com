@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 37 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Đạo gia nói Nghiêu, Thuấn, Chu, Khổng và bảy mươi hai đệ tử đều không chết mà thành tiên. Phật gia nói người đều phải chết, không ai tránh khỏi. Là sao?”</p>
 <p class="viet">Mâu Tử đáp: “Đó là lời yêu vọng, không phải lời thánh nhân nói. Lão Tử nói: ‘Trời đất còn không được lâu dài, huống chi là con người?’. Khổng Tử nói: ‘Bậc hiền giả lánh đời, nhân hiếu thường còn’.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

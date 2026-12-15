@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bảy pháp quán, bảy loại tuệ · Pts 3.1</div><div class="kinh-body">
 <p class="pali">Aniccānupassanā bhāvitā bahulīkatā javanapaññaṁ paripūreti. Dukkhānupassanā bhāvitā bahulīkatā nibbedhikapaññaṁ paripūreti. Anattānupassanā bhāvitā bahulīkatā mahāpaññaṁ paripūreti. Nibbidānupassanā bhāvitā bahulīkatā tikkhapaññaṁ paripūreti. Virāgānupassanā bhāvitā bahulīkatā vipulapaññaṁ paripūreti. Nirodhānupassanā bhāvitā bahulīkatā gambhīrapaññaṁ paripūreti. Paṭinissaggānupassanā bhāvitā bahulīkatā asāmantapaññaṁ paripūreti.</p>
 <p class="viet">“Sự quán xét về vô thường được tu tập, được làm cho sung mãn khiến tuệ đổng tốc được tròn đủ. Sự quán xét về khổ não được tu tập, được làm cho sung mãn khiến tuệ nhàm chán được tròn đủ. Sự quán xét về vô ngã được tu tập, được làm cho sung mãn khiến tuệ vĩ đại được tròn đủ. Sự quán xét về nhàm chán được tu tập, được làm cho sung mãn khiến tuệ sắc bén được tròn đủ. Sự quán xét về ly tham ái được tu tập, được làm cho sung mãn khiến tuệ rộng lớn được tròn đủ. Sự quán xét về diệt tận được tu tập, được làm cho sung mãn khiến tuệ thâm sâu được tròn đủ. Sự quán xét về từ bỏ được tu tập, được làm cho sung mãn khiến tuệ vô song được tròn đủ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tuệ đổng tốc (<span class="pali">javanapaññā</span>) là tuệ mau lẹ. Xem mục khác nhau bên dưới về tuệ nhàm chán.
@@ -58,7 +58,7 @@ Tuệ đổng tốc (<span class="pali">javanapaññā</span>) là tuệ mau l�
 <div class="kinh"><div class="kinh-head">Bốn pháp đưa đến Nhập Lưu · Pts 3.1</div><div class="kinh-body">
 <p class="pali">“Cattārome, bhikkhave, dhammā bhāvitā bahulīkatā sotāpattiphalasacchikiriyāya saṁvattanti. Katame cattāro? Sappurisasaṁsevo, saddhammassavanaṁ, yonisomanasikāro, dhammānudhammapaṭipatti— ime kho, bhikkhave, cattāro dhammā bhāvitā bahulīkatā sotāpattiphalasacchikiriyāya saṁvattanti.</p>
 <p class="viet">“Này các tỳ khưu, bốn pháp này được tu tập, được làm cho sung mãn, đưa đến sự tác chứng Quả Nhập Lưu. Bốn là gì? Thân cận bậc thiện nhân, lắng nghe Chánh Pháp, tác ý đúng đường lối, thực hành đúng theo ý nghĩa của Pháp.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn chi [Dự lưu](/tra-cuu/du-luu/) quen thuộc; SuttaCentral ghi đoạn này nhắc SN 55.55. Xem [thiện tri thức](/tra-cuu/thien-tri-thuc/), [như lý tác ý](/tra-cuu/nhu-ly-tac-y/).
@@ -68,7 +68,7 @@ Bốn chi [Dự lưu](/tra-cuu/du-luu/) quen thuộc; SuttaCentral ghi đoạn n
 <div class="kinh"><div class="kinh-head">Tuệ vô song của các bậc · Pts 3.1</div><div class="kinh-body">
 <p class="pali">Puthujjanakalyāṇakassa paññā aṭṭhamakassa paññāya dūre vidūre suvidūre na santike na sāmantā. Puthujjanakalyāṇakaṁ upādāya aṭṭhamako asāmantapañño. Aṭṭhamakassa paññā sotāpannassa paññāya dūre vidūre suvidūre na santike na sāmantā. Aṭṭhamakaṁ upādāya sotāpanno asāmantapañño.</p>
 <p class="viet">“Tuệ của phàm nhân hoàn thiện so với tuệ của hạng thứ tám (Đạo Nhập Lưu) là xa vời, là xa vời rõ rệt, là xa vời vô cùng rõ rệt, là không gần, là không kề cận; so với phàm nhân hoàn thiện, hạng thứ tám là có tuệ vô song. Tuệ của hạng thứ tám so với tuệ của vị Nhập Lưu là xa vời, là xa vời rõ rệt, là xa vời vô cùng rõ rệt, là không gần, là không kề cận; so với hạng thứ tám, vị Nhập Lưu là có tuệ vô song.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi so sánh đi lên đến Độc Giác và đức Như Lai, người có tuệ vô song tột bậc.
@@ -78,7 +78,7 @@ Chuỗi so sánh đi lên đến Độc Giác và đức Như Lai, người có 
 <div class="kinh"><div class="kinh-head">Tuệ nghiền nát kẻ thù · Pts 3.1</div><div class="kinh-body">
 <p class="pali">Rāgo ari taṁ ariṁ maddanipaññāti—bhūripaññā. Doso ari taṁ ariṁ maddanipaññāti—bhūripaññā. Moho ari taṁ ariṁ maddanipaññāti—bhūripaññā.</p>
 <p class="viet">“‘Tham ái là kẻ thù. Tuệ nghiền nát kẻ thù ấy’ là tuệ bao la. ‘Sân là kẻ thù. Tuệ nghiền nát kẻ thù ấy’ là tuệ bao la. ‘Si là kẻ thù. Tuệ nghiền nát kẻ thù ấy’ là tuệ bao la.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận chơi chữ: <span class="pali">bhūri</span> (bao la) được đọc thành <span class="pali">ari</span> (kẻ thù) cộng <span class="pali">maddanī</span> (nghiền nát). Xem [tam độc](/tra-cuu/tam-doc/).
@@ -88,7 +88,7 @@ Luận chơi chữ: <span class="pali">bhūri</span> (bao la) được đọc th
 <div class="kinh"><div class="kinh-head">Rộng như quả đất · Pts 3.1</div><div class="kinh-body">
 <p class="pali">Bhūri vuccati pathavī. Tāya pathavisamāya vitthatāya vipulāya paññāya samannāgatoti—bhūripaññā.</p>
 <p class="viet">“Quả đất được gọi là bao la. ‘Đức Phật hội đủ về tuệ ấy có tính rộng lớn tương tợ như quả đất,’ như thế là tuệ bao la.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nghĩa thứ hai của bhūri là quả đất. Xem mục khác nhau bên dưới.
@@ -98,7 +98,7 @@ Nghĩa thứ hai của bhūri là quả đất. Xem mục khác nhau bên dướ
 <div class="kinh"><div class="kinh-head">Người đã thực tập trước · Pts 3.1</div><div class="kinh-body">
 <p class="pali">Dve puggalā paṭisambhidappattā— eko pubbayogasampanno, eko na pubbayogasampanno. Yo pubbayogasampanno so tena atireko hoti, adhiko hoti, viseso hoti. Tassa ñāṇaṁ pabhijjati.</p>
 <p class="viet">“Có hai hạng người đạt được phân tích: một hạng đã thực tập trước đây, một hạng đã không thực tập trước đây. Người nào đã thực tập trước đây, người ấy là trội hơn, là vượt lên, là khác biệt với vị kia. Trí của vị ấy được khai mở.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phần cuối chuyên luận so sánh từng cặp người đạt bốn phân tích: thực tập trước, nghe nhiều, thuyết giảng nhiều, nương thầy, an trú nhiều, quán xét nhiều...

@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">況值今朝三月三。</p>
 <p class="viet">紅玉堆盤春菜餅，</p>
 <p class="viet">從來風俗舊安南。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Qu%E1%BB%B9_Tr%C6%B0%C6%A1ng_Hi%E1%BB%83n_Khanh_xu%C3%A2n_b%C3%ADnh" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Qu%E1%BB%B9_Tr%C6%B0%C6%A1ng_Hi%E1%BB%83n_Khanh_xu%C3%A2n_b%C3%ADnh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Quỹ Trương Hiển Khanh xuân bính, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Giá chi vũ bãi, Thí xuân sam,</p>
 <p class="viet">Huống trị kim triêu tam nguyệt tam.</p>
 <p class="viet">Hồng ngọc đôi bàn xuân thái bính,</p>
 <p class="viet">Tòng lai phong tục cựu An Nam.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Qu%E1%BB%B9_Tr%C6%B0%C6%A1ng_Hi%E1%BB%83n_Khanh_xu%C3%A2n_b%C3%ADnh" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Qu%E1%BB%B9_Tr%C6%B0%C6%A1ng_Hi%E1%BB%83n_Khanh_xu%C3%A2n_b%C3%ADnh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Quỹ Trương Hiển Khanh xuân bính, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Múa giá chi xong, thử tấm áo ngày xuân,</p>
 <p class="viet">Huống nữa hôm nay lại gặp tiết mồng ba tháng ba.</p>
 <p class="viet">Bánh rau mùa xuân, như ngọc hồng bày đầy mâm,</p>
 <p class="viet">Đó là phong tục của nước An Nam xưa nay.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Qu%E1%BB%B9_Tr%C6%B0%C6%A1ng_Hi%E1%BB%83n_Khanh_xu%C3%A2n_b%C3%ADnh" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Qu%E1%BB%B9_Tr%C6%B0%C6%A1ng_Hi%E1%BB%83n_Khanh_xu%C3%A2n_b%C3%ADnh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

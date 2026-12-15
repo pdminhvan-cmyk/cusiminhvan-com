@@ -127,7 +127,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">(Đức Phật đã nói rằng:) “(Lịch sử ấy) là điều làm sanh lên niềm hoan hỷ vui mừng, là sự nhổ lên mũi tên sầu muộn, là việc thành tựu tất cả các sự chứng đạt, các ngươi hãy chú tâm lắng nghe ta.</p>
 <p class="viet">(Lịch sử ấy) là điều làm tiêu tan các sự đắm say, là sự xua đi các nỗi buồn rầu, là việc hoàn toàn thoát khỏi luân hồi, là đạo lộ tiêu diệt tất cả khổ đau, các ngươi hãy nghiêm trang theo dõi.”</p>
 <p class="viet">Dứt Chương Con Đường Kinh Hành Bằng Châu Báu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv1/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

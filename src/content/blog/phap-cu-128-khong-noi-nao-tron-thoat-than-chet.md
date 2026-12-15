@@ -37,12 +37,12 @@ Nghe xong, vua không sợ mà sinh ý thách thức: cháu ta chưa từng nói
     <p class="han">眾生有苦惱，　　不得免老死，<br/>唯有仁智者，　　不念人非惡。</p>
     <p class="viet">Không trên trời, giữa biển,<br/>Không lánh vào động núi,<br/>Không chỗ nào trên đời,<br/>Trốn khỏi tay thần chết.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Suppabuddhasakyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Suppabuddhasakyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hành 惡行品 (T04 no210, T 0565a27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chúng sanh hữu khổ não, bất đắc miễn lão tử; duy hữu nhân trí giả, bất niệm nhân phi ác.</em><br/>
 <strong>Nghĩa từ:</strong> 眾生 <em>chúng sanh</em> = muôn loài hữu tình · 苦惱 <em>khổ não</em> = khổ đau, phiền não · 免 <em>miễn</em> = tránh khỏi · 老死 <em>lão tử</em> = già và chết · 仁 <em>nhân</em> = lòng nhân · 智 <em>trí</em> = trí tuệ · 念 <em>niệm</em> = để tâm, nghĩ tới · 非惡 <em>phi ác</em> = lỗi quấy của người.</p>
@@ -75,6 +75,6 @@ Câu chuyện vì thế là phép thử sắc bén cho câu kệ. Nghiệp nặn
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hành: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hành: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp128/en/sujato](https://suttacentral.net/dhp128/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vua Suppabuddha"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame); đối chiếu kinhphapcu.vn (HT Pháp Minh).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vua Suppabuddha"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame); đối chiếu  (HT Pháp Minh).

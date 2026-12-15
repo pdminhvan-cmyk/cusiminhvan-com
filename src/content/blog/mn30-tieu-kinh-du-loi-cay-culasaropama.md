@@ -8,7 +8,7 @@ tags: ["trung bộ", "mn30", "lõi cây", "ví dụ", "xuất gia", "thiền đ�
 work: "Majjhima Nikāya (Trung Bộ)"
 heroImage: "/images/posts/mn30-hero-v1.webp"
 heroAlt: "Người đi tìm lõi cây đứng trước một cây lớn trong rừng, tay ôm bó cành lá — Tiểu kinh Dụ lõi cây, MN30"
-source: "SuttaCentral — MN 30 (Cūḷasāropamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu; Chú giải Papañcasūdanī (bản Việt vietheravada.net, tr. 647–651)"
+source: "SuttaCentral — MN 30 (Cūḷasāropamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu; Chú giải Papañcasūdanī (bản Việt , tr. 647–651)"
 draft: false
 index: false
 ---
@@ -344,5 +344,5 @@ Bài kinh khép lại bằng câu uddāna (kệ tóm tắt) của phẩm Ví D�
 - Nguyên văn Pāḷi: [MN 30 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn30/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn30/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn30/en/sujato)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 647–651 — bài này dùng Chú giải cho phần Bối cảnh và Giải thích, không đưa lời Chú giải vào khối trích Chánh tạng.
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 647–651 — bài này dùng Chú giải cho phần Bối cảnh và Giải thích, không đưa lời Chú giải vào khối trích Chánh tạng.
 - Kinh chị em: MN29 Đại kinh Dụ lõi cây (<span class="deva" lang="pi-Deva">महासारोपमसुत्त</span> *Mahāsāropamasutta*) — chưa đăng trên trang.

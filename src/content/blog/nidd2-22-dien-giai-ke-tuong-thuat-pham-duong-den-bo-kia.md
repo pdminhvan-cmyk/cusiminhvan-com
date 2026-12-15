@@ -13,7 +13,7 @@ faq:
   - { q: "Piṅgiya tường thuật cho ai?", a: "Cho thầy mình là Bà-la-môn Bāvarī, sau khi trở về từ chỗ đức Phật; ông thuật lại Kinh Đường Đi Đến Bờ Kia và ca ngợi đức Phật." }
   - { q: "Vì sao Piṅgiya không ở lại bên đức Phật?", a: "Ông đã già, thể lực và sức mạnh kém cỏi nên thân không theo đến được; nhưng ông nói ý của mình luôn gắn bó với Ngài." }
   - { q: "Đức Phật dạy Piṅgiya giải thoát bằng gì?", a: "Bằng đức tin, giống như Vakkali, Bhadrāvudha và Ālavigotama; như vậy ông sẽ đi đến bờ kia, ra khỏi lãnh địa của Thần Chết." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd22). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd22). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd22"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Con sẽ tường thuật Kinh Đường Đi Đến Bờ Kia · Nidd 2.22 Pārāyanānugītigāthāniddesa</div><div class="kinh-body">
 <p class="pali">“Pārāyanamanugāyissaṁ, (iccāyasmā piṅgiyo) Yathāddakkhi tathākkhāsi; Vimalo bhūrimedhaso, Nikkāmo nibbano nāgo; Kissa hetu musā bhaṇe”ti.</p>
 <p class="viet">"Con sẽ tường thuật Kinh Đường Đi Đến Bờ Kia. Bậc không có vết nhơ, có sự thông minh bao la, không còn dục, đã ra khỏi rừng (tham ái), bậc long tượng đã thấy như thế nào, Ngài đã nói ra như thế ấy. Nguyên nhân của việc gì khiến Ngài lại nói lời dối trá?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Piṅgiya mở đầu bằng lời bảo đảm: bậc không còn dục đã thấy thế nào thì nói thế ấy, không có lý do gì để nói sai.
@@ -57,7 +57,7 @@ Piṅgiya mở đầu bằng lời bảo đảm: bậc không còn dục đã th
 <div class="kinh"><div class="kinh-head">Đức Phật, đấng Toàn Nhãn · Nidd 2.22 Pārāyanānugītigāthāniddesa</div><div class="kinh-body">
 <p class="pali">“Tamonudo buddho samantacakkhu, Lokantagū sabbabhavātivatto; Anāsavo sabbadukkhappahīno, Saccavhayo brahme upāsito me”ti.</p>
 <p class="viet">"Đức Phật, đấng Toàn Nhãn, bậc xóa tan sự tăm tối, vị đã đi đến tận cùng thế giới, đã vượt trội mọi hữu, không còn lậu hoặc, đã dứt bỏ tất cả khổ, vị có danh xưng chân thật, thưa vị Bà-la-môn, đã được hầu cận bởi con."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ông ca ngợi đức Phật bằng những phẩm chất xua tan tăm tối, vượt mọi hữu, dứt mọi khổ.
@@ -67,7 +67,7 @@ Piṅgiya mở đầu bằng lời bảo đảm: bậc không còn dục đã th
 <div class="kinh"><div class="kinh-head">Giáo Pháp có thể thấy được bởi tự thân · Nidd 2.22 Pārāyanānugītigāthāniddesa</div><div class="kinh-body">
 <p class="pali">“Yo me dhammamadesesi, Sandiṭṭhikamakālikaṁ; Taṇhakkhayamanītikaṁ, Yassa natthi upamā kvacī”ti.</p>
 <p class="viet">"Vị ấy đã thuyết giảng cho con Giáo Pháp có thể thấy được bởi tự thân, không bị chi phối bởi thời gian, có sự diệt trừ tham ái, không có tai họa. Đối với pháp (Niết Bàn) ấy, điều tương đương là không có ở bất cứ đâu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "không tai họa" và "không gì tương đương" đều chỉ [Niết Bàn](/tra-cuu/niet-ban/), sự diệt trừ [tham ái](/tra-cuu/ai-tanha/).
@@ -77,7 +77,7 @@ Diễn Giải giải "không tai họa" và "không gì tương đương" đều
 <div class="kinh"><div class="kinh-head">Thân không theo đến được, ý luôn gắn bó · Nidd 2.22 Pārāyanānugītigāthāniddesa</div><div class="kinh-body">
 <p class="pali">“Jiṇṇassa me dubbalathāmakassa, Teneva kāyo na paleti tattha; Saṅkappayantāya vajāmi niccaṁ, Mano hi me brāhmaṇa tena yutto”ti.</p>
 <p class="viet">"Đối với con, là người đã già nua, có thể lực và sức mạnh kém cỏi, chính vì thế, thân xác của con không theo đến được nơi ấy. Con thường đi đến bằng cách hướng tâm, thưa vị Bà-la-môn, bởi vì ý của con đã được gắn bó với Ngài ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời cảm động cho câu hỏi của Bāvarī: thân già không đi được, nhưng tâm hướng về Ngài mỗi ngày.
@@ -87,7 +87,7 @@ Câu trả lời cảm động cho câu hỏi của Bāvarī: thân già không 
 <div class="kinh"><div class="kinh-head">Hãy giải thoát bằng đức tin · Nidd 2.22 Pārāyanānugītigāthāniddesa</div><div class="kinh-body">
 <p class="pali">“Yathā ahū vakkali muttasaddho, Bhadrāvudho āḷavigotamo ca; Evameva tvampi pamuñcassu saddhaṁ, Gamissasi tvaṁ piṅgiya maccudheyyassa pāran”ti.</p>
 <p class="viet">"Giống như Vakkali có đức tin đã được cởi trói, Bhadrāvudha và Ālavigotama (cũng vậy), tương tự y như vậy, ngươi cũng hãy giải thoát bằng đức tin. Này Piṅgiya, ngươi sẽ đi đến bờ kia đối với lãnh địa của Thần Chết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật nêu ba tấm gương đã giải thoát bằng [đức tin](/tra-cuu/tin-saddha/) và hứa rằng Piṅgiya cũng sẽ đi đến bờ kia.
@@ -97,7 +97,7 @@ Câu trả lời cảm động cho câu hỏi của Bāvarī: thân già không 
 <div class="kinh"><div class="kinh-head">Xin Ngài ghi nhận con · Nidd 2.22 Pārāyanānugītigāthāniddesa</div><div class="kinh-body">
 <p class="pali">“Asaṁhīraṁ asaṅkuppaṁ, Yassa natthi upamā kvaci; Addhā gamissāmi na mettha kaṅkhā, Evaṁ maṁ dhārehi adhimuttacittan”ti.</p>
 <p class="viet">"Đương nhiên, con sẽ đi đến trạng thái (Niết Bàn) không bị chuyển dịch, không bị lay động. Đối với pháp (Niết Bàn) ấy, không có điều tương đương ở bất cứ đâu. Con không có sự nghi ngờ về nơi này. Xin Ngài hãy ghi nhận con là người có tâm đã được thiên về như vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-17.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Phẩm kết bằng lời quả quyết của Piṅgiya: không còn nghi ngờ, chắc chắn sẽ đi đến trạng thái không lay động.

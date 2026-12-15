@@ -12,8 +12,8 @@ heroAlt: "Cánh đồng hoang với xương trắng và sọ người nằm rả
 faq:
   - { q: "Iti 24 nói xương của một người lớn như thế nào?", a: "Xương của một người lưu chuyển trong một kiếp, nếu gom lại không hủy hoại, sẽ lớn như núi Vepulla, phía Bắc núi Linh Thứu gần Vương Xá." }
   - { q: "Iti 24 có bài tương đương nào trên site?", a: "Theo SuttaCentral có Thig 7.2, 7.3, 13.3, 13.4 và Pháp Cú 179-196 (có bài trên site), cùng SN 15.10, SA 947 và nhiều bản khác chưa có." }
-  - { q: "Iti 24 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti24"
+  - { q: "Iti 24 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti24"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây điều này được nói đến.</p>
 <p class="viet"><em>Chồng chất như xương người,<br/>Chỉ sống có một kiếp,<br/>Chất đống bằng hòn núi,<br/>Bậc Ðại sĩ nói vậy,<br/>Ðống xương ấy được nói,<br/>Lớn như Vepulla,<br/>Phía Bắc núi Linh Thứu,<br/>Thành núi Magadha,<br/>Người thấy bốn sự thật,<br/>Với chân chánh trí tuệ<br/>Khổ và khổ tập khởi<br/>Sẽ vượt qua đau khổ<br/>Con đường Thánh tám ngành,<br/>Dẫn đến khổ tịnh chỉ,<br/>Người ấy phải luân chuyển,<br/>Tối đa là bảy lần,<br/>Là vị đoạn tận khổ,<br/>Ðoạn diệt mọi kiết sử.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti24/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

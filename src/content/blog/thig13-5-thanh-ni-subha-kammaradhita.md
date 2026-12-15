@@ -86,7 +86,7 @@ Dưới đây trích kệ 1, 2, 3, 10, 12, 13, 14, 15, 17, 23, 25, 26, 27 và 29
 <p class="viet">‘Các vị hãy nhìn xem Subhā này, con gái người thợ rèn, đã đứng vững ở trong Giáo Pháp. Sau khi tiến đến sự không còn dục vọng, nàng tham thiền ở cội cây.</p>
 <p class="viet">Đã được xuất gia đến hôm nay là ngày thứ tám, có niềm tin, có sự chói sáng của Chánh Pháp, được hướng dẫn bởi vị ni Uppalavaṇṇā, nàng có ba Minh, có sự chiến thắng Thần Chết.</p>
 <p class="viet">Vị chúa tể của các sanh linh Sakka, cùng với hội chúng chư Thiên, bằng thần thông đã đi đến gặp và lễ bái Subhā, con gái người thợ rèn.”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig13.5/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig13.5/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.5/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

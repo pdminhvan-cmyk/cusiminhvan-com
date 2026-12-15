@@ -76,7 +76,7 @@ Pali ghi <span class="pali">"Candā therī"</span> ([thig5.12/pli/ms](https://su
 <p class="viet">Trưởng lão ni Candā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Candā.</p>
 <p class="viet">Nhóm Năm được chấm dứt.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.12/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.12/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.12/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

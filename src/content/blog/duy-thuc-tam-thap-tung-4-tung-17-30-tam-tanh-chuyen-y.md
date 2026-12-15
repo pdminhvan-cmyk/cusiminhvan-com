@@ -12,7 +12,7 @@ faq:
   - { q: "Ba tánh trong Duy thức là gì?", a: "Biến kế sở chấp (cái do vọng chấp gán lên, không thật có), y tha khởi (pháp nương duyên mà sinh) và viên thành thật (y tha khởi khi đã lìa hẳn biến kế sở chấp)." }
   - { q: "Chuyển y nghĩa là gì?", a: "Là chuyển đổi chỗ nương: ở giai vị tu tập, nhờ trí vô phân biệt xả bỏ hai thô trọng (Thành duy thức luận giải là chủng tử của hai chướng) mà chứng được chỗ nương thanh tịnh. Tụng 29 gọi đó là chứng đắc chuyển y." }
   - { q: "Năm giai vị tu hành duy thức gồm những gì?", a: "Tư lương, gia hạnh, thông đạt, tu tập và cứu cánh, tương ứng tụng 26 đến 30." }
-source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
+source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa"
 draft: false
 index: false
 ---
@@ -29,7 +29,7 @@ index: false
 <p class="han">已廣分別三能變相為自所變二分所依，云何應知依識所變假說我、法非別實有，由斯一切唯有識耶？頌曰：是諸識轉變，分別、所分別，由此彼皆無，故一切唯識。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ quảng phân biệt tam năng biến tướng vi tự sở biến nhị phân sở y, vân hà ưng tri y thức sở biến giả thuyết ngã, pháp phi biệt thật hữu, do tư nhất thiết duy hữu thức da? Tụng viết: Thị chư thức chuyển biến, phân biệt, sở phân biệt, do thử bỉ giai vô, cố nhất thiết duy thức.</p>
 <p class="viet">Các thức này chuyển biến:<br>Phân biệt, bị phân biệt.<br>Do bỉ, thử đều không<br>Nên tất cả Duy thức</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 60c09-61a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 60c09-61a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Thức chuyển biến thành hai mặt: *phân biệt* (cái biết, kiến phần) và *sở phân biệt* (cái được biết, tướng phần). Ngã và pháp được đặt trên hai mặt ấy chứ không có riêng ngoài thức, nên nói *nhất thiết duy thức*.
@@ -39,7 +39,7 @@ Thức chuyển biến thành hai mặt: *phân biệt* (cái biết, kiến ph�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược duy hữu thức, đô vô ngoại duyên, do hà nhi sinh chủng chủng phân biệt? Tụng viết: Do nhất thiết chủng thức, như thị như thị biến, dĩ triển chuyển lực cố, bỉ bỉ phân biệt sinh. Tuy hữu nội thức nhi vô ngoại duyên, do hà hữu tình sinh tử tương tục? Tụng viết: Do chư nghiệp tập khí, nhị thủ tập khí câu, tiền dị thục ký tận, phục sinh dư dị thục.</p>
 <p class="viet">Do tất cả chủng thức,<br>Biến như vậy như vậy;<br>Vì sức biến chuyển đó,<br>Sanh các món phân biệt.</p>
 <p class="viet">Do chủng tử các nghiệp<br>Và chủng tử hai thủ (năng thủ, sở thủ)<br>Nên Dị thục trước chết<br>Lại sanh Dị thục sau</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61a04-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61a04-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Hai câu hỏi rất hay. Không có ngoại duyên thì phân biệt từ đâu? Đáp: từ [chủng tử](/tra-cuu/chung-tu/) trong thức nhất thiết chủng, chúng làm duyên cho nhau mà sinh. Không có ngoại cảnh thì sinh tử nối nhau thế nào? Đáp: nhờ tập khí của [nghiệp](/tra-cuu/nghiep/) và tập khí của hai thủ (năng thủ, sở thủ); quả dị thục đời này hết thì quả dị thục khác sinh. Đây là cách Duy thức giải thích tái sinh mà không cần một linh hồn.
@@ -50,7 +50,7 @@ Hai câu hỏi rất hay. Không có ngoại duyên thì phân biệt từ đâu
 <p class="han">若唯有識，何故世尊處處經中說有三性？應知三性亦不離識，所以者何？頌曰：由彼彼遍計，遍計種種物，此遍計所執，自性無所有。依他起自性，分別緣所生。圓成實於彼，常遠離前性。故此與依他，非異非不異，如無常等性，非不見此彼。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược duy hữu thức, hà cố Thế Tôn xứ xứ kinh trung thuyết hữu tam tính? Ưng tri tam tính diệc bất ly thức, sở dĩ giả hà? Tụng viết: Do bỉ bỉ biến kế, biến kế chủng chủng vật, thử biến kế sở chấp, tự tính vô sở hữu. Y tha khởi tự tính, phân biệt duyên sở sinh. Viên thành thật ư bỉ, thường viễn ly tiền tính. Cố thử dữ y tha, phi dị phi bất dị, như vô thường đẳng tính, phi bất kiến thử bỉ.</p>
 <p class="viet">Do các tánh biến kế,<br>Chấp hết tất cả vật.<br>Tánh Biến kế sở chấp,<br>Tự nó không thật có.<br>Còn tánh Y tha khởi<br>Do các duyên mà sanh.<br>Viên thành thật với kia (Y tha)<br>Xa lìa Biến kế trước.<br>Thành thật với Y tha,<br>Cũng khác cũng không khác;<br>Như vô thường vân vân<br>Chẳng thấy đây (Viên thành) và kia (Y tha)</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61a12-a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61a12-a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 [Ba tánh](/tra-cuu/tam-tanh/) là ba cách nhìn cùng một thực tại:
@@ -69,7 +69,7 @@ Bản Việt dịch câu <span class="han">非異非不異</span> là *cũng kh�
 <p class="han">若有三性，如何世尊說一切法皆無自性？頌曰：即依此三性，立彼三無性，故佛密意說，一切法無性。初即相無性，次無自然性，後由遠離前，所執我、法性。此諸法勝義，亦即是真如，常如其性故，即唯識實性。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu tam tính, như hà Thế Tôn thuyết nhất thiết pháp giai vô tự tính? Tụng viết: Tức y thử tam tính, lập bỉ tam vô tính, cố Phật mật ý thuyết, nhất thiết pháp vô tính. Sơ tức tướng vô tính, thứ vô tự nhiên tính, hậu do viễn ly tiền, sở chấp ngã, pháp tính. Thử chư pháp thắng nghĩa, diệc tức thị chân như, thường như kỳ tính cố, tức duy thức thật tính.</p>
 <p class="viet">Y theo ba tánh này,<br>Lập ra ba vô tánh.<br>Nên Phật mật ý nói:<br>Tất cả pháp vô tánh.<br>Trước là "tướng" vô tánh,<br>Kế, không tự nhiện tánh,<br>Sau, do xa lìa trước:<br>Tánh chấp Ngã và Pháp.<br>Đây Thắng nghĩa các Pháp,<br>Cũng tức là Chơn như,<br>Vì tánh thường như vậy,<br>Tức thật tánh Duy thức.</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61a20-a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61a20-a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Đây là chỗ Duy thức gặp giáo lý [không tánh](/tra-cuu/khong-tanh/) của Bát-nhã. Khi kinh nói *tất cả pháp vô tự tánh*, Duy thức hiểu đó là *mật ý*, phải đọc theo [ba vô tánh](/tra-cuu/tam-vo-tanh/): biến kế thì tướng vô tánh (tướng ấy vốn không có), y tha thì vô tự nhiên tánh (không tự có, phải nương duyên), viên thành thì thắng nghĩa vô tánh (lìa ngã pháp đã chấp). Tụng 25 là phần *tánh duy thức* duy nhất trong ba mươi tụng: thắng nghĩa của các pháp chính là chân như.
@@ -84,7 +84,7 @@ Bản Việt dịch câu <span class="han">非異非不異</span> là *cũng kh�
 <p class="viet">Cho đến chưa khởi thức<br>Cầu trụ Duy thức tánh<br>Hai thủ còn miên phục<br>Chưa có thể diệt trừ.</p>
 <p class="viet">Hiện tiền còn một tí<br>Gọi là Duy thức tánh;<br>Vì còn sở đắc vậy,<br>Chẳng thật trụ Duy thức.</p>
 <p class="viet">Khi nào "cảnh" bị duyên<br>Và "trí" đều không có<br>Khi đó trụ Duy thức<br>Đã lìa hai món thủ.</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61b06-b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; chỉ trích phần tụng, lược văn xuôi xen giữa, số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61b06-b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; chỉ trích phần tụng, lược văn xuôi xen giữa, số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tụng 29-30: tu tập, cứu cánh - T1586</div><div class="kinh-body">
@@ -92,7 +92,7 @@ Bản Việt dịch câu <span class="han">非異非不異</span> là *cũng kh�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô đắc bất tư nghị, thị xuất thế gian trí, xả nhị thô trọng cố, tiện chứng đắc chuyển y. Thử tức vô lậu giới, bất tư nghị thiện thường, an lạc giải thoát thân, đại Mâu-ni danh pháp.</p>
 <p class="viet">"Không đặng", chẳng nghĩ bàn;<br>Đây là "Trí xuất thế" (vô phân biệt trí)<br>Vì bỏ hai Thô trọng<br>Nên chứng đặng "chuyển y"</p>
 <p class="viet">Đây là cõi Vô lậu<br>Bất tự nghị, Thiện, Thường<br>An lạc, Giải thoát thân<br>Đại Mâu ni Pháp thân</p>
-<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61b18-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; chỉ trích phần tụng, lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>; chính tả giữ theo nguồn, nguồn ghi Bất tự nghị cho 不思議)</span>
+<span class="kinh-cite">Hán: CBETA, T31, no. 1586, p. 61b18-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">CBETA T1586</a>; chỉ trích phần tụng, lược số thứ tự tụng và dấu ngoặc kép) · Bản dịch HT. Thích Thiện Hoa (nguồn: <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn, nguồn ghi Bất tự nghị cho 不思議)</span>
 </div></div>
 
 [Năm giai vị](/tra-cuu/duy-thuc-ngu-vi/) theo văn xuôi và tụng:
@@ -145,6 +145,6 @@ Tụng 27 là lời cảnh tỉnh đáng nhớ: ngay cả khái niệm *duy th�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>.
+- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA).
+- **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** MN 22 Alagaddūpama, MN 121 Cūḷasuññata, MN 38 Mahātaṇhāsaṅkhaya.

@@ -91,7 +91,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sau khi đã đứng vững ở giới uẩn, trong khi tu tập niệm và tuệ, tôi đã đạt được sự cạn kiệt tất cả các điều ràng buộc theo tuần tự.”</p>
 <p class="viet">Đại đức trưởng lão Bhaddiya Kāḷigodhāyaputta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bhaddiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một là đời trước: vải mềm được khoác khi ngồi ở cổ con voi, cơm gạo sāli với nước xốt thịt tinh khiết. Câu hai mở điệp khúc: kẻ ấy hôm nay hiền thiện, kiên trì, thích thú với vật được bỏ vào bình bát, tham thiền, không chấp thủ, là Bhaddiya con bà Godhā.

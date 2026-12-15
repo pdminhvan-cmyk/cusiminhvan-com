@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: vị thầy cầm đèn lồng cúi xuống bên cá
 faq:
   - { q: "\"Một chữ\" trong Ja 238 là chữ gì?", a: "Theo bản Việt của Tỳ khưu Indacanda, đó là \"sự khéo léo (tinh tấn)\", kết hợp với giới hạnh và nhẫn nại, đem hạnh phúc cho bạn bè và khổ đau cho kẻ thù." }
   - { q: "Vì sao Ja 240 có ba bài kệ?", a: "Ja 240 (Bổn sanh Vua Mahāpiṅgala) gồm câu hỏi vì sao người giữ cổng khóc, lời đáp sợ vua quay lại, và bài kệ thứ ba trấn an rằng vua đã bị thiêu, sẽ không trở lại." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja231 đến ja240). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja231 đến ja240). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja231 đến ja240 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Đôi Giày (<span class="pali">Upāhanavagga</span>) là phẩm thứ chín của Nhóm Hai Kệ Ngôn, lấy tên theo Ja 231 (Bổn sanh Đôi Giày). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở phần 32-02b, bài kệ số 317-337.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Đôi Giày trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Đôi Giày](http://budsas.net/uni/u-kinh-tieubo5/tb5-12.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Đôi Giày
 
@@ -46,7 +46,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn thường có hai bài kệ; riêng Ja
 <p class="pali">“Yathāpi kītā purisassupāhanā, / Sukhassa atthāya dukhaṁ udabbahe; / Ghammābhitattā thalasā papīḷitā, / Tasseva pāde purisassa khādare. / Evameva yo dukkulīno anariyo, / Tammāka vijjañca sutañca ādiya; / Tameva so tattha sutena khādati, / Anariyo vuccati dupāhanūpamo”ti.</p>
 <p class="viet">(317) "Cũng giống như đôi giày của một người đã được mua về có thể xóa đi sự đau đớn (của bàn chân) nhằm mục đích thoải mái. Bị cháy bỏng bởi sức nóng, bị cọ xát với lòng bàn chân, đôi giày gây thương tích hai bàn chân của chính người ấy."</p>
 <p class="viet">(318) "Tương tự y như thế, kẻ không cao thượng, thuộc gia tộc thấp kém, sau khi tiếp thu học nghệ và kiến thức của người thầy, kẻ ấy, tại nơi ấy, gây tổn hại cho chính mình bởi kiến thức (kém cỏi); kẻ không cao thượng được gọi là tựa như đôi giày xấu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja231/pli/ms" target="_blank" rel="noopener">ja231:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja231/pli/ms" target="_blank" rel="noopener">ja231:1.1-2.4</a></span>
 </div></div>
 
 Đôi giày mua về để đi cho thoải mái, bị nóng và cọ xát lại làm thương hai bàn chân chủ. Cũng vậy, kẻ không cao thượng tiếp thu nghề và kiến thức của thầy rồi tự gây tổn hại cho mình bằng chính kiến thức ấy; người như thế được gọi là đôi giày xấu.
@@ -57,7 +57,7 @@ Mỗi chuyện trong Nhóm Hai Kệ Ngôn thường có hai bài kệ; riêng Ja
 <p class="pali">“Ekacintito yamattho, / bālo apariṇāyako; / Na hi khujjena vāmena, / bhoti saṅgantumarahasi”. / “Purisūsabhaṁ maññamānā, / ahaṁ khujjamakāmayiṁ; / Soyaṁ saṅkuṭito seti, / chinnatanti yathā viṇā”ti.</p>
 <p class="viet">(319) "Ý nghĩa này chỉ một mình con nghĩ thế, kẻ ngu si không thể là chồng, bởi vì với kẻ gù và thấp bé, này cô nương, con không phù hợp để kết hôn."</p>
 <p class="viet">(320) "Trong khi nghĩ rằng người nam như bò mộng, con đã ham muốn kẻ bị gù. Kẻ này đây nằm co quắp, giống như cây đàn bị đứt dây."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja232/pli/ms" target="_blank" rel="noopener">ja232:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja232/pli/ms" target="_blank" rel="noopener">ja232:1.1-2.4</a></span>
 </div></div>
 
 Lời khuyên cô nương: kẻ gù và thấp bé ấy không xứng để kết hôn. Người con đáp lại bằng lời hối tiếc: tưởng người nam như bò mộng mà ham muốn kẻ gù, nay hắn nằm co quắp như cây đàn đứt dây. Vẻ ngoài và tưởng tượng dẫn lòng ham muốn đi sai.
@@ -68,7 +68,7 @@ Lời khuyên cô nương: kẻ gù và thấp bé ấy không xứng để kế
 <p class="pali">“Kāmaṁ yahiṁ icchasi tena gaccha, / Viddhosi mammamhi vikaṇṇakena; / Hatosi bhattena suvāditena, / Lolo ca macche anubandhamāno”. / “Evampi lokāmisaṁ opatanto, / Vihaññatī cittavasānuvattī; / So haññatī ñātisakhāna majjhe, / Macchānugo soriva suṁsumāro”ti.</p>
 <p class="viet">(321) "Ngươi thích nơi nào, ngươi hãy đi đến nơi ấy như mong muốn. Ngươi đã bị mũi tên đâm vào chỗ nhược. Ngươi bị chết vì bữa ăn có kèm theo tiếng trống, và là kẻ tham lam trong khi bám theo bầy cá."</p>
 <p class="viet">(322) "Cũng vậy, trong khi bị sa vào vật chất của thế gian, kẻ nuông chiều theo mãnh lực của tâm (dục vọng) bị khổ sở. Kẻ ấy bị giết chết giữa bà con và thân hữu, tựa như con cá sấu ấy với việc đuổi theo đàn cá."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja233/pli/ms" target="_blank" rel="noopener">ja233:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja233/pli/ms" target="_blank" rel="noopener">ja233:1.1-2.4</a></span>
 </div></div>
 
 Kẻ bị mũi tên đâm vào chỗ nhược, chết vì bữa ăn có tiếng trống, vì tham lam bám theo bầy cá. Bài kệ thứ hai áp vào người: kẻ nuông chiều mãnh lực của tâm dục vọng sẽ khổ, bị giết giữa bà con thân hữu, như con cá sấu đuổi theo đàn cá.
@@ -79,7 +79,7 @@ Kẻ bị mũi tên đâm vào chỗ nhược, chết vì bữa ăn có tiếng 
 <p class="pali">“Tvameva dānimakara, / Yaṁ kāmo byagamā tayi; / Soyaṁ appaṭisandhiko, / Kharachinnaṁva renukaṁ”. / “Atricchaṁ atilobhena, / atilobhamadena ca; / Evaṁ hāyati atthamhā, / ahaṁva asitābhuyā”ti.</p>
 <p class="viet">(323) "Giờ đây, dục vọng (của thiếp) ở chàng đã tiêu tan, chính chàng đã tạo nên việc ấy. Điều này đây là không còn nối lại được, tựa như ngà voi đã bị cắt đứt bởi lưỡi cưa."</p>
 <p class="viet">(324) "Kẻ có sự ưa thích này nọ do tham lam quá độ, và do sự tham lam say đắm quá độ như vậy thì bỏ rơi điều lợi ích, tựa như ta bỏ rơi nàng Asitābhū."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja234/pli/ms" target="_blank" rel="noopener">ja234:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja234/pli/ms" target="_blank" rel="noopener">ja234:1.1-2.4</a></span>
 </div></div>
 
 Lời người nữ: dục vọng của thiếp ở chàng đã tiêu tan, do chính chàng gây ra, không nối lại được như ngà voi bị cưa đứt. Bài kệ thứ hai là lời tự nhận: kẻ tham lam say đắm quá độ thì bỏ rơi điều lợi ích, như ta đã bỏ rơi nàng Asitābhū.
@@ -90,7 +90,7 @@ Lời người nữ: dục vọng của thiếp ở chàng đã tiêu tan, do ch
 <p class="pali">“Sukhā gharā vacchanakha, / sahiraññā sabhojanā; / Yattha bhutvā pivitvā ca, / sayeyyātha anussuko”. / “Gharā nānīhamānassa, / Gharā nābhaṇato musā; / Gharā nādinnadaṇḍassa, / Paresaṁ anikubbato; / Evaṁ chiddaṁ durabhisambhavaṁ, / Ko gharaṁ paṭipajjatī”ti.</p>
 <p class="viet">(325) "Này Vacchanakha, đời sống gia đình là sung sướng, có vàng bạc, có thức ăn, tại đó, sau khi ăn và uống, bạn có thể nằm dài, không phải nỗ lực."</p>
 <p class="viet">(326) "Đời sống gia đình không dành cho người không năng nỗ, đời sống gia đình không dành cho người không nói láo, đời sống gia đình không dành cho người không trộm cắp, không gậy gộc, không gạt gẫm những người khác; sự khiếm khuyết như vậy là khó khắc phục, ai sẽ chọn lấy đời sống gia đình?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja235/pli/ms" target="_blank" rel="noopener">ja235:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja235/pli/ms" target="_blank" rel="noopener">ja235:1.1-2.6</a></span>
 </div></div>
 
 Lời mời ẩn sĩ Vacchanakha: đời sống gia đình sung sướng, có vàng bạc, thức ăn, ăn uống rồi nằm dài. Lời đáp: đời sống gia đình không dành cho người không năng nổ, người không nói láo, không trộm cắp, không gậy gộc, không gạt người; khuyết điểm ấy khó khắc phục, ai sẽ chọn nó?
@@ -101,7 +101,7 @@ Lời mời ẩn sĩ Vacchanakha: đời sống gia đình sung sướng, có v�
 <p class="pali">“Bhaddako vatayaṁ pakkhī, / dijo kumudasannibho; / Vūpasantehi pakkhehi, / mandamandova jhāyati”. / “Nāssa sīlaṁ vijānātha, / anaññāya pasaṁsatha; / Amhe dijo na pāleti, / tena pakkhī na phandatī”ti.</p>
 <p class="viet">(327) "Con chim này quả thật xinh đẹp, nó là loài lưỡng sanh, giống như hoa súng trắng, với hai cánh lặng yên, vô cùng chậm chạp, như đang tham thiền."</p>
 <p class="viet">(328) "Các người không nhận biết bản tính của con vật này; không biết rõ mà các người lại ca ngợi. Con thú lưỡng sanh (này) không bảo vệ chúng ta; vì thế, con thú có cánh (này) không lay động."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja236/pli/ms" target="_blank" rel="noopener">ja236:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja236/pli/ms" target="_blank" rel="noopener">ja236:1.1-2.4</a></span>
 </div></div>
 
 Bài kệ đầu khen con chim lưỡng sanh trắng như hoa súng, hai cánh lặng yên, chậm chạp như đang tham thiền. Lời đáp: các người không biết bản tính của nó; nó không bảo vệ chúng ta, nên cánh mới không lay động. Vẻ ngoài tĩnh lặng có thể che một ý đồ.
@@ -112,7 +112,7 @@ Bài kệ đầu khen con chim lưỡng sanh trắng như hoa súng, hai cánh l
 <p class="pali">“Ko nu kho bhagavā hetu, / ekacce idha puggale; / Atīva hadayaṁ nibbāti, / cittañcāpi pasīdati”. / “Pubbeva sannivāsena, / paccuppannahitena vā; / Evaṁ taṁ jāyate pemaṁ, / uppalaṁva yathodake”ti.</p>
 <p class="viet">(329) "Bạch đức Thế Tôn, nguyên nhân nào mà trái tim lại vô cùng nguội lạnh đối với một số người ở nơi này, tuy nhiên tâm lại tin tưởng một số người khác?"</p>
 <p class="viet">(330) "Do việc sống chung trong quá khứ, hoặc do sự lợi ích trong hiện tại, như vậy sự yêu thương ấy sanh lên, giống như loài sen mọc lên ở trong nước."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja237/pli/ms" target="_blank" rel="noopener">ja237:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja237/pli/ms" target="_blank" rel="noopener">ja237:1.1-2.4</a></span>
 </div></div>
 
 Câu hỏi bạch đức Thế Tôn: vì sao tâm nguội lạnh với người này mà tin tưởng người khác? Lời đáp: do sống chung trong quá khứ hoặc do lợi ích trong hiện tại mà sự yêu thương sanh lên, như sen mọc lên trong nước.
@@ -123,7 +123,7 @@ Câu hỏi bạch đức Thế Tôn: vì sao tâm nguội lạnh với người 
 <p class="pali">“Iṅgha ekapadaṁ tāta, / anekatthapadassitaṁ; / Kiñci saṅgāhikaṁ brūsi, / yenatthe sādhayemase”. / “Dakkheyyekapadaṁ tāta, / anekatthapadassitaṁ; / Tañca sīlena saññuttaṁ, / khantiyā upapāditaṁ; / Alaṁ mitte sukhāpetuṁ, / amittānaṁ dukhāya cā”ti.</p>
 <p class="viet">(331) "Nào, thưa cha, bằng cách tổng hợp nào đó, xin cha hãy nói một từ được bao gồm với nhiều ý nghĩa, nhờ đó chúng ta có thể đạt thành mục đích."</p>
 <p class="viet">(332) "Này con, sự khéo léo (tinh tấn) là một từ được bao gồm với nhiều ý nghĩa, và điều ấy được kết hợp với giới hạnh, được thực hiện với nhẫn nại, là có thể đem lại hạnh phúc cho bạn bè và khổ đau cho các kẻ thù."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja238/pli/ms" target="_blank" rel="noopener">ja238:1.1-2.6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja238/pli/ms" target="_blank" rel="noopener">ja238:1.1-2.6</a></span>
 </div></div>
 
 Người con xin cha nói một từ bao gồm nhiều ý nghĩa để đạt mục đích. Người cha đáp: sự khéo léo, tức [tinh tấn](/tra-cuu/tinh-tan/), kết hợp với giới hạnh và nhẫn nại, đem hạnh phúc cho bạn bè và khổ đau cho kẻ thù.
@@ -134,7 +134,7 @@ Người con xin cha nói một từ bao gồm nhiều ý nghĩa để đạt m�
 <p class="pali">“Āsīvisampi maṁ santaṁ, / Paviṭṭhaṁ kumināmukhaṁ; / Ruccate haritāmātā, / Yaṁ maṁ khādanti macchakā”. / “Vilumpateva puriso, / yāvassa upakappati; / Yadā caññe vilumpanti, / so vilutto vilumpatī”ti.</p>
 <p class="viet">(333) "Này bạn ếch xanh, trong khi ta là con rắn độc, đã đi vào miệng lưới cá, việc các con cá gặm nhấm ta có làm bạn vui thích?"</p>
 <p class="viet">(334) "Con người cướp đoạt cho đến khi nào (quyền lực) còn thuộc về kẻ ấy. Và đến khi những kẻ khác cướp đoạt (sau khi có được quyền lực), thì kẻ đã cướp đoạt bị cướp đoạt lại."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja239/pli/ms" target="_blank" rel="noopener">ja239:1.1-2.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja239/pli/ms" target="_blank" rel="noopener">ja239:1.1-2.4</a></span>
 </div></div>
 
 Con rắn độc vào miệng lưới cá bị cá gặm, hỏi ếch xanh có vui không. Ếch đáp: con người cướp đoạt khi quyền lực còn thuộc về mình; đến khi kẻ khác có quyền thì kẻ đã cướp bị cướp lại. SuttaCentral ghi tương ứng với SN 3.15, chưa có trên site.
@@ -146,7 +146,7 @@ Con rắn độc vào miệng lưới cá bị cá gặm, hỏi ếch xanh có v
 <p class="viet">(335) "Tất cả dân chúng đều bị vua Piṅgala hãm hại, khi vua ấy chết, mọi người cảm thấy hân hoan. Chẳng lẽ vị vua có mắt vàng nâu đã được ngươi yêu mến? Này người giữ cổng, tại sao ngươi lại khóc lóc?"</p>
 <p class="viet">(336) "Vị vua có mắt vàng nâu đã không được tôi yêu mến. Tôi sợ hãi việc quay lại của vua ấy. Từ đây ra đi, vua có thể hãm hại Thần Chết, Thần chết, bị hãm hại, có thể đưa vua về lại nơi này."</p>
 <p class="viet">(337) "Vua ấy đã bị đốt cháy bởi một ngàn xe (củi), đã bị rưới ướt bởi một trăm chậu nước, và khu đất ấy đã bị đào vòng quanh; chớ sợ hãi, vua sẽ không trở lại."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja240/pli/ms" target="_blank" rel="noopener">ja240:1.1-3.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02b.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja240/pli/ms" target="_blank" rel="noopener">ja240:1.1-3.4</a></span>
 </div></div>
 
 Ba bài kệ: dân chúng bị vua Piṅgala hãm hại nên hân hoan khi vua chết, vậy sao người giữ cổng khóc? Người giữ cổng đáp: không phải vì thương vua mà vì sợ vua quay lại, hại cả Thần Chết rồi bị đưa về. Bài kệ thứ ba trấn an: vua đã bị đốt bằng ngàn xe củi, rưới trăm chậu nước, chớ sợ, vua sẽ không trở lại.

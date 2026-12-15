@@ -108,7 +108,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">575. Các mầm tái sanh đã được Ngài hoàn toàn vượt qua, các lậu hoặc đã được Ngài phá tan, tựa như con sư tử, không còn chấp thủ, có sự sợ hãi và khiếp đảm đã được dứt bỏ.</p>
 <p class="viet">576. Ba trăm vị tỳ khưu này đứng yên, chắp tay. Bạch đấng Anh Hùng, xin Ngài hãy duỗi ra các bàn chân. Các bậc long tượng hãy đảnh lễ (bàn chân của) bậc Đạo Sư.”</p>
 <p class="viet">Dứt Kinh Sela.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#07" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.7/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#07" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

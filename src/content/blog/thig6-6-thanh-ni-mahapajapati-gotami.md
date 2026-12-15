@@ -76,7 +76,7 @@ Pali ghi <span class="pali">"Mahāpajāpatigotamī therī"</span> ([thig6.6/pli/
 <p class="viet">Đúng vậy, vì lợi ích của nhiều người, (hoàng hậu) Māyā đã sanh ra Gotama. Ngài đã xua đi khối đống khổ đau cho những người bị công kích bởi bệnh tật và chết chóc.”</p>
 <p class="viet">Trưởng lão ni Mahāpajāpatīgotamī đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Mahāpajāpatīgotamī.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.6/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.6/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.6/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh Mahānāma trong bài nói gì?", a: "Mahānāma dòng Sakya lo rằng nếu chết lúc thất niệm thì sẽ tái sanh về đâu; đức Phật bảo: \"Này Mahānāma, chớ sợ hãi!\", vì tâm đã được phát triển lâu dài với tín, giới, văn, xả thí và tuệ thì cái chết sẽ không tồi tệ." }
   - { q: "Sách định nghĩa \"tín\" thế nào?", a: "Sách nêu nhiều cách: tín là sự trong sạch của tâm, có tướng không bị khuấy động; hoặc như người nhìn thấy nước ở giếng sâu bằng mắt nhưng chưa với tới bằng thân, tức chấp nhận sau khi suy xét mà chưa chứng ngộ, đó là tín hiệp thế." }
   - { q: "Theo sách, người chưa gặp đức Phật có được lợi ích từ kinh này không?", a: "Có. Sách nói chủ tâm của đức Thế Tôn gồm cả những chúng sanh không gặp đức Như Lai trực tiếp nhưng được nghe Pháp này thì sẽ từ trần không có ăn năn." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Chớ sợ hãi · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Assato abhisamāhāro yo mā bhāyi, mahānāma, yaṁ taṁ cittaṁ dīgharattaṁ saddhāparibhāvitaṁ sīlaparibhāvitaṁ sutacāgaparibhāvitanti vitthārena kātabbaṁ.</p>
 <p class="viet">"Này Mahānāma, chớ sợ hãi! Này Mahānāma, chớ sợ hãi! Cái chết của ngươi sẽ không tồi tệ, sự từ trần của ngươi sẽ không tồi tệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời Phật đáp nỗi lo của [Mahānāma](/tra-cuu/mahanama/): chết lúc thất niệm thì sẽ về đâu? Câu kinh tiếp: tâm đã được phát triển đầy đủ với tín, giới, văn... Xem mục "Chỗ khác nhau" về đoạn Pāḷi này.
@@ -56,7 +56,7 @@ Lời Phật đáp nỗi lo của [Mahānāma](/tra-cuu/mahanama/): chết lúc 
 <div class="kinh"><div class="kinh-head">Nước trong giếng sâu · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tena ca padiṭṭhaṁ bhavati yathā gambhīre udapāne udakaṁ cakkhunā passati na ca kāyena abhisambhunāti. Evamassa ariyā nijjhānakkhantiyā diṭṭhi bhavati, na ca sacchikatā. Ayaṁ vuccati saddhā. Sā ca lokikā.</p>
 <p class="viet">"Giống như một người nhìn thấy bằng mắt nước ở giếng sâu, và không thể với đến bằng thân; tương tự như vậy, quan điểm thánh thiện là do sự suy xét rồi chấp nhận và còn chưa được chứng ngộ; điều này được gọi là ‘tín,’ và nó là hợp thế."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một trong các định nghĩa về [tín](/tra-cuu/tin-saddha/): thấy rõ nhưng chưa chạm tới. Tín ở đây là tín hiệp thế, chưa phải chứng ngộ.
@@ -66,7 +66,7 @@ Một trong các định nghĩa về [tín](/tra-cuu/tin-saddha/): thấy rõ nh
 <div class="kinh"><div class="kinh-head">Bốn pháp · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ime cattāro dhammā sīlaṁ paribhāvayanti saddhā sīlaṁ cāgo ca paññāti.</p>
 <p class="viet">"Bốn pháp này làm viên mãn giới: tín, giới, xả thí, và tuệ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách cho rằng ở "lãnh vực lối vào các chi phần Nhập Lưu" thì tín được gọi là đầy đủ, giới của vị Hữu Học là giới được bậc Thánh yêu quý ([trì giới](/tra-cuu/tri-gioi/)), tuệ yếu kém đã gọi là tuệ quyền ([tuệ](/tra-cuu/tue-panna/)).
@@ -76,7 +76,7 @@ Sách cho rằng ở "lãnh vực lối vào các chi phần Nhập Lưu" thì t
 <div class="kinh"><div class="kinh-head">Vượt dòng lũ nhờ tín · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha saddhāya oghaṁ tarati.</p>
 <p class="viet">"Ở đấy, nhờ vào tín mà vượt qua dòng lũ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu này gợi Kinh Tập (Snp 1.10, kệ "saddhāya tarati oghaṁ"); sách gắn tín với ba sự tịnh tín bất động ([tứ bất hoại tín](/tra-cuu/tu-bat-hoai-tin/), ở đây sách chỉ kể ba).
@@ -86,7 +86,7 @@ Câu này gợi Kinh Tập (Snp 1.10, kệ "saddhāya tarati oghaṁ"); sách g�
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ye bhaddikaṁ bhatiṁ ākaṅkheyya bhaddikañca abhisamparāyaṁ, te saddhaṁ sīlaṁ cāgaṁ paññañca manasi karissanti, ayaṁ adhippāyo.</p>
 <p class="viet">"Những người nào mong muốn cảnh giới tái sanh tốt lành và kiếp sau tốt lành, những người ấy sẽ tác ý đến tín, giới, xả thí, và tuệ; điều này là chủ tâm (của đức Thế Tôn)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận.
@@ -96,7 +96,7 @@ Cách truyền đạt bằng bốn sự dàn trận.
 <div class="kinh"><div class="kinh-head">Cả người chưa gặp Như Lai · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ye caññepi sattā tathāgatassa sammukhaṁ na paṭiyujjhante, imaṁ dhammaṁ sotā avippaṭisārato kālaṁ karissantīti, ayaṁ adhippāyo.</p>
 <p class="viet">"Thậm chí những chúng sanh khác, dầu không gặp gỡ đối diện với đức Như Lai (nhưng) được nghe Pháp này thì sẽ từ trần không có ăn năn; điều này là chủ tâm (của đức Thế Tôn)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chủ tâm thứ hai mở rộng lời dạy cho mọi người nghe Pháp về sau, không chỉ riêng Mahānāma.
@@ -106,7 +106,7 @@ Chủ tâm thứ hai mở rộng lời dạy cho mọi người nghe Pháp về 
 <div class="kinh"><div class="kinh-head">Bốn pháp diệt bốn gốc · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Idampi cattāro dhammā saddhā ca paññā ca assaddhiyañca avijjañca hananti. Sīlañca cāgo ca taṇhā ca dosañca hananti.</p>
 <p class="viet">"tín và tuệ diệt trừ sự không có đức tin và vô minh, giới và xả thí diệt trừ tham ái và sân hận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng sự xoay vần; ở đoạn nền tảng, sách ghép tín và tuệ với minh sát, giới và xả thí với chỉ tịnh.
@@ -116,7 +116,7 @@ Cách truyền đạt bằng sự xoay vần; ở đoạn nền tảng, sách gh
 <div class="kinh"><div class="kinh-head">Sự đảo ngược · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Assaddhiyaṁ dussīlyaṁ yaṁ maccheraṁ duppaññaṁ ca yañca paṭipakkhena pahīnā bhavanti, ayaṁ parivattanā.</p>
 <p class="viet">"Không có đức tin, ác giới, bỏn xẻn, và tuệ tồi là được dứt bỏ bởi phần đối nghịch; đây là sự đảo ngược."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn pháp xấu đối nghịch với tín, giới, xả thí, tuệ. Ở cách truyền đạt bằng sự phân tích, sách nói câu "cảnh giới tốt lành cho người thực hành Giáo Pháp" cần phân tích rồi mới trả lời, như ở [MN 136](/blog/mn136-dai-kinh-nghiep-phan-biet/).

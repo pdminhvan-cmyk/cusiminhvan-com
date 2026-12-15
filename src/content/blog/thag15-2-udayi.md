@@ -84,7 +84,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Udāyi.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Hai vị trưởng lão Koṇḍañña và Udāyi ấy có đại thần lực, ở nhóm mười sáu có ba mươi hai câu kệ.”</p>
 <p class="viet">Nhóm Mười Sáu được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag15.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag15.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag15.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag15.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag15.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag15.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến bốn: bậc Toàn Giác có thân người, tự chế ngự, định tĩnh, vui với sự an tịnh của tâm; người và chư Thiên đều lễ bái; đã vượt mọi ràng buộc, từ rừng (phiền não) đến chỗ không rừng ([Niết-bàn](/tra-cuu/niet-ban/)), như vàng thoát khỏi đá; vượt trội như núi Hi-mã-lạp, là bậc Long Tượng có tên Sự Thật.

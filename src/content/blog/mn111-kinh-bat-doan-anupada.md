@@ -244,6 +244,6 @@ Vì sao hai bậc cuối không liệt kê tâm pháp? Vì ở Phi tưởng phi 
 - Pāḷi: [suttacentral.net/mn111/pli/ms](https://suttacentral.net/mn111/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn111/vi/minh_chau](https://suttacentral.net/mn111/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn111/en/sujato](https://suttacentral.net/mn111/en/sujato)
-- Chú giải (Papañcasūdanī) — bản Thái–Việt, sudhamma.net: [Giải thích Kinh Bất Đoạn](https://sudhamma.net/chu-giai-thai-viet/kinh-so-111-giai-thich-kinh-bat-doan.html)
-- Chú giải (tham chiếu): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Bất Đoạn](https://sudhamma.net/chu-giai-thai-viet/kinh-so-111-giai-thich-kinh-bat-doan.html)
+- Chú giải (tham chiếu): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [suttacentral.net/mn111](https://suttacentral.net/mn111)

@@ -63,7 +63,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Anuruddha: một ngàn tim đèn · Tha-ap 6 Anuruddha</div><div class="kinh-body">
 <p class="pali">Sahassavaṭṭiṁ pādāsiṁ, / buddhassa lokabandhuno; / Sattāhaṁ pajjalitvāna, / dīpā vūpasamiṁsu me.</p>
 <p class="viet">"Tôi đã dâng lên đức Phật, đấng quyến thuộc của thế gian một ngàn tim đèn. Sau khi đã cháy sáng bảy ngày, các cây đèn của tôi đã lụi tàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap6/pli/ms" target="_blank" rel="noopener">tha-ap6:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap6/pli/ms" target="_blank" rel="noopener">tha-ap6:5</a></span>
 </div></div>
 
 Thời đức Phật Sumedha, Ngài thấy đức Phật tham thiền dưới cội cây, xin dâng đèn, khoan thủng các thân cây để gắn đèn vào. Đây là ký sự ngắn nhất về vị sau này là [Tôn giả Anuruddha](/tra-cuu/anuruddha/).
@@ -73,7 +73,7 @@ Thời đức Phật Sumedha, Ngài thấy đức Phật tham thiền dưới c�
 <div class="kinh"><div class="kinh-head">Ánh đèn thành Thiên nhãn · Tha-ap 6 Anuruddha</div><div class="kinh-body">
 <p class="pali">Sahassalokaṁ ñāṇena, / passāmi satthu sāsane; / Dibbacakkhumanuppatto, / dīpadānassidaṁ phalaṁ.</p>
 <p class="viet">"Tôi nhìn thấy một ngàn thế giới bằng trí tuệ trong Giáo Pháp của bậc Đạo Sư, tôi đã đạt được Thiên nhãn; điều này là quả báu của việc dâng cúng cây đèn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap6/pli/ms" target="_blank" rel="noopener">tha-ap6:11</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap6/pli/ms" target="_blank" rel="noopener">tha-ap6:11</a></span>
 </div></div>
 
 Ký sự nối việc dâng đèn với Thiên nhãn, phẩm chất mà đức Phật khen Tôn giả Anuruddha đứng đầu. Quả đi theo hình ảnh của nhân: ánh sáng dâng đi, ánh sáng trở lại.
@@ -83,7 +83,7 @@ Ký sự nối việc dâng đèn với Thiên nhãn, phẩm chất mà đức P
 <div class="kinh"><div class="kinh-head">Puṇṇa: nghe tóm tắt, giảng chi tiết · Tha-ap 7 Puṇṇa</div><div class="kinh-body">
 <p class="pali">Saṅkhittena suṇitvāna, / vitthārena abhāsayiṁ; / Sabbe sissā attamanā, / sutvāna mama bhāsato; / Sakaṁ diṭṭhiṁ vinodetvā, / buddhe cittaṁ pasādayuṁ.</p>
 <p class="viet">"Sau khi lắng nghe một cách tóm tắt, tôi đã thuyết giảng một cách chi tiết. Sau khi lắng nghe lời giảng của tôi, tất cả những người học trò đều có tâm hoan hỷ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap7/pli/ms" target="_blank" rel="noopener">tha-ap7:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap7/pli/ms" target="_blank" rel="noopener">tha-ap7:4</a></span>
 </div></div>
 
 Thời đức Phật Padumuttara, Ngài là vị thầy Bà-la-môn thông ba tập Vệ-đà, dẫn học trò đến nghe pháp. Việc thiện ở đây không phải vật cúng mà là việc giảng lại cho người khác. Đời cuối, [Tôn giả Puṇṇa Mantāniputta](/tra-cuu/puna-mantaniputta/) được tán thán là bậc khéo thuyết pháp; ký sự tự nhận Ngài là người "thông thạo về các đề tài thuyết giảng".
@@ -93,7 +93,7 @@ Thời đức Phật Padumuttara, Ngài là vị thầy Bà-la-môn thông ba t�
 <div class="kinh"><div class="kinh-head">Koṇḍañña: bữa ăn đầu tiên · Tha-ap 9 Aññāsikoṇḍañña</div><div class="kinh-body">
 <p class="pali">Devānaṁ giramaññāya, / vācāsabhimudīrihaṁ; / Haṭṭho haṭṭhena cittena, / ādibhikkhamadāsahaṁ.</p>
 <p class="viet">"Nhận biết giọng nói được thốt thành lời của chư Thiên, tôi đã trở nên mừng rỡ. Với tâm mừng rỡ tôi đã dâng cúng bữa ăn đầu tiên (đến đức Phật)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap9/pli/ms" target="_blank" rel="noopener">tha-ap9:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap9/pli/ms" target="_blank" rel="noopener">tha-ap9:5</a></span>
 </div></div>
 
 Chư Thiên vây quanh cội Bồ-đề reo lên rằng đức Phật đã xuất hiện. Vị chư Thiên từ cõi [Đẩu Suất](/tra-cuu/tusita/) xuống dâng bữa ăn đầu tiên cho đức Phật Padumuttara, sau bảy ngày Ngài thành đạo.
@@ -103,7 +103,7 @@ Chư Thiên vây quanh cội Bồ-đề reo lên rằng đức Phật đã xuấ
 <div class="kinh"><div class="kinh-head">Người chứng ngộ đầu tiên · Tha-ap 9 Aññāsikoṇḍañña</div><div class="kinh-body">
 <p class="pali">‘Tato sattamake vasse, / buddho saccaṁ kathessati; / Koṇḍañño nāma nāmena, / paṭhamaṁ sacchikāhiti’.</p>
 <p class="viet">"Sau đó, vào năm thứ bảy đức Phật sẽ thuyết giảng Chân Lý. Vị tên là Koṇḍañña sẽ chứng ngộ đầu tiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap9/pli/ms" target="_blank" rel="noopener">tha-ap9:13</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap9/pli/ms" target="_blank" rel="noopener">tha-ap9:13</a></span>
 </div></div>
 
 Lời [thọ ký](/tra-cuu/tho-ky/) đặt hai cái "đầu tiên" cạnh nhau: người dâng bữa ăn đầu tiên cho một vị Phật mới thành đạo sẽ là người đầu tiên hiểu Pháp của một vị Phật khác. Ký sự gọi sáu năm khổ hạnh rồi "năm thứ bảy" là lúc đức Phật Gotama thuyết Chân Lý.
@@ -113,7 +113,7 @@ Lời [thọ ký](/tra-cuu/tho-ky/) đặt hai cái "đầu tiên" cạnh nhau: 
 <div class="kinh"><div class="kinh-head">Tiếng trống Bất Tử ở Vườn Nai · Tha-ap 9 Aññāsikoṇḍañña</div><div class="kinh-body">
 <p class="pali">Abhigantvāna sabbaññū, / buddho loke sadevake; / Isināme migāraññe, / amatabherimāhani.</p>
 <p class="viet">"Đấng Toàn Tri, đức Phật ở thế gian luôn cả chư Thiên, đã ngự đến Isināma tại Vườn Nai, và đã vỗ lên tiếng trống Bất Tử."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap9/pli/ms" target="_blank" rel="noopener">tha-ap9:15</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap9/pli/ms" target="_blank" rel="noopener">tha-ap9:15</a></span>
 </div></div>
 
 Đây là bài pháp đầu tiên, [Chuyển Pháp Luân](/tra-cuu/chuyen-phap-luan/). Kệ trước đó cho biết Ngài đã xuất gia theo đức Bồ Tát, tức là một trong năm vị cùng tu khổ hạnh.
@@ -123,7 +123,7 @@ Lời [thọ ký](/tra-cuu/tho-ky/) đặt hai cái "đầu tiên" cạnh nhau: 
 <div class="kinh"><div class="kinh-head">Piṇḍola: tiếng rống của sư tử · Tha-ap 10 Piṇḍolabhāradvāja</div><div class="kinh-body">
 <p class="pali">Catuddisaṁ namassitvā, / buddhaseṭṭhaṁ naruttamaṁ; / Sakaṁ cittaṁ pasādetvā, / sīhanādaṁ nadiṁ ahaṁ.</p>
 <p class="viet">"Sau khi lễ bái đức Phật tối thượng, bậc Tối Thượng Nhân từ bốn hướng, tôi đã làm cho tâm của mình được tịnh tín rồi đã rống lên tiếng rống của loài sư tử."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap10/pli/ms" target="_blank" rel="noopener">tha-ap10:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap10/pli/ms" target="_blank" rel="noopener">tha-ap10:4</a></span>
 </div></div>
 
 Tiền thân của Tôn giả Piṇḍolabhāradvāja là một con sư tử ở núi Hi-mã-lạp, dâng đóa sen lên đức Phật Padumuttara vừa xuất định. Đời cuối, Ngài được biết là vị "rống tiếng sư tử" trong Tăng đoàn; ký sự đặt hình ảnh ấy vào ngay việc thiện ban đầu.
@@ -133,7 +133,7 @@ Tiền thân của Tôn giả Piṇḍolabhāradvāja là một con sư tử ở
 <div class="kinh"><div class="kinh-head">Niết Bàn giữa rừng hoang · Tha-ap 10 Piṇḍolabhāradvāja</div><div class="kinh-body">
 <p class="pali">Vijane pantaseyyamhi, / vāḷamigasamākule; / Sabbāsave pariññāya, / nibbāyissatināsavo.</p>
 <p class="viet">"Tại chỗ ngụ hẻo lánh ở trong rừng đầy dẫy ác thú, (vị ấy) sau khi biết toàn diện về tất cả các lậu hoặc, sẽ Niết Bàn, không còn lậu hoặc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap10/pli/ms" target="_blank" rel="noopener">tha-ap10:14</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap10/pli/ms" target="_blank" rel="noopener">tha-ap10:14</a></span>
 </div></div>
 
 Con thú rừng không sợ hãi trở thành vị tỳ khưu không sợ hãi nơi rừng có ác thú. Lời thọ ký kết bằng [Niết Bàn](/tra-cuu/niet-ban/), không bằng danh vị.
@@ -143,7 +143,7 @@ Con thú rừng không sợ hãi trở thành vị tỳ khưu không sợ hãi n
 <div class="kinh"><div class="kinh-head">Revata: chuyến đò trên sông Gaṅgā · Tha-ap 11 Khadiravaniya Revata</div><div class="kinh-body">
 <p class="pali">Bahū nāvā samānetvā, / vaḍḍhakīhi susaṅkhataṁ; / Nāvāya chadanaṁ katvā, / paṭimāniṁ narāsabhaṁ.</p>
 <p class="viet">"Sau khi gom lại nhiều chiếc thuyền, tôi đã thực hiện mái che được chuẩn bị khéo léo bởi những người thợ mộc ở trên (một) chiếc thuyền, rồi đã chờ đợi đấng Nhân Ngưu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap11/pli/ms" target="_blank" rel="noopener">tha-ap11:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap11/pli/ms" target="_blank" rel="noopener">tha-ap11:3</a></span>
 </div></div>
 
 Người chèo đò ở bến hiểm trở nghe tin đức Phật Padumuttara sẽ qua sông cùng một trăm ngàn vị, liền chuẩn bị thuyền. Lời thọ ký hứa một cung điện hình chiếc thuyền ở cõi trời.
@@ -153,7 +153,7 @@ Người chèo đò ở bến hiểm trở nghe tin đức Phật Padumuttara s�
 <div class="kinh"><div class="kinh-head">Vị đứng đầu các tỳ khưu ở rừng · Tha-ap 11 Khadiravaniya Revata</div><div class="kinh-body">
 <p class="pali">Tato maṁ vananirataṁ, / disvā lokantagū muni; / Vanavāsibhikkhūnaggaṁ, / paññapesi mahāmati.</p>
 <p class="viet">"Sau đó, khi nhìn thấy tôi được vui thích ở rừng, bậc Hiền Trí, người đã đi đến tận cùng thế gian, đấng Đại Trí đã tuyên bố tôi là vị đứng đầu trong số các vị tỳ khưu cư ngụ ở rừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap11/pli/ms" target="_blank" rel="noopener">tha-ap11:15</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap11/pli/ms" target="_blank" rel="noopener">tha-ap11:15</a></span>
 </div></div>
 
 Đời cuối, Ngài là em út của Tôn giả [Sāriputta](/tra-cuu/sariputta/), sống ở rừng cây khadira, nên có tên Khadiravaniya ("người ở rừng khadira"). Kệ trước ví sự diệt phiền não như mũi tên khéo bắn ra.
@@ -177,5 +177,5 @@ Phẩm Phật cho thấy cách Thánh Nhân Ký Sự nhìn các vị đại đ�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap1](https://suttacentral.net/tha-ap1/vi/indacanda), [tha-ap2](https://suttacentral.net/tha-ap2/vi/indacanda), [tha-ap3](https://suttacentral.net/tha-ap3/vi/indacanda), [tha-ap4](https://suttacentral.net/tha-ap4/vi/indacanda), [tha-ap5](https://suttacentral.net/tha-ap5/vi/indacanda), [tha-ap6](https://suttacentral.net/tha-ap6/vi/indacanda), [tha-ap7](https://suttacentral.net/tha-ap7/vi/indacanda), [tha-ap8](https://suttacentral.net/tha-ap8/vi/indacanda), [tha-ap9](https://suttacentral.net/tha-ap9/vi/indacanda), [tha-ap10](https://suttacentral.net/tha-ap10/vi/indacanda), [tha-ap11](https://suttacentral.net/tha-ap11/vi/indacanda), [tha-ap12](https://suttacentral.net/tha-ap12/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap1](https://suttacentral.net/tha-ap1/vi/indacanda), [tha-ap2](https://suttacentral.net/tha-ap2/vi/indacanda), [tha-ap3](https://suttacentral.net/tha-ap3/vi/indacanda), [tha-ap4](https://suttacentral.net/tha-ap4/vi/indacanda), [tha-ap5](https://suttacentral.net/tha-ap5/vi/indacanda), [tha-ap6](https://suttacentral.net/tha-ap6/vi/indacanda), [tha-ap7](https://suttacentral.net/tha-ap7/vi/indacanda), [tha-ap8](https://suttacentral.net/tha-ap8/vi/indacanda), [tha-ap9](https://suttacentral.net/tha-ap9/vi/indacanda), [tha-ap10](https://suttacentral.net/tha-ap10/vi/indacanda), [tha-ap11](https://suttacentral.net/tha-ap11/vi/indacanda), [tha-ap12](https://suttacentral.net/tha-ap12/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap1](https://suttacentral.net/tha-ap1/pli/ms), [tha-ap2](https://suttacentral.net/tha-ap2/pli/ms), [tha-ap3](https://suttacentral.net/tha-ap3/pli/ms), [tha-ap4](https://suttacentral.net/tha-ap4/pli/ms), [tha-ap5](https://suttacentral.net/tha-ap5/pli/ms), [tha-ap6](https://suttacentral.net/tha-ap6/pli/ms), [tha-ap7](https://suttacentral.net/tha-ap7/pli/ms), [tha-ap8](https://suttacentral.net/tha-ap8/pli/ms), [tha-ap9](https://suttacentral.net/tha-ap9/pli/ms), [tha-ap10](https://suttacentral.net/tha-ap10/pli/ms), [tha-ap11](https://suttacentral.net/tha-ap11/pli/ms), [tha-ap12](https://suttacentral.net/tha-ap12/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

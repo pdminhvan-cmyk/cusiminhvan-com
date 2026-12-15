@@ -34,12 +34,12 @@ Tôn giả không tranh luận ngay. Ngài chỉ hỏi lại một câu giản d
     <p class="han">雖終百歲，奉事火祠，<br/>不如須臾，供養三尊，<br/>一供養福，勝彼百年。</p>
     <p class="viet">Dầu trải một trăm năm,<br/>Thờ lửa tại rừng sâu,<br/>Chẳng bằng trong giây lát,<br/>Cúng dường bậc tự tu.<br/>Cúng dường vậy tốt hơn,<br/>Hơn trăm năm tế tự.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Sāriputtattherassa bhāgineyyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sāriputtattherassa bhāgineyyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Thiên 述千品 (T04 no210, T 0564b29–c02).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy chung bách tuế, phụng sự hỏa từ; bất như tu du, cúng dường Tam Tôn; nhất cúng dường phúc, thắng bỉ bách niên.</em><br/>
 <strong>Nghĩa từ:</strong> 雖 <em>tuy</em> = dù, dẫu · 終 <em>chung</em> = suốt, trọn · 百歲 <em>bách tuế</em> = trăm năm · 奉事 <em>phụng sự</em> = phụng thờ, phục dịch · 火祠 <em>hỏa từ</em> = thờ cúng lửa, tế lửa · 須臾 <em>tu du</em> = khoảnh khắc, giây lát · 供養 <em>cúng dường</em> = kính dâng, cúng dường · 三尊 <em>Tam Tôn</em> = ba ngôi tôn quý (Tam Bảo: Phật–Pháp–Tăng) · 福 <em>phúc</em> = phước · 勝 <em>thắng</em> = hơn, vượt · 彼 <em>bỉ</em> = kia.</p>
@@ -71,7 +71,7 @@ Câu chuyện người cháu là phép thử sống động. Anh không lười 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngàn (Sahassavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp107/en/sujato](https://suttacentral.net/dhp107/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cháu của Xá-lợi-phất" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; Tạp chí Nghiên cứu Phật học, Phẩm VIII – Ngàn).
 </content>

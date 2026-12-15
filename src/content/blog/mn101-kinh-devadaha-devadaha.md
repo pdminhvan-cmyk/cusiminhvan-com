@@ -435,4 +435,4 @@ Thế Tôn thuyết giảng như vậy; chư Tỷ-kheo hoan hỷ, tín thọ l�
 - English — Bhikkhu Sujato, *At Devadaha*: [suttacentral.net/mn101/en/sujato](https://suttacentral.net/mn101/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn101](https://suttacentral.net/mn101) (API parallels)
 - Hán tạng tương đương — Trung A-hàm 19 (<span class="han">尼乾經</span>): [suttacentral.net/ma19/lzh/taisho](https://suttacentral.net/ma19/lzh/taisho) (chưa đăng bài trên trang này)
-- Chú giải Trung Bộ (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — tham khảo cho phần Giải thích; bài không trích nội dung Chú giải vào khối Chánh tạng. Bản Thái–Việt web: sudhamma.net.
+- Chú giải Trung Bộ (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — tham khảo cho phần Giải thích; bài không trích nội dung Chú giải vào khối Chánh tạng. Bản Thái–Việt web:.

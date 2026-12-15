@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm ly thế gian", "k�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Ly Thế Gian (離世間品)"
 heroImage: "/images/posts/hoa-nghiem-38-ly-the-gian-5-hero-v1.webp"
 heroAlt: "Phẩm Ly Thế Gian phần 5 - chữ Hán 金剛"
-source: "CBETA T279 quyển 59 – Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 59 – Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -31,7 +31,7 @@ index: false
 <p class="viet">Chẳng bỏ hạnh Bồ đề.</p>
 <p class="viet">Hoặc hiện làm Ðế Thích</p>
 <p class="viet">Hoặc hiện làm Phạm Vương</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 316a03–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 316a03–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 59: kệ, Tỳ-kheo và vua - T0279</div><div class="kinh-body">
@@ -41,7 +41,7 @@ index: false
 <p class="viet">Tịch tịnh điều tâm mình.</p>
 <p class="viet">Hoặc hiện Tự Tại Vương</p>
 <p class="viet">Thống lý pháp thế gian,</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 316a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 316a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hình ảnh hiện nhiều thân nên hiểu là phương tiện: cùng một tâm nguyện có thể biểu hiện qua nhiều vai trò, người tu tĩnh lặng điều tâm, người lãnh đạo lo việc đời. Điểm cố định là câu chẳng bỏ hạnh Bồ-đề. Vai trò đổi, hướng đi không đổi.
@@ -59,7 +59,7 @@ Hình ảnh hiện nhiều thân nên hiểu là phương tiện: cùng một t�
 <p class="viet">Niệm niệm đếm biết được,</p>
 <p class="viet">Phật tử các công đức</p>
 <p class="viet">Nói đó không hết được.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 318c13–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 318c13–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 59: kệ cuối, phát tâm kim cang - T0279</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Hình ảnh hiện nhiều thân nên hiểu là phương tiện: cùng một t�
 <p class="viet">Ðều đồng như chư Phật,</p>
 <p class="viet">Phải phát kim cang nguyện.</p>
 <p class="viet">Học hạnh công đức này.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 318c18–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 318c18–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Hán viết <span class="han">應發金剛心</span> (nên phát tâm kim cang); bản Việt nguồn dịch phải phát kim cang nguyện.
@@ -95,6 +95,6 @@ Cách nói theo lối phóng đại là đặc trưng của Hoa Nghiêm: những
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chánh tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chánh tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

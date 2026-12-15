@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Khẩu hành trong sạch · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ therena sāriputtena dhammasenāpatinā parisuddhavacīsamācāro āvuso tathāgato, natthi tathāgatassa vacīduccaritaṁ, yaṁ tathāgato rakkheyya ‘mā me idaṁ paro aññāsī’ti.</p>
 <p class="viet">“Này các đại đức, đức Như Lai có cách hành xử về lời nói hoàn toàn trong sạch. Đức Như Lai không có lối cư xử xấu xa về lời nói khiến đức Như Lai phải gìn giữ rằng:—Chớ để người khác biết việc này của Ta.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất: Như Lai không có điều gì về lời nói phải che giấu.
@@ -60,7 +60,7 @@ Vế thứ nhất: Như Lai không có điều gì về lời nói phải che gi
 <div class="kinh"><div class="kinh-head">“Kẻ rồ dại” · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
 <p class="pali">Puna ca tathāgato therassa sudinnassa kalandaputtassa aparādhe pārājikaṁ paññapento pharusāhi vācāhi moghapurisavādena samudācari, tena ca so thero moghapurisavādena maṅkucittavasena rundhitattā vippaṭisārī nāsakkhi ariyamaggaṁ paṭivijjhituṁ.</p>
 <p class="viet">“Và thêm nữa, trong khi quy định tội pārājika về việc phạm lỗi của trưởng lão Sudinna Kalandaputta, đức Như Lai đã xưng hô bằng từ kẻ rồ dại với những lời nói gay gắt. Và vì thế, vị trưởng lão ấy bị run sợ, có sự ăn hận, đã không thể thấu triệt Thánh Đạo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua còn nêu hậu quả: Sudinna hối hận, không chứng được đạo.
@@ -70,7 +70,7 @@ Vua còn nêu hậu quả: Sudinna hối hận, không chứng được đạo.
 <div class="kinh"><div class="kinh-head">Lời nói về bản thể · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
 <p class="pali">Āyasmato ca sudinnassa kalandaputtassa aparādhe pārājikaṁ paññapentena bhagavatā moghapurisavādena samudāciṇṇaṁ, tañca pana aduṭṭhacittena asārambhena yāthāvalakkhaṇena. Kiñca tattha yāthāvalakkhaṇaṁ, yassa, mahārāja, puggalassa imasmiṁ attabhāve catusaccābhisamayo na hoti, tassa purisattanaṁ moghaṁ aññaṁ kayiramānaṁ aññena sambhavati, tena vuccati ‘moghapuriso’ti. Iti, mahārāja, bhagavatā āyasmato sudinnassa kalandaputtassa sabhāvavacanena samudāciṇṇaṁ, no abhūtavādenā”ti.</p>
 <p class="viet">“Tuy nhiên, điều ấy là không do tâm xấu xa, không do sự giận dữ, mà là với biểu hiện đúng đắn. Và ở đây biểu hiện đúng đắn là gì? Tâu đại vương, đối với cá nhân nào mà sự chứng ngộ bốn Sự Thật không có ở bản ngã này, thì bản thể con người của kẻ ấy là rồ dại, trong khi cái này đang được làm thì lại thành tựu với cái khác; do điều ấy mà được gọi là ‘kẻ rồ dại.’ Tâu đại vương, như thế đối với đại đức Sudinna Kalandaputta, đức Thế Tôn đã xưng hô bằng lời nói về bản thể, không phải bằng lời không đúng sự thật.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 “Rồ dại” ở đây là mô tả tình trạng chưa thấy Bốn Sự Thật, không phải lời mắng.
@@ -80,7 +80,7 @@ Vua còn nêu hậu quả: Sudinna hối hận, không chứng được đạo.
 <div class="kinh"><div class="kinh-head">Thuốc mạnh · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
 <p class="pali">“Api nu kho, mahārāja, tikicchako abhisanne kāye kupite dose sinehanīyāni bhesajjāni detī”ti? “Na hi, bhante, tiṇhāni lekhanīyāni bhesajjāni detī”ti.</p>
 <p class="viet">“Tâu đại vương, phải chăng người thầy thuốc ban cho các loại thuốc thoa trong trường hợp cơ thể bị tiết dịch, có chất độc hoành hành? … Thưa ngài, không đúng. Với sự mong mỏi về sức khỏe, ông ta ban cho các loại thuốc mạnh, có thể gây cồn cào.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người thầy thuốc không cho thuốc êm dịu khi chất độc đang hoành hành.
@@ -90,7 +90,7 @@ Người thầy thuốc không cho thuốc êm dịu khi chất độc đang ho�
 <div class="kinh"><div class="kinh-head">Làm lặng yên bệnh phiền não · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
 <p class="pali">“Evameva kho, mahārāja, tathāgato sabbakilesabyādhivūpasamāya anusiṭṭhiṁ deti, pharusāpi, mahārāja, tathāgatassa vācā satte sinehayati, muduke karoti.</p>
 <p class="viet">“Tâu đại vương, tương tợ y như thế đức Như Lai ban cho lời chỉ bảo nhằm làm lặng yên tất cả các căn bệnh phiền não. Tâu đại vương, lời nói của đức Như Lai, dầu là gay gắt, nhưng xoa dịu chúng sanh, làm cho trở thành nhu thuận.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mục đích của lời gay gắt là chữa bệnh, không phải làm đau.
@@ -100,7 +100,7 @@ Mục đích của lời gay gắt là chữa bệnh, không phải làm đau.
 <div class="kinh"><div class="kinh-head">Lời cha dạy con · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, pituvacanaṁ puttānaṁ atthavantaṁ hoti karuṇāsahagataṁ; evameva kho, mahārāja, pharusāpi tathāgatassa vācā atthavatī hoti karuṇāsahagatā. Pharusāpi, mahārāja, tathāgatassa vācā sattānaṁ kilesappahānā hoti.</p>
 <p class="viet">“Tâu đại vương, giống như lời nói của người cha đối với các con trai là có lợi ích, được gắn liền với lòng thương xót, tâu đại vương, tương tợ y như thế lời nói của đức Như Lai, dầu là gay gắt, nhưng có lợi ích, được gắn liền với lòng thương xót. Tâu đại vương, lời nói của đức Như Lai, dầu là gay gắt nhưng đưa đến sự dứt bỏ phiền não của các chúng sanh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời gay gắt gắn với lòng thương xót. Xem [bi](/tra-cuu/bi-karuna/).
@@ -110,7 +110,7 @@ Lời gay gắt gắn với lòng thương xót. Xem [bi](/tra-cuu/bi-karuna/).
 <div class="kinh"><div class="kinh-head">Đống bông gòn · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, mahantopi tūlapuñjo parassa kāye nipatitvā rujaṁ na karoti; evameva kho, mahārāja, pharusāpi tathāgatassa vācā na kassaci dukkhaṁ uppādetī”ti.</p>
 <p class="viet">“Tâu đại vương, giống như đống gòn, dầu lớn, rơi xuống ở cơ thể của người khác vẫn không gây ra thương tích, tâu đại vương, tương tợ y như thế lời nói của đức Như Lai, dầu là gay gắt, nhưng không làm sanh lên sự khổ đau cho bất cứ ai.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời Như Lai dù nặng vẫn không gây thương tích cho ai.

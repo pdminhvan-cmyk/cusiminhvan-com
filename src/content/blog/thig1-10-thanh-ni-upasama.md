@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Upasamā đã nói lời kệ như thế" (
 <p class="viet">“Này Upasamā, nên vượt qua cơn lũ, lãnh địa của Thần Chết rất khó vượt qua, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh.”</p>
 <p class="viet">Trưởng lão ni Upasamā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Upasamā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.10/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.10/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

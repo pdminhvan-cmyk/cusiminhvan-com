@@ -61,7 +61,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Trong khi suy nghĩ về những người khác là giống như ta, con khỉ này cũng sẽ hành động như thế. Chính họ sẽ giết chết nó tại nơi ấy, còn ta thì sẽ có được sự giải thoát này.</p>
 <p class="viet">Trong khi nhẫn nhịn sự khinh miệt ở những người kém cỏi, trung bình, hoặc cao quý, như thế bậc thiện trí đạt được theo như điều đã được mong mỏi bởi tâm ý.</p>
 <p class="viet">Hạnh của Con Trâu Chúa là phần thứ năm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp15/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

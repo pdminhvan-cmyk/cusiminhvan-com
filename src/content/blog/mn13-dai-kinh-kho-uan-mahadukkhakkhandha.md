@@ -410,7 +410,7 @@ Hai bản khớp nhau ở khung: câu chất vấn của du sĩ, ba câu hỏi n
 - Nguyên văn Pāḷi — MN 13 <span class="deva" lang="pi-Deva">महादुक्खक्खन्धसुत्त</span> *Mahādukkhakkhandhasutta*: [mn13 Pāḷi — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn13/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [mn13/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn13/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [mn13/en/sujato — SuttaCentral](https://suttacentral.net/mn13/en/sujato)
-- Chú giải — Papañcasūdanī (Mahādukkhakkhandhasuttavaṇṇanā), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 395–401.
+- Chú giải — Papañcasūdanī (Mahādukkhakkhandhasuttavaṇṇanā), bản Việt: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 395–401.
 - Bản Hán tương đương — MA 99 <span class="han">苦陰經</span>: [ma99/lzh/taisho — SuttaCentral](https://suttacentral.net/ma99/lzh/taisho) · bài song tạng trên trang: [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/).
 - Danh mục kinh tương đương: [MN 13 — SuttaCentral](https://suttacentral.net/mn13) (API parallels, tra ngày 23/10/2026).
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 117–121 (Dharma Drum, 2011) — thứ cấp; các ý về EA 21.9, T53, T737 đều dẫn qua sách này, **chưa đối chiếu** bản gốc.

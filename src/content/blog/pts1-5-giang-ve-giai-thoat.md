@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Ba giải thoát · Pts 1.5</div><div class="kinh-body">
 <p class="pali">“Tayome, bhikkhave, vimokkhā. Katame tayo? Suññato vimokkho, animitto vimokkho, appaṇihito vimokkho—</p>
 <p class="viet">“Này các tỳ khưu, đây là ba giải thoát. Ba là gì? Không tánh giải thoát, vô tướng giải thoát, vô nguyện giải thoát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời kinh gốc của chuyên luận. Xem [tam giải thoát môn](/tra-cuu/tam-giai-thoat-mon/).
@@ -58,7 +58,7 @@ Lời kinh gốc của chuyên luận. Xem [tam giải thoát môn](/tra-cuu/tam
 <div class="kinh"><div class="kinh-head">Không tánh giải thoát · Pts 1.5</div><div class="kinh-body">
 <p class="pali">Idha bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati— “suññamidaṁ attena vā attaniyena vā”ti. So tattha abhinivesaṁ na karotīti— suññato vimokkho.</p>
 <p class="viet">“Ở đây, vị tỳ khưu đi đến khu rừng, hoặc đi đến gốc cây, hoặc đi đến nơi thanh vắng suy nghiệm rằng: “Điều này là không đối với tự ngã hoặc đối với vật phụ thuộc vào tự ngã.” ‘Vị ấy không cố chấp vào điều ấy’ là không tánh giải thoát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba giải thoát dùng chung một câu suy nghiệm; chỉ khác ở điều vị ấy không làm: không cố chấp, không tạo hiện tướng, không ước nguyện. Xem [không tánh](/tra-cuu/khong-tanh/).
@@ -68,7 +68,7 @@ Ba giải thoát dùng chung một câu suy nghiệm; chỉ khác ở điều v�
 <div class="kinh"><div class="kinh-head">Vô tướng giải thoát · Pts 1.5</div><div class="kinh-body">
 <p class="pali">So tattha nimittaṁ na karotīti— animitto vimokkho.</p>
 <p class="viet">“‘Vị ấy không tạo ra hiện tướng’ là vô tướng giải thoát.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hiện tướng (<span class="pali">nimitta</span>) là dấu hiệu tâm bám vào để nhận diện và nắm giữ.
@@ -78,7 +78,7 @@ Hiện tướng (<span class="pali">nimitta</span>) là dấu hiệu tâm bám v
 <div class="kinh"><div class="kinh-head">Ly khai nội, ngoại, cả hai · Pts 1.5</div><div class="kinh-body">
 <p class="pali">Katamo ajjhattavuṭṭhāno vimokkho? Cattāri jhānāni— ayaṁ ajjhattavuṭṭhāno vimokkho. Katamo bahiddhāvuṭṭhāno vimokkho? Catasso arūpasamāpattiyo— ayaṁ bahiddhāvuṭṭhāno vimokkho. Katamo dubhato vuṭṭhāno vimokkho? Cattāro ariyamaggā— ayaṁ dubhato vuṭṭhāno vimokkho.</p>
 <p class="viet">“Giải thoát có sự ly khai nội phần là gì? Là bốn thiền. … Giải thoát có sự ly khai ngoại phần là gì? Là bốn sự chứng đạt (thiền) vô sắc. … Giải thoát có sự ly khai cả hai (nội ngoại phần) là gì? Là bốn Thánh Đạo.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ly khai cả hai cũng là chữ dùng định nghĩa trí về Đạo trong [Giảng Về Trí](/blog/pts1-1a-giang-ve-tri-phan-1/).
@@ -88,7 +88,7 @@ Ly khai cả hai cũng là chữ dùng định nghĩa trí về Đạo trong [Gi
 <div class="kinh"><div class="kinh-head">Bốn thiền thoát ra · Pts 1.5</div><div class="kinh-body">
 <p class="pali">Paṭhamaṁ jhānaṁ nīvaraṇehi vuṭṭhāti. Dutiyaṁ jhānaṁ vitakkavicārehi vuṭṭhāti. Tatiyaṁ jhānaṁ pītiyā vuṭṭhāti. Catutthaṁ jhānaṁ sukhadukkhehi vuṭṭhāti.</p>
 <p class="viet">“Sơ thiền thoát ra khỏi các pháp ngăn che, nhị thiền thoát ra khỏi tầm và tứ, tam thiền thoát ra khỏi hỷ, tứ thiền thoát ra khỏi lạc và khổ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi tầng [thiền](/tra-cuu/thien-jhana/) được hiểu là một sự thoát ra khỏi chi phần thô hơn.

@@ -13,7 +13,7 @@ faq:
   - { q: "Tissa Metteyya hỏi đức Phật điều gì?", a: "Ông hỏi về sự thất bại của người đeo đuổi việc đôi lứa, để sau khi nghe lời dạy sẽ học tập hạnh viễn ly." }
   - { q: "Người xuất gia trở lại đời đôi lứa bị ví với gì?", a: "Với chiếc xe bị chao đảo; người ấy ở thế gian bị gọi là kẻ phàm phu thấp hèn." }
   - { q: "Hạnh viễn ly có làm người tu kiêu mạn không?", a: "Kinh dặn nên học hạnh viễn ly nhưng không vì thế nghĩ mình là hạng nhất; vị ấy mới thật ở gần Niết Bàn." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd7"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Điều không thánh thiện · Nidd 1.7 Tissametteyyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Methunamanuyuttassa, (metteyyāti bhagavā) Mussate vāpi sāsanaṁ; Micchā ca paṭipajjati, Etaṁ tasmiṁ anāriyaṁ.</p>
 <p class="viet">"Này Metteyya, đối với kẻ đeo đuổi việc đôi lứa, lời giảng dạy thậm chí còn bị quên lãng, và là kẻ thực hành sai trái; điều này ở kẻ ấy là không thánh thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời đầu tiên của đức Phật: đeo đuổi việc đôi lứa thì lời dạy bị quên và thực hành sai.
@@ -57,7 +57,7 @@ Câu trả lời đầu tiên của đức Phật: đeo đuổi việc đôi l�
 <div class="kinh"><div class="kinh-head">Như chiếc xe bị chao đảo · Nidd 1.7 Tissametteyyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Eko pubbe caritvāna, methunaṁ yo nisevati; Yānaṁ bhantaṁva taṁ loke, hīnamāhu puthujjanaṁ.</p>
 <p class="viet">"Người nào sau khi sống một mình trước đây, (giờ) gần gũi việc đôi lứa, ví như chiếc xe bị chao đảo, người ấy ở thế gian đã được gọi là kẻ phàm phu thấp hèn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người từng sống một mình rồi quay lại thì bị gọi là [phàm phu](/tra-cuu/puthujjana/) thấp hèn.
@@ -67,7 +67,7 @@ Người từng sống một mình rồi quay lại thì bị gọi là [phàm p
 <div class="kinh"><div class="kinh-head">Danh vọng suy giảm · Nidd 1.7 Tissametteyyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yaso kitti ca yā pubbe, hāyate vāpi tassa sā;</p>
 <p class="viet">"Danh vọng và tiếng tăm nào đã có trước đây, điều ấy của vị ấy (giờ) hiển nhiên cũng bị giảm thiểu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nửa đầu câu kệ: tiếng tăm có được nhờ đời sống phạm hạnh cũng mất theo.
@@ -77,7 +77,7 @@ Nửa đầu câu kệ: tiếng tăm có được nhờ đời sống phạm h�
 <div class="kinh"><div class="kinh-head">Trầm tư như kẻ khốn khổ · Nidd 1.7 Tissametteyyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Saṅkappehi pareto so, kapaṇo viya jhāyati;</p>
 <p class="viet">"Kẻ ấy, bị chi phối bởi các suy tư, trầm tư như là kẻ khốn khổ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bị các suy tư dày vò, nghe tiếng chê trách của người khác.
@@ -87,7 +87,7 @@ Bị các suy tư dày vò, nghe tiếng chê trách của người khác.
 <div class="kinh"><div class="kinh-head">Học hạnh viễn ly · Nidd 1.7 Tissametteyyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Vivekaññeva sikkhetha, etaṁ ariyānamuttamaṁ; Na tena seṭṭho maññetha, sa ve nibbānasantike.</p>
 <p class="viet">"Nên học tập mỗi hạnh viễn ly, điều này đối với các bậc Thánh là tối thượng, với điều ấy không nên nghĩ (bản thân) là hạng nhất; vị ấy quả nhiên ở gần Niết Bàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Viễn ly](/tra-cuu/vien-ly/) là tối thượng, nhưng không lấy đó làm cớ cho [mạn](/tra-cuu/kieu-man/).
@@ -97,7 +97,7 @@ Bị các suy tư dày vò, nghe tiếng chê trách của người khác.
 <div class="kinh"><div class="kinh-head">Bậc hiền trí trống vắng · Nidd 1.7 Tissametteyyasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Rittassa munino carato, kāmesu anapekkhino; Oghatiṇṇassa pihayanti, kāmesu gadhitā pajā.</p>
 <p class="viet">"Đối với bậc hiền trí đang sống, trống vắng (mọi ô nhiễm), không có trông mong các dục, đã vượt qua (bốn) dòng nước lũ, người đời, bị buộc trói ở các dục, mong cầu (được như vị ấy)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: người đời bị dục trói lại mong được như vị đã vượt qua [bốn dòng lũ](/tra-cuu/tu-boc-luu/).

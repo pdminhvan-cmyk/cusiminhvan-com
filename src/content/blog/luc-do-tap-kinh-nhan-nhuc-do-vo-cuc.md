@@ -11,7 +11,7 @@ heroAlt: "Minh họa chương Nhẫn nhục độ vô cực trong Lục Độ T�
 faq:
   - { q: "Chương Nhẫn nhục độ vô cực có bao nhiêu chuyện?", a: "13 chuyện, từ chuyện 42 đến chuyện 54." }
   - { q: "Nhẫn nhục độ vô cực là gì?", a: "Là cách Lục Độ Tập Kinh gọi ba-la-mật nhẫn nhục: hạnh nhẫn nhục của Bồ-tát đưa đến bờ giải thoát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -30,7 +30,7 @@ Lục Độ Tập Kinh do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dị
 
 <div class="kinh"><div class="kinh-head">Định nghĩa nhẫn nhục độ vô cực - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thế nào gọi là Nhẫn nhục độ vô cực? Bồ-tát suy nghĩ sâu xa: “Thần thức của chúng sinh bị ngu si khuất lấp nên cống cao, tự đại, thường muốn hơn kẻ khác. Những sự tốt đẹp của quan tước, đất nước, sáu tình đều muốn riêng mình giành hết. Nếu thấy người ta có thì đâm ra ganh ghét, tham lam một cách ngu si. Trong thì hừng hực tham lam, ganh ghét, ngoài mặt thì sân giận bừng bừng, không biết dừng lại.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Các chuyện trong chương Nhẫn nhục độ vô cực
 
@@ -71,5 +71,5 @@ Các chuyện trong chương đều xoay quanh hạnh nhẫn nhục, nhưng nhâ
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, bản CBETA.
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, thienphatgiao.org.
+- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

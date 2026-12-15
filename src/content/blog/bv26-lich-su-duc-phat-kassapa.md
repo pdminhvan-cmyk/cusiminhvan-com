@@ -97,7 +97,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Đây chính là Tăng Bảo đã thực hành đúng đắn và vô thượng; tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Bậc Đạo Sư, đấng Chiến Thắng cao quý Mahākassapa, đã Niết Bàn tại tu viện Setavyā. Ngôi bảo tháp của đấng Chiến Thắng dành cho vị ấy đã được dựng lên có chiều cao một do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Kassapa là phần thứ hai mươi bốn.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv26/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv26/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv26/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

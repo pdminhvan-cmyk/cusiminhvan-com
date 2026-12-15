@@ -14,7 +14,7 @@ faq:
   - { q: "Tôn giả Mahākassapa phản ứng thế nào?", a: "Tôn giả biết đó là Sakka và nói: Này Kosiya, chính Ông đã làm việc này, chớ làm như vậy nữa. Sakka đáp: chúng tôi cũng cần phước." }
   - { q: "Lời cảm hứng của Ud 3.7 nói gì?", a: "Chư Thiên ái mộ vị Tỳ-kheo khất thực, tự nuôi mình không nhờ người, an tịnh và luôn chánh niệm." }
   - { q: "Ud 3.7 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (bản Phạn) và bản Hán T210, T212, T213. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.7"
 draft: false
 index: false
 ---
@@ -64,7 +64,7 @@ Toàn bộ kinh: xuất định, Sakka hóa thân, lời Tôn giả, lời cảm
 <p class="viet">Thế Tôn với Thiên nhĩ thanh tịnh siêu nhân nghe giữa hư không Thiên chủ Sakka nói lên ba lần lời cảm hứng: "Ôi, bố thí tối thượng là bố thí khéo an trú vào Kassapa! Ôi, bố thí tối thượng là bố thí khéo an trú vào Kassapa!.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>7. Vị Tỷ-kheo khất thực,<br/>Tự sống không nhờ người,<br/>Chư Thiên thương vị ấy,<br/>Thường an tịnh chánh niệm.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

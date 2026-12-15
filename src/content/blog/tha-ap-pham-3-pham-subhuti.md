@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Subhūti: củi thiêu xác chết · Tha-ap 23 Subhūti</div><div class="kinh-body">
 <p class="pali">Chavālātaṁ yathā kaṭṭhaṁ, / na kvaci kiccakārakaṁ; / Neva gāme araññe vā, / na hi taṁ kaṭṭhasammataṁ. // Chavālātūpamo tvaṁsi, / na gihī nāpi saññato; / Ubhato muttako ajja, / nikkhamassu vanā tuvaṁ.</p>
 <p class="viet">"Giống như loại củi gỗ thiêu xác chết không phải là vật để dùng cho công việc ở bất cứ nơi nào khác, dầu ở làng mạc hay rừng thẳm, bởi vì nó không còn được xem là củi đốt nữa. … Tợ như loại củi gỗ thiêu xác chết, ngươi không còn là người tại gia và cũng không phải là xuất gia. Hôm nay ngươi là người không còn thuộc về cả hai hạng, ngươi hãy tự mình thoát ra khỏi khu rừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap23/pli/ms" target="_blank" rel="noopener">tha-ap23:9-10</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap23/pli/ms" target="_blank" rel="noopener">tha-ap23:9-10</a></span>
 </div></div>
 
 Phần đầu ký sự là lời đạo sĩ Kosiya tự nói với tâm mình mỗi khi tham ái khởi lên. Hình ảnh khúc củi cháy dở ở bãi thiêu cũng có trong kinh (Itivuttaka, Tăng Chi): người xuất gia mà buông theo dục thì vô dụng cả hai đường.
@@ -71,7 +71,7 @@ Phần đầu ký sự là lời đạo sĩ Kosiya tự nói với tâm mình m�
 <div class="kinh"><div class="kinh-head">Hãy tu tập niệm Phật · Tha-ap 23 Subhūti</div><div class="kinh-body">
 <p class="pali">‘Bhāvehi buddhānussatiṁ, / bhāvanānamanuttaraṁ; / Imaṁ satiṁ bhāvayitvā, / pūrayissasi mānasaṁ.</p>
 <p class="viet">"Trong khi tán dương việc làm của tôi, Ngài đã nói lời nói này: “Ngươi hãy tu tập sự niệm tưởng về đức Phật là (pháp) vô thượng trong các pháp tu tập."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap23/pli/ms" target="_blank" rel="noopener">tha-ap23:36</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap23/pli/ms" target="_blank" rel="noopener">tha-ap23:36</a></span>
 </div></div>
 
 Đức Phật Padumuttara ngồi bảy ngày trên chỗ ngồi bằng hoa, vị đạo sĩ đứng lễ bảy ngày. Lời dạy khi Ngài xuất định là [niệm Phật](/tra-cuu/niem-phat/); suốt ký sự, quả báu được gọi là "quả báu của việc tưởng niệm về đức Phật".
@@ -81,7 +81,7 @@ Phần đầu ký sự là lời đạo sĩ Kosiya tự nói với tâm mình m�
 <div class="kinh"><div class="kinh-head">Hai địa vị đứng đầu · Tha-ap 23 Subhūti</div><div class="kinh-body">
 <p class="pali">Bhikkhusaṅghe nisīditvā, / dakkhiṇeyyaguṇamhi taṁ; / Tathāraṇavihāre ca, / dvīsu agge ṭhapessati’.</p>
 <p class="viet">"Sau khi ngồi xuống ở Hội Chúng tỳ khưu, (đức Phật ấy) sẽ thiết lập ngươi vào vị thế tối thắng về hai phương diện là có đức hạnh đáng được cúng dường và tương tợ như thế về việc an trú vào sự không say đắm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap23/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap23/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap23/pli/ms" target="_blank" rel="noopener">tha-ap23:43</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap23/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap23/pli/ms" target="_blank" rel="noopener">tha-ap23:43</a></span>
 </div></div>
 
 Hai địa vị của [Tôn giả Subhūti](/tra-cuu/subhuti/): xứng đáng thọ nhận cúng dường, và an trú [vô tránh](/tra-cuu/vo-tranh/) (araṇa; bản Việt dịch "không say đắm"). Trong MN 139, đức Phật nêu Subhūti là người đi con đường vô tránh.
@@ -91,7 +91,7 @@ Hai địa vị của [Tôn giả Subhūti](/tra-cuu/subhuti/): xứng đáng th
 <div class="kinh"><div class="kinh-head">Upavāna: tấm y làm lá cờ · Tha-ap 24 Upavāna</div><div class="kinh-body">
 <p class="pali">Sudhotaṁ rajakenāhaṁ, / uttareyyapaṭaṁ mama; / Veḷagge ālaggetvāna, / dhajaṁ ukkhipimambare. // Abhisammatako gayha, / ambarehāsi me dhajaṁ; / Vāteritaṁ dhajaṁ disvā, / bhiyyo hāsaṁ janesahaṁ.</p>
 <p class="viet">"Có tấm thượng y đã được khéo giặt sạch bởi người thợ giặt, tôi đã máng vào ngọn tre rồi đã nâng lá cờ hiệu lên ở không trung. … Con Dạ-xoa Abhisammata đã cầm lấy lá cờ hiệu của tôi và đưa lên không trung. Sau khi nhìn thấy lá cờ hiệu phất phơ trong gió, tôi đã khởi lên niềm vui dào dạt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap24/pli/ms" target="_blank" rel="noopener">tha-ap24:37-38</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap24/pli/ms" target="_blank" rel="noopener">tha-ap24:37-38</a></span>
 </div></div>
 
 Ngôi bảo tháp được loài người, chư Thiên, rồng, nhân điểu, ác thần, Dạ-xoa, Càn-thát-bà lần lượt nâng cao, mỗi lần thêm một do-tuần. Giữa sự huy hoàng ấy, người làm công nghèo chỉ có tấm y của mình. Ký sự để vị Dạ-xoa đỡ lá cờ ấy lên như mọi lễ vật khác.
@@ -101,7 +101,7 @@ Ngôi bảo tháp được loài người, chư Thiên, rồng, nhân điểu, �
 <div class="kinh"><div class="kinh-head">Người nuôi cha mẹ mù giữ Tam quy · Tha-ap 25 Tisaraṇagamaniya</div><div class="kinh-body">
 <p class="pali">Uggayha tīṇi saraṇe, / paripuṇṇāni gopayiṁ; / Tena kammena sukatena, / paṭimokkhāmi duggatiṁ.</p>
 <p class="viet">"Tôi đã học tập về ba sự nương nhờ và đã gìn giữ chúng được toàn vẹn. Do nghiệp ấy đã được thực hiện tốt đẹp, tôi thoát khỏi khổ cảnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap25/pli/ms" target="_blank" rel="noopener">tha-ap25:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap25/pli/ms" target="_blank" rel="noopener">tha-ap25:5</a></span>
 </div></div>
 
 Vì phải phụng dưỡng cha mẹ mù, người này không xuất gia được. Ngài thọ [Tam quy](/tra-cuu/tam-quy/) từ vị sa-môn Nisabha và giữ trọn trong suốt tuổi thọ trăm ngàn năm.
@@ -111,7 +111,7 @@ Vì phải phụng dưỡng cha mẹ mù, người này không xuất gia đư�
 <div class="kinh"><div class="kinh-head">Lời khuyên cho người nghe · Tha-ap 25 Tisaraṇagamaniya</div><div class="kinh-body">
 <p class="pali">Paggayha tīṇi saraṇe, / pañcasīlāni gopiya; / Buddhe cittaṁ pasādetvā, / dukkhassantaṁ karissatha.</p>
 <p class="viet">"Sau khi đã thọ nhận ba sự nương nhờ, sau khi đã gìn giữ năm giới cấm, sau khi đã làm cho tâm được tịnh tín ở nơi đức Phật, các vị sẽ tiến hành việc chấm dứt khổ đau."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap25/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap25/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap25/pli/ms" target="_blank" rel="noopener">tha-ap25:24</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap25/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap25/pli/ms" target="_blank" rel="noopener">tha-ap25:24</a></span>
 </div></div>
 
 Hiếm khi ký sự quay sang nói trực tiếp với người nghe. Ở đây vị trưởng lão "giảng về đạo lộ đã được tự thân nhìn thấy": con đường bắt đầu từ những việc ai cũng làm được.
@@ -121,7 +121,7 @@ Hiếm khi ký sự quay sang nói trực tiếp với người nghe. Ở đây 
 <div class="kinh"><div class="kinh-head">Người làm công giữ năm giới · Tha-ap 26 Pañcasīlasamādāniya</div><div class="kinh-body">
 <p class="pali">Deyyadhammo ca me natthi, / varāko bhatako ahaṁ; / Yannūnāhaṁ pañcasīlaṁ, / rakkheyyaṁ paripūrayaṁ.</p>
 <p class="viet">"Và ta là người làm công khốn khổ, vật xứng đáng để dâng cúng thì ta không có. Hay là ta nên thọ trì và làm toàn vẹn năm giới cấm?”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap26/pli/ms" target="_blank" rel="noopener">tha-ap26:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap26/pli/ms" target="_blank" rel="noopener">tha-ap26:3</a></span>
 </div></div>
 
 Không có gì để dâng, người làm công dâng chính đời sống có giới của mình. Ký sự kể Ngài nhận [năm giới](/tra-cuu/ngu-gioi/) từ Tôn giả Nisabha, Thinh Văn của đức Phật Anomadassī.
@@ -131,7 +131,7 @@ Không có gì để dâng, người làm công dâng chính đời sống có g
 <div class="kinh"><div class="kinh-head">Ba điều được nhờ giữ giới · Tha-ap 26 Pañcasīlasamādāniya</div><div class="kinh-body">
 <p class="pali">Pañca sīlāni gopetvā, / tayo hetū labhāmahaṁ; / Dīghāyuko mahābhogo, / tikkhapañño bhavāmahaṁ.</p>
 <p class="viet">"Sau khi gìn giữ năm giới cấm, tôi đạt được ba chủng tử: Tôi là người có tuổi thọ, có của cải lớn lao, có tuệ sắc bén."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap26/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap26/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap26/pli/ms" target="_blank" rel="noopener">tha-ap26:16</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap26/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap26/pli/ms" target="_blank" rel="noopener">tha-ap26:16</a></span>
 </div></div>
 
 Đời cuối, Ngài sinh ở Vesālī, nghe cha mẹ thọ năm giới thì nhớ lại giới của mình và chứng A-la-hán lúc năm tuổi.
@@ -141,7 +141,7 @@ Không có gì để dâng, người làm công dâng chính đời sống có g
 <div class="kinh"><div class="kinh-head">Uttariya: con cá sấu chở đức Phật · Tha-ap 30 Uttariya</div><div class="kinh-body">
 <p class="pali">‘Abhirūha mahāvīra, / tāressāmi ahaṁ tuvaṁ; / Pettikaṁ visayaṁ mayhaṁ, / anukampa mahāmuni’.</p>
 <p class="viet">"“Bạch đấng Đại Anh Hùng, xin hãy ngự lên (ở lưng), tôi sẽ đưa Ngài sang (sông) là địa phận thuộc về tôi do tổ tiên truyền lại. Bạch đấng Đại Hiền Trí, xin hãy thương xót (đến tôi).”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap30/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap30/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap30/pli/ms" target="_blank" rel="noopener">tha-ap30:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap30/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap30/pli/ms" target="_blank" rel="noopener">tha-ap30:4</a></span>
 </div></div>
 
 Ký sự cho thấy cả loài vật cũng có thể làm việc thiện với tâm tịnh tín. Đức Phật Siddhattha nhận lời, và ở bờ bên kia, Ngài nói với con cá sấu: "Ngươi sẽ đạt được Bất Tử."
@@ -151,7 +151,7 @@ Ký sự cho thấy cả loài vật cũng có thể làm việc thiện với t
 <div class="kinh"><div class="kinh-head">Ekañjalika: một lần chắp tay · Tha-ap 31 Ekañjalika</div><div class="kinh-body">
 <p class="pali">Adantadamanaṁ tādiṁ, / mahāvādiṁ mahāmatiṁ; / Disvā pasanno sumano, / ekañjalimakāsahaṁ.</p>
 <p class="viet">"Sau khi nhìn thấy vị Huấn Luyện Viên cho người chưa được huấn luyện, bậc Đại Hùng Biện, đấng Đại Trí như thế ấy, được tịnh tín, tôi đã chắp tay lại với tâm ý vui mừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap31/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap31/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap31/pli/ms" target="_blank" rel="noopener">tha-ap31:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap31/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap31/pli/ms" target="_blank" rel="noopener">tha-ap31:2</a></span>
 </div></div>
 
 Ký sự ngắn nhất phẩm: không vật cúng, chỉ một cử chỉ chắp tay khi thấy đức Phật Vipassī đi qua phố chợ, và câu kết "chín mươi bốn kiếp không biết đến khổ cảnh".
@@ -175,5 +175,5 @@ Phẩm Subhūti đặt cạnh nhau hai kiểu người. Một bên là đạo s�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap23](https://suttacentral.net/tha-ap23/vi/indacanda), [tha-ap24](https://suttacentral.net/tha-ap24/vi/indacanda), [tha-ap25](https://suttacentral.net/tha-ap25/vi/indacanda), [tha-ap26](https://suttacentral.net/tha-ap26/vi/indacanda), [tha-ap27](https://suttacentral.net/tha-ap27/vi/indacanda), [tha-ap28](https://suttacentral.net/tha-ap28/vi/indacanda), [tha-ap29](https://suttacentral.net/tha-ap29/vi/indacanda), [tha-ap30](https://suttacentral.net/tha-ap30/vi/indacanda), [tha-ap31](https://suttacentral.net/tha-ap31/vi/indacanda), [tha-ap32](https://suttacentral.net/tha-ap32/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap23](https://suttacentral.net/tha-ap23/vi/indacanda), [tha-ap24](https://suttacentral.net/tha-ap24/vi/indacanda), [tha-ap25](https://suttacentral.net/tha-ap25/vi/indacanda), [tha-ap26](https://suttacentral.net/tha-ap26/vi/indacanda), [tha-ap27](https://suttacentral.net/tha-ap27/vi/indacanda), [tha-ap28](https://suttacentral.net/tha-ap28/vi/indacanda), [tha-ap29](https://suttacentral.net/tha-ap29/vi/indacanda), [tha-ap30](https://suttacentral.net/tha-ap30/vi/indacanda), [tha-ap31](https://suttacentral.net/tha-ap31/vi/indacanda), [tha-ap32](https://suttacentral.net/tha-ap32/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap23](https://suttacentral.net/tha-ap23/pli/ms), [tha-ap24](https://suttacentral.net/tha-ap24/pli/ms), [tha-ap25](https://suttacentral.net/tha-ap25/pli/ms), [tha-ap26](https://suttacentral.net/tha-ap26/pli/ms), [tha-ap27](https://suttacentral.net/tha-ap27/pli/ms), [tha-ap28](https://suttacentral.net/tha-ap28/pli/ms), [tha-ap29](https://suttacentral.net/tha-ap29/pli/ms), [tha-ap30](https://suttacentral.net/tha-ap30/pli/ms), [tha-ap31](https://suttacentral.net/tha-ap31/pli/ms), [tha-ap32](https://suttacentral.net/tha-ap32/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

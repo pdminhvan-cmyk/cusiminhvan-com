@@ -14,7 +14,7 @@ faq:
   - { q: "Hý luận (papañca) là gì?", a: "Papañca là sự lan man, phóng chiếu của tâm: từ một cảm nhận, tâm dựng lên chuỗi khái niệm xoay quanh ta và của ta. Bản Việt dịch là hý luận." }
   - { q: "Bài kệ Ud 7.7 nói gì?", a: "Với người không còn hý luận và chỗ trụ của hý luận, đã vượt qua dây trói và then cài, thì bậc ẩn sĩ hết tham ái ấy đang đi trong đời, thế gian cùng chư Thiên không coi thường được." }
   - { q: "Ud 7.7 có kinh tương đương không?", a: "Theo SuttaCentral: Sagāthāvagga (Sanskrit), bản Hán T212, T213, Udānavarga 29, Nettippakaraṇa. Chưa có bài tương đương trên site." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.7"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.7"
 draft: false
 index: false
 ---
@@ -58,7 +58,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Như vầy tôi nghe:</p>
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana khu vườn của ông Anàthapindika. Lúc bấy giờ, Thế Tôn đang ngồi quán sát sự từ bỏ, đoạn diệt các hý luận tưởng. Rồi Thế Tôn sau khi biết sự từ bỏ, đoạn diệt các tưởng hý luận của mình, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>7. Với ai các hý luận,<br/>Không còn có an trú,<br/>Thoát ly được liên hệ,<br/>Thoát ly được ảo tưởng,<br/>Chư Thiên và thế giới,<br/>Không thể nào rõ biết,<br/>Sở hành vị ẩn sĩ,<br/>Ðã vượt khỏi tham ái.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

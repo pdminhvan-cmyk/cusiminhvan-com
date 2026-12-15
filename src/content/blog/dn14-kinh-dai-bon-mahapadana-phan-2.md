@@ -228,5 +228,5 @@ Bồ-tát không dựa vào thần linh hay may rủi, mà quán sát bằng s�
 
 ## Nguồn tham khảo
 
-- **Pāli DN 14:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn14/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn14</a>.
-- **Bản Việt DN 14:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn14/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn14/vi/minh_chau</a>.
+- **Pāli DN 14:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn14/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 14:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn14/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

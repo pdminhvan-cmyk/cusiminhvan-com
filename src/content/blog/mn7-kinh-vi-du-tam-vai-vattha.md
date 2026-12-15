@@ -252,4 +252,4 @@ Theo danh mục tương đương của SuttaCentral, MN7 có một bản Hán so
 - English — Bhikkhu Sujato, *The Simile of the Cloth*: [suttacentral.net/mn7/en/sujato](https://suttacentral.net/mn7/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn7](https://suttacentral.net/mn7) (API parallels, tra ngày 23/10/2026)
 - Hán tạng tương đương — Trung A-hàm 93 (Kinh Thủy Tịnh Phạm Chí): bài trên site [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/) · nguyên văn [suttacentral.net/ma93/lzh/taisho](https://suttacentral.net/ma93/lzh/taisho)
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī, tr. 197–213): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī, tr. 197–213): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

@@ -35,12 +35,12 @@ Bài pháp vừa dứt, hoàng hậu chứng quả [A-la-hán](/tra-cuu/a-la-han
     <p class="viet">Người đắm say ái dục<br/>Tự lao mình xuống dòng<br/>Như nhện sa lưới dệt.<br/>Người trí cắt trừ nó,<br/>Bỏ mọi khổ, không màng.</p>
     <p class="han">以婬樂自裹，譬如蠶作繭，<br/>智者能斷棄，不眄除眾苦。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Khemātherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Khemātherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.17 (T 0571a22-23; SC Verse 560).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ dâm lạc tự khỏa, thí như tằm tác kiển, trí giả năng đoạn khí, bất miện trừ chúng khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 婬樂 <em>dâm lạc</em> = khoái lạc ái dục · 自裹 <em>tự khỏa</em> = tự quấn mình · 蠶 <em>tằm</em> = con tằm · 繭 <em>kiển</em> = cái kén · 智者 <em>trí giả</em> = người trí · 斷棄 <em>đoạn khí</em> = cắt bỏ · 不眄 <em>bất miện</em> = không ngoái nhìn · 眾苦 <em>chúng khổ</em> = mọi khổ</p>
@@ -70,6 +70,6 @@ Nửa sau của kệ là lối ra: người trí cắt cả sợi tơ này (<spa
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp347/en/sujato](https://suttacentral.net/dhp347/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Khemātherīvatthu" (chuyện hoàng hậu Khemā); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Khemātherīvatthu" (chuyện hoàng hậu Khemā); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

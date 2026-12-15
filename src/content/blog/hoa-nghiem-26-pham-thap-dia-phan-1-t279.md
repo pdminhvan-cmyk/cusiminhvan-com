@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thập địa", "th�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thập Địa (十地品)"
 heroImage: "/images/posts/hoa-nghiem-26-thap-dia-1-hero-v1.webp"
 heroAlt: "Phẩm Thập Địa phần 1 - chữ Hán 十地"
-source: "CBETA T279 quyển 34 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 34 · Phạn Daśabhūmika (GRETIL) · 84000 Toh 44-31 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -27,7 +27,7 @@ Hội này diễn ra ở cung trời Tha Hóa Tự Tại. Sau mười hồi hư�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà đẳng vi thập? Nhất giả hoan hỷ địa, nhị giả ly cấu địa, tam giả phát quang địa, tứ giả diễm tuệ địa, ngũ giả nan thắng địa, lục giả hiện tiền địa, thất giả viễn hành địa, bát giả bất động địa, cửu giả thiện tuệ địa, thập giả pháp vân địa.</p>
 <p class="viet">Ðây là mười trí địa:</p>
 <p class="viet">Một là hồi hướng địa. Hai là Ly Cấu địa. Ba là Phát Quang địa. Bốn là Diệm Huệ địa. Năm là Nan Thắng địa. Sáu là hiện Tiền địa. Bảy là Viễn Hành địa. Tám là Bất Ðộng địa. Chín là Thiện Huệ địa. Mười là Pháp Vân địa.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 179b14–b30 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 179b14–b30 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: tên mười địa - Daśabhūmikasūtra DBh1.4</div><div class="kinh-body">
@@ -65,7 +65,7 @@ Hội này diễn ra ở cung trời Tha Hóa Tự Tại. Sau mười hồi hư�
 <p class="viet">Khó chỉ cũng khó nói</p>
 <p class="viet">Nghĩa của mười trí địa.</p>
 <p class="viet">Tâm ý không rõ được.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 180c26–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 180c26–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: kệ 28 - Daśabhūmikasūtra DBh1.67</div><div class="kinh-body">
@@ -92,8 +92,8 @@ Bản Phạn và bản Hán cùng dùng hình ảnh dấu chân chim trên bầu
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Phạn văn:** Daśabhūmikasūtra - ed. P. L. Vaidya, DSBC - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dazabhUmikasUtra.txt" target="_blank" rel="noopener">GRETIL Daśabhūmika</a>.
 - **Bản Anh:** The Ten Bhūmis (Toh 44-31), 84000 - <a href="https://84000.co/translation/toh44-31" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

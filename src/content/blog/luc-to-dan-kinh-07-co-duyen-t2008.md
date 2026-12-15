@@ -9,7 +9,7 @@ tags: ["lục tổ đàn kinh", "kinh pháp bảo đàn", "cơ duyên", "pháp �
 work: "Lục Tổ Đại Sư Pháp Bảo Đàn Kinh (T2008), phẩm Cơ Duyên"
 heroImage: "/images/posts/luc-to-dan-kinh-07-co-duyen-hero-v1.webp"
 heroAlt: "Lục Tổ Đàn Kinh phẩm Cơ Duyên - người tăng trẻ ngồi đọc kinh bên cửa sổ"
-source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch, trên rongmotamhon.net"
+source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch"
 draft: false
 index: false
 ---
@@ -26,7 +26,7 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 <p class="han">僧法海，韶州曲江人也。初參祖師，問曰：「即心即佛，願垂指諭。」師曰：「前念不生即心，後念不滅即佛；成一切相即心，離一切相即佛。吾若具說，窮劫不盡。聽吾偈曰：</p>
 <p class="viet">Tăng Pháp Hải: người quê ở Khúc Giang, Thiều Châu, ban đầu đến tham vấn Tổ, hỏi rằng: “Tức tâm tức Phật, cúi xin Ngài chỉ dạy.”</p>
 <p class="viet">Tổ bảo: “Niệm trước chẳng sanh tức tâm, niệm sau chẳng diệt tức Phật; thành tất cả tướng tức tâm, lìa tất cả tướng tức Phật, nếu tôi nói cho đủ, cùng kiếp cũng không hết, hãy lắng nghe tôi nói kệ:</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355a27–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355a27–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Cơ Duyên: kệ định tuệ song tu - T2008</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 <p class="viet">Do ông tập tánh,</p>
 <p class="viet">Dụng vốn không sanh,</p>
 <p class="viet">Song tu là chánh.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355b02–b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355b02–b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Pháp Đạt: tâm mê Pháp Hoa chuyển
@@ -84,14 +84,14 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 <p class="viet">Có niệm niệm là tà,</p>
 <p class="viet">Có không đều chẳng chấp,</p>
 <p class="viet">Hằng ngồi xe Bạch Ngưu.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355c26–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355c26–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Cơ Duyên: vẫn tụng kinh, nhưng đã khác - T2008</div><div class="kinh-body">
 <p class="han">師曰：「汝今後方可名念經僧也。」達從此領玄旨，亦不輟誦經。</p>
 <p class="viet">Tổ bảo: “Từ nay về sau ông mới đáng gọi là Tăng tụng kinh.”</p>
 <p class="viet">Pháp Đạt từ đây lãnh hội huyền chỉ, cũng không ngừng tụng kinh.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 356a24–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 356a24–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Trí Thông: ba thân ở ngay tự tánh
@@ -121,7 +121,7 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 <p class="viet">Tin chắc hằng không mê,</p>
 <p class="viet">Chớ học người tìm cầu,</p>
 <p class="viet">Trọn ngày nói Bồ-đề.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 356b03–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 356b03–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Kệ Ngọa Luân và kệ Huệ Năng
@@ -142,7 +142,7 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 <p class="viet">Hay đoạn trăm tư tưởng,</p>
 <p class="viet">Đối cảnh tâm chẳng khởi,</p>
 <p class="viet">Bồ-đề ngày ngày lớn.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358a26–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358a26–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Cơ Duyên: Lục Tổ đáp kệ - T2008</div><div class="kinh-body">
@@ -161,7 +161,7 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 <p class="viet">Chẳng đoạn trăm tư tưởng,</p>
 <p class="viet">Đối cảnh tâm thường khởi,</p>
 <p class="viet">Bồ-đề làm gì lớn.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358a29–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358a29–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa
@@ -183,6 +183,6 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 
 ## Nguồn tham khảo
 
-- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/T2008</a>.
-- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>.
+- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>.
 - **Phiên âm Hán Việt** trong các khối trích: do máy sinh, chỉ để tham khảo.

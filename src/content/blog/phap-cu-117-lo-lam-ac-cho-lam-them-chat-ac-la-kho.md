@@ -35,12 +35,12 @@ Khi chư Tăng hay biết và trình lên, Đức Phật cho gọi Seyyasaka đ�
     <p class="han">凶人行虐，沈漸數數，<br/>快欲為人，罪報自然。</p>
     <p class="viet">Nếu người làm điều ác,<br/>Chớ tiếp tục làm thêm.<br/>Chớ ước muốn điều ác,<br/>Chứa ác, tất chịu khổ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp116-128/pli/ms</a> (duyên khởi <span class="pali">Seyyasakattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp116-128/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Seyyasakattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ác Hành 惡行品 (T04 no210, T 0564c24).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hung nhân hành ngược, trầm tiệm sác sác; khoái dục vi nhân, tội báo tự nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 凶 <em>hung</em> = hung dữ, ác · 行虐 <em>hành ngược</em> = làm điều tàn bạo · 沈 <em>trầm</em> = chìm đắm · 漸 <em>tiệm</em> = dần dần · 數數 <em>sác sác</em> = nhiều lần, lặp đi lặp lại · 快欲 <em>khoái dục</em> = thỏa thích dục vọng · 罪報 <em>tội báo</em> = quả báo của tội ác · 自然 <em>tự nhiên</em> = tự đến, không sai chạy.</p>
@@ -74,8 +74,8 @@ Thứ ba, câu kết cho biết lý do: <span class="pali">dukkho pāpassa uccay
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ác.
-- Hán — Pháp Cú kinh T 210, phẩm Ác Hành: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ác Hành: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp117/en/sujato](https://suttacentral.net/dhp117/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Seyyasaka" (bản Việt kinhphapcu.vn; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Seyyasaka" (bản Việt ; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).
 </content>
 </invoke>

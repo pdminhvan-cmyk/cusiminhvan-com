@@ -64,7 +64,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Không có sự an lạc cho những người không làm phước thiện ở nơi này và nơi khác; nhưng có sự an lạc cho những người đã làm phước thiện ở chính nơi này và nơi khác nữa.</p>
 <p class="viet">Đối với những người mong mỏi sự cộng trú ấy thì nên làm nhiều việc tốt lành, bởi vì những người đã làm phước thiện là những người thành tựu tài sản, được vui sướng ở cõi Trời.”</p>
 <p class="viet">Thiên Cung của Người Nữ Tỳ.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv18/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

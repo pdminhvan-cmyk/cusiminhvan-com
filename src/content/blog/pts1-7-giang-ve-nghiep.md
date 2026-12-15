@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Nghiệp quá khứ · Pts 1.7</div><div class="kinh-body">
 <p class="pali">Ahosi kammaṁ, ahosi kammavipāko. Ahosi kammaṁ, nāhosi kammavipāko. Ahosi kammaṁ, atthi kammavipāko. Ahosi kammaṁ, natthi kammavipāko. Ahosi kammaṁ, bhavissati kammavipāko. Ahosi kammaṁ, na bhavissati kammavipāko.</p>
 <p class="viet">“Có nghiệp (qk) có kết quả của nghiệp (qk), có nghiệp (qk) không có kết quả của nghiệp (qk), có nghiệp (qk) có kết quả của nghiệp (ht), có nghiệp (qk) không có kết quả của nghiệp (ht), có nghiệp (qk) có kết quả của nghiệp (vl), có nghiệp (qk) không có kết quả của nghiệp (vl).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sáu khả năng cho nghiệp quá khứ: quả đã chín, đang chín, sẽ chín, hoặc không bao giờ chín ở từng thời.
@@ -58,7 +58,7 @@ Sáu khả năng cho nghiệp quá khứ: quả đã chín, đang chín, sẽ ch
 <div class="kinh"><div class="kinh-head">Nghiệp vị lai · Pts 1.7</div><div class="kinh-body">
 <p class="pali">Bhavissati kammaṁ, bhavissati kammavipāko. Bhavissati kammaṁ, na bhavissati kammavipāko.</p>
 <p class="viet">“Có nghiệp (vl) có kết quả của nghiệp (vl), có nghiệp (vl) không có kết quả của nghiệp (vl).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nghiệp vị lai chỉ còn hai khả năng: quả của nó sẽ có hoặc sẽ không có.
@@ -68,7 +68,7 @@ Nghiệp vị lai chỉ còn hai khả năng: quả của nó sẽ có hoặc s�
 <div class="kinh"><div class="kinh-head">Nghiệp thiện · Pts 1.7</div><div class="kinh-body">
 <p class="pali">Ahosi kusalaṁ kammaṁ, ahosi kusalassa kammassa vipāko. Ahosi kusalaṁ kammaṁ, nāhosi kusalassa kammassa vipāko.</p>
 <p class="viet">“Có nghiệp thiện (qk) có kết quả của nghiệp thiện (qk), có nghiệp thiện (qk) không có kết quả của nghiệp thiện (qk)”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khuôn lặp lại nguyên vẹn cho nghiệp thiện rồi bất thiện. Xem [thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/).
@@ -78,7 +78,7 @@ Khuôn lặp lại nguyên vẹn cho nghiệp thiện rồi bất thiện. Xem [
 <div class="kinh"><div class="kinh-head">Các loại nghiệp khác · Pts 1.7</div><div class="kinh-body">
 <p class="pali">Ahosi sāvajjaṁ kammaṁ …pe… … ahosi kaṇhaṁ kammaṁ …pe… ahosi sukkaṁ kammaṁ …pe…</p>
 <p class="viet">“Có nghiệp sai trái (qk) … Có nghiệp không sai trái (qk) … Có nghiệp đen (qk) … Có nghiệp trắng (qk)”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cặp nghiệp đen và trắng là cách phân loại quen thuộc trong Tăng Chi Bộ.

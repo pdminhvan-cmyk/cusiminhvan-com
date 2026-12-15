@@ -35,12 +35,12 @@ Nàng về, đóng cửa, lên giường ngồi; vừa từ chỗ sáng vào nê
     <p class="han">過罪未熟，愚以恬惔，<br/>至其熟處，自受大罪。</p>
     <p class="viet">Người ngu nghĩ là ngọt,<br/>Khi ác chưa chín muồi;<br/>Ác nghiệp chín muồi rồi,<br/>Người ngu chịu khổ đau.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Uppalavaṇṇattherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Uppalavaṇṇattherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c06).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Quá tội vị thục, ngu dĩ điềm đạm; chí kỳ thục xứ, tự thọ đại tội.</em><br/>
 <strong>Nghĩa từ:</strong> 過罪 <em>quá tội</em> = lỗi/tội đã gây · 未 <em>vị</em> = chưa · 熟 <em>thục</em> = chín (trổ quả) · 愚 <em>ngu</em> = kẻ ngu · 恬惔 <em>điềm đạm</em> = điềm nhiên, dửng dưng (tưởng yên) · 至 <em>chí</em> = đến (khi) · 自受 <em>tự thọ</em> = tự nhận lấy · 大罪 <em>đại tội</em> = quả tội lớn, khổ lớn.</p>
@@ -72,6 +72,6 @@ Câu chuyện Liên Hoa Sắc là phép thử sắc bén cho câu kệ, và theo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms) — bài theo bản đọc <span class="pali">Madhuvā … bālo dukkhaṁ nigacchati</span> (các ấn bản BJ/Syā/PTS); bản ms ghi biến thể <span class="pali">Madhuṁvā … atha dukkhaṁ</span>.
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh](https://suttacentral.net/t210.13/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh](https://suttacentral.net/t210.13/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp69/en/sujato](https://suttacentral.net/dhp69/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Uppalavaṇṇā bị cưỡng bức" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

@@ -59,7 +59,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Liên tục một trăm kiếp sống, ta có thể xả bỏ mạng sống của ta chứ không thể nào làm đứt giới cho dù là vì nguyên nhân (làm vua cai trị) bốn châu lục.</p>
 <p class="viet">Hơn nữa, vì gìn giữ giới để làm viên mãn sự toàn hảo về giới, ta không làm thay đổi tâm ý trong khi (Ālambana) ném (ta) vào trong giỏ.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Bhūridatta là phần thứ nhì.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp12/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

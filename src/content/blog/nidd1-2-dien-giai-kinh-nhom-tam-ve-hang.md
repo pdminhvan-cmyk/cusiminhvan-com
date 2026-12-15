@@ -13,7 +13,7 @@ faq:
   - { q: "Hang trong kinh này là gì?", a: "Đại Diễn Giải nói hang là thân. Thân còn được gọi là con thuyền, cỗ xe, lá cờ, ổ mối, thành phố, cái tổ, cái cốc, mụt nhọt, cái chum." }
   - { q: "Vì sao người dính mắc ở hang thì xa sự viễn ly?", a: "Vì người ấy bị che đậy bởi nhiều ô nhiễm, đắm chìm trong ngũ dục, mà các dục ở thế gian không dễ gì dứt bỏ." }
   - { q: "Hình ảnh con cá ở chỗ ít nước dạy điều gì?", a: "Người chấp \"của tôi\" chao động như cá ở dòng nước cạn. Thấy vậy, nên sống không chấp là của tôi." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd2"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Dính mắc ở hang · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Satto guhāyaṁ bahunābhichanno, Tiṭṭhaṁ naro mohanasmiṁ pagāḷho; Dūre vivekā hi tathāvidho so, Kāmā hi loke na hi suppahāyā.</p>
 <p class="viet">"Bị dính mắc ở hang (thân xác), bị che đậy bởi nhiều (ô nhiễm), trong khi tồn tại, con người bị đắm chìm trong sự say mê (ngũ dục). Người thuộc hạng như thế ấy quả thật cách xa sự viễn ly, bởi vì các dục ở thế gian thật không dễ gì dứt bỏ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mở đầu: người bị che kín, đắm trong dục thì cách xa [viễn ly](/tra-cuu/vien-ly/).
@@ -57,7 +57,7 @@ Câu kệ mở đầu: người bị che kín, đắm trong dục thì cách xa 
 <div class="kinh"><div class="kinh-head">Hang là thân · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Guhā vuccati kāyo. Kāyoti vā guhāti vā dehoti vā sandehoti vā nāvāti vā rathoti vā dhajoti vā vammikoti vā nagaranti vā nīḷanti vā kuṭīti vā gaṇḍoti vā kumbhoti vā nāgoti vā kāyassetaṁ adhivacanaṁ.</p>
 <p class="viet">"Guhā được nói đến thân. ‘Thân’ hay là ‘hang,’ (hay là ‘thân thể’), hay là ‘thân hình,’ hay là ‘con thuyền,’ hay là ‘cỗ xe,’ hay là ‘lá cờ,’ hay là ‘ổ mối,’ hay là ‘thành phố,’ hay là ‘cái tổ,’ hay là ‘cái cốc,’ hay là ‘mụt nhọt,’ hay là ‘cái chum,’ (hay là ‘con voi), cái này là tên định đặt cho thân."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một chữ "hang" được giải bằng cả chuỗi hình ảnh khác nhau của thân, từ con thuyền, cỗ xe đến ổ mối, mụt nhọt, cái chum.
@@ -67,7 +67,7 @@ Một chữ "hang" được giải bằng cả chuỗi hình ảnh khác nhau c�
 <div class="kinh"><div class="kinh-head">Bị trói vào lạc thú ở hiện hữu · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Icchānidānā bhavasātabaddhā, Te duppamuñcā na hi aññamokkhā; Pacchā pure vāpi apekkhamānā, Ime va kāme purime va jappaṁ.</p>
 <p class="viet">"Có ước muốn là căn nguyên, bị trói buộc vào lạc thú ở hiện hữu, đang mong ước về sau này hoặc luôn cả trước đây, đang tham muốn chính các dục này đây hoặc ngay trước đây, những kẻ ấy là khó giải thoát, đương nhiên không thể giúp cho những người khác giải thoát."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người còn bị [ái](/tra-cuu/ai-tanha/) trói buộc thì tự mình khó thoát, càng không giúp người khác thoát được.
@@ -77,7 +77,7 @@ Người còn bị [ái](/tra-cuu/ai-tanha/) trói buộc thì tự mình khó t
 <div class="kinh"><div class="kinh-head">Mạng sống này là ít ỏi · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Tasmā hi sikkhetha idheva jantu, Yaṁ kiñci jaññā visamanti loke; Na tassa hetū visamaṁ careyya, Appañhidaṁ jīvitamāhu dhīrā.</p>
 <p class="viet">"Chính vì điều ấy, con người ở ngay tại đây nên học tập nên biết bất cứ điều gì là ‘sai trái’ ở thế gian không nên làm điều sai trái do nhân của điều ấy, bởi vì các bậc sáng trí đã nói mạng sống này là ít ỏi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời khuyên học tập ngay tại đây, vì đời sống ngắn.
@@ -87,7 +87,7 @@ Lời khuyên học tập ngay tại đây, vì đời sống ngắn.
 <div class="kinh"><div class="kinh-head">Như cá ở chỗ ít nước · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Mamāyite passatha phandamāne, Maccheva appodake khīṇasote; Etampi disvā amamo careyya, Bhavesu āsattimakubbamāno.</p>
 <p class="viet">"Hãy nhìn xem những kẻ đang chao động ở trạng thái chấp là của tôi tựa như những con cá ở chỗ ít nước, ở dòng chảy bị cạn kiệt. Và sau khi nhìn thấy điều ấy, nên sống không chấp là của tôi, không tạo nên sự vướng bận ở các hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh nổi tiếng nhất của kinh: chấp "của tôi" khiến người ta giãy giụa như cá trong vũng cạn.
@@ -97,7 +97,7 @@ Hình ảnh nổi tiếng nhất của kinh: chấp "của tôi" khiến ngườ
 <div class="kinh"><div class="kinh-head">Băng qua dòng lũ · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Saññaṁ pariññā vitareyya oghaṁ, Pariggahesu muni nopalitto; Abbūḷhasallo caramappamatto, Nāsīsatī lokamimaṁ parañca.</p>
 <p class="viet">"Sau khi biết toàn diện về tưởng, có thể băng qua dòng lũ, bậc hiền trí không bị vấy bẩn ở các sự chấp giữ, có mũi tên đã được lấy ra, không bị xao lãng trong khi hành xử, không mong ước đời này và đời khác."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: bậc hiền trí không bị vấy bẩn bởi các sự [chấp thủ](/tra-cuu/thu-upadana/), đã rút mũi tên ra.

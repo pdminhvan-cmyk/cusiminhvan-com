@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn trí trong Thành duy thức luận là gì?", a: "Đại viên cảnh trí, Bình đẳng tánh trí, Diệu quán sát trí và Thành sở tác trí. Luận gọi đầy đủ là bốn tâm phẩm tương ưng với bốn trí." }
   - { q: "Bốn trí do chuyển thức nào mà được?", a: "Luận nói bốn trí do chuyển các thức hữu lậu thứ tám, bảy, sáu, năm theo thứ tự mà được: thức thứ tám thành Đại viên cảnh, thứ bảy thành Bình đẳng tánh, thứ sáu thành Diệu quán sát, năm thức trước thành Thành sở tác." }
   - { q: "Trí không phải là thức, sao lại nói chuyển thức thành trí?", a: "Luận giải: trí không phải thức nhưng nương thức mà chuyển, thức là chủ; ở địa vị hữu lậu trí yếu thức mạnh, ở vô lậu trí mạnh thức yếu, nên nói chuyển tám thức được bốn trí để khuyên nương trí bỏ thức." }
-source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
+source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF )"
 draft: false
 index: false
 ---

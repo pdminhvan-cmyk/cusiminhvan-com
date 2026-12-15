@@ -37,12 +37,12 @@ Ngay khi lòng bố thí vừa nhen, Tôn giả thuyết pháp cho hai ông bà,
     <p class="han">如蜂集華，　　不嬈色香，<br/>但取味去，　　仁入聚然。</p>
     <p class="viet">Như ong đến với hoa,<br/>Không hại sắc và hương,<br/>Che chở hoa, lấy nhụy,<br/>Bậc Thánh đi vào làng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Macchariyakosiyaseṭṭhivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Macchariyakosiyaseṭṭhivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b02).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như phong tập hoa, bất nhiêu sắc hương; đãn thủ vị khứ, nhân nhập tụ nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 蜂 <em>phong</em> = con ong · 集 <em>tập</em> = tụ đến, đậu vào · 華 <em>hoa</em> = bông hoa · 嬈 <em>nhiêu</em> = quấy nhiễu, làm tổn hại · 色香 <em>sắc hương</em> = màu sắc và mùi hương · 但 <em>đãn</em> = chỉ · 取味 <em>thủ vị</em> = lấy vị (mật) · 去 <em>khứ</em> = rời đi · 仁 <em>nhân</em> = bậc nhân (ở đây chỉ bậc hiền, bậc tu) · 聚 <em>tụ</em> = tụ lạc, làng xóm.</p>
@@ -73,6 +73,6 @@ Bản Việt của Hòa thượng Thích Minh Châu dùng chữ "che chở hoa, 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa (Pupphavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp49/en/sujato](https://suttacentral.net/dhp49/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Kosiya keo kiệt" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

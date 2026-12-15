@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia trẻ ngồi trên chiếu, vị trưởng lão 
 faq:
   - { q: "Như lý tác ý trong Iti 16 là gì?", a: "Là chú tâm đúng cách, đến tận gốc (yoniso manasikāra). Kinh nói nhờ đó vị Tỷ-kheo từ bỏ bất thiện, tu tập thiện." }
   - { q: "Iti 16 và Iti 17 khác nhau thế nào?", a: "Iti 16 nói chi phần bên trong lợi ích nhất cho người hữu học là như lý tác ý; Iti 17 nói chi phần bên ngoài lợi ích nhất là làm bạn với thiện." }
-  - { q: "Iti 16 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti16"
+  - { q: "Iti 16 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti16"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Vị Tỷ kheo hữu học,<br/>Hành như lý tác ý,<br/>Không một pháp nào khác,<br/>Nhiều lợi ích như vậy.<br/>Ðể đạt cho bằng được,<br/>Lợi ích thật tối thượng.<br/>Vị Tỷ kheo như lý,<br/>Tinh tấn và tinh cần,<br/>Có thể thành đạt được,<br/>Sư đoạn diệt khổ đau.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti16/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

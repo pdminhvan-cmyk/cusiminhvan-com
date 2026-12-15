@@ -36,12 +36,12 @@ Thấy vậy, có vị xầm xì: *"Tăng chúng có bao nhiêu đâu mà thức
     <p class="han">世間習盡，不復仰食，<br/>虛心無患，已到脫處，<br/>譬如飛鳥，暫下輒逝。</p>
     <p class="viet">Ai lậu hoặc đoạn sạch,<br/>Ăn uống không tham đắm,<br/>Tự tại trong hành xứ,<br/>Không, vô tướng, giải thoát,<br/>Như chim giữa hư không,<br/>Dấu chân thật khó tìm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Anuruddhattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Anuruddhattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm A-la-hán 羅漢品 (T04 no210, T 0564b06, SC Verse 259).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thế gian tập tận, bất phục ngưỡng thực; hư tâm vô hoạn, dĩ đáo thoát xứ; thí như phi điểu, tạm hạ triếp thệ.</em><br/>
 <strong>Nghĩa từ:</strong> 世間 <em>thế gian</em> = cõi đời · 習 <em>tập</em> = tập khí, lậu hoặc (thói quen phiền não) · 盡 <em>tận</em> = dứt sạch · 仰食 <em>ngưỡng thực</em> = ngửa trông vào miếng ăn, lệ thuộc ăn uống · 虛心 <em>hư tâm</em> = tâm rỗng không (Không) · 無患 <em>vô hoạn</em> = không còn lo hoạn · 脫處 <em>thoát xứ</em> = chốn giải thoát · 飛鳥 <em>phi điểu</em> = chim bay · 暫下 <em>tạm hạ</em> = tạm đáp xuống · 輒逝 <em>triếp thệ</em> = liền bay đi mất.</p>
@@ -73,6 +73,6 @@ Vì thế mới có hình ảnh cuối: <span class="pali">Ākāseva sakuntāna�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm A-la-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm A-la-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp93/en/sujato](https://suttacentral.net/dhp93/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-kheo và nữ thần" (duyên khởi Anuruddhattheravatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends*, E. W. Burlingame): [budsas.org/uni/u-kinh-phapcu-ev/ttpc07.htm](https://www.budsas.org/uni/u-kinh-phapcu-ev/ttpc07.htm)

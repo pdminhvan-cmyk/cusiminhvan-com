@@ -35,12 +35,12 @@ Cũng ngay giờ phút đó, nơi Kỳ Viên, [Đức Phật](/tra-cuu/duc-phat/
     <p class="han">放逸如自禁，能却之為賢，<br/>已昇智慧閣，去危為即安。<br/>明智觀於愚，譬如山與地，<br/>居亂而身正，彼為獨覺悟，<br/>是力過師子，棄惡為大智。</p>
     <p class="viet">Người trí dẹp phóng dật,<br/>Với hạnh không phóng dật,<br/>Leo lầu cao trí tuệ,<br/>Không sầu, nhìn khổ sầu,<br/>Bậc trí đứng núi cao,<br/>Nhìn kẻ ngu, đất bằng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Mahākassapattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahākassapattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c07–c11).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phóng dật như tự cấm, năng khước chi vi hiền; dĩ thăng trí tuệ các, khử nguy vi tức an. Minh trí quán ư ngu, thí như sơn dữ địa; cư loạn nhi thân chánh, bỉ vi độc giác ngộ; thị lực quá sư tử, khí ác vi đại trí.</em><br/>
 <strong>Nghĩa từ:</strong> 放逸 <em>phóng dật</em> = buông lung · 却 <em>khước</em> = đẩy lui, dẹp bỏ · 賢 <em>hiền</em> = bậc hiền · 智慧閣 <em>trí tuệ các</em> = gác (lầu) trí tuệ · 明智 <em>minh trí</em> = bậc trí sáng · 愚 <em>ngu</em> = kẻ ngu · 山與地 <em>sơn dữ địa</em> = núi với đất · 棄惡 <em>khí ác</em> = bỏ điều ác.</p>
@@ -72,6 +72,6 @@ Vế cuối chốt lại bằng một tỉ dụ mà cả câu chuyện Đại Ca
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp28/en/sujato](https://suttacentral.net/dhp28/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Mahākassapa" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

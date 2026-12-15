@@ -224,5 +224,5 @@ Quá lạnh, quá nóng, quá sớm, quá trễ, quá đói, quá no: sáu cái 
 
 ## Nguồn tham khảo
 
-- **Pali DN 31:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn31/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn31</a>.
-- **Bản Việt DN 31:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn31/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn31/vi/minh_chau</a>.
+- **Pali DN 31:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn31/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 31:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn31/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

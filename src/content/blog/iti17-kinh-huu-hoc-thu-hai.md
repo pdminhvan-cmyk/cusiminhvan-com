@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia trẻ quỳ chắp tay trước vị hiền gi�
 faq:
   - { q: "Iti 17 nói chi phần bên ngoài nào lợi ích nhất?", a: "Làm bạn với thiện (kalyāṇamittatā). Vị Tỷ-kheo có bạn lành thì từ bỏ bất thiện, tu tập thiện." }
   - { q: "Kệ Iti 17 nói người có bạn lành đạt được gì?", a: "Người kính trọng và làm theo lời bạn lành, tỉnh giác, chánh niệm thì tuần tự đạt được sự hoại diệt tất cả mọi kiết sử." }
-  - { q: "Iti 17 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti17"
+  - { q: "Iti 17 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti17"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Tỷ-kheo làm bạn thiện,<br/>Tôn kính và kính trọng,<br/>Làm theo những lời nói,<br/>Của bạn bè thân hữu,<br/>Tỉnh giấc và chánh niệm,<br/>Vị ấy sẽ tuần tự,<br/>Ðạt được sự hoại diệt,<br/>Tất cả mọi kiết sử.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti17/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -36,12 +36,12 @@ Lúc đó Đức Phật đang ngự trong hương thất. Ngài thấy rõ vị 
     <p class="han">見身如沫，　　幻法自然，<br/>斷魔華敷，　　不覩生死。</p>
     <p class="viet">Biết thân như bọt nước,<br/>Ngộ thân là như huyễn,<br/>Bẻ tên hoa của Ma,<br/>Vượt tầm mắt Thần chết.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Marīcikammaṭṭhānikabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Marīcikammaṭṭhānikabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563a27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến thân như mạt, huyễn pháp tự nhiên; đoạn ma hoa phu, bất đổ sinh tử.</em><br/>
 <strong>Nghĩa từ:</strong> 見 <em>kiến</em> = thấy, quán thấy · 身 <em>thân</em> = thân thể · 沫 <em>mạt</em> = bọt nước · 幻法 <em>huyễn pháp</em> = pháp hư ảo, như huyễn · 自然 <em>tự nhiên</em> = (sinh diệt) vốn tự như vậy · 斷 <em>đoạn</em> = chặt đứt, bẻ gãy · 魔 <em>ma</em> = Ma vương · 華敷 <em>hoa phu</em> = hoa trổ nở (ví sự cám dỗ phô bày) · 不覩 <em>bất đổ</em> = chẳng còn thấy, khuất tầm nhìn · 生死 <em>sinh tử</em> = sinh tử, luân hồi (chỗ cai quản của Thần chết).</p>
@@ -73,6 +73,6 @@ Chính câu chuyện là phép thử cho bài kệ. Vị tỳ-kheo tinh tấn tr
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hoa (Pupphavagga).
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp46/en/sujato](https://suttacentral.net/dhp46/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo quán bào ảnh" (Marīcikammaṭṭhānikabhikkhuvatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản kinhphapcu.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo quán bào ảnh" (Marīcikammaṭṭhānikabhikkhuvatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản .

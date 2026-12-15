@@ -59,7 +59,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Và con đã dâng vật thực đến các tỳ khưu, những vị có lòng thương tưởng đến điều lợi ích tối thượng, đến hai vị đại hiền trí khổ hạnh (Sāriputta và Moggallāna). Có sự an trú đã được tạo lập, có việc thiện đã được thực hiện, đã chết từ nơi ấy, con lang thang đến (khu vườn) Nandana, có hào quang của chính mình.</p>
 <p class="viet">Con đã thường xuyên hành trì ngày trai giới gồm tám yếu tố đem lại sự an lạc vô lượng. Có sự an trú đã được tạo lập, có việc thiện đã được thực hiện, đã chết từ nơi ấy, con lang thang đến (khu vườn) Nandana, có hào quang của chính mình.”</p>
 <p class="viet">Thiên Cung của Bhadditthī.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv22/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một người tu khổ hạnh tóc rối ngồi tr�
 faq:
   - { q: "Bài kệ Ja 138 có trong Kinh Pháp Cú không?", a: "Có. SuttaCentral ghi Ja 138 song song với Pháp Cú 394 (tóc bện, áo da dê, đánh bóng bên ngoài), cùng các bản Hán T210, T212, T213 và Udānavarga." }
   - { q: "Ja 134 và Ja 135 nói gì về thiền?", a: "Ja 134 nói cả cõi hữu tưởng lẫn vô tưởng đều chưa thoát khổ cảnh; Ja 135 nói người tu thiền không có tầm (nhị thiền) sanh về cõi Quang Âm Thiên." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja131 đến ja140). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja131 đến ja140). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja131 đến ja140 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Không Tiếp Nhận (<span class="pali">Asampadānavagga</span>) là phẩm thứ mười bốn của Nhóm Một Kệ Ngôn, lấy tên theo chữ mở đầu bài kệ Ja 131 (<span class="pali">asampadāna</span>, "không tiếp nhận"). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm trong phần 32-01c. Phẩm có hai bài kệ hiếm hoi nói thẳng về thiền (Ja 134, Ja 135).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Không Tiếp Nhận trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Không Tiếp Nhận](http://budsas.net/uni/u-kinh-tieubo5/tb5-02.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Không Tiếp Nhận
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 131 · Asampadānajātaka</div><div class="kinh-body">
 <p class="pali">“Asampadānenitarītarassa, / Bālassa mittāni kalī bhavanti; / Tasmā harāmi bhusaṁ aḍḍhamānaṁ, / Mā me mitti jīyittha sassatāyan”ti.</p>
 <p class="viet">"Do việc không tiếp nhận vật của người này hay của người khác, các bạn bè của kẻ ngu bị chia cắt; vì thế, tôi mang đi một nửa thùng trấu (nghĩ rằng): 'Chớ để cho tình bạn của ta bị tiêu hoại, mong sao nó sẽ được trường tồn.'"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja131/pli/ms" target="_blank" rel="noopener">ja131:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja131/pli/ms" target="_blank" rel="noopener">ja131:1.1-1.4</a></span>
 </div></div>
 
 Từ chối món quà nhỏ của bạn có thể làm tình bạn rạn nứt. Người nói nhận cả nửa thùng trấu chỉ để giữ tình bạn: điều được giữ là lòng người cho, không phải giá trị món quà.
@@ -55,7 +55,7 @@ Từ chối món quà nhỏ của bạn có thể làm tình bạn rạn nứt. 
 <div class="kinh"><div class="kinh-head">Ja 132 · Bhīrukajātaka</div><div class="kinh-body">
 <p class="pali">“Kusalūpadese dhitiyā daḷhāya ca, / Anivattitattābhayabhīrutāya ca; / Na rakkhasīnaṁ vasamāgamimhase, / Sa sotthibhāvo mahatā bhayena me”ti.</p>
 <p class="viet">"Với sự can đảm và vững chãi theo lời chỉ dạy của các thiện nhân, với trạng thái đã được ổn định, và không sợ hãi hay khiếp đảm, ta đã không rơi vào sự khống chế của các nữ quỷ, trạng thái an ổn đối với nỗi sợ hãi lớn lao ấy đã có cho ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja132/pli/ms" target="_blank" rel="noopener">ja132:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja132/pli/ms" target="_blank" rel="noopener">ja132:1.1-1.4</a></span>
 </div></div>
 
 Theo lời người lành, giữ tâm vững, không sợ hãi, người nói đã không rơi vào tay các nữ quỷ. Bài kệ nêu ba điều: nghe lời [thiện tri thức](/tra-cuu/thien-tri-thuc/), can đảm, và tâm ổn định.
@@ -65,7 +65,7 @@ Theo lời người lành, giữ tâm vững, không sợ hãi, người nói đ
 <div class="kinh"><div class="kinh-head">Ja 133 · Ghatāsanajātaka</div><div class="kinh-body">
 <p class="pali">“Khemaṁ yahiṁ tattha arī udīrito, / Dakassa majjhe jalate ghatāsano; / Na ajja vāso mahiyā mahīruhe, / Disā bhajavho saraṇājja no bhayan”ti.</p>
 <p class="viet">"Tại nơi có sự an toàn, nơi ấy kẻ thù đã lên tiếng; ngọn lửa tự bốc cháy từ chính giữa của nước hồ. Hôm nay chỗ ngụ ở cây mọc trên đất không còn nữa. Các bạn hãy bay đi các phương, chốn nương nhờ hôm nay là sự sợ hãi của chúng ta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja133/pli/ms" target="_blank" rel="noopener">ja133:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja133/pli/ms" target="_blank" rel="noopener">ja133:1.1-1.4</a></span>
 </div></div>
 
 Lửa bốc lên từ giữa nước: nơi tưởng an toàn nhất lại thành nguy hiểm. Lời kêu bầy chim bay đi cho thấy khi chỗ nương tựa đã hóa sợ hãi thì phải biết rời bỏ.
@@ -75,7 +75,7 @@ Lửa bốc lên từ giữa nước: nơi tưởng an toàn nhất lại thành
 <div class="kinh"><div class="kinh-head">Ja 134 · Jhānasodhanajātaka</div><div class="kinh-body">
 <p class="pali">“Ye saññino tepi duggatā, / Yepi asaññino tepi duggatā; / Etaṁ ubhayaṁ vivajjaya, / Taṁ samāpattisukhaṁ anaṅgaṇan”ti.</p>
 <p class="viet">"Những người (ở cõi) hữu tưởng, họ cũng đi khổ cảnh, ngay cả những người (ở cõi) vô tưởng, họ cũng đi khổ cảnh. Sau khi buông bỏ cả hai điều này, an lạc của sự chứng đạt ấy là không có ô nhiễm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja134/pli/ms" target="_blank" rel="noopener">ja134:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja134/pli/ms" target="_blank" rel="noopener">ja134:1.1-1.4</a></span>
 </div></div>
 
 Cả cõi hữu tưởng lẫn cõi vô tưởng đều chưa ra khỏi khổ cảnh; buông cả hai mới có an lạc không ô nhiễm. Đây là bài kệ thuần về thiền, hiếm gặp trong Nhóm Một.
@@ -85,7 +85,7 @@ Cả cõi hữu tưởng lẫn cõi vô tưởng đều chưa ra khỏi khổ c�
 <div class="kinh"><div class="kinh-head">Ja 135 · Candābhajātaka</div><div class="kinh-body">
 <p class="pali">“Candābhaṁ sūriyābhañca, / yodha paññāya gādha”ti. / Avitakkena jhānena, / hoti ābhassarūpagoti.</p>
 <p class="viet">"Ở đây, người nào gắn chặt vào ánh sáng của mặt trăng và ánh sáng của mặt trời nhờ vào trí tuệ, với thiền không có tầm (nhị thiền), người ấy sanh về cõi Quang Âm Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja135/pli/ms" target="_blank" rel="noopener">ja135:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja135/pli/ms" target="_blank" rel="noopener">ja135:1.1-1.4</a></span>
 </div></div>
 
 Người tu thiền không có tầm ([nhị thiền](/tra-cuu/nhi-thien/)), lấy ánh sáng trăng và mặt trời làm đề mục, sanh về cõi Quang Âm Thiên. Bài kệ nối tầng thiền với cõi tái sanh tương ứng.
@@ -95,7 +95,7 @@ Người tu thiền không có tầm ([nhị thiền](/tra-cuu/nhi-thien/)), l�
 <div class="kinh"><div class="kinh-head">Ja 136 · Suvaṇṇahaṁsajātaka</div><div class="kinh-body">
 <p class="pali">“Yaṁ laddhaṁ tena tuṭṭhabbaṁ, / Atilobho hi pāpako; / Haṁsarājaṁ gahetvāna, / Suvaṇṇā parihāyathā”ti.</p>
 <p class="viet">"Vật nào đã được thọ nhận, nên hài lòng với vật đó; bởi vì tham quá lố là xấu xa. Sau khi bắt được thiên nga chúa, người (mẹ) đã mất hết vàng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja136/pli/ms" target="_blank" rel="noopener">ja136:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja136/pli/ms" target="_blank" rel="noopener">ja136:1.1-1.4</a></span>
 </div></div>
 
 Biết đủ với cái đã nhận; [tham](/tra-cuu/tham/) quá lố thì mất cả cái đang có, như người mẹ bắt thiên nga chúa để lấy hết vàng và rốt cuộc mất hết vàng.
@@ -105,7 +105,7 @@ Biết đủ với cái đã nhận; [tham](/tra-cuu/tham/) quá lố thì mất
 <div class="kinh"><div class="kinh-head">Ja 137 · Babbujātaka</div><div class="kinh-body">
 <p class="pali">“Yattheko labhate babbu, / dutiyo tattha jāyati; / Tatiyo ca catuttho ca, / idaṁ te babbukā bilan”ti.</p>
 <p class="viet">"Ở nơi có một con mèo nhận lãnh (thức ăn), tại nơi ấy con mèo thứ hai xuất hiện, con thứ ba, rồi con thứ tư; bốn con mèo ấy (lao đến) hang chuột này (và bị tiêu vong)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja137/pli/ms" target="_blank" rel="noopener">ja137:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja137/pli/ms" target="_blank" rel="noopener">ja137:1.1-1.4</a></span>
 </div></div>
 
 Một con mèo được cho ăn, rồi con thứ hai, thứ ba, thứ tư kéo đến, và cả bốn cùng tiêu vong ở hang chuột. Bài kệ cho thấy lòng tham kéo theo lòng tham, và cái kết của nó.
@@ -115,7 +115,7 @@ Một con mèo được cho ăn, rồi con thứ hai, thứ ba, thứ tư kéo �
 <div class="kinh"><div class="kinh-head">Ja 138 · Godhajātaka</div><div class="kinh-body">
 <p class="pali">“Kiṁ te jaṭāhi dummedha, / kiṁ te ajinasāṭiyā; / Abbhantaraṁ te gahanaṁ, / bāhiraṁ parimajjasī”ti.</p>
 <p class="viet">"Này kẻ ngu muội, có ích gì với những búi tóc bện của ngươi? Có ích gì với y phục bằng da dê của ngươi? Ngươi đánh bóng bên ngoài, bên trong của ngươi là rừng rậm (ô nhiễm)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja138/pli/ms" target="_blank" rel="noopener">ja138:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja138/pli/ms" target="_blank" rel="noopener">ja138:1.1-1.4</a></span>
 </div></div>
 
 Tóc bện, áo da dê chỉ là bên ngoài; bên trong vẫn là rừng rậm ô nhiễm. SuttaCentral ghi bài kệ này song song với [Pháp Cú 394](/blog/phap-cu-394-noi-tam-toan-phien-nao/), cùng các bản Hán T210, T212, T213 và Udānavarga.
@@ -125,7 +125,7 @@ Tóc bện, áo da dê chỉ là bên ngoài; bên trong vẫn là rừng rậm 
 <div class="kinh"><div class="kinh-head">Ja 139 · Ubhatobhaṭṭhajātaka</div><div class="kinh-body">
 <p class="pali">“Akkhī bhinnā paṭo naṭṭho, / sakhigehe ca bhaṇḍanaṁ; / Ubhato paduṭṭhā kammantā, / udakamhi thalamhi cā”ti.</p>
 <p class="viet">"(Hai) con mắt bị tổn thương, cái áo choàng bị mất, và người vợ ở nhà gây cãi vã; việc làm bị hư hỏng ở cả hai nơi, ở trong nước và ở trên đất liền."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja139/pli/ms" target="_blank" rel="noopener">ja139:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja139/pli/ms" target="_blank" rel="noopener">ja139:1.1-1.4</a></span>
 </div></div>
 
 Mắt hỏng, áo mất, ở nhà vợ cãi: một việc làm sai làm hư cả hai nơi, dưới nước lẫn trên bờ. Câu "suy sụp cả hai nơi" thành tên chuyện.
@@ -135,7 +135,7 @@ Mắt hỏng, áo mất, ở nhà vợ cãi: một việc làm sai làm hư cả
 <div class="kinh"><div class="kinh-head">Ja 140 · Kākajātaka</div><div class="kinh-body">
 <p class="pali">“Niccaṁ ubbiggahadayā, / sabbalokavihesakā; / Tasmā nesaṁ vasā natthi, / kākānamhāka ñātinan”ti.</p>
 <p class="viet">"Những con quạ thân quyến của chúng tôi, có tâm bị kích động thường xuyên, là những kẻ gây phiền hà đến tất cả thế gian, vì thế không có lớp mỡ ở chúng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja140/pli/ms" target="_blank" rel="noopener">ja140:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01c.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja140/pli/ms" target="_blank" rel="noopener">ja140:1.1-1.4</a></span>
 </div></div>
 
 Bầy quạ không có mỡ vì tâm luôn bị kích động và luôn quấy nhiễu người khác. Bài kệ nối trạng thái của [tâm](/tra-cuu/tam-citta/) với chính thân thể: lo sợ thường trực thì không thể an.

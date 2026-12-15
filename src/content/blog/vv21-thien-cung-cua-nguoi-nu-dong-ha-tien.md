@@ -60,7 +60,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Thưa ngài, với nhiều việc tốt đẹp đã làm, có sự nhận biết rõ, có niệm, tôi đi đến để đảnh lễ ngài, bậc hiền trí, có lòng bi mẫn ở thế gian.”</p>
 <p class="viet">Sau khi nói xong điều ấy, người nữ dòng hạ tiện, có sự biết ơn, có sự nhận biết việc đã làm, đã đảnh lễ các bàn chân của vị A-la-hán, rồi đã biến mất ngay tại chỗ ấy.</p>
 <p class="viet">Thiên Cung của Người Nữ Dòng Hạ Tiện.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv21/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

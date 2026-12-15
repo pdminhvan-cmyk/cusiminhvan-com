@@ -108,5 +108,5 @@ Udāyi kinh ngạc vì Như Lai có đủ những phẩm chất như vậy mà k
 
 ## Nguồn tham khảo
 
-- **Pali DN 28:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn28/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn28</a>.
-- **Bản Việt DN 28:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn28/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn28/vi/minh_chau</a>.
+- **Pali DN 28:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn28/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 28:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn28/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

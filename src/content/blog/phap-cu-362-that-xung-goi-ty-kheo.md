@@ -33,12 +33,12 @@ Các tỳ-kheo khác thấy vậy, đưa hai vị đến gặp Phật. Ngài h�
     <p class="viet">Người chế ngự tay chân,<br/>Chế ngự lời và đầu,<br/>Vui thích nội thiền định,<br/>Độc thân, biết vừa đủ,<br/>Thật xứng gọi tỳ-kheo.</p>
     <p class="han">手足莫妄犯，節言順所行，<br/>常內樂定意，守一行寂然。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Haṁsaghātakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Haṁsaghātakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.2 (T 0572a05-06; SC Verse 597).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thủ túc mạc vọng phạm, tiết ngôn thuận sở hành, thường nội lạc định ý, thủ nhất hành tịch nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 手足 <em>thủ túc</em> = tay chân · 莫妄犯 <em>mạc vọng phạm</em> = chớ làm càn · 節言 <em>tiết ngôn</em> = tiết chế lời nói · 內樂 <em>nội lạc</em> = vui ở bên trong · 定意 <em>định ý</em> = tâm định · 守一 <em>thủ nhất</em> = giữ một mình, chuyên nhất · 寂然 <em>tịch nhiên</em> = lặng lẽ</p>
@@ -68,6 +68,6 @@ Câu cuối nói hình ảnh người tu: một mình (<span class="pali">eko</s
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp360-382/pli/ms](https://suttacentral.net/dhp360-382/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tỳ-kheo: [suttacentral.net/dhp360-382/vi/phantuananh](https://suttacentral.net/dhp360-382/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp362/en/sujato](https://suttacentral.net/dhp362/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Haṁsaghātakabhikkhuvatthu" (chuyện vị tỳ-kheo giết chim); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Haṁsaghātakabhikkhuvatthu" (chuyện vị tỳ-kheo giết chim); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)

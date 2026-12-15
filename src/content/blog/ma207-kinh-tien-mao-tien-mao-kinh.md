@@ -307,4 +307,4 @@ Bảng đối chiếu MA207 (Hán) ↔ MN77 (Pāḷi):
 - Bản Việt — HT. Tuệ Sỹ: [SuttaCentral](https://suttacentral.net/ma207/vi/tue_sy)
 - Âm Hán-Việt tên kinh (<span class="han">箭毛</span> = Tiễn Mao) do chuyển tự, nguồn chuyển: bảng `kit/tools/hanviet.json` của dự án.
 - Bản Pāḷi song tạng — [MN77 - Đại kinh Sakuludāyin](/blog/mn77-dai-kinh-sakaludayin-mahasakuludayi/); nguyên văn: [MN 77 — SuttaCentral](https://suttacentral.net/mn77).
-- Bài này không trích nội dung Chú giải (Papañcasūdanī); phần nền tham khảo [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
+- Bài này không trích nội dung Chú giải (Papañcasūdanī); phần nền tham khảo [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).

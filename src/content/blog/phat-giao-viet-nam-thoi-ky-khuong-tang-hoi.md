@@ -15,7 +15,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Khương Tăng Hội (<span class="han" style="font-family:MS Song,var(--han)">康僧會</span>, mất năm 280) là vị tăng mà hai bản tiểu sử cổ nhất (*Xuất tam tạng ký tập* của Tăng Hựu và *Cao tăng truyện* của Huệ Hạo, đều soạn ở Trung Hoa thế kỷ VI) chép rằng: tổ tiên người Khương Cư, cha buôn bán dời đến **Giao Chỉ**, mồ côi khi “hơn 10 tuổi” rồi xuất gia; năm **247** đến Kiến Nghiệp (kinh đô nước Ngô), cầu được xá-lợi, được Tôn Quyền dựng **chùa Kiến Sơ**; dịch *Lục độ tập kinh*, chú giải kinh *An ban thủ ý*. Phần lớn các sách trong kho tư liệu chấp nhận khung sự kiện ấy. Chỗ khác nhau nằm ở phần **suy luận**: Lê Mạnh Thát cho rằng mẹ ông có thể là người Việt, thầy ông có khả năng là Mâu Tử, phần chú giải *An ban* được viết ở Giao Chỉ khoảng 221–230, và *Lục độ tập kinh* dịch từ một bản tiếng Việt; Nguyễn Lang xem ông là “sáng tổ của Thiền học Việt Nam”; HT. Thích Thiện Hoa lại chỉ coi ông là nhà sư “ghé” Giao Châu trên đường sang Trung Hoa. Bài này tách ba lớp: lời sử liệu, luận điểm của từng học giả, và các điểm còn tranh luận.
 
-<!-- Bài nghiên cứu lịch sử (khuôn đề xuất _lspgvn-01/_DE-XUAT-KHUON-LICH-SU.md). Mọi câu trích sách chép bằng công cụ từ corpus/lspgvn/<sách>/*.vi.txt (bản OCR/lớp chữ, chuẩn NFC); trang = mốc [Trang in: N] đứng trước câu; trang "?" trong OCR của GS. Lê Mạnh Thát suy theo PDF (in = PDF + 1, kiểm bằng chân trang). Nguyên văn Hán chép bằng công cụ từ CBETA (cbdata.dila.edu.tw), bản Đại Chính T50n2059 và T55n2145. -->
+<!-- Bài nghiên cứu lịch sử (khuôn đề xuất _lspgvn-01/_DE-XUAT-KHUON-LICH-SU.md). Mọi câu trích sách chép bằng công cụ từ corpus/lspgvn/<sách>/*.vi.txt (bản OCR/lớp chữ, chuẩn NFC); trang = mốc [Trang in: N] đứng trước câu; trang "?" trong OCR của GS. Lê Mạnh Thát suy theo PDF (in = PDF + 1, kiểm bằng chân trang). Nguyên văn Hán chép bằng công cụ từ CBETA, bản Đại Chính T50n2059 và T55n2145. -->
 
 ## Bối cảnh: hai bản tiểu sử viết sau ông hơn hai trăm năm
 
@@ -338,7 +338,7 @@ Bài này không trích kinh văn Pāḷi. Phần nguyên văn Hán dùng trong 
 - *Môn Lịch sử Phật giáo Việt Nam* (giáo trình), TT. TS. Thích Phước Đạt phụ trách, Học viện Phật giáo Việt Nam tại TP.HCM, Chương 2, PDF tr. 26, 28, 32–33 (giáo trình không có số trang in).
 - *Thiền uyển tập anh*, Ngô Đức Thọ – Nguyễn Thúy Nga dịch, NXB Văn Học, Hà Nội, 1990: lời giới thiệu (PDF tr. 10), truyện Quốc sư Thông Biện (PDF tr. 70–71), chú thích 97 (PDF tr. 165).
 
-*Về chữ “chú giải” trong bài:* chữ này chỉ bản chú giải kinh *An ban thủ ý* của Khương Tăng Hội; bài này không trích nội dung Chú giải Trung Bộ Kinh ([Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)).
+*Về chữ “chú giải” trong bài:* chữ này chỉ bản chú giải kinh *An ban thủ ý* của Khương Tăng Hội; bài này không trích nội dung Chú giải Trung Bộ Kinh ([Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)).
 
 **Nguồn chỉ biết qua lời dẫn (thứ cấp, chưa đối chiếu sách gốc):** *Ngô chí* (Tam quốc chí), *Hậu Hán thư*, *Lịch đại tam bảo ký*, *Cổ kim dịch kinh đồ kỷ*, *Khai Nguyên thích giáo lục*, *An ban chú tự* của Đạo An, theo bản dịch của GS. Lê Mạnh Thát; Thang Dụng Đồng, *Hán Ngụy lưỡng Tấn Nam Bắc triều Phật giáo sử* (1936), theo GS. Lê Mạnh Thát; Paul Pelliot (*T'oung Pao*, 1923), theo Thiền sư Nhất Hạnh (bút danh Nguyễn Lang); Thiền sư Nhất Hạnh và Nguyễn Tài Thư, theo sách giáo khoa Thích Phước Đạt và cộng sự.
 

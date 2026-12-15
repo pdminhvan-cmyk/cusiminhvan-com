@@ -32,7 +32,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">百年心語心。</p>
 <p class="viet">倚欄橫玉笛，</p>
 <p class="viet">明月滿胸襟。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đăng Bảo Đài sơn, Phiên âm Hán Việt - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Địa tịch đài du cổ,</p>
@@ -43,7 +43,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Bách niên tâm dữ tâm.</p>
 <p class="viet">Ỷ lan hoành ngọc địch,</p>
 <p class="viet">Minh nguyệt mãn hung khâm.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đăng Bảo Đài sơn, Dịch nghĩa - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Đất hẻo lánh, đài thêm cổ kính,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Trăm năm lòng lại nhủ lòng.</p>
 <p class="viet">Tựa lan can nâng ngang chiếc sáo ngọc,</p>
 <p class="viet">Ánh trăng sáng chan hòa trước ngực.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đăng Bảo Đài sơn, Dịch thơ của Ngô Tất Tố - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Đất vắng, đài thêm cổ,</p>
@@ -65,7 +65,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Trăm năm lòng nhủ lòng.</p>
 <p class="viet">Tựa hiên, nâng sáo ngọc,</p>
 <p class="viet">Đầy ngực ánh trăng trong.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/%C4%90%C4%83ng_B%E1%BA%A3o_%C4%90%C3%A0i_s%C6%A1n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -83,5 +83,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

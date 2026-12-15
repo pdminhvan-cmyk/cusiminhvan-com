@@ -59,7 +59,7 @@ Kinh có đoạn văn xuôi mở đầu ở Sāvatthi, Jetavana, rồi đến m�
 <p class="viet">269. Sự khắc khổ, và thực hành Phạm hạnh, sự nhận thức các Chân Lý Cao Thượng, và việc chứng ngộ Niết Bàn, điều này là điềm lành tối thượng.</p>
 <p class="viet">270. Tâm không dao động khi tiếp xúc với các pháp thế gian, không sầu muộn, có sự xa lìa bợn nhơ, được an ổn, điều này là điềm lành tối thượng.</p>
 <p class="viet">271. (Những người) đã thực hành những điều như thế này thì không bị thất bại ở mọi nơi, đi đến mọi nơi một cách hưng thịnh; đối với họ (những) điều ấy là điềm lành tối thượng.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#04" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.4/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#04" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

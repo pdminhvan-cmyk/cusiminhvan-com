@@ -133,7 +133,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <p class="viet">Đại Phẩm là thứ ba.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY</p>
 <p class="viet">Việc xuất gia, sự nỗ lực, việc khéo nói, và phần bánh cúng tế,<br/>và Kinh về vị Māgha, vị Sabhiya, vị Sela, và mũi tên được nói đến,<br/>và vị Vāseṭṭha nữa, vị Kokāli, vị Nālaka, việc quán xét hai khía cạnh,<br/>mười hai bài Kinh này gọi là Đại Phẩm.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#12" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.12/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

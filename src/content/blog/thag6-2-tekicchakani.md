@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">‘Tôi sẽ chạm đến bốn vô lượng tâm, và nhờ vào chúng, được an lạc, tôi sẽ sống. Tôi sẽ không bị khổ nhọc bởi cơn lạnh, trong khi sống không bị khuấy động.’”</p>
 <p class="viet">Đại đức trưởng lão Tekicchakāni đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Tekicchakāni.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu mở ra cảnh mùa gặt: lúa đã đem về, thóc đã dồn sân đập giũ, vậy mà Ngài không nhận được đồ ăn khất thực, biết sống sao đây.

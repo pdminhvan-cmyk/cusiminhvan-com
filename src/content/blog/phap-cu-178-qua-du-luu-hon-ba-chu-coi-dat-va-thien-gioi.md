@@ -37,12 +37,12 @@ Thấy lạ, trưởng giả bạch Phật rằng hôm nay con mình khác hẳn
     <p class="han">雖多積珍寶，嵩高至于天，<br/>如是滿世間，不如見道迹。</p>
     <p class="viet">Hơn thống lãnh cõi đất,<br/>Hơn được sanh cõi trời,<br/>Hơn chủ trì vũ trụ,<br/>Quả Dự Lưu tối thắng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Anāthapiṇḍikaputtakālavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Anāthapiṇḍikaputtakālavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210, T 0566b10).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy đa tích trân bảo, tung cao chí vu thiên; như thị mãn thế gian, bất như kiến đạo tích.</em><br/>
 <strong>Nghĩa từ:</strong> 雖 <em>tuy</em> = dù, dẫu · 積 <em>tích</em> = chất chứa · 珍寶 <em>trân bảo</em> = châu báu quý · 嵩高 <em>tung cao</em> = cao vòi vọi · 至于天 <em>chí vu thiên</em> = đến tận trời · 滿世間 <em>mãn thế gian</em> = chất đầy khắp thế gian · 不如 <em>bất như</em> = không bằng · 道迹 <em>đạo tích</em> = "dấu đạo" — lối Hán dịch cổ chỉ quả Dự lưu (Nhập lưu).</p>
@@ -74,6 +74,6 @@ Câu chuyện Kāla chính là phép thử sống động cho ý này. Thứ kh�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp178/en/sujato](https://suttacentral.net/dhp178/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện công tử Kāla (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

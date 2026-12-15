@@ -35,12 +35,12 @@ Một hôm các vị đến đảnh lễ Đức Phật và ngồi xuống một 
     <p class="viet">Chẳng phải chỉ giới cấm<br/>Cũng không phải học nhiều,<br/>Chẳng phải chứng thiền định,<br/>Sống thanh vắng một mình.<br/><br/>“Ta hưởng an ổn lạc,<br/>Phàm phu chưa hưởng được”:<br/>Tỳ-kheo, chớ tự tin<br/>Khi lậu hoặc chưa diệt.</p>
     <p class="han">戒眾不言，我行多誠，<br/>得定意者，要由閉損；<br/><br/>意解求安，莫習凡人，<br/>使結未盡，莫能得脫。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Sambahulasīlādisampannabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sambahulasīlādisampannabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.16-27.17 (T 0569a12-15; SC Verse 466-467).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giới chúng bất ngôn, ngã hành đa thành, đắc định ý giả, yếu do bế tổn; ý giải cầu an, mạc tập phàm nhân, sử kết vị tận, mạc năng đắc thoát.</em><br/>
 <strong>Nghĩa từ:</strong> 戒 <em>giới</em> = giới luật · 多誠 <em>đa thành</em> = nhiều chân thành · 定意 <em>định ý</em> = tâm định · 閉損 <em>bế tổn</em> = đóng ngăn, giảm bớt · 求安 <em>cầu an</em> = tìm an ổn · 凡人 <em>phàm nhân</em> = phàm phu · 結 <em>kết</em> = kiết sử · 得脫 <em>đắc thoát</em> = được giải thoát</p>
@@ -71,6 +71,6 @@ Cái khéo của lời dạy là nó không bác bỏ điều gì. Giới, học
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp271/en/sujato](https://suttacentral.net/dhp271/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sambahulasīlādisampannabhikkhuvatthu" (các tỳ-kheo đủ giới hạnh); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sambahulasīlādisampannabhikkhuvatthu" (các tỳ-kheo đủ giới hạnh); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

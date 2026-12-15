@@ -35,12 +35,12 @@ Thế là cả đoàn kéo lên [Đao Lợi](/tra-cuu/tavatimsa/) hỏi [Đế-t
     <p class="han">眾施經施勝，眾味道味勝，<br/>眾樂法樂勝，愛盡勝眾苦。</p>
     <p class="viet">Pháp thí, thắng mọi thí,<br/>Pháp vị, thắng mọi vị,<br/>Pháp hỷ, thắng mọi hỷ,<br/>Ái diệt, dứt mọi khổ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Sakkapañhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sakkapañhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Dục 愛欲品 (T04 no210, T 0571b09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chúng thí kinh thí thắng, chúng vị đạo vị thắng, chúng lạc pháp lạc thắng, ái tận thắng chúng khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 眾 <em>chúng</em> = mọi, các · 施 <em>thí</em> = bố thí · 經 <em>kinh</em> = kinh, pháp · 味 <em>vị</em> = mùi vị · 道 <em>đạo</em> = Đạo · 樂 <em>lạc</em> = niềm vui · 愛盡 <em>ái tận</em> = ái diệt, dứt khát ái · 苦 <em>khổ</em> = khổ đau.</p>
@@ -73,6 +73,6 @@ Chi tiết đáng dừng lại là bối cảnh câu kệ ra đời. Bốn câu 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tham Ái (Ái Dục).
-- Hán — Pháp Cú kinh T 210, phẩm Ái Dục: [suttacentral.net/t210.32/lzh/taisho](https://suttacentral.net/t210.32/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Dục: [suttacentral.net/t210.32/lzh/taisho](https://suttacentral.net/t210.32/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp354/en/sujato](https://suttacentral.net/dhp354/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đế-thích hỏi pháp" (Sakkapañhavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (đối chiếu kinhphapcu.vn).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đế-thích hỏi pháp" (Sakkapañhavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (đối chiếu ).

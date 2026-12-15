@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh được giải trong bài là gì?", a: "Kinh \"Thế gian này bị đốt nóng…\" mà bản Việt đã dẫn đầy đủ ở phần (7), trang 37 (theo chú thích bản Việt). Bài kinh này là Ud 3.10 Kinh Thế Gian; việc nhận ra số hiệu là của bài này. Sách xếp đây là kinh liên quan đến phiền não, thấu triệt và bậc Vô Học." }
   - { q: "Ba sự đốt nóng là gì?", a: "Sự đốt nóng sanh ra do luyến ái, do sân hận và do si mê. Sách nối chúng với ba loại xúc: xúc đưa đến thọ lạc là sự đốt nóng của luyến ái, thọ khổ là của sân hận, thọ không khổ không lạc là của si mê." }
   - { q: "Bốn điều trái khuấy liên quan gì đến bốn thủ?", a: "Thấy tịnh ở bất tịnh, lạc ở khổ, thường ở vô thường, ngã ở vô ngã. Sách nói chúng giống bốn thủ: thứ nhất là dục thủ, thứ nhì kiến thủ, thứ ba giới cấm thủ, thứ tư ngã luận thủ; cạn kiệt chúng thì không có sự hình thành của khổ." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba khúc của bài kinh · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Saṅkilesabhāgiyaṁ upadhiṁ hi paṭicca dukkhamidaṁ sambhoti, yā tā pana taṇhā pahīyanti, bhavaṁ nābhinandatīti nibbedhassa nibbutassa bhikkhuno anupādāya punabbhavo na hoti.</p>
 <p class="viet">"“Bởi vì tùy thuận vào mầm tái sanh, khổ này được hình thành,” tuy nhiên, “hữu ái của vị ấy được dứt bỏ, vị ấy không thỏa thích phi hữu,” đây là sự thấu triệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu giữa của cách phân chia: thấy được khổ có gốc ở mầm tái sanh (upadhi) và dứt [hữu](/tra-cuu/huu-bhava/) ái là phần "thấu triệt".
@@ -56,7 +56,7 @@ Câu giữa của cách phân chia: thấy được khổ có gốc ở mầm t�
 <div class="kinh"><div class="kinh-head">Ba sự đốt nóng, ba loại xúc · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Loko santāpajātoti phasso tividho sukhavedanīyo dukkhavedanīyo adukkhamasukhavedanīyo. Tattha sukhavedanīyo phasso rāgasantāpo, dukkhavedanīyo dosasantāpo, adukkhamasukhavedanīyo mohasantāpo.</p>
 <p class="viet">"‘Thế gian bị đốt nóng’: Xúc có ba loại: đưa đến thọ lạc, đưa đến thọ khổ, đưa đến thọ không khổ không lạc. Ở đấy, xúc đưa đến thọ lạc là sự đốt nóng của luyến ái, xúc đưa đến thọ khổ là sự đốt nóng của sân hận, xúc đưa đến thọ không khổ không lạc là sự đốt nóng của si mê."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách dẫn thêm lời đức Thế Tôn nói với Hatthaka Ālavaka: người ta ngủ khổ sở vì các sự đốt nóng ấy, còn các sự đốt nóng ấy không có đối với Ta.
@@ -66,7 +66,7 @@ Sách dẫn thêm lời đức Thế Tôn nói với Hatthaka Ālavaka: người
 <div class="kinh"><div class="kinh-head">Ba điều trái khuấy · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tattha asubhe subhanti saññāvipallāso. Dukkhe sukhanti cittavipallāso. Anicce niccanti anattani attāti diṭṭhivipallāso.</p>
 <p class="viet">"Ở đấy, điều trái khuấy do tưởng (nghĩ là) ‘tịnh’ ở bất tịnh, điều trái khuấy do tâm (nghĩ là) ‘lạc’ ở khổ, điều trái khuấy do kiến (nghĩ là) ‘thường’ ở vô thường, ‘ngã’ ở vô ngã."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người bị đốt nóng thì nắm lấy [điên đảo](/tra-cuu/dien-dao/) (vipallāsa), và từ đó "nói rằng bệnh là tự ngã".
@@ -76,7 +76,7 @@ Người bị đốt nóng thì nắm lấy [điên đảo](/tra-cuu/dien-dao/) 
 <div class="kinh"><div class="kinh-head">Nghĩ một đằng, thành một nẻo · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Yena yena hi maññati tato taṁ hoti aññathāti subhanti maññati na tathā hoti. Evaṁ sukhanti niccaṁ attāti so aññathā bhavameva santaṁ anāgataṁ bhavaṁ patthayati, tena vuccati “bhavarāgo”ti.</p>
 <p class="viet">"Nghĩ là ‘tịnh’ nhưng nó không là như thế; ‘lạc,’ ‘thường, ngã’ là tương tự như vậy. Theo một cách khác, người ấy đang là hữu (hiện tại), lại ước nguyện đến hữu vị lai. Vì thế, được gọi là ‘sự luyến ái về hữu.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Giải câu kinh "dầu nghĩ theo cách này cách kia, nó hình thành theo một cách khác": thực tại không theo ý nghĩ điên đảo, và người ta lại mong một hữu khác.
@@ -86,7 +86,7 @@ Giải câu kinh "dầu nghĩ theo cách này cách kia, nó hình thành theo m
 <div class="kinh"><div class="kinh-head">Vì sao sống Phạm hạnh · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ettāvatā saṅkileso hoti. Pahānatthaṁ kho pana brahmacariyaṁ vussati. Tiṇṇaṁ santāpānaṁ chandarāgavinayo hoti.</p>
 <p class="viet">"Phiền não là chừng ấy. Hơn nữa, nhằm mục đích dứt bỏ mà Phạm hạnh này được sống. Việc loại bỏ mong muốn và luyến ái là đối với ba sự đốt nóng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu chuyển từ phần phiền não sang phần dứt bỏ.
@@ -96,7 +96,7 @@ Câu chuyển từ phần phiền não sang phần dứt bỏ.
 <div class="kinh"><div class="kinh-head">Bốn điều trái khuấy là bốn thủ · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Tassa paṭhamo vipallāso kāmupādānaṁ, dutiyaṁ diṭṭhupādānaṁ, tatiyaṁ sīlabbatupādānaṁ, catutthaṁ attavādupādānaṁ, tesaṁ yo khayo natthi dukkhassa sambhavo upadhi nidānaṁ dukkhanirodhamāha.</p>
 <p class="viet">"Ở đấy, điều trái khuấy thứ nhất là sự chấp thủ về dục, thứ nhì là sự chấp thủ về tà kiến, thứ ba là sự chấp thủ về giới và phận sự, thứ tư là sự chấp thủ về ngã luận thuyết."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn [thủ](/tra-cuu/thu-upadana/) cạn kiệt thì "không có sự hình thành của khổ", tức là dứt mầm tái sanh.
@@ -106,7 +106,7 @@ Bốn [thủ](/tra-cuu/thu-upadana/) cạn kiệt thì "không có sự hình th
 <div class="kinh"><div class="kinh-head">Hai sự giải thoát · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Vibhavaṁ nābhinandatīti dassanabhūmiṁ manteti sabbaso taṇhakkhayaṁ nibbānanti dve vimuttiyo katheti rāgavirāgañca avijjāvirāgañca.</p>
 <p class="viet">"“Do sự cạn kiệt của các tham ái một cách trọn vẹn, … Niết Bàn”: là thuyết giảng về hai sự giải thoát: sự xa lìa luyến ái và sự xa lìa vô minh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngay trước đó, câu "không thỏa thích phi hữu" được gọi là lãnh vực của việc thấy; câu kế, "đối với vị tỳ khưu ấy", là Niết Bàn giới không còn dư sót.
@@ -116,7 +116,7 @@ Ngay trước đó, câu "không thỏa thích phi hữu" được gọi là lã
 <div class="kinh"><div class="kinh-head">Chủ tâm của đức Thế Tôn · Pe 8 Hārasampāta</div><div class="kinh-body">
 <p class="pali">Ye pariḷāhena na acchanti te bhavaṁ nābhinandanti. Ye bhavaṁ nābhinandanti, te parinibbāyissanti.</p>
 <p class="viet">"Những người nào do bực bội mà không ước muốn, những người ấy không thỏa thích sự hiện hữu. Những người nào không thỏa thích sự hiện hữu, những người ấy viên tịch Niết Bàn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cách truyền đạt bằng bốn sự dàn trận. Sự thiết yếu ở cuối mục nói gốc của chấp ngã: việc tạo thành "tôi" là nhân, tạo thành "của tôi" là duyên.

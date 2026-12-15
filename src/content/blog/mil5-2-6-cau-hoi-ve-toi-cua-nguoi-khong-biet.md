@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.2.6 Apuññapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘yo ajānanto pāṇātipātaṁ karoti, so balavataraṁ apuññaṁ pasavatī’ti. Puna ca bhagavatā vinayapaññattiyā bhaṇitaṁ— ‘anāpatti ajānantassā’ti.</p>
 <p class="viet">“Người nào giết hại mạng sống trong khi không biết, người ấy tạo ra tội trầm trọng hơn.’ Và thêm nữa, ở phần quy định về Luật đức Thế Tôn đã nói như vầy: ‘Người không biết thì không vi phạm tội.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời thứ nhất là lời của chính Nāgasena; lời thứ hai thuộc phần quy định của Luật.
@@ -60,7 +60,7 @@ Lời thứ nhất là lời của chính Nāgasena; lời thứ hai thuộc ph�
 <div class="kinh"><div class="kinh-head">Sự khác biệt về ý nghĩa · Mil 5.2.6 Apuññapañha</div><div class="kinh-body">
 <p class="pali">Tattha atthantaraṁ atthi. Katamaṁ atthantaraṁ? Atthi, mahārāja, āpatti saññāvimokkhā, atthi āpatti nosaññāvimokkhā.</p>
 <p class="viet">“Tuy nhiên, trường hợp ấy có sự khác biệt về ý nghĩa. Sự khác biệt về ý nghĩa ở đây là thế nào? Tâu đại vương, có loại tội vi phạm có sự nhận thức, có loại tội vi phạm không có sự nhận thức.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ “tội” ở hai câu không cùng nghĩa: một bên là quả của nghiệp, một bên là sự vi phạm giới luật.
@@ -70,7 +70,7 @@ Chữ “tội” ở hai câu không cùng nghĩa: một bên là quả của n
 <div class="kinh"><div class="kinh-head">Câu Luật áp dụng ở đâu · Mil 5.2.6 Apuññapañha</div><div class="kinh-body">
 <p class="pali">Yāyaṁ, mahārāja, āpatti saññāvimokkhā, taṁ āpattiṁ ārabbha bhagavatā bhaṇitaṁ— ‘anāpatti ajānantassā’”ti.</p>
 <p class="viet">“Tâu đại vương, điều đã được đức Thế Tôn nói rằng: ‘Người không biết thì không vi phạm tội’ có liên quan đến loại tội ấy, là loại tội vi phạm có sự nhận thức.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [không sát sanh](/tra-cuu/bat-sat-sanh/), [nghiệp](/tra-cuu/nghiep/).

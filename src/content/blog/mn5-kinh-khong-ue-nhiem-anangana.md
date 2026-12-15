@@ -323,4 +323,4 @@ Về các thuật ngữ: người mong "được đi trước", "được chỗ 
 - English — Bhikkhu Sujato: [suttacentral.net/mn5/en/sujato](https://suttacentral.net/mn5/en/sujato)
 - Hán — Trung A-hàm 87 (Taishō T26): [suttacentral.net/ma87/lzh/taisho](https://suttacentral.net/ma87/lzh/taisho) · Việt HT. Thích Tuệ Sỹ: [suttacentral.net/ma87/vi/tue_sy](https://suttacentral.net/ma87/vi/tue_sy)
 - Bài song tạng (Hán): [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/)
-- Chú Giải Trung Bộ Kinh, bản Việt — Papañcasūdanī, Anaṅgaṇasuttavaṇṇanā, tr. 153-176: [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh, bản Việt — Papañcasūdanī, Anaṅgaṇasuttavaṇṇanā, tr. 153-176: [chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

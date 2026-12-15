@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Thế giới là không · Pts 2.10</div><div class="kinh-body">
 <p class="pali">“‘Suñño loko, suñño loko’ti, bhante, vuccati. Kittāvatā nu kho, bhante, ‘suñño loko’ti vuccatī”ti? “Yasmā kho, ānanda, suññaṁ attena vā attaniyena vā, tasmā ‘suñño loko’ti vuccati. Kiñcānanda, suññaṁ attena vā attaniyena vā? Cakkhu kho, ānanda, suññaṁ attena vā attaniyena vā.</p>
 <p class="viet">“Bạch ngài, được nói rằng: ‘Thế giới là không, thế giới là không.’ Bạch ngài, cho đến như thế nào được nói rằng: ‘Thế giới là không’? … Này Ānanda, bởi vì là không đối với tự ngã hoặc đối với vật thuộc về tự ngã, do đó được nói rằng: ‘Thế giới là không.’ Và này Ānanda, cái gì là không đối với tự ngã hoặc đối với vật thuộc về tự ngã? Này Ānanda, mắt là không đối với tự ngã hoặc đối với vật thuộc về tự ngã.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là đoạn của SN 35.85. Kinh đi tiếp qua sắc, nhãn thức, nhãn xúc, cảm thọ và năm căn còn lại.
@@ -58,7 +58,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai mươi lăm loại không · Pts 2.10</div><div class="kinh-body">
 <p class="pali">Suññasuññaṁ, saṅkhārasuññaṁ, vipariṇāmasuññaṁ, aggasuññaṁ, lakkhaṇasuññaṁ, vikkhambhanasuññaṁ, tadaṅgasuññaṁ, samucchedasuññaṁ, paṭippassaddhisuññaṁ, nissaraṇasuññaṁ, ajjhattasuññaṁ, bahiddhāsuññaṁ, dubhatosuññaṁ, sabhāgasuññaṁ, visabhāgasuññaṁ, esanāsuññaṁ, pariggahasuññaṁ, paṭilābhasuññaṁ, paṭivedhasuññaṁ, ekattasuññaṁ, nānattasuññaṁ, khantisuññaṁ, adhiṭṭhānasuññaṁ, pariyogāhaṇasuññaṁ, sampajānassa pavattapariyādānaṁ sabbasuññatānaṁ paramatthasuññaṁ. [25]</p>
 <p class="viet">“Không đối với không, không đối với các hành, không do sự chuyển biến, không tối thắng, không do tướng trạng, không do áp chế, không đối với chi phần ấy, không do đoạn trừ, không do tịnh lặng, không do xuất ly”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là đầu bảng mục (<span class="pali">mātikā</span>) 25 loại không; bài trích mười loại đầu.
@@ -68,7 +68,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Không đối với không · Pts 2.10</div><div class="kinh-body">
 <p class="pali">Katamaṁ suññasuññaṁ? Cakkhu suññaṁ attena vā attaniyena vā niccena vā dhuvena vā sassatena vā avipariṇāmadhammena vā.</p>
 <p class="viet">“Cái gì là không đối với không? Mắt là không đối với tự ngã hoặc đối với vật thuộc về tự ngã, đối với vật thường còn, đối với vật vững bền, đối với vật vĩnh viễn, hoặc đối với pháp không chuyển biến.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Loại không thứ nhất mở rộng câu kinh: ngoài tự ngã, mắt còn không có cái gì thường còn, bền vững.
@@ -78,7 +78,7 @@ Loại không thứ nhất mở rộng câu kinh: ngoài tự ngã, mắt còn k
 <div class="kinh"><div class="kinh-head">Không tối thắng · Pts 2.10</div><div class="kinh-body">
 <p class="pali">Katamaṁ aggasuññaṁ? Aggametaṁ padaṁ seṭṭhametaṁ padaṁ visiṭṭhametaṁ padaṁ yadidaṁ sabbasaṅkhārasamatho sabbūpadhipaṭinissaggo taṇhakkhayo virāgo nirodho nibbānaṁ. Idaṁ aggasuññaṁ.</p>
 <p class="viet">“Cái gì là không tối thắng? Địa vị này là tối thắng, địa vị này là hạng nhất, địa vị này là phi thường, tức là sự yên lặng của tất cả các hành, sự từ bỏ tất cả các mầm tái sanh, sự đoạn tận ái, sự ly tham ái, sự diệt tận, Niết Bàn. Đây là không tối thắng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu định nghĩa [Niết Bàn](/tra-cuu/niet-ban/) quen thuộc trong kinh được dùng để giải loại không cao nhất.
@@ -88,7 +88,7 @@ Câu định nghĩa [Niết Bàn](/tra-cuu/niet-ban/) quen thuộc trong kinh đ
 <div class="kinh"><div class="kinh-head">Không do tướng trạng · Pts 2.10</div><div class="kinh-body">
 <p class="pali">Katamaṁ lakkhaṇasuññaṁ? Dve lakkhaṇāni— bālalakkhaṇañca paṇḍitalakkhaṇañca. Bālalakkhaṇaṁ paṇḍitalakkhaṇena suññaṁ. Paṇḍitalakkhaṇaṁ bālalakkhaṇena suññaṁ.</p>
 <p class="viet">“Cái gì là không do tướng trạng? Có hai tướng trạng: Tướng trạng của kẻ ngu và tướng trạng của người trí. Tướng trạng của kẻ ngu là không so với tướng trạng của người trí. Tướng trạng của người trí là không so với tướng trạng của kẻ ngu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một ví dụ dễ thấy cho nghĩa vắng mặt: nơi có cái này thì không có cái kia.
@@ -98,7 +98,7 @@ Một ví dụ dễ thấy cho nghĩa vắng mặt: nơi có cái này thì khô
 <div class="kinh"><div class="kinh-head">Không theo ý nghĩa tuyệt đối · Pts 2.10</div><div class="kinh-body">
 <p class="pali">Atha vā pana sampajānassa anupādisesāya nibbānadhātuyā parinibbāyantassa idaṁ ceva cakkhupavattaṁ pariyādiyati, aññañca cakkhupavattaṁ na uppajjati.</p>
 <p class="viet">“Hoặc là đối với vị có sự nhận biết rõ rệt đang Vô Dư Niết Bàn ở cảnh giới Niết Bàn không còn dư sót, sự vận hành này của mắt được chấm dứt và sự vận hành khác của mắt không sanh lên”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps2.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps2.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Loại không cuối cùng: khi bậc A-la-hán viên tịch, sự vận hành của sáu căn dừng và không sanh lại.

@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Tôn giả Ānanda không thỉnh Đức Phật ở lại?", a: "Kinh ghi: vì tâm Tôn giả bị Ma vương ám ảnh, nên không nhận hiểu được sự gợi ý quá rõ ràng của Thế Tôn." }
   - { q: "Ác ma nhắc lại lời hứa nào của Đức Phật?", a: "Ngài sẽ chưa diệt độ khi bốn chúng Tỳ-kheo, Tỳ-kheo-ni, nam cư sĩ, nữ cư sĩ chưa thành đệ tử có khả năng giảng giải và bảo vệ Chánh pháp, và khi Phạm hạnh chưa được truyền rộng. Ác ma nói những điều ấy nay đã thành tựu." }
   - { q: "Ud 6.1 có kinh tương đương không?", a: "Theo SuttaCentral: Trường Bộ 16 (Đại Bát-niết-bàn), Tương Ưng Bộ 51.10, Tăng Chi Bộ 8.70, Trung A-hàm 36, Tăng Nhất A-hàm 42.5, bản Hán T212, T213 và Udānavarga 26." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.1"
 draft: false
 index: false
 ---
@@ -78,7 +78,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Và tại đền Càpàla, Thế Tôn chánh niệm tỉnh giác, từ bỏ thọ hành, không duy trì mạng sống lâu hơn nữa. Khi Thế Tôn từ bỏ thọ hành, thời đại địa chấn động, ghê rợn, lông tóc dựng ngược, sấm trời vang dậy.</p>
 <p class="viet">Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>1. Bậc ẩn sĩ từ bỏ,<br/>Các hành động sanh hữu,<br/>Sanh hữu có cân lượng,<br/>Sanh hữu không cân lượng,<br/>Ưa thích hướng nội tâm,<br/>Thật định tỉnh an tịnh,<br/>Phá đổ ngã sanh hữu,<br/>Như cởi thoát áo giáp.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

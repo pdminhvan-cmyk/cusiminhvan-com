@@ -12,8 +12,8 @@ heroAlt: "Vị ni đi trên con đường đất dưới tán cây, phía sau c�
 faq:
   - { q: "Theo Iti 92, ai thật sự gần Đức Phật?", a: "Người thấy Pháp: không tham dục, không sân hận, chánh niệm tỉnh giác, định tĩnh nhất tâm, dù sống xa đến một trăm do-tuần." }
   - { q: "Vì sao người nắm viền áo Phật vẫn xa Ngài?", a: "Vì tâm còn tham ái, sân hận, thất niệm, tán loạn nên không thấy Pháp; không thấy Pháp nên không thấy Phật." }
-  - { q: "Iti 92 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti92"
+  - { q: "Iti 92 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti92"
 draft: false
 index: false
 ---
@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, nếu một Tỷ-kheo nắm lấy viền áo Tăng-già lê đi theo sau lưng Ta, chân bước theo chân, nhưng vị ấy có tham ái trong các dục, với lòng sắc xảo, với tâm sân hận, ý tư duy nhiễm ác, thất niệm, không tỉnh giác, không định tĩnh, tâm tán loạn, với các căn hoang dại, vị ấy xa hẳn Ta và Ta xa vị ấy. Vì cớ sao? Này các Tỷ-kheo, Tỷ-kheo ấy không thấy Pháp. Do không thấy Pháp nên không thấy Ta.</p>
 <p class="viet">Này các Tỷ-kheo, nếu Tỷ-kheo sống xa đến một trăm do-tuần và vị ấy không có tham ái trong các dục, với lòng tham không sắc xảo, tâm không sân hận, ý tư duy không nhiễm ác, chánh niệm tỉnh giác, định tĩnh nhất tâm, các căn được chế ngự, vị ấy gần hẳn Ta và Ta gần vị ấy. Vì cớ sao? Này các Tỷ-kheo, Tỷ-kheo ấy thấy Pháp. Do thấy Pháp nên thấy Ta.</p>
 <p class="viet"><em>Nếu có thể bước theo,<br/>Nhưng nhiều dục bực phiền.<br/>Hãy xem người như vậy,<br/>Thật là xa, rất xa,<br/>Xa giữa người ái dục<br/>Và người không ái dục,<br/>Xa giữa người lắng dịu<br/>Và người không lắng dịu,<br/>Xa giữa người tham ái<br/>Và người đã trừ ái.<br/>Sau khi thắng tri Pháp,<br/>Bậc Hiền trí biết Pháp,<br/>Như ao không gió thổi,<br/>Không dao động, tịnh chỉ.<br/>Hãy xem người như vậy,<br/>Thật là gần, rất gần,<br/>Gần giữa người không ái,<br/>Và người không có ái,<br/>Gần giữa người lắng dịu,<br/>Và người được lắng dịu,<br/>Gần giữa người không tham,<br/>Và người trừ tham ái.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti92/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti92/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti92/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

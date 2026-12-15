@@ -38,12 +38,12 @@ Rồi bà vẫn khóc, vì nhà mình đã bị phá. Đức Phật bảo đừn
     <p class="han">恚能自制，<br/>如止奔車，<br/>是為善御，<br/>棄冥入明。</p>
     <p class="viet">Ai chận được phẫn nộ,<br/>Như dừng xe đang lăn,<br/>Ta gọi người đánh xe,<br/>Kẻ khác, cầm cương hờ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a08-09).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhuế năng tự chế, như chỉ bôn xa, thị vi thiện ngự, khí minh nhập minh.</em><br/>
 <strong>Nghĩa từ:</strong> 恚 <em>nhuế</em> = sân giận · 自制 <em>tự chế</em> = tự kìm giữ · 止 <em>chỉ</em> = dừng lại · 奔車 <em>bôn xa</em> = xe đang lao · 善御 <em>thiện ngự</em> = người đánh xe giỏi · 棄冥 <em>khí minh</em> = bỏ chỗ tối · 入明 <em>nhập minh</em> = vào chỗ sáng</p>
@@ -73,6 +73,6 @@ Cũng đáng để ý: câu chuyện không kết ở lời khen. Bà vẫn mấ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ.
-- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp222/en/sujato](https://suttacentral.net/dhp222/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarabhikkhuvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarabhikkhuvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).

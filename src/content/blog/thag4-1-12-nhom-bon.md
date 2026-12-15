@@ -71,7 +71,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Do đó, tâm của tôi đã được giải thoát; hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Nāgasamāla đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nāgasamāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nāgasamāla đi khất thực, thấy cô vũ công trang điểm nhảy múa giữa đường như bẫy sập của Thần Chết. Từ đó tác ý đúng khởi lên, thấy điều bất lợi, nhàm chán, tâm được giải thoát.
@@ -86,7 +86,7 @@ Tôn giả Nāgasamāla đi khất thực, thấy cô vũ công trang điểm nh
 <p class="viet">Do đó, tâm của tôi đã được giải thoát; hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Bhagu đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bhagu.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bhagu buồn ngủ, ra khỏi trú xá, bước lên đường kinh hành thì té xuống đất. Ngài phủi tay chân, đi kinh hành tiếp, tâm định tĩnh, rồi cũng với tác ý đúng mà giải thoát.
@@ -101,7 +101,7 @@ Tôn giả Bhagu buồn ngủ, ra khỏi trú xá, bước lên đường kinh h
 <p class="viet">Kẻ nào không có sự kính trọng đối với các vị đồng Phạm hạnh, (kẻ ấy) bị cách xa khỏi Chánh Pháp, giống như bầu trời so với trái đất.”</p>
 <p class="viet">Đại đức trưởng lão Sabhiya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sabhiya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sabhiya nói người khác không biết mình đang đến gần cái chết, ai biết thì tranh chấp lắng yên ([Pháp Cú 6](/blog/phap-cu-6-tranh-chap-lang-yen-khi-biet-minh-se-diet/)). Hành trì lơi lỏng, Phạm hạnh đáng ngờ thì không quả lớn; không kính trọng bạn đồng tu thì cách Chánh Pháp như trời với đất.
@@ -116,7 +116,7 @@ Tôn giả Sabhiya nói người khác không biết mình đang đến gần c�
 <p class="viet">Những người nào có tham ái, sân hận, và vô minh đã được xa lìa, những người như thế ấy không bị luyến ái ở nơi ấy, có các sợi dây đã được cắt đứt, không còn sự trói buộc.”</p>
 <p class="viet">Đại đức trưởng lão Nandaka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Nandaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Nandaka nói với một người nữ: thân có chín dòng chảy, thuộc phe Ma Vương. Kẻ ngu mê đắm bị trói, còn ai đã lìa tham, sân, [vô minh](/tra-cuu/vo-minh/) thì đã cắt mọi sợi dây.
@@ -131,7 +131,7 @@ Tôn giả Nandaka nói với một người nữ: thân có chín dòng chảy,
 <p class="viet">Hãy nhìn xem sự đi đến nương nhờ, hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Jambuka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Jambuka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Jambuka năm mươi lăm năm khổ hạnh lõa thể: mang bụi bẩn, mỗi tháng ăn một lần, nhổ râu tóc, đứng một chân, nhai phân bò khô. Bị dòng lũ cuốn, Ngài nương tựa đức Phật và thành tựu [Tam minh](/tra-cuu/tam-minh/).
@@ -146,7 +146,7 @@ Tôn giả Jambuka năm mươi lăm năm khổ hạnh lõa thể: mang bụi b�
 <p class="viet">Quả vậy, đức Thế Tôn ấy đã giúp cho tôi, Senaka, kẻ bị ô nhiễm dài lâu, bị trói buộc bởi xiềng xích tà kiến, được thoát khỏi tất cả các mối buộc thắt.”</p>
 <p class="viet">Đại đức trưởng lão Senaka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Senaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Senaka kể điều tốt lành ở Gayā, vào lễ hội Phaggu, khi thấy đấng Toàn Giác thuyết pháp. Ngài tán thán đức Phật bằng nhiều danh hiệu và nói chính Ngài đã cởi cho Senaka xiềng xích tà kiến.
@@ -161,7 +161,7 @@ Tôn giả Senaka kể điều tốt lành ở Gayā, vào lễ hội Phaggu, kh
 <p class="viet">Các điều tốt đẹp của người ấy được làm tròn đầy, tựa như mặt trăng ở thượng huyền. Người ấy đạt được danh vọng và tiếng thơm, không bị xích mích với các bạn bè.”</p>
 <p class="viet">Đại đức trưởng lão Sambhūta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sambhūta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sambhūta nói về đúng lúc: kẻ ngu vội khi cần chậm, chậm khi cần vội thì điều tốt suy giảm như trăng hạ huyền; người trí làm đúng lúc thì điều tốt tròn đầy như trăng thượng huyền.
@@ -176,7 +176,7 @@ Tôn giả Sambhūta nói về đúng lúc: kẻ ngu vội khi cần chậm, ch�
 <p class="viet">Sau khi buông bỏ dục vọng ấy, sau khi cắt đứt sự trói buộc của Ma Vương, sau khi nhổ lên tham ái luôn cả gốc rễ, tôi trở nên có trạng thái mát mẻ, Niết Bàn.”</p>
 <p class="viet">Đại đức trưởng lão Rāhula đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Rāhula.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Rāhula được gọi là may mắn vì là con đức Phật và thấy rõ các pháp; Ngài là [A-la-hán](/tra-cuu/a-la-han/), có ba Minh. Chúng sanh mù vì dục, bị lưới tham ái trùm như cá ở miệng lưới; ý này có trong [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/).
@@ -191,7 +191,7 @@ Tôn giả Rāhula được gọi là may mắn vì là con đức Phật và th
 <p class="viet">Do đó, tâm của tôi đã được giải thoát; hãy nhìn xem bản chất tốt đẹp của Giáo Pháp. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Đại đức trưởng lão Candana đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Candana.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Candana kể người vợ đeo vàng bạc, dẫn đầu nữ tỳ, ẵm con trai đến gặp, như bẫy sập của Thần Chết. Cũng như Tôn giả Nāgasamāla, Ngài khởi tác ý đúng và giải thoát.
@@ -206,7 +206,7 @@ Tôn giả Candana kể người vợ đeo vàng bạc, dẫn đầu nữ tỳ, 
 <p class="viet">Vị ấy, có gốc rễ của mụt nhọt đã được phá tung, có mạng lưới tham ái đã được xóa sạch, có sự luân hồi đã được cạn kiệt, và không còn có bất cứ (ô nhiễm) gì, giống như mặt trăng sáng lạng vào ngày trăng tròn.”</p>
 <p class="viet">Đại đức trưởng lão Dhammika đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Dhammika.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Dhammika nói Chánh Pháp hộ trì người thực hành Chánh Pháp: Phi Pháp dẫn đến địa ngục, Chánh Pháp dẫn đến nhàn cảnh. Vị đã nhổ gốc mụt nhọt, xóa lưới tham ái thì sáng như trăng rằm.
@@ -221,7 +221,7 @@ Tôn giả Dhammika nói Chánh Pháp hộ trì người thực hành Chánh Ph�
 <p class="viet">Khéo bỏ rơi được bầy rắn, những con ếch có giọng tốt kêu inh ỏi rằng: ‘Hôm nay, không phải là lúc sống xa các dòng sông của những ngọn núi. Sông Ajakaraṇī là an toàn, yên lành, vô cùng thích thú.’”</p>
 <p class="viet">Đại đức trưởng lão Sappaka đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sappaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sappaka tả con hạc trắng sợ mây đen bay về tổ, cây mận đỏ hai bên bờ, ếch kêu inh ỏi; sông Ajakaraṇī khiến Ngài thích thú. Một trong những bài kệ thiên nhiên đẹp nhất của Thag.
@@ -238,7 +238,7 @@ Tôn giả Sappaka tả con hạc trắng sợ mây đen bay về tổ, cây m�
 <p class="viet">Kệ ngôn của trưởng lão Mudita.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị Nāgasamāla, và vị Bhagu, vị Sabhiya, và vị Nandaka nữa, vị Jambuka, vị trưởng lão Senaka, vị Sambhūta, và vị Rāhula nữa.<br/>Candana là vị trưởng lão; mười vị này là các đệ tử của đức Phật. Vị Dhammika, vị trưởng lão Sappaka, và vị Mudita nữa là ba. Có năm mươi hai câu kệ và tất cả các vị trưởng lão là mười ba.”</p>
 <p class="viet">Nhóm Bốn được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag4.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag4.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag4.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag4.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Mudita xuất gia ban đầu chỉ vì mạng sống, sau đó có đức tin và ra sức. Ngài thệ: dù thân rã, thịt rữa, chưa nhổ mũi tên tham ái thì không ăn, không uống, không ra khỏi trú xá, không nằm.

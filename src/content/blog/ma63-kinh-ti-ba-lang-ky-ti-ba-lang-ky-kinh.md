@@ -351,5 +351,5 @@ Kể xong câu chuyện xa xưa, Đức Phật hướng về Tôn giả A-nan v�
 - Nguyên văn Hán: [MA 63 — SuttaCentral (Madhyamāgama, Taishō T26)](https://suttacentral.net/ma63/lzh/taisho) — <span class="han">鞞婆陵耆經</span> <span class="hanviet-inline">(bệ bà lăng kỳ kinh)</span>, tr. 499a–503a
 - Bản Việt — HT. Tuệ Sỹ: [SuttaCentral](https://suttacentral.net/ma63/vi/tue_sy)
 - Bản song tạng Pāḷi: [MN81 - Kinh Ghaṭikāra](/blog/mn81-kinh-ghatikara-ghatikara/) · [MN 81 — SuttaCentral](https://suttacentral.net/mn81/pli/ms)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải; chỉ nhắc cách Chú giải Pāḷi (MN81) giải thích phép lạ mái nhà, ghi rõ là nguồn thứ cấp.
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải; chỉ nhắc cách Chú giải Pāḷi (MN81) giải thích phép lạ mái nhà, ghi rõ là nguồn thứ cấp.
 - Âm Hán-Việt tên kinh (<span class="han">鞞婆陵耆經</span> <span class="hanviet-inline">(bệ bà lăng kỳ kinh)</span> = Tì-bà-lăng-kỳ kinh) do chuyển âm; nguồn chuyển `kit/tools/hanviet.json`

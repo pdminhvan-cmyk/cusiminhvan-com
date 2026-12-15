@@ -507,4 +507,4 @@ Bảng đối chiếu chi tiết từng điểm (tên kinh, số ảnh dụ, cá
 - English — Bhikkhu Sujato, *The Simile of the Cobra*: [SuttaCentral](https://suttacentral.net/mn22/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral MN22](https://suttacentral.net/mn22) (API parallels, tra ngày 23/10/2026)
 - Hán tạng tương đương — [MA200 - Kinh A-lê-tra (Trung A-hàm 200, <span class="han">阿梨吒經</span>)](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) trên trang; nguyên văn [SuttaCentral MA200](https://suttacentral.net/ma200/lzh/taisho)
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 449–476.
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 449–476.

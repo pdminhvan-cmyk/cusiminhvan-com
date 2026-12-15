@@ -38,12 +38,12 @@ Khi cả gia tài được chở tới chất đống trước hoàng cung, vua 
     <p class="han">正念常興起，行淨惡易滅，<br/>自制以法壽，不犯善名增。</p>
     <p class="viet">Nỗ lực, giữ chánh niệm,<br/>Tịnh hạnh, hành thận trọng,<br/>Tự điều, sống theo pháp,<br/>Ai sống không phóng dật,<br/>Tiếng lành ngày tăng trưởng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Kumbhaghosakaseṭṭhivatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kumbhaghosakaseṭṭhivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562b28).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chánh niệm thường hưng khởi, hạnh tịnh ác dị diệt; tự chế dĩ pháp thọ, bất phạm thiện danh tăng.</em><br/>
 <strong>Nghĩa từ:</strong> 正念 <em>chánh niệm</em> = niệm chân chánh · 興起 <em>hưng khởi</em> = dấy lên, khơi dậy (nỗ lực) · 行淨 <em>hạnh tịnh</em> = hành vi trong sạch · 惡易滅 <em>ác dị diệt</em> = điều ác dễ tiêu · 自制 <em>tự chế</em> = tự kềm chế · 以法壽 <em>dĩ pháp thọ</em> = lấy pháp mà sống, nuôi mạng đúng pháp · 不犯 <em>bất phạm</em> = không phạm lỗi · 善名增 <em>thiện danh tăng</em> = tiếng lành tăng trưởng.</p>
@@ -74,6 +74,6 @@ Câu chuyện Kumbhaghosaka là phép thử rất khéo cho bài kệ. Anh có t
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp24/en/sujato](https://suttacentral.net/dhp24/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Kumbhaghosaka" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

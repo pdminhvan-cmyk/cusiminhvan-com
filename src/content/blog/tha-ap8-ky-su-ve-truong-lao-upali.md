@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Bà-la-môn ngã mạn · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Pūjārahaṁ na passāmi, / mānatthaddho ahaṁ tadā; / Buddhoti vacanaṁ natthi, / tāva nuppajjate jino.</p>
 <p class="viet">"Tôi không nhìn thấy bậc xứng đáng sự tôn vinh, khi ấy tôi ngã mạn và ương ngạnh. Khi đấng Chiến Thắng còn chưa xuất hiện thì không có từ ngữ ‘Đức Phật.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:5</a></span>
 </div></div>
 
 Ký sự mở đầu bằng [mạn](/tra-cuu/kieu-man/): người được mọi người tôn vinh mà không tôn vinh ai. Đời cuối, cũng chính vị này sinh làm thợ cạo; câu chuyện đi trọn một vòng từ kiêu mạn đến khiêm hạ.
@@ -56,7 +56,7 @@ Ký sự mở đầu bằng [mạn](/tra-cuu/kieu-man/): người được mọi
 <div class="kinh"><div class="kinh-head">Ước nguyện làm vị đứng đầu về Luật · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Ayañca pāṭhiko bhikkhu, / sabbapāṭhissa sāsane; / Vinaye agganikkhitto, / taṁ ṭhānaṁ patthaye ahaṁ.</p>
 <p class="viet">"Và vị tỳ khưu này là vị trì tụng trong số tất cả các vị trì tụng trong Giáo Pháp, và đã được chọn lựa là vị đứng đầu về Luật, tôi đã ước nguyện vị thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:19</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:19</a></span>
 </div></div>
 
 Ngay trước đó, Ngài thấy đạo sĩ Sunanda được thọ ký sẽ là [Puṇṇa Mantāniputta](/tra-cuu/puna-mantaniputta/). Rồi Ngài dâng tu viện Sobhana lên Hội Chúng, một việc thiện nhắm vào [phước điền](/tra-cuu/phuoc-dien/) vô thượng.
@@ -66,7 +66,7 @@ Ngay trước đó, Ngài thấy đạo sĩ Sunanda được thọ ký sẽ là 
 <div class="kinh"><div class="kinh-head">Lời thọ ký · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Tassa dhammesu dāyādo, / oraso dhammanimmito; / Upāli nāma nāmena, / hessati satthu sāvako. // Vinaye pāramiṁ patvā, / ṭhānāṭhāne ca kovido; / Jinasāsanaṁ dhārento, / viharissatināsavo.</p>
 <p class="viet">"(Người này) sẽ trở thành Thinh Văn của bậc Đạo Sư, là người thừa tự Giáo Pháp của vị (Phật) ấy, là chánh thống, được tạo ra từ Giáo Pháp, có tên là Upāli. … Sau khi đạt được sự toàn hảo về Luật và rành rẽ về sự thành lập hay không thành lập (tội), trong lúc duy trì Giáo Pháp của đấng Chiến Thắng, (người này) sẽ sống không còn lậu hoặc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:44-45</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:44-45</a></span>
 </div></div>
 
 Lời thọ ký nói rõ chuyên môn của Ngài: biết điều gì thành tội, điều gì không thành tội. Đó là công việc của người giữ Luật.
@@ -76,7 +76,7 @@ Lời thọ ký nói rõ chuyên môn của Ngài: biết điều gì thành t�
 <div class="kinh"><div class="kinh-head">Người bị buộc vào cọc nhọn · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Yathā sūlāvuto poso, / rājadaṇḍena tajjito; / Sūle sātaṁ avindanto, / parimuttiṁva icchati. // Tathevāhaṁ mahāvīra, / bhavadaṇḍena tajjito; / Kammasūlāvuto santo, / pipāsāvedanaṭṭito.</p>
 <p class="viet">"Giống như khi bị buộc vào cọc nhọn, người đàn ông khiếp sợ hình phạt của đức vua, trong khi không tìm thấy sự thoải mái ở cọc nhọn thì mong mỏi chỉ mỗi sự phóng thích. … Bạch đấng Đại Hùng, tương tợ y như thế con khiếp sợ hình phạt của sự hiện hữu. Trong khi bị buộc vào cọc nhọn của nghiệp báo, con bị phiền muộn vì sự cảm thọ khát khao."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:48-49</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:48-49</a></span>
 </div></div>
 
 Mở đầu một loạt ví dụ: người bị rắn cắn tìm thuốc giải, người bị ma nhập tìm thầy trừ tà, chim kim sí điểu bắt rắn. Hình ảnh nào cũng nói một điều: đời sống trong vòng luân hồi là bị trói, và Giáo Pháp là sự cởi trói.
@@ -86,7 +86,7 @@ Mở đầu một loạt ví dụ: người bị rắn cắn tìm thuốc giải
 <div class="kinh"><div class="kinh-head">Thành phố Giáo Pháp · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Sīlaṁ pākārakaṁ tattha, / ñāṇaṁ te dvārakoṭṭhakaṁ; / Saddhā te esikā vīra, / dvārapālo ca saṁvaro.</p>
 <p class="viet">"Bạch đấng Trí Tuệ, tại nơi ấy giới là tường thành, trí của Ngài là cổng thành, tín của Ngài là trạm gác, và sự thu thúc là người canh gác cổng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:96</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:96</a></span>
 </div></div>
 
 Ví dụ tiếp tục: niệm xứ là vọng canh, tuệ là bùng binh, thần túc là ngã tư, Kinh - Luận - Luật là phòng hội họp. Rồi các vị đại đệ tử được giao từng chức: [Sāriputta](/tra-cuu/sariputta/) là tướng quân Chánh Pháp, Kolita ([Mahāmoggallāna](/tra-cuu/moggallana/)) là quan tế tự, [Mahākassapa](/tra-cuu/mahakassapa/) là quan phán xử, [Ānanda](/tra-cuu/ananda/) là người bảo vệ Giáo Pháp; còn Upāli được giao "việc phân xử về Luật".
@@ -96,7 +96,7 @@ Ví dụ tiếp tục: niệm xứ là vọng canh, tuệ là bùng binh, thần
 <div class="kinh"><div class="kinh-head">Người thợ cạo của dòng Sakya · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Sakyānaṁ nandijanano, / kappako āsahaṁ pure; / Vijahitvāna taṁ jātiṁ, / putto jāto mahesino.</p>
 <p class="viet">"Trước đây tôi đã là người thợ cạo râu tóc đem lại niềm vui cho các vị dòng Sakya. Sau khi lìa bỏ sự xuất thân ấy, tôi đã trở thành người con trai của bậc Đại Ẩn Sĩ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:111</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:111</a></span>
 </div></div>
 
 Một câu ngắn nói lên tinh thần của [Tăng-già](/tra-cuu/tang-gia/): xuất thân bị bỏ lại ngoài cửa; người thợ cạo trở thành "con trai của bậc Đại Ẩn Sĩ" và đứng đầu về Luật.
@@ -106,7 +106,7 @@ Một câu ngắn nói lên tinh thần của [Tăng-già](/tra-cuu/tang-gia/): 
 <div class="kinh"><div class="kinh-head">Công kích đức Phật Devala · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Pesetvā sirikaṁ nāgaṁ, / buddhaṁ āsādayiṁ tadā; / Tato sañjātakopo so, / nāgo nuddharate padaṁ.</p>
 <p class="viet">"Khi ấy, tôi đã thúc con voi Sirika và đã công kích đức Phật. Do đó, con voi ấy đã nổi cơn giận dữ và không chịu nhấc bàn chân lên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:117</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:117</a></span>
 </div></div>
 
 Hai kiếp trước, hoàng tử Candana kiêu hãnh vì dòng dõi đã thúc voi về phía một vị Phật. Ký sự cho biết đây là nguồn gốc của việc Ngài sinh vào "dòng dõi thấp kém" ở đời cuối: một câu chuyện về [nghiệp](/tra-cuu/nghiep/), không phải một nhận định về giai cấp.
@@ -116,7 +116,7 @@ Hai kiếp trước, hoàng tử Candana kiêu hãnh vì dòng dõi đã thúc v
 <div class="kinh"><div class="kinh-head">Sự giận dữ không nảy sanh ở đức Phật · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Dake aggi na saṇṭhāti, / bījaṁ sele na rūhati; / Agade kimi na saṇṭhāti, / kopo buddhe na jāyati.</p>
 <p class="viet">"(Vị Phật đáp): “Ngọn lửa không tồn tại ở nước, hạt giống không mọc lên ở tảng đá, sâu bọ không tồn tại ở thuốc men, sự giận dữ không nảy sanh ở đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:130</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:130</a></span>
 </div></div>
 
 Cả xứ sở đầu tóc ướt đẫm đến xin [sám hối](/tra-cuu/sam-hoi/), sợ bị hủy diệt như chuyện các vị vua xúc phạm ẩn sĩ thuở xưa. Câu trả lời đặt đức Phật ra ngoài lối nghĩ "bị xúc phạm thì trừng phạt": với bậc đã [nhẫn nhục](/tra-cuu/nhan-nhuc/), không có gì để tha thứ.
@@ -126,7 +126,7 @@ Cả xứ sở đầu tóc ướt đẫm đến xin [sám hối](/tra-cuu/sam-ho
 <div class="kinh"><div class="kinh-head">Luật là hành xứ của tôi · Tha-ap 8 Upālittherāpadāna</div><div class="kinh-body">
 <p class="pali">Vinayo āsayo mayhaṁ, / vinayo ṭhānacaṅkamaṁ; / Kappemi vinaye vāsaṁ, / vinayo mama gocaro.</p>
 <p class="viet">"Luật là khuynh hướng của tôi, Luật là chỗ đứng và là đường kinh hành (của tôi), tôi sắp xếp sự cư ngụ ở trong Luật, Luật là hành xứ của tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:151</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap8/pli/ms" target="_blank" rel="noopener">tha-ap8:151</a></span>
 </div></div>
 
 Kệ trước nói "Luật tốt đẹp được xem như là bậc Đạo Sư", gần với lời đức Phật dặn trước khi nhập diệt: sau Ta, Pháp và Luật sẽ là Đạo Sư của các con.
@@ -150,5 +150,5 @@ Ký sự này làm rõ một điều trong Tăng đoàn: đứng đầu về Lu�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap8/vi/indacanda](https://suttacentral.net/tha-ap8/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap8/vi/indacanda](https://suttacentral.net/tha-ap8/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/tha-ap8/pli/ms](https://suttacentral.net/tha-ap8/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

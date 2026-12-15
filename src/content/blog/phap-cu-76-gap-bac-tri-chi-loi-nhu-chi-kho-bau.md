@@ -37,12 +37,12 @@ Khi hai thầy trò về lại tinh xá, Đức Phật hỏi Trưởng lão rằ
     <p class="han">Đối chiếu Hán (法句經 T210): đang bổ sung.</p>
     <p class="viet">Nếu thấy bậc hiền trí,<br/>Chỉ lỗi và khiển trách,<br/>Như chỉ chỗ chôn vàng,<br/>Hãy thân cận người trí!<br/>Thân cận người như vậy,<br/>Chỉ tốt hơn, không xấu.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Rādhattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Rādhattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Minh Triết 明哲品 (T04 no210, T 0563c24–0564a).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note">Phẩm song hành trong Hán tạng là <span class="han">明哲品</span> (Minh Triết / Bậc Trí) của <span class="han">法句經</span> T210. Tuy nhiên SuttaCentral <strong>không liệt kê câu Hán nào đối ứng với Dhp 76</strong> — hình ảnh "chỉ cho kho báu" không có bản dịch sát trong T210 — nên phần phiên âm Hán-Việt của riêng kệ này đang bổ sung, không mượn câu khác thế vào để tránh gây hiểu nhầm.</p>
 
@@ -72,8 +72,8 @@ Tích Rādha là phép thử sống cho câu kệ. Cái làm ông đắc đạo 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp76-89/pli/ms](https://suttacentral.net/dhp76-89/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hiền Trí.
-- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Minh Triết: [suttacentral.net/t210.14/lzh/taisho](https://suttacentral.net/t210.14/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp76/en/sujato](https://suttacentral.net/dhp76/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đại đức Rādha" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản kinhphapcu.vn và daotrangtuphat.com).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đại đức Rādha" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản ).
 </content>
 </invoke>

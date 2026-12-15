@@ -12,8 +12,8 @@ heroAlt: "Vị đắp y cúi xuống bên người nằm đắp chăn trên giư
 faq:
   - { q: "Iti 77 nói gì về thân và thức?", a: "Thân này bị hủy hoại, thức bị lụn tàn, mọi sanh y là vô thường, khổ, chịu biến hoại." }
   - { q: "Theo Iti 77, bậc đã tu tập đối diện cái chết ra sao?", a: "Đã đạt an tịnh tối thượng, vị ấy chỉ còn chờ đến thời mạng chung." }
-  - { q: "Iti 77 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti77"
+  - { q: "Iti 77 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti77"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, ý nghĩa này được nói đến.</p>
 <p class="viet"><em>Biết thân bị huỷ hoại,<br/>Còn thức bị lụn tàn,<br/>Thấy sợ trong sanh y,<br/>Hiểu được sanh và chết.<br/>Sau khi chứng đạt được,<br/>Sự an tịnh tối thượng,<br/>Tự ngã được tu tập,<br/>Chỉ còn đợi thời gian.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti77/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti77/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti77/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

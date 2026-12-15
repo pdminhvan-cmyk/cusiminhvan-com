@@ -128,4 +128,4 @@ Phần sau lặp lại: ai đã có bạn lành thì chắc chắn có đủ cá
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma57/vi/tue_sy](https://suttacentral.net/ma57/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma57](https://suttacentral.net/ma57)
 - Pāḷi tương đương: [suttacentral.net/an9.1](https://suttacentral.net/an9.1)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

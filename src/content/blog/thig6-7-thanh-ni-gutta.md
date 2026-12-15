@@ -76,7 +76,7 @@ Pali ghi <span class="pali">"Guttā therī"</span> ([thig6.7/pli/ms](https://sut
 <p class="viet">Sau khi tiêu trừ việc luân hồi tái sanh, sau khi biết toàn diện về việc hiện hữu lần nữa, ngay trong thời hiện tại, không còn cơn đói, cô sẽ sống được an tịnh.”</p>
 <p class="viet">Trưởng lão ni Guttā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Guttā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.7/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.7/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

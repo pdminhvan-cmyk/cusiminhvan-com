@@ -11,7 +11,7 @@ heroAlt: "Minh họa chương Thiền độ vô cực trong Lục Độ Tập Ki
 faq:
   - { q: "Chương Thiền độ vô cực có bao nhiêu chuyện?", a: "9 chuyện, từ chuyện 74 đến chuyện 82." }
   - { q: "Thiền độ vô cực là gì?", a: "Là cách Lục Độ Tập Kinh gọi ba-la-mật thiền định: hạnh thiền định của Bồ-tát đưa đến bờ giải thoát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -30,7 +30,7 @@ Lục Độ Tập Kinh do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dị
 
 <div class="kinh"><div class="kinh-head">Định nghĩa thiền độ vô cực - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thiền độ vô cực là</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Các chuyện trong chương Thiền độ vô cực
 
@@ -67,5 +67,5 @@ Các chuyện trong chương đều xoay quanh hạnh thiền định, nhưng nh
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, bản CBETA.
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, thienphatgiao.org.
+- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

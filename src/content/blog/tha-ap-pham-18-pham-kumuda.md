@@ -63,7 +63,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Quỷ sứ hái bông súng trắng · Tha-ap 173 Kumudamāliya</div><div class="kinh-body">
 <p class="pali">“Pabbate himavantamhi, / mahājātassaro ahu; / Tatthajo rakkhaso āsiṁ, / ghorarūpo mahabbalo. // Kumudaṁ pupphate tattha, / cakkamattāni jāyare; / Ocināmi ca taṁ pupphaṁ, / balino samitiṁ tadā.</p>
 <p class="viet">"Ở núi Hi-mã-lạp đã có hồ nước thiên nhiên rộng lớn. Là loài quỷ sứ đã được sanh ra ở tại nơi ấy, tôi đã có dáng vẻ rùng rợn, có sức mạnh lớn lao. … Bông súng trắng ở tại nơi ấy trổ hoa. Chúng được sanh ra có kích thước bằng bánh xe. Tôi đã thu nhặt bông hoa ấy, và đã có sự gặp gỡ với bậc có Năng Lực vào lúc ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap173/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap173/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap173/pli/ms" target="_blank" rel="noopener">tha-ap173:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap173/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap173/pli/ms" target="_blank" rel="noopener">tha-ap173:1-2</a></span>
 </div></div>
 
 Pāḷi gọi người kể là "rakkhaso", bản Việt dịch "loài quỷ sứ"; bông súng (kumuda) "có kích thước bằng bánh xe" (cakkamattāni). Kệ sau kể đức Phật Atthadassī tự đi đến chỗ người ấy khi thấy hoa đã được gom lại.
@@ -73,7 +73,7 @@ Pāḷi gọi người kể là "rakkhaso", bản Việt dịch "loài quỷ s�
 <div class="kinh"><div class="kinh-head">Mái che trải đến tận núi Hi-mã-lạp · Tha-ap 173 Kumudamāliya</div><div class="kinh-body">
 <p class="pali">Yāvatā himavantantā, / parisā sā tadā ahu; / Tāvacchadanasampanno, / agamāsi tathāgato.</p>
 <p class="viet">"Khi ấy, hội chúng ấy đã trải dài đến tận cùng núi Hi-mã-lạp. Đức Như Lai đã đi đến, có được đầy đủ mái che cho toàn bộ hội chúng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap173/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap173/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap173/pli/ms" target="_blank" rel="noopener">tha-ap173:5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap173/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap173/pli/ms" target="_blank" rel="noopener">tha-ap173:5</a></span>
 </div></div>
 
 Hình ảnh phóng đại quen thuộc của Apadāna: hoa dâng lên trở thành mái che rộng như cả hội chúng, dài "đến tận cùng núi Hi-mã-lạp" (yāvatā himavantantā).
@@ -83,7 +83,7 @@ Hình ảnh phóng đại quen thuộc của Apadāna: hoa dâng lên trở thà
 <div class="kinh"><div class="kinh-head">Cầu thang lên lâu đài · Tha-ap 174 Nisseṇidāyaka</div><div class="kinh-body">
 <p class="pali">“Koṇḍaññassa bhagavato, / lokajeṭṭhassa tādino; / Ārohatthāya pāsādaṁ, / nisseṇī kāritā mayā.</p>
 <p class="viet">"Tôi đã cho thực hiện cầu thang để bước lên tòa lâu đài của đức Thế Tôn Koṇḍañña, bậc Trưởng Thượng của thế gian như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap174/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap174/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap174/pli/ms" target="_blank" rel="noopener">tha-ap174:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap174/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap174/pli/ms" target="_blank" rel="noopener">tha-ap174:1</a></span>
 </div></div>
 
 Một việc thiện rất thực tế: làm cầu thang (nisseṇī) để đức Phật Koṇḍañña bước lên lâu đài. Ký sự chỉ có ba kệ nội dung, ghi ba vị vua cùng tên Sambahula "ba mươi mốt ngàn kiếp" trước.
@@ -93,7 +93,7 @@ Một việc thiện rất thực tế: làm cầu thang (nisseṇī) để đ�
 <div class="kinh"><div class="kinh-head">Thầy thuốc chữa bệnh vị Sa-môn · Tha-ap 181 Tikicchaka</div><div class="kinh-body">
 <p class="pali">“Nagare bandhumatiyā, / vejjo āsiṁ susikkhito; / Āturānaṁ sadukkhānaṁ, / mahājanasukhāvaho. // Byādhitaṁ samaṇaṁ disvā, / sīlavantaṁ mahājutiṁ; / Pasannacitto sumano, / bhesajjamadadiṁ tadā. // Arogo āsi teneva, / samaṇo saṁvutindriyo; / Asoko nāma nāmena, / upaṭṭhāko vipassino.</p>
 <p class="viet">"Ở thành phố Bandhumatī, tôi đã là người thầy thuốc khéo được học tập, là nguồn đem lại sự an lạc cho những bệnh nhân có sự khổ đau. … Sau khi nhìn thấy vị Sa-môn có giới hạnh, vô cùng sáng suốt, bị lâm bệnh. Với tâm tịnh tín, với ý vui mừng, tôi đã dâng cúng thuốc chữa bệnh. … Chính nhờ thế, vị Sa-môn có giác quan thu thúc đã được lành bệnh. Người là vị hầu cận của (đức Phật) Vipassī, có tên là Asoka."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap181/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap181/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap181/pli/ms" target="_blank" rel="noopener">tha-ap181:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap181/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap181/pli/ms" target="_blank" rel="noopener">tha-ap181:1-3</a></span>
 </div></div>
 
 Người thầy thuốc ở Bandhumatī, "nguồn đem lại sự an lạc" cho người bệnh, dâng thuốc cho vị Sa-môn Asoka, thị giả của đức Phật Vipassī. Bố thí thuốc men là một trong bốn vật dụng cúng dường chư Tăng (y, thực phẩm, chỗ ở, thuốc).
@@ -103,7 +103,7 @@ Người thầy thuốc ở Bandhumatī, "nguồn đem lại sự an lạc" cho 
 <div class="kinh"><div class="kinh-head">Người phụ việc tu viện · Tha-ap 182 Saṅghupaṭṭhāka</div><div class="kinh-body">
 <p class="pali">“Vessabhumhi bhagavati, / ahosārāmiko ahaṁ; / Pasannacitto sumano, / upaṭṭhiṁ saṅghamuttamaṁ.</p>
 <p class="viet">"Vào thời kỳ đức Thế Tôn Vessabhū, tôi đã là người phụ việc tu viện. Với tâm tịnh tín, với ý vui mừng, tôi đã phục vụ Hội Chúng tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap182/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap182/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap182/pli/ms" target="_blank" rel="noopener">tha-ap182:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap182/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap182/pli/ms" target="_blank" rel="noopener">tha-ap182:1</a></span>
 </div></div>
 
 Pāḷi "ārāmiko" là người làm công việc trong tu viện. Không có lễ vật đặc biệt, công đức là sự phục vụ "Hội Chúng tối thượng" (saṅghamuttamaṁ) với tâm tịnh tín.
@@ -126,5 +126,5 @@ Phẩm Kumuda nhắc rằng cúng dường không chỉ là hoa và hương: cá
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap173](https://suttacentral.net/tha-ap173/vi/indacanda), [tha-ap174](https://suttacentral.net/tha-ap174/vi/indacanda), [tha-ap175](https://suttacentral.net/tha-ap175/vi/indacanda), [tha-ap176](https://suttacentral.net/tha-ap176/vi/indacanda), [tha-ap177](https://suttacentral.net/tha-ap177/vi/indacanda), [tha-ap178](https://suttacentral.net/tha-ap178/vi/indacanda), [tha-ap179](https://suttacentral.net/tha-ap179/vi/indacanda), [tha-ap180](https://suttacentral.net/tha-ap180/vi/indacanda), [tha-ap181](https://suttacentral.net/tha-ap181/vi/indacanda), [tha-ap182](https://suttacentral.net/tha-ap182/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap173](https://suttacentral.net/tha-ap173/vi/indacanda), [tha-ap174](https://suttacentral.net/tha-ap174/vi/indacanda), [tha-ap175](https://suttacentral.net/tha-ap175/vi/indacanda), [tha-ap176](https://suttacentral.net/tha-ap176/vi/indacanda), [tha-ap177](https://suttacentral.net/tha-ap177/vi/indacanda), [tha-ap178](https://suttacentral.net/tha-ap178/vi/indacanda), [tha-ap179](https://suttacentral.net/tha-ap179/vi/indacanda), [tha-ap180](https://suttacentral.net/tha-ap180/vi/indacanda), [tha-ap181](https://suttacentral.net/tha-ap181/vi/indacanda), [tha-ap182](https://suttacentral.net/tha-ap182/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap173](https://suttacentral.net/tha-ap173/pli/ms), [tha-ap174](https://suttacentral.net/tha-ap174/pli/ms), [tha-ap175](https://suttacentral.net/tha-ap175/pli/ms), [tha-ap176](https://suttacentral.net/tha-ap176/pli/ms), [tha-ap177](https://suttacentral.net/tha-ap177/pli/ms), [tha-ap178](https://suttacentral.net/tha-ap178/pli/ms), [tha-ap179](https://suttacentral.net/tha-ap179/pli/ms), [tha-ap180](https://suttacentral.net/tha-ap180/pli/ms), [tha-ap181](https://suttacentral.net/tha-ap181/pli/ms), [tha-ap182](https://suttacentral.net/tha-ap182/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

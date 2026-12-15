@@ -13,7 +13,7 @@ faq:
   - { q: "Ud 2.3 kể chuyện gì?", a: "Trên đường vào Sāvatthī khất thực, Đức Phật thấy nhiều đứa trẻ đang lấy gậy hành hạ một con rắn, giữa Sāvatthī và Jetavana, và nói lên lời cảm hứng." }
   - { q: "Lời cảm hứng của Ud 2.3 dạy gì?", a: "Chúng sanh đều muốn được an lạc; ai tìm lạc cho mình mà dùng gậy làm hại chúng, sau khi chết không tìm được an lạc; ai không làm hại thì đời sau tìm được lạc." }
   - { q: "Ud 2.3 giống bài kệ Pháp Cú nào?", a: "Bài kệ gần như trùng với Pháp Cú 131-132; Chú giải Pháp Cú cũng kể chuyện đám trẻ đánh rắn. SuttaCentral xếp tương đương phẩm Hình Phạt (Dhp 129-145) và Udānavarga 30." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.3"
 draft: false
 index: false
 ---
@@ -57,7 +57,7 @@ Trọn bài kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi tại Jetavana khu vườn ông Anàthapindika. Lúc bấy giờ một số đông đứa trẻ đang hành hạ con rắn với cây gậy, giữa Sàvatthi và Jetavana. Thế Tôn vào buổi sáng đắp y, cầm y bát đi vào Sàvatthi để khất thực. Thế Tôn thấy giữa Sàvatthi và Jetavana nhiều đứa trẻ đang hành hạ con rắn với cây gậy.</p>
 <p class="viet">Thế Tôn sau khi hiểu hết ý nghĩa này, ngay lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>3. Ai làm hại với trượng,<br/>Kẻ tìm lạc cho mình,<br/>Người ấy sau khi chết,<br/>Không tìm được an lạc.<br/>Ai không hại với trượng,<br/>Kẻ tìm lạc cho mình,<br/>Ðời sau tìm được lạc.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

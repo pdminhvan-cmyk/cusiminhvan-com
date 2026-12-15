@@ -34,12 +34,12 @@ Chú giải còn kể nhân xưa: vào thời [Phật Ca-diếp](/tra-cuu/kassap
     <p class="pali">Cattāri ṭhānāni naro pamatto,<br/>Āpajjati paradārūpasevī;<br/>Apuññalābhaṁ na nikāmaseyyaṁ,<br/>Nindaṁ tatīyaṁ nirayaṁ catutthaṁ.<br/><br/>Apuññalābho ca gatī ca pāpikā,<br/>Bhītassa bhītāya ratī ca thokikā;<br/>Rājā ca daṇḍaṁ garukaṁ paṇeti,<br/>Tasmā naro paradāraṁ na seve.</p>
     <p class="viet">Bốn nạn chờ đợi người,<br/>Phóng dật theo vợ người;<br/>Mắc họa, ngủ không yên,<br/>Bị chê là thứ ba,<br/>Đọa địa ngục, thứ bốn.<br/><br/>Mắc họa, đọa ác thú,<br/>Bị hoảng sợ, ít vui.<br/>Quốc vương phạt trọng hình.<br/>Vậy chớ theo vợ người.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp306-319/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp306-319/pli/ms</a> (duyên khởi <span class="pali">Khemakaseṭṭhiputtavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp306-319/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Khemakaseṭṭhiputtavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -66,6 +66,6 @@ Câu kết gọn như một kết luận số học: vì vậy chớ theo vợ n
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp306-319/pli/ms](https://suttacentral.net/dhp306-319/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Địa Ngục: [suttacentral.net/dhp306-319/vi/phantuananh](https://suttacentral.net/dhp306-319/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Địa Ngục 地獄品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Địa Ngục 地獄品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp309/en/sujato](https://suttacentral.net/dhp309/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Khemakaseṭṭhiputtavatthu" (Khema, con trai trưởng giả); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 22: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-22.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Khemakaseṭṭhiputtavatthu" (Khema, con trai trưởng giả); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 22: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-22.html)

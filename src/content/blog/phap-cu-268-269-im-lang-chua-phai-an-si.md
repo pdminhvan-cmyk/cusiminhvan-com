@@ -35,12 +35,12 @@ Nghe kể lại, Đức Phật dạy: Ta không gọi ai là thánh chỉ vì ng
     <p class="viet">Im lặng nhưng ngu si,<br/>Đâu được gọi ẩn sĩ?<br/>Như người cầm cán cân,<br/>Bậc trí chọn điều lành.<br/><br/>Từ bỏ các ác pháp,<br/>Mới thật là ẩn sĩ.<br/>Ai thật hiểu hai đời<br/>Mới được gọi ẩn sĩ.</p>
     <p class="han">所謂仁明，非口不言，<br/>用心不淨，外順而已；<br/><br/>謂心無為，內行清虛，<br/>此彼寂滅，是為仁明。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Titthiyavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Titthiyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.13-27.14 (T 0569a08-11; SC Verse 463-464).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị nhân minh, phi khẩu bất ngôn, dụng tâm bất tịnh, ngoại thuận nhi dĩ; vị tâm vô vi, nội hành thanh hư, thử bỉ tịch diệt, thị vi nhân minh.</em><br/>
 <strong>Nghĩa từ:</strong> 仁明 <em>nhân minh</em> = bậc hiền trí (dịch chữ <em>muni</em>) · 不言 <em>bất ngôn</em> = không nói · 用心 <em>dụng tâm</em> = cách dùng tâm · 外順 <em>ngoại thuận</em> = bề ngoài xuôi thuận · 無為 <em>vô vi</em> = không tạo tác · 清虛 <em>thanh hư</em> = trong lặng · 此彼 <em>thử bỉ</em> = đời này đời kia · 寂滅 <em>tịch diệt</em> = lặng dứt</p>
@@ -72,6 +72,6 @@ Câu chuyện cũng cho thấy một điều giản dị: lời chúc lành, l�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp268/en/sujato](https://suttacentral.net/dhp268/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Titthiyavatthu" (các du sĩ ngoại đạo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Titthiyavatthu" (các du sĩ ngoại đạo); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

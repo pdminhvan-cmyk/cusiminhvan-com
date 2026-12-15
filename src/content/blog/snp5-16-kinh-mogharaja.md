@@ -51,7 +51,7 @@ Câu hỏi thứ mười lăm của các học trò Bà-la-môn Bāvarī (xem [S
 <p class="viet">1122. Thế giới này, thế giới khác, thế giới Phạm Thiên luôn cả chư Thiên không biết rõ quan điểm của ngài, của vị Gotama có danh tiếng.</p>
 <p class="viet">1123. Với ý định (hỏi) câu hỏi, tôi đã đi đến bậc có nhãn quan vượt trội này. Người đang xem xét thế gian như thế nào thì Tử Thần không nhìn thấy (người ấy)?”</p>
 <p class="viet">1124. “Này Mogharāja, ngươi hãy xem xét thế giới là trống không, luôn luôn có niệm. Sau khi nhổ lên tà kiến về bản ngã, như vậy có thể vượt qua sự chết. Người đang xem xét thế gian như vậy, Thần Chết không nhìn thấy (người ấy).”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#15" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.16/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#15" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

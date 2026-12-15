@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lát thịt của người thợ săn · Tha-ap 225 Dvirataniya</div><div class="kinh-body">
 <p class="pali">“Migaluddo pure āsiṁ, / araññe kānane ahaṁ; / Addasaṁ virajaṁ buddhaṁ, / āhutīnaṁ paṭiggahaṁ. // Maṁsapesi mayā dinnā, / vipassissa mahesino; / Sadevakasmiṁ lokasmiṁ, / issaraṁ kārayāmahaṁ.</p>
 <p class="viet">"Trong thời quá khứ, tôi đã là thợ săn thú rừng ở trong khu rừng hoang rậm. Tôi đã nhìn thấy đức Phật, đấng Vô Nhiễm, vị thọ nhận các vật hiến cúng. … Tôi đã dâng cúng đến bậc Đại Ẩn Sĩ Vipassī một lát thịt. Tôi được thiết lập làm vị chúa tể ở thế gian luôn cả chư Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap225/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap225/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap225/pli/ms" target="_blank" rel="noopener">tha-ap225:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap225/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap225/pli/ms" target="_blank" rel="noopener">tha-ap225:1-2</a></span>
 </div></div>
 
 Người kể là thợ săn (Pāḷi migaluddo) trong rừng hoang, dâng đức Phật Vipassī một lát thịt (maṁsapesi). Apadāna không loại người nào ra ngoài khả năng làm phước: một người sống bằng nghề săn cũng có thể gieo duyên lành bằng chính thứ mình có.
@@ -71,7 +71,7 @@ Người kể là thợ săn (Pāḷi migaluddo) trong rừng hoang, dâng đứ
 <div class="kinh"><div class="kinh-head">Nhà sưởi và nước nóng cho người bệnh · Tha-ap 227 Avyādhika</div><div class="kinh-body">
 <p class="pali">“Vipassissa bhagavato, / aggisālaṁ adāsahaṁ; / Byādhikānañca āvāsaṁ, / uṇhodakapaṭiggahaṁ. // Tena kammenayaṁ mayhaṁ, / attabhāvo sunimmito; / Byādhāhaṁ nābhijānāmi, / puññakammassidaṁ phalaṁ.</p>
 <p class="viet">"Tôi đã dâng cúng đến gian nhà sưởi ấm đến đức Thế Tôn Vipassī, chỗ trú ngụ và bình chứa nước nóng đến những người bị bệnh. … Do việc làm ấy, thân thể của tôi đã được tạo thành tốt đẹp, tôi không còn biết đến bệnh tật; điều này là quả báu của nghiệp phước thiện."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap227/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap227/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap227/pli/ms" target="_blank" rel="noopener">tha-ap227:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap227/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap227/pli/ms" target="_blank" rel="noopener">tha-ap227:1-2</a></span>
 </div></div>
 
 Pāḷi "aggisālaṁ" là gian nhà có lửa sưởi; "uṇhodakapaṭiggahaṁ" là bình đựng nước nóng. Quả báu tương ứng là thân không bệnh (Pāḷi byādhāhaṁ nābhijānāmi).
@@ -81,7 +81,7 @@ Pāḷi "aggisālaṁ" là gian nhà có lửa sưởi; "uṇhodakapaṭiggaha�
 <div class="kinh"><div class="kinh-head">Vòng hoa vàng dâng đức Phật Sikhī · Tha-ap 229 Sovaṇṇavaṭaṁsakiya</div><div class="kinh-body">
 <p class="pali">“Uyyānabhūmiṁ niyyanto, / addasaṁ lokanāyakaṁ; / Vaṭaṁsakaṁ gahetvāna, / sovaṇṇaṁ sādhunimmitaṁ. // Sīghaṁ tato samāruyha, / hatthikkhandhagato ahaṁ; / Buddhassa abhiropesiṁ, / sikhino lokabandhuno.</p>
 <p class="viet">"Trong khi đi ra khu vực vườn hoa, tôi đã nhìn thấy đấng Lãnh Đạo Thế Gian. Tôi đã cầm lấy vòng hoa đội đầu bằng vàng được kiến tạo khéo léo. … Cỡi trên lưng của con voi, tôi đã mau chóng từ nơi ấy leo xuống và đã dâng lên đức Phật Sikhī, đấng quyến thuộc của thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap229/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap229/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap229/pli/ms" target="_blank" rel="noopener">tha-ap229:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap229/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap229/pli/ms" target="_blank" rel="noopener">tha-ap229:1-2</a></span>
 </div></div>
 
 Người kể đang ngồi trên lưng voi đi ra vườn hoa thì gặp đức Phật Sikhī, bèn mau chóng leo xuống để dâng vòng hoa đội đầu bằng vàng. Việc xuống khỏi lưng voi là cử chỉ khiêm cung trước bậc Đạo Sư.
@@ -91,7 +91,7 @@ Người kể đang ngồi trên lưng voi đi ra vườn hoa thì gặp đức 
 <div class="kinh"><div class="kinh-head">Vòng hoa định dâng vua, dâng lên đức Phật · Tha-ap 231 Sukatāveliya</div><div class="kinh-body">
 <p class="pali">“Asito nāma nāmena, / mālākāro ahaṁ tadā; / Āveḷaṁ paggahetvāna, / rañño dātuṁ vajāmahaṁ. // Asampattomhi rājānaṁ, / addasaṁ sikhināyakaṁ; / Haṭṭho haṭṭhena cittena, / buddhassa abhiropayiṁ.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là người làm tràng hoa tên Asita. Sau khi chọn lấy vòng hoa đội đầu, tôi đã ra đi để dâng lên đức vua. … Khi chưa gặp được đức vua, tôi đã nhìn thấy đấng Lãnh Đạo Sikhī. Được mừng rỡ, tôi đã dâng (vòng hoa) lên đức Phật với tâm mừng rỡ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap231/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap231/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap231/pli/ms" target="_blank" rel="noopener">tha-ap231:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap231/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap231/pli/ms" target="_blank" rel="noopener">tha-ap231:1-2</a></span>
 </div></div>
 
 Người làm tràng hoa Asita mang vòng hoa đi dâng vua, nhưng chưa gặp vua đã gặp đức Phật Sikhī và dâng lên Ngài. Ký sự gợi một lựa chọn: món quà định dâng người quyền thế được dâng cho bậc Giác Ngộ.
@@ -101,7 +101,7 @@ Người làm tràng hoa Asita mang vòng hoa đi dâng vua, nhưng chưa gặp 
 <div class="kinh"><div class="kinh-head">Một lần đảnh lễ · Tha-ap 232 Ekavandiya</div><div class="kinh-body">
 <p class="pali">“Usabhaṁ pavaraṁ vīraṁ, / vessabhuṁ vijitāvinaṁ; / Pasannacitto sumano, / buddhaseṭṭhamavandahaṁ. // Ekattiṁse ito kappe, / yaṁ kammamakariṁ tadā; / Duggatiṁ nābhijānāmi, / vandanāya idaṁ phalaṁ.</p>
 <p class="viet">"Đấng Anh Hùng Vessabhū là bậc ưu tú, quý cao trong số các vị thắng trận. Với tâm tịnh tín, với ý vui mừng, tôi đã đảnh lễ đức Phật tối thượng. … Kể từ khi tôi đã thực hiện việc làm ấy trước đây ba mươi mốt kiếp, tôi không còn biết đến khổ cảnh; điều này là quả báu của việc đảnh lễ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap232/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap232/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap232/pli/ms" target="_blank" rel="noopener">tha-ap232:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap232/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap232/pli/ms" target="_blank" rel="noopener">tha-ap232:1-2</a></span>
 </div></div>
 
 Ký sự ngắn nhất kiểu "chỉ một lần": không có vật dâng, chỉ một lần đảnh lễ đức Phật Vessabhū với tâm tịnh tín. Quả báu được gọi là "quả báu của việc đảnh lễ" (vandanāya idaṁ phalaṁ).
@@ -126,5 +126,5 @@ Phẩm Ālambaṇadāyaka nhấn mạnh những vật thí đem lại sự dễ 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap223](https://suttacentral.net/tha-ap223/vi/indacanda), [tha-ap224](https://suttacentral.net/tha-ap224/vi/indacanda), [tha-ap225](https://suttacentral.net/tha-ap225/vi/indacanda), [tha-ap226](https://suttacentral.net/tha-ap226/vi/indacanda), [tha-ap227](https://suttacentral.net/tha-ap227/vi/indacanda), [tha-ap228](https://suttacentral.net/tha-ap228/vi/indacanda), [tha-ap229](https://suttacentral.net/tha-ap229/vi/indacanda), [tha-ap230](https://suttacentral.net/tha-ap230/vi/indacanda), [tha-ap231](https://suttacentral.net/tha-ap231/vi/indacanda), [tha-ap232](https://suttacentral.net/tha-ap232/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap223](https://suttacentral.net/tha-ap223/vi/indacanda), [tha-ap224](https://suttacentral.net/tha-ap224/vi/indacanda), [tha-ap225](https://suttacentral.net/tha-ap225/vi/indacanda), [tha-ap226](https://suttacentral.net/tha-ap226/vi/indacanda), [tha-ap227](https://suttacentral.net/tha-ap227/vi/indacanda), [tha-ap228](https://suttacentral.net/tha-ap228/vi/indacanda), [tha-ap229](https://suttacentral.net/tha-ap229/vi/indacanda), [tha-ap230](https://suttacentral.net/tha-ap230/vi/indacanda), [tha-ap231](https://suttacentral.net/tha-ap231/vi/indacanda), [tha-ap232](https://suttacentral.net/tha-ap232/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap223](https://suttacentral.net/tha-ap223/pli/ms), [tha-ap224](https://suttacentral.net/tha-ap224/pli/ms), [tha-ap225](https://suttacentral.net/tha-ap225/pli/ms), [tha-ap226](https://suttacentral.net/tha-ap226/pli/ms), [tha-ap227](https://suttacentral.net/tha-ap227/pli/ms), [tha-ap228](https://suttacentral.net/tha-ap228/pli/ms), [tha-ap229](https://suttacentral.net/tha-ap229/pli/ms), [tha-ap230](https://suttacentral.net/tha-ap230/pli/ms), [tha-ap231](https://suttacentral.net/tha-ap231/pli/ms), [tha-ap232](https://suttacentral.net/tha-ap232/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

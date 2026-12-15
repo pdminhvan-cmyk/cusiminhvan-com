@@ -37,12 +37,12 @@ Rồi Ngài nói: *"Số tiền ngươi có quá ít; nương vào đó mà mong
     <p class="han">(đối chiếu Hán: đang bổ sung)</p>
     <p class="viet">Dầu mưa bằng tiền vàng,<br/>Các dục khó thỏa mãn.<br/>Dục đắng nhiều, ngọt ít,<br/>Biết vậy là bậc trí.<br/><br/>Đệ tử bậc Chánh giác,<br/>Không tìm cầu dục lạc,<br/>Dầu là dục chư thiên,<br/>Chỉ ưa thích ái diệt.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Anabhiratabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Anabhiratabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T04 no210) — chưa xác định câu đối ứng trong phẩm Phật Đà, đang bổ sung.
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt (từ Pāḷi):</strong> cặp kệ này nằm trong <em>phẩm Phật Đà</em> (Buddhavagga) của bản Pāḷi. Bản Hán 法句經 (T210) sắp xếp các phẩm khác với bản Pāḷi và chưa tra ra câu Hán đối ứng chắc chắn, nên phần chữ Hán tạm để trống thay vì chép nhầm.<br/>
 <strong>Nghĩa từ Pāḷi:</strong> <em>kahāpaṇa</em> = đồng tiền vàng (đơn vị tiền cổ Ấn Độ) · <em>vassa</em> = mưa (kahāpaṇavassa = mưa tiền vàng) · <em>titti</em> = sự no đủ, thỏa mãn · <em>kāma</em> = dục, các khoái lạc giác quan · <em>appassāda</em> = ít vị ngọt · <em>dukha</em> = khổ · <em>paṇḍita</em> = bậc trí · <em>dibba</em> = thuộc cõi trời · <em>rati</em> = sự ưa thích · <em>taṇhakkhaya</em> = sự đoạn tận khát ái · <em>sammāsambuddhasāvaka</em> = đệ tử của bậc Chánh Đẳng Giác.</p>
@@ -76,4 +76,4 @@ Kệ 187 chỉ ra lối thoát. Người đã thấy rõ như vậy thì <span c
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phật Đà.
 - Hán — Pháp Cú kinh T 210: [CBETA T0210](https://cbetaonline.dila.edu.tw/zh/T0210) (chưa xác định câu đối ứng).
 - English — Bhikkhu Sujato: [suttacentral.net/dhp186/en/sujato](https://suttacentral.net/dhp186/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo không hoan hỷ" (Anabhiratabhikkhuvatthu); bản Việt tại [kinhphapcu.vn](https://www.kinhphapcu.vn/tich-truyen/tich-truyen-kinh-phap-cu-186-187-vi-ty-khuu-khong-hoan-hy); "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo không hoan hỷ" (Anabhiratabhikkhuvatthu); bản Việt tại [](https://www.kinhphapcu.vn/tich-truyen/tich-truyen-kinh-phap-cu-186-187-vi-ty-khuu-khong-hoan-hy); "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

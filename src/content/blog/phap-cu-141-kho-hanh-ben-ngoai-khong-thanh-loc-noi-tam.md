@@ -35,12 +35,12 @@ Lời ấy làm ông sực tỉnh. Ông thu lại dáng khiêm cung, quấn y t�
     <p class="han">雖倮剪髮，長服草衣，<br/>沐浴踞石，奈癡結何？</p>
     <p class="viet">Không phải sống lõa thể,<br/>Bện tóc, tro trét mình,<br/>Tuyệt thực, lăn trên đất,<br/>Sống nhớp, siêng ngồi xổm,<br/>Làm con người được sạch,<br/>Nếu không trừ nghi hoặc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Bahubhaṇḍikabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bahubhaṇḍikabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b14, SC Verse 312).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy lõa tiễn phát, trường phục thảo y; mộc dục cứ thạch, nại si kết hà?</em><br/>
 <strong>Nghĩa từ:</strong> 倮 <em>lõa</em> = trần truồng · 剪髮 <em>tiễn phát</em> = cắt/cạo tóc · 長服 <em>trường phục</em> = mặc lâu dài · 草衣 <em>thảo y</em> = áo bằng cỏ · 沐浴 <em>mộc dục</em> = tắm gội · 踞石 <em>cứ thạch</em> = ngồi chồm hổm trên đá · 癡結 <em>si kết</em> = kiết sử (trói buộc) của si mê · 奈…何 <em>nại… hà</em> = biết làm sao được với…</p>
@@ -72,6 +72,6 @@ Tích truyện là một phép thử sắc bén. Vị tỳ-kheo kia tưởng r�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp129-145/pli/ms](https://suttacentral.net/dhp129-145/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hình Phạt (Đao Trượng).
-- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Đao Trượng: [suttacentral.net/t210.18/lzh/taisho](https://suttacentral.net/t210.18/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp141/en/sujato](https://suttacentral.net/dhp141/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện vị tỳ-kheo nhiều của cải và Bổn sanh Mahiṁsāsa ("Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

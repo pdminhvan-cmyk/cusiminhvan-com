@@ -107,7 +107,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Quả thật, việc đi đến tốt đẹp đã có cho tôi, hôm nay là vô cùng xán lạn, được vươn lên tốt đẹp, bởi vì tôi đã nhìn thấy các vị Thiên nhân, các tiên nữ có được dáng vóc theo ý muốn.</p>
 <p class="viet">Sau khi lắng nghe Giáo Pháp ở những người này, tôi sẽ thực hiện nhiều việc lành. Nhờ vào việc bố thí, nhờ vào việc hành thiện, nhờ vào việc thu thúc, nhờ vào việc rèn luyện, tôi đây sẽ đi đến nơi ấy, là nơi không sầu muộn sau khi đi đến.”</p>
 <p class="viet">Thiên Cung của Guttila.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv33/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv33/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv33/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv33/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv33/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv33/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

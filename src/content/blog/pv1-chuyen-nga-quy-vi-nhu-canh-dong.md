@@ -49,7 +49,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Hạt giống này, việc gieo trồng, cánh đồng là (yếu tố được mong mỏi) đối với các ngạ quỷ và người thí chủ; các ngạ quỷ thọ hưởng quả bố thí ấy, người thí chủ thịnh vượng nhờ phước báu.</p>
 <p class="viet">Ngay tại đây, sau khi làm việc thiện và cúng dường lại (phước báu) cho các ngạ quỷ, sau khi làm nghiệp tốt lành thì đi đến nơi chốn là cõi Trời.</p>
 <p class="viet">Chuyện Ngạ Quỷ Ví Như Cánh Đồng là thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

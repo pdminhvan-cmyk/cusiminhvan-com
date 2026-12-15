@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Người thợ săn dâng hạt tuvara · Tha-ap 243 Tuvaradāyaka</div><div class="kinh-body">
 <p class="pali">“Migaluddo pure āsiṁ, / araññe kānane ahaṁ; / Bharitvā tuvaramādāya, / saṅghassa adadiṁ ahaṁ.</p>
 <p class="viet">"Trước đây, tôi đã là thợ săn thú ở trong khu rừng hoang rậm. Sau khi cầm lấy và mang theo hạt tuvara nướng, tôi đã dâng cúng đến Hội Chúng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap243/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap243/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap243/pli/ms" target="_blank" rel="noopener">tha-ap243:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap243/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap243/pli/ms" target="_blank" rel="noopener">tha-ap243:1</a></span>
 </div></div>
 
 Pāḷi "migaluddo pure āsiṁ": người kể từng là thợ săn thú. Món dâng là hạt tuvara (một loại đậu) nướng, dâng đến Hội Chúng chứ không riêng một vị. Người làm nghề sát sinh vẫn có thể làm một việc thiện; văn bản không bình luận về nghề ấy.
@@ -71,7 +71,7 @@ Pāḷi "migaluddo pure āsiṁ": người kể từng là thợ săn thú. Món
 <div class="kinh"><div class="kinh-head">Con gà nước dâng đóa sen · Tha-ap 245 Naḷinakesariya</div><div class="kinh-body">
 <p class="pali">“Jātassarassa vemajjhe, / vasāmi jalakukkuṭo; / Addasāhaṁ devadevaṁ, / gacchantaṁ anilañjase. // Tuṇḍena kesariṁ gayha, / vippasannena cetasā; / Buddhassa abhiropesiṁ, / tissassa lokabandhuno.</p>
 <p class="viet">"Tôi là con gà nước sống ở giữa hồ nước thiên nhiên. Khi ấy, tôi đã nhìn thấy vị Trời của chư Thiên đang di chuyển ở trên không trung. … Với tâm ý trong sạch, tôi đã dùng mỏ ngắt đóa hoa sen (có tua nhụy) và đã dâng lên đức Phật, đấng quyến thuộc của thế gian Tissa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap245/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap245/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap245/pli/ms" target="_blank" rel="noopener">tha-ap245:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap245/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap245/pli/ms" target="_blank" rel="noopener">tha-ap245:1-2</a></span>
 </div></div>
 
 Pāḷi "vasāmi jalakukkuṭo": tôi sống như con gà nước. Đức Phật Tissa được gọi là "vị Trời của chư Thiên" (devadeva) đi "trên đường gió" (anilañjase). Con vật dùng mỏ (tuṇḍena) ngắt hoa: một việc thiện trong khả năng của loài chim.
@@ -81,7 +81,7 @@ Pāḷi "vasāmi jalakukkuṭo": tôi sống như con gà nước. Đức Phật
 <div class="kinh"><div class="kinh-head">Năm năm chăm sóc xá-lợi · Tha-ap 249 Dhātupūjaka</div><div class="kinh-body">
 <p class="pali">“Nibbute lokanāthamhi, / siddhatthamhi naruttame; / Ekā dhātu mayā laddhā, / dvipadindassa tādino. // Tāhaṁ dhātuṁ gahetvāna, / buddhassādiccabandhuno; / Pañcavasse paricariṁ, / tiṭṭhantaṁva naruttamaṁ.</p>
 <p class="viet">"Khi đấng Bảo Hộ Thế Gian, bậc Tối Thượng Nhân Siddhattha Niết Bàn, tôi đã nhận được một phần xá-lợi của bậc Chúa Tể của loài người như thế ấy. … Sau khi nhận lấy phần xá-lợi ấy của đức Phật, đấng quyến thuộc của mặt trời, trong năm năm tôi đã chăm sóc (phần xá-lợi ấy) như là (chăm sóc) bậc Tối Thượng Nhân đang còn tại tiền."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap249/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap249/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap249/pli/ms" target="_blank" rel="noopener">tha-ap249:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap249/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap249/pli/ms" target="_blank" rel="noopener">tha-ap249:1-2</a></span>
 </div></div>
 
 Xá-lợi (dhātu) được đối xử như chính đức Phật còn sống. Kệ kết gọi quả báu là "quả báu ở sự hầu cận xá-lợi" (dhātupaṭṭhahane phalaṁ): việc phụng sự kéo dài, không phải một lần dâng cúng.
@@ -91,7 +91,7 @@ Xá-lợi (dhātu) được đối xử như chính đức Phật còn sống. K
 <div class="kinh"><div class="kinh-head">Hoa bimbijāla dâng đức Phật Padumuttara · Tha-ap 251 Bimbijāliya</div><div class="kinh-body">
 <p class="pali">“Padumuttaro nāma jino, / sayambhū aggapuggalo; / Catusaccaṁ pakāseti, / dīpeti amataṁ padaṁ. // Bimbijālakapupphāni, / puthu katvānahaṁ tadā; / Buddhassa abhiropesiṁ, / dvipadindassa tādino.</p>
 <p class="viet">"Đấng Chiến Thắng, bậc Tự Chủ tên Padumuttara, là nhân vật cao cả. Ngài công bố về bốn Sự Thật và làm sáng tỏ về vị thế Bất Tử. … Khi ấy, sau khi ngắt rời các bông hoa bimbijālika, tôi đã dâng lên đức Phật, bậc Chúa Tể của loài người như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap251/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap251/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap251/pli/ms" target="_blank" rel="noopener">tha-ap251:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap251/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap251/pli/ms" target="_blank" rel="noopener">tha-ap251:1-2</a></span>
 </div></div>
 
 Kệ đầu tóm lời dạy của đức Phật Padumuttara: công bố bốn Sự Thật (catusaccaṁ) và làm sáng tỏ "vị thế Bất Tử" (amataṁ padaṁ), tức Niết Bàn. Ký sự không nêu số kiếp của việc thiện, chỉ nêu đời làm Chuyển Luân Vương.
@@ -101,7 +101,7 @@ Kệ đầu tóm lời dạy của đức Phật Padumuttara: công bố bốn S
 <div class="kinh"><div class="kinh-head">Hoa uddālaka dâng đấng Tự Chủ · Tha-ap 252 Uddāladāyaka</div><div class="kinh-body">
 <p class="pali">“Kakudho nāma nāmena, / sayambhū aparājito; / Pavanā nikkhamitvāna, / anuppatto mahānadiṁ. // Uddālakaṁ gahetvāna, / sayambhussa adāsahaṁ; / Saṁyatassujubhūtassa, / pasannamānaso ahaṁ.</p>
 <p class="viet">"Đấng Tự Chủ tên Kakusandha, bậc không bị đánh bại, sau khi lìa khỏi khu rừng bao la đã đi đến gần con sông lớn. … Khi ấy, với tâm tịnh tín tôi đã cầm lấy bông hoa uddālaka và đã dâng cúng đến đấng Tự Chủ, bậc đã tự chế ngự, có bản thể chính trực."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap252/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap252/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap252/pli/ms" target="_blank" rel="noopener">tha-ap252:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap252/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap252/pli/ms" target="_blank" rel="noopener">tha-ap252:1-2</a></span>
 </div></div>
 
 Vị được dâng hoa là "đấng Tự Chủ, bậc không bị đánh bại" (sayambhū aparājito), vừa rời khu rừng đi đến bờ sông lớn. Bản Việt ghi tên Kakusandha, Pāḷi Mahāsaṅgīti ghi Kakudha (xem mục khác nhau bên dưới).
@@ -126,5 +126,5 @@ Phẩm Tuvaradāyaka gom những người làm việc thiện từ vị trí r�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap243](https://suttacentral.net/tha-ap243/vi/indacanda), [tha-ap244](https://suttacentral.net/tha-ap244/vi/indacanda), [tha-ap245](https://suttacentral.net/tha-ap245/vi/indacanda), [tha-ap246](https://suttacentral.net/tha-ap246/vi/indacanda), [tha-ap247](https://suttacentral.net/tha-ap247/vi/indacanda), [tha-ap248](https://suttacentral.net/tha-ap248/vi/indacanda), [tha-ap249](https://suttacentral.net/tha-ap249/vi/indacanda), [tha-ap250](https://suttacentral.net/tha-ap250/vi/indacanda), [tha-ap251](https://suttacentral.net/tha-ap251/vi/indacanda), [tha-ap252](https://suttacentral.net/tha-ap252/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap243](https://suttacentral.net/tha-ap243/vi/indacanda), [tha-ap244](https://suttacentral.net/tha-ap244/vi/indacanda), [tha-ap245](https://suttacentral.net/tha-ap245/vi/indacanda), [tha-ap246](https://suttacentral.net/tha-ap246/vi/indacanda), [tha-ap247](https://suttacentral.net/tha-ap247/vi/indacanda), [tha-ap248](https://suttacentral.net/tha-ap248/vi/indacanda), [tha-ap249](https://suttacentral.net/tha-ap249/vi/indacanda), [tha-ap250](https://suttacentral.net/tha-ap250/vi/indacanda), [tha-ap251](https://suttacentral.net/tha-ap251/vi/indacanda), [tha-ap252](https://suttacentral.net/tha-ap252/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap243](https://suttacentral.net/tha-ap243/pli/ms), [tha-ap244](https://suttacentral.net/tha-ap244/pli/ms), [tha-ap245](https://suttacentral.net/tha-ap245/pli/ms), [tha-ap246](https://suttacentral.net/tha-ap246/pli/ms), [tha-ap247](https://suttacentral.net/tha-ap247/pli/ms), [tha-ap248](https://suttacentral.net/tha-ap248/pli/ms), [tha-ap249](https://suttacentral.net/tha-ap249/pli/ms), [tha-ap250](https://suttacentral.net/tha-ap250/pli/ms), [tha-ap251](https://suttacentral.net/tha-ap251/pli/ms), [tha-ap252](https://suttacentral.net/tha-ap252/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

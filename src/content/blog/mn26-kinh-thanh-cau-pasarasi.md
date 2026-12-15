@@ -430,6 +430,6 @@ Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh ha
 - English — Bhikkhu Sujato, *The Noble Search*: [suttacentral.net/mn26/en/sujato](https://suttacentral.net/mn26/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn26](https://suttacentral.net/mn26) (API parallels, tra ngày 23/10/2026)
 - Hán tạng tương đương (song tạng đầy đủ): [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · nguyên văn [suttacentral.net/ma204/lzh/taisho](https://suttacentral.net/ma204/lzh/taisho); tương đương một phần Trung A-hàm 101 — [suttacentral.net/ma101/lzh/taisho](https://suttacentral.net/ma101/lzh/taisho)
-- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50)
+- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50)
 iaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50)
 )](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50)

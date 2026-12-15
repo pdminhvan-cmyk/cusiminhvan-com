@@ -12,7 +12,7 @@ faq:
   - { q: "Phẩm Quán hữu vô bàn về điều gì?", a: "Về tự tánh (svabhāva). Long Thọ cho thấy tự tánh mà do duyên tạo thì mâu thuẫn, vì tự tánh phải không tạo tác và không nương cái khác. Từ đó các ý niệm tha tánh, có và không đều không đứng được." }
   - { q: "Kinh Ca-chiên-diên mà phẩm 15 nhắc tới là kinh nào?", a: "Là bài kinh đức Phật dạy Kaccānagotta, trong Pāḷi là SN 12.15, trong Hán tạng là Tạp A-hàm 301. Kinh dạy chánh kiến lìa hai bên có và không, nói pháp theo trung đạo bằng duyên khởi." }
   - { q: "Vì sao chấp có là thường, chấp không là đoạn?", a: "Nếu pháp quyết định có tự tánh thì nó không thể mất, đó là thường kiến. Nếu trước có mà nay không thì cái có tự tánh ấy đã bị cắt đứt, đó là đoạn kiến. Người trí không nương vào cả hai." }
-source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh · Phạn văn GRETIL"
 draft: false
 index: false
 ---
@@ -21,7 +21,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là phần 2/4 của đợt đầu loạt Trung luận. Phẩm 15, tên Hán là <span class="han">觀有無品</span> <span class="hanviet-inline">(Quán hữu vô phẩm)</span>, nằm ở quyển 3 của T1564; còn bản Phạn mở đầu phẩm (kệ 15.1) ngay bằng chữ *svabhāva*, tức tự tánh. Tên Hán và chữ mở đầu cho thấy hai mặt của một vấn đề: hễ tin có tự tánh thì sẽ phải nghĩ theo cặp *có* và *không*. Bản Việt các kệ là của Thiền sư Nhất Hạnh (langmai.org); chữ Hán theo CBETA, âm Hán Việt do trang biên soạn.
+Đây là phần 2/4 của đợt đầu loạt Trung luận. Phẩm 15, tên Hán là <span class="han">觀有無品</span> <span class="hanviet-inline">(Quán hữu vô phẩm)</span>, nằm ở quyển 3 của T1564; còn bản Phạn mở đầu phẩm (kệ 15.1) ngay bằng chữ *svabhāva*, tức tự tánh. Tên Hán và chữ mở đầu cho thấy hai mặt của một vấn đề: hễ tin có tự tánh thì sẽ phải nghĩ theo cặp *có* và *không*. Bản Việt các kệ là của Thiền sư Nhất Hạnh; chữ Hán theo CBETA, âm Hán Việt do trang biên soạn.
 
 ## Kệ 1-2: tự tánh không thể do duyên tạo
 
@@ -32,7 +32,7 @@ index: false
 <p class="han">性若是作者，云何有此義？性名為無作，不待異法成。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tính nhược thị tác giả, vân hà hữu thử nghĩa? Tính danh vi (vị) vô tác, bất đãi dị pháp thành.</p>
 <p class="viet">Tự tánh có tạo tác<br>Điều này không có nghĩa<br>Tánh phải là vô tác<br>Không đợi pháp khác thành.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.19c22-c23 và p.19c27-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán hữu vô (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.19c22-c23 và p.19c27-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Bản dịch Thiền sư Nhất Hạnh, <em>Đập vỡ vỏ hồ đào</em>, phẩm Quán hữu vô (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Hai kệ đầu đặt định nghĩa: tự tánh là cái *không tạo tác* và *không đợi pháp khác mà thành*. Định nghĩa này lấy từ chính những người chủ trương có tự tánh. Nhưng mọi thứ ta gặp đều do duyên hợp thành. Vậy hoặc chúng không có tự tánh, hoặc tự tánh là thứ do duyên làm ra, mà điều sau tự mâu thuẫn. Không có lối thứ ba.
@@ -47,7 +47,7 @@ Hai kệ đầu đặt định nghĩa: tự tánh là cái *không tạo tác* v
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật năng diệt hữu vô, như hóa Ca-chiên-diên, kinh trung chi sở thuyết, ly hữu diệc ly vô.</p>
 <p class="pali" lang="sa-Latn">kātyāyanāvavāde cāstīti nāstīti cobhayam /<br>pratiṣiddhaṃ bhagavatā bhāvābhāvavibhāvinā // (15.7)</p>
 <p class="viet">Bụt dập tắt có không<br>Trong kinh Ca chiên diên<br>Ngài đã nói giáo lý<br>Lìa có cũng lìa không.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.20a23-a24 và p.20b01-b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Phạn: Mūlamadhyamakakārikā 15.7 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.20a23-a24 và p.20b01-b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Phạn: Mūlamadhyamakakārikā 15.7 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">bản gốc</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
 Bản Phạn 15.7 nói rõ: trong lời dạy cho Kātyāyana (<em>kātyāyanāvavāde</em>), đức Thế Tôn, bậc thấu rõ có và không, đã bác bỏ cả *có* lẫn *không*. Bài kinh ấy trong Pāḷi là [SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta)](/blog/sn12-15-kinh-ca-chien-dien/), bản dịch HT. Thích Minh Châu (nguồn: <a href="https://suttacentral.net/sn12.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral</a>). Kinh dạy rằng ai thấy như thật sự tập khởi của thế gian thì không còn chấp *không có*, ai thấy sự đoạn diệt của thế gian thì không còn chấp *có*; Như Lai nói pháp ở giữa, bằng [duyên khởi](/tra-cuu/duyen-khoi/). Bồ-tát Long Thọ đọc bài kinh này như chứng cứ rằng Trung Quán chỉ là trình bày lại [trung đạo](/tra-cuu/trung-dao/) của A-hàm.
@@ -62,7 +62,7 @@ Bản Phạn 15.7 nói rõ: trong lời dạy cho Kātyāyana (<em>kātyāyanāv
 <p class="han">若法有定性，非無則是常，先有而今無，是則為斷滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược pháp hữu định tính, phi vô tắc thị thường, tiên hữu nhi kim vô, thị tắc vi (vị) đoạn diệt.</p>
 <p class="viet">Nếu pháp có tự tánh<br>Không không thì là thường<br>Trước có mà nay không<br>Đó lại là đoạn diệt.</p>
-<span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.20b17-b18 và p.20b26-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Phạn: Mūlamadhyamakakārikā 15.10 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">langmai.org</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.20b17-b18 và p.20b26-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Phạn: Mūlamadhyamakakārikā 15.10 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Chữ quan trọng là <span class="han">定</span> <span class="hanviet-inline">(định)</span>: *quyết định có*, *quyết định không*. Long Thọ không cấm nói một vật có mặt hay không còn trong ngôn ngữ thường ngày; Ngài chỉ ra rằng nếu cái có ấy là có tự tánh thì nó phải thường còn, và nếu cái có tự tánh ấy sau đó mất đi thì đó là đoạn diệt. Cả hai đều là [hữu kiến và phi hữu kiến](/tra-cuu/huu-kien-phi-huu-kien/) mà kinh Pāḷi đã nêu.
@@ -112,6 +112,6 @@ Chữ quan trọng là <span class="han">定</span> <span class="hanviet-inline"
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 3 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán hữu vô - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">langmai.org</a>.
+- **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán hữu vô - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">bản gốc</a>.
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** SN 12.15 Kaccānagotta (bản Việt HT. Thích Minh Châu, SuttaCentral), MN 72 Aggivacchagotta.

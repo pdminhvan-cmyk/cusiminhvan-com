@@ -13,7 +13,7 @@ faq:
   - { q: "Ai đã nói các câu kệ Kinh Sừng Tê Giác theo Diễn Giải?", a: "Diễn Giải trình bày mỗi câu kệ là lời của một vị Phật Độc Giác: \"Vì thế, vị Phật Độc Giác ấy đã nói rằng\"." }
   - { q: "Vì sao lại ví với sừng tê ngưu?", a: "Loài tê ngưu ở đây chỉ có một sừng; người tu nên sống một mình như thế, không vướng bận con cái, bạn bè và đồ chúng." }
   - { q: "Kinh có bác bỏ hoàn toàn bạn bè không?", a: "Không. Nếu gặp được người bạn chín chắn, sáng trí, có sự an trú tốt đẹp thì nên đi cùng vị ấy; chỉ khi không gặp mới nên sống một mình." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd23). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd23). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd23"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Không ước muốn con cái, sao lại bạn bè · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Sabbesu bhūtesu nidhāya daṇḍaṁ, Aviheṭhayaṁ aññatarampi tesaṁ; Na puttamiccheyya kuto sahāyaṁ, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Buông bỏ việc hành hạ đối với tất cả chúng sanh, không hãm hại bất cứ ai trong số họ, không ước muốn con cái, sao lại (ước muốn) bạn bè? nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ đầu đặt nền: buông bỏ gậy gộc với mọi chúng sanh, không hãm hại ai, và không tìm sự ràng buộc nơi người khác.
@@ -57,7 +57,7 @@ Câu kệ đầu đặt nền: buông bỏ gậy gộc với mọi chúng sanh, 
 <div class="kinh"><div class="kinh-head">Theo sau sự thương yêu là khổ đau · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Saṁsaggajātassa bhavanti snehā, Snehanvayaṁ dukkhamidaṁ pahoti; Ādīnavaṁ snehajaṁ pekkhamāno, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Đối với người đã có sự giao tiếp, các sự thương yêu hiện hữu; theo sau sự thương yêu là khổ đau này được hình thành. Trong khi xét thấy điều bất lợi sanh lên từ sự thương yêu, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải phân tích sự giao tiếp và thương yêu theo [ái](/tra-cuu/ai-tanha/) và kiến; khổ đau đi theo thương yêu như bóng theo hình.
@@ -67,7 +67,7 @@ Diễn Giải phân tích sự giao tiếp và thương yêu theo [ái](/tra-cuu
 <div class="kinh"><div class="kinh-head">Như con nai trong rừng không bị trói buộc · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Migo araññamhi yathā abaddho, Yenicchakaṁ gacchati gocarāya; Viññū naro seritaṁ pekkhamāno, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Giống như con nai ở trong rừng, không bị trói buộc, đi đến nơi kiếm ăn tùy theo ý thích, người hiểu biết, trong khi xem xét về sự độc lập, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh con nai tự do đi kiếm ăn là hình ảnh của sự độc lập mà người trí xem xét và chọn lấy.
@@ -77,7 +77,7 @@ Hình ảnh con nai tự do đi kiếm ăn là hình ảnh của sự độc l�
 <div class="kinh"><div class="kinh-head">Nếu có thể đạt được người bạn chín chắn · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Sace labhetha nipakaṁ sahāyaṁ, Saddhiṁ caraṁ sādhuvihāri dhīraṁ; Abhibhuyya sabbāni parissayāni, Careyya tenattamano satīmā”ti.</p>
 <p class="viet">"Nếu có thể đạt được người bạn chín chắn, người đồng hành sáng trí, có sự an trú tốt đẹp, sau khi đã khắc phục mọi hiểm họa, nên du hành với vị ấy, có sự hài lòng, có niệm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ cân bằng: [thiện tri thức](/tra-cuu/thien-tri-thuc/) chín chắn là điều đáng quý, nên đi cùng vị ấy với chánh niệm.
@@ -87,7 +87,7 @@ Câu kệ cân bằng: [thiện tri thức](/tra-cuu/thien-tri-thuc/) chín ch�
 <div class="kinh"><div class="kinh-head">Thấy điều bất lợi ở các loại dục · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Kāmā hi citrā madhurā manoramā, Virūparūpena mathenti cittaṁ; Ādīnavaṁ kāmaguṇesu disvā, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Bởi vì các dục là đa dạng, ngọt ngào, làm thích ý, chúng khuấy động tâm bằng nhiều hình thức khác nhau. Sau khi nhìn thấy điều bất lợi ở các loại dục, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "các dục" theo hai loại vật dục và phiền não dục; thấy rõ sự nguy hại của [dục tham](/tra-cuu/duc-tham/) là lý do để sống một mình.
@@ -97,7 +97,7 @@ Diễn Giải giải "các dục" theo hai loại vật dục và phiền não d
 <div class="kinh"><div class="kinh-head">Như con long tượng lìa bỏ bầy đàn · Nidd 2.23 Khaggavisāṇasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Nāgova yūthāni vivajjayitvā, Sañjātakhandho padumī uḷāro; Yathābhirantaṁ vihare araññe, Eko care khaggavisāṇakappo”ti.</p>
 <p class="viet">"Tựa như con long tượng đã lìa bỏ các bầy đàn, có thân hình đã được phát triển, có đốm hoa sen, cao thượng, đang cư ngụ trong rừng theo như ý thích, nên sống một mình tựa như sừng của loài tê ngưu (chỉ có một)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd23/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-18a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd23/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hình ảnh voi chúa rời đàn vào rừng: [viễn ly](/tra-cuu/vien-ly/) không phải trốn chạy mà là sống theo ý thích thanh tịnh của mình.

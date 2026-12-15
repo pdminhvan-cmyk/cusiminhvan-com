@@ -73,7 +73,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Sự xao lãng luôn luôn là ô nhiễm, ô nhiễm được trỗi dậy do xao lãng, nhờ vào sự không xao lãng và sự hiểu biết, quý vị nên nhổ lên mũi tên của chính mình.”</p>
 <p class="viet">Đại đức trưởng lão Māluṅkyaputta đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Māluṅkyaputta.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu: với người quen xao lãng, tham ái lớn lên như dây leo chùm gửi, đưa người trôi từ đời này sang đời khác như con khỉ trong rừng chuyền tìm trái. Câu hai và ba đối nhau: ai bị tham ái hạ liệt chế ngự thì sầu muộn mọc như cỏ bīraṇa gặp mưa; ai chế ngự được nó thì sầu muộn rơi khỏi như giọt nước trượt khỏi lá sen.

@@ -53,7 +53,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Ta đã sống ở trong khu rừng, được quây quần xung quanh bởi các loài sư tử, cọp, beo, gấu, trâu rừng, nai đốm, và heo rừng.</p>
 <p class="viet">Không loài thú nào e ngại ta, ta cũng không sợ hãi loài thú nào. Lúc bấy giờ, được duy trì nhờ vào năng lực từ ái, ta hứng thú ở trong khu rừng lớn.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Suvaṇṇasāma là phần thứ mười ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp33/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp33/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp33/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp33/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp33/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp33/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -274,4 +274,4 @@ Ngoài ra, con đường tuần tự "giới → hộ trì căn → tiết độ
 - Bản Anh — Bhikkhu Sujato, *With Moggallāna the Accountant*: [suttacentral.net/mn107/en/sujato](https://suttacentral.net/mn107/en/sujato)
 - Bài song tạng (bản Hán tương đương): [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/)
 - Danh mục kinh tương đương: [suttacentral.net/mn107](https://suttacentral.net/mn107)
-- Chú giải Trung Bộ Kinh (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Việt tham khảo: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt (sudhamma.net) dùng cho phần Giải thích; bản web không có số trang nên chỉ ghi "theo Chú giải".
+- Chú giải Trung Bộ Kinh (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), bản Việt tham khảo: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt dùng cho phần Giải thích; bản web không có số trang nên chỉ ghi "theo Chú giải".

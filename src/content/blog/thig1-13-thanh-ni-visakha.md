@@ -71,7 +71,7 @@ Bản Việt ghi: "Trưởng lão ni Visākhā đã nói lời kệ như thế" 
 <p class="viet">“Cô hãy thực hành lời dạy của đức Phật, sau khi đã làm điều ấy, không phải ân hận. Hãy mau chóng rửa các bàn chân rồi ngồi xuống ở một bên.”</p>
 <p class="viet">Trưởng lão ni Visākhā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Visākhā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.13/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.13/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.13/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

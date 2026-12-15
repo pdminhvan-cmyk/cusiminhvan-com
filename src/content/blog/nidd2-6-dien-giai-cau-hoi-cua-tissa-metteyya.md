@@ -13,7 +13,7 @@ faq:
   - { q: "Tissa Metteyya hỏi điều gì?", a: "Ai được hài lòng ở thế gian, ai không còn dao động, ai biết rõ hai thái cực mà không nhiễm ở khoảng giữa, ai là bậc đại nhân đã vượt qua thợ may." }
   - { q: "\"Thợ may\" ở đây là gì?", a: "Bản Việt ghi rõ là tham ái: tham ái khâu nối con người với hết đời này sang đời khác như người thợ may khâu vải." }
   - { q: "Ai là bậc đại nhân theo đức Phật?", a: "Vị biết rõ cả hai thái cực mà không bị nhiễm ở khoảng giữa nhờ trí tuệ; vị ấy đã vượt qua tham ái." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd6"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ai là bậc đại nhân? · Nidd 2.6 Tissametteyyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Kodha santusito loke, (iccāyasmā tissametteyyo) Kassa no santi iñjitā; Ko ubhantamabhiññāya, Majjhe mantā na lippati; Kaṁ brūsi mahāpurisoti, Ko idha sibbinimaccagā”ti.</p>
 <p class="viet">"(Tôn giả Tissametteyya nói rằng:) “Ở đây, người nào được hài lòng ở thế gian? Đối với người nào các sự dao động không hiện hữu? Người nào, sau khi biết rõ cả hai thái cực, không bị nhiễm bẩn ở khoảng giữa nhờ vào trí tuệ? Ngài nói ai là ‘bậc đại nhân’? Ở đây, người nào đã vượt qua thợ may (tham ái)?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi gom bốn ý: sự hài lòng, sự không dao động, cái nhìn vượt hai cực, và danh hiệu bậc đại nhân.
@@ -57,7 +57,7 @@ Câu hỏi gom bốn ý: sự hài lòng, sự không dao động, cái nhìn v�
 <div class="kinh"><div class="kinh-head">Phạm hạnh về các dục · Nidd 2.6 Tissametteyyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Kāmesu brahmacariyavā, (metteyyāti bhagavā) Vītataṇho sadā sato; Saṅkhāya nibbuto bhikkhu, Tassa no santi iñjitā”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Metteyya,) vị có Phạm hạnh về các dục, đã xa lìa tham ái, luôn luôn có niệm, sau khi đã suy xét, vị tỳ khưu được tịch tịnh. Đối với vị ấy, các sự dao động không hiện hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người đã xa lìa [tham ái](/tra-cuu/ai-tanha/), luôn có niệm, đã suy xét mà tịch tịnh thì không còn dao động.
@@ -67,7 +67,7 @@ Người đã xa lìa [tham ái](/tra-cuu/ai-tanha/), luôn có niệm, đã suy
 <div class="kinh"><div class="kinh-head">Vượt qua người thợ may · Nidd 2.6 Tissametteyyamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“So ubhantamabhiññāya, Majjhe mantā na lippati; Taṁ brūmi mahāpurisoti, So idha sibbinimaccagā”ti.</p>
 <p class="viet">"Vị ấy, sau khi biết rõ cả hai thái cực, không bị nhiễm bẩn ở khoảng giữa nhờ vào trí tuệ. Ta nói vị ấy là ‘bậc đại nhân.’ Ở đây, vị ấy vượt qua thợ may (tham ái)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd6/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-02-03.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Diễn Giải giải "hai thái cực" theo nhiều cặp (xúc và nhân sanh xúc, quá khứ và vị lai...); bậc đại nhân không dính vào cực nào và cũng không kẹt ở giữa.

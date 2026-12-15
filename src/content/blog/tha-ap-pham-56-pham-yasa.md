@@ -64,7 +64,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Lời thọ ký về chiếc lọng vàng · Tha-ap 553 Yasa</div><div class="kinh-body">
 <p class="pali">Aṭṭhārase kappasate, / devaloke ramissati; / Sahassakkhattuṁ rājāyaṁ, / cakkavattī bhavissati. // Upagacchati yaṁ yoniṁ, / devattaṁ atha mānusaṁ; / Sabbasoṇṇamayaṁ tassa, / chadanaṁ dhārayissati.</p>
 <p class="viet">"Người này sẽ sướng vui ở thế giới chư Thiên một ngàn tám trăm kiếp và sẽ trở thành đấng Chuyển Luân Vương một ngàn lần. … Người này sanh lên chốn nào, là bản thể Thiên nhân hay nhân loại, có chiếc lọng làm toàn bằng vàng sẽ che cho người ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap553/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap553/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap553/pli/ms" target="_blank" rel="noopener">tha-ap553:19-20</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap553/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap553/pli/ms" target="_blank" rel="noopener">tha-ap553:19-20</a></span>
 </div></div>
 
 Pāḷi "Aṭṭhārase kappasate, devaloke ramissati; Sahassakkhattuṁ rājāyaṁ, cakkavattī bhavissati // Upagacchati yaṁ yoniṁ, devattaṁ atha mānusaṁ; Sabbasoṇṇamayaṁ tassa, chadanaṁ dhārayissati". Lời thọ ký của đức Phật Sumedha kết bằng hình ảnh nhiều người cầm lọng trên giàn hỏa thiêu của vị này ở đời cuối.
@@ -74,7 +74,7 @@ Pāḷi "Aṭṭhārase kappasate, devaloke ramissati; Sahassakkhattuṁ rājāy
 <div class="kinh"><div class="kinh-head">Trái cây đầu mùa dâng đức Padumuttara · Tha-ap 554 Nadīkassapa</div><div class="kinh-body">
 <p class="pali">“Padumuttarassa bhagavato, / Lokajeṭṭhassa tādino; / Piṇḍacāraṁ carantassa, / Vārato uttamaṁ yasaṁ; / Aggaphalaṁ gahetvāna, / Adāsiṁ satthuno ahaṁ.</p>
 <p class="viet">"Nhân dịp đức Thế Tôn Padumuttara bậc Trưởng Thượng của thế gian như thế ấy đang hành hạnh khất thực, tôi đã cầm lấy trái cây đầu mùa danh tiếng hạng nhất và đã dâng cúng đến bậc Đạo Sư."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap554/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap554/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap554/pli/ms" target="_blank" rel="noopener">tha-ap554:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap554/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap554/pli/ms" target="_blank" rel="noopener">tha-ap554:1</a></span>
 </div></div>
 
 Pāḷi "Padumuttarassa bhagavato, lokajeṭṭhassa tādino; Piṇḍacāraṁ carantassa, vārato uttamaṁ yasaṁ; Aggaphalaṁ gahetvāna, adāsiṁ satthuno ahaṁ": khi đức Thế Tôn Padumuttara đi khất thực, tôi cầm trái cây đầu mùa dâng lên bậc Đạo Sư. Kệ Pāḷi này có sáu câu thay vì bốn.
@@ -84,7 +84,7 @@ Pāḷi "Padumuttarassa bhagavato, lokajeṭṭhassa tādino; Piṇḍacāraṁ 
 <div class="kinh"><div class="kinh-head">Trái táo dâng bằng cả hai tay · Tha-ap 555 Gayākassapa</div><div class="kinh-body">
 <p class="pali">“Ajinacammavatthohaṁ, / khāribhāradharo tadā; / Khārikaṁ hārayitvāna, / kolaṁ ahāsi assamaṁ. // Bhagavā tamhi samaye, / eko adutiyo jino; / Mamassamaṁ upāgacchi, / jotento sabbakālikaṁ. // Sakaṁ cittaṁ pasādetvā, / abhivādetvāna subbataṁ; / Ubho hatthehi paggayha, / kolaṁ buddhassadāsahaṁ.</p>
 <p class="viet">"Vào lúc bấy giờ, tôi mặc y da dê, mang túi vật dụng. Tôi đã cầm lấy gói trái táo và đã mang về khu ẩn cư. … Vào thời điểm ấy, đức Thế Tôn, đấng Chiến Thắng là đơn độc không người thứ hai. Trong khi đang làm cho sáng tỏ vào mọi thời điểm, Ngài đã đi đến khu ẩn cư của tôi. … Sau khi làm cho tâm của mình được tịnh tín, tôi đã đảnh lễ vị có sự hành trì tốt đẹp. Bằng cả hai bàn tay, tôi đã nâng lên trái táo và đã dâng cúng đến đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap555/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap555/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap555/pli/ms" target="_blank" rel="noopener">tha-ap555:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap555/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap555/pli/ms" target="_blank" rel="noopener">tha-ap555:1-3</a></span>
 </div></div>
 
 Pāḷi "Ajinacammavatthohaṁ, khāribhāradharo tadā … Ubho hatthehi paggayha, kolaṁ buddhassadāsahaṁ": khi ấy tôi mặc y da dê, mang gánh vật dụng … nâng bằng cả hai tay, tôi dâng trái táo (kola) lên đức Phật. Đức Phật đến am của vị đạo sĩ khi đang đi một mình (eko adutiyo).
@@ -94,7 +94,7 @@ Pāḷi "Ajinacammavatthohaṁ, khāribhāradharo tadā … Ubho hatthehi paggay
 <div class="kinh"><div class="kinh-head">Mái che hoa salala sau khi đức Kakusandha Niết Bàn · Tha-ap 556 Kimbila</div><div class="kinh-body">
 <p class="pali">“Nibbute kakusandhamhi, / brāhmaṇamhi vusīmati; / Gahetvā salalaṁ mālaṁ, / maṇḍapaṁ kārayiṁ ahaṁ.</p>
 <p class="viet">"Khi đấng Bà-la-môn toàn hảo Kakusandha Niết Bàn, tôi đã cầm lấy tràng hoa salala và đã cho thực hiện mái che."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap556/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap556/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap556/pli/ms" target="_blank" rel="noopener">tha-ap556:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap556/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap556/pli/ms" target="_blank" rel="noopener">tha-ap556:1</a></span>
 </div></div>
 
 Pāḷi "Nibbute kakusandhamhi, brāhmaṇamhi vusīmati; Gahetvā salalaṁ mālaṁ, maṇḍapaṁ kārayiṁ ahaṁ": khi đức Kakusandha, bậc Bà-la-môn toàn hảo, đã Niết Bàn, tôi lấy tràng hoa salala và cho làm mái che.
@@ -104,7 +104,7 @@ Pāḷi "Nibbute kakusandhamhi, brāhmaṇamhi vusīmati; Gahetvā salalaṁ mā
 <div class="kinh"><div class="kinh-head">Nghe tiếng y phấn tảo phất phơ trên không · Tha-ap 560 Bhaddaji</div><div class="kinh-body">
 <p class="pali">Bhagavā tamhi samaye, / padumuttarasavhayo; / Rattambaradharo buddho, / gacchate anilañjase. // Dhunanto paṁsukūlāni, / saddaṁ assosahaṁ tadā; / Uddhaṁ nijjhāyamānohaṁ, / addasaṁ lokanāyakaṁ. // Tattheva ṭhitako santo, / āyāciṁ lokanāyakaṁ; / ‘Madhuṁ bhisehi sahitaṁ, / khīraṁ sappiṁ muḷālikaṁ.</p>
 <p class="viet">"Vào thời điểm ấy, đức Thế Tôn danh hiệu Padumuttara là vị Phật mặc y màu đỏ (đang) di chuyển ở trên không trung. … Khi ấy, trong khi Ngài đang phất phơ các lá y may từ vải bị quăng bỏ, tôi đã nghe được tiếng động. Trong khi chú ý ở phía bên trên, tôi đã nhìn thấy đấng Lãnh Đạo Thế Gian. … Trong khi đứng ngay tại nơi ấy, tôi đã thỉnh cầu đấng Lãnh Đạo Thế Gian rằng: “Xin đức Phật, bậc Hữu Nhãn, vì lòng thương tưởng hãy thọ lãnh mật ong cùng với các củ sen, sữa, bơ lỏng, và rễ sen của con.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap560/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap560/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap560/pli/ms" target="_blank" rel="noopener">tha-ap560:2-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap560/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap560/pli/ms" target="_blank" rel="noopener">tha-ap560:2-4</a></span>
 </div></div>
 
 Pāḷi "Rattambaradharo buddho, gacchate anilañjase; Dhunanto paṁsukūlāni, saddaṁ assosahaṁ tadā": đức Phật mặc y đỏ đi trên không trung; tôi nghe tiếng các tấm y phấn tảo phất phơ. Người đang nhổ củ sen vì đói ngước lên và thỉnh đức Phật Padumuttara thọ nhận mật ong, củ sen, sữa, bơ lỏng.
@@ -114,7 +114,7 @@ Pāḷi "Rattambaradharo buddho, gacchate anilañjase; Dhunanto paṁsukūlāni,
 <div class="kinh"><div class="kinh-head">A-la-hán lúc bảy tuổi · Tha-ap 558 Uttara</div><div class="kinh-body">
 <p class="pali">Pañca kāmaguṇe hitvā, / pabbajiṁ anagāriyaṁ; / Jātiyā sattavassohaṁ, / arahattamapāpuṇiṁ.</p>
 <p class="viet">"Sau khi từ bỏ năm phần dục lạc, tôi đã xuất gia vào đời sống không gia đình. Vào lúc bảy tuổi tính từ khi sanh, tôi đã thành tựu phẩm vị A-la-hán."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap558/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap558/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap558/pli/ms" target="_blank" rel="noopener">tha-ap558:31</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap558/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap558/pli/ms" target="_blank" rel="noopener">tha-ap558:31</a></span>
 </div></div>
 
 Pāḷi "Pañca kāmaguṇe hitvā, pabbajiṁ anagāriyaṁ; Jātiyā sattavassohaṁ, arahattamapāpuṇiṁ": từ bỏ năm dục, tôi xuất gia; mới bảy tuổi, tôi đạt quả A-la-hán. Tiền thân của vị này cúng dường đức Phật Sumedha đang ngồi kiết già trong núi Hi-mã-lạp.
@@ -139,5 +139,5 @@ Phẩm Yasa khép lại phần Trưởng Lão bằng những ký sự ngắn và
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap553](https://suttacentral.net/tha-ap553/vi/indacanda), [tha-ap554](https://suttacentral.net/tha-ap554/vi/indacanda), [tha-ap555](https://suttacentral.net/tha-ap555/vi/indacanda), [tha-ap556](https://suttacentral.net/tha-ap556/vi/indacanda), [tha-ap557](https://suttacentral.net/tha-ap557/vi/indacanda), [tha-ap558](https://suttacentral.net/tha-ap558/vi/indacanda), [tha-ap559](https://suttacentral.net/tha-ap559/vi/indacanda), [tha-ap560](https://suttacentral.net/tha-ap560/vi/indacanda), [tha-ap561](https://suttacentral.net/tha-ap561/vi/indacanda), [tha-ap562](https://suttacentral.net/tha-ap562/vi/indacanda), [tha-ap563](https://suttacentral.net/tha-ap563/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap553](https://suttacentral.net/tha-ap553/vi/indacanda), [tha-ap554](https://suttacentral.net/tha-ap554/vi/indacanda), [tha-ap555](https://suttacentral.net/tha-ap555/vi/indacanda), [tha-ap556](https://suttacentral.net/tha-ap556/vi/indacanda), [tha-ap557](https://suttacentral.net/tha-ap557/vi/indacanda), [tha-ap558](https://suttacentral.net/tha-ap558/vi/indacanda), [tha-ap559](https://suttacentral.net/tha-ap559/vi/indacanda), [tha-ap560](https://suttacentral.net/tha-ap560/vi/indacanda), [tha-ap561](https://suttacentral.net/tha-ap561/vi/indacanda), [tha-ap562](https://suttacentral.net/tha-ap562/vi/indacanda), [tha-ap563](https://suttacentral.net/tha-ap563/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap553](https://suttacentral.net/tha-ap553/pli/ms), [tha-ap554](https://suttacentral.net/tha-ap554/pli/ms), [tha-ap555](https://suttacentral.net/tha-ap555/pli/ms), [tha-ap556](https://suttacentral.net/tha-ap556/pli/ms), [tha-ap557](https://suttacentral.net/tha-ap557/pli/ms), [tha-ap558](https://suttacentral.net/tha-ap558/pli/ms), [tha-ap559](https://suttacentral.net/tha-ap559/pli/ms), [tha-ap560](https://suttacentral.net/tha-ap560/pli/ms), [tha-ap561](https://suttacentral.net/tha-ap561/pli/ms), [tha-ap562](https://suttacentral.net/tha-ap562/pli/ms), [tha-ap563](https://suttacentral.net/tha-ap563/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -89,7 +89,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Tất cả các vị ấy đều có danh tiếng vô hạn, đã được giải thoát, không còn tái sanh. Sau khi thị hiện ánh sáng của trí tuệ, tất cả các vị có danh tiếng lớn lao ấy đã Niết Bàn.</p>
 <p class="viet">Đức Phật, đấng Chiến Thắng cao quý Sumedha đã Niết Bàn tại tu viện Medha. Đã có sự phân tán xá-lợi từ xứ sở ấy đến khắp các nơi.</p>
 <p class="viet">Lịch sử đức Phật Sumedha là phần thứ mười một.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv13/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

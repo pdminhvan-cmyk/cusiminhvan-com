@@ -105,5 +105,5 @@ Càng ăn nhiều, thân càng thô, ánh sáng tự thân mất đi. Người �
 
 ## Nguồn tham khảo
 
-- **Pali DN 27:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn27/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn27</a>.
-- **Bản Việt DN 27:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn27/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn27/vi/minh_chau</a>.
+- **Pali DN 27:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn27/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 27:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn27/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

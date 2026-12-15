@@ -12,8 +12,8 @@ heroAlt: "Núi rừng trùng điệp dưới vầng mặt trời, dòng suối c
 faq:
   - { q: "Vì sao Iti 22 nói chớ sợ công đức?", a: "Vì công đức là đồng nghĩa với an lạc, là những gì khả lạc, khả hỷ, khả ái, khả ý. Đức Phật tự chứng quả ấy qua nhiều đời." }
   - { q: "Iti 22 có kinh tương đương trên site không?", a: "Có. Theo SuttaCentral, MA138 - Kinh Phước (Trung A-hàm) tương đương; ngoài ra có AN 7.62, EA 10.7, T765 và Iti 60." }
-  - { q: "Iti 22 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti22"
+  - { q: "Iti 22 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti22"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Hãy để cho vị ấy,<br/>Học tập về công đức,<br/>Công đức là lạc căn,<br/>Tối thượng trong tương lai,<br/>Hãy tu tập bố thí,<br/>Sống nếp sống an tịnh,<br/>Và tu tập từ tâm.<br/>Sau khi đã tu tập,<br/>Các pháp này như vậy,<br/>Tức là cả ba pháp,<br/>Khiến an lạc sanh khởi,<br/>Bậc Hiền trí được sanh<br/>Trong thế giới an lạc,<br/>Thế giới không sân hận.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti22/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti22/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti22/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

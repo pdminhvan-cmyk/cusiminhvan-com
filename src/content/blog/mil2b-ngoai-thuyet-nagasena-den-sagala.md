@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Bài giảng cho đại tín nữ · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">Atha kho āyasmā nāgaseno tassā mahāupāsikāya gambhīrāya dhammakathāya lokuttarāya suññatappaṭisaṁyuttāya anumodanaṁ akāsi.</p>
 <p class="viet">“Khi ấy, đại đức Nāgasena đã nói lời tùy hỷ cho người đại tín nữ ấy với bài giảng Vi Diệu Pháp thâm thúy, vượt trên thế gian, liên quan đến không tánh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người tín nữ chứng quả ngay tại chỗ ngồi. Theo truyện, chính Nāgasena cũng chứng Nhập Lưu khi đang giảng.
@@ -60,7 +60,7 @@ Người tín nữ chứng quả ngay tại chỗ ngồi. Theo truyện, chính 
 <div class="kinh"><div class="kinh-head">Pháp nhãn của nhà triệu phú · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">Atha kho āyasmā nāgaseno pāṭaliputtakassa seṭṭhissa abhidhammaṁ desesi, desenteyeva pāṭaliputtakassa seṭṭhissa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi— “yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti.</p>
 <p class="viet">“Ngay trong khi đang lần lượt thuyết giảng, Pháp nhãn không nhiễm bụi trần, không vết nhơ đã sanh khởi đến nhà triệu phú người Pāṭaliputta: “Điều gì có bản tánh được sanh lên, toàn bộ điều ấy đều có bản tánh hoại diệt.””</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu “điều gì có sanh đều có diệt” là công thức quen thuộc trong kinh khi mô tả sự chứng quả Nhập Lưu.
@@ -70,7 +70,7 @@ Câu “điều gì có sanh đều có diệt” là công thức quen thuộc 
 <div class="kinh"><div class="kinh-head">Người chăn bò · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">“seyyathāpi, nāgasena, gopālako gāvo rakkhati, aññe gorasaṁ paribhuñjanti; evameva kho tvaṁ, nāgasena, tepiṭakaṁ buddhavacanaṁ dhārentopi na bhāgī sāmaññassā”ti.</p>
 <p class="viet">“Này Nāgasena, cũng giống như người chăn bò bảo vệ con bò, còn những kẻ khác thưởng thức hương vị (sản phẩm) của bò, này Nāgasena tương tợ y như thế, mặc dù đang thuộc lòng Tam Tạng, lời dạy của đức Phật, con không hưởng được phần của bản thể Sa-môn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ này giống [Pháp Cú 19-20](/blog/phap-cu-19-20-tung-nhieu-khong-hanh-nhu-ke-chan-bo/): tụng nhiều mà không hành như kẻ chăn bò người.
@@ -80,7 +80,7 @@ Ví dụ này giống [Pháp Cú 19-20](/blog/phap-cu-19-20-tung-nhieu-khong-han
 <div class="kinh"><div class="kinh-head">Chứng A-la-hán · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">Teneva divasabhāgena tena rattibhāgena saha paṭisambhidāhi arahattaṁ pāpuṇi, saha saccappaṭivedhena āyasmato nāgasenassa sabbe devā sādhukāramadaṁsu, pathavī unnadi, brahmāno apphoṭesuṁ, dibbāni candanacuṇṇāni dibbāni ca mandāravapupphāni abhippavassiṁsu.</p>
 <p class="viet">“Rồi ngay trong ngày ấy, đêm ấy, đại đức Nāgasena đã đạt được phẩm vị A-la-hán cùng với các Tuệ Phân Tích.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [A-la-hán](/tra-cuu/a-la-han/). Các Tuệ Phân Tích là bốn khả năng thông suốt về nghĩa, pháp, ngôn từ và biện tài, đúng thứ cần cho người sẽ đối đáp với vua.
@@ -90,7 +90,7 @@ Xem [A-la-hán](/tra-cuu/a-la-han/). Các Tuệ Phân Tích là bốn khả năn
 <div class="kinh"><div class="kinh-head">Người tại gia cũng thực hành Pháp · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">“Atthi pana, bhante, koci gihīpi dhammacārī samacārī”ti? “Āma, mahārāja, atthi gihīpi dhammacārī samacārī, bhagavati kho, mahārāja, bārāṇasiyaṁ isipatane migadāye dhammacakkaṁ pavattente aṭṭhārasannaṁ brahmakoṭīnaṁ dhammābhisamayo ahosi, devatānaṁ pana dhammābhisamayo gaṇanapathaṁ vītivatto, sabbete gihibhūtā, na pabbajitā.</p>
 <p class="viet">“Bạch ngài, có người tại gia nào cũng có sự thực hành Giáo Pháp, (và sự thực hành pháp bình lặng)? … Tâu đại vương, có chứ. Cũng có người tại gia có sự thực hành Giáo Pháp và có sự thực hành pháp bình lặng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua dùng câu trả lời này để kết luận rằng xuất gia là vô ích và các hạnh đầu-đà là quả báo của nghiệp ác; Āyupāla im lặng.
@@ -100,7 +100,7 @@ Vua dùng câu trả lời này để kết luận rằng xuất gia là vô íc
 <div class="kinh"><div class="kinh-head">Các kinh làm chư Thiên lãnh hội Pháp · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, bhagavatā kho mahāsamayasuttante desiyamāne, mahāmaṅgalasuttante desiyamāne, samacittapariyāyasuttante desiyamāne, rāhulovādasuttante desiyamāne, parābhavasuttante desiyamāne gaṇanapathaṁ vītivattānaṁ devatānaṁ dhammābhisamayo ahosi, sabbete gihibhūtā, na pabbajitā”ti.</p>
 <p class="viet">“trong khi bài Kinh Mahāsamaya đang được thuyết giảng, trong khi bài Kinh Mahāmaṅgala đang được thuyết giảng, trong khi bài Kinh Samacittapariyāya đang được thuyết giảng, trong khi bài Kinh Rāhulovāda đang được thuyết giảng, trong khi bài Kinh Parābhava đang được thuyết giảng bởi đức Thế Tôn, đã có sự lãnh hội Giáo Pháp của chư Thiên vượt lên trên cách thức tính đếm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Trên site có [Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) và [Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/).
@@ -110,7 +110,7 @@ Trên site có [Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) và [Kinh Tho�
 <div class="kinh"><div class="kinh-head">Kệ về Nāgasena · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">“Bahussuto citrakathī, nipuṇo ca visārado; Sāmayiko ca kusalo, paṭibhāne ca kovido. Gambhīrapañño medhāvī, maggāmaggassa kovido; Uttamatthaṁ anuppatto, nāgaseno visārado.</p>
 <p class="viet">“Là vị nghe nhiều, có sự thuyết giảng phong phú, khôn khéo, và tự tin, và thiện xảo về thời điểm, có tài ứng đối, và thông thái. … Nāgasena là vị có tuệ thâm sâu, thông minh, biết được Đạo và không phải là Đạo, đã đạt đến mục đích tối thượng, có sự tự tin.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kệ của các bậc xưa (<span class="pali">porāṇā</span>) giới thiệu Nāgasena trước cuộc gặp.
@@ -120,7 +120,7 @@ Kệ của các bậc xưa (<span class="pali">porāṇā</span>) giới thiệu
 <div class="kinh"><div class="kinh-head">Nỗi sợ của nhà vua · Mil 2 Bāhirakathā</div><div class="kinh-body">
 <p class="pali">Kathitā mayā bahū diṭṭhā, sākacchā osaṭā bahū; Na tādisaṁ bhayaṁ āsi, ajja tāso yathā mama. Nissaṁsayaṁ parājayo, mama ajja bhavissati; Jayo ca nāgasenassa, yathā cittaṁ na saṇṭhitan”ti.</p>
 <p class="viet">“Ta đã gặp nhiều nhà thuyết giáo, đã tham dự nhiều cuộc bàn luận, ta đã không có sự sợ hãi như thế này, như là sự run sợ của ta ngày hôm nay. … Sự thất bại chắc chắn sẽ xảy ra cho ta ngày hôm nay, khi tâm không được tập trung như vầy, và chính phần thắng sẽ là của Nāgasena.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngoại Thuyết khép lại bằng nỗi sợ của người chưa từng thua. Các câu hỏi bắt đầu từ [Mil 3.1a](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/).

@@ -36,12 +36,12 @@ Chuyện lan ra, các tỳ-kheo huynh đệ gọi thẳng Nan-đà là "người
     <p class="han">蓋屋不密，　　天雨則漏，<br/>意不惟行，　　淫泆為穿。<br/><br/>蓋屋善密，　　雨則不漏，<br/>攝意惟行，　　淫泆不生。</p>
     <p class="viet">Như ngôi nhà vụng lợp,<br/>Mưa liền xâm nhập vào.<br/>Cũng vậy tâm không tu,<br/>Tham dục liền xâm nhập.<br/><br/>Như ngôi nhà khéo lợp,<br/>Mưa không xâm nhập vào.<br/>Cũng vậy tâm khéo tu,<br/>Tham dục không xâm nhập.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Nandattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Nandattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562b03-05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>"Cái ốc bất mật, thiên vũ tắc lậu; ý bất duy hành, dâm dật vi xuyên. Cái ốc thiện mật, vũ tắc bất lậu; nhiếp ý duy hành, dâm dật bất sinh."</em><br/>
 <strong>Nghĩa từ:</strong> 蓋屋 <em>cái ốc</em> = lợp nhà, mái nhà · 不密 <em>bất mật</em> = (lợp) không kín · 天雨 <em>thiên vũ</em> = mưa trời · 則漏 <em>tắc lậu</em> = thì dột · 意 <em>ý</em> = tâm ý · 惟行 <em>duy hành</em> = chuyên tu tập, chuyên chú hành trì · 淫泆 <em>dâm dật</em> = tham dục buông lung · 為穿 <em>vi xuyên</em> = bị xuyên thủng (thấm vào) · 攝意 <em>nhiếp ý</em> = thu nhiếp tâm ý · 善密 <em>thiện mật</em> = lợp khéo, kín khít · 不生 <em>bất sinh</em> = không sinh khởi.</p>
@@ -72,6 +72,6 @@ Câu chuyện Nan-đà là phép thử sống cho cặp kệ này. Lúc đầu, 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp13/en/sujato](https://suttacentral.net/dhp13/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Nan-đà" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

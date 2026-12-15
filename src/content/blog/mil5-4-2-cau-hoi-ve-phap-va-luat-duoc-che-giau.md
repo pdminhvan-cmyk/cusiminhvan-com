@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
 <p class="pali">‘tathāgatappavedito, bhikkhave, dhammavinayo vivaṭo virocati no paṭicchanno’ti. Puna ca pātimokkhuddeso kevalañca vinayapiṭakaṁ pihitaṁ paṭicchannaṁ.</p>
 <p class="viet">“Này các tỳ khưu, Pháp và Luật đã được công bố bởi đức Như Lai là bộc lộ, chói sáng, không bị che giấu.’ Và thêm nữa, việc đọc tụng giới bổn Pātimokkha và toàn bộ Tạng Luật là được đóng lại, được che giấu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất nói về Pháp nói chung; vế thứ hai về một phần của Luật.
@@ -60,7 +60,7 @@ Vế thứ nhất nói về Pháp nói chung; vế thứ hai về một phần c
 <div class="kinh"><div class="kinh-head">Không phải đối với tất cả · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
 <p class="pali">Puna ca pātimokkhuddeso kevalañca vinayapiṭakaṁ pihitaṁ paṭicchannaṁ, tañca pana na sabbesaṁ, sīmaṁ katvā pihitaṁ.</p>
 <p class="viet">“Tuy nhiên, điều ấy không phải là đối với tất cả (mọi người), sau khi đã thực hiện ranh giới thì việc ấy được đóng lại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ then chốt là “ranh giới”: việc đóng lại có giới hạn rõ ràng.
@@ -70,7 +70,7 @@ Chữ then chốt là “ranh giới”: việc đóng lại có giới hạn r�
 <div class="kinh"><div class="kinh-head">Ba lý do · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
 <p class="pali">Tividhena, mahārāja, bhagavatā pātimokkhuddeso sīmaṁ katvā pihito, pubbakānaṁ tathāgatānaṁ vaṁsavasena pātimokkhuddeso sīmaṁ katvā pihito, dhammassa garukattā pihito, bhikkhubhūmiyā garukattā pihito.</p>
 <p class="viet">“Tâu đại vương, việc đọc tụng giới bổn Pātimokkha sau khi đã thực hiện ranh giới thì được đóng lại bởi đức Thế Tôn bởi vì ba tính chất: được đóng lại theo quy luật truyền thống của các đức Như Lai thời trước, được đóng lại vì sự cung kính đối với Giáo Pháp, được đóng lại vì sự cung kính đối với địa vị của các tỳ khưu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ba lý do sẽ được giải thích lần lượt.
@@ -80,7 +80,7 @@ Ba lý do sẽ được giải thích lần lượt.
 <div class="kinh"><div class="kinh-head">Trầm đỏ đem ra chợ quê · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, sāravarapavaraabhijātajātimantarattalohitacandanaṁ nāma savarapuramanugataṁ oññātaṁ avaññātaṁ hīḷitaṁ khīḷitaṁ garahitaṁ bhavati;</p>
 <p class="viet">“Tâu đại vương, giống như vật gọi là trầm huyết có lõi, cao quý, ưu tú, chính cống, nguyên chất, màu đỏ được đem đến nơi thị tứ ở thôn quê thì bị chê bai, bị khinh thường, bị khi dễ, bị khinh miệt, bị chê trách.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đóng lại không vì giấu điều xấu, mà vì không muốn điều quý bị khinh rẻ bởi người không hiểu.
@@ -90,7 +90,7 @@ Ba lý do sẽ được giải thích lần lượt.
 <div class="kinh"><div class="kinh-head">Bản thể tỳ khưu không thể định giá · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
 <p class="pali">Bhikkhubhāvo kho, mahārāja, loke atuliyo appamāṇo anagghiyo, na sakkā kenaci agghāpetuṁ tuletuṁ parimetuṁ, māyaṁ evarūpe bhikkhubhāve ṭhito lokena samasamo bhavatūti bhikkhūnaṁyeva antare pātimokkhuddeso carati.</p>
 <p class="viet">“Tâu đại vương, bản thể tỳ khưu ở trên đời quả là không so sánh được, không đo lường được, không định giá được, không ai có thể đem ra đánh giá, đem ra so sánh, đem ra đo lường (nghĩ rằng): ‘Mong rằng người này đứng vững trong bản thể tỳ khưu như vầy và chớ trở thành đồng đẳng với thế gian,’ việc đọc tụng giới bổn Pātimokkha lưu truyền ở giữa chỉ riêng các vị tỳ khưu.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lý do thứ ba: giữ cho đời sống tỳ khưu không trở thành đồng đẳng với thế gian.

@@ -14,7 +14,7 @@ faq:
   - { q: "Cỗ xe một bánh trong bài kệ nghĩa là gì?", a: "Bài kệ tả một cỗ xe không hư hỏng, có mui trắng, một bánh, đang lăn tới; vị ấy đến không phiền muộn, đã cắt dòng, không còn trói buộc. Cỗ xe được hiểu là hình ảnh của người đã giải thoát." }
   - { q: "Bài học của kinh là gì?", a: "Không nên đánh giá người tu qua dáng vẻ bên ngoài. Người bị xem thường vì thân hình lại là bậc đã xong việc." }
   - { q: "Ud 7.5 có kinh tương đương không?", a: "Theo SuttaCentral: Tương Ưng 41.5, bản Hán T212, T213, Udānavarga 27, Peṭakopadesa. Chưa có bài tương đương trên site." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud7.5"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Thưa có, bạch Thế Tôn. Tỷ-kheo ấy, này các Tỷ-kheo, có đại thần lực, có đại uy lực, thiền chứng không dễ gì chứng được, thiền chứng ấy trước đây Tỷ-kheo ấy không thực hành tốt đẹp. Và vì mục đích gì các thiện nam tử chơn chánh xuất gia từ bỏ gia đình, sống không gia đình, tức là vô thượng cứu cánh Phạm hạnh, vị ấy ngay trong hiện tại tự mình với thắng trí chứng ngộ chứng đạt và an trú.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>5. Bộ phận không khuyết thiếu,<br/>Có tán trắng che trên,<br/>Chỉ có một bánh xe,<br/>Chiếc xe được di chuyển.<br/>Hãy thấy vị ấy đến,<br/>Không phiền muộn khó khăn,<br/>Dòng nước đã cắt đứt,<br/>Vị ấy không trói buộc.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud7.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud7.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

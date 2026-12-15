@@ -12,8 +12,8 @@ heroAlt: "Nhóm người ngồi cười nói quanh bàn ăn trong gian nhà gỗ
 faq:
   - { q: "Iti 37 nói hai pháp nào đem lại nhiều lạc hỷ?", a: "Hứng khởi (saṁvega) trước những trường hợp đáng phấn khởi, và như lý tinh cần sau khi đã phấn khởi. Tỷ-kheo có hai pháp này sống nhiều lạc hỷ và nỗ lực diệt lậu hoặc." }
   - { q: "Iti 37 nằm ở đâu trong Phật Thuyết Như Vậy?", a: "Iti 37 là kinh thứ mười, kinh cuối của Phẩm I, Chương Hai Pháp. Kinh kế tiếp, Iti 38, mở Phẩm II." }
-  - { q: "Iti 37 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti37"
+  - { q: "Iti 37 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti37"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Bậc có trí phấn khởi,<br/>Trường hợp đáng phấn khởi,<br/>Vị Tỷ-kheo nhiệt tình,<br/>Thông minh và cẩn trọng,<br/>Quán xuyến nhìn sự vật,<br/>Với trí tuệ Bát-nhã,<br/>Nhiệt tình trú như vậy,<br/>Sống đời sống an tịnh,<br/>Không bồng bột hăng say,<br/>Chú lực tâm tịnh chỉ,<br/>Có thể đạt chứng được,<br/>Ðoạn diệt các khổ đau.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti37/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti37/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti37/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

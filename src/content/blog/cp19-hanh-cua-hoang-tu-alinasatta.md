@@ -61,7 +61,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">“Hãy đốt lên ngọn lửa lớn, tôi sẽ lao từ trên cây xuống. Này ông chú, ông hãy biết lúc đã được chín tới, rồi ông hãy thọ thực.”</p>
 <p class="viet">Như thế với việc thực hành giới là nguyên nhân, ta đã không bảo tồn mạng sống của ta. Và ta đã khiến cho gã (ăn thịt người) ấy luôn luôn xa lánh việc giết hại sanh mạng.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Alīnasatta là phần thứ chín.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp19/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

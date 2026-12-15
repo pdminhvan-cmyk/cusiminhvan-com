@@ -36,12 +36,12 @@ Tôn giả trở về bạch Phật: có phải người ta được sanh thiên
     <p class="han">不欺、不怒、<br/>意不多求，<br/>如是三事，<br/>死則上天。</p>
     <p class="viet">Nói thật, không phẫn nộ,<br/>Của ít, thí người xin,<br/>Nhờ ba việc lành này,<br/>Người đến gần thiên giới.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Mahāmoggallānapañhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahāmoggallānapañhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a10-11).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất khi, bất nộ, ý bất đa cầu, như thị tam sự, tử tắc thượng thiên.</em><br/>
 <strong>Nghĩa từ:</strong> 不欺 <em>bất khi</em> = không dối gạt · 不怒 <em>bất nộ</em> = không giận · 多求 <em>đa cầu</em> = mong cầu nhiều · 如是 <em>như thị</em> = như vậy · 三事 <em>tam sự</em> = ba việc · 死則 <em>tử tắc</em> = khi chết thì · 上天 <em>thượng thiên</em> = sanh lên cõi trời</p>
@@ -71,6 +71,6 @@ Chữ "của ít" (<span class="pali">appampi</span>) cũng đáng nhớ. Kệ k
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ.
-- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp224/en/sujato](https://suttacentral.net/dhp224/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Mahāmoggallānapañhavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Mahāmoggallānapañhavatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 17: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-17.html).

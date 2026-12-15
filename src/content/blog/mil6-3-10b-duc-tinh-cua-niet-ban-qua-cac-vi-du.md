@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Đại dương trống không xác chết · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, mahāsamuddo suñño sabbakuṇapehi; evameva kho, mahārāja, nibbānaṁ suññaṁ sabbakilesakuṇapehi. Ayaṁ, mahārāja, mahāsamuddassa paṭhamo guṇo nibbānaṁ anupaviṭṭho.</p>
 <p class="viet">“Tâu đại vương, giống như đại dương là trống không đối với tất cả các xác chết. Tâu đại vương, tương tợ y như thế Niết Bàn là trống không đối với tất cả các xác chết phiền não. Tâu đại vương, đại dương có đức tính thứ nhất này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xác chết ở đây là phiền não: Niết Bàn không chứa chúng.
@@ -60,7 +60,7 @@ Xác chết ở đây là phiền não: Niết Bàn không chứa chúng.
 <div class="kinh"><div class="kinh-head">Đại dương không bị làm đầy · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, mahāsamuddo mahanto anorapāro, na paripūrati sabbasavantīhi; evameva kho, mahārāja, nibbānaṁ mahantaṁ anorapāraṁ, na pūrati sabbasattehi. Ayaṁ, mahārāja, mahāsamuddassa dutiyo guṇo nibbānaṁ anupaviṭṭho.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, đại dương là rộng lớn, không có bờ này bờ kia, không bị tràn đầy bởi tất cả các dòng sông. Tâu đại vương, tương tợ y như thế Niết Bàn là rộng lớn, không có bờ này bờ kia, không bị tràn đầy bởi tất cả các chúng sanh. Tâu đại vương, đại dương có đức tính thứ nhì này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bao nhiêu người chứng ngộ cũng không làm Niết Bàn đầy thêm.
@@ -70,7 +70,7 @@ Bao nhiêu người chứng ngộ cũng không làm Niết Bàn đầy thêm.
 <div class="kinh"><div class="kinh-head">Vật thực duy trì sự sống · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, bhojanaṁ sabbasattānaṁ āyudhāraṇaṁ; evameva kho, mahārāja, nibbānaṁ sacchikataṁ jarāmaraṇanāsanato āyudhāraṇaṁ. Ayaṁ, mahārāja, bhojanassa paṭhamo guṇo nibbānaṁ anupaviṭṭho.</p>
 <p class="viet">“Tâu đại vương, giống như vật thực duy trì sự sống của tất cả chúng sanh. Tâu đại vương, tương tợ y như thế Niết Bàn đã được chứng ngộ thì duy trì sự sống nhờ vào việc tiêu diệt sự già và sự chết. Tâu đại vương, vật thực có đức tính thứ nhất này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Niết Bàn được chứng ngộ thì xua đi già và chết.
@@ -80,7 +80,7 @@ Niết Bàn được chứng ngộ thì xua đi già và chết.
 <div class="kinh"><div class="kinh-head">Mười đức tính của hư không · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, ākāso na jāyati, na jīyati, na mīyati, na cavati, na uppajjati, duppasaho, acorāharaṇo, anissito, vihagagamano, nirāvaraṇo, ananto. Evameva kho, mahārāja, nibbānaṁ na jāyati, na jīyati, na mīyati, na cavati, na uppajjati, duppasahaṁ, acorāharaṇaṁ, anissitaṁ, ariyagamanaṁ, nirāvaraṇaṁ, anantaṁ. Ime kho, mahārāja, ākāsassa dasa guṇā nibbānaṁ anupaviṭṭhā”ti.</p>
 <p class="viet">“Tâu đại vương, giống như hư không là không bị sanh, không bị già, không bị chết, không lìa đời, không sanh lên, khó chế ngự, không bị trộm lấy đi, không bị lệ thuộc, là chốn di chuyển của loài chim, không bị chướng ngại, không có nơi tận cùng. Tâu đại vương, tương tợ y như thế Niết Bàn là không bị sanh, không bị già, không bị chết, không lìa đời, không sanh lên, khó chế ngự, không bị trộm lấy đi, không bị lệ thuộc, là chốn di chuyển của các bậc Thánh, không bị chướng ngại, không có nơi tận cùng. Tâu đại vương, hư không có mười đức tính này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ dài nhất, gom gần như mọi phủ định về Niết Bàn.
@@ -90,7 +90,7 @@ Ví dụ dài nhất, gom gần như mọi phủ định về Niết Bàn.
 <div class="kinh"><div class="kinh-head">Ngọc ma-ni và trầm hương đỏ · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, maṇiratanaṁ kāmadadaṁ; evameva kho, mahārāja, nibbānaṁ kāmadadaṁ. Ayaṁ, mahārāja, maṇiratanassa paṭhamo guṇo nibbānaṁ anupaviṭṭho. “Yathā, mahārāja, lohitacandanaṁ dullabhaṁ; evameva kho, mahārāja, nibbānaṁ dullabhaṁ. Ayaṁ, mahārāja, lohitacandanassa paṭhamo guṇo nibbānaṁ anupaviṭṭho.</p>
 <p class="viet">“Tâu đại vương, giống như ngọc báu ma-ni ban cho điều ước muốn. Tâu đại vương, tương tợ y như thế Niết Bàn ban cho điều ước muốn. Tâu đại vương, ngọc báu ma-ni có đức tính thứ nhất này được liên quan đến Niết Bàn. … Tâu đại vương, giống như trầm hương đỏ là khó đạt được. Tâu đại vương, tương tợ y như thế Niết Bàn là khó đạt được. Tâu đại vương, trầm hương đỏ có đức tính thứ nhất này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một bên ban điều ước muốn, một bên khó đạt được.
@@ -100,7 +100,7 @@ Một bên ban điều ước muốn, một bên khó đạt được.
 <div class="kinh"><div class="kinh-head">Đỉnh núi cao ngất · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, girisikharaṁ accuggataṁ; evameva kho, mahārāja, nibbānaṁ accuggataṁ. Ayaṁ, mahārāja, girisikharassa paṭhamo guṇo nibbānaṁ anupaviṭṭho. Puna caparaṁ, mahārāja, girisikharaṁ acalaṁ; evameva kho, mahārāja, nibbānaṁ acalaṁ. Ayaṁ, mahārāja, girisikharassa dutiyo guṇo nibbānaṁ anupaviṭṭho.</p>
 <p class="viet">“Tâu đại vương, giống như đỉnh núi là cao ngất. Tâu đại vương, tương tợ y như thế Niết Bàn là cao ngất. Tâu đại vương, đỉnh núi có đức tính thứ nhất này được liên quan đến Niết Bàn. … Tâu đại vương, còn có điều khác nữa, đỉnh núi là không dao động. Tâu đại vương, tương tợ y như thế Niết Bàn không dao động. Tâu đại vương, đỉnh núi có đức tính thứ nhì này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cao và không dao động: hai hình ảnh khép lại chuỗi ví dụ.
@@ -110,7 +110,7 @@ Cao và không dao động: hai hình ảnh khép lại chuỗi ví dụ.
 <div class="kinh"><div class="kinh-head">Đỉnh núi thoát khỏi thương ghét · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, girisikharaṁ anunayappaṭighavippamuttaṁ; evameva kho, mahārāja, nibbānaṁ anunayappaṭighavippamuttaṁ. Ayaṁ, mahārāja, girisikharassa pañcamo guṇo nibbānaṁ anupaviṭṭho. Ime kho, mahārāja, girisikharassa pañca guṇā nibbānaṁ anupaviṭṭhā”ti.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, đỉnh núi được thoát ra khỏi sự nuông chiều hay ghét bỏ. Tâu đại vương, tương tợ y như thế Niết Bàn được thoát ra khỏi sự nuông chiều hay ghét bỏ. Tâu đại vương, đỉnh núi có đức tính thứ năm này được liên quan đến Niết Bàn. Tâu đại vương, đỉnh núi có năm đức tính thứ này được liên quan đến Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức tính cuối cùng nói về sự bình thản.
@@ -120,7 +120,7 @@ Cao và không dao động: hai hình ảnh khép lại chuỗi ví dụ.
 <div class="kinh"><div class="kinh-head">Vua chấp nhận · Mil 6.3.10 Nibbānarūpasaṇṭhānapañha</div><div class="kinh-body">
 <p class="pali">“Sādhu, bhante nāgasena, evametaṁ tathā sampaṭicchāmī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, tốt lắm! Trẫm chấp nhận điều này đúng theo như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Kết thúc câu hỏi thứ mười.

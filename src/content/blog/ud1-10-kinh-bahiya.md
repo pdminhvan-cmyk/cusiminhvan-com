@@ -14,7 +14,7 @@ faq:
   - { q: "Lời dạy ngắn cho Tôn giả Bāhiya là gì?", a: "Trong cái thấy chỉ là cái thấy, trong cái nghe chỉ là cái nghe, trong cái được cảm nhận chỉ là cái được cảm nhận, trong cái được nhận thức chỉ là cái được nhận thức; khi ấy không có chỗ cho một cái ta đứng ở đó." }
   - { q: "Tôn giả Bāhiya chứng đạt gì?", a: "Ngay sau lời dạy, tâm Tôn giả được giải thoát khỏi các lậu hoặc, không còn chấp thủ. Không lâu sau Tôn giả bị một con bò con húc chết, và Đức Phật xác nhận Tôn giả đã nhập Niết-bàn." }
   - { q: "Ud 1.10 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 26 (phẩm Niết-bàn), T 212.27, T 213.26, Thera-apadāna 538 và Tương Ưng 35.95 (lời dạy cho Tôn giả Māluṅkyaputta có cùng công thức thấy, nghe)." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud1.10"
 draft: false
 index: false
 ---
@@ -62,7 +62,7 @@ Lần thỉnh thứ ba, lời dạy tóm tắt, cái chết của Tôn giả và
 <p class="viet">- Này các Tỷ-kheo, Hiền trí là Bàhiya Dàruciriya đã hành trì tùy pháp, đúng pháp và không có phiền nhiễu Ta với những tranh luận về pháp. Này các Tỷ-kheo, Bàhiya Dàruciriya đã nhập Niết Bàn.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>10. Chỗ nào nước và đất,<br/>Lửa, gió không chấp trước,<br/>Tại đây sao không chói,<br/>Mặt trời không chiếu sáng,<br/>Tại đây trăng không chiếu,<br/>Tại đây u ám không,<br/>Khi ẩn sĩ Phạm chí,<br/>Tự mình với trí tuệ,<br/>Thể nhập vào Chánh pháp,<br/>Vị ấy được giải thoát<br/>Khỏi sắc và vô sắc,<br/>Khỏi an lạc, đau khổ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

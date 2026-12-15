@@ -11,7 +11,7 @@ heroAlt: "Minh họa chương Bố thí độ vô cực trong Lục Độ Tập 
 faq:
   - { q: "Chương Bố thí độ vô cực có bao nhiêu chuyện?", a: "26 chuyện, từ chuyện 1 đến chuyện 26." }
   - { q: "Bố thí độ vô cực là gì?", a: "Là cách Lục Độ Tập Kinh gọi ba-la-mật bố thí: hạnh bố thí của Bồ-tát đưa đến bờ giải thoát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -30,7 +30,7 @@ Lục Độ Tập Kinh do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dị
 
 <div class="kinh"><div class="kinh-head">Định nghĩa bố thí độ vô cực - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Nghe như vầy: Một thời Đức Phật ở tại Diêu sơn thuộc thành Vương xá, cùng với năm trăm vị Ứng Nghi (A-La-hán), một ngàn vị Bồ-tát cùng an tọa. Trong số này có vị Bồ-tát tên A-nê-sát, khi Đức Phật nói kinh giảng đạo, thường tịnh tâm lắng nghe, lặng lẽ không nghĩ ngợi, ý chuyên chú nghe kinh, Đức Thê Tôn đều biết.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Các chuyện trong chương Bố thí độ vô cực
 
@@ -84,5 +84,5 @@ Các chuyện trong chương đều xoay quanh hạnh bố thí, nhưng nhân v�
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, bản CBETA.
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, thienphatgiao.org.
+- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

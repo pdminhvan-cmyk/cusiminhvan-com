@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 22 Lục Độ Tập Kinh: Con chuột chết và 
 faq:
   - { q: "Chuyện 22 Lục Độ Tập Kinh kể gì?", a: "Một người giàu cho con của bạn ngàn lượng vàng làm vốn nhưng hắn ăn chơi tiêu hết." }
   - { q: "Chuyện 22 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Thuở xưa, Bồ-tát là một nhà giàu có, tích chứa của báu ngang với kho tàng cả nước, thường ưa cứu giúp kẻ bần cùng, bố thí cho khắp chúng sinh, nhận tất cả muôn loài nương nhờ như biển cả nhận các dòng sông.</p>
 <p class="viet">Bấy giờ có đứa con người bạn, do hành động phóng đãng, nên cửa nhà tiêu tan. Người nhà giàu thương xót dạy:</p>
 <p class="viet">-Lấy đạo lý sống với đời thì phúc lợi không bao giờ hết. Ta đem ngàn lượng vàng cho con để làm vốn.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -53,7 +53,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 22 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Còn Tỳ-kheo Bàn Đặc chỉ nhớ làm theo một câu nói của Ta cho đến đổi đời. Ôi! Có nói không làm thì như mỡ gặp ánh nắng tự hoại. Ây là trí của kẻ tiểu nhân. Lời nói đi đôi với việc làm thì sáng như mặt trời mặt trăng, thương tưởng chúng sinh, giúp thành muôn vật. Ấy là sự sáng suốt của bậc Đại nhân. Người thực hiện là đất, muôn vật do đó sinh ra. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -74,6 +74,6 @@ Vốn quý nhất là chí và cách dùng của; lời dạy đúng gặp ngư�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

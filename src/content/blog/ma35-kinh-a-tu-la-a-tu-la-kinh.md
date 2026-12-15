@@ -138,4 +138,4 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma35/vi/tue_sy](https://suttacentral.net/ma35/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma35](https://suttacentral.net/ma35)
 - Pāḷi tương đương: AN8.19, [suttacentral.net/an8.19](https://suttacentral.net/an8.19)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

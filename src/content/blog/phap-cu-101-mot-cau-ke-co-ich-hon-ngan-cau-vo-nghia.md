@@ -35,12 +35,12 @@ Ngay trong đêm, lòng rực lên một nỗi khẩn thiết, Bāhiya lên đư
     <p class="han">雖誦千言，　　不義何益？<br/>不如一義，　　聞行可度。</p>
     <p class="viet">Dầu nói ngàn câu kệ<br/>Nhưng không gì lợi ích,<br/>Tốt hơn nói một câu,<br/>Nghe xong, được tịnh lạc.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Bāhiyadārucīriyattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bāhiyadārucīriyattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Ngàn 述千品 (T04 no210, T 0564b20).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy tụng thiên ngôn, bất nghĩa hà ích? Bất như nhất nghĩa, văn hành khả độ.</em><br/>
 <strong>Nghĩa từ:</strong> 雖 <em>tuy</em> = dù, dẫu · 誦 <em>tụng</em> = đọc tụng · 千言 <em>thiên ngôn</em> = ngàn lời · 不義 <em>bất nghĩa</em> = không có nghĩa lý · 何益 <em>hà ích</em> = ích gì · 不如 <em>bất như</em> = chẳng bằng · 一義 <em>nhất nghĩa</em> = một câu có nghĩa · 聞行 <em>văn hành</em> = nghe rồi thực hành · 可度 <em>khả độ</em> = có thể vượt qua (sang bờ giải thoát).</p>
@@ -72,6 +72,6 @@ Tích truyện Bāhiya chính là phép thử sống động cho câu kệ. Ông
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Ngàn: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Ngàn: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp101/en/sujato](https://suttacentral.net/dhp101/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sự chuyển hóa của Bāhiya Dārucīriya" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu); duyên khởi tương ứng Kinh Bāhiya, Udāna 1.10.

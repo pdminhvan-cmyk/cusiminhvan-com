@@ -13,7 +13,7 @@ faq:
   - { q: "Kinh có tính chất không phổ biến là gì?", a: "Là các Kinh được dùng để minh họa riêng một Chân Lý hay một yếu tố như sanh, già, bệnh, chết, sầu muộn; sách kể từng câu kệ hoặc bài Kinh tương ứng." }
   - { q: "Tướng trạng của sanh, già, bệnh, chết là gì?", a: "Sanh có sự hiện khởi là tướng trạng, già có sự chín muồi, bệnh có trạng thái khổ do thọ khổ, chết có sự lìa đời là tướng trạng." }
   - { q: "Vì sao sách nói không có gì ở ngoài Bánh Xe Pháp?", a: "Vì mọi lời Phật dạy từ đêm thành đạo đến đêm viên tịch, thuộc chín thể loại, đều là sự chuyển vận Bánh Xe Pháp và cần được tìm hiểu theo bốn Chân Lý." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe1"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Không có gì ở ngoài Bánh Xe Pháp · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Na kiñci buddhānaṁ bhagavantānaṁ dhammadesanāya dhammacakkato bahiddhā, tassa sabbaṁ suttaṁ ariyadhammesu pariyesitabbaṁ.</p>
 <p class="viet">"Không có bất cứ điều gì trong sự chỉ bảo Giáo Pháp của chư Phật Thế Tôn là ở ngoài Bánh Xe Pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sách xem toàn bộ lời Phật dạy, thuộc chín thể loại, là một Bánh Xe Pháp duy nhất, nên mọi bài kinh đều có thể đọc theo khung bốn Chân Lý.
@@ -56,7 +56,7 @@ Sách xem toàn bộ lời Phật dạy, thuộc chín thể loại, là một B
 <div class="kinh"><div class="kinh-head">Khổ và tướng trạng · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ dukkhaṁ? Jāti jarā byādhi maraṇaṁ saṅkhittena pañcupādānakkhandhā dukkhā. Tatthāyaṁ lakkhaṇaniddeso, pātubhāvalakkhaṇā jāti, paripākalakkhaṇā jarā, dukkhadukkhatālakkhaṇo byādhi, cutilakkhaṇaṁ maraṇaṁ, piyavippayogavipariṇāmaparitāpanalakkhaṇo soko, lālappanalakkhaṇo paridevo, kāyasampīḷanalakkhaṇaṁ dukkhaṁ, cittasampīḷanalakkhaṇaṁ domanassaṁ, kilesaparidahanalakkhaṇo upāyāso, amanāpasamodhānalakkhaṇo appiyasampayogo, manāpavinābhāvalakkhaṇo piyavippayogo, adhippāyavivattanalakkhaṇo alābho, apariññālakkhaṇā pañcupādānakkhandhā, paripākacutilakkhaṇaṁ jarāmaraṇaṁ, pātubhāvacutilakkhaṇaṁ cutopapatti, paṭisandhinibbattanalakkhaṇo samudayo, samudayaparijahanalakkhaṇo nirodho, anusayasamucchedalakkhaṇo maggo.</p>
 <p class="viet">"Ở đấy, Khổ là gì? Sanh, già, bệnh, chết, một cách tóm tắt năm tập hợp về chấp thủ (ngũ thủ uẩn) là Khổ. … Sanh có sự hiện khởi là tướng trạng, già có sự chín muồi là tướng trạng, bệnh có trạng thái khổ do (thọ) khổ là tướng trạng, chết có sự lìa đời là tướng trạng"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Khổ](/tra-cuu/kho/) được tóm lại là [năm uẩn](/tra-cuu/ngu-uan/) bị chấp thủ. Mỗi yếu tố được định nghĩa bằng một "tướng trạng", đúng như cách truyền đạt bằng tướng trạng trong mười sáu cách.
@@ -66,7 +66,7 @@ Sách xem toàn bộ lời Phật dạy, thuộc chín thể loại, là một B
 <div class="kinh"><div class="kinh-head">Già: con cò già bên hồ cạn · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Tattha katamā jarā? “Acaritvā brahmacariyaṁ, aladdhā yobbane dhanaṁ; Jiṇṇakoñcāva jhāyanti, khīṇamaccheva pallale”. Pañca pubbanimittāni devesu— ayaṁ jarā.</p>
 <p class="viet">"Ở đấy, già là gì? … Những người đã không thực hành Phạm hạnh, đã không đạt được tài sản lúc còn trẻ, ví như những con cò già trầm tư ở hồ nước cạn, không còn cá. … Năm dấu hiệu báo trước ở các vị Thiên nhân; đây là già."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ này là [Pháp Cú 155](/blog/phap-cu-155-156-tuoi-tre-khong-tu-ve-gia-heo-hon/). Sách ghép một câu kệ với một đề mục kinh khác (năm điềm báo của chư Thiên) để minh họa cùng một yếu tố.
@@ -76,7 +76,7 @@ Câu kệ này là [Pháp Cú 155](/blog/phap-cu-155-156-tuoi-tre-khong-tu-ve-gi
 <div class="kinh"><div class="kinh-head">Chết: chậu đất của người thợ gốm · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Tattha katamaṁ maraṇaṁ? Yathāpi kumbhakārassa, kataṁ mattikabhājanaṁ; Khuddakañca mahantañca, yaṁ pakkaṁ yañca āmakaṁ; Sabbaṁ bhedanapariyantaṁ, evaṁ maccāna jīvitaṁ.</p>
 <p class="viet">"Ở đấy, chết là gì? … Cũng giống như cái chậu bằng đất sét đã được làm ra bởi người thợ gốm, cái nhỏ và cái lớn, cái đã nung và cái chưa nung, tất cả có sự bể vỡ là chặng cuối; mạng sống của loài người là tương tự như vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bản Việt chú câu kệ này ở Kinh Tập; ví dụ chậu đất cũng có trong [Kinh Mũi Tên (Snp 3.8)](/blog/snp3-8-kinh-mui-ten/).
@@ -86,7 +86,7 @@ Bản Việt chú câu kệ này ở Kinh Tập; ví dụ chậu đất cũng c�
 <div class="kinh"><div class="kinh-head">Sầu muộn · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Tattha katamo soko? Idha socati pecca socati, Pāpakārī ubhayattha socati; So socati so vihaññati, Disvā kammakiliṭṭhamattano. Tīṇi duccaritāni— ayaṁ soko.</p>
 <p class="viet">"Ở đấy, sầu muộn là gì? … Sầu muộn ở đời này, sầu muộn sau khi chết, kẻ làm ác sầu muộn ở cả hai nơi. Sau khi nhìn thấy sự ô nhiễm ở việc làm của bản thân, kẻ ấy sầu muộn, kẻ ấy sầu khổ. … Ba uế hạnh (do thân khẩu ý); đây là sầu muộn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ là [Pháp Cú 15](/blog/phap-cu-15-ke-lam-ac-sau-kho-hai-doi/); sách nối sầu muộn với ba uế hạnh của thân, khẩu, ý.
@@ -96,7 +96,7 @@ Câu kệ là [Pháp Cú 15](/blog/phap-cu-15-ke-lam-ac-sau-kho-hai-doi/); sách
 <div class="kinh"><div class="kinh-head">Đạo: con đường duy nhất · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Tattha katamo maggo? Eseva maggo natthañño, dassanassa visuddhiyā; Ariyo aṭṭhaṅgiko maggo, mārassetaṁ pamohanaṁ. Sattime, bhikkhave, bojjhaṅgā— ayaṁ maggo.</p>
 <p class="viet">"Ở đấy, Đạo là gì? … Chính cái này là đạo lộ, không có cái (đạo lộ) khác, đưa đến sự thanh tịnh của nhận thức. … “Này các tỳ khưu, đây là bảy yếu tố đưa đến giác ngộ;” đây là Đạo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đạo được minh họa bằng câu kệ Pháp Cú 274 và bằng [bảy giác chi](/tra-cuu/that-giac-chi/).
@@ -106,7 +106,7 @@ Câu kệ là [Pháp Cú 15](/blog/phap-cu-15-ke-lam-ac-sau-kho-hai-doi/); sách
 <div class="kinh"><div class="kinh-head">Niết Bàn Giới không còn dư sót · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Tattha katamā anupādisesā nibbānadhātu? Atthaṅgatassa na pamāṇamatthi, Taṁ hi vā natthi yena naṁ paññapeyya;</p>
 <p class="viet">"Ở đấy, Niết Bàn Giới không còn dư sót là gì? … đối với vị đã đi đến sự chấm dứt, thì không có sự ước lượng (phỏng đoán). Với điều nào người ta có thể nói về vị ấy, thì điều ấy không còn có đối với vị ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu trả lời của đức Phật cho Upasīva ([Snp 5.7](/blog/snp5-7-kinh-upasiva/)) được dùng để minh họa [Niết-bàn](/tra-cuu/niet-ban/) không còn dư sót, kèm Kinh Godhika ở Tương Ưng Bộ.

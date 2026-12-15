@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hơn cả làm chúa bốn châu lục · Tha-ap 93 Sudhāpiṇḍiya</div><div class="kinh-body">
 <p class="pali">Catunnamapi dīpānaṁ, / issaraṁ yodha kāraye; / Ekissā pūjanāyetaṁ, / kalaṁ nāgghati soḷasiṁ.</p>
 <p class="viet">"Ở đây người nào có thể được làm chúa tể thậm chí của cả bốn châu lục, điều ấy không giá trị bằng một phần mười sáu của một phần nhỏ của sự cúng dường."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap93/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap93/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap93/pli/ms" target="_blank" rel="noopener">tha-ap93:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap93/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap93/pli/ms" target="_blank" rel="noopener">tha-ap93:3</a></span>
 </div></div>
 
 Câu kệ này cũng thấy ở cuối Kinh Pháp Cú phẩm Phật (Pháp Cú 195-196, cúng dường bậc đáng cúng dường thì phước không thể đếm). Apadāna đặt nó làm lời mở cho một việc rất nhỏ.
@@ -71,7 +71,7 @@ Câu kệ này cũng thấy ở cuối Kinh Pháp Cú phẩm Phật (Pháp Cú 1
 <div class="kinh"><div class="kinh-head">Trám vữa vôi vào khe nứt · Tha-ap 93 Sudhāpiṇḍiya</div><div class="kinh-body">
 <p class="pali">Siddhatthassa naraggassa, / cetiye phalitantare; / Sudhāpiṇḍo mayā dinno, / vippasannena cetasā.</p>
 <p class="viet">"Với tâm ý trong sạch, tôi đã dâng cúng vữa vôi ở chỗ khe nứt tại ngôi bảo tháp của bậc Tối Thượng Nhân Siddhattha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap93/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap93/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap93/pli/ms" target="_blank" rel="noopener">tha-ap93:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap93/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap93/pli/ms" target="_blank" rel="noopener">tha-ap93:4</a></span>
 </div></div>
 
 Pāḷi "sudhāpiṇḍo" là một nắm vữa vôi. Người kể không xây tháp, chỉ sửa một chỗ nứt; ký sự gọi quả báu là "quả báu của việc tu bổ".
@@ -81,7 +81,7 @@ Pāḷi "sudhāpiṇḍo" là một nắm vữa vôi. Người kể không xây 
 <div class="kinh"><div class="kinh-head">Nửa mảnh vải của người cùng khốn · Tha-ap 95 Aḍḍhacelaka</div><div class="kinh-body">
 <p class="pali">“Tissassāhaṁ bhagavato, / upaḍḍhadussamadāsahaṁ; / Paramakāpaññapattomhi, / duggatena samappito.</p>
 <p class="viet">"Tôi bị lâm vào cảnh vô cùng khốn khổ và bị xâm nhập bởi mùi hôi thối. Tôi đã dâng cúng một nửa mảnh vải đến đức Thế Tôn Tissa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap95/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap95/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap95/pli/ms" target="_blank" rel="noopener">tha-ap95:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap95/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap95/pli/ms" target="_blank" rel="noopener">tha-ap95:1</a></span>
 </div></div>
 
 Người kể tự nhận mình nghèo khổ, hôi hám, và chỉ có nửa mảnh vải để dâng. Ký sự không nói lễ vật đó nhỏ; nó nói quả báu: một kiếp sướng vui ở cõi trời.
@@ -91,7 +91,7 @@ Người kể tự nhận mình nghèo khổ, hôi hám, và chỉ có nửa m�
 <div class="kinh"><div class="kinh-head">Cây kim của người thợ rèn · Tha-ap 96 Sūcidāyaka</div><div class="kinh-body">
 <p class="pali">“Kammārohaṁ pure āsiṁ, / bandhumāyaṁ puruttame; / Sūcidānaṁ mayā dinnaṁ, / vipassissa mahesino. // Vajiraggasamaṁ ñāṇaṁ, / hoti kammena tādisaṁ; / Virāgomhi vimuttomhi, / pattomhi āsavakkhayaṁ.</p>
 <p class="viet">"Trong thời quá khứ, tôi đã là người thợ rèn ở kinh thành Bandhumā. Tôi đã dâng cúng kim khâu đến bậc Đại Ẩn Sĩ Vipassī. … Do nhờ nghiệp như thế ấy, trí tuệ (của tôi) tương đương sự tuyệt hảo của kim cương."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap96/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap96/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap96/pli/ms" target="_blank" rel="noopener">tha-ap96:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap96/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap96/pli/ms" target="_blank" rel="noopener">tha-ap96:1-2</a></span>
 </div></div>
 
 Lối nói quả báu tương ứng với lễ vật rất đặc trưng của Apadāna: dâng kim thì được trí sắc như mũi kim cương (Pāḷi "vajiraggasamaṁ ñāṇaṁ").
@@ -101,7 +101,7 @@ Lối nói quả báu tương ứng với lễ vật rất đặc trưng của A
 <div class="kinh"><div class="kinh-head">Thợ săn đảnh lễ cây Bồ Đề · Tha-ap 98 Tipupphiya</div><div class="kinh-body">
 <p class="pali">“Migaluddo pure āsiṁ, / araññe kānane ahaṁ; / Pāṭaliṁ haritaṁ disvā, / tīṇi pupphāni okiriṁ.</p>
 <p class="viet">"Trước đây, tôi đã là thợ săn thú rừng ở khu rừng hoang rậm. Sau khi nhìn thấy cội câypāṭali có màu lục, tôi đã đặt xuống ba bông hoa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap98/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap98/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap98/pli/ms" target="_blank" rel="noopener">tha-ap98:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap98/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap98/pli/ms" target="_blank" rel="noopener">tha-ap98:1</a></span>
 </div></div>
 
 Người thợ săn còn nhặt lá héo quanh gốc cây ném ra ngoài, đảnh lễ cây như đảnh lễ đức Phật Vipassī "đang ở trước mặt", rồi mệnh chung tại đó. Chữ "câypāṭali" dính liền là nguyên văn bản SuttaCentral.
@@ -111,7 +111,7 @@ Người thợ săn còn nhặt lá héo quanh gốc cây ném ra ngoài, đản
 <div class="kinh"><div class="kinh-head">Mật ong dâng bậc vừa xuất thiền · Tha-ap 99 Madhupiṇḍika</div><div class="kinh-body">
 <p class="pali">Vitti mamāhu tāvade, / ñāṇaṁ uppajji tāvade; / Vuṭṭhitassa samādhimhā, / madhuṁ datvāna satthuno. // Vanditvā satthuno pāde, / pakkāmiṁ pācināmukho; / Catuttiṁsamhi kappamhi, / rājā āsiṁ sudassano.</p>
 <p class="viet">"Sau khi dâng cúng mật ong đến bậc Đạo Sư vừa xuất khỏi thiền định, tôi đã đảnh lễ ở bàn chân của bậc Đạo Sư rồi ra đi, mặt hướng phía đông."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap99/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap99/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap99/pli/ms" target="_blank" rel="noopener">tha-ap99:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap99/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap99/pli/ms" target="_blank" rel="noopener">tha-ap99:3-4</a></span>
 </div></div>
 
 Quả báu kể lại theo lối tương ứng: ba mươi bốn kiếp trước người kể là vua Sudassana, bữa ăn có mật ong và củ sen tuôn ra, có "cơn mưa mật ong".
@@ -121,7 +121,7 @@ Quả báu kể lại theo lối tương ứng: ba mươi bốn kiếp trước 
 <div class="kinh"><div class="kinh-head">Người không có gì để dâng · Tha-ap 101 Veyyāvaccaka</div><div class="kinh-body">
 <p class="pali">Deyyadhammo ca me natthi, / sugatassa mahesino; / Avandiṁ satthuno pāde, / vippasannena cetasā.</p>
 <p class="viet">"Và vật xứng đáng để dâng cúng đến đấng Thiện Thệ bậc Đại Ẩn Sĩ thì tôi không có. Tôi đã đảnh lễ ở bàn chân của bậc Đạo Sư với tâm ý trong sạch."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap101/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap101/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap101/pli/ms" target="_blank" rel="noopener">tha-ap101:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap101/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap101/pli/ms" target="_blank" rel="noopener">tha-ap101:2</a></span>
 </div></div>
 
 Pāḷi "deyyadhammo ca me natthi". Việc thiện của người này là sức lao động: phục dịch khi dân chúng đông đúc kéo đến với đức Phật Vipassī. Ký sự gọi quả báu là "quả báu của việc phục dịch".
@@ -131,7 +131,7 @@ Pāḷi "deyyadhammo ca me natthi". Việc thiện của người này là sức
 <div class="kinh"><div class="kinh-head">Người thổi tù và · Tha-ap 102 Buddhupaṭṭhāka</div><div class="kinh-body">
 <p class="pali">“Vipassissa bhagavato, / ahosiṁ saṅkhadhammako; / Niccupaṭṭhānayuttomhi, / sugatassa mahesino. // Upaṭṭhānaphalaṁ passa, / lokanāthassa tādino; / Saṭṭhitūriyasahassāni, / parivārenti maṁ sadā.</p>
 <p class="viet">"Tôi đã là người thổi tù và vỏ ốc (thông báo) của đức Thế Tôn Vipassī. Tôi thường xuyên gắn bó với việc phục vụ đến đấng Thiện Thệ, bậc Đại Ẩn Sĩ. … Quý vị hãy nhìn xem quả báu của việc phục vụ đến đấng Bảo Hộ Thế Gian như thế ấy. Có sáu mươi ngàn nhạc công luôn luôn vây quanh tôi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap102/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap102/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap102/pli/ms" target="_blank" rel="noopener">tha-ap102:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap102/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap102/pli/ms" target="_blank" rel="noopener">tha-ap102:1-2</a></span>
 </div></div>
 
 Pāḷi "saṅkhadhammako" là người thổi tù và vỏ ốc. Người làm việc âm thanh cho đức Phật thì đời sau được sáu mươi ngàn nhạc công vây quanh.
@@ -156,5 +156,5 @@ Phẩm Sudhāpiṇḍiya là phẩm của những việc rất nhỏ: một nắ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap93](https://suttacentral.net/tha-ap93/vi/indacanda), [tha-ap94](https://suttacentral.net/tha-ap94/vi/indacanda), [tha-ap95](https://suttacentral.net/tha-ap95/vi/indacanda), [tha-ap96](https://suttacentral.net/tha-ap96/vi/indacanda), [tha-ap97](https://suttacentral.net/tha-ap97/vi/indacanda), [tha-ap98](https://suttacentral.net/tha-ap98/vi/indacanda), [tha-ap99](https://suttacentral.net/tha-ap99/vi/indacanda), [tha-ap100](https://suttacentral.net/tha-ap100/vi/indacanda), [tha-ap101](https://suttacentral.net/tha-ap101/vi/indacanda), [tha-ap102](https://suttacentral.net/tha-ap102/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap93](https://suttacentral.net/tha-ap93/vi/indacanda), [tha-ap94](https://suttacentral.net/tha-ap94/vi/indacanda), [tha-ap95](https://suttacentral.net/tha-ap95/vi/indacanda), [tha-ap96](https://suttacentral.net/tha-ap96/vi/indacanda), [tha-ap97](https://suttacentral.net/tha-ap97/vi/indacanda), [tha-ap98](https://suttacentral.net/tha-ap98/vi/indacanda), [tha-ap99](https://suttacentral.net/tha-ap99/vi/indacanda), [tha-ap100](https://suttacentral.net/tha-ap100/vi/indacanda), [tha-ap101](https://suttacentral.net/tha-ap101/vi/indacanda), [tha-ap102](https://suttacentral.net/tha-ap102/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap93](https://suttacentral.net/tha-ap93/pli/ms), [tha-ap94](https://suttacentral.net/tha-ap94/pli/ms), [tha-ap95](https://suttacentral.net/tha-ap95/pli/ms), [tha-ap96](https://suttacentral.net/tha-ap96/pli/ms), [tha-ap97](https://suttacentral.net/tha-ap97/pli/ms), [tha-ap98](https://suttacentral.net/tha-ap98/pli/ms), [tha-ap99](https://suttacentral.net/tha-ap99/pli/ms), [tha-ap100](https://suttacentral.net/tha-ap100/pli/ms), [tha-ap101](https://suttacentral.net/tha-ap101/pli/ms), [tha-ap102](https://suttacentral.net/tha-ap102/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

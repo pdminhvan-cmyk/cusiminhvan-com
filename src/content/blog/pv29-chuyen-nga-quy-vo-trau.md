@@ -52,7 +52,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Do quả thành tựu của cả hai, của nghiệp ấy và của việc nói dối, bữa ăn gồm gạo sāli có mùi thơm biến đổi thành phân cho tôi.</p>
 <p class="viet">Các nghiệp không phải là không kết quả, bởi vì nghiệp không bị tiêu hoại; tôi ăn và uống phân có mùi thối tha đã sanh dòi.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Vỏ Trấu là thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv29/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv29/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv29/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv29/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv29/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv29/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

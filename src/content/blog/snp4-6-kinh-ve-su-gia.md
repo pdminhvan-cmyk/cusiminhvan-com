@@ -58,7 +58,7 @@ Kinh không có văn xuôi; gồm kệ 808-817 theo TTPV.
 <p class="viet">816. Cũng giống như giọt nước ở lá sen, giống như nước không gây bẩn ở hoa sen, tương tự như thế bậc hiền trí không vấy bẩn ở những điều đã được thấy, đã được nghe, hoặc đã được cảm giác.</p>
 <p class="viet">817. Thật vậy, vị đã rũ sạch không suy nghĩ theo lối ấy, tức là về những điều đã được thấy, đã được nghe, hoặc đã được cảm giác, (cũng) không ước muốn sự thanh tịnh theo cách nào khác, bởi vì vị ấy không luyến ái, (cũng) không lìa luyến ái.</p>
 <p class="viet">Dứt Kinh về Sự Già.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#06" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.6/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -12,8 +12,8 @@ heroAlt: "Vị ni đứng bên bờ sông lúc mặt trời mọc, sương phủ
 faq:
   - { q: "Hai tà kiến trong Iti 49 là gì?", a: "Một là chấp chặt: ưa sanh hữu nên không đón nhận pháp đoạn diệt sanh hữu. Hai là đi quá trớn: nhàm chán sanh hữu rồi cho rằng tự ngã bị chặt đứt sau khi chết." }
   - { q: "Người có mắt trong Iti 49 thấy gì?", a: "Thấy sanh hữu là sanh hữu, rồi hướng đến nhàm chán, ly tham, đoạn diệt sanh hữu ấy." }
-  - { q: "Iti 49 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti49"
+  - { q: "Iti 49 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti49"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Những ai đã thấy được<br/>Sanh hữu là sanh hữu,<br/>Thấy được sự vượt qua<br/>Của sự sanh hữu ấy.<br/>Những vị ấy giải thoát,<br/>Ðối như thật hiện hữu,<br/>Vì nhờ đoạn diệt được<br/>Tham ái đối sanh hữu.<br/>Nếu vị ấy liễu tri,<br/>Sanh hữu là sanh hữu,<br/>Vị ấy ly tham ái<br/>Ðối hữu và phi hữu,<br/>Tỷ-kheo quyết phi hữu,<br/>Ðối với chính sanh hữu,<br/>Sẽ không còn đi đến<br/>Sanh đi rồi sanh lại.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti49/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti49/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti49/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

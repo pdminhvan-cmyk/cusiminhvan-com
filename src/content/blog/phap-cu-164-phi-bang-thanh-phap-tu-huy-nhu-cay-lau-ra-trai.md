@@ -38,12 +38,12 @@ Với Phật tuệ, Đức Thế Tôn thấu suốt động cơ giấu sau lời
     <p class="han">如真人教，以道法身，<br/>愚者疾之，見而為惡。</p>
     <p class="viet">Kẻ ngu si miệt thị,<br/>Giáo pháp bậc La hán,<br/>Bậc Thánh, bậc chánh mạng.<br/>Chính do ác kiến này,<br/>Như quả loại cây lau<br/>Mang quả tự hoại diệt.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Kālattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kālattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0566a07).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như chân nhân giáo, dĩ đạo pháp thân; ngu giả tật chi, kiến nhi vi ác.</em><br/>
 <strong>Nghĩa từ:</strong> 真人 <em>chân nhân</em> = bậc chân nhân, tức A-la-hán · 教 <em>giáo</em> = lời dạy, giáo pháp · 道 <em>đạo</em> = đạo, con đường · 法身 <em>pháp thân</em> = lấy pháp làm thân mình · 愚者 <em>ngu giả</em> = kẻ ngu · 疾 <em>tật</em> = ghét bỏ, chê ghét · 之 <em>chi</em> = điều ấy (chỉ giáo pháp) · 見 <em>kiến</em> = thấy · 為惡 <em>vi ác</em> = làm điều ác.</p>
@@ -74,7 +74,7 @@ Câu chuyện là phép thử rõ nhất cho ý ấy. Kāla tưởng mình đang
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp164/en/sujato](https://suttacentral.net/dhp164/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Kāla (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu Tạp chí Nghiên cứu Phật học — Tích truyện Pháp Cú Phẩm 12).
 </content>

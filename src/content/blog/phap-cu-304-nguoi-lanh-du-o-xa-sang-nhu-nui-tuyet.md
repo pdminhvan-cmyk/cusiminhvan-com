@@ -34,12 +34,12 @@ Cùng lúc ấy ông Cấp Cô Độc cũng thỉnh Phật, nhưng Ngài nói đ
     <p class="pali">Dūre santo pakāsenti,<br/>himavantova pabbato;<br/>Asantettha na dissanti,<br/>rattiṁ khittā yathā sarā.</p>
     <p class="viet">Người lành dầu ở xa<br/>Sáng tỏ như núi tuyết,<br/>Người ác dầu ở gần<br/>Như tên bắn đêm đen.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp290-305/pli/ms</a> (duyên khởi <span class="pali">Cūḷasubhaddāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Cūḷasubhaddāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -66,6 +66,6 @@ Câu chuyện làm hình ảnh ấy cụ thể. Cūḷasubhaddā ở cách Đứ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp290-305/pli/ms](https://suttacentral.net/dhp290-305/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tạp Lục: [suttacentral.net/dhp290-305/vi/phantuananh](https://suttacentral.net/dhp290-305/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Quảng Diễn 廣衍品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp304/en/sujato](https://suttacentral.net/dhp304/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cūḷasubhaddāvatthu" (nàng Cūḷasubhaddā); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Cūḷasubhaddāvatthu" (nàng Cūḷasubhaddā); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 21: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-21.html)

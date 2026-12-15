@@ -35,12 +35,12 @@ Thuở xa xưa, Devadatta là một người thợ săn voi. Trong một khu r�
     <p class="han">不吐毒態，　　欲心馳騁，<br/>未能自調，　　不應法衣；<br/><br/>能吐毒態，　　戒意安靜，<br/>降心已調，　　此應法衣。</p>
     <p class="viet">Ai mặc áo cà-sa,<br/>Tâm chưa rời uế trược,<br/>Không tự chế, không thực,<br/>Không xứng áo cà-sa.<br/><br/>Ai rời bỏ uế trược,<br/>Giới luật khéo nghiêm trì,<br/>Tự chế, sống chơn thực,<br/>Thật xứng áo cà-sa.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Devadattavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Devadattavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Song Yếu 雙要品 (T04 no210, T 0562a27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất thổ độc thái, dục tâm trì sính, vị năng tự điều, bất ưng pháp y; Năng thổ độc thái, giới ý an tĩnh, hàng tâm dĩ điều, thử ưng pháp y.</em><br/>
 <strong>Nghĩa từ:</strong> 吐 <em>thổ</em> = nhả ra, trừ bỏ · 毒態 <em>độc thái</em> = dáng/thói độc hại (uế trược, kasāva) · 馳騁 <em>trì sính</em> = rong ruổi, buông chạy (dục tâm) · 自調 <em>tự điều</em> = tự điều phục (dama) · 戒 <em>giới</em> = giới luật · 降心 <em>hàng tâm</em> = hàng phục cái tâm · 應 <em>ưng</em> = xứng, đáng · 法衣 <em>pháp y</em> = áo pháp, tấm cà-sa (kāsāva).</p>
@@ -73,7 +73,7 @@ Câu chuyện Devadatta là phép thử sắc bén cho cặp kệ này. Tấm y 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
-- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp9/en/sujato](https://suttacentral.net/dhp9/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Devadatta được y quý" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).
 </content>

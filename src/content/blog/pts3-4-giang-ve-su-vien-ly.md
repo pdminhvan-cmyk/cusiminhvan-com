@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Giới như mặt đất · Pts 3.4</div><div class="kinh-body">
 <p class="pali">“Seyyathāpi, bhikkhave, ye keci balakaraṇīyā kammantā karīyanti, sabbe te pathaviṁ nissāya pathaviyaṁ patiṭṭhāya evamete balakaraṇīyā kammantā karīyanti; evamevaṁ, bhikkhave, bhikkhu sīlaṁ nissāya sīle patiṭṭhāya ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāveti, ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaroti.</p>
 <p class="viet">“Này các tỳ khưu, cũng giống như bất cứ các hành động gì được thực hiện bằng sức lực tất cả các hành động ấy được thực hiện sau khi đã nương tựa vào trái đất, sau khi đã thiết lập ở trên trái đất; các hành động được thực hiện bằng sức lực này được thực hiện như vậy. Này các tỳ khưu, tương tợ y như thế, sau khi nương tựa vào giới sau khi thiết lập ở giới, vị tỳ khưu tu tập Thánh Đạo tám chi phần, làm sung mãn Thánh Đạo tám chi phần.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 SuttaCentral ghi đoạn này nhắc SN 45.149. Xem [trì giới](/tra-cuu/tri-gioi/).
@@ -58,7 +58,7 @@ SuttaCentral ghi đoạn này nhắc SN 45.149. Xem [trì giới](/tra-cuu/tri-g
 <div class="kinh"><div class="kinh-head">Liên hệ đến viễn ly · Pts 3.4</div><div class="kinh-body">
 <p class="pali">Kathañca, bhikkhave, bhikkhu sīlaṁ nissāya sīle patiṭṭhāya ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāveti, ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaroti? Idha, bhikkhave, bhikkhu sammādiṭṭhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vosaggapariṇāmiṁ.</p>
 <p class="viet">“Này các tỳ khưu, sau khi nương tựa vào giới sau khi thiết lập ở giới, vị tỳ khưu tu tập Thánh Đạo tám chi phần, làm sung mãn Thánh Đạo tám chi phần là (có ý nghĩa) thế nào? Này các tỳ khưu, ở đây vị tỳ khưu tu tập chánh kiến liên hệ đến viễn ly, liên hệ đến ly tham ái, liên hệ đến diệt tận, có sự hướng đến xả ly”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bốn chữ <span class="pali">vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vosaggapariṇāmiṁ</span> là đề tài của cả chuyên luận.
@@ -68,7 +68,7 @@ Bốn chữ <span class="pali">vivekanissitaṁ virāganissitaṁ nirodhanissita
 <div class="kinh"><div class="kinh-head">Hạt giống và cây cỏ · Pts 3.4</div><div class="kinh-body">
 <p class="pali">Seyyathāpi, bhikkhave, ye keci bījagāmabhūtagāmā vuddhiṁ viruḷhiṁ vepullaṁ āpajjanti, sabbe te pathaviṁ nissāya pathaviyaṁ patiṭṭhāya evamete bījagāmabhūtagāmā vuddhiṁ viruḷhiṁ vepullaṁ āpajjanti; evamevaṁ kho, bhikkhave, bhikkhu sīlaṁ nissāya sīle patiṭṭhāya ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāvento ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaronto vuddhiṁ viruḷhiṁ vepullaṁ pāpuṇāti dhammesu.</p>
 <p class="viet">“Này các tỳ khưu, cũng giống như bất cứ các hạt giống và các loài thảo mộc nào đạt được sự tăng trưởng, sự phát triển, sự tiến triển, tất cả các loài ấy (đạt được) sau khi đã nương tựa vào trái đất, sau khi đã thiết lập ở trên trái đất; các hạt giống và các loài thảo mộc này đạt được sự tăng trưởng, sự phát triển, sự tiến triển là như vậy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ví dụ thứ hai (SN 45.150) nói về sự lớn lên: giới không chỉ là chỗ đứng mà còn là đất nuôi.
@@ -78,7 +78,7 @@ Ví dụ thứ hai (SN 45.150) nói về sự lớn lên: giới không chỉ l�
 <div class="kinh"><div class="kinh-head">Năm điều cho mỗi chi đạo · Pts 3.4</div><div class="kinh-body">
 <p class="pali">Sammādiṭṭhiyā pañca vivekā, pañca virāgā, pañca nirodhā, pañca vosaggā, dvādasa nissayā.</p>
 <p class="viet">“Đối với chánh kiến, có năm sự viễn ly, năm sự ly tham ái, năm sự diệt tận, năm sự xả ly, mười hai sự liên hệ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mười hai sự liên hệ (<span class="pali">dvādasa nissayā</span>) không được giải riêng trong đoạn này.
@@ -88,7 +88,7 @@ Mười hai sự liên hệ (<span class="pali">dvādasa nissayā</span>) không
 <div class="kinh"><div class="kinh-head">Năm sự viễn ly · Pts 3.4</div><div class="kinh-body">
 <p class="pali">Sammādiṭṭhiyā katame pañca vivekā? Vikkhambhanaviveko, tadaṅgaviveko samucchedaviveko, paṭippassaddhiviveko, nissaraṇaviveko. Vikkhambhanaviveko ca nīvaraṇānaṁ paṭhamajjhānaṁ bhāvayato, tadaṅgaviveko ca diṭṭhigatānaṁ nibbedhabhāgiyaṁ samādhiṁ bhāvayato, samucchedaviveko ca lokuttaraṁ khayagāmimaggaṁ bhāvayato, paṭippassaddhiviveko ca phalakkhaṇe, nissaraṇaviveko ca nirodho nibbānaṁ.</p>
 <p class="viet">“Đối với chánh kiến, có năm sự viễn ly gì? Sự viễn ly do áp chế, sự viễn ly do thay thế, sự viễn ly do đoạn trừ, sự viễn ly do tịnh lặng, sự viễn ly do xuất ly. Và sự viễn ly do áp chế là đối với các pháp ngăn che ở vị đang tu tập sơ thiền, sự viễn ly do thay thế là đối với các khuynh hướng tà kiến ở vị đang tu tập định dự phần vào thông suốt, sự viễn ly do đoạn trừ là ở vị đang tu tập Đạo đưa đến đoạn tận (là Đạo) tối thượng ở đời, sự viễn ly do tịnh lặng là ở vào thời điểm của Quả, và sự viễn ly do xuất ly là sự diệt tận, Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm mức đi từ tạm thời (đè nén [triền cái](/tra-cuu/nam-trien-cai/) bằng thiền) đến vĩnh viễn ([Niết Bàn](/tra-cuu/niet-ban/)).
@@ -98,7 +98,7 @@ Năm mức đi từ tạm thời (đè nén [triền cái](/tra-cuu/nam-trien-ca
 <div class="kinh"><div class="kinh-head">Ước muốn và đức tin · Pts 3.4</div><div class="kinh-body">
 <p class="pali">Sammādiṭṭhiyā ime pañca vivekā. Imesu pañcasu vivekesu chandajāto hoti saddhādhimutto, cittañcassa svādhiṭṭhitaṁ.</p>
 <p class="viet">“Đối với chánh kiến, có năm sự viễn ly này. Ở năm sự viễn ly này, có ước muốn được sanh lên, đức tin được chú trọng, và tâm của vị ấy khéo được khẳng định.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết mỗi nhóm nhắc phần cảm xúc của người tu: có ước muốn, có [đức tin](/tra-cuu/tin-saddha/), tâm vững.

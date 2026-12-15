@@ -122,7 +122,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Sau khi cân nhắc vật thí nên được bố thí nơi nào khiến vật đã được bố thí có quả báo lớn lao, các thí chủ, sau khi cân nhắc rồi dâng cúng vật thí, đi đến cõi Trời.</p>
 <p class="viet">Sự bố thí sau khi cân nhắc được đấng Thiện Thệ khen ngợi. Những vị nào là đối tượng xứng đáng cúng dường ở thế giới sinh vật này đây, các vật đã được bố thí ở những vị ấy có những quả báo lớn lao, giống như các hạt giống đã được gieo ở thửa ruộng tốt.”</p>
 <p class="viet">Chuyện Ngạ Quỷ của Aṅkura là thứ chín.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv21/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv21/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv21/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv21/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv21/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv21/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

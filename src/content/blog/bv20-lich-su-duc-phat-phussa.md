@@ -83,7 +83,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi đã giáo giới nhiều chúng sanh và đã giúp cho nhiều người vượt qua, bậc Đạo Sư có danh tiếng vô song ấy cùng với các vị Thinh Văn đã Niết Bàn.</p>
 <p class="viet">Đấng Chiến Thắng cao quý, bậc Đạo Sư Phussa đã Niết Bàn tại tu viện Sena. Đã có sự phân tán xá-lợi từ xứ sở ấy đến khắp các nơi.</p>
 <p class="viet">Lịch sử đức Phật Phussa là phần thứ mười tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv20/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv20/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv20/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv20/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

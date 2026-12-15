@@ -28,28 +28,28 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">一春心在百花中。</p>
 <p class="viet">如今勘破東皇面，</p>
 <p class="viet">禪板蒲團看墜紅。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân vãn, Phiên âm Hán Việt - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Niên thiếu hà tằng liễu sắc không,</p>
 <p class="viet">Nhất xuân tâm sự bách hoa trung.</p>
 <p class="viet">Như kim khám phá đông hoàng diện,</p>
 <p class="viet">Thiền bản bồ đoàn khán trụy hồng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân vãn, Dịch nghĩa - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Thuở trẻ chưa từng hiểu rõ "sắc" với "không",</p>
 <p class="viet">Mỗi khi xuân đến vẫn gửi lòng trong trăm hoa.</p>
 <p class="viet">Ngày nay đã khám phá được bộ mặt chúa xuân,</p>
 <p class="viet">Ngồi trên nệm cỏ giữa tấm phản nhà chùa ngắm cánh hoa rụng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Xuân vãn, Dịch thơ của Ngô Tất Tố - Wikisource tiếng Việt, dịch thơ Ngô Tất Tố</div><div class="kinh-body">
 <p class="viet">Tuổi trẻ chưa tường lẽ sắc không,</p>
 <p class="viet">Xuân sang, hoa nở, rộn tơ lòng.</p>
 <p class="viet">Chúa xuân nay đã thành quen mặt,</p>
 <p class="viet">Nệm cỏ ngồi yên, ngó rụng hồng.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, dịch thơ Ngô Tất Tố (<a href="https://vi.wikisource.org/wiki/Xu%C3%A2n_v%C3%A3n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -67,5 +67,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

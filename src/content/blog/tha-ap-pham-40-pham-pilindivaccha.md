@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Được kính trọng trong số chư Thiên · Tha-ap 393 Piḷindivaccha</div><div class="kinh-body">
 <p class="pali">Pilindavacchanāmena, / hessati satthusāvako; / Devānaṁ asurānañca, / gandhabbānañca sakkato.</p>
 <p class="viet">"(Người này) sẽ trở thành Thinh Văn của bậc Đạo Sư, có tên là Piḷindivaccha, và sẽ được kính trọng trong số chư Thiên, các A-tu-la, và các Càn-thát-bà."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap393/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap393/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap393/pli/ms" target="_blank" rel="noopener">tha-ap393:84</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap393/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap393/pli/ms" target="_blank" rel="noopener">tha-ap393:84</a></span>
 </div></div>
 
 Pāḷi "Pilindavacchanāmena, hessati satthusāvako; devānaṁ asurānañca, gandhabbānañca sakkato". Theo DPPN, chư Thiên vốn được vị này hướng dẫn trong đời trước nên thường đến hầu Ngài; lời thọ ký trong Apadāna nói đúng điều ấy.
@@ -71,7 +71,7 @@ Pāḷi "Pilindavacchanāmena, hessati satthusāvako; devānaṁ asurānañca, g
 <div class="kinh"><div class="kinh-head">Không gậy, không dao · Tha-ap 394 Sela</div><div class="kinh-body">
 <p class="pali">Ye keci damakā loke, / hatthiasse damenti ye; / Karitvā kāraṇā nānā, / dāruṇena damenti te. // Na hevaṁ tvaṁ mahāvīra, / damesi naranāriyo; / Adaṇḍena asatthena, / damesi uttame dame.</p>
 <p class="viet">"Bất cứ các huấn luyện viên nào ở thế gian, khi họ huấn luyện các con voi, các con ngựa, họ thực hiện nhiều cách hành hạ khác nhau, họ huấn luyện bằng sự tàn bạo. … Bạch đấng Đại Hùng, Ngài không huấn luyện các người nam và nữ như thế ấy. Ngài huấn luyện trong sự huấn luyện tối thượng, không gậy, không dao."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap394/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap394/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap394/pli/ms" target="_blank" rel="noopener">tha-ap394:90-91</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap394/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap394/pli/ms" target="_blank" rel="noopener">tha-ap394:90-91</a></span>
 </div></div>
 
 Pāḷi "Adaṇḍena asatthena, damesi uttame dame": Ngài huấn luyện không gậy, không dao, trong sự huấn luyện tối thượng. Bản Apadāna nói Sela cùng ba trăm học trò xuất gia và "chưa đến nửa tháng" (addhamāse asampatte) đều chứng Niết Bàn.
@@ -81,7 +81,7 @@ Pāḷi "Adaṇḍena asatthena, damesi uttame dame": Ngài huấn luyện khôn
 <div class="kinh"><div class="kinh-head">Bát thuốc cho cơn bệnh gió của đức Phật · Tha-ap 398 Bakkula</div><div class="kinh-body">
 <p class="pali">Khippaṁ pabbatamāruyha, / sabbosadhamahāsahaṁ; / Pānīyayogaṁ katvāna, / buddhaseṭṭhassadāsahaṁ. // Paribhutte mahāvīre, / sabbaññulokanāyake; / Khippaṁ vāto vūpasami, / sugatassa mahesino.</p>
 <p class="viet">"Sau khi cấp tốc trèo lên núi và mang về tất cả các loại thuốc, tôi đã bào chế loại nước hỗn hợp và tôi đã dâng cúng đến đức Phật tối thượng. … Khi bậc Đại Hùng, đấng Toàn Tri, bậc Lãnh Đạo Thế Gian đã thọ dụng, cơn (bệnh) gió của đấng Thiện Thệ bậc Đại Ẩn Sĩ đã mau chóng được dập tắt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap398/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap398/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap398/pli/ms" target="_blank" rel="noopener">tha-ap398:12-13</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap398/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap398/pli/ms" target="_blank" rel="noopener">tha-ap398:12-13</a></span>
 </div></div>
 
 Pāḷi "Khippaṁ vāto vūpasami": cơn gió (bệnh) mau chóng lắng dịu. Lời thọ ký sau đó nói người ấy sẽ "ít bệnh tật" và mang tên Bākula; truyền thống xem Tôn giả Bakkula là vị đứng đầu về ít bệnh.
@@ -91,7 +91,7 @@ Pāḷi "Khippaṁ vāto vūpasami": cơn gió (bệnh) mau chóng lắng dịu.
 <div class="kinh"><div class="kinh-head">Người bộ hành trú mưa · Tha-ap 399 Girimānanda</div><div class="kinh-body">
 <p class="pali">Yathāpi pathikā sattā, / vassamānāya vuṭṭhiyā; / Sabhaṇḍā upagacchanti, / vassassāpatanāya te. // Vasse ca te oramite, / sampayanti yadicchakaṁ; / Evaṁ mātā pitā tuyhaṁ, / tattha kā paridevanā.</p>
 <p class="viet">"Cũng giống như những người bộ hành vào lúc cơn mưa đang đổ xuống, do việc đổ xuống của cơn mưa, họ đi đến chỗ có sự tốt đẹp (để trú mưa). … Và khi cơn mưa đã tạnh, họ tự động ra đi theo như ý thích. Mẹ và cha của ngươi là tương tợ như thế; có sự than vãn gì trong trường hợp ấy?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap399/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap399/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap399/pli/ms" target="_blank" rel="noopener">tha-ap399:10-11</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap399/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap399/pli/ms" target="_blank" rel="noopener">tha-ap399:10-11</a></span>
 </div></div>
 
 Pāḷi "Evaṁ mātā pitā tuyhaṁ, tattha kā paridevanā": cha mẹ của ngươi cũng như thế, có gì để than khóc. Trời mưa lại xuất hiện trong kệ của chính Tôn giả ở Thag 5.3, khi Ngài nói với cơn mưa rằng cốc nhỏ đã lợp kín.
@@ -101,7 +101,7 @@ Pāḷi "Evaṁ mātā pitā tuyhaṁ, tattha kā paridevanā": cha mẹ của n
 <div class="kinh"><div class="kinh-head">Cây đèn thắp giữa rừng · Tha-ap 402 Ajita</div><div class="kinh-body">
 <p class="pali">Tosayitvāna sambuddhaṁ, / gotamaṁ sakyapuṅgavaṁ; / Ajito nāma nāmena, / hessati satthu sāvako’.</p>
 <p class="viet">"Sau khi đã làm vui lòng đấng Toàn Giác Gotama, bậc Cao Quý dòng Sakya, (người này) sẽ trở thành Thinh Văn của bậc Đạo Sư, có tên là Ajita.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap402/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap402/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap402/pli/ms" target="_blank" rel="noopener">tha-ap402:26</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap402/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap402/pli/ms" target="_blank" rel="noopener">tha-ap402:26</a></span>
 </div></div>
 
 Pāḷi "Ajito nāma nāmena, hessati satthu sāvako". Ký sự không nói rõ vị Ajita này có phải là Ajita, học trò của Bà-la-môn Bāvarī trong Kinh Tập, hay vị trưởng lão Ajita trong Trưởng Lão Tăng Kệ; bài không liên kết để tránh nhầm người.
@@ -125,5 +125,5 @@ Phẩm Piḷindivaccha khép lại bốn mươi phẩm đầu bằng những ký
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap393](https://suttacentral.net/tha-ap393/vi/indacanda), [tha-ap394](https://suttacentral.net/tha-ap394/vi/indacanda), [tha-ap395](https://suttacentral.net/tha-ap395/vi/indacanda), [tha-ap396](https://suttacentral.net/tha-ap396/vi/indacanda), [tha-ap397](https://suttacentral.net/tha-ap397/vi/indacanda), [tha-ap398](https://suttacentral.net/tha-ap398/vi/indacanda), [tha-ap399](https://suttacentral.net/tha-ap399/vi/indacanda), [tha-ap400](https://suttacentral.net/tha-ap400/vi/indacanda), [tha-ap401](https://suttacentral.net/tha-ap401/vi/indacanda), [tha-ap402](https://suttacentral.net/tha-ap402/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap393](https://suttacentral.net/tha-ap393/vi/indacanda), [tha-ap394](https://suttacentral.net/tha-ap394/vi/indacanda), [tha-ap395](https://suttacentral.net/tha-ap395/vi/indacanda), [tha-ap396](https://suttacentral.net/tha-ap396/vi/indacanda), [tha-ap397](https://suttacentral.net/tha-ap397/vi/indacanda), [tha-ap398](https://suttacentral.net/tha-ap398/vi/indacanda), [tha-ap399](https://suttacentral.net/tha-ap399/vi/indacanda), [tha-ap400](https://suttacentral.net/tha-ap400/vi/indacanda), [tha-ap401](https://suttacentral.net/tha-ap401/vi/indacanda), [tha-ap402](https://suttacentral.net/tha-ap402/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap393](https://suttacentral.net/tha-ap393/pli/ms), [tha-ap394](https://suttacentral.net/tha-ap394/pli/ms), [tha-ap395](https://suttacentral.net/tha-ap395/pli/ms), [tha-ap396](https://suttacentral.net/tha-ap396/pli/ms), [tha-ap397](https://suttacentral.net/tha-ap397/pli/ms), [tha-ap398](https://suttacentral.net/tha-ap398/pli/ms), [tha-ap399](https://suttacentral.net/tha-ap399/pli/ms), [tha-ap400](https://suttacentral.net/tha-ap400/pli/ms), [tha-ap401](https://suttacentral.net/tha-ap401/pli/ms), [tha-ap402](https://suttacentral.net/tha-ap402/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm bồ tát vấn minh
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Bồ Tát Vấn Minh (菩薩問明品)"
 heroImage: "/images/posts/hoa-nghiem-10-bo-tat-van-minh-hero-v1.webp"
 heroAlt: "Phẩm Bồ Tát Vấn Minh - chữ Hán 菩薩問明品"
-source: "CBETA T279 quyển 13 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 13 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -27,7 +27,7 @@ Hội thứ hai của Hoa Nghiêm bàn về lòng tin và hiểu biết nền t�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, văn thù sư lợi bồ tát vấn giáo thủ bồ tát ngôn: “Phật tử! Tâm tính thị nhất. Vân hà kiến hữu chủng chủng sai biệt? Sở vị: vãng thiện thú, ác thú; chư căn mãn, khuyết; thọ sanh đồng, dị; đoan chánh, xú lậu; khổ, lạc bất đồng; nghiệp bất tri tâm, tâm bất tri nghiệp; thọ bất tri báo, báo bất tri thọ; tâm bất tri thọ, thọ bất tri tâm; nhân bất tri duyên, duyên bất tri nhân; trí bất tri cảnh, cảnh bất tri trí.”</p>
 <p class="viet">Lúc bấy giờ, Văn Thù Sư Lợi Bồ Tát hỏi Giác Thủ Bồ Tát: "Phật tử! Tâm tánh vốn là một, sao lại thấy có các thứ sai khác? Những là:</p>
 <p class="viet">Ðến đường lành nẻo dữ, căn thân có đủ có thiếu, thọ sanh đồng và khác, đẹp đẽ cùng xấu xí, nào vui nào khổ, nghiệp không biết tâm, mà tâm cũng chẳng biết nghiệp, thọ không rõ báo mà báo cũng chẳng rõ thọ, tâm chẳng biết thọ mà thọ cũng không biết tâm, nhơn không biết duyên mà duyên cũng chẳng biết nhơn, trí chẳng biết cảnh mà cảnh cũng chẳng biết trí.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066a27–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066a27–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu hỏi đầu là câu hỏi lớn: nếu bản tánh của tâm là một, sao lại có cõi lành, cõi dữ, người đẹp, kẻ xấu, vui khổ khác nhau?
@@ -69,7 +69,7 @@ Câu hỏi đầu là câu hỏi lớn: nếu bản tánh của tâm là một, 
 <p class="viet">Các dòng đua nhau chảy</p>
 <p class="viet">Chúng đều chẳng biết nhau</p>
 <p class="viet">Các pháp cũng như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066b04–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 066b04–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Giác Thủ trả lời bằng hình ảnh dòng sông: các dòng nước đua nhau chảy mà không dòng nào biết dòng nào. Các pháp không có một chủ thể đứng sau điều khiển, không có thể tánh riêng; chúng vận hành theo nhân duyên. Sự sai khác giữa người với người đến từ [nghiệp](/tra-cuu/nghiep/) và duyên, không phải do một đấng nào sắp đặt.
@@ -101,7 +101,7 @@ Giác Thủ trả lời bằng hình ảnh dòng sông: các dòng nước đua 
 <p class="viet">Chưa cháy mà nghỉ luôn</p>
 <p class="viet">Thế lửa liền tắt nguội</p>
 <p class="viet">Người giải đãi cũng vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 067c24–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 067c24–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Văn Thù hỏi Cần Thủ: giáo pháp của Phật là một, sao người nghe rồi không dứt được phiền não ngay? Câu trả lời là ví dụ ai cũng hình dung được: cọ cây lấy lửa mà chưa nóng đã nghỉ thì lửa không bao giờ bật lên. Thực hành cần sự liên tục, đó là [tinh tấn](/tra-cuu/tinh-tan/).
@@ -121,7 +121,7 @@ Văn Thù hỏi Cần Thủ: giáo pháp của Phật là một, sao người ng
 <p class="viet">Tự mình vẫn nghèo nàn</p>
 <p class="viet">Nơi pháp chẳng tu hành</p>
 <p class="viet">Ða văn cũng như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 068a25–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 068a25–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu hỏi của Văn Thù với Pháp Thủ còn sắc hơn: có người thọ trì chánh pháp mà vẫn bị tham, sân, si chi phối. Pháp Thủ đáp: chỉ nghe nhiều mà không tu thì như người đếm châu báu của kẻ khác, bản thân vẫn nghèo. Ngay trước đó kinh còn có ví dụ người giỏi phương thuốc mà không chữa được bệnh của mình.
@@ -144,6 +144,6 @@ Câu hỏi của Văn Thù với Pháp Thủ còn sắc hơn: có người thọ
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

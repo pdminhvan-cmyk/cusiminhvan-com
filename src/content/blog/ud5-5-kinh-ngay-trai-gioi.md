@@ -14,7 +14,7 @@ faq:
   - { q: "Sau sự việc này Đức Phật quyết định gì?", a: "Ngài tuyên bố từ nay Ngài không làm lễ Uposatha, không tụng giới bổn nữa; chư Tỳ-kheo tự làm lễ và tự tụng giới, vì Như Lai không làm Uposatha với hội chúng không thanh tịnh." }
   - { q: "Tám điều kỳ diệu của biển lớn là gì?", a: "Biển sâu dần, không vượt bờ, không chứa xác chết, các sông vào biển bỏ tên cũ, không tăng giảm, chỉ một vị mặn, nhiều châu báu, là chỗ ở của loài to lớn. Mỗi điều được so với một điều trong Pháp và Luật: học tuần tự, giữ giới, Tăng không sống chung với người ác giới, bốn giai cấp xuất gia bỏ tên cũ, Niết-bàn giới không tăng giảm, vị giải thoát, các pháp giác ngộ, bốn đôi Thánh nhân." }
   - { q: "Ud 5.5 có kinh tương đương không?", a: "Theo SuttaCentral: Tăng Chi Bộ 8.19 (Pahārāda) và 8.20 (Uposatha), Luật tạng Cūḷavagga phần Đình chỉ Uposatha, bài kệ trong Trưởng Lão Tăng Kệ 6.13, bản Hán T212, T213 và Udānavarga 6." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.5"
 draft: false
 index: false
 ---
@@ -91,7 +91,7 @@ Toàn bộ kinh, tám điều kỳ diệu và lời cảm hứng ngữ:
 <p class="viet">Này các Tỷ-kheo, đây là tám pháp vi diệu, chưa từng có trong Pháp và Luật này, do thấy vậy, thấy vậy, các Tỷ-kheo thích thú trong Pháp và Luật này.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong khi ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>5. Che kín, trời có mưa,<br/>Mở rộng, trời không mưa,<br/>Do vậy, hãy mở rộng<br/>Cái gì bị che kín,<br/>Như vậy sẽ không mưa.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

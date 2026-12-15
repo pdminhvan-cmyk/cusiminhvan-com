@@ -35,12 +35,12 @@ Vừa lúc ấy, một con hạc bay ngang trên không. Nhân hình ảnh đó,
     <p class="han">如鴈將群，避羅高翔。<br/>明人導世，度脫邪眾。</p>
     <p class="viet">Như chim thiên nga bay,<br/>Thần thông liệng giữa trời;<br/>Chiến thắng Ma, Ma quân,<br/>Kẻ trí thoát đời này.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Tiṁsabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tiṁsabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thế Tục 世俗品 (T04 no210, T 0566b02, SC Verse 352).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như nhạn tương quần, tị la cao tường; minh nhân đạo thế, độ thoát tà chúng.</em><br/>
 <strong>Nghĩa từ:</strong> 鴈 <em>nhạn</em> = chim nhạn/ngỗng trời (như 雁) · 將 <em>tương</em> = dẫn, dắt · 群 <em>quần</em> = đàn, bầy · 避 <em>tị</em> = tránh · 羅 <em>la</em> = lưới (bẫy) · 高翔 <em>cao tường</em> = bay liệng lên cao · 明人 <em>minh nhân</em> = bậc sáng trí · 導世 <em>đạo thế</em> = dẫn dắt người đời · 度脫 <em>độ thoát</em> = cứu độ, đưa ra khỏi · 邪眾 <em>tà chúng</em> = đám đông lạc nẻo.</p>
@@ -71,6 +71,6 @@ Chi tiết các vị tỳ-kheo biến mất khỏi Hương thất làm Tôn gi�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian.
-- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp175/en/sujato](https://suttacentral.net/dhp175/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện ba mươi vị tỳ-kheo (Tiṁsabhikkhuvatthu); bản Việt tham khảo kinhphapcu.vn và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện ba mươi vị tỳ-kheo (Tiṁsabhikkhuvatthu); bản Việt tham khảo  và "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

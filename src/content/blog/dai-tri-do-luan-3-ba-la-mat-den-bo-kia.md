@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao gọi là Ba-la-mật?", a: "Ba-la-mật nghĩa là đến bờ kia. Luận nói sáu Ba-la-mật đưa người qua biển phiền não, xan tham đến bờ kia. Bồ-tát bố thí mà không vướng ba chướng ngại (ta cho, người nhận, vật cho) thì gọi là đến bờ kia." }
   - { q: "Ba sự không thể có được nghĩa là gì?", a: "Người thí, người nhận và vật thí đều không thể nắm bắt như có tự tánh. Luận nói Phật nói vậy để phá cái thấy hư vọng, chứ thật không có gì bị phá, vì các pháp xưa nay rốt ráo là không." }
   - { q: "Sáu Ba-la-mật được giải thích ở đâu trong luận?", a: "Trong phần giải thích phẩm đầu kinh, khoảng quyển 11 đến 18: bố thí (11-12), trì giới (13-14), nhẫn nhục (14-15), tinh tấn (15-16), thiền định (17), Bát-nhã (18)." }
-source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
+source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF , Tập 1)"
 draft: false
 index: false
 ---

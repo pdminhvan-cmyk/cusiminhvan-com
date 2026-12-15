@@ -24,7 +24,7 @@ Một buổi sáng, chư Tăng tắm gội thọ thực xong vào chùa thì b�
 
 Buông cái hỷ lạc ấy xuống, thầy nương đó phát triển tuệ minh sát, và chứng quả A-la-hán cùng với Tuệ Phân tích — lưỡi dao chưa kịp cứa vào da. Thầy cầm dao đi vào giữa chùa. Chư Tăng hỏi đi đâu về, thầy đáp thật: "Tôi vừa định lấy dao này cắt cổ tự tử. Nhưng khi cầm dao đi ra, lưỡi dao trí tuệ bỗng cắt đứt hết phiền não của tôi mất rồi." Chư Tăng ngờ thầy đại vọng ngữ, đem trình Đức Phật. Thế Tôn xác nhận thầy đã là bậc Lậu tận, rồi dạy: người tinh tấn chuyên cần, chỉ trong cái khoảnh khắc nhấc bàn chân lên rồi đặt xuống — chân chưa chạm đất mà đạo quả đã có thể phát sinh; một ngày sống như thế quý hơn trăm năm biếng nhác giải đãi. Nói đoạn, Ngài thuyết bài kệ.
 
-*(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện Trưởng lão Sappadāsa; đối chiếu bản Việt kinhphapcu.vn và daotrangtuphat.com; không trích nguyên văn, không thêm tình tiết.)*
+*(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện Trưởng lão Sappadāsa; đối chiếu bản Việt ; không trích nguyên văn, không thêm tình tiết.)*
 
 ## Lời kệ — ba lớp nguyên văn
 
@@ -35,12 +35,12 @@ Buông cái hỷ lạc ấy xuống, thầy nương đó phát triển tuệ min
     <p class="han">若人壽百歲，　　懈怠不精進，<br/>不如生一日，　　勉力行精進。</p>
     <p class="viet">Ai sống một trăm năm,<br/>Lười nhác không tinh tấn,<br/>Tốt hơn sống một ngày<br/>Tinh tấn tận sức mình.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Sabbadāsattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Sabbadāsattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Thiên 述千品 (T04 no210, T 0564c11).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, giải đãi bất tinh tấn; bất như sinh nhất nhật, miễn lực hành tinh tấn.</em><br/>
 <strong>Nghĩa từ:</strong> 壽百歲 <em>thọ bách tuế</em> = sống đến trăm tuổi · 懈怠 <em>giải đãi</em> = lười biếng, trễ nải · 精進 <em>tinh tấn</em> = siêng năng nỗ lực không ngừng · 不如 <em>bất như</em> = chẳng bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 勉力 <em>miễn lực</em> = gắng hết sức · 行 <em>hành</em> = thực hành, làm.</p>
@@ -69,6 +69,6 @@ Câu chuyện của Trưởng lão Sappadāsa chính là phép thử sống đ�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp112/en/sujato](https://suttacentral.net/dhp112/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Sappadāsa (Xà Nô): [kinhphapcu.vn](https://www.kinhphapcu.vn/tich-truyen/tich-truyen-kinh-phap-cu-112-truong-lao-xa-no) · [daotrangtuphat.com](https://daotrangtuphat.com/pham-muon-ngan-phap-cu-112/).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Sappadāsa (Xà Nô): [](https://www.kinhphapcu.vn/tich-truyen/tich-truyen-kinh-phap-cu-112-truong-lao-xa-no) · [](https://daotrangtuphat.com/pham-muon-ngan-phap-cu-112/).

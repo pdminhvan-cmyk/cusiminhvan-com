@@ -127,5 +127,5 @@ Thân cận người lành, nghe chánh pháp, suy nghĩ đúng đắn và thự
 
 ## Nguồn tham khảo
 
-- **Pāli DN 34:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn34</a>.
-- **Bản Việt DN 34:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn34/vi/minh_chau</a>.
+- **Pāli DN 34:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 34:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

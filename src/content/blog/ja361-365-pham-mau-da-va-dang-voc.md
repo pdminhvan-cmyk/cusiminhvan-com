@@ -12,7 +12,7 @@ heroAlt: "Tranh màu: một vị sư mặc y nâu ngồi thiền an tĩnh dướ
 faq:
   - { q: "Ja 363 liên hệ thế nào với Kinh Hổ Thẹn?", a: "SuttaCentral ghi các bài kệ Ja 363 song song với Snp 2.3 (Kinh Hổ Thẹn), về dấu hiệu người không phải là bạn; kệ cuối song song Pháp Cú 205 về vị độc cư và vị an tịnh." }
   - { q: "Ja 362 so sánh giới hạnh và kiến thức ra sao?", a: "Vị quan kết luận giới hạnh tốt hơn kiến thức: kiến thức, dòng dõi, thân quyến không đưa đến tương lai, chỉ giới hạnh trong sạch đem lại hạnh phúc đời sau." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja361 đến ja365). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja361 đến ja365). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja361 đến ja365 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Màu Da và Dáng Vóc (<span class="pali">Vaṇṇārohavagga</span>) là phẩm thứ hai của Nhóm Năm Kệ Ngôn, gồm Ja 361-370; trên site chia hai bài, bài này gồm Ja 361-365. Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 767-791 ở phần 32-05. Bản kể của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan: [tb6-11](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Màu Da và Dáng Vóc trên budsas.net](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Màu Da và Dáng Vóc](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Màu Da và Dáng Vóc
 
@@ -49,7 +49,7 @@ Mỗi chuyện trong phần này có năm bài kệ. Dưới đây là đủ hai
 <p class="viet">(769) "Này bạn Subāhu, trong khi tôi sống như vậy nếu bạn muốn hại tôi, thì từ nay, tôi sẽ không thích thú việc cộng trú với bạn nữa."</p>
 <p class="viet">(770) "Kẻ nào tin các lời nói của những người khác là sự thật, thì có thể bị sứt mẻ tình bạn một cách mau chóng và tạo ra sự thù hận với nhiều người."</p>
 <p class="viet">(771) "Kẻ nào luôn cảnh giác, ngờ vực sự chia rẽ, có sự soi mói khuyết điểm, kẻ ấy không phải là bạn. Người nào không bị chia cắt bởi những kẻ khác, và ở người nào (có thể) trông cậy được (không có sự nghi ngờ, không có sự sợ hãi), tựa như đứa con trai nằm dựa vào ngực (mẹ), người ấy quả thật là bạn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja361/pli/ms" target="_blank" rel="noopener">ja361:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja361/pli/ms" target="_blank" rel="noopener">ja361:1.1-5.4</a></span>
 </div></div>
 
 Hai kệ đầu là câu hỏi đưa chuyện: sư tử Sudāṭha và cọp Subāhu, mỗi bên được cho là đã nói người kia không hơn mình về màu da, dòng dõi, sức mạnh. Ba kệ sau: ai tin lời người khác như thật thì mau sứt mẻ tình bạn; kẻ luôn ngờ vực, soi mói lỗi không phải là bạn; bạn thật là người để mình tựa vào như con nằm trên ngực mẹ, không bị kẻ khác chia rẽ.
@@ -63,7 +63,7 @@ Hai kệ đầu là câu hỏi đưa chuyện: sư tử Sudāṭha và cọp Sub
 <p class="viet">(774) "Vị Sát-đế-lỵ duy trì phi pháp và thương nhân nương tựa phi pháp, những kẻ ấy tái sanh vào khổ cảnh sau khi lìa bỏ cả hai thế giới (người và Trời)."</p>
 <p class="viet">(775) "Các Sát-đế-lỵ, các Bà-la-môn, các thương buôn, các nô bộc, các người hạ tiện, và các người hốt rác, sau khi thực hành đức hạnh ở nơi này, sẽ được bình đẳng ở cõi Trời."</p>
 <p class="viet">(776) "Các kiến thức không đưa đến tương lai, dòng dõi cũng không, các thân quyến cũng không, và giới hạnh hoàn toàn trong sạch của bản thân là nguồn đem lại hạnh phúc ở tương lai."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja362/pli/ms" target="_blank" rel="noopener">ja362:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja362/pli/ms" target="_blank" rel="noopener">ja362:1.1-5.4</a></span>
 </div></div>
 
 Vị quan hết hoài nghi: giới hạnh tốt hơn kiến thức. Dòng dõi, sắc đẹp vô ích nếu không có giới; vua và thương nhân sống phi pháp đều rơi vào khổ cảnh; bốn giai cấp, kể cả người hốt rác, thực hành đức hạnh thì bình đẳng ở cõi trời. Kiến thức, dòng dõi, thân quyến không theo sang đời sau; chỉ [giới](/tra-cuu/tri-gioi/) trong sạch đem lại hạnh phúc tương lai.
@@ -77,7 +77,7 @@ Vị quan hết hoài nghi: giới hạnh tốt hơn kiến thức. Dòng dõi, 
 <p class="viet">(779) "Kẻ nào luôn cảnh giác, ngờ vực sự chia rẽ, có sự soi mói khuyết điểm, kẻ ấy không phải là bạn. Người nào không bị chia cắt bởi những kẻ khác, và ở người nào (có thể) trông cậy được (không có sự nghi ngờ, không có sự sợ hãi), tựa như đứa con trai nằm dựa vào ngực (mẹ), người ấy quả thật là bạn."</p>
 <p class="viet">(780) "Trong khi thực hành phận sự của con người, người cân nhắc về kết quả và sự lợi ích làm tăng trưởng (tình bạn thông qua) việc tạo ra sự vui thích, sự nâng đỡ, sự đem lại lời khen tặng, sự thoải mái."</p>
 <p class="viet">(781) "Sau khi đã uống hương vị của sự ẩn cư và hương vị của sự an tịnh, người uống hương vị hoan hỷ của Giáo Pháp trở nên không còn buồn bực, không còn ác xấu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja363/pli/ms" target="_blank" rel="noopener">ja363:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja363/pli/ms" target="_blank" rel="noopener">ja363:1.1-5.4</a></span>
 </div></div>
 
 Người nói "tôi là của bạn" mà không làm việc tốt cho bạn thì không phải bạn. Làm được thì nói, không làm được thì đừng nói. Kệ ba lặp kệ cuối Ja 361 về bạn thật. Kệ bốn: người gánh vác phận sự làm tăng trưởng tình bạn. Kệ cuối: uống vị độc cư, vị an tịnh, vị hoan hỷ của Pháp thì không còn buồn bực, không còn ác.
@@ -91,7 +91,7 @@ Người nói "tôi là của bạn" mà không làm việc tốt cho bạn thì
 <p class="viet">(784) "Cũng như vậy, bằng cách thức sai trái, kẻ ngu không đạt được sự lợi ích, trong khi vắt sữa bò cái từ sừng bò, là nơi không tìm thấy sữa."</p>
 <p class="viet">(785) "Các chàng trai trẻ thu thập điều lợi ích theo nhiều cách thức, nhờ vào sự quở trách của những kẻ thù và nhờ vào sự nâng đỡ của các thân hữu."</p>
 <p class="viet">(786) "Nhờ việc thu phục các tướng lãnh của quân đội, và nhờ vào kế hoạch của các cận thần, các vị chúa tể trái đất cư ngụ ở trái đất, nơi cất giữ nhiều của cải."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja364/pli/ms" target="_blank" rel="noopener">ja364:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja364/pli/ms" target="_blank" rel="noopener">ja364:1.1-5.4</a></span>
 </div></div>
 
 Người đi tìm lửa ban đêm thấy con đom đóm, nghĩ là lửa, đem phân bò và cỏ khô vò lên nó mà không nhóm được lửa. Cũng vậy, kẻ ngu làm sai cách thì không đạt lợi ích, như vắt sữa từ sừng bò. Hai kệ cuối: người trẻ được lợi nhờ khiển trách kẻ thù và nâng đỡ bạn hữu; vua giữ đất nhờ thu phục tướng lĩnh và kế hoạch của cận thần.
@@ -105,7 +105,7 @@ Người đi tìm lửa ban đêm thấy con đom đóm, nghĩ là lửa, đem p
 <p class="viet">(789) "Này người bắt rắn, hôm nay vẫn còn trong trí của ta về việc ông đối xử với ta, sau khi đi vào tiệm bán ngũ cốc, ông, bị say rượu, đã đánh đập ta lúc ta đang bị đói khát."</p>
 <p class="viet">(790) "Trong khi ta nhớ lại việc nằm dài khổ sở, thậm chí ông có cho ta làm vua, ta sẽ không bao giờ ban thưởng cho ngươi dầu được cầu xin, bởi vì ta đã bị kinh hoàng vì sợ hãi như thế ấy."</p>
 <p class="viet">(791) "Và nếu biết người nào đã được sanh ra trong gia đình danh giá, được nuôi dưỡng đầy đủ lúc ở bào thai, không bỏn xẻn, bậc sáng trí có thể kết giao bạn bè và thân hữu với người ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja365/pli/ms" target="_blank" rel="noopener">ja365:1.1-5.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-05.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja365/pli/ms" target="_blank" rel="noopener">ja365:1.1-5.4</a></span>
 </div></div>
 
 Người đánh bạc thua, gọi con khỉ là "bạn có khuôn mặt đẹp" để xin xoài. Khỉ đáp đó là lời dối: ai từng thấy khỉ mặt đẹp? Khỉ nhớ người bắt rắn say rượu đánh đập nó lúc đói khát; dù được làm vua cũng không cho. Kệ cuối: nên kết bạn với người sinh trong gia đình tốt, được nuôi dưỡng đầy đủ, không bỏn xẻn.

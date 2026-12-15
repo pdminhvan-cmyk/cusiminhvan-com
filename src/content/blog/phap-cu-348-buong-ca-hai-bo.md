@@ -37,12 +37,12 @@ Biết tâm chàng đã chín, Phật bảo Trưởng lão [Mục-kiền-liên](
     <p class="han">勿親遠法人，亦勿為愛染，<br/>不斷三世者，會復墮邊行。</p>
     <p class="viet">Bỏ quá, hiện, vị lai,<br/>Đến bờ kia cuộc đời,<br/>Ý giải thoát tất cả,<br/>Chớ vướng tại sanh già.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Uggasenavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Uggasenavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Dục 愛欲品 (T04 no210, T 0571b05).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Vật thân viễn pháp nhân, diệc vật vi ái nhiễm, bất đoạn tam thế giả, hội phục đọa biên hành.</em><br/>
 <strong>Nghĩa từ:</strong> 勿 <em>vật</em> = chớ, đừng · 親 <em>thân</em> = gần gũi · 遠法 <em>viễn pháp</em> = xa lìa pháp · 愛染 <em>ái nhiễm</em> = nhiễm đắm ái dục · 斷 <em>đoạn</em> = dứt · 三世 <em>tam thế</em> = ba thời (quá, hiện, vị lai) · 墮 <em>đọa</em> = rơi, đọa lạc · 邊行 <em>biên hành</em> = nẻo luân hồi.</p>
@@ -74,6 +74,6 @@ Tích Uggasena là một phép thử sống động cho câu kệ. Cả một đ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tham Ái (Ái Dục).
-- Hán — Pháp Cú kinh T 210, phẩm Ái Dục: [suttacentral.net/t210.32/lzh/taisho](https://suttacentral.net/t210.32/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Dục: [suttacentral.net/t210.32/lzh/taisho](https://suttacentral.net/t210.32/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp348/en/sujato](https://suttacentral.net/dhp348/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Công tử Uggasena" (bản Việt tại kinhphapcu.vn; đối chiếu *Buddhist Legends* của E. W. Burlingame và bản budsas.org).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Công tử Uggasena" (bản Việt; đối chiếu *Buddhist Legends* của E. W. Burlingame và bản ).

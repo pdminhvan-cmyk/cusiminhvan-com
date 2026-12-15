@@ -59,7 +59,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hoa buộc bằng sợi chỉ · Tha-ap 153 Bandhujīvaka</div><div class="kinh-body">
 <p class="pali">Bandhujīvakapupphāni, / lagetvā suttakenahaṁ; / Buddhassa abhiropayiṁ, / sikhino lokabandhuno.</p>
 <p class="viet">"Sau khi buộc lại các bông hoa bandhujīvaka bằng sợi chỉ, tôi đã dâng lên đức Phật đấng quyến thuộc của thế gian Sikhī."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap153/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap153/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap153/pli/ms" target="_blank" rel="noopener">tha-ap153:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap153/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap153/pli/ms" target="_blank" rel="noopener">tha-ap153:3</a></span>
 </div></div>
 
 Hai kệ trước tả đức Phật Sikhī đang tham thiền trong rừng "tợ như mặt trăng không bị bợn nhơ". Pāḷi "lagetvā suttakena": xâu hoa bằng sợi chỉ, một việc nhỏ và tỉ mỉ.
@@ -69,7 +69,7 @@ Hai kệ trước tả đức Phật Sikhī đang tham thiền trong rừng "t�
 <div class="kinh"><div class="kinh-head">Người chạy trốn đảnh lễ cội Bồ Đề · Tha-ap 154 Tambapupphiya</div><div class="kinh-body">
 <p class="pali">“Parakammāyane yutto, / aparādhaṁ akāsahaṁ; / Vanantaṁ abhidhāvissaṁ, / bhayaverasamappito. // Pupphitaṁ pādapaṁ disvā, / piṇḍibandhaṁ sunimmitaṁ; / Tambapupphaṁ gahetvāna, / bodhiyaṁ okiriṁ ahaṁ. // Sammajjitvāna taṁ bodhiṁ, / pāṭaliṁ pādaputtamaṁ; / Pallaṅkaṁ ābhujitvāna, / bodhimūle upāvisiṁ. // Gatamaggaṁ gavesantā, / āgacchuṁ mama santikaṁ; / Te ca disvānahaṁ tattha, / āvajjiṁ bodhimuttamaṁ. // Vanditvāna ahaṁ bodhiṁ, / vippasannena cetasā; / Anekatāle papatiṁ, / giridugge bhayānake.</p>
 <p class="viet">"Là người bị bận rộn trong việc quán xuyến công việc của người khác, tôi đã làm điều lầm lỗi. Bị xâm chiếm bởi nỗi lo sợ và hốt hoảng, tôi đã trốn chạy đến cuối khu rừng. … Và với tâm ý trong sạch, tôi đã đảnh lễ cội cây Bồ Đề. Tôi đã bị rơi xuống ở hẻm núi đáng kinh sợ có độ sâu bằng nhiều cây thốt nốt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap154/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap154/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap154/pli/ms" target="_blank" rel="noopener">tha-ap154:1-5</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap154/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap154/pli/ms" target="_blank" rel="noopener">tha-ap154:1-5</a></span>
 </div></div>
 
 Ký sự lạ trong phẩm: nhân vật không phải người tốt đi tìm Phật mà là kẻ phạm lỗi đang trốn. Giữa hai đoạn trích, người ấy rải hoa màu nâu đỏ, quét dọn cội Bồ Đề pāṭalī, ngồi kiết già; khi những người đuổi theo tới, người ấy quay về cội Bồ Đề đảnh lễ rồi rơi xuống vực. Ký sự gọi quả báu là "quả báu của việc cúng dường cội Bồ Đề".
@@ -79,7 +79,7 @@ Ký sự lạ trong phẩm: nhân vật không phải người tốt đi tìm Ph
 <div class="kinh"><div class="kinh-head">Quét đường, trương cờ · Tha-ap 155 Vīthisammajjaka</div><div class="kinh-body">
 <p class="pali">Sammajjitvāna taṁ vīthiṁ, / niyyante lokanāyake; / Ussāpesiṁ dhajaṁ tattha, / vippasannena cetasā.</p>
 <p class="viet">"Với tâm ý trong sạch tôi đã quét dọn con đường ấy, và trong khi đấng Lãnh Đạo Thế Gian đang đi ra, tôi đã trương lên lá cờ ở tại nơi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap155/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap155/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap155/pli/ms" target="_blank" rel="noopener">tha-ap155:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap155/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap155/pli/ms" target="_blank" rel="noopener">tha-ap155:3</a></span>
 </div></div>
 
 Pāḷi "Sammajjitvāna taṁ vīthiṁ": tên ký sự Vīthisammajjaka là "người quét đường". Đức Phật đi ra "tợ như mặt trời đang mọc", có sáu mươi tám ngàn vị A-la-hán tháp tùng; người kể chỉ quét đường và dựng cờ.
@@ -89,7 +89,7 @@ Pāḷi "Sammajjitvāna taṁ vīthiṁ": tên ký sự Vīthisammajjaka là "ng
 <div class="kinh"><div class="kinh-head">Thiên tử dâng hoa mandārava · Tha-ap 157 Mandāravapūjaka</div><div class="kinh-body">
 <p class="pali">“Devaputto ahaṁ santo, / pūjayiṁ sikhināyakaṁ; / Mandāravena pupphena, / buddhassa abhiropayiṁ. // Sattāhaṁ chadanaṁ āsi, / dibbaṁ mālaṁ tathāgate; / Sabbe janā samāgantvā, / namassiṁsu tathāgataṁ.</p>
 <p class="viet">"Trong khi là vị Thiên tử, tôi đã cúng dường đến đấng Lãnh Đạo Sikhī. Tôi đã cầm lấy bông hoa mandārava và đã dâng lên đức Phật. … Trong bảy ngày, đã có tràng hoa của cõi trời là chiếc lọng che cho đức Như Lai. Tất cả dân chúng đã tụ hội lại và đã lễ bái đức Như Lai."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap157/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap157/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap157/pli/ms" target="_blank" rel="noopener">tha-ap157:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap157/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap157/pli/ms" target="_blank" rel="noopener">tha-ap157:1-2</a></span>
 </div></div>
 
 Hoa mandārava là hoa cõi trời trong văn học Phật giáo. Người kể lúc ấy là chư Thiên, rồi về sau mới sanh làm người và xuất gia; Apadāna cho thấy chư Thiên cũng tạo phước với đức Phật.
@@ -99,7 +99,7 @@ Hoa mandārava là hoa cõi trời trong văn học Phật giáo. Người kể 
 <div class="kinh"><div class="kinh-head">Hoa kadamba rải lên bảy vị Phật · Tha-ap 158 Kadambapupphiya</div><div class="kinh-body">
 <p class="pali">“Himavantassāvidūre, / kukkuṭo nāma pabbato; / Tamhi pabbatapādamhi, / satta buddhā vasanti te. // Kadambaṁ pupphitaṁ disvā, / dīparājaṁva uggataṁ; / Ubho hatthehi paggayha, / satta buddhe samokiriṁ.</p>
 <p class="viet">"Ở không xa núi Hi-mã-lạp có ngọn núi tên là Kukkuṭa. Bảy vị Phật Độc Giác ấy cư ngụ ở chân ngọn núi ấy. … Sau khi nhìn thấy cây kadamba đã được trổ hoa tợ như mặt trăng (vua của các ngọn đèn) đã mọc lên, bằng cả hai tay tôi đã hái và đã rải rắc ở bảy vị Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap158/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap158/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap158/pli/ms" target="_blank" rel="noopener">tha-ap158:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap158/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap158/pli/ms" target="_blank" rel="noopener">tha-ap158:1-2</a></span>
 </div></div>
 
 Pāḷi "dīparājaṁva uggataṁ" được bản Việt dịch "tợ như mặt trăng (vua của các ngọn đèn) đã mọc lên". Về chữ "Phật Độc Giác", xem mục khác nhau Việt - Pāḷi.
@@ -109,7 +109,7 @@ Pāḷi "dīparājaṁva uggataṁ" được bản Việt dịch "tợ như mặ
 <div class="kinh"><div class="kinh-head">Tháp cát của người thợ săn · Tha-ap 161 Punnāgapupphiya</div><div class="kinh-body">
 <p class="pali">“Kānanaṁ vanamogayha, / vasāmi luddako ahaṁ; / Punnāgaṁ pupphitaṁ disvā, / buddhaseṭṭhaṁ anussariṁ. // Taṁ pupphaṁ ocinitvāna, / sugandhaṁ gandhitaṁ subhaṁ; / Thūpaṁ karitvā puline, / buddhassa abhiropayiṁ.</p>
 <p class="viet">"Sau khi đã đi sâu vào khu rừng rậm, tôi sinh sống, là người thợ săn. Sau khi nhìn thấy cây punnāga đã được trổ hoa, tôi đã tưởng nhớ đến đức Phật tối thượng. … Tôi đã thu nhặt bông hoa xinh đẹp tỏa hương thơm ngào ngạt ấy. Sau khi thực hiện ngôi bảo tháp ở trên cát, tôi đã dâng lên đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap161/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap161/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap161/pli/ms" target="_blank" rel="noopener">tha-ap161:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap161/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap161/pli/ms" target="_blank" rel="noopener">tha-ap161:1-2</a></span>
 </div></div>
 
 Người thợ săn không gặp đức Phật nào; chỉ một cây hoa nở gợi nhớ đến Ngài, và người ấy đắp một ngôi tháp bằng cát (Pāḷi "thūpaṁ karitvā puline") để dâng hoa, giống vị thầy dựng tháp hoa ở phẩm Sereyyaka.
@@ -119,7 +119,7 @@ Người thợ săn không gặp đức Phật nào; chỉ một cây hoa nở g
 <div class="kinh"><div class="kinh-head">Con chim rành rẽ phước và tội · Tha-ap 162 Kumudadāyaka</div><div class="kinh-body">
 <p class="pali">Kukuttho nāma nāmena, / tatthāsiṁ sakuṇo tadā; / Sīlavā buddhisampanno, / puññāpuññesu kovido. // Padumuttaro lokavidū, / āhutīnaṁ paṭiggaho; / Jātassarassāvidūre, / sañcarittha mahāmuni. // Jalajaṁ kumudaṁ chetvā, / upanesiṁ mahesino; / Mama saṅkappamaññāya, / paṭiggahi mahāmuni.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là loài chim tên gọi kukuttha, có giới hạnh, được thành tựu trí sáng suốt, rành rẽ về phước và tội. … Tôi đã ngắt hoa súng trắng mọc ở trong nước và đã dâng đến bậc Đại Ẩn Sĩ. Biết được ý định của tôi, bậc Đại Hiền Trí đã thọ nhận."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap162/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap162/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap162/pli/ms" target="_blank" rel="noopener">tha-ap162:2-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap162/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap162/pli/ms" target="_blank" rel="noopener">tha-ap162:2-4</a></span>
 </div></div>
 
 Pāḷi "Sīlavā buddhisampanno, puññāpuññesu kovido": một con chim được tả như người có giới và hiểu biết. Apadāna có nhiều ký sự mà người kể là loài vật (kim-sỉ-điểu, sư tử, chim), nhấn mạnh rằng tâm tịnh tín không thuộc riêng loài người.
@@ -143,5 +143,5 @@ Phẩm Bandhujīvaka cho thấy người kể ký sự có thể là bất kỳ 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap153](https://suttacentral.net/tha-ap153/vi/indacanda), [tha-ap154](https://suttacentral.net/tha-ap154/vi/indacanda), [tha-ap155](https://suttacentral.net/tha-ap155/vi/indacanda), [tha-ap156](https://suttacentral.net/tha-ap156/vi/indacanda), [tha-ap157](https://suttacentral.net/tha-ap157/vi/indacanda), [tha-ap158](https://suttacentral.net/tha-ap158/vi/indacanda), [tha-ap159](https://suttacentral.net/tha-ap159/vi/indacanda), [tha-ap160](https://suttacentral.net/tha-ap160/vi/indacanda), [tha-ap161](https://suttacentral.net/tha-ap161/vi/indacanda), [tha-ap162](https://suttacentral.net/tha-ap162/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap153](https://suttacentral.net/tha-ap153/vi/indacanda), [tha-ap154](https://suttacentral.net/tha-ap154/vi/indacanda), [tha-ap155](https://suttacentral.net/tha-ap155/vi/indacanda), [tha-ap156](https://suttacentral.net/tha-ap156/vi/indacanda), [tha-ap157](https://suttacentral.net/tha-ap157/vi/indacanda), [tha-ap158](https://suttacentral.net/tha-ap158/vi/indacanda), [tha-ap159](https://suttacentral.net/tha-ap159/vi/indacanda), [tha-ap160](https://suttacentral.net/tha-ap160/vi/indacanda), [tha-ap161](https://suttacentral.net/tha-ap161/vi/indacanda), [tha-ap162](https://suttacentral.net/tha-ap162/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap153](https://suttacentral.net/tha-ap153/pli/ms), [tha-ap154](https://suttacentral.net/tha-ap154/pli/ms), [tha-ap155](https://suttacentral.net/tha-ap155/pli/ms), [tha-ap156](https://suttacentral.net/tha-ap156/pli/ms), [tha-ap157](https://suttacentral.net/tha-ap157/pli/ms), [tha-ap158](https://suttacentral.net/tha-ap158/pli/ms), [tha-ap159](https://suttacentral.net/tha-ap159/pli/ms), [tha-ap160](https://suttacentral.net/tha-ap160/pli/ms), [tha-ap161](https://suttacentral.net/tha-ap161/pli/ms), [tha-ap162](https://suttacentral.net/tha-ap162/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

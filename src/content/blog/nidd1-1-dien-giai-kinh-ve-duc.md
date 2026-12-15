@@ -13,7 +13,7 @@ faq:
   - { q: "Đại Diễn Giải chia dục thành mấy loại?", a: "Hai loại: vật dục (các sắc, thinh, hương, vị, xúc hợp ý và mọi tài vật đưa đến luyến ái) và ô nhiễm dục (mong muốn, luyến ái, suy tầm về dục)." }
   - { q: "Vì sao người được dục rồi vẫn khổ?", a: "Theo câu kệ thứ hai, khi các dục ấy bị suy giảm thì người đang ham muốn bị khổ sở như bị đâm bởi mũi tên." }
   - { q: "Hình ảnh tát cạn thuyền nói gì?", a: "Người luôn có niệm xa lánh các dục, dứt bỏ chúng rồi vượt dòng lũ, như tát cạn chiếc thuyền bị nước tràn vào rồi đi đến bờ kia." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd1"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Người ham muốn về dục · Nidd 1.1 Kāmasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Kāmaṁ kāmayamānassa, Tassa ce taṁ samijjhati; Addhā pītimano hoti, Laddhā macco yadicchati.</p>
 <p class="viet">"Đối với người ham muốn về dục, nếu điều ấy thành tựu đến người ấy, đương nhiên là có ý vui mừng sau khi đã đạt được điều người ước muốn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ mở đầu: được điều mình muốn thì vui. Phần diễn giải sau đó chỉ ra niềm vui ấy gắn với năm [dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/).
@@ -57,7 +57,7 @@ Câu kệ mở đầu: được điều mình muốn thì vui. Phần diễn gi�
 <div class="kinh"><div class="kinh-head">Hai loại dục · Nidd 1.1 Kāmasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Kāmaṁ kāmayamānassāti kāmāti uddānato dve kāmā— vatthukāmā ca kilesakāmā ca. Katame vatthukāmā? Manāpikā rūpā manāpikā saddā manāpikā gandhā manāpikā rasā manāpikā phoṭṭhabbā; attharaṇā pāvuraṇā dāsidāsā ajeḷakā kukkuṭasūkarā hatthigavāssavaḷavā khettaṁ vatthu hiraññaṁ suvaṇṇaṁ gāmanigamarājadhāniyo raṭṭhañca janapado ca koso ca koṭṭhāgārañca, yaṁ kiñci rajanīyaṁ vatthu— vatthukāmā.</p>
 <p class="viet">"Đối với người ham muốn về dục: Dục theo sự phân hạng thì có hai loại dục: vật dục và ô nhiễm dục. Các loại nào là vật dục? Các sắc hợp ý, các thinh hợp ý, các hương hợp ý, các vị hợp ý, các xúc hợp ý, các vật trải lót, các vật đắp, các tôi trai và tớ gái, dê cừu, gà heo, voi bò ngựa lừa, ruộng, vườn, tiền vàng, vàng khối, làng, phố, kinh thành, lãnh thổ, xứ sở, khu trại, nhà kho, bất cứ vật gì đưa đến sự luyến ái là vật dục."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là lối giải đặc trưng của Niddesa: phân loại trước, rồi liệt kê. Ô nhiễm dục được giải ngay sau đó là mong muốn, luyến ái, suy tầm về dục.
@@ -67,7 +67,7 @@ Câu kệ mở đầu: được điều mình muốn thì vui. Phần diễn gi�
 <div class="kinh"><div class="kinh-head">Gốc rễ của dục · Nidd 1.1 Kāmasuttaniddesa</div><div class="kinh-body">
 <p class="pali">“Addasaṁ kāma te mūlaṁ, Saṅkappā kāma jāyasi; Na taṁ saṅkappayissāmi, Evaṁ kāma na hehisī”ti.—</p>
 <p class="viet">"Này dục, ta đã nhìn thấy gốc rễ của ngươi. Này dục, ngươi sanh lên từ sự suy tầm. Ta sẽ không suy tầm về ngươi nữa. Này dục, như vậy ngươi sẽ không hiện hữu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ dẫn chứng: dục sanh từ [suy tầm](/tra-cuu/suy-tam/); không suy tầm về nó nữa thì nó không còn chỗ đứng.
@@ -77,7 +77,7 @@ Câu kệ dẫn chứng: dục sanh từ [suy tầm](/tra-cuu/suy-tam/); không 
 <div class="kinh"><div class="kinh-head">Như bị đâm bởi mũi tên · Nidd 1.1 Kāmasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Tassa ce kāmayānassa, chandajātassa jantuno; Te kāmā parihāyanti, sallaviddhova ruppati.</p>
 <p class="viet">"Nếu đối với người ấy, --(tức là) đối với người đang ham muốn, đối với con người có sự mong muốn đã sanh khởi,-- các dục ấy bị suy giảm, thì (người ấy) bị khổ sở như là bị đâm xuyên bởi mũi tên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Khi dục suy giảm, người ham muốn khổ như trúng tên. Đây là mặt trái của câu kệ thứ nhất.
@@ -87,7 +87,7 @@ Khi dục suy giảm, người ham muốn khổ như trúng tên. Đây là mặ
 <div class="kinh"><div class="kinh-head">Tránh dục như tránh đầu rắn · Nidd 1.1 Kāmasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yo kāme parivajjeti, sappasseva padā siro; Somaṁ visattikaṁ loke, sato samativattati.</p>
 <p class="viet">"Người nào xa lánh các dục tựa như các bàn chân (xa lánh) đầu của con rắn, người ấy, có niệm, vượt qua sự vướng mắc này ở thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người có [niệm](/tra-cuu/chanh-niem/) tránh các dục như bàn chân tránh đầu rắn, nhờ vậy vượt qua sự vướng mắc ở đời.
@@ -97,7 +97,7 @@ Người có [niệm](/tra-cuu/chanh-niem/) tránh các dục như bàn chân tr
 <div class="kinh"><div class="kinh-head">Tát cạn thuyền, đến bờ kia · Nidd 1.1 Kāmasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Tasmā jantu sadā sato, kāmāni parivajjaye; Te pahāya tare oghaṁ, nāvaṁ sitvāva pāragū.</p>
 <p class="viet">"Do đó, người luôn luôn có niệm có thể xa lánh các dục, sau khi dứt bỏ chúng thì có thể vượt qua dòng lũ, tựa như sau khi tát cạn chiếc thuyền, là người đi đến bờ kia."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-01.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ kết: dòng lũ ở đây là [bốn bộc lưu](/tra-cuu/tu-boc-luu/); chiếc thuyền là tự thân đã được tát cạn ô nhiễm.

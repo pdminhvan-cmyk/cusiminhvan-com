@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi và câu đáp · Mil 6.3.7 Cetiyapāṭihāriyapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, sabbesaṁ parinibbutānaṁ cetiye pāṭihīraṁ hoti, udāhu ekaccānaṁyeva hotī”ti? “Ekaccānaṁ, mahārāja, hoti, ekaccānaṁ na hotī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, có điều kỳ diệu ở bảo tháp của tất cả các vị đã viên tịch Niết Bàn, hay là của chỉ một số vị? … Tâu đại vương, có (điều kỳ diệu ở bảo tháp) của một số vị, không có của một số vị.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena không phủ nhận điều kỳ diệu, nhưng nói nó không phổ quát.
@@ -60,7 +60,7 @@ Nagasena không phủ nhận điều kỳ diệu, nhưng nói nó không phổ q
 <div class="kinh"><div class="kinh-head">Do chú nguyện của ba hạng · Mil 6.3.7 Cetiyapāṭihāriyapañha</div><div class="kinh-body">
 <p class="pali">“Tiṇṇannaṁ, mahārāja, aññatarassa adhiṭṭhānā parinibbutassa cetiye pāṭihīraṁ hoti. Katamesaṁ tiṇṇannaṁ?</p>
 <p class="viet">“Tâu đại vương, do sự chú nguyện của một hạng nào đó trong ba hạng mà có điều kỳ diệu ở bảo tháp của vị đã viên tịch Niết Bàn. Của ba hạng nào?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điều kỳ diệu không tự phát từ xá-lợi, mà có điều kiện.
@@ -70,7 +70,7 @@ Nagasena không phủ nhận điều kỳ diệu, nhưng nói nó không phổ q
 <div class="kinh"><div class="kinh-head">Chú nguyện của vị A-la-hán · Mil 6.3.7 Cetiyapāṭihāriyapañha</div><div class="kinh-body">
 <p class="pali">Idha, mahārāja, arahā devamanussānaṁ anukampāya tiṭṭhantova adhiṭṭhāti ‘evaṁnāma cetiye pāṭihīraṁ hotū’ti, tassa adhiṭṭhānavasena cetiye pāṭihīraṁ hoti, evaṁ arahato adhiṭṭhānavasena parinibbutassa cetiye pāṭihīraṁ hoti.</p>
 <p class="viet">“Tâu đại vương, ở đây vị A-la-hán, vì lòng thương tưởng đến chư Thiên và loài người, ngay trong khi đang còn tồn tại chú nguyện rằng: ‘Hãy có thần thông ở bảo tháp tên như vầy.’ Do năng lực chú nguyện của vị ấy nên có điều kỳ diệu ở bảo tháp. Như vậy, do năng lực chú nguyện của vị A-la-hán nên có điều kỳ diệu ở bảo tháp của vị đã viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Động cơ là lòng thương tưởng chư Thiên và loài người.
@@ -80,7 +80,7 @@ Nagasena không phủ nhận điều kỳ diệu, nhưng nói nó không phổ q
 <div class="kinh"><div class="kinh-head">Chư Thiên phô bày · Mil 6.3.7 Cetiyapāṭihāriyapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, devatā manussānaṁ anukampāya parinibbutassa cetiye pāṭihīraṁ dassenti ‘iminā pāṭihīrena saddhammo niccasampaggahito bhavissati, manussā ca pasannā kusalena abhivaḍḍhissantī’ti, evaṁ devatānaṁ adhiṭṭhānavasena parinibbutassa cetiye pāṭihīraṁ hoti.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, vị Thiên nhân vì lòng thương tưởng đến loài người nên phô bày điều kỳ diệu ở bảo tháp của vị đã viên tịch Niết Bàn (nghĩ rằng): ‘Do điều kỳ diệu này, Chánh Pháp sẽ được duy trì lâu dài, và loài người, được tịnh tín, sẽ tăng trưởng về thiện pháp.’ Như vậy, do sự chú nguyện của chư Thiên nên có điều kỳ diệu ở bảo tháp của vị đã viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mục đích là để Chánh Pháp được hộ trì, người thấy mà sanh tín.
@@ -90,7 +90,7 @@ Mục đích là để Chánh Pháp được hộ trì, người thấy mà sanh
 <div class="kinh"><div class="kinh-head">Người có đức tin chú nguyện · Mil 6.3.7 Cetiyapāṭihāriyapañha</div><div class="kinh-body">
 <p class="pali">Puna caparaṁ, mahārāja, itthī vā puriso vā saddho pasanno paṇḍito byatto medhāvī buddhisampanno yoniso cintayitvā gandhaṁ vā mālaṁ vā dussaṁ vā aññataraṁ vā kiñci adhiṭṭhahitvā cetiye ukkhipati ‘evaṁnāma hotū’ti, tassapi adhiṭṭhānavasena parinibbutassa cetiye pāṭihīraṁ hoti, evaṁ manussānaṁ adhiṭṭhānavasena parinibbutassa cetiye pāṭihīraṁ hoti.</p>
 <p class="viet">“Tâu đại vương, còn có điều khác nữa, người nữ hoặc là người nam, có đức tin, được tịnh tín, sáng trí, kinh nghiệm, thông minh, đạt được tánh giác, sau khi suy nghĩ đúng đường lối, sau khi quyết định rồi đem vật thơm, hoặc tràng hoa, hoặc vải vóc, hoặc bất cứ vật gì để ở ngôi bảo tháp (nguyện rằng): ‘Hãy là có tên như vầy.’ Như vậy, do năng lực quyết định của loài người nên có điều kỳ diệu ở bảo tháp của vị đã viên tịch Niết Bàn. Tâu đại vương, do năng lực chú nguyện của một hạng nào đó trong ba hạng mà có điều kỳ diệu ở bảo tháp của vị đã viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Ngay cả cư sĩ có đức tin và trí tuệ cũng có thể là nhân duyên cho điều kỳ diệu.
@@ -100,7 +100,7 @@ Ngay cả cư sĩ có đức tin và trí tuệ cũng có thể là nhân duyên
 <div class="kinh"><div class="kinh-head">Không có điều kỳ diệu · Mil 6.3.7 Cetiyapāṭihāriyapañha</div><div class="kinh-body">
 <p class="pali">Yadi, mahārāja, tesaṁ adhiṭṭhānaṁ na hoti, khīṇāsavassapi chaḷabhiññassa cetovasippattassa cetiye pāṭihīraṁ na hoti, asatipi, mahārāja, pāṭihīre caritaṁ disvā suparisuddhaṁ okappetabbaṁ niṭṭhaṁ gantabbaṁ saddahitabbaṁ ‘suparinibbuto ayaṁ buddhaputto’”ti.</p>
 <p class="viet">“Tâu đại vương, nếu không có sự chú nguyện của ba hạng ấy, thì không có điều kỳ diệu ở bảo tháp dầu là của bậc Lậu Tận, có sáu thắng trí, đã đạt đến năng lực của tâm. Tâu đại vương, thậm chí khi không có điều kỳ diệu, thì nên nhìn xem nết hạnh vô cùng trong sạch, nên tin cậy, nên đi đến kết luận, nên tin tưởng rằng: ‘Người con trai này của đức Phật đã khéo viên tịch Niết Bàn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Thước đo thật là nết hạnh trong sạch, không phải điềm lạ.

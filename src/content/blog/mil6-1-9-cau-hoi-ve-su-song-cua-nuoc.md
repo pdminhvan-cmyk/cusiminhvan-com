@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.1.9 Udakasattajīvapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, imaṁ udakaṁ aggimhi tappamānaṁ cicciṭāyati ciṭiciṭāyati saddāyati bahuvidhaṁ, kiṁ nu kho, bhante nāgasena, udakaṁ jīvati, kiṁ kīḷamānaṁ saddāyati, udāhu aññena paṭipīḷitaṁ saddāyatī”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, nước này trong khi được đun nóng ở ngọn lửa thì kêu tí ta tí tách và phát ra âm thanh nhiều loại. Thưa ngài Nāgasena, vậy có phải nước sinh tồn? Có phải nước trong khi đùa giỡn thì phát ra âm thanh? Hay là trong khi bị vật khác quấy nhiễu thì phát ra âm thanh?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Một câu hỏi xuất phát từ quan sát đời thường trong bếp.
@@ -60,7 +60,7 @@ Một câu hỏi xuất phát từ quan sát đời thường trong bếp.
 <div class="kinh"><div class="kinh-head">Lời chê của ngoại đạo · Mil 6.1.9 Udakasattajīvapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, idhekacce titthiyā udakaṁ jīvatīti sītodakaṁ paṭikkhipitvā udakaṁ tāpetvā vekatikavekatikaṁ paribhuñjanti, te tumhe garahanti paribhavanti ‘ekindriyaṁ samaṇā sakyaputtiyā jīvaṁ viheṭhentī’ti, taṁ tesaṁ garahaṁ paribhavaṁ vinodehi apanehi nicchārehī”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, ở đây một số ngoại đạo khước từ nước lạnh (cho là): ‘Nước sinh tồn,’ nên đun nóng nước, và thọ dụng vật dơ bẩn. Những người ấy chê trách, xem thường các ngài rằng: ‘Các Sa-môn Thích tử hãm hại sự sống có một giác quan.’ Xin ngài hãy xua đi, đuổi đi, loại trừ đi sự chê trách, sự xem thường ấy của họ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu hỏi có hệ quả giới luật: nếu nước sống thì dùng nước là sát sanh.
@@ -70,7 +70,7 @@ Câu hỏi có hệ quả giới luật: nếu nước sống thì dùng nước
 <div class="kinh"><div class="kinh-head">Nồi nước gạo trên bếp · Mil 6.1.9 Udakasattajīvapañha</div><div class="kinh-body">
 <p class="pali">Yadā pana, mahārāja, udakaṁ taṇḍulehi sammissitaṁ bhājanagataṁ hoti pihitaṁ uddhane aṭhapitaṁ, api nu tattha udakaṁ saddāyatī”ti? “Na hi, bhante, acalaṁ hoti santasantan”ti. “Taṁyeva pana, mahārāja, udakaṁ bhājanagataṁ aggiṁ ujjāletvā uddhane ṭhapitaṁ hoti, api nu tattha udakaṁ acalaṁ hoti santasantan”ti? “Na hi, bhante, calati khubbhati luḷati āvilati ūmijātaṁ hoti, uddhamadho disāvidisaṁ gacchati, uttarati patarati pheṇamālī hotī”ti.</p>
 <p class="viet">“Tâu đại vương, khi nước được trộn với các hột gạo rồi được bỏ vào nồi, đậy lại, chưa đặt lên bếp, trong trường hợp ấy có phải cũng nước phát ra âm thanh? … Thưa ngài, không đúng. Nó dao động, bị khuấy động, chuyển động, dấy động, bị nổi sóng, di chuyển trên dưới khắp các hướng, trồi lên, trào ra, có màng bọt.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng một nồi nước: chưa có lửa thì lặng, có lửa thì sôi. Nguyên nhân là lửa.
@@ -80,7 +80,7 @@ Cùng một nồi nước: chưa có lửa thì lặng, có lửa thì sôi. Ngu
 <div class="kinh"><div class="kinh-head">Như cái trống · Mil 6.1.9 Udakasattajīvapañha</div><div class="kinh-body">
 <p class="pali">“Yathā, mahārāja, itthiyā vā purisassa vā tajjena vāyāmena bherī saddāyati; evameva aggisantāpavegassa mahantatāya udakaṁ saddāyati.</p>
 <p class="viet">“Tâu đại vương, giống như cái trống phát ra âm thanh do sự ra sức phù hợp của người nữ hoặc người nam, tương tợ y như thế do tính chất mạnh bạo về năng lực đốt nóng của ngọn lửa khiến nước phát ra âm thanh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Âm thanh không chứng minh có sự sống; trống kêu là nhờ người đánh.
@@ -90,7 +90,7 @@ Cùng một nồi nước: chưa có lửa thì lặng, có lửa thì sôi. Ngu
 <div class="kinh"><div class="kinh-head">Không phải nồi nào cũng kêu · Mil 6.1.9 Udakasattajīvapañha</div><div class="kinh-body">
 <p class="pali">Yadi, mahārāja, sabbehipi bhājanehi udakaṁ tappamānaṁ saddāyeyya, yuttamidaṁ ‘udakaṁ jīvatī’ti vattuṁ. Na hi, mahārāja, udakaṁ dvayaṁ hoti, yaṁ saddāyati, taṁ jīvati, yaṁ na saddāyati, taṁ na jīvatīti.</p>
 <p class="viet">“Tâu đại vương, nếu nước ở tất cả các loại nồi có thể phát ra âm thanh trong khi được đốt nóng, thì hợp lý để nói điều này: ‘Nước sinh tồn.’ Tâu đại vương, bởi vì nước không thuộc về hai trường hợp: ‘Cái nào phát ra âm thanh, cái ấy sinh tồn. Cái nào không phát ra âm thanh, cái ấy không sinh tồn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Nagasena dùng chính câu trả lời của vua để khép lại lập luận.

@@ -140,4 +140,4 @@ Bản Hán xem Già-di-ni là tên riêng của một vị trời con; bản Pā
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma17/vi/tue_sy](https://suttacentral.net/ma17/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma17](https://suttacentral.net/ma17)
 - Pāḷi tương đương: SN42.6, [suttacentral.net/sn42.6](https://suttacentral.net/sn42.6)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

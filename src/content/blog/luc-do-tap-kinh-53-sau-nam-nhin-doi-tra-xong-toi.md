@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 53 Lục Độ Tập Kinh: Sáu năm nhịn đói 
 faq:
   - { q: "Chuyện 53 Lục Độ Tập Kinh kể gì?", a: "Một Phạm chí lỡ uống nước ao của người khác không xin phép, tự xin vua trị tội." }
   - { q: "Chuyện 53 thuộc ba-la-mật nào?", a: "Thuộc chương Nhẫn nhục độ vô cực (chuyện 42–54), minh họa hạnh nhẫn nhục của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -39,7 +39,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 53 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Kinh Sáu Năm Nhịn Đói Trả Xong Tội.</p>
 <p class="viet">Thuở xưa, Bồ-tát làm vua nước lớn, quy kính ba ngôi báu, phụng giữ đủ mười điều thiện, đức bao trùm gần xa, không ai là không thuận theo. Binh đao không dấy, lao ngục không có, gió mưa đúng thời, nước mạnh dân giàu, bốn phương bình an, trên đường không lời ta thán. Sách tà nhảm nhí cả nước không đọc, lời chân của sáu độ mọi người đều tụng.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -52,7 +52,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 53 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Chặt tay, cắt mũi thì đó chỉ khổ một đời. Dối dùng tay đánh, dùng miệng chê bai càn bậy thì khi chết sẽ đọa vào địa ngục Thái sơn, bị quỷ kéo lưỡi ra đặt vào cát nóng, rồi đem trâu đến cày trên đó, lại còn dùng đinh cháy đóng lên năm vóc, muốn chết cũng không được. Họa dữ như thế, nên phải thận trọng, đừng làm theo nẻo tà vạy. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -73,6 +73,6 @@ Một truyện giải thích nhân quả cho sáu năm khổ hạnh; cũng là b
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_005).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 5).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
+- Việt: Kinh Lục Độ Tập. (quyển 5).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

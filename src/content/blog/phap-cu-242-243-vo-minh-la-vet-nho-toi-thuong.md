@@ -33,12 +33,12 @@ Ngài nhắc rằng trong một đời quá khứ Ngài đã từng dạy chàng
     <p class="viet">Tà hạnh nhơ đàn bà,<br/>Xan tham nhớp kẻ thí,<br/>Ác pháp là vết nhơ,<br/>Đời này và đời sau.<br/><br/>Trong hàng cấu uế ấy,<br/>Vô minh, nhơ tối thượng,<br/>Đoạn nhơ ấy, Tỳ-kheo,<br/>Thành bậc không uế nhiễm.</p>
     <p class="han">慳為惠施垢，不善為行垢，<br/>今世亦後世，惡法為常垢。<br/><br/>垢中之垢，莫甚於癡，<br/>學當捨惡，比丘無垢。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Aññatarakulaputtavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarakulaputtavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Trần Cấu 塵垢品, b. 26.6 (nửa sau) và 26.7 (T 0568b25-28; SC Verse 437-438).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Xan vi huệ thí cấu, bất thiện vi hành cấu, kim thế diệc hậu thế, ác pháp vi thường cấu. / Cấu trung chi cấu, mạc thậm ư si, học đương xả ác, tỳ-kheo vô cấu.</em><br/>
 <strong>Nghĩa từ:</strong> 慳 <em>xan</em> = keo kiệt · 惠施 <em>huệ thí</em> = bố thí · 垢 <em>cấu</em> = vết nhơ · 惡法 <em>ác pháp</em> = pháp ác · 癡 <em>si</em> = si mê, vô minh · 莫甚 <em>mạc thậm</em> = không gì hơn · 無垢 <em>vô cấu</em> = không còn nhơ</p>
@@ -68,6 +68,6 @@ Người thanh niên trong chuyện ôm nỗi nhục vì lỗi của người kh
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế: [suttacentral.net/dhp235-255/vi/phantuananh](https://suttacentral.net/dhp235-255/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp242/en/sujato](https://suttacentral.net/dhp242/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarakulaputtavatthu" (Một thiện gia nam tử); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aññatarakulaputtavatthu" (Một thiện gia nam tử); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

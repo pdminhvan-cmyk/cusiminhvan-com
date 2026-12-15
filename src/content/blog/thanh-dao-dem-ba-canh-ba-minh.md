@@ -124,7 +124,7 @@ Trong khi đó thi phẩm **Buddhacarita** của Aśvaghoṣa lại theo thứ t
 
 <div class="kinh"><div class="kinh-head">Nidānakathā: ba canh theo chú giải - Jātakaṭṭhakathā, Nidānakathā</div><div class="kinh-body">
 <p class="pali">Evaṃ anatthaṅgateyeva sūriye mahāpuriso mārabalaṃ vidhametvā cīvarūpari patamānehi bodhirukkhaṅkurehi rattapavāḷapallavehi viya pūjiyamāno paṭhamayāme pubbenivāsañāṇaṃ anussaritvā, majjhimayāme dibbacakkhuṃ visodhetvā, pacchimayāme paṭiccasamuppāde ñāṇaṃ otāresi.</p>
-<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">github.com/VipassanaTech/tipitaka-xml s0513a1.att</a>); trích một phần đoạn</span></div></div>
+<span class="kinh-cite">Pāli (chú giải): Jātaka-aṭṭhakathā, Nidānakathā, bản Chaṭṭha Saṅgāyana do VRI số hoá (<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0513a1.att.xml" target="_blank" rel="noopener">bản gốc</a>); trích một phần đoạn</span></div></div>
 
 Diễn ý (không phải bản dịch): chú giải nói khi mặt trời chưa lặn, bậc Đại nhân đã phá tan quân ma; được mầm lá cây Bồ-đề rơi trên y như cúng dường; canh đầu nhớ túc mạng, canh giữa làm trong sạch thiên nhãn, canh cuối đi sâu vào trí về duyên khởi. Chú giải còn kể mười ngàn thế giới rung động mười hai lần và hai câu kệ người thợ làm nhà (Pháp Cú 153-154) là lời cảm hứng đầu tiên. Đó là lớp kể chuyện của chú giải, không có trong ba bài kinh Trung Bộ.
 
@@ -158,7 +158,7 @@ Diễn ý (không phải bản dịch): chú giải nói khi mặt trời chưa 
 
 ## Nguồn tham khảo
 
-- MN 4 Bhayabheravasutta, MN 19 Dvedhāvitakkasutta, MN 36 Mahāsaccakasutta: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato, bản Việt HT. Thích Minh Châu (suttacentral.net).
+- MN 4 Bhayabheravasutta, MN 19 Dvedhāvitakkasutta, MN 36 Mahāsaccakasutta: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato, bản Việt HT. Thích Minh Châu.
 - Tứ Phần Luật (T1428) quyển 31; Phương Quảng Đại Trang Nghiêm Kinh (T187) quyển 9: CBETA. Phiên âm Hán-Việt trong các khối trích là phiên âm máy, chỉ để tham khảo cách đọc.
 - Lalitavistara (ed. P. L. Vaidya) và Buddhacarita (ed. E. H. Johnston): GRETIL.
 - Jātaka-aṭṭhakathā, Nidānakathā (Avidūrenidāna): bản Chaṭṭha Saṅgāyana số hóa của VRI. Đoạn chú giải chưa có bản Việt; phần diễn ý trong bài là tóm tắt, không phải bản dịch.

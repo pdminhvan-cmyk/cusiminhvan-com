@@ -93,7 +93,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Bậc Đạo Sư đã được tôi hầu hạ, lời dạy của đức Phật đã được thực hành, vật mang nặng đã được đặt xuống, lối dẫn đến hiện hữu đã được xóa sạch.”</p>
 <p class="viet">Đại đức trưởng lão Aṅgulimāla đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Aṅgulimāla.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến năm là cuộc gặp: tên cướp hỏi vì sao ông Sa-môn đang đi lại nói đã đứng lại, còn tôi đứng lại thì bị bảo chưa đứng; đức Phật đáp Ta đứng lại vì đã buông việc hành hạ mọi chúng sanh. Nghe câu kệ gắn với Pháp, tên cướp nói sẽ bỏ ngàn điều xấu, quăng gươm và vũ khí xuống hố, vực thẳm, đảnh lễ chân đức Thiện Thệ, xin [Xuất gia](/tra-cuu/xuat-gia/); đức Phật nói: Này tỳ khưu, hãy đến.

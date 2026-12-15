@@ -58,7 +58,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Tuy nhiên, nhằm mục đích gìn giữ giới hạnh, ta đã làm nguội lạnh tâm ý. Sau khi cùng với đám người bước xuống, ta đã nhường đường cho kẻ ác.</p>
 <p class="viet">Cùng lúc ta đang rời khỏi đường lộ sau khi đã làm nguội lạnh tâm ý, trái đất ngay lập tức đã tạo ra khe nứt dành cho con Dạ-xoa ác xấu.</p>
 <p class="viet">Hạnh của thiên tử Dhamma là phần thứ tám.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp18/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -323,5 +323,5 @@ Câu trả lời về phụ nữ là lời dặn riêng cho Tăng chúng giữ g
 
 ## Nguồn tham khảo
 
-- **Pāli DN 16:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn16/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn16</a>.
-- **Bản Việt DN 16:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn16/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn16/vi/minh_chau</a>.
+- **Pāli DN 16:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn16/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 16:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn16/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

@@ -30,7 +30,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="viet">Khi đó, Đức Tịnh Hoa Tú Vương Trí Phật bảo Ngài Diệu Âm Bồ tát:</p>
 <p class="viet">Ông chớ có khinh nước Ta Bà sanh lòng tưởng là hạ liệt.</p>
 <p class="viet">Thiện nam tử! Cõi Ta Bà kia cao thấp không bằng, các núi đất đá đầy dẫy sự dơ xấu, thân Phật kém nhỏ, các chúng Bồ tát thân hình cũng nhỏ, mà thân của ông cao lớn đến bốn muôn hai nghìn do tuần, thân của ta sáu trăm tám muôn do tuần. Thân của ông tốt đẹp thứ nhất trăm nghìn muôn phước sáng rỡ đẹp lạ, cho nên ông qua chớ khinh nước kia hoặc ở nơi Phật, Bồ tát cùng cõi nước mà sanh lòng tưởng cho là hạ liệt.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 55b09-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 55b09-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
 Ta-bà nghĩa là "kham nhẫn": cõi phải chịu đựng. Kinh mô tả thẳng thắn - đất cao thấp, núi đá, dơ xấu, thân Phật cũng nhỏ - rồi dặn: đừng vì thế mà sinh tâm coi thường. Đây là bài học về mạn: so sánh hơn kém, cao thấp là gốc của khổ. Kinh Pali nói ba loại mạn - cho mình hơn, bằng, hay kém người - đều phải đoạn. Chính cõi nhiều khổ này là nơi giác ngộ xảy ra.
@@ -47,7 +47,7 @@ Ta-bà nghĩa là "kham nhẫn": cõi phải chịu đựng. Kinh mô tả thẳ
 <p class="viet">Không có người nhiều tham dục, giận hờn, ngu si, ganh ghét, bỏn sẻn, kiêu mạn chăng?</p>
 <p class="viet">Không kẻ chẳng thảo cha mẹ, chẳng kính Sa môn tà kiến tâm chẳng lành, chẳng nhiếp năm tình chăng?</p>
 <p class="viet">Thế Tôn! Chúng sanh hàng phục được ma oán chăng?</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 55c18-c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 55c18-c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Lời hỏi thăm giữa hai cõi Phật lại rất con người: ít bệnh, ít khổ, bốn đại điều hòa, việc đời chịu nổi chăng? Rồi hỏi về tâm chúng sanh: có nhiều tham, sân, si, ganh ghét, bỏn sẻn, kiêu mạn không; có hàng phục được ma oán không. Đây chính là bản đồ phiền não mà kinh Pali dùng: tham - sân - si là ba gốc bất thiện, và "ma" chủ yếu là phiền não, là [năm uẩn](/tra-cuu/ngu-uan/) bị chấp thủ, chứ không phải quỷ thần bên ngoài.
@@ -63,7 +63,7 @@ Lời hỏi thăm giữa hai cõi Phật lại rất con người: ít bệnh, �
 <p class="viet">Đáng dùng thân hình Phật được độ thoát, liền hiện thân hình Phật mà vì đó nói pháp.</p>
 <p class="viet">Theo chỗ đáng độ mà vì chúng hiện các thứ thân hình như thế, nhẫn đến đáng dùng diệt độ mà được độ thoát liền thị hiện diệt độ.</p>
 <p class="viet">Hoa Đức! Diệu Âm Đại Bồ tát trọn nên sức đại thần thông trí huệ, việc đó như thế.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56a26-b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56a26-b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Diệu Âm hiện thân Thanh văn, Duyên giác, Bồ-tát, Phật - tùy người mà nói pháp, có khi "thị hiện diệt độ" để độ. Kinh Pali có một đoạn rất gần: Đức Phật kể Ngài từng đến tám loại hội chúng - vua chúa, Bà-la-môn, cư sĩ, sa-môn, chư thiên… - và khi đó dung sắc, giọng nói của Ngài giống họ, nói pháp cho họ mà họ không biết Ngài là ai (DN 16, AN 8.69). Phương tiện không phải đổi Pháp, mà đổi cách nói cho người nghe hiểu - như [MN 58](/blog/mn58-kinh-vuong-tu-vo-uy-abhayarajakumara/) dạy: Như Lai biết đúng thời để nói lời chân thật, có lợi ích.
@@ -76,7 +76,7 @@ Diệu Âm hiện thân Thanh văn, Duyên giác, Bồ-tát, Phật - tùy ngư�
 <p class="viet">Thế Tôn! Bồ tát đó trụ Tam ma địa gì mà có thể ở các nơi biến hiện thân hình độ thoát chúng sanh như thế?</p>
 <p class="viet">Phật bảo Ngài Hoa Đức Bồ tát:</p>
 <p class="viet">Thiện nam tử! Tam ma địa đó tên là Hiện nhứt thiết sắc thân. Diệu Âm Bồ tát trụ trong Tam ma địa đó có thể giúp ích vô lượng chúng sanh như thế.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56b13-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56b13-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Tên tam-muội đã xuất hiện ở [phẩm 23](/blog/phap-hoa-23-pham-duoc-vuong-t262/). Gốc của "hiện nhiều thân" là định (tam-muội) và trí - tâm không bị trói vào một hình tướng nào của "ta", nên có thể thích ứng với từng người. Người tu bình thường cũng tập được một phần: làm cha mẹ, làm bạn, làm đồng nghiệp với cùng một tâm từ, không cứng nhắc giữ một vai.
@@ -134,6 +134,6 @@ Tên tam-muội đã xuất hiện ở [phẩm 23](/blog/phap-hoa-23-pham-duoc-v
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 妙音菩薩品, quyển 7, phẩm 24 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_007</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 24 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 妙音菩薩品, quyển 7, phẩm 24 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 24 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-24-dieu-am-bo-tat/" target="_blank" rel="noopener">bản gốc</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
 - **Đối chiếu:** DN 16 Mahāparinibbāna, AN 8.69 Parisā, MN 58 Abhayarājakumāra.

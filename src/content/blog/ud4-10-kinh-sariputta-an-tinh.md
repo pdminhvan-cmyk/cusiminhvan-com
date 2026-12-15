@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng nói gì?", a: "Tỷ-kheo có tâm an tịnh, đã chặt đứt dây dẫn đến tái sanh, thì luân hồi sanh tử đã tận và vị ấy thoát khỏi sự trói buộc của Ma." }
   - { q: "Ud 4.10 khác Ud 4.7 thế nào?", a: "Cả hai đều có Tôn giả Sāriputta ngồi gần Đức Phật. Ud 4.7 tả một chuỗi đức hạnh; Ud 4.10 chỉ nói một việc: Tôn giả đang quán sát sự an tịnh của mình." }
   - { q: "Ud 4.10 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 32 (phẩm Tỳ-kheo)." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.10"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn của ông Anàthapindika. Lúc bấy giờ, Tôn giả Sàriputta ngồi xa Thế Tôn không bao nhiêu, ngồi kiết-già, lưng thẳng, quán sát sự an tịnh của mình. Thế Tôn thấy Tôn giả Sàriuptta, ngồi xa Thế Tôn không bao nhiêu, ngồi kiết-già, lưng thẳng, quán sát sự an tịnh của mình.</p>
 <p class="viet">Rồi Thế Tôn sau khi biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>11. Tỷ-kheo tâm an tịnh,<br/>Chặt đứt dây sanh tử,<br/>Luân hồi sanh tử tận,<br/>Thoát khỏi ma trói buộc.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

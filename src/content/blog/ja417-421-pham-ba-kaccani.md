@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một người phụ nữ mặc sari quét sân bên
 faq:
   - { q: "Trong Ja 421, cái gì đốt cháy người hơn cát nóng?", a: "Theo kệ 1184, \"Sức nóng không đốt cháy thần, các dục khiến thần bị đốt cháy.\" Kệ 1185 nói thêm: dục vọng sinh ra suy tầm; không suy tầm về nó thì nó không hình thành." }
   - { q: "Ja 420 dạy gì về việc xử phạt?", a: "Người cầm quyền không nên xử phạt khi đang nóng giận; phải tự xét mình rồi mới định hình phạt tương xứng, và dùng hình phạt \"thuận theo lòng thương xót\" (kệ 1173-1178)." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja417 đến ja421). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja417 đến ja421). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-08.htm; Pāḷi Mahāsaṅgīti ja417 đến ja421 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Bà Kaccāni (<span class="pali">Kaccānivagga</span>) là phẩm duy nhất của Nhóm Tám Kệ Ngôn (<span class="pali">Aṭṭhakanipāta</span>), gồm Ja 417-426; bài này là phần đầu, Ja 417-421 (phần sau: [Ja 422-426, Phẩm Bà Kaccāni (phần 2)](/blog/ja422-426-pham-ba-kaccani/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 1147-1190 ở phần 32-08. Bản kể của Giáo sư Trần Phương Lan: [tb7-03](http://budsas.net/uni/u-kinh-tieubo7/tb7-03.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Bà Kaccāni trên budsas.net](http://budsas.net/uni/u-kinh-tieubo7/tb7-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Bà Kaccāni](http://budsas.net/uni/u-kinh-tieubo7/tb7-03.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Bà Kaccāni
 
@@ -53,7 +53,7 @@ Dưới đây là đủ bốn mươi bốn bài kệ của Ja 417-421 (9 + 8 + 9
 <p class="viet">(1153) "Thưa Thiên Vương, điều này được ngài vui thích, ngài đã đi đến nơi này vì lợi ích của chính tôi. Tôi, con trai, con dâu, và cháu trai, hãy cho chúng tôi sống chung nhà, hòa thuận."</p>
 <p class="viet">(1154) "Này Kātiyāni, điều này được bà vui thích, ngay cả trong khi bị đánh đập, bà cũng không từ bỏ đạo lý. Bà, con trai, con dâu, và cháu trai, quý vị hãy sống chung nhà, hòa thuận."</p>
 <p class="viet">(1155) "Bà Kātiyāni ấy cùng với người con dâu đã sống chung nhà, hòa thuận. Con trai và cháu trai đã phụng dưỡng. Bà đã được vị Chúa của chư Thiên nâng đỡ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja417/pli/ms" target="_blank" rel="noopener">ja417:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja417/pli/ms" target="_blank" rel="noopener">ja417:1.1-9.4</a></span>
 </div></div>
 
 Một vị Bà-la-môn hỏi bà Kaccāni, áo trắng, tóc ướt, nấu cơm mè để làm gì. Bà đáp: đạo lý đã chết, bà sẽ cúng cơm cho nó ở bãi tha ma; bằng chứng là cô con dâu hiếm muộn, hành hạ bà rồi sanh con trai, nay làm chủ cả nhà, còn bà bị đuổi đi một mình. Người đối đáp nói "Ta vẫn còn sống, ta không có bị chết" và định thiêu cô dâu; bà lại xin cho cả nhà sống chung hòa thuận. Kệ cuối: điều ấy thành, bà được vị Chúa của chư Thiên nâng đỡ.
@@ -70,7 +70,7 @@ Một vị Bà-la-môn hỏi bà Kaccāni, áo trắng, tóc ướt, nấu cơm 
 <p class="viet">(1161) "Được đầy đủ các dục, tôi đây bị luyến ái, bị mê mẫn trong các dục. Gã thợ săn Bharata người ngoại xứ đã dắt tôi đi. Mong rằng sự may mắn hãy có cho ông."</p>
 <p class="viet">(1162) "Trong bóng tối của đêm đen, ở phía trên ngọn núi cao nhọn, nàng đã nói với tôi bằng giọng nói mềm mỏng, dịu dàng: 'Chàng chớ để trượt chân ở tảng đá.'"</p>
 <p class="viet">(1163) "Là người nhìn thấy sự tiêu hoại của việc sanh ra một cách chắc chắn, tôi sẽ không đi đến việc nằm trong bào thai lần nữa. Đây chính là lần nằm trong bào thai cuối cùng. Sự luân hồi đưa đến việc hiện hữu lần nữa của tôi đã được cạn kiệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja418/pli/ms" target="_blank" rel="noopener">ja418:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja418/pli/ms" target="_blank" rel="noopener">ja418:1.1-8.4</a></span>
 </div></div>
 
 Tám bài kệ là tám tiếng nói rời nhau: một con hạc nhớ vùng trũng nhiều cá của cha, nay sống bằng ếch nhái; một con chim mong có người làm hỏng mắt kẻ phá giới Bandhura; loài mọt đã gặm hết phần gỗ mềm, không ưa lõi gỗ; chim cu cu và con nai mong thoát khỏi cung điện vua; một kẻ mê đắm trong các dục; một người nhớ lời nàng dặn "chớ để trượt chân ở tảng đá"; và lời cuối: đây là lần nằm trong bào thai cuối cùng, luân hồi đã cạn.
@@ -88,7 +88,7 @@ Tám bài kệ là tám tiếng nói rời nhau: một con hạc nhớ vùng tr�
 <p class="viet">(1170) "Đúng vậy, nàng đã tự mình suy nghĩ kế hoạch giết chết kẻ thù đang đứng gần một cách nhẹ nhàng và nhanh chóng. Người thợ săn giết chết con thú bằng cây cung hoàn hảo như thế nào thì Sulasā đã giết chết Sattuka như vậy."</p>
 <p class="viet">(1171) "Ở đây, kẻ nào không mau chóng nhận ra cơ hội đã được sanh lên, kẻ có đầu óc đần độn ấy bị giết chết tựa như gã trộm bị giết chết ở hang núi."</p>
 <p class="viet">(1172) "Và người nào mau chóng biết được cơ hội đã được sanh lên, rồi được thoát khỏi sự áp bức của kẻ thù, tựa như Sulasā được thoát khỏi gã Sattuka."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja419/pli/ms" target="_blank" rel="noopener">ja419:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja419/pli/ms" target="_blank" rel="noopener">ja419:1.1-9.4</a></span>
 </div></div>
 
 Người phụ nữ xin dâng hết vàng ngọc, chỉ xin được làm nữ tỳ; kẻ kia nói không giết nàng thì không lấy được của. Nàng xin ôm và đi nhiễu quanh chàng lần cuối. Năm kệ sau là lời bình: không phải lúc nào người nam cũng sáng suốt; Sulasā đã giết Sattuka như thợ săn bắn con thú; ai nhanh nhận ra cơ hội thì thoát nạn như Sulasā.
@@ -106,7 +106,7 @@ Người phụ nữ xin dâng hết vàng ngọc, chỉ xin được làm nữ t
 <p class="viet">(1179) "Tâu vị Sát-đế -lỵ, vinh quang và hưng thịnh là thuộc về bệ hạ. Tâu quân vương, xin bệ hạ chớ lìa bỏ đạo lý bất cứ lúc nào. Xin bệ hạ hãy trị vì một trăm năm, không phiền muộn, không có giận dữ, với tâm luôn tin tưởng."</p>
 <p class="viet">(1180) "Tâu vị Sát-đế -lỵ, cầu mong bệ hạ thành tựu những đức tánh ấy, có lối cai trị cao thượng được thiết lập, dễ khuyên can, không giận dữ, có hạnh phúc. Cầu mong bệ hạ cai quản trái đất, không áp bức. Lúc lìa khỏi chốn này, cầu mong bệ hạ đi đến chốn an vui."</p>
 <p class="viet">(1181) "Trong khi cai trị đúng đắn bằng sự hướng dẫn khôn khéo, bằng lời nói tốt đẹp, bằng đạo đức, bằng phương châm đúng đắn như vậy, bệ hạ có thể xoa dịu đám đông dân chúng bị rối loạn, tựa như cơn mưa lớn làm mát mẻ trái đất có nước bao quanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja420/pli/ms" target="_blank" rel="noopener">ja420:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja420/pli/ms" target="_blank" rel="noopener">ja420:1.1-9.4</a></span>
 </div></div>
 
 Lời một vị vua về việc xử phạt: không nên dùng hình phạt khi đang nóng giận; hãy tự xét mình rồi mới ấn định hình phạt tương xứng; vua tàn bạo đi đến chốn khổ, người yêu thích đạo lý của bậc Thánh đi đến cả hai thế giới. Vua tự nhận: dù nổi giận cũng sẽ trấn tĩnh, dùng hình phạt "thuận theo lòng thương xót". Ba kệ cuối là lời chúc vua trị vì trăm năm, như cơn mưa lớn làm mát trái đất.
@@ -124,7 +124,7 @@ Lời một vị vua về việc xử phạt: không nên dùng hình phạt khi
 <p class="viet">(1188) "Nhờ vào khổ hạnh, chúng sinh dứt bỏ các nghiệp ác. Phải chăng những người này nhờ vào khổ hạnh cũng dứt bỏ trạng thái người thợ cạo, người thợ gốm? Này Gaṅgamāla, sau khi chiến thắng nhờ vào khổ hạnh, hôm nay, ngươi xưng hô với vua Brahmadatta bằng tên gọi."</p>
 <p class="viet">(1189) "Hãy nhìn vào chính sự việc hiện bày, việc này là quả thành tựu của sự nhẫn nại và hiền hòa. Người nào được tất cả dân chúng kính lễ, chúng ta cùng với hoàng thân và các quan viên hãy kính lễ người ấy."</p>
 <p class="viet">(1190) "Chớ có nói bất cứ điều gì về Gaṅgamāla, bậc hiền trí đang học tập về các đạo lộ trí tuệ. Bởi vì vị ấy đã vượt qua biển cả luân hồi, sau khi vượt qua nơi ấy, các vị du hành, xa lìa sầu muộn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja421/pli/ms" target="_blank" rel="noopener">ja421:1.1-9.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-08.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja421/pli/ms" target="_blank" rel="noopener">ja421:1.1-9.4</a></span>
 </div></div>
 
 Một người hỏi: đất nóng như than, sao ngươi vẫn ca hát mà không thấy nóng? Người kia đáp: sức nóng không đốt mình, các dục mới đốt. Vua nói đã thấy gốc rễ của dục vọng, nó sinh ra suy tầm, sẽ không suy tầm về nó nữa. Có người chê việc gọi thẳng tên vua Brahmadatta; lời đáp: đó là quả của sự nhẫn nại và hiền hòa, chớ nói gì về Gaṅgamāla, bậc hiền trí đã vượt biển cả luân hồi.

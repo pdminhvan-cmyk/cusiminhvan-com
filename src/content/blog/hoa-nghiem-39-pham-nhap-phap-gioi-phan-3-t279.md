@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm nhập pháp giới"
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Nhập Pháp Giới (入法界品)"
 heroImage: "/images/posts/hoa-nghiem-39-nhap-phap-gioi-3-hero-v1.webp"
 heroAlt: "Phẩm Nhập Pháp Giới phần 3 - chữ Hán 善財"
-source: "CBETA T279 quyển 62 – Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net) – Phạn Gaṇḍavyūha (GRETIL) – Anh 84000 Toh 44-45"
+source: "CBETA T279 quyển 62 – Bản Việt HT. Thích Trí Tịnh – Phạn Gaṇḍavyūha (GRETIL) – Anh 84000 Toh 44-45"
 draft: false
 index: false
 ---
@@ -27,7 +27,7 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hựu vũ chúng bảo cập chư tài vật, nhất thiết khố tạng tất lệnh sung mãn. Dĩ thử sự cố, phụ mẫu thân thuộc cập thiện tương sư cộng hô thử nhi, danh viết: thiện tài</p>
 <p class="viet">Nơi đó lại mưa các châu bửu và những tài vật làm cho tất cả kho đụn trong nhà đó đều đầy ngập.</p>
 <p class="viet">Do cớ trên đây nên cha mẹ thân thuộc và tướng sư đều kêu đứa trẻ ấy là Thiện Tài.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 332b07–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 332b07–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: tên Sudhana - Gaṇḍavyūhasūtra GV3.11</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bốn bản khớp nhau: người đặt tên là thầy tướng (bản Phạn 
 <p class="han">又知此童子，已曾供養過去諸佛，深種善根，信解廣大，常樂親近諸善知識，身、語、意業皆無過失</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hựu tri thử đồng tử, dĩ tằng cung dưỡng quá khứ chư Phật, thâm chủng thiện căn, tín giải quảng đại, thường lạc thân cận chư thiện tri thức, thân, ngữ, ý nghiệp giai vô quá thất</p>
 <p class="viet">Ngài Văn Thù Sư Lợi Ðồng Tử lại biết Thiện Tài đã từng cúng dường quá khứ chư Phật, gieo sâu căn lành, tin hiểu rộng lớn, thường thích gần gũi các thiện tri thức. Thân ngữ ý đều không lỗi lầm</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 332b07–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 332b07–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thường thích gần gũi thiện tri thức: đây là nét tính cách sẽ dẫn Thiện Tài qua năm mươi ba lần tham vấn.
@@ -64,7 +64,7 @@ Thường thích gần gũi thiện tri thức: đây là nét tính cách sẽ 
 <p class="viet">Lửa tham sân cháy rực</p>
 <p class="viet">Ma Vương làm quân chủ</p>
 <p class="viet">Trẻ khờ ở trong đó.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 332c17–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 332c17–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ là một ẩn dụ chặt chẽ: ta sống trong tòa thành do chính kiêu mạn, ái dục, tham sân dựng nên, và không thấy lối ra vì bóng tối của si mê. Thiện Tài tự nhận mình là đứa trẻ khờ trong thành ấy, rồi xin Văn Thù chỉ đường. Bước đầu của hành trình là thấy mình đang ở đâu.
@@ -86,8 +86,8 @@ Bài kệ là một ẩn dụ chặt chẽ: ta sống trong tòa thành do chín
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chánh tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chánh tả giữ theo nguồn.
 - **Phạn văn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - **Bản Anh:** 84000, <em>A Multitude of Buddhas</em>, chương 45 - <a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co</a> (CC BY-NC-ND 4.0).
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

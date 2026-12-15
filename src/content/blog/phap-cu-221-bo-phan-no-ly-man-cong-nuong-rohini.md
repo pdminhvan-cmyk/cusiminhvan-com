@@ -37,12 +37,12 @@ Ngài dạy: giận hờn hay ganh ghét, dù ít bao nhiêu, cũng không phả
     <p class="han">捨恚離慢，<br/>避諸愛會，<br/>不著名色，<br/>無為滅苦。</p>
     <p class="viet">Bỏ phẫn nộ, ly mạn,<br/>Vượt qua mọi kiết sử,<br/>Không chấp trước danh sắc.<br/>Khổ không theo vô sản.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Rohinīkhattiyakaññāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Rohinīkhattiyakaññāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a26-27).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Xả nhuế ly mạn, tị chư ái hội, bất trước danh sắc, vô vi diệt khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 捨恚 <em>xả nhuế</em> = buông bỏ sân hận · 離慢 <em>ly mạn</em> = lìa kiêu mạn · 避 <em>tị</em> = tránh xa · 愛會 <em>ái hội</em> = những ràng buộc của ái · 不著 <em>bất trước</em> = không dính mắc · 名色 <em>danh sắc</em> = tâm và thân · 無為 <em>vô vi</em> = không tạo tác (cũng chỉ Niết-bàn) · 滅苦 <em>diệt khổ</em> = dứt khổ</p>
@@ -72,6 +72,6 @@ Cũng đáng để ý chi tiết tấm khăn che mặt. Nàng giấu một vết
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp221-234/pli/ms](https://suttacentral.net/dhp221-234/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phẫn Nộ.
-- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phẫn Nộ: [suttacentral.net/t210.25/lzh](https://suttacentral.net/t210.25/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp221/en/sujato](https://suttacentral.net/dhp221/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Rohinīkhattiyakaññāvatthu"; bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

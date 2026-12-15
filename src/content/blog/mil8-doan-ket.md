@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Số câu hỏi · Mil 8 Nigamana</div><div class="kinh-body">
 <p class="pali">Iti chasu kaṇḍesu bāvīsativaggapatimaṇḍitesu dvāsaṭṭhiadhikā dvesatā imasmiṁ potthake āgatā milindapañhā samattā, anāgatā ca pana dvācattālīsā honti, āgatā ca anāgatā ca sabbā samodhānetvā catūhi adhikā tisatapañhā honti, sabbāva milindapañhāti saṅkhaṁ gacchanti.</p>
 <p class="viet">“Các câu hỏi của đức vua Milinda được truyền đạt ở trong tập sách này gồm có hai trăm sáu mươi hai câu hỏi, được chia thành hai mươi hai phẩm, thuộc về sáu chương, như vậy là đầy đủ. Tuy nhiên còn có bốn mươi hai câu hỏi chưa được truyền đạt. Tổng cộng tất cả các câu hỏi đã được truyền đạt và chưa được truyền đạt là ba trăm lẻ bốn câu hỏi. Hết thảy tất cả được gọi tên là: ‘Các câu hỏi của đức vua Milinda.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Con số 262 câu cho thấy bản hiện còn chưa đầy đủ; nhiều mục trong bảng tiêu đề ở [Mil 7.1](/blog/mil7-1-matika-cac-tieu-de-cau-hoi-vi-du/) không được giảng.
@@ -60,7 +60,7 @@ Con số 262 câu cho thấy bản hiện còn chưa đầy đủ; nhiều mục
 <div class="kinh"><div class="kinh-head">Đại địa rúng động · Mil 8 Nigamana</div><div class="kinh-body">
 <p class="pali">Rañño ca therassa ca pucchāvisajjanāvasāne caturāsītisatasahassayojanabahalā udakapariyantaṁ katvā ayaṁ mahāpathavī chadhā kampittha, vijjullatā nicchariṁsu, devatā dibbapupphavassaṁ pavassiṁsu, mahābrahmā sādhukāramadāsi, mahāsamuddakucchiyaṁ meghatthanitanigghoso viya mahāghoso ahosi, iti so milindo rājā ca orodhagaṇā ca sirasā añjaliṁ paṇāmetvā vandiṁsu.</p>
 <p class="viet">“Vào lúc kết thúc các câu hỏi và các câu trả lời của đức vua và vị trưởng lão, đại địa cầu này, có phần đất rắn là tám mươi bốn trăm ngàn (8.400.000) do-tuần, được bao quanh bởi nước, đã rúng động theo sáu cách, các tia sét đã phóng ra, chư Thiên đã đổ xuống cơn mưa bông hoa thuộc cõi Trời, Đại Phạm Thiên đã thốt lời tán thán, ở giữa lòng đại dương đã có tiếng động lớn tợ như tiếng gầm của sấm ở đám mây đen. Như thế, đức vua Milinda ấy và đoàn hậu cung đã chắp tay cúi mình, đê đầu đảnh lễ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đất rúng động sáu cách là hình ảnh kinh điển dành cho các sự kiện trọng đại trong Phật sử.
@@ -70,7 +70,7 @@ Con số 262 câu cho thấy bản hiện còn chưa đầy đủ; nhiều mục
 <div class="kinh"><div class="kinh-head">Vua xin quy y · Mil 8 Nigamana</div><div class="kinh-body">
 <p class="pali">“sādhu, bhante nāgasena, buddhavisayo pañho tayā visajjito, imasmiṁ buddhasāsane ṭhapetvā dhammasenāpatiṁ sāriputtattheraṁ añño tayā sadiso pañhavisajjane natthi, khamatha, bhante nāgasena, mama accayaṁ, upāsakaṁ maṁ, bhante nāgasena, dhāretha ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, lành thay, lành thay! Các câu hỏi có liên quan đến đức Phật đã được ngài trả lời. Ở Giáo Pháp này của đức Phật, ngoại trừ trưởng lão Sāriputta, vị Tướng Quân Chánh Pháp, không có ai khác tương đương ngài trong việc trả lời các câu hỏi. Thưa ngài Nāgasena, xin ngài chấp nhận trẫm là nam cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua tự nhận làm nam cư sĩ [quy y](/tra-cuu/tam-quy-y/) trọn đời, và đặt Nagasena ngang với Tôn giả [Sāriputta](/tra-cuu/sariputta/) về tài vấn đáp.
@@ -80,7 +80,7 @@ Vua tự nhận làm nam cư sĩ [quy y](/tra-cuu/tam-quy-y/) trọn đời, và
 <div class="kinh"><div class="kinh-head">Xuất gia và chứng quả · Mil 8 Nigamana</div><div class="kinh-body">
 <p class="pali">Tadā rājā saha balakāyehi nāgasenattheraṁ payirupāsitvā milindaṁ nāma vihāraṁ kāretvā therassa niyyātetvā catūhi paccayehi nāgasenaṁ koṭisatehi bhikkhūhi saddhiṁ paricari, punapi therassa paññāya pasīditvā puttassa rajjaṁ niyyātetvā agārasmā anagāriyaṁ pabbajitvā vipassanaṁ vaḍḍhetvā arahattaṁ pāpuṇi, tena vuttaṁ—</p>
 <p class="viet">“Từ đó, đức vua cùng với các đội binh lính phục vụ cho trưởng lão Nāgasena, cho xây dựng tu viện tên Milinda, sau đó dâng đến vị trưởng lão, rồi hộ độ bốn món vật dụng đến trưởng lão Nāgasena cùng với một trăm koṭi (một tỷ) vị tỳ khưu là các bậc Lậu Tận. Thêm nữa, sau khi đã được tịnh tín đối với trí tuệ của vị trưởng lão, sau khi đã trao lại vương quốc cho người con trai, đức vua đã rời nhà xuất gia sống không nhà, đã làm tăng trưởng pháp minh sát, và đã đạt được phẩm vị A-la-hán.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu chuyện kết thúc ở quả [A-la-hán](/tra-cuu/a-la-han/), không chỉ ở sự tin phục.
@@ -90,7 +90,7 @@ Câu chuyện kết thúc ở quả [A-la-hán](/tra-cuu/a-la-han/), không ch�
 <div class="kinh"><div class="kinh-head">Kệ ca ngợi trí tuệ · Mil 8 Nigamana</div><div class="kinh-body">
 <p class="pali">“Paññā pasatthā lokasmiṁ, katā saddhammaṭṭhitiyā; Paññāya vimatiṁ hantvā, santiṁ papponti paṇḍitā.</p>
 <p class="viet">“Trí tuệ được ca tụng ở thế gian, việc thuyết giảng nhằm việc duy trì Chánh Pháp, sau khi trừ diệt sự phân vân bằng trí tuệ, các bậc sáng trí đạt được sự an tịnh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Toàn bộ tác phẩm là một cuộc dùng [trí tuệ](/tra-cuu/tue-panna/) để gỡ sự phân vân.
@@ -100,7 +100,7 @@ Toàn bộ tác phẩm là một cuộc dùng [trí tuệ](/tra-cuu/tue-panna/) 
 <div class="kinh"><div class="kinh-head">Lời hồi hướng của người chép · Mil 8 Nigamana</div><div class="kinh-body">
 <p class="pali">Iminā puññakammena, Ito gacchāmi tussitaṁ; Metteyyaṁnāgate passe, Suṇeyyaṁ dhammamuttamanti.</p>
 <p class="viet">“Do việc làm phước thiện này, mong rằng từ chốn này tôi đi đến cõi Trởi Đẩu Xuất, và ở ngày vị lai tôi có thể gặp (đức Phật) Metteyya, và có thể lắng nghe Giáo Pháp tối thượng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Người chép nguyện sanh cõi [Tusita](/tra-cuu/tusita/) và được gặp Đức Phật [Metteyya](/tra-cuu/di-lac/) trong tương lai.

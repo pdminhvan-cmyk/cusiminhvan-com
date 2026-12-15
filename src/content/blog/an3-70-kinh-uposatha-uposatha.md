@@ -143,5 +143,5 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 ## Nguồn tham khảo
 
-- **Pāli AN 3.70:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an3.70/pli/ms" target="_blank" rel="noopener">suttacentral.net/an3.70</a>.
-- **Bản Việt AN 3.70:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an3.70/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/an3.70/vi/minh_chau</a>.
+- **Pāli AN 3.70:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an3.70/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt AN 3.70:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an3.70/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

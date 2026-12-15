@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.2.1 Nippapañcapañha</div><div class="kinh-body">
 <p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘nippapañcārāmā, bhikkhave, viharatha nippapañcaratino’ti, katamaṁ taṁ nippapañcan”ti?</p>
 <p class="viet">“Thưa ngài Nāgasena, điều này cũng đã được đức Thế Tôn nói đến: ‘Này các tỳ khưu, các ngươi hãy sống có sự vui thích ở pháp không chướng ngại, có sự thích thú ở pháp không chướng ngại.’ Pháp không chướng ngại ấy là pháp nào?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời Phật vua dẫn là lời khuyên tỳ khưu đừng vướng vào các việc làm phân tán.
@@ -60,7 +60,7 @@ Lời Phật vua dẫn là lời khuyên tỳ khưu đừng vướng vào các v
 <div class="kinh"><div class="kinh-head">Bốn Thánh quả · Mil 6.2.1 Nippapañcapañha</div><div class="kinh-body">
 <p class="pali">“Sotāpattiphalaṁ, mahārāja, nippapañcaṁ, sakadāgāmiphalaṁ nippapañcaṁ, anāgāmiphalaṁ nippapañcaṁ, arahattaphalaṁ nippapañcan”ti.</p>
 <p class="viet">“Tâu đại vương, quả vị Nhập Lưu là pháp không chướng ngại, quả vị Nhất Lai là pháp không chướng ngại, quả vị Bất Lai là pháp không chướng ngại, quả vị A-la-hán là pháp không chướng ngại.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Nhập Lưu](/tra-cuu/du-luu/), [Nhất Lai](/tra-cuu/nhat-lai/), [Bất Lai](/tra-cuu/bat-lai/), [A-la-hán](/tra-cuu/a-la-han/).
@@ -70,7 +70,7 @@ Lời Phật vua dẫn là lời khuyên tỳ khưu đừng vướng vào các v
 <div class="kinh"><div class="kinh-head">Hai hạng người · Mil 6.2.1 Nippapañcapañha</div><div class="kinh-body">
 <p class="pali">Ye te, mahārāja, sabhāvaparisuddhā pubbe vāsitavāsanā, te ekacittakkhaṇena nippapañcā honti. Ye pana te bhikkhū mahārajakkhā, te imehi payogehi nippapañcā honti.</p>
 <p class="viet">“Tâu đại vương, những vị nào được trong sạch tự bản chất, có sự huân tập đã được trải qua ở thời quá khứ, những vị ấy trong một chập tâm thì có được pháp không chướng ngại. Trái lại, những vị tỳ khưu nào với tầm nhìn có nhiều bụi, những vị ấy có được pháp không chướng ngại với các sự gắng sức này.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Sự khác biệt nằm ở căn lành đã huân tập từ quá khứ.
@@ -80,7 +80,7 @@ Sự khác biệt nằm ở căn lành đã huân tập từ quá khứ.
 <div class="kinh"><div class="kinh-head">Cái thang hái xoài · Mil 6.2.1 Nippapañcapañha</div><div class="kinh-body">
 <p class="pali">Yathā vā pana, mahārāja, puriso mahatimahante ambarukkhamatthake phalapiṇḍi bhaveyya, atha tattha yo koci iddhimā āgantvā tassa phalaṁ hareyya, yo pana tattha aniddhimā, so kaṭṭhañca valliñca chinditvā nisseṇiṁ bandhitvā tāya taṁ rukkhaṁ abhiruhitvā phalaṁ hareyya. Yā tattha tassa nisseṇipariyesanā, sā phalatthāya.</p>
 <p class="viet">“Tâu đại vương, hoặc là giống như có chùm trái ở ngọn cây xoài cao to vĩ đại, rồi một người nào đó, có thần thông, sau khi đi đến nơi ấy có thể hái trái của cây ấy. Trái lại, tại nơi ấy người nào không có thần thông, người ấy chặt cành cây và dây leo rồi buộc thành cái thang, nhờ nó leo lên cây ấy, rồi hái trái; trong trường hợp ấy, việc tầm cầu cái thang của người ấy là vì mong muốn đạt được trái cây.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tụng đọc, học hỏi là cái thang; mục đích là trái cây, không phải cái thang.
@@ -90,7 +90,7 @@ Tụng đọc, học hỏi là cái thang; mục đích là trái cây, không p
 <div class="kinh"><div class="kinh-head">Ngay cả Sāriputta cũng cần nghe pháp · Mil 6.2.1 Nippapañcapañha</div><div class="kinh-body">
 <p class="pali">Yadi, mahārāja, sabbepi abhijātiparisuddhā bhaveyyuṁ, anusāsanena karaṇīyaṁ na bhaveyya. Yasmā ca kho, mahārāja, savanena karaṇīyaṁ hoti, thero, mahārāja, sāriputto aparimitamasaṅkheyyakappaṁ upādāya upacitakusalamūlo paññāya koṭiṁ gato, sopi vinā savanena nāsakkhi āsavakkhayaṁ pāpuṇituṁ, tasmā, mahārāja, bahukāraṁ savanaṁ, tathā uddesopi paripucchāpi, tasmā uddesaparipucchāpi nippapañcā saṅkhatā”ti.</p>
 <p class="viet">“Tâu đại vương, trưởng lão Sāriputta, có thiện căn đã được tích lũy liên quan đến vô lượng kiếp, không thể đếm được, đã đạt đến tột đỉnh của trí tuệ, ngay cả vị ấy không có sự lắng nghe cũng không thể đạt được sự diệt tận các lậu hoặc. Tâu đại vương, vì thế việc lắng nghe cũng có nhiều lợi ích, việc đọc tụng, việc học hỏi cũng như thế. Vì thế, việc đọc tụng và học hỏi là pháp không chướng ngại, là pháp không tạo tác.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.2.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả [Sāriputta](/tra-cuu/sariputta/) chứng ngộ sau khi nghe Tôn giả Assaji đọc kệ duyên khởi; [lậu hoặc](/tra-cuu/lau-hoac/) chỉ tận khi có nghe pháp.

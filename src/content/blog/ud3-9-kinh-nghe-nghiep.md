@@ -14,7 +14,7 @@ faq:
   - { q: "Lời cảm hứng của Ud 3.9 nói gì?", a: "Vị Tỳ-kheo sống không nhờ nghề, nhẹ nhàng, các căn được chế ngự, giải thoát toàn diện, không nhà, không ngã sở, không mong cầu, đã bỏ kiêu mạn, sống một mình." }
   - { q: "Bản Việt và bản Pāli khác nhau ở đâu?", a: "Pāli hitvā mānaṁ là đã bỏ kiêu mạn; bản Việt dịch giết ác ma, có lẽ đọc thành māraṁ. Bản Việt rút gọn phần đầu và phần Đức Phật hỏi chuyện, ghi xem kinh trên." }
   - { q: "Ud 3.9 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (bản Phạn) và bản Hán T212, T213. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.9"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud3.9"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh: câu hỏi về nghề, danh sách các nghề, lời Đức Ph
 <p class="viet">- Này các Tỷ-kheo, chuyện này thật không xứng đáng cho các Thầy... khi các Thầy ngồi hội họp với nhau, có hai công việc cần phải làm: Nói pháp hay giữ im lặng của bậc Thánh.</p>
 <p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>9. Ai sống không nghề nghiệp,<br/>Nhẹ nhàng, muốn lợi ích,<br/>Các căn được chế ngự,<br/>Toàn diện được giải thoát,<br/>Không nhà, không ngã sở,<br/>Không dục, giết ác ma,<br/>Vị Tỷ-kheo như vậy,<br/>Sống cô độc một mình.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -35,12 +35,12 @@ Tờ mờ sáng, cổng vừa mở, Jīvaka tất tả chạy đến, chưa kị
     <p class="han">去離憂患，脫於一切，<br/>縛結已解，冷而無煖。</p>
     <p class="viet">Đích đã đến, không sầu,<br/>Giải thoát ngoài tất cả,<br/>Đoạn trừ mọi buộc ràng,<br/>Vị ấy không nhiệt não.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Jīvakapañhavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Jīvakapañhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm A-la-hán 羅漢品 (T04 no210, T 0564b01).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khứ ly ưu hoạn, thoát ư nhất thiết; phược kết dĩ giải, lãnh nhi vô noãn.</em><br/>
 <strong>Nghĩa từ:</strong> 去離 <em>khứ ly</em> = bỏ đi, lìa khỏi · 憂患 <em>ưu hoạn</em> = lo buồn, hoạn nạn (sầu khổ) · 脫 <em>thoát</em> = thoát, cởi ra · 一切 <em>nhất thiết</em> = tất cả, hết thảy · 縛結 <em>phược kết</em> = dây trói, nút buộc (các triền phược) · 已解 <em>dĩ giải</em> = đã cởi, đã mở · 冷 <em>lãnh</em> = nguội lạnh · 煖 <em>noãn</em> = hơi ấm, cái nóng (ý: không còn hơi nóng phiền não).</p>
@@ -70,6 +70,6 @@ Chính câu chuyện là phép thử cho chữ ấy. Jīvaka lo cho cơn **nóng
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp90-99/pli/ms](https://suttacentral.net/dhp90-99/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm A-la-hán.
-- Hán — Pháp Cú kinh T 210, phẩm A-la-hán 羅漢品: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm A-la-hán 羅漢品: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp90/en/sujato](https://suttacentral.net/dhp90/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Câu hỏi của lương y Jīvaka" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu kinhphapcu.vn & budsas.org — *Buddhist Legends*, E. W. Burlingame).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Câu hỏi của lương y Jīvaka" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu  & — *Buddhist Legends*, E. W. Burlingame).

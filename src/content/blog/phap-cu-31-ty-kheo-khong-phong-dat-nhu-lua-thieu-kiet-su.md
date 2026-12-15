@@ -36,12 +36,12 @@ Và chính cái cảnh tượng tình cờ ấy lại thành bài học thầy �
     <p class="han">比丘謹慎樂，放逸多憂愆，<br/>變諍小致大，積惡入火焰。</p>
     <p class="viet">Vui thích không phóng dật,<br/>Tỷ kheo sợ phóng dật,<br/>Bước tới như lửa hừng,<br/>Thiêu kiết sử lớn nhỏ.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aññatarabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Phóng Dật 放逸品 (T04 no210, T 0562c18).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tỷ-kheo cẩn thận lạc, phóng dật đa ưu khiên; biến tranh tiểu trí đại, tích ác nhập hỏa diệm.</em><br/>
 <strong>Nghĩa từ:</strong> 比丘 <em>tỷ-kheo</em> = vị khất sĩ · 謹慎 <em>cẩn thận</em> = dè dặt, thận trọng · 樂 <em>lạc</em> = ưa thích · 放逸 <em>phóng dật</em> = buông lung · 憂 <em>ưu</em> = lo buồn · 愆 <em>khiên</em> = lỗi lầm · 小致大 <em>tiểu trí đại</em> = từ nhỏ thành lớn · 積惡 <em>tích ác</em> = chứa chất điều ác · 火焰 <em>hỏa diệm</em> = ngọn lửa.</p>
@@ -73,6 +73,6 @@ Chính câu chuyện là phép thử cho câu kệ. Vị tỳ-kheo khi còn gắ
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp21-32/pli/ms](https://suttacentral.net/dhp21-32/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Không Phóng Dật.
-- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp31/en/sujato](https://suttacentral.net/dhp31/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo quán lửa rừng" (Aññatarabhikkhuvatthu); bản Việt tại kinhphapcu.vn.
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vị tỳ-kheo quán lửa rừng" (Aññatarabhikkhuvatthu); bản Việt.

@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ ôm bát đứng trước cửa nhà tranh, người phụ
 faq:
   - { q: "Gia chủ và Tỷ-kheo giúp nhau thế nào theo Iti 107?", a: "Gia chủ cúng dường y, đồ ăn, sàng tọa, thuốc; Tỷ-kheo thuyết pháp cho gia chủ." }
   - { q: "Mục đích của sự nương tựa này là gì?", a: "Để sống Phạm hạnh, vượt qua dòng nước mạnh và đoạn tận khổ đau." }
-  - { q: "Iti 107 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti107"
+  - { q: "Iti 107 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti107"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Bahukārā, bhikkhave, brāhmaṇagahapatikā tumhākaṁ ye vo paccupaṭṭhitā cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhārehi.<br/>Tumhepi, bhikkhave, bahukārā brāhmaṇagahapatikānaṁ yaṁ nesaṁ dhammaṁ desetha ādikalyāṇaṁ majjhekalyāṇaṁ pariyosānakalyāṇaṁ sātthaṁ sabyañjanaṁ, kevalaparipuṇṇaṁ parisuddhaṁ brahmacariyaṁ pakāsetha.<br/>Evamidaṁ, bhikkhave, aññamaññaṁ nissāya brahmacariyaṁ vussati oghassa nittharaṇatthāya sammā dukkhassa antakiriyāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Sāgārā anagārā ca, ubho aññoññanissitā;<br/>Ārādhayanti saddhammaṁ, yogakkhemaṁ anuttaraṁ.<br/>Sāgāresu ca cīvaraṁ, paccayaṁ sayanāsanaṁ;<br/>Anagārā paṭicchanti, parissayavinodanaṁ.<br/>Sugataṁ pana nissāya, gahaṭṭhā gharamesino;<br/>Saddahānā arahataṁ, ariyapaññāya jhāyino.<br/>Idha dhammaṁ caritvāna, maggaṁ sugatigāminaṁ;<br/>Nandino devalokasmiṁ, modanti kāmakāmino”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Aṭṭhamaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, các Bà-la-môn gia chủ rất có lợi ích cho các Thầy, chính họ đã sắp đặt y áo, đồ ăn khất thực, sàng tọa, dược phẩm trị bệnh cho các Thầy. Này các Tỷ-kheo, các Thầy cũng rất có lợi ích cho các người Bà-la-môn gia chủ, vì các Thầy thuyết pháp cho họ, pháp ấy sơ thiện, trung thiện, hậu thiện, có nghĩa có văn, nói lên Phạm hạnh hoàn toàn viên mãn thanh tịnh. Như vậy, này các Tỷ-kheo, Phạm hạnh này được sống, do tương duyên với nhau, với mục đích vượt qua dòng nước mạnh, đoạn tận khổ đau.</p>
 <p class="viet"><em>Có nhà và không nhà,<br/>Cả hai nương tựa nhau,<br/>Chứng đạt được diệu pháp,<br/>Ách an ổn, vô thượng,<br/>Từ các vị có nhà,<br/>Vị không nhà nhận được<br/>Y áo, các vật dụng,<br/>Giường nằm và chỗ ngồi,<br/>Nhờ vậy tránh khỏi được,<br/>Các nguy hiểm nhọc nhằn.<br/>Các vị trú gia đình,<br/>Ước mong mến gia đình,<br/>Nương tựa bậc Thiện Thệ,<br/>Lòng tin bậc Ứng Cúng,<br/>Lòng tin Thánh trí tuệ,<br/>Họ tu tập thiền định,<br/>Ở đây, hành trì pháp,<br/>Con đường đến cõi lành,<br/>Hân hoan trong thiên giới,<br/>Họ sống được hoan hỷ,<br/>Như điều họ mong muốn.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti107/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti107/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti107/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

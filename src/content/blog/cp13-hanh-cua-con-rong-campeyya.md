@@ -56,7 +56,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Nếu như ta thể hiện năng lực của tâm, ta sẽ từ bỏ giới; (và) mục đích tối thượng không được thành tựu đến người từ bỏ giới.</p>
 <p class="viet">Dầu sao đi nữa, hãy để thân xác này bị tan vỡ, hãy để nó bị phân tán ở ngay đây; trong khi bị tan tác giống như bụi phấn, ta cũng không thể nào làm đứt giới.</p>
 <p class="viet">Hạnh của Con Rồng Campeyya là phần thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp13/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

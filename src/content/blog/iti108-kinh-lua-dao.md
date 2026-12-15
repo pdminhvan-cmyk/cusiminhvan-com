@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ ngồi trên pháp tòa gỗ giữa giảng đường treo
 faq:
   - { q: "Theo Iti 108, Tỷ-kheo như thế nào không phải đệ tử của Phật?", a: "Tỷ-kheo lừa đảo, ngoan cố, lắm mồm, buông thả, hỗn hào vô lễ, không định tĩnh." }
   - { q: "Iti 108 có kinh tương đương không?", a: "SuttaCentral ghi AN 4.26 và hai đoạn trong Mahāniddesa; các bản này chưa có trên site." }
-  - { q: "Iti 108 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti108"
+  - { q: "Iti 108 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti108"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Ye keci, bhikkhave, bhikkhū kuhā thaddhā lapā siṅgī unnaḷā asamāhitā, na me te, bhikkhave, bhikkhū māmakā.<br/>Apagatā ca te, bhikkhave, bhikkhū imasmā dhammavinayā; na ca te imasmiṁ dhammavinaye vuddhiṁ virūḷhiṁ vepullaṁ āpajjanti.<br/>Ye ca kho, bhikkhave, bhikkhū nikkuhā nillapā dhīrā atthaddhā susamāhitā, te kho me, bhikkhave, bhikkhū māmakā.<br/>Anapagatā ca te, bhikkhave, bhikkhū imasmā dhammavinayā; te ca imasmiṁ dhammavinaye vuddhiṁ virūḷhiṁ vepullaṁ āpajjantī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Kuhā thaddhā lapā siṅgī, unnaḷā asamāhitā;<br/>Na te dhamme virūhanti, sammāsambuddhadesite.<br/>Nikkuhā nillapā dhīrā, atthaddhā susamāhitā;<br/>Te ve dhamme virūhanti, sammāsambuddhadesite”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Navamaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, những Tỷ-kheo nào lừa đảo ngoan cố, lắm mồm, lắm miệng, buông thả hỗn hào vô lễ không định tỉnh, này các Tỷ-kheo, các Tỷ-kheo ấy không phải đệ tử của Ta; này các Tỷ-kheo, các Tỷ-kheo ấy rơi khỏi Pháp và Luật này; và này các Tỷ-kheo, các Tỷ-kheo ấy không đi đến tăng trưởng, tăng thịnh, tăng rộng trong Pháp và Luật này. Và này các Tỷ-kheo, các Tỷ-kheo nào không lừa đảo, không lắm mồm, lắm miệng, nghiêm trang, không ngoan cố, khéo định tĩnh; này các Tỷ-kheo, các Tỷ-kheo ấy là đệ tử của Ta; này các Tỷ-kheo, các Tỷ-kheo ấy không rơi khỏi Pháp và Luật này; và này các Tỷ-kheo, các Tỷ-kheo ấy đi đến tăng trưởng, tăng thịnh, tăng rộng trong Pháp và Luật này.</p>
 <p class="viet"><em>Lừa đảo và ngoan cố,<br/>Lắm mồm và buông thả,<br/>Hỗn hào không định tĩnh,<br/>Những hạng người như vậy,<br/>Không lớn mạnh trong Pháp,<br/>Ðược bậc Chánh giác giảng.<br/>Không lừa đảo lắm mồm,<br/>Nghiêm trang và bình tĩnh<br/>Không ngoan cố, khéo định,<br/>Họ lớn mạnh trong Pháp,<br/>Ðược bậc Chánh giác giảng.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti108/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti108/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti108/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

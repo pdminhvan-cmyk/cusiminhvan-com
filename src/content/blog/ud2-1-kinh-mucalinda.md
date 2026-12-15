@@ -14,7 +14,7 @@ faq:
   - { q: "Long vương Mucalinda đã làm gì?", a: "Khi giông tố trái mùa kéo dài bảy ngày, Mucalinda quấn thân bảy vòng quanh Đức Phật và vươn mang che trên đầu Ngài; trời tạnh thì hóa thành một thanh niên, chắp tay đảnh lễ." }
   - { q: "Lời cảm hứng trong Ud 2.1 nói gì?", a: "Viễn ly là an lạc với người biết đủ và thấy pháp; không sân, biết tự chế với chúng sanh là an lạc; ly tham, vượt các dục là an lạc; nhiếp phục ngã mạn là an lạc tối thượng." }
   - { q: "Ud 2.1 có kinh tương đương không?", a: "Theo SuttaCentral: Đại Phẩm Luật tạng (Kd 1), Saṅghabhedavastu của Căn bản Thuyết nhất thiết hữu bộ, Udānavarga 30, T 212.31, T 213.30, cùng Kathāvatthu và Peṭakopadesa (có nhắc)." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud2.1"
 draft: false
 index: false
 ---
@@ -59,7 +59,7 @@ Trọn bài kinh và lời cảm hứng ngữ:
 <p class="viet">Rồi Thế Tôn sau bảy ngày ấy, ra khỏi định ấy. Rồi Mucalinda, vua các loài rắn, sau khi biết trời đã sáng tỏ, mây đã được thoát đi, cởi mở thân mình khỏi thân Thế Tôn, biến dạng thân sắc của mình, hóa hiện thân sắc một thanh niên đứng trước mặt Thế Tôn, chắp tay đảnh lễ Thế Tôn.</p>
 <p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>1. Viễn ly là an lạc,<br/>Với người biết tri túc,<br/>Với người có nghe pháp,<br/>Với người có chánh kiến<br/>Không sân là an lạc,<br/>Những ai ở trên đời,<br/>Ðối hữu tình chúng sanh<br/>Biết tự chế, ngăn ngừa.<br/>Ly tham là an lạc,<br/>Vượt các dục ở đời,<br/>Ai nhiếp phục ngã mạn,<br/>Ðây an lạc tối thượng.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

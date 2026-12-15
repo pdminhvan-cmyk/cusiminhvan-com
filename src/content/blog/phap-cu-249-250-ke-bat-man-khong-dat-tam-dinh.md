@@ -34,12 +34,12 @@ Thật ra Tissa là con một người gác cổng, theo đoàn thợ lên [Xá-
     <p class="viet">Do tín tâm, hỷ tâm<br/>Loài người mới bố thí.<br/>Ở đây ai bất mãn<br/>Người khác được ăn uống,<br/>Người ấy ngày hoặc đêm,<br/>Không đạt được tâm định.<br/><br/>Ai cắt được, phá được,<br/>Tận gốc nhổ tâm ấy.<br/>Người ấy ngày hoặc đêm,<br/>Tất đến được tâm định.</p>
     <p class="han">若信布施，欲揚名譽，<br/>會人虛飾，非入淨定。<br/><br/>一切斷欲，截意根原，<br/>晝夜守一，必入定意。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp235-255/pli/ms</a> (duyên khởi <span class="pali">Tissadaharavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp235-255/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Tissadaharavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Trần Cấu 塵垢品, b. 26.13-26.14 (T 0568c06-08; SC Verse 444-445).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược tín bố thí, dục dương danh dự, hội nhân hư sức, phi nhập tịnh định. / Nhất thiết đoạn dục, tiệt ý căn nguyên, trú dạ thủ nhất, tất nhập định ý.</em><br/>
 <strong>Nghĩa từ:</strong> 布施 <em>bố thí</em> = cho, cúng dường · 名譽 <em>danh dự</em> = tiếng tăm · 虛飾 <em>hư sức</em> = tô vẽ giả dối · 淨定 <em>tịnh định</em> = định thanh tịnh · 截 <em>tiệt</em> = cắt đứt · 根原 <em>căn nguyên</em> = gốc rễ · 守一 <em>thủ nhất</em> = giữ tâm chuyên nhất</p>
@@ -69,6 +69,6 @@ Bài 250 chỉ lối ra bằng ba động từ chồng lên nhau: cắt đứt (
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp235-255/pli/ms](https://suttacentral.net/dhp235-255/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Cấu Uế: [suttacentral.net/dhp235-255/vi/phantuananh](https://suttacentral.net/dhp235-255/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Trần Cấu: [suttacentral.net/t210.26/lzh](https://suttacentral.net/t210.26/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp249/en/sujato](https://suttacentral.net/dhp249/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tissadaharavatthu" (Tissa trẻ hay chê sự cúng dường); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tissadaharavatthu" (Tissa trẻ hay chê sự cúng dường); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 18: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-18.html).

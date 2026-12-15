@@ -14,7 +14,7 @@ faq:
   - { q: "Hình ảnh đom đóm nói gì?", a: "Con đom đóm còn chiếu sáng khi mặt trời chưa mọc; mặt trời lên thì ánh sáng ấy mất. Ánh sáng của những người lý luận cũng chỉ có khi bậc Chánh Đẳng Giác chưa xuất hiện." }
   - { q: "Kinh có phải để chê ngoại đạo?", a: "Câu kết của bài kệ nói về sự giải thoát: theo Pāli, những người lý luận và đệ tử của họ không được thanh tịnh, người có tà kiến không thoát khỏi khổ. Trọng tâm là con đường ra khỏi khổ, không phải danh tiếng." }
   - { q: "Ud 6.10 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 29." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.10"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud6.10"
 draft: false
 index: false
 ---
@@ -61,7 +61,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Ðúng như vậy, này Ananda. Cho đến khi nào, các Như Lai không xuất hiện ở đời... dược phẩm trị bệnh. Nhưng đến khi các Như Lai xuất hiện ở đời... dược phẩm trị bệnh. Này Ananda nay Thế Tôn được cung kính... chúng Tỷ-kheo cũng vậy.</p>
 <p class="viet">Sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, Thế Tôn nói lên lời cảm hứng:</p>
 <p class="viet"><em>10. Con đôm đốm chiếu sáng,<br/>Khi mặt trời chưa mọc,<br/>Khi mặt trời mọc lên,<br/>Ánh sáng đôm đốm diệt,<br/>Cũng vậy là ánh sáng,<br/>Của các nhà ngoại đạo,<br/>Khi bậc Chánh Ðẳng Giác<br/>Chưa xuất hiện ở đời,<br/>Các nhà ưa biện luận.<br/>Không có được ánh sáng,<br/>Cũng vậy đệ tử chúng,<br/>Còn các nhà tà kiến,<br/>Họ không được giải thoát,<br/>Khỏi các sự đau khổ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud6.10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud6.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

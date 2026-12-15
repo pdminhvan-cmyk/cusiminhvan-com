@@ -35,12 +35,12 @@ Ngài kết luận: tỳ-kheo nên hài lòng với những gì mình nhận đ�
     <p class="viet">Không khinh điều mình được,<br/>Không ganh người khác được,<br/>Tỳ-kheo ganh tỵ người,<br/>Không sao chứng Thiền định.<br/><br/>Tỳ-kheo dù được ít,<br/>Không khinh điều mình được,<br/>Sống thanh tịnh không nhác,<br/>Chư thiên khen vị này.</p>
     <p class="han">學無求利，無愛他行，<br/>比丘好他，不得定意。<br/><br/>比丘少取，以得無積，<br/>天人所譽，生淨無穢。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Vipakkhasevakabhikkhuvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Vipakkhasevakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.5-34.6 (T 0572a09-11; SC Verse 600-601).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Học vô cầu lợi, vô ái tha hành, tỳ-kheo hiếu tha, bất đắc định ý. / Tỳ-kheo thiểu thủ, dĩ đắc vô tích, thiên nhân sở dự, sanh tịnh vô uế.</em><br/>
 <strong>Nghĩa từ:</strong> 求利 <em>cầu lợi</em> = mong cầu lợi lộc · 愛他行 <em>ái tha hành</em> = thèm muốn điều người khác có · 好他 <em>hiếu tha</em> = ưa thích cái của người · 定意 <em>định ý</em> = tâm định · 少取 <em>thiểu thủ</em> = nhận ít · 無積 <em>vô tích</em> = không tích trữ · 天人所譽 <em>thiên nhân sở dự</em> = được trời người khen · 無穢 <em>vô uế</em> = không nhơ</p>
@@ -70,6 +70,6 @@ Bài kệ đặt hậu quả ở chỗ rất cụ thể: người ganh tỵ khô
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp360-382/pli/ms](https://suttacentral.net/dhp360-382/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tỳ-kheo: [suttacentral.net/dhp360-382/vi/phantuananh](https://suttacentral.net/dhp360-382/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Sa-môn 沙門品: [suttacentral.net/t210.34/lzh](https://suttacentral.net/t210.34/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp365/en/sujato](https://suttacentral.net/dhp365/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vipakkhasevakabhikkhuvatthu" (chuyện vị tỳ-kheo giao du với phe đối nghịch); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vipakkhasevakabhikkhuvatthu" (chuyện vị tỳ-kheo giao du với phe đối nghịch); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 25: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-25.html)

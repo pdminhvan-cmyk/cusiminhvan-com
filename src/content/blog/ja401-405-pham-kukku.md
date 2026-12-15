@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: một vị sư ôm bình bát đi một mình trên 
 faq:
   - { q: "Theo Ja 401, việc gì khó làm hơn nuốt thanh gươm?", a: "Ba câu trả lời tăng dần: nói \"tôi bố thí\", bố thí rồi dứt khoát, và bố thí rồi không tiếc nuối. Kệ cuối khen câu đáp của Senaka (không tiếc nuối) vượt qua tất cả." }
   - { q: "Trong Ja 405, đức Phật nhắc những việc gì của Phạm Thiên Baka?", a: "Việc cho nước người khát, giải thoát dân chúng bị bắt ở bờ sông Eṇī, cứu chiếc thuyền khỏi con rồng ở sông Gaṅgā, và việc Baka từng là thầy của Kappa. SuttaCentral ghi chuyện này song song SN 6.4." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja401 đến ja405). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja401 đến ja405). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja401 đến ja405 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Đây là phần thứ hai của Phẩm Kukku (<span class="pali">Kukkuvagga</span>), phẩm thứ nhất của Nhóm Bảy Kệ Ngôn, gồm Ja 401-405 (phần đầu: [Ja 396-400, Phẩm Kukku](/blog/ja396-400-pham-kukku/)). Trên trang song ngữ của Tỳ khưu Indacanda là bài kệ số 1026-1061 ở phần 32-07. Bản kể của Giáo sư Trần Phương Lan: [tb7-01](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh trên budsas.net): [Phẩm Kukku trên budsas.net](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Giáo sư Trần Phương Lan (Tiểu Bộ Kinh): [Phẩm Kukku](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Kukku
 
@@ -51,7 +51,7 @@ Dưới đây là đủ ba mươi sáu bài kệ của Ja 401-405 (7 + 7 + 7 + 7
 <p class="viet">(1030) "Pukkusa, vị rành rẽ về ý nghĩa của sự việc, đã trả lời câu hỏi. Bây giờ, trẫm hỏi Senaka, có việc gì là khó làm hơn việc kia? Trẫm hỏi là có việc nào khác là khó làm (hơn việc bố thí một cách dứt khoát), khanh hãy nói về việc ấy cho trẫm."</p>
 <p class="viet">(1031) "Một người có thể bố thí vật thí, dầu ít hay là nhiều. Và người nào, sau khi bố thí, có thể không tiếc nuối, việc ấy là khó làm hơn việc kia. Tâu Māgadha, mọi việc khác là dễ làm, xin bệ hạ nhận biết như vậy."</p>
 <p class="viet">(1032) "Āyura đã trả lời câu hỏi, rồi đến nhân vật Pukkusa, theo như cách Senaka đáp thì vượt qua tất cả các câu hỏi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja401/pli/ms" target="_blank" rel="noopener">ja401:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja401/pli/ms" target="_blank" rel="noopener">ja401:1.1-7.4</a></span>
 </div></div>
 
 Vua hỏi lần lượt ba vị: việc gì khó hơn nuốt thanh gươm sắc giữa đám đông? Āyura: nói "tôi bố thí" khó hơn. Pukkusa: bố thí rồi dứt khoát khó hơn, vì lời nói không nuôi được ai. Senaka: bố thí rồi không tiếc nuối khó hơn. Kệ cuối: câu đáp của Senaka vượt qua tất cả.
@@ -67,7 +67,7 @@ Vua hỏi lần lượt ba vị: việc gì khó hơn nuốt thanh gươm sắc 
 <p class="viet">(1037) "Ở giữa đám đông, với dáng vẻ bị chấn động, vị Bà-la-môn đã cởi bỏ cái túi da đựng bánh. Rồi con rắn đã bò ra, có uy lực hung bạo, con rắn có nọc độc đã ngóc đầu lên. Sự lợi ích khéo đạt được đã có cho đức vua Janaka, đức vua là người nhìn thấy vị Senaka có trí tuệ hoàn hảo!"</p>
 <p class="viet">(1038) "Có phải ngài có màn che được khép lại và có cái nhìn toàn diện? Thưa ngài Bà-la-môn, phải chăng trí tuệ của ngài có vẻ kinh khiếp? Có bảy trăm đồng tiền này là của tôi, xin ngài hãy nhận lấy, tôi biếu ngài tất cả. Bởi vì mạng sống của tôi đạt được ngày hôm nay là do ngài, và ngài cũng đã tạo sự an toàn cho vợ tôi nữa."</p>
 <p class="viet">(1039) "Các bậc sáng suốt không nhận lấy tiền thưởng công do các kệ ngôn hoa mỹ đã được khéo nói. Này Bà-la-môn, hãy để các ngài cho ông phần của cải này. Ông hãy cầm lấy phần ấy rồi đi về nhà của mình."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja402/pli/ms" target="_blank" rel="noopener">ja402:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja402/pli/ms" target="_blank" rel="noopener">ja402:1.1-8.4</a></span>
 </div></div>
 
 Vị Bà-la-môn khóc vì Dạ-xoa nói: về nhà thì vợ chết, không về thì mình chết. Senaka đoán có con rắn độc bò vào túi da đựng bánh, bảo ông lấy gậy đánh vào túi rồi cởi ra; rắn bò ra thật. Bà-la-môn muốn dâng bảy trăm đồng tiền; Senaka từ chối nhận tiền thưởng cho lời kệ.
@@ -83,7 +83,7 @@ Vị Bà-la-môn khóc vì Dạ-xoa nói: về nhà thì vợ chết, không v�
 <p class="viet">(1044) "Quả thật, các bậc thiện trí không ghét bỏ sau khi nhìn thấy người ăn xin đã đi đến. Bậc thực hành Phạm hạnh được trẫm yêu mến. Ngài hãy nói lên điều ân huệ mà ngài ước muốn."</p>
 <p class="viet">(1045) "Quả thật, các bậc thiện trí không cầu xin, người sáng trí có khả năng hiểu được. Các bậc Thánh đứng im lặng; đó là cách cầu xin của các bậc Thánh nhân."</p>
 <p class="viet">(1046) "Này Bà-la-môn, trẫm ban cho khanh một ngàn bò cái màu hung đỏ với một con bò mộng. Bởi vì là người thánh thiện, tại sao trẫm lại không ban tặng cho người thánh thiện, sau khi đã lắng nghe các kệ ngôn gắn liền với lý lẽ của khanh?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja403/pli/ms" target="_blank" rel="noopener">ja403:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja403/pli/ms" target="_blank" rel="noopener">ja403:1.1-7.4</a></span>
 </div></div>
 
 Vua hỏi sao ẩn sĩ Aṭṭhisena không cầu xin. Ẩn sĩ đáp: kẻ cầu xin và kẻ không cho đều không được yêu mến. Vua nói người sống nhờ khất thực mà không xin đúng lúc thì làm người khác mất phước. Ẩn sĩ đáp: các bậc Thánh đứng im lặng, đó là cách cầu xin của các ngài. Vua ban một ngàn bò cái.
@@ -99,7 +99,7 @@ Vua hỏi sao ẩn sĩ Aṭṭhisena không cầu xin. Ẩn sĩ đáp: kẻ cầ
 <p class="viet">(1051) "Và người sáng trí có sức mạnh làm người cai quản cả bầy là tốt lành, là có lợi ích cho các thân quyến, tựa như vị Đế Thích đối với chư Thiên cõi Tam Thập."</p>
 <p class="viet">(1052) "Và người nào nhìn thấy giới, tuệ, và kiến thức ở bản thân, (người ấy) thực hành sự tấn hóa cho cả hai, cho bản thân và cho người khác."</p>
 <p class="viet">(1053) "Vì thế, sau khi cân nhắc bản thân về giới, tuệ, và kiến thức, bậc sáng trí hoặc là nên cai quản hội chúng, hoặc là nên xuất gia, chỉ một mình."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja404/pli/ms" target="_blank" rel="noopener">ja404:1.1-7.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja404/pli/ms" target="_blank" rel="noopener">ja404:1.1-7.4</a></span>
 </div></div>
 
 Lời khuyên chớ sống nơi kẻ thù cư ngụ: vì một con khỉ mà cả bầy gặp bất hạnh. Kẻ ngu có sức mạnh làm đầu đàn thì không lợi cho thân quyến, như chim mồi với bầy chim; người trí làm đầu đàn thì như vị Đế Thích với chư Thiên. Kệ cuối: tự cân nhắc giới, tuệ, kiến thức rồi hoặc cai quản hội chúng, hoặc xuất gia một mình.
@@ -116,7 +116,7 @@ Lời khuyên chớ sống nơi kẻ thù cư ngụ: vì một con khỉ mà c�
 <p class="viet">(1059) "Ở dòng sông Gaṅgā, ngươi đã giải thoát chiếc thuyền bị bắt giữ bởi con rồng dữ tợn, có ý định giết hại loài người, sau khi đã chế ngự nó bằng sức mạnh. Ta nhớ lại việc thực hành về giới và phận sự ấy của ngươi trong quá khứ, tựa như vừa mới thức dậy sau giấc ngủ."</p>
 <p class="viet">(1060) "Và ta đã là Kappa, người học trò hầu cận của ngươi. Ngươi đã nghĩ về ta rằng: 'Người này có đầy đủ về sự hiểu biết và chu toàn về phận sự.' Ta nhớ lại việc thực hành về giới và phận sự ấy của ngươi trong quá khứ, tựa như vừa mới thức dậy sau giấc ngủ."</p>
 <p class="viet">(1061) "Đương nhiên, Ngài biết rõ về tuổi thọ này của tôi, Ngài cũng biết về điều khác nữa, bởi vì, như thế là đức Phật, bởi vì, như thế là năng lực chói sáng này của Ngài, nó đang chiếu sáng và tồn tại ở thế giới Phạm Thiên."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja405/pli/ms" target="_blank" rel="noopener">ja405:1.1-8.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-07.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja405/pli/ms" target="_blank" rel="noopener">ja405:1.1-8.4</a></span>
 </div></div>
 
 Phạm Thiên Baka tự cho đã vượt khỏi sanh và già. Đức Thế Tôn nói tuổi thọ ấy ngắn chứ không dài, rồi nhắc từng việc thiện xưa của Baka: cho nước người khát, giải thoát dân chúng bị bắt ở bờ sông Eṇī, cứu thuyền khỏi con rồng ở sông Gaṅgā; khi ấy Ngài là Kappa, người học trò. Baka thừa nhận Ngài là đức Phật.

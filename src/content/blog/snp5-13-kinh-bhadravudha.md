@@ -51,7 +51,7 @@ Câu hỏi thứ mười hai của các học trò Bà-la-môn Bāvarī (xem [Sn
 <p class="viet">1107. Thưa bậc anh hùng, vô số người từ các xứ sở đã tụ hội lại, mong muốn lời nói của ngài. Xin ngài hãy khéo léo giải thích cho họ, bởi vì pháp này đã được ngài biết đúng theo bản thể.”</p>
 <p class="viet">1108. (Đức Thế Tôn nói: “Này Bhadrāvudha,) nên xua đi sự nắm giữ và tham ái, ở bên trên, bên dưới, luôn cả chiều ngang và khoảng giữa. Bởi vì, mỗi một điều gì họ chấp thủ ở thế gian, do chính điều ấy Ma Vương theo đuổi loài người.</p>
 <p class="viet">1109. Vì thế, trong khi nhận biết rằng: ‘Họ bị dính mắc ở sự nắm giữ,’ trong khi xem xét nhân loại này bị vướng mắc ở lãnh địa của Thần Chết, vị tỳ khưu, có niệm, không nên chấp thủ bất cứ điều gì ở khắp thế gian.”</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#12" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp5.13/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -40,12 +40,12 @@ Một hôm, bà múc nước rửa chân. Dội lần đầu, nước chảy m�
     <p class="han">若人壽百歲，不知成敗事；<br/>不如生一日，見微知所忌。</p>
     <p class="viet">Ai sống một trăm năm,<br/>Không thấy pháp sinh diệt,<br/>Tốt hơn sống một ngày,<br/>Thấy được pháp sinh diệt.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Paṭācārātherīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Paṭācārātherīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Ngàn 述千品 (T04 no210, T 0564c13).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, bất tri thành bại sự; bất như sinh nhất nhật, kiến vi tri sở kỵ.</em><br/>
 <strong>Nghĩa từ:</strong> 若 <em>nhược</em> = nếu, ví như · 壽 <em>thọ</em> = sống thọ · 百歲 <em>bách tuế</em> = trăm tuổi, trăm năm · 不知 <em>bất tri</em> = không biết · 成敗事 <em>thành bại sự</em> = việc thành–hoại (hưng suy, sinh diệt) · 不如 <em>bất như</em> = không bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 見微 <em>kiến vi</em> = thấy chỗ vi tế (mầm mống nhỏ) · 知所忌 <em>tri sở kỵ</em> = biết điều phải dè chừng.</p>
@@ -76,6 +76,6 @@ Khoảnh khắc chứng ngộ không đến từ một biến cố lớn, mà t�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngàn.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Ngàn: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Ngàn: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp113/en/sujato](https://suttacentral.net/dhp113/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Ni Paṭācārā ("Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

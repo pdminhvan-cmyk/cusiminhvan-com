@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi thiền dưới mái chòi lá, phía sau là rừng c�
 faq:
   - { q: "Ba tầm bất thiện trong Iti 87 là gì?", a: "Dục tầm, sân tầm và hại tầm; chúng làm tâm mù, không mắt, không trí, không đưa đến Niết-bàn." }
   - { q: "Ba thiện tầm trong Iti 87 là gì?", a: "Tầm xuất ly (bản Việt dịch là an ổn tầm), vô sân tầm và vô hại tầm; chúng làm tăng trí tuệ, đưa đến Niết-bàn." }
-  - { q: "Iti 87 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti87"
+  - { q: "Iti 87 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti87"
 draft: false
 index: false
 ---
@@ -67,7 +67,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Này các Tỷ-kheo, dục tầm tác thành mù, tác thành không mắt, tác thành không trí, đưa đến tuệ đoạn diệt, dự phần vào tổn hại, không đưa đến Niết-bàn. Này các Tỷ-kheo, sân tầm tác thành mù, tác thành không mắt, tác thành không trí, đưa đến tuệ đoạn diệt, dự phần vào tổn hại, không đưa đến Niết-bàn. Này các Tỷ-kheo, hại tầm tác thành mù, tác thành không mắt, tác thành không trí, đưa đến tuệ đoạn diệt, dự phần vào tổn hại, không đưa đến Niết-bàn. Này các Tỷ-kheo, có ba tầm bất thiện này, tác thành mù, tác thành không mắt, tác thành không trí, đưa đến tuệ đoạn diệt, dự phần vào tổn hại, không đưa đến Niết-bàn.</p>
 <p class="viet">Này các Tỷ-kheo, có ba thiện tầm này, tác thành không mù, tác thành mắt, tác thành trí, làm tăng trưởng trí tuệ, không dự vào phần tổn hại, đưa đến Niết-bàn. Thế nào là ba? An ổn tầm, này các Tỷ-kheo, tác thành không mù, tác thành mắt, tác thành trí, làm tăng trưởng trí tuệ, không dự phần làm tổn hại, đưa đến Niết-bàn. Vô sân tầm, này các Tỷ-kheo, tác thành không mù, tác thành mắt, tác thành trí, làm tăng trưởng trí tuệ, không dự phần vào tổn hại, đưa đến Niết-bàn. Vô hại tầm, này các Tỷ-kheo, tác thành không mù, tác thành mắt, tác thành trí, làm tăng trưởng trí tuệ, không dự phần vào tổn hại, đưa đến Niết-bàn. Này các Tỷ-kheo, có ba thiện tầm này, tác thành không mù, tác thành mắt, tác thành trí, làm tăng trưởng trí tuệ, không dự phần vào tổn hại, đưa đến Niết-bàn.</p>
 <p class="viet"><em>Hãy suy tư, suy tầm,<br/>Ba tầm thuộc chánh thiện,<br/>Ðối ba tư duy ác,<br/>Hãy từ bỏ, lánh xa.<br/>Vị ấy chăc chế ngự,<br/>Hành tướng các tư duy,<br/>Như cơn mưa dẹp sạch,<br/>Các bụi bậm chất chứa.<br/>Vị ấy thật chắc chắn<br/>An tịnh tầm với tâm.<br/>Ở đây vị ấy đạt,<br/>Con đường an tịnh đạo.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti87/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti87/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti87/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

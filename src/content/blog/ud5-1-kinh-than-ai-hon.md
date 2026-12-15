@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật đáp lại thế nào?", a: "Ngài nói một bài kệ: tâm đi khắp mọi phương cũng không tìm thấy ai thân hơn tự ngã; tự ngã của mỗi người đều thân ái như vậy, nên ai yêu tự ngã chớ hại người khác." }
   - { q: "Phẩm Soṇa gồm những kinh nào?", a: "Phẩm thứ năm của Phật Tự Thuyết, bản Việt gọi là Phẩm Trưởng Lão Soṇa, gồm 10 kinh; Ud 5.1 là kinh mở đầu, tên phẩm lấy theo Tôn giả Soṇa ở một kinh sau trong phẩm." }
   - { q: "Ud 5.1 có kinh tương đương không?", a: "Theo SuttaCentral: Tương Ưng Bộ 3.8 (Kinh Mallikā) có cùng câu chuyện, cùng các bản Hán T212, T213 và Udānavarga 5." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.1"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.1"
 draft: false
 index: false
 ---
@@ -65,7 +65,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Khi được nói như vậy, bạch Thế Tôn, Hoàng hậu Mallikà trả lời với con: "Thưa Ðại vương, không có ai khác thân ai với Thiếp hơn là tự ngã của Thiếp. Nhưng thưa Ðại vương, có ai khác thân ái với Ðại vương hơn là tự ngã của Ðại vương? " Ðược nói vậy, bạch Thế Tôn, con trả lời cho Hoàng hậu Mallikà: Này Mallikà, không có ai khác thân ái với ta hơn là tự ngã của ta".</p>
 <p class="viet">Rồi Thế Tôn, sau khi biết rõ ý nghĩa này trong lúc ấy liền nói lên bài kệ này:</p>
 <p class="viet"><em>1. Tâm ta đi cùng khắp,<br/>Tất cả mọi phương trời,<br/>Cũng không tìm thấy được,<br/>Ai thân hơn tự ngã,<br/>Tự ngã đối mọi người,<br/>Quá thân ái như vậy,<br/>Vậy ai yêu tự ngã,<br/>Chớ hại tự ngã người.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

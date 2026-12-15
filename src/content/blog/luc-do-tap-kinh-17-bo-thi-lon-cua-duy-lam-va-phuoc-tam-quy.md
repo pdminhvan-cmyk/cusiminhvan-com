@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 17 Lục Độ Tập Kinh: Bố thí lớn của D
 faq:
   - { q: "Chuyện 17 Lục Độ Tập Kinh kể gì?", a: "Đức Phật kể cho ông Tứ tánh nghe về Phạm chí Duy Lam, một vị vua giàu có bố thí vô số vàng bạc, voi ngựa, xe báu." }
   - { q: "Chuyện 17 thuộc ba-la-mật nào?", a: "Thuộc chương Bố thí độ vô cực (chuyện 1–26), minh họa hạnh bố thí của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 17 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Xưa có vị Phạm chí tên là Duy Lam, ngôi cao, sang quý, làm Phi hành hoàng đế, của cải nhiều không thể tính kể, tánhưabố thí, đem cả con gái sắc đẹp nổi tiếng, phục sức rực rỡ bố thí chongười. Bát vàng đựng đầy gạo bạc, bát bạc đựng đầy gạovàng, chậu giặt, thau rửa, mâm đựng đồ đều làm bằng bốn thứ báu.Trong đỉnh làm bằng vàng bạc dùng đựng đồ ăn có đến trăm vị. Trâu danh tiếng sông Tần đều lấy vàng ròng che phủ kín. Mỗi contrâu ấy mỗi ngày cho ra bốn thăng sữa, trâu nghé theo sau.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 17 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">-Phạm chí Duy Lam ngày ấy chính là thân Ta đó. Tứ tánh nghe kinh, lòng rất vui mừng, lễ Phật rồi ra về.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Truyện 17 được học giả nhắc tới vì đặt tam quy, ngũ giới v�
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_003).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 3).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
+- Việt: Kinh Lục Độ Tập. (quyển 3).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

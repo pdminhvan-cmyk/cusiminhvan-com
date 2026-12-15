@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm sơ phát tâm công
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Sơ Phát Tâm Công Đức (初發心功德品)"
 heroImage: "/images/posts/hoa-nghiem-17-so-phat-tam-hero-v1.webp"
 heroAlt: "Phẩm Sơ Phát Tâm Công Đức - chữ Hán 初發心功德品"
-source: "CBETA T279 quyển 17 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 17 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -45,7 +45,7 @@ index: false
 <p class="viet">Này Phật tử! Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong vô số thế giới ở mười phương trọn một kiếp; rồi sau đó dạy họ thọ trì ngũ giới thanh tịnh. Cứ theo ý ông, công đức của người này nhiều chăng?</p>
 <p class="viet">Thiên Ðế thưa: "Công đức của người này, trừ Phật ra, không ai có thể lường được."</p>
 <p class="viet">Pháp Huệ Bồ Tát nói: "Này Phật tử! Công đức của người này đem so với công đức sơ phát tâm của Bồ Tát chẳng bằng một phần trăm, một phần ngàn, một phần trăm ngàn, một phần ức, một phần trăm ngàn na do tha ức, một phần số, một phần ca la, một phần toán, một phần dụ, nhẫn đến chẳng bằng một phần ưu ba ni sa đà.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 089a05–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 089a05–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Chuỗi phân số trong đoạn này đi từ một phần trăm, một phần ngàn đến những đơn vị nhỏ dần như ca-la, ưu-ba-ni-sa-đà. Kinh tiếp tục mở rộng phép so sánh qua nhiều tầng: cúng dường lâu hơn, dạy những pháp cao hơn, đi qua nhiều thế giới hơn trong một niệm. Lần nào câu trả lời cũng giống nhau.
@@ -81,7 +81,7 @@ Lý do được kinh nêu rõ trong văn xuôi ngay sau đó: người phát tâ
 <p class="viet">Chỗ có tất cả những thế gian</p>
 <p class="viet">Như các Phật pháp đều qua đến</p>
 <p class="viet">Phát tâm như vậy không thối chuyển.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 092b05–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 092b05–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 17: kệ kết, khuyên mau phát tâm - T0279</div><div class="kinh-body">
@@ -118,7 +118,7 @@ Lý do được kinh nêu rõ trong văn xuôi ngay sau đó: người phát tâ
 <p class="viet">Muốn ban vô tận công đức tạng</p>
 <p class="viet">Muốn diệt chúng sanh tất cả khổ</p>
 <p class="viet">Phải nên mau phát bồ đề tâm.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 095a09–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 095a09–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ dài khép lại bằng lời khuyên giản dị: muốn diệt khổ cho chúng sanh thì nên mau phát [tâm bồ-đề](/tra-cuu/bo-de-tam/).
@@ -140,6 +140,6 @@ Bài kệ dài khép lại bằng lời khuyên giản dị: muốn diệt khổ
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

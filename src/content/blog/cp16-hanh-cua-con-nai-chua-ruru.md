@@ -62,7 +62,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Trong khi bảo vệ cho người ấy, ta đã hoán đổi (người ấy) bằng bản thân của ta (nói rằng): “Tâu đại vương hãy để cho người ấy sống. Thần sẽ là người tạo ra lạc thú cho ngài.”</p>
 <p class="viet">Ta đã bảo vệ giới của ta. Ta đã không bảo tồn mạng sống của mình. Bởi vì, vào lúc ấy ta đã là người có giới hạnh với lý do chỉ là vì quả vị giác ngộ.</p>
 <p class="viet">Hạnh của Con Nai Chúa Ruru là phần thứ sáu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp16/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

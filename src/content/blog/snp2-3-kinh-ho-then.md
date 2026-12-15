@@ -51,7 +51,7 @@ Kinh toàn bằng kệ (255-259), không có văn xuôi. Đề tài bạn hữu 
 <p class="viet">257. Kẻ nào thường xuyên chú ý, nghi ngờ sự chia rẽ, chuyên soi mói khuyết điểm, kẻ ấy không phải là bạn. Và ở người nào (có thể) trông cậy được tựa như đứa con trai nằm dựa vào ngực (cha), người ấy quả thật là bạn, người ấy không bị chia cắt bởi những kẻ khác.</p>
 <p class="viet">258. Trong khi gồng gánh phận sự của nam nhân, người mong cầu Quả Vị làm tăng trưởng (sự tinh tấn), nền tảng tạo ra sự hoan hỷ, (làm tăng trưởng) sự an lạc (Niết Bàn), nguồn mang lại sự khen ngợi.</p>
 <p class="viet">259. Sau khi đã uống hương vị của sự ẩn cư và hương vị của sự an tịnh, người uống hương vị hoan hỷ của Giáo Pháp trở nên không còn buồn bực, không còn ác xấu.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#03" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.3/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

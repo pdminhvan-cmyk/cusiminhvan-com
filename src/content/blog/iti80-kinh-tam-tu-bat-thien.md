@@ -12,8 +12,8 @@ heroAlt: "Vị tu sĩ ôm bát đi một mình trên đường đất, xa xa là
 faq:
   - { q: "Ba tầm tư bất thiện trong Iti 80 là gì?", a: "Tầm tư muốn đề cao mình; tầm tư về lợi dưỡng, cung kính, danh vọng; tầm tư lo lắng quyến luyến người khác." }
   - { q: "Iti 80 thuộc phẩm nào?", a: "Kinh đầu của Chương Ba Pháp, Phẩm IV." }
-  - { q: "Iti 80 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti80"
+  - { q: "Iti 80 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti80"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Ai có sự liên hệ,<br/>Tự đề cao chính mình,<br/>Liên hệ đến lợi dưỡng<br/>Cung kính và tôn trọng,<br/>Ai ưa thích, vui thích,<br/>Làm thân, làm bạn hữu,<br/>Những vị ấy đứng xa<br/>Diệt tận các kiết sử.<br/>Ai từ bỏ con cái,<br/>Từ bỏ các loài vật,<br/>Từ bỏ các lễ cưới<br/>Bỏ cất chứa tài sản<br/>Tỷ-kheo ấy có thể,<br/>Chứng Bồ-đề vô thượng.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti80/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti80/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti80/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

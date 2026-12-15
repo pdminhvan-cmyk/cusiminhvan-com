@@ -337,6 +337,6 @@ Theo SuttaCentral, MN91 có bản Hán tương đương là **[MA161 — Kinh Ph
 - Nguyên văn Pāḷi: [MN 91 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn91/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn91/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn91/en/sujato)
-- Chú giải: [Papañcasūdanī — Giải thích Kinh Brahmāyu (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-91-giai-thich-kinh-brahmayu.html)
-- Chú giải (bản Việt đầy đủ): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Papañcasūdanī — Giải thích Kinh Brahmāyu](https://sudhamma.net/chu-giai-thai-viet/kinh-so-91-giai-thich-kinh-brahmayu.html)
+- Chú giải (bản Việt đầy đủ): [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Bài song tạng trên trang: [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/)

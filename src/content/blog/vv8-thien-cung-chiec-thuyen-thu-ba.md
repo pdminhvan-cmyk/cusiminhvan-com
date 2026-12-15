@@ -61,7 +61,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Do điều ấy, con có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho con ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho con.</p>
 <p class="viet">Do điều ấy mà con có oai lực được rực sáng như vầy, và màu da của con chiếu sáng khắp các phương. Quả báo này của con là của nghiệp ấy. Đức Phật đã uống nước vì sự lợi ích (của con).”</p>
 <p class="viet">Thiên Cung Chiếc Thuyền thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv8/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv8/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv8/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

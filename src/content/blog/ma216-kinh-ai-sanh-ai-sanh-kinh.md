@@ -311,6 +311,6 @@ Hai bản cùng một cốt truyện và cùng một kết luận "ái sinh kh�
 - Nguyên văn Hán (Taishō): [MA 216 — SuttaCentral (Ái Sanh kinh, Trung A-hàm)](https://suttacentral.net/ma216/lzh/taisho)
 - Bản Việt — HT. Tuệ Sỹ: [SuttaCentral](https://suttacentral.net/ma216/vi/tue_sy)
 - Bản Pāḷi tương đương & bản Việt HT. Thích Minh Châu: [MN 87 — SuttaCentral](https://suttacentral.net/mn87)
-- Chú giải: bài này **không** trích nội dung Chú giải; tham khảo chung [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Chú giải Hán của bài **chưa đối chiếu**.
+- Chú giải: bài này **không** trích nội dung Chú giải; tham khảo chung [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Chú giải Hán của bài **chưa đối chiếu**.
 - Bài song tạng trên cusiminhvan.com: [MN87 - Kinh Ái Sanh (Piyajātika Sutta)](/blog/mn87-kinh-ai-sanh-piyajatika/)
 - Âm Hán-Việt tên kinh (Ái Sanh kinh) và các tên riêng (Na-lị-ương-già, Tì-lưu-la, Thi-lị-a-đà…) do chuyển tự, theo bản dịch Việt HT. Tuệ Sỹ; bảng chuyển `kit/tools/hanviet.json`.

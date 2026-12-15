@@ -34,12 +34,12 @@ Thấy ông dễ dạy, chú sa-di nói ví dụ: một con tắc kè chui vào 
     <p class="pali">Yogā ve jāyatī bhūri,<br/>ayogā bhūrisaṅkhayo;<br/>Etaṁ dvedhāpathaṁ ñatvā,<br/>bhavāya vibhavāya ca;<br/>Tathāttānaṁ niveseyya,<br/>yathā bhūri pavaḍḍhati.</p>
     <p class="viet">Tu Thiền, trí tuệ sanh,<br/>Bỏ Thiền, trí tuệ diệt.<br/>Biết con đường hai ngả<br/>Đưa đến hữu, phi hữu,<br/>Hãy tự mình nỗ lực,<br/>Khiến trí tuệ tăng trưởng.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Poṭṭhilattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Poṭṭhilattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
-</div>
+  </div>
 
 ## Ý nghĩa
 
@@ -68,6 +68,6 @@ Người thầy cuối cùng lại là một chú sa-di bảy tuổi - và bài 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp273-289/pli/ms](https://suttacentral.net/dhp273-289/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Đạo: [suttacentral.net/dhp273-289/vi/phantuananh](https://suttacentral.net/dhp273-289/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Đạo Hành 道行品: (đối chiếu đang bổ sung) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp282/en/sujato](https://suttacentral.net/dhp282/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Poṭṭhilattheravatthu" (Trưởng lão Poṭṭhila); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [tapchinghiencuuphathoc.vn](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Poṭṭhilattheravatthu" (Trưởng lão Poṭṭhila); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 20: [](https://www.tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-20-dao.html)

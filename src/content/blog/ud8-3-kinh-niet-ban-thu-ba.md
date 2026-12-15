@@ -14,7 +14,7 @@ faq:
   - { q: "Bốn chữ không trong Ud 8.3 là gì trong Pāli?", a: "Ajāta (không sanh), abhūta (không hiện hữu, không thành), akata (không bị làm), asaṅkhata (không hữu vi). Asaṅkhata là tên gọi quen thuộc của Niết-bàn trong kinh tạng." }
   - { q: "Vì sao Ud 8.3 hay được trích dẫn?", a: "Vì kinh lập luận ngắn gọn rằng giải thoát là có thật: nếu chỉ có những gì hữu vi thì không có lối ra. Đây là một trong những đoạn rõ nhất về Niết-bàn trong Pāli tạng." }
   - { q: "Ud 8.3 liên quan bài nào trên site?", a: "MN 26 Kinh Thánh Cầu nói về việc tìm cầu cái không sanh, vô thượng an ổn khỏi khổ ách, tức Niết-bàn. Hai bài đã được liên kết với nhau." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.3"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.3"
 draft: false
 index: false
 ---
@@ -57,7 +57,7 @@ Lời cảm hứng ngữ (bản Pāli có đủ phần khung):
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṁyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti.<br/>Tedha bhikkhū aṭṭhiṁ katvā, manasi katvā, sabbaṁ cetaso samannāharitvā, ohitasotā dhammaṁ suṇanti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Atthi, bhikkhave, ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ.<br/>No cetaṁ, bhikkhave, abhavissa ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ, nayidha jātassa bhūtassa katassa saṅkhatassa nissaraṇaṁ paññāyetha.<br/>Yasmā ca kho, bhikkhave, atthi ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ, tasmā jātassa bhūtassa katassa saṅkhatassa nissaraṇaṁ paññāyatī”ti.<br/>Tatiyaṁ.</p>
 <p class="viet"><em>(Như kinh trên, chỉ khác lời cảm hứng)</em></p>
 <p class="viet">- Này các Tỷ-kheo, có sự không sanh, không hiện hữu, không bị làm, không hữu vi, này các Tỷ-kheo, nếu không có cái không sanh, không hiện hữu, không bị làm, không hữu vi, thì ở đây không thể trình bày sự xuất ly khỏi sanh, hiện hữu, bị làm, hữu vi. Vì rằng, này các Tỷ-kheo, có cái không sanh, không hiện hữu, không bị làm, không hữu vi, nên có trình bày sự xuất ly khỏi sanh, hiện hữu, bị làm, hữu vi.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.3/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

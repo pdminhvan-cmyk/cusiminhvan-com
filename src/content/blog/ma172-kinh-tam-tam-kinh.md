@@ -138,4 +138,4 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Hán: Trung A-hàm, T26, quyển 45, kinh số 172: [CBETA T0026_045](https://cbetaonline.dila.edu.tw/zh/T0026_045)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma172/vi/tue_sy](https://suttacentral.net/ma172/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma172](https://suttacentral.net/ma172)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

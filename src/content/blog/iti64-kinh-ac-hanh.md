@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi trên tòa cao trong giảng đường, đại ch
 faq:
   - { q: "Ba ác hành trong Iti 64 là gì?", a: "Thân ác hành, ngữ ác hành và ý ác hành." }
   - { q: "Iti 64 liên quan gì với Iti 30?", a: "Theo SuttaCentral, bài kệ của Iti 64 cũng có trong Iti 30, kinh về hai pháp làm cho nung nấu." }
-  - { q: "Iti 64 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti64"
+  - { q: "Iti 64 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti64"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Làm ác hạnh về thân,<br/>Làm ác hạnh về lời,<br/>Làm ác hạnh về ý,<br/>Và bất cứ hạnh gì,<br/>Ðều được gọi hạnh ác,<br/>Không làm nghiệp lành nào,<br/>Làm nhiều nghiệp không thiện,<br/>Khi thân hoại mạng chung,<br/>Với trí tuệ hạ liệt,<br/>Vị ấy phải sanh vào<br/>Trong cảnh giới địa ngục.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti64/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti64/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti64/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

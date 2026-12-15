@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hàng rào bảo vệ đức Phật Dhammadassī · Tha-ap 313 Ārakkhadāyaka</div><div class="kinh-body">
 <p class="pali">“Dhammadassissa munino, / vati kārāpitā mayā; / Ārakkho ca mayā dinno, / dvipadindassa tādino. // Aṭṭhārase kappasate, / yaṁ kammamakariṁ tadā; / Tena kammavisesena, / patto me āsavakkhayo.</p>
 <p class="viet">"Hàng rào đã được tôi cho xây dựng đến bậc Hiền Trí Dhammadassī. Và sự bảo vệ đã được tôi dâng cúng đến bậc Chúa Tể của loài người như thế ấy. … Kể từ khi tôi đã thực hiện việc làm ấy trước đây một ngàn tám trăm kiếp, do tính chất đặc biệt của nghiệp ấy tôi đã đạt đến sự diệt tận các lậu hoặc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap313/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap313/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap313/pli/ms" target="_blank" rel="noopener">tha-ap313:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap313/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap313/pli/ms" target="_blank" rel="noopener">tha-ap313:1-2</a></span>
 </div></div>
 
 Pāḷi "vati kārāpitā mayā; ārakkho ca mayā dinno": hàng rào đã được tôi cho làm, sự bảo vệ đã được tôi dâng. Ký sự hiếm hoi không có công thức "không còn biết đến khổ cảnh", mà nói thẳng đến sự diệt tận lậu hoặc (āsavakkhayo).
@@ -71,7 +71,7 @@ Pāḷi "vati kārāpitā mayā; ārakkho ca mayā dinno": hàng rào đã đư�
 <div class="kinh"><div class="kinh-head">Lời tùy hỷ của đức Phật Vessabhū · Tha-ap 314 Bhojanadāyaka</div><div class="kinh-body">
 <p class="pali">Taṁ me buddho anumodi, / sayambhū aparājito; / Bhave nibbattamānamhi, / phalaṁ nibbattatū tava.</p>
 <p class="viet">"Đức Phật, đấng Tự Chủ, bậc không bị đánh bại, đã nói lời tùy hỷ về vật (cúng dường) ấy đến tôi rằng: “Trong khi (ngươi) tái sanh vào cõi hữu, mong rằng quả báu sanh khởi đến ngươi.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap314/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap314/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap314/pli/ms" target="_blank" rel="noopener">tha-ap314:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap314/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap314/pli/ms" target="_blank" rel="noopener">tha-ap314:3</a></span>
 </div></div>
 
 Pāḷi "taṁ me buddho anumodi": đức Phật đã tùy hỷ. Lời chúc "bhave nibbattamānamhi, phalaṁ nibbattatū tava" (mong rằng quả báu sanh khởi đến ngươi trong các đời) là khuôn lời tùy hỷ lặp lại nhiều lần trong Apadāna.
@@ -81,7 +81,7 @@ Pāḷi "taṁ me buddho anumodi": đức Phật đã tùy hỷ. Lời chúc "bh
 <div class="kinh"><div class="kinh-head">Lời tán dương trước bảo tọa đức Phật Sikhī · Tha-ap 318 Āsanatthavika</div><div class="kinh-body">
 <p class="pali">‘Namo te purisājañña, / namo te purisuttama; / Sabbaññūsi mahāvīra, / lokajeṭṭha narāsabha’.</p>
 <p class="viet">"“Bạch đấng Siêu Nhân, con kính lễ Ngài! Bạch đấng Tối Thượng Nhân, con kính lễ Ngài! Bạch đấng Đại Hùng, bạch bậc Trưởng Thượng của thế gian, bạch đấng Nhân Ngưu, Ngài là đấng Toàn Tri.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap318/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap318/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap318/pli/ms" target="_blank" rel="noopener">tha-ap318:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap318/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap318/pli/ms" target="_blank" rel="noopener">tha-ap318:4</a></span>
 </div></div>
 
 Pāḷi "Namo te purisājañña, namo te purisuttama; sabbaññūsi mahāvīra": hai câu đầu giống hệt lời tán dương trong Tha-ap 253 Thomaka, câu sau thêm danh xưng "đấng Toàn Tri" (sabbaññū).
@@ -91,7 +91,7 @@ Pāḷi "Namo te purisājañña, namo te purisuttama; sabbaññūsi mahāvīra":
 <div class="kinh"><div class="kinh-head">Ba nguồn ánh sáng của thế gian · Tha-ap 320 Tiraṁsiya</div><div class="kinh-body">
 <p class="pali">Tayo āloke disvāna, / sambuddhaṁ sāvakuttamaṁ; / Ekaṁsaṁ ajinaṁ katvā, / santhaviṁ lokanāyakaṁ. // Tayo hi ālokakarā, / loke lokatamonudā; / Cando ca sūriyo cāpi, / buddho ca lokanāyako.</p>
 <p class="viet">"Sau khi nhìn thấy ba loại ánh sáng, tôi đã khoác tấm da dê một bên vai và đã ngợi ca đức Phật, đấng Lãnh Đạo Thế Gian, bậc Tối Thượng của các vị Thinh Văn. … Bởi vì ở thế gian có ba nguồn ánh sáng xua đuổi bóng tối ở trên đời là mặt trăng, mặt trời, và đức Phật đấng Lãnh Đạo Thế Gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap320/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap320/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap320/pli/ms" target="_blank" rel="noopener">tha-ap320:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap320/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap320/pli/ms" target="_blank" rel="noopener">tha-ap320:3-4</a></span>
 </div></div>
 
 Pāḷi "tayo hi ālokakarā, loke lokatamonudā; cando ca sūriyo cāpi, buddho ca lokanāyako". Người kể khoác tấm da dê (ajinaṁ) một bên vai, chi tiết cho thấy người ấy là một ẩn sĩ.
@@ -101,7 +101,7 @@ Pāḷi "tayo hi ālokakarā, loke lokatamonudā; cando ca sūriyo cāpi, buddho
 <div class="kinh"><div class="kinh-head">Người nông dân bên sông Sindhu · Tha-ap 321 Kandalipupphiya</div><div class="kinh-body">
 <p class="pali">“Sindhuyā nadiyā tīre, / ahosiṁ kassako tadā; / Parakammāyane yutto, / parabhattaṁ apassito. // Sindhuṁ anucarantohaṁ, / siddhatthaṁ jinamaddasaṁ; / Samādhinā nisinnaṁva, / satapattaṁva pupphitaṁ. // Satta kandalipupphāni, / vaṇṭe chetvānahaṁ tadā; / Matthake abhiropesiṁ, / buddhassādiccabandhuno.</p>
 <p class="viet">"Lúc bấy giờ, tôi đã là người nông dân ở bờ sông Sindhu. Tôi bị vướng bận trong việc quán xuyến công việc của người khác và (sống) lệ thuộc vào vật thực của người khác. … Trong lúc đi dọc theo sông Sindhu, tôi đã nhìn thấy đấng Chiến Thắng Siddhattha đang ngồi thiền định tợ như đóa hoa sen đã nở rộ. … Khi ấy, tôi đã ngắt bảy bông hoa kandali ở cuống hoa. Tôi đã dâng lên ở đỉnh đầu của đức Phật, đấng quyến thuộc của mặt trời."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap321/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap321/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap321/pli/ms" target="_blank" rel="noopener">tha-ap321:1-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap321/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap321/pli/ms" target="_blank" rel="noopener">tha-ap321:1-3</a></span>
 </div></div>
 
 Pāḷi "parakammāyane yutto, parabhattaṁ apassito": người làm thuê, sống nhờ cơm người khác. Một người lệ thuộc, nghèo khó vẫn có thể ngắt bảy bông hoa dâng lên đức Phật Siddhattha.
@@ -125,5 +125,5 @@ Phẩm Ārakkhadāyaka khép lại bằng nhiều việc thiện của tâm: th�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap313](https://suttacentral.net/tha-ap313/vi/indacanda), [tha-ap314](https://suttacentral.net/tha-ap314/vi/indacanda), [tha-ap315](https://suttacentral.net/tha-ap315/vi/indacanda), [tha-ap316](https://suttacentral.net/tha-ap316/vi/indacanda), [tha-ap317](https://suttacentral.net/tha-ap317/vi/indacanda), [tha-ap318](https://suttacentral.net/tha-ap318/vi/indacanda), [tha-ap319](https://suttacentral.net/tha-ap319/vi/indacanda), [tha-ap320](https://suttacentral.net/tha-ap320/vi/indacanda), [tha-ap321](https://suttacentral.net/tha-ap321/vi/indacanda), [tha-ap322](https://suttacentral.net/tha-ap322/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap313](https://suttacentral.net/tha-ap313/vi/indacanda), [tha-ap314](https://suttacentral.net/tha-ap314/vi/indacanda), [tha-ap315](https://suttacentral.net/tha-ap315/vi/indacanda), [tha-ap316](https://suttacentral.net/tha-ap316/vi/indacanda), [tha-ap317](https://suttacentral.net/tha-ap317/vi/indacanda), [tha-ap318](https://suttacentral.net/tha-ap318/vi/indacanda), [tha-ap319](https://suttacentral.net/tha-ap319/vi/indacanda), [tha-ap320](https://suttacentral.net/tha-ap320/vi/indacanda), [tha-ap321](https://suttacentral.net/tha-ap321/vi/indacanda), [tha-ap322](https://suttacentral.net/tha-ap322/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap313](https://suttacentral.net/tha-ap313/pli/ms), [tha-ap314](https://suttacentral.net/tha-ap314/pli/ms), [tha-ap315](https://suttacentral.net/tha-ap315/pli/ms), [tha-ap316](https://suttacentral.net/tha-ap316/pli/ms), [tha-ap317](https://suttacentral.net/tha-ap317/pli/ms), [tha-ap318](https://suttacentral.net/tha-ap318/pli/ms), [tha-ap319](https://suttacentral.net/tha-ap319/pli/ms), [tha-ap320](https://suttacentral.net/tha-ap320/pli/ms), [tha-ap321](https://suttacentral.net/tha-ap321/pli/ms), [tha-ap322](https://suttacentral.net/tha-ap322/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

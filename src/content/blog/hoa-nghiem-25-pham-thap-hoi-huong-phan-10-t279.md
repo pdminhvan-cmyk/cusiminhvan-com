@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm thập hồi hướn
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Thập Hồi Hướng (十迴向品)"
 heroImage: "/images/posts/hoa-nghiem-25-hoi-huong-10-hero-v1.webp"
 heroAlt: "Phẩm Thập Hồi Hướng phần 10 - chữ Hán 法界"
-source: "CBETA T279 quyển 33 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 33 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -47,7 +47,7 @@ Qua [phần 9](/blog/hoa-nghiem-25-pham-thap-hoi-huong-phan-9-t279/), mười h�
 <p class="viet">Hí luận, nhiễm trước đều hết hẳn</p>
 <p class="viet">Cũng như Niết Bàn không chướng ngại</p>
 <p class="viet">Tâm thường như vậy lìa chấp trước.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b08–b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b08–b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Pháp giới (<span class="han">法界</span>) trong Hoa Nghiêm là toàn thể các hiện tượng nối với nhau theo duyên khởi. Nói pháp giới không phân biệt nghĩa là trong mạng lưới ấy không có ranh giới cố định giữa ta và người. Tâm hồi hướng cũng vậy: hết hí luận, hết nhiễm trước, không còn giữ lấy (<span class="han">離諸取</span>).
@@ -79,7 +79,7 @@ Pháp giới (<span class="han">法界</span>) trong Hoa Nghiêm là toàn thể
 <p class="viet">Vi trần các cõi biết được số</p>
 <p class="viet">Như vậy Chư Phật chơn Phật tử</p>
 <p class="viet">Hạnh nguyện đã tu không lường được.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b18–b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b18–b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh dùng phép so sánh: số chúng sinh còn đếm được, hư không còn đo được, bụi của các cõi còn biết được số, nhưng hạnh nguyện của người tu theo Phổ Hiền thì không lường hết. Đây là cách nói tôn vinh, không phải một phép tính. Ý nghĩa thực tế: giá trị của một tâm rộng mở không thể quy về con số hay thành tích.
@@ -101,6 +101,6 @@ Kinh dùng phép so sánh: số chúng sinh còn đếm được, hư không cò
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

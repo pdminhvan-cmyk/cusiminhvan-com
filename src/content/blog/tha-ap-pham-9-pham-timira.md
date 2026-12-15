@@ -59,7 +59,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Đã vượt qua, sẽ giúp cho vượt qua · Tha-ap 83 Timirapupphiya</div><div class="kinh-body">
 <p class="pali">Tattha cittaṁ pasādetvā, / evaṁ cintesahaṁ tadā; / Tārayissati tiṇṇoyaṁ, / dantoyaṁ damayissati. // Assāsissati assattho, / santo ca samayissati; / Mocayissati mutto ca, / nibbāpessati nibbuto.</p>
 <p class="viet">"Tại nơi ấy, sau khi làm cho tâm được tịnh tín, vào lúc ấy tôi đã suy nghĩ như vầy: “Đã vượt qua, vị này sẽ giúp cho vượt qua. Đã rèn luyện, vị này sẽ giúp cho rèn luyện. … Đã được tự tại, (vị này) sẽ giúp cho tự tại. Đã được an tịnh, (vị này) sẽ giúp cho an tịnh. Đã giải thoát, (vị này) sẽ giúp cho giải thoát. Và đã Niết Bàn, (vị này) sẽ giúp cho Niết Bàn.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap83/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap83/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap83/pli/ms" target="_blank" rel="noopener">tha-ap83:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap83/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap83/pli/ms" target="_blank" rel="noopener">tha-ap83:2-3</a></span>
 </div></div>
 
 Sáu cặp "đã... sẽ giúp cho..." là một chuỗi tán thán đẹp: người kể chưa biết vị sa-môn ngồi bên sông Candabhāgā là ai, nhưng nhận ra ở Ngài một người đã đến bờ và sẽ đưa người khác đến bờ.
@@ -69,7 +69,7 @@ Sáu cặp "đã... sẽ giúp cho..." là một chuỗi tán thán đẹp: ngư
 <div class="kinh"><div class="kinh-head">Gặp sư tử trên triền núi · Tha-ap 83 Timirapupphiya</div><div class="kinh-body">
 <p class="pali">Aciraṁ gatamattaṁ maṁ, / migarājā viheṭhayi; / Papātamanugacchanto, / tattheva papatiṁ ahaṁ.</p>
 <p class="viet">"Vừa mới ra đi không bao lâu, (con sư tử) vua của loài thú đã tấn công tôi. Trong lúc đi lần theo triền núi, tôi đã ngã xuống ngay tại chỗ ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap83/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap83/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap83/pli/ms" target="_blank" rel="noopener">tha-ap83:6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap83/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap83/pli/ms" target="_blank" rel="noopener">tha-ap83:6</a></span>
 </div></div>
 
 Ký sự không bình luận gì về cái chết bất ngờ; câu kế tiếp chỉ kể quả báu chín mươi bốn kiếp. Việc dâng hoa vừa xong là việc cuối cùng của đời ấy.
@@ -79,7 +79,7 @@ Ký sự không bình luận gì về cái chết bất ngờ; câu kế tiếp 
 <div class="kinh"><div class="kinh-head">Chú tiểu bảy tuổi · Tha-ap 84 Gatasaññaka</div><div class="kinh-body">
 <p class="pali">“Jātiyā sattavassohaṁ, / pabbajiṁ anagāriyaṁ; / Avandiṁ satthuno pāde, / vippasannena cetasā.</p>
 <p class="viet">"Bảy tuổi tính từ khi sanh, tôi đã xuất gia vào đời sống không gia đình. Tôi đã đảnh lễ ở bàn chân của bậc Đạo Sư với tâm ý trong sạch."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap84/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap84/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap84/pli/ms" target="_blank" rel="noopener">tha-ap84:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap84/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap84/pli/ms" target="_blank" rel="noopener">tha-ap84:1</a></span>
 </div></div>
 
 Người kể xuất gia từ năm bảy tuổi, tung bảy bông hoa naṅgalī lên không trung hướng về đức Phật Tissa và cúng dường "con đường đã được đấng Thiện Thệ đi qua".
@@ -89,7 +89,7 @@ Người kể xuất gia từ năm bảy tuổi, tung bảy bông hoa naṅgalī
 <div class="kinh"><div class="kinh-head">Chắp tay trong lúc nằm bệnh · Tha-ap 85 Nipannañjaliya</div><div class="kinh-body">
 <p class="pali">Anukampaṁ upādāya, / tisso satthā upesi maṁ; / Sohaṁ nipannako santo, / sire katvāna añjaliṁ.</p>
 <p class="viet">"Vì lòng thương tưởng, bậc Đạo Sư Tissa đã đi đến bên tôi. Đang ở trạng thái nằm, tôi đây đã chắp tay lại ở đầu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap85/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap85/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap85/pli/ms" target="_blank" rel="noopener">tha-ap85:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap85/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap85/pli/ms" target="_blank" rel="noopener">tha-ap85:2</a></span>
 </div></div>
 
 Người bệnh nặng không ngồi dậy được, chỉ có thể chắp tay trên đầu khi đức Phật Tissa đến thăm. Tên ký sự (Nipannañjaliya) nghĩa là "người chắp tay trong lúc nằm".
@@ -99,7 +99,7 @@ Người bệnh nặng không ngồi dậy được, chỉ có thể chắp tay 
 <div class="kinh"><div class="kinh-head">Nhớ lại việc lành trước khi chết · Tha-ap 86 Adhopupphiya</div><div class="kinh-body">
 <p class="pali">Ajagaro maṁ pīḷesi, / ghorarūpo mahabbalo; / Pubbakammaṁ saritvāna, / tattha kālaṅkato ahaṁ.</p>
 <p class="viet">"Con trăn có bộ dạng ghê rợn có sức mạnh khủng khiếp đã hành hạ tôi. Tôi đã nhớ lại việc làm trước đây và đã mệnh chung tại nơi ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap86/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap86/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap86/pli/ms" target="_blank" rel="noopener">tha-ap86:6</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap86/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap86/pli/ms" target="_blank" rel="noopener">tha-ap86:6</a></span>
 </div></div>
 
 Vị ẩn sĩ có thần thông vừa rải hoa lên Tôn giả Abhibhū, Thinh Văn hàng đầu của đức Phật Sikhī, thì bị trăn quấn. Câu "nhớ lại việc làm trước đây" là then chốt: niệm về việc thiện ngay lúc lâm chung.
@@ -109,7 +109,7 @@ Vị ẩn sĩ có thần thông vừa rải hoa lên Tôn giả Abhibhū, Thinh 
 <div class="kinh"><div class="kinh-head">Hào quang như cây sālā chúa trổ hoa · Tha-ap 87 Raṁsisaññaka</div><div class="kinh-body">
 <p class="pali">Suvaṇṇavaṇṇaṁ sambuddhaṁ, / Sataraṁsiṁva bhāṇumaṁ; / Vanantaragataṁ disvā, / Sālarājaṁva pupphitaṁ.</p>
 <p class="viet">"Tôi đã nhìn thấy bậc Toàn Giác có màu da vàng chói, tợ như mặt trời có trăm tia ánh sáng, tợ như cây sālā chúa đã được trổ hoa, đi vào bên trong khu rừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap87/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap87/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap87/pli/ms" target="_blank" rel="noopener">tha-ap87:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap87/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap87/pli/ms" target="_blank" rel="noopener">tha-ap87:2</a></span>
 </div></div>
 
 Hai hình ảnh so sánh, mặt trời trăm tia và cây sālā nở hoa, là lối tả quen thuộc của Apadāna về đức Phật. Việc thiện ở đây chỉ là ngồi chồm hổm, chắp tay đảnh lễ trước hào quang.
@@ -119,7 +119,7 @@ Hai hình ảnh so sánh, mặt trời trăm tia và cây sālā nở hoa, là l
 <div class="kinh"><div class="kinh-head">Tịnh tín ở âm thanh lời Pháp · Tha-ap 90 Saddasaññaka</div><div class="kinh-body">
 <p class="pali">“Pabbate himavantamhi, / vasāmi paṇṇasanthare; / Phussassa dhammaṁ bhaṇato, / sadde cittaṁ pasādayiṁ.</p>
 <p class="viet">"Tôi sống ở tấm thảm bằng lá cây tại núi Hi-mã-lạp. Khi (đức Phật) Phussa đang nói về Giáo Pháp, tôi đã làm cho tâm được tịnh tín ở âm thanh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap90/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap90/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap90/pli/ms" target="_blank" rel="noopener">tha-ap90:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap90/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap90/pli/ms" target="_blank" rel="noopener">tha-ap90:1</a></span>
 </div></div>
 
 Ký sự ngắn nhất phẩm (hai kệ trước câu kết). Người kể không dâng gì, cũng có thể không hiểu hết lời Pháp; chỉ âm thanh ấy đủ làm tâm tịnh tín.
@@ -129,7 +129,7 @@ Ký sự ngắn nhất phẩm (hai kệ trước câu kết). Người kể khô
 <div class="kinh"><div class="kinh-head">Rưới nước hoa lên cội Bồ Đề · Tha-ap 91 Bodhisiñcaka</div><div class="kinh-body">
 <p class="pali">Kusumodakamādāya, / bodhiyā okiriṁ ahaṁ; / Mocayissati no mutto, / nibbāpessati nibbuto.</p>
 <p class="viet">"Tôi đã cầm lấy nước bông hoa và đã rưới xuống cội Bồ Đề (nói rằng): “Đã được giải thoát, Ngài sẽ giúp cho chúng con giải thoát. Đã Niết Bàn, Ngài sẽ giúp cho chúng con Niết Bàn.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap91/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap91/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap91/pli/ms" target="_blank" rel="noopener">tha-ap91:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap91/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap91/pli/ms" target="_blank" rel="noopener">tha-ap91:2</a></span>
 </div></div>
 
 Lễ hội ở cội Đại Bồ Đề của đức Phật Vipassī cho thấy tục tưới cây Bồ Đề đã được Apadāna đặt về thời quá khứ xa xăm. Lời nguyện lặp lại chuỗi "đã... sẽ giúp cho..." của ký sự đầu phẩm.
@@ -139,7 +139,7 @@ Lễ hội ở cội Đại Bồ Đề của đức Phật Vipassī cho thấy t
 <div class="kinh"><div class="kinh-head">Xuất gia sau khi tung đóa sen · Tha-ap 92 Padumapupphiya</div><div class="kinh-body">
 <p class="pali">Pabbajitvāna kāyena, / manasā saṁvutena ca; / Vacīduccaritaṁ hitvā, / ājīvaṁ parisodhayiṁ.</p>
 <p class="viet">"Sau khi xuất gia, với thân và ý đã được thu thúc, con đã từ bỏ sở hành xấu xa về lời nói và đã làm trong sạch sự nuôi mạng sống."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap92/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap92/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap92/pli/ms" target="_blank" rel="noopener">tha-ap92:3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap92/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap92/pli/ms" target="_blank" rel="noopener">tha-ap92:3</a></span>
 </div></div>
 
 Người hái sen trong hồ thấy đức Phật Phussa, tung một đóa sen lên không rồi xuất gia. Bản Việt ở câu này đổi ngôi kể từ "tôi" sang "con"; bài giữ nguyên văn.
@@ -165,5 +165,5 @@ Phẩm Timira là phẩm của những khoảnh khắc: một cái nhìn thấy 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap83](https://suttacentral.net/tha-ap83/vi/indacanda), [tha-ap84](https://suttacentral.net/tha-ap84/vi/indacanda), [tha-ap85](https://suttacentral.net/tha-ap85/vi/indacanda), [tha-ap86](https://suttacentral.net/tha-ap86/vi/indacanda), [tha-ap87](https://suttacentral.net/tha-ap87/vi/indacanda), [tha-ap88](https://suttacentral.net/tha-ap88/vi/indacanda), [tha-ap89](https://suttacentral.net/tha-ap89/vi/indacanda), [tha-ap90](https://suttacentral.net/tha-ap90/vi/indacanda), [tha-ap91](https://suttacentral.net/tha-ap91/vi/indacanda), [tha-ap92](https://suttacentral.net/tha-ap92/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap83](https://suttacentral.net/tha-ap83/vi/indacanda), [tha-ap84](https://suttacentral.net/tha-ap84/vi/indacanda), [tha-ap85](https://suttacentral.net/tha-ap85/vi/indacanda), [tha-ap86](https://suttacentral.net/tha-ap86/vi/indacanda), [tha-ap87](https://suttacentral.net/tha-ap87/vi/indacanda), [tha-ap88](https://suttacentral.net/tha-ap88/vi/indacanda), [tha-ap89](https://suttacentral.net/tha-ap89/vi/indacanda), [tha-ap90](https://suttacentral.net/tha-ap90/vi/indacanda), [tha-ap91](https://suttacentral.net/tha-ap91/vi/indacanda), [tha-ap92](https://suttacentral.net/tha-ap92/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap83](https://suttacentral.net/tha-ap83/pli/ms), [tha-ap84](https://suttacentral.net/tha-ap84/pli/ms), [tha-ap85](https://suttacentral.net/tha-ap85/pli/ms), [tha-ap86](https://suttacentral.net/tha-ap86/pli/ms), [tha-ap87](https://suttacentral.net/tha-ap87/pli/ms), [tha-ap88](https://suttacentral.net/tha-ap88/pli/ms), [tha-ap89](https://suttacentral.net/tha-ap89/pli/ms), [tha-ap90](https://suttacentral.net/tha-ap90/pli/ms), [tha-ap91](https://suttacentral.net/tha-ap91/pli/ms), [tha-ap92](https://suttacentral.net/tha-ap92/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

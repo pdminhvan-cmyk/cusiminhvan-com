@@ -54,7 +54,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">“Chúng tôi nghiêm trang chắp tay hỏi vị Thiên nhân Sudhammā, sau khi thực hiện nghiệp gì ở cõi người thì được sanh lên (Thiên cung) Sudhammā?”</p>
 <p class="viet">“Người nào bố thí ngôi nhà mía, ngôi nhà cỏ, và ngôi nhà vải, sau khi bố thí một trong ba việc này thì được sanh lên (Thiên cung) Sudhammā.”</p>
 <p class="viet">Thiên Cung Long Tượng thứ ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv62/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv62/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv62/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv62/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv62/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv62/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

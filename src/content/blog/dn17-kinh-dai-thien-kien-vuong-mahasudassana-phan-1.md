@@ -249,5 +249,5 @@ Vua lấy của mình bố thí: ăn cho người đói, uống cho người kh�
 
 ## Nguồn tham khảo
 
-- **Pāli DN 17:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn17/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn17</a>.
-- **Bản Việt DN 17:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn17/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn17/vi/minh_chau</a>.
+- **Pāli DN 17:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn17/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 17:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn17/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

@@ -13,7 +13,7 @@ faq:
   - { q: "Phẩm Nhẫn nhục của bản Hán khác bản Phạn ở đâu?", a: "Tụng 6.1 bản Phạn nói một cơn sân phá hủy mọi thiện hạnh tích trong nghìn kiếp. Đoạn mở đầu bản Hán liệt kê các thiện nghiệp như bố thí, trì giới, cúng dường, rồi nói tu nhẫn thì tội sân không đứng được, và thêm ý quán các thể là không, không thấy trong tụng 6.2 bản Phạn." }
   - { q: "Quán ta người bình đẳng là gì?", a: "Là quán rằng ai cũng muốn vui, sợ khổ như mình, nên phải bảo vệ người khác như bảo vệ chính mình, giống như ta bảo vệ cả thân dù thân có tay chân khác nhau." }
   - { q: "Hoán đổi ta người là gì?", a: "Bản Phạn gọi là parātmaparivartana, pháp tối mật: đặt người vào chỗ của ta và ta vào chỗ của người. Bản Hán dịch là tự tha chuyển, gọi là pháp bí mật tối thượng." }
-source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
+source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu"
 draft: false
 index: false
 ---

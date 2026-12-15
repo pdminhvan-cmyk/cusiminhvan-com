@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ba bông hoa xoay ngược làm bóng râm · Tha-ap 503 Tikaṇikārapupphiya</div><div class="kinh-body">
 <p class="pali">Vicinaṁ addasaṁ pupphaṁ, / kaṇikāraṁ devagandhikaṁ; / Tīṇi pupphāni ādāya, / buddhaseṭṭhamapūjayiṁ. // Buddhassa ānubhāvena, / tīṇi pupphāni me tadā; / Uddhaṁvaṇṭā adhopattā, / chāyaṁ kubbanti satthuno.</p>
 <p class="viet">"Trong khi chọn lựa, tôi đã nhìn thấy bông hoa kaṇikāracó hương thơm của cõi trời. Sau khi cầm lấy ba bông hoa, tôi đã cúng dường đến đức Phật tối thượng. … Khi ấy, do nhờ năng lực của đức Phật, ba bông hoa của tôi (xoay ngược lại) có các cuống hoa ở bên trên và các cánh hoa ở bên dưới, tạo thành bóng râm che cho đức Phật."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap503/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap503/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap503/pli/ms" target="_blank" rel="noopener">tha-ap503:6-7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap503/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap503/pli/ms" target="_blank" rel="noopener">tha-ap503:6-7</a></span>
 </div></div>
 
 Pāḷi "Buddhassa ānubhāvena, tīṇi pupphāni me tadā; Uddhaṁvaṇṭā adhopattā, chāyaṁ kubbanti satthuno": do năng lực của đức Phật, ba bông hoa của tôi khi ấy cuống ở trên, cánh ở dưới, làm bóng râm cho bậc Đạo Sư. Người dâng là một vijjādhara (người giữ pháp thuật) bay trên không, cầm cây chỉa ba.
@@ -71,7 +71,7 @@ Pāḷi "Buddhassa ānubhāvena, tīṇi pupphāni me tadā; Uddhaṁvaṇṭā 
 <div class="kinh"><div class="kinh-head">Người thợ gốm dâng bình bát đất · Tha-ap 504 Ekapattadāyaka</div><div class="kinh-body">
 <p class="pali">“Nagare haṁsavatiyā, / kumbhakāro ahosahaṁ; / Addasaṁ virajaṁ buddhaṁ, / oghatiṇṇamanāsavaṁ. // Sukataṁ mattikāpattaṁ, / buddhaseṭṭhassadāsahaṁ; / Pattaṁ datvā bhagavato, / ujubhūtassa tādino.</p>
 <p class="viet">"Tôi đã là người thợ làm đồ gốm ở thành phố Haṁsavatī. Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm, đấng đã vượt qua dòng nước lũ, không còn lậu hoặc. … Tôi đã dâng cúng đến đức Phật tối thượng bình bát bằng đất sét đã được làm khéo léo. Tôi đã dâng cúng bình bát đến đức Thế Tôn là vị có bản thể chính trực như thế ấy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap504/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap504/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap504/pli/ms" target="_blank" rel="noopener">tha-ap504:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap504/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap504/pli/ms" target="_blank" rel="noopener">tha-ap504:1-2</a></span>
 </div></div>
 
 Pāḷi "Nagare haṁsavatiyā, kumbhakāro ahosahaṁ ... Sukataṁ mattikāpattaṁ, buddhaseṭṭhassadāsahaṁ": ở thành Haṁsavatī tôi là thợ gốm; tôi dâng bình bát đất làm khéo lên đức Phật tối thượng. Quả báu kể tương ứng với vật dâng: đĩa vàng, bạc, ngọc (soṇṇathāle, rūpimaye, maṇīmaye).
@@ -81,7 +81,7 @@ Pāḷi "Nagare haṁsavatiyā, kumbhakāro ahosahaṁ ... Sukataṁ mattikāpat
 <div class="kinh"><div class="kinh-head">Một nắm trái cây trong tay · Tha-ap 506 Avaṭaphaliya</div><div class="kinh-body">
 <p class="pali">Phalahattho ahaṁ disvā, / upagacchiṁ narāsabhaṁ; / Pasannacitto sumano, / avaṭaṁ adadiṁ phalaṁ.</p>
 <p class="viet">"Có được một nắm trái cây, tôi đã nhìn thấy và đã đi đến gặp đấng Nhân Ngưu. Với tâm tịnh tín, với ý vui mừng, tôi đã dâng cúng trái cây avaṭa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap506/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap506/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap506/pli/ms" target="_blank" rel="noopener">tha-ap506:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap506/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap506/pli/ms" target="_blank" rel="noopener">tha-ap506:2</a></span>
 </div></div>
 
 Pāḷi "Phalahattho ahaṁ disvā, upagacchiṁ narāsabhaṁ; Pasannacitto sumano, avaṭaṁ adadiṁ phalaṁ": tay cầm trái cây, thấy đấng Nhân Ngưu, tôi đến gần; với tâm tịnh tín hoan hỷ, tôi dâng trái avaṭa. Người nhận được gọi là "Sahassaraṁsī", bậc có ngàn hào quang, vừa xuất khỏi độc cư để đi khất thực.
@@ -91,7 +91,7 @@ Pāḷi "Phalahattho ahaṁ disvā, upagacchiṁ narāsabhaṁ; Pasannacitto sum
 <div class="kinh"><div class="kinh-head">Một chậu trái rừng cho đức Ajjuna · Tha-ap 509 Ajeliphaladāyaka</div><div class="kinh-body">
 <p class="pali">“Ajjuno nāma sambuddho, / himavante vasī tadā; / Caraṇena ca sampanno, / samādhikusalo muni. // Kumbhamattaṁ gahetvāna, / ajeliṁ jīvajīvakaṁ; / Chattapaṇṇaṁ gahetvāna, / adāsiṁ satthuno ahaṁ.</p>
 <p class="viet">"Vào lúc bấy giờ, bậc Toàn Giác, đấng Hiền Trí tên Ajjuna, vị hội đủ về hạnh kiểm và thiện xảo về định đã cư ngụ tại núi Hy-mã-lạp. … Sau khi cầm lấy ước chừng một chậu trái cây ajeli, trái cây jīvajīvaka, và trái cây chattapaṇṇa, tôi đã dâng cúng đến bậc Đạo Sư."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap509/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap509/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap509/pli/ms" target="_blank" rel="noopener">tha-ap509:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap509/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap509/pli/ms" target="_blank" rel="noopener">tha-ap509:1-2</a></span>
 </div></div>
 
 Pāḷi "Ajjuno nāma sambuddho, himavante vasī tadā; Caraṇena ca sampanno, samādhikusalo muni": khi ấy bậc Toàn Giác tên Ajjuna sống ở Hi-mã-lạp, đầy đủ đức hạnh, thiện xảo về định. "Kumbhamattaṁ" là lượng trái cây chừng một chậu.
@@ -101,7 +101,7 @@ Pāḷi "Ajjuno nāma sambuddho, himavante vasī tadā; Caraṇena ca sampanno, 
 <div class="kinh"><div class="kinh-head">Trái dừa được nhận giữa hư không · Tha-ap 512 Nāḷikeradāyaka</div><div class="kinh-body">
 <p class="pali">“Nagare bandhumatiyā, / ārāmiko ahaṁ tadā; / Addasaṁ virajaṁ buddhaṁ, / gacchantaṁ anilañjase. // Nāḷikeraphalaṁ gayha, / buddhaseṭṭhassadāsahaṁ; / Ākāse ṭhitako santo, / paṭiggaṇhi mahāyaso.</p>
 <p class="viet">"Vào lúc bấy giờ, là người phụ việc tu viện ở thành phố Bandhumatī, tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm đang di chuyển ở trên không trung. … Tôi đã cầm lấy trái dừa và đã dâng cúng đến đức Phật tối thượng. Bậc có danh vọng lớn lao đã thọ lãnh trong khi đứng ở trên hư không."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap512/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap512/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap512/pli/ms" target="_blank" rel="noopener">tha-ap512:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap512/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap512/pli/ms" target="_blank" rel="noopener">tha-ap512:1-2</a></span>
 </div></div>
 
 Pāḷi "Nagare bandhumatiyā, ārāmiko ahaṁ tadā ... Ākāse ṭhitako santo, paṭiggaṇhi mahāyaso": ở thành Bandhumatī, tôi là người phụ việc tu viện; bậc danh vọng lớn đứng trên hư không mà nhận trái dừa. Kệ kế gọi việc dâng là "diṭṭhadhammasukhāvaho": đem lại an lạc ngay trong hiện tại.
@@ -125,5 +125,5 @@ Phẩm Kaṇikāra phần lớn là những món quà rất thường: một tr�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap503](https://suttacentral.net/tha-ap503/vi/indacanda), [tha-ap504](https://suttacentral.net/tha-ap504/vi/indacanda), [tha-ap505](https://suttacentral.net/tha-ap505/vi/indacanda), [tha-ap506](https://suttacentral.net/tha-ap506/vi/indacanda), [tha-ap507](https://suttacentral.net/tha-ap507/vi/indacanda), [tha-ap508](https://suttacentral.net/tha-ap508/vi/indacanda), [tha-ap509](https://suttacentral.net/tha-ap509/vi/indacanda), [tha-ap510](https://suttacentral.net/tha-ap510/vi/indacanda), [tha-ap511](https://suttacentral.net/tha-ap511/vi/indacanda), [tha-ap512](https://suttacentral.net/tha-ap512/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap503](https://suttacentral.net/tha-ap503/vi/indacanda), [tha-ap504](https://suttacentral.net/tha-ap504/vi/indacanda), [tha-ap505](https://suttacentral.net/tha-ap505/vi/indacanda), [tha-ap506](https://suttacentral.net/tha-ap506/vi/indacanda), [tha-ap507](https://suttacentral.net/tha-ap507/vi/indacanda), [tha-ap508](https://suttacentral.net/tha-ap508/vi/indacanda), [tha-ap509](https://suttacentral.net/tha-ap509/vi/indacanda), [tha-ap510](https://suttacentral.net/tha-ap510/vi/indacanda), [tha-ap511](https://suttacentral.net/tha-ap511/vi/indacanda), [tha-ap512](https://suttacentral.net/tha-ap512/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap503](https://suttacentral.net/tha-ap503/pli/ms), [tha-ap504](https://suttacentral.net/tha-ap504/pli/ms), [tha-ap505](https://suttacentral.net/tha-ap505/pli/ms), [tha-ap506](https://suttacentral.net/tha-ap506/pli/ms), [tha-ap507](https://suttacentral.net/tha-ap507/pli/ms), [tha-ap508](https://suttacentral.net/tha-ap508/pli/ms), [tha-ap509](https://suttacentral.net/tha-ap509/pli/ms), [tha-ap510](https://suttacentral.net/tha-ap510/pli/ms), [tha-ap511](https://suttacentral.net/tha-ap511/pli/ms), [tha-ap512](https://suttacentral.net/tha-ap512/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

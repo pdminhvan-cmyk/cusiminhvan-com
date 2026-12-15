@@ -156,7 +156,7 @@ Diễn ý: thế gian này rơi vào cảnh khốn khó, nghĩa là sanh ra, gi�
 
 ## Nguồn tham khảo
 
-- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1), đoạn 1.1-1.7: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali (suttacentral.net).
-- Udāna 1.1, 1.2, 1.3: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato (suttacentral.net). Udāna và Luật Đại Phẩm chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý trong bài không phải bản dịch.
+- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1), đoạn 1.1-1.7: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali.
+- Udāna 1.1, 1.2, 1.3: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato. Udāna và Luật Đại Phẩm chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý trong bài không phải bản dịch.
 - Ngũ Phần Luật (T1421) quyển 15; Phương Quảng Đại Trang Nghiêm Kinh (T187) quyển 9: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.
 - Lalitavistara, ed. P. L. Vaidya: GRETIL.

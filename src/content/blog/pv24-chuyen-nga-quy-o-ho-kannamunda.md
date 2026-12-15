@@ -67,7 +67,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Tâu bệ hạ, thiếp xin lễ bái ngài, thiếp chắp tay cầu xin ngài. Tâu bệ hạ, xin ngài hãy thọ hưởng các dục lạc không phải của loài người, xin ngài hãy cùng với thiếp vui thú.”</p>
 <p class="viet">“Trẫm đã thọ hưởng các dục lạc không phải của loài người, trẫm đã được cùng nàng vui thú. Hỡi cô nàng có phước phần, trẫm cầu xin nàng, này hãy mau mau đưa trẫm trở về.”</p>
 <p class="viet">Chuyện Ngạ Quỷ ở Hồ Kaṇṇamuṇḍa là thứ mười hai.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv24/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv24/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv24/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv24/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv24/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv24/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

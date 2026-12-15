@@ -12,8 +12,8 @@ heroAlt: "Một vị xuất gia đứng giữa núi non, tiền vàng rơi như 
 faq:
   - { q: "Iti 1 dạy điều gì?", a: "Đức Phật dạy các Tỷ-kheo từ bỏ một pháp là tham; Ngài bảo đảm người từ bỏ được thì không có tái sanh (Pāḷi: quả Bất lai)." }
   - { q: "Vì sao Phật Thuyết Như Vậy không mở bằng câu Như vầy tôi nghe?", a: "Mỗi kinh mở bằng câu: Điều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe. Từ đó có tên Itivuttaka, nghĩa là điều được nói như vậy." }
-  - { q: "Iti 1 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti1"
+  - { q: "Iti 1 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti1"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
 <p class="viet"><em>Với tham bị tham đắm,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí,<br/>Từ bỏ tham ái ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti1/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

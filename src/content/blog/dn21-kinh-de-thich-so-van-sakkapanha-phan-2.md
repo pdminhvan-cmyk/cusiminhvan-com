@@ -263,5 +263,5 @@ Sakka so sánh hai niềm vui: niềm vui chiến thắng trong trận chiến v
 
 ## Nguồn tham khảo
 
-- **Pāli DN 21:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn21/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn21</a>.
-- **Bản Việt DN 21:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn21/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn21/vi/minh_chau</a>.
+- **Pāli DN 21:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn21/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt DN 21:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn21/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

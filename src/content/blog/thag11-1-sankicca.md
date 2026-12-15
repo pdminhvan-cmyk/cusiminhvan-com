@@ -80,7 +80,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Saṅkicca.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Trưởng lão Saṅkicca, chỉ một vị, có phận sự đã được làm xong, không còn lậu hoặc, và chỉ có mười một câu kệ ở nhóm mười một.”</p>
 <p class="viet">Nhóm Mười Một được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag11.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag11.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag11.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag11.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag11.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag11.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một là câu hỏi người khác đặt ra, gọi Tôn giả là con yêu: vào rừng mùa mưa như Ujjuhāna để làm gì, Verambā mới đáng yêu, vì sự tách ly là cho người chứng thiền. Câu hai Tôn giả đáp: như gió Veramba xua mây mùa mưa, các suy nghĩ của tôi tản rộng, gắn với ẩn cư.

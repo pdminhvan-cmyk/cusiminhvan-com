@@ -270,9 +270,9 @@ Trong tạng Pāḷi, MN109 có một "bản chị em" rất gần là **SN 22.8
 
 ## Nguồn tham khảo
 
-- Pāḷi (Mahāsaṅgīti): [MN 109 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn109/pli/ms)
-- Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn109/vi/minh_chau (suttacentral.net)](https://suttacentral.net/mn109/vi/minh_chau)
-- English — Bhikkhu Sujato, *The Longer Discourse on the Full-Moon Night*: [mn109/en/sujato (suttacentral.net)](https://suttacentral.net/mn109/en/sujato)
-- Danh mục kinh tương đương: [MN 109 — parallels (suttacentral.net)](https://suttacentral.net/mn109) (chưa đối chiếu từng bản trong phiên này)
+- Pāḷi (Mahāsaṅgīti): [MN 109 — SuttaCentral](https://suttacentral.net/mn109/pli/ms)
+- Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn109/vi/minh_chau](https://suttacentral.net/mn109/vi/minh_chau)
+- English — Bhikkhu Sujato, *The Longer Discourse on the Full-Moon Night*: [mn109/en/sujato](https://suttacentral.net/mn109/en/sujato)
+- Danh mục kinh tương đương: [MN 109 — parallels](https://suttacentral.net/mn109) (chưa đối chiếu từng bản trong phiên này)
 - Bài song tạng Hán tạng tương đương: [SA58 - Kinh Ấm Căn (Tạp A-hàm 58)](/blog/sa58-kinh-am-can/)
-- Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [Giải thích Đại kinh Mãn nguyệt (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-109-giai-thich-dai-kinh-man-nguyet.html) · bản ebook: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [Giải thích Đại kinh Mãn nguyệt](https://sudhamma.net/chu-giai-thai-viet/kinh-so-109-giai-thich-dai-kinh-man-nguyet.html) · bản ebook: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

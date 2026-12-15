@@ -57,7 +57,7 @@ Kinh toàn bằng kệ (276-285), không có văn xuôi dẫn truyện. Tên Kap
 <p class="viet">284. Sau đó, các ngươi hãy loại bỏ các cặn bã, những kẻ không phải Sa-môn giả mạo như là Sa-môn, hãy tống đi những kẻ có ước muốn ác xấu, có hành vi và nơi lai vãng xấu xa.</p>
 <p class="viet">285. Là những người trong sạch các ngươi hãy sắp xếp việc cộng trú với những vị trong sạch, có sự tôn trọng lẫn nhau. Từ đó, có sự hợp nhất, chín chắn, các ngươi sẽ thực hiện việc chấm dứt khổ đau.</p>
 <p class="viet">Dứt Kinh Kapila.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.6/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

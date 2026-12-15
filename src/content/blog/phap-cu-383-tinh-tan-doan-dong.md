@@ -35,12 +35,12 @@ Các vị chưa chứng quả nghĩ ông tưởng trong số họ có người l
     <p class="viet">Hỡi này Bà-la-môn,<br/>Hãy tinh tấn đoạn lòng,<br/>Từ bỏ các dục lạc,<br/>Biết được hành đoạn diệt,<br/>Ngươi là bậc vô vi.</p>
     <p class="han">截流而渡，無欲如梵，<br/>知行已盡，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Pasādabahulabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Pasādabahulabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.1 (T 0572b22-23; SC Verse 628).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tiệt lưu nhi độ, vô dục như Phạm, tri hành dĩ tận, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 截流 <em>tiệt lưu</em> = cắt dòng · 而渡 <em>nhi độ</em> = mà vượt qua · 無欲 <em>vô dục</em> = không còn dục · 如梵 <em>như Phạm</em> = thanh tịnh như Phạm thiên · 知行已盡 <em>tri hành dĩ tận</em> = biết các hành đã dứt · 梵志 <em>Phạm chí</em> = Bà-la-môn</p>
@@ -70,6 +70,6 @@ Câu chuyện có một nét tế nhị. Các tỳ-kheo ngại vì bị gọi b�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp383/en/sujato](https://suttacentral.net/dhp383/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pasādabahulabrāhmaṇavatthu" (chuyện vị Bà-la-môn có nhiều đức tin); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pasādabahulabrāhmaṇavatthu" (chuyện vị Bà-la-môn có nhiều đức tin); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

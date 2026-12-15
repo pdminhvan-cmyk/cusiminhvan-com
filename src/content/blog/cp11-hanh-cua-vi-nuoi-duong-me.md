@@ -60,7 +60,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Hơn nữa, vì gìn giữ giới để làm viên mãn sự toàn hảo về giới, ta không làm thay đổi tâm ý trong khi họ xô đẩy ta vào cây cọc trói.</p>
 <p class="viet">Nếu bọn họ có làm tổn thương ta bằng những cái rìu và những cây thương, ta cũng chẳng nổi cơn giận dữ đối với bọn họ vì ta có nỗi lo sợ bị đứt giới.</p>
 <p class="viet">Hạnh của Vị Nuôi Dưỡng Mẹ là phần thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp11/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

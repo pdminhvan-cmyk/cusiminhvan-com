@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t294", "t279", "phẩm nhập pháp
 work: "Phật thuyết La-ma-già kinh (佛說羅摩伽經)"
 heroImage: "/images/posts/la-ma-gia-kinh-hero-v1.webp"
 heroAlt: "La-ma-già kinh - chữ Hán 羅摩伽經"
-source: "CBETA T10 no. 294, 279 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net) · GRETIL (ed. Vaidya, DSBC)"
+source: "CBETA T10 no. 294, 279 · Bản Việt HT. Thích Trí Tịnh · GRETIL (ed. Vaidya, DSBC)"
 draft: false
 index: false
 ---
@@ -81,7 +81,7 @@ Bản 80 quyển đặt vị này trong vườn Nhật Quang:
 <p class="han">此比丘尼在勝光王之所捨施日光園中說法利益無量眾生</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử Tỳ-kheo-ni tại thắng quang vương chi sở xả thí nhật quang viên trung thuyết pháp lợi ích vô lượng chúng sanh</p>
 <p class="viet">Tỳ Kheo Ni ấy hiện ở tại trong vườn Nhựt Quang của Thắng Quang Vương hỷ cúng</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 363a17–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 363a17–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 T294 gọi vị này là 師子奮迅 (Sư Tử Phấn Tấn), T279 gọi là 師子頻申 (Sư Tử Tần Thân); bản Phạn là *siṃhavijṛmbhitā*. Hai chữ Hán khác nhau nhưng cùng chỉ hình ảnh sư tử vươn mình. Kinh trình bày vị tỳ-kheo-ni như một bậc thầy có pháp môn riêng, ngang hàng với các vị thiện tri thức khác.
@@ -143,8 +143,8 @@ Phần lớn T294 dành cho các vị thần đất và thần đêm. Theo tinh 
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 294 và 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0294_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T279:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 294 và 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0294_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T279:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Phạn:** Gaṇḍavyūhasūtra, ed. P. L. Vaidya - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL</a>.
 - T294 chưa có bản dịch tiếng Việt; các đoạn diễn ý trong bài chỉ để người đọc nắm ý, không phải bản dịch.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

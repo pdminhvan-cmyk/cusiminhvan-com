@@ -14,7 +14,7 @@ faq:
   - { q: "Con voi trong kinh làm gì?", a: "Một voi chúa cũng chán cảnh đàn voi chen chúc: cỏ bị cắt ngọn, nước bị vẩn đục, voi cái cọ vào thân. Nó rời đàn đến chỗ Đức Phật, dọn sạch cỏ và dùng vòi đem nước uống, nước dùng cho Ngài." }
   - { q: "Lời cảm hứng của Ud 4.5 nói gì?", a: "Tâm của bậc voi (Đức Phật) và tâm của con voi ngà như cán xe hợp nhau ở chỗ: cả hai đều vui thích sống một mình trong rừng." }
   - { q: "Ud 4.5 có kinh tương đương không?", a: "Theo SuttaCentral: Luật tạng, chương Kosambaka (Đại phẩm 10), Udānavarga 31 và bản Hán T212, T213. Trên site chưa có các bản này." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.5"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud4.5"
 draft: false
 index: false
 ---
@@ -64,7 +64,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">Còn con voi ấy cũng khởi lên suy nghĩ như sau: "Trước đây ta sống bị các con voi.. quấy rầy, vì bị quấy rầy nên khổ, không có thoải mái an ổn. Nay ta sống không bị các con voi... quầy rầy. Ta ăn cỏ với đầu ngọn không bị cắt đứt, ăn các cành cây không bị bẽ gãy, uống nước không bị vẫn đục, khi hụp lặn xong lên khỏi nước, ta không bị các con voi cái cọ xát thân hình, ta không bị quấy rầy nên sống an lạc, thoải mái an ổn".</p>
 <p class="viet">Rồi Thế Tôn, sau khi biết hạnh viễn ly của mình, với tâm của mình biết được tâm của con voi ấy, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
 <p class="viet"><em>5. Ðây là voi với voi,<br/>Với voi có ngà lớn<br/>Với tâm điều phục tâm,<br/>Một mình vui thích rừng.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

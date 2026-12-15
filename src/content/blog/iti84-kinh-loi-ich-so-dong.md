@@ -12,8 +12,8 @@ heroAlt: "Đức Phật ngồi trên tòa sen tỏa hào quang trong ngôi đìn
 faq:
   - { q: "Ba hạng người trong Iti 84 là ai?", a: "Như Lai; vị đệ tử A-la-hán đã lậu tận; vị đệ tử hữu học đang đi trên đường, nghe nhiều, giữ giới." }
   - { q: "Ba hạng người này làm gì vì lợi ích số đông?", a: "Cả ba đều thuyết pháp sơ thiện, trung thiện, hậu thiện, có nghĩa, có văn, trình bày Phạm hạnh thanh tịnh." }
-  - { q: "Iti 84 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti84"
+  - { q: "Iti 84 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti84"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Lại nữa này các Tỷ-kheo, đệ tử của bậc Ðạo Sư ấy, bậc A-la-hán, các lậu hoặc đã đoạn tận, Phạm hạnh đã thành tựu, việc cần làm đã làm, gánh nặng đã đặt xuống, mục đích của mình đã đạt được, hữu kiết sử đã đoạn tận, đã giải thoát nhờ chánh trí. Vị ấy thuyết pháp sơ thiện, trung thiện, hậu thiện, có nghĩa, có văn, trình bày Phạm hạnh hoàn toàn viên mãn thanh tịnh. Này các Tỷ-kheo, đây là hạng người thứ hai xuất hiện ở đời, xuất hiện đem đến hạnh phúc cho nhiều người, an lạc cho nhiều người vì lòng thương tưởng cho đời, vì lợi ích, vì hạnh phúc, vì an lạc cho chư Thiên và loài Người.</p>
 <p class="viet">Lại nữa, này các Tỷ-kheo, đệ tử bậc Ðạo Sư ấy là bậc hữu học, đang đi trên con đường, vị nghe nhiều, giới cấm được gìn giữ. Vị ấy cũng thuyết pháp sơ thiện, trung thiện, hậu thiện, có nghĩa, có văn, trình bày Phạm hạnh hoàn toàn viên mãn thanh tịnh. Này các Tỷ-kheo, đây là hạng người thứ ba xuất hiện ở đời, xuất hiện đem đến hạnh phúc cho nhiều người, an lạc cho nhiều người, vì lòng thương tưởng cho đời, vì lợi ích, vì hạnh phúc, vì an lạc cho chư Thiên và loài Người. Này các Tỷ-kheo, có ba hạng người xuất hiện ở đời, xuất hiện đem đến hạnh phúc cho nhiều người, an lạc cho nhiều người, vì lòng thương tưởng cho đời, vì lợi ích, vì hạnh phúc, vì an lạc cho chư Thiên và loài Người.</p>
 <p class="viet"><em>Bậc Ðạo Sư ở đời,<br/>Ðại ẩn sĩ thứ nhất,<br/>Tiếp nối theo vị ấy<br/>Là đệ tử Ðạo Sư,<br/>Ðã tu tập tự ngã,<br/>Tiếp đến bậc hữu học,<br/>Ðang đi trên con đường,<br/>Bậc nghe nhiều học nhiều,<br/>Bậc giới cấm đầy đủ.<br/>Ba vị tối thượng này,<br/>Giữa chư Thiên, loài Người,<br/>Bậc tác thành hào quang,<br/>Bậc tuyên bố Chánh pháp<br/>Mở toang cửa bất tử,<br/>Ðã giúp đỡ nhiều người.<br/>Thoát ly khỏi ách nạn.<br/>Những ai tùy bước theo,<br/>Con đường khéo thuyết giảng,<br/>Bởi bậc Vô Thượng Sĩ,<br/>Bậc cầm đầu lữ hành,<br/>Vị ấy tại đời này,<br/>Chấm dứt mọi khổ đau,<br/>Những vị không phóng dật,<br/>Trong giáo lý Thiện Thệ.</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti84/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti84/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti84/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

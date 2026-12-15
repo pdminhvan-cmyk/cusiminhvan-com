@@ -75,7 +75,7 @@ Pali kết bằng <span class="pali">"Mittā kāḷī therī"</span> ([thig5.6/p
 <p class="viet">Trong khi xem xét đúng theo bản thể về sự sanh và diệt của các uẩn, với tâm đã được giải thoát, tôi đã đứng lên; lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Trưởng lão ni Mittākāḷi đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Mittākāḷi.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.6/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.6/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

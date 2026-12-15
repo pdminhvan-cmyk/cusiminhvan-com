@@ -95,7 +95,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Tại ngôi làng Veḷuva của xứ Vajji, bên dưới lùm tre, do sự cạn kiệt của mạng sống, tôi sẽ Niết Bàn, không còn lậu hoặc.”</p>
 <p class="viet">Đại đức trưởng lão Anuruddha đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Anuruddha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một đến bốn: lìa mẹ cha, chị em, thân quyến, bỏ năm dục; trước kia được cung phụng với vũ và ca, được đánh thức bằng cồng và xập xõa, thích thú trong lãnh địa Ma Vương mà không đạt thanh tịnh; nay vượt qua sắc, thinh, vị, hương, xúc, chính Anuruddha tham thiền. Câu năm, sáu: khất thực về, một mình, vị hiền trí tìm vải bị quăng bỏ, gom, chọn, giặt, nhuộm, mặc.

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm hoa tạng thế gi�
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Hoa Tạng Thế Giới (華藏世界品)"
 heroImage: "/images/posts/hoa-nghiem-05-hoa-tang-1-hero-v1.webp"
 heroAlt: "Phẩm Hoa Tạng Thế Giới phần 1 - chữ Hán 華藏世界品"
-source: "CBETA T279 quyển 8 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+source: "CBETA T279 quyển 8 · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 index: false
 ---
@@ -30,7 +30,7 @@ Kinh dùng rất nhiều hình ảnh: vòng gió, núi kim cang, biển nước 
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát lại bảo đại chúng rằng: "Chư Phật tử! Hoa tạng thế giới hải này, được trang nghiêm tịnh là do đức Tỳ Lô Giá Na Như Lai, thuở xưa lúc tu hạnh Bồ Tát trải qua thế giới hải vi trần số kiếp, trong mỗi kiếp gần gũi vi trần số Phật, nơi mỗi Phật tu tập vi trần số đại nguyện thanh tịnh.</p>
 <p class="viet">Chư Phật tử! Hoa tạng thế giới trang nghiêm này, có tu di sơn vi trần số phong luân nhiếp trì. Phong luân dưới chót tên bình đẳng trụ có thể nhiếp trì phong luân trên, trang nghiêm với vô số ngọn lửa báu sáng rực rỡ. Phong luân kế trên tên Xuất sanh chủng chủng bửu trang nghiêm có thể nhiếp trì từng trên tràng ma ni vương sáng rỡ.</p>
 <p class="viet">Phong luân kế trên, tên bửu oai đức có thể nhiếp trì từng trên vô số bửu linh. Phong luân kế trên tên Bình đẳng diêm có thể nhiếp trì từng trên ma ni vương sáng như mặt trời. Phong luân kế trên tên Chủng chủng Phổ trang nghiêm có thể nhiếp trì từng vòng hoa sáng chói. Phong luân kế trên tên Phổ thanh tịnh có thể nhiếp trì từng trên tòa sư tử hoa báu chiếu sáng. Phong luân kế trên tên Thinh biến thập phương có thể nhiếp trì từng trên tràng vô số châu vương. Phong luân kế trên tên Nhứt thiết bửu quang minh có thể nhiếp trì từng trên cây báu vô số ma ni vương. Phong luân kế trên tên Tốc tật phổ trì có thể nhiếp trì từng trên mây tu di tất cả hương ma ni. Phong luân kế trên tên Chủng chủng cung điện du hành có thể nhiếp trì từng trên mây hương đài tất cả bửu sắc. Chư Phật tử! Lần lượt đến tu di sơn vi trần số phong luân, trên hết tên Thù thắng oai quang tạng có thể nhiếp trì biển hương thủy phổ quang ma ni trang nghiêm. Biển hương thủy này có liên hoa lớn tên Chủng chủng quang minh nhụy hương tràng. Hoa tạng thế giới hải trụ trong tràng đó, bốn phương bằng thẳng thanh tịnh kiên cố, kim cang luân sơn bao giáp vòng, những cây nơi đất biển đều có khu vực sai khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 039a16–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 039a16–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu đầu là chìa khóa cho cả phẩm: vẻ trang nghiêm của thế giới Hoa Tạng là kết quả của **vô số kiếp tu hành và đại nguyện**. Phần sau tả các phong luân chồng lên nhau, tầng dưới nâng đỡ tầng trên. Hình ảnh nâng đỡ nhiều tầng này gợi đúng ý duyên khởi: không tầng nào tự đứng được, tầng nào cũng dựa vào tầng khác.
@@ -75,7 +75,7 @@ Câu đầu là chìa khóa cho cả phẩm: vẻ trang nghiêm của thế gi�
 <p class="viet">Phong luân nhiếp trì không dao động</p>
 <p class="viet">Phật tạng ma ni khắp nghiêm sức</p>
 <p class="viet">Nguyện lực Như Lai khiến thanh tịnh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 039b09–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 039b09–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ nói rõ: do xưa tu tịnh nghiệp ở chỗ chư Phật, do lòng từ bi rộng lớn, xả thân vô số, do sức tu hành nhiều kiếp, nên nay thế giới này không cấu nhiễm. Đó là quan hệ nhân quả, không phải phép lạ.
@@ -113,7 +113,7 @@ Bài kệ nói rõ: do xưa tu tịnh nghiệp ở chỗ chư Phật, do lòng t
 <p class="viet">Nhẫn đến chơn châu như đèn sáng</p>
 <p class="viet">Các thứ diệu bửu dùng trang nghiêm</p>
 <p class="viet">Thanh tịnh bửu luân chỗ an trụ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 039c03–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 039c03–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Khổ đầu của bài kệ có câu: những sự trang nghiêm đều đẹp lạ, đây do thần lực của Như Lai. Thần lực ở đây nên hiểu theo mạch của cả phẩm: là sức của hạnh nguyện và trí tuệ đã tích lũy, không phải quyền năng tùy ý của một vị thần.
@@ -138,6 +138,6 @@ Phần còn lại của nửa đầu phẩm tả đất, biển hương thủy, 
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

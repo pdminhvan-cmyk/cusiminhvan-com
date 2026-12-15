@@ -13,7 +13,7 @@ faq:
   - { q: "Hai duyên đưa đến chánh kiến là gì?", a: "Lời phát biểu từ người khác có sự kết nối với Chân Lý, và tác ý đúng đường lối thuộc nội phần (như lý tác ý)." }
   - { q: "Tuệ văn và tuệ tư khác nhau thế nào?", a: "Tuệ sanh do lời phát biểu từ người khác gọi là tuệ văn (do nghe); tuệ sanh do tác ý đúng đường lối thuộc nội phần gọi là tuệ tư (do suy nghiệm)." }
   - { q: "Tam Tạng Chỉ Nam có liên hệ gì với Cẩm Nang Học Phật?", a: "Cả hai cùng dùng mười sáu cách truyền đạt, năm phương pháp và mười tám thuật ngữ căn bản để đọc kinh; Tam Tạng Chỉ Nam mở đầu bằng hai duyên sanh chánh kiến và lấy bốn Chân Lý làm khung." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe1"
 draft: false
 index: false
@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Hai nhân, hai duyên sanh chánh kiến · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Duve hetū duve paccayā sāvakassa sammādiṭṭhiyā uppādāya— parato ca ghoso saccānusandhi, ajjhattañca yoniso manasikāro.</p>
 <p class="viet">"Có hai nhân, hai duyên đưa đến sự sanh khởi chánh kiến cho vị Thinh Văn: lời phát biểu từ người khác có sự kết nối với Chân Lý, và tác ý đúng đường lối thuộc nội phần."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu mở đầu nêu hai điều kiện của [chánh kiến](/tra-cuu/chanh-kien/): một bên ngoài (nghe giảng) và một bên trong, tức [như lý tác ý](/tra-cuu/nhu-ly-tac-y/).
@@ -56,7 +56,7 @@ Câu mở đầu nêu hai điều kiện của [chánh kiến](/tra-cuu/chanh-ki
 <div class="kinh"><div class="kinh-head">Lời phát biểu từ người khác · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Tattha katamo parato ghoso? Yā parato desanā ovādo anusāsanī saccakathā saccānulomo. Cattāri saccāni— dukkhaṁ samudayo nirodho maggo.</p>
 <p class="viet">"Ở đấy, lời phát biểu từ người khác là gì? Là lời chỉ bảo, lời giáo huấn, lời chỉ dạy, lời thuyết giảng về Chân Lý có sự phù hợp với Chân Lý từ người khác (nói). Bốn Chân Lý là: Khổ, Tập, Diệt, Đạo."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Lời nghe từ người khác chỉ được tính là duyên của chánh kiến khi nội dung phù hợp với [bốn Chân Lý](/tra-cuu/tu-dieu-de/).
@@ -66,7 +66,7 @@ Lời nghe từ người khác chỉ được tính là duyên của chánh ki�
 <div class="kinh"><div class="kinh-head">Ví dụ cọ củi tạo lửa · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Yathā puriso sukkhe kaṭṭhe vigatasnehe sukkhāya uttarāraṇiyā thale abhimanthamānaṁ bhabbo jotissa adhigamāya. Taṁ kissa hetu. Yoniso aggissa adhigamāya.</p>
 <p class="viet">"Giống như một người, trong khi cọ xát những nhánh củi khô, không còn nhựa, với phần trên của đồ tạo lửa khô ráo ở trên mặt đất thì có thể đưa đến việc đạt được ngọn lửa. Điều ấy có nguyên nhân là gì? Đúng đường lối đưa đến việc đạt được ngọn lửa."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tác ý đúng đường lối được ví như cọ củi khô đúng cách thì có lửa. Bản Việt chú rằng ba ví dụ tạo lửa có ở Đại Kinh Saccaka (Trung Bộ 36).
@@ -76,7 +76,7 @@ Tác ý đúng đường lối được ví như cọ củi khô đúng cách th
 <div class="kinh"><div class="kinh-head">Tuệ văn và tuệ tư · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Parato ghosena yā uppajjati paññā— ayaṁ vuccati sutamayī paññā. Yā ajjhattaṁ yoniso manasikārena uppajjati paññā— ayaṁ vuccati cintāmayī paññāti.</p>
 <p class="viet">"Tuệ sanh khởi do lời phát biểu từ người khác được gọi là ‘tuệ có yếu tố tạo thành do điều đã được nghe (tuệ văn).’ Tuệ sanh khởi do tác ý đúng đường lối thuộc nội phần được gọi là ‘tuệ có yếu tố tạo thành do suy nghiệm (tuệ tư).’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai duyên sinh ra hai loại tuệ: nghe sinh tuệ văn (sutamayī paññā), suy nghiệm đúng cách sinh tuệ tư (cintāmayī paññā).
@@ -86,7 +86,7 @@ Hai duyên sinh ra hai loại tuệ: nghe sinh tuệ văn (sutamayī paññā), 
 <div class="kinh"><div class="kinh-head">Thứ tự tìm hiểu kinh · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Soyaṁ na ca suttassa atthavijānanāya saha yutto nāpi ghosānuyogena parato ghosassa atthaṁ avijānantena sakkā uttari manussadhammaṁ alamariyañāṇadassanaṁ adhigantuṁ, tasmā nibbāyitukāmena sutamayena atthā pariyesitabbā. Tattha pariyesanāya ayaṁ anupubbī bhavati soḷasa hārā, pañca nayā, aṭṭhārasa mūlapadāni.</p>
 <p class="viet">"vì thế, người mong muốn Niết Bàn nên tầm cầu các ý nghĩa thông qua nội dung điều đã được nghe. Ở đấy, đây là sự tuần tự trong việc tầm cầu (tìm hiểu): Mười sáu cách truyền đạt, năm phương pháp, mười tám thuật ngữ căn bản."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là lý do sách tồn tại: không hiểu nghĩa lời đã nghe thì không đạt được pháp thượng nhân, nên cần một trình tự để tìm nghĩa. Ba nhóm công cụ giống hệt [Cẩm Nang Học Phật](/blog/ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc/).
@@ -96,7 +96,7 @@ Hai duyên sinh ra hai loại tuệ: nghe sinh tuệ văn (sutamayī paññā), 
 <div class="kinh"><div class="kinh-head">Mười tám thuật ngữ quy về bốn Chân Lý · Pe 1 Ariyasaccappakāsana</div><div class="kinh-body">
 <p class="pali">Avijjā taṇhā lobho doso moho subhasaññā sukhasaññā niccasaññā attasaññā samatho vipassanā alobho adoso amoho asubhasaññā dukkhasaññā aniccasaññā anattasaññā, imāni aṭṭhārasa mūlapadāni. Imesaṁ aṭṭhārasannaṁ mūlapadānaṁ yāni nava padāni akusalāni, ayaṁ dukkhasamudayo; yāni nava padāni kusalāni, ayaṁ dukkhanirodhagāminī paṭipadā.</p>
 <p class="viet">"Vô minh, tham ái, tham, sân, si, tịnh tưởng, lạc tưởng, thường tưởng, ngã tưởng, chỉ tịnh, minh sát, vô tham, vô sân, vô si, bất tịnh tưởng, khổ não tưởng, vô thường tưởng, vô ngã tưởng. Đây là mười tám thuật ngữ căn bản. … Trong số mười tám thuật ngữ căn bản này, chín thuật ngữ về bất thiện là nhân sanh Khổ (Khổ Tập), chín thuật ngữ về thiện là lối thực hành đưa đến sự diệt tận Khổ (Khổ Diệt)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">suttacentral.net/pe1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam (<a href="https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pe1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chín thuật ngữ bất thiện ([vô minh](/tra-cuu/vo-minh/), [tham ái](/tra-cuu/ai-tanha/), [tham](/tra-cuu/tham/), [sân](/tra-cuu/san/), [si](/tra-cuu/si/) và bốn tưởng [điên đảo](/tra-cuu/dien-dao/)) là Tập; chín thuật ngữ thiện ([chỉ tịnh và minh sát](/tra-cuu/chi-quan/), ba thiện căn và bốn tưởng đối trị) là Đạo.

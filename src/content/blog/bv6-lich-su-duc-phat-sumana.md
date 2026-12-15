@@ -92,7 +92,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Trí tuệ vô song ấy và các châu báu không gì so sánh ấy, tất cả đều hoàn toàn biết mất; phải chăng tất cả các hành là trống không?</p>
 <p class="viet">Đức Phật Sumana, bậc có danh tiếng, đã Niết Bàn tại tu viện Aṅgāra. Ngôi bảo tháp của đấng Chiến Thắng dành cho vị ấy đã được dựng lên cao bốn do-tuần ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Sumana là phần thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv6/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

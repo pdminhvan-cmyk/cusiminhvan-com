@@ -35,12 +35,12 @@ Rồi Ngài kể chuyện tiền thân: thuở vua Brahmadatta trị vì Ba-la-n
     <p class="viet">Sắt, cây, gai trói buộc<br/>Người trí xem chưa bền.<br/>Tham châu báu, trang sức<br/>Tham vọng vợ và con.<br/><br/>Người có trí nói rằng:<br/>Trói buộc này thật bền.<br/>Trì kéo xuống, lún xuống,<br/>Nhưng thật sự khó thoát.<br/>Người trí cắt trừ nó,<br/>Bỏ dục lạc, không màng.</p>
     <p class="han">雖獄有鉤鍱，慧人不謂牢，<br/>愚見妻子息，染著愛甚牢。<br/><br/>慧說愛為獄，深固難得出，<br/>是故當斷棄，不視欲能安。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Bandhanāgāravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Bandhanāgāravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.14-32.15 (T 0571a16-19; SC Verse 557-558).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy ngục hữu câu diệp, tuệ nhân bất vị lao, ngu kiến thê tử tức, nhiễm trước ái thậm lao. / Tuệ thuyết ái vi ngục, thâm cố nan đắc xuất, thị cố đương đoạn khí, bất thị dục năng an.</em><br/>
 <strong>Nghĩa từ:</strong> 獄 <em>ngục</em> = nhà tù · 鉤鍱 <em>câu diệp</em> = móc sắt, xiềng xích · 牢 <em>lao</em> = bền chắc · 妻子 <em>thê tử</em> = vợ con · 染著 <em>nhiễm trước</em> = đắm nhiễm, dính mắc · 深固 <em>thâm cố</em> = sâu chắc · 斷棄 <em>đoạn khí</em> = cắt bỏ · 安 <em>an</em> = an ổn</p>
@@ -72,6 +72,6 @@ Người trí cắt nó đi (<span class="pali">etampi chetvāna paribbajanti</s
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp345/en/sujato](https://suttacentral.net/dhp345/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bandhanāgāravatthu" (chuyện nhà tù); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bandhanāgāravatthu" (chuyện nhà tù); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

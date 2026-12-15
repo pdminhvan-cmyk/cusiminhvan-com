@@ -12,7 +12,7 @@ heroAlt: "Tranh mực nâu: mấy vị sư đứng và quỳ trong sân chùa, m
 faq:
   - { q: "Câu \"kẻ thù có trí còn hơn bạn ngu\" ở đâu trong Bổn Sanh?", a: "Ở Ja 44 (Bổn sanh Con Muỗi), và ý ấy lặp lại ở Ja 45 (Rohiṇī): đứa con ngu đánh muỗi cho cha mà đập vỡ đầu cha." }
   - { q: "Vì sao ba bài kệ đầu gần như giống nhau?", a: "Ja 41, 42, 43 dùng chung hai câu đầu về người không nghe lời khuyên của kẻ thương mình; chỉ câu cuối đổi hình ảnh (Mittaka, chim bồ câu, Veḷuka)." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja41 đến ja50). SuttaCentral chưa có bản Việt cho Jātaka." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja41 đến ja50). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja41 đến ja50 trên SuttaCentral"
 draft: false
 index: false
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Mong Mỏi Sự Tấn Hóa (<span class="pali">Atthakāmavagga</span>) là phẩm thứ năm của Nhóm Một Kệ Ngôn và khép lại năm mươi chuyện đầu (<span class="pali">paṭhamo paṇṇāsako</span>). Tên phẩm lấy từ chữ <span class="pali">atthakāma</span> ("người mong điều lợi ích cho mình") trong điệp khúc của ba bài kệ đầu; Hòa thượng Thích Minh Châu gọi phẩm này là Phẩm Lợi Ái.
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh trên budsas.net): [Phẩm Mong Mỏi Sự Tấn Hóa trên budsas.net](http://budsas.net/uni/u-kinh-tieubo4/tb4-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Mong Mỏi Sự Tấn Hóa](http://budsas.net/uni/u-kinh-tieubo4/tb4-05.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Mong Mỏi Sự Tấn Hóa
 
@@ -45,7 +45,7 @@ Mỗi chuyện trong Nhóm Một Kệ Ngôn chỉ có một bài kệ. Dưới �
 <div class="kinh"><div class="kinh-head">Ja 41 · Losakajātaka</div><div class="kinh-body">
 <p class="pali">“Yo atthakāmassa hitānukampino, / Ovajjamāno na karoti sāsanaṁ; / Ajiyā pādamolamba, / Mittako viya socatī”ti.</p>
 <p class="viet">"Trong khi được giáo huấn, kẻ nào không làm theo lời giảng dạy của người có lòng mong mỏi sự tấn hóa, có lòng thương tưởng sự lợi ích (đến mình), (kẻ ấy) tựa như Mittaka, sau khi nắm vào bàn chân của con dê, bị sầu muộn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja41/pli/ms" target="_blank" rel="noopener">ja41:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja41/pli/ms" target="_blank" rel="noopener">ja41:1.1-1.4</a></span>
 </div></div>
 
 Bài kệ mở đầu một điệp khúc dùng chung cho Ja 41-43: người được khuyên bảo bởi kẻ thật lòng mong điều tốt cho mình (<span class="pali">atthakāmassa hitānukampino</span>) mà không nghe thì sẽ sầu muộn. Ở đây hình ảnh là Mittaka nắm chân con dê; trong Pāḷi là <span class="pali">Mittako viya socati</span>.
@@ -55,7 +55,7 @@ Bài kệ mở đầu một điệp khúc dùng chung cho Ja 41-43: người đ�
 <div class="kinh"><div class="kinh-head">Ja 42 · Kapotajātaka</div><div class="kinh-body">
 <p class="pali">“Yo atthakāmassa hitānukampino, / Ovajjamāno na karoti sāsanaṁ; / Kapotakassa vacanaṁ akatvā, / Amittahatthatthagatova setī”ti.</p>
 <p class="viet">"Trong khi được giáo huấn, kẻ nào không làm theo lời giảng dạy của người có lòng mong mỏi sự tấn hóa, có lòng thương tưởng sự lợi ích (đến mình), (kẻ ấy) ví như (con quạ), sau khi không làm theo lời nói của chim bồ câu, bị sa vào trong tay của kẻ địch và nằm yên (chịu sự hành hạ)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja42/pli/ms" target="_blank" rel="noopener">ja42:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja42/pli/ms" target="_blank" rel="noopener">ja42:1.1-1.4</a></span>
 </div></div>
 
 Cùng hai câu đầu như Ja 41, nhưng hình ảnh đổi thành con (quạ) không nghe lời chim bồ câu nên rơi vào tay kẻ địch. Chữ "con quạ" do người dịch thêm trong ngoặc; lời kệ Pāḷi chỉ nói "không làm theo lời chim bồ câu".
@@ -65,7 +65,7 @@ Cùng hai câu đầu như Ja 41, nhưng hình ảnh đổi thành con (quạ) k
 <div class="kinh"><div class="kinh-head">Ja 43 · Veḷukajātaka</div><div class="kinh-body">
 <p class="pali">“Yo atthakāmassa hitānukampino, / Ovajjamāno na karoti sāsanaṁ; / Evaṁ so nihato seti, / Veḷukassa yathā pitā”ti.</p>
 <p class="viet">"Trong khi được giáo huấn, kẻ nào không làm theo lời giảng dạy của người có lòng mong mỏi sự tấn hóa, có lòng thương tưởng sự lợi ích (đến mình), tương tự như thế, kẻ ấy bị giết chết nằm dài giống như cha của (con rắn độc) Veḷuka vậy."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja43/pli/ms" target="_blank" rel="noopener">ja43:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja43/pli/ms" target="_blank" rel="noopener">ja43:1.1-1.4</a></span>
 </div></div>
 
 Bài thứ ba của điệp khúc, kết bằng hình ảnh nặng nhất: không nghe lời khuyên thì bị giết chết, như cha của Veḷuka. Ba bài kệ liền nhau cho thấy cùng một lỗi (không nghe người thương mình) có thể dẫn đến sầu muộn, bị bắt, rồi mất mạng.
@@ -75,7 +75,7 @@ Bài thứ ba của điệp khúc, kết bằng hình ảnh nặng nhất: khôn
 <div class="kinh"><div class="kinh-head">Ja 44 · Makasajātaka</div><div class="kinh-body">
 <p class="pali">“Seyyo amitto matiyā upeto, / Na tveva mitto mativippahīno; / Makasaṁ vadhissanti hi eḷamūgo, / Putto pitu abbhidā uttamaṅgan”ti.</p>
 <p class="viet">"Kẻ đối nghịch có tri thức vẫn tốt hơn người bạn hữu không có tri thức. Đứa con trai ngu dốt (nói rằng): 'Con sẽ giết con muỗi,' rồi đập bể đôi cái đầu của người cha."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja44/pli/ms" target="_blank" rel="noopener">ja44:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja44/pli/ms" target="_blank" rel="noopener">ja44:1.1-1.4</a></span>
 </div></div>
 
 Một trong những bài kệ nổi tiếng nhất của Bổn Sanh: kẻ thù có trí (<span class="pali">amitto matiyā upeto</span>) còn hơn người bạn thiếu trí. Đứa con muốn đuổi con muỗi cho cha mà lại đánh vỡ đầu cha: lòng thương không có trí tuệ đi kèm có thể gây hại lớn.
@@ -85,7 +85,7 @@ Một trong những bài kệ nổi tiếng nhất của Bổn Sanh: kẻ thù c
 <div class="kinh"><div class="kinh-head">Ja 45 · Rohiṇijātaka</div><div class="kinh-body">
 <p class="pali">“Seyyo amitto medhāvī, / Yañce bālānukampako; / Passa rohiṇikaṁ jammiṁ, / Mātaraṁ hantvāna socatī”ti.</p>
 <p class="viet">"Kẻ đối nghịch có sự thông minh vẫn tốt hơn kẻ ngu dốt có lòng thương tưởng. Ngươi hãy nhìn xem Rohiṇī đần độn, sau khi giết chết mẹ, bị sầu muộn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja45/pli/ms" target="_blank" rel="noopener">ja45:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja45/pli/ms" target="_blank" rel="noopener">ja45:1.1-1.4</a></span>
 </div></div>
 
 Lặp lại ý của Ja 44 với một hình ảnh khác: cô Rohiṇī vụng về làm chết mẹ rồi sầu muộn. Hai bài kệ đứng cạnh nhau như một cặp, nhấn mạnh rằng thiện ý thôi chưa đủ.
@@ -95,7 +95,7 @@ Lặp lại ý của Ja 44 với một hình ảnh khác: cô Rohiṇī vụng v
 <div class="kinh"><div class="kinh-head">Ja 46 · Ārāmadūsakajātaka</div><div class="kinh-body">
 <p class="pali">“Na ve anatthakusalena, / atthacariyā sukhāvahā; / Hāpeti atthaṁ dummedho, / kapi ārāmiko yathā”ti.</p>
 <p class="viet">"Thật vậy, các việc làm có mục đích (được làm) bởi kẻ không thiện xảo về mục đích thời không đem lại sự an lạc. Kẻ ngu muội bỏ rơi mục đích, giống như con khỉ là kẻ chăm sóc khu vườn."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja46/pli/ms" target="_blank" rel="noopener">ja46:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja46/pli/ms" target="_blank" rel="noopener">ja46:1.1-1.4</a></span>
 </div></div>
 
 Con khỉ được giao chăm vườn mà làm hỏng khu vườn. Bài kệ nói: việc tốt giao cho người không thạo việc (<span class="pali">anatthakusala</span>) thì không đem lại an lạc.
@@ -105,7 +105,7 @@ Con khỉ được giao chăm vườn mà làm hỏng khu vườn. Bài kệ nó
 <div class="kinh"><div class="kinh-head">Ja 47 · Vāruṇidūsakajātaka</div><div class="kinh-body">
 <p class="pali">“Na ve anatthakusalena, / atthacariyā sukhāvahā; / Hāpeti atthaṁ dummedho, / koṇḍañño vāruṇiṁ yathā”ti.</p>
 <p class="viet">"Thật vậy, các việc làm có mục đích (được làm) bởi kẻ không thiện xảo về mục đích, thời không đem lại sự an lạc. Kẻ ngu muội bỏ rơi mục đích, giống như Koṇḍañña làm hỏng rượu."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja47/pli/ms" target="_blank" rel="noopener">ja47:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja47/pli/ms" target="_blank" rel="noopener">ja47:1.1-1.4</a></span>
 </div></div>
 
 Cùng câu kệ như Ja 46, chỉ thay hình ảnh cuối: Koṇḍañña làm hỏng rượu (<span class="pali">vāruṇi</span>). Cặp Ja 46-47 là một ví dụ về lối kệ đôi, đổi một chữ mà giữ nguyên bài học.
@@ -115,7 +115,7 @@ Cùng câu kệ như Ja 46, chỉ thay hình ảnh cuối: Koṇḍañña làm h
 <div class="kinh"><div class="kinh-head">Ja 48 · Vedabbajātaka</div><div class="kinh-body">
 <p class="pali">“Anupāyena yo atthaṁ, / Icchati so vihaññati; / Cetā haniṁsu vedabbaṁ, / Sabbe te byasanamajjhagūti.</p>
 <p class="viet">"Kẻ nào ước muốn điều lợi ích bằng cách thức không đúng, kẻ ấy bị tiêu diệt. Những kẻ trộm cướp đã giết hại Vedabbha; tất cả bọn chúng đã đi đến bất hạnh."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja48/pli/ms" target="_blank" rel="noopener">ja48:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja48/pli/ms" target="_blank" rel="noopener">ja48:1.1-1.4</a></span>
 </div></div>
 
 Cầu lợi bằng phương tiện sai (<span class="pali">anupāyena</span>) thì tự chuốc lấy diệt vong: bọn cướp giết Vedabbha rồi chính chúng cũng đi đến bất hạnh. Bài kệ cho thấy cái hại của lòng tham không dừng ở nạn nhân.
@@ -125,7 +125,7 @@ Cầu lợi bằng phương tiện sai (<span class="pali">anupāyena</span>) th
 <div class="kinh"><div class="kinh-head">Ja 49 · Nakkhattajātaka</div><div class="kinh-body">
 <p class="pali">Nakkhattaṁ paṭimānentaṁ, / attho bālaṁ upaccagā; / Attho atthassa nakkhattaṁ, / kiṁ karissanti tārakā”ti.</p>
 <p class="viet">"Trong lúc kẻ ngu si chờ đợi ngôi sao, điều lợi ích đã bỏ rơi nó. Điều lợi ích (nó đạt được) là ngôi sao của điều lợi ích; các vì tinh tú sẽ làm được điều gì?"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja49/pli/ms" target="_blank" rel="noopener">ja49:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja49/pli/ms" target="_blank" rel="noopener">ja49:1.1-1.4</a></span>
 </div></div>
 
 Kẻ mải chờ giờ tốt theo sao thì cơ hội trôi qua. Câu "điều lợi ích là ngôi sao của điều lợi ích" (<span class="pali">attho atthassa nakkhattaṁ</span>) nói rằng chính việc nên làm, làm đúng lúc, mới là "giờ tốt"; các vì sao không làm thay được.
@@ -135,7 +135,7 @@ Kẻ mải chờ giờ tốt theo sao thì cơ hội trôi qua. Câu "điều l�
 <div class="kinh"><div class="kinh-head">Ja 50 · Dummedhajātaka</div><div class="kinh-body">
 <p class="pali">“Dummedhānaṁ sahassena, / yañño me upayācito; / Idāni khohaṁ yajissāmi, / bahu adhammiko jano”ti.</p>
 <p class="viet">"Lễ tế thần linh với một ngàn kẻ ngu muội đã được ta cầu khẩn. Thật vậy, giờ đây ta sẽ cúng tế thần linh; kẻ phi đạo đức thì có nhiều."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja50/pli/ms" target="_blank" rel="noopener">ja50:1.1-1.4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja50/pli/ms" target="_blank" rel="noopener">ja50:1.1-1.4</a></span>
 </div></div>
 
 Lời kệ là của một người đã hứa cúng tế thần linh bằng "một ngàn kẻ ngu muội" và nay nói sẽ thực hiện vì "kẻ phi đạo đức thì có nhiều". Lời kệ để ngỏ ý nghĩa; theo Chú giải đây là cách khéo léo để khiến người ta bỏ việc sát sinh tế thần (xem chuyện đầy đủ ở bản Minh Châu).

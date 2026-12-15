@@ -11,7 +11,7 @@ heroAlt: "Minh họa Chứng Đạo Ca phần 5"
 faq:
   - { q: "Phần 5 gồm những câu nào?", a: "Các câu 180 đến 225 theo dòng bản CBETA T2014." }
   - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản dịch thơ của Trúc Thiên." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch (phatphapungdung.com)"
+source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
 index: false
 ---
 
@@ -28,14 +28,14 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tâm thị căn, pháp thị trần, lưỡng chủng do như kính thướng ngân; ngân cấu tận trừ quang thủy hiện, tâm pháp song vong tính tức chân. Ta mạt pháp, ác thời thế, chúng sanh phúc bạc nan điệu chế;</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396b22-b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 180–185 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 180–185 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Tâm là căn, pháp là trần,</p>
 <p class="viet">Thảy đều ngấn bụi ám gương trong.</p>
 <p class="viet">Bao giờ ngấn hết gương trong lại,</p>
 <p class="viet">Tâm pháp cùng quên tánh rõ chân.</p>
 <p class="viet">Ôi mạt pháp! Ác thời thế!</p>
 <p class="viet">Chúng sanh phước mỏng không cầm chế.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết phần
 
@@ -44,12 +44,12 @@ Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài kho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Diệc ngu si, diệc tiểu ngai, không quyền chỉ thướng sanh thực giải; chấp chỉ vi nguyệt uổng thí công, căn cảnh pháp trung hư niết quái.</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396c10-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 222–225 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Câu 222–225 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
 <p class="viet">Như trẻ dại, như ngu si,</p>
 <p class="viet">Thấy nắm tay không quyền tưởng thiệt,</p>
 <p class="viet">Chấp lấy ngón tay làm mặt nguyệt,</p>
 <p class="viet">Bóng ma căn cảnh uổng công ghi!</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (phatphapungdung.com) (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">phatphapungdung.com</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc phần này thế nào
 
@@ -70,5 +70,5 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 ## Nguồn tham khảo
 
 - Hán: Vĩnh Gia Chứng Đạo Ca (永嘉證道歌), T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch, đăng tại phatphapungdung.com (trích một phần).
+- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

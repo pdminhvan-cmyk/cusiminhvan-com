@@ -36,12 +36,12 @@ Họ đến trước Đức Phật, buông lời mời mọc. Ngài không màng
     <p class="han">己勝不受惡，一切勝世間，<br/>叡智廓無彊，開曚令入道。<br/><br/>決網無罣礙，愛盡無所積，<br/>佛意深無極，未踐迹令踐。</p>
     <p class="viet">Vị chiến thắng không bại,<br/>Vị bước đi trên đời,<br/>Không dấu tích chiến thắng,<br/>Phật giới rộng mênh mông,<br/>Ai dùng chân theo dõi,<br/>Bậc không để dấu tích?<br/><br/>Ai giải tỏa lưới tham,<br/>Ái phược hết dắt dẫn,<br/>Phật giới rộng mênh mông,<br/>Ai dùng chân theo dõi,<br/>Bậc không để dấu tích?</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Māradhītaravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Māradhītaravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210, T 0567a10).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt (kệ 179):</strong> <em>Kỷ thắng bất thọ ác, nhất thiết thắng thế gian; duệ trí khuếch vô cương, khai mông linh nhập đạo.</em><br/>
 <strong>Phiên âm Hán-Việt (kệ 180):</strong> <em>Quyết võng vô quái ngại, ái tận vô sở tích; Phật ý thâm vô cực, vị tiễn tích linh tiễn.</em><br/>
@@ -75,6 +75,6 @@ Câu chuyện chính là phép thử cho bài kệ. Ma vương thua không phả
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phật-đà.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp180/en/sujato](https://suttacentral.net/dhp180/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Các cô con gái Ma vương" (Māradhītaravatthu); bản Việt "Tích Truyện Pháp Cú" theo *Buddhist Legends* của E.W. Burlingame.

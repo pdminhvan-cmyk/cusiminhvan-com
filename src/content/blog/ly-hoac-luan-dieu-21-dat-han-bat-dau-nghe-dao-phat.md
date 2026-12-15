@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 21 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Đất Hán bắt đầu nghe đạo Phật từ đâu mà ra?"</p>
 <p class="viet">Mâu Tử đáp: "Xưa Hiếu Minh Hoàng đế mộng thấy thần nhân, thân có ánh sáng mặt trời, bay trước điện. Vua hớn hở vui mừng. Hôm sau hỏi khắp quần thần: Đây là vị thần nào? Có người uyên bác là Phó Nghị thưa: 'Thần nghe ở Thiên Trúc có người đắc đạo hiệu là Phật, bay đi trên hư không, thân có ánh sáng mặt trời, hẳn là vị thần ấy vậy'.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

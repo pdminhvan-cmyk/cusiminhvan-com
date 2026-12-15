@@ -35,12 +35,12 @@ Ngày khánh thành, bóng chiều ngả dài, Visākhā dẫn con cháu đi qua
     <p class="han">多作寶花，結步搖綺；<br/>廣積德者，所生轉好。</p>
     <p class="viet">Như từ một đống hoa,<br/>Nhiều tràng hoa được làm.<br/>Cũng vậy, thân sanh tử,<br/>Làm được nhiều thiện sự.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Visākhāvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Visākhāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b08).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đa tác bảo hoa, kết bộ dao ỷ; quảng tích đức giả, sở sanh chuyển hảo.</em><br/>
 <strong>Nghĩa từ:</strong> 多作 <em>đa tác</em> = làm cho thật nhiều · 寶花 <em>bảo hoa</em> = hoa quý, tràng hoa đẹp · 結 <em>kết</em> = kết, bện lại · 步搖 <em>bộ dao</em> = chuỗi trang sức rung rinh theo bước chân · 綺 <em>ỷ</em> = lụa là, rực rỡ · 廣積 <em>quảng tích</em> = chứa góp thật rộng nhiều · 德 <em>đức</em> = phước đức · 所生 <em>sở sanh</em> = nơi/đời được tái sanh · 轉好 <em>chuyển hảo</em> = càng lúc càng tốt đẹp hơn.</p>
@@ -71,6 +71,6 @@ Câu chuyện Visākhā là minh họa sống cho chữ "nhiều" ấy. Bà khô
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Hoa.
-- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp53/en/sujato](https://suttacentral.net/dhp53/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Đám cưới bà Tỳ-xá-khư" (Visākhāvatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (nguyên tác *Buddhist Legends*, E. W. Burlingame).

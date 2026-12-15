@@ -73,7 +73,7 @@ Pāḷi kết bằng <span class="pali">"Dantikā therī"</span> ([thig3.4/pli/m
 <p class="viet">Sau khi nhìn thấy con vật chưa được huấn luyện đã được huấn luyện, đã đi vào sự kiểm soát của loài người, do đó, tôi đã tập trung tâm, đã đi vào khu rừng đương nhiên vì việc ấy.”</p>
 <p class="viet">Trưởng lão ni Dantikā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Dantikā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig3.4/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig3.4/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

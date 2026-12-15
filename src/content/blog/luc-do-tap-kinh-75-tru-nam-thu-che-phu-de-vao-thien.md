@@ -11,7 +11,7 @@ heroAlt: "Minh họa chuyện 75 Lục Độ Tập Kinh: Trừ năm thứ che ph
 faq:
   - { q: "Chuyện 75 Lục Độ Tập Kinh kể gì?", a: "Một Tỳ-kheo vào núi sâu ngồi gốc cây, nhất tâm dẹp tạp niệm, trừ năm thứ che phủ." }
   - { q: "Chuyện 75 thuộc ba-la-mật nào?", a: "Thuộc chương Thiền độ vô cực (chuyện 74–82), minh họa hạnh thiền định của Bồ-tát." }
-source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt, thienphatgiao.org)"
+source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
@@ -38,7 +38,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 75 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thuở xưa có vị Tỳ-kheo ăn xong rửa tay, súc miệng, đi vào núi sâu, nơi gò mả, bên gốc cây mà ngồi, chấp tay, cúi thấp đầu, nhất tâm diệt tạp niệm, trong tâm ý quyết tiêu trừ năm thứ phủ che. Năm thứ ấy diệt rồi thì tâm kia bừng sáng, tối tăm lui mất, sáng suốt hoàn toàn ngự trị.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết và lời nhận diện tiền thân
 
@@ -51,7 +51,7 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 <div class="kinh"><div class="kinh-head">Kết chuyện 75 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Thiền thứ hai, tâm bị niệm làm loạn. Thiền thứ ba, tâm bị hoan hỷ làm loạn. Thiền thứ tư tâm bị hơi thở làm loạn. Thiền thứ nhất tai ngừng tiếng loạn thì tiến đến Thiền thứ hai. Thiền thứ hai niệm diệt hết thì tiến đến Thiền thứ ba. Thiền thứ ba hoan hỷ diệt thì tiến đến Thiền thứ tư. Thiền thứ tư hơi thở diệt thì chứng được pháp Định không. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">thienphatgiao.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Ý nghĩa
 
@@ -72,6 +72,6 @@ Một bản giảng thiền ngắn gọn, gần với các kinh Pāli về năm 
 
 ## Nguồn tham khảo
 
-- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (cbetaonline.dila.edu.tw/zh/T0152_007).
-- Việt: Kinh Lục Độ Tập, Linh Sơn Pháp Bảo Đại Tạng Kinh, đăng tại thienphatgiao.org (quyển 7).
+- Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
+- Việt: Kinh Lục Độ Tập. (quyển 7).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

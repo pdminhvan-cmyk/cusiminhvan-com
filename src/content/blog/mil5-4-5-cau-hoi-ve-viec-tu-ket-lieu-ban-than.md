@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
 <p class="pali">‘na, bhikkhave, attānaṁ pātetabbaṁ, yo pāteyya, yathādhammo kāretabbo’ti. Puna ca tumhe bhaṇatha— ‘yattha katthaci bhagavā sāvakānaṁ dhammaṁ desayamāno anekapariyāyena jātiyā jarāya byādhino maraṇassa samucchedāya dhammaṁ deseti, yo hi koci jātijarābyādhimaraṇaṁ samatikkamati, taṁ paramāya pasaṁsāya pasaṁsatī’ti.</p>
 <p class="viet">“Này các tỳ khưu, không nên tự kết liễu bản thân; vị nào tự kết liễu thì nên được hành xử theo pháp.’ Và thêm nữa, ngài nói rằng: ‘Ở bất cứ nơi nào, trong khi thuyết giảng Giáo Pháp cho các đệ tử, đức Thế Tôn thuyết giảng Giáo Pháp bằng nhiều phương tiện nhằm cắt đứt hoàn toàn đối với sanh, đối với già, đối với bệnh, đối với chết. Bởi vì bất cứ vị nào vượt qua sanh-già-bệnh-chết, Ngài ca ngợi vị ấy với lời ca ngợi cao cả nhất.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vua thấy một sự mâu thuẫn: nếu sống là khổ thì sao lại cấm tự kết thúc?
@@ -60,7 +60,7 @@ Vua thấy một sự mâu thuẫn: nếu sống là khổ thì sao lại cấm 
 <div class="kinh"><div class="kinh-head">Đã khước từ và đã khuyến khích · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
 <p class="pali">Yattha katthaci bhagavatā sāvakānaṁ dhammaṁ desayamānena ca anekapariyāyena jātiyā jarāya byādhino maraṇassa samucchedāya dhammo desito, tattha pana kāraṇaṁ atthi, yena bhagavā kāraṇena paṭikkhipi samādapesi cā”ti.</p>
 <p class="viet">“Tuy nhiên trường hợp ấy là có lý do, mà với lý do ấy đức Thế Tôn đã khước từ và đã khuyến khích.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai việc khác nhau: điều bị khước từ và điều được khuyến khích không cùng một đối tượng.
@@ -70,7 +70,7 @@ Hai việc khác nhau: điều bị khước từ và điều được khuyến 
 <div class="kinh"><div class="kinh-head">Người có giới như thuốc giải · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
 <p class="pali">“Sīlavā, mahārāja, sīlasampanno agadasamo sattānaṁ kilesavisavināsane, osadhasamo sattānaṁ kilesabyādhivūpasame, udakasamo sattānaṁ kilesarajojallāpaharaṇe, maṇiratanasamo sattānaṁ sabbasampattidāne, nāvāsamo sattānaṁ caturoghapāragamane, satthavāhasamo sattānaṁ jātikantāratāraṇe, vātasamo sattānaṁ tividhaggisantāpanibbāpane, mahāmeghasamo sattānaṁ mānasaparipūraṇe, ācariyasamo sattānaṁ kusalasikkhāpane, sudesakasamo sattānaṁ khemapathamācikkhaṇe.</p>
 <p class="viet">“Tâu đại vương, người có giới, đầy đủ về giới, giống như liều thuốc giải trong việc tiêu diệt chất độc phiền não của chúng sanh, giống như phương thuốc làm dịu xuống cơn bệnh phiền não của chúng sanh, giống như nước trong việc tẩy trừ bụi bặm phiền não của chúng sanh, giống như viên ngọc quý ma-ni trong việc ban phát tất cả các sự thành tựu cho chúng sanh, giống như chiếc thuyền trong việc vượt lên trên bốn dòng lũ của chúng sanh, giống như người hướng dẫn đoàn xe trong việc vượt qua bãi sa mạc tái sanh của chúng sanh, giống như làn gió trong việc dập tắt sức nóng của ngọn lửa gồm ba loại cho chúng sanh, giống như cơn mưa lớn trong việc làm tràn đầy tâm ý của chúng sanh, giống như người thầy trong việc rèn luyện điều tốt đẹp cho chúng sanh, giống như người hướng dẫn khéo léo trong việc chỉ ra đạo lộ an toàn cho chúng sanh.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mạng sống của người có giới không chỉ là của riêng người ấy.
@@ -80,7 +80,7 @@ Mạng sống của người có giới không chỉ là của riêng người �
 <div class="kinh"><div class="kinh-head">Vì lòng thương tưởng chúng sanh · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
 <p class="pali">Evarūpo, mahārāja, bahuguṇo anekaguṇo appamāṇaguṇo guṇarāsi guṇapuñjo sattānaṁ vaḍḍhikaro sīlavā ‘mā vinassī’ti sattānaṁ anukampāya bhagavā sikkhāpadaṁ paññapesi ‘na, bhikkhave, attānaṁ pātetabbaṁ, yo pāteyya, yathādhammo kāretabbo’ti. Idamettha, mahārāja, kāraṇaṁ, yena kāraṇena bhagavā paṭikkhipi.</p>
 <p class="viet">“vì lòng thương tưởng chúng sanh (nghĩ rằng): ‘Chớ để người có giới bị tiêu hoại,’ đức Thế Tôn đã quy định điều học: ‘Này các tỳ khưu, không nên tự kết liễu bản thân; vị nào tự kết liễu thì nên được hành xử theo pháp.’ Tâu đại vương, ở đây điều này là lý do mà với lý do ấy đức Thế Tôn đã khước từ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điều học được đặt ra vì lợi ích chung.
@@ -90,7 +90,7 @@ Mạng sống của người có giới không chỉ là của riêng người �
 <div class="kinh"><div class="kinh-head">Khổ bị xoay chuyển, an lạc không bị xoay chuyển · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
 <p class="pali">Pavattaṁ, mahārāja, dukkhaṁ, appavattaṁ sukhaṁ. Appavattassa guṇaṁ pavatte ca bhayaṁ dīpayamāno, mahārāja, bhagavā appavattassa sacchikiriyāya jātijarābyādhimaraṇasamatikkamāya samādapesi, idamettha, mahārāja, kāraṇaṁ, yena kāraṇena bhagavā samādapesī”ti.</p>
 <p class="viet">“Tâu đại vương, khổ đau thì bị xoay chuyển, an lạc (Niết Bàn) thì không bị xoay chuyển. Tâu đại vương, trong khi giải thích rõ về đức tính của sự không bị xoay chuyển và nguy hiểm của sự bị xoay chuyển, vì sự chứng ngộ pháp không bị xoay chuyển, vì sự vượt qua sanh-già-bệnh-chết mà đức Thế Tôn đã khuyến khích. Tâu đại vương, ở đây điều này là lý do mà với lý do ấy đức Thế Tôn đã khuyến khích.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Điều Phật khuyến khích là Niết Bàn, sự chấm dứt vòng xoay, không phải sự chết của thân. Xem [Niết Bàn](/tra-cuu/niet-ban/).

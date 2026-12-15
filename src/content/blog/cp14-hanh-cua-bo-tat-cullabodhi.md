@@ -61,7 +61,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Nếu như có ai dùng con dao bén đâm chém người nữ Bà-la-môn ấy, ta cũng không thể nào làm đứt giới với lý do chỉ là vì quả vị giác ngộ.</p>
 <p class="viet">Người nữ Bà-la-môn ấy không có bị ta ghét bỏ, cũng không phải là sức mạnh của ta không có. Ðối với ta quả vị Toàn Giác là yêu quý; vì thế ta sẽ gìn giữ giới hạnh.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Cullabodhi là phần thứ tư.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp14/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -72,7 +72,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Hạnh Tạng được đầy đủ.</p>
 <p class="viet">2, 3. Xem thêm phần Phụ Chú ở trang 333.</p>
 <p class="viet">Chuyện Tiền Thân Đức Phật, câu chuyện 443.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp35/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp35/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp35/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp35/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp35/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp35/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

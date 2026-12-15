@@ -493,4 +493,4 @@ SuttaCentral có nêu một số **mảnh Sanskrit** và trích dẫn rải rác
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral](https://suttacentral.net/mn12/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *The Longer Discourse on the Lion's Roar*: [SuttaCentral](https://suttacentral.net/mn12/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn12](https://suttacentral.net/mn12) (API parallels, tra ngày 23/10/2026). SuttaCentral ghi bài kệ khổ hạnh Ja 94 (Bổn sanh Rởn Lông) tương đương MN12; có trên site: [Bổn Sanh Ja 91-100, Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Giải thích Đại kinh Sư Tử Hống, tr. 362–394).
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Giải thích Đại kinh Sư Tử Hống, tr. 362–394).

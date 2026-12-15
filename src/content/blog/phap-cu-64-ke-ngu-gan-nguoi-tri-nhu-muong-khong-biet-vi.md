@@ -36,12 +36,12 @@ Họ đem chuyện bạch lên Đức Phật. Nhân đó, Thế Tôn không qu�
     <p class="han">頑闇近智，　　如瓢斟味，<br/>雖久狎習，　　猶不知法。</p>
     <p class="viet">Người ngu, dầu trọn đời,<br/>Thân cận người có trí,<br/>Không biết được Chánh pháp,<br/>Như muỗng với vị canh.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Udāyittheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Udāyittheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563b28).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngoan ám cận trí, như biều châm vị; tuy cửu hiệp tập, do bất tri pháp.</em><br/>
 <strong>Nghĩa từ:</strong> 頑 <em>ngoan</em> = ngu dốt, chai lì · 闇 <em>ám</em> = tối tăm, mê mờ · 近 <em>cận</em> = gần, thân cận · 智 <em>trí</em> = bậc có trí · 瓢 <em>biều</em> = cái bầu/muỗng múc (gáo) · 斟 <em>châm</em> = múc, rót · 味 <em>vị</em> = vị (của canh) · 狎習 <em>hiệp tập</em> = gần gũi quen lâu · 猶 <em>do</em> = vẫn còn · 法 <em>pháp</em> = Chánh pháp.</p>
@@ -73,6 +73,6 @@ Chính Trưởng lão Udāyi là phép thử sống cho câu kệ. Ông ở *chu
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp64/en/sujato](https://suttacentral.net/dhp64/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Udāyi" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame; đối chiếu bản Đạo Tràng Tu Phật).

@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Trí về Khổ · Pts 1.1 (phần 3)</div><div class="kinh-body">
 <p class="pali">Dukkhassa pīḷanaṭṭho saṅkhataṭṭho santāpaṭṭho vipariṇāmaṭṭho pariññātaṭṭho;</p>
 <p class="viet">“Đối với Khổ là ý nghĩa áp bức, là ý nghĩa tạo tác, là ý nghĩa nóng nảy, là ý nghĩa chuyển biến, là ý nghĩa biết toàn diện.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi chân lý có năm ý nghĩa; ý nghĩa cuối là phận sự tương ứng (biết toàn diện, dứt bỏ, tác chứng, tu tập). Xem [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
@@ -58,7 +58,7 @@ Mỗi chân lý có năm ý nghĩa; ý nghĩa cuối là phận sự tương ứ
 <div class="kinh"><div class="kinh-head">Trí biết khả năng của người khác · Pts 1.1 (phần 3)</div><div class="kinh-body">
 <p class="pali">Idha tathāgato satte passati apparajakkhe mahārajakkhe tikkhindriye mudindriye svākāre dvākāre suviññāpaye duviññāpaye appekacce paralokavajjabhayadassāvino appekacce na paralokavajjabhayadassāvino.</p>
 <p class="viet">“Ở đây, đức Như Lai nhìn thấy các chúng sanh: có tầm nhìn bị vấy bụi ít, có tầm nhìn bị vấy bụi nhiều, có giác quan sắc sảo, có giác quan cùn lụt”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là cách đức Phật nhìn chúng sanh sau khi thành đạo, khi quyết định thuyết Pháp; cũng là cơ sở cho việc dạy mỗi người một cách.
@@ -68,7 +68,7 @@ Mỗi chân lý có năm ý nghĩa; ý nghĩa cuối là phận sự tương ứ
 <div class="kinh"><div class="kinh-head">Trí về thiên kiến và xu hướng ngủ ngầm · Pts 1.1 (phần 3)</div><div class="kinh-body">
 <p class="pali">Idha tathāgato sattānaṁ āsayaṁ jānāti, anusayaṁ jānāti, caritaṁ jānāti, adhimuttiṁ jānāti, bhabbābhabbe satte pajānāti.</p>
 <p class="viet">“Ở đây, đức Như Lai biết thiên kiến của chúng sanh, biết xu hướng ngủ ngầm, biết sở hành, biết tánh khí, biết chúng sanh có khả năng hay không có khả năng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pāḷi tiếp đó kê các thiên kiến như thế giới là thường hay không thường, hữu biên hay vô biên: chính các câu hỏi mà [MN 63](/blog/mn63-tieu-kinh-malunkya-culamalukya/) để không trả lời. Xem [tùy miên](/tra-cuu/tuy-mien/).
@@ -78,7 +78,7 @@ Pāḷi tiếp đó kê các thiên kiến như thế giới là thường hay k
 <div class="kinh"><div class="kinh-head">Trí về song thông · Pts 1.1 (phần 3)</div><div class="kinh-body">
 <p class="pali">Idha tathāgato yamakapāṭihīraṁ karoti asādhāraṇaṁ sāvakehi. Uparimakāyato aggikkhandho pavattati, heṭṭhimakāyato udakadhārā pavattati;</p>
 <p class="viet">“Ở đây, đức Như Lai thực hiện song thông không phổ cập đến các Thinh Văn: Ngài phát ra khối lửa từ phần thân phía trên, phát ra nguồn nước từ phần thân phía dưới.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Luận tả song thông qua từng cặp bộ phận thân: trên dưới, trước sau, mắt, tai, mũi, vai, tay, sườn, chân, ngón, đến từng sợi lông.
@@ -88,7 +88,7 @@ Luận tả song thông qua từng cặp bộ phận thân: trên dưới, trư�
 <div class="kinh"><div class="kinh-head">Trí thể nhập đại bi · Pts 1.1 (phần 3)</div><div class="kinh-body">
 <p class="pali">Bahukehi ākārehi passantānaṁ buddhānaṁ bhagavantānaṁ sattesu mahākaruṇā okkamati. Āditto lokasannivāsoti— passantānaṁ buddhānaṁ bhagavantānaṁ sattesu mahākaruṇā okkamati.</p>
 <p class="viet">“Lòng đại bi đối với chúng sanh hiện khởi ở chư Phật Thế Tôn trong lúc xem xét theo nhiều phương thức. Lòng đại bi đối với chúng sanh hiện khởi ở chư Phật Thế Tôn trong lúc xem xét rằng: ‘Đời sống ở thế gian bị đốt cháy.’”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đại bi ở đây không phải cảm xúc thoáng qua mà là kết quả của cái nhìn: thấy thế gian bị đốt cháy, không nơi nương tựa, rồi lòng bi khởi lên. Xem [bi (karuṇā)](/tra-cuu/bi-karuna/).
@@ -98,7 +98,7 @@ Luận tả song thông qua từng cặp bộ phận thân: trên dưới, trư�
 <div class="kinh"><div class="kinh-head">Trí Toàn Giác và trí không bị ngăn che · Pts 1.1 (phần 3)</div><div class="kinh-body">
 <p class="pali">Sabbaṁ saṅkhatamasaṅkhataṁ anavasesaṁ jānātīti— sabbaññutaññāṇaṁ. Tattha āvaraṇaṁ natthīti— anāvaraṇañāṇaṁ.</p>
 <p class="viet">“‘Biết tất cả (pháp) hữu vi và vô vi không có thiếu sót’ là trí Toàn Giác, ‘không có sự ngăn che về điều ấy’ là trí không bị ngăn che.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai trí cuối luôn đi đôi: biết tất cả, và không có gì che lấp cái biết ấy. Xem [hữu vi](/tra-cuu/huu-vi/), [vô vi](/tra-cuu/vo-vi/).
@@ -108,7 +108,7 @@ Hai trí cuối luôn đi đôi: biết tất cả, và không có gì che lấp
 <div class="kinh"><div class="kinh-head">Kệ kết · Pts 1.1 (phần 3)</div><div class="kinh-body">
 <p class="pali">Na tassa addiṭṭhamidhatthi kiñci, Atho aviññātamajānitabbaṁ; Sabbaṁ abhiññāsi yadatthi neyyaṁ, Tathāgato tena samantacakkhūti.</p>
 <p class="viet">“Không gì ở nơi đây / không được thấy bởi Ngài, / hoặc không nhận thức được, hoặc không thể biết đến. / Ngài biết rõ tất cả mọi điều có thể biết, / vì thế đức Như Lai là vị có Toàn Nhãn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps1.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps1.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bài kệ bốn câu khép lại chuyên luận Giảng Về Trí. Chuyên luận kế tiếp là Pts 1.2, Giảng Về Kiến.

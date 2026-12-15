@@ -36,12 +36,12 @@ Giữa lúc cả đoàn đang kinh ngạc thán phục, Đức Phật đến. T�
     <p class="han">或多自歸，山川樹神，<br/>廟立圖像，祭祠求福；<br/><br/>自歸如是，非吉非上，<br/>彼不能來，度我眾苦。<br/><br/>如有自歸，佛法聖眾，<br/>道德四諦，必見正慧。<br/><br/>生死極苦，從諦得度，<br/>度世八道，斯除眾苦。<br/><br/>自歸三尊，最吉最上，<br/>唯獨有是，度一切苦。</p>
     <p class="viet">Loài người sợ hoảng hốt,<br/>Tìm nhiều chỗ quy y,<br/>Hoặc rừng rậm, núi non,<br/>Hoặc vườn cây, đền tháp.<br/><br/>Quy y ấy không ổn,<br/>Không quy y tối thượng.<br/>Quy y các chỗ ấy,<br/>Không thoát mọi khổ đau.<br/><br/>Ai quy y Đức Phật,<br/>Chánh pháp và chư Tăng,<br/>Ai dùng chánh tri kiến,<br/>Thấy được bốn Thánh đế.<br/><br/>Thấy khổ và khổ tập,<br/>Thấy sự khổ vượt qua,<br/>Thấy đường Thánh tám ngành,<br/>Đưa đến khổ não tận.<br/><br/>Thật quy y an ổn,<br/>Thật quy y tối thượng,<br/>Có quy y như vậy,<br/>Mới thoát mọi khổ đau.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Aggidattabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aggidattabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210, T 0567b05–b11).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hoặc đa tự quy, sơn xuyên thụ thần; miếu lập đồ tượng, tế từ cầu phúc. Tự quy như thị, phi cát phi thượng; bỉ bất năng lai, độ ngã chúng khổ. Như hữu tự quy, Phật Pháp Thánh chúng; đạo đức Tứ Đế, tất kiến chánh tuệ. Sanh tử cực khổ, tùng đế đắc độ; độ thế bát đạo, tư trừ chúng khổ. Tự quy Tam Tôn, tối cát tối thượng; duy độc hữu thị, độ nhất thiết khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 自歸 <em>tự quy</em> = tự mình quay về nương tựa (quy y) · 山川樹神 <em>sơn xuyên thụ thần</em> = thần núi sông, cây cối · 祭祠求福 <em>tế từ cầu phúc</em> = cúng tế để cầu phước · 非吉非上 <em>phi cát phi thượng</em> = chẳng lành, chẳng tối thượng · 三尊 <em>Tam Tôn</em> = ba ngôi tôn quý, tức Tam Bảo Phật–Pháp–Tăng · 四諦 <em>Tứ Đế</em> = bốn chân lý (Khổ–Tập–Diệt–Đạo) · 八道 <em>bát đạo</em> = tám nẻo, tức Bát Chánh Đạo · 度 <em>độ</em> = vượt qua, cứu thoát.</p>
@@ -74,6 +74,6 @@ Câu chuyện Aggidatta là phép thử sống động cho mạch kệ ấy. Su�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Phật Đà.
-- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp190/en/sujato](https://suttacentral.net/dhp190/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Quốc sư Aggidatta" (bản Việt; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu).

@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Rơi xuống vực vẫn có chỗ nương · Tha-ap 453 Jagatidāyaka</div><div class="kinh-body">
 <p class="pali">Darito pabbatato vā, / rukkhato patito ahaṁ; / Cuto patiṭṭhaṁ vindāmi, / jagatiyā idaṁ phalaṁ. // Na me corā vihesanti, / nātimaññanti khattiyā; / Sabbāmittetikkamāmi, / jagatiyā idaṁ phalaṁ.</p>
 <p class="viet">"Dầu tôi bị ngã từ vực thẳm, từ ngọn núi, hoặc từ thân cây, chết đi tôi có được sự nâng đỡ; điều này là quả báu của nền đất. … Lũ trộm cướp không áp bức tôi, các vị Sát-đế-lỵ không xem thường tôi, tôi vượt trội tất cả các kẻ thù; điều này là quả báu của nền đất."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap453/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap453/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap453/pli/ms" target="_blank" rel="noopener">tha-ap453:2-3</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap453/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap453/pli/ms" target="_blank" rel="noopener">tha-ap453:2-3</a></span>
 </div></div>
 
 Pāḷi "Darito pabbatato vā, rukkhato patito ahaṁ; Cuto patiṭṭhaṁ vindāmi, jagatiyā idaṁ phalaṁ": dù rơi từ vực, núi hay cây, tôi vẫn tìm được chỗ đứng. Quả báu tương ứng với vật dâng: nền đất (jagatī) là chỗ nương đứng vững.
@@ -71,7 +71,7 @@ Pāḷi "Darito pabbatato vā, rukkhato patito ahaṁ; Cuto patiṭṭhaṁ vind
 <div class="kinh"><div class="kinh-head">Ba ngọn lửa được dập tắt · Tha-ap 454 Morahatthiya</div><div class="kinh-body">
 <p class="pali">Iminā morahatthena, / cetanāpaṇidhīhi ca; / Nibbāyiṁsu tayo aggī, / labhāmi vipulaṁ sukhaṁ.</p>
 <p class="viet">"Do cánh quạt lông công này và do các nguyện lực của tác ý, ba ngọn lửađã được dập tắt, tôi đạt được sự an lạc lớn lao."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap454/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap454/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap454/pli/ms" target="_blank" rel="noopener">tha-ap454:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap454/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap454/pli/ms" target="_blank" rel="noopener">tha-ap454:2</a></span>
 </div></div>
 
 Pāḷi "Iminā morahatthena, cetanāpaṇidhīhi ca; Nibbāyiṁsu tayo aggī": do cây quạt lông công này và do tác ý, nguyện lực, ba ngọn lửa đã tắt. Bản Việt ở kệ 4 giải thích ba ngọn lửa là tham, sân, si; hình ảnh cây quạt làm mát chuyển thành sự dập tắt phiền não.
@@ -81,7 +81,7 @@ Pāḷi "Iminā morahatthena, cetanāpaṇidhīhi ca; Nibbāyiṁsu tayo aggī":
 <div class="kinh"><div class="kinh-head">Chiếc lọng che giữa đất nóng · Tha-ap 459 Ekachattiya</div><div class="kinh-body">
 <p class="pali">Marīciyotthaṭā bhūmi, / aṅgārāva mahī ayaṁ; / Upahanti mahāvātā, / sarīrassāsukhepanā. // Sītaṁ uṇhaṁ vihanantaṁ, / vātātapanivāraṇaṁ; / Paṭiggaṇha imaṁ chattaṁ, / phassayissāmi nibbutiṁ.</p>
 <p class="viet">"Mặt đất được phủ lên bởi màn ảo ảnh, trái đất này toàn là than hừng. Có cơn gió mạnh thổi đến làm mất đi sự thoải mái của cơ thể. … “Xin Ngài hãy thọ lãnh chiếc lọng che này diệt trừ được sự lạnh và nóng, có sự cản ngăn đối với sức nóng của cơn gió, con sẽ được chạm đến sự tịch diệt.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap459/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap459/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap459/pli/ms" target="_blank" rel="noopener">tha-ap459:3-4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap459/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap459/pli/ms" target="_blank" rel="noopener">tha-ap459:3-4</a></span>
 </div></div>
 
 Pāḷi "Sītaṁ uṇhaṁ vihanantaṁ, vātātapanivāraṇaṁ; Paṭiggaṇha imaṁ chattaṁ, phassayissāmi nibbutiṁ": xin Ngài nhận chiếc lọng này, ngăn lạnh nóng, che gió nắng; con sẽ chạm đến sự tịch diệt. Lời nguyện gắn sự mát mẻ của chiếc lọng với sự mát mẻ của Niết Bàn (nibbuti).
@@ -91,7 +91,7 @@ Pāḷi "Sītaṁ uṇhaṁ vihanantaṁ, vātātapanivāraṇaṁ; Paṭiggaṇ
 <div class="kinh"><div class="kinh-head">Lọng trắng vẫn che đến đời cuối · Tha-ap 459 Ekachattiya</div><div class="kinh-body">
 <p class="pali">Ayaṁ me pacchimā jāti, / carimo vattate bhavo; / Ajjāpi setacchattaṁ me, / sabbakālaṁ dharīyati.</p>
 <p class="viet">"Đây là lần sinh ra sau cùng của tôi, là lần hiện hữu cuối cùng trong sự luân chuyển. Ngay cả hôm nay cũng có chiếc lọng che màu trắng được cầm che cho tôi trong mọi thời điểm."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap459/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap459/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap459/pli/ms" target="_blank" rel="noopener">tha-ap459:8</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap459/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap459/pli/ms" target="_blank" rel="noopener">tha-ap459:8</a></span>
 </div></div>
 
 Pāḷi "Ayaṁ me pacchimā jāti, carimo vattate bhavo; Ajjāpi setacchattaṁ me, sabbakālaṁ dharīyati": đây là lần sanh cuối, đời sau cùng; ngay hôm nay lọng trắng vẫn luôn được che cho tôi. Lọng trắng (setacchatta) là biểu tượng vương quyền trong văn hóa Ấn Độ cổ.
@@ -101,7 +101,7 @@ Pāḷi "Ayaṁ me pacchimā jāti, carimo vattate bhavo; Ajjāpi setacchattaṁ
 <div class="kinh"><div class="kinh-head">Vòng hoa trên nhục thân đức Phật · Tha-ap 460 Jātipupphiya</div><div class="kinh-body">
 <p class="pali">“Parinibbute bhagavati, / padumuttare mahāyase; / Pupphavaṭaṁsake katvā, / sarīramabhiropayiṁ.</p>
 <p class="viet">"Khi đức Thế Tôn Padumuttara, bậc có danh vọng lớn lao viên tịch Niết Bàn, tôi đã làm những vòng hoa đội đầu rồi đã đặt lên nhục thân (của Ngài)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap460/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap460/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap460/pli/ms" target="_blank" rel="noopener">tha-ap460:1</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap460/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap460/pli/ms" target="_blank" rel="noopener">tha-ap460:1</a></span>
 </div></div>
 
 Pāḷi "Parinibbute bhagavati, padumuttare mahāyase; Pupphavaṭaṁsake katvā, sarīramabhiropayiṁ": khi đức Padumuttara đã nhập Niết Bàn, tôi kết vòng hoa đội đầu và đặt lên nhục thân. Quả báu được kể là mưa hoa rơi xuống "vào mọi lúc", kể cả ở đời cuối.
@@ -126,5 +126,5 @@ Phẩm Jagatidāyaka gom những việc rất nhỏ quanh đức Phật và cộ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap453](https://suttacentral.net/tha-ap453/vi/indacanda), [tha-ap454](https://suttacentral.net/tha-ap454/vi/indacanda), [tha-ap455](https://suttacentral.net/tha-ap455/vi/indacanda), [tha-ap456](https://suttacentral.net/tha-ap456/vi/indacanda), [tha-ap457](https://suttacentral.net/tha-ap457/vi/indacanda), [tha-ap458](https://suttacentral.net/tha-ap458/vi/indacanda), [tha-ap459](https://suttacentral.net/tha-ap459/vi/indacanda), [tha-ap460](https://suttacentral.net/tha-ap460/vi/indacanda), [tha-ap461](https://suttacentral.net/tha-ap461/vi/indacanda), [tha-ap462](https://suttacentral.net/tha-ap462/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap453](https://suttacentral.net/tha-ap453/vi/indacanda), [tha-ap454](https://suttacentral.net/tha-ap454/vi/indacanda), [tha-ap455](https://suttacentral.net/tha-ap455/vi/indacanda), [tha-ap456](https://suttacentral.net/tha-ap456/vi/indacanda), [tha-ap457](https://suttacentral.net/tha-ap457/vi/indacanda), [tha-ap458](https://suttacentral.net/tha-ap458/vi/indacanda), [tha-ap459](https://suttacentral.net/tha-ap459/vi/indacanda), [tha-ap460](https://suttacentral.net/tha-ap460/vi/indacanda), [tha-ap461](https://suttacentral.net/tha-ap461/vi/indacanda), [tha-ap462](https://suttacentral.net/tha-ap462/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap453](https://suttacentral.net/tha-ap453/pli/ms), [tha-ap454](https://suttacentral.net/tha-ap454/pli/ms), [tha-ap455](https://suttacentral.net/tha-ap455/pli/ms), [tha-ap456](https://suttacentral.net/tha-ap456/pli/ms), [tha-ap457](https://suttacentral.net/tha-ap457/pli/ms), [tha-ap458](https://suttacentral.net/tha-ap458/pli/ms), [tha-ap459](https://suttacentral.net/tha-ap459/pli/ms), [tha-ap460](https://suttacentral.net/tha-ap460/pli/ms), [tha-ap461](https://suttacentral.net/tha-ap461/pli/ms), [tha-ap462](https://suttacentral.net/tha-ap462/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

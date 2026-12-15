@@ -88,7 +88,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Vị ấy có mục đích, vị ấy đứng vững ở Giáo Pháp, sau khi thực hiện toàn bộ lời giáo huấn của đức Phật bằng mọi cách thức, người ấy thành tựu sự an lạc.”</p>
 <p class="viet">Đại đức trưởng lão Pārāsariya đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Pārāsariya.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag16.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag16.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag16.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag16.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu một, hai: Sa-môn Pārāsariya ngồi một mình, chứng [Thiền](/tra-cuu/thien-jhana/), khởi suy nghĩ: theo tuần tự, phận sự, sự thọ trì nào thì làm tròn bổn phận mà không hại ai. Câu ba, bốn: các giác quan không được bảo vệ đưa đến không lợi ích, được bảo vệ đưa đến lợi ích; canh phòng chúng là làm tròn bổn phận.

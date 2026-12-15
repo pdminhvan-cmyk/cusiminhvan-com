@@ -14,7 +14,7 @@ faq:
   - { q: "Tôn giả Soṇa đã tụng gì trước Đức Phật?", a: "Đức Phật cho Tôn giả ở chung tịnh xá, rạng sáng mời Tôn giả nói pháp. Tôn giả tụng trọn mười sáu kinh thuộc Phẩm Tám (Aṭṭhakavagga), nay nằm trong Kinh Tập chương 4, và được Ngài tán thán giọng tụng rõ ràng, ý nghĩa minh bạch." }
   - { q: "Vì sao Tôn giả xuất gia muộn?", a: "Tôn giả thưa: đã lâu thấy nguy hại trong các dục, nhưng đời sống gia đình chật chội, nhiều việc phải làm. Đức Phật nói lên lời cảm hứng về bậc Thánh thấy nguy hại ở đời, không ưa điều ác." }
   - { q: "Ud 5.6 có kinh tương đương không?", a: "Theo SuttaCentral: Luật tạng Đại phẩm, phần Da thuộc (Cammakkhandhaka); bài kệ có trong bản Hán T212, T213 và Udānavarga 28. Mười sáu kinh được tụng là Kinh Tập 4.1 đến 4.16." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.6"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud5.6"
 draft: false
 index: false
 ---
@@ -83,7 +83,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 <p class="viet">- Bạch Thế Tôn, đã lâu con thấy sự nguy hại trong các dục, sự bó buộc của đời sống gia đình, nhiều phận sự, nhiều công việc phải làm.</p>
 <p class="viet">Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
 <p class="viet"><em>6. Thấy nguy hại ở đời,<br/>Biết pháp không sanh y,<br/>Bậc Thánh không ưa ác,<br/>Bậc tịnh không ưa ác!</em></p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

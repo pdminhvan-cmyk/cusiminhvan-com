@@ -12,8 +12,8 @@ heroAlt: "Hai vị Tỷ-kheo cao tuổi chắp tay chào nhau trong tịnh thấ
 faq:
   - { q: "Ba thiện hành trong Iti 65 là gì?", a: "Thân thiện hành, ngữ thiện hành và ý thiện hành." }
   - { q: "Iti 65 liên quan gì với Iti 64?", a: "Iti 64 nói ba ác hành dẫn đến địa ngục; Iti 65 nói ba thiện hành, người có trí bỏ ác làm lành được sanh lên cõi trời." }
-  - { q: "Iti 65 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti65"
+  - { q: "Iti 65 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti65"
 draft: false
 index: false
 ---
@@ -68,7 +68,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Từ bỏ thân làm ác,<br/>Từ bỏ lời nói ác,<br/>Từ bỏ ý nghĩ ác,<br/>Và bất cứ hạnh gì,<br/>Ðược gọi là hạnh ác,<br/>Không làm các điều ác,<br/>Làm nhiêù những hạnh lành,<br/>Khi thân hoại mạng chung,<br/>Với trí tuệ thù thắng,<br/>Vị ấy được sanh lên,<br/>Trong cảnh giới chư Thiên.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti65/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti65/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti65/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

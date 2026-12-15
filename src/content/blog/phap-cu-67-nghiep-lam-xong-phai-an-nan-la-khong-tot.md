@@ -38,12 +38,12 @@ Trên đường ra pháp trường, quân lính vừa áp giải vừa đánh. N
     <p class="han">行為不善，退見悔悋，<br/>致涕流面，報由宿習。</p>
     <p class="viet">Nghiệp làm không chánh thiện,<br/>Làm rồi sanh ăn năn,<br/>Mặt nhuốm lệ, khóc than,<br/>Lãnh chịu quả dị thục.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Kassakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Kassakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngu Ám 愚闇品 (T04 no210, T 0563c03).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hành vi bất thiện, thoái kiến hối lận; trí thế lưu diện, báo do túc tập.</em><br/>
 <strong>Nghĩa từ:</strong> 行為 <em>hành vi</em> = việc đã làm · 不善 <em>bất thiện</em> = không lành · 退 <em>thoái</em> = về sau, lui lại · 見 <em>kiến</em> = (nhìn lại mà) thấy · 悔悋 <em>hối lận</em> = ăn năn tiếc nuối · 致 <em>trí</em> = khiến cho, dẫn đến · 涕 <em>thế</em> = nước mắt · 流面 <em>lưu diện</em> = chảy tràn trên mặt · 報 <em>báo</em> = quả báo · 宿習 <em>túc tập</em> = nghiệp tập đời trước.</p>
@@ -75,6 +75,6 @@ Lời Đức Phật dặn vua — *"người trí sẽ không hành động đ�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp60-75/pli/ms](https://suttacentral.net/dhp60-75/pli/ms)
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Ngu.
-- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ngu Ám: [suttacentral.net/t210.13/lzh/taisho](https://suttacentral.net/t210.13/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp67/en/sujato](https://suttacentral.net/dhp67/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện người nông phu (Kassakavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

@@ -76,7 +76,7 @@ Pali ghi <span class="pali">"Anopamā therī"</span> ([thig6.5/pli/ms](https://s
 <p class="viet">Sau đó, tôi đã cắt tóc, tôi đã xuất gia sống đời không nhà. Hôm nay, đối với tôi là đêm thứ bảy, kể từ lúc ấy tham ái đã được làm khô héo.”</p>
 <p class="viet">Trưởng lão ni Anopamā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Anopamā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig6.5/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig6.5/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig6.5/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig6.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

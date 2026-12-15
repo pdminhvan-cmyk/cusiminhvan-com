@@ -13,7 +13,7 @@ faq:
   - { q: "Bhadrāvudha thỉnh cầu điều gì?", a: "Ông khẩn cầu bậc đã cắt đứt tham ái, đã vượt dòng lũ giảng pháp, vì vô số người từ các xứ sở đã tụ hội lại mong nghe lời Ngài." }
   - { q: "Đức Phật dạy dẹp bỏ điều gì?", a: "Dẹp bỏ mọi tham ái nắm giữ ở bên trên, bên dưới, bề ngang và khoảng giữa, vì điều gì người ta chấp thủ thì Ma Vương theo đuổi họ do chính điều ấy." }
   - { q: "Vị tỳ khưu nên sống thế nào?", a: "Có niệm, nhận biết rõ, không chấp thủ bất cứ điều gì ở khắp thế gian, và thấy nhân loại đang dính mắc trong lãnh địa của Thần Chết." }
-  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd16"
 draft: false
 index: false
@@ -47,7 +47,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Con khẩn cầu bậc khôn ngoan · Nidd 2.16 Bhadrāvudhamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Okañjahaṁ taṇhacchidaṁ anejaṁ, (iccāyasmā bhadrāvudho) Nandiñjahaṁ oghatiṇṇaṁ vimuttaṁ; Kappañjahaṁ abhiyāce sumedhaṁ, Sutvāna nāgassa apanamissanti ito”ti.</p>
 <p class="viet">"(Tôn giả Bhadrāvudha nói rằng:) “Con khẩn cầu bậc khôn ngoan, bậc từ bỏ chỗ trú ngụ, bậc cắt đứt tham ái, bậc không còn dục vọng, bậc từ bỏ niềm vui, bậc đã vượt qua dòng lũ, bậc đã được giải thoát, bậc từ bỏ sự sắp đặt (do tham ái và tà kiến). Sau khi lắng nghe bậc Long Tượng, từ đây họ sẽ ra đi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chuỗi danh hiệu mô tả bậc đã cắt đứt [ái](/tra-cuu/ai-tanha/), vượt dòng lũ và từ bỏ sự sắp đặt do tham ái và tà kiến.
@@ -57,7 +57,7 @@ Chuỗi danh hiệu mô tả bậc đã cắt đứt [ái](/tra-cuu/ai-tanha/), 
 <div class="kinh"><div class="kinh-head">Vô số người từ các xứ sở đã tụ hội · Nidd 2.16 Bhadrāvudhamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Nānājanā janapadehi saṅgatā, Tava vīra vākyaṁ abhikaṅkhamānā; Tesaṁ tuvaṁ sādhu viyākarohi, Tathā hi te vidito esa dhammo”ti.</p>
 <p class="viet">"Trong khi mong mỏi lời nói của Ngài, thưa bậc anh hùng, vô số người từ các xứ sở đã tụ hội lại. Xin Ngài hãy khéo léo giải thích cho họ, bởi vì pháp này đã được Ngài biết đúng theo bản thể."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Bhadrāvudha hỏi không chỉ cho riêng mình mà cho cả đám đông đang chờ nghe.
@@ -67,7 +67,7 @@ Bhadrāvudha hỏi không chỉ cho riêng mình mà cho cả đám đông đang
 <div class="kinh"><div class="kinh-head">Do chính điều ấy Ma Vương theo đuổi · Nidd 2.16 Bhadrāvudhamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Ādānataṇhaṁ vinayetha sabbaṁ, (bhadrāvudhāti bhagavā) Uddhaṁ adho tiriyañcāpi majjhe; Yaṁ yañhi lokasmimupādiyanti, Teneva māro anveti jantun”ti.</p>
 <p class="viet">"(Đức Thế Tôn nói: “Này Bhadrāvudha,) nên dẹp bỏ mọi sự nắm giữ và tham ái ở bên trên, bên dưới, luôn cả bề ngang và khoảng giữa. Bởi vì, mỗi một điều gì họ chấp thủ ở thế gian, do chính điều ấy Ma Vương theo đuổi loài người."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Mỗi chỗ [chấp thủ](/tra-cuu/thu-upadana/) là một chỗ để [Ma Vương](/tra-cuu/ma-vuong/) bám vào; dẹp tham ái nắm giữ ở mọi phương là cắt các chỗ bám ấy.
@@ -77,7 +77,7 @@ Mỗi chỗ [chấp thủ](/tra-cuu/thu-upadana/) là một chỗ để [Ma Vư�
 <div class="kinh"><div class="kinh-head">Không nên chấp thủ bất cứ điều gì · Nidd 2.16 Bhadrāvudhamāṇavapucchāniddesa</div><div class="kinh-body">
 <p class="pali">“Tasmā pajānaṁ na upādiyetha, Bhikkhu sato kiñcanaṁ sabbaloke; Ādānasatte iti pekkhamāno, Pajaṁ imaṁ maccudheyye visattan”ti.</p>
 <p class="viet">"Bởi vậy, trong khi nhận biết, vị tỳ khưu, có niệm, không nên chấp thủ bất cứ điều gì ở khắp thế gian, trong khi xem xét chúng sanh bị dính mắc ở sự nắm giữ, nhân loại này bị vướng mắc ở lãnh địa của Thần Chết.’"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">suttacentral.net/cnd16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 36 (<a href="https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cnd16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vị tỳ khưu có [niệm](/tra-cuu/chanh-niem/) nhìn chúng sanh dính mắc ở sự nắm giữ, và từ cái thấy ấy mà không nắm thêm điều gì.

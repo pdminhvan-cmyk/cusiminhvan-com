@@ -59,7 +59,7 @@ Kinh không có văn xuôi; gồm kệ 828-838 theo TTPV (số SuttaCentral 824-
 <p class="viet">837. Hơn nữa, sau khi tiêu diệt đạo binh (ô nhiễm), những vị nào sống không chống đối quan điểm (này) bằng các quan điểm (khác), này Pasūra, ngươi có thể đạt được gì ở những vị ấy, là những vị ở đây không có điều gì được ôm giữ là tối thắng.</p>
 <p class="viet">Giờ ngươi đã đi đến sự suy xét trong khi dùng ý suy nghĩ về các tà kiến. Ngươi đã gặp gỡ sánh đôi với vị đã rũ sạch, ngươi quả không có khả năng để đi cùng.</p>
 <p class="viet">Dứt Kinh về Pasūra.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#08" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp4.8/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#08" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

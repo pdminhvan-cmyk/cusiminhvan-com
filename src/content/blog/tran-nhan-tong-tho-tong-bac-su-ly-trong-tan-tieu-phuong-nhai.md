@@ -28,21 +28,21 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">春風無計駐歸鞭。</p>
 <p class="viet">不知兩點軺星福，</p>
 <p class="viet">幾夜光芒照越天。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_Tr%E1%BB%8Dng_T%C3%A2n%2C_Ti%C3%AAu_Ph%C6%B0%C6%A1ng_Nhai" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_Tr%E1%BB%8Dng_T%C3%A2n%2C_Ti%C3%AAu_Ph%C6%B0%C6%A1ng_Nhai" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tống Bắc sứ Lý Trọng Tân, Tiêu Phương Nhai, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Khảm khảm linh trì noãn tiễn diên,</p>
 <p class="viet">Xuân phong vô kế trụ quy tiên,</p>
 <p class="viet">Bất tri lưỡng điểm thiều tính phúc,</p>
 <p class="viet">Kỷ dạ quang mang chiếu Việt thiên.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_Tr%E1%BB%8Dng_T%C3%A2n%2C_Ti%C3%AAu_Ph%C6%B0%C6%A1ng_Nhai" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_Tr%E1%BB%8Dng_T%C3%A2n%2C_Ti%C3%AAu_Ph%C6%B0%C6%A1ng_Nhai" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tống Bắc sứ Lý Trọng Tân, Tiêu Phương Nhai, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
 <p class="viet">Ao linh trì thăm thẳm, bữa tiệc tiễn đưa ấm áp,</p>
 <p class="viet">Gió xuân không cách nào giữ lại ngọn roi trên đường về.</p>
 <p class="viet">Chẳng hay phúc lành của hai ngôi sao sứ thần,</p>
 <p class="viet">Còn vằng vặc soi trời Việt được mấy đêm nữa!</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_Tr%E1%BB%8Dng_T%C3%A2n%2C_Ti%C3%AAu_Ph%C6%B0%C6%A1ng_Nhai" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/T%E1%BB%91ng_B%E1%BA%AFc_s%E1%BB%A9_L%C3%BD_Tr%E1%BB%8Dng_T%C3%A2n%2C_Ti%C3%AAu_Ph%C6%B0%C6%A1ng_Nhai" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -60,5 +60,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Nguồn tham khảo
 
-- Wikisource tiếng Việt (vi.wikisource.org), văn bản thuộc phạm vi công cộng.
+- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn phần của thức là gì?", a: "Tướng phần (cái được biết), kiến phần (cái biết), tự chứng phần (tự thể chứng biết kiến phần) và chứng tự chứng phần (chứng biết tự chứng phần). Hai phần đầu thuộc bên ngoài, hai phần sau thuộc bên trong." }
   - { q: "Vì sao không cần thêm phần thứ năm?", a: "Vì phần thứ ba và thứ tư chứng biết lẫn nhau và đều là hiện lượng, nên luận nói bốn phần hợp thành đã đủ năng duyên, sở duyên mà không mắc lỗi vô cùng." }
   - { q: "Thuyết ba phần lấy từ đâu?", a: "Luận dẫn bài kệ trong Tập lượng luận: tướng tợ cảnh là sở lượng, tướng năng thủ và tự chứng là năng lượng và lượng quả, ba phần thể không khác." }
-source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
+source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF )"
 draft: false
 index: false
 ---

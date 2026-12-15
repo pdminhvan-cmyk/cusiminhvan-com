@@ -33,12 +33,12 @@ Devahita tự hỏi nên cúng dường ai để được phước lớn, và đ
     <p class="viet">Ai biết được đời trước,<br/>Thấy thiên giới, đọa xứ,<br/>Đạt được sanh diệt tận<br/>Thắng trí, tự viên thành<br/>Bậc mâu ni đạo sĩ.<br/>Viên mãn mọi thành tựu<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">自知宿命，本所更來，<br/>得要生盡，叡通道玄，<br/>明如能默，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Devahitabrāhmaṇavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Devahitabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.40 (T 0573a19-21; SC Verse 667).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tự tri túc mạng, bổn sở cánh lai, đắc yếu sanh tận, duệ thông đạo huyền, minh như năng mặc, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 自知 <em>tự tri</em> = tự mình biết · 宿命 <em>túc mạng</em> = đời sống quá khứ · 本所更來 <em>bổn sở cánh lai</em> = những nơi đã từng trải qua · 生盡 <em>sanh tận</em> = sự sanh đã dứt · 叡通 <em>duệ thông</em> = trí sáng suốt thông đạt · 道玄 <em>đạo huyền</em> = đạo lý sâu nhiệm · 能默 <em>năng mặc</em> = có thể lặng im (mâu-ni)</p>
@@ -68,7 +68,7 @@ Câu chuyện đi kèm thì rất giản dị: một bình nước nóng, một 
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
-- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [budsas.org](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp423/en/sujato](https://suttacentral.net/dhp423/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Devahitabrāhmaṇavatthu" (chuyện Bà-la-môn Devahita); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Devahitabrāhmaṇavatthu" (chuyện Bà-la-môn Devahita); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

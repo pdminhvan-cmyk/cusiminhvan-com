@@ -171,7 +171,7 @@ Sách còn nêu "ba địa điểm khác nhau" mà các nhà nghiên cứu cho l
 
 Một số ý kiến chỉ có trong kho qua lời dẫn của sách giáo khoa nói trên. Chúng tôi ghi lại ở đây nhưng **chưa đối chiếu** với sách gốc:
 
-> "Vào thế kỷ thứ III tr.CN, hai ngài Sona và Uttara đã tới đây thuyết pháp, và cùng với nhân dân địa phương đã xây bảo tháp Asoka..."
+> "Vào thế kỷ thứ III , hai ngài Sona và Uttara đã tới đây thuyết pháp, và cùng với nhân dân địa phương đã xây bảo tháp Asoka..."
 > — *Trích sách* Lịch sử Phật giáo Việt Nam, TS. Thích Phước Đạt và cộng sự, tr. 28 (dẫn Thích Đức Nghiệp, *Đạo Phật Việt Nam*, 1995)
 
 Cũng theo lời dẫn này, Thích Đức Nghiệp dựa vào lời kể của một cụ ông ở chùa Hang (Đồ Sơn) về "sư Bần" người Ấn Độ cuối thời Hùng Vương (tr. 28). Đây là truyền khẩu địa phương.
@@ -206,7 +206,7 @@ Giả thuyết thứ ba gắn Phật giáo trên đất Việt với các phái 
 
 Sách giáo khoa của Thích Phước Đạt và cộng sự viết mạnh hơn nhiều:
 
-> "Lịch sử chính thức xác nhận năm 240 tr.CN, Madoha – con của vua A Dục (Asoka) đã đưa đạo Phật vào Việt Nam."
+> "Lịch sử chính thức xác nhận năm 240 , Madoha – con của vua A Dục (Asoka) đã đưa đạo Phật vào Việt Nam."
 > — *Trích sách* Lịch sử Phật giáo Việt Nam, TS. Thích Phước Đạt và cộng sự, tr. 31
 
 Chúng tôi **không tìm thấy** ở các sách khác trong kho cứ liệu nào cho câu này. Tên *Madoha* chỉ xuất hiện ở đúng chỗ này. GS. Lê Mạnh Thát chỉ nhắc phái đoàn Sona, không nhắc Uttara hay một người con nào của vua A-dục. Đoạn văn chứa câu này chỉ kèm một chú thích (số 11) dẫn chung *Việt Nam Phật giáo sử luận* (Thiền sư Nhất Hạnh (bút danh Nguyễn Lang), 2000), không ghi trang. Bản *Sử luận* trong kho không có tên *Madoha* hay mốc năm 240. Vì vậy chúng tôi xếp câu này vào loại **chưa đối chiếu được**. Nguồn gốc của giả thuyết sứ đoàn (theo hiểu biết phổ thông, đó là các biên niên sử Pāḷi của truyền thống Tích Lan) không có trong kho tư liệu của trang, nên **chưa đối chiếu**.
@@ -219,8 +219,8 @@ Chúng tôi **không tìm thấy** ở các sách khác trong kho cứ liệu n�
 | Thiền sư Nhất Hạnh (bút danh Nguyễn Lang), *Sử luận* tập I | Khoảng đầu kỷ nguyên; Luy Lâu nửa đầu thế kỷ I (tr. 21, 24) | Hậu Hán thư, *Lý hoặc luận*, Tứ thập nhị chương; so sánh ba trung tâm; truyền trực tiếp từ Ấn Độ bằng đường biển (tr. 23) | Tài liệu chắc chắn chỉ từ nửa sau thế kỷ II; thế kỷ I là khả năng (tr. 21) |
 | HT. Thích Thiện Hoa | Cuối thế kỷ II – thế kỷ III sau TL (tr. 5) | Các nhà truyền giáo có tên: Mâu Bác, Khương Tăng Hội, Kỳ Vực, Chi Cương Lương; cả đường biển lẫn đường bộ (tr. 3–4) | "có thể nói rằng" (tr. 5) |
 | Giáo trình môn LSPGVN (Chương 2) | Nêu hai lập luận; phần sau nghiêng về đầu Công nguyên (PDF tr. 17–18) | Tóm tắt các quan điểm; Thiền sư Nhất Hạnh (bút danh Nguyễn Lang); Luy Lâu, Mâu Tử | Không bác ý kiến thời Hùng Vương; "ta có thể cho rằng ngay từ đầu kỷ nguyên" (PDF tr. 18) |
-| Sách giáo khoa Thích Phước Đạt và cộng sự | Thế kỷ III–II tr.CN (tr. 29) | Theo GS. Lê Mạnh Thát; dẫn Thích Đức Nghiệp; "năm 240 tr.CN" | "Chúng tôi ủng hộ" (tr. 29); câu "Lịch sử chính thức xác nhận" (tr. 31) chưa có cứ liệu đối chiếu |
-| Thích Đức Nghiệp (dẫn lại) | Thế kỷ III tr.CN | Sona – Uttara; tháp Asoka; truyền khẩu chùa Hang | Chưa đối chiếu sách gốc |
+| Sách giáo khoa Thích Phước Đạt và cộng sự | Thế kỷ III–II  (tr. 29) | Theo GS. Lê Mạnh Thát; dẫn Thích Đức Nghiệp; "năm 240 " | "Chúng tôi ủng hộ" (tr. 29); câu "Lịch sử chính thức xác nhận" (tr. 31) chưa có cứ liệu đối chiếu |
+| Thích Đức Nghiệp (dẫn lại) | Thế kỷ III  | Sona – Uttara; tháp Asoka; truyền khẩu chùa Hang | Chưa đối chiếu sách gốc |
 | Trần Văn Giáp (dẫn lại qua Thiền sư Nhất Hạnh (bút danh Nguyễn Lang)) | Trễ nhất thế kỷ II | *Lý hoặc luận* là tài liệu sớm nhất | (tr. 24) |
 
 ## Nhận định của người viết
@@ -239,7 +239,7 @@ Chúng tôi **không tìm thấy** ở các sách khác trong kho cứ liệu n�
 - **Vị trí núi Quỳnh Viên.** GS. Lê Mạnh Thát đồng nhất núi này với núi ở cửa Sót dựa trên thơ thế kỷ XV và *Lịch triều hiến chương loại chí* (tr. 20–22). Ông đề nghị khai quật nhưng chúng tôi chưa thấy báo cáo khảo cổ nào trong kho.
 - **Thành Nê Lê ở đâu, có tháp A-dục thật không.** Madrolle đặt ở Đồ Sơn (tr. 37); GS. Lê Mạnh Thát nghiêng về vùng Tam Đảo nhưng tự ghi rằng muốn trả lời dứt khoát thì "phải đợi một cuộc điều tra khảo cổ thực địa" (tr. 38). Ảnh hưởng của phong trào tìm chùa A-dục ở Trung Quốc thế kỷ IV–V cũng là một khả năng, do chính GS. Lê Mạnh Thát nêu (tr. 41).
 - **"Vùng Đất vàng" (Suvaṇṇabhūmi) là đâu.** GS. Lê Mạnh Thát ghi "đang còn tranh cãi" (tr. 30). Các biên niên sử Pāḷi **chưa đối chiếu**.
-- **Câu "năm 240 tr.CN, Madoha"** (sách giáo khoa Thích Phước Đạt và cộng sự, tr. 31): chưa tìm được cứ liệu gốc.
+- **Câu "năm 240 , Madoha"** (sách giáo khoa Thích Phước Đạt và cộng sự, tr. 31): chưa tìm được cứ liệu gốc.
 - **Số liệu trong lời Đàm Thiên** ("hơn 500" hay "hơn 40" vị tăng; "chùa hơn hai mươi ngôi" hay "hai mươi ngôi bảo tháp"; "Giang Đông" hay "Giang Châu"): các bản dịch khác nhau, **chưa đối chiếu** nguyên bản Hán.
 - **Trung tâm Luy Lâu có trước Lạc Dương, Bành Thành?** Đây là luận điểm của Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) (tr. 24), được giáo trình dẫn lại, chưa phải đồng thuận chung.
 - **Khảo cổ học.** Trong các sách đã dùng, chúng tôi **không thấy** di vật Phật giáo nào trên đất Việt được định niên đại trước Công nguyên. GS. Lê Mạnh Thát nhắc bia Võ Cảnh (thế kỷ II sau Công nguyên) và văn hóa Óc Eo (tr. 30–31) như dấu vết văn minh Ấn Độ, không phải di vật Phật giáo trước Công nguyên.

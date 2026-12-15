@@ -63,7 +63,7 @@ Kinh toàn bằng kệ (224-240), không có văn xuôi dẫn truyện. Truyền
 <p class="viet">238. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái đức Phật đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.</p>
 <p class="viet">239. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái Giáo Pháp đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.</p>
 <p class="viet">240. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái Tăng Chúng đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#01" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.1/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

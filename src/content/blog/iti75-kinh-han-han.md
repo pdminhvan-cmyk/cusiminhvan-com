@@ -12,8 +12,8 @@ heroAlt: "Vị ni ngồi thiền dưới mái tranh, phía sau là rừng cây t
 faq:
   - { q: "Ba hạng người trong Iti 75 là gì?", a: "Như hạn hán (không cho ai), như mưa từng vùng (cho người này, không cho người kia), như mưa khắp nơi (cho tất cả)." }
   - { q: "Iti 75 nói tài sản đem cho phải như thế nào?", a: "Tài sản thâu góp đúng pháp, có được do nỗ lực, rồi đem đồ ăn uống đãi người khốn cùng." }
-  - { q: "Iti 75 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti75"
+  - { q: "Iti 75 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy); Pāḷi Mahāsaṅgīti trên SuttaCentral iti75"
 draft: false
 index: false
 ---
@@ -71,7 +71,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
 <p class="viet"><em>Không cho hạng Sa-môn,<br/>Không cho Bà-la-môn,<br/>Không cho kẻ khốn cùng,<br/>Không cho người ăn xin<br/>Không san sẻ cho người,<br/>Những đồ thâu hoạch được,<br/>Như đồ ăn, đồ uống,<br/>Cùng các vật thực khác,<br/>Hạng ấy thật giống như,<br/>Hạn hán không mưa móc,<br/>Hạng người ấy được gọi<br/>Là hạng người hạ liệt.<br/>Không cho một hạng người,<br/>Chỉ lựa cho một số,<br/>Hạng ấy được Hiền trí,<br/>Gọi là những hạng người<br/>Chỉ mưa tại địa phương,<br/>Không mưa tại chỗ khác.<br/>Hạng người mưa bố thí,<br/>Cùng khắp tất cả chỗ,<br/>Có lòng thương từ mẫn,<br/>Ðối với mọi loại hữu tình,<br/>Với tâm thật hoan hỷ,<br/>Tung vải cho cùng khắp.<br/>Hãy cho! Hãy cho nữa,<br/>Vị ấy luôn nói vậy.<br/>Như mây giông gầm thét<br/>Chớp sáng mưa đổ xuống,<br/>Tràn ngập chỗ đất cao,<br/>Tràn đầy chỗ đất trũng,<br/>Chảy tràn với nước ngập.<br/>Cũng vậy ở đời này,<br/>Có một số hạng người,<br/>Hạng người giống như vậy.<br/>Thâu hoạch được đúng pháp,<br/>Tài sản do nỗ lực.<br/>Với đồ ăn đồ uống<br/>Vị ấy chơn chánh đãi,<br/>Những chúng sanh khốn cùng.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti75/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti75/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti75/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

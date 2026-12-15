@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 18 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Việc làm không gì hơn thành thực, lời nói không gì hơn chân thực. Lão Tử bỏ lời hoa mỹ trang sức, sùng bái lời chất phác. Kinh Phật nói không chỉ rõ sự việc, chỉ rộng lấy ví dụ. Ví dụ không phải là điều cốt yếu của đạo, gộp cái khác làm cái giống nhau không phải là cái diệu của sự việc. Tuy lời lẽ nhiều và rộng, nhưng như một xe mảnh ngọc vụn, không thể coi là báu vật.”</p>
 <p class="viet">Mâu Tử đáp: “Sự việc thường cùng thấy thì có thể nói bằng sự thực. Một người thấy một người không thấy thì khó nói bằng lời thành thực vậy. Xưa có người chưa thấy con lân, hỏi người từng thấy: Lân thuộc loại nào? Người thấy nói: Lân giống như con lân vậy. Người hỏi nói: Nếu tôi từng thấy lân thì đã không hỏi ông; nay ông nói lân như lân, sao mà hiểu được?</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 

@@ -61,7 +61,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Mặt nền của nó làm bằng sắt, cháy rực, có sức nóng, tỏa rộng ra xung quanh một trăm do-tuần, và luôn luôn tồn tại.</p>
 <p class="viet">Tại nơi ấy, trong thời gian dài tôi sẽ cảm thọ khổ, quả báo của nghiệp ác; vì thế tôi vô cùng sầu muộn.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Sói Đầu là thứ mười.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv10/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv10/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

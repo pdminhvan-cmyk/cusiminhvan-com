@@ -377,4 +377,4 @@ Phần giáo lý cốt lõi (bốn hạng người, bốn kiến chấp của th
 - English — Bhikkhu Sujato: [suttacentral.net/mn136/en/sujato](https://suttacentral.net/mn136/en/sujato)
 - Hán — Trung A-hàm 171: [suttacentral.net/ma171/lzh/taisho](https://suttacentral.net/ma171/lzh/taisho) · bài trên site: [MA171](/blog/ma171-dai-nghiep-phan-biet/)
 - Danh mục kinh tương đương: [suttacentral.net/mn136](https://suttacentral.net/mn136) (API parallels, tra ngày 17/10/2026: MA171, T1509.24b, Up 5.003)
-- Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của site hiện chỉ có MN1–50; bài này **không** trích nội dung Chú giải.
+- Chú giải: [Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của site hiện chỉ có MN1–50; bài này **không** trích nội dung Chú giải.

@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Câu hỏi về Phật Độc Giác · Tha-ap 2 Paccekabuddhāpadāna</div><div class="kinh-body">
 <p class="pali">“Tathāgataṁ jetavane vasantaṁ, / Apucchi vedehamunī nataṅgo; / ‘Paccekabuddhā kira nāma honti, / Bhavanti te hetubhi kehi vīra’.</p>
 <p class="viet">"Trong khi đức Như lai ngự tại Jetavana, bậc hiền trí xứ Videha đã cúi mình hỏi Ngài rằng: “Bạch đấng Anh Hùng, nghe nói có các vị được gọi là đức Phật Độc Giác, các vị ấy được thành tựu là do các nguyên nhân nào?”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:2</a></span>
 </div></div>
 
 Câu mở đầu lặp lại gần nguyên văn câu hỏi của Phật Toàn Giác Ký Sự, chỉ đổi "Toàn Tri" thành "Độc Giác".
@@ -56,7 +56,7 @@ Câu mở đầu lặp lại gần nguyên văn câu hỏi của Phật Toàn Gi
 <div class="kinh"><div class="kinh-head">Giác ngộ nhờ một đối tượng nhỏ · Tha-ap 2 Paccekabuddhāpadāna</div><div class="kinh-body">
 <p class="pali">Teneva saṁvegamukhena dhīrā, / Vināpi buddhehi sutikkhapaññā; / Ārammaṇenāpi parittakena, / Paccekabodhiṁ anupāpuṇanti.</p>
 <p class="viet">"Chính nhờ vào yếu tố đầu tiên ấy về sự chấn động của tâm, các vị sáng suốt có trí tuệ vô cùng sắc bén vẫn thành tựu phẩm vị Độc Giác chỉ nhờ vào đối tượng nhỏ nhoi mặc dầu (ở vào thời kỳ) không có các vị Phật (Toàn Giác)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:4</a></span>
 </div></div>
 
 "Sự chấn động của tâm" (saṁvega) là cảm giác bừng tỉnh trước khổ và vô thường. Một [Độc Giác Phật](/tra-cuu/doc-giac-phat/) không có thầy: chỉ một hình ảnh nhỏ (như hai chiếc vòng vàng va chạm nhau trên cùng cánh tay, kể ở kệ Pāḷi 23) cũng đủ làm khởi lên tuệ.
@@ -66,7 +66,7 @@ Câu mở đầu lặp lại gần nguyên văn câu hỏi của Phật Toàn Gi
 <div class="kinh"><div class="kinh-head">Kệ mở đầu: tâm từ ái · Tha-ap 2 Paccekabuddhāpadāna</div><div class="kinh-body">
 <p class="pali">Sabbesu bhūtesu nidhāya daṇḍaṁ, / Aviheṭhayaṁ aññatarampi tesaṁ; / Mettena cittena hitānukampī, / Eko care khaggavisāṇakappo.</p>
 <p class="viet">"Buông bỏ sự trừng phạt đối với tất cả chúng sanh, và không hãm hại bất cứ ai trong số họ, với tâm từ ái người có sự thương tưởng đến điều lợi ích hãy nên sống một mình tợ như sừng của loài tê giác (chỉ là một không hai)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:9</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:9</a></span>
 </div></div>
 
 Kệ này không có trong Kinh Sừng Tê Giác ở Kinh Tập; kệ kế tiếp (Pāḷi 10) mới là kệ đầu của Snp 1.3 ("không nên mong mỏi về con trai, sao lại (mong mỏi) về bạn bè?"). Ký sự đặt [tâm từ](/tra-cuu/tu-bi/) lên trước hết, rồi mới nói đến sự sống một mình.
@@ -76,7 +76,7 @@ Kệ này không có trong Kinh Sừng Tê Giác ở Kinh Tập; kệ kế tiế
 <div class="kinh"><div class="kinh-head">Sống như long tượng giữa rừng · Tha-ap 2 Paccekabuddhāpadāna</div><div class="kinh-body">
 <p class="pali">‘No ce labhetha nipakaṁ sahāyaṁ, / Saddhiṁ caraṁ sādhuvihāri dhīraṁ; / Rājāva raṭṭhaṁ vijitaṁ pahāya, / Eko care mātaṅgaraññeva nāgo’.</p>
 <p class="viet">"Nếu không thể đạt được bạn là kẻ đồng hành cẩn trọng, sáng suốt, sống ngay thẳng, tương tợ như vị vua từ bỏ lãnh địa đã xâm chiếm được, hãy nên sống một mình như là con long tượng cư ngụ đơn độc ở trong khu rừng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:21</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:21</a></span>
 </div></div>
 
 Kệ ngay trước nói: nếu gặp được bạn đồng hành như thế thì hãy cùng đi với vị ấy. Sống một mình không phải là ghét người, mà là không chịu thỏa hiệp với bạn xấu; cùng ý với lời dạy về [thiện tri thức](/tra-cuu/thien-tri-thuc/).
@@ -86,7 +86,7 @@ Kệ ngay trước nói: nếu gặp được bạn đồng hành như thế th�
 <div class="kinh"><div class="kinh-head">Sư tử, làn gió, đóa sen · Tha-ap 2 Paccekabuddhāpadāna</div><div class="kinh-body">
 <p class="pali">‘Sīhova saddesu asantasanto, / Vātova jālamhi asajjamāno; / Padumaṁva toyena alippamāno, / Eko care khaggavisāṇakappo’.</p>
 <p class="viet">"Trong khi không kinh hãi tợ như con sư tử không kinh hãi đối với các tiếng động, trong khi không dính mắc tợ như làn gió không bị dính mắc ở tấm lưới, trong khi không vấy bẩn tợ như đóa sen không bị vấy bẩn bởi nước, hãy nên sống một mình tợ như sừng của loài tê giác (chỉ là một không hai)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:46</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:46</a></span>
 </div></div>
 
 Ba hình ảnh nổi tiếng nhất của loạt kệ: không sợ hãi, không vướng mắc, không nhiễm ô giữa đời.
@@ -96,7 +96,7 @@ Ba hình ảnh nổi tiếng nhất của loạt kệ: không sợ hãi, không 
 <div class="kinh"><div class="kinh-head">Ba cửa giải thoát · Tha-ap 2 Paccekabuddhāpadāna</div><div class="kinh-body">
 <p class="pali">Suññappaṇidhiñca tathānimittaṁ, / Āsevayitvā jinasāsanamhi; / Ye sāvakattaṁ na vajanti dhīrā, / Bhavanti paccekajinā sayambhū.</p>
 <p class="viet">"Sau khi rèn luyện không tánh (giải thoát), vô nguyện (giải thoát), và vô tướng (giải thoát) trong Giáo Pháp của đấng Chiến Thắng, những bậc trí tuệ nào không tiến đến bản thể Thinh Văn (sẽ) trở thành các đấng Tự Chủ, các bậc Chiến Thắng đơn độc."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:52</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:52</a></span>
 </div></div>
 
 Sau loạt kệ tê giác, đức Phật trở lại câu hỏi ban đầu: tu tập [ba cửa giải thoát](/tra-cuu/tam-giai-thoat-mon/) trong giáo pháp của chư Phật mà chưa thành Thinh Văn, các vị ấy về sau thành bậc Tự Chủ đơn độc.
@@ -106,7 +106,7 @@ Sau loạt kệ tê giác, đức Phật trở lại câu hỏi ban đầu: tu t
 <div class="kinh"><div class="kinh-head">Vì sao đức Phật giảng lại các kệ này · Tha-ap 2 Paccekabuddhāpadāna</div><div class="kinh-body">
 <p class="pali">Lokānukampāya imāni tesaṁ, / Paccekabuddhāna vikubbitāni; / Saṁvegasaṅgamativaḍḍhanatthaṁ, / Sayambhusīhena pakāsitānī”ti.</p>
 <p class="viet">"Vì lòng thương tưởng thế gian, đấng Sư Tử, bậc Tự Chủ (Gotama), đã thực hiện, đã giảng giải những kệ ngôn này của chư Phật Độc Giác ấy nhằm mục đích làm tăng trưởng sự chấn động tâm, sự không quyến luyến, và sự khôn ngoan vượt bực (của các bậc thiện trí)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:59</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap2/pli/ms" target="_blank" rel="noopener">tha-ap2:59</a></span>
 </div></div>
 
 Câu kết nói rõ mục đích: không phải để kể chuyện, mà để làm khởi lên sự chấn động tâm, sự [ly tham](/tra-cuu/ly-tham/) và trí tuệ nơi người nghe.
@@ -130,5 +130,5 @@ Ký sự này cho thấy Thánh Nhân Ký Sự không chỉ là chuyện phướ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap2/vi/indacanda](https://suttacentral.net/tha-ap2/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap2/vi/indacanda](https://suttacentral.net/tha-ap2/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/tha-ap2/pli/ms](https://suttacentral.net/tha-ap2/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

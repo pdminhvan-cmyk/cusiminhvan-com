@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Ước nguyện về y thô · Thi-ap 22 Kisāgotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Tadā ca bhikkhuniṁ vīro, / lūkhacīvaradhāriniṁ; / Ṭhapento etadaggamhi, / vaṇṇayī purisuttamo.</p>
 <p class="viet">"Và khi ấy, trong khi thiết lập vị tỳ khưu ni mặc y thô vào vị thế tối thắng, đấng Anh Hùng bậc Tối Thượng Nhân đã khen ngợi."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:4</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:4</a></span>
 </div></div>
 
 Mô thức quen thuộc: thấy một vị ni được tuyên bố đứng đầu về mặc y thô, cô gái ở Haṁsavatī ước nguyện vị thế ấy.
@@ -56,7 +56,7 @@ Mô thức quen thuộc: thấy một vị ni được tuyên bố đứng đầ
 <div class="kinh"><div class="kinh-head">Người mẹ mất con · Thi-ap 22 Kisāgotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Yadā so taruṇo bhaddo, / komalako sukhedhito; / Sapāṇamiva kanto me, / tadā yamavasaṁ gato. // Sokaṭṭādīnavadanā, / assunettā rudammukhā; / Mataṁ kuṇapamādāya, / vilapantī gamāmahaṁ.</p>
 <p class="viet">"Vào lúc đứa bé trai hiền hậu ấy, có cơ thể mềm mại, được nuôi dưỡng trong sung sướng, được yêu quý như chính mạng sống của tôi đã đi đến cõi chết. … Bị dằn vặt bởi sầu muộn, có vẻ mặt thê lương, mắt đẫm lệ, miệng khóc than, tôi đã bồng ẳm thi thể đã chết. Trong lúc than vãn, tôi đã đi lang thang."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:21-22</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:21-22</a></span>
 </div></div>
 
 Đứa con là thứ đã đem lại cho bà chỗ đứng trong nhà chồng: trước khi có con, mọi người gọi bà là "nữ nhân không tài sản". Mất con là mất tất cả.
@@ -66,7 +66,7 @@ Mô thức quen thuộc: thấy một vị ni được tuyên bố đứng đầ
 <div class="kinh"><div class="kinh-head">Hạt cải từ nhà không có người chết · Thi-ap 22 Kisāgotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">‘Na vijjante matā yasmiṁ, / gehe siddhatthakaṁ tato; / Āharā’ti jino āha, / vinayopāyakovido.</p>
 <p class="viet">"Đấng Chiến Thắng, bậc rành rẽ về phương thức huấn luyện, đã nói rằng: “Những người chết không được tìm thấy ở tại ngôi nhà nào thì nàng hãy mang lại hạt cải từ nơi (ngôi nhà) ấy.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:24</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:24</a></span>
 </div></div>
 
 Đức Phật không giảng giải, không an ủi, mà giao một việc. Văn bản gọi Ngài là "bậc rành rẽ về phương thức huấn luyện": bài học được để cho chính bà tự tìm ra.
@@ -76,7 +76,7 @@ Mô thức quen thuộc: thấy một vị ni được tuyên bố đứng đầ
 <div class="kinh"><div class="kinh-head">Tự tỉnh ngộ · Thi-ap 22 Kisāgotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Tadā gamitvā sāvatthiṁ, / na labhiṁ tādisaṁ gharaṁ; / Kuto siddhatthakaṁ tasmā, / tato laddhā satiṁ ahaṁ.</p>
 <p class="viet">"Khi ấy, tôi đã đi ở trong thành Sāvatthī, và đã không đạt được ngôi nhà như thế ấy. Do đó, tôi đã đạt được trí nhớ rằng: “Hạt cải ở đâu, từ nơi đâu?”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:25</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:25</a></span>
 </div></div>
 
 Không nhà nào chưa từng có người chết. Câu hỏi "hạt cải ở đâu?" là lúc bà tự nhìn ra điều mà không ai nói được cho bà.
@@ -86,7 +86,7 @@ Không nhà nào chưa từng có người chết. Câu hỏi "hạt cải ở �
 <div class="kinh"><div class="kinh-head">Một ngày thấy sự sanh diệt · Thi-ap 22 Kisāgotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">‘Yo ca vassasataṁ jīve, / apassaṁ udayabbayaṁ; / Ekāhaṁ jīvitaṁ seyyo, / passato udayabbayaṁ.</p>
 <p class="viet">"“Và người nào đã sống trăm năm không nhìn thấy sự sanh diệt, cuộc sống một ngày là tốt hơn đối với người đang nhìn thấy sự sanh diệt."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:27</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:27</a></span>
 </div></div>
 
 Kệ này trùng với Pháp Cú 113. Chú giải Pháp Cú gắn kệ 113 với chuyện bà Paṭācārā và gắn chuyện Kisāgotamī với kệ 114 (thấy pháp Bất tử); ký sự này dùng kệ 113 cho bà Kisāgotamī.
@@ -96,7 +96,7 @@ Kệ này trùng với Pháp Cú 113. Chú giải Pháp Cú gắn kệ 113 với
 <div class="kinh"><div class="kinh-head">Quy luật của mọi nhà · Thi-ap 22 Kisāgotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Na gāmadhammo nigamassa dhammo, / Na cāpiyaṁ ekakulassa dhammo; / Sabbassa lokassa sadevakassa, / Eseva dhammo yadidaṁ aniccatā’.</p>
 <p class="viet">"Không phải là quy luật thuộc về ngôi làng, không phải là quy luật thuộc về phố chợ, quy luật này cũng không phải thuộc về một gia đình, mà thuộc về tất cả thế gian luôn cả chư Thiên; quy luật ấy chính là tính chất vô thường.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:28</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:28</a></span>
 </div></div>
 
 Nỗi đau riêng của một người mẹ được đặt vào [vô thường](/tra-cuu/vo-thuong/), luật chung của tất cả. Nghe hai kệ này, bà được Pháp nhãn thanh tịnh (quả Nhập Lưu), rồi xuất gia và chứng [A-la-hán](/tra-cuu/a-la-han/).
@@ -106,7 +106,7 @@ Nỗi đau riêng của một người mẹ được đặt vào [vô thường]
 <div class="kinh"><div class="kinh-head">Y may từ vải bỏ · Thi-ap 22 Kisāgotamītherīapadāna</div><div class="kinh-body">
 <p class="pali">Saṅkārakūṭā āhitvā, / susānā rathiyāpi ca; / Tato saṅghāṭikaṁ katvā, / lūkhaṁ dhāremi cīvaraṁ.</p>
 <p class="viet">"Sau khi mang về từ đống rác, từ mộ địa, và thậm chí từ đường lộ, từ đó tôi đã thực hiện y hai lớp và đã mặc y thô."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thi-ap22/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:36</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/thi-ap22/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thi-ap22/pli/ms" target="_blank" rel="noopener">thi-ap22:36</a></span>
 </div></div>
 
 Lời nguyện thời đức Phật Padumuttara được thành tựu: bà được xếp đứng đầu trong số các vị ni mặc y thô.
@@ -130,5 +130,5 @@ Câu chuyện hạt cải là một trong những câu chuyện được kể l�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap22/vi/indacanda](https://suttacentral.net/thi-ap22/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/thi-ap22/vi/indacanda](https://suttacentral.net/thi-ap22/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/thi-ap22/pli/ms](https://suttacentral.net/thi-ap22/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

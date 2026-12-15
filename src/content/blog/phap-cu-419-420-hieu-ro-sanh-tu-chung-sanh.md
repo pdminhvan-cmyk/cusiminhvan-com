@@ -33,12 +33,12 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
     <p class="viet">Ai hiểu rõ hoàn toàn<br/>Sanh tử các chúng sanh,<br/>Không nhiễm, khéo vượt qua,<br/>Sáng suốt chân giác ngộ,<br/>Ta gọi Bà-la-môn.<br/><br/>Với ai, loài trời, người<br/>Cùng với Càn thát bà,<br/>Không biết chỗ thọ sanh<br/>Lậu tận bậc La hán.<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">已度五道，莫知所墮，<br/>習盡無餘，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Vaṅgīsattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Vaṅgīsattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.37 (T 0573a15-16; SC Verse 664).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ độ ngũ đạo, mạc tri sở đọa, tập tận vô dư, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 已度 <em>dĩ độ</em> = đã vượt qua · 五道 <em>ngũ đạo</em> = năm đường tái sinh · 莫知 <em>mạc tri</em> = không ai biết · 所墮 <em>sở đọa</em> = chỗ rơi vào (nơi tái sinh) · 習盡 <em>tập tận</em> = tập khí, lậu hoặc đã hết · 無餘 <em>vô dư</em> = không còn sót</p>
@@ -67,7 +67,7 @@ Người học có thể dừng ở chi tiết nhỏ: đề mục ông được 
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
-- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [budsas.org](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp419/en/sujato](https://suttacentral.net/dhp419/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vaṅgīsattheravatthu" (chuyện Trưởng lão Vaṅgīsa); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Vaṅgīsattheravatthu" (chuyện Trưởng lão Vaṅgīsa); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

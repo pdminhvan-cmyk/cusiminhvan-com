@@ -35,12 +35,12 @@ Cả hai chuyện đều kết thúc giống nhau. Các Tỳ-kheo hỏi Jaṭila
     <p class="viet">Ai ở đời đoạn ái<br/>Bỏ nhà, sống xuất gia,<br/>Ái hữu được đoạn tận,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">已斷恩愛，離家無欲，<br/>愛有已盡，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Jaṭilattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Jaṭilattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.33 (T 0573a10-11; SC Verse 660).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ đoạn ân ái, ly gia vô dục, ái hữu dĩ tận, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 已斷 <em>dĩ đoạn</em> = đã dứt · 恩愛 <em>ân ái</em> = luyến ái · 離家 <em>ly gia</em> = rời nhà · 無欲 <em>vô dục</em> = không còn dục · 愛有 <em>ái hữu</em> = ái và hữu (ái dẫn đến tái sinh) · 已盡 <em>dĩ tận</em> = đã hết · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -71,7 +71,7 @@ Chữ cuối của dòng thứ ba, <span class="pali">taṇhābhavaparikkhīṇa
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
-- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [budsas.org](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp416/en/sujato](https://suttacentral.net/dhp416/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Jaṭilattheravatthu" (chuyện Trưởng lão Jaṭila) và "Jotikattheravatthu" (chuyện Trưởng lão Jotika); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Jaṭilattheravatthu" (chuyện Trưởng lão Jaṭila) và "Jotikattheravatthu" (chuyện Trưởng lão Jotika); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

@@ -56,7 +56,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Lúc bấy giờ, điều mà vị ấy nguyền rủa ta trong lúc bị bực tức và có tâm ý xấu xa lại được áp dụng ở trên cái đầu của chính vị ấy. Ta đã giúp cho vị ấy được thoát khỏi (việc bị bể đầu thành bảy mảnh) bằng thủ thuật.</p>
 <p class="viet">Ta đã bảo vệ giới của ta. Ta đã không bảo tồn mạng sống của mình. Bởi vì, vào lúc ấy ta đã là người có giới hạnh với lý do chỉ là vì quả vị giác ngộ.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Mātaṅga là phần thứ bảy.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp17/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

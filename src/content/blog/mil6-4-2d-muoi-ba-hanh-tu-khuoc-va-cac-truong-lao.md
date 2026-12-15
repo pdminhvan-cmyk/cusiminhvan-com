@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Hai lần hình phạt · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Yo kho, mahārāja, puggalo pāpiccho icchāpakato kuhako luddho odariko lābhakāmo yasakāmo kittikāmo ayutto appatto ananucchaviko anaraho appatirūpo dhutaṅgaṁ samādiyati, so diguṇaṁ daṇḍamāpajjati, sabbaguṇaghātamāpajjati, diṭṭhadhammikaṁ hīḷanaṁ khīḷanaṁ garahanaṁ uppaṇḍanaṁ khipanaṁ asambhogaṁ nissāraṇaṁ nicchubhanaṁ pavāhanaṁ pabbājanaṁ paṭilabhati, samparāyepi satayojanike avīcimahāniraye uṇhakaṭhitatattasantattaaccijālāmālake anekavassakoṭisatasahassāni uddhamadho tiriyaṁ pheṇuddehakaṁ samparivattakaṁ paccati, tato muccitvā kisapharusakāḷaṅgapaccaṅgo sūnuddhumātasusiruttamaṅgo chāto pipāsito visamabhīmarūpavaṇṇo bhaggakaṇṇasoto ummīlitanimīlitanettanayano arugattapakkagatto pulavākiṇṇasabbakāyo vātamukhe jalamāno viya aggikkhandho anto jalamāno pajjalamāno atāṇo asaraṇo āruṇṇaruṇṇakāruññaravaṁ paridevamāno nijjhāmataṇhiko samaṇamahāpeto hutvā āhiṇḍamāno mahiyā aṭṭassaraṁ karoti.</p>
 <p class="viet">“Tâu đại vương, cá nhân nào có ước muốn xấu xa, bị thúc đẩy bởi ước muốn, gian xảo, tham lam, quan tâm đến bao tử, mong muốn lợi lộc, mong muốn danh vọng, mong muốn tiếng tăm, không thích hợp, không đạt yêu cầu, không thích đáng, không xứng đáng, không phù hợp mà thọ trì hạnh từ khước, kẻ ấy gánh chịu hai lần hình phạt”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hạnh từ khước dùng để mưu cầu lợi danh thì trở thành tai họa.
@@ -60,7 +60,7 @@ Hạnh từ khước dùng để mưu cầu lợi danh thì trở thành tai h�
 <div class="kinh"><div class="kinh-head">Mười ba hạnh từ khước · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Katame terasa? Paṁsukūlikaṅgaṁ tecīvarikaṅgaṁ piṇḍapātikaṅgaṁ sapadānacārikaṅgaṁ ekāsanikaṅgaṁ pattapiṇḍikaṅgaṁ khalupacchābhattikaṅgaṁ āraññikaṅgaṁ rukkhamūlikaṅgaṁ abbhokāsikaṅgaṁ sosānikaṅgaṁ yathāsanthatikaṅgaṁ nesajjikaṅgaṁ, imehi kho, mahārāja, terasahi dhutaguṇehi pubbe āsevitehi nisevitehi ciṇṇehi pariciṇṇehi caritehi upacaritehi paripūritehi kevalaṁ sāmaññaṁ paṭilabhati, tassādheyyā honti kevalā santā sukhā samāpattiyo.</p>
 <p class="viet">“Mười ba pháp nào? Pháp của vị chỉ mặc y may bằng vải bị quăng bỏ, pháp của vị chỉ sử dụng ba y, pháp của vị chuyên đi khất thực, pháp của vị đi khất thực tuần tự theo từng nhà, pháp của vị chỉ một chỗ ngồi (khi thọ thực), pháp của vị thọ thực trong bình bát, pháp của vị không ăn vật thực dâng sau, pháp của vị ngụ ở rừng, pháp của vị ngụ ở gốc cây, pháp của vị ở ngoài trời, pháp của vị ngụ ở mộ địa, pháp của vị ngụ chỗ ở theo chỉ định, pháp của vị chuyên về oai nghi ngồi (không nằm).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là danh sách mười ba hạnh [đầu-đà](/tra-cuu/dau-da/) chuẩn của truyền thống Pāḷi.
@@ -70,7 +70,7 @@ Hạnh từ khước dùng để mưu cầu lợi danh thì trở thành tai h�
 <div class="kinh"><div class="kinh-head">Người nông dân dọn ruộng · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, kassako paṭhamaṁ khettadosaṁ tiṇakaṭṭhapāsāṇaṁ apanetvā kasitvā vapitvā sammā udakaṁ pavesetvā rakkhitvā gopetvā lavanamaddanena bahudhaññako hoti, tassādheyyā bhavanti ye keci adhanā kapaṇā daliddā duggatajanā; evameva kho, mahārāja, imehi terasahi dhutaguṇehi pubbe āsevitehi …pe… kevalā santā sukhā samāpattiyo.</p>
 <p class="viet">“Tâu đại vương, giống như người nông dân trước tiên dời đi các khuyết điểm của thửa ruộng như là cỏ, cành khô, đá sỏi, rồi cày xới, gieo hạt, đưa nước vào đúng đắn, bảo vệ, giữ gìn, rồi với việc giặt hái đập giũ mà trở thành người có nhiều thóc lúa, những người nào không có tài sản, khốn khổ, nghèo khó, người lâm cảnh bất hạnh là thuộc về người ấy. Tâu đại vương, tương tợ y như thế với mười ba hạnh từ khước này đã được thân cận, đã được thành thạo … (như trên) … toàn bộ các sự chứng đạt tịch tịnh, an lạc là thuộc về vị ấy.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Dọn cỏ đá trước rồi mới gieo: hạnh từ khước là việc dọn ruộng tâm.
@@ -80,7 +80,7 @@ Dọn cỏ đá trước rồi mới gieo: hạnh từ khước là việc dọn
 <div class="kinh"><div class="kinh-head">Trưởng lão Upasena · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">Nanu, mahārāja, thero upaseno vaṅgantaputto sallekhadhutaguṇe paripūrakāritāya anādiyitvā sāvatthiyā saṅghassa katikaṁ sapariso naradammasārathiṁ paṭisallānagataṁ upasaṅkamitvā bhagavato pāde sirasā vanditvā ekamantaṁ nisīdi, bhagavā ca taṁ suvinītaṁ parisaṁ oloketvā haṭṭhatuṭṭho pamudito udaggo parisāya saddhiṁ sallāpaṁ sallapitvā asambhinnena brahmassarena etadavoca—</p>
 <p class="viet">“Tâu đại vương, chẳng phải trưởng lão Upasena, con trai của Vaṅganta, với sự thực hành đầy đủ các hạnh giảm thiểu và từ khước, sau khi không chấp hành quy định của hội chúng ở Sāvatthi, đã cùng tập thể của mình đi đến gặp đấng Điều Ngự Trượng Phu đang thiền tịnh, đã đê đầu đảnh lễ hai bàn chân của đức Thế Tôn”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đức Phật khen hội chúng của Ngài và hỏi Ngài đã hướng dẫn họ thế nào.
@@ -90,7 +90,7 @@ Dọn cỏ đá trước rồi mới gieo: hạnh từ khước là việc dọn
 <div class="kinh"><div class="kinh-head">Lời khen dành cho Sāriputta · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">‘Nāhaṁ, bhikkhave, aññaṁ ekapuggalampi samanupassāmi, yo evaṁ tathāgatena anuttaraṁ dhammacakkaṁ pavattitaṁ sammadeva anuppavatteti, yathayidaṁ, bhikkhave, sāriputto, sāriputto, bhikkhave, tathāgatena anuttaraṁ dhammacakkaṁ pavattitaṁ sammadeva anuppavattetī’”ti.</p>
 <p class="viet">“Này các tỳ khưu, ta không nhìn thấy một cá nhân nào khác là người tiếp tục chuyển vận một cách đúng đắn Bánh xe Pháp vô thượng đã được chuyển vận bởi đức Như Lai như là Sāriputta. Này các tỳ khưu, Sāriputta tiếp tục chuyển vận một cách đúng đắn Bánh xe Pháp vô thượng đã được chuyển vận bởi đức Như Lai.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 [Sāriputta](/tra-cuu/sariputta/) cũng là người đã rèn luyện qua hạnh từ khước.
@@ -100,7 +100,7 @@ Dọn cỏ đá trước rồi mới gieo: hạnh từ khước là việc dọn
 <div class="kinh"><div class="kinh-head">Vua tán thán · Mil 6.4.2 Dhutaṅgapañha</div><div class="kinh-body">
 <p class="pali">“Sādhu, bhante nāgasena, yaṁ kiñci navaṅgaṁ buddhavacanaṁ, yā ca lokuttarā kiriyā, yā ca loke adhigamavipulavarasampattiyo, sabbaṁ taṁ terasasu dhutaguṇesu samodhānopagatan”ti.</p>
 <p class="viet">“Thưa ngài Nāgasena, tốt lắm! Bất cứ lời dạy nào của đức Phật gồm chín thể loại, các hành động nào vượt trên thế gian, và các sự chứng đạt vĩ đại cao quý nào của các sự chứng đắc ở thế gian, mọi điều ấy đều đi đến sự hội tụ ở mười ba hạnh từ khước.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.4.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.4.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kết nối lại lời báo trước ở phần 1: mọi lời dạy đều hội tụ ở mười ba hạnh từ khước.

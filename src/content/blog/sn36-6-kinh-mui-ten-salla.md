@@ -116,5 +116,5 @@ Theo kinh, khi đau, phàm phu thấy sân hận với cái đau, rồi tìm d�
 
 ## Nguồn tham khảo
 
-- **Pali SN 36.6:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn36.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/sn36.6</a>.
-- **Bản Việt SN 36.6:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn36.6/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/sn36.6/vi/minh_chau</a>.
+- **Pali SN 36.6:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn36.6/pli/ms" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt SN 36.6:** HT. Thích Minh Châu dịch, Kinh Tương Ưng Bộ - <a href="https://suttacentral.net/sn36.6/vi/minh_chau" target="_blank" rel="noopener">bản gốc</a>.

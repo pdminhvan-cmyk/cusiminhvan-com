@@ -33,12 +33,12 @@ Bản Việt ghi kệ 418 có câu chuyện giống như vậy, chỉ khác là 
     <p class="viet">Bỏ trói buộc loài người,<br/>Vượt trói buộc cõi trời.<br/>Giải thoát mọi buộc ràng,<br/>Ta gọi Bà-la-môn.<br/><br/>Bỏ điều ưa, điều ghét,<br/>Mát lạnh, diệt sanh y<br/>Bậc anh hùng chiến thắng,<br/>Nhiếp phục mọi thế giới,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">離人聚處，不墮天聚，<br/>諸聚不歸，是謂梵志。<br/><br/>棄樂無樂，滅無熅燸，<br/>健違諸世，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Naṭaputtakattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Naṭaputtakattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.34-35.35 (T 0573a11-14; SC Verse 661-662).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ly nhân tụ xứ, bất đọa thiên tụ, chư tụ bất quy, thị vị Phạm chí. / Khí lạc vô lạc, diệt vô uân nhu, kiện vi chư thế, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 離 <em>ly</em> = lìa · 人聚 <em>nhân tụ</em> = sự ràng tụ của cõi người · 天聚 <em>thiên tụ</em> = sự ràng tụ của cõi trời · 不歸 <em>bất quy</em> = không trở về · 棄樂無樂 <em>khí lạc vô lạc</em> = bỏ cả vui lẫn không vui · 滅 <em>diệt</em> = tịch diệt · 熅燸 <em>uân nhu</em> = hơi nóng âm ỉ · 健 <em>kiện</em> = mạnh mẽ · 違諸世 <em>vi chư thế</em> = vượt khỏi các thế gian</p>
@@ -67,7 +67,7 @@ Câu chuyện chọn một chi tiết rất đời: một người từng sống
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
-- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [budsas.org](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc3.htm) · [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp417/en/sujato](https://suttacentral.net/dhp417/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Naṭaputtakattheravatthu" (chuyện vị Tỳ-kheo đã từng làm diễn viên); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Naṭaputtakattheravatthu" (chuyện vị Tỳ-kheo đã từng làm diễn viên); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

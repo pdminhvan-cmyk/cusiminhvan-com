@@ -48,7 +48,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Định nghĩa · Pts 3.7</div><div class="kinh-body">
 <p class="pali">Sabbadhammānaṁ sammāsamucchede nirodhe ca anupaṭṭhānatā paññā samasīsaṭṭhe ñāṇaṁ.</p>
 <p class="viet">“Sự nhận biết về việc đoạn trừ hoàn toàn đối với tất cả các pháp, về sự diệt tận và tính chất không thiết lập là trí về ý nghĩa của các pháp đứng đầu được tịnh lặng là (có ý nghĩa) thế nào?”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Chữ <span class="pali">samasīsa</span> ghép <span class="pali">sama</span> (lặng, bằng) và <span class="pali">sīsa</span> (đầu).
@@ -58,7 +58,7 @@ Chữ <span class="pali">samasīsa</span> ghép <span class="pali">sama</span> (
 <div class="kinh"><div class="kinh-head">Tất cả các pháp · Pts 3.7</div><div class="kinh-body">
 <p class="pali">Sabbadhammānanti pañcakkhandhā, dvādasāyatanāni, aṭṭhārasa dhātuyo, kusalā dhammā, akusalā dhammā, abyākatā dhammā, kāmāvacarā dhammā, rūpāvacarā dhammā, arūpāvacarā dhammā, apariyāpannā dhammā.</p>
 <p class="viet">“Đối với tất cả các pháp: là năm uẩn, mười hai xứ, mười tám giới, các pháp thiện, các pháp bất thiện, các pháp vô ký, các pháp thuộc dục giới, các pháp thuộc sắc giới, các pháp thuộc vô sắc giới, các pháp không còn lệ thuộc.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Xem [năm uẩn](/tra-cuu/ngu-uan/).
@@ -68,7 +68,7 @@ Xem [năm uẩn](/tra-cuu/ngu-uan/).
 <div class="kinh"><div class="kinh-head">Đoạn trừ hoàn toàn · Pts 3.7</div><div class="kinh-body">
 <p class="pali">Sammā samucchedeti nekkhammena kāmacchandaṁ sammā samucchindati, abyāpādena byāpādaṁ sammā samucchindati, ālokasaññāya thinamiddhaṁ sammā samucchindati, avikkhepena uddhaccaṁ sammā samucchindati, dhammavavatthānena vicikicchaṁ sammā samucchindati, ñāṇena avijjaṁ sammā samucchindati, pāmojjena aratiṁ sammā samucchindati, paṭhamena jhānena nīvaraṇe sammā samucchindati …pe… arahattamaggena sabbakilese sammā samucchindati.</p>
 <p class="viet">“Về việc đoạn trừ hoàn toàn: Do sự thoát ly, (hành giả) đoạn trừ hoàn toàn ước muốn trong các dục. Do không sân độc, (hành giả) đoạn trừ hoàn toàn sân độc. Do sự nghĩ tưởng đến ánh sáng, (hành giả) đoạn trừ hoàn toàn sự lờ đờ buồn ngủ.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Cùng chuỗi pháp đối trị như ở [Pts 3.6](/blog/pts3-6-giang-ve-phep-ky-dieu/).
@@ -78,7 +78,7 @@ Cùng chuỗi pháp đối trị như ở [Pts 3.6](/blog/pts3-6-giang-ve-phep-k
 <div class="kinh"><div class="kinh-head">Không thiết lập · Pts 3.7</div><div class="kinh-body">
 <p class="pali">Anupaṭṭhānatāti nekkhammaṁ paṭiladdhassa kāmacchando na upaṭṭhāti, abyāpādaṁ paṭiladdhassa byāpādo na upaṭṭhāti, ālokasaññaṁ paṭiladdhassa thinamiddhaṁ na upaṭṭhāti, avikkhepaṁ paṭiladdhassa uddhaccaṁ na upaṭṭhāti, dhammavavatthānaṁ paṭiladdhassa vicikicchā na upaṭṭhāti, ñāṇaṁ paṭiladdhassa avijjā na upaṭṭhāti, pāmojjaṁ paṭiladdhassa arati na upaṭṭhāti, paṭhamaṁ jhānaṁ paṭiladdhassa nīvaraṇā na upaṭṭhanti …pe… arahattamaggaṁ paṭiladdhassa sabbakilesā na upaṭṭhanti.</p>
 <p class="viet">“Do tính chất không thiết lập: Ở (hành giả) đã thành tựu thoát ly, ước muốn trong các dục không thiết lập. Ở (hành giả) đã thành tựu không sân độc, sân độc không thiết lập.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Không thiết lập (<span class="pali">anupaṭṭhānatā</span>): phiền não không còn hiện khởi trước tâm.
@@ -88,7 +88,7 @@ Không thiết lập (<span class="pali">anupaṭṭhānatā</span>): phiền n�
 <div class="kinh"><div class="kinh-head">Được tịnh lặng · Pts 3.7</div><div class="kinh-body">
 <p class="pali">Samanti kāmacchandassa pahīnattā nekkhammaṁ samaṁ, byāpādassa pahīnattā abyāpādo samaṁ, thinamiddhassa pahīnattā ālokasaññā samaṁ, uddhaccassa pahīnattā avikkhepo samaṁ, vicikicchāya pahīnattā dhammavavatthānaṁ samaṁ, avijjāya pahīnattā ñāṇaṁ samaṁ, aratiyā pahīnattā pāmojjaṁ samaṁ, nīvaraṇānaṁ pahīnattā paṭhamaṁ jhānaṁ samaṁ …pe… sabbakilesānaṁ pahīnattā arahattamaggo samaṁ.</p>
 <p class="viet">“Được tịnh lặng: Do trạng thái dứt bỏ ước muốn các dục, sự thoát ly được tịnh lặng. Do trạng thái dứt bỏ sân độc, không sân độc được tịnh lặng.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Pali <span class="pali">samaṁ</span> ở đây vừa là lặng vừa là cân bằng.
@@ -98,7 +98,7 @@ Pali <span class="pali">samaṁ</span> ở đây vừa là lặng vừa là cân
 <div class="kinh"><div class="kinh-head">Mười ba pháp đứng đầu · Pts 3.7</div><div class="kinh-body">
 <p class="pali">Sīsanti terasa sīsāni— palibodhasīsañca taṇhā, vinibandhanasīsañca māno, parāmāsasīsañca diṭṭhi, vikkhepasīsañca uddhaccaṁ, saṅkilesasīsañca avijjā, adhimokkhasīsañca saddhā, paggahasīsañca vīriyaṁ, upaṭṭhānasīsañca sati, avikkhepasīsañca samādhi, dassanasīsañca paññā, pavattasīsañca jīvitindriyaṁ, gocarasīsañca vimokkho, saṅkhārasīsañca nirodhoti.</p>
 <p class="viet">“Pháp đứng đầu: Có mười ba pháp đứng đầu: Đứng đầu các sự vướng bận là ái, đứng đầu các sự trói buộc là ngã mạn, đứng đầu các pháp tiêm nhiễm là tà kiến, đứng đầu các sự tản mạn là phóng dật, đứng đầu các phiền não là vô minh, đứng đầu các sự cương quyết là tín, Đứng đầu các sự ra sức là tấn, đứng đầu các sự thiết lập là niệm, đứng đầu các sự không tản mạn là định, đứng đầu các sự nhận thức là tuệ, đứng đầu các sự vận hành là mạng quyền, đứng đầu các hành xứ là giải thoát, đứng đầu các hành là sự diệt tận.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/ps3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ps3.7/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/ps3.7/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ps3.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Năm pháp đầu là phiền não, năm pháp giữa là [ngũ quyền](/tra-cuu/tin-saddha/) (tín, tấn, niệm, định, tuệ), ba pháp cuối là mạng quyền, giải thoát và diệt tận. Xem [ái](/tra-cuu/ai-tanha/), [tà kiến](/tra-cuu/ta-kien/).

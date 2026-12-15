@@ -68,7 +68,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">“Vị tỳ khưu có nhiều hân hoan trong Giáo Pháp đã được đức Phật công bố, có thể chứng đắc trạng thái an tịnh, sự yên lặng của các pháp tạo tác, an lạc.”</p>
 <p class="viet">Đại đức trưởng lão Cūḷavaccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Cūḷavaccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.11/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.11/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Cūḷavaccha là một câu quen thuộc của Kinh Pháp Cú: vị tỳ khưu nhiều hân hoan trong Pháp sẽ đạt được trạng thái an tịnh, sự lắng yên của các hành. Xem [Pháp Cú 381](/blog/phap-cu-381-ty-kheo-nhieu-han-hoan/).
@@ -80,7 +80,7 @@ Câu kệ của Tôn giả Cūḷavaccha là một câu quen thuộc của Kinh 
 <p class="viet">“Có năng lực về trí tuệ, đã thành tựu về giới và phận sự, được định tĩnh, thích thú về thiền, có niệm, trong khi thọ dụng vật thực theo nhu cầu, vị đã xa lìa luyến ái chờ đợi thời điểm ở nơi đây.”</p>
 <p class="viet">Đại đức trưởng lão Mahāvaccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahāvaccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Mahāvaccha liệt kê những gì làm nên một vị tỳ khưu: trí tuệ, giới, định, ưa thiền, có niệm, ăn vừa đủ, rồi bình thản chờ thời điểm của mình. Chờ thời điểm ở đây là chờ lúc thân này chấm dứt, không còn mong cầu gì thêm.
@@ -92,7 +92,7 @@ Tôn giả Mahāvaccha liệt kê những gì làm nên một vị tỳ khưu: t
 <p class="viet">“Màu sắc của bầu trời xanh, ưng ý, dòng suối trong sạch, có nước mát lạnh, những tảng núi đá ấy, được che kín bởi những con mối đỏ, khiến tôi thích thú.”</p>
 <p class="viet">Đại đức trưởng lão Vanavaccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Vanavaccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.13/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.13/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.13/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Vanavaccha (Vaccha của rừng) chỉ nói về cảnh: trời xanh, suối mát, đá núi phủ mối đỏ. Niềm vui với núi rừng là một nét lặp lại nhiều lần trong Trưởng Lão Tăng Kệ.
@@ -104,7 +104,7 @@ Tôn giả Vanavaccha (Vaccha của rừng) chỉ nói về cảnh: trời xanh,
 <p class="viet">“Thầy tế độ đã nói với tôi rằng: ‘Này Sīvaka, chúng ta hãy đi khỏi nơi đây.’ Thân của tôi ngụ ở làng, tâm của tôi đã đi đến rừng. Mặc dầu là người đang nằm, tôi cũng đi; không có sự bám víu đối với những người đang nhận thức.”</p>
 <p class="viet">Vị sa-di của đại đức trưởng lão Vanavaccha đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của vị sa-di của trưởng lão Vanavaccha.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.14/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.14/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Đây là kệ của vị sa-di học trò Tôn giả Vanavaccha; thầy gọi vị ấy là Sīvaka. Thân còn ở làng mà tâm đã ở rừng: câu kệ nói sự không vướng mắc của một người trẻ sẵn sàng đi theo thầy.
@@ -116,7 +116,7 @@ Tôn giả Vanavaccha (Vaccha của rừng) chỉ nói về cảnh: trời xanh,
 <p class="viet">“Nên cắt đứt năm (pháp), nên từ bỏ năm (pháp), và nên phát triển thêm nữa về năm (pháp), vị tỳ khưu đã vượt lên trên năm điều bám víu được gọi là: ‘Vị đã vượt qua dòng nước lũ.’”</p>
 <p class="viet">Đại đức trưởng lão Kuṇḍadhāna đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kuṇḍadhāna.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.15/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.15/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.15/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kuṇḍadhāna nói bằng các con số: cắt năm, bỏ năm, tu thêm năm, vượt năm điều bám víu thì gọi là người đã vượt dòng lũ. Câu kệ trùng [Pháp Cú 370](/blog/phap-cu-368-376-ty-kheo-tru-tu-bi/).
@@ -128,7 +128,7 @@ Tôn giả Kuṇḍadhāna nói bằng các con số: cắt năm, bỏ năm, tu 
 <p class="viet">“Cũng tựa như con bò giống tốt lành, có sừng, với việc kéo vòng quanh cái cày, di chuyển ít nhọc nhằn, tương tự như thế đối với tôi ngày và đêm trôi qua ít nhọc nhằn, khi sự an lạc không liên quan vật chất đã đạt được.”</p>
 <p class="viet">Đại đức trưởng lão Bellaṭṭhisīsa đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Bellaṭṭhisīsa.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.16/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.16/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.16/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.16/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.16/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Bellaṭṭhisīsa so mình với con bò giống tốt kéo cày ít nhọc nhằn: ngày đêm trôi qua nhẹ nhàng khi đã có niềm an lạc không dựa vào vật chất.
@@ -140,7 +140,7 @@ Tôn giả Bellaṭṭhisīsa so mình với con bò giống tốt kéo cày ít
 <p class="viet">“Vào lúc buồn ngủ và có sự ăn nhiều, kẻ nằm ngủ có trạng thái nằm lăn qua lăn lại, tựa như con heo mập được nuôi bằng các loại hạt, kẻ ngu xuẩn còn tiếp tục đi đến bào thai nhiều lần nữa.”</p>
 <p class="viet">Đại đức trưởng lão Dāsaka đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Dāsaka.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.17/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu kệ của Tôn giả Dāsaka tả kẻ ăn nhiều, ngủ nhiều như con heo được vỗ béo, nên còn phải vào thai mãi. Câu này trùng [Pháp Cú 325](/blog/phap-cu-325-nguoi-ua-ngu-an-lon/).
@@ -152,7 +152,7 @@ Câu kệ của Tôn giả Dāsaka tả kẻ ăn nhiều, ngủ nhiều như con
 <p class="viet">“Đã là kẻ thừa tự của đức Phật, vị tỳ khưu trong khu rừng Bhesakalā đã tỏa khắp cả trái đất này với sự niệm tưởng về bộ xương. Tôi nghĩ rằng vị ấy sẽ dứt bỏ sự luyến ái ở các dục một cách rất mau lẹ.”</p>
 <p class="viet">Đại đức trưởng lão Sigālapitā đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Sigālapitā.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.18/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Sigālapitā kể về một vị tỳ khưu ở rừng Bhesakalā đã trải pháp quán bộ xương khắp mặt đất, và tin vị ấy sẽ sớm bỏ được ái dục. Quán bộ xương là một pháp đối trị dục được nêu trong nhiều kinh.
@@ -164,7 +164,7 @@ Tôn giả Sigālapitā kể về một vị tỳ khưu ở rừng Bhesakalā đ
 <p class="viet">“Thật vậy, những người đào kênh dẫn nước, những người làm tên uốn thẳng cây tên, những người thợ mộc uốn nắn thanh gỗ, những vị có sự hành trì tốt đẹp huấn luyện bản thân.”</p>
 <p class="viet">Đại đức trưởng lão Kuṇḍala đã nói lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Kuṇḍala.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.19/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.19/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.19/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.19/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.19/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Kuṇḍala dùng ba hình ảnh thợ: người dẫn nước, người làm tên, thợ mộc; người khéo tu thì điều phục chính mình. Câu này trùng [Pháp Cú 80](/blog/phap-cu-80-nguoi-tri-tu-dieu-phuc-minh/), gần với [Pháp Cú 145](/blog/phap-cu-145-nguoi-gioi-duc-tu-dieu-phuc-minh/), và cũng có trong lời kệ của Tôn giả Aṅgulimāla ở [MN86](/blog/mn86-kinh-angulimala-angulimala/).
@@ -178,7 +178,7 @@ Tôn giả Kuṇḍala dùng ba hình ảnh thợ: người dẫn nước, ngư�
 <p class="viet">Kệ ngôn của trưởng lão Ajita.</p>
 <p class="viet">Phẩm thứ nhì.</p>
 <p class="viet">TÓM LƯỢC PHẨM NÀY<br/>“Vị Cūḷavaccha, vị Mahāvaccha, vị Vanavaccha và vị Sīvaka, vị Kuṇḍadhāna và vị Belaṭṭhi, và thêm vào đó là vị Dāsaka, trưởng lão Sigālapitika, vị Kuṇḍala, và vị Ajita là mười.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.20/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag1.20/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.20/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag1.20/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag1.20/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag1.20/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tôn giả Ajita không sợ chết, không ham sống, sẵn sàng buông thân với chánh niệm tỉnh giác. Đây là thái độ của bậc đã xong việc, lặp lại nhiều lần ở các phẩm sau.

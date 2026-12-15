@@ -148,4 +148,4 @@ Sau khi Phật nhập diệt không lâu, Tôn giả Kim Cang Tử nhập địn
 - Hán: Trung A-hàm, T26, quyển 8, kinh số 33: [CBETA T0026_008](https://cbetaonline.dila.edu.tw/zh/T0026_008)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma33/vi/tue_sy](https://suttacentral.net/ma33/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma33](https://suttacentral.net/ma33) (không ghi kinh tương đương)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

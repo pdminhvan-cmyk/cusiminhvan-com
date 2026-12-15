@@ -46,7 +46,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Nhận ra đức Phật qua tướng mạo · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
 <p class="pali">Disvānāhaṁ devadevaṁ, / lakkhaṇaṁ upadhārayiṁ; / Buddho nu kho na vā buddho, / handa passāmi cakkhumaṁ. // Sahassārāni cakkāni, / dissanti caraṇuttame; / Lakkhaṇānissa disvāna, / niṭṭhaṁ gacchiṁ tathāgate.</p>
 <p class="viet">"Sau khi nhìn thấy vị Trời của chư Thiên, tôi đã suy xét về tướng mạo: “Là đức Phật hay không phải là đức Phật? Vậy ta hãy quan sát bậc Hữu Nhãn.” … Những bánh xe có ngàn căm được nhìn thấy ở lòng bàn chân cao quý. Sau khi nhìn thấy những tướng mạo của Ngài, tôi đã đi đến quyết định (Ngài là) đức Như Lai."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:74-75</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:74-75</a></span>
 </div></div>
 
 Vị ẩn sĩ giỏi về tướng số không tin ngay mà quan sát rồi mới quyết định, một nét tính cách của người trí.
@@ -56,7 +56,7 @@ Vị ẩn sĩ giỏi về tướng số không tin ngay mà quan sát rồi mớ
 <div class="kinh"><div class="kinh-head">Quét dọn và dâng hoa · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
 <p class="pali">Sammajjaniṁ gahetvāna, / sammajjitvānahaṁ tadā; / Atha pupphe samānetvā, / buddhaseṭṭhaṁ apūjayiṁ.</p>
 <p class="viet">"Khi ấy, tôi đã cầm lấy chiếc chổi và đã quét dọn. Rồi tôi đã tự mình mang lại những đóa hoa và đã cúng dường đến đức Phật tối thượng."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:76</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:76</a></span>
 </div></div>
 
 Việc thiện rất giản dị: quét chỗ và dâng hoa. Phần lớn công đức trong ký sự đến từ lời ngợi ca trí tuệ ngay sau đó.
@@ -66,7 +66,7 @@ Việc thiện rất giản dị: quét chỗ và dâng hoa. Phần lớn công 
 <div class="kinh"><div class="kinh-head">Trí tuệ không thể đo lường · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
 <p class="pali">Sakkā samudde udakaṁ, / pametuṁ āḷhakena vā; / Na tveva tava sabbaññu, / ñāṇaṁ sakkā pametave.</p>
 <p class="viet">"Bạch đấng Toàn Tri, có thể đo lường nước ở biển cả bằng vật chứa, nhưng không thể nào đo lường trí tuệ của Ngài."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:81</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:81</a></span>
 </div></div>
 
 Về sau lời thọ ký dùng lại đúng hình ảnh này cho chính Sāriputta: cát sông, sóng biển có thể đếm, trí tuệ của Sāriputta thì không có mức tận cùng.
@@ -76,7 +76,7 @@ Về sau lời thọ ký dùng lại đúng hình ảnh này cho chính Sāriput
 <div class="kinh"><div class="kinh-head">Tên gọi theo dòng họ người mẹ · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
 <p class="pali">Mātuyā nāmagottena, / paññāyissatiyaṁ naro; / Sāriputtoti nāmena, / tikkhapañño bhavissati.</p>
 <p class="viet">"Người nam này sẽ được biết đến với danh hiệu dòng họ của người mẹ, và sẽ có trí tuệ sắc bén với tên là Sāriputta."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:112</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:112</a></span>
 </div></div>
 
 Lời thọ ký của đức Phật Anomadassī; câu trước đó cho biết người mẹ là nữ Bà-la-môn tên Sāriyā.
@@ -86,7 +86,7 @@ Lời thọ ký của đức Phật Anomadassī; câu trước đó cho biết n
 <div class="kinh"><div class="kinh-head">Câu kệ của Tôn giả Assaji · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
 <p class="pali">‘Ye dhammā hetuppabhavā, / Tesaṁ hetuṁ tathāgato āha; / Tesañca yo nirodho, / Evaṁvādī mahāsamaṇo’.</p>
 <p class="viet">"“Các pháp nào có nguồn sanh khởi do nhân, đức Như Lai đã nói về nhân của chúng và về sự diệt tắt của chúng, bậc Đại Sa-môn đã có lời dạy như thế.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:148</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:148</a></span>
 </div></div>
 
 Câu kệ nổi tiếng tóm lược giáo lý [duyên khởi](/tra-cuu/duyen-khoi/), cũng có trong Luật tạng (Đại Phẩm). Theo các kệ kế tiếp, nghe xong Ngài (khi ấy là du sĩ Upatissa) đạt đến "vị thế Bất Động".
@@ -96,7 +96,7 @@ Câu kệ nổi tiếng tóm lược giáo lý [duyên khởi](/tra-cuu/duyen-kh
 <div class="kinh"><div class="kinh-head">Thần thông và trí tuệ · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
 <p class="pali">Kolito iddhiyā seṭṭho, / ahaṁ paññāya pārago; / Ubhova ekato hutvā, / sāsanaṁ sobhayāmase.</p>
 <p class="viet">"Kolita là đứng đầu về thần thông, còn con có sự đạt đến bờ kia về trí tuệ. Chính cả hai chúng con đã hợp nhất làm rạng rỡ Giáo Pháp."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:160</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:160</a></span>
 </div></div>
 
 Kolita là tên thời tại gia của Tôn giả [Mahāmoggallāna](/tra-cuu/moggallana/), người bạn cùng đi tìm đạo và cùng xuất gia.
@@ -106,7 +106,7 @@ Kolita là tên thời tại gia của Tôn giả [Mahāmoggallāna](/tra-cuu/mo
 <div class="kinh"><div class="kinh-head">Lòng tri ân thầy · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
 <p class="pali">Yo me ācariyo āsi, / assaji nāma sāvako; / Yassaṁ disāyaṁ vasati, / ussīsamhi karomahaṁ.</p>
 <p class="viet">"Vị Thinh Văn tên Assaji ấy đã là người thầy của tôi. Vị ấy cư ngụ ở phương nào, tôi thực hiện việc nằm quay đầu (hướng về phương ấy)."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:232</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:232</a></span>
 </div></div>
 
 Dù đã là vị Thinh Văn hàng đầu về trí tuệ, Ngài vẫn nhớ ơn người đã đọc cho mình bốn câu kệ đầu tiên.
@@ -129,5 +129,5 @@ Ký sự cho thấy trí tuệ lớn cũng bắt đầu từ những việc nh�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap3/vi/indacanda](https://suttacentral.net/tha-ap3/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap3/vi/indacanda](https://suttacentral.net/tha-ap3/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [suttacentral.net/tha-ap3/pli/ms](https://suttacentral.net/tha-ap3/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

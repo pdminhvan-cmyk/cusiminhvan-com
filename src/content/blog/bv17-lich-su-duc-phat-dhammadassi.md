@@ -83,7 +83,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Sau khi đã thị hiện hào quang và làm cho Giáo Pháp không còn ô nhiễm, vị ấy cùng với các Thinh Văn đã Niết Bàn tương tợ như mặt trăng đã lặn ở trên bầu trời.</p>
 <p class="viet">Đấng Đại Hùng Dhammadassī đã Niết Bàn tại tu viện Kesa. Ngôi bảo tháp cao quý được dựng lên cao ba do-tuần dành cho chính vị ấy ở ngay tại nơi ấy.</p>
 <p class="viet">Lịch sử đức Phật Dhammadassī là phần thứ mười lăm.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/bv17/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv17/pli/ms" target="_blank" rel="noopener">suttacentral.net/bv17/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/bv17/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/bv17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

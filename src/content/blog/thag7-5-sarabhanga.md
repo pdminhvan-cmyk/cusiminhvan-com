@@ -75,7 +75,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Kệ ngôn của trưởng lão Sarabhaṅga.</p>
 <p class="viet">TÓM LƯỢC NHÓM NÀY<br/>“Vị trưởng lão Sundarasamudda, vị trưởng lão Lakuṇṭabhaddiya, vị trưởng lão Bhadda, và vị Sopāka, vị đại ẩn sĩ Sarabhaṅga, ở nhóm bảy có năm vị trưởng lão và ba mươi lăm câu kệ.”</p>
 <p class="viet">Nhóm Bảy được chấm dứt.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag7.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag7.5/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Câu đầu giải thích tên: bẻ sậy bằng hai tay, làm cốc liêu mà ở, nên tên Sarabhaṅga được mọi người thừa nhận. Câu hai là sự đổi khác khi vào Tăng: nay không được phép bẻ sậy bằng tay, vì các điều học đã được đức Gotama quy định.

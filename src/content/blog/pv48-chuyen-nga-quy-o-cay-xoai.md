@@ -47,7 +47,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="pali">“Yaṁ dadāti na taṁ hoti,<br/>Detheva dānaṁ datvā ubhayaṁ tarati;<br/>Ubhayaṁ tena dānena gacchati,<br/>Jāgaratha māpamajjathā”ti.<br/>Akkharukkhapetavatthu terasamaṁ.</p>
 <p class="viet">“Vật mà người bố thí, không hẳn (quả thành tựu) lại là vật ấy. Ông hãy bố thí; người ban bố vật thí vượt qua cả hai (khổ đau và bất hạnh trong kiếp này và vị lai), nhờ vào việc bố thí ấy mà đi đến cả hai (sự lợi ích và an vui trong kiếp này và vị lai). Ông hãy tỉnh thức, ông chớ xao lãng.”</p>
 <p class="viet">Chuyện Ngạ Quỷ ở Cây Xoài là thứ mười ba.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv48/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv48/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv48/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv48/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv48/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv48/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

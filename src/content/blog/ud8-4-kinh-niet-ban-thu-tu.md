@@ -14,7 +14,7 @@ faq:
   - { q: "Nương tựa ở đây nghĩa là gì?", a: "Pāli nissita: bám vào, dựa vào, thường hiểu là dựa vào ái và tà kiến. Người không còn bám thì không bị lay động." }
   - { q: "Đoạn này còn xuất hiện ở đâu?", a: "Cùng đoạn văn này có trong lời Tôn giả Mahācunda khuyên Tôn giả Channa ở MN 144 và SN 35.87. Bài MN 144 trên site đã liên kết với Ud 8.4." }
   - { q: "Ud 8.4 khác Ud 8.1 thế nào?", a: "Ud 8.1 mô tả Niết-bàn bằng những gì không có ở đó; Ud 8.4 mô tả con đường đi đến: từ chỗ không còn nương tựa, tâm không dao động, rồi dừng mọi đến đi." }
-source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.4"
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết); Pāli Mahāsaṅgīti trên SuttaCentral ud8.4"
 draft: false
 index: false
 ---
@@ -57,7 +57,7 @@ Lời cảm hứng ngữ (bản Pāli có đủ phần khung):
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṁyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti.<br/>Tedha bhikkhū aṭṭhiṁ katvā manasi katvā sabbaṁ cetaso samannāharitvā ohitasotā dhammaṁ suṇanti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Nissitassa calitaṁ, anissitassa calitaṁ natthi.<br/>Calite asati passaddhi, passaddhiyā sati nati na hoti.<br/>Natiyā asati āgatigati na hoti.<br/>Āgatigatiyā asati cutūpapāto na hoti.<br/>Cutūpapāte asati nevidha na huraṁ na ubhayamantarena.<br/>Esevanto dukkhassā”ti.<br/>Catutthaṁ.</p>
 <p class="viet"><em>(Như các kinh trước, chỉ khác lời cảm hứng).</em></p>
 <p class="viet">- Cái gì có nương tựa, cái ấy có dao động. Cái gì không nương tựa, cái ấy không dao động. Không có dao động thì có khinh an. Có khinh an thì không có thiên về. Không có thiên về thì không có đến và đi; không có đến và đi thì không có diệt và sanh; không có diệt và sanh thì không có đời này, không có đời sau, không có đời ở giữa. Ðây là sự đoạn tận khổ đau.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud8.4/pli/ms</a></span>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud8.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

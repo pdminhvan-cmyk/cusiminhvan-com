@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 34 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Ông chê thần tiên, dập quái dị, không tin có đạo bất tử là đúng rồi. Cớ sao lại chỉ tin Phật đạo sẽ được độ thế? Phật ở cõi khác, chân ông chưa từng đạp đến đất đó, mắt không thấy nơi đó, chỉ xem văn tự của Ngài mà tin hành vi của Ngài. Kẻ xem hoa không thể biết quả, người nhìn bóng không thể xét hình, hẳn là không chân thực sao?”</p>
 <p class="viet">Mâu Tử đáp: “Khổng Tử nói: ‘Xem việc họ làm, xét do đâu họ làm, rõ chỗ họ an tâm, người ta giấu vào đâu được’. Xưa Lã Vọng, Chu Công hỏi về việc thi chính, đều biết kết cục về sau của nước kia. Ngày Nhan Uyên xem xe bốn ngựa chạy, thấy cách đánh xe của Đông Dã Tất liền biết xe sẽ đổ. Tử Cống xem cuộc hội thề Chu Lỗ, biết rõ lý do nước họ sẽ mất. Trọng Ni nghe tiếng đàn của Sư Khoáng mà nhận ra khúc dạo của Văn Vương.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

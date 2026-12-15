@@ -37,12 +37,12 @@ Cũng mùa đó, tại một chùa có hai tỳ-kheo trẻ chia nhau được ha
     <p class="han">為身第一，常自勉學，<br/>利乃誨人，不惓則智。</p>
     <p class="viet">Trước hết tự đặt mình,<br/>Vào những gì thích đáng,<br/>Sau mới giáo hóa người,<br/>Người trí khỏi bị nhiễm.</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Upanandasakyaputtattheravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Upanandasakyaputtattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經, phẩm Ái Thân 愛身品 (T04 no210, T 0565c22).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Vi thân đệ nhất, thường tự miễn học; lợi nãi hối nhân, bất quyện tắc trí.</em><br/>
 <strong>Nghĩa từ:</strong> 為身第一 <em>vi thân đệ nhất</em> = lấy việc (tu sửa) chính mình làm đầu · 常 <em>thường</em> = luôn luôn · 自勉 <em>tự miễn</em> = tự gắng sức · 學 <em>học</em> = học, tu học · 利 <em>lợi</em> = (tự) làm lợi mình, thành tựu · 乃 <em>nãi</em> = rồi mới · 誨人 <em>hối nhân</em> = dạy bảo người khác · 不惓 <em>bất quyện</em> = không mỏi mệt, không trễ nải · 則智 <em>tắc trí</em> = thì mới là bậc trí.</p>
@@ -73,6 +73,6 @@ Tích truyện là phép thử cho câu kệ theo đúng chiều ngược: Upana
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
 - Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tự Ngã.
-- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp158/en/sujato](https://suttacentral.net/dhp158/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Upananda dòng Thích-ca" (bản Việt "Tích Truyện Pháp Cú"; đối chiếu bản dịch tại kinhphapcu.vn và budsas.org).
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Trưởng lão Upananda dòng Thích-ca" (bản Việt "Tích Truyện Pháp Cú"; đối chiếu bản dịch).

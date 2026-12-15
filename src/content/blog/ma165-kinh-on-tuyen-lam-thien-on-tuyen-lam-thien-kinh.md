@@ -258,4 +258,4 @@ Các bản khác mà SuttaCentral liệt kê (bài kệ *bhaddekaratta* còn xu�
 - Bản Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma165/vi/tue_sy](https://suttacentral.net/ma165/vi/tue_sy)
 - Bản song tạng Pāḷi — [MN133 - Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả](/blog/mn133-kinh-dai-ca-chien-dien-nhat-da-hien-gia-mahakaccanabhaddekaratta/) (Trung Bộ, SuttaCentral MN 133)
 - Danh mục kinh tương đương: [suttacentral.net/ma165](https://suttacentral.net/ma165) (API parallels, tra ngày 06/11/2026)
-- Chú giải: Kinh Trung A-hàm bản Hán không kèm chú giải cổ trong kho của trang; bài này **không trích nội dung Chú giải**. Kho Chú giải Kinh Trung Bộ của trang ([Chú Giải Trung Bộ Kinh — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)) hiện mới có MN1–50, chưa tới MN133.
+- Chú giải: Kinh Trung A-hàm bản Hán không kèm chú giải cổ trong kho của trang; bài này **không trích nội dung Chú giải**. Kho Chú giải Kinh Trung Bộ của trang ([Chú Giải Trung Bộ Kinh —](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)) hiện mới có MN1–50, chưa tới MN133.

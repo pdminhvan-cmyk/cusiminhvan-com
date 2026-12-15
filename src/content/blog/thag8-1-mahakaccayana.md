@@ -75,7 +75,7 @@ Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda,
 <p class="viet">Người có mắt nên là như kẻ mù, người có tai nên là như kẻ điếc, người có trí tuệ nên là như kẻ câm, người có sức mạnh tựa như kẻ yếu đuối, và khi có sự việc đã được sanh khởi, hãy nằm xuống ngủ như kẻ chết.”</p>
 <p class="viet">Đại đức trưởng lão Mahākaccāyana đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão Mahākaccāyana.</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag8.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag8.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag8.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag8.1/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag8.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag8.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai câu đầu là lời dặn về đời sống: không làm việc nhiều, tránh đám đông, không bôn ba; kẻ năng nổ tham vị nếm thì bỏ mất mục đích mang lại an lạc. Đảnh lễ, cúng dường ở các gia đình chỉ là bùn lầy, sự tôn vinh như mũi tên mảnh khó rút.

@@ -55,7 +55,7 @@ Người hỏi là Cunda, "con trai người thợ rèn", một cư sĩ. Kinh kh
 <p class="viet">89. Sau khi đã cải trang ở giữa những vị có sự hành trì tốt đẹp,<br/>kẻ xông xáo, kẻ làm hư hỏng các gia đình, xấc xược,<br/>xảo quyệt, không tự chế ngự, loại vỏ trấu,<br/>sống trá hình, kẻ ấy là hạng làm nhơ Đạo Lộ.</p>
 <p class="viet">90. Và người tại gia nào đã thấu hiểu những hạng này,<br/>là đệ tử các bậc Thánh, có sự nghe nhiều, có tuệ,<br/>sau khi biết rằng: ‘Tất cả các hạng ấy là như thế ấy,’<br/>sau khi nhìn thấy như thế, không làm suy giảm niềm tin của người ấy,<br/>bởi vì làm thế nào vị không hư hỏng với kẻ xấu xa,<br/>vị trong sạch với kẻ không trong sạch lại có thể xem như nhau?”</p>
 <p class="viet">Dứt Kinh Cunda.</p>
-<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#05" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.5/pli/ms</a></span>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

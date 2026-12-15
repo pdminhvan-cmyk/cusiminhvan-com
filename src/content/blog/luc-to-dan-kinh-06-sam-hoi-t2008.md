@@ -9,7 +9,7 @@ tags: ["lục tổ đàn kinh", "kinh pháp bảo đàn", "sám hối", "tứ ho
 work: "Lục Tổ Đại Sư Pháp Bảo Đàn Kinh (T2008), phẩm Sám Hối"
 heroImage: "/images/posts/luc-to-dan-kinh-06-sam-hoi-hero-v1.webp"
 heroAlt: "Lục Tổ Đàn Kinh phẩm Sám Hối - làn khói hương mỏng trong nắng sớm"
-source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch, trên rongmotamhon.net"
+source: "Hán: CBETA T48n2008 (Tông Bảo biên) · Việt: HT. Thích Thanh Từ dịch"
 draft: false
 index: false
 ---
@@ -32,7 +32,7 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 <p class="viet">Bốn là Giải thoát hương tức tự tâm mình không có chỗ phan duyên, chẳng nghĩ thiện, chẳng nghĩ ác, tự tại vô ngại gọi là Giải thoát hương.</p>
 <p class="viet">Năm là Giải thoát tri kiến hương tự tâm đã không có chỗ phan duyên thiện ác, không thể trầm không trệ tịch, tức phải học rộng nghe nhiều biết bản tâm mình, đạt được lý của chư Phật, hòa quang tiếp vật, không ngã không nhân, thẳng đến Bồ-đề, chân tánh không đổi, gọi là Giải thoát tri kiến hương.</p>
 <p class="viet">Này Thiện tri thức, hương này mỗi người tự huân ở trong, chớ hướng ra ngoài tìm.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 353b29–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 353b29–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Sám hối vô tướng
@@ -43,7 +43,7 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 <p class="viet">Đệ tử chúng con, từ niệm trước, niệm hiện nay và niệm sau, mỗi niệm không bị ngu mê làm nhiễm, từ trước có những nghiệp ác, ngu mê v.v... các tội, thảy đều sám hối, nguyện một lúc tiêu diệt, hằng không khởi lại.</p>
 <p class="viet">Đệ tử chúng con từ niệm trước, niệm hiện nay và niệm sau, mỗi niệm không bị kiêu cuống làm nhiễm, từ trước có những nghiệp ác, kiêu cuống v.v...các tội, thảy đều sám hối, nguyện một thời tiêu diệt, hằng không khởi lại. Đệ tử chúng con từ niệm trước, niệm hiện tại và niệm sau, mỗi niệm không bị tật đố làm nhiễm, từ trước có những nghiệp ác, tật đố v.v... các tội, thảy đều sám hối, nguyện một lúc tiêu diệt, hằng không khởi lại.</p>
 <p class="viet">Này Thiện tri thức, về trước là Vô tướng Sám hối. Thế nào gọi là sám? Thế nào gọi là hối? Sám là sám những lỗi về trước, từ trước có những nghiệp ác ngu mê, kiêu cuống, tật đố v.v... các tội, thảy đều sám hết hằng không khởi lại, gọi đó là sám. Hối là hối những lỗi về sau, từ nay về sau có những nghiệp ác, ngu mê, kiêu cuống, tật đố v.v... các tội, nay đã giác ngộ, thảy đều hằng đoạn, lại không tạo lại, ấy gọi là hối, nên gọi là sám hối. Người phàm phu ngu mê, chỉ biết sám lỗi trước, chẳng biết hối lỗi sau, do vì không hối nên tội trước chẳng diệt, lỗi sau lại sanh. Tội trước đã chẳng diệt, lỗi sau lại sanh, sao gọi là sám hối được.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 353c16–354a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 353c16–354a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Bốn hoằng thệ nguyện
@@ -56,7 +56,7 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 <p class="viet">Tự tánh pháp môn vô tận thệ nguyện học,</p>
 <p class="viet">Tự tánh Vô thượng Phật đạo thệ nguyện thành.</p>
 <p class="viet">Này Thiện tri thức, cả thảy đâu chẳng nói: Chúng sanh vô biên thệ nguyện độ, nói thế ấy, vả lại không phải là Huệ Năng độ. Này Thiện tri thức, chúng sanh trong tâm, chỗ gọi tâm tà mê, tâm cuống vọng, tâm bất thiện, tâm tật đố, tâm ác độc, những tâm như thế trọn là chúng sanh, mỗi người nên tự tánh tự độ, ấy gọi là chân độ. Sao gọi là tự tánh tự độ ? Tức tự trong tâm những chúng sanh tà kiến, phiền não, ngu si, đem chánh kiến mà độ. Đã có chánh kiến bèn sử dụng trí Bát-nhã đánh phá những chúng sanh ngu si mê vọng, mỗi mỗi tự độ, tà đến thì chánh độ, mê đến thì ngộ độ, ngu đến thì trí độ, ác đến thì thiện độ, độ như thế gọi là chân độ. Lại phiền não vô biên thệ nguyện đoạn, đem tự tánh Bát-nhã trí trừ tâm tư tưởng hư vọng ấy vậy. Lại pháp môn vô tận thệ nguyện học, phải tự thấy tánh của mình, thường hành chánh pháp, ấy gọi là chân học. Lại Vô thượng Phật đạo thệ nguyện thành, đã thường hay hạ tâm hành nơi chân chánh, lìa mê, lìa giác, thường sanh Bát-nhã trừ chân trừ vọng, tức thấy được Phật tánh, liền ngay nơi lời nói, liền thành Phật đạo, thường nhớ tu hành, ấy là pháp nguyện lực.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 354a09–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 354a09–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Quy y Giác, Chánh, Tịnh
@@ -68,7 +68,7 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 <p class="viet">Qui y Chánh Ly dục tôn,</p>
 <p class="viet">Qui y Tịnh Chúng trung tôn.</p>
 <p class="viet">Từ ngày nay trở đi xưng Giác làm thầy, lại chẳng qui y tà ma ngoại đạo, dùng tự tánh Tam Bảo thường tự chứng minh, khuyên Thiện tri thức qui y tự tánh Tam Bảo. Phật là Giác, Pháp là Chánh, Tăng là Tịnh vậy. Tự tâm qui y Giác, tà mê chẳng sanh, thiểu dục tri túc hay lìa tài sắc, gọi là Lưỡng túc tôn. Tự tâm qui y Chánh, niệm niệm không tà kiến, vì không tà kiến tức là không nhân ngã cống cao, tham ái, chấp trước gọi là Ly dục tôn. Tự tâm qui y Tịnh, tất cả cảnh giới trần lao ái dục, tự tánh đều không nhiễm trước gọi là Chúng trung tôn. Nếu tu hạnh này, ấy là tự qui y. Phàm phu không hiểu, từ sáng đến tối, thọ tam qui giới, nếu nói qui y Phật, Phật ở chỗ nào? Nếu chẳng thấy Phật thì nương vào chỗ nào mà qui, nói lại thành vọng. Này Thiện tri thức, mỗi người tự quan sát, chớ lầm dụng tâm, kinh văn rõ ràng nói tự qui y Phật, chẳng nói qui y với Phật khác, tự Phật mà chẳng qui thì không có chỗ nào mà y được. Nay đã tự ngộ, mỗi người phải qui y tự tâm Tam Bảo, trong thì điều hòa tâm tánh, ngoài thì cung kính mọi người, ấy là tự qui y vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 354a26–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 354a26–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Bài kệ chân sám hối
@@ -134,7 +134,7 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 <p class="viet">Một niệm chợt dứt một đời thôi,</p>
 <p class="viet">Nếu gặp Đại thừa được thấy tánh,</p>
 <p class="viet">Thành tâm cung kính chấp tay cầu.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 354c26–355a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 354c26–355a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Sám Hối: lời kết - T2008</div><div class="kinh-body">
@@ -142,7 +142,7 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 <p class="han">一眾聞法，靡不開悟，歡喜奉行。</p>
 <p class="viet">Tổ nói: “Này Thiện tri thức, phải tụng lấy, y đây tu hành, ngay nơi lời nói mà thấy tánh, tuy cách tôi ngàn dặm như thường ở bên cạnh tôi; nơi lời nói này mà chẳng ngộ tức là đối diện với tôi mà cách xa ngàn dặm, đâu cần từ xa đến đây. Trân trọng đi được an vui.”</p>
 <p class="viet">Cả chúng nghe pháp rồi không ai mà chẳng khai ngộ, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355a07–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 355a07–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa
@@ -164,6 +164,6 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 
 ## Nguồn tham khảo
 
-- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/T2008</a>.
-- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>.
+- **Bản Hán:** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, Tông Bảo biên, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt:** HT. Thích Thanh Từ dịch, Kinh Pháp Bảo Đàn - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>.
 - **Phiên âm Hán Việt** trong các khối trích: do máy sinh, chỉ để tham khảo.

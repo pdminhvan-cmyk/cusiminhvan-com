@@ -315,4 +315,4 @@ Riêng trong nội bộ Pāḷi tạng, chủ đề "giá trị con người kh�
 - English — Bhikkhu Sujato, *With Assalāyana*: [suttacentral.net/mn93/en/sujato](https://suttacentral.net/mn93/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn93](https://suttacentral.net/mn93) (API parallels, tra ngày 25/10/2026)
 - Bài song tạng (Hán) trên cusiminhvan.com: [MA151 - Kinh Phạm Chí A-Nhiếp-Hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/)
-- Chú giải (Papañcasūdanī) — Chú giải Trung Bộ Kinh, bản Việt: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-93-giai-thich-kinh-assalayana-2.html)
+- Chú giải (Papañcasūdanī) — Chú giải Trung Bộ Kinh, bản Việt: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-93-giai-thich-kinh-assalayana-2.html)

@@ -55,7 +55,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Cũng giống như người đầy tớ, vì lý do lương bổng, tiếp cận chủ nhân và suy tầm cách làm hài lòng bằng thân, khẩu, ý (bằng hành động, lời nói, và tư tưởng).</p>
 <p class="viet">Tương tợ y như thế, trong tất cả mọi kiếp sống ta cũng sẽ tầm cầu việc làm sanh khởi sự giác ngộ. Sau khi làm thỏa mãn các chúng sanh với vật bố thí, ta mong cầu quả vị giác ngộ tối thượng.</p>
 <p class="viet">Hạnh của đức vua Nimi là phần thứ sáu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp6/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp6/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

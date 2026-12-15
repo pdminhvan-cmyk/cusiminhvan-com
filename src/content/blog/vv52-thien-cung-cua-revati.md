@@ -74,7 +74,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Trong khi cô ấy đang rên rỉ như thế, đang quằn quại thế này thế khác, chúng đã ném cô ấy vào địa ngục ghê rợn, chân phía trên, đầu phía dưới.</p>
 <p class="viet">“Trước đây, tôi đã là người bỏn xẻn, là người mắng nhiếc các vị Sa-môn và Bà-la-môn, và sau khi dối gạt người chồng bằng việc không thật, tôi bị nung nấu ở địa ngục có hình thức ghê rợn.”</p>
 <p class="viet">Thiên Cung của Revatī.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv52/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv52/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv52/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv52/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv52/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv52/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

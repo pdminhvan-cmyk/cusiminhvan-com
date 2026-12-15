@@ -31,7 +31,7 @@ index: false
 <div class="kinh"><div class="kinh-head">Mở đầu điều 30 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Người tu đạo có kẻ tịch cốc không ăn mà lại uống rượu ăn thịt, cũng nói là phương thuật của Lão thị. Thế nhưng Phật đạo lấy rượu thịt làm giới luật hàng đầu, mà ngược lại ăn ngũ cốc. Sao lại trái ngược nhau như thế?”</p>
 <p class="viet">Mâu Tử đáp: “Các đạo vụn vặt có tất cả chín mươi sáu thứ. Điềm đạm vô vi không gì hơn Phật. Tôi xem hai thiên thượng hạ của Lão thị, nghe có giới cấm năm vị, chưa thấy có lời nào tuyệt ngũ cốc. Thánh nhân chế định văn tự trong Thất điển không có thuật dừng ăn lương thực. Lão Tử viết năm ngàn chữ không có việc tịch cốc. Thánh nhân nói: Ăn ngũ cốc thì trí, ăn cỏ thì si, ăn thịt thì hung bạo, ăn khí thì thọ.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">vi.wikisource.org</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 

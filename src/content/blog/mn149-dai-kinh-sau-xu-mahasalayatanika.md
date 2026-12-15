@@ -247,5 +247,5 @@ Một điểm đáng lưu ý khi đọc bản Việt: đoạn kết của nửa 
 - English — Bhikkhu Sujato, *The Great Discourse on What Relates to the Six Sense Fields*: [suttacentral.net/mn149/en/sujato](https://suttacentral.net/mn149/en/sujato)
 - Bài song tạng Hán tương đương: [SA305 - Kinh Lục Nhập Xứ (Tạp A-hàm 305)](/blog/sa305-kinh-luc-nhap-xu/)
 - Danh mục kinh tương đương: [suttacentral.net/mn149](https://suttacentral.net/mn149) (API parallels, tra ngày 28/10/2026)
-- Chú giải — Papañcasūdanī (<span class="deva" lang="pi-Deva">महासळायतनिकसुत्तवण्णना</span> *Mahāsaḷāyatanikasuttavaṇṇanā*), bản Thái–Việt: [sudhamma.net — Giải thích Đại Kinh Sáu Xứ](https://sudhamma.net/chu-giai-thai-viet/kinh-so-149-giai-thich-dai-kinh-sau-xu.html) (bản web không ghi số trang)
-- Chú Giải Trung Bộ Kinh, bản Việt (tham khảo): [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải bản Việt đầy đủ của site mới có MN1–50; phần Chú giải MN149 trong bài dẫn theo bản Thái–Việt ở trên
+- Chú giải — Papañcasūdanī (<span class="deva" lang="pi-Deva">महासळायतनिकसुत्तवण्णना</span> *Mahāsaḷāyatanikasuttavaṇṇanā*), bản Thái–Việt: [ — Giải thích Đại Kinh Sáu Xứ](https://sudhamma.net/chu-giai-thai-viet/kinh-so-149-giai-thich-dai-kinh-sau-xu.html) (bản web không ghi số trang)
+- Chú Giải Trung Bộ Kinh, bản Việt (tham khảo): [](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải bản Việt đầy đủ của site mới có MN1–50; phần Chú giải MN149 trong bài dẫn theo bản Thái–Việt ở trên

@@ -72,7 +72,7 @@ Pāḷi kết bằng <span class="pali">"Mettikā therī"</span> ([thig2.6/pli/m
 <p class="viet">Sau khi để y hai lớp xuống, và lập úp lại cái bình bát nhỏ, tôi đã ngồi xuống ở tảng đá, và tâm của tôi đã được giải thoát. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <p class="viet">Trưởng lão ni Mettikā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Mettikā.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.6/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.6/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.6/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn

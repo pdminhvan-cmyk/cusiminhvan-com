@@ -57,7 +57,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Người đang bị đốt cháy không hay biết việc than khóc của các thân quyến; do đó tôi không khóc cho người ấy, người ấy đã đi đến cảnh giới dành cho người ấy.”</p>
 <p class="viet">Chuyện Ngạ Quỷ Rắn là thứ mười hai.</p>
 <p class="viet">Phẩm Rắn là thứ nhất.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv12/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv12/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv12/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv12/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

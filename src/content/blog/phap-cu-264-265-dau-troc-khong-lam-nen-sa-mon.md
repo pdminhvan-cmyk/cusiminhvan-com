@@ -33,12 +33,12 @@ Mỗi khi thua trong tranh luận, thầy Hatthaka lại hẹn đối phương �
     <p class="viet">Đầu trọc, không Sa-môn<br/>Nếu phóng túng, nói láo.<br/>Ai còn đầy dục tham,<br/>Sao được gọi Sa-môn?<br/><br/>Ai lắng dịu hoàn toàn,<br/>Các điều ác lớn nhỏ,<br/>Vì lắng dịu ác pháp,<br/>Được gọi là Sa-môn.</p>
     <p class="han">所謂沙門，非必除髮，<br/>妄語貪取，有欲如凡；<br/><br/>謂能止惡，恢廓弘道，<br/>息心滅意，是為沙門。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Hatthakavatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Hatthakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phụng Trì 奉持品, b. 27.9-27.10 (T 0569a03-05; SC Verse 459-460).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị sa-môn, phi tất trừ phát, vọng ngữ tham thủ, hữu dục như phàm; vị năng chỉ ác, khôi khuếch hoằng đạo, tức tâm diệt ý, thị vi sa-môn.</em><br/>
 <strong>Nghĩa từ:</strong> 沙門 <em>sa-môn</em> = người xuất gia tu tập · 除髮 <em>trừ phát</em> = cạo tóc · 妄語 <em>vọng ngữ</em> = nói dối · 貪取 <em>tham thủ</em> = tham lấy · 如凡 <em>như phàm</em> = như phàm phu · 止惡 <em>chỉ ác</em> = dừng điều ác · 息心 <em>tức tâm</em> = lắng tâm</p>
@@ -69,6 +69,6 @@ Mẹo của Hatthaka nhỏ thôi: đổi giờ hẹn, đến sớm, tuyên bố 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp256-272/pli/ms](https://suttacentral.net/dhp256-272/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Pháp Trụ: [suttacentral.net/dhp256-272/vi/phantuananh](https://suttacentral.net/dhp256-272/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phụng Trì 奉持品: [suttacentral.net/t210.27/lzh](https://suttacentral.net/t210.27/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp264/en/sujato](https://suttacentral.net/dhp264/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hatthakavatthu" (Tỳ-kheo Hatthaka); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hatthakavatthu" (Tỳ-kheo Hatthaka); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 19: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-19.html)

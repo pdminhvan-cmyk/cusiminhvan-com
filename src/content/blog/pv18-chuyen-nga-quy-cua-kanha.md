@@ -66,7 +66,7 @@ Toàn bộ chuyện, Pāḷi và bản Việt:
 <p class="viet">Những bậc có trí tuệ hành xử như thế, họ là những bậc có lòng thương tưởng; các vị giúp cho vượt qua nỗi sầu muộn, tựa như Ghata (đã làm) đối với người anh trai vậy.</p>
 <p class="viet">Người nào có những người cộng sự, những người hầu cận như thế ấy, tháp tùng với lời nói khôn khéo, tựa như Ghaṭa (đã làm) đối với người anh trai vậy.”</p>
 <p class="viet">Chuyện Ngạ Quỷ của Kaṇha là thứ sáu.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv18/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv18/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv18/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv18/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv18/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

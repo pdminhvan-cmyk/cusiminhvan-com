@@ -61,7 +61,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 <div class="kinh"><div class="kinh-head">Loài kim-sỉ-điểu bên sông Candabhāgā · Tha-ap 518 Ajjunapupphiya</div><div class="kinh-body">
 <p class="pali">“Candabhāgānadītīre, / ahosiṁ kinnaro tadā; / Addasaṁ virajaṁ buddhaṁ, / sayambhuṁ aparājitaṁ. // Pasannacitto sumano, / vedajāto katañjalī; / Gahetvā ajjunaṁ pupphaṁ, / sayambhuṁ abhipūjayiṁ.</p>
 <p class="viet">"Vào lúc bấy giờ, tôi đã là loài kim-sỉ-điểu ở bên bờ sông Candabhāgā. Tôi đã nhìn thấy đức Phật, bậc Vô Nhiễm, đấng Tự Chủ, bậc không bị đánh bại. … Với tâm tịnh tín, với ý vui mừng, tràn đầy niềm phấn khởi, có tay chắp lên, tôi đã cầm lấy bông hoa ajjunavà đã cúng dường đến đấng Tự Chủ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap518/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap518/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap518/pli/ms" target="_blank" rel="noopener">tha-ap518:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap518/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap518/pli/ms" target="_blank" rel="noopener">tha-ap518:1-2</a></span>
 </div></div>
 
 Pāḷi "Candabhāgānadītīre, ahosiṁ kinnaro tadā ... Gahetvā ajjunaṁ pupphaṁ, sayambhuṁ abhipūjayiṁ": bên bờ sông Candabhāgā, khi ấy tôi là loài kinnara (kim-sỉ-điểu); cầm hoa ajjuna, tôi cúng dường bậc Tự Chủ. Kệ sau kể ông bỏ thân kim-sỉ-điểu, sanh lên cõi Đạo Lợi.
@@ -71,7 +71,7 @@ Pāḷi "Candabhāgānadītīre, ahosiṁ kinnaro tadā ... Gahetvā ajjunaṁ p
 <div class="kinh"><div class="kinh-head">Nghe pháp ngọt ngào của đức Sikhī · Tha-ap 520 Ghosasaññaka</div><div class="kinh-body">
 <p class="pali">“Migaluddo pure āsiṁ, / araññe vipine ahaṁ; / Addasaṁ virajaṁ buddhaṁ, / devasaṅghapurakkhataṁ. // Catusaccaṁ pakāsentaṁ, / desentaṁ amataṁ padaṁ; / Assosiṁ madhuraṁ dhammaṁ, / sikhino lokabandhuno.</p>
 <p class="viet">"Trong thời quá khứ, tôi đã là thợ săn thú rừng ở khu rừng hoang rậm. Tôi đã nhìn thấy đức Phật, đấng Vô Nhiễm, đứng đầu hội chúng chư Thiên đang công bố về bốn Sự Thật, đang thuyết giảng về vị thế Bất Tử. Tôi đã lắng nghe Giáo Pháp ngọt ngào của đức Sikhī là đấng quyến thuộc của thế gian."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap520/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap520/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap520/pli/ms" target="_blank" rel="noopener">tha-ap520:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap520/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap520/pli/ms" target="_blank" rel="noopener">tha-ap520:1-2</a></span>
 </div></div>
 
 Pāḷi "Catusaccaṁ pakāsentaṁ, desentaṁ amataṁ padaṁ; Assosiṁ madhuraṁ dhammaṁ, sikhino lokabandhuno": đang công bố bốn Sự Thật, thuyết về vị thế Bất Tử; tôi đã nghe pháp ngọt ngào của đức Sikhī, quyến thuộc của thế gian. Người thợ săn không dâng vật gì; quả báu đến từ tâm tịnh tín khi nghe.
@@ -81,7 +81,7 @@ Pāḷi "Catusaccaṁ pakāsentaṁ, desentaṁ amataṁ padaṁ; Assosiṁ madh
 <div class="kinh"><div class="kinh-head">Mang gánh trái cây đi sau đức Phật · Tha-ap 521 Sabbaphaladāyaka</div><div class="kinh-body">
 <p class="pali">Upagantvāna sambuddhaṁ, / sahakhārimadāsahaṁ; / Anukampāya me buddho, / idaṁ vacanamabravi. // ‘Khāribhāraṁ gahetvāna, / pacchato ehi me tuvaṁ; / Paribhutte ca saṅghamhi, / puññaṁ tava bhavissati’.</p>
 <p class="viet">"Tôi đã đi đến gặp bậc Toàn Giác và đã dâng cúng túi trái cây. Vì lòng thương tưởng đến tôi, đức Phật đã nói lời nói này: … “Ngươi hãy cầm lấy túi nặng (trái cây) và đi đến ở phía sau Ta. Và khi Hội Chúng đã thọ dụng, phước báu sẽ thành tựu cho ngươi.”"</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap521/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap521/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap521/pli/ms" target="_blank" rel="noopener">tha-ap521:6-7</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap521/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap521/pli/ms" target="_blank" rel="noopener">tha-ap521:6-7</a></span>
 </div></div>
 
 Pāḷi "Khāribhāraṁ gahetvāna, pacchato ehi me tuvaṁ; Paribhutte ca saṅghamhi, puññaṁ tava bhavissati": hãy mang gánh trái cây đi theo sau Ta; khi Tăng đoàn đã thọ dụng, phước báu sẽ có cho ngươi. Đức Padumuttara hướng món quà của vị Bà-la-môn Varuṇa đến Tăng đoàn.
@@ -91,7 +91,7 @@ Pāḷi "Khāribhāraṁ gahetvāna, pacchato ehi me tuvaṁ; Paribhutte ca sa�
 <div class="kinh"><div class="kinh-head">Cầm đóa sen suốt một ngày · Tha-ap 522 Padumadhāraka</div><div class="kinh-body">
 <p class="pali">“Himavantassāvidūre, / romaso nāma pabbato; / Buddhopi sambhavo nāma, / abbhokāse vasī tadā. // Bhavanā nikkhamitvāna, / padumaṁ dhārayiṁ ahaṁ; / Ekāhaṁ dhārayitvāna, / bhavanaṁ punarāgamiṁ.</p>
 <p class="viet">"Ở không xa núi Hi-mã-lạp, có ngọn núi tên là Romasa. Khi ấy, cũng có đức Phật tên là Sambhava đã sống ở ngoài trời. … Sau khi rời khỏi nơi cư ngụ, tôi đã nắm giữ đóa hoa sen. Sau khi nắm giữ (đóa hoa sen) trong một ngày, tôi đã quay trở về nơi cư ngụ."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap522/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap522/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap522/pli/ms" target="_blank" rel="noopener">tha-ap522:1-2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap522/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap522/pli/ms" target="_blank" rel="noopener">tha-ap522:1-2</a></span>
 </div></div>
 
 Pāḷi "Bhavanā nikkhamitvāna, padumaṁ dhārayiṁ ahaṁ; Ekāhaṁ dhārayitvāna, bhavanaṁ punarāgamiṁ": rời chỗ ở, tôi cầm giữ đóa sen; cầm suốt một ngày rồi trở về. Đức Phật Sambhava khi ấy sống ngoài trời (abbhokāse) ở núi Romasa.
@@ -101,7 +101,7 @@ Pāḷi "Bhavanā nikkhamitvāna, padumaṁ dhārayiṁ ahaṁ; Ekāhaṁ dhāra
 <div class="kinh"><div class="kinh-head">Hoa ketaka thơm như mật · Tha-ap 516 Ketakapupphiya</div><div class="kinh-body">
 <p class="pali">Madhugandhassa pupphena, / ketakassa ahaṁ tadā; / Pasannacitto sumano, / buddhaseṭṭhamapūjayiṁ.</p>
 <p class="viet">"Khi ấy, với tâm tịnh tín, với ý vui mừng, tôi đã cúng dường đến đức Phật tối thượng với bông hoa của cây ketakacó mùi thơm ngọt ngào."</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap516/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap516/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap516/pli/ms" target="_blank" rel="noopener">tha-ap516:2</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap516/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap516/pli/ms" target="_blank" rel="noopener">tha-ap516:2</a></span>
 </div></div>
 
 Pāḷi "Madhugandhassa pupphena, ketakassa ahaṁ tadā; Pasannacitto sumano, buddhaseṭṭhamapūjayiṁ": khi ấy, với bông hoa ketaka có hương ngọt như mật, với tâm tịnh tín hoan hỷ, tôi cúng dường đức Phật tối thượng.
@@ -126,5 +126,5 @@ Phẩm Phaladāyaka kết thúc bằng một người chỉ cầm đóa sen su�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap513](https://suttacentral.net/tha-ap513/vi/indacanda), [tha-ap514](https://suttacentral.net/tha-ap514/vi/indacanda), [tha-ap515](https://suttacentral.net/tha-ap515/vi/indacanda), [tha-ap516](https://suttacentral.net/tha-ap516/vi/indacanda), [tha-ap517](https://suttacentral.net/tha-ap517/vi/indacanda), [tha-ap518](https://suttacentral.net/tha-ap518/vi/indacanda), [tha-ap519](https://suttacentral.net/tha-ap519/vi/indacanda), [tha-ap520](https://suttacentral.net/tha-ap520/vi/indacanda), [tha-ap521](https://suttacentral.net/tha-ap521/vi/indacanda), [tha-ap522](https://suttacentral.net/tha-ap522/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [tha-ap513](https://suttacentral.net/tha-ap513/vi/indacanda), [tha-ap514](https://suttacentral.net/tha-ap514/vi/indacanda), [tha-ap515](https://suttacentral.net/tha-ap515/vi/indacanda), [tha-ap516](https://suttacentral.net/tha-ap516/vi/indacanda), [tha-ap517](https://suttacentral.net/tha-ap517/vi/indacanda), [tha-ap518](https://suttacentral.net/tha-ap518/vi/indacanda), [tha-ap519](https://suttacentral.net/tha-ap519/vi/indacanda), [tha-ap520](https://suttacentral.net/tha-ap520/vi/indacanda), [tha-ap521](https://suttacentral.net/tha-ap521/vi/indacanda), [tha-ap522](https://suttacentral.net/tha-ap522/vi/indacanda); trang dịch giả: [](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
 - Pāḷi: [tha-ap513](https://suttacentral.net/tha-ap513/pli/ms), [tha-ap514](https://suttacentral.net/tha-ap514/pli/ms), [tha-ap515](https://suttacentral.net/tha-ap515/pli/ms), [tha-ap516](https://suttacentral.net/tha-ap516/pli/ms), [tha-ap517](https://suttacentral.net/tha-ap517/pli/ms), [tha-ap518](https://suttacentral.net/tha-ap518/pli/ms), [tha-ap519](https://suttacentral.net/tha-ap519/pli/ms), [tha-ap520](https://suttacentral.net/tha-ap520/pli/ms), [tha-ap521](https://suttacentral.net/tha-ap521/pli/ms), [tha-ap522](https://suttacentral.net/tha-ap522/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.

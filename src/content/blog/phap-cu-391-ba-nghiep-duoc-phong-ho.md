@@ -33,12 +33,12 @@ Về sau, một số Tỳ-kheo ni bàn tán rằng Thánh ni không có thầy t
     <p class="viet">Với người thân miệng ý,<br/>Không làm các ác hạnh<br/>Ba nghiệp được phòng hộ,<br/>Ta gọi Bà-la-môn.</p>
     <p class="han">身、口與意，淨無過失，<br/>能捨三行，是謂梵志。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Mahāpajāpatigotamīvatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Mahāpajāpatigotamīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.9 (T 0572c06-07; SC Verse 636).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thân, khẩu dữ ý, tịnh vô quá thất, năng xả tam hành, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 身口與意 <em>thân khẩu dữ ý</em> = thân, miệng và ý · 淨 <em>tịnh</em> = trong sạch · 無過失 <em>vô quá thất</em> = không lỗi lầm · 能捨 <em>năng xả</em> = buông bỏ được · 三行 <em>tam hành</em> = ba loại hành (ác hành nơi thân, khẩu, ý) · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
@@ -72,6 +72,6 @@ Với người học, đây cũng là một tấm gương soi ngược lại mì
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp391/en/sujato](https://suttacentral.net/dhp391/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Mahāpajāpatigotamīvatthu” (chuyện Trưởng lão ni Mahā Pajāpatī Gotamī); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Mahāpajāpatigotamīvatthu” (chuyện Trưởng lão ni Mahā Pajāpatī Gotamī); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)

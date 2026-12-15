@@ -33,12 +33,12 @@ Theo đó, Indaka từng cúng dường Tôn giả [A-na-luật](/tra-cuu/anurud
     <p class="viet">Cỏ làm hại ruộng vườn,<br/>Tham làm hại người đời.<br/>Bố thí người ly tham,<br/>Do vậy được quả lớn.<br/><br/>Cỏ làm hại ruộng vườn,<br/>Sân làm hại người đời.<br/>Bố thí người ly sân,<br/>Do vậy được quả lớn.<br/><br/>Cỏ làm hại ruộng vườn,<br/>Si làm hại người đời,<br/>Bố thí người ly si,<br/>Do vậy được quả lớn.<br/><br/>Cỏ làm hại ruộng vườn,<br/>Dục làm hại người đời.<br/>Bố thí người ly dục,<br/>Do vậy được quả lớn.</p>
     <p class="han">愛欲意為田，婬怒癡為種，<br/>故施度世者，得福無有量。</p>
     <span class="kinh-cite">
-      Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Aṅkuravatthu</span>) ·
+    Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">bản gốc</a> (duyên khởi <span class="pali">Aṅkuravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
       Hán: Pháp Cú kinh 法句經 (T 210), phẩm Ái Dục 愛欲品, b. 32.26 (T 0571b13-14; SC Verse 569).
     </span>
   </div>
-</div>
+  </div>
 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ái dục ý vi điền, dâm nộ si vi chủng, cố thí độ thế giả, đắc phúc vô hữu lượng.</em><br/>
 <strong>Nghĩa từ:</strong> 愛欲 <em>ái dục</em> = tham ái, dục vọng · 意 <em>ý</em> = tâm ý · 田 <em>điền</em> = ruộng · 婬怒癡 <em>dâm nộ si</em> = tham, sân, si · 種 <em>chủng</em> = hạt giống · 施 <em>thí</em> = bố thí · 度世者 <em>độ thế giả</em> = người đã vượt qua đời · 得福 <em>đắc phúc</em> = được phước · 無有量 <em>vô hữu lượng</em> = không có hạn lượng</p>
@@ -69,6 +69,6 @@ Bốn bài kệ lặp cùng một khung, chỉ đổi một chữ: tham (<span c
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp334-359/pli/ms](https://suttacentral.net/dhp334-359/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Tham Ái: [suttacentral.net/dhp334-359/vi/phantuananh](https://suttacentral.net/dhp334-359/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Ái Dục 愛欲品: [suttacentral.net/t210.32/lzh](https://suttacentral.net/t210.32/lzh) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp356/en/sujato](https://suttacentral.net/dhp356/en/sujato)
-- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aṅkuravatthu" (chuyện thiên tử Aṅkura); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)
+- Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Aṅkuravatthu" (chuyện thiên tử Aṅkura); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 24: [](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-24.html)

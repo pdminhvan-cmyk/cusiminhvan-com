@@ -109,7 +109,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 <p class="viet">Khi ấy, bảy loại châu báu đã đổ xuống cơn mưa, có đám mây lớn đã đổ tuôn mưa. Lúc bấy giờ, trái đất với tràng hoa là khu rừng ở núi Sineru cũng đã rúng động.</p>
 <p class="viet">Ngay cả trái đất vô tư này không nhận thức được nỗi niềm hạnh phúc và khổ đau, nó cũng đã rung chuyển bảy lần bởi vì năng lực bố thí của ta.</p>
 <p class="viet">Hạnh của (đức Bồ-tát) Vessantara là phần thứ chín.</p>
-<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/cp9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp9/pli/ms" target="_blank" rel="noopener">suttacentral.net/cp9/pli/ms</a></span>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/cp9/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/cp9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 ## Đọc từng đoạn

@@ -50,7 +50,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ kh�
 <div class="kinh"><div class="kinh-head">Câu kệ · Mil 5.5.2 Udarasaṁyatapañha</div><div class="kinh-body">
 <p class="pali">‘Uttiṭṭhe nappamajjeyya, udare saṁyato siyā’ti.</p>
 <p class="viet">“Không nên xao lãng trong việc đứng (khất thực), nên hạn chế ở bao tử.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ nhất từ Pháp Cú.
@@ -60,7 +60,7 @@ Vế thứ nhất từ Pháp Cú.
 <div class="kinh"><div class="kinh-head">Lời nói với Udāyi · Mil 5.5.2 Udarasaṁyatapañha</div><div class="kinh-body">
 <p class="pali">‘ahaṁ kho panudāyi, appekadā iminā pattena samatitthikampi bhuñjāmi, bhiyyopi bhuñjāmī’ti.</p>
 <p class="viet">“Này Udāyi, tuy nhiên một đôi khi Ta thọ thực với bình bát này đầy ngang miệng, thậm chí Ta còn thọ thực nhiều hơn thế nữa.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Vế thứ hai: lời Phật tự nói về mình.
@@ -70,7 +70,7 @@ Vế thứ hai: lời Phật tự nói về mình.
 <div class="kinh"><div class="kinh-head">Người không hạn chế ở bao tử · Mil 5.5.2 Udarasaṁyatapañha</div><div class="kinh-body">
 <p class="pali">Udare asaṁyato, mahārāja, pāṇampi hanati, adinnampi ādiyati, paradārampi gacchati, musāpi bhaṇati, majjampi pivati, mātarampi jīvitā voropeti, pitarampi jīvitā voropeti, arahantampi jīvitā voropeti, saṅghampi bhindati, duṭṭhena cittena tathāgatassa lohitampi uppādeti. Nanu, mahārāja, devadatto udare asaṁyato saṅghaṁ bhinditvā kappaṭṭhiyaṁ kammaṁ āyūhi.</p>
 <p class="viet">“Tâu đại vương, người không hạn chế ở bao tử giết hại mạng sống, lấy vật không cho, đi đến vợ người khác, nói lời dối trá, uống chất say, đoạt mạng sống của mẹ, đoạt mạng sống của cha, đoạt mạng sống của vị A-la-hán, chia rẽ Hội Chúng, làm chảy máu đức Như Lai với tâm ác xấu. Tâu đại vương, chẳng phải Devadatta, kẻ không hạn chế ở bao tử, đã chia rẽ Hội Chúng và đã gây nên nghiệp kéo dài một kiếp (trái đất).”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Theo truyền thống, Devadatta khởi tâm ác một phần vì muốn có lợi dưỡng.
@@ -80,7 +80,7 @@ Theo truyền thống, Devadatta khởi tâm ác một phần vì muốn có l�
 <div class="kinh"><div class="kinh-head">Người hạn chế ở bao tử · Mil 5.5.2 Udarasaṁyatapañha</div><div class="kinh-body">
 <p class="pali">Udare saṁyato, mahārāja, catusaccābhisamayaṁ abhisameti, cattāri sāmaññaphalāni sacchikaroti, catūsu paṭisambhidāsu aṭṭhasu samāpattīsu chasu abhiññāsu vasībhāvaṁ pāpuṇāti, kevalañca samaṇadhammaṁ pūreti.</p>
 <p class="viet">“Tâu đại vương, người hạn chế ở bao tử lãnh hội được sự lãnh hội về bốn Sự Thật, chứng ngộ bốn quả vị Sa-môn, đạt được bản thể năng lực về bốn tuệ Phân Tích, về tám Thiền Chứng, về sáu Thắng Trí, và làm tròn đủ toàn bộ phận sự của Sa-môn.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Tiết độ trong ăn uống là nền tảng cho cả con đường.
@@ -90,7 +90,7 @@ Tiết độ trong ăn uống là nền tảng cho cả con đường.
 <div class="kinh"><div class="kinh-head">Người bệnh và viên ngọc · Mil 5.5.2 Udarasaṁyatapañha</div><div class="kinh-body">
 <p class="pali">Yathā, mahārāja, vantassa virittassa anuvāsitassa āturassa sappāyakiriyā icchitabbā hoti; evameva kho, mahārāja, sakilesassa adiṭṭhasaccassa udare saṁyamo karaṇīyo hoti. Yathā, mahārāja, maṇiratanassa sappabhāsassa jātimantassa abhijātiparisuddhassa majjananighaṁsanaparisodhanena karaṇīyaṁ na hoti; evameva kho, mahārāja, tathāgatassa buddhavisaye pāramiṁ gatassa kiriyākaraṇesu āvaraṇaṁ na hotī”ti.</p>
 <p class="viet">“Tâu đại vương, giống như đối với người bị bệnh cần được ói ra, cần được xổ, cần phải thải độc, thì công việc chăm sóc là cần thiết, tâu đại vương, tương tợ y như thế đối với người còn phiền não, chưa thấy được Sự Thật, thì việc hạn chế ở bao tử là việc nên làm. Tâu đại vương, giống như đối với viên ngọc quý ma-ni có hào quang, nguyên chất, có phẩm chất cao và hoàn toàn tinh khiết thì không có việc cần phải chùi mài, chà xát, đánh bóng. Tâu đại vương, tương tợ y như thế đối với đức Như Lai, vị đã đi đến sự toàn hảo trong cương vị của một bậc Giác Ngộ, thì không có sự trở ngại trong các hành động và việc làm.”</p>
-<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.2/pli/ms</a></span>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
 Hai ví dụ phân biệt người còn cần chữa trị và bậc đã hoàn toàn.

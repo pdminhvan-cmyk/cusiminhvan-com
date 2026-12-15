@@ -17,15 +17,15 @@ index: false
 
 ## Bối cảnh
 
-Thư mục Quảng Đức ghi năm 1981-82; trang thuvienphatgiao.com ghi tập II năm 1980. Lời tựa tập II còn lưu tại đây.
+Thư mục Quảng Đức ghi năm 1981-82, c? b?n ghi tập II năm 1980.
 
 ## Lời tựa tập II
 
 Tập II ra đời nhờ sự khuyến khích của Hòa thượng Thích Trí Thủ và sự ủng hộ của tăng ni, Phật tử. Ban biên tập thừa nhận phần phụ lục chưa được xếp theo thứ tự ABC vì muốn sách ra sớm, và tư liệu còn hạn chế, nhất là thiếu một bộ Đại tạng tiếng Tây Tạng.
 
-<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II (thuvienphatgiao.com, lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Nội dung tập II này tập trung chủ yếu những gì liên quan đến đức Phật A Di Đà.</p>
-<span class="kinh-cite">Trích: Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II (thuvienphatgiao.com, lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1608/Tu-dien-BACH-KHOA-PHAT-GIAO-VIET-NAM-tap-II-.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1608/Tu-dien-BACH-KHOA-PHAT-GIAO-VIET-NAM-tap-II-.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quy mô
 
@@ -44,7 +44,7 @@ Hai tập đầu mới đi được một phần rất nhỏ của vần A, cho 
 
 ## Nguồn tham khảo
 
-- Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II (thuvienphatgiao.com, lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1608/Tu-dien-BACH-KHOA-PHAT-GIAO-VIET-NAM-tap-II-.html" target="_blank" rel="noopener">www.thuvienphatgiao.com</a>
-- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">tuvienquangduc.com.au</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">vi.wikipedia.org</a>
+- Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1608/Tu-dien-BACH-KHOA-PHAT-GIAO-VIET-NAM-tap-II-.html" target="_blank" rel="noopener">bản gốc</a>
+- Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
+- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

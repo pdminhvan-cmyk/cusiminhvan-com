@@ -73,7 +73,7 @@ Pāḷi kết bằng <span class="pali">"Sāmā therī"</span> và <span class="
 <p class="viet">Trưởng lão ni Sāmā đã nói những lời kệ như thế.</p>
 <p class="viet">Kệ ngôn của trưởng lão ni Sāmā.</p>
 <p class="viet">Nhóm Hai được chấm dứt.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.10/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.10/vi/indacanda</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.10/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đọc từng đoạn
