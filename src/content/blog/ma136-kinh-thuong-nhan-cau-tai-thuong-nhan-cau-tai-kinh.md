@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 136 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 136 - T26 0642a27–0645b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma136/vi/tue_sy" target="_blank" rel="noopener">ma136/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ra biển tìm của
 
 <div class="kinh"><div class="kinh-head">Chuẩn bị phao nổi - MA 136</div><div class="kinh-body">
@@ -81,6 +86,15 @@ Thương nhân có trí lén đi về phương Nam, thấy thành sắt không c
 <p class="viet">Người ấy được an ổn,</p>
 <span class="kinh-cite">MA 136 - T26 0645b02–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma136/vi/tue_sy" target="_blank" rel="noopener">ma136/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 136 ¶49</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 136 - T26 0642a27–0645b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma136/vi/tue_sy" target="_blank" rel="noopener">ma136/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -103,7 +117,7 @@ Thương nhân có trí lén đi về phương Nam, thấy thành sắt không c
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ra biển (trích), Mao mã vương (trích), mắt là ta (trích), kệ (trích) -->
+<!-- coverage: ra biển (trích), Mao mã vương (trích), mắt là ta (trích), kệ (trích), ¶1=Bối cảnh, ¶2-5=Ra biển tìm của, ¶6-11=Tiếng gọi của Mao mã vương, ¶12-13=Ra biển tìm của, ¶14=Tiếng gọi của Mao mã vương, ¶15-17=Ra biển tìm của, ¶18-19=Tiếng gọi của Mao mã vương, ¶20-21=Ra biển tìm của, ¶22=Tiếng gọi của Mao mã vương, ¶23-24=Ra biển tìm của, ¶25-28=Tiếng gọi của Mao mã vương, ¶29=Ra biển tìm của, ¶30=Tiếng gọi của Mao mã vương, ¶31=Ra biển tìm của, ¶32-36=Tiếng gọi của Mao mã vương, ¶37-38=Ra biển tìm của, ¶39=Bối cảnh, ¶40-48=Mắt là ta  mắt không phải ta, ¶49=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

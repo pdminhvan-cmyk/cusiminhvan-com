@@ -35,10 +35,15 @@ Phật ở nước Ma-kiệt-đà, trong hang ở rừng gần thôn Xà-đấu.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 56 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Ma-kiệt-đà, trong một cái hang trong rừng Mãng nại, thôn Xà-đấu.</p>
+<span class="kinh-cite">MA 56 - T26 0491a16–0492a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Một khu rừng đẹp
 
 <div class="kinh"><div class="kinh-head">Di-hê thấy rừng - MA 56</div><div class="kinh-body">
-<p class="han">爾時，尊者彌醯為奉侍者。於是，尊者彌醯過夜平旦，著衣持鉢，入闍鬪村而行乞食。乞食已竟，往至金鞞河邊，見地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，見已歡喜，便作是念：「此地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，若族姓子欲學斷者，當於此處，我亦有所斷，寧可在此靜處學斷耶？」</p>
+<p class="han">爾時，尊者彌醯為奉侍者。於是，尊者彌醯過夜平旦，著衣持鉢，入闍鬪村而行乞食。乞食已竟，往至金鞞河邊，見地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，見已歡喜，便作是念：「此地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，若族姓子欲學斷者，當於此處，我亦有所斷，寧可在此靜處學</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả di hề (ê) vi (vy, vị) phụng thị giả. Ư thị, tôn giả di hề quá dạ bình đán, trước (trứ) y trì bát, nhập xà đấu thôn nhi hành (hạnh, hàng, hạng) khất thực (tự). Khất thực dĩ cánh, vãng chí kim bệ hà biên, kiến (hiện) địa bình chính, danh hảo (hiếu) nại lâm, kim bệ hà thủy cực diệu khả lạc (nhạc, nhạo), thanh tuyền từ lưu, lãnh noãn hòa thích, kiến dĩ hoan hỷ, tiện tác thị niệm: “Thử địa bình chính, danh hảo nại lâm, kim bệ hà thủy cực diệu khả lạc, thanh tuyền từ lưu, lãnh noãn hòa thích, nhược tộc tánh tử dục học đoạn giả, đương (đáng) ư thử xứ (xử), ngã diệc hữu sở đoạn, ninh khả tại thử tĩnh xứ học đoạn da? ”</p>
 <p class="viet">Bấy giờ Tôn giả Di-hê làm thị giả Phật.</p>
 <p class="viet">Vào buổi sáng sớm, Tôn giả Di-hê mang y cầm bát vào thôn Xà-đấu khất thực. Khất thực xong, Tôn giả Di-hê đến bờ sông Kim-tì, thấy một khu đất bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Thấy xong, Tôn giả hoan hỷ, thầm nghĩ: “Khu đất này bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Nếu thiện gia nam tử nào muốn tu pháp đoạn trừ thì nên ở chỗ này. Ta cũng có điều phải đoạn trừ, có nên ở chỗ yên tĩnh này để tu pháp đoạn trừ chăng?”</p>
@@ -95,6 +100,15 @@ Phần sau lặp lại từng pháp và nói rõ: ai đã có pháp thứ nhất
 <p class="viet">“Này Di-hê, nếu Tỳ-kheo nào đắc vô ngã tưởng thì ngay trong đời hiện tại đoạn hết thảy ngã mạn, chứng đắc tịch tĩnh, diệt tận, vô vi, Niết-bàn”.</p>
 <span class="kinh-cite">MA 56 - T26 0492a07–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 56 ¶28</div><div class="kinh-body">
+<p class="viet">Tôn giả Di-hê và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 56 - T26 0491a16–0492a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -125,7 +139,7 @@ Phần sau lặp lại từng pháp và nói rõ: ai đã có pháp thứ nhất
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh+rừng (trích), ¶2=xin đi ba lần (tóm + trích lời cuối), ¶3=ba niệm ác (trích), ¶4=năm pháp (trích pháp 1, tóm 4 pháp), ¶5=bốn pháp (trích), ¶6=lặp có điều kiện (tóm), ¶7=kết (trích) -->
+<!-- coverage: ¶1=bối cảnh+rừng (trích), ¶2=xin đi ba lần (tóm + trích lời cuối), ¶3=ba niệm ác (trích), ¶4=năm pháp (trích pháp 1, tóm 4 pháp), ¶5=bốn pháp (trích), ¶6=lặp có điều kiện (tóm), ¶7=kết (trích), ¶8-9=Một khu rừng đẹp, ¶10=Kết kinh, ¶11=Ba niệm ác trong rừng, ¶12=Một khu rừng đẹp, ¶13=Ba niệm ác trong rừng, ¶14-19=Năm pháp làm chín tâm giải thoát, ¶20=Bốn pháp tu tiếp, ¶21-24=Năm pháp làm chín tâm giải thoát, ¶25-27=Bốn pháp tu tiếp, ¶28=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

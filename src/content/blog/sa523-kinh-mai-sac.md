@@ -33,7 +33,7 @@ Kinh thuộc quyển 19 của [Tạp A-hàm](/blog/category/kinh-dien/), Taishō
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Mục-kiền-liên mỉm cười ở Ba-la-nại - SA 523 ¶1-4</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。時，尊者大目犍連、尊者勒叉那比丘晨朝共入波羅［木＊奈］城乞食，於路中，尊者大目犍連思惟顧念，欣然微笑。時，尊者勒叉那白尊者大目犍連言：「世尊及世尊弟子欣然微笑，必有因緣，何緣尊者今日欣然微笑？」尊者大目犍連語尊者勒叉那：「此非時問，且乞食，還詣世尊前，當問此事。」</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。時，尊者大目犍連、尊者勒叉那比丘晨朝共入波羅㮈城乞食，於路中，尊者大目犍連思惟顧念，欣然微笑。時，尊者勒叉那白尊者大目犍連言：「世尊及世尊弟子欣然微笑，必有因緣，何緣尊者今日欣然微笑？」尊者大目犍連語尊者勒叉那：「此非時問，且乞食，還詣世尊前，當問此事。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Thời, tôn giả Đại Mục-kiền-liên, tôn giả lặc xoa na Tỳ-kheo thần triều cộng nhập ba la ［ mộc ＊ nại ］ thành khất thực, ư lộ trung, tôn giả Đại Mục-kiền-liên tư duy cố niệm, hân nhiên vi tiếu. Thời, tôn giả lặc xoa na bạch tôn giả Đại Mục-kiền-liên ngôn: “Thế Tôn cập Thế Tôn đệ tử hân nhiên vi tiếu, tất hữu nhân duyên, hà duyên tôn giả kim nhật hân nhiên vi tiếu?” Tôn giả Đại Mục-kiền-liên ngữ tôn giả lặc xoa na: “Thử phi thời vấn, thả khất thực, hoàn nghệ Thế Tôn tiền, đương vấn thử sự.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Tôn giả Đại Mục-kiền-liên và Tôn giả Lặc-xoa-na vào buổi sáng sớm cùng vào thành Ba-la-nại khất thực. Giữa đường Tôn giả Mục-kiền-liên có điều gì suy nghĩ trong tâm, nên vui vẻ mỉm cười. Tôn giả Lặc-xoa-na thưa Tôn giả Đại Mục-kiền-liên:</p>
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật kể nghiệp cũ - SA 523 ¶10-12</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「我亦見此眾生，而不說者，恐不信故。所以者何？如來所說，有不信者，是愚癡人長夜受苦。此眾生者，過去世時，於此波羅［木＊奈］城為女人賣色自活。時，有比丘於迦葉佛所出家，彼女人以不清淨心請彼比丘，比丘直心受請，不解其意，女人瞋恚，以不淨水灑比丘身，緣斯罪故，已地獄中受無量苦，地獄餘罪，今得此身，續受斯苦。諸比丘！如大目犍連所見，真實不異，當受持之。」</p>
+<p class="han">佛告諸比丘：「我亦見此眾生，而不說者，恐不信故。所以者何？如來所說，有不信者，是愚癡人長夜受苦。此眾生者，過去世時，於此波羅㮈城為女人賣色自活。時，有比丘於迦葉佛所出家，彼女人以不清淨心請彼比丘，比丘直心受請，不解其意，女人瞋恚，以不淨水灑比丘身，緣斯罪故，已地獄中受無量苦，地獄餘罪，今得此身，續受斯苦。諸比丘！如大目犍連所見，真實不異，當受持之。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Ngã diệc kiến thử chúng sanh, nhi bất thuyết giả, khủng bất tín cố. Sở dĩ giả hà? Như Lai sở thuyết, hữu bất tín giả, thị ngu si nhân trường dạ thọ khổ. Thử chúng sanh giả, quá khứ thế thời, ư thử ba la ［ mộc ＊ nại ］ thành vi nữ nhân mại sắc tự hoạt. Thời, hữu Tỳ-kheo ư Ca-diếp Phật sở xuất gia, bỉ nữ nhân dĩ bất thanh tịnh tâm thỉnh bỉ Tỳ-kheo, Tỳ-kheo trực tâm thọ thỉnh, bất giải kỳ ý, nữ nhân sân huệ, dĩ bất tịnh thủy sái Tỳ-kheo thân, duyên tư tội cố, dĩ địa ngục trung thọ vô lượng khổ, địa ngục dư tội, kim đắc thử thân, tục thọ tư khổ. Chư Tỳ-kheo! Như Đại Mục-kiền-liên sở kiến, chân thực bất dị, đương thọ trì chi.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta cũng thấy chúng sanh này nhưng không nói, sợ người không tin. Vì sao? Những điều Như Lai nói, có kẻ không tin. Kẻ ngu si ấy phải chịu khổ lâu dài.</p>

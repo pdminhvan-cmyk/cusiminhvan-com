@@ -33,7 +33,7 @@ Kinh thuộc quyển 19 của [Tạp A-hàm](/blog/category/kinh-dien/), Taishō
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Chúng sanh toàn thân lửa cháy - SA 524 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。乃至我於路中見一大身眾生，舉體火然，乘虛而行，啼哭號呼，受諸苦痛。乃至佛告諸比丘：「此眾生者，過去世時，於此波羅［木＊奈］城為自在王第一夫人，與王共宿，起瞋恚心，以然燈油灑王身上，緣斯罪故，已地獄中受無量苦，地獄餘罪，今得此身，續受斯苦。諸比丘！如大目犍連所見，真實不異，當受持之。」</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。乃至我於路中見一大身眾生，舉體火然，乘虛而行，啼哭號呼，受諸苦痛。乃至佛告諸比丘：「此眾生者，過去世時，於此波羅㮈城為自在王第一夫人，與王共宿，起瞋恚心，以然燈油灑王身上，緣斯罪故，已地獄中受無量苦，地獄餘罪，今得此身，續受斯苦。諸比丘！如大目犍連所見，真實不異，當受持之。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nãi chí ngã ư lộ trung kiến nhất đại thân chúng sanh, cử thể hoả nhiên, thừa hư nhi hành, đề khóc gào hô, thọ chư khổ thống. Nãi chí Phật cáo chư Tỳ-kheo: “Thử chúng sanh giả, quá khứ thế thời, ư thử ba la ［ mộc ＊ nại ］ thành vi tự tại vương đệ nhất phu nhân, dữ vương cộng túc, khởi sân huệ tâm, dĩ nhiên đăng dầu sái vương thân thướng, duyên tư tội cố, dĩ địa ngục trung thọ vô lượng khổ, địa ngục dư tội, kim đắc thử thân, tục thọ tư khổ. Chư Tỳ-kheo! Như Đại Mục-kiền-liên sở kiến, chân thực bất dị, đương thọ trì chi.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, chỗ Tiên nhân trú xứ, nước Ba-la-nại… cho đến ta ở giữa đường thấy một chúng sanh thân hình to lớn, toàn thân lửa cháy, đi giữa hư không, khóc lóc kêu gào, chịu đau đớn khổ não… cho đến Phật bảo các Tỳ-kheo:</p>

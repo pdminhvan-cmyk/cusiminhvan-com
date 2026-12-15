@@ -33,7 +33,7 @@ Kinh nằm trong Tương ưng Ấm (năm uẩn) của [Tạp A-hàm](/blog/categ
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Sắc không có ngã - SA 34 ¶1-2</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告餘五比丘：「色非有我。若色有我者，於色不應病、苦生，亦不得於色欲令如是、不令如是。以色無我故，於色有病、有苦生，亦得於色欲令如是、不令如是；受、想、行、識亦復如是。比丘！於意云何？色為是常、為無常耶？」</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告餘五比丘：「色非有我。若色有我者，於色不應病、苦生，亦不得於色欲令如是、不令如是。以色無我故，於色有病、有苦生，亦得於色欲令如是、不令如是；受、想、行、識亦復如是。比丘！於意云何？色為是常、為無常耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo dư ngũ Tỳ-kheo: “Sắc phi hữu ngã. Nhược sắc hữu ngã giả, ư sắc bất ưng bệnh, khổ sanh, diệc bất đắc ư sắc dục lệnh như thị, bất lệnh như thị. Dĩ sắc vô ngã cố, ư sắc hữu bệnh, hữu khổ sanh, diệc đắc ư sắc dục lệnh như thị, bất lệnh như thị; thọ, tưởng, hành, thức diệc phục như thị. Tỳ-kheo! Ư ý vân hà? Sắc vi thị thường, vi vô thường da?”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, nơi Tiên nhân trú xứ, nước Ba-la-nại.</p>

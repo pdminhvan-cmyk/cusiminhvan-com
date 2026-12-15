@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, bả
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 124 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 124 - T26 0613a29–0614a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma124/vi/tue_sy" target="_blank" rel="noopener">ma124/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Nạn thứ nhất
 
 <div class="kinh"><div class="kinh-head">Sinh trong địa ngục - MA 124</div><div class="kinh-body">
@@ -57,7 +62,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 ## Nạn thứ tám
 
 <div class="kinh"><div class="kinh-head">Có chánh kiến mà Phật không ra đời - MA 124</div><div class="kinh-body">
-<p class="han">不出於世，亦不說法，趣向止息，趣向滅訖，趣向覺道，為善逝所演。彼人爾時生於中國，不聾、不瘂、不如羊鳴，不以手語，又能知說善惡之義，而有正見、不顛倒見，如是見、如是說：『有施有齋，亦有呪說；有善惡業，有善惡業報；有此世彼世，有父有母；世有真人往至善處，善去善向，此世彼世自知、自覺、自作證成就遊。』是謂人行梵行第八難、第八非時。</p>
+<p class="han">不出於世，亦不說法，趣向止息，趣向滅訖，趣向覺道，為善逝所演。彼人爾時生於中國，不聾、不瘂、不如羊鳴，不以手語，又能知說善惡之義，而有正見、不顛倒見，如是見、如是說：『有施、有齋，亦有呪說，有善惡業，有善惡業報，有此世彼世，有父有母，世有真人往至善處、善去、善向，此世彼世自知自覺，自作證成就遊。』是謂人行梵行第八難、第八非時。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất xuất ư thế, diệc bất thuyết (duyệt, thuế) pháp, thú hướng chỉ tức, thú hướng diệt ngật, thú hướng giác đạo, vi (vy, vị) Thiện Thệ sở diễn. Bỉ nhân nhĩ thời sinh ư trung (trúng) quốc, bất lung, bất á, bất như dương minh, bất dĩ thủ ngữ, hựu năng tri thuyết thiện ác (ố, ô) chi nghĩa, nhi hữu chính kiến (hiện), bất điên đảo kiến, như thị kiến, như thị thuyết: ‘Hữu thí (thi, dị, thỉ) hữu trai, diệc hữu chú thuyết; hữu thiện ác nghiệp, hữu thiện ác nghiệp báo; hữu thử thế bỉ thế, hữu phụ hữu mẫu; thế hữu chân nhân vãng chí thiện xứ (xử), thiện khứ thiện hướng, thử thế bỉ thế tự tri, tự giác, tự tác chứng thành tựu du. ’thị vị nhân hành (hạnh, hàng, hạng) phạm hạnh đệ bát nan (nạn), đệ bát phi thời.</p>
 <p class="viet">không xuất hiện ở thế gian, cũng không thuyết pháp đưa đến tịch tịnh, đưa đến tịch diệt, đưa đến giác đạo, những điều Thiện Thệ dạy thì bấy giờ người ấy lại sanh nhằm chốn văn minh, không điếc, không câm, không ú ớ như dê kêu, không dùng tay thay lời, lại có thể nói nghĩa thiện ác và có chánh kiến, không có điên đảo kiến. Người ấy thấy như vầy và nói như vầy, ‘Có bố thí, có trai tự, cũng có chú thuyết, có nghiệp thiện ác, có nghiệp báo của thiện ác, có đời này, có đời khác, có cha, có mẹ, ở đời có bậc chân nhân, đi đến thiện xứ, khéo đi, khéo hướng, tự tri, tự giác, tự tác chứng thế giới này và thế giới khác, thành tựu an trụ’. Đó là nạn thứ tám, việc phi thời thứ tám đối với người tu phạm hạnh.</p>
 <span class="kinh-cite">MA 124 - T26 0613c02–c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma124/vi/tue_sy" target="_blank" rel="noopener">ma124/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
@@ -86,6 +91,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Tất lo đọa địa ngục.</p>
 <span class="kinh-cite">MA 124 - T26 0613c23–0614a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma124/vi/tue_sy" target="_blank" rel="noopener">ma124/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 124 ¶10</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 124 - T26 0613a29–0614a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma124/vi/tue_sy" target="_blank" rel="noopener">ma124/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -108,7 +122,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: nạn 1 (trích), nạn 5 (trích), nạn 8 (trích), kệ (trích một nửa) -->
+<!-- coverage: nạn 1 (trích), nạn 5 (trích), nạn 8 (trích), kệ (trích một nửa), ¶1-2=Bối cảnh, ¶3-6=Nạn thứ nhất, ¶7-9=Nạn thứ tám, ¶10=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

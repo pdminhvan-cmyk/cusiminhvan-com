@@ -35,6 +35,11 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 37 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Chiêm-ba, ở bên hồ Hằng-già.</p>
+<span class="kinh-cite">MA 37 - T26 0478b15–0479c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Đêm im lặng
 
 <div class="kinh"><div class="kinh-head">Ngồi im đến hết đầu đêm - MA 37</div><div class="kinh-body">
@@ -71,6 +76,15 @@ Tám điều giống hệt [MA35 Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-k
 <p class="viet">Thiện gia nam tử thuộc dòng Sát-lị, cạo bỏ râu tóc, khoác áo cà xa, chí tín, lìa bỏ gia đình, xuất gia học đạo, bất động tâm giải thoát được tự tác chứng, thành tựu và an trụ. Này Đại Mục-kiền-liên, bất động tâm giải thoát trong Chánh pháp luật của Ta không tăng không giảm.</p>
 <span class="kinh-cite">MA 37 - T26 0479b22–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 37 ¶28</div><div class="kinh-body">
+<p class="viet">Tôn giả Đại Mục-kiền-liên và các Tỳ-kheo, sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 37 - T26 0478b15–0479c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

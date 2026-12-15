@@ -35,6 +35,11 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 21 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, ở trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 21 - T26 0448c20–0449c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Hai hạng người
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất nêu hai hạng người - MA 21</div><div class="kinh-body">
@@ -108,7 +113,7 @@ Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=hai hạng người (trích), ¶4-5=hai lối tu của người nội kết (tóm, khung lặp), ¶6=người ngoại kết (trích), ¶7-12=chư thiên thỉnh Phật và Phật thuật lại (tóm), ¶13=mũi dùi (trích), ¶14-15=kết (trích) -->
+<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=hai hạng người (trích), ¶4-5=hai lối tu của người nội kết (tóm, khung lặp), ¶6=người ngoại kết (trích), ¶7-12=chư thiên thỉnh Phật và Phật thuật lại (tóm), ¶13=mũi dùi (trích), ¶14-15=kết (trích), ¶16=Chư thiên Đẳng tâm, ¶17-18=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶4-5 khung lặp tả người nội kết, tóm trong lời dẫn; ¶9-12 Đức Phật lặp nguyên lời chư thiên, không trích lại; KHUON-CHUNG=khung lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

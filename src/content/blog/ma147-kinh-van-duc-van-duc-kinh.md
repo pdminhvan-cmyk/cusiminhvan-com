@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 147 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 147 - T26 0658b02–0659b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Học rộng để làm gì
 
 <div class="kinh"><div class="kinh-head">Mục đích của bác văn tụng tập - MA 147</div><div class="kinh-body">
@@ -106,6 +111,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Này Bà-la-môn, bác văn tụng tập này có sự sai biệt này và với công đức này không còn có sự sai biệt, không còn có công đức nào tối thượng, tối diệu, tối thắng nữa.”</p>
 <span class="kinh-cite">MA 147 - T26 0659b05–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 147 ¶26</div><div class="kinh-body">
+<p class="viet">Bà-la-môn Sanh Văn sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 147 - T26 0658b02–0659b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -126,7 +140,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mục đích (trích), việc hỏng (trích), chia lìa (trích), nhẫn (trích), ba niệm (trích), Tu-đà-hoàn (trích), kết (trích) -->
+<!-- coverage: mục đích (trích), việc hỏng (trích), chia lìa (trích), nhẫn (trích), ba niệm (trích), Tu-đà-hoàn (trích), kết (trích), ¶1=Bối cảnh, ¶2=Kết kinh, ¶3-5=Học rộng để làm gì, ¶6-8=Không gì hơn nữa, ¶9=Việc hỏng mà không sầu, ¶10=Xa người thương mà không cuồng, ¶11-12=Không gì hơn nữa, ¶13=Nhẫn được khổ, ¶14-17=Ba niệm ác không dính, ¶18-20=Chứng Tu-đà-hoàn, ¶21=Không gì hơn nữa, ¶22=Chứng Tu-đà-hoàn, ¶23-25=Không gì hơn nữa, ¶26=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

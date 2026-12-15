@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 137 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 137 - T26 0645b11–0645c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bốn điều Như Lai giác ngộ về thế gian
 
 <div class="kinh"><div class="kinh-head">Như Lai biết thế gian - MA 137</div><div class="kinh-body">
@@ -76,6 +81,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Đời sống trong địa ngục.</p>
 <span class="kinh-cite">MA 137 - T26 0645c08–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 137 ¶6</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 137 - T26 0645b11–0645c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -98,7 +112,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: bốn điều (trích), lời chân thật (trích), kệ đầu (trích), kệ cuối (trích) -->
+<!-- coverage: bốn điều (trích), lời chân thật (trích), kệ đầu (trích), kệ cuối (trích), ¶1=Bối cảnh, ¶2=Bốn điều Như Lai giác ngộ về thế gian, ¶3=Lời Như Lai đều chân thật, ¶4=Bối cảnh, ¶5=Lời Như Lai đều chân thật, ¶6=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

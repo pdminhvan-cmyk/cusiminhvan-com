@@ -143,7 +143,7 @@ Trên đường về, chính Ưu-đa-la — người vừa còn khinh miệt —
 Hai người quay lại gặp Phật Ca-diếp; Nan-đề-bà-la thưa xin Ngài độ cho bạn mình xuất gia. Phật im lặng nhận lời. Sau khi Nan-đề-bà-la về, Phật Ca-diếp độ cho Ưu-đa-la xuất gia, thọ giới Cụ túc; ở lại Tì-bà-lăng-kỳ vài ngày rồi lên đường đến Ba-la-nại nước Ca-tư, trú tại vườn Lộc dã, Tiên nhân trú xứ.
 
 <div class="kinh"><div class="kinh-head">Ưu-đa-la thọ giới Cụ túc - MA 63 ¶49</div><div class="kinh-body">
-<p class="han">難提波羅去後不久，度優多羅童子出家學道，授與具足，出家學道。授與具足已，於鞞婆陵耆村邑隨住數日，攝持衣鉢，與大比丘眾俱共遊行，欲至波羅［木＊奈］迦私國邑，展轉遊行，便到波羅［木＊奈］迦私國邑，遊波羅［木＊奈］住仙人處鹿野園中。</p>
+<p class="han">難提波羅去後不久，度優多羅童子出家學道，授與具足，出家學道。授與具足已，於鞞婆陵耆村邑隨住數日，攝持衣鉢，與大比丘眾俱共遊行，欲至波羅㮈迦私國邑，展轉遊行，便到波羅㮈迦私國邑，遊波羅㮈住仙人處鹿野園中。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nan đề ba la khứ hậu bất cửu, độ Ưu-đa-la đồng tử xuất gia học đạo, thụ dữ cụ túc, xuất gia học đạo. Thụ dữ cụ túc dĩ, ư bệ bà lăng kỳ thôn ấp tùy trụ số nhật, nhiếp trì y bát, dữ đại Tỳ-kheo chúng câu cộng du hành, dục chí ba la □ Ca-tư quốc ấp, triển chuyển du hành, tiện đáo ba la □ Ca-tư quốc ấp, du ba la □ trụ tiên nhân xứ lộc dã viên trung.</p>
 <p class="viet">Sau khi Nan-đề-bà-la đi chưa bao lâu, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác độ cho đồng tử Ưu-đa-la xuất gia, học đạo, truyền trao giới Cụ túc. Sau khi cho Ưu-đa-la xuất gia, cho thọ cụ túc xong, Ngài ở thôn ấp Tì-bà-lăng-kỳ vài ngày, rồi mang y, cầm bát cùng với đại chúng Tỳ-kheo trú, muốn đến ấp Ba-la-nại, nước Ca-tư. Đến Ba-la-nại, Ngài trú trong vườn Lộc dã tại Tiên nhân trú xứ.</p>
 <span class="kinh-cite">MA 63 - T26 0500c07–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
@@ -167,7 +167,7 @@ Nghe pháp xong, vua thỉnh Phật và chúng Tỳ-kheo thọ trai ngày mai; P
 Thọ trai xong, vua Giáp-tì thỉnh Phật **an cư mùa mưa** ngay tại Ba-la-nại, hứa xây năm trăm gian phòng, năm trăm giường nệm, cúng dường suốt mùa. Phật Ca-diếp từ chối, chỉ đáp một câu: "Thôi, thôi, Đại vương! Chỉ cần có tâm hoan hỷ là đủ." Vua thỉnh đến **ba lần**, Phật vẫn ba lần từ chối. Vua không nhẫn được, tâm rất ưu sầu.
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh an cư và lời từ chối - MA 63 ¶59–61</div><div class="kinh-body">
-<p class="han">唯願世尊於此波羅［木＊奈］受我夏坐，及比丘眾，我為世尊作五百房、五百床褥，及施拘執如此白粳米。王之所食種種諸味，飯飼世尊及比丘眾。</p>
+<p class="han">唯願世尊於此波羅㮈受我夏坐，及比丘眾，我為世尊作五百房、五百床褥，及施拘執如此白粳米。王之所食種種諸味，飯飼世尊及比丘眾。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Duy nguyện Thế Tôn ư thử ba la □ thọ ngã hạ tọa, cập Tỳ-kheo chúng, ngã vị Thế Tôn tác ngũ bách phòng, ngũ bách sàng nhục, cập thí câu-chấp như thử bạch canh mễ. Vương chi sở thực chủng chủng chư vị, phạn tự Thế Tôn cập Tỳ-kheo chúng.</p>
 <p class="han">止！止！大王！但心喜足。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chỉ! Chỉ! Đại vương! Đãn tâm hỷ túc.</p>

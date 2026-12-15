@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 52 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
+<span class="kinh-cite">MA 52 - T26 0487c26–0489a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Hữu ái có thức ăn
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 52</div><div class="kinh-body">
@@ -50,7 +55,7 @@ Chuỗi tiếp theo y như [MA51 Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-
 ## Ví dụ mưa làm đầy biển cả
 
 <div class="kinh"><div class="kinh-head">Ví dụ biển cả - MA 52</div><div class="kinh-body">
-<p class="han">有時大雨，大雨已，則山巖溪㵎、平澤水滿。山巖溪㵎、平澤水滿已，則小川滿。小川滿已，則大川滿。大川滿已，則小河滿。小河滿已，則大河滿。大河滿已，則大海滿。如是彼大海展轉成滿。</p>
+<p class="han">有時大雨，大雨已，則山巖溪澗、平澤水滿。山巖溪澗、平澤水滿已，則小川滿。小川滿已，則大川滿。大川滿已，則小河滿。小河滿已，則大河滿。大河滿已，則大海滿。如是彼大海展轉成滿。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu thời đại vũ, đại vũ dĩ, tắc sơn nham hoát (khê) (chưa rõ âm Hán Việt), bình trạch thủy mãn. Sơn nham hoát (chưa rõ âm Hán Việt), bình trạch thủy mãn dĩ, tắc tiểu xuyên mãn. Tiểu xuyên mãn dĩ, tắc đại xuyên mãn. Đại xuyên mãn dĩ, tắc tiểu hà mãn. Tiểu hà mãn dĩ, tắc đại hà mãn. Đại hà mãn dĩ, tắc đại hải mãn. Như thị bỉ đại hải triển chuyển thành mãn.</p>
 <p class="viet">Có lúc mưa lớn. Mưa lớn rồi thì suối, chằm trong các sườn núi tràn đầy. Suối, chằm trong các sườn núi tràn đầy rồi thì lạch nhỏ tràn đầy. Lạch nhỏ tràn đầy rồi thì lạch lớn tràn đầy. Lạch lớn tràn đầy thì sông nhỏ tràn đầy. Sông nhỏ tràn đầy thì sông lớn tràn đầy. Sông lớn tràn đầy thì biển cả tràn đầy. Như vậy, biển cả kia lần hồi tràn đầy trọn vẹn.</p>
 <span class="kinh-cite">MA 52 - T26 0488a29–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
@@ -67,6 +72,15 @@ Chuỗi tiếp theo y như [MA51 Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-
 </div></div>
 
 Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hành, ba diệu hành ăn [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), rồi chánh niệm chánh trí, chánh tư duy, tín, nghe pháp thiện, thân cận [thiện tri thức](/tra-cuu/thien-tri-thuc/), và người thiện. Ví dụ biển cả được nhắc lại lần nữa trước khi kinh kết.
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 52 ¶62</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 52 - T26 0487c26–0489a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -97,7 +111,7 @@ Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hàn
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi ác (trích bậc đầu, còn lại tóm), ¶3=chuỗi ác thuận (tóm), ¶4=ví dụ biển (trích phần mưa), ¶5=chuỗi thiện (trích ba bậc đầu, còn lại tóm), ¶6=ví dụ biển lặp + kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi ác (trích bậc đầu, còn lại tóm), ¶3=chuỗi ác thuận (tóm), ¶4=ví dụ biển (trích phần mưa), ¶5=chuỗi thiện (trích ba bậc đầu, còn lại tóm), ¶6=ví dụ biển lặp + kết (tóm), ¶7-14=Hữu ái có thức ăn, ¶15-20=Minh giải thoát cũng có thức ăn, ¶21=Ví dụ mưa làm đầy biển cả, ¶22-32=Hữu ái có thức ăn, ¶33=Ví dụ mưa làm đầy biển cả, ¶34-37=Minh giải thoát cũng có thức ăn, ¶38=Hữu ái có thức ăn, ¶39-50=Minh giải thoát cũng có thức ăn, ¶51=Ví dụ mưa làm đầy biển cả, ¶52-55=Minh giải thoát cũng có thức ăn, ¶56=Hữu ái có thức ăn, ¶57-62=Minh giải thoát cũng có thức ăn (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

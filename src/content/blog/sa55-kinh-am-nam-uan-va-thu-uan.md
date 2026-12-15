@@ -33,7 +33,7 @@ Kinh thuộc quyển 2 của [Tạp A-hàm](/blog/category/kinh-dien/), Taishō 
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Phật nói về ấm và thọ ấm - SA 55 ¶1</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛在波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「我今當說陰及受陰。云何為陰？若所有諸色，若過去、若未來、若現在，若內，若外，若麤、若細，若好、若醜，若遠、若近，彼一切總說色陰。隨諸所有受、想、行、識亦復如是。彼一切總說受、想、行、識陰，是名為陰。云何為受陰？若色是有漏、是取，若彼色過去、未來、現在，生貪欲、瞋恚、愚癡及餘種種上煩惱心法；受、想、行、識亦復如是，是名受陰。」</p>
+<p class="han">如是我聞：一時，佛在波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「我今當說陰及受陰。云何為陰？若所有諸色，若過去、若未來、若現在，若內，若外，若麤、若細，若好、若醜，若遠、若近，彼一切總說色陰。隨諸所有受、想、行、識亦復如是。彼一切總說受、想、行、識陰，是名為陰。云何為受陰？若色是有漏、是取，若彼色過去、未來、現在，生貪欲、瞋恚、愚癡及餘種種上煩惱心法；受、想、行、識亦復如是，是名受陰。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật tại ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã kim đương thuyết ấm cập thọ ấm. Vân hà vi ấm? Nhược sở hữu chư sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết tổng thuyết sắc ấm. Tùy chư sở hữu thọ, tưởng, hành, thức diệc phục như thị. Bỉ nhất thiết tổng thuyết thọ, tưởng, hành, thức ấm, thị danh vi ấm. Vân hà vi thọ ấm? Nhược sắc thị hữu lậu, thị thủ, nhược bỉ sắc quá khứ, vị lai, hiện tại, sanh tham dục, sân huệ, ngu si cập dư chủng chủng thướng phiền não tâm pháp; thọ, tưởng, hành, thức diệc phục như thị, thị danh thọ ấm.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, Tiên nhân đọa xứ, nước Ba-la-nại.</p>

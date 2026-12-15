@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Mộ
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 61 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 61 - T26 0496a17–0497b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Chút phân bò
 
 <div class="kinh"><div class="kinh-head">Phân bò trên móng tay - MA 61</div><div class="kinh-body">
@@ -42,7 +47,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn dĩ thủ chỉ trảo sao thiểu (thiếu) ngưu phẩn, cáo viết: “Tỳ-kheo! Nhữ kim kiến (hiện) ngã dĩ thủ chỉ trảo sao thiểu ngưu phẩn da? ”</p>
 <p class="han">比丘白曰：「見也。世尊！」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo bạch viết: “Kiến (hiện) dã. Thế Tôn! ”</p>
-<p class="han">佛復告曰：「比丘！如是，無有少色常住不變，而一向樂，恒久存也。如是，無有少覺、想、行、識常住不變，而一向樂，恒久存也。</p>
+<p class="han">佛復告曰比丘：「如是，無有少色常住不變，而一向樂，恒久存也。如是，無有少覺、想、行、識常住不變，而一向樂，恒久存也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật phục (phúc) cáo viết: “Tỳ-kheo! Như thị, vô hữu thiểu (thiếu) sắc thường trụ bất biến, nhi nhất hướng lạc (nhạc, nhạo), hằng cửu tồn dã. Như thị, vô hữu thiểu giác, tưởng, hành (hạnh, hàng, hạng), thức (chí) thường trụ bất biến, nhi nhất hướng lạc, hằng cửu tồn dã.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn dùng móng tay khơi ít phân bò, bảo Tỳ-kheo:</p>
 <p class="viet">“Này Tỳ-kheo, nay ngươi có thấy Ta dùng móng tay khơi chút ít phân bò chăng?”</p>
@@ -73,6 +78,15 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 <p class="viet">Vậy thì, này Tỳ-kheo, ngươi nên học như vầy: ‘Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc trong, hoặc ngoài, hoặc thô hoặc tế, hoặc đẹp, hoặc xấu, hoặc gần hoặc xa; tất cả những cái ấy chẳng phải là ta, chẳng phải là sở hữu của ta, ta phải là sở hữu của cái kia’. Hãy dùng trí tuệ quán sát, biết đúng như thật.</p>
 <span class="kinh-cite">MA 61 - T26 0497a10–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 61 ¶36</div><div class="kinh-body">
+<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 61 - T26 0496a17–0497b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -107,7 +121,7 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=câu hỏi (tóm), ¶2=phân bò (trích), ¶3-5=đời trước, tám vạn bốn ngàn (tóm), ¶6=ba nghiệp (trích), ¶7=hỏi đáp (tóm), ¶8=quán năm uẩn (trích), ¶9=chứng quả (tóm) -->
+<!-- coverage: ¶1=câu hỏi (tóm), ¶2=phân bò (trích), ¶3-5=đời trước, tám vạn bốn ngàn (tóm), ¶6=ba nghiệp (trích), ¶7=hỏi đáp (tóm), ¶8=quán năm uẩn (trích), ¶9=chứng quả (tóm), ¶10-30=Ba nghiệp và sự mất mát, ¶31-33=Quán năm uẩn, ¶34=Kết kinh, ¶35=Bối cảnh, ¶36=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

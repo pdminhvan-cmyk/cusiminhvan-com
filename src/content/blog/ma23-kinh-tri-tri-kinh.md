@@ -35,10 +35,15 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 23 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 23 - T26 0451a02–0452b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi của Hắc Xỉ
 
 <div class="kinh"><div class="kinh-head">Hắc Xỉ hỏi Xá-lợi-phất - MA 23</div><div class="kinh-body">
-<p class="han">尊者舍梨子曰：「牟利破群㝹比丘於此法中而愛樂耶？」</p>
+<p class="han">尊者舍梨子曰：「牟利破群［少／兔］比丘於此法中而愛樂耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử viết: “Mâu lợi phá quần (chưa rõ âm Hán Việt) Tỳ-kheo ư thử pháp trung (trúng) nhi ái lạc (nhạc, nhạo) da? ”</p>
 <p class="han">黑齒比丘問曰：「尊者舍梨子！於此法中而愛樂耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hắc xỉ Tỳ-kheo vấn viết: “Tôn giả xá lê tử! Ư thử pháp trung (trúng) nhi ái lạc (nhạc, nhạo) da? ”</p>

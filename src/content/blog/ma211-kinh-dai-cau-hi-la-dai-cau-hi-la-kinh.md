@@ -23,6 +23,8 @@ index: false
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi [MN 43 - Đại kinh Phương Quảng](/blog/mn43-dai-kinh-phuong-quang-mahavedalla/), AN 4.175 và SA 251. Không có kinh Trường Bộ (DN) tương đương.
 
+> 🔗 **Song tạng:** bản Pāli tương đương đã có bài riêng: [MN43 - Đại Kinh Phương Quảng](/blog/mn43-dai-kinh-phuong-quang-mahavedalla/). Điểm khác chính giữa bản Hán (Trung A-hàm) và bản Pāli được nêu ở mục "Đối chiếu các tạng".
+
 ## Phẩm Bô-đa-lị trên site
 
 [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) · [MA207 - Kinh Tiễn Mao (1)](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) · [MA208 - Kinh Tiễn Mao (2)](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · [MA209 - Kinh Tì-ma-na-tu](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) · [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/) · **MA211 - Kinh Đại Câu-hi-la**
@@ -34,6 +36,11 @@ Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-l
 Phật ở thành Vương Xá, rừng Trúc, vườn Ca-lan-đa. Hai vị đại đệ tử đàm luận với nhau, không có Phật hiện diện trong cuộc hỏi đáp. CBETA ghi cuối kinh <span class="han">尊者大拘絺羅經第十竟</span> <span class="hanviet-inline">(tôn giả đại câu hi la kinh đệ thập cánh)</span>, 3.075 chữ, và đây cũng là chỗ khép lại quyển 58 cùng phẩm <span class="han">晡利多品</span> <span class="hanviet-inline">(bô lợi đa phẩm)</span>.
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích phần mở đầu, câu hỏi về trí tuệ và thức, nhân duyên sinh chánh kiến, và đoạn kết về vô tưởng định.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 211 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
+<span class="kinh-cite">MA 211 - T26 0790b10–0792c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma211/vi/tue_sy" target="_blank" rel="noopener">ma211/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Tôn giả Xá-lợi-phất đến hỏi
 
@@ -135,7 +142,7 @@ Sau đó kinh hỏi về nhân sinh hữu đời sau (vô minh che, ái kết bu
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu (trích), thiện/bất thiện (tóm), trí tuệ, thức (tóm), trí tuệ và thức (trích), chánh kiến, nhân duyên, năm chi (trích), hữu đời sau, các định (tóm), ra khỏi vô tưởng định + kết (trích) -->
+<!-- coverage: mở đầu (trích), thiện/bất thiện (tóm), trí tuệ, thức (tóm), trí tuệ và thức (trích), chánh kiến, nhân duyên, năm chi (trích), hữu đời sau, các định (tóm), ra khỏi vô tưởng định + kết (trích), ¶1=Bối cảnh, ¶2-6=Tôn giả Xá-lợi-phất đến hỏi, ¶7-8=Nhân duyên sinh chánh kiến, ¶9-10=Tôn giả Xá-lợi-phất đến hỏi, ¶11-12=Nhân duyên sinh chánh kiến, ¶13=Bối cảnh, ¶14=Trí tuệ và thức, ¶15-16=Nhân duyên sinh chánh kiến, ¶17=Tôn giả Xá-lợi-phất đến hỏi, ¶18=Trí tuệ và thức, ¶19-20=Nhân duyên sinh chánh kiến, ¶21-22=Trí tuệ và thức, ¶23-24=Nhân duyên sinh chánh kiến, ¶25=Tôn giả Xá-lợi-phất đến hỏi, ¶26-27=Nhân duyên sinh chánh kiến, ¶28=Trí tuệ và thức, ¶29=Bối cảnh, ¶30-32=Nhân duyên sinh chánh kiến, ¶33=Ra khỏi vô tưởng định và kết kinh, ¶34-43=Nhân duyên sinh chánh kiến, ¶44=Tôn giả Xá-lợi-phất đến hỏi, ¶45-47=Nhân duyên sinh chánh kiến, ¶48-49=Ra khỏi vô tưởng định và kết kinh, ¶50-52=Nhân duyên sinh chánh kiến, ¶53=Trí tuệ và thức, ¶54-55=Nhân duyên sinh chánh kiến, ¶56-57=Trí tuệ và thức, ¶58-62=Nhân duyên sinh chánh kiến, ¶63=Trí tuệ và thức, ¶64-67=Nhân duyên sinh chánh kiến, ¶68=Tôn giả Xá-lợi-phất đến hỏi, ¶69-70=Nhân duyên sinh chánh kiến, ¶71-72=Trí tuệ và thức, ¶73-75=Nhân duyên sinh chánh kiến, ¶76=Ra khỏi vô tưởng định và kết kinh, ¶77-78=Nhân duyên sinh chánh kiến, ¶79=Tôn giả Xá-lợi-phất đến hỏi, ¶80=Ra khỏi vô tưởng định và kết kinh, ¶81-82=Nhân duyên sinh chánh kiến, ¶83-84=Ra khỏi vô tưởng định và kết kinh, ¶85-86=Nhân duyên sinh chánh kiến, ¶87-88=Ra khỏi vô tưởng định và kết kinh, ¶89-90=Nhân duyên sinh chánh kiến, ¶91=Tôn giả Xá-lợi-phất đến hỏi, ¶92=Bối cảnh, ¶93-99=Nhân duyên sinh chánh kiến, ¶100=Ra khỏi vô tưởng định và kết kinh, ¶101-102=Nhân duyên sinh chánh kiến, ¶103-104=Trí tuệ và thức, ¶105-107=Nhân duyên sinh chánh kiến, ¶108-109=Ra khỏi vô tưởng định và kết kinh, ¶110-111=Nhân duyên sinh chánh kiến, ¶112-113=Ra khỏi vô tưởng định và kết kinh, ¶114-115=Nhân duyên sinh chánh kiến, ¶116-117=Ra khỏi vô tưởng định và kết kinh, ¶118-119=Nhân duyên sinh chánh kiến, ¶120-121=Ra khỏi vô tưởng định và kết kinh, ¶122-123=Nhân duyên sinh chánh kiến, ¶124-126=Ra khỏi vô tưởng định và kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

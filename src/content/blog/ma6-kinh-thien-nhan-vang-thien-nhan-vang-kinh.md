@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị:</p>
 <p class="han">一時，佛遊舍衛國，在勝林給孤獨園。爾時，世尊告諸比丘：「我當為汝說七善人所往至處及無餘涅槃。諦聽，諦聽！善思念之。」時，諸比丘受教而聽。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã đương (đáng) vị (vi, vy) nhữ thuyết (duyệt, thuế) thất thiện nhân sở vãng chí xứ (xử) cập vô dư Niết-bàn. Đế thính, đế thính! Thiện tư (tai, tứ) niệm chi. ”thời, chư Tỳ-kheo thọ giáo nhi thính.</p>
-<p class="han">佛言：「云何為七？比丘！行當如是：我者無我，亦無我所，當來無我，亦無我所，已有便斷，已斷得捨，有樂不染，合會不著。如是行者，無上息迹慧之所見，然未得證。比丘！行如是，往至何所？譬如燒䴸，纔燃便滅。當知，比丘！亦復如是，少慢未盡，五下分結已斷，得中般涅槃，是謂第一善人所往至處，世間諦如有。</p>
+<p class="han">佛言：「云何為七？比丘行當如是。我者無我，亦無我所，當來無我，亦無我所，已有便斷，已斷得捨，有樂不染，合會不著。如是行者，無上息迹慧之所見，然未得證。比丘行如是，往至何所？譬如燒麩，纔燃便滅。當知比丘亦復如是，少慢未盡，五下分結已斷，得中般涅槃，是謂第一善人所往至處，世間諦如有。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Vân hà vi (vy, vị) thất? Tỳ-kheo! Hành (hạnh, hàng, hạng) đương (đáng) như thị: ngã giả vô ngã, diệc vô ngã sở, đương lai vô ngã, diệc vô ngã sở, dĩ hữu tiện đoạn, dĩ đoạn đắc xả, hữu lạc (nhạc, nhạo) bất nhiễm, hợp hội (cối) bất trước (trứ). Như thị hành giả, vô thượng tức tích tuệ chi sở kiến (hiện), nhiên vị đắc chứng. Tỳ-kheo! Hành như thị, vãng chí hà sở? Thí như thiêu (chưa rõ âm Hán Việt), tài nhiên tiện diệt. Đương tri, Tỳ-kheo! Diệc phục (phúc) như thị, thiểu (thiếu) mạn vị tận, ngũ hạ phần (phân, phận) kết dĩ đoạn, đắc trung (trúng) bát-niết-bàn, thị vị đệ nhất thiện nhân sở vãng chí xứ (xử), thế gian đế như hữu.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
@@ -68,12 +68,17 @@ Mỗi hạng được nói theo cùng một khuôn. Phần tu tập giống hệ
 
 Ví dụ đầu tiên trong bản Hán là <span class="han">譬如燒䴸，纔燃便滅</span> <span class="hanviet-inline">(thí như thiêu (chưa rõ âm Hán Việt), tài nhiên tiện diệt)</span> (như đốt trấu, vừa cháy liền tắt); sáu ví dụ sau đều bắt đầu bằng thanh sắt nung bị búa đập.
 
+<div class="kinh"><div class="kinh-head">Khuôn chung của bảy hạng - MA 6 ¶9</div><div class="kinh-body">
+<p class="viet">“Lại nữa, Tỳ-kheo nên thực hành như vầy: ‘Ta không có ta, cũng không có cái của ta. Trong tương lai không có ta, cũng không có cái của ta.</p>
+<span class="kinh-cite">MA 6 - T26 0427a12–0427c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Thiện nhân thứ bảy
 
 Đốm lửa cuối cùng đi xa nhất, đốt cả làng mạc rừng núi rồi mới tắt.
 
 <div class="kinh"><div class="kinh-head">Thiện nhân thứ bảy - MA 6 ¶9</div><div class="kinh-body">
-<p class="han">墮多薪草上，若烟若燃，燃已便燒村邑、城郭、山林、曠野。燒村邑、城郭、山林、曠野已，或至道、至水、至平地滅。當知，比丘！亦復如是，少慢未盡，五下分結已斷，得上流阿迦膩吒般涅槃，是謂第七善人所往至處，世間諦如有。</p>
+<p class="han">墮多薪草上，若烟若燃，燃已便燒村邑、城郭、山林、曠野。燒村邑、城郭、山林、曠野已，或至道、至水、至平地滅。當知比丘亦復如是，少慢未盡，五下分結已斷，得上流阿迦膩吒般涅槃，是謂第七善人所往至處。世間諦如有。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đọa đa tân thảo thượng, nhược yên nhược nhiên, nhiên dĩ tiện thiêu thôn ấp, thành quách, sơn lâm, khoáng dã. Thiêu thôn ấp, thành quách, sơn lâm, khoáng dã dĩ, hoặc chí đạo, chí thủy, chí bình địa diệt. Đương (đáng) tri, Tỳ-kheo! Diệc phục (phúc) như thị, thiểu (thiếu) mạn vị tận, ngũ hạ phần (phân, phận) kết dĩ đoạn, đắc thượng lưu A-ca-nị-tra bát-niết-bàn, thị vị đệ thất thiện nhân sở vãng chí xứ (xử), thế gian đế như hữu.</p>
 <p class="viet">rồi rơi xuống trên nhiều đám cỏ, liền bốc khói hoặc phụt cháy, cháy luôn cả thôn ấp, thành quách, rừng núi, đồng nội, hoặc đến đường đi, hoặc mé nước, cho đến đất bằng thì tắt. Nên biết, Tỳ-kheo kia cũng giống như thế, còn chút mạn chưa đoạn hết, nhưng năm hạ phần kết đã đoạn hết, chứng Thượng lưu A-ca-nị-trá Niết-bàn. Đó là chỗ đi đến của bậc thiện nhân thứ bảy, thế gian quả thực có người như vậy.</p>
 <span class="kinh-cite">MA 6 - T26 0427c11–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
@@ -84,14 +89,14 @@ Ví dụ đầu tiên trong bản Hán là <span class="han">譬如燒䴸，纔�
 Khác với bảy hạng trên chỉ ở một chữ: *chưa chứng* thành *đã chứng*. Người ấy không đi đến phương nào cả mà ngay trong đời này tịch diệt.
 
 <div class="kinh"><div class="kinh-head">Vô dư Niết-bàn - MA 6 ¶10</div><div class="kinh-body">
-<p class="han">「云何無餘涅槃？比丘！行當如是：我者無我，亦無我所，當來無我，亦無我所，已有便斷，已斷得捨，有樂不染，合會不著。行如是者，無上息迹慧之所見，而已得證。我說彼，比丘！不至東方，不至西方、南方、北方、四維、上、下，便於現法中息迹滅度。</p>
+<p class="han">「云何無餘涅槃？比丘行當如是。我者無我，亦無我所，當來無我，亦無我所，已有便斷，已斷得捨，有樂不染，合會不著。行如是者，無上息迹慧之所見，而已得證。我說彼比丘不至東方，不至西方、南方、北方、四維、上、下，便於現法中息迹滅度。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà vô dư Niết-bàn? Tỳ-kheo! Hành (hạnh, hàng, hạng) đương (đáng) như thị: ngã giả vô ngã, diệc vô ngã sở, đương lai vô ngã, diệc vô ngã sở, dĩ hữu tiện đoạn, dĩ đoạn đắc xả, hữu lạc (nhạc, nhạo) bất nhiễm, hợp hội (cối) bất trước (trứ). Hành như thị giả, vô thượng tức tích tuệ chi sở kiến (hiện), nhi dĩ đắc chứng. Ngã thuyết (duyệt, thuế) bỉ, Tỳ-kheo! Bất chí đông phương, bất chí tây phương, nam phương, bắc phương, tứ duy, thượng, hạ, tiện ư hiện pháp trung (trúng) tức tích diệt độ (đạc).</p>
 <p class="viet">“Vô dư Niết-bàn là gì? Tỳ-kheo nên thực hành như vầy: ‘Ta không có ta, cũng không có cái của ta. Trong tương lai không có ta, cũng không có cái của ta. Cái đã có thì được đoạn trừ’. Sau khi đoạn, vị ấy đạt được xả. Có lạc mà không nhiễm, hiệp hội mà không đắm trước. Thực hành như thế, vi ấy sẽ do tuệ mà thấy được đạo lộ tịch tĩnh vô thượng, và đã được chứng ngộ. Ta nói rằng Tỳ-kheo kia không đi đến phía Đông, không đi đến phía Tây, Nam, Bắc, bốn duy hay thượng, hạ, mà ngay trong đời hiện tại này chứng được đạo lộ tịch tĩnh, diệt tận.</p>
 <span class="kinh-cite">MA 6 - T26 0427c16–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 6 ¶11-12</div><div class="kinh-body">
-<p class="han">「我向所說七善人所往至處及無餘涅槃者，因此故說。」</p>
+<p class="han">。我向所說七善人所往至處及無餘涅槃者，因此</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ngã hướng sở thuyết (duyệt, thuế) thất thiện nhân sở vãng chí xứ (xử) cập vô dư Niết-bàn giả, nhân thử cố thuyết. ”</p>
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>

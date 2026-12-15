@@ -35,6 +35,11 @@ Phật ở Xá-vệ, rừng Thắng Lâm. Buổi chiều, Tôn giả A-nan rời
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 86 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật đến nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 86 - T26 0562a21–0566a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời đáp đầu tiên
 
 <div class="kinh"><div class="kinh-head">Nói về xứ, dạy về xứ - MA 86</div><div class="kinh-body">
@@ -57,6 +62,11 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 | 5 | Thục giải thoát tưởng, giải thoát xứ, căn, lực, xuất yếu giới (<span class="han">出要界</span> <span class="hanviet-inline">(xuất yếu (yêu) giới)</span>) |
 | 7 | Tài, lực, giác chi |
 | 8 | Chi thánh đạo |
+
+<div class="kinh"><div class="kinh-head">Các nhóm pháp - MA 86 ¶47</div><div class="kinh-body">
+<p class="viet">“A-nan, nếu được đảnh pháp này nhưng lại mất đi, suy thoái, không tu thủ hộ, không tập tinh tấn, này A-nan, ấy gọi là đảnh pháp thối.</p>
+<span class="kinh-cite">MA 86 - T26 0562a21–0566a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Ví dụ lông gà vào lửa
 
@@ -87,6 +97,15 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 <p class="viet">các ông cũng nên tự chính mình thực hiện. Hãy đến nơi rừng vắng, nơi núi rừng, dưới gốc cây, chỗ an tĩnh không nhàn, tĩnh tọa tư duy, không được phóng dật, siêng năng tinh tấn, đừng để ân hận về sau. Đây là lời giáo sắc của Ta, là lời huấn thị của Ta”.</p>
 <span class="kinh-cite">MA 86 - T26 0565c22–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 86 ¶51</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo niên thiếu nghe lời Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 86 - T26 0562a21–0566a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -107,7 +126,7 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=A-nan hỏi (tóm), ¶2=lời đáp (trích), ¶3-30=các nhóm pháp (bảng tóm), xuất yếu giới (trích ví dụ), ¶31-35=đảnh pháp (trích), ¶36=lời dặn (trích) -->
+<!-- coverage: ¶1=A-nan hỏi (tóm), ¶2=lời đáp (trích), ¶3-30=các nhóm pháp (bảng tóm), xuất yếu giới (trích ví dụ), ¶31-35=đảnh pháp (trích), ¶36=lời dặn (trích), ¶37-38=Lời đáp đầu tiên, ¶39=Bối cảnh, ¶40-41=Lời đáp đầu tiên, ¶42=Bối cảnh, ¶43-44=Lời đáp đầu tiên, ¶45=Kết kinh, ¶46=Đảnh pháp và đảnh pháp thối, ¶47=Các nhóm pháp, ¶48=Đảnh pháp và đảnh pháp thối, ¶49=Lời đáp đầu tiên, ¶50=Lời dặn cuối, ¶51=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

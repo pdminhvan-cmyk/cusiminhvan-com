@@ -35,6 +35,11 @@ Phật ở Chiêm-ba, bên hồ Hằng-già, vào ngày rằm thuyết Biệt gi
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 122 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Chiêm-ba, ở bên hồ Hằng-già.</p>
+<span class="kinh-cite">MA 122 - T26 0610c24–0611c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma122/vi/tue_sy" target="_blank" rel="noopener">ma122/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Trong chúng có người bất tịnh
 
 <div class="kinh"><div class="kinh-head">Phật im lặng suốt đêm - MA 122</div><div class="kinh-body">
@@ -100,6 +105,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Và đoạn tận khổ biên.</p>
 <span class="kinh-cite">MA 122 - T26 0611c14–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma122/vi/tue_sy" target="_blank" rel="noopener">ma122/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 122 ¶32</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 122 - T26 0610c24–0611c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma122/vi/tue_sy" target="_blank" rel="noopener">ma122/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -122,7 +136,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: Phật im lặng (trích), Mục-kiền-liên (trích), không thuyết nữa (trích), cỏ uế mạch (trích), kệ (trích) -->
+<!-- coverage: Phật im lặng (trích), Mục-kiền-liên (trích), không thuyết nữa (trích), cỏ uế mạch (trích), kệ (trích), ¶1=Bối cảnh, ¶2-3=Trong chúng có người bất tịnh, ¶4=Bối cảnh, ¶5-6=Trong chúng có người bất tịnh, ¶7=Bối cảnh, ¶8-9=Trong chúng có người bất tịnh, ¶10=Bối cảnh, ¶11-12=Trong chúng có người bất tịnh, ¶13=Tôn giả Đại Mục-kiền-liên, ¶14=Trong chúng có người bất tịnh, ¶15-17=Tôn giả Đại Mục-kiền-liên, ¶18=Trong chúng có người bất tịnh, ¶19=Như Lai không thuyết Biệt giải thoát nữa, ¶20=Tôn giả Đại Mục-kiền-liên, ¶21-22=Cỏ uế mạch trong ruộng lúa, ¶23=Tôn giả Đại Mục-kiền-liên, ¶24-25=Cỏ uế mạch trong ruộng lúa, ¶26=Tôn giả Đại Mục-kiền-liên, ¶27-28=Cỏ uế mạch trong ruộng lúa, ¶29=Tôn giả Đại Mục-kiền-liên, ¶30=Cỏ uế mạch trong ruộng lúa, ¶31=Trong chúng có người bất tịnh, ¶32=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

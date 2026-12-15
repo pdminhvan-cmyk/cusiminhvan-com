@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 159 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 159 - T26 0681c27–0682b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Kinh điển nương vào đâu
 
 <div class="kinh"><div class="kinh-head">Từ kinh điển đến đất - MA 159</div><div class="kinh-body">
@@ -144,6 +149,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Ý muốn của Bà-la-môn nương vào những sự kiện không cùng nên ông nay đã hỏi Ta về sự không có giới hạn, nhưng Niết-bàn không nương vào đâu cả. Niết-bàn là tịch diệt, Niết-bàn là tối thượng. Này Bà-la-môn, vì mục đích này mà nhiều người theo ta mà tu hành Phạm hạnh.”</p>
 <span class="kinh-cite">MA 159 - T26 0682a29–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 159 ¶37</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, Bà-la-môn A-già-la-ha-na sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 159 - T26 0681c27–0682b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -164,7 +178,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: kinh điển-đất (trích), nước-hư không (trích), nhật nguyệt-Tứ thiên vương (trích; các cõi trời trên tóm), Đại Phạm-nhẫn nhục (trích), Niết-bàn (trích), quy y (tóm) -->
+<!-- coverage: kinh điển-đất (trích), nước-hư không (trích), nhật nguyệt-Tứ thiên vương (trích; các cõi trời trên tóm), Đại Phạm-nhẫn nhục (trích), Niết-bàn (trích), quy y (tóm), ¶1=Bối cảnh, ¶2=Kết kinh, ¶3-9=Kinh điển nương vào đâu, ¶10-13=Hư không không có nương tựa, ¶14-19=Lên các cõi trời, ¶20=Kinh điển nương vào đâu, ¶21=Lên các cõi trời, ¶22=Kinh điển nương vào đâu, ¶23=Lên các cõi trời, ¶24=Kinh điển nương vào đâu, ¶25=Lên các cõi trời, ¶26=Kinh điển nương vào đâu, ¶27=Lên các cõi trời, ¶28=Kinh điển nương vào đâu, ¶29-33=Đại Phạm nương vào nhẫn nhục, ¶34-35=Niết-bàn không nương vào đâu, ¶36=Kinh điển nương vào đâu, ¶37=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

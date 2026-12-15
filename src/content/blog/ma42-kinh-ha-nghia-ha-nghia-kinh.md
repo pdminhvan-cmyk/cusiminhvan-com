@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 42 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 42 - T26 0485a09–0485b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Giữ giới để làm gì
 
 <div class="kinh"><div class="kinh-head">Câu hỏi đầu - MA 42</div><div class="kinh-body">
@@ -71,6 +76,15 @@ Thấy như thật thì yếm ly, yếm ly thì vô dục, vô dục thì giải
 <p class="viet">“Này A-nan, đó chính là các pháp hỗ trợ lẫn nhau, làm nhân cho nhau. Như vậy, giới này đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia.</p>
 <span class="kinh-cite">MA 42 - T26 0485b08–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 42 ¶19</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 42 - T26 0485a09–0485b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

@@ -35,6 +35,11 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 22 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 22 - T26 0449c08–0450c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời Xá-lợi-phất và lời bác
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất nói, Ô-đà-di bác - MA 22</div><div class="kinh-body">

@@ -35,6 +35,11 @@ Phật ở Xá-vệ, rừng Thắng Lâm. Tôn giả A-na-luật-đà ở núi S
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 80 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 80 - T26 0551c28–0554c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Phật hỏi: sao không thỉnh Như Lai?
 
 <div class="kinh"><div class="kinh-head">Phật cùng may y - MA 80</div><div class="kinh-body">
@@ -79,6 +84,11 @@ A-na-luật-đà không giảng lý thuyết. Ngài kể lại chính đường 
 | 6 | Ở chỗ vắng, đoạn năm triền cái, đến tứ thiền | <span class="han">斷此五蓋</span> <span class="hanviet-inline">(đoạn thử ngũ cái)</span> |
 | 7 | Sáu thông: như ý túc, thiên nhĩ, tha tâm, túc mạng, sanh tử, lậu tận | <span class="han">六通</span> <span class="hanviet-inline">(lục thông)</span> |
 
+<div class="kinh"><div class="kinh-head">Pháp A-na-luật-đà kể - MA 80 ¶22</div><div class="kinh-body">
+<p class="viet">Lúc đó Tôn giả A-na-luật-đà bảo các Tỳ-kheo:</p>
+<span class="kinh-cite">MA 80 - T26 0551c28–0554c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ví dụ cái thang
 
 <div class="kinh"><div class="kinh-head">Leo từng nấc - MA 80</div><div class="kinh-body">
@@ -98,6 +108,15 @@ Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "
 <p class="viet">Vì sao? Vì pháp Ca-hi-na cùng tương ưng với pháp, là căn bản phạm hạnh, đưa đến trí thông suốt, đưa đến giác ngộ, đưa đến Niết-bàn.</p>
 <span class="kinh-cite">MA 80 - T26 0554b19–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_019" target="_blank" rel="noopener">CBETA T0026_019</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 80 ¶77</div><div class="kinh-body">
+<p class="viet">Tôn giả A-na-luật-đà và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 80 - T26 0551c28–0554c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -119,7 +138,7 @@ Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=may y (trích), ¶2=đường tu (bảng tóm), ¶3=ví dụ cái thang (trích), ¶4=sáu thông, A-nan làm chứng (tóm), ¶5=Phật khen (trích) -->
+<!-- coverage: ¶1=may y (trích), ¶2=đường tu (bảng tóm), ¶3=ví dụ cái thang (trích), ¶4=sáu thông, A-nan làm chứng (tóm), ¶5=Phật khen (trích), ¶6-8=Phật hỏi: sao không thỉnh Như Lai?, ¶9=Bối cảnh, ¶10-21=Phật hỏi: sao không thỉnh Như Lai?, ¶22-26=Pháp A-na-luật-đà kể, ¶27-30=Ví dụ cái thang, ¶31=Pháp A-na-luật-đà kể, ¶32-46=Ví dụ cái thang, ¶47-50=Pháp A-na-luật-đà kể, ¶51=Ví dụ cái thang, ¶52-54=Pháp A-na-luật-đà kể, ¶55-66=Ví dụ cái thang, ¶67=Pháp A-na-luật-đà kể, ¶68-72=Ví dụ cái thang, ¶73-75=Phật hỏi: sao không thỉnh Như Lai?, ¶76=Phật khen pháp Ca-hi-na, ¶77=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

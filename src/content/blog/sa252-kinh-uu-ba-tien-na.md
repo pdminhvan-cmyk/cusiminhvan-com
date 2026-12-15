@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ từ tâm với muôn loài - SA 252 ¶18-26</div><div class="kinh-body">
-<p class="han">佛即為舍利弗而說偈言：「常慈念於彼，  堅固賴吒羅，<br> 慈伊羅槃那，  尸婆弗多羅，<br> 欽婆羅上馬，  亦慈迦拘吒，<br> 及彼黑瞿曇，  難徒跋難陀。<br> 慈悲於無足，  及以二足者，<br> 四足與多足，  亦悉起慈悲，<br> 慈悲於諸龍，  依於水陸者，<br> 慈一切眾生，  有量及無量，<br> 安樂於一切，  亦離煩惱生，<br> 欲令一切賢，  一切莫生惡。<br> 常住蛇頭巖，  眾惡不來集，<br> 凶害惡毒蛇，  能害眾生命，<br> 如此真諦言，  無上大師說，<br> 我今誦習此，  大師真實語，<br> 一切諸惡毒，  無能害我身。<br> 貪欲瞋恚癡，  世間之三毒，<br> 如此三毒惡，  永除名佛寶，<br> 法寶滅眾毒，  僧寶亦無餘，<br> 破壞凶惡毒，  攝受護善人，<br> 佛破一切毒，  汝蛇毒今破。」故說是呪術章句，所謂：「塢躭婆隷 躭婆隷 航陸波婆躭陸 ［木＊奈］渧 肅［木＊奈］渧 抧跋渧 文那移 三摩移 檀諦 尼羅枳施 婆羅拘閇塢隷 塢娛隷」悉波呵</p>
+<p class="han">佛即為舍利弗而說偈言：「常慈念於彼，  堅固賴吒羅，<br> 慈伊羅槃那，  尸婆弗多羅，<br> 欽婆羅上馬，  亦慈迦拘吒，<br> 及彼黑瞿曇，  難徒跋難陀。<br> 慈悲於無足，  及以二足者，<br> 四足與多足，  亦悉起慈悲，<br> 慈悲於諸龍，  依於水陸者，<br> 慈一切眾生，  有量及無量，<br> 安樂於一切，  亦離煩惱生，<br> 欲令一切賢，  一切莫生惡。<br> 常住蛇頭巖，  眾惡不來集，<br> 凶害惡毒蛇，  能害眾生命，<br> 如此真諦言，  無上大師說，<br> 我今誦習此，  大師真實語，<br> 一切諸惡毒，  無能害我身。<br> 貪欲瞋恚癡，  世間之三毒，<br> 如此三毒惡，  永除名佛寶，<br> 法寶滅眾毒，  僧寶亦無餘，<br> 破壞凶惡毒，  攝受護善人，<br> 佛破一切毒，  汝蛇毒今破。」故說是呪術章句，所謂：「塢躭婆隷 躭婆隷 航陸波婆躭陸 㮈渧 肅㮈渧 抧跋渧 文那移 三摩移 檀諦 尼羅枳施 婆羅拘閇塢隷 塢娛隷」悉波呵</p>
 <p class="viet">Phật liền vì Xá-lợi-phất đọc kệ:</p>
 <p class="viet">Thường thường thương xót chúng,<br>Kiên cố Lại-tra-la,<br>Thương Y-la-bàn-na,<br>Thi-bà-phất-đa-la,<br>Khâm-bà-la thượng mã,<br>Cũng thương Ca-câu-tra.</p>
 <p class="viet">Cùng Cù-đàm đen kia,<br>Nan-đà, Bạt-nan-đà,<br>Thương xót loài không chân,<br>Và cả loài hai chân,<br>Bốn chân, cùng nhiều chân,<br>Cũng khởi lòng thương xót.</p>

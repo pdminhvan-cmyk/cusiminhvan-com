@@ -21,7 +21,7 @@ index: false
 
 > **Tóm tắt nhanh:** <span class="han">福經</span> <span class="hanviet-inline">(phúc kinh)</span> (*Kinh Phước*). Phật dạy đừng sợ phước, vì phước là lạc. Ngài kể đời trước bảy năm tu từ tâm, làm Đại Phạm thiên, Đế Thích, vua Sát-lị Đảnh Sanh, và nói ba nghiệp đem lại phước ấy: bố thí, điều phục, thủ hộ.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA138 tương đương **AN7.62** (Tăng Chi Bộ) (xem [suttacentral.net/ma138](https://suttacentral.net/ma138)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA138 tương đương **AN7.62** (Tăng Chi Bộ) (xem [suttacentral.net/ma138]([MA 138 (suttacentral.net)](https://suttacentral.net/ma138))). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
 ## Đại phẩm trên site
 
@@ -34,6 +34,11 @@ Phẩm trước, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngài tự nói với các Tỳ-kheo, lấy chính đời trước của mình làm ví dụ về quả của phước. CBETA ghi cuối kinh: <span class="han">福經第二十二竟</span> <span class="hanviet-inline">(phúc kinh đệ nhị thập nhị cánh)</span>, 1.154 chữ. Kinh đứng sau [MA137 Kinh Thế Gian](/blog/ma137-kinh-the-gian-the-gian-kinh/).
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 138 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 138 - T26 0645c16–0646c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Đừng sợ phước
 
@@ -74,6 +79,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Thường niệm Pháp Luật Phật.</p>
 <span class="kinh-cite">MA 138 - T26 0646c06–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 138 ¶25</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 138 - T26 0645c16–0646c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -85,9 +99,9 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 ## Đối chiếu các tạng
 
-- **Theo SuttaCentral:** MA138 tương đương AN7.62 ([suttacentral.net/an7.62](https://suttacentral.net/an7.62)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+- **Theo SuttaCentral:** MA138 tương đương AN7.62 ([suttacentral.net/an7.62]([AN 7.62 (suttacentral.net)](https://suttacentral.net/an7.62))). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
-- **Phật Thuyết Như Vậy:** [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/): SuttaCentral xếp làm kinh tương đương; chớ sợ công đức, bảy năm tu từ tâm và quả của bố thí, nhiếp phục, chế ngự (Pali: https://suttacentral.net/iti22).
+- **Phật Thuyết Như Vậy:** [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/): SuttaCentral xếp làm kinh tương đương; chớ sợ công đức, bảy năm tu từ tâm và quả của bố thí, nhiếp phục, chế ngự (Pali: [ITI 22 (suttacentral.net)](https://suttacentral.net/iti22)).
 
 ## Tra cứu trong bài
 
@@ -96,7 +110,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: đừng sợ phước (trích), từ tâm (trích), ba nghiệp (trích), kệ (trích) -->
+<!-- coverage: đừng sợ phước (trích), từ tâm (trích), ba nghiệp (trích), kệ (trích), ¶1=Bối cảnh, ¶2=Đừng sợ phước, ¶3-13=Bảy năm tu từ tâm, ¶14-22=Bối cảnh, ¶23-24=Ba nghiệp đem lại phước lớn, ¶25=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 
@@ -104,5 +118,5 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - Hán: Trung A-hàm, T26, quyển 34, kinh số 138: [CBETA T0026_034](https://cbetaonline.dila.edu.tw/zh/T0026_034)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma138/vi/tue_sy](https://suttacentral.net/ma138/vi/tue_sy)
-- Danh mục kinh tương đương: [suttacentral.net/ma138](https://suttacentral.net/ma138)
+- Danh mục kinh tương đương: [suttacentral.net/ma138]([MA 138 (suttacentral.net)](https://suttacentral.net/ma138))
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

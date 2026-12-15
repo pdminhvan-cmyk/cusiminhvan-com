@@ -35,6 +35,11 @@ Phật ở thành Câu-thi, rừng sa-la của lực sĩ Hòa-bạt-đơn. Tôn 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 68 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại thành Câu-thi, trú trong rừng Sa-la của Hòa-bạt-đơn lực sĩ.</p>
+<span class="kinh-cite">MA 68 - T26 0515b05–0518c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>)</span>
+</div></div>
+
 ## A-nan hỏi: sao lại ở thành nhỏ này?
 
 <div class="kinh"><div class="kinh-head">Thành đất nhỏ - MA 68</div><div class="kinh-body">
@@ -96,6 +101,15 @@ Các phu nhân và nữ báu đến khuyên vua nhớ đến họ. Vua đáp:
 <p class="viet">“Này A-nan, nay đây là sự sanh cuối cùng của Ta, là sự hữu cuối cùng, là thân cuối cùng, là bẩm hình cuối cùng. Ta nói đây là chỗ tận cùng của khổ.”</p>
 <span class="kinh-cite">MA 68 - T26 0518b21–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_014" target="_blank" rel="noopener">CBETA T0026_014</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 68 ¶103</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 68 - T26 0515b05–0518c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

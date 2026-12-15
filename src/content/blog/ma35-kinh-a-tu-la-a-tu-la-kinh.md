@@ -35,6 +35,11 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 35 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-lan-nhã, trong vườn Hoàng lô.</p>
+<span class="kinh-cite">MA 35 - T26 0475c18–0477b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tám điều của biển lớn
 
 <div class="kinh"><div class="kinh-head">Điều thứ nhất của biển - MA 35</div><div class="kinh-body">
@@ -89,6 +94,11 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 <span class="kinh-cite">MA 35 - T26 0477b09–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
 </div></div>
 
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 35 ¶31</div><div class="kinh-body">
+<p class="viet">A-tu-la vương Bà-la-la và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 35 - T26 0475c18–0477b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Giải thích
 
 **1. Ví dụ do người hỏi đưa ra.** Đức Phật không tự chọn hình ảnh biển, mà dùng lại chính tám điều vua A-tu-la vừa kể, đổi từng điều sang chánh pháp. Người nghe vì vậy nhận ra ngay từng chỗ tương ứng.
@@ -118,7 +128,7 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-5=bối cảnh, hỏi về A-tu-la (tóm), ¶6-7=điều thứ nhất của biển (trích), ¶8-14=bảy điều còn lại (tóm), ¶15-17=học dần (trích), ¶18-19=giới, sâu rộng (tóm), ¶20=một vị (trích), ¶21-22=châu báu, thần lớn (tóm), ¶23=không dung tử thi (trích), ¶24-26=năm sông, so sánh (tóm), ¶27-29=quy y (trích) -->
+<!-- coverage: ¶1-5=bối cảnh, hỏi về A-tu-la (tóm), ¶6-7=điều thứ nhất của biển (trích), ¶8-14=bảy điều còn lại (tóm), ¶15-17=học dần (trích), ¶18-19=giới, sâu rộng (tóm), ¶20=một vị (trích), ¶21-22=châu báu, thần lớn (tóm), ¶23=không dung tử thi (trích), ¶24-26=năm sông, so sánh (tóm), ¶27-29=quy y (trích), ¶30-31=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: mỗi điều lặp hai lần (nêu và kết), chỉ trích lần nêu; KHUON-CHUNG=khung lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

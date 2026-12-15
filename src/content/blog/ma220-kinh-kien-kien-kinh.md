@@ -35,6 +35,11 @@ Kinh mở đầu khác thường: Phật đã nhập Niết-bàn không lâu. T�
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích câu hỏi, câu đáp then chốt và đoạn quy y.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 220 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời sau khi Phật Niết-bàn không lâu, Tôn giả A-nan trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
+<span class="kinh-cite">MA 220 - T26 0803c09–0804a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma220/vi/tue_sy" target="_blank" rel="noopener">ma220/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi về mười kiến chấp
 
 <div class="kinh"><div class="kinh-head">Phạm chí hỏi - MA 220</div><div class="kinh-body">
@@ -75,6 +80,15 @@ Lần đầu Tôn giả chỉ xác nhận Thế Tôn biết. Phạm chí hỏi l
 <p class="viet">“A-nan, nay tôi tự quy Phật, Pháp, và Tỳ-kheo Tăng. ‘Cúi mong Thế Tôn nhận con làm Ưu-bà-tắc, kể từ hôm nay, trọn đời tự quy cho đến tận mạng.’”</p>
 <span class="kinh-cite">MA 220 - T26 0804a12–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma220/vi/tue_sy" target="_blank" rel="noopener">ma220/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_060" target="_blank" rel="noopener">CBETA T0026_060</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 220 ¶10</div><div class="kinh-body">
+<p class="viet">Dị học Bà-la-môn nghe Tôn giả A-nan thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 220 - T26 0803c09–0804a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma220/vi/tue_sy" target="_blank" rel="noopener">ma220/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -97,7 +111,7 @@ Lần đầu Tôn giả chỉ xác nhận Thế Tôn biết. Phạm chí hỏi l
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu (tóm), câu hỏi (trích), câu đáp lần 1 (tóm), câu đáp lần 2 (trích), quy y (trích) -->
+<!-- coverage: mở đầu (tóm), câu hỏi (trích), câu đáp lần 1 (tóm), câu đáp lần 2 (trích), quy y (trích), ¶1-2=Bối cảnh, ¶3-6=Câu hỏi về mười kiến chấp, ¶7=Biết các kiến như thế nào, ¶8-9=Quy y Phật  không quy y người, ¶10=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

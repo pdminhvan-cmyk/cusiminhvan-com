@@ -35,6 +35,11 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 33 ¶1</div><div class="kinh-body">
+<p class="viet">Bấy giờ, có các đại đệ tử, là các Tỳ-kheo Trưởng lão Thượng tôn Danh đức, được nhiều người biết đến;</p>
+<span class="kinh-cite">MA 33 - T26 0471c28–0475a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Đức Phật cần thị giả
 
 <div class="kinh"><div class="kinh-head">Lời Đức Phật - MA 33</div><div class="kinh-body">
@@ -74,6 +79,11 @@ Nghe Mục-kiền-liên thưa lại, Đức Phật nói A-nan <span class="han">
 
 Phần giữa kinh là một chuỗi lời A-nan tự nói, mỗi lời kết bằng câu "đó là pháp vị tằng hữu": hầu Phật hai mươi lăm năm không khởi tâm cống cao, chưa từng gặp Phật phi thời, chỉ bị quở một lần mà lỗi ấy cũng vì người khác; thọ tám vạn pháp tụ không quên, không thọ pháp từ ai khác, và thọ pháp <span class="han">但欲自御自息，自般涅槃故</span> <span class="hanviet-inline">(đãn dục tự ngự tự tức, tự bát-niết-bàn cố)</span>. Trước câu hỏi dồn của Xá-lợi-phất, A-nan đáp hai mươi lăm năm chưa từng khởi dục tâm, vì luôn có lòng hổ thẹn với Phật và các bậc phạm hạnh. Đức Phật dạy A-nan cách nằm như sư tử, và từ đó A-nan không nằm nghiêng trái nữa.
 
+<div class="kinh"><div class="kinh-head">Hai mươi lăm năm hầu Phật - MA 33 ¶34</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, tôi thọ tám vạn pháp tụ từ Đức Như Lai, chưa hề thọ pháp từ người khác.”</p>
+<span class="kinh-cite">MA 33 - T26 0471c28–0475a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bên hai cây sa-la
 
 Lúc Đức Phật sắp nhập Niết-bàn ở Câu-thi-na, Tôn giả A-nan cầm quạt hầu, lau nước mắt, nghĩ rằng từ nay chư Tỳ-kheo bốn phương không còn được đến lễ Phật. Đức Phật gọi Tôn giả A-nan đến:
@@ -90,15 +100,24 @@ Lúc Đức Phật sắp nhập Niết-bàn ở Câu-thi-na, Tôn giả A-nan c�
 Sau khi Phật nhập diệt không lâu, Tôn giả Kim Cang Tử nhập định thấy Tôn giả A-nan vẫn còn là bậc hữu học, liền nói bài kệ nhắc Tôn giả A-nan vào rừng thiền định. Tôn giả A-nan nghe theo, sống một mình, tinh tấn:
 
 <div class="kinh"><div class="kinh-head">Chưa đặt đầu xuống gối - MA 33</div><div class="kinh-body">
-<p class="han">我坐床上，下頭未至枕頃，便斷一切漏，得心解脫。」若尊者阿難作此說，是謂尊者阿難未曾有法。</p>
+<p class="han">我坐床上，下頭未至枕頃，便斷一切漏，得心解脫。』若尊者阿難作此說，是謂尊者阿難未曾有法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tọa sàng thượng, hạ đầu vị chí chẩm khoảnh, tiện đoạn nhất thiết lậu, đắc tâm giải (giới, giái) thoát. ”nhược tôn giả A-nan tác thử thuyết (duyệt, thuế), thị vị tôn giả A-nan vị tằng hữu pháp.</p>
-<p class="han">尊者阿難復作是說：「諸賢！我當結加趺坐而般涅槃。」尊者阿難便結加趺坐而般涅槃。</p>
+<p class="han">尊者阿難復作是說：『諸賢！我當結加趺坐而般涅槃。』尊者阿難便結加趺坐而般涅槃。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan phục (phúc) tác thị thuyết (duyệt, thuế): “Chư hiền! Ngã đương (đáng) kết gia phu tọa nhi bát-niết-bàn. ”tôn giả A-nan tiện kết gia phu tọa nhi bát-niết-bàn.</p>
 <p class="viet">“Này Chư Hiền, tôi ngồi trên giường, ngả đầu chưa đụng gối, liền đoạn tất cả lậu, chứng tâm giải thoát.” Tôn giả A-nan nói như thế; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
 <p class="viet">Tôn giả A-nan lại nói:</p>
 <p class="viet">“Này Chư Hiền, tôi sẽ ngồi kiết già để Bát-niết-bàn.” Tôn giả A-nan liền ngồi kiết già mà Bát-niết-bàn.</p>
 <span class="kinh-cite">MA 33 - T26 0475a02–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 33 ¶73</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 33 - T26 0471c28–0475a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -120,7 +139,7 @@ Sau khi Phật nhập diệt không lâu, Tôn giả Kim Cang Tử nhập địn
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4=lời Phật (trích), ¶5-21=các trưởng lão xin hầu, Mục-kiền-liên nhập định và đến khuyên (tóm), ¶22-24=A-nan từ chối, hoa Ưu-đàm (trích), ¶25-27=ba nguyện (trích), ¶28-31=lời Phật về ba nguyện và biết thời (tóm), ¶32-52=các lời A-nan, Xá-lợi-phất hỏi, sư tử nằm (tóm), ¶53-60=Song thọ (trích một đoạn), ¶61-64=Chuyển luân vương, A-nan thuyết pháp (tóm), ¶65-70=Kim Cang Tử, chứng quả, nhập diệt (trích) -->
+<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4=lời Phật (trích), ¶5-21=các trưởng lão xin hầu, Mục-kiền-liên nhập định và đến khuyên (tóm), ¶22-24=A-nan từ chối, hoa Ưu-đàm (trích), ¶25-27=ba nguyện (trích), ¶28-31=lời Phật về ba nguyện và biết thời (tóm), ¶32-52=các lời A-nan, Xá-lợi-phất hỏi, sư tử nằm (tóm), ¶53-60=Song thọ (trích một đoạn), ¶61-64=Chuyển luân vương, A-nan thuyết pháp (tóm), ¶65-70=Kim Cang Tử, chứng quả, nhập diệt (trích), ¶71-72=A-nan chứng quả, ¶73=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: danh sách trưởng lão và khuôn "đó là pháp vị tằng hữu" lặp, tóm trong lời dẫn; KHUON-CHUNG=khung lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, không dùng sơ đồ -->
 

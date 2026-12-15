@@ -69,7 +69,7 @@ Mỗi phước kết bằng cùng một câu: <span class="han">得大福祐，�
 **Lưu ý về văn bản:** Bản Hán T26 trên CBETA đi thẳng từ <span class="han">第三世間之福</span> <span class="hanviet-inline">(đệ tam thế gian chi phúc)</span> sang <span class="han">第七世間之福</span> <span class="hanviet-inline">(đệ thất thế gian chi phúc)</span>; bản Việt của Tuệ Sỹ cũng vậy. Bài này không tự điền ba phước còn thiếu.
 
 <div class="kinh"><div class="kinh-head">Phước thứ bảy và ví dụ sông Hằng - MA 7 ¶7-9</div><div class="kinh-body">
-<p class="han">「復次，周那！有信族姓男、族姓女，於房舍中常施於眾朝粥、中食，又以園民供給使令，若風雨寒雪，躬往園所，增施供養。諸比丘眾食已，不患風雨寒雪沾漬衣服，晝夜安樂禪寂思惟。周那！是謂第七世間之福，得大福祐，得大果報，得大名譽，得大功德。</p>
+<p class="han">「復次，周那！有信族姓男、族姓女，於房舍中常施於眾朝粥、中食，又以園民供給使令，若風雨寒雪，躬往園所，增施供養。諸比丘眾食已，不患風雨寒雪沽漬衣服，晝夜安樂禪寂思惟。周那！是謂第七世間之福，得大福祐，得大果報，得大名譽，得大功德。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục (phúc) thứ, Chu-na! Hữu tín tộc tánh nam, tộc tánh nữ, ư phòng xá trung (trúng) thường thí (thi, dị, thỉ) ư chúng triều chúc (dục), trung thực (tự), hựu dĩ viên dân cúng (cung) cấp sử lệnh (linh), nhược phong vũ hàn tuyết, cung vãng viên sở, tăng thí cúng dưỡng (dượng, dường). Chư Tỳ-kheo chúng thực dĩ, bất hoạn phong vũ hàn tuyết thiêm (tiêm, triêm, điếp) tí y phục, trú dạ an lạc (nhạc, nhạo) thiền tịch tư (tai, tứ) duy. Chu-na! Thị vị đệ thất thế gian chi phúc, đắc đại phúc hựu, đắc đại quả báo, đắc đại danh dự, đắc đại công đức.</p>
 <p class="han">「周那！信族姓男、族姓女已得此七世間福者，若去若來，若立若坐，若眠若覺，若晝若夜，其福常生，轉增轉廣。周那！譬如恒伽水，從源流出，入于大海，於其中間轉深轉廣。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chu-na! Tín tộc tánh nam, tộc tánh nữ dĩ đắc thử thất thế gian phước giả, nhược khứ nhược lai, nhược lập nhược tọa, nhược miên nhược giác (giáo), nhược trú nhược dạ, kỳ phúc thường sinh, chuyển tăng chuyển quảng. Chu-na! Thí như Hằng-già thủy, tùng (thung, tung, tòng, túng, tụng) nguyên lưu xuất, nhập vu đại hải, ư kỳ trung (trúng) gian chuyển thâm chuyển quảng.</p>
@@ -120,7 +120,7 @@ Sau ví dụ năm con sông lớn của châu Diêm-phù chảy vào biển, Đ�
 <div class="kinh"><div class="kinh-head">Bài tụng - MA 7 ¶18-19</div><div class="kinh-body">
 <p class="han">爾時，世尊而說頌曰：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn nhi thuyết (duyệt, thuế) tụng viết:</p>
-<p class="han">「恒伽之河，清淨易渡，海多珍寶，眾水中王。猶若河水，世人敬奉，諸川所歸，引入大海。如是人者，施衣飲食，床㯓茵褥，及諸坐具。無量福報，將至妙處，猶若河水，引入大海。」</p>
+<p class="han">「恒伽之河，清淨易渡，海多珍寶，眾水中王。猶若河水，世人敬奉，諸川所歸，引入大海。如是人者，施衣飲食，床［木＊翕］茵褥，及諸坐具。無量福報，將至妙處，猶若河水，引入大海。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hằng-già chi hà, thanh tịnh dịch (dị) độ, hải đa trân bảo, chúng thủy trung (trúng) vương (vượng). Do nhược hà thủy, thế nhân kính phụng, chư xuyên sở quy, dẫn nhập đại hải. Như thị nhân giả, thí (thi, dị, thỉ) y ẩm thực (tự), sàng (chưa rõ âm Hán Việt) nhân nhục, cập chư tọa cụ. Vô lượng (lương) phúc báo, tương (thương, tướng) chí diệu xứ (xử), do nhược hà thủy, dẫn nhập đại hải. ”</p>
 <p class="viet">Bấy giờ Thế Tôn nói bài tụng rằng:</p>
 <p class="viet">Con sông Hằng-già</p>
@@ -141,6 +141,15 @@ Sau ví dụ năm con sông lớn của châu Diêm-phù chảy vào biển, Đ�
 <p class="viet">Tuôn về biển rộng.</p>
 <span class="kinh-cite">MA 7 - T26 0428b24–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 7 ¶19</div><div class="kinh-body">
+<p class="viet">Tôn giả Ma-ha Châu-na và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 7 - T26 0427c26–0428c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

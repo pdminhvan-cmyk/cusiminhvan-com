@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. [Cư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 128 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 128 - T26 0616a29–0617b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời Phật dạy Tôn giả Xá-lợi-phất
 
 <div class="kinh"><div class="kinh-head">Năm pháp và bốn tâm - MA 128</div><div class="kinh-body">
@@ -98,6 +103,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Kể gì sắc tốt xấu.</p>
 <span class="kinh-cite">MA 128 - T26 0617b01–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 128 ¶15</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất, chư Tỳ-kheo, Cư sĩ Cấp Cô Độc và năm trăm Ưu-bà-tắc sau khi nghe lời Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 128 - T26 0616a29–0617b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -123,7 +137,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: lời dạy (trích), pháp 1 và 5 (trích), tâm 1 và 4 (trích), kệ (trích) -->
+<!-- coverage: lời dạy (trích), pháp 1 và 5 (trích), tâm 1 và 4 (trích), kệ (trích), ¶1=Bối cảnh, ¶2=Kết kinh, ¶3-4=Lời Phật dạy Tôn giả Xá-lợi-phất, ¶5-8=Pháp thứ nhất: lìa sát sanh, ¶9=Pháp thứ năm: lìa rượu, ¶10-12=Tăng thượng tâm thứ nhất: niệm Như Lai, ¶13=Tăng thượng tâm thứ tư: tự niệm giới, ¶14=Lời Phật dạy Tôn giả Xá-lợi-phất, ¶15=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 51 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 51 - T26 0487b05–0487c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma51/vi/tue_sy" target="_blank" rel="noopener">ma51/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Không biết khởi điểm, nhưng biết cái nuôi
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 51</div><div class="kinh-body">
@@ -62,6 +67,15 @@ Chuỗi đi tiếp theo cùng khuôn hỏi đáp: năm triền cái do ba ác h�
 <p class="viet">Đó là, có đủ người thiện liền có đủ sự thân cận thiện tri thức. Đủ sự thân cận thiện tri thức liền có đủ sự nghe điều thiện. Có đủ sự nghe điều thiện liền có đủ tín. Có đủ tín liền có đủ chánh tư duy. Có đủ chánh tư duy liền có đủ chánh niệm chánh trí. Có đủ chánh niệm chánh trí mới có đủ sự thủ hộ các căn. Có đủ sự thủ hộ các căn liền có đủ ba diệu hành. Có đủ ba diệu hành liền có đủ bốn niệm xứ. Có đủ bốn niệm xứ liền có đủ bảy giác chi. Có đủ bảy giác chi liền đầy đủ minh giải thoát. Như vậy, minh giải thoát này lần lượt được thành tựu toàn vẹn”.</p>
 <span class="kinh-cite">MA 51 - T26 0487c14–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma51/vi/tue_sy" target="_blank" rel="noopener">ma51/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 51 ¶18</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 51 - T26 0487b05–0487c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma51/vi/tue_sy" target="_blank" rel="noopener">ma51/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -94,7 +108,7 @@ Chuỗi đi tiếp theo cùng khuôn hỏi đáp: năm triền cái do ba ác h�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=mở đầu (trích), ¶3=chuỗi ác (trích hai bậc đầu, còn lại tóm), ¶4=chuỗi ác thuận (tóm), ¶5=chuỗi thiện (tóm), ¶6=chuỗi thiện thuận (trích), ¶7=kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=mở đầu (trích), ¶3=chuỗi ác (trích hai bậc đầu, còn lại tóm), ¶4=chuỗi ác thuận (tóm), ¶5=chuỗi thiện (tóm), ¶6=chuỗi thiện thuận (trích), ¶7=kết (tóm), ¶8-13=Không biết khởi điểm  nhưng biết cái nuôi, ¶14-17=Chiều thiện: từ người thiện đến minh giải thoát, ¶18=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

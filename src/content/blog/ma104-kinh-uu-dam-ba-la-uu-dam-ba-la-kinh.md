@@ -35,6 +35,11 @@ Phật ở thành Vương Xá, rừng Trúc, vườn Ca-lan-đa. Cư sĩ Thật 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 104 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
+<span class="kinh-cite">MA 104 - T26 0591b28–0595c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Cư sĩ Thật Ý ghé vườn ngoại đạo
 
 <div class="kinh"><div class="kinh-head">Cư sĩ Thật Ý - MA 104</div><div class="kinh-body">
@@ -89,6 +94,21 @@ Ba bậc trong kinh: giữ bốn hạnh (không sát, không trộm, không ph�
 | Bậc nhất của khổ hạnh | Thêm thiên nhãn | <span class="han">得第一</span> <span class="hanviet-inline">(đắc đệ nhất)</span> |
 | Pháp tối thượng | Bỏ năm cái, tứ thiền, biết bốn đế, lậu tận | <span class="han">最上最妙最勝</span> <span class="hanviet-inline">(tối thượng tối diệu tối thắng)</span> |
 
+<div class="kinh"><div class="kinh-head">Bảng các bậc khổ hạnh - MA 104 ¶58</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, đúng vậy, Ngài đã chỉ cho tôi thấy cái lối tu khổ hạnh kinh tởm hoàn toàn không bị cấu uế làm ô nhiễm”.</p>
+<span class="kinh-cite">MA 104 - T26 0591b28–0595c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>)</span>
+</div></div>
+
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 104 ¶91</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Cư sĩ Thật Ý sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 104 - T26 0591b28–0595c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>)</span>
+</div></div>
+
+
 ## Giải thích
 
 **1. Không chê khổ hạnh một cách thô.** Đức Phật không bảo khổ hạnh vô ích, mà chỉ chỗ nó dễ sinh cấu uế (khoe mình, khinh người, ganh với người được kính trọng) và chỗ nó dừng lại. Cùng phẩm, [MA103 Kinh Sư Tử Hống](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/) cũng là cuộc đối thoại với ngoại đạo.
@@ -109,7 +129,7 @@ Ba bậc trong kinh: giữ bốn hạnh (không sát, không trộm, không ph�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=Thật Ý ghé vườn ngoại đạo (trích), ¶2=Vô Nhuế chê Phật (tóm), ¶3=khổ hạnh bị/không bị cấu uế (bảng tóm), ¶4=vỏ, đốt, bậc nhất (trích + tóm), ¶5=pháp tối thượng (trích), ¶6=thầy ông trả lại ông (trích), ¶7=hội chúng im lặng (tóm) -->
+<!-- coverage: ¶1=Thật Ý ghé vườn ngoại đạo (trích), ¶2=Vô Nhuế chê Phật (tóm), ¶3=khổ hạnh bị/không bị cấu uế (bảng tóm), ¶4=vỏ, đốt, bậc nhất (trích + tóm), ¶5=pháp tối thượng (trích), ¶6=thầy ông trả lại ông (trích), ¶7=hội chúng im lặng (tóm), ¶8-9=Thầy ông Ta trả lại cho ông, ¶10=Khổ hạnh chỉ tới vỏ và đốt, ¶11=Thầy ông Ta trả lại cho ông, ¶12=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶13-14=Khổ hạnh chỉ tới vỏ và đốt, ¶15=Bối cảnh, ¶16=Thầy ông Ta trả lại cho ông, ¶17=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶18=Đệ tử Phật tu vì điều gì, ¶19=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶20=Thầy ông Ta trả lại cho ông, ¶21=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶22-24=Khổ hạnh chỉ tới vỏ và đốt, ¶25-27=Bảng các bậc khổ hạnh, ¶28=Thầy ông Ta trả lại cho ông, ¶29=Đệ tử Phật tu vì điều gì, ¶30=Bảng các bậc khổ hạnh, ¶31-32=Thầy ông Ta trả lại cho ông, ¶33=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶34-36=Thầy ông Ta trả lại cho ông, ¶37=Khổ hạnh chỉ tới vỏ và đốt, ¶38=Thầy ông Ta trả lại cho ông, ¶39=Khổ hạnh chỉ tới vỏ và đốt, ¶40=Thầy ông Ta trả lại cho ông, ¶41-44=Bảng các bậc khổ hạnh, ¶45-46=Thầy ông Ta trả lại cho ông, ¶47-48=Bảng các bậc khổ hạnh, ¶49-54=Thầy ông Ta trả lại cho ông, ¶55=Khổ hạnh chỉ tới vỏ và đốt, ¶56=Thầy ông Ta trả lại cho ông, ¶57-58=Bảng các bậc khổ hạnh, ¶59-69=Khổ hạnh chỉ tới vỏ và đốt, ¶70-72=Đệ tử Phật tu vì điều gì, ¶73=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶74=Đệ tử Phật tu vì điều gì, ¶75=Khổ hạnh chỉ tới vỏ và đốt, ¶76-78=Đệ tử Phật tu vì điều gì, ¶79-81=Khổ hạnh chỉ tới vỏ và đốt, ¶82=Thầy ông Ta trả lại cho ông, ¶83=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶84=Thầy ông Ta trả lại cho ông, ¶85=Khổ hạnh chỉ tới vỏ và đốt, ¶86=Đệ tử Phật tu vì điều gì, ¶87=Thầy ông Ta trả lại cho ông, ¶88-89=Cư sĩ Thật Ý ghé vườn ngoại đạo, ¶90-91=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

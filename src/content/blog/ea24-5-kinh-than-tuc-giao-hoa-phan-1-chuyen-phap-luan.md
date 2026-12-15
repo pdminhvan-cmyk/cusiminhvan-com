@@ -35,7 +35,7 @@ Kinh này là kinh thứ 5 phẩm 24 Cao Tràng (<span class="han">高幢品</sp
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Nên thuyết pháp cho ai trước - EA 24.5</div><div class="kinh-body">
-<p class="han">聞如是：一時，佛在摩竭國道場樹下，初始得佛。爾時，世尊便作是念：「我今以得此甚深之法，難解、難了、難曉、難知，極微極妙智所覺知，我今當先與誰說法？使解吾法者是誰？」爾時，世尊便作是念：「羅勒迦藍諸根純熟，應先得度，又且待我有法。」作此念已，虛空中有天白世尊曰：「羅勒迦藍死已七日。」是時，世尊復作念曰：「何其苦哉，不聞吾法，而取命終；設當聞吾法者，即得解脫。」是時，世尊復作是念：「我今先與誰說法，使得解脫？今欝頭藍弗先應得度，當與說之，聞吾法已，先得解脫。」世尊作是念，虛空中有天語言：「昨日夜半，以取命終。」是時，世尊便作是念：「欝頭藍弗何其苦哉！不聞吾法，而取命過；設得聞吾法者，即得解脫。」爾時，世尊復作是念：「誰先聞法而得解脫？」是時，世尊重更思惟：「五比丘多所饒益，我初生時，追隨吾後。」是時，世尊復作是念：「今五比丘竟為所在？」即以天眼觀五比丘，乃在波羅［木＊奈］仙人鹿園所止之處。「我今當往先與五比丘說法，聞吾法已，當得解脫。」</p>
+<p class="han">聞如是：一時，佛在摩竭國道場樹下，初始得佛。爾時，世尊便作是念：「我今以得此甚深之法，難解、難了、難曉、難知，極微極妙智所覺知，我今當先與誰說法？使解吾法者是誰？」爾時，世尊便作是念：「羅勒迦藍諸根純熟，應先得度，又且待我有法。」作此念已，虛空中有天白世尊曰：「羅勒迦藍死已七日。」是時，世尊復作念曰：「何其苦哉，不聞吾法，而取命終；設當聞吾法者，即得解脫。」是時，世尊復作是念：「我今先與誰說法，使得解脫？今欝頭藍弗先應得度，當與說之，聞吾法已，先得解脫。」世尊作是念，虛空中有天語言：「昨日夜半，以取命終。」是時，世尊便作是念：「欝頭藍弗何其苦哉！不聞吾法，而取命過；設得聞吾法者，即得解脫。」爾時，世尊復作是念：「誰先聞法而得解脫？」是時，世尊重更思惟：「五比丘多所饒益，我初生時，追隨吾後。」是時，世尊復作是念：「今五比丘竟為所在？」即以天眼觀五比丘，乃在波羅㮈仙人鹿園所止之處。「我今當往先與五比丘說法，聞吾法已，當得解脫。」</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, đức Phật ở dưới bóng cây đạo tràng, nước Ma-kiệt, lúc mới thành Phật.</p>
 <p class="viet">Bấy giờ Thế Tôn nghĩ như vầy: “Nay Ta đã được pháp thật sâu xa này, khó rõ, khó tường, khó hiểu, khó biết, rất là vi diệu, được giác tri bởi bực trí. Nay Ta nên thuyết pháp cho ai trước nhất, để người đó rõ được pháp của Ta?”</p>
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy ngày nhìn cây đạo tràng - EA 24.5</div><div class="kinh-body">
-<p class="han">爾時，世尊七日之中熟視道樹，目未曾眴。爾時，世尊便說此偈：「我今此坐處，經歷生死苦，<br>執御智慧斧，永斷根元栽。<br>天王來至此，及諸魔怨屬，<br>復以方便降，令著解脫冠。<br>今於此樹下，坐於金剛床，<br>以獲一切智，逮無所礙慧。<br>我坐此樹下，見生死之苦，<br>已却死元本，老病永無餘。」爾時，世尊說此偈已，便從坐起而去，欲向波羅［木＊奈］國。</p>
+<p class="han">爾時，世尊七日之中熟視道樹，目未曾眴。爾時，世尊便說此偈：「我今此坐處，經歷生死苦，<br>執御智慧斧，永斷根元栽。<br>天王來至此，及諸魔怨屬，<br>復以方便降，令著解脫冠。<br>今於此樹下，坐於金剛床，<br>以獲一切智，逮無所礙慧。<br>我坐此樹下，見生死之苦，<br>已却死元本，老病永無餘。」爾時，世尊說此偈已，便從坐起而去，欲向波羅㮈國。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thất nhật chi trung thục thị đạo thụ, mục vị tằng huyễn. Nhĩ thời, Thế Tôn tiện thuyết thử kệ: “Ngã kim thử tọa xử, kinh lịch sanh tử khổ,<br>Chấp ngự trí tuệ phủ, vĩnh đoạn căn nguyên tài.<br>Thiên vương lai chí thử, cập chư ma oán thuộc,<br>Phục dĩ phương tiện giáng, lệnh trước giải thoát quán.<br>Kim ư thử thụ hạ, tọa ư kim cương sàng,<br>Dĩ hoạch nhất thiết trí, đãi vô sở ngại tuệ.<br>Ngã tọa thử thụ hạ, kiến sanh tử chi khổ,<br>Dĩ khước tử nguyên bản, lão bệnh vĩnh vô dư.” Nhĩ thời, Thế Tôn thuyết thử kệ dĩ, tiện tòng tọa khởi nhi khứ, dục hướng ba la ［ mộc ＊ nại ］ quốc.</p>
 <p class="viet">Bấy giờ, Thế Tôn trong bảy ngày nhìn chăm chú vào cây đạo thọ, mắt không hề nháy.</p>
 <p class="viet">Bấy giờ Thế Tôn nói kệ này:</p>
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Gặp phạm chí Ưu-tỳ-già - EA 24.5</div><div class="kinh-body">
-<p class="han">是時，優毘伽梵志遙見世尊光色炳然，翳日月明，見已，白世尊曰：「瞿曇！師主今為所在？為依何人出家學道？恒喜說何法教？為從何來？為欲所至？」爾時，世尊向彼梵志，而說此偈：「我成阿羅漢，世間最無比，<br>天及世間人，我今最為上。<br>我亦無師保，亦復無與等，<br>獨尊無過者，冷而無復溫。<br>今當轉法輪，往詣加尸邦，<br>今以甘露藥，開彼盲冥者。<br>波羅［木＊奈］國界，加尸國王土，<br>五比丘住處，欲說微妙法。<br>使彼早成道，及得漏盡通，<br>以除惡法元，是故最為勝。」時，彼梵志歎吒，儼頭叉手，彈指含笑，引道而去。</p>
+<p class="han">是時，優毘伽梵志遙見世尊光色炳然，翳日月明，見已，白世尊曰：「瞿曇！師主今為所在？為依何人出家學道？恒喜說何法教？為從何來？為欲所至？」爾時，世尊向彼梵志，而說此偈：「我成阿羅漢，世間最無比，<br>天及世間人，我今最為上。<br>我亦無師保，亦復無與等，<br>獨尊無過者，冷而無復溫。<br>今當轉法輪，往詣加尸邦，<br>今以甘露藥，開彼盲冥者。<br>波羅㮈國界，加尸國王土，<br>五比丘住處，欲說微妙法。<br>使彼早成道，及得漏盡通，<br>以除惡法元，是故最為勝。」時，彼梵志歎吒，儼頭叉手，彈指含笑，引道而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, ưu tỳ già phạn chí dao kiến Thế Tôn quang sắc bỉnh nhiên, ế nhật nguyệt minh, kiến dĩ, bạch Thế Tôn viết: “Cù-đàm! Sư chủ kim vi sở tại? Vi y hà nhân xuất gia học đạo? Hằng hỷ thuyết hà pháp giáo? Vi tòng hà lai? Vi dục sở chí?” Nhĩ thời, Thế Tôn hướng bỉ phạn chí, nhi thuyết thử kệ: “Ngã thành A-la-hán, thế gian tối vô tỷ,<br>Thiên cập thế gian nhân, ngã kim tối vi thướng.<br>Ngã diệc vô sư bảo, diệc phục vô dữ đẳng,<br>Độc tôn vô quá giả, lạnh nhi vô phục ôn.<br>Kim đương chuyển pháp luân, vãng nghệ gia thi bang,<br>Kim dĩ cam lộ dược, khai bỉ manh minh giả.<br>Ba la ［ mộc ＊ nại ］ quốc giới, gia thi quốc vương thổ,<br>Ngũ Tỳ-kheo trú xử, dục thuyết vi diệu pháp.<br>Sử bỉ tảo thành đạo, cập đắc lậu tận thông,<br>Dĩ trừ ác pháp nguyên, thị cố tối vi thắng.” Thời, bỉ phạn chí thán tra, nghiễm đầu xoa thủ, đạn chỉ hàm tiếu, dẫn đạo nhi khứ.</p>
 <p class="viet">Lúc đó phạm chí Ưu-tỳ-già từ xa thấy Thế Tôn, sắc sáng rực rỡ che khuất ánh mặt trời mặt trăng. Thấy vậy, ông bạch Thế Tôn:</p>
 <p class="viet">“Cù-đàm, Sư chủ của ông hiện đang ở đâu? Ông nương theo ai xuất gia học đạo? Thường thích thuyết pháp nào để dạy? Ông từ đâu lại? Ông muốn đi đến đâu?”</p>
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm Tỳ-kheo ở Ba-la-nại - EA 24.5</div><div class="kinh-body">
-<p class="han">時，世尊往詣波羅［木＊奈］。是時，五比丘遙見世尊來，見已各共論議：「此是沙門瞿曇從遠而來，情性錯亂，心不專精。我等勿復共語，亦莫起迎，亦莫請坐。」爾時，五人便說此偈：「此人不應敬，亦莫共親視，<br>勿復稱善來，亦莫請使坐。」爾時，五人說此偈已，皆共默然。爾時，世尊至五比丘所，漸漸欲至。時，五比丘漸起來迎，或與敷座者，或與取水者。爾時，世尊即前就坐，作是思惟：「此是愚癡之人，竟不能全其本限。」爾時，五比丘稱世尊為卿，是時，世尊告五比丘曰：「汝等莫卿無上至真、等正覺。所以然者，我今已成無上至真、等正覺，已獲甘露善。自專念，聽吾法語。」爾時，五比丘白世尊曰：「瞿曇！本苦行時，尚不能得上人之法，況復今日意情錯亂，言得道乎？」世尊告曰：「云何，五人！汝等曾聞吾妄語乎？」五比丘曰：「不也。瞿曇！」世尊告曰：「如來、等正覺已得甘露，汝等悉共專心，聽吾說法。」是時，世尊便復作是念：「我今堪任降此五人。」</p>
+<p class="han">時，世尊往詣波羅㮈。是時，五比丘遙見世尊來，見已各共論議：「此是沙門瞿曇從遠而來，情性錯亂，心不專精。我等勿復共語，亦莫起迎，亦莫請坐。」爾時，五人便說此偈：「此人不應敬，亦莫共親視，<br>勿復稱善來，亦莫請使坐。」爾時，五人說此偈已，皆共默然。爾時，世尊至五比丘所，漸漸欲至。時，五比丘漸起來迎，或與敷座者，或與取水者。爾時，世尊即前就坐，作是思惟：「此是愚癡之人，竟不能全其本限。」爾時，五比丘稱世尊為卿，是時，世尊告五比丘曰：「汝等莫卿無上至真、等正覺。所以然者，我今已成無上至真、等正覺，已獲甘露善。自專念，聽吾法語。」爾時，五比丘白世尊曰：「瞿曇！本苦行時，尚不能得上人之法，況復今日意情錯亂，言得道乎？」世尊告曰：「云何，五人！汝等曾聞吾妄語乎？」五比丘曰：「不也。瞿曇！」世尊告曰：「如來、等正覺已得甘露，汝等悉共專心，聽吾說法。」是時，世尊便復作是念：「我今堪任降此五人。」</p>
 <p class="viet">Khi Thế Tôn đến Ba-la-nại, năm tỳ-kheo từ xa thấy Thế Tôn đến. Thấy vậy, họ bảo nhau: “Đó là Sa-môn Cù-đàm, đang từ xa đến. Tánh tình đã tán loạn, tâm không chuyên tinh. Chúng ta đừng nói chuyện, cũng đừng đón tiếp, cũng đừng mời ngồi.” Rồi năm người nói kệ này:</p>
 <p class="viet">Người này không đáng kính,<br>Đừng gần gũi ân cần,<br>Cũng đừng có chào mừng<br>Và cũng đừng mời ngồi.</p>
 <p class="viet">Năm tỳ-kheo kia nói kệ rồi, cùng im lặng. Bấy giờ đức Thế Tôn đến chỗ năm tỳ-kheo, càng lúc càng gần, năm tỳ-kheo kia cũng từ từ đứng dậy nghinh tiếp. Người thì trải chỗ ngồi. Người thì lấy nước. Thế Tôn liền ngồi trước mặt họ, tư duy như vầy: “Những con người ngu si, cuối cùng không thể giữ trọn giao ước của mình.”</p>
@@ -113,7 +113,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Câu-lân được mắt pháp - EA 24.5</div><div class="kinh-body">
-<p class="han">爾時，說此法時，阿若拘隣諸塵垢盡，得法眼淨。是時，世尊告拘隣曰：「汝今以逮法、得法？」拘隣報曰：「如是。世尊！以得法、逮法。」是時，地神聞此語已，作是唱：「今如來在波羅［木＊奈］國轉法輪。諸天、世人、魔、若魔天、人及非人所不能轉者，今日如來轉此法輪，阿若拘隣已得甘露之法。」是時，四天王從地神聞唱令聲，復傳告曰：「阿若拘隣以得甘露之法。」是時，三十三天復從四天王聞，艶天從三十三天聞，乃至兜術天展轉聞聲，乃至梵天亦復聞聲：「如來在波羅［木＊奈］轉法輪，諸天、世人、魔、若魔天、人及非人所不轉者，今日如來轉此法輪。」爾時，便名為阿若拘隣。</p>
+<p class="han">爾時，說此法時，阿若拘隣諸塵垢盡，得法眼淨。是時，世尊告拘隣曰：「汝今以逮法、得法？」拘隣報曰：「如是。世尊！以得法、逮法。」是時，地神聞此語已，作是唱：「今如來在波羅㮈國轉法輪。諸天、世人、魔、若魔天、人及非人所不能轉者，今日如來轉此法輪，阿若拘隣已得甘露之法。」是時，四天王從地神聞唱令聲，復傳告曰：「阿若拘隣以得甘露之法。」是時，三十三天復從四天王聞，艶天從三十三天聞，乃至兜術天展轉聞聲，乃至梵天亦復聞聲：「如來在波羅㮈轉法輪，諸天、世人、魔、若魔天、人及非人所不轉者，今日如來轉此法輪。」爾時，便名為阿若拘隣。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, thuyết thử pháp thời, a nhược câu lân chư trần cấu tận, đắc pháp nhãn tịnh. Thị thời, Thế Tôn cáo câu lân viết: “Nhữ kim dĩ đãi pháp, đắc pháp?” Câu lân báo viết: “Như thị. Thế Tôn! Dĩ đắc pháp, đãi pháp.” Thị thời, địa thần văn thử ngữ dĩ, tác thị xướng: “Kim Như Lai tại ba la ［ mộc ＊ nại ］ quốc chuyển pháp luân. Chư thiên, thế nhân, ma, nhược ma thiên, nhân cập phi nhân sở bất năng chuyển giả, kim nhật Như Lai chuyển thử pháp luân, a nhược câu lân dĩ đắc cam lộ chi pháp.” Thị thời, tứ thiên vương tòng địa thần văn xướng lệnh thanh, phục truyền cáo viết: “A nhược câu lân dĩ đắc cam lộ chi pháp.” Thị thời, Tam thập tam thiên phục tòng tứ thiên vương văn, diễm thiên tòng Tam thập tam thiên văn, nãi chí đâu thuật thiên triển chuyển văn thanh, nãi chí phạn thiên diệc phục văn thanh: “Như Lai tại ba la ［ mộc ＊ nại ］ chuyển pháp luân, chư thiên, thế nhân, ma, nhược ma thiên, nhân cập phi nhân sở bất chuyển giả, kim nhật Như Lai chuyển thử pháp luân.” Nhĩ thời, tiện danh vi a nhược câu lân.</p>
 <p class="viet">Sau khi nghe thuyết pháp này, A-nhã Câu-lân dứt sạch trần cấu, được mắt pháp trong sạch. Lúc đó đức Thế Tôn bảo A-nhã Câu-lân:</p>
 <p class="viet">“Nay Ông đã đến với pháp, đã đắc pháp.”</p>

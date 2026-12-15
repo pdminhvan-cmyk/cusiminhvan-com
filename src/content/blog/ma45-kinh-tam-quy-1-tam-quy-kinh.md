@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 45 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 45 - T26 0486a07–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma45/vi/tue_sy" target="_blank" rel="noopener">ma45/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Không tàm quý thì hại tín
 
 <div class="kinh"><div class="kinh-head">Bốn bậc đầu, chiều nghịch - MA 45</div><div class="kinh-body">
@@ -54,6 +59,15 @@ Sau chánh niệm chánh trí, chuỗi đi tiếp giống [MA44 Kinh Niệm](/bl
 <p class="viet">“Nếu Tỳ-kheo nào biết tàm quý thì có ái và kỉnh. Nếu có ái và kỉnh thì thường có tín. Nếu có tín thì thường có chánh tư duy.</p>
 <span class="kinh-cite">MA 45 - T26 0486a13–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma45/vi/tue_sy" target="_blank" rel="noopener">ma45/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 45 ¶5</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 45 - T26 0486a07–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma45/vi/tue_sy" target="_blank" rel="noopener">ma45/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -83,7 +97,7 @@ Sau chánh niệm chánh trí, chuỗi đi tiếp giống [MA44 Kinh Niệm](/bl
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích 5 bậc đầu, phần sau tóm), ¶2b=chiều thuận (trích 4 bậc đầu, phần sau tóm), ¶3=kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích 5 bậc đầu, phần sau tóm), ¶2b=chiều thuận (trích 4 bậc đầu, phần sau tóm), ¶3=kết (tóm), ¶2=Bối cảnh, ¶4=Không tàm quý thì hại tín, ¶5=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

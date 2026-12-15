@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn, mỗi hạng một đoạn ở tầng thiền đầu tiên được nêu.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 176 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 176 - T26 0713c20–0716b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma176/vi/tue_sy" target="_blank" rel="noopener">ma176/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bốn hạng người
 
 <div class="kinh"><div class="kinh-head">Bốn loại hành thiền - MA 176</div><div class="kinh-body">
@@ -83,6 +88,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Vị hành thiền ấy ly dục, ly ác bất thiện pháp, có tầm, có tứ, có hỷ lạc do ly dục sanh, chứng đắc Sơ thiền, thành tựu an trụ. Tâm vị ấy tu tập chánh tư duy, khoái lạc tịch tịnh, rồi từ Sơ thiền hướng đến Nhị thiền, đó là tịch tịnh thù thắng. Vị hành thiền ấy bèn nghĩ như vầy ‘Tâm ta tu tập chánh tư duy, khoái lạc tịch tịnh, rồi từ Sơ thiền hướng đến đệ Nhị thiền, đó là tịch tịnh thù thắng.’ Vị ấy biết như thật rồi, bèn biết rõ tâm ấy mà không mất định. Hành thiền như vậy là xí thạnh thì biết như thật là xí thạnh.</p>
 <span class="kinh-cite">MA 176 - T26 0715c19–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma176/vi/tue_sy" target="_blank" rel="noopener">ma176/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_046" target="_blank" rel="noopener">CBETA T0026_046</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 176 ¶37</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 176 - T26 0713c20–0716b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma176/vi/tue_sy" target="_blank" rel="noopener">ma176/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -105,7 +119,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: bốn hạng (trích), hạng 1 Sơ thiền (trích; 6 bậc còn lại tóm), hạng 2 Sơ thiền (trích; 6 bậc tóm), hạng 3 Phi tưởng (trích; 7 bậc tóm), hạng 4 Sơ thiền (trích; 6 bậc tóm), kết (tóm) -->
+<!-- coverage: bốn hạng (trích), hạng 1 Sơ thiền (trích; 6 bậc còn lại tóm), hạng 2 Sơ thiền (trích; 6 bậc tóm), hạng 3 Phi tưởng (trích; 7 bậc tóm), hạng 4 Sơ thiền (trích; 6 bậc tóm), kết (tóm), ¶1=Bối cảnh, ¶2=Bốn hạng người, ¶3-10=Tiến mà tưởng là lui, ¶11-18=Lui mà tưởng là tiến, ¶19-27=Lui mà biết là lui, ¶28-35=Tiến mà biết là tiến, ¶36=Bốn hạng người, ¶37=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

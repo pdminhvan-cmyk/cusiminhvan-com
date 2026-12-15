@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc; Tôn
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 123 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc. Bấy giờ, Tôn giả Sa-môn Nhị Thập Ức cũng trú tại nước Xá-vệ, trong rừng Ám lâm;</p>
+<span class="kinh-cite">MA 123 - T26 0611c28–0613a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma123/vi/tue_sy" target="_blank" rel="noopener">ma123/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ý muốn bỏ đạo
 
 <div class="kinh"><div class="kinh-head">Tinh cần bậc nhất mà chưa giải thoát - MA 123</div><div class="kinh-body">
@@ -113,6 +118,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Này các thiện nam tử, hãy nên đến trước Ta để trình bày về sự chứng đắc cứu cánh trí như vậy. Hãy như Sa-môn Nhị Thập Ức, đi đến trước Ta trình bày về sự chứng đắc cứu cánh trí mà không khen mình, không khinh người, nói điều nghĩa lợi, hiển hiện pháp tùy theo các trường hợp; chớ nên như kẻ ngu si bị tăng thượng mạn trói buộc, đến trước mặt Ta trình bày về sự chứng đắc cứu cánh trí. Kẻ ấy không đạt được nghĩa lợi, chỉ toàn là sự phiền nhọc.</p>
 <span class="kinh-cite">MA 123 - T26 0613a18–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma123/vi/tue_sy" target="_blank" rel="noopener">ma123/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 123 ¶29</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 123 - T26 0611c28–0613a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma123/vi/tue_sy" target="_blank" rel="noopener">ma123/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -135,7 +149,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ý bỏ đạo (trích), dây đàn (trích), sáu xứ (trích), núi đá (trích), kệ (trích), lời khen (trích) -->
+<!-- coverage: ý bỏ đạo (trích), dây đàn (trích), sáu xứ (trích), núi đá (trích), kệ (trích), lời khen (trích), ¶1=Ý muốn bỏ đạo, ¶2=Bối cảnh, ¶3=Ví dụ dây đàn, ¶4=Bối cảnh, ¶5=Ví dụ dây đàn, ¶6=Ý muốn bỏ đạo, ¶7=Bối cảnh, ¶8-12=Ví dụ dây đàn, ¶13=Sáu chỗ an lạc, ¶14=Lời Phật khen, ¶15-21=Sáu chỗ an lạc, ¶22=Ví dụ dây đàn, ¶23=Núi đá không lay, ¶24=Ví dụ dây đàn, ¶25=Bối cảnh, ¶26=Lời Phật khen, ¶27=Ví dụ dây đàn, ¶28=Lời Phật khen, ¶29=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 172 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 172 - T26 0709a08–0709c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tâm dẫn thế gian đi
 
 <div class="kinh"><div class="kinh-head">Câu hỏi thứ nhất - MA 172</div><div class="kinh-body">
@@ -93,6 +98,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Lúc bấy giờ Tỳ-kheo ấy lãnh thọ lời dạy của Đức Thế Tôn, sống cô độc nơi yên tĩnh xa vắng, tâm không phóng dật, tu hành tinh cần. Tỳ-kheo ấy khi sống cô độc ở nơi xa vắng, tâm không phóng dật, tu hành tinh cần để đạt đến mục đích mà một thiện nam tử cạo bỏ râu tóc, khoác áo cà-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo, là duy chỉ mong thành tựu phạm hạnh vô thượng, ngay trong đời hiện tại này tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa.’ Vị Tôn giả ấy đã biết pháp rồi, liền chứng quả A-la-hán.</p>
 <span class="kinh-cite">MA 172 - T26 0709c13–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_045" target="_blank" rel="noopener">CBETA T0026_045</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 172 ¶25</div><div class="kinh-body">
+<p class="viet">Các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 172 - T26 0709a08–0709c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -115,7 +129,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: kệ tóm tắt phẩm (tóm), tâm dẫn thế gian (trích), đa văn (trích), minh đạt (trích), tuệ rộng (trích), chứng A-la-hán (trích) -->
+<!-- coverage: kệ tóm tắt phẩm (tóm), tâm dẫn thế gian (trích), đa văn (trích), minh đạt (trích), tuệ rộng (trích), chứng A-la-hán (trích), ¶1=Bối cảnh, ¶2-7=Tâm dẫn thế gian đi, ¶8=Kết kinh, ¶9=Thế nào là đa văn, ¶10=Tâm dẫn thế gian đi, ¶11=Thế nào là đa văn, ¶12=Tâm dẫn thế gian đi, ¶13=Kết kinh, ¶14=Trí tuệ minh đạt, ¶15=Tâm dẫn thế gian đi, ¶16=Trí tuệ minh đạt, ¶17=Tâm dẫn thế gian đi, ¶18=Kết kinh, ¶19=Thế nào là đa văn, ¶20=Tâm dẫn thế gian đi, ¶21=Tuệ rộng, ¶22-23=Tâm dẫn thế gian đi, ¶24=Chứng A-la-hán, ¶25=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

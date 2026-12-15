@@ -35,6 +35,11 @@ Phật ở xứ Ma-đâu-lệ, bờ sông Sử, nói với các tỳ-kheo. Kinh 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 70 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Ma-đâu-lệ Sát-lị, trong rừng xoài, trên bờ sông Sử hà.</p>
+<span class="kinh-cite">MA 70 - T26 0520b18–0525a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tự thắp đèn pháp
 
 <div class="kinh"><div class="kinh-head">Đèn pháp - MA 70</div><div class="kinh-body">
@@ -83,6 +88,15 @@ Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, ch�
 <p class="viet">“Này Tỳ-kheo, Ta không thấy có lực nào không gì có thể hàng phục được như lực của Ma vương. Cho nên Tỳ-kheo lậu tận phải dùng lực của vô thượng trí tuệ mới hàng phục được.”</p>
 <span class="kinh-cite">MA 70 - T26 0524c14–0525a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 70 ¶108</div><div class="kinh-body">
+<p class="viet">Phật thuyết như thế. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 70 - T26 0520b18–0525a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -114,7 +128,7 @@ Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, ch�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=đèn pháp (trích), ¶2-8=vua Kiên Niệm, pháp tương thừa (tóm), ¶9-12=vua không theo pháp, cho người trộm (trích), ¶13-20=thọ mạng giảm (tóm), ¶21-25=thời mười tuổi, đao binh (tóm), ¶26=người hổ thẹn (trích), ¶27-35=thọ mạng tăng (tóm), ¶36=vua Loa (tóm), ¶37-39=cảnh giới, thọ sắc lạc lực, lực Ma (trích) -->
+<!-- coverage: ¶1=đèn pháp (trích), ¶2-8=vua Kiên Niệm, pháp tương thừa (tóm), ¶9-12=vua không theo pháp, cho người trộm (trích), ¶13-20=thọ mạng giảm (tóm), ¶21-25=thời mười tuổi, đao binh (tóm), ¶26=người hổ thẹn (trích), ¶27-35=thọ mạng tăng (tóm), ¶36=vua Loa (tóm), ¶37-39=cảnh giới, thọ sắc lạc lực, lực Ma (trích), ¶40-42=Cho của người trộm, ¶43=Cảnh giới của cha, ¶44=Cho của người trộm, ¶45=Bối cảnh, ¶46-51=Cho của người trộm, ¶52=Cảnh giới của cha, ¶53-56=Cho của người trộm, ¶57=Cảnh giới của cha, ¶58=Cho của người trộm, ¶59-65=Cảnh giới của cha, ¶66=Cho của người trộm, ¶67=Bảy ngày đao binh, ¶68=Cho của người trộm, ¶69=Tự thắp đèn pháp, ¶70-71=Cho của người trộm, ¶72-78=Bảy ngày đao binh, ¶79=Cảnh giới của cha, ¶80-82=Bảy ngày đao binh, ¶83=Cảnh giới của cha, ¶84=Bảy ngày đao binh, ¶85=Cảnh giới của cha, ¶86=Bảy ngày đao binh, ¶87=Cảnh giới của cha, ¶88=Bảy ngày đao binh, ¶89=Cảnh giới của cha, ¶90=Bảy ngày đao binh, ¶91=Cảnh giới của cha, ¶92=Bảy ngày đao binh, ¶93=Cảnh giới của cha, ¶94=Bảy ngày đao binh, ¶95-107=Cảnh giới của cha, ¶108=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

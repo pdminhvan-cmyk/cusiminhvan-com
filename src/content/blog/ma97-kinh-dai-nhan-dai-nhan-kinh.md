@@ -35,6 +35,11 @@ Phật ở xứ Câu-lâu-sấu, đô ấp Kiếm-ma-sắt-đàm. Người hỏi
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 97 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu, ở Kiếm-ma-sắt-đàm, một đô ấp của Câu-lâu.</p>
+<span class="kinh-cite">MA 97 - T26 0578b03–0582b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tôn giả A-nan thấy duyên khởi rất cạn
 
 <div class="kinh"><div class="kinh-head">Chớ nghĩ duyên khởi là cạn - MA 97</div><div class="kinh-body">
@@ -77,6 +82,11 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 Kinh còn chen một nhánh phụ: từ ái sinh tầm cầu, lợi đắc, phân phối, nhiễm dục, đắm trước, keo kiệt, tư hữu, canh giữ, rồi đến dao gậy, đấu tranh và vô lượng pháp ác.
 
+<div class="kinh"><div class="kinh-head">Chuỗi duyên trong kinh - MA 97 ¶23</div><div class="kinh-body">
+<p class="viet">“A-nan, nếu không có canh giữ, tất cả đều không có canh giữ, giả sử tách rời canh giữ sẽ có dao gậy, đấu tranh, dua siểm, lừa gạt, nói láo, nói hai lưỡi, khởi lên vô lượng pháp ác bất thiện chăng?”</p>
+<span class="kinh-cite">MA 97 - T26 0578b03–0582b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Thức và danh sắc đi đôi
 
 <div class="kinh"><div class="kinh-head">Thức và danh sắc cùng đi đôi - MA 97</div><div class="kinh-body">
@@ -101,6 +111,15 @@ Kinh còn chen một nhánh phụ: từ ái sinh tầm cầu, lợi đắc, phâ
 <p class="viet">“A-nan, Tỳ-kheo biết như thật về bảy trụ xứ của thức và hai xứ kia, tâm không nhiễm trước, được giải thoát, thành tựu an trụ và với tám giải thoát này, thuận và nghịch mà tự thân chứng ngộ, thành tựu an trụ và cũng do tuệ quán mà diệt tận các lậu, đó là Tỳ-kheo A-la-hán, được gọi Câu giải thoát.”</p>
 <span class="kinh-cite">MA 97 - T26 0582a29–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_024" target="_blank" rel="noopener">CBETA T0026_024</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 97 ¶123</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 97 - T26 0578b03–0582b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -123,7 +142,7 @@ Kinh còn chen một nhánh phụ: từ ái sinh tầm cầu, lợi đắc, phâ
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=A-nan thấy cạn (trích), ¶2=khung cửi (trích), ¶3=chuỗi duyên (bảng tóm), ¶4=thức-danh sắc (trích), ¶5=kiến chấp ngã (tóm), ¶6=bảy thức trụ, hai xứ (tóm), ¶7=tám giải thoát, tuệ/câu giải thoát (trích) -->
+<!-- coverage: ¶1=A-nan thấy cạn (trích), ¶2=khung cửi (trích), ¶3=chuỗi duyên (bảng tóm), ¶4=thức-danh sắc (trích), ¶5=kiến chấp ngã (tóm), ¶6=bảy thức trụ, hai xứ (tóm), ¶7=tám giải thoát, tuệ/câu giải thoát (trích), ¶8-10=Chuỗi duyên trong kinh, ¶11=Thức và danh sắc đi đôi, ¶12=Chuỗi duyên trong kinh, ¶13=Tôn giả A-nan thấy duyên khởi rất cạn, ¶14=Thức và danh sắc đi đôi, ¶15=Chuỗi duyên trong kinh, ¶16=Tôn giả A-nan thấy duyên khởi rất cạn, ¶17=Chuỗi duyên trong kinh, ¶18=Tôn giả A-nan thấy duyên khởi rất cạn, ¶19=Chuỗi duyên trong kinh, ¶20=Tôn giả A-nan thấy duyên khởi rất cạn, ¶21-25=Chuỗi duyên trong kinh, ¶26=Tôn giả A-nan thấy duyên khởi rất cạn, ¶27=Chuỗi duyên trong kinh, ¶28=Tôn giả A-nan thấy duyên khởi rất cạn, ¶29=Chuỗi duyên trong kinh, ¶30=Tôn giả A-nan thấy duyên khởi rất cạn, ¶31=Chuỗi duyên trong kinh, ¶32=Tôn giả A-nan thấy duyên khởi rất cạn, ¶33=Chuỗi duyên trong kinh, ¶34=Tôn giả A-nan thấy duyên khởi rất cạn, ¶35=Chuỗi duyên trong kinh, ¶36=Tôn giả A-nan thấy duyên khởi rất cạn, ¶37=Chuỗi duyên trong kinh, ¶38=Tôn giả A-nan thấy duyên khởi rất cạn, ¶39-40=Chuỗi duyên trong kinh, ¶41=Tôn giả A-nan thấy duyên khởi rất cạn, ¶42=Chuỗi duyên trong kinh, ¶43=Tuệ giải thoát và câu giải thoát, ¶44-45=Chuỗi duyên trong kinh, ¶46=Tôn giả A-nan thấy duyên khởi rất cạn, ¶47=Thức và danh sắc đi đôi, ¶48=Chuỗi duyên trong kinh, ¶49=Thức và danh sắc đi đôi, ¶50=Chuỗi duyên trong kinh, ¶51=Tôn giả A-nan thấy duyên khởi rất cạn, ¶52=Thức và danh sắc đi đôi, ¶53-55=Chuỗi duyên trong kinh, ¶56-57=Thức và danh sắc đi đôi, ¶58=Chuỗi duyên trong kinh, ¶59-61=Thức và danh sắc đi đôi, ¶62=Tôn giả A-nan thấy duyên khởi rất cạn, ¶63=Bối cảnh, ¶64=Tuệ giải thoát và câu giải thoát, ¶65=Chuỗi duyên trong kinh, ¶66=Bối cảnh, ¶67-68=Tôn giả A-nan thấy duyên khởi rất cạn, ¶69=Chuỗi duyên trong kinh, ¶70=Bối cảnh, ¶71=Thức và danh sắc đi đôi, ¶72=Tôn giả A-nan thấy duyên khởi rất cạn, ¶73=Bối cảnh, ¶74=Tuệ giải thoát và câu giải thoát, ¶75=Thức và danh sắc đi đôi, ¶76=Tuệ giải thoát và câu giải thoát, ¶77=Thức và danh sắc đi đôi, ¶78=Tôn giả A-nan thấy duyên khởi rất cạn, ¶79=Bối cảnh, ¶80-84=Thức và danh sắc đi đôi, ¶85-86=Bối cảnh, ¶87=Tôn giả A-nan thấy duyên khởi rất cạn, ¶88=Bối cảnh, ¶89=Chuỗi duyên trong kinh, ¶90-92=Thức và danh sắc đi đôi, ¶93=Chuỗi duyên trong kinh, ¶94=Thức và danh sắc đi đôi, ¶95-101=Tuệ giải thoát và câu giải thoát, ¶102=Chuỗi duyên trong kinh, ¶103-122=Tuệ giải thoát và câu giải thoát, ¶123=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

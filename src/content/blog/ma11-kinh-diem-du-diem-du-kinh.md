@@ -82,6 +82,11 @@ Hai ví dụ sau lặp khung của ví dụ muối, chỉ đổi hình ảnh. T�
 
 Ở ví dụ dê và nợ, điều quyết định không phải món nợ lớn hay nhỏ mà là thế lực của người mắc nợ.
 
+<div class="kinh"><div class="kinh-head">Ba cặp ví dụ - MA 11 ¶10</div><div class="kinh-body">
+<p class="viet">“Cũng như có người đem một lạng muối bỏ vào sông Hằng, muốn làm cho nước mặn không thể uống được. Các ngươi nghĩ sao?</p>
+<span class="kinh-cite">MA 11 - T26 0433a13–0434a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma11/vi/tue_sy" target="_blank" rel="noopener">ma11/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Kết kinh
 
 <div class="kinh"><div class="kinh-head">Món nợ và câu kết - MA 11 ¶cuối</div><div class="kinh-body">
@@ -123,7 +128,7 @@ Hai ví dụ sau lặp khung của ví dụ muối, chỉ đổi hình ảnh. T�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶0=kệ tóm tắt phẩm, ¶1-5=Mở đầu và ví dụ muối 1 (trích), ¶6-8=sông Hằng (trích), ¶9-12=ví dụ dê (bảng), ¶13-14=ví dụ nợ (bảng + trích phần cuối), ¶cuối=Kết kinh -->
+<!-- coverage: ¶0=kệ tóm tắt phẩm, ¶1-5=Mở đầu và ví dụ muối 1 (trích), ¶6-8=sông Hằng (trích), ¶9-12=ví dụ dê (bảng), ¶13-14=ví dụ nợ (bảng + trích phần cuối), ¶cuối=Kết kinh, ¶15-20=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶9-12 = khung lặp ví dụ muối, chỉ đổi hình ảnh, tóm trong bảng; KHUON-CHUNG=khung lặp đã tóm bằng bảng; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

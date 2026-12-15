@@ -34,6 +34,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, như
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích gần trọn kinh.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 218 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 218 - T26 0803a01–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma218/vi/tue_sy" target="_blank" rel="noopener">ma218/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi về cái chết an lành
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo đến hỏi Tôn giả A-na-luật-đà - MA 218</div><div class="kinh-body">
@@ -77,6 +82,15 @@ Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên Sut
 <p class="viet">“Chư Hiền, Tỳ-kheo cùng cực như vậy là chết được an lành, mạng chung được an lành.”</p>
 <span class="kinh-cite">MA 218 - T26 0803a09–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma218/vi/tue_sy" target="_blank" rel="noopener">ma218/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_060" target="_blank" rel="noopener">CBETA T0026_060</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 218 ¶12</div><div class="kinh-body">
+<p class="viet">Các Tỳ-kheo sau khi nghe Tôn giả A-na-luật-đà thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 218 - T26 0803a01–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma218/vi/tue_sy" target="_blank" rel="noopener">ma218/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -98,7 +112,7 @@ Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên Sut
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu + bậc 1 (trích), bậc 2 + kết (trích), kết kinh (lược) -->
+<!-- coverage: mở đầu + bậc 1 (trích), bậc 2 + kết (trích), kết kinh (lược), ¶1=Bối cảnh, ¶2-6=Câu hỏi về cái chết an lành, ¶7-10=Cùng cực là lậu tận, ¶11=Câu hỏi về cái chết an lành, ¶12=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

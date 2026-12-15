@@ -35,9 +35,19 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 46 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 46 - T26 0486a23–0486b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Chuỗi tàm quý
 
 Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kinh-tam-quy-1-tam-quy-kinh/): không tàm quý thì hại ái kính, tín, chánh tư duy, chánh niệm chánh trí, hộ căn, hộ giới, cho đến giải thoát, Niết-bàn.
+
+<div class="kinh"><div class="kinh-head">Chuỗi tàm quý - MA 46 ¶3</div><div class="kinh-body">
+<p class="viet">“Này các Hiền giả, nếu Tỳ-kheo nào không tàm không quý thì làm tổn hại ái và kỉnh. Không có ái kỉnh thì làm hại tín.</p>
+<span class="kinh-cite">MA 46 - T26 0486a23–0486b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Cây hỏng vỏ ngoài
 
@@ -56,6 +66,15 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 <p class="viet">“Này Chư Hiền, giống như cây nào mà vỏ ngoài không bị hư tổn thì vỏ trong không bị hư hại. Vỏ trong không hư, nên thân, lõi, cành, nhánh, hoa, lá chắc chắn thảy đều thành tựu.</p>
 <span class="kinh-cite">MA 46 - T26 0486b13–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 46 ¶9</div><div class="kinh-body">
+<p class="viet">Các Tỳ-kheo sau khi nghe Tôn giả Xá-lợi-phất thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 46 - T26 0486a23–0486b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -84,7 +103,7 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi nghịch (tóm), ¶3=ví dụ nghịch (trích), ¶4=áp dụng (tóm), ¶5=chuỗi thuận (tóm), ¶6=ví dụ thuận (trích), ¶7=áp dụng + kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi nghịch (tóm), ¶3=ví dụ nghịch (trích), ¶4=áp dụng (tóm), ¶5=chuỗi thuận (tóm), ¶6=ví dụ thuận (trích), ¶7=áp dụng + kết (tóm), ¶8=Chuỗi tàm quý, ¶9=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: KHUON-CHUNG=chuỗi lặp 4 lần đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Phật ở thành [Vương Xá](/tra-cuu/vuong-xa/), rừng Trúc, vườn Ca-la
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 65 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
+<span class="kinh-cite">MA 65 - T26 0506b06–0508c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bà-la-môn bỏ xem ngọc báu
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 65</div><div class="kinh-body">
@@ -81,6 +86,15 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 <p class="viet">chớ sống như loài rái cá, chớ sống như chim cứu-mộ, chớ sống như kên kên, chớ sống như chim ăn bã, chớ sống như con sói, chớ sống như quạ, mà nên sống như đười ươi. Lý do vì sao? Bởi vì Bậc Vô trước chân nhân trong thế gian giống như đười ươi.</p>
 <span class="kinh-cite">MA 65 - T26 0508c03–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 65 ¶40</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 65 - T26 0506b06–0508c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -114,7 +128,7 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=ngọc báu, bà-la-môn (trích), ¶2-6=rái cá đến sói (tóm), ¶7=quạ (trích), ¶8=đười ươi (trích), ¶9-14=giải nghĩa sáu con (tóm), ¶15=giải nghĩa đười ươi (tóm), ¶16=kết (trích) -->
+<!-- coverage: ¶1=ngọc báu, bà-la-môn (trích), ¶2-6=rái cá đến sói (tóm), ¶7=quạ (trích), ¶8=đười ươi (trích), ¶9-14=giải nghĩa sáu con (tóm), ¶15=giải nghĩa đười ươi (tóm), ¶16=kết (trích), ¶17-19=Con quạ, ¶20=Con đười ươi, ¶21=Con quạ, ¶22=Con đười ươi, ¶23-27=Con quạ, ¶28-31=Con đười ươi, ¶32=Bối cảnh, ¶33-35=Con đười ươi, ¶36=Con quạ, ¶37=Con đười ươi, ¶38=Con quạ, ¶39=Con đười ươi, ¶40=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

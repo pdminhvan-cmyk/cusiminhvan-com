@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 55 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 55 - T26 0490c01–0491a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Niết-bàn có tập
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 55</div><div class="kinh-body">
@@ -73,6 +78,15 @@ Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùn
 <p class="viet">Như vậy, duyên là vô minh có hành; duyên hành có thức; duyên thức có danh sắc; duyên danh sắc có sáu xứ; duyên sáu xứ có xúc; duyên xúc có thọ; duyên thọ có ái; duyên ái có thủ; duyên thủ có hữu; duyên hữu có sanh; duyên sanh có già chết; duyên già chết có khổ. Tập khổ mới có tín; tập tín mới có chánh tư duy; tập chánh tư duy mới có chánh niệm chánh trí; tập chánh niệm chánh trí mới có thủ hộ các căn, hộ trì giới, không hối hận, hân hoan, hỷ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Có tập giải thoát mới chứng đắc Niết-bàn”.</p>
 <span class="kinh-cite">MA 55 - T26 0491a04–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 55 ¶32</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 55 - T26 0490c01–0491a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -102,7 +116,7 @@ Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùn
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi Niết-bàn đến tín (trích hai bậc, còn lại tóm), ¶3=tín đến xúc (trích), ¶4=xúc đến vô minh (tóm), ¶5=chiều thuận + kết (trích) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi Niết-bàn đến tín (trích hai bậc, còn lại tóm), ¶3=tín đến xúc (trích), ¶4=xúc đến vô minh (tóm), ¶5=chiều thuận + kết (trích), ¶6-17=Niết-bàn có tập, ¶18-28=Từ tín xuống khổ  từ khổ xuống vô minh, ¶29-30=Niết-bàn có tập, ¶31=Chiều thuận: từ vô minh đến Niết-bàn, ¶32=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

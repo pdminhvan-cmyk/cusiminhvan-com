@@ -33,7 +33,7 @@ Kinh thuộc Tương ưng Ấm của [Tạp A-hàm](/blog/category/kinh-dien/), 
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Xiển-đà đi khắp nơi xin được nghe pháp - SA 262 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，有眾多上座比丘住波羅［木＊奈］國仙人住處鹿野苑中，佛般泥洹未久。時，長老闡陀晨朝著衣持鉢，入波羅［木＊奈］城乞食。食已，還攝衣鉢，洗足已，持戶鈎，從林至林，從房至房，從經行處至經行處，處處請諸比丘言：「當教授我，為我說法，令我知法、見法，我當如法知、如法觀。」</p>
+<p class="han">如是我聞：一時，有眾多上座比丘住波羅㮈國仙人住處鹿野苑中，佛般泥洹未久。時，長老闡陀晨朝著衣持鉢，入波羅㮈城乞食。食已，還攝衣鉢，洗足已，持戶鈎，從林至林，從房至房，從經行處至經行處，處處請諸比丘言：「當教授我，為我說法，令我知法、見法，我當如法知、如法觀。」</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, số đông Tỳ-kheo Thượng tọa, trú ở Tiên nhân đọa xứ, trong vườn Lộc dã, nước Ba-la-nại. Phật vào Niết-bàn không bao lâu.</p>
 <p class="viet">Bấy giờ, vào sáng sớm, trưởng lão Xiển-đà đắp y mang bát vào thành Ba-la-nại khất thực. Ăn xong, thu dọn y bát, rửa chân, rồi cầm chìa khóa cửa, đi từ rừng này đến rừng khác, từ phòng này đến phòng khác, từ chỗ kinh hành này đến chỗ kinh hành khác, chỗ nào cũng yêu cầu các Tỳ-kheo:</p>
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tìm đến Tôn giả A-nan - SA 262 ¶8-12</div><div class="kinh-body">
-<p class="han">闡陀復言：「是中誰復有力堪能為我說法，令我知法、見法？」復作是念：「尊者阿難今在拘睒彌國瞿師羅園，曾供養親覲世尊，佛所讚歎，諸梵行者皆悉識知。彼必堪能為我說法，令我知法、見法。」時，闡陀過此夜已，晨朝著衣持鉢，入波羅［木＊奈］城乞食。食已，還攝舉臥具，攝臥具已，持衣鉢詣拘睒彌國，漸漸遊行到拘睒彌國，攝舉衣鉢，洗足已，詣尊者阿難所，共相問訊已，却坐一面。時，闡陀語尊者阿難言：「一時，諸上座比丘住波羅［木＊奈］國仙人住處鹿野苑中。時，我晨朝著衣持鉢入波羅［木＊奈］城乞食。食已，還攝衣鉢，洗足已，持戶鉤，從林至林，從房至房，從經行處至經行處，處處見諸比丘，而請之言：『當教授我，為我說法，令我知法、見法。』時，諸比丘為我說法言：『色無常，受、想、行、識無常，一切行無常，一切法無我，涅槃寂滅。』我爾時語諸比丘言：『我已知色無常，受、想、行、識無常，一切行無常，一切法無我，涅槃寂滅。然我不喜聞：「一切諸行空寂、不可得、愛盡、離欲、涅槃。」此中云何有我而言：「如是知、如是見，是名見法。」？』我爾時作是念：『是中誰復有力堪能為我說法，令我知法、見法？』我時復作是念：『尊者阿難今在拘睒彌國瞿師羅園，曾供養親覲世尊，佛所讚歎，諸梵行者皆悉知識。彼必堪能為我說法，令我知法、見法。』善哉！尊者阿難今當為我說法，令我知法、見法。」</p>
+<p class="han">闡陀復言：「是中誰復有力堪能為我說法，令我知法、見法？」復作是念：「尊者阿難今在拘睒彌國瞿師羅園，曾供養親覲世尊，佛所讚歎，諸梵行者皆悉識知。彼必堪能為我說法，令我知法、見法。」時，闡陀過此夜已，晨朝著衣持鉢，入波羅㮈城乞食。食已，還攝舉臥具，攝臥具已，持衣鉢詣拘睒彌國，漸漸遊行到拘睒彌國，攝舉衣鉢，洗足已，詣尊者阿難所，共相問訊已，却坐一面。時，闡陀語尊者阿難言：「一時，諸上座比丘住波羅㮈國仙人住處鹿野苑中。時，我晨朝著衣持鉢入波羅㮈城乞食。食已，還攝衣鉢，洗足已，持戶鉤，從林至林，從房至房，從經行處至經行處，處處見諸比丘，而請之言：『當教授我，為我說法，令我知法、見法。』時，諸比丘為我說法言：『色無常，受、想、行、識無常，一切行無常，一切法無我，涅槃寂滅。』我爾時語諸比丘言：『我已知色無常，受、想、行、識無常，一切行無常，一切法無我，涅槃寂滅。然我不喜聞：「一切諸行空寂、不可得、愛盡、離欲、涅槃。」此中云何有我而言：「如是知、如是見，是名見法。」？』我爾時作是念：『是中誰復有力堪能為我說法，令我知法、見法？』我時復作是念：『尊者阿難今在拘睒彌國瞿師羅園，曾供養親覲世尊，佛所讚歎，諸梵行者皆悉知識。彼必堪能為我說法，令我知法、見法。』善哉！尊者阿難今當為我說法，令我知法、見法。」</p>
 <p class="viet">“Ở đây, vị nào có khả năng nói pháp cho tôi, khiến tôi biết pháp, thấy pháp?”</p>
 <p class="viet">Xiển-đà lại nghĩ: ‘Tôn giả A-nan, hiẹân nay đang ở trong vườn Cù-sư-la nước Câu-diệm-di, đã từng cúng dường gần gũi Đức Thế Tôn và được Phật khen ngợi; những bậc Phạm hạnh tất cả đều biết rõ. Tôn giả ắt có thể vì ta mà nói pháp, khiến cho ta biết pháp, thấy pháp.”</p>
 <p class="viet">Buổi sáng sớm hôm sau, Xiển-đà đắp y mang bát vào thành Ba-la-nại khất thực. Ăn xong, thu cất ngọa cụ, rồi mang y bát đến nước Câu-diệm-di. Người lần hồi du hành đến nước Câu-diệm-di. Sau khi thu cất y bát và rửa chân xong, liền đến chỗ Tôn giả A-nan, cùng nhau thăm hỏi và ngồi qua một bên.</p>

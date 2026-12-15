@@ -35,9 +35,19 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 53 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 53 - T26 0489a27–0489c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Phần hỏi đáp chiều ác
 
 Mở đầu giống hệt MA52: không biết được khởi điểm của hữu ái, nhưng biết được cái nuôi nó. Hữu ái ăn [vô minh](/tra-cuu/vo-minh/), vô minh ăn [năm triền cái](/tra-cuu/nam-trien-cai/), rồi ba ác hành, không hộ các căn, không chánh niệm chánh trí, không chánh tư duy, không tín, nghe pháp ác, thân cận ác tri thức, và người ác.
+
+<div class="kinh"><div class="kinh-head">Phần hỏi đáp chiều ác - MA 53 ¶14</div><div class="kinh-body">
+<p class="viet">“Như thế, có đủ người ác liền có đủ sự thân cận ác tri thức. Có đủ sự thân cận ác tri thức rồi liền có đủ sự nghe pháp ác.</p>
+<span class="kinh-cite">MA 53 - T26 0489a27–0489c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Biển cả lấy mưa làm thức ăn
 
@@ -58,6 +68,15 @@ Rồi kinh nói ngay chiều thuận: có đủ người ác thì có đủ thâ
 <p class="viet">Cũng giống như vậy, có đủ người thiện liền có đủ sự thân cận thiện tri thức. Đủ sự thân cận thiện tri thức liền có đủ sự nghe điều thiện. Có đủ sự nghe điều thiện liền có đủ tín. Có đủ tín liền có đủ chánh tư duy. Có đủ chánh tư duy liền có đủ chánh niệm chánh trí. Có đủ chánh niệm chánh trí mới có đủ sự thủ hộ các căn. Có đủ sự thủ hộ các căn liền có đủ ba diệu hành. Có đủ ba diệu hành liền có đủ bốn niệm xứ. Có đủ bốn niệm xứ liền có đủ bảy giác chi. Có đủ bảy giác chi liền đầy đủ minh giải thoát. Như vậy, minh giải thoát này lần lượt được thành tựu toàn vẹn”.</p>
 <span class="kinh-cite">MA 53 - T26 0489c18–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 53 ¶33</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 53 - T26 0489a27–0489c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -88,7 +107,7 @@ Rồi kinh nói ngay chiều thuận: có đủ người ác thì có đủ thâ
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi ác hỏi đáp (tóm), ¶3=ví dụ biển (trích), ¶4=chuỗi ác thuận (tóm), ¶5=chuỗi thiện hỏi đáp (tóm), ¶6=ví dụ biển lặp (tóm), ¶7=chuỗi thiện thuận + kết (trích) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi ác hỏi đáp (tóm), ¶3=ví dụ biển (trích), ¶4=chuỗi ác thuận (tóm), ¶5=chuỗi thiện hỏi đáp (tóm), ¶6=ví dụ biển lặp (tóm), ¶7=chuỗi thiện thuận + kết (trích), ¶8-13=Biển cả lấy mưa làm thức ăn, ¶14=Phần hỏi đáp chiều ác, ¶15=Chiều thiện  phần kết, ¶16-17=Biển cả lấy mưa làm thức ăn, ¶18=Phần hỏi đáp chiều ác, ¶19=Chiều thiện  phần kết, ¶20-31=Biển cả lấy mưa làm thức ăn, ¶32=Chiều thiện  phần kết, ¶33=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

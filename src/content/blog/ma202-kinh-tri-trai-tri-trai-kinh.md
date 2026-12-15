@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, Đông viên, giảng đường Lộc tử mẫu. S
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích phần mở đầu, trai mục đồng, chi thứ nhất của Thánh trai, pháp niệm Như Lai, phước báo cõi trời và lời phát nguyện cuối kinh.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 202 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trụ trong Đông viên, Lộc tử mẫu giảng đường.</p>
+<span class="kinh-cite">MA 202 - T26 0770a11–0773a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ngày trì trai
 
 <div class="kinh"><div class="kinh-head">Cư sĩ Tì-xá-khư đến lễ Phật - MA 202</div><div class="kinh-body">
@@ -102,6 +107,15 @@ Bảy chi còn lại cùng khuôn: xa lìa lấy của không cho, phi phạm h�
 <p class="viet">“Bạch Thế Tôn, Thánh trai tám chi thật là kỳ diệu, thật là hy hữu, đại lợi, đại quả, có đại công đức, có đại quảng bố, con từ nay cho đến trọn đời xin thọ trì Thánh trai tám chi này, tùy theo năng lực mà bố thí tu phước.”</p>
 <span class="kinh-cite">MA 202 - T26 0772c23–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_055" target="_blank" rel="noopener">CBETA T0026_055</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 202 ¶31</div><div class="kinh-body">
+<p class="viet">Thế Tôn thuyết như vậy, Lộc Tử Mẫu Tì-xá-khư và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 202 - T26 0770a11–0773a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -125,7 +139,7 @@ Bảy chi còn lại cùng khuôn: xa lìa lấy của không cho, phi phạm h�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu (trích), ba loại trai + trai mục đồng (trích), trai Ni-kiền (tóm), chi 1 (trích), chi 2-8 (tóm), niệm Như Lai (trích), niệm Pháp, Tăng, Giới, Thiên (tóm), mười sáu nước (lược), Tứ vương thiên (trích), năm cõi trời còn lại (tóm), phát nguyện (trích) -->
+<!-- coverage: mở đầu (trích), ba loại trai + trai mục đồng (trích), trai Ni-kiền (tóm), chi 1 (trích), chi 2-8 (tóm), niệm Như Lai (trích), niệm Pháp, Tăng, Giới, Thiên (tóm), mười sáu nước (lược), Tứ vương thiên (trích), năm cõi trời còn lại (tóm), phát nguyện (trích), ¶1=Bối cảnh, ¶2-3=Ngày trì trai, ¶4-6=Ba loại trai và trai mục đồng, ¶7-14=Thánh trai tám chi, ¶15-20=Năm pháp tùy niệm, ¶21=Ba loại trai và trai mục đồng, ¶22-27=Phước báo cõi trời, ¶28-29=Lời phát nguyện, ¶30-31=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

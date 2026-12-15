@@ -35,6 +35,11 @@ Phật ở Vương Xá, rừng Trúc. Sau bữa trưa, nhiều tỳ-kheo họp �
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 82 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ví dụ con bò vào ruộng
 
 <div class="kinh"><div class="kinh-head">Con bò và ruộng lúa - MA 82</div><div class="kinh-body">
@@ -62,6 +67,11 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 | Được tứ thiền | Người ăn no không muốn ăn | Qua đêm đói, lại muốn ăn |
 | Được vô tưởng tâm định (<span class="han">無想心定</span> <span class="hanviet-inline">(vô tưởng tâm định)</span>) | Tiếng ồn át tiếng dế | Đoàn vua đi rồi, lại nghe tiếng dế |
 
+<div class="kinh"><div class="kinh-head">Sáu hạng người và sáu ví dụ - MA 82 ¶31</div><div class="kinh-body">
+<p class="viet">“Cũng vậy, này Chư Hiền, có một người được Vô tưởng tâm định; được Vô tưởng tâm định rồi liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng.</p>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ví dụ tiếng dế
 
 <div class="kinh"><div class="kinh-head">Tiếng chi-ly-di-lê - MA 82</div><div class="kinh-body">
@@ -83,6 +93,15 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 <p class="viet">“Này Chư Hiền, việc ấy phải như vậy. Lý do vì sao? Vì do không biết như thật, không thấy như chân nên xảy ra như vậy”.</p>
 <span class="kinh-cite">MA 82 - T26 0559b20–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_020" target="_blank" rel="noopener">CBETA T0026_020</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 82 ¶36</div><div class="kinh-body">
+<p class="viet">Tôn giả Đại Câu-hi-la thuyết như vậy, các Tỳ-kheo nghe Tôn giả dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -103,7 +122,7 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=ví dụ con bò (trích), ¶3-7=năm bậc định (bảng tóm), ¶8=tiếng dế (trích), ¶9=kết (trích) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=ví dụ con bò (trích), ¶3-7=năm bậc định (bảng tóm), ¶8=tiếng dế (trích), ¶9=kết (trích), ¶10-11=Ví dụ con bò vào ruộng, ¶12-13=Sáu hạng người và sáu ví dụ, ¶14=Ví dụ tiếng dế, ¶15=Ví dụ con bò vào ruộng, ¶16-17=Sáu hạng người và sáu ví dụ, ¶18=Ví dụ tiếng dế, ¶19=Ví dụ con bò vào ruộng, ¶20-21=Sáu hạng người và sáu ví dụ, ¶22=Ví dụ tiếng dế, ¶23=Ví dụ con bò vào ruộng, ¶24-25=Sáu hạng người và sáu ví dụ, ¶26=Ví dụ tiếng dế, ¶27-28=Sáu hạng người và sáu ví dụ, ¶29-30=Ví dụ tiếng dế, ¶31=Sáu hạng người và sáu ví dụ, ¶32-33=Bối cảnh, ¶34-35=Kết thúc, ¶36=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Phật ở [Ba-la-nại](/tra-cuu/ba-la-nai/), vườn Lộc dã, chỗ Tiên nh
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 66 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại Ba-la-nại, trú ở Tiên nhân đọa xứ, trong vườn Lộc dã.</p>
+<span class="kinh-cite">MA 66 - T26 0508c11–0511c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Một bát cơm của người nhặt mót
 
 A-na-luật kể: xưa ở Ba-la-nại gặp năm mất mùa, ông sống bằng nghề nhặt mót. Bích-chi-phật Vô Hoạn vào thành khất thực, ôm bát không đi ra.
@@ -99,6 +104,15 @@ Ma ba lần đọc kệ khen cõi vua Loa ở thành Kê-đầu, Phật ba lần
 <p class="viet">Ta đã hàng phục ngươi.</p>
 <span class="kinh-cite">MA 66 - T26 0511c06–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 66 ¶59</div><div class="kinh-body">
+<p class="viet">Tôn giả Di-lặc, A-di-đa, A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 66 - T26 0508c11–0511c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -127,7 +141,7 @@ Ma ba lần đọc kệ khen cõi vua Loa ở thành Kê-đầu, Phật ba lần
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=tỳ-kheo bàn luận (tóm), ¶2=A-na-luật kể, nhặt mót (tóm), ¶3=nhường cơm (trích), ¶4=quả phước, kệ (tóm), ¶5=Phật nói vị lai, vua Loa (tóm), ¶6=quở A-di-đa (trích), ¶7=thọ ký A-di-đa (tóm), ¶8=khen Di-lặc (trích), ¶9=y chỉ vàng (trích), ¶10=Ma và kệ (trích bài cuối) -->
+<!-- coverage: ¶1=tỳ-kheo bàn luận (tóm), ¶2=A-na-luật kể, nhặt mót (tóm), ¶3=nhường cơm (trích), ¶4=quả phước, kệ (tóm), ¶5=Phật nói vị lai, vua Loa (tóm), ¶6=quở A-di-đa (trích), ¶7=thọ ký A-di-đa (tóm), ¶8=khen Di-lặc (trích), ¶9=y chỉ vàng (trích), ¶10=Ma và kệ (trích bài cuối), ¶11-13=Một bát cơm của người nhặt mót, ¶14=Tấm y dệt chỉ vàng, ¶15=Phật khen Di-lặc, ¶16=Bối cảnh, ¶17=Phật quở A-di-đa, ¶18=Một bát cơm của người nhặt mót, ¶19=Kết kinh, ¶20=Bối cảnh, ¶21=Tấm y dệt chỉ vàng, ¶22=Bối cảnh, ¶23-30=Phật quở A-di-đa, ¶31=Tấm y dệt chỉ vàng, ¶32-36=Phật khen Di-lặc, ¶37=Tấm y dệt chỉ vàng, ¶38-40=Phật quở A-di-đa, ¶41-43=Phật khen Di-lặc, ¶44-46=Tấm y dệt chỉ vàng, ¶47-49=Bối cảnh, ¶50-54=Tấm y dệt chỉ vàng, ¶55=Bối cảnh, ¶56=Ma Ba-tuần đến quấy, ¶57-58=Tấm y dệt chỉ vàng, ¶59=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 1. SA380 - Kinh Tứ Đế (1) (<span class="han">四聖諦</span>)
 
 <div class="kinh"><div class="kinh-head">Có bốn Thánh đế - SA 380 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 2. SA381 - Kinh Tứ Đế (2) (<span class="han">四聖諦</span>)
 
 <div class="kinh"><div class="kinh-head">Chưa hiện quán thì tu tập - SA 381 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於此四聖諦未無間等者，當修無間等，起增上欲，方便堪能，正念正知，應當覺。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於此四聖諦未無間等者，當修無間等，起增上欲，方便堪能，正念正知，應當覺。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế. Nhược Tỳ-kheo ư thử tứ thánh đế vị vô gian đẳng giả, đương tu vô gian đẳng, khởi tăng thướng dục, phương tiện kham năng, chánh niệm chánh tri, ưng đương giác.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 3. SA382 - Kinh Đương Tri (<span class="han">當知</span>)
 
 <div class="kinh"><div class="kinh-head">Nên biết, nên hiểu - SA 382 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦當知、當解，於集聖諦當知、當斷，於苦滅聖諦當知、當證，於苦滅道跡聖諦當知、當修。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦當知、當解，於集聖諦當知、當斷，於苦滅聖諦當知、當證，於苦滅道跡聖諦當知、當修。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế. Nhược Tỳ-kheo ư khổ thánh đế đương tri, đương giải, ư tập thánh đế đương tri, đương đoạn, ư khổ diệt thánh đế đương tri, đương chứng, ư khổ diệt đạo tích thánh đế đương tri, đương tu.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 4. SA383 - Kinh Dĩ Tri (<span class="han">已知</span>)
 
 <div class="kinh"><div class="kinh-head">Đã biết, đã hiểu - SA 383 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘則斷愛欲，轉去諸結，於慢、無明等究竟苦邊。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘則斷愛欲，轉去諸結，於慢、無明等究竟苦邊。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế. Nhược Tỳ-kheo ư khổ thánh đế dĩ tri, dĩ giải, ư khổ tập thánh đế dĩ tri, dĩ đoạn, ư khổ diệt thánh đế dĩ tri, dĩ chứng, ư khổ diệt đạo tích thánh đế dĩ tri, dĩ tu. Như thị Tỳ-kheo tắc đoạn ái dục, chuyển khứ chư kết, ư mạn, vô minh đẳng cứu cánh khổ biên.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 5. SA384 - Kinh Lậu Tận (<span class="han">漏盡</span>)
 
 <div class="kinh"><div class="kinh-head">Lậu tận - SA 384 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘名阿羅漢，諸漏已盡，所作已作，離諸重擔，逮得己利，盡諸有結，正智善解脫。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘名阿羅漢，諸漏已盡，所作已作，離諸重擔，逮得己利，盡諸有結，正智善解脫。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế. Nhược Tỳ-kheo ư khổ thánh đế dĩ tri, dĩ giải, ư khổ tập thánh đế dĩ tri, dĩ đoạn, ư khổ diệt thánh đế dĩ tri, dĩ chứng, ư khổ diệt đạo tích thánh đế dĩ tri, dĩ tu. Như thị Tỳ-kheo danh A-la-hán, chư lậu dĩ tận, sở tác dĩ tác, ly chư trọng đảm, đãi đắc kỷ lợi, tận chư hữu kết, chánh trí thiện giải thoát.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 6. SA385 - Kinh Biên Tế (<span class="han">邊際</span>)
 
 <div class="kinh"><div class="kinh-head">Biên tế khổ - SA 385 ¶1-2</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘邊際、究竟邊際、離垢邊際，梵行已終，純一清白，名為上士。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘邊際、究竟邊際、離垢邊際，梵行已終，純一清白，名為上士。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế. Nhược Tỳ-kheo ư khổ thánh đế dĩ tri, dĩ giải, ư khổ tập thánh đế dĩ tri, dĩ đoạn, ư khổ diệt thánh đế dĩ tri, dĩ chứng, ư khổ diệt đạo tích thánh đế dĩ tri, dĩ tu. Như thị Tỳ-kheo biên tế, cứu cánh biên tế, ly cấu biên tế, phạm hạnh dĩ chung, thuần nhất thanh bạch, danh vi thướng sĩ.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế đã biết, đã hiểu; đối với Khổ tập Thánh đế đã biết, đã đoạn; đối với Khổ diệt Thánh đế đã biết, đã chứng; đối với con đường đưa đến sự diệt tận của Khổ Thánh đế đã biết, đã tu. Như vậy, Tỳ-kheo này đạt đến tận cùng cứu cánh, tận cùng lìa hết cấu nhiễm, tận cùng phạm hạnh đã hoàn thành, thuần nhất trong sạch, được gọi là Thượng sĩ.”</p>
@@ -108,7 +108,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 7. SA386 - Kinh Hiền Thánh (1) (<span class="han">無有關鍵</span>)
 
 <div class="kinh"><div class="kinh-head">Không còn then khóa - SA 386 ¶1-2</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘無有關鍵，平治城壍，度諸嶮難，解脫結縛，名為賢聖，建立聖幢。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘無有關鍵，平治城壍，度諸嶮難，解脫結縛，名為賢聖，建立聖幢。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế đã biết, đã hiểu; đối với Khổ tập Thánh đế đã biết, đã đoạn; đối với Khổ diệt Thánh đế đã biết, đã chứng; đối với con đường đưa đến sự diệt tận của Khổ Thánh đế đã biết, đã tu. Như vậy, Tỳ-kheo không còn then khóa, san bằng thành hào, vượt qua các hiểm nạn, cởi mở các ràng buộc, được gọi là Hiền thánh dựng ngọn cờ Thánh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
@@ -118,7 +118,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 8. SA387 - Kinh Hiền Thánh (2) (<span class="han">無有關鍵</span>)
 
 <div class="kinh"><div class="kinh-head">Năm hình ảnh của người giải thoát - SA 387 ¶1-8</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘無有關鍵，平治城塹，度諸峻難，名為賢聖，建立聖幢。諸比丘！云何無有關鍵？謂五下分結已斷、已知，是名離關鍵。云何平治城塹，無明謂之深塹，彼得斷知，是名平治城塹。云何度諸嶮難？謂無際生死，究竟苦邊，是名度諸嶮難。云何解脫結縛？謂愛已斷、已知。云何建立聖幢？謂我慢已斷、已知，是名建立聖幢。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修。如是比丘無有關鍵，平治城塹，度諸峻難，名為賢聖，建立聖幢。諸比丘！云何無有關鍵？謂五下分結已斷、已知，是名離關鍵。云何平治城塹，無明謂之深塹，彼得斷知，是名平治城塹。云何度諸嶮難？謂無際生死，究竟苦邊，是名度諸嶮難。云何解脫結縛？謂愛已斷、已知。云何建立聖幢？謂我慢已斷、已知，是名建立聖幢。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế. Nhược Tỳ-kheo ư khổ thánh đế dĩ tri, dĩ giải, ư khổ tập thánh đế dĩ tri, dĩ đoạn, ư khổ diệt thánh đế dĩ tri, dĩ chứng, ư khổ diệt đạo tích thánh đế dĩ tri, dĩ tu. Như thị Tỳ-kheo vô hữu quan kiện, bình trị thành tiệm, độ chư tuấn nan, danh vi hiền thánh, kiến lập thánh tràng. Chư Tỳ-kheo! Vân hà vô hữu quan kiện? Vị ngũ hạ phân kết dĩ đoạn, dĩ tri, thị danh ly quan kiện. Vân hà bình trị thành tiệm, vô minh vị chi thâm tiệm, bỉ đắc đoạn tri, thị danh bình trị thành tiệm. Vân hà độ chư hiểm nan? Vị vô tế sanh tử, cứu cánh khổ biên, thị danh độ chư hiểm nan. Vân hà giải thoát kết buộc? Vị ái dĩ đoạn, dĩ tri. Vân hà kiến lập thánh tràng? Vị ngã mạn dĩ đoạn, dĩ tri, thị danh kiến lập thánh tràng.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo năm vị Tỳ-kheo:</p>
@@ -135,7 +135,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 9. SA388 - Kinh Ngũ Chi Lục Phần (<span class="han">五支六分</span>)
 
 <div class="kinh"><div class="kinh-head">Năm chi, sáu phần - SA 388 ¶1-3</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修，是名比丘斷五支，成六分，守護於一，依猗於四，捨除諸諦，離四衢，證諸覺想，自身所作，心善解脫，慧善解脫，純一清白，名為上士。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四聖諦。何等為四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。若比丘於苦聖諦已知、已解，於苦集聖諦已知、已斷，於苦滅聖諦已知、已證，於苦滅道跡聖諦已知、已修，是名比丘斷五支，成六分，守護於一，依猗於四，捨除諸諦，離四衢，證諸覺想，自身所作，心善解脫，慧善解脫，純一清白，名為上士。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tứ thánh đế. Hà đẳng vi tứ? Vị khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế. Nhược Tỳ-kheo ư khổ thánh đế dĩ tri, dĩ giải, ư khổ tập thánh đế dĩ tri, dĩ đoạn, ư khổ diệt thánh đế dĩ tri, dĩ chứng, ư khổ diệt đạo tích thánh đế dĩ tri, dĩ tu, thị danh Tỳ-kheo đoạn ngũ chi, thành lục phân, thủ hộ ư nhất, y y ư tứ, xả trừ chư đế, ly tứ cù, chứng chư giác tưởng, tự thân sở tác, tâm thiện giải thoát, tuệ thiện giải thoát, thuần nhất thanh bạch, danh vi thướng sĩ.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo năm vị Tỳ-kheo:</p>
@@ -147,7 +147,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 10. SA389 - Kinh Lương Y (<span class="han">大醫王</span>)
 
 <div class="kinh"><div class="kinh-head">Bậc Đại y vương - SA 389 ¶1-9</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四法成就，名曰大醫王者，所應王之具、王之分。何等為四？一者善知病，二者善知病源，三者善知病對治，四者善知治病已，當來更不動發。云何名良醫善知病？謂良醫善知如是如是種種病，是名良醫善知病。云何良醫善知病源？謂良醫善知此病因風起、癖陰起、涎唾起、眾冷起、因現事起、時節起，是名良醫善知病源。云何良醫善知病對治？謂良醫善知種種病，應塗藥、應吐、應下、應灌鼻、應熏、應取汗。如是比種種對治，是名良醫善知對治。云何良醫善知治病已，於未來世永不動發？謂良醫善治種種病，令究竟除，於未來世永不復起，是名良醫善知治病，更不動發。「如來、應、等正覺為大醫王，成就四德，療眾生病，亦復如是。云何為四？謂如來知此是苦聖諦如實知、此是苦集聖諦如實知、此是苦滅聖諦如實知、此是苦滅道跡聖諦如實知。諸比丘！彼世間良醫於生根本對治不如實知，老、病、死、憂、悲、惱、苦根本對治不如實知，如來、應、等正覺為大醫王，於生根本知對治如實知，於老、病、死、憂、悲、惱、苦根本對治如實知，是故如來、應、等正覺名大醫王。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「有四法成就，名曰大醫王者，所應王之具、王之分。何等為四？一者善知病，二者善知病源，三者善知病對治，四者善知治病已，當來更不動發。云何名良醫善知病？謂良醫善知如是如是種種病，是名良醫善知病。云何良醫善知病源？謂良醫善知此病因風起、癖陰起、涎唾起、眾冷起、因現事起、時節起，是名良醫善知病源。云何良醫善知病對治？謂良醫善知種種病，應塗藥、應吐、應下、應灌鼻、應熏、應取汗。如是比種種對治，是名良醫善知對治。云何良醫善知治病已，於未來世永不動發？謂良醫善治種種病，令究竟除，於未來世永不復起，是名良醫善知治病，更不動發。「如來、應、等正覺為大醫王，成就四德，療眾生病，亦復如是。云何為四？謂如來知此是苦聖諦如實知、此是苦集聖諦如實知、此是苦滅聖諦如實知、此是苦滅道跡聖諦如實知。諸比丘！彼世間良醫於生根本對治不如實知，老、病、死、憂、悲、惱、苦根本對治不如實知，如來、應、等正覺為大醫王，於生根本知對治如實知，於老、病、死、憂、悲、惱、苦根本對治如實知，是故如來、應、等正覺名大醫王。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có bốn pháp, nếu thành tựu thì được gọi là bậc Đại y vương, đầy đủ các chi phần cần phải có. Những gì là bốn? Một là khéo biết bệnh; hai là khéo biết nguyên nhân của bệnh; ba là khéo biết cách đối trị bệnh; bốn là khéo biết trị bệnh để về sau bệnh không còn tái phát nữa.</p>

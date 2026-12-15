@@ -43,6 +43,11 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 17 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Na-lan-đà, ở xóm Tường, rừng Nại.</p>
+<span class="kinh-cite">MA 17 - T26 0439c25–0440c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tảng đá dưới vực
 
 Đức Phật không trả lời ngay mà hỏi lại: người làm [mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) bất thiện, lúc chết được đông người chắp tay cầu khấn, có lên trời không? Già-di-ni đáp không. Rồi Ngài đưa ví dụ:

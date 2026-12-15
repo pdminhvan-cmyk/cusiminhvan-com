@@ -145,13 +145,13 @@ Ví dụ thứ năm sắc hơn. Người dòng cao được bảo lấy **nhánh
 Ví dụ thứ sáu đẩy hình ảnh lửa tới cùng: những ngọn lửa nhen từ đủ loại gỗ ấy — phải chăng chỉ một thứ lửa mới "có ngọn, có màu sắc, có sức nóng, có ánh sáng" và dùng được, còn thứ khác thì không? Ma-nạp khẳng định **mọi** ngọn lửa đều đủ bốn tính ấy và đều dùng được; cho rằng chỉ riêng một thứ lửa có (hoặc không có) các tính ấy là "trường hợp không thể có".
 
 <div class="kinh"><div class="kinh-head">Mọi ngọn lửa đều cháy sáng - MA 151 ¶49</div><div class="kinh-body">
-<p class="han">但彼一切火皆有［火＊僉］、有色、有熱、有光，皆能作火事。</p>
+<p class="han">但彼一切火皆有㷿、有色、有熱、有光，皆能作火事。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đãn bỉ nhất thiết hỏa giai hữu □, hữu sắc, hữu nhiệt, hữu quang, giai năng tác hỏa sự.</p>
 <p class="viet">nhưng tất cả những thứ lửa kia đều có ngọn, có màu sắc, có sức nóng, có ánh sáng, đều có thể dùng vào các công việc do lửa đem lại.</p>
 <span class="kinh-cite">MA 151 - T26 0665a12–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
-*(Trong nguyên văn Hán, chữ chỉ "ngọn lửa" là một chữ hiếm, bản Taishō ghi bằng ký hiệu ghép <span class="han">［火＊僉］</span> <span class="hanviet-inline">(□)</span> — tức bộ <span class="han">火</span> <span class="hanviet-inline">(hỏa)</span> ghép với <span class="han">僉</span> <span class="hanviet-inline">(thiêm)</span>; bản Việt của Tuệ Sỹ dịch là "ngọn".)*
+*(Trong nguyên văn Hán, chữ chỉ "ngọn lửa" là một chữ hiếm, bản Taishō ghi bằng ký hiệu ghép <span class="han">㷿</span> <span class="hanviet-inline">(□)</span> — tức bộ <span class="han">火</span> <span class="hanviet-inline">(hỏa)</span> ghép với <span class="han">僉</span> <span class="hanviet-inline">(thiêm)</span>; bản Việt của Tuệ Sỹ dịch là "ngọn".)*
 
 ### Bảng tổng hợp sáu lần cật vấn
 

@@ -35,6 +35,11 @@ Phật ở thành [Vương Xá](/tra-cuu/vuong-xa/), rừng Trúc, vườn Ca-la
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 69 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong vườn Ca-lan-đa, rừng Trúc, cùng an cư mùa mưa với đại chúng Tỳ-kheo.</p>
+<span class="kinh-cite">MA 69 - T26 0518c08–0520b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ai kính trọng được chúng tỳ-kheo?
 
 <div class="kinh"><div class="kinh-head">Câu hỏi với Xá-lợi-phất - MA 69</div><div class="kinh-body">
@@ -74,6 +79,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">cũng như vua và đại thần tắm nước trong mát, thoa bột hương tốt khiến thân thể thơm sạch, thì này Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni tự quán tâm mình, khiến cho thân tịch tịnh, cũng giống như thế. Này Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni nào thành tựu việc quán tâm mình, khiến cho thân tịch tịnh, vị ấy có thể kính trọng, phụng sự Thế Tôn, Pháp và Chúng Tỳ-kheo, cùng với giới, bất phóng dật, bố thí và định.”</p>
 <span class="kinh-cite">MA 69 - T26 0520b08–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 69 ¶38</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 69 - T26 0518c08–0520b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -107,7 +121,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=rằm tụng giới (tóm), ¶2-4=hỏi đáp với Xá-lợi-phất (trích), ¶5=ví dụ 1 (trích), ¶6-25=ví dụ 2-21 (tóm, bảng), ¶26=ví dụ 22 (trích), ¶27-33=ví dụ 23-29 (tóm), ¶34=ví dụ 30 (trích) -->
+<!-- coverage: ¶1=rằm tụng giới (tóm), ¶2-4=hỏi đáp với Xá-lợi-phất (trích), ¶5=ví dụ 1 (trích), ¶6-25=ví dụ 2-21 (tóm, bảng), ¶26=ví dụ 22 (trích), ¶27-33=ví dụ 23-29 (tóm), ¶34=ví dụ 30 (trích), ¶35-36=Ví dụ thứ hai mươi hai: con đường, ¶37=Ví dụ thứ ba mươi: tắm sạch, ¶38=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 156 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 156 - T26 0678a25–0679a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma156/vi/tue_sy" target="_blank" rel="noopener">ma156/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Còn ai học pháp Bà-la-môn xưa?
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của các Bà-la-môn - MA 156</div><div class="kinh-body">
@@ -132,6 +137,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Bạch Thế Tôn, chúng con đã biết. Bạch Thiện Thệ, chúng con đã rõ. Nay chúng con tự đem mình quy y Phật, Pháp, và Chúng Tỳ-kheo, mong Thế Tôn nhận chúng con làm những Ưu-bà-tắc từ nay và đến trọn đời; chúng con tự đem mình quy y cho đến lúc mạng chung.”</p>
 <span class="kinh-cite">MA 156 - T26 0679a18–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma156/vi/tue_sy" target="_blank" rel="noopener">ma156/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_039" target="_blank" rel="noopener">CBETA T0026_039</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 156 ¶10</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, các Bà-la-môn nước Câu-sa-la và các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 156 - T26 0678a25–0679a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma156/vi/tue_sy" target="_blank" rel="noopener">ma156/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -152,7 +166,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: câu hỏi (trích), Bà-la-môn xưa (trích kệ), không giết bò (trích kệ), tham của (trích kệ), giết bò (trích kệ), kết + quy y (trích) -->
+<!-- coverage: câu hỏi (trích), Bà-la-môn xưa (trích kệ), không giết bò (trích kệ), tham của (trích kệ), giết bò (trích kệ), kết + quy y (trích), ¶1=Bối cảnh, ¶2=Kết kinh, ¶3-6=Còn ai học pháp Bà-la-môn xưa?, ¶7-9=Các Bà-la-môn xin quy y, ¶10=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

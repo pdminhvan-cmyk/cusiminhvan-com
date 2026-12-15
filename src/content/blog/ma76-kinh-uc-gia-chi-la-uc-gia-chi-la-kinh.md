@@ -35,6 +35,11 @@ Phật ở Úc-già-chi-la, bên bờ hồ Hằng thủy. Một tỳ-kheo buổi
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 76 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Úc-già-chi-la, ở bên bờ hồ Hằng thủy. Bấy giờ, một Tỳ-kheo vào lúc xế, từ chỗ tĩnh tọa đứng dậy, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi qua một bên, bạch rằng:</p>
+<span class="kinh-cite">MA 76 - T26 0543c03–0544b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời xin
 
 <div class="kinh"><div class="kinh-head">Xin pháp ngắn gọn - MA 76</div><div class="kinh-body">
@@ -77,6 +82,11 @@ Rồi quán thân ở ngoài, quán thân cả trong lẫn ngoài, cùng một c
 
 Mỗi tầng chỉ bắt đầu khi tầng trước đã <span class="han">極善修</span> <span class="hanviet-inline">(cực thiện tu)</span>; sau mỗi tầng, Phật lặp lại lời dặn tu định trong mọi oai nghi.
 
+<div class="kinh"><div class="kinh-head">Bốn tầng, rồi tâm từ - MA 76 ¶8</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, nếu tu tập các định này, tu một cách khéo léo thì nên tu thêm quán pháp nơi nội pháp, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não.</p>
+<span class="kinh-cite">MA 76 - T26 0543c03–0544b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Hai quả, được một
 
 <div class="kinh"><div class="kinh-head">Hai quả - MA 76</div><div class="kinh-body">
@@ -94,6 +104,15 @@ Vị tỳ-kheo thọ trì, về sống một mình, tinh cần, và:
 <p class="viet">Tôn giả đã biết pháp, đắc A-la-hán.</p>
 <span class="kinh-cite">MA 76 - T26 0544b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 76 ¶13</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 76 - T26 0543c03–0544b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -115,7 +134,7 @@ Vị tỳ-kheo thọ trì, về sống một mình, tinh cần, và:
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm); ¶2=lời xin (trích); ¶3=quán thân + định (trích); ¶4-6=thọ, tâm, pháp (bảng tóm); ¶7=tâm từ (bảng tóm); ¶8=ba hệ quả (trích hai quả); ¶9=đắc A-la-hán (trích) -->
+<!-- coverage: ¶1=bối cảnh (tóm); ¶2=lời xin (trích); ¶3=quán thân + định (trích); ¶4-6=thọ, tâm, pháp (bảng tóm); ¶7=tâm từ (bảng tóm); ¶8=ba hệ quả (trích hai quả); ¶9=đắc A-la-hán (trích), ¶10=Bốn tầng  rồi tâm từ, ¶11-12=Hai quả  được một, ¶13=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

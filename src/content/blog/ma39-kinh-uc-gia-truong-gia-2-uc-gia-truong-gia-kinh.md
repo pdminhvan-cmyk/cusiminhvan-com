@@ -35,6 +35,11 @@ Không lâu sau khi Phật nhập Niết-bàn, nhiều Trưởng lão ở Tì-x�
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 39 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời sau khi Phật nhập Niết-bàn không bao lâu, có một số đông Tỳ-kheo Thượng tôn Trưởng lão trú tại Tì-xá-li, ở bên dòng sông Di hầu, tại ngôi lầu cao.</p>
+<span class="kinh-cite">MA 39 - T26 0481b15–0482c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tàu chìm và lời khuyên
 
 <div class="kinh"><div class="kinh-head">Tàu hàng chìm - MA 39</div><div class="kinh-body">
@@ -76,6 +81,15 @@ Người nghèo muốn giàu nhất làng; người giàu làng muốn giàu nh�
 </div></div>
 
 Bản Hán ghi rõ <span class="han">第四禪</span> <span class="hanviet-inline">(đệ tứ thiền)</span>; bản Việt dịch "v.v..., cho đến". Đây là [tứ thiền](/tra-cuu/tu-thien/).
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 39 ¶36</div><div class="kinh-body">
+<p class="viet">Trưởng giả Úc-già sau khi nghe Tôn giả A-nan thuyết pháp, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 39 - T26 0481b15–0482c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -102,7 +116,7 @@ Bản Hán ghi rõ <span class="han">第四禪</span> <span class="hanviet-inlin
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-2=bối cảnh, đại thí (tóm), ¶3=tàu chìm (trích), ¶4-13=Trưởng lão nhờ A-nan (tóm), ¶14-20=A-nan đến nói (tóm), ¶21=Úc-già đáp (trích), ¶22-24=chuỗi ước muốn (tóm), ¶24=Chuyển luân vương (trích), ¶26-33=ba điều như MA38 (tóm), ¶34=tứ thiền (trích), ¶36-39=cúng dường, A-nan thuyết pháp (tóm) -->
+<!-- coverage: ¶1-2=bối cảnh, đại thí (tóm), ¶3=tàu chìm (trích), ¶4-13=Trưởng lão nhờ A-nan (tóm), ¶14-20=A-nan đến nói (tóm), ¶21=Úc-già đáp (trích), ¶22-24=chuỗi ước muốn (tóm), ¶24=Chuyển luân vương (trích), ¶26-33=ba điều như MA38 (tóm), ¶34=tứ thiền (trích), ¶36-39=cúng dường, A-nan thuyết pháp (tóm), ¶25=Tàu chìm và lời khuyên, ¶35=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: lời kể đại thí lặp bốn lần, chỉ tóm một lần; KHUON-CHUNG=khung lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

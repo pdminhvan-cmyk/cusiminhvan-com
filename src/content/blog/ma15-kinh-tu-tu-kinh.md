@@ -67,6 +67,11 @@ Ba đoạn kế tiếp giải thích từng nghiệp. Tóm theo bản Việt:
 | Ý | sân | mong người kia bị giết, bị trói, chịu khổ vô lượng |
 | Ý | tà kiến | cho rằng không có bố thí, không có nghiệp thiện ác và quả báo, không có đời này đời sau |
 
+<div class="kinh"><div class="kinh-head">Mười nghiệp bất thiện - MA 15 ¶5</div><div class="kinh-body">
+<p class="viet">“Những gì là ba nghiệp do thân cố ý tạo bất thiện, đưa đến khổ quả, phải thọ khổ báo? Một là sát sanh, quá hung dữ, uống máu, cứ muốn sát hại, không thương xót chúng sanh, cho đến loài côn trùng.</p>
+<span class="kinh-cite">MA 15 - T26 0437b25–0438b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tâm từ vô lượng
 
 <div class="kinh"><div class="kinh-head">Tâm từ khắp các phương - MA 15 ¶7-9</div><div class="kinh-body">
@@ -88,6 +93,15 @@ Ba đoạn kế tiếp giải thích từng nghiệp. Tóm theo bản Việt:
 </div></div>
 
 Phần còn lại lặp nguyên khung trên cho tâm bi, hỷ, xả, rồi kết kinh.
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 15 ¶12</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 15 - T26 0437b25–0438b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

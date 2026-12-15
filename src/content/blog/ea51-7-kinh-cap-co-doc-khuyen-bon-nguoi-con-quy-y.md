@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn kho báu - EA 51.7</div><div class="kinh-body">
-<p class="han">世尊告曰：「有四大藏。云何為四？有伊羅鉢龍在乾陀衛，此名一藏，無數珍寶積滿其宮。復有斑稠大藏在蜜締羅國，珍寶積聚不可稱計。復有賓伽羅大藏在須賴吒國，珍寶積聚不可稱計。復有蠰佉大藏在婆羅［木＊奈］國，珍寶積聚不可稱計。設閻浮地男女大小，各各探抱四年四月四日取伊羅鉢藏者，終不減少；斑稠藏，四年四月四日各來取者，不知減少；賓伽羅藏，四年四月四日各各取者，不知減少；蠰佉大藏在婆羅［木＊奈］國，四年四月四日取者，不知減少。是謂，長者！四大寶藏。若閻浮地男女大小，各各探抱經四年四月四日不知減少。</p>
+<p class="han">世尊告曰：「有四大藏。云何為四？有伊羅鉢龍在乾陀衛，此名一藏，無數珍寶積滿其宮。復有斑稠大藏在蜜締羅國，珍寶積聚不可稱計。復有賓伽羅大藏在須賴吒國，珍寶積聚不可稱計。復有蠰佉大藏在婆羅㮈國，珍寶積聚不可稱計。設閻浮地男女大小，各各探抱四年四月四日取伊羅鉢藏者，終不減少；斑稠藏，四年四月四日各來取者，不知減少；賓伽羅藏，四年四月四日各各取者，不知減少；蠰佉大藏在婆羅㮈國，四年四月四日取者，不知減少。是謂，長者！四大寶藏。若閻浮地男女大小，各各探抱經四年四月四日不知減少。</p>
 <p class="viet">Thế Tôn nói:</p>
 <p class="viet">“Có bốn kho báu lớn. Những gì là bốn? Kho của rồng Y-bát-la ở nước Càn-đà-vệ, là một kho. Trong cung này chứa đầy vô số vật trân bảo. Kho Ban-trù ở nước Mật-đế-la, chứa trân bảo nhiều vô lượng không thể kể hết. Kho Tân-già-la tại nước Tu-lại-tra, chứa trân bảo nhiều không thể kể. Kho Tương-khư tại nước Bà-la-nại chứa trân bảo nhiều không thể kể. Giả sử trai gái lớn nhỏ trong cõi Diêm-phù-địa mỗi người đến khuân vác trong suốt bốn năm, bốn tháng, bốn ngày, kho Y-bát-la vẫn không hề vơi bớt. Mỗi người đến lấy nơi kho Ban-trù, suốt bốn năm, bốn tháng, bốn ngày, kho vẫn không vơi bớt. Mỗi người đến lấy nơi kho Tân-già-la tại nước Tu-lại-tra, suốt bốn năm, bốn tháng, bốn ngày, kho vẫn không vơi bớt. Mỗi người đến lấy nơi kho Tương-khư tại nước Bà-la-nại, suốt bốn năm, bốn tháng, bốn ngày, kho vẫn không vơi bớt.</p>
 <p class="viet">“Này Trưởng giả, đó là bốn kho lớn, mà trai gái lớn nhỏ trong cõi Diêm-phù-địa mỗi người đến khuân vác trong suốt bốn năm, bốn tháng, bốn ngày, vẫn không hề vơi bớt.</p>

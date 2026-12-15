@@ -35,6 +35,11 @@ Phật ở xứ Câu-lâu-sấu, đô ấp Kiếm-ma-sắt-đàm của người 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 111 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu, ở Kiếm-ma-sắt-đàm, một đô ấp của Câu-lâu.</p>
+<span class="kinh-cite">MA 111 - T26 0599b10–0600b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma111/vi/tue_sy" target="_blank" rel="noopener">ma111/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Sáu pháp cần biết
 
 <div class="kinh"><div class="kinh-head">Biết lậu cho đến biết khổ - MA 111</div><div class="kinh-body">
@@ -96,6 +101,21 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 | Nghiệp | <span class="han">業</span> <span class="hanviet-inline">(nghiệp)</span> | Tư và nghiệp đã tư | Xúc | Thánh đạo tám chi |
 | Khổ | <span class="han">苦</span> <span class="hanviet-inline">(khổ)</span> | Sanh, già, bệnh, chết..., năm thủ uẩn | Ái | Thánh đạo tám chi |
 
+<div class="kinh"><div class="kinh-head">Bảng sáu pháp - MA 111 ¶11</div><div class="kinh-body">
+<p class="viet">“Thế nào là biết lậu? Biết có ba lậu: dục lậu, hữu lậu và vô minh lậu. Đó là biết lậu? Thế nào biết nhân sanh của lậu?</p>
+<span class="kinh-cite">MA 111 - T26 0599b10–0600b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma111/vi/tue_sy" target="_blank" rel="noopener">ma111/vi/tue_sy</a>)</span>
+</div></div>
+
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 111 ¶17</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 111 - T26 0599b10–0600b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma111/vi/tue_sy" target="_blank" rel="noopener">ma111/vi/tue_sy</a>)</span>
+</div></div>
+
+
 ## Giải thích
 
 **1. Một khung sáu mặt.** Mỗi pháp được biết theo cùng một khung: nó là gì, từ đâu sanh, đưa đến quả gì, có hơn kém ra sao, diệt bằng cách diệt cái gì, và con đường diệt. Khung này gần với bốn đế, thêm hai mặt "hữu báo" và "thắng liệt". Con đường diệt của cả sáu đều là [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).
@@ -117,7 +137,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=mở đầu + sáu pháp (trích), ¶2=lậu (trích), ¶3=thọ (trích), ¶4=tưởng (bảng), ¶5=dục (bảng + ghi chú), ¶6=nghiệp (trích), ¶7=khổ (trích) -->
+<!-- coverage: ¶1=mở đầu + sáu pháp (trích), ¶2=lậu (trích), ¶3=thọ (trích), ¶4=tưởng (bảng), ¶5=dục (bảng + ghi chú), ¶6=nghiệp (trích), ¶7=khổ (trích), ¶8-10=Sáu pháp cần biết, ¶11=Biết lậu, ¶12=Biết thọ, ¶13-14=Sáu pháp cần biết, ¶15=Biết nghiệp, ¶16=Biết khổ, ¶17=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

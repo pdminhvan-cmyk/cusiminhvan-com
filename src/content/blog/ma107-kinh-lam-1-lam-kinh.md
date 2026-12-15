@@ -23,6 +23,8 @@ index: false
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA107-108 tương đương **MN17** (Trung Bộ), xem bài [MN17 - Kinh Khu Rừng](/blog/mn17-kinh-khu-rung-vanapattha/); cùng AN9.6 (Tăng Chi Bộ) và EA45.3 (Tăng Nhất A-hàm) (xem [suttacentral.net/ma107](https://suttacentral.net/ma107)). Không có kinh Trường Bộ (DN) tương đương.
 
+> 🔗 **Song tạng:** bản Pāli tương đương đã có bài riêng: [MN17 - Kinh Khu Rừng](/blog/mn17-kinh-khu-rung-vanapattha/). Điểm khác chính giữa bản Hán (Trung A-hàm) và bản Pāli được nêu ở mục "Đối chiếu các tạng".
+
 ## Phẩm Lâm trên site
 
 **MA107 - Kinh Lâm (1)** · [MA108 - Kinh Lâm (2)](/blog/ma108-kinh-lam-2-lam-kinh/) · [MA109 - Kinh Tự Quán Tâm (1)](/blog/ma109-kinh-tu-quan-tam-tu-quan-tam-kinh/) · [MA110 - Kinh Tự Quán Tâm (2)](/blog/ma110-kinh-tu-quan-tam-2-tu-quan-tam-kinh/) · [MA111 - Kinh Đạt Phạm Hạnh](/blog/ma111-kinh-dat-pham-hanh-dat-pham-hanh-kinh/) · [MA112 - Kinh A-nô-ba](/blog/ma112-kinh-a-no-ba-a-no-ba-kinh/) · [MA113 - Kinh Chư Pháp Bổn](/blog/ma113-kinh-chu-phap-bon-chu-phap-bon-kinh/) · [MA114 - Kinh Ưu-đà-la](/blog/ma114-kinh-uu-da-la-uu-da-la-kinh/) · [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/) · [MA116 - Kinh Cù-đàm-di](/blog/ma116-kinh-cu-dam-di-cu-dam-di-kinh/)
@@ -34,6 +36,11 @@ Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại 
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Đức Phật tự dạy các tỳ-kheo. CBETA ghi cuối kinh: 1.165 chữ. Đầu quyển 27 có bài kệ tóm tắt mười kinh của phẩm Lâm: hai kinh Lâm, hai kinh Quán Tâm, Đạt, A-nô-ba, Pháp Bổn, Ưu-đà-la, Mật Hoàn, Cù-đàm-di.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 107 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 107 - T26 0596c21–0597c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma107/vi/tue_sy" target="_blank" rel="noopener">ma107/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Dễ sống mà đạo không tiến
 
@@ -73,6 +80,21 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 | Không tiến | Khó tìm | Đi ngay trong đêm, không từ biệt | <span class="han">夜半而去</span> <span class="hanviet-inline">(dạ bán nhi khứ)</span> |
 | Tiến | Dễ tìm | Ở trọn đời | <span class="han">終身至其命盡</span> <span class="hanviet-inline">(chung thân chí kỳ mạng tận)</span> |
 
+<div class="kinh"><div class="kinh-head">Bốn trường hợp trong kinh - MA 107 ¶7</div><div class="kinh-body">
+<p class="viet">“Tỳ-kheo ấy đã quán như vậy rồi, nên ở lại khu rừng này”.</p>
+<span class="kinh-cite">MA 107 - T26 0596c21–0597c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma107/vi/tue_sy" target="_blank" rel="noopener">ma107/vi/tue_sy</a>)</span>
+</div></div>
+
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 107 ¶15</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 107 - T26 0596c21–0597c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma107/vi/tue_sy" target="_blank" rel="noopener">ma107/vi/tue_sy</a>)</span>
+</div></div>
+
+
 ## Giải thích
 
 **1. Thước đo là đạo nghiệp.** Năm điều được xét: [chánh niệm](/tra-cuu/chanh-niem/), định, giải thoát, lậu tận, [Niết-bàn](/tra-cuu/niet-ban/). Áo chăn, ăn uống chỉ là điều thứ hai. Câu then chốt là "ta xuất gia học đạo không phải vì áo chăn".
@@ -94,7 +116,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=dễ sống, đạo không tiến (trích), ¶2=khó sống, đạo tiến (bảng tóm), ¶3=khó sống, đạo không tiến (trích), ¶4=dễ sống, đạo tiến + mở rộng (trích) -->
+<!-- coverage: ¶1=dễ sống, đạo không tiến (trích), ¶2=khó sống, đạo tiến (bảng tóm), ¶3=khó sống, đạo không tiến (trích), ¶4=dễ sống, đạo tiến + mở rộng (trích), ¶5-6=Dễ sống mà đạo không tiến, ¶7=Bốn trường hợp trong kinh, ¶8-9=Dễ sống mà đạo không tiến, ¶10=Khó sống và đạo không tiến, ¶11-12=Dễ sống mà đạo không tiến, ¶13-14=Dễ sống và đạo tiến, ¶15=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

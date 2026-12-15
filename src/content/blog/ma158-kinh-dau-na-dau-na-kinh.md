@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 158 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 158 - T26 0680b22–0681c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma158/vi/tue_sy" target="_blank" rel="noopener">ma158/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Đầu-na tự xưng
 
 <div class="kinh"><div class="kinh-head">Dòng dõi thanh tịnh bảy đời - MA 158</div><div class="kinh-body">
@@ -88,6 +93,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Thưa Cù-đàm, ngay hạng sau cùng là Bà-la-môn Chiên-đà-la, con cũng không sánh kịp huống nữa là các hạng Bà-la-môn trên. Bạch Thế Tôn, con đã biết. Bạch Thiện Thệ, con đã rõ. Bạch Thế Tôn, con nay tự đem mình quy y Phật, Pháp và chúng Tỳ-kheo. Mong Thế Tôn nhận con làm Ưu-bà-tắc. Từ nay cho đến trọn đời, con tự đem mình quy y cho đến lúc mạng chung.”</p>
 <span class="kinh-cite">MA 158 - T26 0681c17–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma158/vi/tue_sy" target="_blank" rel="noopener">ma158/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 158 ¶16</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, Bà-la-môn Đầu-na sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 158 - T26 0680b22–0681c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma158/vi/tue_sy" target="_blank" rel="noopener">ma158/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -108,7 +122,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: tự xưng (trích), năm hạng (trích), ngang Phạm thiên (trích), ngang chư Thiên (trích), không vượt/vượt giới hạn (tóm), Chiên-đà-la (trích), quy y (trích) -->
+<!-- coverage: tự xưng (trích), năm hạng (trích), ngang Phạm thiên (trích), ngang chư Thiên (trích), không vượt/vượt giới hạn (tóm), Chiên-đà-la (trích), quy y (trích), ¶1=Bối cảnh, ¶2=Kết kinh, ¶3-4=Đầu-na tự xưng, ¶5=Năm hạng Bà-la-môn, ¶6=Đầu-na tự xưng, ¶7=Hạng ngang Phạm thiên, ¶8=Kết kinh, ¶9=Hạng ngang Phạm thiên, ¶10=Hạng ngang chư Thiên, ¶11-12=Đầu-na tự xưng, ¶13=Hạng Chiên-đà-la, ¶14=Năm hạng Bà-la-môn, ¶15=Không bằng cả hạng chót, ¶16=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

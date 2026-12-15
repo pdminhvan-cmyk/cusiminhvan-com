@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 155 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 155 - T26 0677a10–0678a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma155/vi/tue_sy" target="_blank" rel="noopener">ma155/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Nhà chỉ bố thí đồ thô
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của Thế Tôn - MA 155</div><div class="kinh-body">
@@ -107,6 +112,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Này Cư sĩ, Ta bấy giờ vì lợi ích cho mình, cũng vì lợi ích cho kẻ khác, vì lợi ích cho mọi người, thương xót thế gian, mưu cầu thiện lợi và hữu ích, cầu sự an ổn khoái lạc cho Trời và Người. Nhưng lúc bấy giờ Ta thuyết pháp chưa được rốt ráo, chưa rốt ráo bạch tịnh, chưa rốt ráo Phạm hạnh, chưa thành tựu rốt ráo Phạm hạnh; nên lúc bấy giờ, Ta chưa lìa được sanh, già, bệnh, chết, khóc lóc, áo não, cũng chưa thể thoát khỏi mọi khổ đau.</p>
 <span class="kinh-cite">MA 155 - T26 0678a06–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma155/vi/tue_sy" target="_blank" rel="noopener">ma155/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_039" target="_blank" rel="noopener">CBETA T0026_039</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 155 ¶23</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, Cư sĩ Tu-đạt-đa và các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 155 - T26 0677a10–0678a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma155/vi/tue_sy" target="_blank" rel="noopener">ma155/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -127,7 +141,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: hỏi thí (trích), chí tâm (trích), Tùy-lam (trích), bậc thang (trích), phòng xá/quy y (trích), quán vô thường (trích), tiền thân (trích) -->
+<!-- coverage: hỏi thí (trích), chí tâm (trích), Tùy-lam (trích), bậc thang (trích), phòng xá/quy y (trích), quán vô thường (trích), tiền thân (trích), ¶1=Bối cảnh, ¶2=Kết kinh, ¶3-4=Nhà chỉ bố thí đồ thô, ¶5-8=Quả báo tùy tâm chí thành, ¶9=Đại thí của Tùy-lam, ¶10-11=Thí một vị Tu-đà-hoàn còn hơn, ¶12-20=Phòng xá  quy y và thọ giới, ¶21-22=Tùy-lam chính là Ta, ¶23=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

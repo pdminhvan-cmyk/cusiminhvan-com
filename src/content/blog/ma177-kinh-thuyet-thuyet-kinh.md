@@ -35,6 +35,11 @@ Phật ở xứ Câu-lâu-sấu, đô ấp Kiếm-ma-sắt-đàm. Kinh là kinh 
 
 Kinh nối tiếp ngay sau [MA176 Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/). MA176 nói người hành thiền có biết như thật hay không; MA177 nói rõ bốn chiều mà tâm có thể đi từ một tầng định. Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích phần mở đầu, bốn chiều ở tầng Sơ thiền và đoạn kết.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 177 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu, ở trong Kiếm-ma-sắt-đàm, đô ấp của Câu-lâu.</p>
+<span class="kinh-cite">MA 177 - T26 0716b15–0718b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma177/vi/tue_sy" target="_blank" rel="noopener">ma177/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Kinh Tứ Chủng Thuyết
 
 <div class="kinh"><div class="kinh-head">Lời mở đầu - MA 177</div><div class="kinh-body">
@@ -103,7 +108,7 @@ Kinh nối tiếp ngay sau [MA176 Kinh Hành Thiền](/blog/ma176-kinh-hanh-thie
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu (trích), Sơ thiền 4 chiều (trích), Nhị thiền đến Vô sở hữu xứ 6 bậc x 4 chiều (tóm), kết (trích) -->
+<!-- coverage: mở đầu (trích), Sơ thiền 4 chiều (trích), Nhị thiền đến Vô sở hữu xứ 6 bậc x 4 chiều (tóm), kết (trích), ¶1=Bối cảnh, ¶2-4=Kinh Tứ Chủng Thuyết, ¶5-6=Chiều thứ nhất: thoái chuyển, ¶7-9=Ba chiều còn lại: trụ  tiến  yểm ly, ¶10=Chiều thứ nhất: thoái chuyển, ¶11-13=Ba chiều còn lại: trụ  tiến  yểm ly, ¶14=Chiều thứ nhất: thoái chuyển, ¶15-17=Ba chiều còn lại: trụ  tiến  yểm ly, ¶18=Chiều thứ nhất: thoái chuyển, ¶19-21=Ba chiều còn lại: trụ  tiến  yểm ly, ¶22=Chiều thứ nhất: thoái chuyển, ¶23-25=Ba chiều còn lại: trụ  tiến  yểm ly, ¶26=Chiều thứ nhất: thoái chuyển, ¶27-29=Ba chiều còn lại: trụ  tiến  yểm ly, ¶30=Chiều thứ nhất: thoái chuyển, ¶31-33=Ba chiều còn lại: trụ  tiến  yểm ly, ¶34-35=Lời kết (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

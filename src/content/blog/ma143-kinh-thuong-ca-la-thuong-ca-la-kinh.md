@@ -35,10 +35,15 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Tên
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 143 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 143 - T26 0650b11–0652a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma143/vi/tue_sy" target="_blank" rel="noopener">ma143/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Một phước tích hay vô lượng phước tích
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của Ma-nạp - MA 143</div><div class="kinh-body">
-<p class="han">瞿曇！梵志如法行乞財物，或自作齋，或教作齋。瞿曇！若自作齋，教作齋者，彼一切行無量福跡，以因齋故。沙門瞿曇弟子隨族剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，自調御，自息止，自滅訖。如是沙門瞿曇弟子隨族行一福跡，不行無量福跡，因學道故。」</p>
+<p class="han">瞿曇！梵志如法行乞財物，或自作齋，或教作齋。瞿曇！若自作齋，教作齋者，彼一切行無量福跡。以因齋故，沙門瞿曇弟子隨族剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，自調御，自息止，自滅訖。如是沙門瞿曇弟子隨族行一福跡，不行無量福跡，因學道故。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Phạm-chí như pháp hành (hạnh, hàng, hạng) khất tài vật, hoặc tự tác trai, hoặc giáo tác trai. Cù-đàm! Nhược tự tác trai, giáo tác trai giả, bỉ nhất thiết hành vô lượng (lương) phúc tích, dĩ nhân trai cố. Sa-môn Cù-đàm đệ tử tùy tộc thế trừ tu phát, trước (trứ) ca-sa y, chí tín, xả gia, vô gia, học đạo, tự điều (điệu) ngự, tự tức chỉ, tự diệt ngật. Như thị Sa-môn Cù-đàm đệ tử tùy tộc hành nhất phúc tích, bất hành vô lượng phúc tích, nhân học đạo cố. ”</p>
 <p class="viet">Bạch Cù-đàm, Bà-la-môn đúng như pháp mà hành khất tài vật, tự mình trai tự, hoặc dạy người khác trai tự. Bạch Cù-đàm, nếu tự mình trai tự hay dạy người khác trai tự, những người ấy đều hành trên vô lượng phước tích, vì do nơi trai tự vậy. Đệ tử của Sa-môn Cù-đàm, với các dòng tộc khác nhau, cạo bỏ râu tóc, khoác áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình để học đạo, tự chế ngự bản thân, tự tịch tịnh bản thân, tự cứu cánh tịch diệt bản thân. Như vậy, đệ tử của Sa-môn Cù-đàm, với các dòng tộc lhác nhau, chỉ hành trên một phước tích chứ không hành trên vô lượng phước tích, do bởi sự học đạo vậy.”</p>
 <span class="kinh-cite">MA 143 - T26 0650b15–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma143/vi/tue_sy" target="_blank" rel="noopener">ma143/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
@@ -109,6 +114,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Bạch Thế Tôn, con đã hiểu. Bạch Thiện Thệ, con đã hiểu. Bạch Thế Tôn, con nay tự quy y Phật, Pháp, Tỳ-kheo Tăng. Cúi mong Thế Tôn nhận con làm Ưu-bà-tắc, kể từ hôm nay trọn đời tự quy y cho đến tận mạng.”</p>
 <span class="kinh-cite">MA 143 - T26 0652a01–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma143/vi/tue_sy" target="_blank" rel="noopener">ma143/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 143 ¶38</div><div class="kinh-body">
+<p class="viet">Thương-ca-la Ma-nạp, Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 143 - T26 0650b11–0652a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma143/vi/tue_sy" target="_blank" rel="noopener">ma143/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -129,7 +143,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: phước tích (trích), A-nan hỏi (trích), đổi đề tài (trích), ba thị hiện (trích câu nêu), đánh giá (trích), quy y (trích) -->
+<!-- coverage: phước tích (trích), A-nan hỏi (trích), đổi đề tài (trích), ba thị hiện (trích câu nêu), đánh giá (trích), quy y (trích), ¶1=Bối cảnh, ¶2=Tôn giả A-nan hỏi dồn, ¶3-4=Một phước tích hay vô lượng phước tích, ¶5-13=Tôn giả A-nan hỏi dồn, ¶14-16=Phật đổi đề tài, ¶17-22=Một phước tích hay vô lượng phước tích, ¶23=Ba thị hiện, ¶24=Thị hiện nào tối thượng, ¶25=Một phước tích hay vô lượng phước tích, ¶26-33=Thị hiện nào tối thượng, ¶34-35=Một phước tích hay vô lượng phước tích, ¶36-37=Thương-ca-la quy y, ¶38=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

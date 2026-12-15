@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 59 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 59 - T26 0493a26–0494b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Các tỳ-kheo bàn nhau
 
 <div class="kinh"><div class="kinh-head">Hai đường - MA 59</div><div class="kinh-body">
@@ -70,6 +75,15 @@ Kinh kể tiếp các tướng ở chân, tay, da, lông, thân hình, rồi đ�
 </div></div>
 
 Kinh kết bằng việc nhắc lại hai đường của bậc Đại nhân thành tựu ba mươi hai tướng.
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 59 ¶41</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, sau khi các Tỳ-kheo ấy nghe xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 59 - T26 0493a26–0494b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -100,7 +114,7 @@ Kinh kết bằng việc nhắc lại hai đường của bậc Đại nhân th�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh, ¶2=tỳ-kheo bàn (trích), ¶3-6=Phật nghe, hỏi, nhắc, được thỉnh (tóm), ¶7=tướng 1-2 (trích), tướng 3-30 (tóm), tướng 31-32 (trích), ¶8=kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh, ¶2=tỳ-kheo bàn (trích), ¶3-6=Phật nghe, hỏi, nhắc, được thỉnh (tóm), ¶7=tướng 1-2 (trích), tướng 3-30 (tóm), tướng 31-32 (trích), ¶8=kết (tóm), ¶9=Các tỳ-kheo bàn nhau, ¶10=Bối cảnh, ¶11=Các tỳ-kheo bàn nhau, ¶12-21=Những tướng đầu, ¶22=Những tướng cuối, ¶23-37=Những tướng đầu, ¶38-39=Những tướng cuối, ¶40=Các tỳ-kheo bàn nhau, ¶41=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

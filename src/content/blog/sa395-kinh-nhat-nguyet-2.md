@@ -33,7 +33,7 @@ Kinh thuộc quyển 15 của [Tạp A-hàm](/blog/category/kinh-dien/), Taishō
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Không có mặt trời, mặt trăng - SA 395 ¶1-2</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「若日月不出世間者，一切眾星亦不出於世間，晝夜、半月、一月、時節、歲數、尅數、須臾，皆悉不現，世間常冥，無有明照，唯有長夜，純大闇苦現於世間。若如來、應供、等正覺不出世間時，不說苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦現於世間，世間盲冥，無有明照。如是長夜，純大闇冥現於世間。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「若日月不出世間者，一切眾星亦不出於世間，晝夜、半月、一月、時節、歲數、尅數、須臾，皆悉不現，世間常冥，無有明照，唯有長夜，純大闇苦現於世間。若如來、應供、等正覺不出世間時，不說苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦現於世間，世間盲冥，無有明照。如是長夜，純大闇冥現於世間。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược nhật nguyệt bất xuất thế gian giả, nhất thiết chúng tinh diệc bất xuất ư thế gian, trú dạ, bán nguyệt, nhất nguyệt, thời tiết, tuế số, khắc số, tu du, giai tất bất hiện, thế gian thường minh, vô hữu minh chiếu, duy hữu trường dạ, thuần đại ám khổ hiện ư thế gian. Nhược Như Lai, Ứng Cúng, đẳng chánh giác bất xuất thế gian thời, bất thuyết khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế hiện ư thế gian, thế gian manh minh, vô hữu minh chiếu. Như thị trường dạ, thuần đại ám minh hiện ư thế gian.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Khi Đức Phật ở trong vườn Nai, chỗ ở của Tiên nhân, nước Ba-la-nại, thì bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>

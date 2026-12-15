@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng, vườn Cấp Cô Độc. Kinh thu�
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích đoạn vua Ba-tư-nặc, đoạn ba điều đệ nhất và phần mở đầu bốn đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 215 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 215 - T26 0799b29–0800c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma215/vi/tue_sy" target="_blank" rel="noopener">ma215/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Vua Ba-tư-nặc cũng biến đổi
 
 <div class="kinh"><div class="kinh-head">Cái đệ nhất trong cõi nước - MA 215</div><div class="kinh-body">
@@ -68,6 +73,15 @@ Cùng một khuôn, kinh nêu nghìn thế giới với Đại Phạm, cõi tr�
 </div></div>
 
 Bản Taishō trong CBETA chèn sau chỗ này một đoạn ngắn về ba pháp không biết chán (dâm dục, uống rượu, ngủ nghỉ), rồi ghi cuối quyển 59. Phần còn lại của kinh được in ở đầu quyển 60 ([CBETA T0026_060](https://cbetaonline.dila.edu.tw/zh/T0026_060)): ba đoạn kia cũng là hạ tiện, chỉ có sự đoạn của Phật là Thánh đạo tám chi, được chư thiên và loài người tán thán. Bản Việt của HT. Thích Tuệ Sỹ dịch theo thứ tự liền mạch ấy.
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 215 ¶25</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 215 - T26 0799b29–0800c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma215/vi/tue_sy" target="_blank" rel="noopener">ma215/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -89,7 +103,7 @@ Bản Taishō trong CBETA chèn sau chỗ này một đoạn ngắn về ba phá
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: vua Ba-tư-nặc (trích), nghìn thế giới, Hoảng dục, bốn tưởng, tám trừ xứ, mười biến xứ (tóm), ba điều đệ nhất (trích), bốn đoạn mở đầu (trích), phần còn lại ở quyển 60 (tóm, ghi rõ chỗ CBETA chèn) -->
+<!-- coverage: vua Ba-tư-nặc (trích), nghìn thế giới, Hoảng dục, bốn tưởng, tám trừ xứ, mười biến xứ (tóm), ba điều đệ nhất (trích), bốn đoạn mở đầu (trích), phần còn lại ở quyển 60 (tóm, ghi rõ chỗ CBETA chèn), ¶1=Bối cảnh, ¶2-15=Vua Ba-tư-nặc cũng biến đổi, ¶16-18=Ba điều đệ nhất, ¶19-23=Bốn đoạn, ¶24=Ba điều đệ nhất, ¶25=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

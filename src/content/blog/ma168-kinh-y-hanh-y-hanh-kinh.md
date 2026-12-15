@@ -23,6 +23,8 @@ index: false
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi [MN120 - Kinh Hành Sanh](/blog/mn120-kinh-hanh-sanh-sankharupapatti/) và AN 4.123. SC ghi chú rằng MA168 khác MN120 ở nhiều điểm, nên có thể xem là tương đương một phần. Không có kinh Trường Bộ (DN) tương đương.
 
+> 🔗 **Song tạng:** bản Pāli tương đương đã có bài riêng: [MN120 - Kinh Hành Sanh](/blog/mn120-kinh-hanh-sanh-sankharupapatti/). Điểm khác chính giữa bản Hán (Trung A-hàm) và bản Pāli được nêu ở mục "Đối chiếu các tạng".
+
 ## Phẩm Căn Bản Phân Biệt trên site
 
 [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · **MA168 - Kinh Ý Hành** · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
@@ -34,6 +36,11 @@ Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh thuộc phẩm <span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân (phận) biệt phẩm)</span>. Tên kinh theo lời Phật là <span class="han">分別意行經</span> <span class="hanviet-inline">(phân (phận) biệt ý hành (hạnh, hàng, hạng) kinh)</span>. CBETA ghi cuối kinh <span class="han">意行經第七竟</span> <span class="hanviet-inline">(ý hành (hạnh, hàng, hạng) kinh đệ thất cánh)</span>, 1.319 chữ.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 168 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 168 - T26 0700b26–0701b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma168/vi/tue_sy" target="_blank" rel="noopener">ma168/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Sơ thiền và cõi Phạm thân
 
@@ -76,6 +83,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Lại nữa Tỳ-kheo, vượt qua tất cả phi tưởng phi phi tưởng xứ tưởng, nhập tưởng thọ diệt, tự thân tác chứng, thành tựu an trụ, do tuệ kiến đoạn trừ các lậu, chứng đắc tận trí. Trong các định, định này được nói là tối đệ nhất, tối đại, tối thượng, tối diệu. Ví như do bò mà có sữa, do sữa có lạc, do lạc có sanh tô, do sanh tô có thục tô, do thục tô có tinh tô. Tô tinh này được nói là tối đệ nhất, tối đại, tối thượng, tối thắng, tối diệu. Do chứng đắc định này, y nơi định này, trụ ở định này, không còn thọ lãnh sự khổ của sanh, già, bệnh, chết. Đó là tận cùng sự khổ.”</p>
 <span class="kinh-cite">MA 168 - T26 0701b11–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma168/vi/tue_sy" target="_blank" rel="noopener">ma168/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_043" target="_blank" rel="noopener">CBETA T0026_043</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 168 ¶13</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 168 - T26 0700b26–0701b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma168/vi/tue_sy" target="_blank" rel="noopener">ma168/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -98,7 +114,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: dẫn nhập + Sơ thiền (trích), Nhị thiền (trích), Tam thiền (tóm), Tứ thiền (trích), bốn vô sắc (tóm), diệt thọ tưởng + ví dụ tinh tô (trích) -->
+<!-- coverage: dẫn nhập + Sơ thiền (trích), Nhị thiền (trích), Tam thiền (tóm), Tứ thiền (trích), bốn vô sắc (tóm), diệt thọ tưởng + ví dụ tinh tô (trích), ¶1=Bối cảnh, ¶2-4=Sơ thiền và cõi Phạm thân, ¶5=Nhị thiền và cõi Hoảng dục, ¶6-8=Tứ thiền và cõi Quả thật, ¶9-11=Nhị thiền và cõi Hoảng dục, ¶12=Định tối thượng, ¶13=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

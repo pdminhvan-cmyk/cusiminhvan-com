@@ -35,6 +35,11 @@ Phật ở Tì-xá-li, bên bờ ao Di hầu. Nhiều đại đệ tử trưởn
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 84 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú Tì-xá-li, ở tại ngôi nhà sàn, bên bờ ao Di hầu.</p>
+<span class="kinh-cite">MA 84 - T26 0560b21–0561a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma84/vi/tue_sy" target="_blank" rel="noopener">ma84/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Các trưởng lão vào rừng
 
 <div class="kinh"><div class="kinh-head">Tránh tiếng ồn - MA 84</div><div class="kinh-body">
@@ -79,6 +84,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Lại cũng có ba loại gai nhọn khác; gai nhọn dục, gai nhọn nhuế và gai nhọn ngu si. Với ba loại gai này, bậc lậu tận A-la-hán đã đoạn trừ, đã biết rõ, đã nhổ sạch cội rễ, tuyệt diệt không còn sanh, ấy là bậc A-la-hán không bị gai chích, bậc A-la-hán xa lìa gai chích, bậc A-la-hán không gai, lìa gai”.</p>
 <span class="kinh-cite">MA 84 - T26 0561a13–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma84/vi/tue_sy" target="_blank" rel="noopener">ma84/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 84 ¶14</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các vị Tỳ-kheo nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 84 - T26 0560b21–0561a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma84/vi/tue_sy" target="_blank" rel="noopener">ma84/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -100,7 +114,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=trưởng lão vào rừng (trích), ¶4-7=người Lệ-xa, Phật hỏi (tóm), ¶8=các loại gai (trích + bảng), ¶9=ba gai (trích) -->
+<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=trưởng lão vào rừng (trích), ¶4-7=người Lệ-xa, Phật hỏi (tóm), ¶8=các loại gai (trích + bảng), ¶9=ba gai (trích), ¶10-11=Các trưởng lão vào rừng, ¶12=Phật kể các loại gai, ¶13=Ba gai và bậc không gai, ¶14=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Tôn giả Cưu-ma-la Ca-diếp đi qua nước Câu-tát-la, đến Tư-hòa-đ
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Kinh rất dài, bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 71 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Tôn giả Cưu-ma-la Ca-diếp trú tại nước Câu-tát-la cùng với đại chúng Tỳ-kheo, đi đến Tư-hòa-đề, trú trong rừng Thi-nhiếp-hòa về phía Bắc một ngôi làng của thị trấn này.</p>
+<span class="kinh-cite">MA 71 - T26 0525a09–0532b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi đầu tiên: mặt trời, mặt trăng
 
 <div class="kinh"><div class="kinh-head">Mặt trời, mặt trăng - MA 71</div><div class="kinh-body">
@@ -62,6 +67,11 @@ Vua không đáp mà nói "còn có lý do khác". Từ đây, kinh đi theo m�
 | Nhốt vào nồi, mổ xẻ tận tủy không thấy chúng sanh | Người ngủ mơ đi chơi, người hầu bên cạnh không thấy; đứa trẻ đập cây dùi lửa để tìm lửa |
 
 Ví dụ người vợ trẻ tự mổ bụng để xem con trai hay gái là câu Tôn giả đáp khi vua nói: nếu biết chắc có cõi trời thì tự sát cho sớm.
+
+<div class="kinh"><div class="kinh-head">Sáu lý lẽ của vua và sáu ví dụ - MA 71 ¶47</div><div class="kinh-body">
+<p class="viet">“Đúng như vậy, Ca-diếp, còn có lý do khác hơn lý do này. Này Ca-diếp, tôi có người thân mang bệnh trầm trọng. Tôi đến chỗ bệnh nhân hỏi han, thăm viếng, bệnh nhân cũng hỏi han và nhìn tôi.</p>
+<span class="kinh-cite">MA 71 - T26 0525a09–0532b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Tiếng tù và
 
@@ -110,6 +120,15 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 <p class="viet">Nếu có bố thí, tu phước thì hãy chí tâm bố thí, tự tay bố thí, tự mình đến bố thí, chí tín bố thí, biết có nghiệp báo bố thí.</p>
 <span class="kinh-cite">MA 71 - T26 0532b09–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 71 ¶116</div><div class="kinh-body">
+<p class="viet">Vua Tì-tứ và các cư sĩ xứ Tư-hòa-đề nghe xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 71 - T26 0525a09–0532b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -136,7 +155,7 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu, vua sai người (tóm); câu hỏi đầu + mặt trời mặt trăng (trích); 6 lý lẽ (bảng tóm); tù và (trích); bảo thủ 4 lý do (trích); 4 ví dụ gai-vàng, đoàn xe, bánh độc, heo-phân, heo-cọp (tóm); quy y (trích); bố thí lâu dài, hạt giống (tóm); Ưu-đa-la, cung điện trống (tóm); lời nhắn (trích) -->
+<!-- coverage: mở đầu, vua sai người (tóm); câu hỏi đầu + mặt trời mặt trăng (trích); 6 lý lẽ (bảng tóm); tù và (trích); bảo thủ 4 lý do (trích); 4 ví dụ gai-vàng, đoàn xe, bánh độc, heo-phân, heo-cọp (tóm); quy y (trích); bố thí lâu dài, hạt giống (tóm); Ưu-đa-la, cung điện trống (tóm); lời nhắn (trích), ¶1-14=Bối cảnh, ¶15=Bố thí không chí tâm, ¶16=Bối cảnh, ¶17=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶18=Vua quy y, ¶19-21=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶22=Sáu lý lẽ của vua và sáu ví dụ, ¶23-27=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶28=Sáu lý lẽ của vua và sáu ví dụ, ¶29=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶30-31=Không bỏ vì sợ mất mặt, ¶32=Bối cảnh, ¶33=Không bỏ vì sợ mất mặt, ¶34=Tiếng tù và, ¶35=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶36-39=Sáu lý lẽ của vua và sáu ví dụ, ¶40=Tiếng tù và, ¶41-44=Sáu lý lẽ của vua và sáu ví dụ, ¶45=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶46-47=Sáu lý lẽ của vua và sáu ví dụ, ¶48=Tiếng tù và, ¶49=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶50-51=Sáu lý lẽ của vua và sáu ví dụ, ¶52=Tiếng tù và, ¶53=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶54-55=Sáu lý lẽ của vua và sáu ví dụ, ¶56=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶57-58=Sáu lý lẽ của vua và sáu ví dụ, ¶59-60=Tiếng tù và, ¶61=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶62-63=Sáu lý lẽ của vua và sáu ví dụ, ¶64=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶65=Tiếng tù và, ¶66=Không bỏ vì sợ mất mặt, ¶67=Vua quy y, ¶68-69=Không bỏ vì sợ mất mặt, ¶70-71=Bối cảnh, ¶72-73=Không bỏ vì sợ mất mặt, ¶74=Tiếng tù và, ¶75=Không bỏ vì sợ mất mặt, ¶76-81=Sáu lý lẽ của vua và sáu ví dụ, ¶82-83=Không bỏ vì sợ mất mặt, ¶84=Vua quy y, ¶85-89=Không bỏ vì sợ mất mặt, ¶90=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶91=Không bỏ vì sợ mất mặt, ¶92-96=Vua quy y, ¶97-100=Không bỏ vì sợ mất mặt, ¶101=Bố thí không chí tâm, ¶102-103=Bối cảnh, ¶104-110=Bố thí không chí tâm, ¶111=Bối cảnh, ¶112=Bố thí không chí tâm, ¶113=Câu hỏi đầu tiên: mặt trời  mặt trăng, ¶114-115=Bố thí không chí tâm, ¶116=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

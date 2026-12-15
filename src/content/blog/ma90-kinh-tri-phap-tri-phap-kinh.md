@@ -35,6 +35,11 @@ Phật ở Câu-xá-di, vườn Cù-sư-la. Người nói kinh là Tôn giả Ch
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 90 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại tại Câu-xá-di, trong vườn Cù-sư-la.</p>
+<span class="kinh-cite">MA 90 - T26 0572c16–0573b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời tự xưng của tỳ-kheo
 
 <div class="kinh"><div class="kinh-head">Tự xưng biết pháp - MA 90</div><div class="kinh-body">
@@ -74,6 +79,21 @@ Kế đó Tôn giả kể một chuỗi phiền não đi cùng: tranh tụng, nh
 | Không xưng gì | Tham và các phiền não không sanh | Thật biết pháp | <span class="han">實知諸法</span> <span class="hanviet-inline">(thật tri chư pháp)</span> |
 | Như người giàu không khoe | Hướng về Vô dư Niết-bàn | Lúc cần có đủ | <span class="han">無餘涅槃</span> <span class="hanviet-inline">(vô dư Niết-bàn)</span> |
 
+<div class="kinh"><div class="kinh-head">Bốn trường hợp trong kinh - MA 90 ¶8</div><div class="kinh-body">
+<p class="viet">“Cũng giống như thế, này Chư Hiền, nếu có Tỳ-kheo không nói như thế này: ‘Tôi biết các pháp, những pháp được biết đến mà không có tham lam”, nhưng trong tâm Hiền giả kia ác tham lam đã không sanh và không tồn tại.</p>
+<span class="kinh-cite">MA 90 - T26 0572c16–0573b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>)</span>
+</div></div>
+
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 90 ¶9</div><div class="kinh-body">
+<p class="viet">Tôn giả Chu-na thuyết như vậy, các thầy Tỳ-kheo sau khi nghe Tôn giả nói xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 90 - T26 0572c16–0573b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>)</span>
+</div></div>
+
+
 ## Giải thích
 
 **1. Biết pháp đo bằng tâm, không bằng lời.** Chu-na không bàn ai học nhiều hay ít. Thước đo là tâm còn sanh tham, sân, ganh, dối hay không, và có hướng về [Niết-bàn](/tra-cuu/niet-ban/) hay không.
@@ -94,7 +114,7 @@ Kế đó Tôn giả kể một chuỗi phiền não đi cùng: tranh tụng, nh
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=lời tự xưng (trích), ¶2=người nghèo xưng giàu (trích), ¶3=không xưng mà tâm sạch (tóm), ¶4=người giàu không khoe (trích), ¶5=hướng Niết-bàn (bảng tóm) -->
+<!-- coverage: ¶1=lời tự xưng (trích), ¶2=người nghèo xưng giàu (trích), ¶3=không xưng mà tâm sạch (tóm), ¶4=người giàu không khoe (trích), ¶5=hướng Niết-bàn (bảng tóm), ¶6=Lời tự xưng của tỳ-kheo, ¶7=Ví dụ người giàu không khoe, ¶8=Lời tự xưng của tỳ-kheo, ¶9=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, và 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 129 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 129 - T26 0617b21–0618b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma129/vi/tue_sy" target="_blank" rel="noopener">ma129/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Pháp oán gia thứ nhất: sắc xấu
 
 <div class="kinh"><div class="kinh-head">Tắm gội xức hương vẫn xấu - MA 129</div><div class="kinh-body">
@@ -96,6 +101,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Tịch diệt, không còn lậu.</p>
 <span class="kinh-cite">MA 129 - T26 0618b12–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma129/vi/tue_sy" target="_blank" rel="noopener">ma129/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 129 ¶11</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 129 - T26 0617b21–0618b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma129/vi/tue_sy" target="_blank" rel="noopener">ma129/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -118,7 +132,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: pháp 1 (trích), pháp 4 (trích), pháp 7 (trích), kệ giữa (trích), kệ cuối (trích) -->
+<!-- coverage: pháp 1 (trích), pháp 4 (trích), pháp 7 (trích), kệ giữa (trích), kệ cuối (trích), ¶1=Bối cảnh, ¶2-8=Pháp oán gia thứ nhất: sắc xấu, ¶9=Pháp oán gia thứ bảy: đọa đường ác, ¶10=Pháp oán gia thứ nhất: sắc xấu, ¶11=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

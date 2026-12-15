@@ -35,6 +35,11 @@ Phật ở Chi-đề-sấu, rừng Thủy chử, nói với các tỳ-kheo. Đâ
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 73 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Chi-đề-sấu, trong rừng Thủy chử.</p>
+<span class="kinh-cite">MA 73 - T26 0539b18–0540c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Nấc đầu tiên: thấy ánh sáng
 
 <div class="kinh"><div class="kinh-head">Ánh sáng và hình sắc - MA 73</div><div class="kinh-body">
@@ -59,6 +64,11 @@ Mỗi nấc sau lặp lại cùng một khuôn: Ta nghĩ "làm sao được thê
 | 7 | Biết các cõi trời ấy | <span class="han">彼彼天中</span> <span class="hanviet-inline">(bỉ bỉ thiên trung (trúng))</span> |
 | 8 | Biết mình đã từng sanh hay chưa sanh ở cõi ấy | <span class="han">我曾生中</span> <span class="hanviet-inline">(ngã tằng sinh trung (trúng))</span> |
 
+<div class="kinh"><div class="kinh-head">Tám hành - MA 73 ¶9</div><div class="kinh-body">
+<p class="viet">“Ta lại nghĩ rằng: ‘Ta làm sao để được phát sanh ánh sáng, nhân ánh sáng ấy mà thấy hình sắc và cùng Chư Thiên tụ hội, cùng chào hỏi nhau, cùng luận thuyết, cùng đối đáp, biết Chư Thiên ấy có họ như vậy, tự như vậy, sanh như vậy, biết Chư Thiên ấy ăn như vậy, thọ khổ lạc như vậy;</p>
+<span class="kinh-cite">MA 73 - T26 0539b18–0540c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Đủ tám hành mới nói đã chứng
 
 <div class="kinh"><div class="kinh-head">Tám hành - MA 73</div><div class="kinh-body">
@@ -67,6 +77,15 @@ Mỗi nấc sau lặp lại cùng một khuôn: Ta nghĩ "làm sao được thê
 <p class="viet">Nếu Ta biết được một cách chân chánh tám hành này thì mới có thể nói một cách xác định đã chứng đắc, cũng biết rằng Ta đã đắc đạo giác ngộ vô thượng chánh chân, đối với Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, Ta siêu việt lên trên. Ta cũng chứng đắc giải thoát với những sự giải thoát sai biệt; tâm Ta đã xa lìa các điên đảo, biết như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
 <span class="kinh-cite">MA 73 - T26 0540c10–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 73 ¶12</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 73 - T26 0539b18–0540c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -88,7 +107,7 @@ Mỗi nấc sau lặp lại cùng một khuôn: Ta nghĩ "làm sao được thê
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=thấy ánh sáng (trích), ¶2-8=các nấc (bảng tóm), ¶9=tám hành, tuyên bố đã chứng (trích) -->
+<!-- coverage: ¶1=thấy ánh sáng (trích), ¶2-8=các nấc (bảng tóm), ¶9=tám hành, tuyên bố đã chứng (trích), ¶10-11=Đủ tám hành mới nói đã chứng, ¶12=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

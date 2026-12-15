@@ -21,7 +21,7 @@ index: false
 
 > **Tóm tắt nhanh:** <span class="han">喻經</span> <span class="hanviet-inline">(dụ kinh)</span> (*Kinh Dụ*). Mọi thiện pháp đều lấy không phóng dật làm gốc. Kinh dùng một chuỗi ví dụ: ruộng nương vào đất, dấu chân các loài thú nằm gọn trong dấu chân voi, tô tinh đứng đầu các món từ sữa. Đây là kinh cuối cùng của Đại phẩm.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA141 tương đương **SN45.141** và **SN3.17** (Tương Ưng Bộ), **Iti14**, **SA1239** (Tạp A-hàm), **T765.1** và **SF100** (xem [suttacentral.net/ma141](https://suttacentral.net/ma141)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA141 tương đương **SN45.141** và **SN3.17** (Tương Ưng Bộ), **Iti14**, **SA1239** (Tạp A-hàm), **T765.1** và **SF100** (xem [suttacentral.net/ma141]([MA 141 (suttacentral.net)](https://suttacentral.net/ma141))). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
 ## Đại phẩm trên site
 
@@ -34,6 +34,11 @@ Phẩm trước, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, và nói với các Tỳ-kheo. CBETA ghi cuối kinh: <span class="han">喻經第二十五竟</span> <span class="hanviet-inline">(dụ kinh đệ nhị thập ngũ cánh)</span>, 771 chữ, rồi ghi tiếp dòng kết quyển 34 và kết Đại phẩm. Kinh đứng sau [MA140 Kinh Chí Biên](/blog/ma140-kinh-chi-bien-chi-bien-kinh/).
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 141 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 141 - T26 0647b20–0648a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma141/vi/tue_sy" target="_blank" rel="noopener">ma141/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Như ruộng nương vào đất
 
@@ -81,6 +86,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Kẻ trí tất giải thoát.</p>
 <span class="kinh-cite">MA 141 - T26 0648a08–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma141/vi/tue_sy" target="_blank" rel="noopener">ma141/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 141 ¶9</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 141 - T26 0647b20–0648a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma141/vi/tue_sy" target="_blank" rel="noopener">ma141/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -94,9 +108,9 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 ## Đối chiếu các tạng
 
-- **Theo SuttaCentral:** MA141 tương đương SN45.141 ([suttacentral.net/sn45.141](https://suttacentral.net/sn45.141)), SN3.17 ([suttacentral.net/sn3.17](https://suttacentral.net/sn3.17)), Iti14, SA1239, T765.1 và SF100. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+- **Theo SuttaCentral:** MA141 tương đương SN45.141 ([suttacentral.net/sn45.141]([SN 45.141 (suttacentral.net)](https://suttacentral.net/sn45.141))), SN3.17 ([suttacentral.net/sn3.17]([SN 3.17 (suttacentral.net)](https://suttacentral.net/sn3.17))), Iti14, SA1239, T765.1 và SF100. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
-- **Phật Thuyết Như Vậy:** [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/): SuttaCentral xếp làm kinh tương đương; không có triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh (Pāli: https://suttacentral.net/iti14).
+- **Phật Thuyết Như Vậy:** [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/): SuttaCentral xếp làm kinh tương đương; không có triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh (Pāli: [ITI 14 (suttacentral.net)](https://suttacentral.net/iti14)).
 
 ## Tra cứu trong bài
 
@@ -105,7 +119,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ruộng (trích), dấu chân voi (trích), tô tinh (trích), kệ (trích) -->
+<!-- coverage: ruộng (trích), dấu chân voi (trích), tô tinh (trích), kệ (trích), ¶1=Bối cảnh, ¶2-6=Như ruộng nương vào đất, ¶7-8=Như tô tinh từ sữa, ¶9=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 
@@ -113,5 +127,5 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - Hán: Trung A-hàm, T26, quyển 34, kinh số 141: [CBETA T0026_034](https://cbetaonline.dila.edu.tw/zh/T0026_034)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma141/vi/tue_sy](https://suttacentral.net/ma141/vi/tue_sy)
-- Danh mục kinh tương đương: [suttacentral.net/ma141](https://suttacentral.net/ma141)
+- Danh mục kinh tương đương: [suttacentral.net/ma141]([MA 141 (suttacentral.net)](https://suttacentral.net/ma141))
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

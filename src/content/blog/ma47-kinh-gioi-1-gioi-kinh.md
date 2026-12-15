@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 47 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 47 - T26 0486b24–0486c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma47/vi/tue_sy" target="_blank" rel="noopener">ma47/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Phạm giới thì hại cả chuỗi
 
 <div class="kinh"><div class="kinh-head">Chiều nghịch - MA 47</div><div class="kinh-body">
@@ -56,6 +61,15 @@ Chiều thuận ngược với chiều nghịch: tỳ-kheo giữ giới thì tu 
 <p class="viet">Nếu đã giải thoát thì liền đắc Niết-bàn.</p>
 <span class="kinh-cite">MA 47 - T26 0486b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma47/vi/tue_sy" target="_blank" rel="noopener">ma47/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 47 ¶4</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 47 - T26 0486b24–0486c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma47/vi/tue_sy" target="_blank" rel="noopener">ma47/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -83,7 +97,7 @@ Chiều thuận ngược với chiều nghịch: tỳ-kheo giữ giới thì tu 
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích), ¶2b=chiều thuận (tóm, trích câu chốt), ¶3=kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích), ¶2b=chiều thuận (tóm, trích câu chốt), ¶3=kết (tóm), ¶2=Phạm giới thì hại cả chuỗi, ¶4=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: VI-HAN-LECH=bản Việt thêm thủ hộ các căn/giới ở chiều nghịch, đã ghi chú; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

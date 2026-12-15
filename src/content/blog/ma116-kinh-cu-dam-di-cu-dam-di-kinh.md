@@ -35,6 +35,11 @@ Phật ở Thích-ki-sấu, Ca-duy-la-vệ, vườn Ni-câu-loại, an cư mùa 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 116 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú Thích-ki-sấu, tại Ca-duy-la-vệ, vườn Ni-câu-loại, cùng với đại chúng Tỳ-kheo đồng thọ hạ an cư.</p>
+<span class="kinh-cite">MA 116 - T26 0605a10–0607b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lần xin thứ nhất
 
 <div class="kinh"><div class="kinh-head">Thôi! Thôi! Cù-đàm-di - MA 116</div><div class="kinh-body">
@@ -128,6 +133,15 @@ Kinh kể thêm hai lần xin nữa, lần thứ ba ở tinh xá Na-ma-đề Ki�
 <p class="viet">“Nhưng có năm việc người nam làm được. Nếu nói rằng người nam được thành Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác, hoặc Chuyển luân vương, Thiên Đế Thích, Ma vương hay Đại Phạm thiên vương, điều này chắc chắn có thật”.</p>
 <span class="kinh-cite">MA 116 - T26 0607b09–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 116 ¶62</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 116 - T26 0605a10–0607b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -150,7 +164,7 @@ Kinh kể thêm hai lần xin nữa, lần thứ ba ở tinh xá Na-ma-đề Ki�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-3=ba lần xin (trích lần 1, tóm lần 2-3), ¶4=A-nan thưa (trích), ¶5=ơn (trích), ¶6=tám pháp (trích + bảng), ¶7=tràng hoa (trích), ¶8=lễ theo tuổi (tóm), ¶9=kết (trích) -->
+<!-- coverage: ¶1-3=ba lần xin (trích lần 1, tóm lần 2-3), ¶4=A-nan thưa (trích), ¶5=ơn (trích), ¶6=tám pháp (trích + bảng), ¶7=tràng hoa (trích), ¶8=lễ theo tuổi (tóm), ¶9=kết (trích), ¶10-11=Lần xin thứ nhất, ¶12-15=Tôn giả A-nan thưa thay, ¶16-18=Lần xin thứ nhất, ¶19-20=Lời cuối kinh, ¶21-23=Ơn dưỡng dục và ơn Chánh pháp, ¶24-34=Tám pháp tôn sư, ¶35-36=Lần xin thứ nhất, ¶37-45=Tám pháp tôn sư, ¶46=Ví dụ tràng hoa, ¶47-48=Lần xin thứ nhất, ¶49-50=Tôn giả A-nan thưa thay, ¶51-52=Lần xin thứ nhất, ¶53=Ví dụ tràng hoa, ¶54-55=Lời cuối kinh, ¶56-57=Tôn giả A-nan thưa thay, ¶58-61=Lời cuối kinh, ¶62=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

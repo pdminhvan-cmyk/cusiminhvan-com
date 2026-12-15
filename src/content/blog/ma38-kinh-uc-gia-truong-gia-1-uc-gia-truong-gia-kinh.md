@@ -35,6 +35,11 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 38 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-xá-li, trong Đại lâm.</p>
+<span class="kinh-cite">MA 38 - T26 0479c13–0481b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Thấy Phật, tỉnh rượu
 
 <div class="kinh"><div class="kinh-head">Say rượu vào Đại Lâm - MA 38</div><div class="kinh-body">
@@ -69,11 +74,20 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm hạ phần kết - MA 38</div><div class="kinh-body">
-<p class="han">謂佛所說五下分結，貪欲、瞋恚、身見、戒取、疑，我見此五，無一不盡令縛我還此世間，入於胎中。</p>
+<p class="han">謂佛所說五下分結，貪欲、瞋恚、身見、戒取、疑、我見此五，無一不盡令縛我還此世間，入於胎中。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị Phật sở thuyết (duyệt, thuế) ngũ hạ phần (phân, phận) kết, tham dục, sân khuể, thân kiến (hiện), giới thủ, nghi, ngã kiến thử ngũ, vô nhất bất tận lệnh (linh) phược ngã hoàn thử thế gian, nhập ư thai trung (trúng).</p>
 <p class="viet">Đức Phật có nói về năm hạ phần kết, tức tham dục, sân nhuế, thân kiến, giới thủ, và nghi. Con thấy năm kết sử ấy, hoàn toàn không có một kiết sử nào còn trói buộc con thác sanh vào bào thai, trở lại thế gian này.</p>
 <span class="kinh-cite">MA 38 - T26 0481a26–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 38 ¶54</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 38 - T26 0479c13–0481b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -102,7 +116,7 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=say rượu thấy Phật (trích), ¶4-8=nghe pháp, quy y (tóm), ¶9-16=gả vợ (tóm), ¶17=không hối tiếc (trích), ¶18-24=Tỳ-kheo đến hỏi (tóm), ¶25-40=năm điều đầu kể lại (tóm), ¶41=bố thí không phân biệt (trích), ¶43=tự tín (tóm), ¶45=năm hạ phần kết (trích), ¶47-52=cúng dường, Phật xác nhận (tóm) -->
+<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=say rượu thấy Phật (trích), ¶4-8=nghe pháp, quy y (tóm), ¶9-16=gả vợ (tóm), ¶17=không hối tiếc (trích), ¶18-24=Tỳ-kheo đến hỏi (tóm), ¶25-40=năm điều đầu kể lại (tóm), ¶41=bố thí không phân biệt (trích), ¶43=tự tín (tóm), ¶45=năm hạ phần kết (trích), ¶47-52=cúng dường, Phật xác nhận (tóm), ¶42=Bối cảnh, ¶44=Bối cảnh, ¶46=Bối cảnh, ¶53=Ông kể lại tám pháp, ¶54=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: tám điều được kể hai lần (truyện và lời Úc-già), chỉ trích một lần; KHUON-CHUNG=câu "thật là kỳ diệu" lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

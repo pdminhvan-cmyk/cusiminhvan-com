@@ -119,7 +119,7 @@ Từ thọ, kinh chuyển sang [Bốn Thánh đế](/tra-cuu/tu-dieu-de/): biế
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-6=Ba thuyết (trích), ¶7=bác túc mạng (trích), ¶8-9=bác tôn hựu, vô nhân (bảng), ¶10-11=sáu xứ, sáu giới (tóm), ¶12=duyên sinh (trích), ¶13-16=Bốn đế (tóm), ¶cuối=kết (trích) -->
+<!-- coverage: ¶1-6=Ba thuyết (trích), ¶7=bác túc mạng (trích), ¶8-9=bác tôn hựu, vô nhân (bảng), ¶10-11=sáu xứ, sáu giới (tóm), ¶12=duyên sinh (trích), ¶13-16=Bốn đế (tóm), ¶cuối=kết (trích), ¶17-19=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶8-9 = khung lặp lời bác thuyết túc mạng, chỉ đổi tên thuyết, tóm trong bảng; KHUON-CHUNG=khung lặp đã tóm bằng bảng; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

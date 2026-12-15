@@ -35,6 +35,11 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 40 ¶1</div><div class="kinh-body">
+<p class="viet">Môt thời Phật trú tại A-la-bệ Già-la, trong Hòa lâm.</p>
+<span class="kinh-cite">MA 40 - T26 0482c09–0484b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bốn nhiếp sự
 
 <div class="kinh"><div class="kinh-head">Bốn nhiếp sự - MA 40</div><div class="kinh-body">
@@ -97,6 +102,15 @@ Một [Tỳ-kheo](/tra-cuu/ty-kheo/) đến nhà kể lại lời Phật khen. T
 <p class="viet">“Ta vì cớ ấy mà khen Thủ Trưởng giả có bảy pháp vị tằng hữu. Lại nữa, Thủ Trưởng giả có pháp vị tằng hữu thứ tám là Thủ Trưởng giả vô cầu, vô dục.</p>
 <span class="kinh-cite">MA 40 - T26 0484b23–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 40 ¶35</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 40 - T26 0482c09–0484b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -128,7 +142,7 @@ Ghi chú: ở đoạn mời Tỳ-kheo thọ thực, bản Việt Tuệ Sỹ trê
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4-5=bốn nhiếp sự (trích), ¶6=Phật khen (tóm), ¶7-9=về nhà, tâm từ (trích + tóm), ¶10-12=chư thiên, Tỳ-sa-môn (tóm), ¶13=im lặng (trích), ¶14-20=Phật khen bảy pháp, Tỳ-kheo kể lại (tóm), ¶21-26=bạch y (trích), ¶27-29=thọ thực, Tỳ-kheo về (tóm), ¶30=pháp thứ tám (trích) -->
+<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4-5=bốn nhiếp sự (trích), ¶6=Phật khen (tóm), ¶7-9=về nhà, tâm từ (trích + tóm), ¶10-12=chư thiên, Tỳ-sa-môn (tóm), ¶13=im lặng (trích), ¶14-20=Phật khen bảy pháp, Tỳ-kheo kể lại (tóm), ¶21-26=bạch y (trích), ¶27-29=thọ thực, Tỳ-kheo về (tóm), ¶30=pháp thứ tám (trích), ¶31=Im lặng trước thiên vương, ¶32=Về nhà  thuyết pháp và tu tâm từ, ¶33-34=Không muốn người khác biết, ¶35=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: đoạn "về nhà... bốn vô lượng" lặp 7 lần, chỉ trích 1 lần; KHUON-CHUNG=khung lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

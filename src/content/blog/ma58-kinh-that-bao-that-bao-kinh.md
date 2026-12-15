@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Kinh ngắn nên bài trích phần chính.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 58 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 58 - T26 0493a05–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma58/vi/tue_sy" target="_blank" rel="noopener">ma58/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bảy báu của vua
 
 <div class="kinh"><div class="kinh-head">Bảy báu - MA 58</div><div class="kinh-body">
@@ -52,6 +57,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Giống như vậy, lúc Như Lai, Vô Sở Trước, Chánh Đẳng Chánh Giác ra đời, thì nên biết rằng cũng có bảy báu giác chi xuất hiện ở thế gian. Những gì là bảy? Niệm giác chi, trạch pháp giác chi, tinh tấn giác chi, hỷ giác chi, khinh an giác chi, định giác chi và xả giác chi. Đó là bảy. Lúc Như Lai, Bậc Vô Sở Trước, Chánh Đẳng Chánh Giác ra đời, thì nên biết rằng, có bảy báu giác chi ấy xuất hiện ở thế gian.”</p>
 <span class="kinh-cite">MA 58 - T26 0493a16–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma58/vi/tue_sy" target="_blank" rel="noopener">ma58/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 58 ¶3</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết giảng như vậy, sau khi các Tỳ-kheo ấy nghe xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 58 - T26 0493a05–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma58/vi/tue_sy" target="_blank" rel="noopener">ma58/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

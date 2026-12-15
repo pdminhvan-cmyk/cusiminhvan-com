@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 Đức Phật nghe được câu chuyện bằng thiên nhĩ, chiều đến giảng đường. Ngài đặt điều kiện cho cuộc bàn: đúng thì nói đúng, sai thì nói sai, nghi thì hỏi. Rồi Ngài hỏi Hòa-phá: một Tỳ-kheo đã diệt thân hành bất thiện, không tạo nghiệp mới, bỏ nghiệp cũ, thì còn gì để sinh lậu? Lần này Hòa-phá trả lời là không thấy.
 
 <div class="kinh"><div class="kinh-head">Cây và bóng cây - MA 12 ¶15-16</div><div class="kinh-body">
-<p class="han">猶如，惒破！因樹有影，若使有人持利斧來斫彼樹根，段段斬截，破為十分，或為百分，火燒成灰，或大風吹，或著水中。於惒破意云何？影因樹有，彼影從是已絕其因，滅不生耶？」</p>
+<p class="han">猶如惒破，因樹有影，若使有人持利斧來斫彼樹根，段段斬截，破為十分，或為百分，火燒成灰，或大風吹，或著水中。於惒破意云何？影因樹有，彼影從是已絕其因，滅不生耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như, Hòa-phá! Nhân thụ hữu ảnh, nhược sử hữu nhân trì lợi phủ lai chước bỉ thụ căn, đoạn đoạn trảm tiệt, phá vi (vy, vị) thập phân (phận), hoặc vi bách phân, hỏa thiêu thành hôi, hoặc đại phong xuy, hoặc trước (trứ) thủy trung (trúng). Ư Hòa-phá ý vân hà? Ảnh nhân thụ hữu, bỉ ảnh tùng (thung, tung, tòng, túng, tụng) thị dĩ tuyệt kỳ nhân, diệt bất sinh da? ”</p>
 <p class="han">惒破答曰：「如是。瞿曇！」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hòa-phá đáp viết: “Như thị. Cù-đàm! ”</p>
@@ -81,6 +81,11 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 | Tai, mũi, lưỡi, thân | tiếng, hương, vị, xúc | như trên |
 | Ý | pháp | như trên |
 
+<div class="kinh"><div class="kinh-head">Sáu thiện trú xứ - MA 12 ¶20</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, Đa văn Thánh đệ tử khi mắt thấy sắc, không hỷ, không ưu, an trú xả, chánh niệm, chánh trí”.</p>
+<span class="kinh-cite">MA 12 - T26 0434a14–0435a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Kết kinh: ba lần quy y
 
 <div class="kinh"><div class="kinh-head">Người nuôi ngựa dở - MA 12 ¶cuối</div><div class="kinh-body">
@@ -88,6 +93,11 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thế Tôn! Do như hữu nhân dưỡng (dượng, dường) bất lương mã, vọng đắc kỳ lợi, đồ tự bì lao nhi bất hoạch lợi. Thế Tôn! Ngã diệc như thị, bỉ ngu si Ni-kiền bất thiện hiểu liễu, bất năng giải (giới, giái) tri, bất thức (chí) lương điền nhi bất tự thẩm, trường (trưởng, trướng) dạ phụng kính cúng (cung) dưỡng lễ sự, vọng đắc kỳ lợi, đường khổ vô ích.</p>
 <p class="viet">“Bạch Thế Tôn, cũng như người nuôi con ngựa dở mà mong có lợi ích. Bạch Thế Tôn, con cũng như vậy. Con vì không hiểu rõ tường tận, không thể giải biết, không biết được ruộng tốt, không suy xét mà cung kính, lễ bái, phụng sự Ni-kiền Tử ngu si kia trong một thời gian dài, mong được lợi ích, nhưng chỉ luống nhọc khổ, vô ích.</p>
 <span class="kinh-cite">MA 12 - T26 0435a11–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 12 ¶27</div><div class="kinh-body">
+<p class="viet">Thích Hòa-phá và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 12 - T26 0434a14–0435a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -118,7 +128,7 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-6=Mở đầu và câu hỏi (trích), ¶7-14=Đức Phật đến và hỏi lại (tóm), ¶15-16=ví dụ cây (trích), ¶17-21=sáu thiện trú xứ (bảng), ¶22-25=ba lần quy y (trích đoạn ngựa) -->
+<!-- coverage: ¶1-6=Mở đầu và câu hỏi (trích), ¶7-14=Đức Phật đến và hỏi lại (tóm), ¶15-16=ví dụ cây (trích), ¶17-21=sáu thiện trú xứ (bảng), ¶22-25=ba lần quy y (trích đoạn ngựa), ¶26-27=Kết kinh: ba lần quy y (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶17-21 = Đức Phật nói và Hòa-phá lặp lại nguyên văn, tóm trong bảng; KHUON-CHUNG=khung lặp đã tóm bằng bảng; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

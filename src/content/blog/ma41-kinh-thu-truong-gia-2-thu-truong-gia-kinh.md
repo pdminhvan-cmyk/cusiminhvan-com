@@ -35,6 +35,11 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 41 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại A-la-tì Già-la, trong Hòa lâm.</p>
+<span class="kinh-cite">MA 41 - T26 0484c01–0485a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tám pháp và thiểu dục
 
 <div class="kinh"><div class="kinh-head">Tám pháp - MA 41</div><div class="kinh-body">
@@ -76,6 +81,15 @@ Tàm và quý được giải thích bằng cùng một khuôn: biết xấu h�
 <p class="viet">Thủ Trưởng giả tu hành trí tuệ, quán sát sự hưng thịnh và suy tàn của các pháp; đạt được trí tuệ như vậy, bằng Thánh tuệ minh đạt, phân biệt rõ ràng mà hoàn toàn thoát khổ.</p>
 <span class="kinh-cite">MA 41 - T26 0484c26–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 41 ¶13</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 41 - T26 0484c01–0485a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -106,7 +120,7 @@ Nội dung hai kinh Hán và hai kinh Pāḷi đan chéo nhau: đoạn bạch y 
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=tám pháp, thiểu dục (trích), ¶4=tín (trích), ¶5-7=tàm, quý, tinh tấn (tóm), ¶8-9=niệm, định (trích), ¶10=tuệ (trích), ¶11-12=kết (tóm) -->
+<!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=tám pháp, thiểu dục (trích), ¶4=tín (trích), ¶5-7=tàm, quý, tinh tấn (tóm), ¶8-9=niệm, định (trích), ¶10=tuệ (trích), ¶11-12=kết (tóm), ¶13=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: tàm/quý cùng khuôn, chỉ tóm; KHUON-CHUNG=khung "là nhân đó mà nói" đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

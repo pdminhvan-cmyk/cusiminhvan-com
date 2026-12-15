@@ -35,10 +35,15 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, tự
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 114 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 114 - T26 0603a05–0603b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma114/vi/tue_sy" target="_blank" rel="noopener">ma114/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời tự xưng của Ưu-đà-la
 
 <div class="kinh"><div class="kinh-head">Không biết mà xưng biết - MA 114</div><div class="kinh-body">
-<p class="han">優陀羅羅摩子，彼在眾中，數如是說：『於此生中，觀此覺此，不知癰本，然後具知癰本。』優陀羅羅摩子無一切知，自稱一切知；實無所覺，自稱有覺。優陀羅羅摩子如是見、如是說，有者，是病、是癰、是刺；設無想者，是愚癡也；若有所覺，是止息、是最妙，謂乃至非有想非無想處。彼自樂身，自受於身，自著身已，修習乃至非有想非無想處，身壞命終，生非有想非無想天中，彼壽盡已，復來此間，生於狸中。</p>
+<p class="han">優陀羅羅摩子，彼在眾中，數如是說：『於此生中，觀此覺此，不知癰本，然後具知癰本。』優陀羅羅摩子無一切知自稱一切知，實無所覺自稱有覺。優陀羅羅摩子如是見、如是說，有者，是病、是癰、是刺；設無想者，是愚癡也；若有所覺，是止息、是最妙，謂乃至非有想非無想處。彼自樂身，自受於身，自著身已，修習乃至非有想非無想處，身壞命終，生非有想非無想天中，彼壽盡已，復來此間，生於狸中。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ưu đà la la ma tử, bỉ tại chúng trung (trúng), số (sổ, sác, xúc) như thị thuyết (duyệt, thuế): ‘Ư thử sinh trung, quán (quan) thử giác thử, bất tri ung bản, nhiên hậu cụ tri ung bản. ’ưu đà la la ma tử vô nhất thiết tri, tự xưng (xứng) nhất thiết tri; thật vô sở giác, tự xưng hữu giác. Ưu đà la la ma tử như thị kiến (hiện), như thị thuyết, hữu giả, thị bệnh, thị ung, thị thích; thiết vô tưởng giả, thị ngu si dã; nhược hữu sở giác, thị chỉ tức, thị tối diệu, vị nãi chí phi hữu tưởng phi vô tưởng xứ (xử). Bỉ tự lạc (nhạc, nhạo) thân, tự thọ ư thân, tự trước (trứ) thân dĩ, tu tập nãi chí phi hữu tưởng phi vô tưởng xứ, thân hoại mạng chung, sinh phi hữu tưởng phi vô tưởng thiên trung, bỉ thọ tận dĩ, phục (phúc) lai thử gian, sinh ư li (ly, uất) trung.</p>
 <p class="viet">Ưu-đà-la La-ma-tử ở trong chúng hội thường nói như vầy, ‘Ta ở trong sanh loại này, quán sát nó, cảm thọ nó mà không biết cội gốc của ung nhọt, nhưng sau đó biết hoàn toàn cội gốc của ung nhọt.’ Ưu-đà-la La-ma-tử không biết tất cả, tự xưng biết tất cả, thật không có giác ngộ tự xưng có giác ngộ. Ưu-đà-la La-ma-tử thấy như vậy, nói như vậy, ‘Nếu có tưởng thì đó là bệnh, là ung nhọt, là gai, còn như không có tưởng thì đó là kẻ ngu si. Nếu có cái được cảm thọ, thì đó là tĩnh chỉ, là tối diệu, tức là cho đến Phi tưởng phi phi tưởng xứ’. Ông ấy ái lạc tự thân, chấp thủ tự thân, sau đó tu tập cho đến Phi tưởng phi phi tưởng xứ. Khi thân hoại mạng ông chung sanh vào cõi trời Phi tưởng phi phi tưởng xứ. Sau khi chấm dứt tuổi thọ ở đó, ông trở lại nhân gian, sanh vào loài chồn.</p>
 <span class="kinh-cite">MA 114 - T26 0603a06–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma114/vi/tue_sy" target="_blank" rel="noopener">ma114/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
@@ -79,6 +84,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Này các Tỳ-kheo, Ta đã thuyết giảng cho các ngươi nghe về cội gốc của ung nhọt. Như đấng Tôn sư thương yêu đệ tử, phát khởi lòng đại từ đại bi, mong cho được sự lợi ích và phước lành, được an ổn khoái lạc, điều đó Ta đã thực hiện. Các thầy cũng phải tự mình thực hiện. Hãy đến nơi rừng vắng, sơn lâm, dưới gốc cây hoặc một chỗ nào yên tĩnh mà thiền tọa, tư duy, chớ nên phóng dật. Hãy chuyên cần tinh tấn, đừng để về sau phải hối hận. Đó là lời răn dạy của Ta! Đó là lời khuyên bảo của Ta!”</p>
 <span class="kinh-cite">MA 114 - T26 0603b01–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma114/vi/tue_sy" target="_blank" rel="noopener">ma114/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 114 ¶10</div><div class="kinh-body">
+<p class="viet">Các Tỳ-kheo sau khi nghe lời Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 114 - T26 0603a05–0603b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma114/vi/tue_sy" target="_blank" rel="noopener">ma114/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -101,7 +115,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=lời tự xưng (trích), ¶2=quán chân chánh (trích), ¶3=ung nhọt/gốc/lậu (trích + bảng), ¶4=lời khuyên (trích) -->
+<!-- coverage: ¶1=lời tự xưng (trích), ¶2=quán chân chánh (trích), ¶3=ung nhọt/gốc/lậu (trích + bảng), ¶4=lời khuyên (trích), ¶5-6=Tỳ-kheo quán chân chánh, ¶7-8=Ung nhọt  gốc và lậu, ¶9=Lời khuyên cuối kinh, ¶10=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Phật du hành nước Ma-kiệt-đà cùng một ngàn tỳ-kheo, đều là b
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 62 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Ma-kiệt-đà, cùng với đại chúng Tỳ-kheo gồm một nghìn vị, đều là những Bậc Vô Trước Chí Chơn, trước vốn là những đạo sĩ bện tóc.</p>
+<span class="kinh-cite">MA 62 - T26 0497b03–0499a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Vua bỏ nghi trượng
 
 <div class="kinh"><div class="kinh-head">Năm nghi trượng - MA 62</div><div class="kinh-body">
@@ -82,6 +87,15 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 <p class="viet">Lúc Đức Phật nói pháp này xong, Tẩy-ni Tần-tì-sa-la, vua nước Ma-kiệt-đà xa lìa trần cấu, pháp nhãn về các pháp sanh khởi và tám vạn chư thiên, một vạn hai ngàn người xứ Ma-kiệt-đà xa lìa trần cấu, pháp nhãn về các pháp sanh khởi.</p>
 <span class="kinh-cite">MA 62 - T26 0498c20–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 62 ¶34</div><div class="kinh-body">
+<p class="viet">Tẩy-ni Tần-tì-sa-la, Vua nước Ma-kiệt-đà và tám vạn Chư Thiên, và một vạn hai ngàn người xứ Ma-kiệt-đà cùng một ngàn Tỳ-kheo, sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 62 - T26 0497b03–0499a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -112,7 +126,7 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=Phật đến Vương Xá, vua đón (tóm), ¶2=năm nghi trượng (trích), ¶3=người Ma-kiệt-đà nghi (tóm), ¶4=kệ hỏi đáp thờ lửa (tóm), ¶5=thần thông Ca-diếp (tóm), ¶6=kệ Ca-diếp (trích), ¶7=thuyết thứ lớp (tóm), ¶8=bọt nước (trích), ¶9=vô ngã, duyên khởi (tóm), ¶10=hỏi đáp năm uẩn (tóm), ¶11=pháp nhãn (trích), ¶12=quy y (tóm) -->
+<!-- coverage: ¶1=Phật đến Vương Xá, vua đón (tóm), ¶2=năm nghi trượng (trích), ¶3=người Ma-kiệt-đà nghi (tóm), ¶4=kệ hỏi đáp thờ lửa (tóm), ¶5=thần thông Ca-diếp (tóm), ¶6=kệ Ca-diếp (trích), ¶7=thuyết thứ lớp (tóm), ¶8=bọt nước (trích), ¶9=vô ngã, duyên khởi (tóm), ¶10=hỏi đáp năm uẩn (tóm), ¶11=pháp nhãn (trích), ¶12=quy y (tóm), ¶13=Ca-diếp bỏ thờ lửa, ¶14=Vua bỏ nghi trượng, ¶15=Ca-diếp bỏ thờ lửa, ¶16=Vua chứng pháp nhãn, ¶17-20=Năm uẩn như bọt nước, ¶21=Vua chứng pháp nhãn, ¶22=Kết kinh, ¶23-25=Năm uẩn như bọt nước, ¶26=Bối cảnh, ¶27-28=Ca-diếp bỏ thờ lửa, ¶29-31=Năm uẩn như bọt nước, ¶32=Vua chứng pháp nhãn, ¶33=Bối cảnh, ¶34=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

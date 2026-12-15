@@ -35,10 +35,15 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 96 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 96 - T26 0577c16–0578a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma96/vi/tue_sy" target="_blank" rel="noopener">ma96/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Pháp thanh tịnh suy thoái và tăng trưởng
 
 <div class="kinh"><div class="kinh-head">Suy thoái và tăng trưởng - MA 96</div><div class="kinh-body">
-<p class="han">爾時，尊者舍梨子告諸比丘：「諸賢！若有比丘、比丘尼未聞法者不得聞，已聞法者便忘失，若使有法本所修行、廣布誦習、慧之所解，彼不復憶，知而不知。諸賢！是謂比丘、比丘尼淨法衰退。</p>
+<p class="han">爾時，尊者舍梨子告諸比丘：「諸賢！若有比丘、比丘尼未聞法者不得聞，已聞法者便忘失，若使有法本所修行，廣布誦習，慧之所解，彼不復憶，知而不知。諸賢！是謂比丘、比丘尼淨法衰退。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả xá lê tử cáo chư Tỳ-kheo: “Chư hiền! Nhược hữu Tỳ-kheo, Tỳ-kheo ni vị văn pháp giả bất đắc văn, dĩ văn pháp giả tiện vong thất, nhược sử hữu pháp bản sở tu hành (hạnh, hàng, hạng), quảng bố tụng tập, tuệ chi sở giải (giới, giái), bỉ bất phục (phúc) ức, tri nhi bất tri. Chư hiền! Thị vị Tỳ-kheo, Tỳ-kheo ni tịnh pháp suy thoái.</p>
 <p class="han">「諸賢！若有比丘、比丘尼未聞法者便得聞，已聞法者不忘失，若使有法本所修行，廣布誦習，慧之所解，彼常憶念，知而復知。是謂比丘、比丘尼淨法轉增。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư hiền! Nhược hữu Tỳ-kheo, Tỳ-kheo ni vị văn pháp giả tiện đắc văn, dĩ văn pháp giả bất vong thất, nhược sử hữu pháp bản sở tu hành (hạnh, hàng, hạng), quảng bố tụng tập, tuệ chi sở giải (giới, giái), bỉ thường ức niệm, tri nhi phục (phúc) tri. Thị vị Tỳ-kheo, Tỳ-kheo ni tịnh pháp chuyển tăng.</p>
@@ -78,6 +83,21 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 | Có nghi hoặc không? | Gấp rút diệt | Gấp rút giữ | <span class="han">疑惑</span> <span class="hanviet-inline">(nghi hoặc)</span> |
 | Có tín, tấn, niệm, định không? | Gấp rút làm cho có | Gấp rút giữ | <span class="han">信進念定</span> <span class="hanviet-inline">(tín tiến niệm định)</span> |
 
+<div class="kinh"><div class="kinh-head">Bảng tự xét trong kinh - MA 96 ¶8</div><div class="kinh-body">
+<p class="viet">“Này Chư Hiền, nếu khi Tỳ-kheo quán mà biết mình không có tham lam, không có tâm sân nhuế, không thùy miên triền, không trạo cử, cống cao, không có nghi hoặc, không có thân tránh, không có tâm cấu uế;</p>
+<span class="kinh-cite">MA 96 - T26 0577c16–0578a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma96/vi/tue_sy" target="_blank" rel="noopener">ma96/vi/tue_sy</a>)</span>
+</div></div>
+
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 96 ¶10</div><div class="kinh-body">
+<p class="viet">Các Tỳ-kheo sau khi nghe Tôn giả thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 96 - T26 0577c16–0578a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma96/vi/tue_sy" target="_blank" rel="noopener">ma96/vi/tue_sy</a>)</span>
+</div></div>
+
+
 ## Giải thích
 
 **1. Tự hỏi chứ không đợi người hỏi.** Hai kinh liền trước trong phẩm cũng dạy tự soi: [MA89 Kinh Tỳ-kheo Thỉnh](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) và [MA95 Kinh Trụ Pháp](/blog/ma95-kinh-tru-phap-tru-phap-kinh/). Ở MA96, câu hỏi được đặt thành cặp "có hay không có", nên kinh mang tên Vô.
@@ -99,7 +119,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=suy thoái/tăng trưởng (trích), ¶2=mười hai câu hỏi (trích), ¶3=thấy còn ác pháp (tóm), ¶4=lửa cháy đầu (trích), ¶5=giữ thiện pháp (tóm) -->
+<!-- coverage: ¶1=suy thoái/tăng trưởng (trích), ¶2=mười hai câu hỏi (trích), ¶3=thấy còn ác pháp (tóm), ¶4=lửa cháy đầu (trích), ¶5=giữ thiện pháp (tóm), ¶6-7=Như người cứu lửa cháy đầu, ¶8=Bảng tự xét trong kinh, ¶9=Như người cứu lửa cháy đầu, ¶10=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

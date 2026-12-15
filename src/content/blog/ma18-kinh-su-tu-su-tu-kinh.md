@@ -45,6 +45,11 @@ Lần thứ ba, ông không xin phép nữa mà đi thẳng đến Đức Phật
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 18 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Tì-xá-li, bên bờ ao Di hầu, trong một ngôi nhà sàn.</p>
+<span class="kinh-cite">MA 18 - T26 0440c21–0442b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tám lời gán
 
 Sư Tử hỏi: người nói Sa-môn Cù-đàm chủ trương bất khả tác có vu khống Ngài không? Đức Phật đáp người ấy nói đúng, và còn có bảy cách nói khác cũng đúng. Tóm tám lời theo bản Hán và bản Việt:
@@ -100,6 +105,11 @@ Sư Tử xin quy y ba lần. Lần thứ hai, ông tự ví mình:
 <span class="kinh-cite">MA 18 - T26 0442b16–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 18 ¶30</div><div class="kinh-body">
+<p class="viet">Đại thần Sư Tử và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 18 - T26 0440c21–0442b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Giải thích
 
 **1. Nhận lời chê rồi đổi nghĩa.** Đức Phật không bác lời gán mà nhận đủ tám lời, mỗi lời một nghĩa. Bất khả tác vì có những việc không nên làm; khổ hành vì đã đốt sạch các pháp khổ hành; không vào thai vì đã dứt sự tái sinh. Cách đáp này cho thấy cùng một chữ có thể đúng hay sai tùy nghĩa người dùng.
@@ -134,7 +144,7 @@ Phần sau của bản Pāḷi (cúng dường Ni-kiền, bữa trai) không có
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-4=bối cảnh và lời Ni-kiền (trích), ¶5-7=Sư Tử đi gặp Phật (tóm), ¶8-15=tám lời (bảng), ¶16=bất khả tác (trích), ¶17-21=khả tác, đoạn diệt, đáng ghét, pháp luật (bảng), ¶22-23=khổ hành (tóm danh sách + trích), ¶24=không vào thai (bảng), ¶25=an ổn (trích), ¶26-29=quy y ba lần (tóm + trích ví dụ ngựa) -->
+<!-- coverage: ¶1-4=bối cảnh và lời Ni-kiền (trích), ¶5-7=Sư Tử đi gặp Phật (tóm), ¶8-15=tám lời (bảng), ¶16=bất khả tác (trích), ¶17-21=khả tác, đoạn diệt, đáng ghét, pháp luật (bảng), ¶22-23=khổ hành (tóm danh sách + trích), ¶24=không vào thai (bảng), ¶25=an ổn (trích), ¶26-29=quy y ba lần (tóm + trích ví dụ ngựa), ¶30=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶17-21, ¶24 = khung giải thích lặp, tóm trong bảng; danh sách khổ hành ¶22 tóm vài mục; KHUON-CHUNG=khung lặp đã tóm bằng bảng; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

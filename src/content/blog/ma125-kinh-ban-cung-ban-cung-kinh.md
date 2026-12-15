@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. CBET
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 125 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 125 - T26 0614a15–0615a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Sáu nỗi khổ ở đời
 
 <div class="kinh"><div class="kinh-head">Nghèo, nợ, bị đòi, bị trói - MA 125</div><div class="kinh-body">
@@ -47,7 +52,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 ## Nghèo trong Thánh pháp
 
 <div class="kinh"><div class="kinh-head">Nhiều châu báu vẫn là nghèo - MA 125</div><div class="kinh-body">
-<p class="han">如是若有於此聖法之中，無信於善法，無禁戒、無博聞、無布施、無智慧於善法，彼雖多有金、銀、琉璃、水精、摩尼、白珂、螺璧、珊瑚、琥珀、碼碯、瑇𤦛、硨渠、碧玉、赤石、琁珠，然彼故貧窮，無有力勢，是我聖法中說不善貧窮也。</p>
+<p class="han">如是若有於此聖法之中，無信於善法，無禁戒、無博聞、無布施、無智慧於善法，彼雖多有金、銀、琉璃、水精、摩尼、白珂、螺璧、珊瑚、琥珀、碼碯、瑇瑁、硨渠、碧玉、赤石、琁珠，然彼故貧窮，無有力勢，是我聖法中說不善貧窮也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị nhược hữu ư thử thánh pháp chi trung (trúng), vô tín ư thiện pháp, vô cấm giới, vô bác văn, vô bố thí (thi, dị, thỉ), vô trí tuệ ư thiện pháp, bỉ tuy đa hữu kim, ngân, lưu ly, thủy tinh, ma ni, bạch kha, loa bích, san hô (hồ), hổ phách, mã não, đại (chưa rõ âm Hán Việt), xa cừ (cự), bích ngọc, xích thạch, quỳnh (toàn, tuyền) châu, nhiên bỉ cố bần cùng, vô hữu lực thế, thị ngã thánh pháp trung thuyết (duyệt, thuế) bất thiện bần cùng dã.</p>
 <p class="viet">Cũng vậy, nếu ai đối với Thánh pháp mà không tin ở thiện pháp, không giữ cấm giới, không nghe nhiều, không bố thí, không trí tuệ; đối với thiện pháp, dù có nhiều kim ngân, lưu ly, thủy tinh, ma ni, bạch kha, loa bích, san hô, hổ phách, mã não, đại môi xa cừ, bích ngọc, xích thạch, tuyền châu, nhưng người ấy vẫn là kẻ nghèo nàn cô thế. Như vậy, trong Thánh pháp của Ta, gọi đó là sự bần cùng, bất thiện.</p>
 <span class="kinh-cite">MA 125 - T26 0614b07–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
@@ -83,6 +88,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Gọi là không di động.</p>
 <span class="kinh-cite">MA 125 - T26 0614c27–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 125 ¶15</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 125 - T26 0614a15–0615a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -105,7 +119,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: sáu khổ (trích), nghèo Thánh pháp (trích), vay-khất (trích), trói (trích), kệ cuối (trích) -->
+<!-- coverage: sáu khổ (trích), nghèo Thánh pháp (trích), vay-khất (trích), trói (trích), kệ cuối (trích), ¶1=Bối cảnh, ¶2-7=Sáu nỗi khổ ở đời, ¶8=Nghèo trong Thánh pháp, ¶9-13=Vay nợ và khất nợ, ¶14=Sự trói buộc nặng nhất, ¶15=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

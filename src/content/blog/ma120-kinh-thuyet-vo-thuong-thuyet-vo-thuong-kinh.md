@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, tự
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 120 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 120 - T26 0609c04–0610a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma120/vi/tue_sy" target="_blank" rel="noopener">ma120/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Năm uẩn vô thường
 
 <div class="kinh"><div class="kinh-head">Vô thường nên khổ, khổ nên phi ngã - MA 120</div><div class="kinh-body">
@@ -93,6 +98,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Vô thượng giác trên đời.</p>
 <span class="kinh-cite">MA 120 - T26 0609c19–0610a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma120/vi/tue_sy" target="_blank" rel="noopener">ma120/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 120 ¶6</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 120 - T26 0609c04–0610a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma120/vi/tue_sy" target="_blank" rel="noopener">ma120/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -115,7 +129,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=năm uẩn (trích), ¶2=A-la-hán (trích), kệ (trích) -->
+<!-- coverage: ¶1=năm uẩn (trích), ¶2=A-la-hán (trích), kệ (trích), ¶3-4=Năm uẩn vô thường, ¶5=A-la-hán trong đời, ¶6=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

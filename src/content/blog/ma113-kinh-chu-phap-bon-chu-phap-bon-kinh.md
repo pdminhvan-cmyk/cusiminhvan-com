@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, tự
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 113 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 113 - T26 0602b27–0603a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma113/vi/tue_sy" target="_blank" rel="noopener">ma113/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Chín câu đáp ngoại đạo
 
 <div class="kinh"><div class="kinh-head">Tất cả pháp lấy gì làm gốc - MA 113</div><div class="kinh-body">
@@ -66,6 +71,11 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 | Chắc thật | <span class="han">解脫為諸法真</span> <span class="hanviet-inline">(giải (giới, giái) thoát vị (vi, vy) chư pháp chân)</span> | giải thoát là chắc thật |
 | Cứu cánh | <span class="han">涅槃為諸法訖</span> <span class="hanviet-inline">(niết-bàn vị (vi, vy) chư pháp ngật)</span> | Niết-bàn là cứu cánh |
 
+<div class="kinh"><div class="kinh-head">Chín câu tóm lại - MA 113 ¶11</div><div class="kinh-body">
+<p class="viet">“Tỳ-kheo, đó là, dục là gốc của các pháp, xúc là hòa hiệp của các pháp, thọ là dẫn khởi của các pháp, tác ý là hiện hữu của các pháp, niệm là thượng thủ của các pháp, định là tiền đạo của các pháp, tuệ là tối thượng của các pháp, giải thoát là chắc thật của các pháp, và Niết-bàn là cwus cánh của các pháp.</p>
+<span class="kinh-cite">MA 113 - T26 0602b27–0603a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma113/vi/tue_sy" target="_blank" rel="noopener">ma113/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Tám tưởng cần tích tập
 
 <div class="kinh"><div class="kinh-head">Tích tập tâm và tưởng - MA 113</div><div class="kinh-body">
@@ -83,6 +93,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">đó được gọi là Tỳ-kheo đoạn ái, trừ kết; đã chánh tri, chánh quán các pháp rồi liền được tận cùng sự khổ.</p>
 <span class="kinh-cite">MA 113 - T26 0602c28–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma113/vi/tue_sy" target="_blank" rel="noopener">ma113/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 113 ¶14</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 113 - T26 0602b27–0603a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma113/vi/tue_sy" target="_blank" rel="noopener">ma113/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -105,7 +124,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=chín câu (trích + bảng), ¶2=tám tưởng (trích), kết=đoạn ái (trích) -->
+<!-- coverage: ¶1=chín câu (trích + bảng), ¶2=tám tưởng (trích), kết=đoạn ái (trích), ¶3-10=Chín câu đáp ngoại đạo, ¶11=Chín câu tóm lại, ¶12-13=Tám tưởng cần tích tập, ¶14=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

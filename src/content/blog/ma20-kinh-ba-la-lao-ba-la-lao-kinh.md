@@ -37,6 +37,11 @@ Phẩm kế tiếp, phẩm Xá-lê-tử tương ứng: [MA21 - Kinh Đẳng Tâm
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 20 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú ở Câu-lệ-sấu, cùng với đại chúng Tỳ-kheo, đi đến Bắc thôn, trú ở phía Bắc của thôn trong rừng Thi-nhiếp-hòa.</p>
+<span class="kinh-cite">MA 20 - T26 0445a27–0448c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Biết mà không làm
 
 Đức Phật hỏi về lính Câu-lệ-sấu. Ba-la-lao nói họ phạm giới nhiều nhất đời, còn ông thì giữ giới. Đức Phật kết:
@@ -62,6 +67,11 @@ Ba-la-lao kể một thuyết: ai sát sinh, trộm, nói dối thì <span class
 | nói dối | làm trò, nói dối cho vua vui | nói dối làm chứng trước vua, bị đánh chết, bỏ ở cửa Bắc |
 
 Mỗi lần, Ba-la-lao đều đáp thuyết kia là <span class="han">妄言</span> <span class="hanviet-inline">(vọng ngôn)</span>. Cùng một việc mà người được thưởng, người bị giết, nên không thể nói mọi quả báo đều hiện ngay đời này.
+
+<div class="kinh"><div class="kinh-head">Quả báo có đến ngay không - MA 20 ¶23</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, có Sa-môn, Bà-la-môn, thấy thế này, nói thế này: ‘Nếu kẻ nào sát sanh, kẻ ấy nhất thiết thọ báo ngay trong đời này;</p>
+<span class="kinh-cite">MA 20 - T26 0445a27–0448c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Bốn luận sư và mối nghi
 
@@ -101,6 +111,11 @@ Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuyết (duyệt, thuế) thử pháp thời, ba la lao già di ni viễn trần ly cấu, chư pháp tịnh nhãn sinh. Ư thị, ba la lao già di ni kiến (hiện) pháp, đắc pháp, giác (giáo) bạch tịnh pháp, đoạn nghi độ (đạc) hoặc, cánh (canh) vô dư tôn, bất phục (phúc) tùng (thung, tung, tòng, túng, tụng) tha, vô hữu do dự, dĩ trụ quả chứng, ư Thế Tôn pháp đắc vô sở úy.</p>
 <p class="viet">Khi Phật nói bài pháp ấy xong, Già-di-ni viễn ly trần cấu, phát sanh con mắt thanh tịnh thấy rõ các pháp. Lúc đó, Già-di-ni thấy pháp, chứng pháp, giác ngộ pháp bạch tịnh, đoạn nghi, vượt qua hoặc, không còn tôn sùng ai khác, không còn do ai khác, không còn do dự, đã trụ nói quả chứng đạt, được vô sở úy đối với giáo pháp của Thế Tôn</p>
 <span class="kinh-cite">MA 20 - T26 0448b27–c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 20 ¶61</div><div class="kinh-body">
+<p class="viet">Ba-la-lao Già-di-ni và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 20 - T26 0445a27–0448c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

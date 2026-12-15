@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Tôn
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 60 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 60 - T26 0494b10–0496a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Phật xác nhận và giới thiệu vua Đảnh Sanh
 
 <div class="kinh"><div class="kinh-head">Vua Đảnh Sanh - MA 60</div><div class="kinh-body">
@@ -88,6 +93,15 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 <p class="viet">vua Đảnh Sanh ngày xưa ấy, Ông cho là ai khác chăng? Chớ nghĩ như vậy. Nên biết rằng, vị ấy chính là Ta vậy.</p>
 <span class="kinh-cite">MA 60 - T26 0495c28–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 60 ¶32</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết giảng như vậy, Tôn giả A-nan và các Tỳ-kheo sau khi nghe thuyết giảng, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 60 - T26 0494b10–0496a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -118,7 +132,7 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh A-nan (tóm), ¶2=Phật xác nhận + vua Đảnh Sanh (trích), ¶3-8=mưa báu, ba châu, cõi trời (tóm), ¶9=ý đuổi Đế Thích (trích), ¶10=lời trăn trối (tóm), ¶11=tụng (trích), ¶12=chính là Ta (trích) -->
+<!-- coverage: ¶1=bối cảnh A-nan (tóm), ¶2=Phật xác nhận + vua Đảnh Sanh (trích), ¶3-8=mưa báu, ba châu, cõi trời (tóm), ¶9=ý đuổi Đế Thích (trích), ¶10=lời trăn trối (tóm), ¶11=tụng (trích), ¶12=chính là Ta (trích), ¶13-20=Ý muốn đuổi Đế Thích, ¶21-22=Phật xác nhận và giới thiệu vua Đảnh Sanh, ¶23=Bối cảnh, ¶24=Phật xác nhận và giới thiệu vua Đảnh Sanh, ¶25-27=Ý muốn đuổi Đế Thích, ¶28=Phật xác nhận và giới thiệu vua Đảnh Sanh, ¶29=Ý muốn đuổi Đế Thích, ¶30=Vua Đảnh Sanh là ai, ¶31=Bối cảnh, ¶32=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 57 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 57 - T26 0492a15–0492c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Pháp thứ nhất: bạn lành
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 57</div><div class="kinh-body">
@@ -74,6 +79,15 @@ Phần sau lặp lại: ai đã có bạn lành thì chắc chắn có đủ cá
 <p class="viet">Nếu Tỳ-kheo nào đắc vô thường tưởng, chắc chắn đắc vô ngã tưởng. Nếu Tỳ-kheo nào đắc vô ngã tưởng thì ngay trong đời hiện tại đoạn hết thảy ngã mạn, chứng đắc tịch tĩnh, diệt tận, vô vi, Niết-bàn”.</p>
 <span class="kinh-cite">MA 57 - T26 0492b25–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 57 ¶15</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 57 - T26 0492a15–0492c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -104,7 +118,7 @@ Phần sau lặp lại: ai đã có bạn lành thì chắc chắn có đủ cá
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=pháp 1 (trích), pháp 2-3 (tóm), pháp 4-5 (trích), ¶3=bốn pháp (trích), ¶4=lặp có điều kiện (tóm), ¶5=kết (trích) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=pháp 1 (trích), pháp 2-3 (tóm), pháp 4-5 (trích), ¶3=bốn pháp (trích), ¶4=lặp có điều kiện (tóm), ¶5=kết (trích), ¶6-7=Pháp thứ tư và thứ năm, ¶8=Bốn pháp tu tiếp và kết, ¶9-10=Pháp thứ nhất: bạn lành, ¶11-12=Pháp thứ tư và thứ năm, ¶13-14=Bốn pháp tu tiếp và kết, ¶15=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

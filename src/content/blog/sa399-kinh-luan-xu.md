@@ -33,7 +33,7 @@ Kinh thuộc quyển 15 của [Tạp A-hàm](/blog/category/kinh-dien/), Taishō
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Trụ đá cắm sâu tám khuỷu - SA 399 ¶1-2</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如石柱，長十六肘，八肘入地，四方風吹，不能令動。如是，沙門、婆羅門於苦聖諦如實知，於苦集聖諦，苦滅聖諦，苦滅道跡聖諦如實知，斯等沙門、婆羅門至諸論處，無能屈。其心解脫、慧解脫者，能使餘沙門、婆羅門反生憂苦。如是如實知、如實見，皆是先世宿習故，使智慧不可傾動。是故，比丘！於四聖諦當勤方便，起增上欲，精進修學。」</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如石柱，長十六肘，八肘入地，四方風吹，不能令動。如是，沙門、婆羅門於苦聖諦如實知，於苦集聖諦，苦滅聖諦，苦滅道跡聖諦如實知，斯等沙門、婆羅門至諸論處，無能屈。其心解脫、慧解脫者，能使餘沙門、婆羅門反生憂苦。如是如實知、如實見，皆是先世宿習故，使智慧不可傾動。是故，比丘！於四聖諦當勤方便，起增上欲，精進修學。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Thí như thạch trụ, trường thập lục chỏ, bát chỏ nhập địa, tứ phương phong xuy, bất năng lệnh động. Như thị, sa-môn, Bà-la-môn ư khổ thánh đế như thực tri, ư khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế như thực tri, tư đẳng sa-môn, Bà-la-môn chí chư luận xử, vô năng khuất. Kỳ tâm giải thoát, tuệ giải thoát giả, năng sử dư sa-môn, Bà-la-môn phản sanh ưu khổ. Như thị như thực tri, như thực kiến, giai thị tiên thế túc tập cố, sử trí tuệ bất khả khuynh động. Thị cố, Tỳ-kheo! Ư tứ thánh đế đương cần phương tiện, khởi tăng thướng dục, tinh tiến tu học.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>

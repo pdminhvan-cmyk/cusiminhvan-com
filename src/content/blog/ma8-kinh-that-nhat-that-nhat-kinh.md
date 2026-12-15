@@ -95,6 +95,11 @@ Sau bảy cảnh, Đức Phật hỏi ai có thể tin rằng núi Tu-di sẽ s�
 <span class="kinh-cite">MA 8 - T26 0429c19–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 8 ¶19</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết giảng như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 8 - T26 0428c08–0429c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Giải thích
 
 **1. Vô thường được chứng minh bằng thứ lớn nhất.** Núi Tu-di là hình ảnh của sự vững chắc, biển là hình ảnh của sự vô tận. Nếu cả hai cũng cạn và cháy thì không có hành nào bền lâu. Từ đó kinh rút ra bốn việc phải làm: không tham đắm, nhàm chán, cầu xả ly, cầu giải thoát. Xem thêm [Hành (saṅkhāra)](/tra-cuu/hanh-sankhara/) và [Kiếp](/tra-cuu/kiep/).

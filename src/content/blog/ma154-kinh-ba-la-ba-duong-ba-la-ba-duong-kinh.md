@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, Đông Viên, giảng đường Lộc Tử Mẫu. H
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 154 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú nước Xá-vệ, trú tại Đông viên, trong giảng đường Lộc tử mẫu.</p>
+<span class="kinh-cite">MA 154 - T26 0673b03–0677a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma154/vi/tue_sy" target="_blank" rel="noopener">ma154/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bị chê vì bỏ dòng Bà-la-môn
 
 <div class="kinh"><div class="kinh-head">Lời chỉ trích - MA 154</div><div class="kinh-body">
@@ -163,6 +168,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Vị ấy, Thiên, Nhân đều tán thán.</p>
 <span class="kinh-cite">MA 154 - T26 0676c23–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma154/vi/tue_sy" target="_blank" rel="noopener">ma154/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_039" target="_blank" rel="noopener">CBETA T0026_039</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 154 ¶70</div><div class="kinh-body">
+<p class="viet">Đức Phật nói như vậy, Tôn giả Bà-tư-tra, Bà-la-bà và chư Tỳ-kheo nghe Phật nói, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 154 - T26 0673b03–0677a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma154/vi/tue_sy" target="_blank" rel="noopener">ma154/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -183,7 +197,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: chỉ trích (trích), đáp (trích), thiện ác (trích), sản đạo (trích), Phạm = Như Lai (trích), Ba-tư-nặc (trích), vị đất (trích), khinh mạn (trích), Sát-lị (trích), Bà-la-môn (trích), Sa-môn (trích), bảy giác (trích), kệ (trích) -->
+<!-- coverage: chỉ trích (trích), đáp (trích), thiện ác (trích), sản đạo (trích), Phạm = Như Lai (trích), Ba-tư-nặc (trích), vị đất (trích), khinh mạn (trích), Sát-lị (trích), Bà-la-môn (trích), Sa-môn (trích), bảy giác (trích), kệ (trích), ¶1=Bối cảnh, ¶2=Bị chê vì bỏ dòng Bà-la-môn, ¶3=Bối cảnh, ¶4-5=Kết kinh, ¶6=Bị chê vì bỏ dòng Bà-la-môn, ¶7=Bối cảnh, ¶8-11=Bị chê vì bỏ dòng Bà-la-môn, ¶12-13=Phật trả lời, ¶14=Vua Ba-tư-nặc kính pháp, ¶15=Phật trả lời, ¶16-22=Thiện ác có ở mọi giai cấp, ¶23=Bà-la-môn cũng sinh từ sản đạo, ¶24=Bị chê vì bỏ dòng Bà-la-môn, ¶25=Phạm thiên là nói Như Lai, ¶26-29=Vua Ba-tư-nặc kính pháp, ¶30=Bị chê vì bỏ dòng Bà-la-môn, ¶31=Điền chủ là Sát-lị, ¶32=Vị đất và bóng tối, ¶33=Điền chủ là Sát-lị, ¶34-36=Vị đất và bóng tối, ¶37=Khinh mạn làm vị đất mất, ¶38=Vị đất và bóng tối, ¶39=Khinh mạn làm vị đất mất, ¶40=Vị đất và bóng tối, ¶41=Khinh mạn làm vị đất mất, ¶42-43=Vị đất và bóng tối, ¶44=Dòng Sa-môn thứ tư, ¶45=Điền chủ là Sát-lị, ¶46-48=Vị đất và bóng tối, ¶49=Khinh mạn làm vị đất mất, ¶50-52=Điền chủ là Sát-lị, ¶53-54=Người vào rừng học thiền, ¶55=Điền chủ là Sát-lị, ¶56=Vị đất và bóng tối, ¶57=Điền chủ là Sát-lị, ¶58-62=Dòng Sa-môn thứ tư, ¶63=Thiện ác có ở mọi giai cấp, ¶64=Dòng Sa-môn thứ tư, ¶65=Thiện ác có ở mọi giai cấp, ¶66-67=Tu bảy giác pháp, ¶68=Dòng Sa-môn thứ tư, ¶69=Phật trả lời, ¶70=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

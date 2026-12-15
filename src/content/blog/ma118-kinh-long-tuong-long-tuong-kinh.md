@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, Đông viên, giảng đường Lộc mẫu. Buổi
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 118 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, ở tại Đông viên, giảng đường Lộc mẫu.</p>
+<span class="kinh-cite">MA 118 - T26 0608b03–0609a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ai mới là rồng
 
 <div class="kinh"><div class="kinh-head">Không hại bằng thân, miệng, ý - MA 118</div><div class="kinh-body">
@@ -114,6 +119,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Đó là Rồng diệt tận.</p>
 <span class="kinh-cite">MA 118 - T26 0608c22–0609a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 118 ¶16</div><div class="kinh-body">
+<p class="viet">Tôn giả Ô-đà-di sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 118 - T26 0608b03–0609a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -138,7 +152,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=ai là rồng (trích), kệ 1 (trích), kệ thân rồng (trích), kệ sen-lửa (trích) -->
+<!-- coverage: ¶1=ai là rồng (trích), kệ 1 (trích), kệ thân rồng (trích), kệ sen-lửa (trích), ¶2=Ai mới là rồng, ¶3-4=Bối cảnh, ¶5-6=Ai mới là rồng, ¶7=Bối cảnh, ¶8-12=Ai mới là rồng, ¶13=Bối cảnh, ¶14=Ai mới là rồng, ¶15=Bối cảnh, ¶16=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 160 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 160 - T26 0682b12–0684c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu chuyện ở giảng đường
 
 <div class="kinh"><div class="kinh-head">Mạng người rất ngắn - MA 160</div><div class="kinh-body">
@@ -86,6 +91,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Này các Tỳ-kheo, như một Tôn sư khởi tâm đại bi đoái tưởng, xót thương, mưu cầu thiện lợi ích, an ổn khoái lạc cho đệ tử; sự việc ấy Ta đã làm xong. Các ngươi hãy nên làm như vậy: Hãy đến nơi rừng vắng, nơi rừng sâu núi thẳm, hay dưới gốc cây, nơi yên tĩnh an ổn mà tĩnh tọa tư duy, không được phóng dật, luôn luôn tinh tấn, đừng để hối hận về sau. Đó là lời khuyến giáo của Ta. Đó là huấn thị của ta.”</p>
 <span class="kinh-cite">MA 160 - T26 0684c08–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 160 ¶52</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 160 - T26 0682b12–0684c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -108,7 +122,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: giảng đường (trích), A-lan-na xuất gia (tóm), sương mai (trích), 8 ví dụ giữa (tóm), gậy trong đêm (trích), triền cái + tứ vô lượng (tóm), Phạm thế pháp (tóm), chính là Ta (trích), nay rốt ráo (trích), phép tính trăm năm (tóm), khuyến giáo (trích) -->
+<!-- coverage: giảng đường (trích), A-lan-na xuất gia (tóm), sương mai (trích), 8 ví dụ giữa (tóm), gậy trong đêm (trích), triền cái + tứ vô lượng (tóm), Phạm thế pháp (tóm), chính là Ta (trích), nay rốt ráo (trích), phép tính trăm năm (tóm), khuyến giáo (trích), ¶1=Bối cảnh, ¶2-4=Câu chuyện ở giảng đường, ¶5=Tôn sư A-lan-na là ai, ¶6-8=Câu chuyện ở giảng đường, ¶9-10=Tôn sư A-lan-na là ai, ¶11-12=Câu chuyện ở giảng đường, ¶13=Như hạt sương mai, ¶14-16=Tôn sư A-lan-na là ai, ¶17=Câu chuyện ở giảng đường, ¶18=Tôn sư A-lan-na là ai, ¶19=Câu chuyện ở giảng đường, ¶20=Tôn sư A-lan-na là ai, ¶21=Như hạt sương mai, ¶22=Tôn sư A-lan-na là ai, ¶23=Như cây gậy ném trong đêm, ¶24=Tôn sư A-lan-na là ai, ¶25=Như cây gậy ném trong đêm, ¶26=Tôn sư A-lan-na là ai, ¶27=Như cây gậy ném trong đêm, ¶28=Tôn sư A-lan-na là ai, ¶29=Như cây gậy ném trong đêm, ¶30=Tôn sư A-lan-na là ai, ¶31=Như cây gậy ném trong đêm, ¶32=Tôn sư A-lan-na là ai, ¶33=Như cây gậy ném trong đêm, ¶34=Tôn sư A-lan-na là ai, ¶35=Như cây gậy ném trong đêm, ¶36=Tôn sư A-lan-na là ai, ¶37=Như cây gậy ném trong đêm, ¶38=Tôn sư A-lan-na là ai, ¶39=Như cây gậy ném trong đêm, ¶40=Tôn sư A-lan-na là ai, ¶41=Như hạt sương mai, ¶42=Tôn sư A-lan-na là ai, ¶43=Như hạt sương mai, ¶44-47=Tôn sư A-lan-na là ai, ¶48=Câu chuyện ở giảng đường, ¶49=Tôn sư A-lan-na là ai, ¶50-51=Lời khuyến giáo, ¶52=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

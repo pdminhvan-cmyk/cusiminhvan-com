@@ -35,6 +35,11 @@ Phật ở thành [Vương-xá](/tra-cuu/vuong-xa/). Thiện Sanh (<span class="
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 135 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương-xá, trong rừng Nhiêu hà mô.</p>
+<span class="kinh-cite">MA 135 - T26 0638c08–0642a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma135/vi/tue_sy" target="_blank" rel="noopener">ma135/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ta nói có sáu phương
 
 <div class="kinh"><div class="kinh-head">Khéo phân biệt sáu phương - MA 135</div><div class="kinh-body">
@@ -81,6 +86,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Thí chủ sanh trời cao.</p>
 <span class="kinh-cite">MA 135 - T26 0642a14–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma135/vi/tue_sy" target="_blank" rel="noopener">ma135/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_033" target="_blank" rel="noopener">CBETA T0026_033</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 135 ¶62</div><div class="kinh-body">
+<p class="viet">Thiện Sanh con trai Cư sĩ sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 135 - T26 0638c08–0642a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma135/vi/tue_sy" target="_blank" rel="noopener">ma135/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -101,7 +115,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: sáu phương (trích), bạn lành (trích), phương Đông (trích), kệ (trích) -->
+<!-- coverage: sáu phương (trích), bạn lành (trích), phương Đông (trích), kệ (trích), ¶1-2=Bối cảnh, ¶3=Ta nói có sáu phương, ¶4=Bài tụng sáu phương, ¶5=Kết kinh, ¶6=Bối cảnh, ¶7=Ta nói có sáu phương, ¶8=Bài tụng sáu phương, ¶9=Bối cảnh, ¶10=Ta nói có sáu phương, ¶11=Bài tụng sáu phương, ¶12=Kết kinh, ¶13=Bối cảnh, ¶14=Ta nói có sáu phương, ¶15=Bài tụng sáu phương, ¶16=Ta nói có sáu phương, ¶17=Bài tụng sáu phương, ¶18=Bối cảnh, ¶19=Bài tụng sáu phương, ¶20=Kết kinh, ¶21=Ta nói có sáu phương, ¶22-30=Phương Đông: con và cha mẹ, ¶31=Bốn hạng bạn lành, ¶32-35=Phương Đông: con và cha mẹ, ¶36=Bốn hạng bạn lành, ¶37=Phương Đông: con và cha mẹ, ¶38-40=Bốn hạng bạn lành, ¶41-61=Phương Đông: con và cha mẹ, ¶62=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

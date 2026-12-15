@@ -35,6 +35,11 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 25 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 25 - T26 0454a05–0454c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Năm hạng người
 
 <div class="kinh"><div class="kinh-head">Năm pháp trừ não - MA 25</div><div class="kinh-body">
@@ -131,7 +136,7 @@ Hai bản giống nhau về năm hạng người và năm ví dụ, chỉ khác 
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4=năm hạng (trích), ¶5=vải (trích), ¶6=hồ rêu (tóm), ¶7=dấu chân trâu (trích), ¶8=người bệnh (trích), ¶9=hồ trong (tóm), ¶10=kết (trích) -->
+<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4=năm hạng (trích), ¶5=vải (trích), ¶6=hồ rêu (tóm), ¶7=dấu chân trâu (trích), ¶8=người bệnh (trích), ¶9=hồ trong (tóm), ¶10=kết (trích), ¶11=Nước trong dấu chân trâu, ¶12=Người bệnh giữa đường, ¶13=Tấm vải trong đống rác, ¶14-15=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶6 và ¶9 cùng khung câu với ¶5, ¶7, tóm trong lời dẫn; KHUON-CHUNG=khung lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

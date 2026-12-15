@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, tự
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 92 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cáp Cô Độc.</p>
+<span class="kinh-cite">MA 92 - T26 0574c03–0575a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ba loại pháp
 
 <div class="kinh"><div class="kinh-head">Ba cách diệt - MA 92</div><div class="kinh-body">
@@ -68,6 +73,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Giống như hoa sen xanh, hồng, đỏ, trắng sanh từ trong nước, lớn lên trong nước, vượt lên khỏi mặt nước, không bị dính nước. Cũng như thế, Như Lai sanh từ trong thế gian, lớn lên trong thế gian, tu hành vượt trên thế gian, không đắm trước pháp thế gian. Vì sao? Vì Như Lai, Vô Sở Trước, Đẳng Chánh Giác, vượt khỏi tất cả thế gian”.</p>
 <span class="kinh-cite">MA 92 - T26 0575a04–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 92 ¶14</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 92 - T26 0574c03–0575a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -89,7 +103,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=ba loại pháp (trích+bảng), ¶2-3=thân, miệng (bảng tóm), ¶4=tuệ kiến (trích), ¶5=Như Lai quán tâm (tóm), ¶6=hoa sen (trích), ¶7=tên kinh (tóm) -->
+<!-- coverage: ¶1=ba loại pháp (trích+bảng), ¶2-3=thân, miệng (bảng tóm), ¶4=tuệ kiến (trích), ¶5=Như Lai quán tâm (tóm), ¶6=hoa sen (trích), ¶7=tên kinh (tóm), ¶8=Loại chỉ diệt bằng tuệ kiến, ¶9=Ví dụ hoa sen, ¶10=Kết kinh, ¶11=Ba loại pháp, ¶12-13=Ví dụ hoa sen, ¶14=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

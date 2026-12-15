@@ -33,7 +33,7 @@ Kinh thuộc quyển 15 của [Tạp A-hàm](/blog/category/kinh-dien/), Taishō
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Lửa cháy đầu và áo - SA 400 ¶1-2</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如有人火燒頭衣，當起增上欲，急救令滅。」</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如有人火燒頭衣，當起增上欲，急救令滅。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Thí như hữu nhân hoả thiêu đầu y, đương khởi tăng thướng dục, cấp cứu lệnh diệt.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>

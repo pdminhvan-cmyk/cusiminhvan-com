@@ -35,6 +35,11 @@ Phật ở xứ Bạt-kì-sấu, đô ấp A-nô-ba của người Bạt-kì. Bu
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 112 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Bạt-kì-sấu, ở đô ấp A-nô-ba của người Bạt-kì.</p>
+<span class="kinh-cite">MA 112 - T26 0600c01–0602b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma112/vi/tue_sy" target="_blank" rel="noopener">ma112/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Không còn chỗ sạch bằng sợi lông
 
 <div class="kinh"><div class="kinh-head">Người rơi hầm phẩn - MA 112</div><div class="kinh-body">
@@ -92,6 +97,21 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 | | Bất thiện căn còn nhưng sẽ đứt | Lửa đặt lên đất bằng, lên đá | Được pháp thanh tịnh |
 | | Không chút nghiệp đen | Than đã nguội | Chứng Niết-bàn ngay đời này |
 
+<div class="kinh"><div class="kinh-head">Sáu hạng người - MA 112 ¶43</div><div class="kinh-body">
+<p class="viet">“Ba hạng người Ta nói sau này, hạng người thứ nhất đạt pháp suy thoái, hạng người thứ hai đạt pháp thanh tịnh, hạng người thứ ba ngay trong đời này chứng đắc Niết-bàn.</p>
+<span class="kinh-cite">MA 112 - T26 0600c01–0602b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma112/vi/tue_sy" target="_blank" rel="noopener">ma112/vi/tue_sy</a>)</span>
+</div></div>
+
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 112 ¶45</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 112 - T26 0600c01–0602b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma112/vi/tue_sy" target="_blank" rel="noopener">ma112/vi/tue_sy</a>)</span>
+</div></div>
+
+
 ## Giải thích
 
 **1. Vì sao quả quyết.** Đức Phật không nói Đề-bà-đạt-đa đọa vì ghét bỏ. Kinh nêu lý do: chỉ khi không thấy chút pháp trắng nào mới quả quyết như vậy; còn một chút thì không. Ví dụ hầm phẩn cho thấy người cứu có lòng thương, nhưng không có chỗ để nắm.
@@ -100,7 +120,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 **3. Lời dặn tự làm.** Cuối kinh, Đức Phật nói việc của bậc thầy Ngài đã làm xong; phần còn lại là người tu tự đến chỗ vắng, ngồi thiền, không [phóng dật](/tra-cuu/bat-phong-dat/), tinh cần. Chuyện chọn chỗ tu đã được bàn ở đầu phẩm, trong [MA108 Kinh Lâm (2)](/blog/ma108-kinh-lam-2-lam-kinh/).
 
-> **Ghi chú đối chiếu:** Bản Việt trên SuttaCentral ([suttacentral.net/ma112/vi/tue_sy](https://suttacentral.net/ma112/vi/tue_sy)) có vài chỗ lệch bản Hán: (1) <span class="han">善思念之</span> <span class="hanviet-inline">(thiện tư (tai, tứ) niệm chi)</span> được dịch là "Hãy khéo hý luận"; (2) ở ví dụ than nguội, bản Hán là <span class="han">死火炭</span> <span class="hanviet-inline">(tử hỏa thán)</span>, bản Việt ghi "tâm nguội lạnh"; (3) câu kết bản Hán ghi <span class="han">彼諸比丘聞佛所說</span> <span class="hanviet-inline">(bỉ chư Tỳ-kheo văn Phật sở thuyết (duyệt, thuế))</span>, bản Việt ghi "Tôn giả A-nan sau khi nghe Phật thuyết"; (4) ở ví dụ ngọn lửa, CBETA ghi một chữ ghép ［火＊僉］ (chưa rõ âm Hán Việt); bài không trích đoạn đó. Bài ghi lại, không sửa nguyên văn.
+> **Ghi chú đối chiếu:** Bản Việt trên SuttaCentral ([suttacentral.net/ma112/vi/tue_sy](https://suttacentral.net/ma112/vi/tue_sy)) có vài chỗ lệch bản Hán: (1) <span class="han">善思念之</span> <span class="hanviet-inline">(thiện tư (tai, tứ) niệm chi)</span> được dịch là "Hãy khéo hý luận"; (2) ở ví dụ than nguội, bản Hán là <span class="han">死火炭</span> <span class="hanviet-inline">(tử hỏa thán)</span>, bản Việt ghi "tâm nguội lạnh"; (3) câu kết bản Hán ghi <span class="han">彼諸比丘聞佛所說</span> <span class="hanviet-inline">(bỉ chư Tỳ-kheo văn Phật sở thuyết (duyệt, thuế))</span>, bản Việt ghi "Tôn giả A-nan sau khi nghe Phật thuyết"; (4) ở ví dụ ngọn lửa, CBETA ghi một chữ ghép 㷿 (chưa rõ âm Hán Việt); bài không trích đoạn đó. Bài ghi lại, không sửa nguyên văn.
 
 ## Đối chiếu các tạng
 
@@ -114,7 +134,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=tắm sông, Đề-bà-đạt-đa (bối cảnh), ¶2=hầm phẩn (trích), ¶3=A-nan khóc (trích), ¶4=ba hạng đầu (trích + bảng), ¶5=ba hạng sau (trích + bảng), ¶6=lời dặn (trích) -->
+<!-- coverage: ¶1=tắm sông, Đề-bà-đạt-đa (bối cảnh), ¶2=hầm phẩn (trích), ¶3=A-nan khóc (trích), ¶4=ba hạng đầu (trích + bảng), ¶5=ba hạng sau (trích + bảng), ¶6=lời dặn (trích), ¶7=Tôn giả A-nan khóc, ¶8=Không còn chỗ sạch bằng sợi lông, ¶9-13=Tôn giả A-nan khóc, ¶14=Bối cảnh, ¶15=Sáu hạng người, ¶16=Mặt trời mọc: thiện căn còn, ¶17=Sáu hạng người, ¶18=Than đã nguội: không chút nghiệp đen, ¶19-20=Sáu hạng người, ¶21=Mặt trời mọc: thiện căn còn, ¶22=Sáu hạng người, ¶23=Than đã nguội: không chút nghiệp đen, ¶24=Sáu hạng người, ¶25=Kết kinh, ¶26=Không còn chỗ sạch bằng sợi lông, ¶27=Than đã nguội: không chút nghiệp đen, ¶28=Không còn chỗ sạch bằng sợi lông, ¶29-30=Tôn giả A-nan khóc, ¶31=Sáu hạng người, ¶32=Than đã nguội: không chút nghiệp đen, ¶33=Sáu hạng người, ¶34=Than đã nguội: không chút nghiệp đen, ¶35=Sáu hạng người, ¶36=Than đã nguội: không chút nghiệp đen, ¶37=Sáu hạng người, ¶38=Kết kinh, ¶39=Không còn chỗ sạch bằng sợi lông, ¶40=Than đã nguội: không chút nghiệp đen, ¶41=Không còn chỗ sạch bằng sợi lông, ¶42-43=Sáu hạng người, ¶44=Lời dặn cuối kinh, ¶45=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

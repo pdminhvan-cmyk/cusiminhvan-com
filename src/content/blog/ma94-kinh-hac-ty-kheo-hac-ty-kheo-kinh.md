@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, Đông viên, giảng đường Lộc Mẫu. CBETA 
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 94 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại tại nước Xá-vệ, trong Đông viên, giảng đường Lộc mẫu. Hắc Tỳ-kheo, con bà Lộc Mẫu, thường ưa tranh cãi, đi đến chỗ Phật.</p>
+<span class="kinh-cite">MA 94 - T26 0576a18–0577b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Hắc Tỳ-kheo đi đến
 
 <div class="kinh"><div class="kinh-head">Người ưa tranh cãi - MA 94</div><div class="kinh-body">
@@ -59,6 +64,11 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 Mỗi điều đều dẫn đến cùng một kết quả: không được quý mến, kính trọng, không đưa đến nhất ý và [Niết-bàn](/tra-cuu/niet-ban/).
 
+<div class="kinh"><div class="kinh-head">Bảy điều - MA 94 ¶5</div><div class="kinh-body">
+<p class="viet">“Hoặc có người có sân triền, có phú kết, có bỏn sẻn, tật đố, có dua siểm, dối trá, có vô tàm, vô quý, không khen tàm quý.</p>
+<span class="kinh-cite">MA 94 - T26 0576a18–0577b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Ví dụ ngựa dữ
 
 <div class="kinh"><div class="kinh-head">Ngựa dữ - MA 94</div><div class="kinh-body">
@@ -76,6 +86,15 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 <p class="viet">“Giống như con ngựa hiền nhốt trong chuồng, tuy nó không nghĩ rằng: ‘Mong người ta nhốt tôi ở chỗ an ổn, cho đồ ăn thức ống tốt tươi và thích ngắm nghía tôi’, nhưng người ta vẫn nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và vẫn thích ngắm nghía nó. Vì sao? Bởi vì đó là con ngựa lành, nghĩa là nó rất thuần thục, rất hiền lành, nên người ta nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và thích ngắm nghía nó.</p>
 <span class="kinh-cite">MA 94 - T26 0577a21–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 94 ¶20</div><div class="kinh-body">
+<p class="viet">Các vị Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 94 - T26 0576a18–0577b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -97,7 +116,7 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=Hắc Tỳ-kheo, điều 1 (trích), ¶2-7=các điều xấu (bảng tóm), ¶8=ngựa dữ (trích), ¶9-15=các điều lành (tóm), ¶16=ngựa lành (trích) -->
+<!-- coverage: ¶1=Hắc Tỳ-kheo, điều 1 (trích), ¶2-7=các điều xấu (bảng tóm), ¶8=ngựa dữ (trích), ¶9-15=các điều lành (tóm), ¶16=ngựa lành (trích), ¶17=Hắc Tỳ-kheo đi đến, ¶18=Ví dụ ngựa dữ, ¶19=Ví dụ ngựa lành, ¶20=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

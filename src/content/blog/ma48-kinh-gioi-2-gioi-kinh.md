@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 48 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 48 - T26 0486c04–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma48/vi/tue_sy" target="_blank" rel="noopener">ma48/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Phạm giới thì hại cả chuỗi
 
 <div class="kinh"><div class="kinh-head">Chiều nghịch - MA 48</div><div class="kinh-body">
@@ -54,6 +59,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Này Chư Hiền, giống như cây nào mà rễ không hư thì thân, lõi, nhánh, cành, hoa, lá đều thành tựu.</p>
 <span class="kinh-cite">MA 48 - T26 0486c14–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma48/vi/tue_sy" target="_blank" rel="noopener">ma48/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 48 ¶7</div><div class="kinh-body">
+<p class="viet">Các Tỳ-kheo sau khi nghe Tôn giả Xá-lợi-phất thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 48 - T26 0486c04–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma48/vi/tue_sy" target="_blank" rel="noopener">ma48/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -82,7 +96,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích), ¶2b=ví dụ cây nghịch (tóm), ¶3a=chiều thuận (tóm), ¶3b=ví dụ cây thuận (trích), ¶4=kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích), ¶2b=ví dụ cây nghịch (tóm), ¶3a=chiều thuận (tóm), ¶3b=ví dụ cây thuận (trích), ¶4=kết (tóm), ¶2=Kết kinh, ¶3=Phạm giới thì hại cả chuỗi, ¶5-6=Phạm giới thì hại cả chuỗi, ¶7=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

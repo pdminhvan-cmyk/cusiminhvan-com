@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 49 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 49 - T26 0486c23–0487a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma49/vi/tue_sy" target="_blank" rel="noopener">ma49/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Không cung kính thì không đủ giới, định
 
 <div class="kinh"><div class="kinh-head">Chiều nghịch (phần đầu) - MA 49</div><div class="kinh-body">
@@ -54,6 +59,15 @@ Chuỗi đi tiếp: không đủ định thân thì không đủ tuệ thân, r�
 <p class="viet">Tỳ-kheo thực hành hạnh cung kính và khéo quán sát, kính trọng các đồng phạm hạnh nên pháp oai nghi đầy đủ, điều đó chắc chắn xảy ra.</p>
 <span class="kinh-cite">MA 49 - T26 0487a04–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma49/vi/tue_sy" target="_blank" rel="noopener">ma49/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 49 ¶4</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 49 - T26 0486c23–0487a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma49/vi/tue_sy" target="_blank" rel="noopener">ma49/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

@@ -35,6 +35,11 @@ Phật ở Chiêm-ba, bên bờ ao Hằng-già. Buổi chiều, Tôn giả Ưu-b
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Kinh có mười bốn câu hỏi cùng một khuôn; bài trích câu đầu, câu thứ hai, lời Phật tổng kết và lời dạy cuối.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 197 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Chiêm-ba, trú tại bờ ao Hằng-già.</p>
+<span class="kinh-cite">MA 197 - T26 0755c19–0757a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma197/vi/tue_sy" target="_blank" rel="noopener">ma197/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi thứ nhất
 
 <div class="kinh"><div class="kinh-head">Làm yết-ma khác việc - MA 197</div><div class="kinh-body">
@@ -83,6 +88,15 @@ Các câu tiếp theo cùng một khuôn, lần lượt đổi chỗ từng cặ
 <p class="viet">“Này Ưu-ba-ly, thầy nên học như vậy.”</p>
 <span class="kinh-cite">MA 197 - T26 0756c20–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma197/vi/tue_sy" target="_blank" rel="noopener">ma197/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_052" target="_blank" rel="noopener">CBETA T0026_052</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 197 ¶30</div><div class="kinh-body">
+<p class="viet">Tôn giả Ưu ba ly, và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 197 - T26 0755c19–0757a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma197/vi/tue_sy" target="_blank" rel="noopener">ma197/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -105,7 +119,7 @@ Các câu tiếp theo cùng một khuôn, lần lượt đổi chỗ từng cặ
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: câu hỏi 1-2 (trích), câu hỏi 3-14 (tóm), Phật tổng kết có tội (trích câu đầu, phần còn lại tóm), đoạn như pháp vô tội (bản Hán có, bản Việt không có, chỉ tóm), lời dạy cuối (trích) -->
+<!-- coverage: câu hỏi 1-2 (trích), câu hỏi 3-14 (tóm), Phật tổng kết có tội (trích câu đầu, phần còn lại tóm), đoạn như pháp vô tội (bản Hán có, bản Việt không có, chỉ tóm), lời dạy cuối (trích), ¶1=Bối cảnh, ¶2-3=Câu hỏi thứ nhất, ¶4-16=Câu hỏi thứ hai, ¶17=Cả chúng cũng có tội, ¶18-22=Câu hỏi thứ hai, ¶23-25=Cả chúng cũng có tội, ¶26-27=Câu hỏi thứ hai, ¶28=Cả chúng cũng có tội, ¶29=Việc nào làm đúng việc ấy, ¶30=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

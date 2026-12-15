@@ -190,7 +190,7 @@ Về Ba-la-nại, đến đô ấp Gia-thi, Ngài gặp Dị học Ưu-đà. Th�
 Ưu-đà hỏi tiếp Ngài định đi đâu; Thế Tôn đáp: đến Ba-la-nại **dóng trống cam lồ, chuyển pháp luân vô thượng** chưa ai từng chuyển. Nghe xong, Ưu-đà chỉ buông "mong có thể là như vậy" rồi bước sang đường tắt đi lui — người đầu tiên nghe lời tự xưng Phật quả, nhưng không tin.
 
 <div class="kinh"><div class="kinh-head">Kệ đáp Ưu-đà (3): chuyển pháp luân vô thượng - MA 204 ¶31</div><div class="kinh-body">
-<p class="han">我至波羅［木＊奈］，擊妙甘露鼓，轉無上法輪，世所未曾轉。</p>
+<p class="han">我至波羅㮈，擊妙甘露鼓，轉無上法輪，世所未曾轉。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã chí ba la □, kích diệu cam lộ cổ, chuyển vô thượng pháp luân, thế sở vị tằng chuyển.</p>
 <p class="viet">Ta đến Ba-la-nại,<br>Dóng trống diệu cam lồ,<br>Chuyển pháp luân vô thượng<br>Chưa ai chuyển trong đời.</p>
 <span class="kinh-cite">MA 204 - T26 0777b26–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>

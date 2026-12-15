@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích câu hỏi, bậc thứ nhất và bậc cuối.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 219 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 219 - T26 0803a26–0803c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma219/vi/tue_sy" target="_blank" rel="noopener">ma219/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bậc thứ nhất: giới Thánh
 
 <div class="kinh"><div class="kinh-head">Câu hỏi và bậc thứ nhất - MA 219</div><div class="kinh-body">
@@ -70,6 +75,15 @@ Ba bậc giữa: quán bốn niệm xứ thân, thọ, tâm, pháp; tâm từ, b
 <p class="viet">Bấy giờ các Tỳ-kheo sau khi nghe những điều Tôn giả A-na-luật-đà nói, khéo ghi nhớ và thuộc kỹ xong, rời chỗ ngồi đứng dậy, cúi đầu đảnh lễ sát chân Tôn giả A-na-luật-đà, đi quanh ba vòng rồi lui ra.</p>
 <span class="kinh-cite">MA 219 - T26 0803b27–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma219/vi/tue_sy" target="_blank" rel="noopener">ma219/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_060" target="_blank" rel="noopener">CBETA T0026_060</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 219 ¶18</div><div class="kinh-body">
+<p class="viet">Các Tỳ-kheo sau khi nghe Tôn giả A-na-luật-đà thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 219 - T26 0803a26–0803c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma219/vi/tue_sy" target="_blank" rel="noopener">ma219/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -91,7 +105,7 @@ Ba bậc giữa: quán bốn niệm xứ thân, thọ, tâm, pháp; tâm từ, b
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu (lược), câu hỏi + bậc 1 (trích), bậc 2-4 (tóm), bậc 5 + kết (trích) -->
+<!-- coverage: mở đầu (lược), câu hỏi + bậc 1 (trích), bậc 2-4 (tóm), bậc 5 + kết (trích), ¶1=Bối cảnh, ¶2=Bậc cuối: diệt thọ tưởng và lậu tận, ¶3=Bối cảnh, ¶4-6=Bậc thứ nhất: giới Thánh, ¶7-17=Bậc cuối: diệt thọ tưởng và lậu tận, ¶18=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

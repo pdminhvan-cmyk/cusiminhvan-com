@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 148 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 148 - T26 0659b17–0660b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma148/vi/tue_sy" target="_blank" rel="noopener">ma148/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi về khổ
 
 <div class="kinh"><div class="kinh-head">Tại gia và xuất gia khổ vì đâu - MA 148</div><div class="kinh-body">
@@ -115,6 +120,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Rạng ngời thí xả mênh mông.</p>
 <span class="kinh-cite">MA 148 - T26 0660b10–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma148/vi/tue_sy" target="_blank" rel="noopener">ma148/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 148 ¶37</div><div class="kinh-body">
+<p class="viet">Bà-la-môn Sanh Văn sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 148 - T26 0659b17–0660b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma148/vi/tue_sy" target="_blank" rel="noopener">ma148/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -135,7 +149,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: hỏi khổ (trích), khổ (trích), vui (trích), trời người (trích), ác tri thức (trích), thiện tri thức (trích), tụng (trích đoạn đầu) -->
+<!-- coverage: hỏi khổ (trích), khổ (trích), vui (trích), trời người (trích), ác tri thức (trích), thiện tri thức (trích), tụng (trích đoạn đầu), ¶1=Bối cảnh, ¶2=Kết kinh, ¶3-6=Câu hỏi về khổ, ¶7-9=Khổ của người tại gia  khổ của người xuất gia, ¶10=Câu hỏi về khổ, ¶11-15=Vui của người tại gia  vui của người xuất gia, ¶16-18=Trời và người hưng hay suy, ¶19=Khổ của người tại gia  khổ của người xuất gia, ¶20-25=Trời và người hưng hay suy, ¶26-31=Bạn ác như trăng khuyết, ¶32-35=Bạn lành như trăng tròn, ¶36=Khổ của người tại gia  khổ của người xuất gia, ¶37=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

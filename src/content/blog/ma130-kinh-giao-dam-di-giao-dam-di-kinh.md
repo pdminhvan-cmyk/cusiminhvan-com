@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Tôn
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 130 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 130 - T26 0618b20–0620b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma130/vi/tue_sy" target="_blank" rel="noopener">ma130/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời than của Tôn giả Đàm-di
 
 <div class="kinh"><div class="kinh-head">Con không có lỗi gì - MA 130</div><div class="kinh-body">
@@ -75,6 +80,15 @@ Phật không bàn chuyện ai đúng ai sai. Ngài kể chuyện cây Thiện t
 <p class="viet">Kẻ trí hoan lạc thay!</p>
 <span class="kinh-cite">MA 130 - T26 0620b02–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma130/vi/tue_sy" target="_blank" rel="noopener">ma130/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 130 ¶28</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy, Tôn giả và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 130 - T26 0618b20–0620b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma130/vi/tue_sy" target="_blank" rel="noopener">ma130/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -97,7 +111,7 @@ Phật không bàn chuyện ai đúng ai sai. Ngài kể chuyện cây Thiện t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: lời than (trích), thần cây (trích), Sa-môn pháp (trích), kệ (trích) -->
+<!-- coverage: lời than (trích), thần cây (trích), Sa-môn pháp (trích), kệ (trích), ¶1-3=Bối cảnh, ¶4-5=Lời than của Tôn giả Đàm-di, ¶6=Bối cảnh, ¶7-11=Lời than của Tôn giả Đàm-di, ¶12=Bối cảnh, ¶13-14=Sa-môn trụ pháp Sa-môn, ¶15=Bối cảnh, ¶16-20=Thần cây và pháp của thần cây, ¶21=Sa-môn trụ pháp Sa-môn, ¶22=Bối cảnh, ¶23=Sa-môn trụ pháp Sa-môn, ¶24-25=Thần cây và pháp của thần cây, ¶26-27=Sa-môn trụ pháp Sa-môn, ¶28=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

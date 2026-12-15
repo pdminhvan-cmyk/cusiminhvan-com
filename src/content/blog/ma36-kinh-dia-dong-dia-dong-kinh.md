@@ -21,7 +21,7 @@ index: false
 
 > **Tóm tắt nhanh:** <span class="han">地動經</span> <span class="hanviet-inline">(địa động kinh)</span> (*Kinh Địa Động*) mở đầu quyển 9 của Trung A-hàm. Đất rung chuyển dữ dội, [A-nan](/tra-cuu/ananda/) sợ hãi đến hỏi [Đức Phật](/tra-cuu/duc-phat/). Ngài nêu ba nhân duyên khiến đất động, trong đó có việc Như Lai sẽ nhập [Niết-bàn](/tra-cuu/niet-ban/) sau ba tháng. A-nan khóc, tán thán pháp chưa từng có của Như Lai. Kinh tương đương AN8.70; **không có kinh Trung Bộ tương đương**.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi **AN8.70** (*Bhūmicālasutta*; site chưa có bài AN này, xem tại [suttacentral.net/an8.70](https://suttacentral.net/an8.70)), đoạn **DN16** 3.1 (Đại Bát-niết-bàn), **SN51.10**, **Ud6.1**; Hán **EA42.5** (Tăng Nhất A-hàm). Không có kinh Trung Bộ tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi **AN8.70** (*Bhūmicālasutta*; site chưa có bài AN này, xem tại [suttacentral.net/an8.70]([AN 8.70 (suttacentral.net)](https://suttacentral.net/an8.70))), đoạn **DN16** 3.1 (Đại Bát-niết-bàn), **SN51.10**, **Ud6.1**; Hán **EA42.5** (Tăng Nhất A-hàm). Không có kinh Trung Bộ tương đương.
 
 ## Phẩm Vị Tằng Hữu Pháp trên site
 
@@ -34,6 +34,11 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 Đức Phật ở nước Kim Cang. Bản Hán ghi <span class="han">城名曰地</span> <span class="hanviet-inline">(thành danh viết địa)</span>; bản Việt của Tuệ Sỹ dịch là "thành Viết-địa". Đất rung chuyển dữ dội, gió lớn nổi bốn phía, sao chổi hiện bốn phương, nhà cửa tường vách sụp đổ. A-nan sợ hãi, lông dựng, đến hỏi Đức Phật có mấy nhân duyên khiến đất động.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 36 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Kim cang, thành Viết-địa.</p>
+<span class="kinh-cite">MA 36 - T26 0477b22–0478b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Ba nhân duyên khiến đất động
 
@@ -73,6 +78,15 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 </div></div>
 
 Đoạn này lặp lại cho chúng Bà-la-môn, cư sĩ, [Sa-môn](/tra-cuu/sa-mon/), rồi lần lượt các tầng trời từ Tứ vương thiên đến Sắc cứu cánh thiên. Ở các cõi trời, bản Hán đổi câu hỏi thành <span class="han">為天，為異天</span> <span class="hanviet-inline">(vị (vi, vy) thiên, vi dị thiên)</span> (là trời hay trời khác).
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 36 ¶17</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 36 - T26 0477b22–0478b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -84,7 +98,7 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 
 ## Đối chiếu các tạng
 
-- **Pāḷi, tương đương đầy đủ theo SuttaCentral:** AN8.70 ([suttacentral.net/an8.70](https://suttacentral.net/an8.70)). Không có kinh Trung Bộ tương đương. Câu báo ba tháng trong bản Pāḷi:
+- **Pāḷi, tương đương đầy đủ theo SuttaCentral:** AN8.70 ([suttacentral.net/an8.70]([AN 8.70 (suttacentral.net)](https://suttacentral.net/an8.70))). Không có kinh Trung Bộ tương đương. Câu báo ba tháng trong bản Pāḷi:
 
 <blockquote lang="pi"><p><em>“Ito tiṇṇaṁ māsānaṁ accayena tathāgato parinibbāyissatī”ti.”</em></p><p>(AN 8.70 9.3, Pāḷi Mahāsaṅgīti trên <a href="https://suttacentral.net/an8.70/pli/ms" target="_blank" rel="noopener">SuttaCentral an8.70</a>)</p></blockquote>
 
@@ -96,7 +110,7 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 | Số nhân duyên đất động | ba | tám, *aṭṭha hetū* (14.1) |
 | Người đối đáp | A-nan | Ānanda (1.3) |
 
-- **Phật Tự Thuyết:** [Ud 6.1 - Kinh Xả Bỏ Thọ Hành](/blog/ud6-1-kinh-xa-bo-tho-hanh/): bản Pāli kể việc Đức Phật xả bỏ thọ hành tại điện Cāpāla ở Vesālī và đại địa chấn động (Pāli: https://suttacentral.net/ud6.1).
+- **Phật Tự Thuyết:** [Ud 6.1 - Kinh Xả Bỏ Thọ Hành](/blog/ud6-1-kinh-xa-bo-tho-hanh/): bản Pāli kể việc Đức Phật xả bỏ thọ hành tại điện Cāpāla ở Vesālī và đại địa chấn động (Pāli: [UD 6.1 (suttacentral.net)](https://suttacentral.net/ud6.1)).
 
 ## Tra cứu trong bài
 
@@ -113,6 +127,6 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 
 - Hán: Trung A-hàm, T26, quyển 9, kinh số 36: [CBETA T0026_009](https://cbetaonline.dila.edu.tw/zh/T0026_009)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma36/vi/tue_sy](https://suttacentral.net/ma36/vi/tue_sy)
-- Danh mục kinh tương đương: [suttacentral.net/ma36](https://suttacentral.net/ma36)
-- Pāḷi tương đương: AN8.70, [suttacentral.net/an8.70](https://suttacentral.net/an8.70)
+- Danh mục kinh tương đương: [suttacentral.net/ma36]([MA 36 (suttacentral.net)](https://suttacentral.net/ma36))
+- Pāḷi tương đương: AN8.70, [suttacentral.net/an8.70]([AN 8.70 (suttacentral.net)](https://suttacentral.net/an8.70))
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

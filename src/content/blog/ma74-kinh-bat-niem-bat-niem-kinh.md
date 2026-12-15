@@ -35,6 +35,11 @@ Phật ở Bà-kì-sấu, rừng Bố trong núi Ngạc, vườn Lộc dã. Tôn
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 74 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Bà-kì-sấu, ở rừng Bố trong núi Ngạc, trong vườn Lộc dã.</p>
+<span class="kinh-cite">MA 74 - T26 0540c20–0542b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma74/vi/tue_sy" target="_blank" rel="noopener">ma74/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Bảy niệm của A-na-luật-đà
 
 <div class="kinh"><div class="kinh-head">Bảy điều tự nghĩ - MA 74</div><div class="kinh-body">
@@ -101,6 +106,15 @@ Sau khi đắc A-la-hán, Tôn giả nói bài tụng. Bốn câu cuối:
 <p class="viet">Nhập Vô dư Niết-bàn.</p>
 <span class="kinh-cite">MA 74 - T26 0542a25–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma74/vi/tue_sy" target="_blank" rel="noopener">ma74/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 74 ¶43</div><div class="kinh-body">
+<p class="viet">Tôn giả A-na-luật-đà và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 74 - T26 0540c20–0542b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma74/vi/tue_sy" target="_blank" rel="noopener">ma74/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -124,7 +138,7 @@ Sau khi đắc A-la-hán, Tôn giả nói bài tụng. Bốn câu cuối:
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-2=bối cảnh (tóm); ¶3=bảy niệm (trích); ¶4=Phật hiện đến (tóm); ¶5=niệm thứ tám (trích); ¶6=Tứ thiền (tóm); ¶7-10=bốn vật dụng (trích nhà cửa, bảng tóm); ¶11-13=bốn phương, không thoái, hai quả (tóm); ¶14-17=tập chúng (tóm); ¶18-26=giải từng niệm (trích tri túc, tóm còn lại); ¶27=kệ (trích 4 câu cuối) -->
+<!-- coverage: ¶1-2=bối cảnh (tóm); ¶3=bảy niệm (trích); ¶4=Phật hiện đến (tóm); ¶5=niệm thứ tám (trích); ¶6=Tứ thiền (tóm); ¶7-10=bốn vật dụng (trích nhà cửa, bảng tóm); ¶11-13=bốn phương, không thoái, hai quả (tóm); ¶14-17=tập chúng (tóm); ¶18-26=giải từng niệm (trích tri túc, tóm còn lại); ¶27=kệ (trích 4 câu cuối), ¶28-31=Bảy niệm của A-na-luật-đà, ¶32=Niệm thứ tám, ¶33=Bảy niệm của A-na-luật-đà, ¶34-39=Phật giảng lại cho đại chúng, ¶40=Niệm thứ tám, ¶41=Bối cảnh, ¶42=Bài tụng của A-na-luật-đà, ¶43=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

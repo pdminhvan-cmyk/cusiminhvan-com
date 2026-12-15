@@ -35,6 +35,11 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 43 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 43 - T26 0485b21–0485c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Không cần mong, pháp tự nhiên
 
 <div class="kinh"><div class="kinh-head">Hai bậc đầu - MA 43</div><div class="kinh-body">
@@ -64,6 +69,15 @@ Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy nh
 <p class="viet">đó chính là các pháp hỗ trợ lẫn nhau, làm nhân cho nhau. Như vậy, giới này đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia.</p>
 <span class="kinh-cite">MA 43 - T26 0485c17–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 43 ¶15</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 43 - T26 0485b21–0485c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 

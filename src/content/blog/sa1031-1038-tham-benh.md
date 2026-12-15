@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 ## 3. SA1035 - Kinh Bà-tẩu (<span class="han">婆藪</span>)
 
 <div class="kinh"><div class="kinh-head">Gia chủ Bà-tẩu - SA 1035 ¶1</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。時，婆藪長者身遭苦患。爾時，世尊聞婆藪長者身遭苦患……如前達摩提那長者修多羅廣說，得阿那含果記，乃至從坐起而去。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。時，婆藪長者身遭苦患。爾時，世尊聞婆藪長者身遭苦患……如前達摩提那長者修多羅廣說，得阿那含果記，乃至從坐起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Thời, bà tẩu trưởng giả thân tao khổ hoạn. Nhĩ thời, Thế Tôn văn bà tẩu trưởng giả thân tao khổ hoạn … … như tiền đạt ma đề na trưởng giả tu-đa-la quảng thuyết, đắc A-na-hàm quả ký, nãi chí tòng tọa khởi nhi khứ.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Lộc dã, tại trú xứ Tiên nhân, nước Ba-la-nại. Bấy giờ gia chủ Bà-tẩu thân bị bệnh khổ. Nói đầy đủ như kinh Gia chủ Đạt-ma-đề-na ở trước… được thọ ký đắc quả A-na-hàm… cho đến từ chỗ ngồi đứng dậy ra về.</p>

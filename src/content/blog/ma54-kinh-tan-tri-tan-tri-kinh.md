@@ -35,6 +35,11 @@ Khác các kinh trước trong phẩm, kinh này giảng ở xứ Câu-lâu-sấ
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 54 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Câu-lâu-sấu, trú trong Kiếm-ma-sắt-đàm, đô ấp của Câu-lâu.</p>
+<span class="kinh-cite">MA 54 - T26 0490a01–0490b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Biết và thấy thì lậu mới tận
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 54</div><div class="kinh-body">
@@ -69,6 +74,15 @@ Chuỗi đi tiếp: yếm ly do thấy như thật, biết như chân; thấy bi
 </div></div>
 
 Chiều thuận nói ngược lại: phụng sự thiện tri thức thì có tập đi đến, có tập nghe pháp thiện, và cứ thế cho đến có tập tận trí.
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 54 ¶32</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 54 - T26 0490a01–0490b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -98,7 +112,7 @@ Chiều thuận nói ngược lại: phụng sự thiện tri thức thì có t�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=bối cảnh (tóm), ¶2=biết thấy thì lậu tận (trích), ¶3=chuỗi tập (trích ba bậc, còn lại tóm), ¶4=chiều nghịch (trích), ¶5=chiều thuận (tóm), ¶6=kết (tóm) -->
+<!-- coverage: ¶1=bối cảnh (tóm), ¶2=biết thấy thì lậu tận (trích), ¶3=chuỗi tập (trích ba bậc, còn lại tóm), ¶4=chiều nghịch (trích), ¶5=chiều thuận (tóm), ¶6=kết (tóm), ¶7-27=Tận trí có tập, ¶28-31=Phụng sự thiện tri thức, ¶32=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

@@ -35,6 +35,11 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 24 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ trong rừng Thắng Lâm Lâm Lâm vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 24 - T26 0452b23–0454a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma24/vi/tue_sy" target="_blank" rel="noopener">ma24/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời vu khống
 
 Xá-lợi-phất vừa đi, có một vị <span class="han">犯相違法</span> <span class="hanviet-inline">(phạm tương (tướng) vi pháp)</span> thưa Phật rằng Xá-lợi-phất đã khinh mạn mình. Đức Phật sai người gọi Xá-lợi-phất về. [A-nan](/tra-cuu/ananda/) cầm chìa khóa đi khắp các phòng gọi chúng Tỳ-kheo:
@@ -134,7 +139,7 @@ Rồi Xá-lợi-phất nói tiếp các ví dụ, mỗi ví dụ khép bằng c�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-5=bối cảnh, xin đi (tóm), ¶6-11=lời vu, Phật sai gọi (tóm), ¶12-13=A-nan gọi chúng (trích), ¶14-18=Xá-lợi-phất về (tóm), ¶19-20=trâu gãy sừng (trích), ¶21-29=các ví dụ (bảng + trích ví dụ đất), ¶30-31=sám hối (trích), ¶32-35=Phật dạy, nhận sám hối, kết (trích phần cuối) -->
+<!-- coverage: ¶1-5=bối cảnh, xin đi (tóm), ¶6-11=lời vu, Phật sai gọi (tóm), ¶12-13=A-nan gọi chúng (trích), ¶14-18=Xá-lợi-phất về (tóm), ¶19-20=trâu gãy sừng (trích), ¶21-29=các ví dụ (bảng + trích ví dụ đất), ¶30-31=sám hối (trích), ¶32-35=Phật dạy, nhận sám hối, kết (trích phần cuối), ¶36=Sám hối và kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶21-29 khung lặp mười ví dụ, tóm bằng bảng; ¶9-11, ¶17-18 lặp lời vu, không trích lại; KHUON-CHUNG=khung lặp đã tóm bằng bảng; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

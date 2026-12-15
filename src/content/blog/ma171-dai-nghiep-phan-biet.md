@@ -348,7 +348,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 Đức Phật tóm lại bằng **bốn hạng người** — không có mà tợ có; có mà tợ không; không có tợ không; có tợ có — và ví với **bốn loại quả**: chưa chín mà như chín, chín mà như chưa chín, chưa chín như chưa chín, chín như chín.
 
 <div class="kinh"><div class="kinh-head">Bốn hạng người - thí dụ quả - MA 171 ¶48–50</div><div class="kinh-body">
-<p class="han">「復次，有四種人，或有人無有似有，或有似無有，或無有似無有，或有似有。阿難！猶如四種［木＊奈］，或［木＊奈］不熟似熟，或熟似不熟，或不熟似不熟，或熟似熟。如是，阿難！四種［木＊奈］喻人，或有人無有似有，或有似無有，或無有似無有，或有似有。」</p>
+<p class="han">「復次，有四種人，或有人無有似有，或有似無有，或無有似無有，或有似有。阿難！猶如四種㮈，或㮈不熟似熟，或熟似不熟，或不熟似不熟，或熟似熟。如是，阿難！四種㮈喻人，或有人無有似有，或有似無有，或無有似無有，或有似有。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, hữu tứ chủng nhân, hoặc hữu nhân vô hữu tự hữu, hoặc hữu tự vô hữu, hoặc vô hữu tự vô hữu, hoặc hữu tự hữu. A-nan! Do như tứ chủng □, hoặc □ bất thục tự thục, hoặc thục tự bất thục, hoặc bất thục tự bất thục, hoặc thục tự thục. Như thị, A-nan! Tứ chủng □ dụ nhân, hoặc hữu nhân vô hữu tự hữu, hoặc hữu tự vô hữu, hoặc vô hữu tự vô hữu, hoặc hữu tự hữu.”</p>
 <p class="viet">“Lại nữa, có bốn hạng người. Hoặc có người không có mà tợ như có. Hoặc có mà tợ như không có. Hoặc không có tợ như không có. Hoặc có tợ như có.</p>
 <p class="viet">“Này A-nan, cũng như có bốn loại xoài. Hoặc xoài không chín mà giống như chín. Hoặc chín giống như không chín. Hoặc không chín giống như không chín. Hoặc chín giống như chín.</p>
@@ -356,7 +356,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <span class="kinh-cite">MA 171 - T26 0708c21–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
-*Về chữ "xoài":* chữ Hán là <span class="han">柰</span> <span class="hanviet-inline">(nại)</span> (CBETA ghép <span class="han">［木＊奈］</span> <span class="hanviet-inline">(□)</span>), vốn chỉ một loại quả như táo / lê dại; bản Việt Tuệ Sỹ dịch là "xoài". **Chưa chắc** chữ này ở đây dịch từ tên quả nào trong bản gốc Ấn Độ — bài giữ cách gọi "bốn loại quả" ở phần lời mình và để nguyên "xoài" trong khối trích.
+*Về chữ "xoài":* chữ Hán là <span class="han">柰</span> <span class="hanviet-inline">(nại)</span> (CBETA ghép <span class="han">㮈</span> <span class="hanviet-inline">(□)</span>), vốn chỉ một loại quả như táo / lê dại; bản Việt Tuệ Sỹ dịch là "xoài". **Chưa chắc** chữ này ở đây dịch từ tên quả nào trong bản gốc Ấn Độ — bài giữ cách gọi "bốn loại quả" ở phần lời mình và để nguyên "xoài" trong khối trích.
 
 ## Kết kinh
 

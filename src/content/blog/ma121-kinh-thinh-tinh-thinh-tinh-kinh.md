@@ -35,6 +35,11 @@ Phật ở thành Vương-xá, rừng Trúc, vườn Ca-lan-đa, an cư mùa mư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 121 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa cùng với chúng Tỳ-kheo gồm năm trăm vị an cư mùa mưa.</p>
+<span class="kinh-cite">MA 121 - T26 0610a10–0610c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma121/vi/tue_sy" target="_blank" rel="noopener">ma121/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời Phật trước đại chúng
 
 <div class="kinh"><div class="kinh-head">Vô thượng y vương - MA 121</div><div class="kinh-body">
@@ -97,6 +102,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Kính lạy Đấng Tối Tôn.</p>
 <span class="kinh-cite">MA 121 - T26 0610c06–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma121/vi/tue_sy" target="_blank" rel="noopener">ma121/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 121 ¶16</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 121 - T26 0610a10–0610c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma121/vi/tue_sy" target="_blank" rel="noopener">ma121/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -119,7 +133,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=lời Phật (trích), ¶2=khen Xá-lợi-phất (trích), ¶3=năm trăm vị (trích), kệ (trích) -->
+<!-- coverage: ¶1=lời Phật (trích), ¶2=khen Xá-lợi-phất (trích), ¶3=năm trăm vị (trích), kệ (trích), ¶4=Phật khen Tôn giả Xá-lợi-phất, ¶5=Lời Phật trước đại chúng, ¶6-10=Phật khen Tôn giả Xá-lợi-phất, ¶11-12=Năm trăm vị không cành lá, ¶13=Bài kệ của Tôn giả Bàng-kỳ-xá, ¶14=Bối cảnh, ¶15=Bài kệ của Tôn giả Bàng-kỳ-xá, ¶16=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

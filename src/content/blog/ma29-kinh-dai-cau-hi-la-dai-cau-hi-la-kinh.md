@@ -23,6 +23,8 @@ index: false
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** tương đương **MN9** - đọc bài [MN9 - Kinh Chánh Tri Kiến](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/) trên site. Ngoài ra: **SA344** (Tạp A-hàm, xem bài [SA344 - Kinh Câu-hi-la](/blog/sa344-kinh-cau-hi-la/)) và **AN9.13** (site chưa có bài, xem [suttacentral.net/an9.13](https://suttacentral.net/an9.13)).
 
+> 🔗 **Song tạng:** bản Pāli tương đương đã có bài riêng: [MN9 - Kinh Chánh Tri Kiến](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/). Điểm khác chính giữa bản Hán (Trung A-hàm) và bản Pāli được nêu ở mục "Đối chiếu các tạng".
+
 ## Phẩm Xá-lê-tử tương ứng trên site
 
 [MA21 - Kinh Đẳng Tâm](/blog/ma21-kinh-dang-tam-dang-tam-kinh/) · [MA22 - Kinh Thành Tựu Giới](/blog/ma22-kinh-thanh-tuu-gioi-thanh-tuu-gioi-kinh/) · [MA23 - Kinh Trí](/blog/ma23-kinh-tri-tri-kinh/) · [MA24 - Kinh Sư Tử Hống](/blog/ma24-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA25 - Kinh Thủy Dụ](/blog/ma25-kinh-thuy-du-thuy-du-kinh/) · [MA26 - Kinh Cù-ni-sư](/blog/ma26-kinh-cu-ni-su-cu-ni-su-kinh/) · [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/) · [MA28 - Kinh Giáo Hóa Bịnh](/blog/ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh/) · **MA29 - Kinh Đại Câu-hi-la** · [MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/) · [MA31 - Kinh Phân Biệt Thánh Đế](/blog/ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh/)
@@ -34,6 +36,11 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 Đức Phật ở thành Vương Xá, rừng Trúc, vườn Ca-lan-đà. Mở đầu quyển 7. Xế chiều, Xá-lợi-phất xả thiền, đến chỗ Đại Câu-hi-la (<span class="han">大拘絺羅</span> <span class="hanviet-inline">(đại câu hi la)</span>, Pāḷi *Mahākoṭṭhita*) và xin hỏi. Cuối kinh ghi <span class="han">大拘絺羅經第九竟</span> <span class="hanviet-inline">(đại câu hi la kinh đệ cửu cánh)</span>, bốn nghìn không trăm bảy mươi bảy chữ.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 29 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại thành Vương Xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
+<span class="kinh-cite">MA 29 - T26 0461b21–0464b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Câu hỏi và lần đáp đầu
 
@@ -145,7 +152,7 @@ Chỗ đáng chú ý: SC xếp AN9.13 là tương đương đầy đủ, nhưng 
 - **Kinh tương đương trên site:** [MN9](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/) · [SA344](/blog/sa344-kinh-cau-hi-la/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4-9=câu hỏi và lần đáp 1 (trích), ¶10-15=lần đáp 2 thiện (tóm), ¶16-21=bốn thực (trích), ¶22-75=lậu, khổ, lão tử ... hành (tóm theo khuôn), ¶56=thọ (trích), ¶76-80=vô minh và kết (trích) -->
+<!-- coverage: ¶1-3=bối cảnh (tóm), ¶4-9=câu hỏi và lần đáp 1 (trích), ¶10-15=lần đáp 2 thiện (tóm), ¶16-21=bốn thực (trích), ¶22-75=lậu, khổ, lão tử ... hành (tóm theo khuôn), ¶56=thọ (trích), ¶76-80=vô minh và kết (trích), ¶81=Bốn thực, ¶82=Câu hỏi và lần đáp đầu, ¶83-84=Kết kinh, ¶85=Câu hỏi và lần đáp đầu, ¶86=Bốn thực, ¶87=Thọ, ¶88-90=Bốn thực, ¶91=Câu hỏi và lần đáp đầu, ¶92-93=Kết kinh, ¶94-95=Câu hỏi và lần đáp đầu, ¶96-97=Thọ, ¶98-99=Bốn thực, ¶100=Câu hỏi và lần đáp đầu, ¶101-102=Kết kinh, ¶103-104=Câu hỏi và lần đáp đầu, ¶105=Thọ, ¶106-108=Bốn thực, ¶109=Câu hỏi và lần đáp đầu, ¶110-111=Kết kinh, ¶112=Câu hỏi và lần đáp đầu, ¶113-117=Bốn thực, ¶118=Câu hỏi và lần đáp đầu, ¶119-120=Kết kinh, ¶121=Câu hỏi và lần đáp đầu, ¶122-126=Bốn thực, ¶127=Câu hỏi và lần đáp đầu, ¶128-129=Kết kinh, ¶130=Câu hỏi và lần đáp đầu, ¶131-135=Bốn thực, ¶136=Câu hỏi và lần đáp đầu, ¶137-138=Kết kinh, ¶139-140=Câu hỏi và lần đáp đầu, ¶141=Thọ, ¶142-144=Bốn thực, ¶145=Câu hỏi và lần đáp đầu, ¶146-152=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: các lần đáp 4-16 cùng một khuôn bốn bước, tóm thành danh sách; KHUON-CHUNG=khung lặp đã tóm; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

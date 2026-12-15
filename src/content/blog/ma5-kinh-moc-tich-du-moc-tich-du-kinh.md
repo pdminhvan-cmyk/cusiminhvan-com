@@ -90,6 +90,11 @@ Sáu lời giảng sau lặp gần nguyên văn lời giảng thứ nhất, ch�
 
 Thứ tự ấy đi từ thân thể đến bốn vật dụng của người xuất gia: y phục, thức ăn, giường nằm, phòng ở.
 
+<div class="kinh"><div class="kinh-head">Bảy cặp đối chiếu - MA 5 ¶11</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, nếu có lực sĩ đem con dao đã mài giũa sắc bén chặt đứt ngang đùi, thì rất khổ. Thế Tôn, còn từ người Sát-lị, Bà-la-môn, Cư sĩ, hay thợ thuyền mà thọ nhận sự tín thí, lễ bái, cung kính, đón rước thì rất vui sướng”.</p>
+<span class="kinh-cite">MA 5 - T26 0425a16–0427a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma5/vi/tue_sy" target="_blank" rel="noopener">ma5/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Kết kinh
 
 <div class="kinh"><div class="kinh-head">Sáu mươi vị đắc quả, sáu mươi vị hoàn tục - MA 5 ¶cuối</div><div class="kinh-body">

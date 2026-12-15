@@ -35,6 +35,11 @@ Phật ở trong động đá Nhân-đà-la, núi Tì-đà-đề, phía đông t
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Kinh rất dài, bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 134 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại phía Đông thành Vương xá, nước Ma-kiệt-đà, trong động đá Nhân-đà-la, trên núi Tì-đà-đề, phía Bắc thôn Nại lâm.</p>
+<span class="kinh-cite">MA 134 - T26 0632c26–0638c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma134/vi/tue_sy" target="_blank" rel="noopener">ma134/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Hai kết: bỏn sẻn và ganh tị
 
 <div class="kinh"><div class="kinh-head">Mỗi loài đều có hai kết - MA 134</div><div class="kinh-body">
@@ -73,6 +78,15 @@ Thiên vương Thích hỏi tiếp từng bậc: bỏn sẻn, ganh tị do đâu
 <p class="viet">Bạch Thế Tôn, con nay xin tự quy Phật, Pháp và Chúng Tỳ-kheo. Ngưỡng mong Thế Tôn nhận con làm Ưu-bà-tắc. Kể từ hôm nay cho đến trọn đời, con tự quy y cho đến khi mạng chung.</p>
 <span class="kinh-cite">MA 134 - T26 0638b02–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma134/vi/tue_sy" target="_blank" rel="noopener">ma134/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_033" target="_blank" rel="noopener">CBETA T0026_033</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 134 ¶139</div><div class="kinh-body">
+<p class="viet">Thiên vương Thích, chư Thiên Tam thập tam, Ngũ Kết nhạc tử và Đại phạm thiên, sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 134 - T26 0632c26–0638c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma134/vi/tue_sy" target="_blank" rel="noopener">ma134/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -96,7 +110,7 @@ Thiên vương Thích hỏi tiếp từng bậc: bỏn sẻn, ganh tị do đâu
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: hai kết (trích), chuỗi nhân (trích), đạo diệt hý luận (trích), quy y (trích) -->
+<!-- coverage: hai kết (trích), chuỗi nhân (trích), đạo diệt hý luận (trích), quy y (trích), ¶1-5=Bối cảnh, ¶6=Kết kinh, ¶7-9=Bối cảnh, ¶10=Kết kinh, ¶11=Bối cảnh, ¶12=Thiên vương Thích quy y, ¶13=Bối cảnh, ¶14-16=Kết kinh, ¶17=Bối cảnh, ¶18=Kết kinh, ¶19=Hai kết: bỏn sẻn và ganh tị, ¶20=Kết kinh, ¶21=Thiên vương Thích quy y, ¶22=Kết kinh, ¶23=Bối cảnh, ¶24=Lần ngược về gốc, ¶25=Bối cảnh, ¶26=Thiên vương Thích quy y, ¶27-30=Kết kinh, ¶31=Bối cảnh, ¶32-33=Hai kết: bỏn sẻn và ganh tị, ¶34=Thiên vương Thích quy y, ¶35=Kết kinh, ¶36=Thiên vương Thích quy y, ¶37=Lần ngược về gốc, ¶38=Thiên vương Thích quy y, ¶39-41=Hai kết: bỏn sẻn và ganh tị, ¶42=Kết kinh, ¶43-45=Lần ngược về gốc, ¶46=Kết kinh, ¶47-49=Lần ngược về gốc, ¶50=Kết kinh, ¶51-53=Lần ngược về gốc, ¶54=Kết kinh, ¶55-61=Lần ngược về gốc, ¶62=Thiên vương Thích quy y, ¶63=Kết kinh, ¶64-65=Con đường diệt hý luận, ¶66=Kết kinh, ¶67=Con đường diệt hý luận, ¶68=Kết kinh, ¶69-70=Con đường diệt hý luận, ¶71=Lần ngược về gốc, ¶72=Hai kết: bỏn sẻn và ganh tị, ¶73=Con đường diệt hý luận, ¶74=Lần ngược về gốc, ¶75=Thiên vương Thích quy y, ¶76=Kết kinh, ¶77-78=Con đường diệt hý luận, ¶79-80=Hai kết: bỏn sẻn và ganh tị, ¶81=Lần ngược về gốc, ¶82=Kết kinh, ¶83-84=Con đường diệt hý luận, ¶85-86=Hai kết: bỏn sẻn và ganh tị, ¶87=Lần ngược về gốc, ¶88=Kết kinh, ¶89=Bối cảnh, ¶90=Hai kết: bỏn sẻn và ganh tị, ¶91=Bối cảnh, ¶92=Hai kết: bỏn sẻn và ganh tị, ¶93=Lần ngược về gốc, ¶94=Kết kinh, ¶95=Bối cảnh, ¶9=Bối cảnh (bổ sung 2026-12-14 theo đánh số ¶ của corpus), ¶96=Hai kết: bỏn sẻn và ganh tị, ¶97=Bối cảnh, ¶98-99=Hai kết: bỏn sẻn và ganh tị, ¶100-101=Thiên vương Thích quy y, ¶102=Kết kinh, ¶103=Thiên vương Thích quy y, ¶104=Hai kết: bỏn sẻn và ganh tị, ¶105=Kết kinh, ¶106=Thiên vương Thích quy y, ¶107=Lần ngược về gốc, ¶108-110=Bối cảnh, ¶111=Lần ngược về gốc, ¶112-113=Bối cảnh, ¶114-115=Lần ngược về gốc, ¶116=Thiên vương Thích quy y, ¶117-118=Kết kinh, ¶119-121=Lần ngược về gốc, ¶122=Hai kết: bỏn sẻn và ganh tị, ¶123=Kết kinh, ¶124=Thiên vương Thích quy y, ¶125=Lần ngược về gốc, ¶126=Bối cảnh, ¶127=Lần ngược về gốc, ¶128=Thiên vương Thích quy y, ¶129=Kết kinh, ¶130=Bối cảnh, ¶131=Kết kinh, ¶132=Thiên vương Thích quy y, ¶133-134=Kết kinh, ¶135=Thiên vương Thích quy y, ¶136-137=Lần ngược về gốc, ¶138-139=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

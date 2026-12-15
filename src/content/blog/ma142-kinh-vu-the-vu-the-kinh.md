@@ -35,10 +35,15 @@ Phật ở thành Vương Xá, trong núi Thứu Nham. Đây là kinh đầu c�
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 142 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương xá, ở trong núi Thứu nham.</p>
+<span class="kinh-cite">MA 142 - T26 0648a20–0650b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Vua A-xà-thế muốn diệt Bạt-kỳ
 
 <div class="kinh"><div class="kinh-head">Ý định của nhà vua - MA 142</div><div class="kinh-body">
-<p class="han">爾時，摩竭陀王未生怨鞞陀提子，與䟦耆相憎，常在眷屬數作是說：「䟦耆國人有大如意足，有大威德，有大福祐，有大威神，我當斷滅䟦耆人種，破壞䟦耆，令䟦耆人遭無量厄。」</p>
+<p class="han">爾時，摩竭陀王未生怨鞞陀提子，與跋耆相憎，常在眷屬數作是說：「跋耆國人有大如意足，有大威德，有大福祐，有大威神，我當斷滅跋耆人種，破壞跋耆，令跋耆人遭無量厄。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, ma kiệt đà vương (vượng) vị sinh oán bệ đà đề (thì, để) tử, dữ (chưa rõ âm Hán Việt) kỳ tương (tướng) tăng, thường tại quyến thuộc số (sổ, sác, xúc) tác thị thuyết (duyệt, thuế): “(chưa rõ âm Hán Việt) kỳ quốc nhân hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần, ngã đương (đáng) đoạn diệt (chưa rõ âm Hán Việt) kỳ nhân chủng (chúng), phá hoại (chưa rõ âm Hán Việt) kỳ, lệnh (linh) (chưa rõ âm Hán Việt) kỳ nhân tao vô lượng (lương) ách. ”</p>
 <p class="viet">Bấy giờ vua nước Ma-kiệt-đà là A-xà-thế cùng với nước Bạt-kỳ thù nghịch nhau, thường ở giữa quyến thuộc nhiều lần nói rằng:</p>
 <p class="viet">“Người nước Bạt-kỳ có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, nhưng ta sẽ diệt trừ giống người Bạt-kỳ, tàn phá Bạt-kỳ, làm cho nhân dân nước Bạt-kỳ gặp vô số tai ách.”</p>
@@ -48,7 +53,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 ## Phật nói về bảy pháp bất thối
 
 <div class="kinh"><div class="kinh-head">Câu trả lời vắn tắt - MA 142</div><div class="kinh-body">
-<p class="han">世尊聞已，告曰：「雨勢！我昔曾遊於䟦耆國，彼國有寺名遮惒邏。雨勢！爾時我為䟦耆國人說七不衰法，䟦耆國人則能受行七不衰法。雨勢！若䟦耆國人行七不衰法而不犯者，䟦耆必勝，則為不衰。」</p>
+<p class="han">世尊聞已，告曰：「雨勢！我昔曾遊於跋耆國，彼國有寺名遮惒邏。雨勢！爾時我為跋耆國人說七不衰法，跋耆國人則能受行七不衰法。雨勢！若跋耆國人行七不衰法而不犯者，跋耆必勝，則為不衰。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, cáo viết: “Vũ thế! Ngã tích tằng du ư (chưa rõ âm Hán Việt) kỳ quốc, bỉ quốc hữu tự danh già hòa la. Vũ thế! Nhĩ thời ngã vị (vi, vy) (chưa rõ âm Hán Việt) kỳ quốc nhân thuyết (duyệt, thuế) thất bất suy pháp, (chưa rõ âm Hán Việt) kỳ quốc nhân tắc năng thọ hành (hạnh, hàng, hạng) thất bất suy pháp. Vũ thế! Nhược (chưa rõ âm Hán Việt) kỳ quốc nhân hành thất bất suy pháp nhi bất phạm giả, (chưa rõ âm Hán Việt) kỳ tất thắng, tắc vi bất suy. ”</p>
 <p class="viet">Này Vũ Thế, xưa kia Ta đã từng đi đến nước Bạt-kỳ. Nước đó có ngôi chùa tên là Giá-hòa-la. Lúc ấy, này Vũ Thế, Ta giảng nói pháp bất thối cho người nước Bạt-kỳ nghe. Người nước Bạt-kỳ có thể vâng thọ và thực hành bảy pháp bất thối đó. Này Vũ Thế, nếu người dân nước Bạt-kỳ thực hành được bảy pháp bất thối mà không trái phạm thì nước Bạt-kỳ chắc chắn hùng mạnh, không thể suy vi được.”</p>
 <span class="kinh-cite">MA 142 - T26 0648b23–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
@@ -57,11 +62,11 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 ## Hỏi Tôn giả A-nan
 
 <div class="kinh"><div class="kinh-head">Pháp thứ nhất: thường hội họp - MA 142</div><div class="kinh-body">
-<p class="han">是時，尊者阿難執拂侍佛，世尊迴顧問曰：「阿難！頗聞䟦耆數數集會，多聚集耶？」</p>
+<p class="han">是時，尊者阿難執拂侍佛，世尊迴顧問曰：「阿難！頗聞跋耆數數集會，多聚集耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, tôn giả A-nan chấp phất thị Phật, Thế Tôn hồi cố vấn viết: “A-nan! Phả văn (chưa rõ âm Hán Việt) kỳ sác (số, sổ, xúc) sác tập hội (cối), đa tụ tập da? ”</p>
-<p class="han">尊者阿難白曰：「世尊！我聞䟦耆數數集會，多聚集也。」</p>
+<p class="han">尊者阿難白曰：「世尊！我聞跋耆數數集會，多聚集也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan bạch viết: “Thế Tôn! Ngã văn (chưa rõ âm Hán Việt) kỳ sác (số, sổ, xúc) sác tập hội (cối), đa tụ tập dã. ”</p>
-<p class="han">世尊即告大臣雨勢：「若彼䟦耆數數集會，多聚集者，䟦耆必勝，則為不衰。」</p>
+<p class="han">世尊即告大臣雨勢：「若彼跋耆數數集會，多聚集者，跋耆必勝，則為不衰。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn tức cáo đại thần vũ thế: “Nhược bỉ (chưa rõ âm Hán Việt) kỳ sác (số, sổ, xúc) sác tập hội (cối), đa tụ tập giả, (chưa rõ âm Hán Việt) kỳ tất thắng, tắc vi (vy, vị) bất suy. ”</p>
 <p class="viet">Lúc ấy, Tôn giả A-nan đang cầm quạt đứng hầu Phật, Đức Thế Tôn quay lại hỏi A-nan rằng:</p>
 <p class="viet">“Ngươi có từng nghe người nước Bạt-kỳ thường xuyên hội họp và tụ tập đông đảo chăng?</p>
@@ -75,7 +80,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 ## Vũ Thế xin lui về
 
 <div class="kinh"><div class="kinh-head">Một pháp cũng đủ - MA 142</div><div class="kinh-body">
-<p class="han">設彼䟦耆成就一不衰法者，摩竭陀王未生怨鞞陀提子不能伏彼，況復具七不衰法耶？</p>
+<p class="han">設彼跋耆成就一不衰法者，摩竭陀王未生怨鞞陀提子不能伏彼，況復具七不衰法耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiết bỉ (chưa rõ âm Hán Việt) kỳ thành tựu nhất bất suy pháp giả, ma kiệt đà vương (vượng) vị sinh oán bệ đà đề (thì, để) tử bất năng phục bỉ, huống phục (phúc) cụ thất bất suy pháp da?</p>
 <p class="viet">Bạch Cù-đàm, dù cho nước Bạt-kỳ chỉ thành tựu một pháp bất thối thì nước Ma-kiệt-đà là A-xà-thế, con bà Tì-đà-đề, cũng không thể khuất phục họ được, huống chi họ đầy đủ cả bảy pháp bất thối.</p>
 <span class="kinh-cite">MA 142 - T26 0649a26–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
@@ -102,6 +107,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Lợi lộc nào đúng theo pháp mà được, cho đến miếng cơm ở chính trong bình bát của mình, với phần lợi như vậy mang chia xẻ cho các vị đồng phạm hạnh.</p>
 <span class="kinh-cite">MA 142 - T26 0650a20–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 142 ¶80</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 142 - T26 0648a20–0650b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -122,7 +136,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: A-xà-thế (trích), trả lời vắn tắt (trích), hỏi A-nan (trích 1/7), Vũ Thế về (trích), bảy pháp Tỳ-kheo (trích 2/7), ủy lạo (trích 3/6) -->
+<!-- coverage: A-xà-thế (trích), trả lời vắn tắt (trích), hỏi A-nan (trích 1/7), Vũ Thế về (trích), bảy pháp Tỳ-kheo (trích 2/7), ủy lạo (trích 3/6), ¶1=Bối cảnh, ¶2-3=Vua A-xà-thế muốn diệt Bạt-kỳ, ¶4=Bối cảnh, ¶5=Vua A-xà-thế muốn diệt Bạt-kỳ, ¶6=Bối cảnh, ¶7=Hỏi Tôn giả A-nan, ¶8=Vua A-xà-thế muốn diệt Bạt-kỳ, ¶9=Phật nói về bảy pháp bất thối, ¶10=Vũ Thế xin lui về, ¶11=Phật nói về bảy pháp bất thối, ¶12-24=Hỏi Tôn giả A-nan, ¶25-26=Bảy pháp bất thối của chúng Tỳ-kheo, ¶27=Phật nói về bảy pháp bất thối, ¶28-29=Hỏi Tôn giả A-nan, ¶30=Phật nói về bảy pháp bất thối, ¶31-33=Hỏi Tôn giả A-nan, ¶34=Phật nói về bảy pháp bất thối, ¶35=Bối cảnh, ¶36=Vũ Thế xin lui về, ¶37-38=Hỏi Tôn giả A-nan, ¶39=Bối cảnh, ¶40=Hỏi Tôn giả A-nan, ¶41=Bối cảnh, ¶42=Hỏi Tôn giả A-nan, ¶43=Bối cảnh, ¶44=Hỏi Tôn giả A-nan, ¶45=Phật nói về bảy pháp bất thối, ¶46-53=Bảy pháp bất thối của chúng Tỳ-kheo, ¶54=Phật nói về bảy pháp bất thối, ¶55-57=Bảy pháp bất thối của chúng Tỳ-kheo, ¶58=Phật nói về bảy pháp bất thối, ¶59-60=Bảy pháp bất thối của chúng Tỳ-kheo, ¶61-62=Phật nói về bảy pháp bất thối, ¶63=Bảy pháp bất thối của chúng Tỳ-kheo, ¶64-65=Phật nói về bảy pháp bất thối, ¶66=Bảy pháp bất thối của chúng Tỳ-kheo, ¶67-68=Phật nói về bảy pháp bất thối, ¶69=Bảy pháp bất thối của chúng Tỳ-kheo, ¶70-71=Phật nói về bảy pháp bất thối, ¶72=Sáu pháp ủy lạo, ¶73=Phật nói về bảy pháp bất thối, ¶74-79=Sáu pháp ủy lạo, ¶80=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

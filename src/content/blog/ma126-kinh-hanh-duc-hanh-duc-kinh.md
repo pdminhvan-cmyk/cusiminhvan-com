@@ -35,10 +35,15 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Ngư
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 126 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 126 - T26 0615a07–0616a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma126/vi/tue_sy" target="_blank" rel="noopener">ma126/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi của Cư sĩ Cấp Cô Độc
 
 <div class="kinh"><div class="kinh-head">Ở đời có mấy hạng người hành dục - MA 126</div><div class="kinh-body">
-<p class="han">爾時，給孤獨居士往詣佛所，𥡳首佛足，却坐一面，白曰：「世尊！世中為有幾人行欲？」</p>
+<p class="han">爾時，給孤獨居士往詣佛所，稽首佛足，却坐一面，白曰：「世尊！世中為有幾人行欲？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Cấp Cô Độc cư sĩ vãng nghệ Phật sở, (chưa rõ âm Hán Việt) thủ Phật túc, khước tọa nhất diện, bạch viết: “Thế Tôn! Thế trung (trúng) vi (vy, vị) hữu kỷ nhân hành (hạnh, hàng, hạng) dục? ”</p>
 <p class="han">世尊告曰：「居士！世中凡有十人行欲。云何為十？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Cư sĩ! Thế trung (trúng) phàm hữu thập nhân hành (hạnh, hàng, hạng) dục. Vân hà vi (vy, vị) thập?</p>
@@ -95,6 +100,15 @@ Mười hạng được xếp theo cách kiếm của: phi pháp vô đạo, v�
 <p class="viet">Là hành dục trên hết.</p>
 <span class="kinh-cite">MA 126 - T26 0615c22–0616a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma126/vi/tue_sy" target="_blank" rel="noopener">ma126/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 126 ¶18</div><div class="kinh-body">
+<p class="viet">Cư sĩ Cấp Cô Độc và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 126 - T26 0615a07–0616a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma126/vi/tue_sy" target="_blank" rel="noopener">ma126/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -118,7 +132,7 @@ Mười hạng được xếp theo cách kiếm của: phi pháp vô đạo, v�
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: câu hỏi (trích), hai hạng cuối (trích), tô tinh (trích), kệ (trích) -->
+<!-- coverage: câu hỏi (trích), hai hạng cuối (trích), tô tinh (trích), kệ (trích), ¶1=Bối cảnh, ¶2-4=Câu hỏi của Cư sĩ Cấp Cô Độc, ¶5-16=Hai hạng sau cùng, ¶17=Ví dụ tô tinh, ¶18=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

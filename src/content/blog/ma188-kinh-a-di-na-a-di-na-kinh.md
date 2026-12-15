@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, Đông viên, giảng đường Lộc tử mẫu. B
 
 Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Đoạn A-di-na kể các lần thầy mình lầm đường bài chỉ tóm lại, không trích.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 188 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trú tại Đông viên, giảng đường Lộc tử mẫu.</p>
+<span class="kinh-cite">MA 188 - T26 0734a29–0735b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Câu hỏi về Sa-môn Man-đầu
 
 <div class="kinh"><div class="kinh-head">Thế Tôn hỏi A-di-na - MA 188</div><div class="kinh-body">
@@ -90,6 +95,15 @@ A-di-na đáp rằng thầy mình nói lúc nào cũng biết thấy không chư
 <p class="viet">“Đúng như những gì A-nan nói, các ngươi hãy như vậy mà thọ trì. Vì sao vậy? —Vì thuyết quán nghĩa phải như vậy.”</p>
 <span class="kinh-cite">MA 188 - T26 0735b20–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_049" target="_blank" rel="noopener">CBETA T0026_049</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 188 ¶42</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy, các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 188 - T26 0734a29–0735b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -113,7 +127,7 @@ A-di-na đáp rằng thầy mình nói lúc nào cũng biết thấy không chư
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: mở đầu (tóm), câu hỏi Man-đầu (trích), lời A-di-na kể lầm lẫn (tóm), Phật hỏi ba lần (tóm), hai chúng (trích), các Tỳ-kheo tìm A-nan (tóm), ví dụ lõi cây (trích), A-nan giảng (trích), trình Phật (tóm), Phật khen (trích) -->
+<!-- coverage: mở đầu (tóm), câu hỏi Man-đầu (trích), lời A-di-na kể lầm lẫn (tóm), Phật hỏi ba lần (tóm), hai chúng (trích), các Tỳ-kheo tìm A-nan (tóm), ví dụ lõi cây (trích), A-nan giảng (trích), trình Phật (tóm), Phật khen (trích), ¶1-3=Bối cảnh, ¶4-10=Câu hỏi về Sa-môn Man-đầu, ¶11=Bối cảnh, ¶12=Hai chúng: pháp và phi pháp, ¶13=Câu hỏi về Sa-môn Man-đầu, ¶14=Hai chúng: pháp và phi pháp, ¶15-16=Bối cảnh, ¶17=Ví dụ người tìm lõi cây, ¶18=Bối cảnh, ¶19-22=Hai chúng: pháp và phi pháp, ¶23=Kết kinh, ¶24=Hai chúng: pháp và phi pháp, ¶25=Phật khen ngợi, ¶26-27=Ví dụ người tìm lõi cây, ¶28=Hai chúng: pháp và phi pháp, ¶29=Phật khen ngợi, ¶30-32=Ví dụ người tìm lõi cây, ¶33-35=Tôn giả A-nan giảng rộng, ¶36=Hai chúng: pháp và phi pháp, ¶37=Phật khen ngợi, ¶38=Ví dụ người tìm lõi cây, ¶39-41=Phật khen ngợi, ¶42=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

@@ -33,7 +33,7 @@ Kinh thuộc quyển 15 của [Tạp A-hàm](/blog/category/kinh-dien/), Taishō
 Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
 
 <div class="kinh"><div class="kinh-head">Cục bông gòn trước gió - SA 398 ¶1-2</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「如小綿丸、小劫貝華丸，置四衢道頭，四方風吹，則隨風去向於一方。如是，若沙門、婆羅門於苦聖諦不如實知，於苦集聖諦、於苦滅聖諦、苦滅道跡聖諦不如實知，當知彼沙門、婆羅門常觀他面，常隨他說，以不如實知故，聞彼所說，趣說而受，當知此人不宿修習智慧故。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「如小綿丸、小劫貝華丸，置四衢道頭，四方風吹，則隨風去向於一方。如是，若沙門、婆羅門於苦聖諦不如實知，於苦集聖諦、於苦滅聖諦、苦滅道跡聖諦不如實知，當知彼沙門、婆羅門常觀他面，常隨他說，以不如實知故，聞彼所說，趣說而受，當知此人不宿修習智慧故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Như tiểu miên hoàn, tiểu kiếp bối hoa hoàn, trí tứ cù đạo đầu, tứ phương phong xuy, tắc tùy phong khứ hướng ư nhất phương. Như thị, nhược sa-môn, Bà-la-môn ư khổ thánh đế bất như thực tri, ư khổ tập thánh đế, ư khổ diệt thánh đế, khổ diệt đạo tích thánh đế bất như thực tri, đương tri bỉ sa-môn, Bà-la-môn thường quán tha diện, thường tùy tha thuyết, dĩ bất như thực tri cố, văn bỉ sở thuyết, thú thuyết nhi thọ, đương tri thử nhân bất túc tu tập trí tuệ cố.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>

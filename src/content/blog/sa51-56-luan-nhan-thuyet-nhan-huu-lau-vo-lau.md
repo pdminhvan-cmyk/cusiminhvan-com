@@ -93,7 +93,7 @@ Câu trả lời của Phật là một chuỗi duyên: không biết như thậ
 ## 4. SA54 - Kinh Thế Gian (<span class="han">世間</span>)
 
 <div class="kinh"><div class="kinh-head">Đệ tử biết thiên văn - SA 54 ¶1-12</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。彼時，毘迦多魯迦聚落有婆羅門來詣佛所，恭敬問訊，却坐一面，白佛言：「瞿曇！我有年少弟子，知天文、族姓，為諸大眾占相吉凶，言有必有，言無必無，言成必成，言壞必壞。瞿曇！於意云何？」佛告婆羅門：「且置汝年少弟子知天文、族姓。我今問汝，隨汝意答。婆羅門！於意云何？色本無種耶？」答曰：「如是，世尊！」「受、想、行、識本無種耶？」答曰：「如是，世尊！」佛告婆羅門：「汝言我年少弟子知天文、族姓，為諸大眾作如是說，言有必有，言無必無，知見非不實耶？」婆羅門白佛：「如是，世尊！」佛告婆羅門：「於意云何？頗有色常住百歲耶？為異生、異滅耶？受、想、行、識常住百歲耶？異生、異滅耶？」答曰：「如是，世尊！」佛告婆羅門：「於意云何？汝年少弟子知天文、族姓，為大眾說，成者不壞，知見非不異耶？」答曰：「如是，世尊！」佛告婆羅門：「於意云何？此法彼法，此說彼說，何者為勝？」婆羅門白佛言：「世尊！此如法說，如佛所說顯現開發。譬如有人溺水能救，獲囚能救，迷方示路，闇惠明燈。世尊今日善說勝法，亦復如是顯現開發。」佛說此經已，毘迦多魯迦婆羅門聞佛所說，歡喜隨喜，即從坐起，禮足而去。</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。彼時，毘迦多魯迦聚落有婆羅門來詣佛所，恭敬問訊，却坐一面，白佛言：「瞿曇！我有年少弟子，知天文、族姓，為諸大眾占相吉凶，言有必有，言無必無，言成必成，言壞必壞。瞿曇！於意云何？」佛告婆羅門：「且置汝年少弟子知天文、族姓。我今問汝，隨汝意答。婆羅門！於意云何？色本無種耶？」答曰：「如是，世尊！」「受、想、行、識本無種耶？」答曰：「如是，世尊！」佛告婆羅門：「汝言我年少弟子知天文、族姓，為諸大眾作如是說，言有必有，言無必無，知見非不實耶？」婆羅門白佛：「如是，世尊！」佛告婆羅門：「於意云何？頗有色常住百歲耶？為異生、異滅耶？受、想、行、識常住百歲耶？異生、異滅耶？」答曰：「如是，世尊！」佛告婆羅門：「於意云何？汝年少弟子知天文、族姓，為大眾說，成者不壞，知見非不異耶？」答曰：「如是，世尊！」佛告婆羅門：「於意云何？此法彼法，此說彼說，何者為勝？」婆羅門白佛言：「世尊！此如法說，如佛所說顯現開發。譬如有人溺水能救，獲囚能救，迷方示路，闇惠明燈。世尊今日善說勝法，亦復如是顯現開發。」佛說此經已，毘迦多魯迦婆羅門聞佛所說，歡喜隨喜，即從坐起，禮足而去。</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, Tiên nhân đọa xứ, nước Ba-la-nại.</p>
 <p class="viet">Bấy giờ có Bà-la-môn tại tụ lạc Tỳ-ca-đa-lỗ-ca, đến chỗ Đức Phật, cung kính thăm hỏi, rồi ngồi qua một bên, bạch Phật rằng:</p>
@@ -131,7 +131,7 @@ Lời đoán chắc chắn "nói thành, ắt là thành" không đứng vững 
 ## 5. SA56 - Kinh Lậu Vô Lậu Pháp (<span class="han">漏無漏法</span>)
 
 <div class="kinh"><div class="kinh-head">Pháp hữu lậu và vô lậu - SA 56 ¶1-6</div><div class="kinh-body">
-<p class="han">如是我聞：一時，佛住波羅［木＊奈］國仙人住處鹿野苑中。爾時，世尊告諸比丘：「我今當說有漏、無漏法。若色有漏、是取，彼色能生愛、恚；如是受、想、行、識，有漏、是取，彼識能生愛、恚，是名有漏法。云何無漏法？諸所有色無漏、非受，彼色若過去、未來、現在，彼色不生愛、恚；如是受、想、行、識，無漏、非受，彼識若過去、未來、現在，不生貪、恚，是名無漏法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。二信、二阿難  壞法、欝低迦<br> 婆羅及世間  陰、漏、無漏法</p>
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「我今當說有漏、無漏法。若色有漏、是取，彼色能生愛、恚；如是受、想、行、識，有漏、是取，彼識能生愛、恚，是名有漏法。云何無漏法？諸所有色無漏、非受，彼色若過去、未來、現在，彼色不生愛、恚；如是受、想、行、識，無漏、非受，彼識若過去、未來、現在，不生貪、恚，是名無漏法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。二信、二阿難  壞法、欝低迦<br> 婆羅及世間  陰、漏、無漏法</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã kim đương thuyết hữu lậu, vô lậu pháp. Nhược sắc hữu lậu, thị thủ, bỉ sắc năng sanh ái, huệ; như thị thọ, tưởng, hành, thức, hữu lậu, thị thủ, bỉ thức năng sanh ái, huệ, thị danh hữu lậu pháp. Vân hà vô lậu pháp? Chư sở hữu sắc vô lậu, phi thọ, bỉ sắc nhược quá khứ, vị lai, hiện tại, bỉ sắc bất sanh ái, huệ; như thị thọ, tưởng, hành, thức, vô lậu, phi thọ, bỉ thức nhược quá khứ, vị lai, hiện tại, bất sanh tham, huệ, thị danh vô lậu pháp.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Nhị tín, nhị A-nan hoại pháp, uất đê ca<br>Bà la cập thế gian ấm, lậu, vô lậu pháp</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, Tiên nhân đọa xứ, nước Ba-la-nại.</p>

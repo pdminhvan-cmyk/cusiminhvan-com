@@ -35,6 +35,11 @@ Phật ở <span class="han">鞞蘭若</span> <span class="hanviet-inline">(bệ
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 157 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-lan-nhã, trú trong vườn Hoàng lô.</p>
+<span class="kinh-cite">MA 157 - T26 0679b03–0680b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Lời trách của Bà-la-môn già
 
 <div class="kinh"><div class="kinh-head">Không đứng dậy chào - MA 157</div><div class="kinh-body">
@@ -103,6 +108,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Thế Tôn là bậc nhất, Thế Tôn thật vĩ đại, Thế Tôn tối thượng, Thế Tôn cao tột, Thế Tôn chánh đẳng, Thế Tôn không có ai bằng, Thế Tôn không có một ai so sánh, Thế Tôn không chướng ngại, Thế Tôn là bậc không gây chướng ngại! Bạch Thế Tôn, con nay nguyện đem mình quy y Phật, Pháp và Chúng Tỳ-kheo. Mong Đức Thế Tôn nhận con làm Ưu-bà-tắc bắt đầu từ hôm nay cho đến trọn đời, con nguyện đem mình quy y cho đến lúc mạng chung.”</p>
 <span class="kinh-cite">MA 157 - T26 0680b11–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
 </div></div>
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 157 ¶20</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy, Bà-la-môn xứ Tỳ-lan-nhã và các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 157 - T26 0679b03–0680b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>)</span>
+</div></div>
+
 
 ## Giải thích
 
@@ -123,7 +137,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: lời trách (trích), đáp (trích), vô vị (trích; không sợ/không nhập thai tóm), ví dụ gà (trích), thiền 1 (trích; thiền 2-4 tóm), minh 3 (trích; minh 1-2 tóm), quy y (trích) -->
+<!-- coverage: lời trách (trích), đáp (trích), vô vị (trích; không sợ/không nhập thai tóm), ví dụ gà (trích), thiền 1 (trích; thiền 2-4 tóm), minh 3 (trích; minh 1-2 tóm), quy y (trích), ¶1=Bối cảnh, ¶2-3=Lời trách của Bà-la-môn già, ¶4=Không ai đáng để Như Lai đứng dậy, ¶5-7=Vô vị  nhưng không như lời ông nói, ¶8-9=Gà con mổ vỡ vỏ trứng, ¶10-13=Dưới cội cây Giác, ¶14-16=Minh thứ ba vào cuối đêm, ¶17=Không ai đáng để Như Lai đứng dậy, ¶18-19=Bỏ gậy  đảnh lễ, ¶20=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
 

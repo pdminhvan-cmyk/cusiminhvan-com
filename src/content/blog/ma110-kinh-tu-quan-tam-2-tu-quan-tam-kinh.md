@@ -35,6 +35,11 @@ Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, tự
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 110 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<span class="kinh-cite">MA 110 - T26 0598c23–0599b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Không thấu tâm người thì soi tâm mình
 
 <div class="kinh"><div class="kinh-head">Khéo tự quán tâm - MA 110</div><div class="kinh-body">
@@ -88,6 +93,21 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 | Định | <span class="han">定</span> <span class="hanviet-inline">(định)</span> | Gấp rút trừ vô định |
 | Ác tuệ | <span class="han">惡慧</span> <span class="hanviet-inline">(ác (ố, ô) tuệ)</span> | Gấp rút trừ |
 
+<div class="kinh"><div class="kinh-head">Mười hai điều tự xét - MA 110 ¶6</div><div class="kinh-body">
+<p class="viet">“Nếu Tỳ-kheo khi quán liền biết, ‘Ta thường hành không tham lam, tâm không sân nhuế, không thùy miên triền, không trạo hối cống cao, không nghi hoặc, không thân tránh, tâm không ô uế, tín, tinh tấn, suy niệm, định, thường hành không ác tuệ’.</p>
+<span class="kinh-cite">MA 110 - T26 0598c23–0599b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>)</span>
+</div></div>
+
+## Kết kinh
+
+Đoạn kết của kinh:
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 110 ¶11</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 110 - T26 0598c23–0599b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>)</span>
+</div></div>
+
+
 ## Giải thích
 
 **1. Bắt đầu từ chính mình.** Kinh không đòi người tu phải đọc được tâm người khác. Việc cần làm là tự xét mình theo từng cặp: thường hành điều này hay điều ngược lại. Bảy cặp đầu gần với năm [triền cái](/tra-cuu/duc-trien-cai/) và các phiền não; năm cặp sau là tín, [tinh tấn](/tra-cuu/tinh-tan/), niệm, định, tuệ.
@@ -109,7 +129,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1=tự quán + 12 cặp (trích + bảng), ¶2=thấy ác: cứu lửa (trích), ¶3=thấy thiện: cầu lậu tận (giải thích), ¶4=y áo, người quen (trích), ¶5=khéo thủ xả (trích) -->
+<!-- coverage: ¶1=tự quán + 12 cặp (trích + bảng), ¶2=thấy ác: cứu lửa (trích), ¶3=thấy thiện: cầu lậu tận (giải thích), ¶4=y áo, người quen (trích), ¶5=khéo thủ xả (trích), ¶6=Mười hai điều tự xét, ¶7-9=Được cất chứa và không được cất chứa, ¶10=Khéo lấy  khéo bỏ, ¶11=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 

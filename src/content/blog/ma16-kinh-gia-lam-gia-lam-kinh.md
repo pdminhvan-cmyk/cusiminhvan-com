@@ -46,6 +46,11 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 16 - T26 0438c07–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 16 ¶1</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Già-lam viên, cùng đại chúng Tỳ-kheo, đến Ki-xá Tử, trụ trong vườn Thi-nhiếp-hòa, phía Bắc thôn Ki-xá Tử.</p>
+<span class="kinh-cite">MA 16 - T26 0438b14–0439c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>)</span>
+</div></div>
+
 ## Mười điều lìa bỏ
 
 Sau khi nói ba gốc, Đức Phật kể người có tham, nhuế, si thì dễ sát sinh, trộm, tà dâm, nói dối, uống rượu. Rồi Ngài tả vị Thánh đệ tử đa văn lần lượt lìa mười điều, cũng là [mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/). Tóm theo bản Việt:
@@ -64,6 +69,11 @@ Sau khi nói ba gốc, Đức Phật kể người có tham, nhuế, si thì d�
 | 10 | tà kiến | thấy có bố thí, có nghiệp báo, có đời này đời sau |
 
 Từ thân, khẩu, ý đã sạch, vị ấy trải tâm từ, bi, hỷ, xả khắp các phương.
+
+<div class="kinh"><div class="kinh-head">Mười điều lìa bỏ - MA 16 ¶18</div><div class="kinh-body">
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa sân nhuế, đoạn trừ sân nhuế, có tàm, có quý, có tâm từ bi, làm lợi ích cho tất cả, cho đến loài côn trùng.</p>
+<span class="kinh-cite">MA 16 - T26 0438b14–0439c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>)</span>
+</div></div>
 
 ## Bốn chỗ an ổn
 
@@ -122,7 +132,7 @@ Vì bản Hán không có danh sách này, những câu trích Kinh Kālāma que
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
-<!-- coverage: ¶1-4=bối cảnh (tóm), ¶5-6=mối nghi và ba gốc (trích), ¶7-16=mười điều lìa (bảng), ¶17=tâm vô lượng (tóm), ¶18-22=bốn chỗ an ổn (trích), ¶23-29=người Già-lam lặp lại (tóm) và quy y (trích) -->
+<!-- coverage: ¶1-4=bối cảnh (tóm), ¶5-6=mối nghi và ba gốc (trích), ¶7-16=mười điều lìa (bảng), ¶17=tâm vô lượng (tóm), ¶18-22=bốn chỗ an ổn (trích), ¶23-29=người Già-lam lặp lại (tóm) và quy y (trích), ¶30-31=Bốn chỗ an ổn, ¶32-33=Kết kinh (bổ sung 2026-12-14 theo đánh số ¶ của corpus) -->
 
 <!-- da-soat: ¶7-16 = mười điều lìa, khung lặp, tóm trong bảng; ¶23-28 = người Già-lam lặp nguyên văn bốn chỗ an ổn, không trích lại; KHUON-CHUNG=khung lặp đã tóm bằng bảng; ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
 
