@@ -1,5 +1,5 @@
 // Hub mục lục theo bộ (SEO đợt 2) + điều hướng trong bộ + đối chiếu MN ↔ MA.
-import { bySuttaOrder } from '../config';
+import { bySuttaOrder, natCmp } from '../config';
 
 export type Hub = { path: string; sub: string; name: string; short: string; code?: string };
 export const HUBS: Hub[] = [
@@ -15,7 +15,7 @@ export const hubOf = (sub?: string) => HUBS.find((h) => h.sub === sub);
 const pcNum = (s: string) => { const m = s.match(/^phap-cu-(\d+)/); return m ? parseInt(m[1], 10) : null; };
 export function seriesSort(a: any, b: any) {
   const pa = pcNum(a.slug), pb = pcNum(b.slug);
-  if (pa !== null && pb !== null) return pa - pb || a.slug.localeCompare(b.slug);
+  if (pa !== null && pb !== null) return pa - pb || natCmp(a.slug, b.slug);
   return bySuttaOrder(a, b);
 }
 

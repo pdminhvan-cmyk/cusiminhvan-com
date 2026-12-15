@@ -1,3 +1,4 @@
+import { natCmp } from '../config';
 // Gom bài Kinh Đại Thừa theo bộ kinh (theo tiền tố slug).
 export interface Series { slug: string; name: string; han: string; unit: string; match: (s: string) => boolean; order?: (s: string) => number; }
 
@@ -39,7 +40,7 @@ export function groupDaiThua(posts: any[]) {
     .map((s) => {
       const items = posts.filter((p) => seriesOf(p.slug) === s);
       const ord = s.order ?? num;
-      items.sort((a, b) => ord(a.slug) - ord(b.slug) || a.slug.localeCompare(b.slug));
+      items.sort((a, b) => ord(a.slug) - ord(b.slug) || natCmp(a.slug, b.slug));
       return { ...s, posts: items };
     })
     .filter((g) => g.posts.length > 0);

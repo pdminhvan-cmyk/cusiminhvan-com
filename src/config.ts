@@ -84,5 +84,8 @@ export function suttaOrder(slug: string): number {
   return m ? parseInt(m[1], 10) : Number.MAX_SAFE_INTEGER;
 }
 export function bySuttaOrder(a: { slug: string }, b: { slug: string }) {
-  return suttaOrder(a.slug) - suttaOrder(b.slug) || a.slug.localeCompare(b.slug);
+  return suttaOrder(a.slug) - suttaOrder(b.slug) || natCmp(a.slug, b.slug);
 }
+
+const _nat = new Intl.Collator('vi', { numeric: true, sensitivity: 'base' });
+export const natCmp = (a: string, b: string) => _nat.compare(a, b);
