@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. "Trường Trảo" (<span class="han">長爪</span>, nghĩa "móng tay dài") là tên vị du sĩ ngoại đạo đến vấn đạo — chính là Dīghanakha trong bản Pāḷi. Suốt bài, [Đức Phật](/tra-cuu/duc-phat/) gọi ông là "Hỏa chủng" (<span class="han">火種</span>) — cách xưng theo dòng họ thờ lửa *Aggivessana*.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Hòa thượng Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. "Trường Trảo" (<span class="han">長爪</span>, nghĩa "móng tay dài") là tên vị du sĩ ngoại đạo đến vấn đạo — chính là Dīghanakha trong bản Pāḷi. Suốt bài, [Đức Phật](/tra-cuu/duc-phat/) gọi ông là "Hỏa chủng" (<span class="han">火種</span>) — cách xưng theo dòng họ thờ lửa *Aggivessana*.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 969 ¶1</div><div class="kinh-body">
 <p class="han">時，有長爪外道出家來詣佛所，與世尊面相問訊慰勞已，退坐一面，白佛言：</p>

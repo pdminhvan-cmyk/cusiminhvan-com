@@ -12,7 +12,7 @@ related:
 updated: 2026-10-17
 ---
 
-**Luy Lâu** (còn ghi là *Liên Lâu*, theo Lê Mạnh Thát tập 1 và giáo trình môn Lịch sử Phật giáo Việt Nam) là trị sở quận Giao Chỉ thời Hán. Nguyễn Lang (*Việt Nam Phật giáo sử luận*, tập I, tr. 21) xác định Luy Lâu "hiện nay thuộc phủ Thuận Thành, tỉnh Bắc Ninh"; giáo trình môn Lịch sử Phật giáo Việt Nam (Chương 2) gắn trung tâm này với chùa Dâu (chùa Diên Ứng, Pháp Vân, Cổ Châu) ở xã Thanh Khương, huyện Thuận Thành.
+**Luy Lâu** (còn ghi là *Liên Lâu*, theo Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát tập 1 và giáo trình môn Lịch sử Phật giáo Việt Nam) là trị sở quận Giao Chỉ thời Hán. Nguyễn Lang (*Việt Nam Phật giáo sử luận*, tập I, tr. 21) xác định Luy Lâu "hiện nay thuộc phủ Thuận Thành, tỉnh Bắc Ninh"; giáo trình môn Lịch sử Phật giáo Việt Nam (Chương 2) gắn trung tâm này với chùa Dâu (chùa Diên Ứng, Pháp Vân, Cổ Châu) ở xã Thanh Khương, huyện Thuận Thành.
 
 Theo Nguyễn Lang, vào nửa sau thế kỷ II, Luy Lâu đã là một trung tâm Phật giáo "phồn vinh và quan trọng", và ông đưa luận điểm rằng trung tâm này hình thành sớm hơn hai trung tâm Lạc Dương, Bành Thành ở Trung Hoa (tr. 21–24). Thời điểm Luy Lâu bắt đầu có Phật giáo vẫn là vấn đề còn bàn cãi.
 

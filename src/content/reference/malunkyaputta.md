@@ -18,7 +18,7 @@ related:
 updated: 2026-10-24
 ---
 
-**Là ai.** Māluṅkyaputta (Pāḷi *Māluṅkyaputta*, bản Minh Châu phiên *Malunkyaputta*; Hán dịch thường gọi **Man Đồng Tử**) là một vị tỳ-kheo trong Tăng đoàn thời [Đức Phật](/tra-cuu/duc-phat/). Danh hiệu *-putta* ("con của") gắn với tên người mẹ Māluṅkyā.
+**Là ai.** Māluṅkyaputta (Pāḷi *Māluṅkyaputta*, bản Hòa thượng Thích Minh Châu phiên *Malunkyaputta*; Hán dịch thường gọi **Man Đồng Tử**) là một vị tỳ-kheo trong Tăng đoàn thời [Đức Phật](/tra-cuu/duc-phat/). Danh hiệu *-putta* ("con của") gắn với tên người mẹ Māluṅkyā.
 
 **Trong kinh tạng.** Tên ông gắn với hai bài liền nhau trong Trung Bộ. **Tiểu Kinh Māluṅkya (MN63)**: khi ngồi độc cư, ông bức bối vì mười vấn đề siêu hình mà Thế Tôn không giải đáp, rồi dọa sẽ hoàn tục nếu không được trả lời; Thế Tôn đáp bằng ví dụ người trúng tên độc và chỉ ra chúng là [vô ký](/tra-cuu/vo-ky/). **Đại Kinh Māluṅkya (MN64)**: về sau, cũng chính ông được Thế Tôn dạy về năm hạ phần kiết sử (*pañca orambhāgiyāni saṁyojanāni*).
 

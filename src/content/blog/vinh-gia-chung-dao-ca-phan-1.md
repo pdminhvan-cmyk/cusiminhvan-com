@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Chứng Đạo Ca của Vĩnh Gia Huyền Giác (665–713) là bài ca dài khoảng 1.800 chữ, phần lớn câu bảy chữ. Loạt bài chia bài ca thành sáu phần theo số dòng; phần này là phần 1. Xem [tổng quan Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/).
+Chứng Đạo Ca của Thiền sư Vĩnh Gia Huyền Giác (665–713) là bài ca dài khoảng 1.800 chữ, phần lớn câu bảy chữ. Loạt bài chia bài ca thành sáu phần theo số dòng; phần này là phần 1. Xem [tổng quan Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/).
 
 ## Mở đầu phần
 

@@ -26,7 +26,7 @@ Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 
 
 ## Bối cảnh
 
-Giống bản Pāḷi, Kinh Tịnh Bất Động Đạo không có câu chuyện dẫn nhập: Đức Phật chủ động gọi chúng Tỳ-kheo rồi giảng ngay. Nơi chốn là [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Pāḷi *Kammāsadhamma*), một đô ấp của dân [Câu-lâu](/tra-cuu/kuru/) (*Kuru*) — tên Hán phiên là <span class="han">劒磨瑟曇</span> <span class="hanviet-inline">(Kiếm-ma-sắt-đàm)</span> thuộc <span class="han">拘樓</span>. Bản Hán do Tăng-già-đề-bà (*Saṅghadeva*) dịch vào đời Đông Tấn (397–398), bản Việt của Hòa thượng [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), toàn kinh dài khoảng một ngàn bảy trăm tám mươi bảy chữ Hán.
+Giống bản Pāḷi, Kinh Tịnh Bất Động Đạo không có câu chuyện dẫn nhập: Đức Phật chủ động gọi chúng Tỳ-kheo rồi giảng ngay. Nơi chốn là [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Pāḷi *Kammāsadhamma*), một đô ấp của dân [Câu-lâu](/tra-cuu/kuru/) (*Kuru*) — tên Hán phiên là <span class="han">劒磨瑟曇</span> <span class="hanviet-inline">(Kiếm-ma-sắt-đàm)</span> thuộc <span class="han">拘樓</span>. Bản Hán do Tăng-già-đề-bà (*Saṅghadeva*) dịch vào đời Đông Tấn (397–398), bản Việt của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), toàn kinh dài khoảng một ngàn bảy trăm tám mươi bảy chữ Hán.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 75 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊拘樓瘦，在劒磨瑟曇拘樓都邑。爾時，世尊告諸比丘：</p>

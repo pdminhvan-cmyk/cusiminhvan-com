@@ -47,7 +47,7 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 - [Điều 36: Phương thuật nhịn ăn mùa thu đông](/blog/ly-hoac-luan-dieu-36-phuong-thuat-nhin-an-mua-thu-dong/)
 - [Lý Hoặc Luận: tổng quan](/blog/mau-tu-ly-hoac-luan-tong-quan/)
 - [Mâu Tử: tiểu sử qua lời tựa](/blog/mau-tu-tieu-su-tua-ly-hoac-luan/)
-- [Phật giáo Việt Nam thời kỳ Thiền sư Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
+- [Phật giáo Việt Nam thời kỳ Khương Tăng Hội: sử liệu nói gì, học giả nghĩ gì?](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
 
 ## Nguồn tham khảo
 

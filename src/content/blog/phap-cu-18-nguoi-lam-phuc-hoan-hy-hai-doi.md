@@ -53,7 +53,7 @@ Nghe con gái một đời bố thí, giữ giới nay sinh về cõi phước l
 
 Bốn câu kệ dựng lên ba mốc thời gian của một đời phước thiện: <span class="pali">idha</span> — đời này, <span class="pali">pecca</span> — đời sau, và <span class="pali">suggatiṁ gato</span> — khi đã sinh về cảnh lành. Người <span class="pali">katapuñño</span> (đã tạo phước) hoan hỷ (<span class="pali">nandati</span>) ở cả ba mốc ấy. Niềm vui không phải chờ đến kiếp sau mới có: ngay bây giờ, mỗi lần nhớ lại việc lành mình đã làm, tâm đã nhẹ và ấm.
 
-Vế thứ ba chỉ rõ cái làm nên niềm vui: *"Puññaṁ me katan"* — "ta đã làm được điều phước". Đây không phải tự mãn, mà là sự an ổn của một người soi lại đời mình mà không thấy điều phải hổ thẹn. Bản dịch Việt của Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/) đặt câu này thành lời tự nhủ "Ta làm thiện" — chính cái nhìn lại ấy là nguồn hỷ lạc, khác hẳn nỗi "than" của kẻ làm ác ở kệ 17 ngay trước đó.
+Vế thứ ba chỉ rõ cái làm nên niềm vui: *"Puññaṁ me katan"* — "ta đã làm được điều phước". Đây không phải tự mãn, mà là sự an ổn của một người soi lại đời mình mà không thấy điều phải hổ thẹn. Bản dịch Việt của [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/) đặt câu này thành lời tự nhủ "Ta làm thiện" — chính cái nhìn lại ấy là nguồn hỷ lạc, khác hẳn nỗi "than" của kẻ làm ác ở kệ 17 ngay trước đó.
 
 Câu chuyện Sumanā là phép thử cho từng vế. "Đời này sướng": cả một đời nàng đi lại trong việc bố thí cúng dường, an vui giữa thân quyến. "Đời sau sướng": vừa buông thân người, nàng sinh ngay lên cõi trời Đâu-suất. Và chi tiết nàng chứng Tư-đà-hàm — vượt cả người cha hộ pháp lừng danh — cho thấy phước và tuệ nàng vun bồi là thật, không phải chuyện may rủi. Cái gọi là "nói mê sảng" lúc lâm chung, hoá ra lại là lời của một bậc đang an nhiên nhìn cha mình từ một tầng chứng đắc cao hơn.
 
@@ -73,7 +73,7 @@ Câu chuyện Sumanā là phép thử cho từng vế. "Đời này sướng": c
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
-- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
+- Việt — [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Song Yếu.
 - Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp18/en/sujato](https://suttacentral.net/dhp18/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Nàng Sumanādevī" (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame).

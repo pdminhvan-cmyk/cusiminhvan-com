@@ -14,7 +14,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Phẩm thứ mười Kinh Hoa Nghiêm (<span class="han">菩薩問明品</span>) là một cuộc đối thoại. Bồ-tát **Văn Thù** lần lượt hỏi chín vị Bồ-tát (Giác Thủ, Tài Thủ, Bửu Thủ, Đức Thủ, Mục Thủ, Cần Thủ, Pháp Thủ, Trí Thủ, Hiền Thủ), rồi chính các vị ấy hỏi lại Văn Thù. Các câu hỏi rất đời: tâm vốn một sao số phận mỗi người khác nhau, vì sao học Phật rồi mà phiền não vẫn còn. Câu trả lời đều bằng kệ, dùng những ví dụ dễ nhớ.
+> **Tóm tắt nhanh:** Phẩm thứ mười Kinh Hoa Nghiêm (<span class="han">菩薩問明品</span>) là một cuộc đối thoại. Bồ-tát **Văn Thù** lần lượt hỏi chín vị Bồ-tát (Giác Thủ, Tài Thủ, Bửu Thủ, Đức Thủ, Mục Thủ, Cần Thủ, Pháp Thủ, Hòa thượng Thích Trí Thủ, Hiền Thủ), rồi chính các vị ấy hỏi lại Văn Thù. Các câu hỏi rất đời: tâm vốn một sao số phận mỗi người khác nhau, vì sao học Phật rồi mà phiền não vẫn còn. Câu trả lời đều bằng kệ, dùng những ví dụ dễ nhớ.
 
 ## Bối cảnh
 

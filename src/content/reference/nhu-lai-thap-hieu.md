@@ -37,7 +37,7 @@ sources:
 relatedTerms: ["nhu-lai", "duc-phat", "niem-phat", "luc-niem", "tam-bao", "tu-bat-hoai-tin", "a-la-han", "mahanama", "tin-saddha"]
 ---
 
-### Mười danh hiệu (theo AN 6.10, bản Minh Châu)
+### Mười danh hiệu (theo AN 6.10, bản Hòa thượng Thích Minh Châu)
 
 | Danh hiệu | Pali | Tóm ý |
 |---|---|---|

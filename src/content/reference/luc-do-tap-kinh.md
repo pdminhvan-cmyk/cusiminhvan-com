@@ -12,7 +12,7 @@ related:
 updated: 2026-10-17
 ---
 
-***Lục độ tập kinh*** (<span class="han" style="font-family:MS Song,var(--han)">六度集經</span>, Đại Chính tạng số 152) là tập kinh xếp các truyện theo sáu độ (sáu ba-la-mật). Theo Nguyễn Lang, "Ba quyển đầu nói về bố thí độ, còn các quyển sau, mỗi quyển nói về một độ trong các độ còn lại" (*Việt Nam Phật giáo sử luận*, tập I, tr. 61). *Cao tăng truyện* ghi Khương Tăng Hội dịch kinh này ở chùa Kiến Sơ. Theo Lê Mạnh Thát, các kinh lục từ *Lịch đại tam bảo ký* trở về sau ghi năm dịch là 251 (*Lịch sử Phật giáo Việt Nam*, tập 1, tr. 331).
+***Lục độ tập kinh*** (<span class="han" style="font-family:MS Song,var(--han)">六度集經</span>, Đại Chính tạng số 152) là tập kinh xếp các truyện theo sáu độ (sáu ba-la-mật). Theo Nguyễn Lang, "Ba quyển đầu nói về bố thí độ, còn các quyển sau, mỗi quyển nói về một độ trong các độ còn lại" (*Việt Nam Phật giáo sử luận*, tập I, tr. 61). *Cao tăng truyện* ghi Thiền sư Khương Tăng Hội dịch kinh này ở chùa Kiến Sơ. Theo Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, các kinh lục từ *Lịch đại tam bảo ký* trở về sau ghi năm dịch là 251 (*Lịch sử Phật giáo Việt Nam*, tập 1, tr. 331).
 
 Về bản chất văn bản, các học giả có ba ý kiến:
 - Nguyễn Lang: không phải bản dịch từ Phạn ngữ mà là "một tác phẩm sưu khảo biên tập" (tr. 61).

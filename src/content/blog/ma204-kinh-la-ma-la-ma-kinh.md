@@ -25,7 +25,7 @@ Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-l
 
 ## Bối cảnh
 
-Kinh thuộc quyển 56, phẩm Bô-lợi-đa (<span class="han">晡利多品</span> <span class="hanviet-inline">(Bô-lợi-đa phẩm)</span>) của [Trung A-hàm](/tra-cuu/tang-gia/), Hán dịch do Tam tạng Cù-đàm Tăng-già-đề-bà (*Gautama Saṅghadeva*) đời Đông Tấn; bản Việt do HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch. Nguyên bản Hán khép lại bằng ghi chú số chữ "bốn ngàn một trăm hai mươi mốt chữ" (<span class="han">四千一百二十一字</span> <span class="hanviet-inline">(tứ thiên nhất bách nhị thập nhất tự)</span>). Tên kinh — <span class="han">羅摩經</span>, *La-ma kinh* — lấy theo ngôi nhà của Bà-ma-môn La-ma, nơi chúng Tỳ-kheo tụ họp và Đức Phật ghé vào giảng pháp.
+Kinh thuộc quyển 56, phẩm Bô-lợi-đa (<span class="han">晡利多品</span> <span class="hanviet-inline">(Bô-lợi-đa phẩm)</span>) của [Trung A-hàm](/tra-cuu/tang-gia/), Hán dịch do Tam tạng Cù-đàm Tăng-già-đề-bà (*Gautama Saṅghadeva*) đời Đông Tấn; bản Việt do [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch. Nguyên bản Hán khép lại bằng ghi chú số chữ "bốn ngàn một trăm hai mươi mốt chữ" (<span class="han">四千一百二十一字</span> <span class="hanviet-inline">(tứ thiên nhất bách nhị thập nhất tự)</span>). Tên kinh — <span class="han">羅摩經</span>, *La-ma kinh* — lấy theo ngôi nhà của Bà-ma-môn La-ma, nơi chúng Tỳ-kheo tụ họp và Đức Phật ghé vào giảng pháp.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 204 ¶1-3</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在於東園鹿子母堂。爾時，世尊則於晡時從燕坐起，堂上來下，告尊者阿難：「我今共汝至阿夷羅婆提河浴。</p>

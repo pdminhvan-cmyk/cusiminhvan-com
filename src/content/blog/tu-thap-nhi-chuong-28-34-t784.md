@@ -26,7 +26,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛告沙門：「慎無信汝意，意終不可信。慎無與色會，與色會即禍生。得阿羅漢道，乃可信汝意耳。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo sa-môn: “Thận vô tín nhữ ý, ý chung bất khả tín. Thận vô dữ sắc hội, dữ sắc hội tức hoạ sanh. Đắc A-la-hán đạo, nãi khả tín nhữ ý nhĩ.”</p>
 <p class="viet">Phật dạy: "Cẩn-thận, đừng tin ý của ngươi. Ý của ngươi không thể tin được. Cẩn-thận, đừng hội-ngộ với sắc, hội-ngộ với sắc thì họa-sinh. Khi chứng được quả A-La-Hán rồi, mới có thể tin được ý của ngươi!"</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b16–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b16–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Chương 29: Chính quán ngăn sắc
@@ -35,7 +35,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛告諸沙門：「慎無視女人，若見無視。慎無與言，若與言者，勅心正行，曰：『吾為沙門，處于濁世，當如蓮花不為泥所污。老者以為母，長者以為姊，少者為妹，幼者子，敬之以禮。』意殊當諦惟觀，自頭至足自視內，彼身何有，唯盛惡露諸不淨種，以釋其意矣。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư sa-môn: “Thận vô thị nữ nhân, nhược kiến vô thị. Thận vô dữ ngôn, nhược dữ ngôn giả, sắc tâm chánh hành, viết: ‘Ngô vi sa-môn, xử vu trọc thế, đương như liên hoa bất vi nê sở ô. Lão giả dĩ vi mẫu, trưởng giả dĩ vi tỷ, thiểu giả vi muội, ấu giả tử, kính chi dĩ lễ.’ Ý thù đương đế duy quán, tự đầu chí túc tự thị nội, bỉ thân hà hữu, duy thịnh ác lộ chư bất tịnh chủng, dĩ thích kỳ ý hĩ.”</p>
 <p class="viet">Phật dạy: "Cẩn-thận, đừng trông nữ-sắc, và cũng không nên cùng trò chuyện. Nếu cùng nói chuyện, nên chính-tâm nhớ nghĩ: "ta là Sa-Môn, ở trong đời vẩn-đục, phải như hoa sen không nhiễm bùn nhơ. Tưởng người già như mẹ, người lớn như chị, người trẻ như em và người nhỏ như con, mà sinh ra tâm độ thoát, liền diệt được ác-niệm".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b19–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b19–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* T784 có thêm câu quán thân từ đầu đến chân chỉ chứa các thứ bất tịnh; bản Việt kết bằng sinh tâm độ thoát, diệt ác niệm.
@@ -46,7 +46,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛言：「人為道去情欲，當如草見火，火來已却。道人見愛欲，必當遠之。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Nhân vi đạo khứ tình dục, đương như thảo kiến hoả, hoả lai dĩ khước. Đạo nhân kiến ái dục, tất đương viễn chi.”</p>
 <p class="viet">Phật dạy: "Người làm đạo như mặc áo cỏ khô, lửa tới nên tránh. Người làm đạo thấy sắc-dục, quyết nên xa tránh!"</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b25–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b25–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* T784 ví như cỏ thấy lửa thì lùi tránh; bản Việt ví như mặc áo cỏ khô.
@@ -65,7 +65,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="viet">Hai tâm đều vẳng-lặng,</p>
 <p class="viet">Chẳng sắc cũng chẳng hành".</p>
 <p class="viet">Đức Phật dạy tiếp: "Bài kệ ấy là do đức Phật Ca-Diếp nói ra!"</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b27–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723b27–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* bài kệ ở T784 do một thiếu nữ nói ra rồi Phật bảo đó là kệ của Phật Ca-diếp lưu truyền trong đời; bản Việt ghi Phật nói kệ cho người ấy, lời kệ cũng khác.
@@ -76,7 +76,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛言：「人從愛欲生憂，從憂生畏。無愛即無憂，不憂即無畏。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Nhân tòng ái dục sanh ưu, tòng ưu sanh uý. Vô ái tức vô ưu, bất ưu tức vô uý.”</p>
 <p class="viet">Phật dạy: "Người ta từ ái-dục sinh ra lo và từ ái-dục sinh ra sợ. Nếu lìa ái-dục, thì còn lo gì? sợ gì?"</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723c06–c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723c06–c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Chương 33: Trí sáng phá ma
@@ -85,7 +85,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛言：「人為道，譬如一人與萬人戰，被鉀、操兵、出門欲戰，意怯膽弱乃自退走，或半道還，或格鬪而死，或得大勝還國高遷。夫人能牢持其心，精銳進行，不惑于流俗狂愚之言者，欲滅惡盡，必得道矣。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Nhân vi đạo, thí như nhất nhân dữ vạn nhân chiến, bị giáp, thao binh, xuất môn dục chiến, ý khiếp đảm nhược nãi tự thoái tẩu, hoặc bán đạo hoàn, hoặc cách đấu nhi tử, hoặc đắc đại thắng hoàn quốc cao thiên. Phu nhân năng lao trì kỳ tâm, tinh nhuệ tiến hành, bất hoặc vu lưu tục cuồng ngu chi ngôn giả, dục diệt ác tận, tất đắc đạo hĩ.”</p>
 <p class="viet">Phật dạy: "Người làm đạo, ví như một người chiến-đấu cùng muôn người, mặc áo giáp ra ngoài cửa, ý hoặc khiếp-nhược, hoặc nửa đường lui về, hoặc chống-cự mà chết, hoặc thắng trận trở về. Sa-Môn học đạo, phải nên giữ vững tâm mình, tinh-tiến dũng nhuệ, không sợ cảnh trước mắt, phá diệt mọi ma, mà được đạo-quả".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723c08–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723c08–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Chương 34: Trung bình, đắc đạo
@@ -104,7 +104,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="viet">- Dây đờn giữ được mức trung-bình, tức là không căng, không chùng thì sao?</p>
 <p class="viet">- Vị ấy đáp: "Các tiếng của nó sẽ âm vang khắp vậy".</p>
 <p class="viet">Phật dạy: "Vị Sa-Môn học đạo cũng thế, nếu tâm điều-hợp, đạo có thể chứng được vậy. Đối với đạo, nếu quá hăng-hái, hăng-hái thì thân mệt; nếu thân mệt thì ý sinh não; nếu ý sinh não thì sự thực-hành bị lùi; sự thực-hành đã lùi thì tội ắt sẽ thêm vậy. Chỉ giữ được thanh-tịnh, an-lạc, thì đạo mới không mất vậy".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723c13–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 723c13–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* T784 không nói tên kinh vị Sa-môn tụng (bản Việt ghi kinh Di Giáo của Phật Ca-diếp); đoạn quá hăng thì thân mệt ở bản Việt nằm ở chương sau trong T784.

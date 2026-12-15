@@ -20,7 +20,7 @@ updated: 2026-10-25
 
 **Theo Chú giải (Papañcasūdanī).** Tên thị trấn được giải là "nơi kho lúa đầy ắp": xứ ấy quanh năm được mùa, thóc gạo thường xuyên được đem ra sân phơi và chất đầy các kho (*koṭṭhaka*), nên gọi là *thullakoṭṭhika* (kho chứa lớn, đầy).
 
-**Đối chiếu ngôn ngữ.** Pāḷi *Thullakoṭṭhika* · bản Việt Minh Châu "Thullakotthita" · English *Thullakoṭṭhika* (Sujato, MN82).
+**Đối chiếu ngôn ngữ.** Pāḷi *Thullakoṭṭhika* · bản Việt HT. Thích Minh Châu "Thullakotthita" · English *Thullakoṭṭhika* (Sujato, MN82).
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 82](https://suttacentral.net/mn82), [Digital Pāḷi Dictionary](https://www.dpdict.net/).

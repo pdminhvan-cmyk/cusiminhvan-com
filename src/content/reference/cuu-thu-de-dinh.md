@@ -49,7 +49,7 @@ relatedTerms: ["tu-thien", "tu-vo-sac", "diet-tho-tuong-dinh", "bat-giai-thoat",
 | 8 | [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) | Tưởng vô sở hữu |
 | 9 | [Diệt thọ tưởng](/tra-cuu/diet-tho-tuong-dinh/) | Tưởng và thọ |
 
-Cột Buông tóm theo công thức các tầng định; bản Minh Châu AN 9.33 có đoạn lược. Xem thêm [Bát giải thoát](/tra-cuu/bat-giai-thoat/). Chữ Hán 九次第定 ghi theo cách gọi thường gặp, chưa đối chiếu CBETA.
+Cột Buông tóm theo công thức các tầng định; bản Hòa thượng Thích Minh Châu AN 9.33 có đoạn lược. Xem thêm [Bát giải thoát](/tra-cuu/bat-giai-thoat/). Chữ Hán 九次第定 ghi theo cách gọi thường gặp, chưa đối chiếu CBETA.
 
 > *Lưu ý khi đọc:* Chín bậc định là cách kinh mô tả, không phải thang để so hơn thua. Định nào cũng cần đi với tuệ mới đưa đến giải thoát.
 

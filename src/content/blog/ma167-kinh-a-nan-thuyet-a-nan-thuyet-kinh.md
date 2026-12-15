@@ -188,7 +188,7 @@ Phật thuyết như vậy; Tôn giả A-nan và chư Tỳ-kheo nghe xong hoan h
 
 ## Giải thích
 
-**Vì sao gọi là "Bạt-địa-la-đế".** Bản Hán không dịch nghĩa mà **phiên âm** chữ Pāḷi *bhaddekaratta* thành "Bạt-địa-la-đế" (<span class="han">跋地羅帝</span>); HT. [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/) trong bản Pāḷi dịch là "[Nhất Dạ Hiền Giả](/tra-cuu/nhat-da-hien-gia/)". Dù để nguyên âm hay dịch nghĩa, cái lõi bài kệ không đổi: đừng đuổi theo quá khứ đã mất, chớ mong cầu tương lai chưa đến, chỉ tỉnh giác quán sát pháp **hiện tại** — vì "niệm niệm mong manh không chắc" ([vô thường](/tra-cuu/vo-thuong/)), và cái chết có thể đến bất cứ lúc nào.
+**Vì sao gọi là "Bạt-địa-la-đế".** Bản Hán không dịch nghĩa mà **phiên âm** chữ Pāḷi *bhaddekaratta* thành "Bạt-địa-la-đế" (<span class="han">跋地羅帝</span>); [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/) trong bản Pāḷi dịch là "[Nhất Dạ Hiền Giả](/tra-cuu/nhat-da-hien-gia/)". Dù để nguyên âm hay dịch nghĩa, cái lõi bài kệ không đổi: đừng đuổi theo quá khứ đã mất, chớ mong cầu tương lai chưa đến, chỉ tỉnh giác quán sát pháp **hiện tại** — vì "niệm niệm mong manh không chắc" ([vô thường](/tra-cuu/vo-thuong/)), và cái chết có thể đến bất cứ lúc nào.
 
 **Một bài pháp do đệ tử giảng, được Phật xác nhận.** Điểm đặc sắc của cả MA167 lẫn MN132 là bài giảng không phải do Phật nói trước, mà do A-nan đứng lớp; Phật chỉ **ấn khả**. Lời khen trong bản Hán rất cô đọng: người đệ tử ấy "có mắt, có trí, có nghĩa, có pháp" (<span class="han">有眼、有智、有義、有法</span> <span class="hanviet-inline">(hữu nhãn, hữu trí, hữu nghĩa, hữu pháp)</span>) — thấy đúng, hiểu đúng, nắm được ý và nắm được pháp. Với một vị đa văn như A-nan, đây là sự thừa nhận đáng giá.
 
@@ -220,7 +220,7 @@ Khác biệt lõi nằm ở **vế hiện tại**: MN132 nhân dịp "pháp hi�
 - **Nhân vật:** [Tôn giả A-nan](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Xá-vệ (Sāvatthī)](/tra-cuu/savatthi/) · [rừng Thắng lâm / Kỳ-đà lâm (Jetavana)](/tra-cuu/ky-vien/) · [vườn Cấp Cô Độc (Anāthapiṇḍika)](/tra-cuu/anathapindika/)
 - **Thuật ngữ:** [Nhất Dạ Hiền Giả (bhaddekaratta)](/tra-cuu/nhat-da-hien-gia/) · [năm uẩn](/tra-cuu/ngu-uan/) · [thân kiến](/tra-cuu/than-kien/) · [vô thường](/tra-cuu/vo-thuong/)
-- **Dịch giả:** HT. [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/) (bản Pāḷi đối chiếu)
+- **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/) (bản Pāḷi đối chiếu)
 
 <!-- coverage: ¶1-2=Bối cảnh (mở đầu, A-nan giảng kệ ban đêm), ¶3-4=Hừng sáng một Tỳ-kheo bạch Phật, ¶5-9=Phật cho triệu A-nan (¶5-8 kể văn xuôi + ¶9 khối Phật hỏi có thật chăng), ¶10=văn xuôi dẫn vào Bài kệ (Phật hỏi cách giảng) + khối Bài kệ Bạt-địa-la-đế, ¶11-22=Khuôn chung sáu vế (ba thời × sai/đúng, rà năm uẩn), ¶23-24=Phật ấn khả, ¶25=Kết kinh -->
 <!-- da-soat: ¶5-8=diễn biến triệu A-nan (Phật bảo Tỳ-kheo đi gọi, nhiễu ba vòng, A-nan đến đảnh lễ) kể đủ ở văn xuôi "## Phật cho triệu A-nan"; ¶11-12=khung mẫu truy niệm quá khứ trích ở Khuôn chung; ¶17-18=vế không mong cầu tương lai khung y vế 2, kể đủ ở ### 4 (ghi chú bản Việt thêm "sẽ"); ¶22=câu A-nan tự kết (世尊！我以如是…) bản Việt lược, đã nêu ở ghi chú ### 6; ¶23=câu dẫn "Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo rằng" kể ở văn xuôi mở đầu "## Phật ấn khả A-nan", ngay trước khối trích ¶24 -->

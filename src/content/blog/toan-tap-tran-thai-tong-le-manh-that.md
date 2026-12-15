@@ -41,7 +41,7 @@ Gồm các bài trong Khóa hư lục như Phổ thuyết sắc thân, Khuyến 
 
 ## Đọc tiếp
 
-- [Toàn tập Phật hoàng Trần Nhân Tông](/blog/toan-tap-tran-nhan-tong-le-manh-that/)
+- [Toàn tập Trần Nhân Tông (Lê Mạnh Thát)](/blog/toan-tap-tran-nhan-tong-le-manh-that/)
 - [Lịch sử PGVN tập 3 (có chương Trần Thái Tông)](/blog/lich-su-phat-giao-viet-nam-tap-3-ly-thanh-tong-den-tran-thanh-tong/)
 - [Tổng quan bộ Lịch sử Phật giáo Việt Nam](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/)
 - [HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)

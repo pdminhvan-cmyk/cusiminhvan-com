@@ -15,7 +15,7 @@ source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Chứng Đạo Ca là bài ca của Vĩnh Gia Huyền Giác, người được Lục Tổ Huệ Năng ấn chứng sau một đêm lưu lại Tào Khê ("Nhất túc giác"). Bài ca diễn tả tâm cảnh chứng ngộ, được truyền tụng rộng trong Thiền tông Trung Hoa, Việt Nam, Nhật Bản. Bài này giới thiệu tác phẩm và dẫn tới sáu phần.
+> **Tóm tắt nhanh:** Chứng Đạo Ca là bài ca của Thiền sư Vĩnh Gia Huyền Giác, người được Lục Tổ Huệ Năng ấn chứng sau một đêm lưu lại Tào Khê ("Nhất túc giác"). Bài ca diễn tả tâm cảnh chứng ngộ, được truyền tụng rộng trong Thiền tông Trung Hoa, Việt Nam, Nhật Bản. Bài này giới thiệu tác phẩm và dẫn tới sáu phần.
 
 ## Bối cảnh
 
@@ -59,7 +59,7 @@ Bài ca không trình bày giáo lý theo hệ thống mà nối các hình ản
 - [Vĩnh Gia Huyền Giác: tiểu sử](/blog/vinh-gia-huyen-giac-tieu-su/)
 - [Thiền Tông Vĩnh Gia Tập](/blog/vinh-gia-thien-tong-vinh-gia-tap-tong-quan/)
 - [Chứng Đạo Ca phần 1](/blog/vinh-gia-chung-dao-ca-phan-1/)
-- [Phật hoàng Trần Nhân Tông: cuộc đời và tác phẩm](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
+- [Trần Nhân Tông: cuộc đời và tác phẩm Phật học](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
 
 ## Nguồn tham khảo
 

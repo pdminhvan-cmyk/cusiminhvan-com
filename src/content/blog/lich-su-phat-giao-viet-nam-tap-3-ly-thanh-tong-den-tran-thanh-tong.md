@@ -32,7 +32,7 @@ Lời tựa nêu hai nét đặc trưng: sự xuất hiện của dòng thiền 
 
 ## Mười ba chương
 
-Theo mục lục: (1) Vua Lý Thánh Tông và dòng thiền Thảo Đường; (2) Lý Thường Kiệt và các đại sư Pháp Bảo, Mãn Giác, Đạo Dung; (3) Thái hậu Ỷ Lan và Quốc sư Thông Biện; (4) Vua Lý Nhân Tông và Phật giáo thế sự; (5) Từ Đạo Hạnh; (6) Không Lộ và Giác Hải; (7) Diệu Nhân và phong trào nữ Phật tử; (8) Hà Hưng Tông và Phật giáo vùng biên cương; (9) Đạo Huệ và tư tưởng sắc không; (10) Trường Nguyên và Thường Chiếu với quan niệm tại quang tại trần, chủ trương tùy tục; (12) Vua Trần Thái Tông và Quốc sư Phù Vân; (13) Tuệ Trung Thượng Sĩ và vua Trần Thánh Tông. (Mục lục bản điện tử không ghi chương XI.)
+Theo mục lục: (1) Vua Lý Thánh Tông và dòng thiền Thảo Đường; (2) Lý Thường Kiệt và các đại sư Pháp Bảo, Hòa thượng Thích Mãn Giác, Đạo Dung; (3) Thái hậu Ỷ Lan và Quốc sư Thông Biện; (4) Vua Lý Nhân Tông và Phật giáo thế sự; (5) Từ Đạo Hạnh; (6) Không Lộ và Giác Hải; (7) Diệu Nhân và phong trào nữ Phật tử; (8) Hà Hưng Tông và Phật giáo vùng biên cương; (9) Đạo Huệ và tư tưởng sắc không; (10) Trường Nguyên và Thường Chiếu với quan niệm tại quang tại trần, chủ trương tùy tục; (12) Vua Trần Thái Tông và Quốc sư Phù Vân; (13) Tuệ Trung Thượng Sĩ và vua Trần Thánh Tông. (Mục lục bản điện tử không ghi chương XI.)
 
 ## Hướng tới Trúc Lâm
 

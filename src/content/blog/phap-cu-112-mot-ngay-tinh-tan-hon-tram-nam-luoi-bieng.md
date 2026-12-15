@@ -68,7 +68,7 @@ Câu chuyện của Trưởng lão Sappadāsa chính là phép thử sống đ�
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp100-115/pli/ms](https://suttacentral.net/dhp100-115/pli/ms)
-- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
+- Việt — [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ngàn.
 - Hán — Pháp Cú kinh T 210, phẩm Thuật Thiên: [suttacentral.net/t210.16/lzh/taisho](https://suttacentral.net/t210.16/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp112/en/sujato](https://suttacentral.net/dhp112/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Sappadāsa (Xà Nô): [](https://www.kinhphapcu.vn/tich-truyen/tich-truyen-kinh-phap-cu-112-truong-lao-xa-no) · [](https://daotrangtuphat.com/pham-muon-ngan-phap-cu-112/).

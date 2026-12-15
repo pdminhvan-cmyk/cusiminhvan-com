@@ -43,7 +43,7 @@ updated: 2026-10-18
 
 **Trong MN147.** Ở [Tiểu Kinh Giáo Giới La-hầu-la](/blog/mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada/), Rāhula đã là tỳ-khưu nhưng chưa đủ một hạ (theo Chú giải MN61, Ps III 126). Trong lúc độc cư, Thế Tôn thấy các pháp làm chín muồi sự giải thoát nơi Rāhula đã chín, nên gọi Rāhula cầm toạ cụ theo vào rừng Andhavana, có nhiều ngàn chư Thiên đi theo. Dưới gốc cây, Thế Tôn hỏi Rāhula ba câu — thường hay vô thường, khổ hay lạc, có hợp lý chăng khi xem là "của tôi, là tôi, tự ngã của tôi" — cho sáu căn, mỗi căn năm phần (căn, cảnh, thức, xúc, và thọ-tưởng-hành-thức do xúc làm duyên). Ngay trong khi bài kinh được giảng, tâm Rāhula giải thoát khỏi các lậu hoặc, không còn chấp thủ.
 
-**Đối chiếu ngôn ngữ.** Pāḷi/Sanskrit *Rāhula* · Hán **羅云 (La-vân)** — cách gọi trong Trung A-hàm 14 (bản Việt Tuệ Sỹ dịch là La-hầu-la) · English *Rāhula*.
+**Đối chiếu ngôn ngữ.** Pāḷi/Sanskrit *Rāhula* · Hán **羅云 (La-vân)** — cách gọi trong Trung A-hàm 14 (bản Việt Hòa thượng Thích Tuệ Sỹ dịch là La-hầu-la) · English *Rāhula*.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn61), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

@@ -14,7 +14,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Phẩm Tịnh Hạnh (<span class="han">淨行品</span>), phẩm 11 của Kinh Hoa Nghiêm bản 80 quyển (T279), là một trong những đoạn kinh Đại Thừa gần với đời thường nhất. Bồ-tát **Trí Thủ** hỏi một loạt câu dài: làm sao để thân, khẩu, ý không lỗi lầm, được mọi công đức? Bồ-tát **Văn Thù** trả lời gọn: "khéo dụng tâm", rồi nói **141 bài kệ bốn câu**, mỗi bài gắn một việc thường ngày (ở nhà, rửa mặt, đi đường, gặp người, ăn cơm, đi ngủ, thức dậy) với một lời nguyện **"nên nguyện chúng sanh"**. Bài trích nguyên văn một số nhóm kệ tiêu biểu và đặt cạnh lời dạy **chánh niệm tỉnh giác** trong Trường Bộ DN 2.
+> **Tóm tắt nhanh:** Phẩm Tịnh Hạnh (<span class="han">淨行品</span>), phẩm 11 của Kinh Hoa Nghiêm bản 80 quyển (T279), là một trong những đoạn kinh Đại Thừa gần với đời thường nhất. Bồ-tát **Hòa thượng Thích Trí Thủ** hỏi một loạt câu dài: làm sao để thân, khẩu, ý không lỗi lầm, được mọi công đức? Bồ-tát **Văn Thù** trả lời gọn: "khéo dụng tâm", rồi nói **141 bài kệ bốn câu**, mỗi bài gắn một việc thường ngày (ở nhà, rửa mặt, đi đường, gặp người, ăn cơm, đi ngủ, thức dậy) với một lời nguyện **"nên nguyện chúng sanh"**. Bài trích nguyên văn một số nhóm kệ tiêu biểu và đặt cạnh lời dạy **chánh niệm tỉnh giác** trong Trường Bộ DN 2.
 
 ## Bối cảnh
 
@@ -24,19 +24,19 @@ Cấu trúc mỗi bài kệ luôn giống nhau: **[việc đang làm], nên nguy
 
 ## "Khéo dụng tâm"
 
-<div class="kinh"><div class="kinh-head">Văn Thù trả lời Trí Thủ: khéo dụng tâm thì được mọi công đức - T0279</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Văn Thù trả lời HT. Thích Trí Thủ: khéo dụng tâm thì được mọi công đức - T0279</div><div class="kinh-body">
 <p class="han">爾時，文殊師利菩薩告智首菩薩言：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, văn thù sư lợi Bồ-tát cáo trí thủ Bồ-tát ngôn:</p>
 <p class="han">「善哉！佛子！汝今為欲多所饒益、多所安隱，哀愍世間，利樂天人，問如是義。佛子！若諸菩薩善用其心，則獲一切勝妙功德；於諸佛法，心無所礙，住去、來、今諸佛之道；隨眾生住，恒不捨離；如諸法相，悉能通達；斷一切惡，具足眾善；當如普賢，色像第一，一切行願皆得具足；於一切法，無不自在，而為眾生第二導師。佛子！云何用心能獲一切勝妙功德？佛子！</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thiện tai! Phật tử! Nhữ kim vi dục đa sở nhiêu ích, đa sở an ẩn, ai mẫn thế gian, lợi lạc thiên nhân, vấn như thị nghĩa. Phật tử! Nhược chư Bồ-tát thiện dụng kỳ tâm, tắc hoạch nhất thiết thắng diệu công đức; ư chư Phật pháp, tâm vô sở ngại, trú khứ, lai, kim chư Phật chi đạo; tùy chúng sanh trú, hằng bất xả ly; như chư pháp tương, tất năng thông đạt; đoạn nhất thiết ác, cụ túc chúng thiện; đương như phổ hiền, sắc tượng đệ nhất, nhất thiết hành nguyện giai đắc cụ túc; ư nhất thiết pháp, vô bất tự tại, nhi vi chúng sanh đệ nhị đạo sư. Phật tử! Vân hà dụng tâm năng hoạch nhất thiết thắng diệu công đức? Phật tử!</p>
-<p class="viet">Văn Thù Sư Lợi Bồ Tát bảo Trí Thủ Bồ Tát: "Lành thay Phật tử! nay ngài vì muốn nhiều lợi ích, nhiều an ổn, thương xót thế gian, lợi lạc thiên nhơn mà hỏi những nghĩa như vậy.</p>
+<p class="viet">Văn Thù Sư Lợi Bồ Tát bảo HT. Thích Trí Thủ Bồ Tát: "Lành thay Phật tử! nay ngài vì muốn nhiều lợi ích, nhiều an ổn, thương xót thế gian, lợi lạc thiên nhơn mà hỏi những nghĩa như vậy.</p>
 <p class="viet">Phật tử! Nếu Bồ Tát khéo dụng tâm thời được tất cả công đức thắng diệu, nơi Phật pháp được tâm vô ngại, được trụ nơi đạo của tam thế chư Phật, trụ theo chúng sanh hằng không bỏ rời, đều có thể thông đạt đúng các pháp tướng, dứt tất cả điều ác, đầy đủ tất cả điều lành, sẽ được hình sắc đệ nhứt như Phổ Hiền, đầy đủ tất cả hạnh nguyện, với tất cả pháp đều được tự tại, sẽ là đạo sư thứ hai của chúng sanh.</p>
 <p class="viet">Phật tử! Bồ Tát dụng tâm thế nào mà có thể được tất cả thắng diệu công đức?</p>
 <p class="viet">Phật tử lóng nghe đây:</p>
 <span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 069c23–070a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-Trí Thủ hỏi hơn trăm câu về thân, khẩu, ý, trí tuệ, ba-la-mật... Văn Thù không trả lời từng câu mà đưa về một điểm: <span class="han">善用其心</span>, **khéo dụng tâm**. Mọi việc lớn bắt đầu từ cách mình dùng tâm trong từng việc nhỏ.
+HT. Thích Trí Thủ hỏi hơn trăm câu về thân, khẩu, ý, trí tuệ, ba-la-mật... Văn Thù không trả lời từng câu mà đưa về một điểm: <span class="han">善用其心</span>, **khéo dụng tâm**. Mọi việc lớn bắt đầu từ cách mình dùng tâm trong từng việc nhỏ.
 
 ## Ở nhà và hiếu thờ cha mẹ
 

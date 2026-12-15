@@ -63,7 +63,7 @@ relatedTerms: ["tu-niem-xu", "chanh-niem", "that-giac-chi", "rahula", "nam-trien
 
 ### Niệm hơi thở trong cái nhìn Đại Thừa
 
-Pháp An-ban vào Trung Hoa rất sớm, qua bản dịch *An ban thủ ý kinh* của An Thế Cao; Khương Tăng Hội viết bài tựa cho kinh này. Các truyền thống thiền Đại Thừa về sau, như Thiên Thai với pháp đếm hơi thở (sổ tức), vẫn dùng hơi thở làm cửa vào định. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
+Pháp An-ban vào Trung Hoa rất sớm, qua bản dịch *An ban thủ ý kinh* của An Thế Cao; Thiền sư Khương Tăng Hội viết bài tựa cho kinh này. Các truyền thống thiền Đại Thừa về sau, như Thiên Thai với pháp đếm hơi thở (sổ tức), vẫn dùng hơi thở làm cửa vào định. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

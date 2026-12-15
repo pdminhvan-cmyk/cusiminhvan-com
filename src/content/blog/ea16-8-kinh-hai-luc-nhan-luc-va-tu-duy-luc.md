@@ -24,7 +24,7 @@ index: false
 
 ## Tăng Nhất A-hàm trên site
 
-**EA16.8 - Kinh Hai Lực: Nhẫn Lực Và Tư Duy Lực** · các kinh Tăng Nhất A-hàm khác: xem [mục lục Tăng Nhất A-hàm](/tang-nhat-a-ham/).
+**EA16.8 - Kinh Hai Lực: Nhẫn Lực Và Tư Hòa thượng Thích Duy Lực** · các kinh Tăng Nhất A-hàm khác: xem [mục lục Tăng Nhất A-hàm](/tang-nhat-a-ham/).
 
 ## Bối cảnh
 

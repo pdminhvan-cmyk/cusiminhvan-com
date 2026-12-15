@@ -373,7 +373,7 @@ Thế Tôn thuyết giảng xong, các Tỷ-kheo hoan hỷ, tín thọ lời d�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 23/10/2026), MN13 có các bản tương đương: **MA99** (Trung A-hàm, <span class="han">苦陰經</span> — *Kinh Khổ uẩn*), **EA 21.9** (Tăng nhất A-hàm) và các bản dịch riêng **T53** (<span class="han">苦陰經</span>) và **T737** (<span class="han">所欲致患經</span>). Bài này đối chiếu chi tiết với **MA99** (bản Việt HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)), bản song tạng đã đăng trên trang. **EA 21.9, T53 và T737 chưa đối chiếu** vì kho của trang chưa có các bản này; các nhận xét về chúng đều dẫn qua Anālayo (*A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 117–121).
+Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 23/10/2026), MN13 có các bản tương đương: **MA99** (Trung A-hàm, <span class="han">苦陰經</span> — *Kinh Khổ uẩn*), **EA 21.9** (Tăng nhất A-hàm) và các bản dịch riêng **T53** (<span class="han">苦陰經</span>) và **T737** (<span class="han">所欲致患經</span>). Bài này đối chiếu chi tiết với **MA99** (bản Việt [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)), bản song tạng đã đăng trên trang. **EA 21.9, T53 và T737 chưa đối chiếu** vì kho của trang chưa có các bản này; các nhận xét về chúng đều dẫn qua Anālayo (*A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 117–121).
 
 Bản trùng tên cần loại: **MA100**, bài liền sau trong Trung A-hàm, cũng mang tên <span class="han">苦陰經</span> (bản Việt: "Kinh Khổ ấm (II)"), nhưng là bản tương đương của **MN14** *Cūḷadukkhakkhandha Sutta* (Tiểu kinh Khổ uẩn), thuyết ở Ca-duy-la-vệ, không phải MN13.
 

@@ -259,7 +259,7 @@ Lần này Thế Tôn đổi ví dụ: như ngày Bố-tát **rằm**, trăng đ
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN146 có bản Hán tương đương là **SA 276 — Tạp A-hàm 276** (<span class="han">難陀說法</span>, "Nan-đà thuyết pháp", T 99.276), cùng một bản Luật Ni Tây Tạng (*Bhikṣunī-vinaya-vibhaṅga*) và vài mảnh Sanskrit (SHT). Bản SA 276 có bản Việt của HT. Tuệ Sỹ – Thích Đức Thắng trong Tạp A-hàm.
+Theo danh mục tương đương của SuttaCentral, MN146 có bản Hán tương đương là **SA 276 — Tạp A-hàm 276** (<span class="han">難陀說法</span>, "Nan-đà thuyết pháp", T 99.276), cùng một bản Luật Ni Tây Tạng (*Bhikṣunī-vinaya-vibhaṅga*) và vài mảnh Sanskrit (SHT). Bản SA 276 có bản Việt của HT. Tuệ Sỹ – Hòa thượng Thích Đức Thắng trong Tạp A-hàm.
 
 Lưu ý: bản Hán tương đương ở đây thuộc **Tạp A-hàm**, không phải **Trung A-hàm** — nên kinh này **không có** bản song tạng Trung A-hàm. Kho Chánh tạng Hán của trang mới có Trung A-hàm, chưa có SA 276, nên bài **chưa đối chiếu** chi tiết Hán tạng; phần trình bày ở trên hoàn toàn dựa trên Pāḷi (Mahāsaṅgīti) và bản Việt HT. Thích Minh Châu, có đối chiếu bản Anh của Bhikkhu Sujato ở những chỗ nghi ngờ bản dịch.
 

@@ -241,7 +241,7 @@ Nghe xong, Tôn giả Ānanda nêu một thắc mắc tinh tế: nếu chỉ có
 
 Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN64 có các bản song song:
 
-- **Hán tạng — [Trung A-hàm 205](https://suttacentral.net/ma205/lzh/taisho), <span class="han">五下分結經</span> (Kinh Ngũ Hạ Phần Kiết)**, T 26.205 (T i 778). Có bản Việt của HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/). Đây là bản Hán tương đương trực tiếp, nay đã đăng: [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) — xem bảng đối chiếu Pāḷi–Hán ở bài ấy.
+- **Hán tạng — [Trung A-hàm 205](https://suttacentral.net/ma205/lzh/taisho), <span class="han">五下分結經</span> (Kinh Ngũ Hạ Phần Kiết)**, T 26.205 (T i 778). Có bản Việt của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/). Đây là bản Hán tương đương trực tiếp, nay đã đăng: [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) — xem bảng đối chiếu Pāḷi–Hán ở bài ấy.
 - **Mảnh Sanskrit** SHT (SHT 1279, 2155) — **chưa đối chiếu**.
 - **Song song từng phần** (đoạn §9–15, con đường qua thiền): [Kinh Bát Thành — MN52, cũng là AN 11.16 (*Aṭṭhakanāgarasutta*)](/blog/mn52-kinh-bat-thanh-atthakanagara/), giảng cho gia chủ [Dasama](/tra-cuu/dasama/). Hai bài dùng chung công thức "lấy trạng thái định vừa chứng làm đối tượng quán vô thường, hướng tâm về bất tử giới", và cùng **dừng ở Vô sở hữu xứ** (mỗi chặng là một chỗ hoặc đoạn tận lậu hoặc, hoặc đoạn năm hạ phần kiết sử thành Bất lai). Khác biệt: MN64 chỉ nêu **bảy** chặng (bốn thiền + ba định vô sắc), còn Kinh Bát Thành kê **mười một** "cửa bất tử" vì có thêm bốn vô lượng tâm (từ, bi, hỷ, xả). Ngoài ra, Kinh Bát Thành không có phần năm hạ phần kiết sử và ví dụ đứa con nít ở đầu.
 

@@ -14,7 +14,7 @@ related:
 updated: 2026-10-17
 ---
 
-**Lý hoặc luận** (牟子理惑論), tên đầy đủ *Mâu Tử Lý hoặc luận*, là tác phẩm của [Mâu Tử](/tra-cuu/mau-tu/). Sách gồm một đoạn tự thuật, 37 điều hỏi đáp và một đoạn kết, trong đó người hỏi "nguyện thọ năm giới làm ưu bà tắc" (Lê Mạnh Thát, tr. 297). Lê Mạnh Thát (*Lịch sử Phật giáo Việt Nam*, tập 1, tr. 294–297) chia 37 điều thành ba nhóm: điều 1–3 về Phật và đạo, điều 4–28 về quan hệ Phật giáo – Nho giáo, điều 29–37 phê phán thuật thần tiên và Đạo giáo.
+**Lý hoặc luận** (牟子理惑論), tên đầy đủ *Mâu Tử Lý hoặc luận*, là tác phẩm của [Mâu Tử](/tra-cuu/mau-tu/). Sách gồm một đoạn tự thuật, 37 điều hỏi đáp và một đoạn kết, trong đó người hỏi "nguyện thọ năm giới làm ưu bà tắc" (Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, tr. 297). Lê Mạnh Thát (*Lịch sử Phật giáo Việt Nam*, tập 1, tr. 294–297) chia 37 điều thành ba nhóm: điều 1–3 về Phật và đạo, điều 4–28 về quan hệ Phật giáo – Nho giáo, điều 29–37 phê phán thuật thần tiên và Đạo giáo.
 
 Sách có tên trong mục lục *Pháp luận* của Lục Trừng (khoảng 465–470). Bản còn lại ngày nay là bản Tăng Hựu chép vào quyển 1 *Hoằng minh tập* (Đại Chính tạng T52 n2102). Theo Lê Mạnh Thát, Tăng Hựu đã lược bớt một số chữ và đoạn của nguyên bản (tr. 180–181).
 

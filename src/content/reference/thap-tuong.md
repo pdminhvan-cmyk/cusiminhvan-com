@@ -52,7 +52,7 @@ relatedTerms: ["vo-thuong", "vo-nga", "niem-hoi-tho", "niet-ban", "ly-tham", "ye
 | 9 | Vô thường trong tất cả hành | [Nhàm chán](/tra-cuu/yem-ly/) các hành |
 | 10 | Niệm hơi thở | Mười sáu cách [niệm hơi thở](/tra-cuu/niem-hoi-tho/) |
 
-Bản Minh Châu ghi định nghĩa tưởng từ bỏ và tưởng đoạn diệt cùng một câu; bảng ghi theo kinh. Chữ Hán 十想 ghi theo cách dịch thường gặp, chưa đối chiếu CBETA.
+Bản Hòa thượng Thích Minh Châu ghi định nghĩa tưởng từ bỏ và tưởng đoạn diệt cùng một câu; bảng ghi theo kinh. Chữ Hán 十想 ghi theo cách dịch thường gặp, chưa đối chiếu CBETA.
 
 > *Lưu ý khi đọc:* Kinh không dạy mười tưởng như bài thuốc thay cho chữa bệnh. Đó là pháp quán giúp tâm an khi thân đau, và truyền thống Nam tông hay tụng kinh này khi thăm người bệnh.
 

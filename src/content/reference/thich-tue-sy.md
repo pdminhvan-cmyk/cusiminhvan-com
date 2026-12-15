@@ -78,7 +78,7 @@ updated: 2026-10-31
 
 Hòa thượng thế danh Phạm Văn Thương (pháp hiệu Tuệ Sỹ), sinh ngày 15 tháng 02 năm 1943 theo khai sanh (tuổi thật sinh ngày 05/04/1945, nhằm ngày 23 tháng 02 năm Ất Dậu), tại thành phố Pakse, tỉnh Champasak, Lào. Nguyên quán xã Nghĩa Ninh, thành phố Đồng Hới, tỉnh Quảng Bình. Ngài sinh trong gia đình có truyền thống sùng kính Phật giáo.
 
-Năm 1952, cha mẹ gửi ngài lên chùa Trang Nghiêm (làng Tân An, Pakse) để tu học. Năm 1954, lúc 9 tuổi, ngài được thầy chính thức thế phát xuất gia. Năm 1960, ngài trở về Việt Nam, sống tại chùa Bồ Đề gần cầu Gia Hội, Huế. Năm 1961, lúc 16 tuổi, ngài thọ giới Sa-di với HT. Thích Hành Trụ tại Sài Gòn. Năm 1973, Sa-di Tuệ Sỹ thọ Cụ túc giới tại Đại giới đàn Phước Huệ (Phật học viện Trung phần), do HT. Đàn đầu Thích Phúc Hộ, HT. Yết-ma Thích Giác Tánh, Giáo thọ sư HT. Thích Trí Nghiêm và HT. Thích Huệ Hưng truyền giới.
+Năm 1952, cha mẹ gửi ngài lên chùa Trang Nghiêm (làng Tân An, Pakse) để tu học. Năm 1954, lúc 9 tuổi, ngài được thầy chính thức thế phát xuất gia. Năm 1960, ngài trở về Việt Nam, sống tại chùa Bồ Đề gần cầu Gia Hội, Huế. Năm 1961, lúc 16 tuổi, ngài thọ giới Sa-di với HT. Thích Hành Trụ tại Sài Gòn. Năm 1973, Sa-di HT. Thích Tuệ Sỹ thọ Cụ túc giới tại Đại giới đàn Phước Huệ (Phật học viện Trung phần), do HT. Đàn đầu Thích Phúc Hộ, HT. Yết-ma Thích Giác Tánh, Giáo thọ sư HT. Thích Trí Nghiêm và HT. Thích Huệ Hưng truyền giới.
 
 ## Học vấn và tu luyện
 
@@ -100,7 +100,7 @@ Sau 1975, ngài về lại Nha Trang, năm 1977 vào TP.HCM sống tại Thị N
 
 Năm 2003, ngài được cung thỉnh làm Phó Viện trưởng Viện Hóa Đạo (GHPGVNTN). Những năm cuối đời, ngài giữ vai trò trọng yếu và khởi xướng công trình phiên dịch Đại Tạng Kinh quy mô lớn:
 
-- **12/05/2019:** được cung thỉnh vào hàng Trưởng lão Hội đồng Giáo phẩm Trung ương (Giáo chỉ số 19 của Đệ ngũ Tăng thống Thích Quảng Độ).
+- **12/05/2019:** được cung thỉnh vào hàng Trưởng lão Hội đồng Giáo phẩm Trung ương (Giáo chỉ số 19 của Đệ ngũ Tăng thống Hòa thượng Thích Quảng Độ).
 - **24/05/2019:** được thỉnh cử Xử lý Thường vụ Viện Tăng thống.
 - **20/04/2020:** chính thức đảm nhận Xử lý Thường vụ Viện Tăng thống GHPGVNTN.
 - **27/11/2021:** làm **Chủ tịch Hội đồng Phiên dịch Tam tạng Lâm thời** (Giáo sư Trí Siêu Lê Mạnh Thát làm Cố vấn) — tiếp nối chí nguyện phiên dịch trọn vẹn Đại Tạng Kinh sang tiếng Việt.

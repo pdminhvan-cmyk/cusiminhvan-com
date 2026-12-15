@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-Bài này trích bản Hán CBETA T2007 và bản dịch của **Thích Mãn Giác** (chỉ trích chính văn). Để đối chiếu, có trích lại bài kệ của bản Tông Bảo T2008 theo bản dịch **HT. Thích Thanh Từ**, đã dùng ở bài [Lục Tổ Đàn Kinh, phẩm 1 Hành Do](/blog/luc-to-dan-kinh-01-hanh-do-t2008/). Hai bản khác nhau về độ dài và một số câu chữ; bài chỉ nêu những khác biệt thấy được ngay trên văn bản.
+Bài này trích bản Hán CBETA T2007 và bản dịch của **Hòa thượng Thích Mãn Giác** (chỉ trích chính văn). Để đối chiếu, có trích lại bài kệ của bản Tông Bảo T2008 theo bản dịch **HT. Thích Thanh Từ**, đã dùng ở bài [Lục Tổ Đàn Kinh, phẩm 1 Hành Do](/blog/luc-to-dan-kinh-01-hanh-do-t2008/). Hai bản khác nhau về độ dài và một số câu chữ; bài chỉ nêu những khác biệt thấy được ngay trên văn bản.
 
 ## Kệ của Thượng tọa Thần Tú
 
@@ -35,14 +35,14 @@ Bài này trích bản Hán CBETA T2007 và bản dịch của **Thích Mãn Gi�
 <p class="viet">Tâm như đài gương sáng</p>
 <p class="viet">Luôn siêng năng lau chùi</p>
 <p class="viet">Đừng để cho bụi bám".</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 337c01–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>) · Bản dịch Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 337c01–c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>) · Bản dịch HT. Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bản Đôn Hoàng: Ngũ Tổ nhận xét - T2007</div><div class="kinh-body">
 <p class="han">汝作此偈，見解只到門前，尚未得入</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ tác thử kệ, kiến giải chỉ đáo môn tiền, thượng vị đắc nhập</p>
 <p class="viet">Ông làm bài kệ này, thấy ngay rằng kiến giải chưa đến chỗ rốt ráo. Ông chỉ mới đến trước cửa, chưa vào được bên trong.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 337c03–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>; trích một phần đoạn) · Bản dịch Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 337c03–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>; trích một phần đoạn) · Bản dịch HT. Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Hai bài kệ của Huệ Năng
@@ -60,7 +60,7 @@ Bài này trích bản Hán CBETA T2007 và bản dịch của **Thích Mãn Gi�
 <p class="viet">Gương sáng cũng không đài</p>
 <p class="viet">Phật tánh thường thanh tịnh</p>
 <p class="viet">Chỗ nào để nhuốm bụi?</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 338a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>) · Bản dịch Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 338a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>) · Bản dịch HT. Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bản Đôn Hoàng: bài kệ thứ hai - T2007</div><div class="kinh-body">
@@ -79,7 +79,7 @@ Bài này trích bản Hán CBETA T2007 và bản dịch của **Thích Mãn Gi�
 <p class="viet">Thân là đài gương sáng</p>
 <p class="viet">Gương sáng vốn thanh tịnh</p>
 <p class="viet">Chỗ nào để nhuốm bụi?</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 338a09–a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>) · Bản dịch Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2007, p. 338a09–a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2007_001" target="_blank" rel="noopener">CBETA T2007_001</a>) · Bản dịch HT. Thích Mãn Giác (nguồn: <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đối chiếu bản Tông Bảo (T2008)
@@ -120,7 +120,7 @@ Bài này trích bản Hán CBETA T2007 và bản dịch của **Thích Mãn Gi�
 ## Nguồn tham khảo
 
 - **Bản Hán (Đôn Hoàng):** Nam Tông Đốn Giáo Tối Thượng Đại Thừa Ma-ha Bát-nhã Ba-la-mật Kinh Lục Tổ Huệ Năng Đại Sư ư Thiều Châu Đại Phạm Tự Thí Pháp Đàn Kinh, CBETA T48n2007 - <a href="https://cbetaonline.dila.edu.tw/T2007" target="_blank" rel="noopener">bản gốc</a>.
-- **Bản Việt (Đôn Hoàng):** Thích Mãn Giác dịch, Kinh Pháp Bảo Đàn (Đôn Hoàng) - <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt (Đôn Hoàng):** HT. Thích Mãn Giác dịch, Kinh Pháp Bảo Đàn (Đôn Hoàng) - <a href="https://www.rongmotamhon.net/xem-kinh_the-platform-sutra-of-the-sixth-patriarch_kgkcmkkq_viet1.html" target="_blank" rel="noopener">bản gốc</a>.
 - **Bản Hán (Tông Bảo):** Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, CBETA T48n2008 - <a href="https://cbetaonline.dila.edu.tw/T2008" target="_blank" rel="noopener">bản gốc</a>.
 - **Phiên âm Hán Việt** trong các khối trích: do máy sinh, chỉ để tham khảo.
 - **Bản Việt (Tông Bảo):** HT. Thích Thanh Từ dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>.

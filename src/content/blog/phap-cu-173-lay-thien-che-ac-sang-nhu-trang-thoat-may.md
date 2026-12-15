@@ -75,7 +75,7 @@ Chính câu chuyện là phép thử cho lời kệ. Nếu một kẻ đã giế
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
-- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Thế Gian.
+- Việt — [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Thế Gian.
 - Hán — Pháp Cú kinh T 210, phẩm Phóng Dật: [suttacentral.net/t210.10/lzh/taisho](https://suttacentral.net/t210.10/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp173/en/sujato](https://suttacentral.net/dhp173/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Aṅgulimāla (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu); Kinh Aṅgulimāla (Majjhima Nikāya 86); G.P. Malalasekera, *Dictionary of Pāḷi Proper Names*, mục "Aṅgulimāla".

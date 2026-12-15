@@ -73,7 +73,7 @@ Bản chú giải cũng lưu ý: ở đây "bệnh" không chỉ là ốm đau t
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
-- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm An Lạc.
+- Việt — [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm An Lạc.
 - Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp197/en/sujato](https://suttacentral.net/dhp197/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hai hoàng tộc tranh giành nước" (Ñātikalahavūpasamanavatthu); bản Việt và tạp chí Nghiên cứu Phật học.

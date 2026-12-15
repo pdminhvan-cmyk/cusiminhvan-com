@@ -15,11 +15,11 @@ source: "CBETA T2013 (Hán) · Thích Thanh Từ (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Thiền Tông Vĩnh Gia Tập do Ngụy Tĩnh, thứ sử Khánh Châu, sưu tập trước tác của Huyền Giác và viết tựa. Sách gồm mười chương, từ chí hướng mộ đạo, giữ giới, tịnh ba nghiệp, đến ba bài tụng về chỉ (xa-ma-tha), quán (tỳ-bà-xá-na), xả (ưu-tất-xoa), rồi thư khuyên bạn và văn phát nguyện. Bài trích nguyên văn Hán và bản dịch của HT. Thích Thanh Từ.
+> **Tóm tắt nhanh:** Thiền Tông Vĩnh Gia Tập do Ngụy Tĩnh, thứ sử Khánh Châu, sưu tập trước tác của Thiền sư Vĩnh Gia Huyền Giác và viết tựa. Sách gồm mười chương, từ chí hướng mộ đạo, giữ giới, tịnh ba nghiệp, đến ba bài tụng về chỉ (xa-ma-tha), quán (tỳ-bà-xá-na), xả (ưu-tất-xoa), rồi thư khuyên bạn và văn phát nguyện. Bài trích nguyên văn Hán và bản dịch của HT. Thích Thanh Từ.
 
 ## Bối cảnh
 
-Khác với [Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/) mang phong cách Thiền tông Tào Khê, Vĩnh Gia Tập cho thấy nền tảng Thiên Thai (chỉ quán) của Huyền Giác trước khi gặp Lục Tổ.
+Khác với [Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/) mang phong cách Thiền tông Tào Khê, Vĩnh Gia Tập cho thấy nền tảng Thiên Thai (chỉ quán) của Thiền sư Huyền Giác trước khi gặp Lục Tổ.
 
 ## Mười chương
 

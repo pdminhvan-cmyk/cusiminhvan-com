@@ -47,12 +47,12 @@ Theo thư mục của Tu viện Quảng Đức và Wikipedia, ngài có hơn hai
 - [Lục Độ Tập Kinh và lịch sử khởi nguyên dân tộc ta](/blog/luc-do-tap-kinh-va-lich-su-khoi-nguyen-dan-toc-ta-le-manh-that/)
 - [Bản dịch Lục Độ Tập Kinh](/blog/le-manh-that-dich-luc-do-tap-kinh/)
 - [Nghiên cứu về Mâu Tử](/blog/nghien-cuu-ve-mau-tu-le-manh-that/)
-- [Thiền sư Khương Tăng Hội toàn tập](/blog/khuong-tang-hoi-toan-tap-le-manh-that/)
+- [Khương Tăng Hội toàn tập (Lê Mạnh Thát, 1975)](/blog/khuong-tang-hoi-toan-tap-le-manh-that/)
 - [Nghiên cứu về Thiền uyển tập anh](/blog/nghien-cuu-ve-thien-uyen-tap-anh-le-manh-that/)
 - [Tổng tập Văn học Phật giáo Việt Nam: tổng quan](/blog/tong-tap-van-hoc-phat-giao-viet-nam-tong-quan/)
 - [Tổng tập tập 1](/blog/tong-tap-van-hoc-phat-giao-viet-nam-tap-1/)
 - [Tổng tập tập 2](/blog/tong-tap-van-hoc-phat-giao-viet-nam-tap-2/)
-- [Toàn tập Phật hoàng Trần Nhân Tông](/blog/toan-tap-tran-nhan-tong-le-manh-that/)
+- [Toàn tập Trần Nhân Tông (Lê Mạnh Thát)](/blog/toan-tap-tran-nhan-tong-le-manh-that/)
 - [Toàn tập Trần Thái Tông](/blog/toan-tap-tran-thai-tong-le-manh-that/)
 - [Toàn tập Minh Châu Hương Hải](/blog/toan-tap-minh-chau-huong-hai-le-manh-that/)
 - [Chân Nguyên thiền sư toàn tập](/blog/chan-nguyen-thien-su-toan-tap-le-manh-that/)
@@ -98,5 +98,5 @@ Theo thư mục của Tu viện Quảng Đức và Wikipedia, ngài có hơn hai
 
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
-- Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Viện Phật hoàng Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

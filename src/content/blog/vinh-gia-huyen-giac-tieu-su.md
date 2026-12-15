@@ -15,11 +15,11 @@ source: "CBETA T2061, T2013 (Hán) · Thích Thanh Từ (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Theo Tống Cao Tăng Truyện, Huyền Giác họ Đái, người Vĩnh Gia, xuất gia từ nhỏ, tu ở chùa Long Hưng rồi dựng thiền am riêng. Ông cùng Thiền sư Sách ở Đông Dương du phương, đến Tào Khê yết kiến Lục Tổ Huệ Năng, được lưu một đêm nên gọi là "Nhất túc giác". Ông mất năm Tiên Thiên thứ 2 (713), thọ 49 tuổi.
+> **Tóm tắt nhanh:** Theo Tống Cao Tăng Truyện, Thiền sư Vĩnh Gia Huyền Giác họ Đái, người Vĩnh Gia, xuất gia từ nhỏ, tu ở chùa Long Hưng rồi dựng thiền am riêng. Ông cùng Thiền sư Sách ở Đông Dương du phương, đến Tào Khê yết kiến Lục Tổ Huệ Năng, được lưu một đêm nên gọi là "Nhất túc giác". Ông mất năm Tiên Thiên thứ 2 (713), thọ 49 tuổi.
 
 ## Bối cảnh
 
-Tống Cao Tăng Truyện do Tán Ninh soạn cuối thế kỷ 10. Truyện Huyền Giác nằm ở quyển 8 (Tập thiền thiên).
+Tống Cao Tăng Truyện do Tán Ninh soạn cuối thế kỷ 10. Truyện Thiền sư Huyền Giác nằm ở quyển 8 (Tập thiền thiên).
 
 ## Xuất thân
 

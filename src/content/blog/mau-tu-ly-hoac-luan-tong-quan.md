@@ -91,7 +91,7 @@ Số thứ tự theo cách chia 37 điều truyền thống. Bản Hán CBETA c�
 - [Mâu Tử: tiểu sử qua lời tựa](/blog/mau-tu-tieu-su-tua-ly-hoac-luan/)
 - [Điều 1: Phật sinh ra từ đâu](/blog/ly-hoac-luan-dieu-1-phat-sinh-ra-tu-dau/)
 - [Điều 9: Hiếu Kinh và việc cạo tóc](/blog/ly-hoac-luan-dieu-9-hieu-kinh-va-viec-cao-toc/)
-- [Phật giáo Việt Nam thời kỳ Thiền sư Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
+- [Phật giáo Việt Nam thời kỳ Khương Tăng Hội: sử liệu nói gì, học giả nghĩ gì?](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
 - [Lục Độ Tập Kinh: tổng quan](/blog/luc-do-tap-kinh-tong-quan/)
 
 ## Nguồn tham khảo

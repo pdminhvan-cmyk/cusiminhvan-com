@@ -25,7 +25,7 @@ Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại 
 
 ## Bối cảnh
 
-Kinh thuộc **phẩm Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>, chương 10) của Trung A-hàm, bản Việt do HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; nguyên bản Hán khép lại ghi rõ "hai nghìn hai trăm bảy mươi hai chữ". Mở đầu, Thế Tôn trú tại Thích-ki-sấu, ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) (Kapilavatthu) — quê hương dòng họ Thích. Sau buổi khất thực, Ngài mang ni-sư-đàn (tọa cụ) vào rừng trúc chùa Thích-ca (<span class="han">竹林釋迦寺</span> <span class="hanviet-inline">(trúc Lâm Thích-ca tự)</span>), đi sâu vào Đại Lâm, trải tọa cụ dưới một gốc cây ngồi kiết già.
+Kinh thuộc **phẩm Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>, chương 10) của Trung A-hàm, bản Việt do [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; nguyên bản Hán khép lại ghi rõ "hai nghìn hai trăm bảy mươi hai chữ". Mở đầu, Thế Tôn trú tại Thích-ki-sấu, ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) (Kapilavatthu) — quê hương dòng họ Thích. Sau buổi khất thực, Ngài mang ni-sư-đàn (tọa cụ) vào rừng trúc chùa Thích-ca (<span class="han">竹林釋迦寺</span> <span class="hanviet-inline">(trúc Lâm Thích-ca tự)</span>), đi sâu vào Đại Lâm, trải tọa cụ dưới một gốc cây ngồi kiết già.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 115 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊釋羇瘦，在迦維羅衛。爾時，世尊過夜平旦，著衣持鉢，為乞食故，入迦維羅衛。食訖，中後收舉衣鉢，澡洗手足，以尼師壇著於肩上，往詣竹林釋迦寺中，入彼大林，至一樹下敷尼師檀，結加趺坐。</p>

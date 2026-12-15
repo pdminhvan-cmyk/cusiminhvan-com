@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-T670 do Ngài **Cầu-na-bạt-đà-la** dịch vào thế kỷ 5. Bài tựa đời Tống in kèm trong CBETA ghi lại truyền thuyết Tổ Bồ-đề-đạt-ma trao bốn quyển Lăng-già cho Nhị tổ để "ấn tâm"; vì thế kinh gắn bó với lịch sử Thiền tông. Bản Việt là của **Thích Duy Lực**. Bản dịch có chèn lời giải thích trong ngoặc (ví dụ "đại diện đương cơ của Kinh này"), đó là lời dịch giả, không có trong Hán văn. Kinh rất khó; bài này chỉ đọc phần mở đầu.
+T670 do Ngài **Cầu-na-bạt-đà-la** dịch vào thế kỷ 5. Bài tựa đời Tống in kèm trong CBETA ghi lại truyền thuyết Tổ Bồ-đề-đạt-ma trao bốn quyển Lăng-già cho Nhị tổ để "ấn tâm"; vì thế kinh gắn bó với lịch sử Thiền tông. Bản Việt là của **Hòa thượng Thích Duy Lực**. Bản dịch có chèn lời giải thích trong ngoặc (ví dụ "đại diện đương cơ của Kinh này"), đó là lời dịch giả, không có trong Hán văn. Kinh rất khó; bài này chỉ đọc phần mở đầu.
 
 ## Pháp hội trên núi Lăng-già
 
@@ -30,7 +30,7 @@ T670 do Ngài **Cầu-na-bạt-đà-la** dịch vào thế kỷ 5. Bài tựa đ
 <p class="viet">Ta nghe như vầy, một hôm Phật ở trên đảnh núi Lăng Già tại bờ biển Nam, có đủ các thứ hoa báu trang nghiêm, khi ấy các Đại Tỳ Kheo Tăng và chúng Đại Bồ Tát từ các cõi Phật đến, những Đại Bồ Tát ấy đều đủ sức tự tại, vô lượng chánh định, du hý thần thông.</p>
 <p class="viet">Bồ Tát Đại Huệ là bậc thượng thủ (đại diện đương cơ của Kinh này), được tất cả chư Phật đích thân làm phép quán đảnh, cảnh giới tự tâm hiện lượng của Ngài đối với mọi chúng sanh, mọi tâm và sắc, vô lượng pháp môn, cho đến năm pháp của tự tánh và hai thứ Vô ngã đều được từng loại phổ hiện, khéo giải nghĩa lý, thông đạt cứu cánh.</p>
 <p class="viet">Khi ấy, Bồ Tát Đại Huệ cùng Bồ Tát Ma Đế dạo khắp tất cả cõi Phật, và thừa oai thần của Phật từ chỗ ngồi đứng dậy, trịch vai áo tay phải, chắp tay quỳ gối, cung kính dùng kệ tán thán rằng:</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480a17–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480a17–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Kệ tán thán: trí và bi đi cùng nhau
@@ -60,7 +60,7 @@ T670 do Ngài **Cầu-na-bạt-đà-la** dịch vào thế kỷ 5. Bài tựa đ
 <p class="viet">Xa lìa nơi tâm thức.</p>
 <p class="viet">Trí chẳng trụ hữu, vô,</p>
 <p class="viet">Mà khởi tâm đại bi.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480a27–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480a27–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn câu lặp đi lặp lại là chìa khóa của cả bài kệ. Kinh nói thế gian "như hoa đốm trên không", "tất cả pháp như huyễn", "pháp thế gian như mộng". Nếu dừng ở đó, người đọc có thể nghĩ: mọi thứ đã như mộng thì cần gì quan tâm. Nhưng câu nào cũng kết bằng "**mà khởi tâm đại bi**". Thấy rõ tính như huyễn không làm người ta thờ ơ; nó làm người ta bớt chấp, và vì bớt chấp nên thương người hơn.
@@ -92,7 +92,7 @@ Bốn câu lặp đi lặp lại là chìa khóa của cả bài kệ. Kinh nói
 <p class="viet">Nay cho mặc tình hỏi.</p>
 <p class="viet">Tôi sẽ vì các ngươi,</p>
 <p class="viet">Thuyết cảnh giới tự giác.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480b11–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480b11–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mấy câu hỏi đầu tiên - T0670</div><div class="kinh-body">
@@ -124,7 +124,7 @@ Bốn câu lặp đi lặp lại là chìa khóa của cả bài kệ. Kinh nói
 <p class="viet">Cảnh giới thiền ra sao?</p>
 <p class="viet">Tại sao có Tam thừa?</p>
 <p class="viet">Mong Phật giải thích cho.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480b20–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 480b20–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Những câu hỏi đầu tiên rất gần với người tu: Thế nào niệm trong sạch? Tại sao thấy mê hoặc? Ai trói ai giải thoát? Cảnh giới thiền ra sao? Phật hứa nói về "**cảnh giới tự giác**", tức điều mỗi người phải tự thấy, không ai thấy thay được.
@@ -138,7 +138,7 @@ Những câu hỏi đầu tiên rất gần với người tu: Thế nào niệm
 <p class="viet">- Đại Huệ! Cái thân năm thứ thức kia đều do cái biết của tướng phần đoạn sai biệt mà có, nên biết đó là cái thân của ý thức. Cái thân chuyển kia chẳng tự cho là tướng của Ta chuyển, vì tự tâm hiện vọng tưởng chấp trước mà chuyển, nên mỗi mỗi tướng hư vọng cùng chuyển; do phần đoạn sai biệt, phân biệt cảnh giới gọi là chuyển. Như người tu hành vào thiền chánh định, chuyển tập khí vi tế mà chẳng tự biết, lại cho là thức diệt rồi mới nhập thiền định, thật thì thức chẳng diệt mà nhập chánh định.Vì chủng tử tập khí chẳng diệt nên cảnh giới chuyển mà thức chẳng diệt, chẳng vì không nhiếp thọ mà diệt vậy.</p>
 <p class="viet">- Đại Huệ! Bờ bến cứu cánh của Tạng thức vi tế như thế, ngoài chư Phật và Trụ Địa Bồ Tát ra, các Thanh Văn, Duyên Giác, ngoại đạo tu hành sở đắc, dù có sức trí huệ của Tam muội, tất cả chẳng thể đo lường liễu tri được.</p>
 <p class="viet">- Ngoài tướng trí huệ khéo léo phân biệt, phán đoán nghĩa cú, thắng tiến vô biên, thiện căn thuần thục, lìa vọng tưởng hư dối của tự tâm hiện, tĩnh tọa trong núi rừng, tu hành trải qua các bậc hạ, trung, thượng, được thấy vọng tưởng lưu chú của tự tâm, được vô lượng quốc độ chư Phật quán đảnh, được sức tự tại thần thông Tam muội, được biết các Thiện tri thức, quyến thuộc Phật tử, những tâm, ý, ý thức kia, chúng sanh nghiệp ái vô tri vào biển sanh tử, cảnh giới tư tưởng hư vọng ấy v.v... đều do tự tâm sở hiện. Đến đây, các thứ nhân duyên kể trên thảy đều đã siêu thoát. Cho nên Đại Huệ! Những người tu hành nên gần gũi bậc Tri thức tối thắng.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 484a10–b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 484a10–b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ này là một trong những hình ảnh nổi tiếng nhất của Kinh Lăng-già:
@@ -201,6 +201,6 @@ So hai kinh:
 ## Nguồn tham khảo
 
 - **Hán văn T670:** CBETA, T16, no. 670, 楞伽阿跋多羅寶經, 劉宋 求那跋陀羅譯, quyển 1 - <a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
-- **Bản Việt T670:** Thích Duy Lực dịch, "Lăng Già A Bạt Đa La Bảo Kinh" - <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn; lời trong ngoặc là chú giải của dịch giả.
+- **Bản Việt T670:** HT. Thích Duy Lực dịch, "Lăng Già A Bạt Đa La Bảo Kinh" - <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn; lời trong ngoặc là chú giải của dịch giả.
 - **Pāli SN 22.95:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.95/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tương Ưng.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

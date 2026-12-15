@@ -14,7 +14,7 @@ related:
 updated: 2026-10-17
 ---
 
-**Mâu Tử** (牟子; *Thiền uyển tập anh* gọi là *Mâu Bác*) là tác giả *Lý hoặc luận*. Theo lời tự thuật ở đầu sách, ông đưa mẹ tránh loạn sang Giao Chỉ, năm 26 tuổi về Thương Ngô cưới vợ, hai lần từ chối làm quan, rồi sau khi mẹ mất thì "dốc chí vào đạo Phật" và viết sách để đáp những người chê ông bỏ năm kinh (Lê Mạnh Thát, *Lịch sử Phật giáo Việt Nam*, tập 1, tr. 222–223).
+**Mâu Tử** (牟子; *Thiền uyển tập anh* gọi là *Mâu Bác*) là tác giả *Lý hoặc luận*. Theo lời tự thuật ở đầu sách, ông đưa mẹ tránh loạn sang Giao Chỉ, năm 26 tuổi về Thương Ngô cưới vợ, hai lần từ chối làm quan, rồi sau khi mẹ mất thì "dốc chí vào đạo Phật" và viết sách để đáp những người chê ông bỏ năm kinh (Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, *Lịch sử Phật giáo Việt Nam*, tập 1, tr. 222–223).
 
 Các nguồn khác nhau về con người ông:
 

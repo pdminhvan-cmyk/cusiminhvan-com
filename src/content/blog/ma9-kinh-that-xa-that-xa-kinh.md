@@ -29,7 +29,7 @@ Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại thành [Vương Xá]
 <span class="kinh-cite">MA 9 - T26 0429c29–0430a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma9/vi/tue_sy" target="_blank" rel="noopener">ma9/vi/tue_sy</a>)</span>
 </div></div>
 
-Đây là bản Hán của bài kinh, do ngài Cù-đàm Tăng-già-đề-bà dịch đời Đông Tấn; bản Việt do HT. [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch. Cuối kinh có ghi số chữ: "bảy xe kinh thứ chín, hết — hai ngàn năm trăm lẻ tám chữ" (<span class="han">七車經第九竟（二千五百八字）</span> <span class="hanviet-inline">(Thất Xa kinh đệ cửu cánh (nhị thiên ngũ bách bát tự))</span>).
+Đây là bản Hán của bài kinh, do ngài Cù-đàm Tăng-già-đề-bà dịch đời Đông Tấn; bản Việt do [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch. Cuối kinh có ghi số chữ: "bảy xe kinh thứ chín, hết — hai ngàn năm trăm lẻ tám chữ" (<span class="han">七車經第九竟（二千五百八字）</span> <span class="hanviet-inline">(Thất Xa kinh đệ cửu cánh (nhị thiên ngũ bách bát tự))</span>).
 
 ## Tám phẩm khiến Tôn giả Mãn Từ Tử được tán thán
 

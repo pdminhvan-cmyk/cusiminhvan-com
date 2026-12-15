@@ -65,7 +65,7 @@ Ngày 2-9-2012, Trung ương Giáo hội Phật giáo Việt Nam đã chính th�
 
 ## Thân thế
 
-Hòa thượng họ Đinh, húy Văn Nam, đệ tử của cố Đại lão Hòa thượng Thích Tịnh Khiết (Đệ nhất Tăng thống GHPGVN Thống nhất); pháp danh Tâm Trí, tự Minh Châu, pháp hiệu Viên Dung. Ngài sinh ngày 20 tháng 10 năm 1918 (Mậu Ngọ) tại làng Kim Thành (Quảng Nam); nguyên quán làng Kim Khê, xã Nghi Long, huyện Nghi Lộc, tỉnh Nghệ An.
+Hòa thượng họ Đinh, húy Văn Nam, đệ tử của cố Đại lão Hòa thượng Thích Tịnh Khiết (Đệ nhất Tăng thống GHPGVN Thống nhất); pháp danh Tâm Trí, tự HT. Thích Minh Châu, pháp hiệu Viên Dung. Ngài sinh ngày 20 tháng 10 năm 1918 (Mậu Ngọ) tại làng Kim Thành (Quảng Nam); nguyên quán làng Kim Khê, xã Nghi Long, huyện Nghi Lộc, tỉnh Nghệ An.
 
 Thân phụ là cụ ông Đinh Văn Chấp, thân mẫu là cụ bà Lê Thị Đạt; gia đình có 11 anh em, ngài là con trai thứ tư. Ngài sinh trưởng trong gia đình vọng tộc Nho gia — **thân sinh đỗ Tiến sĩ Hoàng giáp năm 21 tuổi** (khoa Quý Sửu 1913, niên hiệu Duy Tân thứ 7). Nhờ nền giáo dục của cụ ông, ngài cần mẫn đèn sách, trí tuệ phát triển sớm.
 
@@ -75,7 +75,7 @@ Năm 1939 ngài đỗ bằng Cao đẳng Tiểu học Đông Dương; năm 1940 
 
 Từ năm 1936, ngài cùng em trai Đinh Văn Vinh đến với phong trào học Phật do bác sĩ Tâm Minh Lê Đình Thám giảng dạy, và đảm nhiệm chức Chánh Thư ký của Hội An Nam Phật học. Ngài là hạt nhân nòng cốt phát động phong trào yêu nước và vận động thanh niên học Phật, góp phần phát triển Phật sự của 17 Tỉnh hội Phật giáo miền Trung. Ngài là một trong những **người sáng lập Đoàn Thanh niên Phật học Đức dục và Gia đình Phật hóa phổ** (tiền thân của Gia đình Phật tử Việt Nam).
 
-Năm 1946, ngài đầu sư với Hòa thượng Tịnh Khiết tại tổ đình Tường Vân (Thủy Xuân, Huế), được ban pháp danh Tâm Trí. Năm 1949 (Kỷ Sửu), ngài thọ Cụ túc giới tại Giới đàn Hộ Quốc chùa Báo Quốc, được Hội đồng Thập sư đặc cách thọ Tam đàn cụ túc, bổn sư ban pháp tự **Minh Châu**, pháp hiệu Viên Dung. Năm 1951, ngài làm Hiệu trưởng Trường Trung học Bồ Đề đầu tiên ở Huế và là đại biểu chính thức dự Hội nghị thống nhất Phật giáo ba miền tại chùa Từ Đàm.
+Năm 1946, ngài đầu sư với Hòa thượng Tịnh Khiết tại tổ đình Tường Vân (Thủy Xuân, Huế), được ban pháp danh Tâm Trí. Năm 1949 (Kỷ Sửu), ngài thọ Cụ túc giới tại Giới đàn Hộ Quốc chùa Báo Quốc, được Hội đồng Thập sư đặc cách thọ Tam đàn cụ túc, bổn sư ban pháp tự **HT. Thích Minh Châu**, pháp hiệu Viên Dung. Năm 1951, ngài làm Hiệu trưởng Trường Trung học Bồ Đề đầu tiên ở Huế và là đại biểu chính thức dự Hội nghị thống nhất Phật giáo ba miền tại chùa Từ Đàm.
 
 ## Xuất dương du học
 

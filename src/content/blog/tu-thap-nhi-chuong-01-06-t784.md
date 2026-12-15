@@ -45,7 +45,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="viet">Thứ đến, Tư-Đà-Hàm (Sakrdàgàmi). Tư-Đà-Hàm là vị tu-chứng, chỉ còn một lần sinh lên cõi trời và một lần trở lại cõi người trong Dục-giới là chứng được quả A-La-Hán.</p>
 <p class="viet">Thứ nữa là Tu-Đà-Hoàn (Sotàpanna-phala). Tu-Đà-Hoàn là vị tu-chứng còn phải bảy lần sinh, bảy lần tử nữa, mới chứng được quả A-La-Hán.</p>
 <p class="viet">Chặt đứt ái-dục như chặt tứ chi, không dùng gì nữa, (tức là vượt khỏi luân-hồi)!".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722a24–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722a24–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* bản Việt có thêm câu nhận thức được tâm, thấu suốt cội gốc, hiểu rõ pháp vô vi và câu chặt đứt ái dục như chặt tứ chi, không có trong T784.
@@ -56,7 +56,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛言：「除鬚髮，為沙門，受道法，去世資財，乞求取足，日中一食，樹下一宿，慎不再矣！使人愚弊者，愛與欲也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Trừ tu phát, vi sa-môn, thọ đạo pháp, khứ thế tư tài, khất cầu thủ túc, nhật trung nhất thực, thụ hạ nhất túc, thận bất tái hĩ! Sử nhân ngu tệ giả, ái dữ dục dã.”</p>
 <p class="viet">Phật dạy: "Cắt bỏ râu tóc, làm bậc Sa-Môn lĩnh-thụ đạo-pháp, bỏ của cải thế-gian, cầu xin lấy đủ: giữa ngày một bữa ăn, một giấc ngủ dưới gốc cây, và thận-trọng, không dám ham muốn đến hai lần. Vì, ái và dục làm cho người ta ngu-mê vậy".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b03–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b03–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Chương 4: Thiện, ác đều rõ
@@ -66,7 +66,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Chúng sanh dĩ thập sự vi thiện, diệc dĩ thập sự vi ác. Thân tam, khẩu tứ, ý tam. Thân tam giả: sát, đạo, dâm; khẩu tứ giả: lưỡng thiệt, ác mạ, vọng ngôn, ỷ ngữ; ý tam giả: tật, huệ, si, bất tín tam tôn, dĩ tà vi chân. Ưu-bà-tắc hành ngũ sự, bất giải thoái, chí thập sự, tất đắc đạo dã.”</p>
 <p class="viet">Phật dạy: "Chúng-sinh lấy mười việc làm thiện và, cũng lấy mười việc làm ác. Những gì là mười? Thân ba việc. Miệng bốn việc. Ý ba việc. Ba việc của thân là: sát, đạo, dâm. Bốn việc của miệng là: hai lưỡi, ác khẩu, nói dối và nói thêu-dệt. Ba việc của ý là: tham, sân, si.</p>
 <p class="viet">Mười việc như thế không thuận Thánh-đạo, gọi là mười hạnh ác. Việc ác ấy nếu ngưng-chỉ, thì gọi là mười hạnh thiện".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b06–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b06–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* T784 kể ý ba là ganh ghét, giận, si và thêm câu không tin Tam bảo, lấy tà làm chân; ưu-bà-tắc hành năm việc không lùi, đến mười việc thì đắc đạo. Bản Việt ghi ý ba là tham, sân, si và kết bằng câu mười hạnh ác, mười hạnh thiện.
@@ -77,7 +77,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛言：「人有眾過，而不自悔，頓止其心，罪來歸身，猶水歸海，自成深廣矣；有惡知非，改過得善，罪日消滅，後會得道也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Nhân hữu chúng quá, nhi bất tự hối, đốn chỉ kỳ tâm, tội lai quy thân, do thủy quy hải, tự thành thâm quảng hĩ; hữu ác tri phi, cải quá đắc thiện, tội nhật tiêu diệt, hậu hội đắc đạo dã.”</p>
 <p class="viet">Phật dạy: "Người ta có những tội lỗi mà không biết tự-hối, sớm dứt tâm tội-lỗi ấy đi, thì tội lỗi sẽ tới mình, như nước chảy về biển, dần dần thành sâu rộng. Nếu người ta có tội-lỗi, tự biết là trái, đổi ác làm lành tội tự tiêu-diệt, như người đau, được mồ-hôi xuất ra, dần dần được giảm bớt".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b11–b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b11–b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* bản Việt có thêm ví dụ người đau ra mồ hôi, không có trong T784.
@@ -88,7 +88,7 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 <p class="han">佛言：「人愚吾以為不善，吾以四等慈護濟之；重以惡來者，吾重以善往，福德之氣，常在此也；害氣重殃，反在于彼。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Nhân ngu ngô dĩ vi bất thiện, ngô dĩ tứ đẳng từ hộ tể chi; trùng dĩ ác lai giả, ngô trùng dĩ thiện vãng, phúc đức chi khí, thường tại thử dã; hại khí trùng ương, phản tại vu bỉ.”</p>
 <p class="viet">Phật dạy: "Người ác nghe có người nào làm thiện, cố ý tới làm nhiễu- loạn. Trường hợp ấy, ông nên tự ngăn cấm, không nên giận trách. Người kia đem điều ác tới, họ tự vời lấy điều ác".</p>
-<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b14–b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T17, no. 784, p. 722b14–b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>) · Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 *Ghi chú dị bản:* T784 là lời Phật tự nói: người ngu cho ta là không tốt, ta lấy bốn tâm vô lượng che chở; họ đem ác đến, ta đem thiện đến. Bản Việt diễn theo bản lưu hành, lời lẽ khác.

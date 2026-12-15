@@ -22,7 +22,7 @@ updated: 2026-10-31
 
 **Vai trò trong kinh.** Trong [Kinh La-ma (MA204)](/blog/ma204-kinh-la-ma-la-ma-kinh/), Ưu-đà thấy "các căn thanh tịnh, hình sắc thù diệu, khuôn mặt ngời sáng" của Đức Phật nên hỏi ai là Tôn sư của Ngài. Đức Phật đáp bằng kệ rằng mình là bậc tự giác, không thầy, đã đoạn tận các lậu, đang đi dóng trống cam lồ chuyển Pháp luân vô thượng. Ưu-đà chỉ buông một câu "mong có thể là như vậy" rồi bước sang đường tắt mà đi — trở thành người đầu tiên nghe lời tuyên bố thành Phật nhưng không tin. Bản Pāḷi tương đương [MN26](/blog/mn26-kinh-thanh-cau-pasarasi/) ghi lại cùng cuộc gặp với tà mạng Upaka.
 
-**Đối chiếu ngôn ngữ.** Pāḷi *Upaka* (Ājīvaka) · Hán **優陀** (Ưu-đà) · Việt *Dị học Ưu-đà* (bản Tuệ Sỹ).
+**Đối chiếu ngôn ngữ.** Pāḷi *Upaka* (Ājīvaka) · Hán **優陀** (Ưu-đà) · Việt *Dị học Ưu-đà* (bản Hòa thượng Thích Tuệ Sỹ).
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN26](https://suttacentral.net/mn26), [SuttaCentral — MA204](https://suttacentral.net/ma204). Đối chiếu Hán/Pāḷi mang tính tham khảo học thuật.

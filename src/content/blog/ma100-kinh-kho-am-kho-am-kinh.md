@@ -25,7 +25,7 @@ Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Ph�
 
 ## Bối cảnh
 
-Kinh thuộc **Nhân phẩm** (<span class="han">因品</span>, quyển 25) của Trung A-hàm, Hán dịch do ngài Tăng-già-đề-bà (Saṅghadeva) thực hiện đời Đông Tấn, bản Việt của HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi đây là "Kinh Khổ Ấm" thứ tư trong phẩm, dài 2254 chữ. Bối cảnh mở ra tại nước Thích-ki-sấu (Sakka), trong vườn Ni-câu-loại (Nigrodha) ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) — quê hương dòng họ Thích-ca. Người đến hỏi là **Thích Ma-ha-nam** ([Mahānāma](/tra-cuu/mahanama/)), một cư sĩ lớn trong hoàng tộc; sau bữa ăn trưa ông tìm đến, đảnh lễ dưới chân [Đức Phật](/tra-cuu/duc-phat/) rồi ngồi sang một bên mà thưa chuyện.
+Kinh thuộc **Nhân phẩm** (<span class="han">因品</span>, quyển 25) của Trung A-hàm, Hán dịch do ngài Tăng-già-đề-bà (Saṅghadeva) thực hiện đời Đông Tấn, bản Việt của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi đây là "Kinh Khổ Ấm" thứ tư trong phẩm, dài 2254 chữ. Bối cảnh mở ra tại nước Thích-ki-sấu (Sakka), trong vườn Ni-câu-loại (Nigrodha) ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) — quê hương dòng họ Thích-ca. Người đến hỏi là **Thích Ma-ha-nam** ([Mahānāma](/tra-cuu/mahanama/)), một cư sĩ lớn trong hoàng tộc; sau bữa ăn trưa ông tìm đến, đảnh lễ dưới chân [Đức Phật](/tra-cuu/duc-phat/) rồi ngồi sang một bên mà thưa chuyện.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 100 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊釋羈瘦，在加維羅衛尼拘類園。爾時，釋摩訶男中後仿佯往詣佛所，稽首佛足，却坐一面，白曰：</p>
