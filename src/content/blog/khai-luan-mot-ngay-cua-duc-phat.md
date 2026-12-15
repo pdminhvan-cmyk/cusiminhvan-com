@@ -149,7 +149,7 @@ Sau đó, theo Nārada, Ngài dùng Phật nhãn quan sát thế gian xem có th
 Ban ngày hai sách khớp nhau về đại thể (chỉ *Khái luận* không nhắc giấc nghỉ trưa) và đều không ghi giờ. Ban đêm thì lệch ở hai chỗ. Thứ nhất, canh giữa theo Nārada kéo đến 2 giờ khuya, theo *Khái luận* chỉ đến 12 giờ; *Khái luận* dồn phần 12–2 giờ sang canh cuối và dành cho hành thiền. Thứ hai, thời gian nằm nghỉ: Nārada ghi 3–4 giờ, rồi 4–5 giờ nhập Đại Bi Định; *Khái luận* ghi nằm nghỉ 3–5 giờ và kết luận:
 
 > "NHƯ VẬY, MỘT NGÀY NGÀI CHỈ NGHỈ NGƠI 02 TIẾNG ĐỒNG HỒ!!!"
-> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 10
+> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 10
 
 Còn Nārada viết: "Ngài chỉ ngủ một giờ đồng hồ" (tr. 145). Chính Nārada cũng cho biết nguồn xưa đã khác nhau: theo *Dharmapradīpikā*, canh cuối chia bốn phần như ông đã tả; theo các bản Chú giải thì chia ba, và trong canh ba Ngài nhập Đại Bi Định (tr. 145). Bài này không chọn ngầm một bên. Gộp lại, hai sách cùng cho thấy Ngài ngủ rất ít và gần như trọn ngày đêm dành cho việc tu tập và giúp người; còn các kinh trên cho thấy khi nằm nghỉ, Ngài nằm trong chánh niệm tỉnh giác (MN 36, SN 4.7).
 

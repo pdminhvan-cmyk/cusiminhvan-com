@@ -24,17 +24,17 @@ Hai bản T250 và T251 đều là bản "ngắn": không có câu "Như thị n
 
 **Về nguồn gốc văn bản.** Việc gán T250 cho Ngài Cưu-ma-la-thập đã được nhiều nhà nghiên cứu xem xét lại, vì các mục lục kinh sớm nhất không ghi rõ bản này; có ý kiến cho rằng T250 được soạn về sau dựa trên câu chữ của bản Đại phẩm Bát-nhã do chính Ngài Cưu-ma-la-thập dịch. Bài này không đi vào tranh luận đó: chỉ đọc văn bản như CBETA đang lưu, và ghi rõ chỗ nào là văn kinh, chỗ nào là nhận xét.
 
-Bản Việt T250 trích dưới đây là của **Thích Nữ Tịnh Nguyên**, đăng trong kho Kinh Bắc truyền của . Bản dịch theo đúng thứ tự câu Hán; chỗ nào bản Việt gộp hoặc lược, bài ghi chú ngay sau khối trích.
+Bản Việt T250 trích dưới đây là của **Ngài Thích Nữ Tịnh Nguyên**, đăng trong kho Kinh Bắc truyền của . Bản dịch theo đúng thứ tự câu Hán; chỗ nào bản Việt gộp hoặc lược, bài ghi chú ngay sau khối trích.
 
 ## Quán Thế Âm thấy năm ấm đều không
 
-<span class="han">觀世音菩薩</span> (Quán Thế Âm Bồ-tát) là tên dịch theo lối cũ của Avalokiteśvara; bản Huyền Trang dịch là <span class="han">觀自在</span> (Quán Tự Tại). Tương tự, T250 dùng chữ <span class="han">五陰</span> (năm ấm) của thời "cựu dịch", còn T251 dùng <span class="han">五蘊</span> (năm uẩn). Bản Việt của Thích Nữ Tịnh Nguyên dịch thống nhất là "năm uẩn".
+<span class="han">觀世音菩薩</span> (Quán Thế Âm Bồ-tát) là tên dịch theo lối cũ của Avalokiteśvara; bản Huyền Trang dịch là <span class="han">觀自在</span> (Quán Tự Tại). Tương tự, T250 dùng chữ <span class="han">五陰</span> (năm ấm) của thời "cựu dịch", còn T251 dùng <span class="han">五蘊</span> (năm uẩn). Bản Việt của Ngài Thích Nữ Tịnh Nguyên dịch thống nhất là "năm uẩn".
 
 <div class="kinh"><div class="kinh-head">Mở đầu: thấy năm ấm đều không - T0250</div><div class="kinh-body">
 <p class="han">觀世音菩薩行深般若波羅蜜時，照見五陰空，度一切苦厄。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quán thế âm Bồ-tát hành thâm bát-nhã ba la mật thời, chiếu kiến ngũ ấm không, độ nhất thiết khổ ách.</p>
 <p class="viet">Bồ-tát Quán Thế Âm khi hành Bát-nhã Ba-la-mật-đa thâm sâu, chiếu thấy năm uẩn đều không, vượt qua tất cả khổ ách.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 250, p. 847c10–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0250_001" target="_blank" rel="noopener">CBETA T0250_001</a>) · Bản dịch Thích Nữ Tịnh Nguyên (nguồn: <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 250, p. 847c10–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0250_001" target="_blank" rel="noopener">CBETA T0250_001</a>) · Bản dịch Ngài Thích Nữ Tịnh Nguyên (nguồn: <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu tương ứng trong bản Huyền Trang (T251), chỉ dẫn Hán văn để đối chiếu; bản Việt của câu này có trong [bài Tâm Kinh T251 trên site](/blog/bat-nha-tam-kinh-t251/):
@@ -55,7 +55,7 @@ Hai câu gần như trùng: chỉ khác tên Bồ-tát (Quán Thế Âm / Quán 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Xá-lợi-phất! Sắc không cố vô não hoại tương, thọ không cố vô thọ tương, tưởng không cố vô tri tương, hành không cố vô tác tương, thức không cố vô giác tương. Hà dĩ cố? Xá-lợi-phất! Phi sắc dị không, phi không dị sắc. Sắc tức thị không, không tức thị sắc. Thọ, tưởng, hành, thức diệc như thị.</p>
 <p class="viet">Này Xá Lợi Tử ! Vì sắc không, nên không có tướng não hoại. Vì thọ không, nên không có tướng thọ. Vì tưởng không, nên không có tướng biết. Vì hành không, nên không có tướng tạo tác. Vì thức không, nên không có tướng nhận biết.</p>
 <p class="viet">Vì sao ? - Này Xá Lợi Tử ! Chẳng phải sắc khác không, chẳng phải không khác sắc, sắc tức là không, không tức là sắc. Thọ, tưởng, hành, thức cũng đều như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 250, p. 847c11–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0250_001" target="_blank" rel="noopener">CBETA T0250_001</a>) · Bản dịch Thích Nữ Tịnh Nguyên (nguồn: <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 250, p. 847c11–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0250_001" target="_blank" rel="noopener">CBETA T0250_001</a>) · Bản dịch Ngài Thích Nữ Tịnh Nguyên (nguồn: <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đối chiếu câu tương ứng của T251:
@@ -89,7 +89,7 @@ Bản Việt dồn toàn bộ phần còn lại của kinh vào một đoạn d�
 <p class="han">「竭帝竭帝波羅竭帝波羅僧竭帝菩提僧莎呵」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Kiệt đế kiệt đế ba la kiệt đế ba la tăng kiệt đế bồ-đề tăng sa a”</p>
 <p class="viet">Này Xá Lợi Tử ! Không tướng của các pháp là tướng không sanh không diệt, không dơ không sạch, không tăng không giảm. Pháp không ấy chẳng phải quá khứ, chẳng phải hiện tại, chẳng phải vị lai. Cho nên trong không ấy không có sắc, không có thọ, tưởng, hành, thức. Không có nhãn, nhĩ, tỷ, thiệt, thân, ý. Không có sắc, thanh, hương, vị, xúc, pháp. Không có nhãn giới, cho đến không có ý thức giới. Không có vô minh, cũng không có sự diệt tận của vô minh. Cho đến không có già chết, không có sự diệt tận của già chết. Không có khổ - tập - diệt - đạo. Không có trí, cũng không có đắc. Vì không có đắc nên Bồ-tát nương vào Bát-nhã Ba-la-mật-đa, tâm không sợ sệt, không chướng ngại. Vì không chướng ngại nên chư Phật ba đời nương vào Bát-nhã Ba-la-mật-đa mà chứng đắc Vô thượng Bồ-đề. Cho nên biết rằng: Bát-nhã Ba-la-mật-đa là chú rất sáng, chú vô thượng, chú không gì bằng, có năng lực diệt trừ tất cả khổ chân thật không hư vọng. Cho nên nói Bát-nhã Ba-la-mật-đa thì liền nói chú: “Yết-đế, Yết-đế, ba la yết-đế, ba la tăng yết-đế, Bồ-đề tăng sa ha”.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 250, p. 847c15–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0250_001" target="_blank" rel="noopener">CBETA T0250_001</a>) · Bản dịch Thích Nữ Tịnh Nguyên (nguồn: <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T08, no. 250, p. 847c15–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0250_001" target="_blank" rel="noopener">CBETA T0250_001</a>) · Bản dịch Ngài Thích Nữ Tịnh Nguyên (nguồn: <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mấy ghi chú về khối này:
@@ -145,5 +145,5 @@ Bảng trên chỉ ghi những điểm thấy được trực tiếp trong Hán 
 
 - **Hán văn T250:** CBETA, T08, no. 250, 摩訶般若波羅蜜大明呪經, 姚秦 鳩摩羅什譯, p. 847c10–c28 — <a href="https://cbetaonline.dila.edu.tw/zh/T0250_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Hán văn T251 (đối chiếu):** CBETA, T08, no. 251, 般若波羅蜜多心經, 唐 玄奘譯 — <a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">bản gốc</a>.
-- **Bản Việt T250:** Thích Nữ Tịnh Nguyên dịch, "Ma Ha Bát Nhã Ba La Mật Đại Minh Chú Kinh", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
+- **Bản Việt T250:** Ngài Thích Nữ Tịnh Nguyên dịch, "Ma Ha Bát Nhã Ba La Mật Đại Minh Chú Kinh", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_ma-ha-bat-nha-ba-la-mat-dai-minh-chu-kinh_qcccqgs_viet3.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

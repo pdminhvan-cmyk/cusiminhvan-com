@@ -23,7 +23,7 @@ draft: false
 Nhiều Phật tử hiểu "Tăng" đơn giản là "quý thầy, quý cô ở chùa". Sách giáo khoa **Khái luận về Phật học** của Ngài TS. Thích Viên Trí nhìn rộng hơn: sách xếp việc thành lập Tăng đoàn vào hàng những thành công của Đức Phật, và nói rõ Tăng đoàn ấy **"gồm 4 chúng"** — tức cả Tỷ-kheo, Tỷ-kheo-ni lẫn nam nữ cư sĩ — với đặc điểm **"bao gồm tất cả mọi tầng lớp trong xã hội"** (Khái luận về Phật học, tr. 11). Sách cũng tóm bản chất của đoàn thể ấy trong một câu ngắn:
 
 > "Bản chất của Tăng đoàn: Thanh tịnh và hòa hợp"
-> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 11
+> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 11
 
 Hiểu Tăng đoàn ra đời để làm gì, đã làm được gì cho đời, là hiểu vì sao người Phật tử quy y "Tăng" — và hiểu chính mình cần đứng ở đâu trong đoàn thể ấy.
 

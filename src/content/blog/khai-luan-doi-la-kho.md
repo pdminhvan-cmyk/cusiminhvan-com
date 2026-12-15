@@ -23,7 +23,7 @@ draft: false
 Trong phần "Những nhận định về Phật giáo qua giáo lý Tứ đế", sách giáo khoa **Khái luận về Phật học** của Ngài TS. Thích Viên Trí đặt ngay vấn đề mà nhiều người mới học Phật vấp phải: nghe câu "Đời là khổ", người ta cho rằng đạo Phật bi quan, tiêu cực, yếm thế. Sách trả lời bằng một phân biệt then chốt:
 
 > "Bi quan hay lạc quan là thái độ sống chứ không phải là nhận định, vì nhận định là đúng hay sai chứ không mang màu sắc bi quan hay lạc quan."
-> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 14
+> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 14
 
 Vậy câu hỏi dành cho người học là: trong lời dạy về khổ, **đâu là nhận định** (có thể kiểm chứng đúng–sai) và **đâu là thái độ** (cách mình sống với điều đã thấy)? Muốn trả lời, trước hết phải biết Đức Phật thật sự nói gì về "khổ".
 
@@ -94,7 +94,7 @@ Hình ảnh rõ nhất cho tương quan giữa nhận định và thái độ l�
 - Và Đức Phật:
 
 > "ĐP, như một lương y, biết rõ bịnh chính xác, nguyên nhân, bản chất của bịnh, biết rõ bịnh có thể chữa, đề ra cách chữa trị, bắt tay vào việc chữa trị: Ngài là một lương y có trí tuệ: không bi-không lạc quan."
-> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 16
+> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 16
 
 <img src="/images/posts/doi-la-kho-thay-thuoc-v1.webp" alt="Minh hoạ: một lương y già bắt mạch cho bệnh nhân trong căn nhà gỗ đơn sơ, ví dụ cho thái độ không bi quan, không lạc quan của Đức Phật trước sự thật khổ" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 

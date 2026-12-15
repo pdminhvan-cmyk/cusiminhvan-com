@@ -26,7 +26,7 @@ Ngài họ Nguyễn, tên Văn Sáu, sinh ngày mồng 1 tháng 4 năm Mậu Th�
 ## Xuất gia và tu học
 
 - **1947:** năm 19 tuổi, xuất gia tại chùa Phù Châu (Cái Bè) với Bổn sư là Hoà thượng Hồng Tường, pháp danh **Nhựt Thuần**.
-- **1948:** theo thầy lên Sài Gòn; Hoà thượng Bửu Thiền thấy ngài thông minh nên ban pháp hiệu **HT. Thích Từ Thông**. Ngài nhập học Phật học đường Sùng Đức.
+- **1948:** theo thầy lên Sài Gòn; Hoà thượng Bửu Thiền thấy ngài thông minh nên ban pháp hiệu **Từ Thông**. Ngài nhập học Phật học đường Sùng Đức.
 - **1949:** thọ giới tại Đại giới đàn của các Phật học đường, do Hoà thượng Thích Trí Tịnh làm Đường đầu.
 - **1951–1958:** học tại Phật học đường Nam Việt (chùa Ấn Quang), hoàn tất Trung đẳng và Cao đẳng Phật học dưới sự dạy dỗ của các Hoà thượng Thiện Hoà, Hòa thượng Thích Thiện Hoa, HT. Thích Trí Tịnh.
 
@@ -48,7 +48,7 @@ Ngài thâu thần viên tịch lúc 12 giờ 45 ngày 17 tháng 10 năm 2025 (2
 
 ## Xuất xứ pháp danh Minh Vân
 
-Ngày 20 tháng 11 năm 2011, Hoà thượng Thích Từ Thông đặt pháp danh **Minh Vân** cho Nguyễn Ngọc Vũ. Bút tích của Ngài ghi: *"Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011"*, ký tên HT. Thích Từ Thông.
+Ngày 20 tháng 11 năm 2011, Hoà thượng Thích Từ Thông đặt pháp danh **Minh Vân** cho Nguyễn Ngọc Vũ. Bút tích của Ngài ghi: *"Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011"*, ký tên Từ Thông.
 
 Danh xưng **"Cư sĩ Minh Vân"** của trang này bắt nguồn từ pháp danh ấy. Xin thành kính ghi lại để tri ân ân sư.
 
