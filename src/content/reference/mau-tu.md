@@ -26,3 +26,15 @@ Từ thế kỷ XVI, có học giả cho *Lý hoặc luận* là ngụy tác đ�
 
 ---
 *Nguồn:* Lê Mạnh Thát, *Lịch sử Phật giáo Việt Nam*, tập 1, chương IV, tr. 179–309; Nguyễn Lang, *Việt Nam Phật giáo sử luận*, tập I, tr. 31–44; TT. TS. Thích Phước Đạt và cộng sự, *Lịch sử Phật giáo Việt Nam*, tr. 35; giáo trình môn Lịch sử Phật giáo Việt Nam (HVPGVN tại TP.HCM), Chương 2.
+
+## Hình ảnh tư liệu
+
+![Chùa Dâu (Thuận Thành, Bắc Ninh), trung tâm Phật giáo Luy Lâu thời Mâu Tử (Ảnh: Bùi Thế Tâm, CC BY-SA 3.0, Wikimedia Commons)](/images/references/mau-tu-tl-01-chua-dau.webp)
+
+## Tác phẩm trên site
+
+- [Mâu Tử: tiểu sử qua lời tựa Lý Hoặc Luận](/blog/mau-tu-tieu-su-tua-ly-hoac-luan/)
+- [Lý Hoặc Luận của Mâu Tử: tổng quan 37 điều](/blog/mau-tu-ly-hoac-luan-tong-quan/)
+- [Luận điểm: Mâu Tử viết Lý Hoặc Luận tại Giao Châu](/blog/luan-diem-mau-tu-ly-hoac-luan-viet-tai-giao-chau/)
+- [Nghiên cứu về Mâu Tử (Lê Mạnh Thát, 1982)](/blog/nghien-cuu-ve-mau-tu-le-manh-that/)
+- [Lịch sử PGVN tập 1, chương 4: Mâu Tử và Lý Hoặc Luận](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-4-mau-tu-ly-hoac-luan/)

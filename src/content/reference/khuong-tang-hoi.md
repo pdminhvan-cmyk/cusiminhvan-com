@@ -18,3 +18,17 @@ Tác phẩm gắn với ông còn lại gồm *Lục độ tập kinh*, bài t�
 
 ---
 *Nguồn:* Lê Mạnh Thát, *Lịch sử Phật giáo Việt Nam*, tập 1 (NXB TP.HCM, 2003), Chương V, tr. 311–401; Nguyễn Lang, *Việt Nam Phật giáo sử luận*, tập I, tr. 59–77; HT. Thích Thiện Hoa, *Lịch sử Phật giáo Việt Nam*, tr. 4–5; *Cao tăng truyện* q.1, CBETA T50n2059, tr. 325a13–326b13.
+
+## Hình ảnh tư liệu
+
+![Tranh vẽ Ngài Khương Tăng Hội (tranh cổ, không rõ tác giả, phạm vi công cộng, Wikimedia Commons)](/images/references/khuong-tang-hoi-tl-01.webp)
+
+## Tác phẩm trên site
+
+- [Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện](/blog/khuong-tang-hoi-tieu-su-cao-tang-truyen/)
+- [Bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
+- [Bài tựa Pháp Kính Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-phap-kinh-kinh/)
+- [Luận điểm: Khương Tăng Hội, thiền sư người Việt](/blog/luan-diem-khuong-tang-hoi-thien-su-nguoi-viet/)
+- [Khương Tăng Hội toàn tập (Lê Mạnh Thát, 1975)](/blog/khuong-tang-hoi-toan-tap-le-manh-that/)
+- [Lịch sử PGVN tập 1, chương 5: Khương Tăng Hội](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-5-khuong-tang-hoi/)
+- [Lục Độ Tập Kinh 1 - Đế Thích hóa địa ngục thử người bố thí](/blog/luc-do-tap-kinh-1-de-thich-hoa-dia-nguc-thu-nguoi-bo-thi/)

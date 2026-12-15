@@ -54,3 +54,14 @@ Pháp Bảo Đàn Kinh nhấn vào thấy tánh ngay nơi tâm, nhưng không b�
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+
+## Hình ảnh tư liệu
+
+!["Lục Tổ chặt trúc", tranh của Lương Khải, đời Nam Tống (phạm vi công cộng, Wikimedia Commons)](/images/references/luc-to-tl-01-chat-tre.webp)
+
+![Tượng Lục Tổ Huệ Năng (Ảnh: Vanthodc, CC BY-SA 3.0, Wikimedia Commons)](/images/references/luc-to-tl-02-tuong.webp)
+
+## Tác phẩm trên site
+
+- [Lục Tổ Đàn Kinh, phẩm 1 Hành Do: Người bán củi thành Tổ thứ sáu](/blog/luc-to-dan-kinh-01-hanh-do-t2008/)
+- [Đàn Kinh bản Đôn Hoàng: hai bài kệ của Huệ Năng và câu Phật tánh thường thanh tịnh](/blog/luc-to-dan-kinh-don-hoang-doi-chieu-t2007/)

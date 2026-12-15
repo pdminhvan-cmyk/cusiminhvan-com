@@ -39,3 +39,17 @@ updated: 2026-12-08
 ## Ghi chú
 
 Phong cách dịch của Huyền Trang sát nghĩa và nhất quán về thuật ngữ; ngài đặt nguyên tắc "ngũ chủng bất phiên" (năm trường hợp giữ âm, không dịch), trong đó có thần chú.
+
+## Hình ảnh tư liệu
+
+![Tranh Ngài Huyền Trang mang kinh, tìm thấy ở Đôn Hoàng, khoảng 851-900 (phạm vi công cộng, Wikimedia Commons)](/images/references/huyen-trang-tl-01-tranh.webp)
+
+![Đại Nhạn tháp (Tây An), nơi cất giữ kinh Ngài Huyền Trang thỉnh về (Ảnh: Alex Kwok, CC BY-SA 3.0, Wikimedia Commons)](/images/references/huyen-trang-tl-02-dai-nhan-thap.webp)
+
+![Tượng Ngài Huyền Trang trước Đại Nhạn tháp (Ảnh: Charlie, CC BY-SA 4.0, Wikimedia Commons)](/images/references/huyen-trang-tl-03-tuong.webp)
+
+## Tác phẩm trên site
+
+- [Kinh Giải Thâm Mật (T676) - Bài 1: Thắng nghĩa đế, chân lý vượt ngoài lời nói và suy luận](/blog/giai-tham-mat-01-thang-nghia-de-t676/)
+- [Thành duy thức luận 1: Vì sao tạo luận, phá ba lối chấp ngã](/blog/thanh-duy-thuc-luan-1-vi-sao-tao-luan-pha-nga-chap/)
+- [Kinh Dược Sư phần 1: Mười hai đại nguyện và cõi Tịnh Lưu Ly (T450)](/blog/duoc-su-01-muoi-hai-dai-nguyen-t450/)
