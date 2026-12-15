@@ -15,7 +15,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát dịch trọn Lục Độ Tập Kinh của Khương Tăng Hội sang tiếng Việt và in trong Tổng tập Văn học Phật giáo Việt Nam tập 1 (2001), đi kèm một nghiên cứu tám mục về truyền bản, ngôn ngữ, nguyên bản tiếng Việt, xuất xứ và tư tưởng của tập kinh. Kho cusiminhvan.com có loạt bài từng truyện dùng bản dịch này đối chiếu.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch trọn Lục Độ Tập Kinh của Thiền sư Khương Tăng Hội sang tiếng Việt và in trong Tổng tập Văn học Phật giáo Việt Nam tập 1 (2001), đi kèm một nghiên cứu tám mục về truyền bản, ngôn ngữ, nguyên bản tiếng Việt, xuất xứ và tư tưởng của tập kinh. Kho cusiminhvan.com có loạt bài từng truyện dùng bản dịch này đối chiếu.
 
 ## Bối cảnh
 

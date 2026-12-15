@@ -45,7 +45,7 @@ Niên đại và danh tính Mâu Tử còn tranh luận: có học giả đặt 
 
 ## Ý nghĩa
 
-Lời tựa cho thấy Giao Châu cuối thời Hán là nơi tương đối yên ổn, tụ hội người phương Bắc lánh nạn và nhiều luồng tư tưởng. Đó là bối cảnh để Phật giáo bén rễ trước thời [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/).
+Lời tựa cho thấy Giao Châu cuối thời Hán là nơi tương đối yên ổn, tụ hội người phương Bắc lánh nạn và nhiều luồng tư tưởng. Đó là bối cảnh để Phật giáo bén rễ trước thời [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/).
 
 ## Tra cứu trong bài
 

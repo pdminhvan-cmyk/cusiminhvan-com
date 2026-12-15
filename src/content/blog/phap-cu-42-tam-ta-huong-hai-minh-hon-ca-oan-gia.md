@@ -72,7 +72,7 @@ Chính cái chết của Nanda là phép thử cho câu kệ. Bề ngoài, ông 
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp33-43/pli/ms](https://suttacentral.net/dhp33-43/pli/ms)
-- Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
+- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tâm.
 - Hán — Pháp Cú kinh T 210, phẩm Tâm Ý: [suttacentral.net/t210.11/lzh/taisho](https://suttacentral.net/t210.11/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp42/en/sujato](https://suttacentral.net/dhp42/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Nanda người chăn bò" (Nandagopālakavatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu.

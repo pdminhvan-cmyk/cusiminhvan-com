@@ -26,14 +26,14 @@ index: false
 <p class="han">東方有處，名：仙人山，從昔已來，諸菩薩眾於中止住；現有菩薩，名：金剛勝，與其眷屬、諸菩薩眾三百人俱，常在其中而演說法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đông phương hữu xử, danh: tiên nhân sơn, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú; hiện hữu bồ tát, danh: kim cương thắng, dữ kỳ quyến thuộc, chư bồ tát chúng tam bách nhân câu, thường tại kỳ trung nhi diễn thuyết pháp.</p>
 <p class="viet">Chư Phật tử! Phương Ðông có một nơi tên là Tiên Nhơn Sơn, từ xưa đến nay các chúng Bồ Tát thường ở trong đó. Hiện nay có Kim Cang Thắng Bồ Tát cùng ở với ba trăm vị Bồ Tát quyến thuộc, mà diễn thuyết pháp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241b08–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241b08–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 45: phương Đông Bắc - T0279</div><div class="kinh-body">
 <p class="han">東北方有處，名：清涼山，從昔已來，諸菩薩眾於中止住；現有菩薩，名：文殊師利，與其眷屬、諸菩薩眾一萬人俱，常在其中而演說法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đông bắc phương hữu xử, danh: thanh lương sơn, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú; hiện hữu bồ tát, danh: văn thù sư lợi, dữ kỳ quyến thuộc, chư bồ tát chúng nhất vạn nhân câu, thường tại kỳ trung nhi diễn thuyết pháp.</p>
 <p class="viet">Ðông Bắc phương có xứ tên là Thanh Lương Sơn, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó. Hiện nay có Văn Thù Sư Lợi Bồ Tát cùng ở với một vạn vị Bồ Tát quyến thuộc, mà diễn thuyết pháp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241b08–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241b08–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mỗi phương đều theo cùng một khuôn: tên nơi, từ xưa đến nay chúng Bồ-tát ở đó, hiện có vị Bồ-tát nào cùng bao nhiêu quyến thuộc, thường thuyết pháp. Ngoài tám phương, kinh còn nêu một nơi trong biển là Kim Cang Sơn, nơi Pháp Khởi Bồ-tát ở.
@@ -56,7 +56,7 @@ Mỗi phương đều theo cùng một khuôn: tên nơi, từ xưa đến nay c
 <p class="viet">Thành Tăng Trưởng Hoan Hỷ có một xứ tên là Tôn Giả Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
 <p class="viet">Nước An Phù Lê Ma có một xứ tên là Kiến Ức Tạng Quang Minh, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
 <p class="viet">Nước Càn Ðà La có một xứ tên là Chiêm Bà La Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241c06–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241c06–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú:** Chấn Đán (<span class="han">震旦</span>) là tên cổ dùng cho vùng Trung Hoa; Càn Đà La (<span class="han">乾陀羅</span>) là tên một vùng cổ ở tây bắc Ấn Độ. Kinh chỉ nêu tên nơi, không mô tả thêm.

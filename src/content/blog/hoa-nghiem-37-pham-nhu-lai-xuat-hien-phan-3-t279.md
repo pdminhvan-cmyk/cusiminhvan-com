@@ -26,7 +26,7 @@ index: false
 <p class="han">譬如日出，普照世間，於一切淨水器中影無不現，普遍眾處而無來往，或一器破便不現影。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như nhật xuất, phổ chiếu thế gian, ư nhất thiết tịnh thủy khí trung ảnh vô bất hiện, phổ biến chúng xử nhi vô lai vãng, hoặc nhất khí phá tiện bất hiện ảnh.</p>
 <p class="viet">Chư Phật tử! Ví như mặt nhựt mọc chiếu khắp tất cả thế gian, trong tất cả đồ đựng nước trong sạch đều có bóng mặt nhựt hiện, cùng khắp các xứ mà không có đến đi. Nếu có một đồ đựng bị bể thời chẳng hiện bóng mặt nhựt.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 276a29–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 276a29–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 52: tâm như bình nước - T0279</div><div class="kinh-body">
@@ -34,7 +34,7 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Lai trí nhật diệc phục như thị, phổ hiện pháp giới vô tiền vô hậu, nhất thiết chúng sanh tịnh tâm khí trung Phật vô bất hiện, tâm khí thường tịnh thường kiến Phật thân, nhược tâm trọc khí phá tắc bất đắc kiến. Phật tử! Nhược hữu chúng sanh ưng dĩ Niết-bàn nhi đắc độ giả, Như Lai tắc vi thị hiện Niết-bàn, nhi thực Như Lai vô sanh, vô một, vô hữu diệt độ.</p>
 <p class="viet">Như Lai trí cũng như vậy, hiện khắp pháp giới không trước không sau. Trong tâm thanh tịnh của tất cả chúng sanh Ðức Như Lai đều hiện. Tâm thường thanh tịnh thời thường thấy thân Phật. Nếu tâm ô trược, hư bể thời không thấy Như Lai.</p>
 <p class="viet">Chư Phật tử! Nếu có chúng sanh nên do Niết Bàn mà được độ thời Ðức Như Lai vì họ mà thị hiện Niết Bàn. Nhưng thiệt ra Ðức Như Lai không sanh, không mất, không có diệt độ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 276a29–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 276a29–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Bản Hán có một đoạn hỏi đáp: bóng không hiện có phải lỗi mặt trời không, đáp: không, do bình vỡ. Bản Việt nguồn gộp ý ấy vào một câu kể. Hán ghi <span class="han">如來智日</span> (mặt trời trí tuệ Như Lai), bản Việt dịch gọn là Như Lai trí.
@@ -48,7 +48,7 @@ Ví dụ này đặt trách nhiệm vào phía người thấy. Không thấy đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như trượng phu, thực thiểu kim cương, chung cánh bất tiêu, yêu xuyên kỳ thân, xuất tại ư ngoại. Hà dĩ cố? Kim cương bất dữ nhục thân tạp uế nhi đồng chỉ cố. Ư Như Lai sở chủng thiểu thiện căn diệc phục như thị, yêu xuyên nhất thiết hữu vi chư hành phiền não thân quá, đáo ư vô vi cứu cánh trí xử. Hà dĩ cố? Thử thiểu thiện căn bất dữ hữu vi chư hành phiền não nhi cộng trú cố.</p>
 <p class="viet">Chư Phật tử! Ví như trượng phu ăn chút ít chất kim cang trọn không tiêu tất phải xuyên lủng thân lọt ra ngoài. Vì chất kim cang chẳng cùng ở chung với nhục thân tạp uế.</p>
 <p class="viet">Nơi Ðức Như Lai, gieo một ít căn lành cũng như vậy, tất phải xuyên thấu tất cả phiền não hữu vi hạnh đến nơi trí vô vi cứu cánh. Vì chút thiện căn này chẳng cùng ở chung với những hữu vi hạnh phiền não.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 277a16–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 277a16–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ hơi lạ nhưng dễ nhớ: một điều thiện nhỏ, gieo đúng chỗ, không bị hòa tan trong phiền não mà cuối cùng sẽ xuyên qua. Đây là lời khích lệ đừng xem thường việc thiện nhỏ, không phải lời hứa về phép lạ.

@@ -26,7 +26,7 @@ index: false
 <p class="han">菩薩摩訶薩等觀一切世間眾生，猶如一子，欲令皆得身淨莊嚴，成就世間最上安樂、佛智慧樂</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát ma ha tát đẳng quán nhất thiết thế gian chúng sanh, do như nhất tử, dục lệnh giai đắc thân tịnh trang nghiêm, thành tựu thế gian tối thướng an lạc, Phật trí tuệ lạc</p>
 <p class="viet">Ðại Bồ Tát xem tất cả chúng sanh ở thế gian như con một, muốn cho họ đều được thân thanh tịnh trang nghiêm, thành tựu sự an lạc tối thượng ở thế gian và sự vui trí huệ của Phật</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 143a18–b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 143a18–b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Cha mẹ có con một thì thương trọn vẹn, không chia phần. Kinh dùng hình ảnh ấy cho lòng [từ bi](/tra-cuu/tu-bi/) không phân biệt. Điều đáng chú ý là kinh mong cho chúng sinh cả niềm vui ở thế gian lẫn niềm vui trí tuệ, không xem nhẹ đời sống bình thường của họ.
@@ -37,7 +37,7 @@ Cha mẹ có con một thì thương trọn vẹn, không chia phần. Kinh dùn
 <p class="han">捨其所有一切財寶、妻子、眷屬及以自身，於牢獄中救彼眾生，如大悲菩薩、妙眼王菩薩；既救度已，隨其所須，普皆給施，除其苦患，令得安隱</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xả kỳ sở hữu nhất thiết tài bảo, thê tử, quyến thuộc cập dĩ tự thân, ư lao ngục trung cứu bỉ chúng sanh, như đại bi bồ tát, diệu nhãn vương bồ tát; ký cứu độ dĩ, tùy kỳ sở tu, phổ giai cấp thí, trừ kỳ khổ hoạn, lệnh đắc an ẩn</p>
 <p class="viet">liền liều bỏ của cải vợ con nhẫn đến tự thân mà vào ngục tù cứu các chúng sanh ấy, như Ðại Bi Bồ Tát, Diệu Nhãn Vương Bồ Tát. Khi đã cứu độ rồi, tùy theo chỗ cần dùng của họ mà cung cấp đầy đủ, khiến họ được an ổn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 143c01–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 143c01–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thứ tự trong đoạn này rất thực tế: trước hết giải thoát khỏi khổ, rồi lo cái ăn cái mặc cho người ta an ổn, sau đó mới nói đến pháp. Bản Hán còn mô tả kỹ cảnh người tù không thân thích, đói rét; bản Việt nguồn dịch gọn hơn.

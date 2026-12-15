@@ -23,7 +23,7 @@ index: false
 
 ## Bối cảnh
 
-Phần giải thích Bát-nhã Ba-la-mật mở đầu quyển 18, CBETA ghi tiêu đề <span class="han">大智度論釋初品中般若波羅蜜</span> (<a href="https://cbetaonline.dila.edu.tw/zh/T1509_018" target="_blank" rel="noopener">CBETA T1509_018</a>). Bản Việt của HT. Thích Thiện Siêu (<a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>) đặt phần này ở Chương 27. Câu kinh được giải ở đầu chương là <span class="han">於一切法不著故，應具足般若波羅蜜</span> (vì không vướng mắc mọi pháp, nên đầy đủ Bát-nhã Ba-la-mật); bản PDF ghi *nên đầy đủ Thiền Ba-la-mật*, có lẽ là lỗi gõ, nên bài không trích dòng ấy.
+Phần giải thích Bát-nhã Ba-la-mật mở đầu quyển 18, CBETA ghi tiêu đề <span class="han">大智度論釋初品中般若波羅蜜</span> (<a href="https://cbetaonline.dila.edu.tw/zh/T1509_018" target="_blank" rel="noopener">CBETA T1509_018</a>). Bản Việt của HT. Thích Thiện Siêu (<a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>) đặt phần này ở Chương 27. Câu kinh được giải ở đầu chương là <span class="han">於一切法不著故，應具足般若波羅蜜</span> (vì không vướng mắc mọi pháp, nên đầy đủ Bát-nhã Ba-la-mật); bản PDF ghi *nên đầy đủ Thiền Ba-la-mật*, có lẽ là lỗi gõ, nên bài không trích dòng ấy.
 
 Sau [bài 3](/blog/dai-tri-do-luan-3-ba-la-mat-den-bo-kia/) về bố thí, bài này đọc Ba-la-mật cuối, cũng là đề tài chính của cả kinh Đại phẩm Bát-nhã.
 

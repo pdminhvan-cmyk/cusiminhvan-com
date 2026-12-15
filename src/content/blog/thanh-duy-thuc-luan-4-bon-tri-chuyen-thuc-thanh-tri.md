@@ -33,7 +33,7 @@ Tụng 29-30 của *Tam thập tụng* nói về chuyển y và cảnh giới v�
 <span class="kinh-cite">Hán: CBETA, T31n1585, q.10, p.56a12-a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T1585_010" target="_blank" rel="noopener">CBETA T1585_010</a>) - Việt: HT. Thích Thiện Siêu dịch (<a href="https://phapthihoi.org/kinh/Ebooks/Duy-Thuc-Tong/Luan/Thanh-Duy-Thuc-Luan-HT-Thien-Sieu-Dich.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Thành Duy Thức Luận (PDF)</a>, tr. 289)</span>
 </div></div>
 
-Bản Việt ở đây vừa dịch vừa giải: chữ Hán chỉ nói <span class="han">能現、能生身、土智影</span> (năng hiện, năng sinh thân, độ, trí ảnh), còn bản Thiện Siêu nói rõ đó là ba thân, bốn độ và ba trí kia; cụm *mười địa* cũng là phần giải thêm. Hình ảnh trung tâm là tấm gương tròn lớn hiện mọi sắc tượng mà không phân biệt. Bình đẳng tánh trí thấy mình và người bình đẳng, luôn đi cùng đại từ bi, và là chỗ dựng [Niết-bàn](/tra-cuu/niet-ban/) vô trú.
+Bản Việt ở đây vừa dịch vừa giải: chữ Hán chỉ nói <span class="han">能現、能生身、土智影</span> (năng hiện, năng sinh thân, độ, trí ảnh), còn bản HT. Thích Thiện Siêu nói rõ đó là ba thân, bốn độ và ba trí kia; cụm *mười địa* cũng là phần giải thêm. Hình ảnh trung tâm là tấm gương tròn lớn hiện mọi sắc tượng mà không phân biệt. Bình đẳng tánh trí thấy mình và người bình đẳng, luôn đi cùng đại từ bi, và là chỗ dựng [Niết-bàn](/tra-cuu/niet-ban/) vô trú.
 
 ## Diệu quán sát và Thành sở tác
 

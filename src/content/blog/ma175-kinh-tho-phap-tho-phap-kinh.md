@@ -25,7 +25,7 @@ Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [
 
 ## Bối cảnh
 
-Kinh mở đầu rất gọn, không có người thưa hỏi: [Đức Phật](/tra-cuu/duc-phat/) đang trú giữa dân chúng [Câu-lâu-sấu](/tra-cuu/kuru/) (Kuru), tại đô ấp [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Kammāsadhamma), rồi tự mình gọi các Tỳ-kheo và nêu vấn đề. Bản Hán thuộc quyển 45, phẩm Tâm (<span class="han">心品</span> <span class="hanviet-inline">(tâm phẩm)</span>) của Kinh Trung A-hàm, do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn; cuối kinh ghi bài này gồm một ngàn năm trăm bảy mươi lăm chữ. Bản Việt dùng ở đây là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
+Kinh mở đầu rất gọn, không có người thưa hỏi: [Đức Phật](/tra-cuu/duc-phat/) đang trú giữa dân chúng [Câu-lâu-sấu](/tra-cuu/kuru/) (Kuru), tại đô ấp [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Kammāsadhamma), rồi tự mình gọi các Tỳ-kheo và nêu vấn đề. Bản Hán thuộc quyển 45, phẩm Tâm (<span class="han">心品</span> <span class="hanviet-inline">(tâm phẩm)</span>) của Kinh Trung A-hàm, do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn; cuối kinh ghi bài này gồm một ngàn năm trăm bảy mươi lăm chữ. Bản Việt dùng ở đây là của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 175 ¶1-2</div><div class="kinh-body">
 <p class="han">一時，佛遊拘樓瘦劍磨瑟曇拘樓都邑。爾時，世尊告諸比丘：</p>

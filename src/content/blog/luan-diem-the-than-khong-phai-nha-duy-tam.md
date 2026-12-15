@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Luận án tiến sĩ của Lê Mạnh Thát tại Đại học Wisconsin (1974) phản bác cách xếp Thế Thân vào hàng triết gia duy tâm, với mệnh đề thức là thực tại duy nhất. Theo ông, đọc kỹ các luận của Thế Thân thì khó xem triết học của ông là duy tâm.
+> **Tóm tắt nhanh:** Luận án tiến sĩ của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát tại Đại học Wisconsin (1974) phản bác cách xếp Thế Thân vào hàng triết gia duy tâm, với mệnh đề thức là thực tại duy nhất. Theo ông, đọc kỹ các luận của Thế Thân thì khó xem triết học của ông là duy tâm.
 
 ## Bối cảnh
 

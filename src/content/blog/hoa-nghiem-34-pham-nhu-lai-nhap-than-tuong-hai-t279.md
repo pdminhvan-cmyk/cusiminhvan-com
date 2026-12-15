@@ -31,7 +31,7 @@ Sau khi Thanh Liên Hoa Tạng Bồ-tát nói các pháp bất tư nghì, quyể
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phật tử! Kim đương vi nhữ diễn thuyết Như Lai sở hữu tương hải.</p>
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát bảo chư Bồ Tát rằng:</p>
 <p class="viet">Chư Phật tử! Nay tôi sẽ vì các Ngài mà diễn nói những tướng hải của Như Lai.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 251b25–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 251b25–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Tướng thứ nhất
@@ -40,7 +40,7 @@ Sau khi Thanh Liên Hoa Tạng Bồ-tát nói các pháp bất tư nghì, quyể
 <p class="han">如來頂上有三十二寶莊嚴大人相。其中有大人相，名：光照一切方普放無量大光明網，一切妙寶以為莊嚴，寶髮周遍，柔軟密緻，一一咸放摩尼寶光，充滿一切無邊世界，悉現佛身色相圓滿，是為一。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Lai đỉnh thướng hữu tam thập nhị bảo trang nghiêm đại nhân tương. Kỳ trung hữu đại nhân tương, danh: quang chiếu nhất thiết phương phổ phóng vô lượng đại quang minh võng, nhất thiết diệu bảo dĩ vi trang nghiêm, bảo phát chu biến, nhu nhuyễn mật trí, nhất nhất hàm phóng ma ni bảo quang, sung mãn nhất thiết vô biên thế giới, tất hiện Phật thân sắc tương viên mãn, thị vi nhất.</p>
 <p class="viet">Chư Phật tử! Trên đảnh Ðức Như Lai có ba mươi hai bửu trang nghiêm đại nhơn tướng. Trong đó có đại nhơn tướng tên là Quang chiếu tất cả phương khắp phóng vô lượng lưới đại quang minh, tất cả diệu bửu dùng làm trang nghiêm. Tóc báu cùng khắp kín dầy mềm nhuyễn, mỗi mỗi đều phóng ánh sáng ma ni bửu chiếu khắp tất cả vô biên thế giới, đều hiện thân Phật sắc tướng viên mãn. Ðây là thứ nhứt.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 251b26–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 251b26–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các tướng sau đều theo một khuôn như vậy: tên, vật trang nghiêm, ánh sáng phóng ra, và điều hiện trong ánh sáng. Điểm chung là tướng không đứng riêng để được ngắm, mà luôn chiếu ra và làm hiện điều khác.
@@ -51,7 +51,7 @@ Các tướng sau đều theo một khuôn như vậy: tên, vật trang nghiêm
 <p class="han">「佛子！毘盧遮那如來有如是等十華藏世界海微塵數大人相；一一身分，眾寶妙相以為莊嚴。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phật tử! Tỳ lô già na Như Lai hữu như thị đẳng thập hoa tạng thế giới hải vi trần số đại nhân tương; nhất nhất thân phân, chúng bảo diệu tương dĩ vi trang nghiêm.”</p>
 <p class="viet">Chư Phật tử! Tỳ Lô Giá Na Như Lai có hoa tạng thế giới hải vi trần số đại nhơn tướng như vậy. Mỗi mỗi thân phần của Như Lai dùng những tướng vi diệu báu đẹp để trang nghiêm.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 255c08–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 255c08–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Hán ghi <span class="han">十華藏世界海微塵數</span> (số vi trần của mười hoa tạng thế giới hải); bản Việt nguồn không có chữ mười.

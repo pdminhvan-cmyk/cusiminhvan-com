@@ -26,14 +26,14 @@ index: false
 <p class="han">始從前際至今現在，一切國土身、一切眾生身、一切虛空道，其中一一毛端量處，一一各有微塵數剎種種業起次第而住，悉有道場菩薩眾會</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuỷ tòng tiền tế chí kim hiện tại, nhất thiết quốc thổ thân, nhất thiết chúng sanh thân, nhất thiết hư không đạo, kỳ trung nhất nhất mao đoan lượng xử, nhất nhất các hữu vi trần số sát chủng chủng nghiệp khởi thứ đệ nhi trú, tất hữu đạo tràng bồ tát chúng hội</p>
 <p class="viet">Bắt đầu từ tiền tế nhẫn đến hiện tại nay, tất cả quốc độ thân, tất cả chúng sanh thân, tất cả hư không đạo, trong đó, nơi chỗ bằng đầu lông, mỗi mỗi đều có vi trần số cõi, do những nghiệp mà có ra, thứ đệ an trụ. Cũng đều có đạo tràng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 327c03–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_061" target="_blank" rel="noopener">CBETA T0279_061</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpqqqm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 327c03–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_061" target="_blank" rel="noopener">CBETA T0279_061</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpqqqm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 61: sắc tướng khác, trí huệ không khác - T0279</div><div class="kinh-body">
 <p class="han">於一切眾生心中現其影像，隨一切眾生心樂出妙言音，普入一切眾會中，普現一切眾生前，色相有別，智慧無異</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư nhất thiết chúng sanh tâm trung hiện kỳ ảnh tượng, tùy nhất thiết chúng sanh tâm lạc xuất diệu ngôn âm, phổ nhập nhất thiết chúng hội trung, phổ hiện nhất thiết chúng sanh tiền, sắc tương hữu biệt, trí tuệ vô dị</p>
 <p class="viet">ở trong tâm của tất cả chúng sanh mà hiện hình tượng. Tùy theo tâm sở thích của tất cả chúng sanh mà phát ra ngôn âm vi diệu vào khắp trong tất cả chúng hội, hiện khắp trước tất cả chúng sanh. Sắc tướng có khác mà trí huệ không khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 327c03–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_061" target="_blank" rel="noopener">CBETA T0279_061</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpqqqm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 327c03–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_061" target="_blank" rel="noopener">CBETA T0279_061</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpqqqm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hình ảnh vô số cõi trong một đầu lông là biểu tượng quen thuộc của Hoa Nghiêm, nên đọc như một cách diễn tả triết lý duyên khởi: mỗi phần nhỏ đều chứa quan hệ với toàn thể, không có gì tồn tại riêng lẻ. Kinh nói rõ các cõi ấy do nghiệp mà có và nương tâm tưởng chúng sanh mà trụ, tức đây là bức tranh về tâm và duyên, không phải bản đồ thiên văn. Câu sắc tướng có khác mà trí huệ không khác cho thấy cái chung nằm ở trí, không ở hình thức.
@@ -44,7 +44,7 @@ Hình ảnh vô số cõi trong một đầu lông là biểu tượng quen thu�
 <p class="han">其有見此佛神力者，皆是毘盧遮那如來於往昔時善根攝受，或昔曾以四攝所攝，或是見聞憶念親近之所成熟，或是往昔教其令發阿耨多羅三藐三菩提心</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kỳ hữu kiến thử Phật thần lực giả, giai thị tỳ lô già na Như Lai ư vãng tích thời thiện căn nhiếp thọ, hoặc tích tằng dĩ tứ nhiếp sở nhiếp, hoặc thị kiến văn ức niệm thân cận chi sở thành thục, hoặc thị vãng tích giáo kỳ lệnh phát a nậu đa la tam miểu tam bồ đề tâm</p>
 <p class="viet">Những ai thấy được thần lực này, thời đều do sự nhiếp thọ của thiện căn thuở quá khứ của đức Tỳ Lô Giá Na Như Lai. Hoặc thuở xưa từng dùng pháp Tứ Nhiếp để nhiếp. Hoặc là thấy nghe, nhớ nghĩ, thân cận mà được thành thục. Hoặc là ngày trước dạy cho phát tâm Vô thượng Bồ đề.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 327c03–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_061" target="_blank" rel="noopener">CBETA T0279_061</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpqqqm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 327c03–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_061" target="_blank" rel="noopener">CBETA T0279_061</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpqqqm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: nhiếp bằng bốn nhiếp sự - Gaṇḍavyūhasūtra GV2.24</div><div class="kinh-body">

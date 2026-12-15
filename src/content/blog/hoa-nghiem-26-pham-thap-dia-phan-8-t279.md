@@ -26,7 +26,7 @@ index: false
 <p class="han">譬如有人，夢中見身墮在大河，為欲渡故，發大勇猛，施大方便；以大勇猛、施方便故，即便覺寤，既覺寤已，所作皆息。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như hữu nhân, mộng trung kiến thân đoạ tại đại hà, vi dục độ cố, phát đại dũng mãnh, thí đại phương tiện; dĩ đại dũng mãnh, thí phương tiện cố, tức tiện giáo ngụ, ký giáo ngụ dĩ, sở tác giai tức.</p>
 <p class="viet">Ví như có người trong giấc mơ thấy mình té trong sông lớn, vì muốn thoát nạn nên phát đại dũng mãnh, hành đại phương tiện. Do đại dũng mãnh và đại phương tiện nên liền được thức tỉnh. Khi đã thức giấc thời những việc làm trong giấc mơ liền dứt cả.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 199a11–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 199a11–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Dasabhumika: địa thứ tám - Daśabhūmikasūtra DBh8.2</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Ba bản trùng khít đến từng bước: mơ thấy dòng nước lớn (mah
 <p class="han">佛子！譬如乘船欲入大海，未至於海，多用功力；若至海已，但隨風去，不假人力</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tử! Thí như thừa thuyền dục nhập đại hải, vị chí ư hải, đa dụng công lực; nhược chí hải dĩ, đãn tùy phong khứ, bất giả nhân lực</p>
 <p class="viet">Chư Phật tử! ví nhu ngồi thuyền buồm muốn vào biển lớn. khi chưa đến thời phải dùng nhiều công lực. Nếu đã đến biển chỉ theo gió mà thuyền đi chẳng cần nhơn lực.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 199b20–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 199b20–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Anh (84000, dịch từ Tạng), chương 31 - Toh 44, Chapter 31: The Ten Bhumis</div><div class="kinh-body">

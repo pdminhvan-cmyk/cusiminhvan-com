@@ -44,7 +44,7 @@ index: false
 <p class="viet">Bồ Tát rõ biết là một niệm</p>
 <p class="viet">Nơi đây khéo vào hạnh Bồ đề</p>
 <p class="viet">Thường siêng tu tập không thối chuyển</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 170c03–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 170c03–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thời gian dài ngắn thế nào cũng được thấy trong một niệm hiện tại. Đây là cách nói triết lý: mọi điều ta làm đều diễn ra ngay trong khoảnh khắc này, nên tu tập là việc của hiện tại, không phải để dành cho một tương lai xa. Kinh nói ngay sau đó: nơi đây khéo vào hạnh bồ-đề, thường siêng tu không lui sụt.
@@ -55,7 +55,7 @@ Thời gian dài ngắn thế nào cũng được thấy trong một niệm hi�
 <p class="han">此菩薩摩訶薩以法施為首，發生一切清淨白法，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bồ tát ma ha tát dĩ pháp thí vi thủ, phát sanh nhất thiết thanh tịnh bạch pháp,</p>
 <p class="viet">Bực đại Bồ Tát này lấy pháp thí làm đầu, phát sanh tất cả pháp lành thanh tịnh,</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 171a16–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 171a16–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Pháp thí (<span class="han">法施</span>) là cho đi hiểu biết đúng đắn. Kinh xếp nó đứng đầu, vì một hiểu biết đúng có thể giúp người khác tự đứng vững lâu dài. Đoạn tiếp theo cho thấy thái độ khiêm tốn: Bồ-tát nguyện được nghe và giữ gìn dù chỉ một câu một kệ.
@@ -64,7 +64,7 @@ Pháp thí (<span class="han">法施</span>) là cho đi hiểu biết đúng đ
 <p class="han">願得於佛正教之中，乃至聽聞一句、一偈受持演說；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nguyện đắc ư Phật chánh giáo chi trung, nãi chí thính văn nhất câu, nhất kệ thọ trì diễn thuyết;</p>
 <p class="viet">Nguyện được ở trong chánh giáo của Phật nghe và thọ trì diễn thuyết nhẫn đến một câu một kệ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 171a16–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 171a16–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Với người trẻ, đây là một lời nhắc dễ áp dụng: không cần học thật nhiều một lúc, chỉ cần hiểu và sống đúng với một câu là đã bắt đầu.

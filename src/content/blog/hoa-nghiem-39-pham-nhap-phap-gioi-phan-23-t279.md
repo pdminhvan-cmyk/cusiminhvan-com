@@ -26,7 +26,7 @@ index: false
 <p class="han">若離信根，心劣憂悔，功行不具，退失精勤，於一善根心生住著，於少功德便以為足</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ly tín căn, tâm liệt ưu hối, công hành bất cụ, thoái thất tinh cần, ư nhất thiện căn tâm sanh trú trước, ư thiểu công đức tiện dĩ vi túc</p>
 <p class="viet">Lành thay ! lành thay ! Nầy Thiện nam tử ! nếu rời tín căn thời tâm yếu kém, lo sợ an năn công hạnh chẳng tròn đủ, thối thất tinh cần, nơi một thiện căn sanh lòng trụ trước, với chút ít công đức đã cho là đủ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 439b10–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 439b10–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Đoạn Hán trích bỏ hai lần lành thay ở đầu câu (<span class="han">善哉善哉！善男子！</span>), có ngay trước trong cùng đoạn.
@@ -51,7 +51,7 @@ Văn Thù ở cách xa một trăm mười do-tuần mà vẫn đặt tay lên �
 <p class="han">善財童子既得是已，普賢菩薩即伸右手摩觸其頂</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện tài đồng tử ký đắc thị dĩ, phổ hiền bồ tát tức thân hữu thủ ma xúc kỳ đỉnh</p>
 <p class="viet">Thiện-Tài đã được mười trí Ba la mật nầy rồi, Phổ Hiền Bồ Tát liền dơ tay hữu xoa đầu Thiện Tài.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 441a27–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 441a27–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thiện Tài đi qua hơn năm mươi vị thiện tri thức để đến được đây. Cử chỉ xoa đầu của hai vị Bồ Tát ở đầu và cuối quyển 80 như hai dấu ấn: trí tuệ mở đường, hạnh nguyện hoàn tất con đường.
@@ -62,7 +62,7 @@ Thiện Tài đi qua hơn năm mươi vị thiện tri thức để đến đư�
 <p class="han">當是之時，善財童子則次第得普賢菩薩諸行願海，與普賢等，與諸佛等，一身充滿一切世界</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương thị chi thời, thiện tài đồng tử tắc thứ đệ đắc phổ hiền bồ tát chư hành nguyện hải, dữ phổ hiền đẳng, dữ chư Phật đẳng, nhất thân sung mãn nhất thiết thế giới</p>
 <p class="viet">Đương lúc đó, Thiện Tài thứ đệ được những hạnh nguyện hải của Phổ Hiền Bồ Tát, đồng với Phổ Hiền, đồng với chư Phật một thân sung mãn tất cả thế giới</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 442b21–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 442b21–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hành trình của Thiện Tài khép lại bằng chữ đồng. Người học không đứng mãi bên dưới các bậc thầy. Đi hết đường tu, người ấy sống được chính hạnh nguyện của Phổ Hiền. Một thân đầy khắp thế giới là cách Hoa Nghiêm nói rằng đời sống của một người tỉnh thức không còn tách rời với muôn duyên quanh mình.

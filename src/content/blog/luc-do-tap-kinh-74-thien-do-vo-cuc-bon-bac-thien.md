@@ -15,7 +15,7 @@ source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Mở đầu chương Thiền, kinh giảng thiền độ vô cực là giữ tâm ngay thẳng, ý chuyên nhất. Kinh mô tả bốn thiền qua các ví dụ: người tránh oán thù vào núi sâu, suối trên đỉnh núi tự chảy ra, hoa sen còn trong nước, người tắm gội mặc áo mới. Đoạn này thường được dùng để nghiên cứu cách Khương Tăng Hội diễn đạt thiền bằng hình ảnh Hán.
+> **Tóm tắt nhanh:** Mở đầu chương Thiền, kinh giảng thiền độ vô cực là giữ tâm ngay thẳng, ý chuyên nhất. Kinh mô tả bốn thiền qua các ví dụ: người tránh oán thù vào núi sâu, suối trên đỉnh núi tự chảy ra, hoa sen còn trong nước, người tắm gội mặc áo mới. Đoạn này thường được dùng để nghiên cứu cách Thiền sư Khương Tăng Hội diễn đạt thiền bằng hình ảnh Hán.
 
 ## Bối cảnh
 

@@ -26,7 +26,7 @@ Phẩm 5 nói thế giới Hoa Tạng được nghiêm tịnh nhờ Tỳ-lô-gi�
 <p class="han">「諸佛子！乃往古世，過世界微塵數劫，復倍是數，有世界海，名：普門淨光明。此世界海中，有世界，名：勝音，依摩尼華網海住，須彌山微塵數世界而為眷屬，其形正圓，其地具有無量莊嚴，三百重眾寶樹輪圍山所共圍遶，一切寶雲而覆其上，清淨無垢，光明照耀，城邑宮殿如須彌山，衣服飲食隨念而至，其劫名曰：種種莊嚴。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Phật tử! Nãi vãng cổ thế, quá thế giới vi trần số kiếp, phục bội thị số, hữu thế giới hải, danh: phổ môn tịnh quang minh. Thử thế giới hải trung, hữu thế giới, danh: thắng âm, y ma ni hoa võng hải trú, tu di sơn vi trần số thế giới nhi vi quyến thuộc, kỳ hình chánh viên, kỳ địa cụ hữu vô lượng trang nghiêm, tam bách trùng chúng bảo thụ luân vi sơn sở cộng vi nhiễu, nhất thiết bảo vân nhi phúc kỳ thướng, thanh tịnh vô cấu, quang minh chiếu diệu, thành ấp cung điện như tu di sơn, y phục ẩm thực tùy niệm nhi chí, kỳ kiếp danh viết: chủng chủng trang nghiêm.</p>
 <p class="viet">Phổ Hiền Bồ Tát lại bảo đại chúng rằng: "Chư Phật tử! Quá thế giới vô trần số kiếp về thuở quá khứ, lại quá xấp bội thời gian đó, có thế giới hải tên Phổ Môn Tịnh Quang Minh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 053c21–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 053c21–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thời gian được kể bằng những con số không thể tính, theo lối văn quen thuộc của Hoa Nghiêm. Ý nghĩa: con đường Bồ-tát rất dài, không thành trong một sớm một chiều.
@@ -54,7 +54,7 @@ Thời gian được kể bằng những con số không thể tính, theo lối
 <p class="viet">Ðại quang minh thanh tịnh</p>
 <p class="viet">Như ngàn mặt nhựt mọc</p>
 <p class="viet">Chiếu khắp cõi hư không.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 054c11–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 054c11–c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mười pháp môn thái tử chứng được có cấu trúc rõ ràng: tam-muội, đà-la-ni, bát-nhã, rồi bốn tâm vô lượng (từ, bi, hỷ, xả), thần thông, nguyện, biện tài. Kinh nói rõ thái tử được như vậy là **nhờ sức tu căn lành từ trước**: không phải ân huệ bất ngờ.
@@ -103,7 +103,7 @@ Mười pháp môn thái tử chứng được có cấu trúc rõ ràng: tam-mu
 <p class="viet">Trải qua sát trần kiếp</p>
 <p class="viet">Như ông thấy nơi Phật</p>
 <p class="viet">Sẽ được trí như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 056a20–a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 056a20–a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Lời khen không phải lời hứa ban thưởng. Đức Phật chỉ ra con đường: vì lợi ích chúng sinh mà hướng đến bồ-đề; tu hành trong một cõi trải qua vô số kiếp; thấy Phật như thế nào thì sẽ được trí như thế ấy. Câu chuyện còn tiếp: Đại Oai Quang lần lượt gặp các đức Phật khác, được tam-muội, và cứ thế tiến dần.

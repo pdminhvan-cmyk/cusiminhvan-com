@@ -15,7 +15,7 @@ source: "CBETA T2145 (Hán)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài tựa Pháp Kính Kinh là văn bản thứ hai còn lại do Khương Tăng Hội viết, chép trong Xuất Tam Tạng Ký Tập quyển 6. Ông mở đầu bằng nhận định tâm là nguồn của mọi pháp, ca ngợi đời sống xuất gia, rồi nói về hai dịch giả An Huyền và Nghiêm Phật Điều. Chưa tìm được bản dịch Việt trọn bài; đoạn cuối trích bản dịch của Lê Mạnh Thát, các đoạn khác là diễn ý.
+> **Tóm tắt nhanh:** Bài tựa Pháp Kính Kinh là văn bản thứ hai còn lại do Thiền sư Khương Tăng Hội viết, chép trong Xuất Tam Tạng Ký Tập quyển 6. Ông mở đầu bằng nhận định tâm là nguồn của mọi pháp, ca ngợi đời sống xuất gia, rồi nói về hai dịch giả An Huyền và Nghiêm Phật Điều. Chưa tìm được bản dịch Việt trọn bài; đoạn cuối trích bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, các đoạn khác là diễn ý.
 
 ## Bối cảnh
 

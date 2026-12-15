@@ -26,14 +26,14 @@ index: false
 <p class="han">一切眾生，不能信知他人功德</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thiết chúng sanh, bất năng tín tri tha nhân công đức</p>
 <p class="viet">Này Đồng nữ! Tất cả chúng sanh chẳng thể tin biết công đức của người khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c05–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c05–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 72: vì sao không tin được - T0279</div><div class="kinh-body">
 <p class="han">一切眾生，不知報恩，無有智慧，其心濁亂，性不明了，本無志力，又退修行</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thiết chúng sanh, bất tri báo ân, vô hữu trí tuệ, kỳ tâm trọc loạn, tính bất minh liễu, bản vô chí lực, hựu thoái tu hành</p>
 <p class="viet">Nầy đồng nữ! Tất cả chúng sinh chẳng biết báo ân, không có trí huệ, tâm họ trược loạn, tánh chẳng sáng tỏ, vốn không chí lực lại thối thất sự tu hành.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c05–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c05–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bản Việt dịch sát bản Hán. Trước câu này Hán có lời khen: khéo thay, đồng nữ, ngươi tin biết công đức người khác, thật là hiếm có (<span class="han">汝能信知他人功德，是為希有</span>).
@@ -46,14 +46,14 @@ index: false
 <p class="han">爾時一切法音圓滿蓋王者，豈異人乎？今毘盧遮那如來、應、正等覺是也</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời nhất thiết pháp âm viên mãn cái vương giả, khải dị nhân hồ? Kim tỳ lô già na Như Lai, ưng, chánh đẳng giáo thị dã</p>
 <p class="viet">Nầy Thiện Nam Tử! Thuở xưa đó vua Nhất Thiết Pháp Ấm Viên Mãn Cái, chính là đức Tỳ Lô Giá Na Như Lai hiện nay vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c20–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c20–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 72: đồng nữ xưa là ai - T0279</div><div class="kinh-body">
 <p class="han">寶光童女者，即我身是</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bảo quang đồng nữ giả, tức ngã thân thị</p>
 <p class="viet">Bửu Quang Minh Đồng nữ chính là thân ta đây.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c20–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 395c20–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Hán gọi tắt là đồng nữ Bửu Quang (<span class="han">寶光童女</span>), bản Việt dùng tên đầy đủ Bửu Quang Minh như ở đoạn trước.
@@ -66,14 +66,14 @@ Kinh hay nối chuyện xưa với hiện tại như vậy. Ý không nằm ở 
 <p class="han">於善知識生同己心，令我精勤辦一切智助道法故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thiện tri thức sanh đồng kỷ tâm, lệnh ngã tinh cần biện nhất thiết trí trợ đạo pháp cố</p>
 <p class="viet">Một là nơi thiện tri thức sanh tâm đồng với mình, vì làm cho mình siêng năng làm xong pháp trợ đạo nhất thiết trí.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 396b27–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 396b27–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 73: tâm năng sanh - T0279</div><div class="kinh-body">
 <p class="han">於善知識生能生心，能生於我無上法故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thiện tri thức sanh năng sanh tâm, năng sanh ư ngã vô thướng pháp cố</p>
 <p class="viet">Năm là nơi thiện tri thức sanh tâm năng sanh, vì có thể sanh pháp vô thượng cho tôi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 396b27–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 396b27–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thiện Tài không xem người thầy như một thần tượng ở xa. Tâm đầu tiên là xem thiện tri thức như chính mình, vì người ấy giúp mình làm xong việc của mình. Người thầy là nơi nảy sinh điều tốt, như đất sinh ra mầm.
@@ -82,7 +82,7 @@ Thiện Tài không xem người thầy như một thần tượng ở xa. Tâm 
 <p class="han">同勇猛，能壞一切障礙山故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đồng dũng mãnh, năng hoại nhất thiết chướng ngại sơn cố</p>
 <p class="viet">Đồng dũng mãnh, vì có thể phá hoại tất cả núi chướng ngại.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 396c14–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 396c14–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Khởi mười tâm xong, Thiện Tài được đồng hạnh với dạ thần: đồng trí, đồng dũng mãnh, đồng lực. Học với thiện tri thức là dần dần cùng một chí hướng, không phải đứng ngoài ngưỡng mộ.

@@ -43,7 +43,7 @@ Năm trăm vị nhận đề mục thiền từ Đức Phật, vào rừng nỗ 
 
 Đây là bài đầu trong ba bài kệ song song của phẩm Đạo (277-279): vô thường, khổ, vô ngã. Cả ba giữ nguyên khung câu, chỉ đổi một chữ ở dòng đầu. Bài này là <span class="pali">sabbe saṅkhārā aniccā</span> - tất cả các hành đều vô thường.
 
-Điều đáng chú ý là chữ "thấy". Kệ không nói "khi biết rằng" mà nói <span class="pali">yadā paññāya passati</span> - khi lấy trí tuệ mà thấy. Hiểu vô thường như một mệnh đề thì ai cũng hiểu; thấy nó trong từng hơi thở, từng cảm thọ, mới là chuyện của tuệ quán. Bản Minh Châu viết hoa chữ "Tuệ" để nhấn điều ấy.
+Điều đáng chú ý là chữ "thấy". Kệ không nói "khi biết rằng" mà nói <span class="pali">yadā paññāya passati</span> - khi lấy trí tuệ mà thấy. Hiểu vô thường như một mệnh đề thì ai cũng hiểu; thấy nó trong từng hơi thở, từng cảm thọ, mới là chuyện của tuệ quán. Bản HT. Thích Minh Châu viết hoa chữ "Tuệ" để nhấn điều ấy.
 
 Kết quả của cái thấy ấy là <span class="pali">nibbindati dukkhe</span> - nhàm chán khổ. Nhàm chán ở đây không phải là chán đời, mà là thôi bám víu vào những gì vốn không đứng yên. Kệ gọi đó là <span class="pali">esa maggo visuddhiyā</span>, chính con đường thanh tịnh.
 

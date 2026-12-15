@@ -72,7 +72,7 @@ Tích người Một Áo là phép thử sống động cho câu kệ. Ý muốn
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp116-128/pli/ms](https://suttacentral.net/dhp116-128/pli/ms)
-- Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
+- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Ác.
 - Hán — Pháp Cú kinh T 210, phẩm Ác Hạnh: [suttacentral.net/t210.17/lzh/taisho](https://suttacentral.net/t210.17/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp116/en/sujato](https://suttacentral.net/dhp116/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Bà-la-môn Một Áo" (Cūḷekasāṭaka); bản Việt "Tích Truyện Pháp Cú", dịch theo *Buddhist Legends* của E. W. Burlingame.

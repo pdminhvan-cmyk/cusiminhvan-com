@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-Sau [bốn chặng bảy ngày](/blog/bay-tuan-sau-thanh-dao/) quanh cội Bồ-đề theo Luật Đại Phẩm, Đức Phật ngồi ở gốc cây Rājāyatana. Luật và chú giải Jātaka chưa có bản Việt Minh Châu trên SuttaCentral, nên các khối Pāli dưới đây kèm bản Anh có nguồn; phần tiếng Việt là diễn ý, không phải bản dịch.
+Sau [bốn chặng bảy ngày](/blog/bay-tuan-sau-thanh-dao/) quanh cội Bồ-đề theo Luật Đại Phẩm, Đức Phật ngồi ở gốc cây Rājāyatana. Luật và chú giải Jātaka chưa có bản Việt Hòa thượng Thích Minh Châu trên SuttaCentral, nên các khối Pāli dưới đây kèm bản Anh có nguồn; phần tiếng Việt là diễn ý, không phải bản dịch.
 
 ## Luật Đại Phẩm: bánh bột, mật và bốn bình bát đá
 
@@ -131,7 +131,7 @@ Diễn ý: hai anh em thương nhân quy y Phật và Pháp, thành cư sĩ hai 
 
 ## Nguồn tham khảo
 
-- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka 4 (pli-tv-kd1): Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali. Chưa có bản Việt Minh Châu; diễn ý không phải bản dịch.
+- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka 4 (pli-tv-kd1): Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali. Chưa có bản Việt HT. Thích Minh Châu; diễn ý không phải bản dịch.
 - Jātaka-aṭṭhakathā, Nidānakathā (Santikenidāna): bản Chaṭṭha Saṅgāyana của VRI. Diễn ý không phải bản dịch.
 - Tứ Phần Luật (T1428) quyển 31; Ngũ Phần Luật (T1421) quyển 15; Phật Bản Hạnh Tập Kinh (T190) phẩm 35: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.
 - Lalitavistara ch. 24 (ed. P. L. Vaidya): GRETIL.

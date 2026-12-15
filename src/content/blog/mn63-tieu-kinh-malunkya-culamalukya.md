@@ -123,7 +123,7 @@ Kinh kê ra đủ **mười một điều** người ấy đòi biết trước 
 | 10 | Gân cuốn tên | gân bò cái, trâu, nai, hay lừa |
 | 11 | Đầu mũi tên | tên nhọn, tên móc, tên như đầu sào, tên như răng bò, hay tên như kẽm gai |
 
-*(Hai mục ở hàng 10 — Pāḷi* bherava *và* semhāra *— bản Minh Châu dịch là "nai" và "lừa"; Chú giải lại giảng* bherava *là một loài khỉ đen (kāḷasīha) và* semhāra *cũng là một loài khỉ. Chỗ này **chưa đối chiếu** dứt khoát; ở đây giữ nguyên chữ bản dịch Việt.)*
+*(Hai mục ở hàng 10 — Pāḷi* bherava *và* semhāra *— bản HT. Thích Minh Châu dịch là "nai" và "lừa"; Chú giải lại giảng* bherava *là một loài khỉ đen (kāḷasīha) và* semhāra *cũng là một loài khỉ. Chỗ này **chưa đối chiếu** dứt khoát; ở đây giữ nguyên chữ bản dịch Việt.)*
 
 <img src="/images/posts/mn63-mui-ten-v1.webp" alt="Minh hoạ: người trúng tên độc nằm trên đất, thân nhân và vị y sĩ vây quanh lo lắng, mũi tên còn cắm nơi ngực" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 

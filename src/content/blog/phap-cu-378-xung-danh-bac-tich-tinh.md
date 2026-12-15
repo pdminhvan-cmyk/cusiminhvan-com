@@ -47,7 +47,7 @@ Chữ <span class="pali">santa</span> (an tịnh) xuất hiện dày đặc: th�
 
 Câu chuyện chỉ có những chi tiết rất nhỏ: không ngáp lớn, không vung tay chân. Nhưng chính những điều nhỏ ấy khiến cả Tăng chúng để ý. Sự an tịnh bên trong lộ ra ở dáng đi, không cần lời giới thiệu.
 
-Câu ba có một hình ảnh mạnh: người đã nhổ bỏ mồi nhử của thế gian (<span class="pali">vantalokāmiso</span>), như nhả ra thứ đã nuốt. Bản Minh Châu gọn lại là "bỏ thế vật". Người không còn bị mồi kéo thì tự nhiên lắng xuống, xứng gọi bậc tịch tịnh (<span class="pali">upasanto</span>).
+Câu ba có một hình ảnh mạnh: người đã nhổ bỏ mồi nhử của thế gian (<span class="pali">vantalokāmiso</span>), như nhả ra thứ đã nuốt. Bản HT. Thích Minh Châu gọn lại là "bỏ thế vật". Người không còn bị mồi kéo thì tự nhiên lắng xuống, xứng gọi bậc tịch tịnh (<span class="pali">upasanto</span>).
 
 > *Bài này là ghi chép học tập: phần lời kệ và tích truyện được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 

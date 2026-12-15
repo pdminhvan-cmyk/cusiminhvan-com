@@ -15,7 +15,7 @@ source: "CBETA T602 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** An Ban Thủ Ý Kinh (T602, 2 quyển) là bản kinh thiền quán hơi thở do An Thế Cao dịch vào thời Hậu Hán; Khương Tăng Hội về sau chú giải và viết bài tựa. "An ban" là phiên âm ānāpāna (hơi thở vào ra), "thủ ý" là giữ ý. Bài này giới thiệu kinh, các phép tu chính và quan hệ với Khương Tăng Hội.
+> **Tóm tắt nhanh:** An Ban Thủ Ý Kinh (T602, 2 quyển) là bản kinh thiền quán hơi thở do An Thế Cao dịch vào thời Hậu Hán; Thiền sư Khương Tăng Hội về sau chú giải và viết bài tựa. "An ban" là phiên âm ānāpāna (hơi thở vào ra), "thủ ý" là giữ ý. Bài này giới thiệu kinh, các phép tu chính và quan hệ với Khương Tăng Hội.
 
 ## Bối cảnh
 

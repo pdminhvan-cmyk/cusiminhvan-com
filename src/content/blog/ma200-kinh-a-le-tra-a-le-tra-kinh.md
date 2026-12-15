@@ -25,7 +25,7 @@ Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã �
 
 ## Bối cảnh
 
-Kinh thuộc quyển 54, phẩm Đại phẩm (<span class="han">大品</span>) của [Trung A-hàm](/tra-cuu/ky-vien/), Hán dịch do Tam tạng Cù-đàm Tăng-già-đề-bà (*Gautama Saṅghadeva*) đời Đông Tấn; bản Việt do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch và chú. Nguyên bản Hán khép lại bằng ghi chú số chữ "bốn ngàn năm trăm bảy mươi chữ" (<span class="han">四千五百七十字</span> <span class="hanviet-inline">(tứ thiên ngũ bách thất thập tự)</span>). Nhân vật khởi chuyện là [Tỳ-kheo A-lê-tra](/tra-cuu/arittha/) (<span class="han">阿梨吒</span>), "trước kia là một người Già-đà-bà-lê" (<span class="han">伽陀婆梨</span>) — theo bản Pāḷi tương đương là người xưa làm nghề bẫy chim ưng.
+Kinh thuộc quyển 54, phẩm Đại phẩm (<span class="han">大品</span>) của [Trung A-hàm](/tra-cuu/ky-vien/), Hán dịch do Tam tạng Cù-đàm Tăng-già-đề-bà (*Gautama Saṅghadeva*) đời Đông Tấn; bản Việt do HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch và chú. Nguyên bản Hán khép lại bằng ghi chú số chữ "bốn ngàn năm trăm bảy mươi chữ" (<span class="han">四千五百七十字</span> <span class="hanviet-inline">(tứ thiên ngũ bách thất thập tự)</span>). Nhân vật khởi chuyện là [Tỳ-kheo A-lê-tra](/tra-cuu/arittha/) (<span class="han">阿梨吒</span>), "trước kia là một người Già-đà-bà-lê" (<span class="han">伽陀婆梨</span>) — theo bản Pāḷi tương đương là người xưa làm nghề bẫy chim ưng.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 200 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>

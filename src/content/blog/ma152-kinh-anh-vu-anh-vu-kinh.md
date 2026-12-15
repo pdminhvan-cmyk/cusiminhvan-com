@@ -233,7 +233,7 @@ Thế Tôn hỏi: ngọn lửa cháy **nhờ cỏ cây** với ngọn lửa chá
 <span class="kinh-cite">MA 152 - T26 0669a12–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
 
-*Ghi chú bản dịch: ở vế sau, bản Việt (Tuệ Sỹ) chép "không đạt được xả, lạc và tịch tĩnh", nhưng nguyên văn Hán là <span class="han">從諸善法而得捨樂及於止息</span> <span class="hanviet-inline">(tùng chư thiện pháp nhi đắc xả lạc cập ư chỉ tức)</span> — <span class="han">而得</span> <span class="hanviet-inline">(nhi đắc)</span> nghĩa là "mà **được**". Tức hỷ xả do ly dục, từ các pháp thiện thì **đạt được** xả, lạc và tịch tĩnh (như phần diễn giải ngay trên); chữ "không" ở vế ly dục là chỗ lệch của bản Việt so với Hán.*
+*Ghi chú bản dịch: ở vế sau, bản Việt (HT. Thích Tuệ Sỹ) chép "không đạt được xả, lạc và tịch tĩnh", nhưng nguyên văn Hán là <span class="han">從諸善法而得捨樂及於止息</span> <span class="hanviet-inline">(tùng chư thiện pháp nhi đắc xả lạc cập ư chỉ tức)</span> — <span class="han">而得</span> <span class="hanviet-inline">(nhi đắc)</span> nghĩa là "mà **được**". Tức hỷ xả do ly dục, từ các pháp thiện thì **đạt được** xả, lạc và tịch tĩnh (như phần diễn giải ngay trên); chữ "không" ở vế ly dục là chỗ lệch của bản Việt so với Hán.*
 
 ## Bố thí vì lòng thương xót: pháp tạo phước thứ sáu
 

@@ -25,7 +25,7 @@ Tập 1 và 2 in năm 2001 (922 và 848 trang), tập 3 năm 2002 (912 trang), t
 
 Lời đầu sách điểm lại hai nỗ lực trước: bộ Đại Nam thiền uyển truyền đăng tập lục của An Thiền (1856) và bộ Việt Nam Phật điển tùng san (8 quyển) của Tổng hội Phật giáo Bắc Kỳ hợp tác với Viễn Đông Bác Cổ. Bộ sau in dập không qua nghiên cứu văn bản học, chỉ in chữ Hán, Nôm khi hai thứ chữ này đã ít người đọc, và dừng ở quyển 8 vì biến động năm 1945.
 
-<div class="kinh"><div class="kinh-head">Lời đầu sách - Hội đồng Hoằng pháp, Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời đầu sách - Hội đồng Hoằng pháp, Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam</div><div class="kinh-body">
 <p class="viet">Tuy nhiên, bộ Phật điển tùng san này mắc hai khuyết điểm lớn.</p>
 <span class="kinh-cite">Trích: Hội đồng Hoằng pháp, Lê Mạnh Thát: Tổng tập văn học Phật giáo Việt Nam (<a href="https://hoangphap.org/le-manh-that-tong-tap-van-hoc-phat-giao-viet-nam/" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
@@ -35,11 +35,11 @@ Tóm lại: (1) xếp theo niên đại tác gia, tác phẩm; (2) chỉ gồm t
 
 ## Các tác gia ngoài giới tu sĩ
 
-Phần lớn tác gia là thiền sư; ngoại lệ là Trần Thái Tông, Tuệ Trung Trần Quốc Tung, Trần Nhân Tông, Lê Thánh Tông, Ngô Thời Nhiệm và Nguyễn Du, được đưa vào vì tự nhận là thiền sư hoặc gắn bó với Phật giáo qua thơ văn.
+Phần lớn tác gia là thiền sư; ngoại lệ là Trần Thái Tông, Tuệ Trung Trần Quốc Tung, Phật hoàng Trần Nhân Tông, Lê Thánh Tông, Ngô Thời Nhiệm và Nguyễn Du, được đưa vào vì tự nhận là thiền sư hoặc gắn bó với Phật giáo qua thơ văn.
 
 ## Ba tập đã in
 
-Tập 1: Mâu Tử và Khương Tăng Hội (Lý Hoặc Luận, Lục Độ Tập Kinh). Tập 2: các tác dịch phẩm còn lại của Khương Tăng Hội và Sáu lá thư. Tập 3 (2002): ban biên tập chưa có mục lục xác thực, nên chưa giới thiệu.
+Tập 1: Mâu Tử và Thiền sư Khương Tăng Hội (Lý Hoặc Luận, Lục Độ Tập Kinh). Tập 2: các tác dịch phẩm còn lại của Khương Tăng Hội và Sáu lá thư. Tập 3 (2002): ban biên tập chưa có mục lục xác thực, nên chưa giới thiệu.
 
 ## Tra cứu trong bài
 

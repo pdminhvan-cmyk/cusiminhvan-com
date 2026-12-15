@@ -27,7 +27,7 @@ Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](
 
 Kinh thuộc quyển 48, nằm trong **Phẩm Song** (<span class="han">雙品</span> <span class="hanviet-inline">(song phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Đây là **Kinh Mã Ấp thứ nhất** — đầu kinh có bài kệ tóm tắt (*uddāna*) liệt kê các kinh trong phẩm: "Mã ấp và Mã ấp, Rừng Ngưu giác sa-la…"; cuối kinh ghi <span class="han">馬邑經第一竟（千三百四十七字）</span> <span class="hanviet-inline">(Mã Ấp kinh đệ nhất cánh (thiên tam bách tứ thập thất tự))</span> — "hết Kinh Mã Ấp, bài thứ nhất (1.347 chữ)". Trung A-hàm còn **Kinh Mã Ấp thứ hai** (MA183), tương đương Tiểu kinh Xóm ngựa (MN40).
 
-Nơi thuyết là nước **Ương-kị** (<span class="han">鴦騎國</span> <span class="hanviet-inline">(ương kỵ quốc)</span>; cước chú Tuệ Sỹ: còn đọc Ương-kì, Ương-già — một trong mười sáu nước lớn thời Phật, Pāḷi *Aṅga*), tại thị trấn **Mã ấp** (<span class="han">馬邑</span>, Pāḷi *assapura* — "xóm Ngựa", một nigama của Ương-kị), ngụ ở **chùa Mã lâm** (<span class="han">馬林寺</span> <span class="hanviet-inline">(mã lâm tự)</span>; theo cước chú, không rõ ở đâu). Khác với các bài kinh khởi từ câu hỏi của người ngoài, ở đây [Đức Phật](/tra-cuu/duc-phat/) chủ động gọi chư Tỳ-kheo và tự nêu đề tài.
+Nơi thuyết là nước **Ương-kị** (<span class="han">鴦騎國</span> <span class="hanviet-inline">(ương kỵ quốc)</span>; cước chú Hòa thượng Thích Tuệ Sỹ: còn đọc Ương-kì, Ương-già — một trong mười sáu nước lớn thời Phật, Pāḷi *Aṅga*), tại thị trấn **Mã ấp** (<span class="han">馬邑</span>, Pāḷi *assapura* — "xóm Ngựa", một nigama của Ương-kị), ngụ ở **chùa Mã lâm** (<span class="han">馬林寺</span> <span class="hanviet-inline">(mã lâm tự)</span>; theo cước chú, không rõ ở đâu). Khác với các bài kinh khởi từ câu hỏi của người ngoài, ở đây [Đức Phật](/tra-cuu/duc-phat/) chủ động gọi chư Tỳ-kheo và tự nêu đề tài.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 182 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊鴦騎國，與大比丘眾俱，往至馬邑，住馬林寺，及比丘眾。</p>
@@ -75,7 +75,7 @@ Chặng đầu là **thân hành thanh tịnh** (Pāḷi *parisuddho kāyasamāc
 <span class="kinh-cite">MA 182 - T26 0724c27–0725a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
-Cụm "chánh đại quang minh" dịch chữ Hán <span class="han">仰向發露</span> (ngưỡng hướng phát lộ); theo cước chú Tuệ Sỹ, Pāḷi tương ứng là *uttāno vivaṭo* — "cởi mở, không che đậy".
+Cụm "chánh đại quang minh" dịch chữ Hán <span class="han">仰向發露</span> (ngưỡng hướng phát lộ); theo cước chú HT. Thích Tuệ Sỹ, Pāḷi tương ứng là *uttāno vivaṭo* — "cởi mở, không che đậy".
 
 ### 2. Khẩu hành thanh tịnh
 
@@ -100,7 +100,7 @@ Từ chặng này nội dung riêng rõ rệt. **Thủ hộ các căn**: thườ
 <span class="kinh-cite">MA 182 - T26 0725a25–0725b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
-Hai chỗ ở khối này bản Hán dịch lệch, cước chú Tuệ Sỹ đã chỉ ra: "không đắm nhiễm vị của sắc" dịch chữ <span class="han">不味色</span> <span class="hanviet-inline">(bất vị sắc)</span> — bản Hán hiểu *anuvyañjana* (tùy tướng, chi tiết nhỏ khi thấy sắc) thành "vị, hương vị"; và cụm "Do nguyên nhân gì mà…" vốn dịch chữ Hán <span class="han">謂忿諍故</span> <span class="hanviet-inline">(vị phẫn tránh cố)</span> ("vì sự phẫn nộ và tranh cãi") — chữ này có thể là chỗ bản Hán hiểu nhầm *adhikaraṇa* (nguyên nhân) thành "tranh cãi".
+Hai chỗ ở khối này bản Hán dịch lệch, cước chú HT. Thích Tuệ Sỹ đã chỉ ra: "không đắm nhiễm vị của sắc" dịch chữ <span class="han">不味色</span> <span class="hanviet-inline">(bất vị sắc)</span> — bản Hán hiểu *anuvyañjana* (tùy tướng, chi tiết nhỏ khi thấy sắc) thành "vị, hương vị"; và cụm "Do nguyên nhân gì mà…" vốn dịch chữ Hán <span class="han">謂忿諍故</span> <span class="hanviet-inline">(vị phẫn tránh cố)</span> ("vì sự phẫn nộ và tranh cãi") — chữ này có thể là chỗ bản Hán hiểu nhầm *adhikaraṇa* (nguyên nhân) thành "tranh cãi".
 
 ### 6. Chánh tri khi ra vào
 
@@ -190,7 +190,7 @@ Ba danh hiệu sau dùng đúng khuôn ở mục 1, chỉ đổi động từ ch
 
 Sức mạnh của bài kinh nằm ở **cấu trúc tăng tiến**: thân, khẩu, ý, mạng thanh tịnh làm nền giới; trên nền ấy mới thủ hộ căn, giữ chánh tri, rồi sống viễn ly để đoạn năm triền cái và vào định; từ định bất động mới mở ra lậu tận trí. Mỗi chặng là điều kiện cho chặng sau — và sau mỗi chặng Phật đều chặn một cái bẫy: **dừng lại quá sớm**. Điệp khúc "chớ để mong cầu nghĩa Sa-môn mà lạc mất nghĩa Sa-môn" chính là lời cảnh báo cốt lõi: giữ giới sạch một chút, nhập được chút định, liền tưởng "vậy là đủ" — Phật không cho phép dừng chừng nào lậu hoặc chưa tận.
 
-Chi tiết đáng chú ý là cách **bốn danh hiệu** được định nghĩa lại. "Sa-môn", "Bà-la-môn" vốn là nhãn xã hội — ai khoác áo tu, ai sinh dòng Bà-la-môn thì được gọi. Phật kéo chúng về **nội dung**: phải *đình chỉ*, *xa lìa*, *tắm sạch* các ác pháp mới xứng. Cước chú Tuệ Sỹ cho thấy đây là lối chơi chữ Pāḷi: *samaṇa* ← *sammati* (làm lắng dịu), *brāhmaṇa* ← *bāheti* (loại bỏ), *ariya* ← *ārakā* (cách xa) — cùng một lối định nghĩa bằng động từ như bản Pāḷi MN39. Bản Hán chỉ giữ bốn trong bảy danh hiệu của MN39, và riêng "Tịnh dục" (<span class="han">淨浴</span>) tương ứng *nahātaka* — "bậc đã tắm sạch" — chứ không phải "tịnh dục" theo nghĩa thông thường.
+Chi tiết đáng chú ý là cách **bốn danh hiệu** được định nghĩa lại. "Sa-môn", "Bà-la-môn" vốn là nhãn xã hội — ai khoác áo tu, ai sinh dòng Bà-la-môn thì được gọi. Phật kéo chúng về **nội dung**: phải *đình chỉ*, *xa lìa*, *tắm sạch* các ác pháp mới xứng. Cước chú HT. Thích Tuệ Sỹ cho thấy đây là lối chơi chữ Pāḷi: *samaṇa* ← *sammati* (làm lắng dịu), *brāhmaṇa* ← *bāheti* (loại bỏ), *ariya* ← *ārakā* (cách xa) — cùng một lối định nghĩa bằng động từ như bản Pāḷi MN39. Bản Hán chỉ giữ bốn trong bảy danh hiệu của MN39, và riêng "Tịnh dục" (<span class="han">淨浴</span>) tương ứng *nahātaka* — "bậc đã tắm sạch" — chứ không phải "tịnh dục" theo nghĩa thông thường.
 
 Cần nói thêm: lộ trình MA182 tuy gọn mà đủ hai trụ **giới–định–tuệ**. Phần tuệ ở đây chỉ nêu **lậu tận trí** (một minh), không kể túc mạng minh và thiên nhãn minh như MN39; nhưng điều đáng lưu ý là lậu tận trí trong bản Hán quán **cả Bốn Thánh Đế về Khổ lẫn bốn điều tương ứng về Lậu** — một cách trình bày song song "khổ" và "lậu" rất đặc trưng của Trung A-hàm.
 

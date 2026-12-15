@@ -25,7 +25,7 @@ index: false
 
 Sáu Ba-la-mật được giải trong phần giải thích phẩm đầu kinh Đại phẩm Bát-nhã. Theo tiêu đề các chương trong CBETA, bố thí (檀) ở quyển 11-12, trì giới (尸羅) quyển 13-14, nhẫn nhục (羼提) quyển 14-15, tinh tấn (毘梨耶) quyển 15-16, thiền (禪) quyển 17, Bát-nhã quyển 18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1509_011" target="_blank" rel="noopener">CBETA T1509_011</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T1509_012" target="_blank" rel="noopener">CBETA T1509_012</a>). Theo <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Wikipedia, Da Zhidu Lun</a>, La-thập dịch đủ 34 quyển đầu, nên phần này là bản dịch không lược.
 
-Bài này chỉ đọc phần bố thí, vì ở đó luận định nghĩa chữ Ba-la-mật dùng chung cho cả sáu. Bản Việt là của HT. Thích Thiện Siêu (<a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>). Lưu ý: bản Việt đánh số chương khác với tiêu đề trong CBETA (ví dụ CBETA ghi <span class="han">檀相義第十九</span>, bản Việt ghi Chương 19; nhưng phần Bát-nhã CBETA ghi thứ 29, bản Việt ghi Chương 27).
+Bài này chỉ đọc phần bố thí, vì ở đó luận định nghĩa chữ Ba-la-mật dùng chung cho cả sáu. Bản Việt là của HT. Thích Thiện Siêu (<a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>). Lưu ý: bản Việt đánh số chương khác với tiêu đề trong CBETA (ví dụ CBETA ghi <span class="han">檀相義第十九</span>, bản Việt ghi Chương 19; nhưng phần Bát-nhã CBETA ghi thứ 29, bản Việt ghi Chương 27).
 
 ## Thế nào là Đàn
 

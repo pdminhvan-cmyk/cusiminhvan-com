@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán vào đời Tống (435–443). Bản Việt của Thích Đức Thắng, Tuệ Sỹ hiệu đính. Nhân vật chính là Tôn giả **Phú-lan-na** (<span class="han">富樓那</span> <span class="hanviet-inline">(Phú-lâu-na)</span>, *Puṇṇa*) — cùng là vị Puṇṇa người xứ [Sunāparanta](/tra-cuu/sunaparanta/) trong [MN145](/blog/mn145-kinh-giao-gioi-phu-lau-na-punnovada/) (ở đó phiên là "Phú-lâu-na"). Kinh mở đầu không có chuyện dẫn nhập: ngài đến đảnh lễ Thế Tôn đang trú tại vườn Cấp Cô Độc, rừng Kỳ-đà, nước Xá-vệ, rồi thưa thỉnh.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán vào đời Tống (435–443). Bản Việt của Thích Đức Thắng, Hòa thượng Thích Tuệ Sỹ hiệu đính. Nhân vật chính là Tôn giả **Phú-lan-na** (<span class="han">富樓那</span> <span class="hanviet-inline">(Phú-lâu-na)</span>, *Puṇṇa*) — cùng là vị Puṇṇa người xứ [Sunāparanta](/tra-cuu/sunaparanta/) trong [MN145](/blog/mn145-kinh-giao-gioi-phu-lau-na-punnovada/) (ở đó phiên là "Phú-lâu-na"). Kinh mở đầu không có chuyện dẫn nhập: ngài đến đảnh lễ Thế Tôn đang trú tại vườn Cấp Cô Độc, rừng Kỳ-đà, nước Xá-vệ, rồi thưa thỉnh.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 311 ¶1</div><div class="kinh-body">
 <p class="han">爾時，尊者富樓那來詣佛所，稽首禮足，退住一面，白佛言：</p>

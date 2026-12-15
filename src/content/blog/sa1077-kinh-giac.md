@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Tên bài trong bản Hán chỉ vỏn vẹn một chữ **Giặc** (<span class="han">賊</span> <span class="hanviet-inline">(tặc)</span>) — tức *tên cướp* — lấy ngay nhân vật trung tâm làm nhan đề.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Tên bài trong bản Hán chỉ vỏn vẹn một chữ **Giặc** (<span class="han">賊</span> <span class="hanviet-inline">(tặc)</span>) — tức *tên cướp* — lấy ngay nhân vật trung tâm làm nhan đề.
 
 Mở đầu (<span class="han">如是我聞</span> <span class="hanviet-inline">(như thị ngã văn)</span>, "Tôi nghe như vầy"), [Đức Phật](/tra-cuu/duc-phat/) đang du hành nhân gian ở **nước Ương-cù-đa-la** (<span class="han">央瞿多羅國</span> <span class="hanviet-inline">(Ương-cù-đa-la quốc)</span>) và đi qua **rừng Đà-bà-xà-lê-ca** (<span class="han">陀婆闍梨迦林</span> <span class="hanviet-inline">(Đà-bà-xà-lê-ca lâm)</span>) — địa danh phiên âm, **chưa đối chiếu** được với tên Pāḷi tương ứng. Tên cướp ở đây gọi là **Ương-cù-lợi-ma-la** (<span class="han">央瞿利摩羅</span>, phiên âm của *Aṅgulimāla*, "vòng ngón tay"); người chăn bò, chăn dê, nhặt củi gặp Ngài trên đường liền vội can ngăn.
 

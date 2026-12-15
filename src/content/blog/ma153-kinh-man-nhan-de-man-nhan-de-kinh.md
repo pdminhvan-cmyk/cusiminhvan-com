@@ -25,7 +25,7 @@ Phần trước, phẩm Phạm Chí (MA142-151): bắt đầu từ [MA142 - Kinh
 
 ## Bối cảnh
 
-Kinh là bài **thứ 153** của Trung A-hàm, thuộc quyển 38, **phẩm Phạm Chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>); cuối kinh ghi <span class="han">鬚閑提經第二竟（四千一百二十一字）</span> <span class="hanviet-inline">(tu nhàn đề kinh đệ nhị cánh (tứ thiên nhất bách nhị thập nhất tự))</span> — "hết Kinh Man-nhàn-đề, bài thứ hai (4.121 chữ)". Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
+Kinh là bài **thứ 153** của Trung A-hàm, thuộc quyển 38, **phẩm Phạm Chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>); cuối kinh ghi <span class="han">鬚閑提經第二竟（四千一百二十一字）</span> <span class="hanviet-inline">(tu nhàn đề kinh đệ nhị cánh (tứ thiên nhất bách nhị thập nhất tự))</span> — "hết Kinh Man-nhàn-đề, bài thứ hai (4.121 chữ)". Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
 
 Nơi thuyết là nước **[Câu-lâu-sấu](/tra-cuu/kuru/)** (<span class="han">拘樓瘦</span>, tức xứ Kuru); Đức Phật trú trong **Đệ nhất tịnh thất** của một Bà-la-môn tên **[Bà-la-bà](/tra-cuu/bharadvaja/)** (<span class="han">婆羅婆</span>, Bhāradvāja), nằm nghỉ trên một **đệm cỏ** — chính chỗ nằm ấy châm ngòi cho câu chuyện. Nhân vật đối thoại là **Dị học Man-nhàn-đề** (<span class="han">鬚閑提異學</span> <span class="hanviet-inline">(tu nhàn đề dị học)</span>) — một du sĩ ngoại đạo, trong kinh gọi Thế Tôn bằng danh "Cù-đàm" (<span class="han">瞿曇</span>), lối xưng hô của người ngoài đạo.
 
@@ -338,7 +338,7 @@ Thế Tôn gọi "**Lành thay! Hãy đến đây, Tỳ-kheo!**" — lối thọ
 
 ## Giải thích
 
-**1. "Phá hoại" hay "chế ngự"?** Bản Hán ghi lời mắng là <span class="han">敗壞地</span> <span class="hanviet-inline">(bại hoại địa)</span> — Tuệ Sỹ dịch "kẻ phá hoại, kẻ vô dụng"; tương đương chữ Pāḷi *bhūnahu* ("kẻ phá hoại sự sống") trong MN75. Man-nhàn-đề theo một học thuyết lấy việc **nuôi lớn sáu căn** làm lý tưởng, nên thấy Phật dạy **chế ngự** sáu căn là "chặn đứng sự sống". Cả bài kinh tháo gỡ hiểu lầm gốc ấy: cái ông gọi là "sống" thật ra là chạy theo cơn khát không đáy.
+**1. "Phá hoại" hay "chế ngự"?** Bản Hán ghi lời mắng là <span class="han">敗壞地</span> <span class="hanviet-inline">(bại hoại địa)</span> — HT. Thích Tuệ Sỹ dịch "kẻ phá hoại, kẻ vô dụng"; tương đương chữ Pāḷi *bhūnahu* ("kẻ phá hoại sự sống") trong MN75. Man-nhàn-đề theo một học thuyết lấy việc **nuôi lớn sáu căn** làm lý tưởng, nên thấy Phật dạy **chế ngự** sáu căn là "chặn đứng sự sống". Cả bài kinh tháo gỡ hiểu lầm gốc ấy: cái ông gọi là "sống" thật ra là chạy theo cơn khát không đáy.
 
 **2. "Tưởng điên đảo": vì sao khổ lại thấy là sướng.** Mấu chốt tâm lý nằm ở ảnh dụ người cùi. Người cùi vì **thân căn hư hoại** nên hơ lửa thấy dễ chịu; chúng sanh vì **tuệ nhãn chưa tịnh** nên đắm dục thấy là lạc. Lửa chưa bao giờ hết nóng; dục chưa bao giờ hết khổ — chỉ nhận thức bị méo. Vì vậy "ly dục" không phải là ép bỏ một niềm vui, mà là chữa lành cái nhìn để thôi gãi vào vết thương.
 

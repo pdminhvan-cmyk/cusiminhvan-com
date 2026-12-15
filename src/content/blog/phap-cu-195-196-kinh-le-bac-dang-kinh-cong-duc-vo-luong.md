@@ -72,7 +72,7 @@ Tích truyện làm rõ điều đó bằng một phép thử nhẹ nhàng. Ngư
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
-- Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Phật Đà.
+- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Phật Đà.
 - Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp196/en/sujato](https://suttacentral.net/dhp196/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện bảo tháp vàng của Phật Ca-diếp (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

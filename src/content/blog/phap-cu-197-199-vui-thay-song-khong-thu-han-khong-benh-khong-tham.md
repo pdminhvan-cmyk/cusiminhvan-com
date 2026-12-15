@@ -48,7 +48,7 @@ Sáng hôm ấy, theo lệ thường, Đức Phật quán xét thế gian và th
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngã sinh dĩ an, bất uấn ư oán; chúng nhân hữu oán, ngã hành vô oán. Ngã sinh dĩ an, bất bệnh ư bệnh; chúng nhân hữu bệnh, ngã hành vô bệnh. Ngã sinh dĩ an, bất thích ư ưu; chúng nhân hữu ưu, ngã hành vô ưu.</em><br/>
 <strong>Nghĩa từ:</strong> 我生已安 <em>ngã sinh dĩ an</em> = ta sống (đời này) đã an vui · 慍 <em>uấn</em> = ôm giận, hờn · 怨 <em>oán</em> = oán thù · 病 <em>bệnh</em> = bệnh tật · 慼 <em>thích</em> = buồn rầu, lo rầu · 憂 <em>ưu</em> = lo âu · 眾人 <em>chúng nhân</em> = mọi người, số đông · 行 <em>hành</em> = sống, cư xử (ở đây: Ta sống/đi mà vẫn…).</p>
 
-<p class="kinh-note">Vế thứ ba có một chỗ lệch nhẹ giữa các bản: Pāḷi dùng <span class="pali">ussuka</span> (bận rộn, hối hả tìm cầu ngũ dục — nên bản Việt Minh Châu dịch "rộn ràng"), còn bản Hán 法句經 lại chuyển thành 憂 <em>ưu</em> (lo âu, sầu muộn). Hai truyền bản nhấn vào hai sắc thái của cùng một cái tâm không yên; ý cốt lõi — sống giữa đám náo động mà lòng mình lặng — vẫn là một.</p>
+<p class="kinh-note">Vế thứ ba có một chỗ lệch nhẹ giữa các bản: Pāḷi dùng <span class="pali">ussuka</span> (bận rộn, hối hả tìm cầu ngũ dục — nên bản Việt HT. Thích Minh Châu dịch "rộn ràng"), còn bản Hán 法句經 lại chuyển thành 憂 <em>ưu</em> (lo âu, sầu muộn). Hai truyền bản nhấn vào hai sắc thái của cùng một cái tâm không yên; ý cốt lõi — sống giữa đám náo động mà lòng mình lặng — vẫn là một.</p>
 
 ## Ý nghĩa
 
@@ -73,7 +73,7 @@ Bản chú giải cũng lưu ý: ở đây "bệnh" không chỉ là ốm đau t
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp197-208/pli/ms](https://suttacentral.net/dhp197-208/pli/ms)
-- Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm An Lạc.
+- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm An Lạc.
 - Hán — Pháp Cú kinh T 210, phẩm An Ninh 安寧品: [suttacentral.net/t210.23/lzh/taisho](https://suttacentral.net/t210.23/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp197/en/sujato](https://suttacentral.net/dhp197/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Hai hoàng tộc tranh giành nước" (Ñātikalahavūpasamanavatthu); bản Việt và tạp chí Nghiên cứu Phật học.

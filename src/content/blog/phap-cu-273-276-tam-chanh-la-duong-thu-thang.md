@@ -47,7 +47,7 @@ Một lần, sau khi du hành khắp xứ, Đức Phật trở về [Xá-vệ](/
 
 Câu chuyện mở phẩm Đạo bằng một chi tiết rất đời thường: một nhóm người vừa đi đường xa về, ngồi kể đường nào dễ, đường nào khó. Đức Phật nắm lấy chính đề tài ấy mà chuyển hướng.
 
-Kệ 273 xếp bốn cái "nhất" thành hàng: trong các con đường, Tám chi phần (<span class="pali">aṭṭhaṅgiko</span>) là nhất; trong các sự thật, bốn câu (<span class="pali">caturo padā</span>) - tức [Bốn sự thật](/tra-cuu/tu-dieu-de/); trong các pháp, ly tham (<span class="pali">virāgo</span>); và trong loài hai chân, bậc có mắt (<span class="pali">cakkhumā</span>). Bản Minh Châu dịch sát: "Tám chánh", "Bốn câu", "Pháp nhãn".
+Kệ 273 xếp bốn cái "nhất" thành hàng: trong các con đường, Tám chi phần (<span class="pali">aṭṭhaṅgiko</span>) là nhất; trong các sự thật, bốn câu (<span class="pali">caturo padā</span>) - tức [Bốn sự thật](/tra-cuu/tu-dieu-de/); trong các pháp, ly tham (<span class="pali">virāgo</span>); và trong loài hai chân, bậc có mắt (<span class="pali">cakkhumā</span>). Bản HT. Thích Minh Châu dịch sát: "Tám chánh", "Bốn câu", "Pháp nhãn".
 
 Kệ 274 khẳng định không có đường nào khác (<span class="pali">natthañño</span>) đưa đến sự thanh tịnh của cái thấy, và con đường này làm [Ma](/tra-cuu/ma-vuong/) quân mê loạn. Kệ 275 nói đến mục đích: chấm dứt khổ, và gọi con đường là thứ để nhổ mũi tên (<span class="pali">sallakantanaṃ</span>), bản Việt dịch "gai chướng diệt".
 

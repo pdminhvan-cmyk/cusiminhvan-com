@@ -29,7 +29,7 @@ Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại thành [Vương Xá]
 <span class="kinh-cite">MA 9 - T26 0429c29–0430a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma9/vi/tue_sy" target="_blank" rel="noopener">ma9/vi/tue_sy</a>)</span>
 </div></div>
 
-Đây là bản Hán của bài kinh, do ngài Cù-đàm Tăng-già-đề-bà dịch đời Đông Tấn; bản Việt do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch. Cuối kinh có ghi số chữ: "bảy xe kinh thứ chín, hết — hai ngàn năm trăm lẻ tám chữ" (<span class="han">七車經第九竟（二千五百八字）</span> <span class="hanviet-inline">(Thất Xa kinh đệ cửu cánh (nhị thiên ngũ bách bát tự))</span>).
+Đây là bản Hán của bài kinh, do ngài Cù-đàm Tăng-già-đề-bà dịch đời Đông Tấn; bản Việt do HT. [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch. Cuối kinh có ghi số chữ: "bảy xe kinh thứ chín, hết — hai ngàn năm trăm lẻ tám chữ" (<span class="han">七車經第九竟（二千五百八字）</span> <span class="hanviet-inline">(Thất Xa kinh đệ cửu cánh (nhị thiên ngũ bách bát tự))</span>).
 
 ## Tám phẩm khiến Tôn giả Mãn Từ Tử được tán thán
 
@@ -285,7 +285,7 @@ Hai vị Hiền giả cùng khen ngợi nhau như vậy rồi hoan hỷ phụng 
 | Mục đích tối hậu | "Vô dư Niết-bàn" (無餘涅槃) | "Vô thủ trước Bát-niết-bàn" (*anupādāparinibbāna*) |
 | Kết kinh | Khen nhau, "hoan hỷ phụng hành, đứng dậy trở về chỗ nghỉ" | "Hai bậc đại long (*mahānāga*) tùy hỷ" (không nói trở về) |
 
-> *Lưu ý phiên âm:* địa danh Hán <span class="han">婆雞帝</span> (Bà-kê-đế) được bản Việt Tuệ Sỹ phiên là "Sa-kê-đế"; <span class="han">拘薩羅</span> = Câu-tát-la (Kosala). Âm Hán-Việt tên kinh <span class="han">七車經</span> = "Thất Xa kinh" (chuyển âm, nguồn `kit/tools/hanviet.json`).
+> *Lưu ý phiên âm:* địa danh Hán <span class="han">婆雞帝</span> (Bà-kê-đế) được bản Việt HT. Thích Tuệ Sỹ phiên là "Sa-kê-đế"; <span class="han">拘薩羅</span> = Câu-tát-la (Kosala). Âm Hán-Việt tên kinh <span class="han">七車經</span> = "Thất Xa kinh" (chuyển âm, nguồn `kit/tools/hanviet.json`).
 
 ## Tra cứu trong bài
 

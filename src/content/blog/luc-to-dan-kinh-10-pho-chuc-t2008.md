@@ -71,7 +71,7 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Trên động có bất động,</p>
 <p class="viet">Bất động là bất động,</p>
 <p class="viet">Vô tình không Phật tánh.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 360c28–361a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 360c28–361a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: tông này vốn không tranh - T2008</div><div class="kinh-body">
@@ -123,7 +123,7 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Tranh tức mất ý đạo,</p>
 <p class="viet">Chấp nghịch tranh pháp môn,</p>
 <p class="viet">Tự tánh vào sanh tử.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 361a07–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 361a07–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đất tâm chứa hạt giống
@@ -141,7 +141,7 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Mưa rưới thảy nảy mầm,</p>
 <p class="viet">Đốn ngộ hoa tình rồi,</p>
 <p class="viet">Quả Bồ-đề tự thành.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 361b08–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 361b08–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Kệ tự tánh chân Phật
@@ -195,7 +195,7 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Tánh tịnh thường ở trong hóa thân,</p>
 <p class="viet">Tánh khiến hóa thân hành chánh đạo,</p>
 <p class="viet">Về sau viên mãn thật không cùng.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a08–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a08–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: chẳng thấy tự tánh mà tìm Phật bên ngoài - T2008</div><div class="kinh-body">
@@ -235,7 +235,7 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Cứu độ người đời phải tự tu,</p>
 <p class="viet">Bảo ông người học đạo đời sau,</p>
 <p class="viet">Không khởi thấy này rất xa xôi.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a18–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a18–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Lời dặn cuối
@@ -243,7 +243,7 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: chớ khóc lóc theo thế gian - T2008</div><div class="kinh-body">
 <p class="han">師說偈已，告曰：「汝等好住。吾滅度後，莫作世情悲泣雨淚，受人弔問、身著孝服，非吾弟子，亦非正法。但識自本心，見自本性，無動無靜，無生無滅，無去無來，無是無非，無住無往。恐汝等心迷，不會吾意，今再囑汝，令汝見性。吾滅度後，依此修行，如吾在日；若違吾教，縱吾在世，亦無有益。」復說偈曰：</p>
 <p class="viet">Tổ nói kệ rồi bảo rằng: “Các ông ở lại an vui, sau khi tôi diệt độ, chớ làm theo thế gian khóc lóc như mưa, nhận lễ vật điếu tang, thân mặc hiếu phục, chẳng phải là đệ tử của tôi cũng không phải là chánh pháp. Chỉ biết tự bản tâm, thấy tự bản tánh, không động không tịnh, không sanh không diệt, không đi không lại, không phải không quấy, không trụ không vãng, e các ông trong tâm mê, không hiểu ý tôi, nay lại dặn dò các ông khiến các ông thấy tánh. Sau khi tôi diệt độ, y theo đây tu hành, như ngày tôi còn sống, nếu trái lời tôi dạy, giả sử tôi còn ở đời, cũng không có lợi ích gì. Tổ lại nói kệ rằng:</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a24–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a24–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa

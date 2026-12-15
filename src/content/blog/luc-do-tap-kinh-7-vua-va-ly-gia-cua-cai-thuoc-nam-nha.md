@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là chuyện thứ 7 trong 91 chuyện của [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) (T152, 8 quyển), bản Hán do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3). Chuyện nằm ở quyển 1, thuộc chương **Bố thí độ vô cực** (các chuyện 1–26), tức nhóm truyện minh họa hạnh [bố thí](/tra-cuu/bo-thi/) trong sáu [ba-la-mật](/tra-cuu/ba-la-mat/) của [Bồ-tát](/tra-cuu/bo-tat/).
+Đây là chuyện thứ 7 trong 91 chuyện của [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) (T152, 8 quyển), bản Hán do [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3). Chuyện nằm ở quyển 1, thuộc chương **Bố thí độ vô cực** (các chuyện 1–26), tức nhóm truyện minh họa hạnh [bố thí](/tra-cuu/bo-thi/) trong sáu [ba-la-mật](/tra-cuu/ba-la-mat/) của [Bồ-tát](/tra-cuu/bo-tat/).
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
@@ -44,7 +44,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Rạng ngày liền ra đi. Dân chúng vui mừng, đều được như ý. Vua thấy nhà giàu trong nước chỗ ở đẹp đẽ, lợp ngói vàng bạc, phục sức lộng lẫy. Vua rất vui mừng, bèn nói:</p>
 <span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 7 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xưa có Bồ tát làm đại quốc vương, lấy điều ngay thẳng trị dân, lòng không thiên lệch, nhưng không đi xem xét dân tình. Vị tướng quốc tâu: “Xin vua đi xem một lần”. Vua nói: “Tốt lắm”. Hôm sau liền đi. Dân chúng vui vẻ, đều được như ý, vua thấy nhà giàu trong nước ở nhà đẹp đẽ, lợp ngói vàng bạc, ăn mặc rực đường.</p>

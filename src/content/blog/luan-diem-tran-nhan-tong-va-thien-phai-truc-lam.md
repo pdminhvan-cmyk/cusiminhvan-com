@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Trong Toàn tập Trần Nhân Tông, Lê Mạnh Thát xem việc vua Trần Nhân Tông lập dòng thiền Trúc Lâm Yên Tử là sự kiện mang tính bước ngoặt: một dòng thiền thuần túy Việt Nam, với chủ trương sống giữa đời mà vui đạo. Trong phân kỳ của ông, Trần Nhân Tông mở đầu thời kỳ thứ tư.
+> **Tóm tắt nhanh:** Trong Toàn tập Phật hoàng Trần Nhân Tông, Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát xem việc vua Trần Nhân Tông lập dòng thiền Trúc Lâm Yên Tử là sự kiện mang tính bước ngoặt: một dòng thiền thuần túy Việt Nam, với chủ trương sống giữa đời mà vui đạo. Trong phân kỳ của ông, Trần Nhân Tông mở đầu thời kỳ thứ tư.
 
 ## Bối cảnh
 

@@ -10,7 +10,7 @@ tags: ["trung a-hàm", "ma185", "ngưu giác sa-la lâm", "hòa hợp", "hán t�
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma185-hero-v3.webp"
 heroAlt: "Kinh Ngưu Giác Sa-la Lâm — Trung A-hàm 185, bản Hán tạng tương đương MN31"
-source: "SuttaCentral — MA 185 牛角娑羅林經 (Taishō T26, tr. 729b29–731a27) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 185 牛角娑羅林經 (Taishō T26, tr. 729b29–731a27) + bản Việt Hòa thượng Thích Tuệ Sỹ"
 draft: false
 index: false
 ---

@@ -59,7 +59,7 @@ Phẩm này tiếp nối [Phẩm Thăng Đâu Suất Thiên Cung](/blog/hoa-nghi
 <p class="viet">Âm thinh cũng chẳng phải</p>
 <p class="viet">Nhưng chẳng lìa sắc, thinh</p>
 <p class="viet">Thấy thần lực của Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 121c09–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 121c09–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Khổ kệ mở đầu nói Như Lai chẳng xuất thế cũng chẳng nhập [Niết-bàn](/tra-cuu/niet-ban/): sinh và diệt chỉ là thị hiện. Hai câu cuối cân bằng rất khéo: sắc thân không phải Phật, nhưng cũng không rời sắc và tiếng mà thấy được Phật. Không chấp hình tướng, cũng không coi thường hình tướng.
@@ -105,7 +105,7 @@ Khổ kệ mở đầu nói Như Lai chẳng xuất thế cũng chẳng nhập [
 <p class="viet">Gieo trồng tất tươi tốt</p>
 <p class="viet">Tâm thanh tịnh như vậy</p>
 <p class="viet">Xuất sanh các Phật pháp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 122a24–a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 122a24–a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ba ví dụ gần gũi: mắt sáng nhờ mặt trời mà thấy màu sắc, sức bền bỉ giúp lặn tới đáy biển, ruộng tốt gieo gì cũng lớn. Điểm chung là điều kiện bên trong và bên ngoài phải gặp nhau. Tâm thanh tịnh là mảnh ruộng để Phật pháp lớn lên.
@@ -125,7 +125,7 @@ Ba ví dụ gần gũi: mắt sáng nhờ mặt trời mà thấy màu sắc, s�
 <p class="viet">Bất sanh cũng bất diệt</p>
 <p class="viet">Phật pháp cũng như vậy</p>
 <p class="viet">Rốt ráo không sanh diệt.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 122b13–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 122b13–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Một tâm sinh nhiều tâm
@@ -143,7 +143,7 @@ Ba ví dụ gần gũi: mắt sáng nhờ mặt trời mà thấy màu sắc, s�
 <p class="viet">Hay sanh các thứ tâm</p>
 <p class="viet">Như vậy một Phật thân</p>
 <p class="viet">Khắp hiện tất cả Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 122b19–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 122b19–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ này dùng chính kinh nghiệm của người đọc: một tâm có thể khởi ra vô số ý nghĩ. Kinh dùng điều đó để nói một thân Phật hiện khắp tất cả Phật. Đây là hình ảnh triết lý về quan hệ một và nhiều trong [duyên khởi](/tra-cuu/duyen-khoi/), không phải mô tả một phép lạ vật lý.

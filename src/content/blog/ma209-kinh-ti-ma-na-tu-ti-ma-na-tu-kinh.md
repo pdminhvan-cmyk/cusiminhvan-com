@@ -109,7 +109,7 @@ Nấc đầu đã đủ làm sụp lập luận: cái "sắc tối thượng" m�
 
 ### 2. Con đom đóm ↔ ngọn đèn dầu → đèn dầu thắng
 
-Theo bản Hán, Thế Tôn hỏi tiếp: giữa ánh đom đóm và **ánh đèn dầu** (<span class="han">燃油燈</span> <span class="hanviet-inline">(nhiên du đăng)</span>) trong đêm, cái nào hơn? Tì-ma-na-tu đáp đèn dầu hơn. **Lưu ý bản dịch:** bản Việt của Tuệ Sỹ **lược mất** cặp so sánh này, nhảy thẳng từ đom đóm sang cặp "đèn dầu ↔ đống lửa"; bản Hán thì có đủ (xem [ghi chú](#đối-chiếu-các-tạng)).
+Theo bản Hán, Thế Tôn hỏi tiếp: giữa ánh đom đóm và **ánh đèn dầu** (<span class="han">燃油燈</span> <span class="hanviet-inline">(nhiên du đăng)</span>) trong đêm, cái nào hơn? Tì-ma-na-tu đáp đèn dầu hơn. **Lưu ý bản dịch:** bản Việt của HT. Thích Tuệ Sỹ **lược mất** cặp so sánh này, nhảy thẳng từ đom đóm sang cặp "đèn dầu ↔ đống lửa"; bản Hán thì có đủ (xem [ghi chú](#đối-chiếu-các-tạng)).
 
 ### 3. Ngọn đèn dầu ↔ đống lửa lớn → đống lửa thắng
 
@@ -317,7 +317,7 @@ Theo danh mục tương đương của SuttaCentral, MA209 (<span class="han">�
 
 Ba khác biệt lớn nhất: (a) bản Hán **không** nêu chủ trương "tự ngã không bệnh sau khi chết" mà bản Pāḷi gắn vào hình ảnh viên ngọc; (b) phần "dục" ở bản Hán dừng ở chỗ "tối thắng tùy người", còn bản Pāḷi mở lên "dục tối thượng lạc" (nấc hướng thượng); (c) đoạn kết: bản Hán cho Tì-ma-na-tu xuất gia và chứng quả, bản Pāḷi chỉ dừng ở quy y cư sĩ.
 
-**Ghi chú bản dịch (§ khác biệt dịch).** Bản Hán có **sáu** cặp so sánh ánh sáng (bảy nguồn), trong đó có cặp **đom đóm ↔ đèn dầu** (<span class="han">螢火蟲</span> <span class="hanviet-inline">(huỳnh hỏa trùng)</span> ↔ <span class="han">燃油燈</span> <span class="hanviet-inline">(nhiên du đăng)</span>). Bản Việt của Tuệ Sỹ **lược mất** cặp này, đi thẳng từ "đom đóm thắng vàng ròng" sang "đèn dầu ↔ đống lửa", nên bản Việt chỉ còn năm cặp hiện ra. Bài này theo bản Hán (đủ sáu cặp) và nêu rõ chỗ lược ở mục "### 2" bên trên. Ngoài ra "sao Thái bạch" (<span class="han">太白星</span> <span class="hanviet-inline">(thái bạch tinh)</span>) là Kim tinh — tức "sao mai" trong bản Pāḷi (*osadhitārakā*).
+**Ghi chú bản dịch (§ khác biệt dịch).** Bản Hán có **sáu** cặp so sánh ánh sáng (bảy nguồn), trong đó có cặp **đom đóm ↔ đèn dầu** (<span class="han">螢火蟲</span> <span class="hanviet-inline">(huỳnh hỏa trùng)</span> ↔ <span class="han">燃油燈</span> <span class="hanviet-inline">(nhiên du đăng)</span>). Bản Việt của HT. Thích Tuệ Sỹ **lược mất** cặp này, đi thẳng từ "đom đóm thắng vàng ròng" sang "đèn dầu ↔ đống lửa", nên bản Việt chỉ còn năm cặp hiện ra. Bài này theo bản Hán (đủ sáu cặp) và nêu rõ chỗ lược ở mục "### 2" bên trên. Ngoài ra "sao Thái bạch" (<span class="han">太白星</span> <span class="hanviet-inline">(thái bạch tinh)</span>) là Kim tinh — tức "sao mai" trong bản Pāḷi (*osadhitārakā*).
 
 Các bản ngoài kho (Sanskrit, Tây Tạng…) nếu SuttaCentral có liệt kê thì **chưa đối chiếu** trong bài này.
 

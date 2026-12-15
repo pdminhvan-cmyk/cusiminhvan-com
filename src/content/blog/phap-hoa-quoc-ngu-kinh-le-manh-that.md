@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Pháp Hoa quốc ngữ kinh là bản giải âm kinh Diệu Pháp Liên Hoa (bản La-thập) bằng thơ Nôm do Pháp Liên soạn năm 1848, in lần đầu năm 1856, dài 3214 câu lục bát chen 350 câu song thất lục bát. Lê Mạnh Thát phiên âm, chú thích và viết nghiên cứu sơ bộ, Tu thư Đại học Vạn Hạnh in năm 1982.
+> **Tóm tắt nhanh:** Pháp Hoa quốc ngữ kinh là bản giải âm kinh Diệu Pháp Liên Hoa (bản La-thập) bằng thơ Nôm do Pháp Liên soạn năm 1848, in lần đầu năm 1856, dài 3214 câu lục bát chen 350 câu song thất lục bát. Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát phiên âm, chú thích và viết nghiên cứu sơ bộ, Tu thư Đại học Vạn Hạnh in năm 1982.
 
 ## Bối cảnh
 

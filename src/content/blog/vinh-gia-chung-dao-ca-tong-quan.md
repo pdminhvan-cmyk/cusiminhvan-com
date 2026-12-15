@@ -59,7 +59,7 @@ Bài ca không trình bày giáo lý theo hệ thống mà nối các hình ản
 - [Vĩnh Gia Huyền Giác: tiểu sử](/blog/vinh-gia-huyen-giac-tieu-su/)
 - [Thiền Tông Vĩnh Gia Tập](/blog/vinh-gia-thien-tong-vinh-gia-tap-tong-quan/)
 - [Chứng Đạo Ca phần 1](/blog/vinh-gia-chung-dao-ca-phan-1/)
-- [Trần Nhân Tông: cuộc đời và tác phẩm](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
+- [Phật hoàng Trần Nhân Tông: cuộc đời và tác phẩm](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
 
 ## Nguồn tham khảo
 

@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Sáu phép (lục sự) là khung sườn của [An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-tong-quan/). Khương Tăng Hội trong bài tựa cũng mô tả các bậc này, đem so với bốn thiền.
+Sáu phép (lục sự) là khung sườn của [An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-tong-quan/). Thiền sư Khương Tăng Hội trong bài tựa cũng mô tả các bậc này, đem so với bốn thiền.
 
 ## Sáu phép và công dụng
 

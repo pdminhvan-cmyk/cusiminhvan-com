@@ -217,7 +217,7 @@ Vị Bà-la-môn được xuất gia và thọ đại giới. Sống độc cư,
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN7 có một bản Hán song song là **MA93 — Kinh Thủy Tịnh Phạm Chí** (<span class="han">水淨梵志經</span>, Trung A-hàm 93). Đây là bản tương đương **đầy đủ** về nội dung (cùng ví dụ tấm vải, cùng bài giảng về cấu uế của tâm, cùng chuyện Bà-la-môn tin tắm sông rửa tội, cùng bài kệ và việc quy y), và nay **đã có bài riêng trên site** — xem [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/); đối chiếu dưới đây dựa trên bản Việt (Tuệ Sỹ dịch) trong kho.
+Theo danh mục tương đương của SuttaCentral, MN7 có một bản Hán song song là **MA93 — Kinh Thủy Tịnh Phạm Chí** (<span class="han">水淨梵志經</span>, Trung A-hàm 93). Đây là bản tương đương **đầy đủ** về nội dung (cùng ví dụ tấm vải, cùng bài giảng về cấu uế của tâm, cùng chuyện Bà-la-môn tin tắm sông rửa tội, cùng bài kệ và việc quy y), và nay **đã có bài riêng trên site** — xem [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/); đối chiếu dưới đây dựa trên bản Việt (Hòa thượng Thích Tuệ Sỹ dịch) trong kho.
 
 <img src="/images/posts/mn7-doi-chieu-v1.webp" alt="Sơ đồ so sánh MN7 và MA93: nơi chốn, tên Bà-la-môn, số cấu uế, tên sông, bốn phạm trú, phần kết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 

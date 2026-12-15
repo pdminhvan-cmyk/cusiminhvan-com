@@ -36,7 +36,7 @@ Bản Việt của HT. Thích Trí Tịnh dịch theo T279. Trong kho này, ph�
 
 Bản Phạn *Gaṇḍavyūhasūtra* (ed. P. L. Vaidya, nhập liệu GRETIL) chia hành trình thành các chương mang tên từng vị, từ chương 3 (Mañjuśrī) đến chương 56 (Samantabhadra). Chương 53 gộp hai vị Śrīsaṃbhava và Śrīmati, tương ứng Đức Sanh và Hữu Đức. Vì vậy số chương và số vị không trùng nhau.
 
-Ở đoạn giữa hành trình, tên chương Phạn giúp nhận ra cùng một vị dưới các tên Hán khác nhau. Ví dụ chương 31 tên là *ananyagāmī*, T279 dịch là 正趣 (Trí Tịnh: Chánh Thu), còn T294 dịch là 無異行. Về nghĩa đen, tên Phạn và tên 無異行 của T294 gần nhau hơn (diễn ý: người không đi đường khác), còn 正趣 chú trọng ý đi đúng hướng.
+Ở đoạn giữa hành trình, tên chương Phạn giúp nhận ra cùng một vị dưới các tên Hán khác nhau. Ví dụ chương 31 tên là *ananyagāmī*, T279 dịch là 正趣 (HT. Thích Trí Tịnh: Chánh Thu), còn T294 dịch là 無異行. Về nghĩa đen, tên Phạn và tên 無異行 của T294 gần nhau hơn (diễn ý: người không đi đường khác), còn 正趣 chú trọng ý đi đúng hướng.
 
 ## Bản tán đời Tống (T1891): năm mươi tư bài tán
 
@@ -56,7 +56,7 @@ Diễn ý (không phải bản dịch): bộ Hợp luận bốn mươi quyển c
 
 Hai bản dịch lẻ còn trong Đại Chánh tạng chỉ giữ một đoạn của phẩm Nhập Pháp Giới. CBETA ghi cả hai là một phần tương ứng của T278 (phẩm 34), T279 (phẩm 39) và T293.
 
-| Thứ tự T279 | T279 (Trí Tịnh) | T294 *La-ma-già kinh* | T295 (Địa-bà-ha-la) | Phạn (Vaidya) |
+| Thứ tự T279 | T279 (HT. Thích Trí Tịnh) | T294 *La-ma-già kinh* | T295 (Địa-bà-ha-la) | Phạn (Vaidya) |
 |---|---|---|---|---|
 | 24 | <span class="han">無上勝</span> Vô Thượng Thắng | <span class="han">善勝長者</span> | - | jayottamaḥ |
 | 25 | <span class="han">師子頻申</span> Sư Tử Tần Thân | <span class="han">師子奮迅</span> | - | siṃhavijṛmbhitā |

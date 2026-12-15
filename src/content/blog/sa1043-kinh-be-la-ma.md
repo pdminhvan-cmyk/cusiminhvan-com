@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính và chú thích. Đây là bài thứ hai trong hai kinh cùng mang tên làng Bề-la-ma của Tạp A-hàm (nên bản Việt ghi "Kinh Bề-la-ma (2)"); bài thứ nhất — SA1042 — chứa trọn nội dung mà bài này dẫn chiếu. Bối cảnh không phải ở tịnh xá quen thuộc mà trên **đường du hành**: [Đức Phật](/tra-cuu/duc-phat/) đang đi trong nhân gian ở nước Câu-tát-la (Kosala), dừng nghỉ trong rừng cây Thân-thứ phía bắc làng Bề-la-ma.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính và chú thích. Đây là bài thứ hai trong hai kinh cùng mang tên làng Bề-la-ma của Tạp A-hàm (nên bản Việt ghi "Kinh Bề-la-ma (2)"); bài thứ nhất — SA1042 — chứa trọn nội dung mà bài này dẫn chiếu. Bối cảnh không phải ở tịnh xá quen thuộc mà trên **đường du hành**: [Đức Phật](/tra-cuu/duc-phat/) đang đi trong nhân gian ở nước Câu-tát-la (Kosala), dừng nghỉ trong rừng cây Thân-thứ phía bắc làng Bề-la-ma.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 1043 ¶1</div><div class="kinh-body">
 <p class="han">遊行，住鞞羅磨聚落北身恕林中。</p>
@@ -57,7 +57,7 @@ Chữ "kinh trên" trong bản Hán là <span class="han">修多羅</span> (*sū
 >
 > "Vì nhân duyên đã tạo ra những hành động đúng pháp, hành động chân chánh nên khi thân hoại mạng chung được sanh lên trời." […] "Là nhân duyên lìa sát sanh … cho đến chánh kiến, mười nghiệp lành thì khi thân hoại mạng chung được sanh lên trời."
 >
-> — Kinh Bề-la-ma (1), SA1042 (bản Việt Thích Đức Thắng, Tuệ Sỹ hiệu đính)
+> — Kinh Bề-la-ma (1), SA1042 (bản Việt Thích Đức Thắng, HT. Thích Tuệ Sỹ hiệu đính)
 
 "Mười nghiệp bất thiện" ở đây là [mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) kể từ **sát sanh … cho đến tà kiến**: ba nơi thân (sát sanh, lấy của không cho, tà hạnh), bốn nơi lời (vọng ngữ, hai lưỡi, ác khẩu, phù phiếm), ba nơi ý (tham, sân, [tà kiến](/tra-cuu/chanh-kien/)). "Mười nghiệp lành" là mười điều đối lại — **lìa** sát sanh … cho đến **chánh kiến**. Chuỗi mười việc này là cùng một giáo lý được trình bày đầy đủ bên bản Pāḷi [MN42](/blog/mn42-kinh-veranjaka-veranjaka/) (và bài sinh đôi MN41).
 

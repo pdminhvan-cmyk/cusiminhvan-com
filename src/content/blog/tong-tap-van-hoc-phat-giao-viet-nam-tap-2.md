@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Tập 2 gồm các tác dịch phẩm còn lại của Khương Tăng Hội (Cựu tạp thí dụ kinh, Pháp Kính kinh tự, An Ban Thủ Ý kinh chú giải, kèm Pháp Kính kinh của An Huyền và phụ lục Tạp thí dụ kinh) và Sáu lá thư của Lý Miễu với hai pháp sư Đạo Cao, Pháp Minh, có phụ bản chữ Hán.
+> **Tóm tắt nhanh:** Tập 2 gồm các tác dịch phẩm còn lại của Thiền sư Khương Tăng Hội (Cựu tạp thí dụ kinh, Pháp Kính kinh tự, An Ban Thủ Ý kinh chú giải, kèm Pháp Kính kinh của An Huyền và phụ lục Tạp thí dụ kinh) và Sáu lá thư của Lý Miễu với hai pháp sư Đạo Cao, Pháp Minh, có phụ bản chữ Hán.
 
 ## Bối cảnh
 
@@ -23,7 +23,7 @@ Tập 2 in năm 2001 (848 trang theo thư mục Quảng Đức).
 
 Để hiểu bài tựa Pháp Kính kinh, tác giả dịch luôn Pháp Kính kinh của Kỵ đô úy An Huyền, một trong những bản kinh xưa nhất của nền dịch thuật Phật giáo Trung Quốc, có tham khảo bản Uất Ca La Việt vấn Bồ-tát hạnh kinh của Trúc Pháp Hộ. Tạp thí dụ kinh, vốn bị kinh lục xếp vào loại thất dịch đời Hán, được đưa vào phụ lục vì có cấu trúc ngữ pháp mà tác giả cho là gần tiếng Việt và văn phong Khương Tăng Hội.
 
-<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa</div><div class="kinh-body">
 <p class="viet">Đây là một trong những bản kinh xưa nhất của nền dịch thuật Phật giáo Trung Quốc, nên đầy dẫy những văn cú khó khăn của giai đoạn cổ dịch.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa (<a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

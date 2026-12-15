@@ -66,7 +66,7 @@ Mỗi phước kết bằng cùng một câu: <span class="han">得大福祐，�
 | 4-6 | văn bản không kê |
 | 7 | thường cúng cháo sáng, cơm trưa, cấp người làm vườn; gặp mưa gió tuyết lạnh thì tự đến cúng thêm |
 
-**Lưu ý về văn bản:** Bản Hán T26 trên CBETA đi thẳng từ <span class="han">第三世間之福</span> <span class="hanviet-inline">(đệ tam thế gian chi phúc)</span> sang <span class="han">第七世間之福</span> <span class="hanviet-inline">(đệ thất thế gian chi phúc)</span>; bản Việt của Tuệ Sỹ cũng vậy. Bài này không tự điền ba phước còn thiếu.
+**Lưu ý về văn bản:** Bản Hán T26 trên CBETA đi thẳng từ <span class="han">第三世間之福</span> <span class="hanviet-inline">(đệ tam thế gian chi phúc)</span> sang <span class="han">第七世間之福</span> <span class="hanviet-inline">(đệ thất thế gian chi phúc)</span>; bản Việt của HT. Thích Tuệ Sỹ cũng vậy. Bài này không tự điền ba phước còn thiếu.
 
 <div class="kinh"><div class="kinh-head">Phước thứ bảy và ví dụ sông Hằng - MA 7 ¶7-9</div><div class="kinh-body">
 <p class="han">「復次，周那！有信族姓男、族姓女，於房舍中常施於眾朝粥、中食，又以園民供給使令，若風雨寒雪，躬往園所，增施供養。諸比丘眾食已，不患風雨寒雪沽漬衣服，晝夜安樂禪寂思惟。周那！是謂第七世間之福，得大福祐，得大果報，得大名譽，得大功德。</p>
@@ -111,7 +111,7 @@ Nhóm xuất thế gian cũng chỉ kê thứ nhất, thứ hai, rồi thứ b�
 <span class="kinh-cite">MA 7 - T26 0428b07–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
-Ở phước thứ bảy, bản Hán viết <span class="han">已從彼至此</span> <span class="hanviet-inline">(dĩ tùng (thung, tung, tòng, túng, tụng) bỉ chí thử)</span> (đã từ nơi kia đến đây), còn câu tương ứng trong [bản Việt của Tuệ Sỹ](https://suttacentral.net/ma7/vi/tue_sy) là "sẽ từ nơi kia đến đây", giống phước thứ hai.
+Ở phước thứ bảy, bản Hán viết <span class="han">已從彼至此</span> <span class="hanviet-inline">(dĩ tùng (thung, tung, tòng, túng, tụng) bỉ chí thử)</span> (đã từ nơi kia đến đây), còn câu tương ứng trong [bản Việt của HT. Thích Tuệ Sỹ](https://suttacentral.net/ma7/vi/tue_sy) là "sẽ từ nơi kia đến đây", giống phước thứ hai.
 
 ## Bài tụng
 

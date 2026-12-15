@@ -28,7 +28,7 @@ index: false
 <p class="viet">Nếu thấy chúng sanh nhiều sân hận, thời ta vì họ mà thuyết pháp, làm cho họ được Như Lai nhẫn nhục ba la mật.</p>
 <p class="viet">Nếu thấy chúng sanh có lòng giải đãi, thời ta vì họ mà thuyết pháp, cho họ được thanh tịnh tinh tấn ba la mật.</p>
 <p class="viet">Nếu thấy chúng sanh tâm tán loạn, thời ta vì họ mà thuyết pháp, làm cho họ được Như Lai thiền ba la mật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Praśāntarutasāgaravatī - Gaṇḍavyūhasūtra GV38.2</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Cách dạy này rất thực tế: không ai được trao một bài giảng c
 <p class="han">若見眾生住自利行，我為說法，令其發起利益一切諸眾生願</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược kiến chúng sanh trú tự lợi hành, ngã vi thuyết pháp, lệnh kỳ phát khởi lợi ích nhất thiết chư chúng sanh nguyện</p>
 <p class="viet">Nếu thấy chúng sanh an trụ hạnh tự lợi, thời ta vì họ mà thuyết pháp, cho họ phát khởi tâm nguyện lợi ích tất cả chúng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 384b18–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bản Việt dịch sát bản Hán. Câu Phạn và Anh tương ứng chưa xác định đủ chắc nên không đặt cạnh.

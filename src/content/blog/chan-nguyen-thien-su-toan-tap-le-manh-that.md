@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát công bố Chân Nguyên thiền sư tuyển tập (1977), rồi toàn tập tập I-II (1980) và tập III (1982), tập hợp và nghiên cứu tác phẩm của thiền sư Chân Nguyên (1647-1726). Tập I gồm các tác phẩm Hán văn (trừ Ngộ đạo nhân duyên chưa có văn bản), cùng Thiền tịch phú và Thiền tông bản hạnh.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát công bố Chân Nguyên thiền sư tuyển tập (1977), rồi toàn tập tập I-II (1980) và tập III (1982), tập hợp và nghiên cứu tác phẩm của thiền sư Chân Nguyên (1647-1726). Tập I gồm các tác phẩm Hán văn (trừ Ngộ đạo nhân duyên chưa có văn bản), cùng Thiền tịch phú và Thiền tông bản hạnh.
 
 ## Bối cảnh
 

@@ -38,7 +38,7 @@ Bản 80 quyển (dịch khoảng năm 695-699), câu tương ứng, kèm bản 
 <p class="han">一時，佛在摩竭提國阿蘭若法菩提場中，始成正覺。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật tại ma kiệt đề quốc a lan nhược pháp bồ đề tràng trung, thủy thành chánh giáo.</p>
 <p class="viet">Như vậy tôi nghe, một lúc Phật ở nước Ma Kiệt Ðề, trong đạo tràng bồ đề, ban đầu thành Vô thượng Chánh giác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1b26–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1b26–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai bản khác chữ (<span class="han">寂滅道場</span> và <span class="han">阿蘭若法菩提場</span>) nhưng cùng một nội dung. Bản 40 quyển (T293, dịch khoảng 795-798) thì khác hẳn: nó không bắt đầu ở cội bồ-đề mà ở **rừng Thệ-đa**, vì nó chỉ là phần Nhập Pháp Giới được dịch lại, rộng hơn, và kết thúc bằng phẩm **Phổ Hiền Hạnh Nguyện**.
@@ -63,7 +63,7 @@ Không còn bản Phạn trọn bộ. Hai kinh còn lại đều mở bằng cô
 <p class="han">爾時，世尊在他化自在天王宮摩尼寶藏殿，與大菩薩眾俱。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại tha hoa tự tại thiên vương cung ma ni bảo tạng điện, dữ đại bồ tát chúng câu.</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ngự ở điện Ma Ni Bửu Tạng trong cung của Tha Hoá Tự Tại Thiên Vương câu hội với chư đại Bồ Tát từ phương khác đến.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Phạn có thêm một chi tiết mà câu Hán trên không có: Phật vừa thành đạo chưa lâu, vào **tuần lễ thứ hai** (*dvitīye saptāhe*). Tên cung điện *maṇiratnagarbha* khớp với <span class="han">摩尼寶藏殿</span> (điện Ma-ni Bửu Tạng).
@@ -98,7 +98,7 @@ Phẩm Nhập Pháp Giới là chỗ hiếm hoi có thể đặt cạnh nhau c�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại thất la phiệt quốc thệ đa lâm Cấp Cô Độc viên đại trang nghiêm trùng các, dữ bồ tát ma ha tát ngũ bách nhân câu, phổ hiền bồ tát, văn thù sư lợi bồ tát nhi vi thướng thủ</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ở nước Thất La Phiệt, trong trùng các Ðại Trang Nghiêm, tại rừng Thệ Ða, vườn Cấp Cô Ðộc.</p>
 <p class="viet">Câu hội với năm trăm đại Bồ Tát, Phổ Hiền Bồ Tát và Văn Thù Sư Lợi Bồ Tát làm thượng thủ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 319a06–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 319a06–c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_060" target="_blank" rel="noopener">CBETA T0279_060</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bản 40 quyển (T293): cùng năm nghìn Bồ-tát - T0293</div><div class="kinh-body">
@@ -117,7 +117,7 @@ Phẩm Nhập Pháp Giới là chỗ hiếm hoi có thể đặt cạnh nhau c�
 <span class="kinh-cite">Anh (dịch từ Tạng): 84000, <em>A Multitude of Buddhas</em>, Chapter 45: The Stem Array (<a href="https://84000.co/translation/toh44-45" target="_blank" rel="noopener">84000.co/translation/toh44-45</a>; CC BY-NC-ND 4.0); trích một phần đoạn</span>
 </div></div>
 
-**Chỗ các bản không khớp:** con số Bồ-tát. Bản Phạn ghi *pañcamātrair bodhisattvasahasraiḥ*, bản 40 quyển ghi <span class="han">五千人</span> (năm nghìn), bản Anh dịch từ Tạng cũng ghi năm nghìn; còn bản 80 quyển ghi <span class="han">五百人</span> (năm trăm) và bản Việt Trí Tịnh dịch đúng theo bản Hán ấy là **năm trăm**. Bản Việt không sai so với bản Hán nó dịch; khác biệt nằm ở bản Hán 80 quyển so với các bản còn lại. Bài ghi lại để người đọc biết, không kết luận bản nào đúng.
+**Chỗ các bản không khớp:** con số Bồ-tát. Bản Phạn ghi *pañcamātrair bodhisattvasahasraiḥ*, bản 40 quyển ghi <span class="han">五千人</span> (năm nghìn), bản Anh dịch từ Tạng cũng ghi năm nghìn; còn bản 80 quyển ghi <span class="han">五百人</span> (năm trăm) và bản Việt HT. Thích Trí Tịnh dịch đúng theo bản Hán ấy là **năm trăm**. Bản Việt không sai so với bản Hán nó dịch; khác biệt nằm ở bản Hán 80 quyển so với các bản còn lại. Bài ghi lại để người đọc biết, không kết luận bản nào đúng.
 
 ## Cấu trúc 39 phẩm, bảy nơi chín hội
 
@@ -169,7 +169,7 @@ Người đọc lần đầu dễ choáng trước những con số như **số 
 <p class="han">譬如虛空具含眾像，於諸境界無所分別；又如虛空普遍一切，於諸國土平等隨入。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như hư không cụ hàm chúng tượng, ư chư cảnh giới vô sở phân biệt; hựu như hư không phổ biến nhất thiết, ư chư quốc thổ bình đẳng tùy nhập.</p>
 <p class="viet">Ví như hư không bao gồm các sắc tướng, đối với các cảnh giới không chỗ phân biệt. Lại như hư không khắp cùng tất cả, bình đẳng vào trong tất cả quốc độ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1c25–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 1c25–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hư không không phải một vật để chỉ tay vào; nó là cái **cho phép** mọi vật hiện ra. Theo cách đọc ấy:

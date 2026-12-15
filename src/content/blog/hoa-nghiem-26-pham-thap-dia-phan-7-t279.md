@@ -26,7 +26,7 @@ index: false
 <p class="han">佛子！譬如有二世界，一處雜染，一處純淨，是二中間難可得過，唯除菩薩有大方便神通願力。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tử! Thí như hữu nhị thế giới, nhất xử tạp nhiễm, nhất xử thuần tịnh, thị nhị trung gian nan khả đắc quá, duy trừ bồ tát hữu đại phương tiện thần thông nguyện lực.</p>
 <p class="viet">Chư Phật tử! ví như có hai thế giới: một thời tạp nhiễm, một thời thuần tịnh. Chặng giửa của hai thế giới này khó qua được, chỉ trừ bực Bồ Tát có đại thần thông phương tiện nguyện lực.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 196c13–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 196c13–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Dasabhumika: địa thứ bảy - Daśabhūmikasūtra DBh7.5</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Hán và Phạn khớp ý: có một khoảng giữa (lokāntarikā, <span class
 <p class="han">譬如轉輪聖王乘天象寶遊四天下，知有貧窮困苦之人，而不為彼眾患所染，然未名為超過人位；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như chuyển luân thánh vương thừa thiên tượng bảo du tứ thiên hạ, tri hữu bần cùng khốn khổ chi nhân, nhi bất vi bỉ chúng hoạn sở nhiễm, nhiên vị danh vi siêu quá nhân vị;</p>
 <p class="viet">Chư Phật tử! như chuyển luân thánh vương ngự tượng bửu du hành tứ thiên hạ, biết có người bần cùng khốn khố</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 196c29–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 196c29–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bản Anh dịch từ Tạng và bản Hán dịch từ Phạn kể cùng một hình ảnh: vua cưỡi voi báu đi bốn châu, thấy rõ khổ nghèo của người mà không bị nhiễm, nhưng vẫn chưa gọi là vượt khỏi thân người. Kinh so sánh: từ địa một đến địa bảy, Bồ-tát đi trong đời bằng cỗ xe ba-la-mật, biết lỗi của phiền não mà không bị nhiễm, nhưng chưa gọi là vượt hẳn. Ý chính rất gần gũi: hiểu rõ cái khổ của người khác mà không bị cuốn theo là một bước, còn hoàn toàn tự do là một bước nữa.
@@ -62,7 +62,7 @@ Bản Anh dịch từ Tạng và bản Hán dịch từ Phạn kể cùng một 
 <p class="han">不名有煩惱者，不名無煩惱者。何以故？一切煩惱不現行故，不名有者；求如來智心未滿故，不名無者。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất danh hữu phiền não giả, bất danh vô phiền não giả. Hà dĩ cố? Nhất thiết phiền não bất hiện hành cố, bất danh hữu giả; cầu Như Lai trí tâm vị mãn cố, bất danh vô giả.</p>
 <p class="viet">Bực này chẳng gọi là có phiền não, cũng chẳng gọi là không phiền não .</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 196c29–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 196c29–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Dasabhumika: không nhiễm, không phải không phiền não - Daśabhūmikasūtra DBh7.5</div><div class="kinh-body">

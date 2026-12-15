@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** The Philosophy of Vasubandhu là luận án tiến sĩ Lê Mạnh Thát đệ trình tại Đại học Wisconsin-Madison năm 1974, in lại năm 2003; bản Việt Triết học Thế Thân do Đạo Sinh dịch. Luận điểm trung tâm: Thế Thân không chỉ không coi thức là thực tại duy nhất, mà còn phủ nhận cả sự hiện hữu của thức như một thực thể; thức chỉ là cơ cấu xử lý thông tin.
+> **Tóm tắt nhanh:** The Philosophy of Vasubandhu là luận án tiến sĩ Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát đệ trình tại Đại học Wisconsin-Madison năm 1974, in lại năm 2003; bản Việt Triết học Thế Thân do Đạo Sinh dịch. Luận điểm trung tâm: Thế Thân không chỉ không coi thức là thực tại duy nhất, mà còn phủ nhận cả sự hiện hữu của thức như một thực thể; thức chỉ là cơ cấu xử lý thông tin.
 
 ## Bối cảnh
 

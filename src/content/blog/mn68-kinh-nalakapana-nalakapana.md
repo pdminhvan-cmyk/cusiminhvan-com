@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh xảy ra ở Naḷakapāna, một thị trấn của xứ Kosala, trong khu rừng cây palāsa (cây "lá vàng", một loài cây hoa đỏ). Bản Việt HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) phiên âm là "Nalakapana, rừng cây Palasa". Nhân vật chính là một nhóm **Thiện gia nam tử** (*kulaputta* — con nhà lành, nhiều vị vốn là vương tôn dòng Thích-ca) vừa xuất gia vì lòng tin, đứng đầu là Tôn giả [Anuruddha](/tra-cuu/anuruddha/).
+Kinh xảy ra ở Naḷakapāna, một thị trấn của xứ Kosala, trong khu rừng cây palāsa (cây "lá vàng", một loài cây hoa đỏ). Bản Việt HT. [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/) phiên âm là "Nalakapana, rừng cây Palasa". Nhân vật chính là một nhóm **Thiện gia nam tử** (*kulaputta* — con nhà lành, nhiều vị vốn là vương tôn dòng Thích-ca) vừa xuất gia vì lòng tin, đứng đầu là Tôn giả [Anuruddha](/tra-cuu/anuruddha/).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN68 1–2</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा कोसलेसु विहरति नळकपाने पलासवने। तेन खो पन समयेन सम्बहुला अभिञ्‍ञाता अभिञ्‍ञाता कुलपुत्ता भगवन्तं उद्दिस्स सद्धा अगारस्मा अनगारियं पब्बजिता होन्ति – आयस्मा च अनुरुद्धो, आयस्मा च भद्दियो, आयस्मा च किमिलो, आयस्मा च भगु, आयस्मा च कोण्डञ्‍ञो, आयस्मा च रेवतो, आयस्मा च आनन्दो, अञ्‍ञे च अभिञ्‍ञाता अभिञ्‍ञाता कुलपुत्ता।</p>

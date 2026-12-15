@@ -30,7 +30,7 @@ Sau Phẩm Thập Nhẫn, hội thứ bảy ở điện Phổ Quang Minh tiếp 
 <p class="viet">Phật bảo Tâm Vương Bồ Tát: "Lành thay! Lành thay! Nầy Thiện Nam Tử! Nay ngươi muốn cho các thế gian nhập vào nghĩa số lượng của Phật đã biết mà hỏi Ðức Như Lai Ứng Ðẳng Chánh Giác.</p>
 <p class="viet">Thiện Nam Tử lóng nghe lóng nghe! Khéo suy gẫm, Phật sẽ vì ngươi mà nói".</p>
 <p class="viet">Tâm Vương Bồ Tát kính vâng thọ giáo.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 237b08–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 237b08–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu Phật đáp cho thấy mục đích của phẩm: để các thế gian nhập vào nghĩa số lượng của Phật đã biết (<span class="han">入佛所知數量之義</span>). Đây không phải một bài toán để giải, mà là cách đưa người nghe đến chỗ thấy rằng đo đếm có giới hạn.
@@ -58,7 +58,7 @@ Nếu tính theo đúng quy tắc ấy (lạc xoa thường hiểu là một tr�
 <p class="viet">Một trần mười vạn bất khả thuyết</p>
 <p class="viet">Kiếp ấy xưng tán một Phổ Hiền</p>
 <p class="viet">Không hết được lượng công đức đó.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 238b16–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 238b16–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn câu kệ dùng chính con số khổng lồ ấy để nói một điều giản dị: công đức của một Phổ Hiền thì không nói hết. Ý nghĩa nằm ở hạnh, không nằm ở con số.
@@ -90,7 +90,7 @@ Bốn câu kệ dùng chính con số khổng lồ ấy để nói một điều
 <p class="viet">Ðồng nhóm đầu lông không chật hẹp</p>
 <p class="viet">Chẳng khiến đầu lông có thêm lớn</p>
 <p class="viet">Mà những cõi kia chung đến nhóm.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 239b03–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 239b03–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 45: lỗ lông chứa các cõi - T0279</div><div class="kinh-body">
@@ -106,7 +106,7 @@ Bốn câu kệ dùng chính con số khổng lồ ấy để nói một điều
 <p class="viet">Bất khả thuyết cõi tuần tự vào</p>
 <p class="viet">Lỗ lông hay chứa những cõi kia</p>
 <p class="viet">Các cõi chẳng khắp lỗ lông được.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 239b11–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 239b11–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là hình ảnh quen thuộc của Hoa Nghiêm: cái lớn vào trong cái nhỏ mà cái nhỏ không phình ra, cái lớn không bị ép lại. Nên đọc như một biểu tượng của duyên khởi trùng trùng, mọi pháp nương nhau, không có kích thước cố định tự thân, chứ không phải một mô tả vật lý về không gian. Người quen khoa học có thể nhớ rằng lớn và nhỏ vốn là khái niệm tương đối với người quan sát; kinh đi xa hơn, nói tâm không bị trói bởi khái niệm lớn nhỏ.
@@ -126,7 +126,7 @@ Bốn câu kệ dùng chính con số khổng lồ ấy để nói một điều
 <p class="viet">Bất khả ngôn thuyết cõi liên hoa</p>
 <p class="viet">Trong mỗi mỗi cõi liên hoa kia</p>
 <p class="viet">Hiền Thủ Như Lai bất khả thuyết.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 240c13–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 240c13–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa

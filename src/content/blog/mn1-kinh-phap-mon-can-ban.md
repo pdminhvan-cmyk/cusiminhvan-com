@@ -295,7 +295,7 @@ Danh sách 24 đối tượng cũng có chủ ý: đi từ vật chất ([tứ �
 
 ## Đối chiếu các tạng
 
-SuttaCentral liệt kê **ba bản tương đương đầy đủ** của MN1: **[MA106 <span class="han">想經</span>](/blog/ma106-kinh-tuong/)** (Trung A-hàm, có bài riêng trên site), **EA44.6 <span class="han">法之本</span>** (Tăng Nhất A-hàm) và **T56 <span class="han">佛說樂想經</span>** (kinh lẻ, Trúc Pháp Hộ dịch đời Tây Tấn). Bài này đã đối chiếu chi tiết với MA106 (nguyên văn Hán + bản Việt Tuệ Sỹ); với **EA44.6 và T56 chỉ đọc nguyên văn Hán trên SuttaCentral, kho site chưa có bản Việt** — các điểm nêu dưới đây là đọc trực tiếp chữ Hán, **chưa đối chiếu bản dịch**. Không có bản trùng tên cần loại.
+SuttaCentral liệt kê **ba bản tương đương đầy đủ** của MN1: **[MA106 <span class="han">想經</span>](/blog/ma106-kinh-tuong/)** (Trung A-hàm, có bài riêng trên site), **EA44.6 <span class="han">法之本</span>** (Tăng Nhất A-hàm) và **T56 <span class="han">佛說樂想經</span>** (kinh lẻ, Trúc Pháp Hộ dịch đời Tây Tấn). Bài này đã đối chiếu chi tiết với MA106 (nguyên văn Hán + bản Việt Hòa thượng Thích Tuệ Sỹ); với **EA44.6 và T56 chỉ đọc nguyên văn Hán trên SuttaCentral, kho site chưa có bản Việt** — các điểm nêu dưới đây là đọc trực tiếp chữ Hán, **chưa đối chiếu bản dịch**. Không có bản trùng tên cần loại.
 
 | Điểm | MN1 (Pāḷi) | MA106 (Hán) | EA44.6 (Hán) |
 |---|---|---|---|

@@ -138,7 +138,7 @@ Kẻ mải chờ giờ tốt theo sao thì cơ hội trôi qua. Câu "điều l�
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-01a.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja50/pli/ms" target="_blank" rel="noopener">ja50:1.1-1.4</a></span>
 </div></div>
 
-Lời kệ là của một người đã hứa cúng tế thần linh bằng "một ngàn kẻ ngu muội" và nay nói sẽ thực hiện vì "kẻ phi đạo đức thì có nhiều". Lời kệ để ngỏ ý nghĩa; theo Chú giải đây là cách khéo léo để khiến người ta bỏ việc sát sinh tế thần (xem chuyện đầy đủ ở bản Minh Châu).
+Lời kệ là của một người đã hứa cúng tế thần linh bằng "một ngàn kẻ ngu muội" và nay nói sẽ thực hiện vì "kẻ phi đạo đức thì có nhiều". Lời kệ để ngỏ ý nghĩa; theo Chú giải đây là cách khéo léo để khiến người ta bỏ việc sát sinh tế thần (xem chuyện đầy đủ ở bản HT. Thích Minh Châu).
 
 ## Ý nghĩa
 

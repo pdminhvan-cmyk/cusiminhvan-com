@@ -27,7 +27,7 @@ Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Ph�
 
 Giống Kinh Song Tầm bên Pāḷi, kinh này không có người thứ ba đến hỏi và không có câu chuyện dẫn nhập: Thế Tôn đang trú tại nước Xá-vệ, trong rừng Thắng Lâm (Jetavana), vườn ông Cấp Cô Độc (Anāthapiṇḍika), chủ động gọi chúng Tỳ-kheo và kể lại một **đoạn tự thuật** về những gì xảy ra trong tâm Ngài *khi còn là Bồ-tát*, trước ngày thành đạo.
 
-Đây là bản Hán **MA102 - Kinh Niệm** (<span class="han">念經</span> <span class="hanviet-inline">(niệm kinh)</span>), bài thứ sáu trong phẩm Nhân (<span class="han">因品</span> <span class="hanviet-inline">(nhân phẩm)</span>), thuộc quyển 25 của *Trung A-hàm*; nguyên bản Taishō dài 1.593 chữ. Bản Việt dùng ở đây do [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch.
+Đây là bản Hán **MA102 - Kinh Niệm** (<span class="han">念經</span> <span class="hanviet-inline">(niệm kinh)</span>), bài thứ sáu trong phẩm Nhân (<span class="han">因品</span> <span class="hanviet-inline">(nhân phẩm)</span>), thuộc quyển 25 của *Trung A-hàm*; nguyên bản Taishō dài 1.593 chữ. Bản Việt dùng ở đây do [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 102 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，世尊告諸比丘：</p>
@@ -200,7 +200,7 @@ Quy luật "tâm nghiêng về phía nghĩ nhiều" được lặp lại cho **c
 
 Từ nền định "không ô uế, không phiền não, nhu nhuyến, khéo an trụ", hành giả hướng tới **lậu tận**: biết như thật [Bốn Thánh Đế](/tra-cuu/tu-dieu-de/) (Khổ, Khổ tập, Khổ diệt, Khổ diệt đạo) và bốn điều tương tự về các [lậu hoặc](/tra-cuu/lau-hoac/); nhờ đó tâm giải thoát khỏi dục lậu, hữu lậu, vô minh lậu.
 
-> *Ghi chú bản dịch:* nguyên bản Hán nêu đủ bốn vế về lậu — *lậu*, *lậu tập*, *lậu diệt*, *lậu diệt đạo* (song song với bốn vế của Khổ), song bản Việt Tuệ Sỹ ở khối trích dưới rút lại còn hai vế "lậu diệt và lậu diệt đạo".
+> *Ghi chú bản dịch:* nguyên bản Hán nêu đủ bốn vế về lậu — *lậu*, *lậu tập*, *lậu diệt*, *lậu diệt đạo* (song song với bốn vế của Khổ), song bản Việt HT. Thích Tuệ Sỹ ở khối trích dưới rút lại còn hai vế "lậu diệt và lậu diệt đạo".
 
 <div class="kinh"><div class="kinh-head">Chứng lậu tận, tâm giải thoát - MA 102 ¶14</div><div class="kinh-body">
 <p class="han">彼如是定心清淨，無穢、無煩，柔軟善住，得不動心，趣向漏盡通智作證，便知此苦如真，知此苦習、知此苦滅、知此苦滅道如真；亦知此漏如真，知此漏習、知此漏滅、知此漏滅道如真。彼如是知，如是見已，則欲漏心解脫，有漏、無明漏心解脫，解脫已便知解脫，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>

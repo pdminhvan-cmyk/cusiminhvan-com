@@ -30,7 +30,7 @@ Phổ Nhãn kể mình biết mọi thứ bệnh và chữa lành cho người �
 <p class="viet">Vì người tham dục nhiều dạy họ quán bất tịnh.</p>
 <p class="viet">Vì người sân hận nhiều dạy họ quán từ bi.</p>
 <p class="viet">Vì người ngu si nhiều dạy họ phân biệt các pháp tướng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 354c02–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 354c02–c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Samantanetra - Gaṇḍavyūhasūtra GV19.1</div><div class="kinh-body">
@@ -60,14 +60,14 @@ Giữa hai vị này, Thiện Tài gặp vua Vô Yểm Túc, một đoạn kinh 
 <p class="han">我淨修菩薩大慈幢行，我滿足菩薩大慈幢行</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tịnh tu bồ tát đại từ tràng hành, ngã mãn túc bồ tát đại từ tràng hành</p>
 <p class="viet">Ta tịnh tu Bồ Tát đại từ tràng hạnh. Ta đầy đủ Bồ Tát đại từ tràng hạnh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 357a08–a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 357a08–a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 66: dùng pháp làm vua - T0279</div><div class="kinh-body">
 <p class="han">我以此法為王，以此法教敕，以此法攝受</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã dĩ thử pháp vi vương, dĩ thử pháp giáo sắc, dĩ thử pháp nhiếp thọ</p>
 <p class="viet">Ta dùng pháp này làm vua, dùng pháp này dạy bảo, dùng pháp này nhiếp thọ</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 357a12–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 357a12–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Mahāprabha - Gaṇḍavyūhasūtra GV21.6</div><div class="kinh-body">
@@ -88,7 +88,7 @@ Giữa hai vị này, Thiện Tài gặp vua Vô Yểm Túc, một đoạn kinh 
 <p class="han">此妙光城所住眾生，皆是菩薩發大乘意，隨心所欲，所見不同，或見此城其量狹小，或見此城其量廣大</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử diệu quang thành sở trú chúng sanh, giai thị bồ tát phát đại thừa ý, tùy tâm sở dục, sở kiến bất đồng, hoặc kiến thử thành kỳ lượng hẹp tiểu, hoặc kiến thử thành kỳ lượng quảng đại</p>
 <p class="viet">Thành Diệu Quang này tất cả chúng sanh đều là Bồ Tát phát tâm Ðại thừa, tùy ý muốn nên chỗ thấy chẳng đồng. Hoặc có kẻ thấy thành này nhỏ hẹp. Có kẻ thấy thành này rộng lớn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 357b02–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 357b02–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Mahāprabha - Gaṇḍavyūhasūtra GV21.6</div><div class="kinh-body">

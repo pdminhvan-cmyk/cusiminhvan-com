@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát cho rằng trong 40 bài thơ thiền Lý - Trần mà Lê Quý Đôn chép trong Kiến văn tiểu lục, có tới 32 bài vốn là thơ Trung Quốc. Nổi tiếng nhất là bài Xuân nhật tức sự, lâu nay gán cho Huyền Quang, mà ông xác định là của thiền sư Ảo Đường Trung Nhân đời Tống.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát cho rằng trong 40 bài thơ thiền Lý - Trần mà Lê Quý Đôn chép trong Kiến văn tiểu lục, có tới 32 bài vốn là thơ Trung Quốc. Nổi tiếng nhất là bài Xuân nhật tức sự, lâu nay gán cho Huyền Quang, mà ông xác định là của thiền sư Ảo Đường Trung Nhân đời Tống.
 
 ## Bối cảnh
 

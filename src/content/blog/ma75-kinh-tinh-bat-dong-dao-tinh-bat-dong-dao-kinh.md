@@ -26,7 +26,7 @@ Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 
 
 ## Bối cảnh
 
-Giống bản Pāḷi, Kinh Tịnh Bất Động Đạo không có câu chuyện dẫn nhập: Đức Phật chủ động gọi chúng Tỳ-kheo rồi giảng ngay. Nơi chốn là [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Pāḷi *Kammāsadhamma*), một đô ấp của dân [Câu-lâu](/tra-cuu/kuru/) (*Kuru*) — tên Hán phiên là <span class="han">劒磨瑟曇</span> <span class="hanviet-inline">(Kiếm-ma-sắt-đàm)</span> thuộc <span class="han">拘樓</span>. Bản Hán do Tăng-già-đề-bà (*Saṅghadeva*) dịch vào đời Đông Tấn (397–398), bản Việt của Hòa thượng [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), toàn kinh dài khoảng một ngàn bảy trăm tám mươi bảy chữ Hán.
+Giống bản Pāḷi, Kinh Tịnh Bất Động Đạo không có câu chuyện dẫn nhập: Đức Phật chủ động gọi chúng Tỳ-kheo rồi giảng ngay. Nơi chốn là [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Pāḷi *Kammāsadhamma*), một đô ấp của dân [Câu-lâu](/tra-cuu/kuru/) (*Kuru*) — tên Hán phiên là <span class="han">劒磨瑟曇</span> <span class="hanviet-inline">(Kiếm-ma-sắt-đàm)</span> thuộc <span class="han">拘樓</span>. Bản Hán do Tăng-già-đề-bà (*Saṅghadeva*) dịch vào đời Đông Tấn (397–398), bản Việt của Hòa thượng [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), toàn kinh dài khoảng một ngàn bảy trăm tám mươi bảy chữ Hán.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 75 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊拘樓瘦，在劒磨瑟曇拘樓都邑。爾時，世尊告諸比丘：</p>
@@ -141,7 +141,7 @@ Chuyển sang đích đến thứ hai. Đạo lộ thứ tư thêm **bất độ
 <span class="kinh-cite">MA 75 - T26 0543a04–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma75/vi/tue_sy" target="_blank" rel="noopener">ma75/vi/tue_sy</a>)</span>
 </div></div>
 
-<!-- Ghi chú lệch dịch (§6.4): Ở đạo lộ thứ tư (¶9, đạo lộ Vô sở hữu xứ thứ nhất), đuôi-khung bản Hán vẫn ghi "nhập vào bất động… chắc chắn đạt đến bất động" nhưng câu kết lại đặt tên "Tịnh vô sở hữu xứ đạo thứ nhất" — là dấu vết sao chép khung, không sửa cho khớp đích đến. Bản dịch Tuệ Sỹ giữ nguyên dấu vết này. Ngoài ra ¶11 bản Việt in "vi chính mình" (thiếu dấu), giữ nguyên theo bản gốc. -->
+<!-- Ghi chú lệch dịch (§6.4): Ở đạo lộ thứ tư (¶9, đạo lộ Vô sở hữu xứ thứ nhất), đuôi-khung bản Hán vẫn ghi "nhập vào bất động… chắc chắn đạt đến bất động" nhưng câu kết lại đặt tên "Tịnh vô sở hữu xứ đạo thứ nhất" — là dấu vết sao chép khung, không sửa cho khớp đích đến. Bản dịch HT. Thích Tuệ Sỹ giữ nguyên dấu vết này. Ngoài ra ¶11 bản Việt in "vi chính mình" (thiếu dấu), giữ nguyên theo bản gốc. -->
 
 ### Bảng tổng hợp bảy đạo lộ
 

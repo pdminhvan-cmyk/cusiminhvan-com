@@ -49,7 +49,7 @@ Một hôm Đức Phật quán thấy người đánh cá này có khả năng c
 
 Cả câu chuyện xoay quanh một cái tên. Chữ <span class="pali">ariya</span> trong Pāḷi vừa là "cao quý", vừa là "bậc thánh". Người đánh cá mang tên ấy, nhưng tay anh vẫn cầm cần câu. Đức Phật không chê cái tên; Ngài chỉ đặt cái tên đứng cạnh việc làm.
 
-Kệ nói gọn: <span class="pali">na tena ariyo hoti, yena pāṇāni hiṃsati</span> - không vì thế mà là bậc thánh, khi còn làm hại sinh mạng. Và vế đối: <span class="pali">ahiṃsā sabbapāṇānaṃ</span>, không hại mọi loài, người ấy mới được gọi là ariya. Bản Minh Châu đưa ý ấy vào hai chữ "Hiền thánh".
+Kệ nói gọn: <span class="pali">na tena ariyo hoti, yena pāṇāni hiṃsati</span> - không vì thế mà là bậc thánh, khi còn làm hại sinh mạng. Và vế đối: <span class="pali">ahiṃsā sabbapāṇānaṃ</span>, không hại mọi loài, người ấy mới được gọi là ariya. Bản HT. Thích Minh Châu đưa ý ấy vào hai chữ "Hiền thánh".
 
 Chi tiết dễ thương nhất có lẽ là cách Đức Phật dẫn dắt. Ngài không gọi người đánh cá đến để giảng. Ngài hỏi tên từng vị đệ tử, để người kia tự mong được hỏi, rồi mới hỏi. Đến lúc lời dạy cất lên, người nghe đã mở lòng sẵn.
 

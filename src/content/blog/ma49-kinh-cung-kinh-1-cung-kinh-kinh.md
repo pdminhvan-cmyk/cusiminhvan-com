@@ -31,7 +31,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 ## Bối cảnh
 
-Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh dùng hai khuôn câu <span class="han">必無是處</span> <span class="hanviet-inline">(tất vô thị xứ (xử))</span> và <span class="han">必有是處</span> <span class="hanviet-inline">(tất hữu thị xứ (xử))</span>, Tuệ Sỹ dịch là không thể xảy ra và chắc chắn xảy ra.
+Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh dùng hai khuôn câu <span class="han">必無是處</span> <span class="hanviet-inline">(tất vô thị xứ (xử))</span> và <span class="han">必有是處</span> <span class="hanviet-inline">(tất hữu thị xứ (xử))</span>, Hòa thượng Thích Tuệ Sỹ dịch là không thể xảy ra và chắc chắn xảy ra.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 

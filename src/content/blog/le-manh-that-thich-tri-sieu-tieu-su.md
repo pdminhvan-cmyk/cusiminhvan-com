@@ -21,7 +21,7 @@ index: true
 
 ## Một học giả – một vị tăng
 
-Ở Hoà thượng Trí Siêu, hai con đường tu và học không tách rời. Người đọc biết đến ngài trước hết như một sử gia: những bộ toàn tập về Khương Tăng Hội, Chân Nguyên, Toàn Nhật, Trần Nhân Tông và bộ *Lịch sử Phật giáo Việt Nam* nhiều tập. Nhưng các công trình ấy được viết bởi một người xuất gia từ nhỏ, coi việc tìm lại cội nguồn Phật giáo dân tộc như một phần của đời tu. Ngài vẫn còn tại thế, nên bài này chỉ ghi những dữ kiện đã được nhiều nguồn công khai xác nhận.
+Ở Hoà thượng Trí Siêu, hai con đường tu và học không tách rời. Người đọc biết đến ngài trước hết như một sử gia: những bộ toàn tập về Thiền sư Khương Tăng Hội, Chân Nguyên, Toàn Nhật, Phật hoàng Trần Nhân Tông và bộ *Lịch sử Phật giáo Việt Nam* nhiều tập. Nhưng các công trình ấy được viết bởi một người xuất gia từ nhỏ, coi việc tìm lại cội nguồn Phật giáo dân tộc như một phần của đời tu. Ngài vẫn còn tại thế, nên bài này chỉ ghi những dữ kiện đã được nhiều nguồn công khai xác nhận.
 
 ## Xuất gia và học vấn
 
@@ -51,7 +51,7 @@ Danh mục đầy đủ có ở trang [tác phẩm và bản dịch](/blog/le-ma
 
 ## Đệ tử cư sĩ: Minh Vân – Nguyên Văn
 
-Nguyễn Ngọc Vũ, cư sĩ Minh Vân, được Hoà thượng Trí Siêu truyền thụ Bồ-đề tâm giới, nhận làm đệ tử và đặt pháp danh **Nguyên Văn** (源文). Theo giới điệp "Trúc Lâm tương thừa – Truyền thụ Bồ-đề tâm giới điệp", lễ truyền giới cử hành ngày mồng 1 tháng 11 năm Bính Ngọ (âm lịch; 2026) tại Trúc Lâm Giác Hải, Quảng Trị; giới sư là Trí Siêu thượng nhân Lê Mạnh Thát, hiệu Tâm Tín.
+Nguyễn Ngọc Vũ, cư sĩ Minh Vân, được Hoà thượng Trí Siêu truyền thụ Bồ-đề tâm giới, nhận làm đệ tử và đặt pháp danh **Nguyên Văn** (源文). Theo giới điệp "Trúc Lâm tương thừa – Truyền thụ Bồ-đề tâm giới điệp", lễ truyền giới cử hành ngày mồng 1 tháng 11 năm Bính Ngọ (âm lịch; 2026) tại Trúc Lâm Giác Hải, Quảng Trị; giới sư là HT. Thích Trí Siêu thượng nhân Lê Mạnh Thát, hiệu Tâm Tín.
 
 <figure>
   <img src="/images/posts/gioi-diep-bo-de-tam-nguyen-van.webp" alt="Giới điệp Trúc Lâm tương thừa truyền thụ Bồ-đề tâm giới cho cư sĩ Nguyên Văn, giới sư Trí Siêu thượng nhân Lê Mạnh Thát" loading="lazy" width="1280" height="904" />
@@ -78,4 +78,4 @@ Giới điệp kết bằng lời dặn người thọ giới giữ tâm khát n
 
 - [HT. Thích Trí Siêu – Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)
 - [Lịch sử Phật giáo Việt Nam: tổng quan](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/)
-- [Tra cứu: Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- [Tra cứu: HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)

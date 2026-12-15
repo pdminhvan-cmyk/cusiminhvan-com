@@ -23,7 +23,7 @@ Bản in 1982 hiện khó tìm. Bài dựa vào thư mục Quảng Đức.
 
 Phần I của Tổng tập tập 1 gồm: lời dẫn về Lý Hoặc Luận (vấn đề niên đại, các quan điểm hiện đại, quan điểm của tác giả; cuộc đời và tên tuổi Mâu Tử), bản dịch Lý Hoặc Luận, phụ lục 1 tập hợp các đoạn dật văn của Mâu Tử trong thư tịch Trung Quốc (Thế thuyết tân ngữ, Phá tà luận, Biện chính luận, Lịch đại pháp bảo ký, Thái bình ngự lãm...), phụ lục 2 về dật văn của Huệ Thông và Phạm Việp.
 
-<div class="kinh"><div class="kinh-head">Lời dẫn (Thích Nguyên Siêu trích) - Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời dẫn (Thích Nguyên Siêu trích) - Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Vào cuối thế kỷ thứ II, sau dương lịch, dân tộc ta đang đối đầu với viễn ảnh có thể bị đồng hóa vào nền văn hóa Trung Quốc, thì một khuôn mặt anh tài đã ra đời, đó là Mâu Tử cùng tác phẩm Lý hoặc Luận nổi tiếng của ông.</p>
 <span class="kinh-cite">Trích: Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát (<a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

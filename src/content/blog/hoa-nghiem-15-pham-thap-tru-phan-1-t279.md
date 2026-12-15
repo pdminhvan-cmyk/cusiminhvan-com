@@ -31,7 +31,7 @@ Từ đỉnh Tu-di, sau khi [mười Bồ-tát Huệ nói kệ](/blog/hoa-nghiem
 <p class="viet">Chư Phật tử! Chỗ trụ của Bồ Tát có mười bực mà tam thế chư Phật đã nói, sẽ nói và hiện đương nói.</p>
 <p class="viet">Ðây là mười bực trụ:</p>
 <p class="viet">Sơ phát tâm trụ, Trị địa trụ, Tu hành trụ, Sanh quý trụ, Cụ túc phương tiện trụ, Chánh tâm trụ, Bất thối trụ, Ðồng chơn trụ, Pháp vương tử trụ, Quán đảnh trụ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 084a18–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 084a18–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Trụ thứ nhất: phát tâm
@@ -46,7 +46,7 @@ Từ đỉnh Tu-di, sau khi [mười Bồ-tát Huệ nói kệ](/blog/hoa-nghiem
 <p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp. Ðây là mười pháp:</p>
 <p class="viet">Siêng cúng dường Phật, thích ở sanh tử, chủ trương dìu dắt thế gian khiến trừ ác nghiệp, thường đem pháp thắng diệu dạy bảo, ca ngợI pháp vô thượng, học công đức của Phật, sanh ở trước Phật luôn được nhiếp thọ, phương tiện diễn nói tam muội tịch tịnh, ngợi khen xa lìa sanh tử luân hồi, làm chỗ quy y cho chúng sanh đang bị khổ.</p>
 <p class="viet">Vì sao phải khuyên học mười pháp này. Vì muốn vị Bồ Tát này, ở trong Phật pháp, tâm thêm rộng lớn, có nghe được pháp liền tự hiểu, chẳng do người khác dạy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 084a26–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 084a26–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Điều đáng chú ý là những nhân duyên khiến người ta phát [tâm bồ-đề](/tra-cuu/bo-de-tam/): có người cảm động trước vẻ đẹp và oai lực của Phật, có người nghe lời dạy, nhưng cũng có người vì **thấy chúng sanh chịu khổ quá mức**. Và việc đầu tiên được khuyên học không phải là điều cao siêu, mà là cúng dường, không chán sanh tử, dìu dắt người khác bỏ điều ác.
@@ -62,7 +62,7 @@ Từ đỉnh Tu-di, sau khi [mười Bồ-tát Huệ nói kệ](/blog/hoa-nghiem
 <p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp:</p>
 <p class="viet">Tất cả pháp vô tướng, tất cả pháp vô thể, tất cả pháp chẳng thể tự tại, tất cả pháp vô sở hữu, tất cả pháp không chơn thiệt, tất cả pháp không, tất cả pháp vô tánh, tất cả pháp như huyễn, tất cả pháp như mộng, tất cả pháp vô phân biệt.</p>
 <p class="viet">Vì muốn vị Bồ Tát này tâm lại càng thêm tăng tiến được chẳng thối chuyển vô sanh pháp nhãn. Có được nghe pháp liền tự hiểu chẳng do người khác dạy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 084c25–085a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 084c25–085a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ở trụ này, Bồ-tát nghe người khen hay chê Phật, khen hay chê pháp, nghe nói chúng sanh dễ độ hay khó độ, tâm vẫn không dao động. Điều được khuyên học tiếp theo là nhìn các pháp như huyễn, như mộng, không có tự tánh cố định: chính cái thấy ấy làm nền cho sự vững vàng.
@@ -78,7 +78,7 @@ Từ đỉnh Tu-di, sau khi [mười Bồ-tát Huệ nói kệ](/blog/hoa-nghiem
 <p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp quảng đại:</p>
 <p class="viet">Nói một chính là nhiều, nói nhiều chính là một; văn tùy nơi nghĩa, nghĩa tùy nơi văn, chẳng có chính là có, có chính là chẳng phải có, vô tướng chính là tướng, tướng chính là vô tướng, vô tánh chính là tánh, tánh chính là vô tánh.</p>
 <p class="viet">Vì muốn khiến vị Bồ Tát này tăng tiến, nơi tất cả pháp khéo hay xuất ly, có được nghe pháp liền tự hiểu chẳng do người khác dạy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 085a14–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 085a14–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bồ-tát nghe nói có Phật hay không có Phật, có pháp hay không có pháp, tâm vẫn không thối chuyển. Và điều được khuyên học là cách nhìn đặc trưng Hoa Nghiêm: một là nhiều, nhiều là một; tướng và vô tướng không tách rời. Đây là cách nói về [tánh không](/tra-cuu/khong-tanh/) và duyên khởi: không có gì đứng một mình, nên không có gì để cố chấp tuyệt đối.

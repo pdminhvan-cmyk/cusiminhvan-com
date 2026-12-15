@@ -63,7 +63,7 @@ Tương Ưng Ác Ma (Mārasaṃyutta) mở đầu bằng ba kinh cùng bối c�
 
 ### SN 4.2 và 4.3: hình dạng đáng sợ, đẹp và xấu
 
-Hai kinh kế tiếp không có bản Việt Minh Châu trên SuttaCentral nên chỉ đưa Pāli và bản Anh. Đức Phật ngồi ngoài trời trong đêm tối, mưa lâm thâm; Ma muốn làm Ngài sợ hãi, nổi da gà, nên hiện thành một con voi chúa to lớn:
+Hai kinh kế tiếp không có bản Việt HT. Thích Minh Châu trên SuttaCentral nên chỉ đưa Pāli và bản Anh. Đức Phật ngồi ngoài trời trong đêm tối, mưa lâm thâm; Ma muốn làm Ngài sợ hãi, nổi da gà, nên hiện thành một con voi chúa to lớn:
 
 <div class="kinh"><div class="kinh-head">SN 4.2: Ma hiện hình voi chúa - SN 4.2:1.3–1.4</div><div class="kinh-body">
 <p class="pali">Tena kho pana samayena bhagavā rattandhakāratimisāyaṁ abbhokāse nisinno hoti, devo ca ekamekaṁ phusāyati. Atha kho māro pāpimā bhagavato bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo mahantaṁ hatthirājavaṇṇaṁ abhinimminitvā yena bhagavā tenupasaṅkami.</p>
@@ -146,7 +146,7 @@ Những cảnh hoành tráng của truyện hậu là ngôn ngữ nghệ thuật
 
 ## Nguồn tham khảo
 
-- SN 4.1 Tapokammasutta (Pāli, bản Việt HT. Thích Minh Châu), SN 4.2 Hatthirājavaṇṇasutta, SN 4.3 Subhasutta (Pāli, bản Anh Bhikkhu Sujato):. SN 4.2-4.3 chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý trong bài không phải bản dịch.
+- SN 4.1 Tapokammasutta (Pāli, bản Việt HT. Thích Minh Châu), SN 4.2 Hatthirājavaṇṇasutta, SN 4.3 Subhasutta (Pāli, bản Anh Bhikkhu Sujato):. SN 4.2-4.3 chưa có bản Việt HT. Thích Minh Châu trên SuttaCentral; diễn ý trong bài không phải bản dịch.
 - Luật Đại Phẩm, Mahākhandhaka 1.7 (Pāli, bản Anh Bhikkhu Brahmali):.
 - Buddhacarita 13 (ed. E. H. Johnston) và Lalitavistara 21 (ed. P. L. Vaidya): GRETIL.
 - Jātaka-aṭṭhakathā, Nidānakathā (Avidūrenidāna): bản Chaṭṭha Saṅgāyana của VRI. Chưa có bản Việt; diễn ý không phải bản dịch.

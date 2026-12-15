@@ -204,7 +204,7 @@ Vì sao không có vế phi chân nhân ở đây? Theo Chú giải: Diệt th�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN113 có bản Hán tạng song song là **Trung A-hàm 85 — <span class="han">真人經</span> (Kinh Chân Nhân)**, cùng tên, cùng chủ đề (nay đã có [bài MA85 trên trang này](/blog/ma85-kinh-chan-nhan-chan-nhan-kinh/)). Đối chiếu dưới đây ở mức cấu trúc dựa trên bản dịch Việt của Tuệ Sỹ; **chưa đối chiếu Chú giải gốc**.
+Theo danh mục tương đương của SuttaCentral, MN113 có bản Hán tạng song song là **Trung A-hàm 85 — <span class="han">真人經</span> (Kinh Chân Nhân)**, cùng tên, cùng chủ đề (nay đã có [bài MA85 trên trang này](/blog/ma85-kinh-chan-nhan-chan-nhan-kinh/)). Đối chiếu dưới đây ở mức cấu trúc dựa trên bản dịch Việt của Hòa thượng Thích Tuệ Sỹ; **chưa đối chiếu Chú giải gốc**.
 
 | Điểm | MN113 (Pāḷi) | MA85 (Hán) |
 |---|---|---|
@@ -234,6 +234,6 @@ Theo danh mục tương đương của SuttaCentral, MN113 có bản Hán tạng
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn113/vi/minh_chau](https://suttacentral.net/mn113/vi/minh_chau)
 - English — Bhikkhu Sujato, *A True Person*: [suttacentral.net/mn113/en/sujato](https://suttacentral.net/mn113/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn113](https://suttacentral.net/mn113) (API parallels, tra ngày 26/10/2026)
-- Hán tạng tương đương — Trung A-hàm 85 (<span class="han">真人經</span>): bài trên trang này [MA85 - Kinh Chân Nhân](/blog/ma85-kinh-chan-nhan-chan-nhan-kinh/) · nguyên văn [suttacentral.net/ma85/lzh/taisho](https://suttacentral.net/ma85/lzh/taisho) · bản Việt Tuệ Sỹ: [suttacentral.net/ma85/vi/tue_sy](https://suttacentral.net/ma85/vi/tue_sy)
+- Hán tạng tương đương — Trung A-hàm 85 (<span class="han">真人經</span>): bài trên trang này [MA85 - Kinh Chân Nhân](/blog/ma85-kinh-chan-nhan-chan-nhan-kinh/) · nguyên văn [suttacentral.net/ma85/lzh/taisho](https://suttacentral.net/ma85/lzh/taisho) · bản Việt HT. Thích Tuệ Sỹ: [suttacentral.net/ma85/vi/tue_sy](https://suttacentral.net/ma85/vi/tue_sy)
 - Chú giải (Papañcasūdanī — Sớ giải Kinh Trung Bộ), bản Thái–Việt, Sudhamma: [Giải thích Kinh Bậc Chân Nhân](https://sudhamma.net/chu-giai-thai-viet/kinh-so-113-giai-thich-kinh-bac-chan-nhan.html) — bài dẫn nội dung Chú giải cho phần Giải thích; bản web không có số trang.
 - Chú Giải Trung Bộ Kinh, bản Việt (đối chiếu bổ sung): [ (bản PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của trang hiện có MN1–50; phần MN113 chưa đối chiếu bản này.

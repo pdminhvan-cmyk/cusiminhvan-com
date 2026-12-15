@@ -26,7 +26,7 @@ index: false
 <p class="han">此處不可思議，所謂如來、應、正等覺以無量法而得出現。何以故？非以一緣，非以一事，如來出現而得成就；以十無量百千阿僧祇事而得成就。何等為十？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử xử bất khả tư nghị, sở vị Như Lai, ưng, chánh đẳng giáo dĩ vô lượng pháp nhi đắc xuất hiện. Hà dĩ cố? Phi dĩ nhất duyên, phi dĩ nhất sự, Như Lai xuất hiện nhi đắc thành tựu; dĩ thập vô lượng bách thiên a tăng chỉ sự nhi đắc thành tựu. Hà đẳng vi thập?</p>
 <p class="viet">Chư Phật tử! Chỗ này chẳng thể nghĩ bàn. Nghĩa là Ðức Như Lai Ðẳng Chánh Giác, do vô lượng pháp mà được xuất hiện. Vì chẳng phải do một duyên, chẳng phải do một sự, Như Lai xuất hiện được thành tựu, mà do mười vô lượng trăm ngàn vô số sự mới được thành tựu. Những gì là mười?</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 263a19–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 263a19–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mười điều được kể sau đó đều là những gì đã tu trong quá khứ: tâm Bồ-đề, đại từ đại bi, hạnh nguyện nối tiếp, phước trí. Nghĩa là một vị Phật không bỗng nhiên xuất hiện, mà là kết quả của một quá trình tu tập rất dài.
@@ -37,7 +37,7 @@ Mười điều được kể sau đó đều là những gì đã tu trong quá
 <p class="han">譬如三千大千世界，非以一緣，非以一事，而得成就，以無量緣、無量事，方乃得成。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như tam thiên đại thiên thế giới, phi dĩ nhất duyên, phi dĩ nhất sự, nhi đắc thành tựu, dĩ vô lượng duyên, vô lượng sự, phương nãi đắc thành.</p>
 <p class="viet">Chư Phật tử! Ví như Ðại Thiên thế giới này, chẳng phải do một duyên, chẳng phải do một sự mà được thành tựu, phải do vô lượng duyên, vô lượng sự mới được thành.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 263a19–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 263a19–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 50: cộng nghiệp và pháp tánh - T0279</div><div class="kinh-body">
@@ -45,7 +45,7 @@ Mười điều được kể sau đó đều là những gì đã tu trong quá
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị giai do chúng sanh cộng nghiệp cập chư bồ tát thiện căn sở khởi, lệnh ư kỳ trung nhất thiết chúng sanh các tùy sở nghi nhi đắc thọ dụng. Phật tử! Như thị đẳng vô lượng nhân duyên nãi thành tam thiên đại thiên thế giới, pháp tính như thị, vô hữu sanh giả, vô hữu tác giả, vô hữu tri giả, vô hữu thành giả, nhiên bỉ thế giới nhi đắc thành tựu.</p>
 <p class="viet">Như trên đây đều do cộng nghiệp của chúng sanh và thiện căn của chư Bồ Tát phát khởi, làm cho tất cả chúng sanh trong đó đều tùy sở nghi mà được thọ dụng.</p>
 <p class="viet">Vô lượng nhơn duyên như vậy mới thành Ðại Thiên thế giới. Pháp tánh như vậy không có sanh giả, không có tác giả, không có tri giả, không có thành giả, nhưng Ðại Thiên thế giới vẫn được thành tựu.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 263a19–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 263a19–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này đáng đọc chậm. Kinh tả thế giới hình thành nhờ mây, mưa, các luân gió nối tiếp; đó là hình ảnh vũ trụ quan cổ, không nên xem như một mô tả khoa học. Nhưng nguyên lý đằng sau rất gần với cách nghĩ hiện đại: một hệ thống lớn hình thành từ vô số điều kiện, không cần một người tạo tác đứng ngoài. Kinh nói rõ không có sanh giả, tác giả, tri giả, thành giả, mà thế giới vẫn thành. Đó là duyên khởi.

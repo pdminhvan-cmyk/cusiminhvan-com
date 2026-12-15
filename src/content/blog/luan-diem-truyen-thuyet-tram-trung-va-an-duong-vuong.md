@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Từ năm 1972, Lê Mạnh Thát đề nghị rằng tình tiết một trăm trứng trong truyện Hồng Bàng xuất hiện sớm nhất ở truyện 23 của Lục Độ Tập Kinh, và truyền thuyết An Dương Vương có thể là phiên bản Việt hóa của câu chuyện Mahabharata truyền từ Ấn Độ sang.
+> **Tóm tắt nhanh:** Từ năm 1972, Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát đề nghị rằng tình tiết một trăm trứng trong truyện Hồng Bàng xuất hiện sớm nhất ở truyện 23 của Lục Độ Tập Kinh, và truyền thuyết An Dương Vương có thể là phiên bản Việt hóa của câu chuyện Mahabharata truyền từ Ấn Độ sang.
 
 ## Bối cảnh
 
@@ -24,7 +24,7 @@ Luận điểm nằm trong sách Lục Độ Tập Kinh và lịch sử khởi n
 
 ## Nguồn gốc tình tiết trăm trứng
 
-Tác giả cho rằng thay vì chỉ tranh luận tin hay không tin truyền thuyết, cần hỏi tình tiết trăm trứng ra đời lúc nào. Ông tìm thấy nó trong truyện người con gái nai sinh trăm người con của Lục Độ Tập Kinh, bản dịch Hán do Khương Tăng Hội thực hiện ở thế kỷ III.
+Tác giả cho rằng thay vì chỉ tranh luận tin hay không tin truyền thuyết, cần hỏi tình tiết trăm trứng ra đời lúc nào. Ông tìm thấy nó trong truyện người con gái nai sinh trăm người con của Lục Độ Tập Kinh, bản dịch Hán do Thiền sư Khương Tăng Hội thực hiện ở thế kỷ III.
 
 <div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Trong bản nghiên cứu này, chúng tôi đề nghị tìm hiểu thời điểm ra đời của tình tiết một trăm trứng của truyện Hồng Bàng, lần đầu phát hiện trong truyện 23 của Lục độ tập kinh.</p>

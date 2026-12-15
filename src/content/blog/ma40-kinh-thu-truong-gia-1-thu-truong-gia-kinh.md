@@ -120,7 +120,7 @@ Một [Tỳ-kheo](/tra-cuu/ty-kheo/) đến nhà kể lại lời Phật khen. T
 
 **3. Thiểu dục.** Ông không nhìn thiên vương vì giữ định, và không muốn hàng bạch y nghe lời khen vì sợ người ta quay sang tôn sùng mình. Đức Phật gọi đó là pháp thứ tám: [thiểu dục](/tra-cuu/thieu-duc-tri-tuc/), không cầu. Kinh kế tiếp, [MA41](/blog/ma41-kinh-thu-truong-gia-2-thu-truong-gia-kinh/), liệt kê tám pháp này theo cách khác. So với hai kinh về Úc-già: [MA38](/blog/ma38-kinh-uc-gia-truong-gia-1-uc-gia-truong-gia-kinh/), [MA39](/blog/ma39-kinh-uc-gia-truong-gia-2-uc-gia-truong-gia-kinh/).
 
-Ghi chú: ở đoạn mời Tỳ-kheo thọ thực, bản Việt Tuệ Sỹ trên SuttaCentral ghi "Trưởng giả Úc-già"; bản Hán ở đó chỉ ghi <span class="han">手長者</span> <span class="hanviet-inline">(thủ trưởng (trường, trướng) giả)</span>.
+Ghi chú: ở đoạn mời Tỳ-kheo thọ thực, bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral ghi "Trưởng giả Úc-già"; bản Hán ở đó chỉ ghi <span class="han">手長者</span> <span class="hanviet-inline">(thủ trưởng (trường, trướng) giả)</span>.
 
 ## Đối chiếu các tạng
 

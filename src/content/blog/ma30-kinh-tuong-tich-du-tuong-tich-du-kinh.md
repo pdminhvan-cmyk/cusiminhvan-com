@@ -29,7 +29,7 @@ Khác với phần lớn kinh, người thuyết ở đây không phải Đức 
 <span class="kinh-cite">MA 30 - T26 0464b19–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma30/vi/tue_sy" target="_blank" rel="noopener">ma30/vi/tue_sy</a>)</span>
 </div></div>
 
-*Ghi chú bản dịch (§6.4): bản Việt của Tuệ Sỹ in "rừng Thắng Lâm Lâm Lâm" — lặp chữ "Lâm" do bản in; nguyên văn Hán chỉ có <span class="han">勝林</span> (Thắng Lâm = Jeta's Grove).*
+*Ghi chú bản dịch (§6.4): bản Việt của HT. Thích Tuệ Sỹ in "rừng Thắng Lâm Lâm Lâm" — lặp chữ "Lâm" do bản in; nguyên văn Hán chỉ có <span class="han">勝林</span> (Thắng Lâm = Jeta's Grove).*
 
 ## Dấu chân voi và Bốn Thánh đế
 
@@ -53,7 +53,7 @@ Tôn giả lấy riêng **Khổ đế** mà mổ xẻ: khổ là sanh, già, b�
 <span class="kinh-cite">MA 30 - T26 0464b28–0464c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma30/vi/tue_sy" target="_blank" rel="noopener">ma30/vi/tue_sy</a>)</span>
 </div></div>
 
-*Ghi chú bản dịch (§6.4): bản Hán dùng <span class="han">覺</span> (giác) và <span class="han">思</span> (tư) cho hai uẩn mà hệ Pāḷi gọi là **thọ** và **hành**; Tuệ Sỹ có chỗ dịch "thọ, tưởng hành", có chỗ "tư uẩn" theo sát chữ Hán.*
+*Ghi chú bản dịch (§6.4): bản Hán dùng <span class="han">覺</span> (giác) và <span class="han">思</span> (tư) cho hai uẩn mà hệ Pāḷi gọi là **thọ** và **hành**; HT. Thích Tuệ Sỹ có chỗ dịch "thọ, tưởng hành", có chỗ "tư uẩn" theo sát chữ Hán.*
 
 ## Khuôn chung của bốn đại
 

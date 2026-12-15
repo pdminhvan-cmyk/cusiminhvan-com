@@ -68,7 +68,7 @@ Câu chuyện Attadattha là phép thử sống động. Giữa biển người 
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp157-166/pli/ms](https://suttacentral.net/dhp157-166/pli/ms)
-- Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tự Ngã.
+- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Tự Ngã.
 - Hán — Pháp Cú kinh T 210, phẩm Ái Thân: [suttacentral.net/t210.20/lzh/taisho](https://suttacentral.net/t210.20/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp166/en/sujato](https://suttacentral.net/dhp166/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện Trưởng lão Attadattha (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu Đạo Tràng Tu Phật).

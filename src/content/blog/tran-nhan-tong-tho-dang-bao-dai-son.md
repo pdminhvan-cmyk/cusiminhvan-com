@@ -15,7 +15,7 @@ source: "Wikisource tiếng Việt"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Đăng Bảo Đài sơn là một bài thơ chữ hán của Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo Wikisource tiếng Việt, kèm dịch thơ của Ngô Tất Tố.
+> **Tóm tắt nhanh:** Bài thơ Đăng Bảo Đài sơn là một bài thơ chữ hán của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo Wikisource tiếng Việt, kèm dịch thơ của Ngô Tất Tố.
 
 ## Bối cảnh
 
@@ -73,7 +73,7 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Tra cứu trong bài
 
-- [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
+- [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
 
 ## Đọc tiếp
 

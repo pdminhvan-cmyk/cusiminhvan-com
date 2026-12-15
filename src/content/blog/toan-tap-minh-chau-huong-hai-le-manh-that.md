@@ -23,7 +23,7 @@ Ban biên tập chưa có mục lục hay lời tựa của sách; bài chỉ gi
 
 Một bài thơ được Lê Quý Đôn chép trong Kiến văn tiểu lục với tên Hương Hải thiền sư, theo tác giả, thực ra là của thiền sư Thiên Y Nghĩa Hoài đời Tống. Ông còn cho rằng phần lớn thơ trong ngữ lục do học trò chép không phải của Hương Hải.
 
-<div class="kinh"><div class="kinh-head">Wikipedia tiếng Việt - Wikipedia tiếng Việt, mục Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Wikipedia tiếng Việt - Wikipedia tiếng Việt, mục Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Bài khác cũng được Lê Quý Đôn chép trong Kiến văn tiểu lục, ghi là của Hương Hải thiền sư thời nhà Lê.</p>
 <span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

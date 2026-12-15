@@ -14,7 +14,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Kỷ yếu hội thảo Bồ Tát Quảng Đức vị Pháp thiêu thân, do Lê Mạnh Thát chủ biên (2005, khoảng 472-476 trang), tập hợp tham luận và hồi ký của những người liên quan trực tiếp đến phong trào Phật giáo miền Nam năm 1963. Cùng năm ông cho in Một số tư liệu mới về Bồ Tát Quảng Đức (352 trang).
+> **Tóm tắt nhanh:** Kỷ yếu hội thảo Bồ Tát Quảng Đức vị Pháp thiêu thân, do Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát chủ biên (2005, khoảng 472-476 trang), tập hợp tham luận và hồi ký của những người liên quan trực tiếp đến phong trào Phật giáo miền Nam năm 1963. Cùng năm ông cho in Một số tư liệu mới về Bồ Tát Quảng Đức (352 trang).
 
 ## Bối cảnh
 

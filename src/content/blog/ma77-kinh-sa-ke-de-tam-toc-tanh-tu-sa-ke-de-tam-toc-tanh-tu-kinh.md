@@ -28,7 +28,7 @@ Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 
 
 Kinh xảy ra ở **Sa-kê-đế** (Sāketa, một đô thị xứ Kosala), trong **rừng Thanh** (<span class="han">青林</span> <span class="hanviet-inline">(thanh lâm)</span> — "rừng xanh"). Nhân vật là **ba thiện gia nam tử** (con nhà lành vừa xuất gia vì lòng tin): Tôn giả [A-na-luật-đà](/tra-cuu/anuruddha/) (Anuruddha), Tôn giả [Nan-đề](/tra-cuu/nandiya/) (Nandiya) và Tôn giả [Kim-tì-la](/tra-cuu/kimbila/) (Kimbila) — đều còn thiếu niên, mới vào Chánh pháp chưa lâu. Đây cũng là nhóm ba vị thường đi cùng nhau trong các kinh khác (như [MN31 / MA185 — Rừng Sừng Bò](/blog/mn31-tieu-kinh-rung-sung-bo/)).
 
-Bản Hán thuộc **quyển 18**, phẩm **Trường Thọ Vương** (<span class="han">長壽王品</span> <span class="hanviet-inline">(trường thọ vương phẩm)</span>) của Trung A-hàm, do Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của Tuệ Sỹ; cuối kinh ghi số chữ Hán là <span class="han">三千四百六字</span> <span class="hanviet-inline">(tam thiên tứ bách lục tự)</span> (ba nghìn bốn trăm lẻ sáu chữ).
+Bản Hán thuộc **quyển 18**, phẩm **Trường Thọ Vương** (<span class="han">長壽王品</span> <span class="hanviet-inline">(trường thọ vương phẩm)</span>) của Trung A-hàm, do Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của Hòa thượng Thích Tuệ Sỹ; cuối kinh ghi số chữ Hán là <span class="han">三千四百六字</span> <span class="hanviet-inline">(tam thiên tứ bách lục tự)</span> (ba nghìn bốn trăm lẻ sáu chữ).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 77 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊娑雞帝，在青林中。爾時，娑雞帝有三族姓子，尊者阿那律陀、尊者難提、尊者金毘羅，並皆年少新出家學，共來入此正法不久。</p>
@@ -74,7 +74,7 @@ Thế Tôn nêu rõ cái đáng quý của sự xuất gia này. Các vị vốn
 4. không vì sợ bần cùng;
 5. không vì sợ không sống được.
 
-*Ghi chú bản dịch:* nguyên văn Hán còn một vế mở đầu nữa — <span class="han">不畏王</span> <span class="hanviet-inline">(bất úy vương)</span> ("không vì sợ nhà vua") — mà bản Việt của Tuệ Sỹ đã lược, đồng thời tách "bần cùng" với "không sống được" thành hai vế, nên vẫn thành *năm*. Bản Pāḷi [MN68](/blog/mn68-kinh-nalakapana-nalakapana/) cũng nêu vế này ("không vì mệnh lệnh của vua").
+*Ghi chú bản dịch:* nguyên văn Hán còn một vế mở đầu nữa — <span class="han">不畏王</span> <span class="hanviet-inline">(bất úy vương)</span> ("không vì sợ nhà vua") — mà bản Việt của HT. Thích Tuệ Sỹ đã lược, đồng thời tách "bần cùng" với "không sống được" thành hai vế, nên vẫn thành *năm*. Bản Pāḷi [MN68](/blog/mn68-kinh-nalakapana-nalakapana/) cũng nêu vế này ("không vì mệnh lệnh của vua").
 
 Trái lại, họ xuất gia chỉ vì một lẽ: **nhờm tởm sự sanh, già, bệnh, chết, khóc lóc, sầu khổ**, muốn đoạn tận khối khổ đau vĩ đại. A-na-luật-đà xác nhận: "quả thật như vậy".
 

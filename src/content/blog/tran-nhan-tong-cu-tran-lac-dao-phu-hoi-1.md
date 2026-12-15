@@ -15,7 +15,7 @@ source: "Wikisource tiếng Việt (chữ Nôm, quốc ngữ)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Đệ nhất hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Trần Nhân Tông. Hội này mở đầu bằng câu "Mình ngồi thành thị" và gồm 14 vế. Bài trích nguyên văn Nôm và quốc ngữ theo Wikisource.
+> **Tóm tắt nhanh:** Đệ nhất hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Mình ngồi thành thị" và gồm 14 vế. Bài trích nguyên văn Nôm và quốc ngữ theo Wikisource.
 
 ## Bối cảnh
 

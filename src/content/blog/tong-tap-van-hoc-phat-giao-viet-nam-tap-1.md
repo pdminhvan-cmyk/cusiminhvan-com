@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Tập 1 gồm hai phần: phần I về Mâu Tử (lời dẫn về niên đại, cuộc đời, bản dịch Lý Hoặc Luận, dật văn) và phần II về Khương Tăng Hội (cuộc đời, nghiên cứu tám mục về Lục Độ Tập Kinh, bản dịch tiếng Việt), cuối sách in nguyên bản Hán văn hai tác phẩm.
+> **Tóm tắt nhanh:** Tập 1 gồm hai phần: phần I về Mâu Tử (lời dẫn về niên đại, cuộc đời, bản dịch Lý Hoặc Luận, dật văn) và phần II về Thiền sư Khương Tăng Hội (cuộc đời, nghiên cứu tám mục về Lục Độ Tập Kinh, bản dịch tiếng Việt), cuối sách in nguyên bản Hán văn hai tác phẩm.
 
 ## Bối cảnh
 
@@ -27,7 +27,7 @@ Lời dẫn về Lý Hoặc Luận bàn vấn đề niên đại (Lý Hoặc Lu�
 
 Lời dẫn về cuộc đời và sự nghiệp (ở Việt Nam, ở Trung Quốc, phiên dịch và trước tác) và nghiên cứu về Lục Độ Tập Kinh: truyền bản, tên gọi, niên đại; bản đáy; ngôn ngữ; nguyên bản tiếng Việt; xuất xứ; tư tưởng; quan hệ với văn học Việt Nam; tổng kết. Sau đó là bản dịch tiếng Việt.
 
-<div class="kinh"><div class="kinh-head">Lời đầu sách - Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời đầu sách - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Bộ Tổng tập văn học Phật giáo Việt Nam của chúng tôi ra đời, do thế, sẽ được thực hiện theo một số phương châm sau.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

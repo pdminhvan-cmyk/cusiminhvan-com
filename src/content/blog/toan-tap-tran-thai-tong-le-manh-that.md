@@ -23,7 +23,7 @@ Lời nói đầu viết mùa đông năm Quý Mùi (2003) tại Vạn Hạnh; s
 
 Tác giả cho biết số tác phẩm mới đưa vào không nhiều: hai bài thơ trong Việt âm thi tập và một bài biểu gửi vua Lý Tông nhà Tống do Lê Tắc chép trong An Nam chí lược, bài biểu chưa từng được công bố.
 
-<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời nói đầu - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Số tác phẩm mới mà chúng tôi đưa vào trong Toàn tập này không nhiều, chỉ gồm hai bài thơ có trong Việt Âm thi tập và một bài biểu gởi cho vua Lý Tông của nhà Tống ở Trung Quốc.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-191/Toan-Tap-Tran-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
@@ -41,7 +41,7 @@ Gồm các bài trong Khóa hư lục như Phổ thuyết sắc thân, Khuyến 
 
 ## Đọc tiếp
 
-- [Toàn tập Trần Nhân Tông](/blog/toan-tap-tran-nhan-tong-le-manh-that/)
+- [Toàn tập Phật hoàng Trần Nhân Tông](/blog/toan-tap-tran-nhan-tong-le-manh-that/)
 - [Lịch sử PGVN tập 3 (có chương Trần Thái Tông)](/blog/lich-su-phat-giao-viet-nam-tap-3-ly-thanh-tong-den-tran-thanh-tong/)
 - [Tổng quan bộ Lịch sử Phật giáo Việt Nam](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/)
 - [HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)

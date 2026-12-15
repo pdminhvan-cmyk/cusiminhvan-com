@@ -65,7 +65,7 @@ Khác với [Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/) mang pho
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xa ma tha tụng đệ tứ</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2013, p. 387c21-388a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2013_001" target="_blank" rel="noopener">CBETA T2013_001</a>; trích một phần đoạn)</span></div></div>
 
-Kho mới có bản Việt (Thích Thanh Từ) cho lời tựa và chương 1 đến 3; các chương 4 đến 10 hiện chỉ dẫn nguyên văn Hán.
+Kho mới có bản Việt (HT. Thích Thanh Từ) cho lời tựa và chương 1 đến 3; các chương 4 đến 10 hiện chỉ dẫn nguyên văn Hán.
 
 ## Tra cứu trong bài
 

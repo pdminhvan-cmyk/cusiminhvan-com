@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát xem Lý Hoặc Luận là tác phẩm do Mâu Tử viết tại Giao Châu cuối thế kỷ II, và là bằng chứng rằng Phật giáo Giao Châu khi ấy đã có phong trào, có lý luận và kinh sách do người Giao Châu viết.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát xem Lý Hoặc Luận là tác phẩm do Mâu Tử viết tại Giao Châu cuối thế kỷ II, và là bằng chứng rằng Phật giáo Giao Châu khi ấy đã có phong trào, có lý luận và kinh sách do người Giao Châu viết.
 
 ## Bối cảnh
 

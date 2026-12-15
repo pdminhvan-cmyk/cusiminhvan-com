@@ -26,14 +26,14 @@ Sau chuỗi thầy giáo, cư sĩ và bà-la-môn ở [phần 20](/blog/hoa-nghi
 <p class="han">善男子！我等證得菩薩解脫，名為：幻住</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Ngã đẳng chứng đắc bồ tát giải thoát, danh vi: huyễn trú</p>
 <p class="viet">Nầy Thiện nam tử ! Chúng ta chứng được Bồ tát giải thoát tên là Huyễn Trụ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419c19–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419c19–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 77: thế giới do nhân duyên - T0279</div><div class="kinh-body">
 <p class="han">見一切世界皆幻住，因緣所生故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kiến nhất thiết thế giới giai huyễn trú, nhân duyên sở sanh cố</p>
 <p class="viet">Tất cả thế giới đều là huyễn trụ, do nhơn duyên mà sanh khởi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419c19–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419c19–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Phạn - Gaṇḍavyūhasūtra GV53.2</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Sau chuỗi thầy giáo, cư sĩ và bà-la-môn ở [phần 20](/blog/hoa-nghi
 <p class="han">一切世間皆幻住，無明、有愛等展轉緣生故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thiết thế gian giai huyễn trú, vô minh, hữu ái đẳng triển chuyển duyên sanh cố</p>
 <p class="viet">Tất cả thế gian đều là huyễn trụ, do vô minh, hữu, ái xoay vần làm duyên sanh khởi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419c19–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 419c19–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản Việt:** Trên trang nguồn, câu tất cả chúng sanh đều là huyễn trụ do nghiệp phiền não bị chép lặp hai lần liền nhau. Bài không trích câu đó.
@@ -65,14 +65,14 @@ Huyễn không có nghĩa là không có gì. Một cầu vồng có thật đ�
 <p class="han">善男子！善知識者，如慈母，出生佛種故；如慈父，廣大利益故；如乳母，守護不令作惡故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Thiện tri thức giả, như từ mẫu, xuất sanh Phật chủng cố; như từ phụ, quảng đại lợi ích cố; như nhũ mẫu, thủ hộ bất lệnh tác ác cố</p>
 <p class="viet">Nầy Thiện nam tử ! Thiện tri thức như từ-mẫu, vì xuất sanh phật chủng. Như từ phụ, vì lợi ích rộng lớn. Như nhũ mẫu, vì thủ hộ chẳng cho làm ác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 421b25–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 421b25–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 77: như lương y - T0279</div><div class="kinh-body">
 <p class="han">如良醫，能治煩惱諸病故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như lương y, năng trị phiền não chư bệnh cố</p>
 <p class="viet">Như lương y, vì hay chữa bịnh phiền não.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 421b25–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 421b25–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là lời của hai vị đồng tử, đồng nữ khi tiễn Thiện Tài đi gặp Bồ Tát Di Lặc. Thiện tri thức không phải người để thần thánh hóa. Kinh dùng những hình ảnh rất đời thường: người mẹ, người cha, người vú nuôi, thầy thuốc. Giá trị của thiện tri thức nằm ở việc giúp mình bớt khổ và sống tốt hơn.

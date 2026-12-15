@@ -197,7 +197,7 @@ Dòng cuối Hán <span class="han">想經第十竟（五百二十六字）</spa
 
 **Chủ thể là "sa-môn, bà-la-môn"** chứ không phải "phàm phu ít nghe": bản Hán cho thấy ngay cả người tu hành, người đắc thiền cũng có thể rơi vào hạng thứ nhất nếu đem chứng nghiệm của mình đồng nhất với ngã.
 
-> *Bài này là ghi chép học tập của Cư sĩ Minh Vân. Phần trích nguyên văn Hán (Taishō) và Việt (Tuệ Sỹ) được dẫn nguồn SuttaCentral; phần "Giải thích" là của người học, có thể còn sai sót.*
+> *Bài này là ghi chép học tập của Cư sĩ Minh Vân. Phần trích nguyên văn Hán (Taishō) và Việt (HT. Thích Tuệ Sỹ) được dẫn nguồn SuttaCentral; phần "Giải thích" là của người học, có thể còn sai sót.*
 
 ## Đối chiếu các tạng
 

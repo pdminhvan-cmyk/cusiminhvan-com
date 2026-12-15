@@ -25,7 +25,7 @@ Tập 2 in năm 2001 (Nxb TP. Hồ Chí Minh). Trang  còn giữ lời tựa và
 
 Trong lời tựa, tác giả trả lời các góp ý sau tập 1 về hai vấn đề: cách phân kỳ lịch sử Phật giáo Việt Nam, và quan niệm về Phật giáo thời Hùng Vương. Ông điểm lại hai lối phân kỳ cũ: theo dòng thiền (từ Thông Biện, Thiền uyển tập anh, đến Như Sơn, An Thiền, Trần Văn Giáp) và theo triều đại (Mật Thể, Việt Nam Phật giáo sử lược), rồi nêu cách phân kỳ của mình.
 
-<div class="kinh"><div class="kinh-head">Thay lời tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Thay lời tựa - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Cách phân kỳ thứ hai là phân kỳ theo triều đại.</p>
 <p class="viet">Đây là cách phân kỳ của Mật Thề trong Việt Nam Phật giáo sử lược.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-399/Lich-su-Phat-Giao-Viet-nam-Tap-2-TuLy-Nam-De-den-Ly-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
@@ -54,5 +54,5 @@ Mục lục cho thấy tập 2 đặt trọng tâm vào quan hệ giữa thiền
 
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 2 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-399/Lich-su-Phat-Giao-Viet-nam-Tap-2-TuLy-Nam-De-den-Ly-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Viện Phật hoàng Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

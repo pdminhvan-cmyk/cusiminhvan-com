@@ -15,7 +15,7 @@ source: "Thích Thanh Từ dịch (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Thượng Sĩ Hành Trạng là bài văn xuôi chữ Hán do Trần Nhân Tông viết về Tuệ Trung Thượng Sĩ Trần Tung (1230–1291), in cuối Tuệ Trung Thượng Sĩ Ngữ Lục. Bài kể xuất thân, lối sống thiền giữa đời của Thượng Sĩ, những lời dạy riêng cho Nhân Tông và cảnh Thượng Sĩ thị tịch.
+> **Tóm tắt nhanh:** Thượng Sĩ Hành Trạng là bài văn xuôi chữ Hán do Phật hoàng Trần Nhân Tông viết về Tuệ Trung Thượng Sĩ Trần Tung (1230–1291), in cuối Tuệ Trung Thượng Sĩ Ngữ Lục. Bài kể xuất thân, lối sống thiền giữa đời của Thượng Sĩ, những lời dạy riêng cho Nhân Tông và cảnh Thượng Sĩ thị tịch.
 
 ## Bối cảnh
 

@@ -83,7 +83,7 @@ Trước hết là mặt trái. Một người còn nguyên **mười ba cấu u
 | 12 | 惡欲 | ác dục |
 | 13 | 邪見 | tà kiến |
 
-Danh sách này đi suốt bài kinh: mỗi lần nhắc lại, Đức Phật chỉ đổi "**không dứt**" thành "**dứt**" để phân ranh giới giữa người mượn danh và người xứng danh Sa-môn. Có một chỗ bản Việt chọn từ đáng lưu ý: chữ Hán thứ tư là <span class="han">不語</span> <span class="hanviet-inline">(bất ngữ)</span> (nghĩa đen "không nói, nín lặng ôm hận"), nhưng Tuệ Sỹ dịch thoáng là "**phú tàng**" (che giấu lỗi) — xem thêm mục [Đối chiếu các tạng](#đối-chiếu-các-tạng).
+Danh sách này đi suốt bài kinh: mỗi lần nhắc lại, Đức Phật chỉ đổi "**không dứt**" thành "**dứt**" để phân ranh giới giữa người mượn danh và người xứng danh Sa-môn. Có một chỗ bản Việt chọn từ đáng lưu ý: chữ Hán thứ tư là <span class="han">不語</span> <span class="hanviet-inline">(bất ngữ)</span> (nghĩa đen "không nói, nín lặng ôm hận"), nhưng HT. Thích Tuệ Sỹ dịch thoáng là "**phú tàng**" (che giấu lỗi) — xem thêm mục [Đối chiếu các tạng](#đối-chiếu-các-tạng).
 
 ## Ví như cái búa bọc trong tăng-già-lê
 
@@ -298,7 +298,7 @@ Mặt khác, bài kinh không rơi vào chủ nghĩa chỉ phá. Sau khi phủ �
 | Ẩn dụ ao tắm, bốn dòng dõi | có (Sát-lị, Bà-la-môn, Cư sĩ, Công sư) | có (Sát-đế-lỵ, Bà-la-môn, Phệ-xá, Thủ-đà) |
 | Đỉnh điểm/kết | định nghĩa **bốn danh hiệu** Sa-môn/Bà-la-môn/Thánh/Tịnh dục | **"Sa-môn nhờ đoạn tận lậu hoặc"** |
 
-- **Danh sách cấu uế**: thứ tự và cách gộp của hai bản không trùng khít, nên bài này **chưa đối chiếu từng mục** một-một giữa 13 chữ Hán và 12 chữ Pāḷi; chỉ nêu điểm chắc chắn là bản Hán có nhiều mục hơn. Riêng chữ <span class="han">不語</span> <span class="hanviet-inline">(bất ngữ)</span> (nghĩa đen "không nói") được Tuệ Sỹ dịch "phú tàng" — một chọn lựa dịch cần lưu ý.
+- **Danh sách cấu uế**: thứ tự và cách gộp của hai bản không trùng khít, nên bài này **chưa đối chiếu từng mục** một-một giữa 13 chữ Hán và 12 chữ Pāḷi; chỉ nêu điểm chắc chắn là bản Hán có nhiều mục hơn. Riêng chữ <span class="han">不語</span> <span class="hanviet-inline">(bất ngữ)</span> (nghĩa đen "không nói") được HT. Thích Tuệ Sỹ dịch "phú tàng" — một chọn lựa dịch cần lưu ý.
 - **Các bản tương đương khác trên SuttaCentral**: ngoài MN40, cần tra thêm ở trang `/api/parallels/ma183` để liệt kê đủ; ở đây **chưa đối chiếu** các bản ngoài cặp MA183 ↔ MN40.
 
 ## Tra cứu trong bài

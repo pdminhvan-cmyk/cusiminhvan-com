@@ -97,7 +97,7 @@ Bài này trích bản Hán CBETA T2007 và bản dịch của **Thích Mãn Gi�
 <p class="viet">Gương sáng cũng chẳng đài.</p>
 <p class="viet">Xưa nay không một vật,</p>
 <p class="viet">Chỗ nào dính bụi bặm?</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 349a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 349a07–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa

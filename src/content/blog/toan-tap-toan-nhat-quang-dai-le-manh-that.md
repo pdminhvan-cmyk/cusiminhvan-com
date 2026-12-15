@@ -23,7 +23,7 @@ Thư mục Quảng Đức ghi bản Tu thư Vạn Hạnh (1978, 440 và 550 tran
 
 Tác giả xem đây là nỗ lực đầu tiên nên không tránh khỏi thiếu sót, nhất là vì phải hoàn thành trong thời gian rất ngắn, từ 25-02 đến 10-06-1979.
 
-<div class="kinh"><div class="kinh-head">Lời giới thiệu - Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời giới thiệu - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Toàn Nhật thiền sư toàn tập II ra đời để cùng với tập I, thu thập lại toàn bộ truyện, phú, thơ và văn do thiền sư Toàn Nhật sáng tác mà ngày nay đã phát hiện được.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Toàn Nhật Quang Đài tập II (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-276/Toan-Tap-Toan-Nhat-Quang-Dai-tap-II.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

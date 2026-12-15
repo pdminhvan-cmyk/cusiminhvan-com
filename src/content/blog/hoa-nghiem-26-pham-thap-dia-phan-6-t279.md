@@ -26,7 +26,7 @@ index: false
 <p class="han">此菩薩摩訶薩復作是念：『三界所有，唯是一心。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bồ tát ma ha tát phục tác thị niệm: ‘Tam giới sở hữu, duy thị nhất tâm.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát này lại nghĩ rằng: toàn cả tam giới chỉ có nhứt tâm</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 193c17–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 193c17–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: địa thứ sáu - Daśabhūmikasūtra DBh6.5</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bốn bản khớp chặt: tam giới (traidhātuka, <span class="han">三界</s
 <p class="han">十二有支名為三苦，此中無明、行乃至六處是行苦，觸、受是苦苦，餘是壞苦；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thập nhị hữu chi danh vi tam khổ, thử trung vô minh, hành nãi chí lục xử thị hành khổ, xúc, thọ thị khổ khổ, dư thị hoại khổ;</p>
 <p class="viet">Lại mười hai hữu chi gọi là tam khổ .Trong đây vô minh , hành đến lục nhập là hành khổ .Xúc , thọ là khổ khổ . Những chi khác là hoại khổ .</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 194b07–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 194b07–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: ba loại khổ - Daśabhūmikasūtra DBh6.10</div><div class="kinh-body">

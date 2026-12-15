@@ -20,7 +20,7 @@ index: false
 
 Sau [đêm Thành Đạo](/blog/thanh-dao-dem-ba-canh-ba-minh/) là một quãng thời gian im lặng trước khi Đức Phật quyết định giảng pháp. Kinh Thánh cầu ([MN 26](/blog/mn26-kinh-thanh-cau-pasarasi/)) kể ngay từ lúc giác ngộ sang suy tư về việc thuyết pháp, không đếm ngày. Kinh La-ma Trung A-hàm ([MA 204](/blog/ma204-kinh-la-ma-la-ma-kinh/)) cũng vậy. Muốn biết các tuần lễ ấy, phải đọc Luật Đại Phẩm (Vinaya Mahāvagga, chương Mahākhandhaka) và tập Udāna; muốn biết con số bảy tuần thì phải đọc chú giải. Bài này tách hai lớp ấy ra. Xem thêm tổng quan [Từ xuất gia đến thành đạo](/blog/khai-luan-xuat-gia-den-thanh-dao/).
 
-Lưu ý về bản dịch: Luật Đại Phẩm, Udāna và chú giải Jātaka chưa có bản Việt Minh Châu trên SuttaCentral. Các khối trích dưới đây đưa nguyên văn Pāli kèm bản Anh có nguồn (với Luật và Udāna); phần tiếng Việt là **diễn ý ngắn**, không phải bản dịch.
+Lưu ý về bản dịch: Luật Đại Phẩm, Udāna và chú giải Jātaka chưa có bản Việt Hòa thượng Thích Minh Châu trên SuttaCentral. Các khối trích dưới đây đưa nguyên văn Pāli kèm bản Anh có nguồn (với Luật và Udāna); phần tiếng Việt là **diễn ý ngắn**, không phải bản dịch.
 
 ## Lớp kinh sớm: Luật Đại Phẩm kể bốn chặng
 
@@ -171,7 +171,7 @@ Ngũ Phần Luật (T1421) cũng kể sau bảy ngày an lạc giải thoát th�
 ## Nguồn tham khảo
 
 - Vinaya Piṭaka, Mahāvagga, Mahākhandhaka (pli-tv-kd1) 1-5: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Brahmali.
-- Udāna 1.4, 2.1, 3.10: Pāli, bản Anh Bhikkhu Sujato. Chưa có bản Việt Minh Châu trên SuttaCentral; diễn ý không phải bản dịch.
+- Udāna 1.4, 2.1, 3.10: Pāli, bản Anh Bhikkhu Sujato. Chưa có bản Việt HT. Thích Minh Châu trên SuttaCentral; diễn ý không phải bản dịch.
 - Jātaka-aṭṭhakathā, Nidānakathā (Avidūrenidāna, phần Santikenidāna mở đầu): bản Chaṭṭha Saṅgāyana của VRI. Chưa có bản Việt; diễn ý không phải bản dịch.
 - Lalitavistara ch. 24 (ed. P. L. Vaidya): GRETIL.
 - Tứ Phần Luật (T1428) quyển 31, Ngũ Phần Luật (T1421) quyển 15: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.

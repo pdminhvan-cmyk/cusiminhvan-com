@@ -26,7 +26,7 @@ Tập 3 in năm 2002; bản mang năm 2005 (Nxb Tổng hợp TP. Hồ Chí Minh,
 
 Lời tựa nêu hai nét đặc trưng: sự xuất hiện của dòng thiền mà hơn một nửa số người đắc pháp là cư sĩ đang gánh vác việc nước, và thái độ của người Phật giáo khi nhà Lý suy, nhường ngôi cho nhà Trần. Lời tựa cũng bổ sung cho tập 2 tư liệu về đạo tràng Bảo An qua bia Đại Tùy Cửu Chân quận Bảo An đạo tràng (618).
 
-<div class="kinh"><div class="kinh-head">Thay lời tựa - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Thay lời tựa - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Thứ nhất là sự xuất hiện của dòng thiền, mà trong đó hơn một nửa số thiền sư đắc pháp là các phật tử tại gia đang gánh vác công việc đất nước.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
@@ -36,7 +36,7 @@ Theo mục lục: (1) Vua Lý Thánh Tông và dòng thiền Thảo Đường; (
 
 ## Hướng tới Trúc Lâm
 
-Theo đoạn trích Giác Ngộ đăng lại, tác giả xem tư tưởng hòa quang đồng trần của Tuệ Trung là bước chuẩn bị cho nền Phật giáo mới của Trần Nhân Tông. Bộ sách dừng ở Trần Thánh Tông; Trần Nhân Tông được tác giả nghiên cứu riêng trong [Toàn tập Trần Nhân Tông](/blog/toan-tap-tran-nhan-tong-le-manh-that/).
+Theo đoạn trích Giác Ngộ đăng lại, tác giả xem tư tưởng hòa quang đồng trần của Tuệ Trung là bước chuẩn bị cho nền Phật giáo mới của Phật hoàng Trần Nhân Tông. Bộ sách dừng ở Trần Thánh Tông; Trần Nhân Tông được tác giả nghiên cứu riêng trong [Toàn tập Trần Nhân Tông](/blog/toan-tap-tran-nhan-tong-le-manh-that/).
 
 <div class="kinh"><div class="kinh-head">Trích Lịch sử Phật giáo Việt Nam (Giác Ngộ đăng lại) - Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản</div><div class="kinh-body">
 <p class="viet">Hệ tư tưởng ấy xác định cuộc sống giác ngộ chính là cuộc sống bụi bặm ở trần thế.</p>

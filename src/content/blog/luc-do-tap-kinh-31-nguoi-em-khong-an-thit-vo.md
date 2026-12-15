@@ -15,11 +15,11 @@ source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Ba anh em gặp nạn đói; hai anh giết vợ mình ăn, người em út không nỡ, đưa vợ vào núi sống. Người vợ tư thông với một kẻ thọt chân và mưu hại chồng. Người em trôi dạt đến một nước không vua, được tôn làm vua nhân từ; về sau vợ cũ dắt kẻ thọt đến xin ăn, sự thật lộ ra và hai người bị đuổi khỏi nước. Truyện chứa câu Lê Mạnh Thát hay dẫn: chư Phật coi lòng nhân là của quý nhất ba cõi.
+> **Tóm tắt nhanh:** Ba anh em gặp nạn đói; hai anh giết vợ mình ăn, người em út không nỡ, đưa vợ vào núi sống. Người vợ tư thông với một kẻ thọt chân và mưu hại chồng. Người em trôi dạt đến một nước không vua, được tôn làm vua nhân từ; về sau vợ cũ dắt kẻ thọt đến xin ăn, sự thật lộ ra và hai người bị đuổi khỏi nước. Truyện chứa câu Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát hay dẫn: chư Phật coi lòng nhân là của quý nhất ba cõi.
 
 ## Bối cảnh
 
-Đây là chuyện thứ 31 trong 91 chuyện của [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) (T152, 8 quyển), bản Hán do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3). Chuyện nằm ở quyển 4, thuộc chương **Giới độ vô cực** (các chuyện 27–41), tức nhóm truyện minh họa hạnh [trì giới](/tra-cuu/tri-gioi/) trong sáu [ba-la-mật](/tra-cuu/ba-la-mat/) của [Bồ-tát](/tra-cuu/bo-tat/).
+Đây là chuyện thứ 31 trong 91 chuyện của [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) (T152, 8 quyển), bản Hán do [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3). Chuyện nằm ở quyển 4, thuộc chương **Giới độ vô cực** (các chuyện 27–41), tức nhóm truyện minh họa hạnh [trì giới](/tra-cuu/tri-gioi/) trong sáu [ba-la-mật](/tra-cuu/ba-la-mat/) của [Bồ-tát](/tra-cuu/bo-tat/).
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 

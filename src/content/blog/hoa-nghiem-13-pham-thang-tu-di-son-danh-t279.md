@@ -26,7 +26,7 @@ Hoa Nghiêm được kể qua bảy nơi chín hội. Hai hội đầu ở cõi 
 <p class="han">爾時，世尊不離一切菩提樹下，而上昇須彌，向帝釋殿。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn bất ly nhất thiết bồ đề thụ hạ, nhi thướng thăng tu di, hướng Đế Thích điện.</p>
 <p class="viet">Ðức Phật chẳng rời dưới cây bồ đề, mà thăng lên đảnh núi Tu Di, hướng đến điện của Ðế Thích.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 080c11–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 080c11–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Chi tiết quan trọng nhất của phẩm nằm trong một câu: Đức Phật không rời gốc bồ-đề mà lên đỉnh Tu-di. Trong Hoa Nghiêm, đây là cách nói về sự **không ngăn ngại** giữa các nơi chốn: chỗ giác ngộ không bị bỏ lại khi đi đến chỗ khác, vì giác ngộ không phải một vị trí.
@@ -58,7 +58,7 @@ Chi tiết quan trọng nhất của phẩm nằm trong một câu: Đức Phậ
 <p class="viet">Trong những cát tường rất vô thượng</p>
 <p class="viet">Phật ấy từng đến cung điện này</p>
 <p class="viet">Thế nên chốn này rất cát tường.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 080c26–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 080c26–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mỗi khổ kệ theo cùng một khuôn: nêu một đức tánh của một Đức Phật quá khứ, rồi điệp lại rằng Phật ấy từng đến điện này nên nơi này cát tường. Danh sách lần lượt đi ngược thời gian qua Ca-diếp, Câu-na-mâu-ni, Câu-lưu-tôn, Tỳ-xá-phù, Thi-khí, Tỳ-bà-thi, Phất-sa, Đề-xá, Ba-đầu-ma, đến Nhiên Đăng.
@@ -76,7 +76,7 @@ Mỗi khổ kệ theo cùng một khuôn: nêu một đức tánh của một Đ
 <p class="viet">Trong những cát tường rất vô thượng</p>
 <p class="viet">Phật ấy từng đến cung điện này</p>
 <p class="viet">Thế nên chốn này rất cát tường.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 081a15–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 081a15–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trong kinh, sự cát tường của một nơi chốn đến từ việc người giác ngộ từng hiện diện, không đến từ phong thủy hay nghi lễ. Cái lành nằm ở phẩm chất được nêu trong từng câu kệ: đại bi, thấy không ngăn ngại, lìa phân biệt, không cấu nhiễm.
@@ -88,7 +88,7 @@ Trong kinh, sự cát tường của một nơi chốn đến từ việc ngư�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thử thế giới trung, đao lợi thiên vương dĩ Như Lai thần lực cố, kệ tán thập Phật sở hữu công đức; thập phương thế giới chư thích thiên vương, tất diệc như thị tán Phật công đức. Nhĩ thời, Thế Tôn nhập diệu thắng điện, kết già phu tọa. Thử điện hốt nhiên quảng bác khoan dung, như kỳ thiên chúng chư sở trú xử; thập phương thế giới, tất diệc như thị.</p>
 <p class="viet">Như Ðạo Lợi Thiên Vương trong thế giới này, do thần lực của Như Lai, nói kệ ca ngợi công đức của mười Ðức Phật thời quá khứ, trong thế giới ở mười phương, chư Thiên Ðế cũng ca ngợi công đức của chư Phật như vậy.</p>
 <p class="viet">Lúc Ðức Thế Tôn ngự kiết già trong điện Diệu Thắng, thoạt nhiên điện này rộng rãi bằng chỗ ở của tất cả chư Thiên. Thập phương thế giới cũng đều như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 081a17–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 081a17–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Khi Đức Phật ngồi xuống, điện tự rộng bằng chỗ ở của tất cả chư thiên. Hình ảnh này nói rằng không gian của pháp hội mở ra đủ để mọi người cùng dự, một biểu tượng của sự bao dung.

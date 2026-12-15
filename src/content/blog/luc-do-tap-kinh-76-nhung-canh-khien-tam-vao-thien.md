@@ -15,7 +15,7 @@ source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Kinh liệt kê những cảnh khiến tâm chuyên nhất: thấy người già, người bệnh, người chết, thân thể phân rã nơi bãi tha ma, rồi niệm hơi thở dài ngắn như người thợ biết đường nạo sâu cạn. Liên hệ với niệm thân và niệm hơi thở; cũng gần với An Ban Thủ Ý Kinh mà Khương Tăng Hội từng chú giải.
+> **Tóm tắt nhanh:** Kinh liệt kê những cảnh khiến tâm chuyên nhất: thấy người già, người bệnh, người chết, thân thể phân rã nơi bãi tha ma, rồi niệm hơi thở dài ngắn như người thợ biết đường nạo sâu cạn. Liên hệ với niệm thân và niệm hơi thở; cũng gần với An Ban Thủ Ý Kinh mà Thiền sư Khương Tăng Hội từng chú giải.
 
 ## Bối cảnh
 

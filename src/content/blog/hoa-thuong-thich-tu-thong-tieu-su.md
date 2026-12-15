@@ -26,13 +26,13 @@ Ngài họ Nguyễn, tên Văn Sáu, sinh ngày mồng 1 tháng 4 năm Mậu Th�
 ## Xuất gia và tu học
 
 - **1947:** năm 19 tuổi, xuất gia tại chùa Phù Châu (Cái Bè) với Bổn sư là Hoà thượng Hồng Tường, pháp danh **Nhựt Thuần**.
-- **1948:** theo thầy lên Sài Gòn; Hoà thượng Bửu Thiền thấy ngài thông minh nên ban pháp hiệu **Từ Thông**. Ngài nhập học Phật học đường Sùng Đức.
+- **1948:** theo thầy lên Sài Gòn; Hoà thượng Bửu Thiền thấy ngài thông minh nên ban pháp hiệu **HT. Thích Từ Thông**. Ngài nhập học Phật học đường Sùng Đức.
 - **1949:** thọ giới tại Đại giới đàn của các Phật học đường, do Hoà thượng Thích Trí Tịnh làm Đường đầu.
-- **1951–1958:** học tại Phật học đường Nam Việt (chùa Ấn Quang), hoàn tất Trung đẳng và Cao đẳng Phật học dưới sự dạy dỗ của các Hoà thượng Thiện Hoà, Thiện Hoa, Trí Tịnh.
+- **1951–1958:** học tại Phật học đường Nam Việt (chùa Ấn Quang), hoàn tất Trung đẳng và Cao đẳng Phật học dưới sự dạy dỗ của các Hoà thượng Thiện Hoà, Hòa thượng Thích Thiện Hoa, HT. Thích Trí Tịnh.
 
 ## Hoằng pháp và giáo dục
 
-Tốt nghiệp xong, ngài vào Giảng sư đoàn cùng các Hoà thượng Thanh Từ, Huyền Vi… đi giảng khắp miền Đông và miền Tây Nam Bộ. Năm 1961 ngài mở lại lớp Phật học ở Lưỡng Xuyên (Trà Vinh). Sau 1963, ngài lui về Huỳnh Mai tịnh thất chuyên nghiên cứu, đồng thời làm Giám viện, Giám học và giảng dạy ở nhiều Phật học viện, Ni trường tại Sài Gòn – Gia Định.
+Tốt nghiệp xong, ngài vào Giảng sư đoàn cùng các Hoà thượng Thanh Từ, Hòa thượng Thích Huyền Vi… đi giảng khắp miền Đông và miền Tây Nam Bộ. Năm 1961 ngài mở lại lớp Phật học ở Lưỡng Xuyên (Trà Vinh). Sau 1963, ngài lui về Huỳnh Mai tịnh thất chuyên nghiên cứu, đồng thời làm Giám viện, Giám học và giảng dạy ở nhiều Phật học viện, Ni trường tại Sài Gòn – Gia Định.
 
 Sau 1975 ngài phụ trách tuyên huấn, thuyết giảng định kỳ tại giảng đường Vĩnh Nghiêm. Khi Giáo hội Phật giáo Việt Nam thành lập (1981), ngài vào Hội đồng Trị sự và Ban Hoằng pháp Trung ương. Từ khi Trường Cơ bản Phật học TP.HCM (nay là Trường Trung cấp Phật học) ra đời cuối thập niên 1980, ngài làm Hiệu trưởng suốt gần 40 năm cho đến ngày viên tịch, đào tạo hàng ngàn Tăng Ni; năm 2007 trường chuyển về cơ sở mới tại chùa Thiên Minh (Thủ Đức) do ngài đứng ra kiến thiết.
 
@@ -48,7 +48,7 @@ Ngài thâu thần viên tịch lúc 12 giờ 45 ngày 17 tháng 10 năm 2025 (2
 
 ## Xuất xứ pháp danh Minh Vân
 
-Ngày 20 tháng 11 năm 2011, Hoà thượng Thích Từ Thông đặt pháp danh **Minh Vân** cho Nguyễn Ngọc Vũ. Bút tích của Ngài ghi: *"Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011"*, ký tên Từ Thông.
+Ngày 20 tháng 11 năm 2011, Hoà thượng Thích Từ Thông đặt pháp danh **Minh Vân** cho Nguyễn Ngọc Vũ. Bút tích của Ngài ghi: *"Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011"*, ký tên HT. Thích Từ Thông.
 
 Danh xưng **"Cư sĩ Minh Vân"** của trang này bắt nguồn từ pháp danh ấy. Xin thành kính ghi lại để tri ân ân sư.
 

@@ -231,7 +231,7 @@ Theo danh mục bản song song của SuttaCentral, MA166 có **một bản Pā�
 | Lời thuật lại của Tôn giả cho Phật | chép đầy đủ, lặp nguyên văn | rút gọn bằng "…pe…" |
 | Lời kệ | 16 câu (vd "Nếu có làm theo hạnh Thánh / Ai hay nỗi chết ưu sầu") | 16 dòng (vd "Hôm nay nhiệt tâm làm / Ai biết chết ngày mai") |
 
-Theo cước chú của dịch giả Tuệ Sỹ, thiên thần **Ban-na** (<span class="han">般那</span> <span class="hanviet-inline">(bàn na)</span>) trong bản Hán được đồng nhất với **Candana** của bản Pāḷi — cùng một nhân vật, chỉ khác cách phiên âm; cước chú này dẫn theo *Dictionary of Pāḷi Proper Names* (nguồn thứ cấp, **chưa đối chiếu bản gốc** tiếng Anh). Điểm khác cốt lõi về giáo lý là cách xử lý thời hiện tại: bản Hán coi "chấp thủ hiện tại" vẫn là lòng hoan lạc – đắm trước năm uẩn, trong khi bản Pāḷi mổ xẻ nó thành hai mươi cách chấp ngã. Ngoài MN134, danh mục SuttaCentral cho MA166 **không liệt kê** bản tương đương nào khác trong các tạng đã tra.
+Theo cước chú của dịch giả HT. Thích Tuệ Sỹ, thiên thần **Ban-na** (<span class="han">般那</span> <span class="hanviet-inline">(bàn na)</span>) trong bản Hán được đồng nhất với **Candana** của bản Pāḷi — cùng một nhân vật, chỉ khác cách phiên âm; cước chú này dẫn theo *Dictionary of Pāḷi Proper Names* (nguồn thứ cấp, **chưa đối chiếu bản gốc** tiếng Anh). Điểm khác cốt lõi về giáo lý là cách xử lý thời hiện tại: bản Hán coi "chấp thủ hiện tại" vẫn là lòng hoan lạc – đắm trước năm uẩn, trong khi bản Pāḷi mổ xẻ nó thành hai mươi cách chấp ngã. Ngoài MN134, danh mục SuttaCentral cho MA166 **không liệt kê** bản tương đương nào khác trong các tạng đã tra.
 
 ## Tra cứu trong bài
 

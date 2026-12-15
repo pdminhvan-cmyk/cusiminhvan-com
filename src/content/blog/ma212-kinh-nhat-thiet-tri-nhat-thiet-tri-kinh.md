@@ -208,7 +208,7 @@ Vua hỏi sang một hướng khác: **có chư Thiên không?** Phật hỏi l�
 <span class="kinh-cite">MA 212 - T26 0794c09–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
-(Bản Hán dùng chữ <span class="han">諍</span> <span class="hanviet-inline">(tránh)</span> — *tranh, ưa tranh* — chỗ mà bản Pāḷi là *sabyābajjha / abyābajjha*, "còn / hết não hại tâm"; bản Việt Tuệ Sỹ dịch linh hoạt, lúc "có tranh" lúc "có não hại".) Nghe vậy, Đại tướng Tì-lưu-la chen vào gạn: nếu chư Thiên có tranh đến được thế gian này thì ắt là phước hơn, phạm hạnh hơn, nên "được tự tại" mà đẩy lui, đuổi chư Thiên kia đi.
+(Bản Hán dùng chữ <span class="han">諍</span> <span class="hanviet-inline">(tránh)</span> — *tranh, ưa tranh* — chỗ mà bản Pāḷi là *sabyābajjha / abyābajjha*, "còn / hết não hại tâm"; bản Việt HT. Thích Tuệ Sỹ dịch linh hoạt, lúc "có tranh" lúc "có não hại".) Nghe vậy, Đại tướng Tì-lưu-la chen vào gạn: nếu chư Thiên có tranh đến được thế gian này thì ắt là phước hơn, phạm hạnh hơn, nên "được tự tại" mà đẩy lui, đuổi chư Thiên kia đi.
 
 <div class="kinh"><div class="kinh-head">Câu gạn của Tì-lưu-la - MA 212 ¶79</div><div class="kinh-body">
 <p class="han">瞿曇！若有天無諍、不樂諍者不來此間，且置彼天。若有天諍、樂諍來此間者，沙門瞿曇必說彼天福勝、梵行勝，此天得自在退彼天、遣彼天也。</p>

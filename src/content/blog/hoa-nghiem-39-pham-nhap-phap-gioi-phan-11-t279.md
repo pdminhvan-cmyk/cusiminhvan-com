@@ -28,7 +28,7 @@ Kinh kể dạ thần làm cho mỗi loài lìa khổ riêng của loài ấy, r
 <p class="han">令人趣眾生離暗夜怖、毀呰怖、惡名怖、大眾怖、不活怖、死怖、惡道怖、斷善根怖、退菩提心怖、遇惡知識怖、離善知識怖</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Lệnh nhân thú chúng sanh ly ám dạ bố, huỷ tử bố, ác danh bố, đại chúng bố, bất hoạt bố, tử bố, ác đạo bố, đoạn thiện căn bố, thoái bồ đề tâm bố, ngộ ác tri thức bố, ly thiện tri thức bố</p>
 <p class="viet">làm cho loài người rời sự sợ đêm tối, sự sợ mắng nhiếc, sự sợ tiếng xấu, sự sợ đại chúng, sự sợ chẳng đủ sống, sự sợ chết, sự sợ đọa ác đạo, sự sợ mất thiện căn, sự sợ thối Bồ đề tâm, sự sợ gặp ác tri thức, sự sợ lìa thiện tri thức</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 378b18–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 378b18–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bản Việt dịch sát từng mục của bản Hán. Đoạn này chưa tìm được câu Phạn và Anh tương ứng đủ chắc nên bài chỉ trích Hán và Việt.
@@ -64,7 +64,7 @@ Trong chuyện tiền thân, một vị Chuyển Luân Vương đưa cả gia đ
 <p class="viet">Mới có Phật xuất thế</p>
 <p class="viet">Diễn nói pháp thâm diệu</p>
 <p class="viet">Lợi ích tất cả chúng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 381a22–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 381a22–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bản Hán và bản Việt khớp nhau từng câu. Câu vô lượng vô số kiếp mới có Phật ra đời là cách kinh nhấn mạnh sự hiếm có của cơ hội được nghe chân lý.

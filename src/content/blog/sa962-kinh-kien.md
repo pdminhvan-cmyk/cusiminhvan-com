@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Tên bài trong bản Hán vỏn vẹn một chữ **Kiến** (<span class="han">見</span>) — "cái thấy", "tri kiến" — vì toàn bộ cuộc đối thoại xoay quanh chuyện nên hay không nên ôm giữ các kiến giải siêu hình.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Tên bài trong bản Hán vỏn vẹn một chữ **Kiến** (<span class="han">見</span>) — "cái thấy", "tri kiến" — vì toàn bộ cuộc đối thoại xoay quanh chuyện nên hay không nên ôm giữ các kiến giải siêu hình.
 
 Người đến hỏi là **du sĩ họ Bà-sa** (<span class="han">婆蹉種出家</span> <span class="hanviet-inline">(bà tha chủng xuất gia)</span>), tức [Vacchagotta](/tra-cuu/vacchagotta/) — một *paribbājaka*, du sĩ ngoại đạo không thuộc Tăng đoàn — nên suốt bài ông gọi Đức Phật bằng "Cù-đàm" (*Gotama*, họ của Thế Tôn), lối xưng hô giữa những người cùng hàng cầu đạo. Khác với bản Pāḷi đặt ở Xá-vệ, bản Hán này ghi nơi thuyết là **vườn Trúc** (Veḷuvana), khu nuôi sóc [Ca-lan-đà](/tra-cuu/veluvana/), thành [Vương Xá](/tra-cuu/rajagaha/).
 

@@ -315,7 +315,7 @@ Vũ Thế hỏi Tôn giả A-nan hiện trú ở đâu, rồi khen [Trúc lâm C
 <span class="kinh-cite">MA 145 - T26 0655b06–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma145/vi/tue_sy" target="_blank" rel="noopener">ma145/vi/tue_sy</a>)</span>
 </div></div>
 
-(Lưu ý bản dịch: câu cuối nguyên văn Hán là <span class="han">以世尊擁護故</span> <span class="hanviet-inline">(dĩ Thế Tôn ủng hộ cố)</span> — "vì được **Thế Tôn** che chở, ủng hộ"; bản Việt của Tuệ Sỹ ghi là "vì được **Tôn giả** ủng hộ".)
+(Lưu ý bản dịch: câu cuối nguyên văn Hán là <span class="han">以世尊擁護故</span> <span class="hanviet-inline">(dĩ Thế Tôn ủng hộ cố)</span> — "vì được **Thế Tôn** che chở, ủng hộ"; bản Việt của HT. Thích Tuệ Sỹ ghi là "vì được **Tôn giả** ủng hộ".)
 
 Đại tướng Bà-nan cũng ở đó, phụ hoạ và cho rằng Tôn giả A-nan ưa trú nơi ấy vì **hành thiền tứ, ưa thích thiền tứ**.
 
@@ -459,7 +459,7 @@ Cù-mặc Mục-kiền-liên mời Tôn giả A-nan ở lại thọ thực; Tôn
 
 ## Đối chiếu các tạng
 
-**Bản Pāḷi tương đương.** Theo SuttaCentral, MA145 <span class="han">瞿默目揵連經</span> <span class="hanviet-inline">(Cù-mặc Mục-kiền-liên kinh)</span> tương đương **đầy đủ** với **MN108 — Gopakamoggallāna Sutta** (đã đăng: [MN108](/blog/mn108-kinh-gopaka-moggallana-gopakamoggallana/)). Cả hai cùng một cuộc đối thoại của A-nan với Cù-mặc Mục-kiền-liên và đại thần Vũ Thế tại Vương xá sau khi Phật diệt độ, cùng mạch "không ai kế vị — Pháp là chỗ nương tựa — mười phẩm chất đáng tôn kính — hai thứ thiền". Phần đối chiếu dưới đây dựa trên bản Hán Taishō và bản Pāḷi Mahāsaṅgīti; các bản dịch dùng để tham chiếu là Tuệ Sỹ (Hán) và Thích Minh Châu (Pāḷi).
+**Bản Pāḷi tương đương.** Theo SuttaCentral, MA145 <span class="han">瞿默目揵連經</span> <span class="hanviet-inline">(Cù-mặc Mục-kiền-liên kinh)</span> tương đương **đầy đủ** với **MN108 — Gopakamoggallāna Sutta** (đã đăng: [MN108](/blog/mn108-kinh-gopaka-moggallana-gopakamoggallana/)). Cả hai cùng một cuộc đối thoại của A-nan với Cù-mặc Mục-kiền-liên và đại thần Vũ Thế tại Vương xá sau khi Phật diệt độ, cùng mạch "không ai kế vị — Pháp là chỗ nương tựa — mười phẩm chất đáng tôn kính — hai thứ thiền". Phần đối chiếu dưới đây dựa trên bản Hán Taishō và bản Pāḷi Mahāsaṅgīti; các bản dịch dùng để tham chiếu là HT. Thích Tuệ Sỹ (Hán) và Hòa thượng Thích Minh Châu (Pāḷi).
 
 | Điểm | MA145 (Hán) | MN108 (Pāḷi) |
 |---|---|---|

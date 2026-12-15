@@ -26,7 +26,7 @@ index: false
 <p class="han">復為廣說佛難值遇，千萬億劫時乃一出。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục vi quảng thuyết Phật nan trị ngộ, thiên vạn ức kiếp thời nãi nhất xuất.</p>
 <p class="viet">Ðại Bồ Tát lại vì chúng sanh mà nói gặp Phật là việc rất khó. Vì ngàn vạn ức kiếp, Ðức Phật mới xuất thế một lần.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 150a20–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 150a20–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Con số ngàn vạn ức kiếp là cách kinh điển nói về sự hiếm có, không phải một phép đo thời gian theo lịch. Ý chính là: cơ hội được nghe và hiểu lời dạy tỉnh thức không phải lúc nào cũng có, nên khi gặp thì nên trân trọng. Theo đoạn kinh, nhờ được nhắc như vậy mà nhiều người sinh lòng tin trong sạch và vui mừng.
@@ -37,7 +37,7 @@ Con số ngàn vạn ức kiếp là cách kinh điển nói về sự hiếm c�
 <p class="han">菩薩摩訶薩自願其身為大明燈，普能照耀一切眾生；為眾樂具，普能攝受一切眾生；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát ma ha tát tự nguyện kỳ thân vi đại minh đăng, phổ năng chiếu diệu nhất thiết chúng sanh; vi chúng lạc cụ, phổ năng nhiếp thọ nhất thiết chúng sanh;</p>
 <p class="viet">Ðại Bồ Tát tự nguyện thân mình làm đèn sáng lớn, soi sáng khắp tất cả chúng sanh. Làm những nhạc khí, nhiếp thọ khắp tất cả chúng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 151c02–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 151c02–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ngay sau đó, bản Hán kể tiếp: làm người bạn lành chân thật (<span class="han">真善知識</span>), làm con đường bằng phẳng (<span class="han">平坦道</span>), làm mặt trời trong sáng đem lợi ích bình đẳng cho thế gian. Đây là hình ảnh của một người sống sao cho sự có mặt của mình giúp người khác thấy đường, chứ không phải một phép lạ. Ai cũng có thể là một ngọn đèn nhỏ: một lời nói đúng lúc, một việc làm tử tế.

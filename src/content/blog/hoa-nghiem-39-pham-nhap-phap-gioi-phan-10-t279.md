@@ -37,7 +37,7 @@ Kệ kể từng kiếp, mỗi kiếp nhiều đức Phật ra đời, dạ th�
 <p class="viet">Ta đều cúng dường đủ</p>
 <p class="viet">Nhưng chưa được huệ nhãn</p>
 <p class="viet">Nhập nơi biển giải thoát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 376b17–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 376b17–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 69: kệ dạ thần Hỷ Mục (đoạn 2) - T0279</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Kệ kể từng kiếp, mỗi kiếp nhiều đức Phật ra đời, dạ th�
 <p class="viet">Ta đều từng cúng dường</p>
 <p class="viet">Còn chưa hiểu rõ pháp</p>
 <p class="viet">Ðể nhập biển chư Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 376c19–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 376c19–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 69: kệ dạ thần Hỷ Mục (đoạn 3) - T0279</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Kệ kể từng kiếp, mỗi kiếp nhiều đức Phật ra đời, dạ th�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị năng thành tựu nhẫn.</p>
 <p class="viet">Nhưng nơi môn đã nhập</p>
 <p class="viet">Chưa thành tựu được nhẫn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 377a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 377a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Ở đoạn 2, Hán ghi chưa được trí sâu để vào biển các pháp (<span class="han">然未得深智，入於諸法海</span>), bản Việt dịch còn chưa hiểu rõ pháp để nhập biển chư Phật; ý gần nhau nhưng chữ biển các pháp được dịch thành biển chư Phật. Phần kệ này chưa tìm được câu Phạn và Anh tương ứng đủ chắc nên bài chỉ trích Hán và Việt.
@@ -78,7 +78,7 @@ Cuối bài kệ, dạ thần kể thuở xưa mình là một người con gái
 <p class="han">我於爾時為王寶女，蒙彼夜神覺悟於我，令我見佛，發阿耨多羅三藐三菩提心。自從是來，經佛剎微塵數劫，不墮惡趣，常生人、天，於一切處常見諸佛</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã ư nhĩ thời vi vương bảo nữ, mông bỉ dạ thần giáo ngộ ư ngã, lệnh ngã kiến Phật, phát a nậu đa la tam miểu tam bồ đề tâm. Tự tòng thị lai, kinh Phật sát vi trần số kiếp, bất đoạ ác thú, thường sanh nhân, thiên, ư nhất thiết xử thường kiến chư Phật</p>
 <p class="viet">Thuở ấy ta làm Bửu Nữ Nhờ Dạ Thần giác ngộ cho ta thấy Phật để phát tâm Vô thượng Bồ đề. Từ đó về sau trải qua Phật sát vi trần số kiếp chẳng đọa ác đạo, thường sanh Nhơn, Thiên, thường thấy chư Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 377c23–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 377c23–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Hán ghi vương bảo nữ (<span class="han">王寶女</span>), bản Việt rút gọn là Bửu Nữ. Hán có thêm ở khắp mọi nơi (<span class="han">於一切處</span>) mà bản Việt lược.

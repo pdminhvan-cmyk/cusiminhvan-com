@@ -30,7 +30,7 @@ index: false
 <p class="viet">Thiện tri thức là đường xu hướng nhất thiết trí, vì làm cho tôi được vào thành Niết Bàn.</p>
 <p class="viet">Thiện tri thức là đèn xu hướng nhất thiết trí, vì làm cho tôi thấy được đường yên lành hay hiểm trở.</p>
 <p class="viet">Thiện tri thức là cầu xu hướng nhất thiết trí, vì làm cho tôi qua khỏi chỗ hiểm ác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 345b05–b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 345b05–b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mỗi ví dụ là một dụng cụ: thuyền, đuốc, đường, đèn, cầu. Thiện tri thức không phải đích đến mà là phương tiện để tự mình đi tới. Đèn giúp thấy đường bằng hay hiểm, nhưng người bước vẫn là chính mình.
@@ -43,7 +43,7 @@ Từ Hạnh (Phạn: Maitrāyaṇī) là con gái vua Sư Tử Tràng. Kinh kể
 <p class="han">此是般若波羅蜜普莊嚴門，我於三十六恒河沙佛所求得此法。彼諸如來各以異門，令我入此般若波羅蜜普莊嚴門；一佛所演，餘不重說</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử thị ban nhược ba la mật phổ trang nghiêm môn, ngã ư tam thập lục hằng hà sa Phật sở cầu đắc thử pháp. Bỉ chư Như Lai các dĩ dị môn, lệnh ngã nhập thử ban nhược ba la mật phổ trang nghiêm môn; nhất Phật sở diễn, dư bất trùng thuyết</p>
 <p class="viet">Này Thiện Nam Tử! đây là môn Bát Nhã Ba la mật phổ trang nghiêm. Ta ở chỗ ba mươi sáu hằng hà sa chư Phật cầu được pháp này. Chư Phật Như Lai đều dùng môn khác nhau làm cho ta nhập môn Bát Nhã Ba la mật phổ trang nghiêm này. Pháp của một Ðức Phật diễn nói, chư Phật khác chẳng nói lập lại.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 348c07–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 348c07–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Maitrāyaṇī - Gaṇḍavyūhasūtra GV13.1</div><div class="kinh-body">
@@ -68,7 +68,7 @@ Rời đồng tử Tự Tại Chủ, Thiện Tài đến thành Hải Trụ gặ
 <p class="han">我唯知此無盡福德藏解脫門</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã duy tri thử vô tận phúc đức tạng giải thoát môn</p>
 <p class="viet">Này Thiện Nam Tử! Ta chỉ biết môn giải thoát vô tận phước đức tạng này.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 352b06–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 352b06–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hình ảnh cái bát nhỏ cho đủ mọi người cho thấy phước đức của Bồ-tát không đo bằng của cải lớn hay nhỏ, mà bằng tâm cho không hề cạn.

@@ -81,7 +81,7 @@ Bản 80 quyển đặt vị này trong vườn Nhật Quang:
 <p class="han">此比丘尼在勝光王之所捨施日光園中說法利益無量眾生</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử Tỳ-kheo-ni tại thắng quang vương chi sở xả thí nhật quang viên trung thuyết pháp lợi ích vô lượng chúng sanh</p>
 <p class="viet">Tỳ Kheo Ni ấy hiện ở tại trong vườn Nhựt Quang của Thắng Quang Vương hỷ cúng</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 363a17–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 363a17–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 T294 gọi vị này là 師子奮迅 (Sư Tử Phấn Tấn), T279 gọi là 師子頻申 (Sư Tử Tần Thân); bản Phạn là *siṃhavijṛmbhitā*. Hai chữ Hán khác nhau nhưng cùng chỉ hình ảnh sư tử vươn mình. Kinh trình bày vị tỳ-kheo-ni như một bậc thầy có pháp môn riêng, ngang hàng với các vị thiện tri thức khác.
@@ -98,7 +98,7 @@ Sau đó Thiện Tài được chỉ đến Bà Tu Mật Đa. Lời giới thi�
 
 Diễn ý: người ấy quyết vì tất cả chúng sinh, ắt có thể lìa hẳn mũi tên dâm, sân, si, không hoại tưởng thanh tịnh, không chấp vào bất tịnh, cởi mở mọi trói buộc. Kinh trình bày Bà Tu Mật Đa như một vị thầy dùng phương tiện để giúp người lìa tham ái; cách đọc của T279 có ở [phần 8](/blog/hoa-nghiem-39-pham-nhap-phap-gioi-phan-8-t279/).
 
-Tiếp theo, T294 kể Thiện Tài đến một trưởng giả; đoạn từ biệt kế đó ghi tên 高貴德王菩薩. Trong T279, vị ở vị trí này là cư sĩ Tỳ Sắc Chi La. Sau đó là Bồ-tát Quán Thế Âm (T279: Quán Tự Tại), rồi vị Bồ-tát mà T294 gọi là 無異行, T279 gọi là 正趣 (Trí Tịnh: Chánh Thu). Tên Phạn *ananyagāmī* gần với chữ 無異行 hơn (diễn ý: người không đi đường khác).
+Tiếp theo, T294 kể Thiện Tài đến một trưởng giả; đoạn từ biệt kế đó ghi tên 高貴德王菩薩. Trong T279, vị ở vị trí này là cư sĩ Tỳ Sắc Chi La. Sau đó là Bồ-tát Quán Thế Âm (T279: Quán Tự Tại), rồi vị Bồ-tát mà T294 gọi là 無異行, T279 gọi là 正趣 (HT. Thích Trí Tịnh: Chánh Thu). Tên Phạn *ananyagāmī* gần với chữ 無異行 hơn (diễn ý: người không đi đường khác).
 
 ## Thần đất và thần đêm
 

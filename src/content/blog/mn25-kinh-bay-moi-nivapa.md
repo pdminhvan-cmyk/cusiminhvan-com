@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), ở [Jetavana](/tra-cuu/ky-vien/) (rừng Kỳ-đà), ngôi vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) dâng cúng. Ngài gọi các Tỷ-kheo và mở lời bằng một hình ảnh quen thuộc của đời sống săn bắt thời ấy: người thợ săn gieo mồi cho nai. Bản Việt của HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) đặt tên kinh là *Kinh Bẫy mồi*; tên Pāḷi <span class="deva" lang="pi-Deva">निवाप</span> *Nivāpa* nghĩa là "đồ mồi gieo ra" — thứ cỏ ngon người thợ săn trồng sẵn để dụ thú.
+Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), ở [Jetavana](/tra-cuu/ky-vien/) (rừng Kỳ-đà), ngôi vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) dâng cúng. Ngài gọi các Tỷ-kheo và mở lời bằng một hình ảnh quen thuộc của đời sống săn bắt thời ấy: người thợ săn gieo mồi cho nai. Bản Việt của HT. [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/) đặt tên kinh là *Kinh Bẫy mồi*; tên Pāḷi <span class="deva" lang="pi-Deva">निवाप</span> *Nivāpa* nghĩa là "đồ mồi gieo ra" — thứ cỏ ngon người thợ săn trồng sẵn để dụ thú.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN25 1</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>

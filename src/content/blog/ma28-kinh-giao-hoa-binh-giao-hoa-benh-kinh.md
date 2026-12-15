@@ -19,9 +19,9 @@ index: false
 
 ## Bối cảnh
 
-Kinh là bài thứ tám (<span class="han">教化病經第八竟</span> <span class="hanviet-inline">(giáo hóa bệnh kinh đệ bát cánh)</span>) của phẩm **Xá-lê-tử Tương Ưng** (<span class="han">舍梨子相應品</span>), phẩm thứ ba của Trung A-hàm, và là bài cuối của quyển 6 (<span class="han">中阿含經卷第六</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển đệ lục)</span>); cuối kinh ghi kinh dài 3.898 chữ (<span class="han">三千八百九十八字</span> <span class="hanviet-inline">(tam thiên bát bách cửu thập bát tự)</span>). Bản Hán do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
+Kinh là bài thứ tám (<span class="han">教化病經第八竟</span> <span class="hanviet-inline">(giáo hóa bệnh kinh đệ bát cánh)</span>) của phẩm **Xá-lê-tử Tương Ưng** (<span class="han">舍梨子相應品</span>), phẩm thứ ba của Trung A-hàm, và là bài cuối của quyển 6 (<span class="han">中阿含經卷第六</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển đệ lục)</span>); cuối kinh ghi kinh dài 3.898 chữ (<span class="han">三千八百九十八字</span> <span class="hanviet-inline">(tam thiên bát bách cửu thập bát tự)</span>). Bản Hán do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
 
-Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc. Nhân vật chính là **Trưởng giả Cấp Cô Độc** (<span class="han">長者給孤獨</span>; Pāḷi *Anāthapiṇḍika* — Tuệ Sỹ, *Trung A-hàm* I, tr. 205, chú thích 1), chính người đã dâng khu vườn này; giữa kinh ông cho biết tên thật là Tu-đạt-đa. Bản Hán gọi Tôn giả Sāriputta là <span class="han">舍梨子</span> (Xá-lê-tử), bản Việt dùng tên quen thuộc **Xá-lợi-phất**; ông gọi Tôn giả là "Tôn giả" và tự xưng "con", Tôn giả gọi ông là "Trưởng giả".
+Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc. Nhân vật chính là **Trưởng giả Cấp Cô Độc** (<span class="han">長者給孤獨</span>; Pāḷi *Anāthapiṇḍika* — HT. Thích Tuệ Sỹ, *Trung A-hàm* I, tr. 205, chú thích 1), chính người đã dâng khu vườn này; giữa kinh ông cho biết tên thật là Tu-đạt-đa. Bản Hán gọi Tôn giả Sāriputta là <span class="han">舍梨子</span> (Xá-lê-tử), bản Việt dùng tên quen thuộc **Xá-lợi-phất**; ông gọi Tôn giả là "Tôn giả" và tự xưng "con", Tôn giả gọi ông là "Trưởng giả".
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 28 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>
@@ -112,7 +112,7 @@ Nghe ông đáp xong, Tôn giả nói ngay một bài pháp. Bài pháp gồm **
 
 <img src="/images/posts/ma28-muoi-loi-cho-so-v1.webp" alt="Sơ đồ mười lời chớ sợ trong MA28: khuôn năm bước và mười cặp — bất tín/thượng tín, ác giới/thiện giới, không đa văn/đa văn, xan tham/huệ thí, ác tuệ/thiện tuệ, tà kiến/chánh kiến, tà chí/chánh chí, tà giải/chánh giải, tà thoát/chánh thoát, tà trí/chánh trí" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Chữ "hoặc" (<span class="han">或</span>) ở bước 4 đáng để ý: Hán viết <span class="han">或滅苦痛，生極快樂……或得斯陀含果，或阿那含果</span> <span class="hanviet-inline">(hoặc diệt khổ thống, sinh cực khoái lạc…… hoặc đắc Tư-đà-hàm quả, hoặc A-na-hàm quả)</span> — "hoặc diệt được đau khổ, sanh cực lạc… hoặc đắc quả Tư-đà-hàm, hoặc quả A-na-hàm". Bản Việt dịch vế đầu là "sẽ diệt được", nghe chắc chắn hơn chữ Hán một chút. Tuệ Sỹ chú ngay đầu bài giảng: "Nội dung bài thuyết pháp sau đây không đồng nhất với bản Pāli tương đương" (*Trung A-hàm* I, tr. 207, chú thích 2). Chín đoạn sau chỉ khác nhau ở cặp X–Y.
+Chữ "hoặc" (<span class="han">或</span>) ở bước 4 đáng để ý: Hán viết <span class="han">或滅苦痛，生極快樂……或得斯陀含果，或阿那含果</span> <span class="hanviet-inline">(hoặc diệt khổ thống, sinh cực khoái lạc…… hoặc đắc Tư-đà-hàm quả, hoặc A-na-hàm quả)</span> — "hoặc diệt được đau khổ, sanh cực lạc… hoặc đắc quả Tư-đà-hàm, hoặc quả A-na-hàm". Bản Việt dịch vế đầu là "sẽ diệt được", nghe chắc chắn hơn chữ Hán một chút. HT. Thích Tuệ Sỹ chú ngay đầu bài giảng: "Nội dung bài thuyết pháp sau đây không đồng nhất với bản Pāli tương đương" (*Trung A-hàm* I, tr. 207, chú thích 2). Chín đoạn sau chỉ khác nhau ở cặp X–Y.
 
 ### 1. Bất tín → thượng tín
 
@@ -173,7 +173,7 @@ Từ đoạn này trở đi, mỗi cặp là một chữ "tà" (<span class="han
 
 ### 7. Tà chí → chánh chí
 
-Hán là <span class="han">邪志</span> / <span class="han">正志</span> <span class="hanviet-inline">(chính chí)</span> (tà chí / chánh chí). Bản Việt ở vế phàm phu dịch "tà tư duy", ở vế trưởng giả lại giữ "tà chí… chánh chí"; Tuệ Sỹ chú: "Bản Hán: tà chí <span class="han">邪 志</span>, đối lập với chánh tư duy trong Thánh đạo tám chi" (tr. 208, chú thích 3) — tức là chi thứ hai của [Bát Thánh đạo](/tra-cuu/bat-chanh-dao/).
+Hán là <span class="han">邪志</span> / <span class="han">正志</span> <span class="hanviet-inline">(chính chí)</span> (tà chí / chánh chí). Bản Việt ở vế phàm phu dịch "tà tư duy", ở vế trưởng giả lại giữ "tà chí… chánh chí"; HT. Thích Tuệ Sỹ chú: "Bản Hán: tà chí <span class="han">邪 志</span>, đối lập với chánh tư duy trong Thánh đạo tám chi" (tr. 208, chú thích 3) — tức là chi thứ hai của [Bát Thánh đạo](/tra-cuu/bat-chanh-dao/).
 
 <div class="kinh"><div class="kinh-head">Tà chí, chánh chí - MA 28 ¶21</div><div class="kinh-body">
 <p class="han">若愚癡凡夫因邪志故，身壞命終，趣至惡處，生地獄中。長者無有邪志，唯有正志，</p>
@@ -290,7 +290,7 @@ Ngày trước, vì có chút việc, ông đến thành [Vương Xá](/tra-cuu/
 
 ## Đêm tối ở cổng thành
 
-Ông mong trời mau sáng để đi gặp Phật. Lòng mong đến mức đang đêm mà tưởng đã sáng, ông rời nhà chủ, đến trạm ở cổng thành (<span class="han">城息門</span> <span class="hanviet-inline">(thành tức môn)</span>; Tuệ Sỹ chú Pāḷi là *sivakadvāra* — tr. 210, chú thích 7). Cổng có **hai người gác**: một người gác đầu hôm, cho khách bên ngoài vào; một người gác cuối đêm, cho khách bên trong ra. Thấy vậy ông nghĩ "trời còn chưa sáng". Ra khỏi cổng chưa bao lâu thì ánh sáng tắt, trời tối hẳn; ông sợ hãi, lông dựng đứng, chỉ mong đừng có người hay phi nhân nào đến quấy nhiễu.
+Ông mong trời mau sáng để đi gặp Phật. Lòng mong đến mức đang đêm mà tưởng đã sáng, ông rời nhà chủ, đến trạm ở cổng thành (<span class="han">城息門</span> <span class="hanviet-inline">(thành tức môn)</span>; HT. Thích Tuệ Sỹ chú Pāḷi là *sivakadvāra* — tr. 210, chú thích 7). Cổng có **hai người gác**: một người gác đầu hôm, cho khách bên ngoài vào; một người gác cuối đêm, cho khách bên trong ra. Thấy vậy ông nghĩ "trời còn chưa sáng". Ra khỏi cổng chưa bao lâu thì ánh sáng tắt, trời tối hẳn; ông sợ hãi, lông dựng đứng, chỉ mong đừng có người hay phi nhân nào đến quấy nhiễu.
 
 <div class="kinh"><div class="kinh-head">Ra cổng thành giữa đêm - MA 28 ¶43</div><div class="kinh-body">
 <p class="han">「尊者舍梨子！我作是念：『若速曉者，疾往見佛。』尊者舍梨子！我時至心欲往見佛，即於其夜生晝明想，便從長者家出，往至城息門。是時，城息門中有二直士，一直初夜，外客使入，不令有礙，一直後夜，若客使出，亦不作礙。尊者舍梨子！我復作是念：『夜尚未曉。』所以者何？城息門中有二直士，一直初夜，外客使入，不令有礙，一直後夜，若客使出，亦不作礙。尊者舍梨子！出城息門，出外不久，明滅還暗。尊者舍梨子！我便恐怖，舉身毛竪，莫令人、非人來觸嬈我。</p>
@@ -381,7 +381,7 @@ Nhờ ánh sáng ấy, ông đi đến [Trúc Lâm](/tra-cuu/veluvana/), vườn
 
 ## Thỉnh Phật về Xá-vệ, tên Tu-đạt-đa
 
-Ông chắp tay thỉnh Thế Tôn cùng chúng Tỳ-kheo về nước Xá-vệ an cư mùa mưa. Phật hỏi tên; ông đáp: tên là **Tu-đạt-đa** (<span class="han">須達哆</span>; Pāḷi *Sudatta* — Tuệ Sỹ, tr. 213, chú thích 10), vì thường cung cấp cho những người cô độc nên dân Xá-vệ gọi là **Cấp Cô Độc**. Phật hỏi ở Xá-vệ đã có phòng xá chưa; ông đáp chưa. Phật dạy: có phòng xá thì Tỳ-kheo mới qua lại và ở được. Ông hứa sẽ xây và xin một vị giúp sức; Thế Tôn sai Tôn giả Xá-lợi-phất.
+Ông chắp tay thỉnh Thế Tôn cùng chúng Tỳ-kheo về nước Xá-vệ an cư mùa mưa. Phật hỏi tên; ông đáp: tên là **Tu-đạt-đa** (<span class="han">須達哆</span>; Pāḷi *Sudatta* — HT. Thích Tuệ Sỹ, tr. 213, chú thích 10), vì thường cung cấp cho những người cô độc nên dân Xá-vệ gọi là **Cấp Cô Độc**. Phật hỏi ở Xá-vệ đã có phòng xá chưa; ông đáp chưa. Phật dạy: có phòng xá thì Tỳ-kheo mới qua lại và ở được. Ông hứa sẽ xây và xin một vị giúp sức; Thế Tôn sai Tôn giả Xá-lợi-phất.
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh và người giúp - MA 28 ¶51–59</div><div class="kinh-body">
 <p class="han">尊者舍梨子！我即叉手白曰：『世尊！願受我請，於舍衛國而受夏坐及比丘眾。』時，佛問我：『汝名何等？舍衛國人呼汝云何？』我即答曰：『我名須達哆，以我供給諸孤獨者，是故舍衛國人呼我為給孤獨。』爾時，世尊復問我曰：『舍衛國中有房舍未？』我復答曰：『舍衛國中無有房舍。』爾時，世尊而告我曰：『長者當知！若有房舍，比丘可得往來，可得住止。』我復白曰：『唯然。世尊！我當如是為起房舍，比丘可得往來，於舍衛國可得住止，唯願世尊差一佐助。』爾時，世尊即差尊者舍梨子，遣尊者舍梨子令見佐助。</p>
@@ -419,7 +419,7 @@ HT. Thích Tuệ Sỹ chú ở đây: "Các chi tiết liên hệ luật tạng.
 <span class="kinh-cite">MA 28 - T26 0460c20–0461a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
-Tuệ Sỹ chú về Thắng Đồng tử: "Vin.ii.154ff. Jetakomara, con trai vua Pasenadi (Ba-tư-nặc)", về sau bị vua Vidudabha, người em cùng cha khác mẹ, giết vì không chịu theo cuộc chiến tàn sát dòng họ Thích; các phiên âm quen thuộc khác là Kỳ-đà Thái tử (<span class="han">衹陀太子</span>), Thệ-đa (<span class="han">逝多</span>) (tr. 214, chú thích 13).
+HT. Thích Tuệ Sỹ chú về Thắng Đồng tử: "Vin.ii.154ff. Jetakomara, con trai vua Pasenadi (Ba-tư-nặc)", về sau bị vua Vidudabha, người em cùng cha khác mẹ, giết vì không chịu theo cuộc chiến tàn sát dòng họ Thích; các phiên âm quen thuộc khác là Kỳ-đà Thái tử (<span class="han">衹陀太子</span>), Thệ-đa (<span class="han">逝多</span>) (tr. 214, chú thích 13).
 
 ## Mua vườn Thắng Lâm: "ức ức trải đầy"
 
@@ -467,7 +467,7 @@ Kinh không nói "ức ức" là loại tiền gì; HT. Thích Tuệ Sỹ chú: 
 
 ## Mười sáu dãy nhà lớn và lời mời thọ trai
 
-Ngay trong mùa hạ ấy, ông dựng **mười sáu dãy nhà lớn** (<span class="han">十六大屋</span> <span class="hanviet-inline">(thập lục đại ốc)</span>) và **sáu mươi câu-hi** (<span class="han">六十拘絺</span> <span class="hanviet-inline">(lục thập câu-hi)</span>), có Tôn giả Xá-lợi-phất giúp sức. Tuệ Sỹ chú "đại ốc" tức Pāḷi *vihāra* (tinh xá), "câu-hi" tức *koṭṭhaka* — nhà kho, phòng hay phòng kín (tr. 215, chú thích 17, 18). Rồi ông nói: Tôn giả đã giúp việc dựng tinh xá ấy, nhưng bài pháp giáo hóa người bệnh của Tôn giả thật kỳ diệu — nghe xong, bệnh khổ cực nặng liền dứt, an lạc vô cùng. Nay đã hết bệnh, ông mời Tôn giả ở lại thọ trai.
+Ngay trong mùa hạ ấy, ông dựng **mười sáu dãy nhà lớn** (<span class="han">十六大屋</span> <span class="hanviet-inline">(thập lục đại ốc)</span>) và **sáu mươi câu-hi** (<span class="han">六十拘絺</span> <span class="hanviet-inline">(lục thập câu-hi)</span>), có Tôn giả Xá-lợi-phất giúp sức. HT. Thích Tuệ Sỹ chú "đại ốc" tức Pāḷi *vihāra* (tinh xá), "câu-hi" tức *koṭṭhaka* — nhà kho, phòng hay phòng kín (tr. 215, chú thích 17, 18). Rồi ông nói: Tôn giả đã giúp việc dựng tinh xá ấy, nhưng bài pháp giáo hóa người bệnh của Tôn giả thật kỳ diệu — nghe xong, bệnh khổ cực nặng liền dứt, an lạc vô cùng. Nay đã hết bệnh, ông mời Tôn giả ở lại thọ trai.
 
 <div class="kinh"><div class="kinh-head">Dựng tinh xá, mời thọ trai - MA 28 ¶78–79</div><div class="kinh-body">
 <p class="han">「尊者舍梨子！我即於此夏起十六大屋、六十拘絺。尊者舍梨子時見佐助，然尊者舍梨子說教化病法，甚奇！甚特！我聞此教化病法已，極重疾苦即得除愈，生極快樂。尊者舍梨子！我今無病，極得安隱，願尊者舍梨子於此飯食。」</p>
@@ -481,7 +481,7 @@ Ngay trong mùa hạ ấy, ông dựng **mười sáu dãy nhà lớn** (<span c
 
 ## Thọ trai và nghe pháp
 
-Tôn giả im lặng nhận lời. Trưởng giả tự tay lấy nước rửa, dọn đủ các món ngon sạch, "các loại nhai và nuốt" (<span class="han">食噉含消</span> <span class="hanviet-inline">(thực đạm hàm tiêu)</span>, Tuệ Sỹ chú: thức ăn cứng và mềm — tr. 216, chú thích 19), tự tay sớt cho đến khi Tôn giả no đủ. Ăn xong, dọn bát, rửa tay, ông trải một chỗ ngồi nhỏ, ngồi riêng nghe pháp. Tôn giả thuyết pháp, khai thị, khích lệ, làm cho ông hoan hỷ, rồi đứng dậy ra về.
+Tôn giả im lặng nhận lời. Trưởng giả tự tay lấy nước rửa, dọn đủ các món ngon sạch, "các loại nhai và nuốt" (<span class="han">食噉含消</span> <span class="hanviet-inline">(thực đạm hàm tiêu)</span>, HT. Thích Tuệ Sỹ chú: thức ăn cứng và mềm — tr. 216, chú thích 19), tự tay sớt cho đến khi Tôn giả no đủ. Ăn xong, dọn bát, rửa tay, ông trải một chỗ ngồi nhỏ, ngồi riêng nghe pháp. Tôn giả thuyết pháp, khai thị, khích lệ, làm cho ông hoan hỷ, rồi đứng dậy ra về.
 
 <div class="kinh"><div class="kinh-head">Cúng dường và nghe pháp - MA 28 ¶80–81</div><div class="kinh-body">
 <p class="han">時，尊者舍梨子默然受請。於是長者知尊者舍梨子默然受已，即從坐起，自行澡水，以極美淨妙種種豐饒食噉含消，手自斟酌，令得充滿，食訖，舉器行澡水竟，敷一小床，別坐聽法。長者坐已，尊者舍梨子為彼說法，勸發渴仰，成就歡喜，無量方便為彼說法，勸發渴仰，成就歡喜已，從坐起去。</p>
@@ -504,7 +504,7 @@ Lúc ấy Thế Tôn đang thuyết pháp giữa đại chúng; từ xa thấy X
 <span class="kinh-cite">MA 28 - T26 0461b08–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
-"Bốn" ở đây là bốn gì? Tuệ Sỹ đoán: "Có lẽ là bốn Dự lưu chi: 1/ Thân cận thiện xứ, 2/ Kiến văn chánh pháp, 3/ Như lý tác ý, 4/ Pháp tùy pháp hành, mà ngài Xá-lợi-phất đã quảng diễn thành mười" (tr. 216, chú thích 21). Chú ấy liệt kê mười điều là "1/ Tín, 2/ Giới, 3/ Đa văn, 4/ Huệ thí, 5/ Thiện tuệ, 6/ Chánh kiến, 7/ Chánh trí, 8/ Chánh giải, 9/ Chánh thoát, 10/ Chánh trí" — mục 7 ghi "Chánh trí" trùng với mục 10, trong khi kinh văn là **chánh chí** (<span class="han">正志</span> <span class="hanviet-inline">(chính chí)</span>), có lẽ lỗi in. Bản Pāḷi tương đương SN 55.26 gợi một cách hiểu khác: lời khen của Phật ở đó là *cattāri sotāpattiyaṅgāni dasahākārehi vibhajissatī*, "phân tích bốn chi phần Dự lưu theo mười cách", và bài giảng của Sāriputta trong SN 55.26 mở đầu bằng ba **tịnh tín bất động** (*aveccappasāda*) đối với Phật, Pháp, Tăng, cộng với giới mà bậc Thánh ưa thích (*ariyakantāni sīlāni*) — bốn điều thường gọi chung là bốn chi phần Dự lưu — nhiều khả năng "bốn chi phần" là bốn điều này (đây là suy luận của bài khi đặt hai bản cạnh nhau, SN 55.26 không tự nói rõ). Câu khen chín thứ tuệ cũng có nguyên văn trong kinh trước đó, MA27, và Tuệ Sỹ đã chú ở đó (tr. 203, chú thích 10).
+"Bốn" ở đây là bốn gì? HT. Thích Tuệ Sỹ đoán: "Có lẽ là bốn Dự lưu chi: 1/ Thân cận thiện xứ, 2/ Kiến văn chánh pháp, 3/ Như lý tác ý, 4/ Pháp tùy pháp hành, mà ngài Xá-lợi-phất đã quảng diễn thành mười" (tr. 216, chú thích 21). Chú ấy liệt kê mười điều là "1/ Tín, 2/ Giới, 3/ Đa văn, 4/ Huệ thí, 5/ Thiện tuệ, 6/ Chánh kiến, 7/ Chánh trí, 8/ Chánh giải, 9/ Chánh thoát, 10/ Chánh trí" — mục 7 ghi "Chánh trí" trùng với mục 10, trong khi kinh văn là **chánh chí** (<span class="han">正志</span> <span class="hanviet-inline">(chính chí)</span>), có lẽ lỗi in. Bản Pāḷi tương đương SN 55.26 gợi một cách hiểu khác: lời khen của Phật ở đó là *cattāri sotāpattiyaṅgāni dasahākārehi vibhajissatī*, "phân tích bốn chi phần Dự lưu theo mười cách", và bài giảng của Sāriputta trong SN 55.26 mở đầu bằng ba **tịnh tín bất động** (*aveccappasāda*) đối với Phật, Pháp, Tăng, cộng với giới mà bậc Thánh ưa thích (*ariyakantāni sīlāni*) — bốn điều thường gọi chung là bốn chi phần Dự lưu — nhiều khả năng "bốn chi phần" là bốn điều này (đây là suy luận của bài khi đặt hai bản cạnh nhau, SN 55.26 không tự nói rõ). Câu khen chín thứ tuệ cũng có nguyên văn trong kinh trước đó, MA27, và HT. Thích Tuệ Sỹ đã chú ở đó (tr. 203, chú thích 10).
 
 ## Giải thích
 

@@ -356,7 +356,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <span class="kinh-cite">MA 171 - T26 0708c21–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
-*Về chữ "xoài":* chữ Hán là <span class="han">柰</span> <span class="hanviet-inline">(nại)</span> (CBETA ghép <span class="han">㮈</span> <span class="hanviet-inline">(□)</span>), vốn chỉ một loại quả như táo / lê dại; bản Việt Tuệ Sỹ dịch là "xoài". **Chưa chắc** chữ này ở đây dịch từ tên quả nào trong bản gốc Ấn Độ — bài giữ cách gọi "bốn loại quả" ở phần lời mình và để nguyên "xoài" trong khối trích.
+*Về chữ "xoài":* chữ Hán là <span class="han">柰</span> <span class="hanviet-inline">(nại)</span> (CBETA ghép <span class="han">㮈</span> <span class="hanviet-inline">(□)</span>), vốn chỉ một loại quả như táo / lê dại; bản Việt HT. Thích Tuệ Sỹ dịch là "xoài". **Chưa chắc** chữ này ở đây dịch từ tên quả nào trong bản gốc Ấn Độ — bài giữ cách gọi "bốn loại quả" ở phần lời mình và để nguyên "xoài" trong khối trích.
 
 ## Kết kinh
 

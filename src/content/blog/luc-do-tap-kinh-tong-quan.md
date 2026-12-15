@@ -15,11 +15,11 @@ source: "CBETA T152 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lục Độ Tập Kinh (六度集經, T152) là tập 91 truyện tiền thân của Đức Phật, do Khương Tăng Hội dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3), xếp theo sáu ba-la-mật: bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định và trí tuệ (minh độ). Bài này giới thiệu cấu trúc kinh và dẫn tới từng chương, từng chuyện.
+> **Tóm tắt nhanh:** Lục Độ Tập Kinh (六度集經, T152) là tập 91 truyện tiền thân của Đức Phật, do Thiền sư Khương Tăng Hội dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3), xếp theo sáu ba-la-mật: bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định và trí tuệ (minh độ). Bài này giới thiệu cấu trúc kinh và dẫn tới từng chương, từng chuyện.
 
 ## Bối cảnh
 
-[Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) là vị tăng gốc Khương Cư, sinh trưởng ở Giao Chỉ, xuất gia tại đây rồi sang Kiến Nghiệp (Nam Kinh) năm 247 thời Ngô Tôn Quyền. Truyền thống xem ông là người dịch/biên tập [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/). Văn bản Hán dùng nhiều thuật ngữ cổ: "độ vô cực" (dịch ba-la-mật), "ứng nghi" (A-la-hán), "chúng hữu" (Thế Tôn), "minh độ" (trí tuệ ba-la-mật). Giới nghiên cứu Việt Nam, tiêu biểu là Lê Mạnh Thát, cho rằng nhiều yếu tố của kinh phản ánh môi trường Phật giáo Giao Châu; đây là một giả thuyết học thuật, nên được đọc như vậy.
+[Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) là vị tăng gốc Khương Cư, sinh trưởng ở Giao Chỉ, xuất gia tại đây rồi sang Kiến Nghiệp (Nam Kinh) năm 247 thời Ngô Tôn Quyền. Truyền thống xem ông là người dịch/biên tập [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/). Văn bản Hán dùng nhiều thuật ngữ cổ: "độ vô cực" (dịch ba-la-mật), "ứng nghi" (A-la-hán), "chúng hữu" (Thế Tôn), "minh độ" (trí tuệ ba-la-mật). Giới nghiên cứu Việt Nam, tiêu biểu là Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, cho rằng nhiều yếu tố của kinh phản ánh môi trường Phật giáo Giao Châu; đây là một giả thuyết học thuật, nên được đọc như vậy.
 
 Về con người và thời đại của Khương Tăng Hội, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 

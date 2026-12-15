@@ -15,7 +15,7 @@ source: "Wikisource tiếng Việt (chữ Nôm, quốc ngữ)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Cư Trần Lạc Đạo Phú (Ở trần vui đạo) là bài phú chữ Nôm gồm mười hội và một bài kệ chữ Hán của Trần Nhân Tông (1258–1308), vị vua sáng lập Thiền phái Trúc Lâm. Tác phẩm khẳng định có thể tu đạo ngay giữa đời thường. Bài này giới thiệu tác phẩm và dẫn tới từng hội.
+> **Tóm tắt nhanh:** Cư Trần Lạc Đạo Phú (Ở trần vui đạo) là bài phú chữ Nôm gồm mười hội và một bài kệ chữ Hán của Phật hoàng Trần Nhân Tông (1258–1308), vị vua sáng lập Thiền phái Trúc Lâm. Tác phẩm khẳng định có thể tu đạo ngay giữa đời thường. Bài này giới thiệu tác phẩm và dẫn tới từng hội.
 
 ## Bối cảnh
 
@@ -57,7 +57,7 @@ Tác phẩm vừa là văn học Nôm vừa là thiền ngữ. Nhiều câu dùn
 
 ## Tra cứu trong bài
 
-- [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
+- [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
 
 ## Đọc tiếp
 

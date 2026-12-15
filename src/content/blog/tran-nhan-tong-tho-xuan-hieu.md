@@ -15,7 +15,7 @@ source: "Wikisource tiếng Việt"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Xuân hiểu là một bài tứ tuyệt của Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo Wikisource tiếng Việt, kèm dịch thơ của Ngô Tất Tố.
+> **Tóm tắt nhanh:** Bài thơ Xuân hiểu là một bài tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo Wikisource tiếng Việt, kèm dịch thơ của Ngô Tất Tố.
 
 ## Bối cảnh
 
@@ -50,7 +50,7 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Tra cứu trong bài
 
-- [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
+- [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
 
 ## Đọc tiếp
 

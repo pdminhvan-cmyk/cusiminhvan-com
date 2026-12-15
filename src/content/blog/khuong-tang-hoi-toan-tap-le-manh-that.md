@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Khương Tăng Hội toàn tập (Tu thư Đại học Vạn Hạnh, 1975, hai tập 560 và 438 trang) tập hợp nghiên cứu và bản dịch các tác phẩm của Khương Tăng Hội. Phần này về sau được in lại và mở rộng trong Tổng tập Văn học Phật giáo Việt Nam: tập 1 có Lục Độ Tập Kinh, tập 2 có Cựu tạp thí dụ kinh, tựa Pháp Kính, chú giải An Ban Thủ Ý.
+> **Tóm tắt nhanh:** Thiền sư Khương Tăng Hội toàn tập (Tu thư Đại học Vạn Hạnh, 1975, hai tập 560 và 438 trang) tập hợp nghiên cứu và bản dịch các tác phẩm của Khương Tăng Hội. Phần này về sau được in lại và mở rộng trong Tổng tập Văn học Phật giáo Việt Nam: tập 1 có Lục Độ Tập Kinh, tập 2 có Cựu tạp thí dụ kinh, tựa Pháp Kính, chú giải An Ban Thủ Ý.
 
 ## Bối cảnh
 
@@ -23,7 +23,7 @@ Bản 1975 hiện ít lưu hành; thông tin về số tập, số trang theo th
 
 Theo Tổng tập tập 1, phần Khương Tăng Hội gồm lời dẫn (cuộc đời ở Việt Nam, ở Trung Quốc, sự nghiệp phiên dịch và trước tác), nghiên cứu về Lục Độ Tập Kinh, bản dịch tiếng Việt và nguyên bản Hán. Theo lời tựa Tổng tập tập 2, phần tiếp theo công bố nghiên cứu và bản dịch Cựu tạp thí dụ kinh, Pháp Kính kinh tự, An Ban Thủ Ý kinh chú giải, kèm bản dịch Pháp Kính kinh của An Huyền và phụ lục Tạp thí dụ kinh.
 
-<div class="kinh"><div class="kinh-head">Lời tựa Tổng tập tập 2 - Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa Tổng tập tập 2 - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa</div><div class="kinh-body">
 <p class="viet">Về những tác dịch phẩm còn lại của Khương Tăng Hội, thì trong tập 2 này chúng tôi cho công bố các nghiên cứu và bản dịch của Cựu tạp thí dụ kinh, Pháp kính kinh tự và An ban thủ ý kinh chú giải.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa (<a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

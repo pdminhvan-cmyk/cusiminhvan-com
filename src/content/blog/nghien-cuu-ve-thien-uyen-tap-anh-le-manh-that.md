@@ -26,7 +26,7 @@ In lần đầu bằng rônêô năm 1976 (Tu thư Vạn Hạnh), tái bản nă
 
 Theo lời tựa, tác giả tái dựng quá trình truyền bản Thiền uyển tập anh qua các đời Trần, Hồ, Lê sơ và Lê; có trong tay cả bản Lê I (1715) lẫn Lê II (khoảng 1750) nên phân biệt được hai bản; in lại bản 1715 vốn đã thất lạc ở thư viện Hán Nôm; mô tả khuyết tật của bản chép tay A.2767; đánh số các thiền sư và ghi niên đại dương lịch đã điều chỉnh; bổ sung phụ lục trích văn từ các truyền bản.
 
-<div class="kinh"><div class="kinh-head">Lời tựa - Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời tựa - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa</div><div class="kinh-body">
 <p class="viet">sách Nghiên cứu về Thiền uyển tập anh này là bản in lại của lần in thứ nhất năm 1976</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Nghiên cứu về Thiền uyển tập anh, lời tựa (<a href="http://www.tuvienquangduc.com.au/lichsu/04thienuyen.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

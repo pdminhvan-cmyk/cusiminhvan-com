@@ -55,7 +55,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**, dịch theo thể thơ
 <p class="viet">Những công đức đó chẳng lường được</p>
 <p class="viet">Nay tôi tùy sức, nói ít phần</p>
 <p class="viet">Như một giọt nước trong biển lớn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hiền Thủ mở đầu rất khiêm tốn: công đức ấy không lường được, tôi chỉ nói "như một giọt nước trong biển lớn".
@@ -123,7 +123,7 @@ Hiền Thủ mở đầu rất khiêm tốn: công đức ấy không lường �
 <p class="viet">Cũng tin Phật tử đạo tu hành</p>
 <p class="viet">Và tin vô thượng đại bồ đề</p>
 <p class="viet">Do đây Bồ Tát phát tâm nguyện.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b08–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b08–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mấy ý rõ ràng:
@@ -207,7 +207,7 @@ Mấy ý rõ ràng:
 <p class="viet">Tin hay sanh trưởng cây bồ đề</p>
 <p class="viet">Tin hay thêm lớn trí tối thắng</p>
 <p class="viet">Tin hay thị hiện tất cả Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b18–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072b18–b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ nói lòng tin làm được những gì; đọc kỹ thì thấy toàn là việc của tâm:
@@ -258,7 +258,7 @@ Lòng tin trong kinh không phải để xin điều gì, mà là hạt giống 
 <p class="viet">Học là siêng tu bực công đức,</p>
 <p class="viet">Nơi giới và học thường thuận làm</p>
 <p class="viet">Thời được chư Phật luôn khen ngợi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072c01–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072c01–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này cho thấy lòng tin không dừng ở cảm xúc: tin thì giữ giới, tu học; giữ giới, tu học thì đầy đủ công đức. "Giới hay khai phát gốc bồ đề". Tin mà không đổi cách sống thì chưa phải lòng tin như kinh nói.

@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Đây là bài thứ hai trong hai kinh cùng tên "chăn bò" của Tạp A-hàm (nên bản Việt ghi "Kinh Chăn Bò (2)"). Kinh không có chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) đang trú tại vườn ông [Cấp Cô Độc](/tra-cuu/anathapindika/), rừng [Kỳ-đà](/tra-cuu/ky-vien/), nước [Xá-vệ](/tra-cuu/savatthi/), tự Ngài gọi chư Tỳ-kheo mà giảng.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Đây là bài thứ hai trong hai kinh cùng tên "chăn bò" của Tạp A-hàm (nên bản Việt ghi "Kinh Chăn Bò (2)"). Kinh không có chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) đang trú tại vườn ông [Cấp Cô Độc](/tra-cuu/anathapindika/), rừng [Kỳ-đà](/tra-cuu/ky-vien/), nước [Xá-vệ](/tra-cuu/savatthi/), tự Ngài gọi chư Tỳ-kheo mà giảng.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 1249 ¶1</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：</p>

@@ -24,7 +24,7 @@ index: false
 <p class="han">爾時，世尊在摩竭提國阿蘭若法菩提場中普光明殿，坐蓮華藏師子之座</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại ma kiệt đề quốc a lan nhược pháp bồ đề tràng trung phổ quang minh điện, tọa liên hoa tạng sư tử chi tọa</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ở nước Ma Kiệt Ðề trong đạo tràng Bồ Ðề A Lan Nhã điện Phổ Quang Minh, ngồi tòa Liên Hoa Tạng Sư Tử diệu ngộ viên mãn</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 279a06–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 279a06–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Cấu trúc phẩm rất đều: một câu hỏi, mười câu trả lời, lặp lại hai trăm lần. Có thể đọc như một bản danh mục các phẩm chất của người tu Bồ-tát, mỗi mục chỉ một dòng.
@@ -39,7 +39,7 @@ Cấu trúc phẩm rất đều: một câu hỏi, mười câu trả lời, l�
 <p class="viet">Quán sát chúng sanh tánh chẳng điều thuận mà khởi đại bi.</p>
 <p class="viet">Quán sát chúng sanh nghèo không căn lành mà khởi đại bi.</p>
 <p class="viet">Quán sát chúng sanh mãi mãi ngủ mê mà khởi đại bi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 282a25–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 282a25–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 53: chìm biển sanh tử, mang bịnh khổ - T0279</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Cấu trúc phẩm rất đều: một câu hỏi, mười câu trả lời, l�
 <p class="viet">Quán sát chúng sanh không muốn pháp lành mà khởi đại bi.</p>
 <p class="viet">Quán sát chúng sanh mất những Phật pháp mà khởi đại bi.</p>
 <p class="viet">Bồ Tát hằng dùng tâm nầy quán sát chúng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 282a25–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 282a25–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Điều đáng chú ý là thứ tự: trước hết là quán sát, sau đó mới khởi đại bi. Lòng thương ở đây không phải cảm xúc bộc phát mà đến từ việc nhìn kỹ hoàn cảnh của người khác: không nơi nương tựa, tính khó điều phục, bệnh khổ dài lâu. Ngay cả người tính chẳng điều thuận cũng là đối tượng của lòng thương, không phải của sự chán ghét.
@@ -61,7 +61,7 @@ Cấu trúc phẩm rất đều: một câu hỏi, mười câu trả lời, l�
 <p class="han">我於往昔未發無上大菩提心，有諸怖畏，所謂：不活畏、惡名畏、死畏、墮惡道畏、大眾威德畏。自一發心，悉皆遠離</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã ư vãng tích vị phát vô thướng đại bồ đề tâm, hữu chư bố uý, sở vị: bất hoạt uý, ác danh uý, tử uý, đoạ ác đạo uý, đại chúng uy đức uý. Tự nhất phát tâm, tất giai viễn ly</p>
 <p class="viet">Lại nghĩ rằng: Tôi thuở xưa chưa phát tâm vô thượng bồ đề có những bố úy: Sợ chẳng đủ nuôi sống, sợ tiếng xấu, sợ chết, sợ đọa ác thú, sợ oai ức của đại chúng. Từ khi một phen phát tâm thời đều xa lìa chẳng còn kinh sợ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 284a06–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 284a06–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Bản Hán sau chữ <span class="han">悉皆遠離</span> còn liệt kê sáu chữ phủ định nỗi sợ (<span class="han">不驚不恐，不畏不懼，不怯不怖</span>); bản Việt nguồn gộp lại thành chẳng còn kinh sợ. Đoạn này thuộc mục mười điều đại hân úy (<span class="han">大欣慰</span>), ở đầu quyển 54.

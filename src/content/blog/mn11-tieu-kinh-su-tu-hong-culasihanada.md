@@ -279,7 +279,7 @@ Kinh khép lại bằng câu quen thuộc: chúng Tỷ-kheo hoan hỷ, tín th�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của [SuttaCentral](https://suttacentral.net/mn11), MN11 có hai bản song song đầy đủ trong Hán tạng: **[MA103](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/)** — <span class="han">師子吼</span> (Sư Tử Hống), Trung A-hàm 103, T i 590b, và **EA27.2** (Tăng Nhất A-hàm 27.2), T ii 643c. Ngoài ra, đoạn "bốn pháp" (§3) tương đương một phần với kinh Pāḷi **AN 4.241 (Samaṇasutta)** — chính là đoạn mà Chú giải đã dẫn (a.ni.4.241). Bản **MA103** nay đã có bản Việt (Tuệ Sỹ) trên site và được đối chiếu dưới đây; **EA27.2** vẫn **chưa có trên site** nên **chưa đối chiếu chi tiết**.
+Theo danh mục tương đương của [SuttaCentral](https://suttacentral.net/mn11), MN11 có hai bản song song đầy đủ trong Hán tạng: **[MA103](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/)** — <span class="han">師子吼</span> (Sư Tử Hống), Trung A-hàm 103, T i 590b, và **EA27.2** (Tăng Nhất A-hàm 27.2), T ii 643c. Ngoài ra, đoạn "bốn pháp" (§3) tương đương một phần với kinh Pāḷi **AN 4.241 (Samaṇasutta)** — chính là đoạn mà Chú giải đã dẫn (a.ni.4.241). Bản **MA103** nay đã có bản Việt (Hòa thượng Thích Tuệ Sỹ) trên site và được đối chiếu dưới đây; **EA27.2** vẫn **chưa có trên site** nên **chưa đối chiếu chi tiết**.
 
 | Điểm | MN11 (Pāḷi) | MA103 (Hán) |
 |---|---|---|

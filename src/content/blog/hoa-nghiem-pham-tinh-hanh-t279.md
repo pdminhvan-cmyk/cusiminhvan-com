@@ -33,7 +33,7 @@ Cấu trúc mỗi bài kệ luôn giống nhau: **[việc đang làm], nên nguy
 <p class="viet">Phật tử! Nếu Bồ Tát khéo dụng tâm thời được tất cả công đức thắng diệu, nơi Phật pháp được tâm vô ngại, được trụ nơi đạo của tam thế chư Phật, trụ theo chúng sanh hằng không bỏ rời, đều có thể thông đạt đúng các pháp tướng, dứt tất cả điều ác, đầy đủ tất cả điều lành, sẽ được hình sắc đệ nhứt như Phổ Hiền, đầy đủ tất cả hạnh nguyện, với tất cả pháp đều được tự tại, sẽ là đạo sư thứ hai của chúng sanh.</p>
 <p class="viet">Phật tử! Bồ Tát dụng tâm thế nào mà có thể được tất cả thắng diệu công đức?</p>
 <p class="viet">Phật tử lóng nghe đây:</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 069c23–070a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 069c23–070a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trí Thủ hỏi hơn trăm câu về thân, khẩu, ý, trí tuệ, ba-la-mật... Văn Thù không trả lời từng câu mà đưa về một điểm: <span class="han">善用其心</span>, **khéo dụng tâm**. Mọi việc lớn bắt đầu từ cách mình dùng tâm trong từng việc nhỏ.
@@ -59,7 +59,7 @@ Trí Thủ hỏi hơn trăm câu về thân, khẩu, ý, trí tuệ, ba-la-mật
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hộ dưỡng nhất thiết.</p>
 <p class="viet">Bồ Tát ở nhà, nên nguyện chúng sanh, biết nhà tánh không, khỏi sự bức ngặt.</p>
 <p class="viet">Hiếu thờ cha mẹ, nên nguyện chúng sanh, kính thờ chư Phật, hộ dưỡng tất cả.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 070a04–a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 070a04–a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ đầu tiên của 141 bài là về **ở nhà**, bài thứ hai là **hiếu thờ cha mẹ**. Kinh không bắt đầu từ chùa chiền hay thiền định, mà từ gia đình.
@@ -92,7 +92,7 @@ Bài kệ đầu tiên của 141 bài là về **ở nhà**, bài thứ hai là 
 <p class="viet">Rửa ráy thân nhơ, nên nguyện chúng sanh, thanh tịnh điều nhu, rốt ráo không nhơ.</p>
 <p class="viet">Xối nước trên tay, nên nguyện chúng sanh, được tay thanh tịnh, thọ trì Phật pháp.</p>
 <p class="viet">Dùng nước rửa mặt, nên nguyện chúng sanh, được tịnh pháp môn, trọn không nhơ bợn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 070b29–c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 070b29–c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ngay cả việc đi vệ sinh cũng có một bài kệ: "bỏ tham sân si, dẹp trừ điều tội". Không có việc nào quá tầm thường để không thể tỉnh thức. Rửa mặt là lúc nhắc mình giữ tâm "không nhơ bợn".
@@ -115,7 +115,7 @@ Ngay cả việc đi vệ sinh cũng có một bài kệ: "bỏ tham sân si, d�
 <p class="viet">Thấy xuống đường thấp, nên nguyện chúng sanh, tâm ý khiêm hạ lớn căn lành Phật.</p>
 <p class="viet">Thấy đường quanh co, nên nguyện chúng sanh, bỏ đạo bất chánh, trừ hẳn ác kiến.</p>
 <p class="viet">Nếu thấy đường thẳng, nên nguyện chúng sanh,tâm ý chánh trực,không dua không dối.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 070c15–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 070c15–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Con đường dốc xuống nhắc sự **khiêm hạ**; đường quanh co nhắc tránh **tà kiến**; đường thẳng nhắc tâm **"không dua không dối"**. Đây là cách dùng hình ảnh quanh mình làm đề mục tu tâm. Không phải ý nghĩa thần bí của con đường, mà là thói quen liên tưởng để giữ tâm tốt.
@@ -158,7 +158,7 @@ Con đường dốc xuống nhắc sự **khiêm hạ**; đường quanh co nh�
 <p class="viet">Thấy người xấu xí, nên nguyện chúng sanh, với điều bất thiện, chẳng ưa chẳng thích.</p>
 <p class="viet">Thấy người báo ơn, nên nguyện chúng sanh, với Phật Bồ Tát, hay biết ơn đức.</p>
 <p class="viet">Thấy người bội ơn, nên nguyện chúng sanh, với kẻ làm ác, chẳng trả thù oán.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 071a26–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 071a26–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Nhóm kệ này rất đáng học với người trẻ. Mỗi kiểu người đều khởi một tâm tốt:
@@ -208,7 +208,7 @@ Lời nguyện không thay được hành động: thấy người bệnh mà ch
 <p class="viet">Nếu lúc ăn cơm, nên nguyện chúng sanh, ăn món thiền duyệt, pháp hỉ no đủ.</p>
 <p class="viet">Lúc thọ mùi vị, nên nguyện chúng sanh, được Phật hương vị, cam lộ đầy đủ.</p>
 <p class="viet">Lúc ăn cơm xong, nên nguyện chúng sanh, việc làm đều xong, đủ những Phật pháp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 071c12–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 071c12–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Món ngon thì nhắc **không tham**; món dở thì vẫn vui với "pháp vị". Thói quen này rất gần với cách người ta tập ăn chánh niệm ngày nay: biết mình đang ăn gì, không chê bai, không ăn vì tham.
@@ -234,7 +234,7 @@ Món ngon thì nhắc **không tham**; món dở thì vẫn vui với "pháp v�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chu cố thập phương.</p>
 <p class="viet">Ngủ nghỉ phải thời, nên nguyện chúng sanh, thân được an ổn, lòng không động loạn.</p>
 <p class="viet">Ngủ vừa tỉnh giấc, nên nguyện chúng sanh, tất cả trí giác, ngó khắp mười phương.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a15–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a15–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 141 bài kệ khép lại bằng một vòng ngày: ngủ đúng giờ để "thân được an ổn, lòng không động loạn", thức dậy thì mở lòng nhìn khắp mười phương.
@@ -242,7 +242,7 @@ Món ngon thì nhắc **không tham**; món dở thì vẫn vui với "pháp v�
 <div class="kinh"><div class="kinh-head">Kết: dụng tâm như vậy thì được mọi công đức - T0279</div><div class="kinh-body">
 <p class="han">「佛子！若諸菩薩如是用心，則獲一切勝妙功德；一切世間諸天、魔、梵、沙門、婆羅門、乾闥婆、阿脩羅等，及以一切聲聞、緣覺，所不能動。」</p>
 <p class="viet">Phật tử! Nếu chư Bồ Tát dụng tâm như vậy thời được tất cả công đức thắng diệu. Tất cả thế gian: chư thiên, ma, phạm, sa môn, bà la môn, càn thát bà, a tu la v.v... nhẫn đến tất cả Thanh Văn, Duyên Giác không thể làm lay động được.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a18–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 072a18–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Đặt cạnh DN 2: chánh niệm tỉnh giác

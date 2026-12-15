@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Lục Độ Tập Kinh do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập vào thế kỷ 3, sắp 91 truyện tiền thân theo sáu [ba-la-mật](/tra-cuu/ba-la-mat/). Mỗi chương mở bằng một đoạn định nghĩa ngắn, rồi đến các truyện, mỗi truyện kết bằng một điệp khúc như "Bồ-tát ... tinh tấn như vậy". Xem [tổng quan Lục Độ Tập Kinh](/blog/luc-do-tap-kinh-tong-quan/) để biết cấu trúc 6 chương, 8 quyển.
+Lục Độ Tập Kinh do [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập vào thế kỷ 3, sắp 91 truyện tiền thân theo sáu [ba-la-mật](/tra-cuu/ba-la-mat/). Mỗi chương mở bằng một đoạn định nghĩa ngắn, rồi đến các truyện, mỗi truyện kết bằng một điệp khúc như "Bồ-tát ... tinh tấn như vậy". Xem [tổng quan Lục Độ Tập Kinh](/blog/luc-do-tap-kinh-tong-quan/) để biết cấu trúc 6 chương, 8 quyển.
 
 ## Lời định nghĩa tinh tấn độ vô cực trong kinh
 

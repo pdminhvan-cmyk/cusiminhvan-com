@@ -64,7 +64,7 @@ Phần 1 đã kể tên các hội chúng và mở đầu bằng kệ của chư
 <p class="viet">Rộng nói danh hiệu khắp chúng sanh</p>
 <p class="viet">Tùy lòng ưa thích đều được nghe</p>
 <p class="viet">Vân Âm Long Vương được tỏ ngộ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 011b29–c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 011b29–c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ nói đến lòng đại từ cứu người đang chìm trong sợ hãi, và một chân lông của Phật thị hiện đủ mọi loài chúng sinh khác nhau. Khổ thứ ba nói Phật nói danh hiệu khắp chúng sinh, tùy lòng ưa thích mà ai cũng được nghe: lời dạy thích ứng với từng người, không ép một khuôn.
@@ -111,7 +111,7 @@ Bài kệ nói đến lòng đại từ cứu người đang chìm trong sợ h�
 <p class="viet">Các thứ pháp môn thường lợi ích</p>
 <p class="viet">Chúng sanh có khổ đều dứt trừ</p>
 <p class="viet">Xảo Huyễn Thuật Vương đã được thấy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 013c02–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 013c02–c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu trăm ngàn muôn kiếp các quốc độ, trong một sát-na đều hiện rõ diễn tả một ý quen thuộc của Hoa Nghiêm: thời gian dài và khoảnh khắc ngắn không tách rời nhau. Đây là ngôn ngữ biểu tượng của tuệ giác, không phải lời tả một phép lạ để chiêm ngưỡng. Khổ thứ ba nói cảnh giới Như Lai không gì sánh, các pháp môn luôn đem lợi ích, dứt khổ cho chúng sinh.
@@ -158,7 +158,7 @@ Câu trăm ngàn muôn kiếp các quốc độ, trong một sát-na đều hi�
 <p class="viet">Chúng sanh thấy Phật hiện trước mình</p>
 <p class="viet">Làm cho các loài đều thanh tịnh</p>
 <p class="viet">Hộ Thế Tinh Khí đã biết rõ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 014b12–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 014b12–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thần đêm khen công hạnh Phật rộng lớn, tịch tịnh như hư không, làm trong sạch biển dục vọng không bờ. Khổ cuối nói chúng sinh thấy bậc Đạo Sư như ở ngay trước mặt mình: theo cách đọc của Hoa Nghiêm, giác ngộ không ở xa, mà có mặt nơi chính người đang tìm.

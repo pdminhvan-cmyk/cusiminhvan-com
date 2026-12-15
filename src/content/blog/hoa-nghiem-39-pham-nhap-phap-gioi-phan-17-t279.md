@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-[Phần 16](/blog/hoa-nghiem-39-pham-nhap-phap-gioi-phan-16-t279/) khép lại quyển 73 với chuyện thái tử Thiện Phục. Từ đây Thiện Tài rời các dạ thần, đi đến vườn Lâm Tỳ Ni. Bản Việt Trí Tịnh từ quyển 74 trở đi được lấy (xem phần Nguồn tham khảo).
+[Phần 16](/blog/hoa-nghiem-39-pham-nhap-phap-gioi-phan-16-t279/) khép lại quyển 73 với chuyện thái tử Thiện Phục. Từ đây Thiện Tài rời các dạ thần, đi đến vườn Lâm Tỳ Ni. Bản Việt Hòa thượng Thích Trí Tịnh từ quyển 74 trở đi được lấy (xem phần Nguồn tham khảo).
 
 ## Mười tạng thọ sanh
 
@@ -26,7 +26,7 @@ index: false
 <p class="han">善男子！菩薩有十種受生藏，若菩薩成就此法，則生如來家</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Bồ tát hữu thập chủng thọ sanh tạng, nhược bồ tát thành tựu thử pháp, tắc sanh Như Lai gia</p>
 <p class="viet">Nầy thiện-nam-tử ! Bồ-Tát có mười tạng thọ sanh. Nếu Bồ-Tát thành-tựu pháp nầy thời sanh nhà Như-Lai</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 401c25–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 401c25–a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Chữ tạng ở đây là kho chứa. Sanh nhà Như Lai không nói chuyện đầu thai vào một dòng họ. Đó là hình ảnh: người nuôi lớn tâm bồ-đề, sống theo hạnh của Phật, thì về nghĩa tinh thần đã thuộc về gia đình ấy.
@@ -35,7 +35,7 @@ Chữ tạng ở đây là kho chứa. Sanh nhà Như Lai không nói chuyện �
 <p class="han">一者、願常供養一切諸佛受生藏</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất giả, nguyện thường cung dưỡng nhất thiết chư Phật thọ sanh tạng</p>
 <p class="viet">Một là tạng thọ-sanh nguyện thường cúng-dường tất cả chư Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 402a02–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 402a02–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Sanh ra để làm ánh sáng
@@ -44,7 +44,7 @@ Chữ tạng ở đây là kho chứa. Sanh nhà Như Lai không nói chuyện �
 <p class="han">菩薩具此十法，生如來家，為一切世間清淨光明</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát cụ thử thập pháp, sanh Như Lai gia, vi nhất thiết thế gian thanh tịnh quang minh</p>
 <p class="viet">Nầy Thiện nam tử ! Bồ Tát đủ mười pháp nầy thời sanh nhà Như Lai, làm quang minh thanh tịnh của tất cả thế gian.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 403a28–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 403a28–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Phạn - Gaṇḍavyūhasūtra GV42.34</div><div class="kinh-body">
@@ -65,7 +65,7 @@ Chữ tạng ở đây là kho chứa. Sanh nhà Như Lai không nói chuyện �
 <p class="han">菩薩爾時，雖現初生，悉已了達一切諸法，如夢如幻，如影如像，無來無去，不生不滅</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát nhĩ thời, tuy hiện sơ sanh, tất dĩ liễu đạt nhất thiết chư pháp, như mộng như huyễn, như ảnh như tượng, vô lai vô khứ, bất sanh bất diệt</p>
 <p class="viet">Nầy Thiện nam tử ! Lúc đó dầu hiện sơ sinh nhưng Bồ Tát đả tỏ thấu tất cả pháp như mộng, như huyễn, như ảnh, như tượng, không đến không đi, chẳng sanh chẳng diệt.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 404b11–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 404b11–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh kể cảnh đản sanh ở vườn Lâm Tỳ Ni với nhiều điềm lạ. Đọc theo tinh thần Hoa Nghiêm, các điềm ấy là ngôn ngữ biểu tượng cho một điều giản dị: ngay lúc có mặt giữa đời, Bồ Tát vẫn thấy rõ mọi pháp do duyên mà thành, không có gì cứng chắc để bám giữ.
@@ -76,7 +76,7 @@ Kinh kể cảnh đản sanh ở vườn Lâm Tỳ Ni với nhiều điềm lạ
 <p class="han">於汝意云何？彼乳母者，豈異人乎？我身是也</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư nhữ ý vân hà? Bỉ nhũ mẫu giả, khải dị nhân hồ? Ngã thân thị dã</p>
 <p class="viet">Nầy Thiện nam tử ! Thuở đức Tự Tại Công Đức Tràng Như Lai, nhũ mẫu Tịnh Quang chính là thân ta đấy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 404c05–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 404c05–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Anh (từ Tạng) - Toh 44, Chapter 45: The Stem Array</div><div class="kinh-body">

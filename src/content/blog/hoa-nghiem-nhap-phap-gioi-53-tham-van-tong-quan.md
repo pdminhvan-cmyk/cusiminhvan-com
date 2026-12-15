@@ -14,7 +14,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Phẩm Nhập Pháp Giới (<span class="han">入法界品</span>) kể hành trình của đồng tử Thiện Tài (<span class="han">善財</span>, Phạn Sudhana) đi tham vấn các vị thiện tri thức. Bài này là bản đồ của cả hành trình: mỗi vị một dòng, gồm tên Hán bản T279, tên Việt theo bản dịch Trí Tịnh, và đường dẫn tới phần tương ứng của [loạt hai mươi ba bài](/blog/hoa-nghiem-39-pham-nhap-phap-gioi-phan-1-t279/).
+> **Tóm tắt nhanh:** Phẩm Nhập Pháp Giới (<span class="han">入法界品</span>) kể hành trình của đồng tử Thiện Tài (<span class="han">善財</span>, Phạn Sudhana) đi tham vấn các vị thiện tri thức. Bài này là bản đồ của cả hành trình: mỗi vị một dòng, gồm tên Hán bản T279, tên Việt theo bản dịch Hòa thượng Thích Trí Tịnh, và đường dẫn tới phần tương ứng của [loạt hai mươi ba bài](/blog/hoa-nghiem-39-pham-nhap-phap-gioi-phan-1-t279/).
 
 ## Bối cảnh
 
@@ -24,7 +24,7 @@ Các vị thiện tri thức rất đa dạng: Bồ-tát, tỳ-kheo, tỳ-kheo-n
 
 ## Bảng các vị thiện tri thức
 
-Bảng chỉ ghi tên Hán theo T279 và tên Việt đúng như bản Trí Tịnh trên trang nguồn; vị nào chưa đối được tên trong bản Việt nguồn thì không đưa vào bảng.
+Bảng chỉ ghi tên Hán theo T279 và tên Việt đúng như bản HT. Thích Trí Tịnh trên trang nguồn; vị nào chưa đối được tên trong bản Việt nguồn thì không đưa vào bảng.
 
 | # | Hán | Việt | Bài |
 |---|---|---|---|
@@ -82,7 +82,7 @@ Bảng chỉ ghi tên Hán theo T279 và tên Việt đúng như bản Trí Tị
 | 53 | <span class="han">文殊</span> | Bồ-tát Văn Thù (lần hai) | [phần 23](/blog/hoa-nghiem-39-pham-nhap-phap-gioi-phan-23-t279/) |
 | 54 | <span class="han">普賢</span> | Bồ-tát Phổ Hiền | [phần 23](/blog/hoa-nghiem-39-pham-nhap-phap-gioi-phan-23-t279/) |
 
-Cột Bài trỏ tới phần của loạt bài có nói về vị đó; một phần có thể gồm nhiều vị. Tên Việt ghi theo âm Hán-Việt; chính tả trong bản dịch Trí Tịnh có chỗ khác.
+Cột Bài trỏ tới phần của loạt bài có nói về vị đó; một phần có thể gồm nhiều vị. Tên Việt ghi theo âm Hán-Việt; chính tả trong bản dịch HT. Thích Trí Tịnh có chỗ khác.
 
 ## Điểm khởi đầu và điểm kết thúc
 
@@ -97,7 +97,7 @@ Hành trình bắt đầu và kết thúc với Văn Thù. Ở lần gặp thứ
 <p class="han">若離信根，心劣憂悔，功行不具，退失精勤，於一善根心生住著，於少功德便以為足</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ly tín căn, tâm liệt ưu hối, công hành bất cụ, thoái thất tinh cần, ư nhất thiện căn tâm sanh trú trước, ư thiểu công đức tiện dĩ vi túc</p>
 <p class="viet">Lành thay ! lành thay ! Nầy Thiện nam tử ! nếu rời tín căn thời tâm yếu kém, lo sợ an năn công hạnh chẳng tròn đủ, thối thất tinh cần, nơi một thiện căn sanh lòng trụ trước, với chút ít công đức đã cho là đủ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 439b10–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 439b10–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Rồi Thiện Tài gặp Phổ Hiền, và hành trình khép lại bằng chữ đồng:
@@ -106,7 +106,7 @@ Rồi Thiện Tài gặp Phổ Hiền, và hành trình khép lại bằng chữ
 <p class="han">當是之時，善財童子則次第得普賢菩薩諸行願海，與普賢等，與諸佛等，一身充滿一切世界</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương thị chi thời, thiện tài đồng tử tắc thứ đệ đắc phổ hiền bồ tát chư hành nguyện hải, dữ phổ hiền đẳng, dữ chư Phật đẳng, nhất thân sung mãn nhất thiết thế giới</p>
 <p class="viet">Đương lúc đó, Thiện Tài thứ đệ được những hạnh nguyện hải của Phổ Hiền Bồ Tát, đồng với Phổ Hiền, đồng với chư Phật một thân sung mãn tất cả thế giới</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 442b21–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 442b21–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Cách đọc hành trình

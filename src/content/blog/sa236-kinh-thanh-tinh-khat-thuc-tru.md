@@ -20,7 +20,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Khác với bản Pāḷi MN151 lấy bối cảnh buổi chiều ở thành Vương Xá, bản Hán này đặt cảnh vào **buổi sáng sớm** tại rừng Kỳ-đà, vườn Cấp Cô Độc nước [Xá-vệ](/tra-cuu/savatthi/): [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) đi khất thực về, cất y bát, rửa chân, rồi cầm tọa cụ vào rừng tọa thiền nghỉ trưa; xong mới đến chỗ Phật.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Khác với bản Pāḷi MN151 lấy bối cảnh buổi chiều ở thành Vương Xá, bản Hán này đặt cảnh vào **buổi sáng sớm** tại rừng Kỳ-đà, vườn Cấp Cô Độc nước [Xá-vệ](/tra-cuu/savatthi/): [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) đi khất thực về, cất y bát, rửa chân, rồi cầm tọa cụ vào rừng tọa thiền nghỉ trưa; xong mới đến chỗ Phật.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 236 ¶1</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者舍利弗晨朝著衣持鉢，入舍衛城乞食。乞食已，還精舍，舉衣鉢，洗足已，持尼師檀，入林中，晝日坐禪。時，舍利弗從禪覺，詣世尊所，稽首禮足，退坐一面。</p>

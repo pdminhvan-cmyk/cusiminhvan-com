@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Bài ca thường được xếp cùng [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/) như hai tác phẩm Nôm của Trần Nhân Tông. Wikisource chỉ đăng phần quốc ngữ.
+Bài ca thường được xếp cùng [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/) như hai tác phẩm Nôm của Phật hoàng Trần Nhân Tông. Wikisource chỉ đăng phần quốc ngữ.
 
 ## Mở đầu
 
@@ -62,7 +62,7 @@ Khác với Cư Trần Lạc Đạo Phú nhấn mạnh tu giữa đời, bài ca
 
 ## Tra cứu trong bài
 
-- [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
+- [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
 
 ## Đọc tiếp
 

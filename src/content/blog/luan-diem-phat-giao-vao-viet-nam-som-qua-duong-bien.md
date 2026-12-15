@@ -15,7 +15,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát cho rằng Phật giáo đến nước ta trực tiếp từ Ấn Độ qua đường biển, sớm hơn và độc lập với con đường qua Trung Quốc. Chứng cứ ông dùng là truyện Chử Đồng Tử gặp nhà sư Phật Quang, những ghi chép về tháp vua A Dục ở Giao Châu, và các bộ kinh tiếng Việt lưu hành vào thế kỷ II.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát cho rằng Phật giáo đến nước ta trực tiếp từ Ấn Độ qua đường biển, sớm hơn và độc lập với con đường qua Trung Quốc. Chứng cứ ông dùng là truyện Chử Đồng Tử gặp nhà sư Phật Quang, những ghi chép về tháp vua A Dục ở Giao Châu, và các bộ kinh tiếng Việt lưu hành vào thế kỷ II.
 
 ## Bối cảnh
 

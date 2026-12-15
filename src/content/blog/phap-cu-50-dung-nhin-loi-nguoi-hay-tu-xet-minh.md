@@ -68,7 +68,7 @@ Chính câu chuyện là phép thử sống động. Người nữ cư sĩ khôn
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp44-59/pli/ms](https://suttacentral.net/dhp44-59/pli/ms)
-- Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hoa (Pupphavagga).
+- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Hoa (Pupphavagga).
 - Hán — Pháp Cú kinh T 210, phẩm Hoa Hương: [suttacentral.net/t210.12/lzh/taisho](https://suttacentral.net/t210.12/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp50/en/sujato](https://suttacentral.net/dhp50/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nữ cư sĩ và ẩn sĩ lõa thể Pàthika (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu bản ).

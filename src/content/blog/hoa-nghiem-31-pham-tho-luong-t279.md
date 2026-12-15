@@ -36,7 +36,7 @@ Phẩm nối ngay sau Phẩm A Tăng Kỳ, vẫn trong quyển 45. Người nói
 <p class="viet">Một kiếp ở Nan Siêu Quá thế giới là một ngày một đêm nơi Trang nghiêm Huệ thế giới, cõi của Nhứt Thiết Thần Thông Quang Minh Phật.</p>
 <p class="viet">Một kiếp ở Trang Nghiêm Huệ thế giới là một ngày một đêm nơi Cảnh Quang Minh thế giới, cõi của Nguyệt Trí Phật.</p>
 <p class="viet">Chư Phật tử! Tuần tự như vậy, nhẫn đến quá trăm vạn a tăng kỳ thế giới, một kiếp ở thế giới rốt sau là một ngày một đêm nơi Thắng Liên Hoa thế giới, cõi của Hiền Thắng Phật. Phổ Hiền Bồ Tát và chư đại Bồ Tát đồng hạnh đông đầy trong thế giới Thắng Liên Hoa này.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241a17–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241a17–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Bản Việt nguồn ghi A Di Dà Phật; Hán là <span class="han">阿彌陀佛</span>, thường viết A Di Đà. Giữ nguyên chính tả nguồn.

@@ -26,7 +26,7 @@ index: false
 <p class="han">所謂：一入多起，多入一起；同入異起，異入同起；細入麁起，麁入細起；大入小起，小入大起；順入逆起，逆入順起；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sở vị: nhất nhập đa khởi, đa nhập nhất khởi; đồng nhập dị khởi, dị nhập đồng khởi; tế nhập thô khởi, thô nhập tế khởi; đại nhập tiểu khởi, tiểu nhập đại khởi; thuận nhập nghịch khởi, nghịch nhập thuận khởi;</p>
 <p class="viet">Những là một nhập nhiều khởi, nhiều nhập một khởi, đồng nhập dị khởi, dị nhập đồng khởi, tế nhập thô khởi, thô nhập tế khởi, đại nhập tiểu khởi, tiểu nhập đại khởi, thuận nhập nghịch khởi, nghịch nhập thuận khởi,</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 220a12–c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 220a12–c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Nhập (<span class="han">入</span>) là vào định, khởi (<span class="han">起</span>) là ra khỏi định. Kinh nói cái vào và cái ra không nhất thiết giống nhau: vào từ một mà ra thành nhiều, vào từ cái nhỏ mà ra thành cái lớn. Theo cách đọc của Hoa Nghiêm, đây là một cách diễn tả duyên khởi: không có cái một tách rời khỏi cái nhiều; mỗi sự vật vừa là chính nó vừa nối với mọi thứ khác.
@@ -37,14 +37,14 @@ Nhập (<span class="han">入</span>) là vào định, khởi (<span class="han
 <p class="han">譬如大地其味一種，所生苗稼種種味別，地雖無差別，然味有殊異；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như đại địa kỳ vị nhất chủng, sở sanh miêu giá chủng chủng vị biệt, địa tuy vô sai biệt, nhiên vị hữu thù dị;</p>
 <p class="viet">Ví như đại địa đồng một vị mà sanh cỏ cây có nhiều vị khác nhau. Đất dầu không khác mà vị có sai khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 219c01–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 219c01–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 42: một thứ nhập, nhiều thứ khởi - T0279</div><div class="kinh-body">
 <p class="han">菩薩摩訶薩住此三昧亦復如是，無所分別，然有一種入定多種起，多種入定一種起。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát ma ha tát trú thử tam muội diệc phục như thị, vô sở phân biệt, nhiên hữu nhất chủng nhập định đa chủng khởi, đa chủng nhập định nhất chủng khởi.</p>
 <p class="viet">Cũng vậy, đại Bồ Tát trụ nơi tam muội nầy vẫn vô phân biệt, mà có một thứ nhập định nhiều thứ khởi, nhiều thứ nhập định một thứ khởi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 219c01–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 219c01–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Một mảnh đất nuôi cả cây chanh chua lẫn cây mía ngọt. Vị khác nhau không do đất khác, mà do hạt giống và điều kiện khác. Kinh dùng điều ai làm vườn cũng biết để chỉ một tâm không phân biệt (<span class="han">無所分別</span>) mà vẫn đáp ứng được nhiều hoàn cảnh khác nhau.
@@ -55,7 +55,7 @@ Một mảnh đất nuôi cả cây chanh chua lẫn cây mía ngọt. Vị khá
 <p class="han">譬如農夫田中下種，種子在下，果生於上。菩薩摩訶薩住此三昧亦復如是，一中入定多中起，多中入定一中起。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như nông phu điền trung hạ chủng, chủng tử tại hạ, quả sanh ư thướng. Bồ tát ma ha tát trú thử tam muội diệc phục như thị, nhất trung nhập định đa trung khởi, đa trung nhập định nhất trung khởi.</p>
 <p class="viet">Ví như nhà nông gieo giống trong ruộng, hột giống ở dưới còn trái sanh ở trên.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 220a12–c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 220a12–c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Nhân và quả không nằm cùng một chỗ, cũng không giống nhau về hình dạng, mà vẫn liên tục với nhau. Đây là hình ảnh quen thuộc của luật nhân quả trong đạo Phật: việc làm hôm nay có thể kết quả ở một nơi và một lúc rất khác.

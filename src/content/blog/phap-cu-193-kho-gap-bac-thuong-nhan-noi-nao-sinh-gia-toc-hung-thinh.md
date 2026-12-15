@@ -69,7 +69,7 @@ Vế sau của kệ chuyển từ cái hiếm sang cái phúc: <span class="pali
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp179-196/pli/ms](https://suttacentral.net/dhp179-196/pli/ms)
-- Việt — Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Phật Đà.
+- Việt — Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/), *Kinh Pháp Cú*, phẩm Phật Đà.
 - Hán — Pháp Cú kinh T 210, phẩm Phật Đà 述佛品: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp193/en/sujato](https://suttacentral.net/dhp193/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Câu hỏi của Trưởng lão Ānanda" (bản Việt; "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu — "Người Cao Quý Sinh Ở Đâu").

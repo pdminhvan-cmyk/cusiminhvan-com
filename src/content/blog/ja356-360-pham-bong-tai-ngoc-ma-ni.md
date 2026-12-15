@@ -114,10 +114,10 @@ Kệ đầu nói mùi hoa timira, nàng Susandhi ở xa, sự mong muốn của 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
 - Ja 356: bản Việt (theo BJT) ghi tên "Kāraṇḍiya"; Mahāsaṅgīti ghi <span class="pali">Koraṇḍiyajātaka</span>.
-- Ja 358: tên chuyện bản Việt là "Tiểu Bổn Sanh Dhammapāla" (<span class="pali">Cūḷadhammapālajātaka</span>); bản Minh Châu - Trần Phương Lan dịch "Tiểu Vương Hộ Pháp".
-- Ja 360: bản Việt "Hoàng Hậu Susandhi"; Mahāsaṅgīti ghi <span class="pali">Suyonandījātaka</span>; bản Minh Châu - Trần Phương Lan ghi Sussondi. Kệ 762 viết "đức vua Tamba", kệ 766 in "Tam ba" (tách chữ, lỗi in).
+- Ja 358: tên chuyện bản Việt là "Tiểu Bổn Sanh Dhammapāla" (<span class="pali">Cūḷadhammapālajātaka</span>); bản HT. Thích Minh Châu - Trần Phương Lan dịch "Tiểu Vương Hộ Pháp".
+- Ja 360: bản Việt "Hoàng Hậu Susandhi"; Mahāsaṅgīti ghi <span class="pali">Suyonandījātaka</span>; bản HT. Thích Minh Châu - Trần Phương Lan ghi Sussondi. Kệ 762 viết "đức vua Tamba", kệ 766 in "Tam ba" (tách chữ, lỗi in).
 - Kệ 760: bản Việt in hai dấu chấm cuối câu ("an lành.."), giữ nguyên như trang nguồn.
-- Kệ 746-748, 765: trên trang song ngữ lời Việt văn xuôi bị ngắt dòng xen với thơ; kệ 754, 755: lời thơ bản Minh Châu - Trần Phương Lan dính liền sau văn xuôi. Lời trích ở đây ghép lại đúng phần văn xuôi.
+- Kệ 746-748, 765: trên trang song ngữ lời Việt văn xuôi bị ngắt dòng xen với thơ; kệ 754, 755: lời thơ bản HT. Thích Minh Châu - Trần Phương Lan dính liền sau văn xuôi. Lời trích ở đây ghép lại đúng phần văn xuôi.
 
 ## Ý nghĩa
 

@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Từ điển Bách khoa Phật giáo Việt Nam do Lê Mạnh Thát đứng đầu ban biên tập, Tu thư Vạn Hạnh in hai tập (1981-1982, 652 và 658 trang). Tập II đi từ mục A Di Đà Tịnh Độ Giáo đến A Di Đà Tự, kèm phụ lục các bản chú sớ kinh A-di-đà; nội dung tập trung vào đức Phật A-di-đà.
+> **Tóm tắt nhanh:** Từ điển Bách khoa Phật giáo Việt Nam do Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát đứng đầu ban biên tập, Tu thư Vạn Hạnh in hai tập (1981-1982, 652 và 658 trang). Tập II đi từ mục A Di Đà Tịnh Độ Giáo đến A Di Đà Tự, kèm phụ lục các bản chú sớ kinh A-di-đà; nội dung tập trung vào đức Phật A-di-đà.
 
 ## Bối cảnh
 

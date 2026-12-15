@@ -20,7 +20,7 @@ index: false
 
 Đề cương học phần đặt Kinh Trung Bộ trong **1,5 tín chỉ = 22 tiết**; thời lượng học thực tế (trên zoom và trực tiếp tại cơ sở I của Học viện) "linh động, khoảng 12–14 tiết", thời gian còn lại học viên tự học. Phần tổng quan chiếm 4 tiết. Vì gần một nửa thời lượng là tự học, người học cần một bản đồ: biết bộ kinh nằm ở đâu, xếp đặt thế nào, và đọc một bài kinh theo cách nào để tự đi tiếp. Bài này cố gắng làm bản đồ ấy, bám đúng ba phần của đề cương: **I. Tổng quan**, **II. Các chủ đề**, **III. Mạch tư tưởng của toàn học phần**.
 
-Lời kinh trích trong bài lấy từ bản Pāḷi Mahāsaṅgīti và bản Việt của HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) trên SuttaCentral, chép nguyên văn bằng công cụ từ kho nguồn của site. Phần trình bày (tóm ý, "trọng tâm") là lời của bài này, diễn lại các ý của đề cương; chỗ nào đề cương nói mà kho nguồn chưa kiểm được thì ghi rõ.
+Lời kinh trích trong bài lấy từ bản Pāḷi Mahāsaṅgīti và bản Việt của HT. [Hòa thượng Thích Minh Châu](/tra-cuu/thich-minh-chau/) trên SuttaCentral, chép nguyên văn bằng công cụ từ kho nguồn của site. Phần trình bày (tóm ý, "trọng tâm") là lời của bài này, diễn lại các ý của đề cương; chỗ nào đề cương nói mà kho nguồn chưa kiểm được thì ghi rõ.
 
 ## I. Tổng quan Kinh Trung Bộ
 

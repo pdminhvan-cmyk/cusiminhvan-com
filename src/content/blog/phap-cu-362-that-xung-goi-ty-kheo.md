@@ -16,7 +16,7 @@ index: false
 
 ## Câu chuyện: hòn đá bên bờ sông Aciravatī
 
-Chuyện được kể khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-cuu/ky-vien/), liên quan đến một vị tỳ-kheo giết chim (tựa Pāli gọi là chim <span class="pali">haṁsa</span>; bản Minh Châu ghi "hạc", bản Việt Viên Chiếu ghi "ngỗng").
+Chuyện được kể khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-cuu/ky-vien/), liên quan đến một vị tỳ-kheo giết chim (tựa Pāli gọi là chim <span class="pali">haṁsa</span>; bản Hòa thượng Thích Minh Châu ghi "hạc", bản Việt Viên Chiếu ghi "ngỗng").
 
 Ở [Xá-vệ](/tra-cuu/savatthi/) có hai thanh niên xuất gia, thân nhau và thường đi chung. Một hôm hai vị ra sông Aciravatī tắm, lên bờ đứng nói chuyện. Có hai con chim bay ngang. Một vị nhặt hòn đá cuội, nói sẽ ném trúng mắt chim; vị kia bảo không làm được. Vị ấy ném một viên làm chim quay đầu lại, rồi ném tiếp viên thứ hai trúng xuyên qua hai mắt. Con chim kêu lên, rơi xuống ngay chân hai người.
 

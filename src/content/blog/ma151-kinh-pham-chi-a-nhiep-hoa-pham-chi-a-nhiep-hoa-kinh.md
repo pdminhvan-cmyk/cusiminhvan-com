@@ -151,7 +151,7 @@ Ví dụ thứ sáu đẩy hình ảnh lửa tới cùng: những ngọn lửa n
 <span class="kinh-cite">MA 151 - T26 0665a12–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
-*(Trong nguyên văn Hán, chữ chỉ "ngọn lửa" là một chữ hiếm, bản Taishō ghi bằng ký hiệu ghép <span class="han">㷿</span> <span class="hanviet-inline">(□)</span> — tức bộ <span class="han">火</span> <span class="hanviet-inline">(hỏa)</span> ghép với <span class="han">僉</span> <span class="hanviet-inline">(thiêm)</span>; bản Việt của Tuệ Sỹ dịch là "ngọn".)*
+*(Trong nguyên văn Hán, chữ chỉ "ngọn lửa" là một chữ hiếm, bản Taishō ghi bằng ký hiệu ghép <span class="han">㷿</span> <span class="hanviet-inline">(□)</span> — tức bộ <span class="han">火</span> <span class="hanviet-inline">(hỏa)</span> ghép với <span class="han">僉</span> <span class="hanviet-inline">(thiêm)</span>; bản Việt của HT. Thích Tuệ Sỹ dịch là "ngọn".)*
 
 ### Bảng tổng hợp sáu lần cật vấn
 

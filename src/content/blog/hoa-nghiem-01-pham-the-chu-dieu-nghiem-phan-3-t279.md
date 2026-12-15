@@ -64,7 +64,7 @@ Như ở các phần trước, các vị thần ở đây là hình ảnh nhân 
 <p class="viet">Công đức trang nghiêm hiện thế gian</p>
 <p class="viet">Ðiều phục tất cả loài chúng sanh</p>
 <p class="viet">Pháp này Dũng Kiện được chứng rõ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 017c01–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 017c01–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thần coi mùa màng khen biển công đức của Như Lai như ngọn đèn chiếu khắp thế gian, cứu độ và đem an lạc cho mọi chúng sinh không sót ai. Hình ảnh rất hợp với một vị thần lúa: như lúa nuôi người không chọn lựa, lòng từ của Phật cũng không bỏ sót ai.
@@ -111,7 +111,7 @@ Thần coi mùa màng khen biển công đức của Như Lai như ngọn đèn 
 <p class="viet">Thuở xưa siêng tu vô lượng kiếp</p>
 <p class="viet">Ðối với các cõi không chấp tham</p>
 <p class="viet">Ly Trần Quang Thần được chứng nhập.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 018a08–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 018a08–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thần thuốc nhấn vào hai điều: trí tuệ Phật biết rõ tâm niệm của chúng sinh, và dùng vô lượng phương tiện để dứt khổ. Đây là hình ảnh Phật như vị lương y, quen thuộc trong cả kinh điển sơ kỳ: chẩn đúng bệnh, cho đúng thuốc.
@@ -158,7 +158,7 @@ Thần thuốc nhấn vào hai điều: trí tuệ Phật biết rõ tâm niệm
 <p class="viet">Bất sanh bất diệt không lai khứ</p>
 <p class="viet">Nghiêm tịnh quốc độ dạy chúng sanh</p>
 <p class="viet">Diệu Hoa Ðịa Thần được giải thoát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 019a26–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 019a26–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ nói Như Lai trong từng niệm tu đại từ bi không ngừng, nên được thân bền chắc. Khổ thứ hai nói phước đức của chúng sinh và Bồ-tát ba đời đều hiện trong chân lông Như Lai: lại là ý một chứa tất cả. Khổ thứ ba nhắc đến tam-muội tịch tĩnh, không sinh không diệt, không đến không đi, mà vẫn làm nghiêm tịnh cõi nước và giáo hóa chúng sinh.

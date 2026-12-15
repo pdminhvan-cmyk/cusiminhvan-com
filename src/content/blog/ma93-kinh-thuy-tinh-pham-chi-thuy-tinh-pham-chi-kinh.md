@@ -126,7 +126,7 @@ Khi cấu uế đã đoạn, tâm vị ấy **đi đôi với từ** (<span clas
 <span class="kinh-cite">MA 93 - T26 0575c10–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma93/vi/tue_sy" target="_blank" rel="noopener">ma93/vi/tue_sy</a>)</span>
 </div></div>
 
-*Lưu ý lệch bản dịch: nguyên văn Hán sau tâm từ còn chép tiếp "<span class="han">如是，悲、喜心與捨俱…</span> <span class="hanviet-inline">(như thị, bi, hỷ tâm dữ xả câu…)</span>" — nghĩa là **bi, hỷ và xả** cũng biến mãn y như tâm từ (đủ bốn vô lượng tâm). Nhưng bản dịch Việt của Tuệ Sỹ ở đoạn này **chỉ dịch phần tâm từ**, lược ba câu bi – hỷ – xả. Bản Pāḷi (MN7) thì khai triển đủ cả bốn.*
+*Lưu ý lệch bản dịch: nguyên văn Hán sau tâm từ còn chép tiếp "<span class="han">如是，悲、喜心與捨俱…</span> <span class="hanviet-inline">(như thị, bi, hỷ tâm dữ xả câu…)</span>" — nghĩa là **bi, hỷ và xả** cũng biến mãn y như tâm từ (đủ bốn vô lượng tâm). Nhưng bản dịch Việt của HT. Thích Tuệ Sỹ ở đoạn này **chỉ dịch phần tâm từ**, lược ba câu bi – hỷ – xả. Bản Pāḷi (MN7) thì khai triển đủ cả bốn.*
 
 ## Gột rửa nội tâm, chẳng phải gột rửa ngoại thân
 

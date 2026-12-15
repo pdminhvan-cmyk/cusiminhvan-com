@@ -55,7 +55,7 @@ Ba nghĩa đầu loại trừ ba thứ khỏi danh nghĩa chủng tử. *Sát-na
 <span class="kinh-cite">Hán: CBETA, T31n1585, q.2, p.9b19-b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T1585_002" target="_blank" rel="noopener">CBETA T1585_002</a>) - Việt: HT. Thích Thiện Siêu dịch (<a href="https://phapthihoi.org/kinh/Ebooks/Duy-Thuc-Tong/Luan/Thanh-Duy-Thuc-Luan-HT-Thien-Sieu-Dich.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Thành Duy Thức Luận (PDF)</a>, tr. 51-52)</span>
 </div></div>
 
-Bản Thiện Siêu ghi nghĩa 5 là *Ðãi chủng duyên*, còn chữ Hán là <span class="han">待眾緣</span>, đọc là đãi chúng duyên (chờ các duyên). Ba nghĩa sau giữ cho nhân quả có trật tự: thiện sinh thiện, ác sinh ác; phải đủ duyên mới sinh quả; sắc sinh sắc, tâm sinh tâm. Mỗi nghĩa đều kèm câu *ngăn ngừa* chỉ rõ chủ trương nào bị loại, cho thấy sáu nghĩa vừa là định nghĩa vừa là lời phản biện. Tiếp theo đoạn trích, luận nói lúa, nếp bên ngoài vì là thứ thức biến hiện nên chỉ giả gọi là chủng tử.
+Bản HT. Thích Thiện Siêu ghi nghĩa 5 là *Ðãi chủng duyên*, còn chữ Hán là <span class="han">待眾緣</span>, đọc là đãi chúng duyên (chờ các duyên). Ba nghĩa sau giữ cho nhân quả có trật tự: thiện sinh thiện, ác sinh ác; phải đủ duyên mới sinh quả; sắc sinh sắc, tâm sinh tâm. Mỗi nghĩa đều kèm câu *ngăn ngừa* chỉ rõ chủ trương nào bị loại, cho thấy sáu nghĩa vừa là định nghĩa vừa là lời phản biện. Tiếp theo đoạn trích, luận nói lúa, nếp bên ngoài vì là thứ thức biến hiện nên chỉ giả gọi là chủng tử.
 
 ## Ý nghĩa
 

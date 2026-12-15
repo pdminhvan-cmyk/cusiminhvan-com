@@ -13,11 +13,11 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Chương 5 là nghiên cứu dài nhất tập 1, về Khương Tăng Hội: thời ông sống ở Việt Nam, việc sang Kiến Nghiệp (247) và hoạt động ở Trung Quốc, cùng sự nghiệp phiên dịch, trước tác. Tác giả nhấn mạnh Khương Tăng Hội sinh trưởng, học đạo ở Giao Chỉ và mang theo học phong của Phật giáo Việt Nam.
+> **Tóm tắt nhanh:** Chương 5 là nghiên cứu dài nhất tập 1, về Thiền sư Khương Tăng Hội: thời ông sống ở Việt Nam, việc sang Kiến Nghiệp (247) và hoạt động ở Trung Quốc, cùng sự nghiệp phiên dịch, trước tác. Tác giả nhấn mạnh Khương Tăng Hội sinh trưởng, học đạo ở Giao Chỉ và mang theo học phong của Phật giáo Việt Nam.
 
 ## Bối cảnh
 
-Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
+Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Hòa thượng Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
 
 ## Khương Tăng Hội ở Việt Nam
 

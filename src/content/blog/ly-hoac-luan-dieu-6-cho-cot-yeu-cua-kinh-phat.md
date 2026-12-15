@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-[Lý Hoặc Luận](/tra-cuu/ly-hoac-luan/) của [Mâu Tử](/tra-cuu/mau-tu/), soạn ở Giao Chỉ cuối thế kỷ 2, gồm lời tựa, 37 điều vấn đáp và phần kết, chép trong Hoằng Minh Tập quyển 1. Cách đánh số 37 điều trong loạt bài này theo cách chia truyền thống (như Lê Mạnh Thát và các bản dịch quen thuộc), không theo thứ tự máy móc các chữ "vấn viết" (問曰) của bản CBETA; xem [tổng quan Lý Hoặc Luận](/blog/mau-tu-ly-hoac-luan-tong-quan/).
+[Lý Hoặc Luận](/tra-cuu/ly-hoac-luan/) của [Mâu Tử](/tra-cuu/mau-tu/), soạn ở Giao Chỉ cuối thế kỷ 2, gồm lời tựa, 37 điều vấn đáp và phần kết, chép trong Hoằng Minh Tập quyển 1. Cách đánh số 37 điều trong loạt bài này theo cách chia truyền thống (như Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát và các bản dịch quen thuộc), không theo thứ tự máy móc các chữ "vấn viết" (問曰) của bản CBETA; xem [tổng quan Lý Hoặc Luận](/blog/mau-tu-ly-hoac-luan-tong-quan/).
 
 ## Câu hỏi và mở đầu lời đáp
 
@@ -47,7 +47,7 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 - [Điều 7: Vì sao Nghiêu, Thuấn, Chu, Khổng không học Phật](/blog/ly-hoac-luan-dieu-7-vi-sao-nghieu-thuan-chu-khong-khong-hoc-phat/)
 - [Lý Hoặc Luận: tổng quan](/blog/mau-tu-ly-hoac-luan-tong-quan/)
 - [Mâu Tử: tiểu sử qua lời tựa](/blog/mau-tu-tieu-su-tua-ly-hoac-luan/)
-- [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
+- [Phật giáo Việt Nam thời kỳ Thiền sư Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
 
 ## Nguồn tham khảo
 

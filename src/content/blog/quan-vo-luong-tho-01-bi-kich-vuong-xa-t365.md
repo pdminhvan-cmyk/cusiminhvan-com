@@ -37,7 +37,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**. Bản CBETA của T365
 <p class="viet">Ðại Vương Tần Bà Sa La ăn mì, uống nước nho, rồi xin nước súc miệng. Súc miệng xong, Ðại Vương chắp tay cung kính hướng về núi Kỳ Xà Quật vói đảnh lễ Thế Tôn mà bạch rằng: " Tôn giả Ðại Mục Kiền Liên là thân hữu của tôi, nguyện hưng từ bi truyền thọ giới Bát Quan Trai cho tôi".</p>
 <p class="viet">Liền đó Tôn Giả Ðại Mục Kiền Liên, như chim ưng, bay mau đến chỗ Vua, truyền giới Bát Quan Trai cho Vua. Ngày ngày đều như vậy, đến truyền giới cho Vua. Ðức Thế Tôn cũng sai Tôn giả Phú Lâu Na đến vì Vua mà thuyết pháp.</p>
 <p class="viet">Thời gian như vậy trải qua hai mươi mốt ngày, Ðại Vương Tần Bà Sa La ăn mì mật, uống nước nho, lại được thọ giới Bát Quan Trai, được nghe thuyết pháp nên nhan sắc Vua hòa vui.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 340c29–341a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 340c29–341a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mấy chi tiết trong đoạn này, chỉ theo văn kinh:
@@ -54,7 +54,7 @@ Mấy chi tiết trong đoạn này, chỉ theo văn kinh:
 <p class="viet">A Xà Thế hỏi người giữ cửa ngục rằng:" Hôm nay Phụ Vương ta vẫn còn sống ư ? ".</p>
 <p class="viet">Người giữ cửa ngục tâu rằng:" Tâu Ðại Vương! Quốc Thái phu nhơn trên thân trét mì mật, trong chuỗi ngọc đựng nước nho, đem dâng lên Vua. Còn có Sa môn Ðại Mục Kiền Liên và Phú Lâu Na đi từ trên hư không đến vì Vua thuyết pháp, chẳng thế cấm cản được".</p>
 <p class="viet">A Xà Thế nghe lời ấy giận Mẹ mình rằng:" Mẹ ta là giặc làm bạn với giặc. Sa Môn ác nhơn huyễn hoặc chú thuật khiến ác vương ấy nhiều ngày mà chẳng chết". A Xà Thế liền cầm gươm bén muốn giết mẹ.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341a14–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341a14–a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đại thần Nguyệt Quang và Kỳ-bà can gián - T0365</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Mấy chi tiết trong đoạn này, chỉ theo văn kinh:
 <p class="viet">Lúc ấy có một đại thần tên là Nguyệt Quang, thông minh nhiều trí, cùng với Kỳ Bà đến lễ Vua A Xà Thế mà tâu rằng:" Tâu Ðại Vương! Chúng Thần nghe Tỳ Ðà Luận kinh nói từ kiếp sơ đến nay có các ác vương, vì tham ngôi Vua mà giết hại cha mình, đến số một vạn tám ngàn. Chưa từng nghe nói có kẻ vô đạo hại mẹ. Nay Ðại Vương làm sự sát nghịch này làm ô uế dòng Sát Ðế Lợi. Chúng thần chẳng nở nghe. Ðây là Chiên Ðà La. Chúng tôi chẳng nên còn ở lại nơi đây". Hai vị thần tâu rồi lấy tay vỗ lên gươm đi lui mà ra.</p>
 <p class="viet">A Xà Thế kinh sợ, hãi hùng bảo Kỳ Bà rằng:" Còn anh cũng chẳng vì ta chăng?". Kỳ Bà tâu rằng:" Ðại Vương cẩn thận chớ có hại mẹ".</p>
 <p class="viet">A Xà Thế nghe lời ấy, sám hối cầu cứu, liền bỏ gươm, thôi không hại mẹ, truyền lịnh cho nội quan nhốt mẹ vào thâm cung chẳng cho ra nữa.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341a21–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341a21–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này cho thấy hai điều:
@@ -77,14 +77,14 @@ Mấy chi tiết trong đoạn này, chỉ theo văn kinh:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời vi đề hy bị u bế dĩ, sầu ưu tiều tuỵ; dao hướng Kỳ-xà-quật sơn, vi Phật tác lễ, nhi tác thị ngôn: “Như Lai Thế Tôn tại tích chi thời, hằng khiển A-nan lai ủy vấn ngã; ngã kim sầu ưu, Thế Tôn uy trùng, vô do đắc kiến; nguyện khiển mục liên, tôn giả A-nan, dữ ngã tương kiến.” Tác thị ngữ dĩ, bi khấp vũ lệ, dao hướng Phật lễ. Vị cử đầu khoảnh, nhĩ thời Thế Tôn tại Kỳ-xà-quật sơn, tri vi đề hy tâm chi sở niệm, tức sắc Đại Mục-kiền-liên cập dĩ A-nan, tòng không nhi lai. Phật tòng Kỳ-xà-quật sơn một, ư vương cung xuất.</p>
 <p class="viet">Vi Ðề Hi bị giam nhốt rồi, sầu lo tiều tụy, vói hướng về núi Kỳ Xà Quật lạy Phật mà nói rằng:" Ngày trước Ðức Như Lai Thế Tôn thường hay sai Tôn giả A Nan đến thăm hỏi tôi. Nay tôi sầu lo, đức Thế Tôn oai trọng không sao được thấy. Duy nguyện đức Thế Tôn sai các Tôn giả Ðại Mục Kiền Liên và A Nan đến cho tôi được thấy. Nói xong, Vi Ðề Hi buồn khóc, lệ rơi như mưa, vói hướng lạy Phật, trong khoảng thời gian chưa cất đầu lên.</p>
 <p class="viet">Ðức Thế Tôn ở núi Kỳ Xà Quật biết tâm niệm của Vi Ðề Hi, liền bảo Ðại Mục Kiền Liên và A Nan đi từ trên hư không. Ðức Phật từ núi Kỳ Xà Quật ẩn mất, hiện ra nơi Vương cung.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b02–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b02–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thấy Phật, Vi-đề-hy gieo mình xuống đất: "Xưa tôi tội gì mà sinh đứa ác tử ấy?" - T0365</div><div class="kinh-body">
 <p class="han">時韋提希禮已舉頭，見世尊釋迦牟尼佛，身紫金色坐百寶蓮華。目連侍左，阿難在右，釋梵護世諸天在虛空中，普雨天華，持用供養。時韋提希見佛世尊，自絕瓔珞，舉身投地，號泣向佛。白言：「世尊！我宿何罪，生此惡子？世尊復有何等因緣，與提婆達多共為眷屬？唯願世尊，為我廣說無憂惱處，我當往生，不樂閻浮提濁惡世也。此濁惡處，地獄、餓鬼、畜生盈滿，多不善聚。願我未來不聞惡聲，不見惡人。今向世尊五體投地，求哀懺悔。唯願佛日教我觀於清淨業處。」</p>
 <p class="viet">Vi Ðề Hi lạy rồi ngước đầu lên, thấy Thế Tôn Thích Ca Mâu Ni Phật, thân màu tử kim, ngồi trên hoa sen trăm báu, Tôn giả Ðại Mục Kiền Liên hầu bên tả, Tôn giả A Nan hầu bên hữu. Trong hư không hàng Phạm Vương, Ðế Thích, Hộ Thế Tứ Vương mưa hoa trời khắp nơi để cúng dường.</p>
 <p class="viet">Vi Ðề Hi thấy Phật Thế Tôn, liền tự bứt chuỗi ngọc, cả thân mình gieo xuống đất kêu khóc hướng Phật mà bạch rằng:" Bạch đức Thế Tôn! Xưa tôi tội gì mà sanh đứa ác tử ấy. Ðức Thế Tôn lại có nhơn duyên gì mà cùng làm quyến thuộc với Ðề Bà Ðạt Ða. Duy nguyện đức Thế Tôn vì tôi mà nói rộng những xứ không có lo khổ tôi sẽ vãng sanh, tôi không còn thích cõi Diêm phù Ðề trược ác thế nầy.Xứ trược ác nầy đầy những địa ngục, ngạ quỷ, súc sanh, nhiều khối bất thiện. Nguyện tôi đời vị lai chẳng nghe danh từ ác, chẳng thấy người ác. Nay tôi hướng về Thế Tôn, năm vóc gieo xuống đất, cầu thương cho tôi sám hối. Duy nguyện Phật Nhựt dạy tôi quán nơi xứ nghiệp hành thanh tịnh".</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b10–b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b10–b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Lời của Vi-đề-hy là một trong những đoạn đầy cảm xúc nhất trong kinh điển Đại Thừa. Bà không cầu một phép lạ để cứu chồng hay trừng phạt con; bà hỏi ba điều rất người:
@@ -102,14 +102,14 @@ Một điểm đáng chú ý: Đức Phật **không trả lời ngay** câu h�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Thế Tôn phóng mi gian quang, kỳ quang kim sắc, biến chiếu thập phương vô lượng thế giới; hoàn trú Phật đỉnh, hoa vi kim đài, như Tu-di sơn. Thập phương chư Phật tịnh diệu quốc thổ, giai ư trung hiện. Hoặc hữu quốc thổ thất bảo cáp thành; phục hữu quốc thổ thuần thị liên hoa; phục hữu quốc thổ như tự tại thiên cung; phục hữu quốc thổ như pha lê kính; thập phương quốc thổ giai ư trung hiện. Hữu như thị đẳng vô lượng chư Phật quốc thổ nghiêm hiển khả quán, lệnh vi đề hy kiến.</p>
 <p class="viet">Ðức Thế Tôn phóng ánh sáng giữa hai mày, ánh sáng ấy màu chơn kim, chiếu khắp mười phương vô lượng thế giới, trở về trụ tại đỉnh đầu Phật, hóa làm đài chơn kim lớn như núi Tu Di, bao nhiêu quốc độ thanh tịnh vi diệu của mười phương chư Phật đều hiện rõ trong đài vàng ấy.</p>
 <p class="viet">Hoặc có quốc độ thất bửu hiệp thành. Hoặc có quốc độ thuần là liên hoa. Lại có quốc độ như tự tại Thiên cung. Lại có quốc độ như gương pha lê. Có vô lượng quốc độ chư Phật như vậy trang nghiêm xinh đẹp, khiến Vi Ðề Hi được thấy.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b21–b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b21–b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vi-đề-hy chọn cõi Cực Lạc, xin được dạy tư duy, chánh thọ - T0365</div><div class="kinh-body">
 <p class="han">時韋提希白佛言：「世尊！是諸佛土，雖復清淨，皆有光明；我今樂生極樂世界阿彌陀佛所。唯願世尊，教我思惟，教我正受。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời vi đề hy bạch Phật ngôn: “Thế Tôn! Thị chư Phật thổ, tuy phục thanh tịnh, giai hữu quang minh; ngã kim lạc sanh cực lạc thế giới a di đà Phật sở. Duy nguyện Thế Tôn, giáo ngã tư duy, giáo ngã chánh thọ.”</p>
 <p class="viet">Vi Ðề Hi bạch Phật rằng:" Bạch đức Thế Tôn! Dầu các Phật độ ấy đều thanh tịnh đều có quang minh. Nay tôi thích sanh về Cực Lạc thế giới, chỗ của đức Phật A Di Ðà. Duy nguyện đức Thế Tôn dạy tôi tư duy, dạy tôi chánh thọ".</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b27–c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341b27–c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vua Tần-bà-sa-la trong ngục thấy Phật, chứng A-na-hàm - T0365</div><div class="kinh-body">
@@ -117,7 +117,7 @@ Một điểm đáng chú ý: Đức Phật **không trả lời ngay** câu h�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Thế Tôn tức tiện vi tiếu, hữu ngũ sắc quang, tòng Phật khẩu xuất, nhất nhất quang chiếu tần bà sa la vương đỉnh. Nhĩ thời đại vương tuy tại u bế, tâm nhãn vô chướng, dao kiến Thế Tôn, đầu diện tác lễ; tự nhiên tăng tiến, thành A-na-hàm.</p>
 <p class="viet">Ðức Thế Tôn liền mĩm cười, có ánh sáng ngũ sắc từ miệng Phật phóng ra, mỗi mỗi ánh sáng chiếu đỉnh đầu vua Tần Bà Sa La.</p>
 <p class="viet">Dầu bị giam cầm ngục tối, tâm nhãn vua không chướng ngại xa thấy đức Thế Tôn, vua đầu mặt lạy Phật, tự nhiên tăng tiến đạo lực thành bực A Na Hàm.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c01–c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365, p. 341c01–c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-quan-vo-luong-tho-phat_ccpctpcg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ghi chú:

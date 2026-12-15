@@ -107,7 +107,7 @@ Quyển 9 và 10 bản Hán liệt kê rất nhiều thế giới, mỗi thế g
 <p class="viet">Nhiều hình sắc sai khác</p>
 <p class="viet">Tùy tâm hành chúng sanh</p>
 <p class="viet">Thấy các cõi cũng khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 051c12–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 051c12–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bảy phép so sánh đặt liền nhau: hạt giống, ngọc tâm vương, rồng làm mây, nhà ảo thuật, họa sĩ, thân chúng sinh, cách thấy Phật. Tất cả cùng nói một điều: **cõi nước không cố định, mà hiện ra theo nghiệp và tâm**. Câu như vậy tất cả cõi, tâm họa sĩ làm thành báo trước bài kệ nổi tiếng tâm như họa sư ở phẩm 20. Cần đọc cho đúng: kinh không phủ nhận thế giới, mà chỉ ra rằng kinh nghiệm về thế giới của mỗi chúng sinh được định hình bởi tâm và hành động của chính họ.
@@ -151,7 +151,7 @@ Bảy phép so sánh đặt liền nhau: hạt giống, ngọc tâm vương, r�
 <p class="viet">Bảy báu hiệp lại thành</p>
 <p class="viet">Bao nhiêu là cung điện</p>
 <p class="viet">Do tịnh nghiệp tạo nên.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 052a25–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 052a25–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Những cảnh khổ (súc sinh, đói khát, núi lửa) và cảnh đẹp (cung điện bảy báu) được đặt cạnh nhau, với lý do rõ ràng: do ác nghiệp của chính mình, do tịnh nghiệp tạo nên. Đây là luật nhân quả căn bản của Phật giáo, được Hoa Nghiêm diễn bằng hình ảnh. Không có ai trừng phạt hay ban thưởng; hành động tự mang lại quả của nó.
@@ -171,7 +171,7 @@ Những cảnh khổ (súc sinh, đói khát, núi lửa) và cảnh đẹp (cun
 <p class="viet">Hình sắc không bợn nhơ</p>
 <p class="viet">Ví như lưới Thiên đế</p>
 <p class="viet">Quang minh thường chiếu sáng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 052b14–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 052b14–b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là chỗ hình ảnh lưới Đế Thích (<span class="han">天帝網</span>) xuất hiện trong kinh, chỉ như một phép so sánh ngắn về ánh sáng của một cõi báu. Các nhà Hoa Nghiêm tông về sau phát triển hình ảnh này thành ẩn dụ nổi tiếng về các viên ngọc phản chiếu lẫn nhau vô tận, như đã giải thích trong bài về lưới Đế Thích.

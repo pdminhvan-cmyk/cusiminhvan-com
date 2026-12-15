@@ -173,7 +173,7 @@ Giới là vô thượng ở thế gian: con rắn độc được khen là "có
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
 - Ja 327: bản Việt (theo BJT) gọi hoàng hậu là Kākātī (Pāḷi BJT <span class="pali">kākāti</span>); Mahāsaṅgīti ghi <span class="pali">kākavatī</span> và đặt tên chuyện là <span class="pali">Kākavatījātaka</span>.
-- Kệ 601 (Ja 324) và kệ 623 (Ja 329): trang song ngữ ngắt dòng giữa lời Việt văn xuôi và thơ bản Minh Châu - Trần Phương Lan, lời Việt được ghép lại đủ câu theo trang.
+- Kệ 601 (Ja 324) và kệ 623 (Ja 329): trang song ngữ ngắt dòng giữa lời Việt văn xuôi và thơ bản HT. Thích Minh Châu - Trần Phương Lan, lời Việt được ghép lại đủ câu theo trang.
 
 ## Ý nghĩa
 

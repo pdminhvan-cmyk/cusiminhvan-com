@@ -171,7 +171,7 @@ Giữa chuỗi những điều "chưa từng làm", đây là một lời khẳn
 <span class="kinh-cite">MA 34 - T26 0475c10–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
-(Bản Hán ghi thêm ngay trong câu: <span class="han">尊者薄拘羅便結加趺坐而般涅槃</span> <span class="hanviet-inline">(Tôn giả Bạc-câu-la tiện kết già phu tọa nhi Bát-niết-bàn)</span> — "Tôn giả Bạc-câu-la liền ngồi kiết già mà nhập Niết-bàn"; bản Việt của Tuệ Sỹ chỉ dịch lời tuyên bố "sẽ ngồi kiết già để vào Niết-bàn", lược phần ngài **thực sự nhập diệt ngay khi ấy**. Trích khối giữ nguyên bản đã in, phần Hán cho thấy đủ ý.)
+(Bản Hán ghi thêm ngay trong câu: <span class="han">尊者薄拘羅便結加趺坐而般涅槃</span> <span class="hanviet-inline">(Tôn giả Bạc-câu-la tiện kết già phu tọa nhi Bát-niết-bàn)</span> — "Tôn giả Bạc-câu-la liền ngồi kiết già mà nhập Niết-bàn"; bản Việt của HT. Thích Tuệ Sỹ chỉ dịch lời tuyên bố "sẽ ngồi kiết già để vào Niết-bàn", lược phần ngài **thực sự nhập diệt ngay khi ấy**. Trích khối giữ nguyên bản đã in, phần Hán cho thấy đủ ý.)
 
 ### Bảng tổng hợp mười một điều vị tằng hữu
 

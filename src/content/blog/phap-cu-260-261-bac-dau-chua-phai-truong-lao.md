@@ -45,7 +45,7 @@ Ngài dạy: Ta không gọi ai là Trưởng lão chỉ vì người ấy già,
 
 ## Ý nghĩa
 
-Hai bài kệ đi thành một cặp: bài đầu nói cái không làm nên trưởng lão, bài sau nói cái làm nên. Chữ Pāḷi <span class="pali">thera</span> vốn có nghĩa "vững vàng", và về sau dùng chỉ vị tỳ-kheo nhiều hạ. Kệ 260 cắt đứt sự đồng nhất ấy: tóc bạc (<span class="pali">palitaṁ siro</span>) chỉ là tuổi chín (<span class="pali">paripakko vayo</span>); người chỉ có thế thì bị gọi là <span class="pali">moghajiṇṇo</span> - già vô ích, bản Minh Châu dịch thẳng là "Lão ngu".
+Hai bài kệ đi thành một cặp: bài đầu nói cái không làm nên trưởng lão, bài sau nói cái làm nên. Chữ Pāḷi <span class="pali">thera</span> vốn có nghĩa "vững vàng", và về sau dùng chỉ vị tỳ-kheo nhiều hạ. Kệ 260 cắt đứt sự đồng nhất ấy: tóc bạc (<span class="pali">palitaṁ siro</span>) chỉ là tuổi chín (<span class="pali">paripakko vayo</span>); người chỉ có thế thì bị gọi là <span class="pali">moghajiṇṇo</span> - già vô ích, bản HT. Thích Minh Châu dịch thẳng là "Lão ngu".
 
 Kệ 261 kê ra những gì thật sự làm nên một bậc trưởng lão: chân thật, đúng pháp, không hại, chế phục, và nhất là <span class="pali">vantamalo</span> - đã nhổ bỏ cấu uế. Không có tiêu chí nào trong đó tính bằng năm tháng.
 

@@ -31,7 +31,7 @@ index: false
 <p class="viet">Cũng vậy, trí huệ của Ðức Như Lai vô lượng vô ngại có thể lợi ích khắp tất cả chúng sanh, đầy đủ ở trong thân chúng sanh. Chỉ vì hàng phàm phu vọng tưởng chấp trước nên chẳng biết chẳng hay, chẳng được lợi ích.</p>
 <p class="viet">Bấy giờ Ðức Như Lai do trí nhãn thanh tịnh vô ngại xem khắp pháp giới tất cả chúng sanh mà nói rằng: Lạ thay! Lạ thay! Tại sao các chúng sanh này có đủ trí huệ Như Lai, mà ngu si mê lầm chẳng hay chẳng thấy. Ta nên đem thánh đạo dạy cho họ lìa hẳn vọng tưởng chấp trước. Từ trong thân, họ thấy được trí huệ Như Lai quảng đại, như Phật không khác. Nói xong, Ðức Như Lai liền đem thánh đạo dạy chúng sanh cho họ lìa vọng tưởng. Lìa vọng tưởng rồi thời chứng được Như Lai vô lượng trí huệ lợi ích an lạc tất cả chúng sanh.</p>
 <p class="viet">Ðây là tướng thứ mười của tâm Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 272c04–273a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 272c04–273a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Hán là <span class="han">大經卷</span> (quyển kinh lớn); bản Việt nguồn dịch là quyển sách lớn.
@@ -95,7 +95,7 @@ Lời Phật nói lạ thay, lạ thay (<span class="han">奇哉奇哉</span>) k
 <p class="viet">Khiến họ trừ vọng tưởng</p>
 <p class="viet">Phật trí bèn xuất hiện</p>
 <p class="viet">Lợi ích chư Bồ Tát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 273b15–b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 273b15–b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa

@@ -27,7 +27,7 @@ Trời Dạ-ma là tầng trời cao hơn đỉnh Tu-di trong vũ trụ quan Ấ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Như Lai uy thần lực cố, thập phương nhất thiết thế giới, nhất nhất tứ thiên hạ nam diêm phù đề cập tu di đỉnh thướng, giai kiến Như Lai xử ư chúng hội. Bỉ chư bồ tát tất dĩ Phật thần lực cố nhi diễn thuyết pháp, mạc bất tự vị hằng đối ư Phật. Nhĩ thời, Thế Tôn bất ly nhất thiết bồ đề thụ hạ cập tu di sơn đỉnh, nhi hướng ư bỉ dạ ma thiên cung bảo trang nghiêm điện.</p>
 <p class="viet">Lúc bấy giờ do thần lực của Ðức Phật, khắp thập phương thế giới, trong Diêm Phù Ðề và trên đảnh Tu Di đều thấy Như Lai ngự giữa chúng hội. Chư Bồ Tát thừa oai thần của Phật mà diễn thuyết diệu pháp. Tất cả chúng đều cho rằng Ðức Phật luôn ở trước.</p>
 <p class="viet">Lúc đó, Ðức Thế Tôn không rời cội Bồ đề và đảnh núi Tu Di mà hướng đến điện Bửu Trang Nghiêm nơi Dạ Ma Thiên Cung.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099a20–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099a20–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mỗi nơi đều thấy Như Lai ở giữa chúng hội và đều cho rằng Phật luôn ở trước mặt mình. Câu này diễn tả rằng sự hiện diện của giác ngộ không bị chia phần: ai đến gần cũng được trọn vẹn.
@@ -59,7 +59,7 @@ Mỗi nơi đều thấy Như Lai ở giữa chúng hội và đều cho rằng 
 <p class="viet">Trong những cát tường vô thượng nhứt</p>
 <p class="viet">Phật từng vào điện thanh tịnh này</p>
 <p class="viet">Vì thế chỗ này rất cát tường.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099b16–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099b16–b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 19: khổ kệ Nhiên Đăng và Nhiêu Ích - T0279</div><div class="kinh-body">
@@ -83,7 +83,7 @@ Mỗi nơi đều thấy Như Lai ở giữa chúng hội và đều cho rằng 
 <p class="viet">Trong những cát tường vô thượng nhứt</p>
 <p class="viet">Phật từng vào điện vô cấu này</p>
 <p class="viet">Vì thế chỗ này rất cát tường.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099b22–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099b22–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** bản Hán ở đây có hai khổ kệ: Nhiên Đăng Như Lai với điện thù thắng (<span class="han">殊勝殿</span>), rồi Nhiêu Ích Như Lai (<span class="han">饒益如來</span>) với điện vô cấu (<span class="han">無垢殿</span>). Bản Việt nguồn chỉ có một khổ, ghép Nhiên Đăng với điện vô cấu, nên toàn bài kệ trong bản Việt có chín vị thay vì mười. Bài giữ nguyên văn nguồn và ghi chú tại đây.
@@ -97,7 +97,7 @@ Như ở phẩm 13, sự cát tường của nơi chốn được nối với ph
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thử thế giới trung dạ ma thiên vương, thừa Phật thần lực, ức niệm vãng tích chư Phật công đức, xứng dương tán thán; thập phương thế giới dạ ma thiên vương, tất diệc như thị, thán Phật công đức. Nhĩ thời, Thế Tôn nhập ma ni trang nghiêm điện, ư bảo liên hoa tạng sư tử tọa thướng kết già phu tọa. Thử điện hốt nhiên quảng bác khoan dung, như kỳ thiên chúng chư sở trú xử; thập phương thế giới, tất diệc như thị.</p>
 <p class="viet">Khắp thập phương thế giới, tất cả Dạ Ma Thiên Vương đều ca ngợi công đức của Phật như vậy cả.</p>
 <p class="viet">Lúc Ðức Thế Tôn vào điện Ma Ni ngồi kiết già trên bửu tòa sư tử, điện này bỗng rộng rãi bao la bằng tất cả chỗ ở của thiên chúng. Thập phương thế giới cũng như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099c07–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 099c07–c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa

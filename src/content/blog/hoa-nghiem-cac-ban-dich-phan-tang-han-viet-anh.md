@@ -38,7 +38,7 @@ Một bộ kinh lớn như Hoa Nghiêm không được truyền như một khố
 | Pháp | bản dịch phẩm Nhập Pháp Giới | Patrick Carré | một phẩm |
 | Đức | bản dịch phẩm Nhập Pháp Giới (theo bản Hán) | Doi Torakazu | một phẩm |
 
-Bảng chỉ nêu tên bản để người đọc biết bản nào dịch từ đâu. Các trích dẫn trong bài chỉ lấy từ những bản có văn bản công khai (CBETA, GRETIL, Kangyur Derge, 84000, bản Việt Trí Tịnh).
+Bảng chỉ nêu tên bản để người đọc biết bản nào dịch từ đâu. Các trích dẫn trong bài chỉ lấy từ những bản có văn bản công khai (CBETA, GRETIL, Kangyur Derge, 84000, bản Việt HT. Thích Trí Tịnh).
 
 ## Đối chiếu 1: mở đầu phẩm Thập Địa
 
@@ -65,7 +65,7 @@ Bảng chỉ nêu tên bản để người đọc biết bản nào dịch từ
 <p class="han">爾時，世尊在他化自在天王宮摩尼寶藏殿，與大菩薩眾俱。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tại tha hoa tự tại thiên vương cung ma ni bảo tạng điện, dữ đại bồ tát chúng câu.</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn ngự ở điện Ma Ni Bửu Tạng trong cung của Tha Hoá Tự Tại Thiên Vương câu hội với chư đại Bồ Tát từ phương khác đến.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 178b29–a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Anh (84000, dịch từ Tạng), chương 31 - Toh 44, Chapter 31: The Ten Bhumis</div><div class="kinh-body">
@@ -84,7 +84,7 @@ Bảng chỉ nêu tên bản để người đọc biết bản nào dịch từ
 </div></div>
 
 - Tên điện: Phạn *maṇiratnagarbha* tương ứng <span class="han">摩尼寶藏殿</span> (T279, T287); bản 60 quyển ghi gọn <span class="han">摩尼寶殿</span>.
-- Bản Việt Trí Tịnh dịch sát câu Hán T279 (điện Ma Ni Bửu Tạng); cụm từ phương khác đến lấy từ câu kế tiếp trong bản Hán.
+- Bản Việt HT. Thích Trí Tịnh dịch sát câu Hán T279 (điện Ma Ni Bửu Tạng); cụm từ phương khác đến lấy từ câu kế tiếp trong bản Hán.
 
 ## Đối chiếu 2: bài kệ đầu của Phổ Hiền Hạnh Nguyện
 
@@ -96,7 +96,7 @@ Bài kệ *Bhadracarī* (Hạnh Hiền) cuối kinh *Gaṇḍavyūha* tương �
 <span class="kinh-cite">Phạn: Gaṇḍavyūhasūtra, ed. P. L. Vaidya, nhập liệu DSBC (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gaNDavyUhasUtra.txt" target="_blank" rel="noopener">GRETIL sa_gaNDavyUhasUtra.txt</a>), chương 56, đoạn 12-13</span>
 </div></div>
 
-<div class="kinh"><div class="kinh-head">Hán T293 quyển 40 và bản Việt Trí Tịnh: kệ lễ kính - T0293</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Hán T293 quyển 40 và bản Việt HT. Thích Trí Tịnh: kệ lễ kính - T0293</div><div class="kinh-body">
 <p class="han">「所有十方世界中，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Sở hữu thập phương thế giới trung,</p>
 <p class="han">三世一切人師子，</p>
@@ -112,9 +112,9 @@ Bài kệ *Bhadracarī* (Hạnh Hiền) cuối kinh *Gaṇḍavyūha* tương �
 <span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 847a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>) · Bản dịch HT. Thích Trí Tịnh (phẩm 40 Phổ Hiền Hạnh Nguyện, in kèm bản Việt Hoa Nghiêm; tương ứng T293 quyển 40) (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-Bản Phạn gói trong hai dòng: chư Phật trong mười phương, ba đời (*sarvatriyadhvagatā narasiṃhāḥ*, các bậc sư tử giữa loài người), lễ khắp không sót, bằng thân, lời, ý thanh tịnh. Bản Hán giữ đúng bốn ý ấy, kể cả hình ảnh <span class="han">人師子</span>. Bản Việt Trí Tịnh dịch gọn thành chư Phật trong ba đời, không giữ chữ sư tử. Đây là lựa chọn của dịch giả cho dễ tụng, không làm sai ý.
+Bản Phạn gói trong hai dòng: chư Phật trong mười phương, ba đời (*sarvatriyadhvagatā narasiṃhāḥ*, các bậc sư tử giữa loài người), lễ khắp không sót, bằng thân, lời, ý thanh tịnh. Bản Hán giữ đúng bốn ý ấy, kể cả hình ảnh <span class="han">人師子</span>. Bản Việt HT. Thích Trí Tịnh dịch gọn thành chư Phật trong ba đời, không giữ chữ sư tử. Đây là lựa chọn của dịch giả cho dễ tụng, không làm sai ý.
 
-## Bản Việt Trí Tịnh và phẩm 40
+## Bản Việt HT. Thích Trí Tịnh và phẩm 40
 
 Bản Việt của HT. Thích Trí Tịnh dịch 80 quyển T279 và in thêm phẩm **Nhập Bất Tư Nghì Giải Thoát Cảnh Giới Phổ Hiền Hạnh Nguyện** làm phẩm 40, ghi là Hán bộ quyển thứ 81. Thật ra phẩm này là quyển 40 của bản T293, do một dịch giả khác (Ngài Bát-nhã) dịch gần một thế kỷ sau. Khi trích, bài ghi nguồn Hán là **T293**, không phải T279.
 

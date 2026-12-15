@@ -17,7 +17,7 @@ index: false
 
 ## Bối cảnh
 
-Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
+Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Hòa thượng Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
 
 ## Vu Pháp Lan và Vu Đạo Thúy
 
@@ -38,7 +38,7 @@ Tác giả lập bảng các học thuyết Bát-nhã đương thời ở Trung 
 
 ## Tra cứu trong bài
 
-- [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [Luy Lâu](/tra-cuu/luy-lau/) · [thiền sư](/tra-cuu/thien-su/)
+- [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [Luy Lâu](/tra-cuu/luy-lau/) · [thiền sư](/tra-cuu/thien-su/)
 
 ## Đọc tiếp
 

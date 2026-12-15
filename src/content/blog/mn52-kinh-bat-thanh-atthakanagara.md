@@ -236,7 +236,7 @@ Rồi ông làm điều mà chính Chú giải bình là lẽ tự nhiên: đệ
 
 Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN52 có các bản song song:
 
-- **Toàn bài:** Tăng Chi Bộ **AN 11.16** (*Aṭṭhakanāgarasutta*, "To Dasama", bản Pāḷi) — gần như trùng khít, cùng nhân vật Dasama; Hán tạng **[MA 217](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/)** (<span class="han">八城</span> "Bát thành", Trung A-hàm 217, bản Việt Tuệ Sỹ); và kinh lẻ Hán dịch **T 92** (<span class="han">十支居士八城人</span>).
+- **Toàn bài:** Tăng Chi Bộ **AN 11.16** (*Aṭṭhakanāgarasutta*, "To Dasama", bản Pāḷi) — gần như trùng khít, cùng nhân vật Dasama; Hán tạng **[MA 217](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/)** (<span class="han">八城</span> "Bát thành", Trung A-hàm 217, bản Việt Hòa thượng Thích Tuệ Sỹ); và kinh lẻ Hán dịch **T 92** (<span class="han">十支居士八城人</span>).
 - **Riêng phần mười một pháp môn (§4–14):** còn song song với **AN 9.36** (<span class="deva" lang="pi-Deva">झानसुत्त</span> *Jhānasutta* — nương thiền để đoạn lậu), **MN 64** ([Đại kinh Mālukyāputta](https://suttacentral.net/mn64) — đoạn năm hạ phần kiết sử qua thiền), và **T 1537.15**.
 
 Bản Hán **[MA 217](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/)** nay đã đăng trên site; điểm khác chính là bản Hán nêu **mười hai** cửa (bốn định vô sắc, tới Phi tưởng phi phi tưởng xứ) so với **mười một** cửa ở đây, và đặt bối cảnh sau khi Phật nhập Niết-bàn — xem mục Đối chiếu bên bài MA 217. Các bản AN 11.16 và T 92 chưa đối chiếu chi tiết. Bản Chú giải Papañcasūdanī (trích ở trên) được dùng cho phần bối cảnh và giải thích, không trộn vào khối trích chánh tạng.

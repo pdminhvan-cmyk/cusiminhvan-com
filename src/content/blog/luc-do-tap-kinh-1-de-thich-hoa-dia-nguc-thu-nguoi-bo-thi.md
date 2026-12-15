@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là chuyện thứ 1 trong 91 chuyện của [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) (T152, 8 quyển), bản Hán do [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3). Chuyện nằm ở quyển 1, thuộc chương **Bố thí độ vô cực** (các chuyện 1–26), tức nhóm truyện minh họa hạnh [bố thí](/tra-cuu/bo-thi/) trong sáu [ba-la-mật](/tra-cuu/ba-la-mat/) của [Bồ-tát](/tra-cuu/bo-tat/).
+Đây là chuyện thứ 1 trong 91 chuyện của [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) (T152, 8 quyển), bản Hán do [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3). Chuyện nằm ở quyển 1, thuộc chương **Bố thí độ vô cực** (các chuyện 1–26), tức nhóm truyện minh họa hạnh [bố thí](/tra-cuu/bo-thi/) trong sáu [ba-la-mật](/tra-cuu/ba-la-mat/) của [Bồ-tát](/tra-cuu/bo-tat/).
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
@@ -40,7 +40,7 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">Xưa có vị Bồ-tát lòng thông nẻo chánh, thấy đời vô thường, mạng sống khó giữ nên đem hết của cải bố thí. Trời Đế Thích thấy Bồ-tát đem lòng Từ nuôi dưỡng muôn loài, bố thí cứu giúp mọi người, công cao vòi vọi, đức dội mười phương, ông sợ Bồ-tát đoạt mất ngôi vị của mình nên hóa ra cảnh địa ngục trước mặt Ngài, rồi hiện đến nói:</p>
 <span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-Bản dịch của Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
 
 <div class="kinh"><div class="kinh-head">Mở đầu chuyện 1 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
 <p class="viet">Xưa có Bồ tát, lòng rõ lẽ chân, thấy đời vô thường, mạng sang khó giữ, đem hết của cải bố thí. Trời Đế Thích thấy Bồ tát thương nuôi quần sinh, bố thí cứu người, công cao vòi vọi, đức cảm mười phương, sợ đoạt ngôi mình, nên hóa địa ngục hiện ở trước mặt, nói rằng: “Bố thí cứu người khi chết hồn linh đọa vào địa ngục núi Thái, muôn độc nấu đốt.</p>

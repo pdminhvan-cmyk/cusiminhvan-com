@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát dành chương 8 và 10 Lịch sử Phật giáo Việt Nam tập 1 cho Sáu lá thư trao đổi giữa Sứ quân Lý Miễu và hai pháp sư Đạo Cao, Pháp Minh ở Giao Châu, mà ông xem là văn bản tranh luận Phật học sớm, phản ánh khủng hoảng niềm tin thế kỷ V.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dành chương 8 và 10 Lịch sử Phật giáo Việt Nam tập 1 cho Sáu lá thư trao đổi giữa Sứ quân Lý Miễu và hai pháp sư Đạo Cao, Pháp Minh ở Giao Châu, mà ông xem là văn bản tranh luận Phật học sớm, phản ánh khủng hoảng niềm tin thế kỷ V.
 
 ## Bối cảnh
 

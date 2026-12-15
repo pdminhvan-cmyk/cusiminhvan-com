@@ -25,7 +25,7 @@ Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại 
 
 ## Bối cảnh
 
-Kinh thuộc **phẩm Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>, chương 10) của Trung A-hàm, bản Việt do HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; nguyên bản Hán khép lại ghi rõ "hai nghìn hai trăm bảy mươi hai chữ". Mở đầu, Thế Tôn trú tại Thích-ki-sấu, ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) (Kapilavatthu) — quê hương dòng họ Thích. Sau buổi khất thực, Ngài mang ni-sư-đàn (tọa cụ) vào rừng trúc chùa Thích-ca (<span class="han">竹林釋迦寺</span> <span class="hanviet-inline">(trúc Lâm Thích-ca tự)</span>), đi sâu vào Đại Lâm, trải tọa cụ dưới một gốc cây ngồi kiết già.
+Kinh thuộc **phẩm Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>, chương 10) của Trung A-hàm, bản Việt do HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; nguyên bản Hán khép lại ghi rõ "hai nghìn hai trăm bảy mươi hai chữ". Mở đầu, Thế Tôn trú tại Thích-ki-sấu, ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) (Kapilavatthu) — quê hương dòng họ Thích. Sau buổi khất thực, Ngài mang ni-sư-đàn (tọa cụ) vào rừng trúc chùa Thích-ca (<span class="han">竹林釋迦寺</span> <span class="hanviet-inline">(trúc Lâm Thích-ca tự)</span>), đi sâu vào Đại Lâm, trải tọa cụ dưới một gốc cây ngồi kiết già.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 115 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊釋羇瘦，在迦維羅衛。爾時，世尊過夜平旦，著衣持鉢，為乞食故，入迦維羅衛。食訖，中後收舉衣鉢，澡洗手足，以尼師壇著於肩上，往詣竹林釋迦寺中，入彼大林，至一樹下敷尼師檀，結加趺坐。</p>
@@ -74,7 +74,7 @@ Nghe xong, một Tỳ-kheo đứng dậy, trịch áo bày vai phải, chắp ta
 <span class="kinh-cite">MA 115 - T26 0603c12–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
 
-Nói xong, Thế Tôn liền từ chỗ ngồi đứng dậy, đi vào tịnh thất tĩnh tọa, **không giải thích gì thêm**. *Ghi chú bản dịch:* nguyên văn Hán ¶11 là <span class="han">若人所因念</span> <span class="hanviet-inline">(nhược nhân sở nhân niệm)</span> ("nếu do nơi [cái] mà người ấy nhân đó khởi niệm") — **không** có chữ <span class="han">戲論</span> <span class="hanviet-inline">(hí luận)</span> (hý luận); bản Việt của Tuệ Sỹ thêm cụm "đối với hý luận nhân đó" để nối mạch với phần giảng rộng phía sau, nên người đọc cần biết "hý luận" ở câu này là chữ của dịch giả bổ sung, **chưa đối chiếu** chú giải để xác định sát nghĩa gốc.
+Nói xong, Thế Tôn liền từ chỗ ngồi đứng dậy, đi vào tịnh thất tĩnh tọa, **không giải thích gì thêm**. *Ghi chú bản dịch:* nguyên văn Hán ¶11 là <span class="han">若人所因念</span> <span class="hanviet-inline">(nhược nhân sở nhân niệm)</span> ("nếu do nơi [cái] mà người ấy nhân đó khởi niệm") — **không** có chữ <span class="han">戲論</span> <span class="hanviet-inline">(hí luận)</span> (hý luận); bản Việt của HT. Thích Tuệ Sỹ thêm cụm "đối với hý luận nhân đó" để nối mạch với phần giảng rộng phía sau, nên người đọc cần biết "hý luận" ở câu này là chữ của dịch giả bổ sung, **chưa đối chiếu** chú giải để xác định sát nghĩa gốc.
 
 ## Chúng Tăng tìm đến Tôn giả Đại Ca-chiên-diên
 

@@ -62,7 +62,7 @@ Tích truyện là phép thử rất sát. Vị tỳ-kheo kia không bỏ tu vì
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Hòa thượng [Thích Minh Châu](/tra-cuu/thich-minh-chau/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Hòa thượng [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)
 - **Địa danh:** [Xá-vệ (Sāvatthī)](/tra-cuu/savatthi/) · [Kỳ Viên (Jetavana)](/tra-cuu/ky-vien/)
 
 ## Nguồn tham khảo

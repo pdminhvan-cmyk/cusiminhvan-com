@@ -26,7 +26,7 @@ index: false
 <p class="han">爾時，功德林菩薩承佛神力，普觀十方一切眾會暨于法界，欲令佛種性不斷故，欲令菩薩種性清淨故，欲令願種性不退轉故，欲令行種性常相續故，欲令三世種性悉平等故，欲攝三世一切佛種性故，欲開演所種諸善根故，欲觀察一切諸根、欲解、煩惱、習氣、心行所作故，欲照了一切佛菩提故，而說頌言：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, công đức lâm bồ tát thừa Phật thần lực, phổ quán thập phương nhất thiết chúng hội kỵ vu pháp giới, dục lệnh Phật chủng tính bất đoạn cố, dục lệnh bồ tát chủng tính thanh tịnh cố, dục lệnh nguyện chủng tính bất thoái chuyển cố, dục lệnh hành chủng tính thường tương tục cố, dục lệnh tam thế chủng tính tất bình đẳng cố, dục nhiếp tam thế nhất thiết Phật chủng tính cố, dục khai diễn sở chủng chư thiện căn cố, dục quán sát nhất thiết chư căn, dục giải, phiền não, tập khí, tâm hành sở tác cố, dục chiếu liễu nhất thiết Phật bồ đề cố, nhi thuyết tụng ngôn:</p>
 <p class="viet">Công-Ðức-Lâm Bồ-Tát thừa thần-lực của đức Phật quan-sát khắp mười phương tất cả chúng-hội, cùng tận pháp-giới, vì muốn phật-chủng chẳng dứt, vì muốn chủng-tánh Bồ-Tát thanh-tịnh, vì muốn nguyện chủng-tánh chẳng thối chuyển, vì muốn hạnh chủng-tánh thường tương-tục, vì muốn tam-thế chủng-tánh đều bình-đẳng, vì muốn nhiếp tam-thế tất cả phật-chủng, vì muốn khai diễn những thiện-căn của mình vun-trồng, vì muốn quan-sát tất cả căn-tánh, vì muốn hiểu phiền-não, tập-khí, tâm-hành chỗ-làm, vì muốn soi rõ Phật bồ-đề, nên nói kệ rằng :</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 108c14–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 108c14–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Trí tuệ và sự không sợ hãi
@@ -44,7 +44,7 @@ index: false
 <p class="viet">Ðầy đủ vô-lượng vô-biên trí</p>
 <p class="viet">Ở trong tứ-chúng vô-sở-úy</p>
 <p class="viet">Ðây bực phương-tiện hành đạo này.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 110c02–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 110c02–c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trí tuệ ở đây đi liền với việc không sợ hãi giữa đại chúng. Người hiểu rõ thì nói rõ, và vì vậy không cần e dè. Đây là [trí tuệ](/tra-cuu/tue-panna/) dùng để giúp người, không phải để hơn người.
@@ -64,7 +64,7 @@ Trí tuệ ở đây đi liền với việc không sợ hãi giữa đại chú
 <p class="viet">Tất cả nơi đây đều biết thấy</p>
 <p class="viet">Từ nơi phật-tánh mà sanh ra</p>
 <p class="viet">Các Phật-tử kia hành đạo này.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a05–a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a05–a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh gọi người thực hành là Phật tử theo nghĩa sinh ra từ chủng tánh của Phật. Ý nói hạnh Bồ-tát là sự tiếp nối giác ngộ, không phải một con đường riêng tách khỏi Phật pháp.
@@ -84,7 +84,7 @@ Kinh gọi người thực hành là Phật tử theo nghĩa sinh ra từ chủn
 <p class="viet">Thập-phương quốc-độ đều cùng-khắp</p>
 <p class="viet">Khiến khắp thế-gian được sáng rõ</p>
 <p class="viet">Ðây bực phá-ám hành đạo này.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a09–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a09–a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ánh sáng là ẩn dụ quen thuộc của Hoa Nghiêm cho trí tuệ. Một luồng sáng mà chiếu khắp mười phương gợi ý rằng hiểu biết thật sự không bị giới hạn bởi chỗ đứng. Đây là cách nói biểu tượng, không phải mô tả vật lý về ánh sáng.
@@ -104,7 +104,7 @@ Kinh gọi người thực hành là Phật tử theo nghĩa sinh ra từ chủn
 <p class="viet">Ðồng với pháp-giới đồng hư-không</p>
 <p class="viet">Ðều đồng ca ngợi công-đức kia</p>
 <p class="viet">Trăm ngàn muôn kiếp không hết được.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a15–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a15–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 20: trời người, Thanh văn, Duyên giác càng không thể - T0279</div><div class="kinh-body">
@@ -120,7 +120,7 @@ Kinh gọi người thực hành là Phật tử theo nghĩa sinh ra từ chủn
 <p class="viet">Tất cả Thinh-Văn cùng Duyên-Giác</p>
 <p class="viet">Có thể vô-lượng vô-biên kiếp</p>
 <p class="viet">Ca ngợi tuyên-dương rốt-ráo được !</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a19–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 111a19–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bài kệ kết bằng một phép so sánh tăng dần: dù phân thân nhiều như hư không, dù vô lượng Phật cùng khen, vẫn không nói hết công đức ấy. Cách nói phóng đại này nhấn mạnh rằng hạnh lành không thể đo bằng con số, vì nó nối kết với vô số chúng sinh theo lối [duyên khởi](/tra-cuu/duyen-khoi/).

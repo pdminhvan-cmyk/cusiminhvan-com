@@ -26,7 +26,7 @@ index: false
 <p class="han">菩提心者，猶如種子，能生一切諸佛法故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ đề tâm giả, do như chủng tử, năng sanh nhất thiết chư Phật pháp cố</p>
 <p class="viet">tâm Bồ đề như chủng tử, vì có thể sanh tất cả phật pháp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 429b25–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 429b25–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Phạn - Gaṇḍavyūhasūtra GV169.22</div><div class="kinh-body">
@@ -40,7 +40,7 @@ index: false
 <p class="han">菩提心者，猶如慈父，訓導一切諸菩薩故；菩提心者，猶如慈母，生長一切諸菩薩故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ đề tâm giả, do như từ phụ, huấn đạo nhất thiết chư bồ tát cố; bồ đề tâm giả, do như từ mẫu, sanh trường nhất thiết chư bồ tát cố</p>
 <p class="viet">Bồ đề tâm như từ phụ, vì dạy dỗ tất cả chư Bồ Tát. Bồ đề tâm như từ mẫu, vì sanh trưởng tất cả Bồ Tát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 429b25–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 429b25–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hạt giống nhỏ nhưng chứa cả cái cây. Một ý nguyện sống tỉnh thức và thương người, nếu được nuôi, sẽ lớn dần thành cả một đời sống. Kinh dùng một chuỗi rất dài ví dụ cho tâm bồ-đề; bài chỉ trích vài câu.
@@ -51,7 +51,7 @@ Hạt giống nhỏ nhưng chứa cả cái cây. Một ý nguyện sống tỉn
 <p class="han">菩薩摩訶薩，以般若波羅蜜為母，方便善巧為父，檀波羅蜜為乳母</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát ma ha tát, dĩ ban nhược ba la mật vi mẫu, phương tiện thiện xảo vi phụ, đàn ba la mật vi nhũ mẫu</p>
 <p class="viet">Nầy Thiện nam tử ! Đại Bồ Tát dùng Bát nhã Ba la mật làm mẹ, phương tiện thiện xảo làm cha, thí Ba la mật làm nhũ mẫu</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 438b14–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 438b14–b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Anh (từ Tạng) - Toh 44, Chapter 45: The Stem Array</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Hạt giống nhỏ nhưng chứa cả cái cây. Một ý nguyện sống tỉn
 <p class="han">時，彌勒菩薩前詣樓閣，彈指出聲，其門即開，命善財入</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, di lặc bồ tát tiền nghệ lâu các, đạn chỉ xuất thanh, kỳ môn tức khai, mạng thiện tài nhập</p>
 <p class="viet">Lúc ấy Di Lặc Bồ Tát đến trước cửa lâu các đàn chỉ ra tiếng, cửa liền mở. Bồ Tát bảo Thiện Tài vào :</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 435a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 435a02–a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trong lầu, Thiện Tài thấy vô lượng lầu các khác, mỗi lầu rộng như hư không, không ngăn ngại nhau mà cũng không lẫn lộn. Đây là hình ảnh nổi tiếng nhất của Hoa Nghiêm về duyên khởi trùng trùng: một chứa tất cả, tất cả ở trong một.
@@ -78,7 +78,7 @@ Trong lầu, Thiện Tài thấy vô lượng lầu các khác, mỗi lầu rộ
 <p class="han">善男子！起，法性如是，此是菩薩知諸法智因緣聚集所現之相。如是自性，如幻、如夢、如影、如像，悉不成就</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Khởi, pháp tính như thị, thử thị bồ tát tri chư pháp trí nhân duyên tụ tập sở hiện chi tương. Như thị tự tính, như huyễn, như mộng, như ảnh, như tượng, tất bất thành tựu</p>
 <p class="viet">Thiện nam tử dậy ! pháp tánh như vậy. Đây là những tướng của trí biết các pháp của Bồ Tát làm nhơn duyên tụ tập mà hiện ra. Tự tánh như vậy, như huyễn, như mộng, như ảnh, như tượng đều chẳng thành tựu.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 437c17–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 437c17–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Phạn - Gaṇḍavyūhasūtra GV169.42</div><div class="kinh-body">
@@ -99,7 +99,7 @@ Trong lầu, Thiện Tài thấy vô lượng lầu các khác, mỗi lầu rộ
 <p class="han">善男子！如龍王降雨，不從身出，不從心出，無有積集，而非不見</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Như long vương giáng vũ, bất tòng thân xuất, bất tòng tâm xuất, vô hữu tích tập, nhi phi bất kiến</p>
 <p class="viet">Nầy Thiện nam tử ! như Long Vương làm mưa : chẳng từ thân ra, chẳng từ tâm ra, chẳng có tích tập, mà chẳng phải là chẳng thấy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 438a02–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 438a02–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hình ảnh rồng làm mưa là ví dụ cổ của Ấn Độ. Ý kinh nằm ở câu kết: cảnh ấy không ở trong, không ở ngoài, nhưng vẫn thấy được, do sức của Bồ Tát và thiện căn của chính người thấy.

@@ -27,7 +27,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 ## Bối cảnh
 
-Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Không có người hỏi; Đức Phật tự nêu ví dụ. Cây Trú độ (<span class="han">晝度樹</span> <span class="hanviet-inline">(trú độ (đạc) thọ)</span>) là cây của chư thiên cõi [Ba Mươi Ba](/tra-cuu/tavatimsa/). Tên kinh trong bản Việt của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) đọc chữ <span class="han">樹</span> <span class="hanviet-inline">(thụ)</span> là thọ, nên bài giữ tên *Trú Độ Thọ*. Cuối kinh, bản Hán ghi <span class="han">晝度樹經第二竟</span> <span class="hanviet-inline">(trú độ (đạc) thọ kinh đệ nhị cánh)</span>, kèm số chữ là bảy trăm năm mươi hai chữ.
+Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Không có người hỏi; Đức Phật tự nêu ví dụ. Cây Trú độ (<span class="han">晝度樹</span> <span class="hanviet-inline">(trú độ (đạc) thọ)</span>) là cây của chư thiên cõi [Ba Mươi Ba](/tra-cuu/tavatimsa/). Tên kinh trong bản Việt của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) đọc chữ <span class="han">樹</span> <span class="hanviet-inline">(thụ)</span> là thọ, nên bài giữ tên *Trú Độ Thọ*. Cuối kinh, bản Hán ghi <span class="han">晝度樹經第二竟</span> <span class="hanviet-inline">(trú độ (đạc) thọ kinh đệ nhị cánh)</span>, kèm số chữ là bảy trăm năm mươi hai chữ.
 
 <div class="kinh"><div class="kinh-head">Mở đầu và chặng lá úa - MA 2 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：</p>

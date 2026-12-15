@@ -26,7 +26,7 @@ index: false
 <p class="han">此菩薩以如是智慧，如實知眾生心稠林、煩惱稠林、業稠林、根稠林、解稠林、性稠林、樂欲稠林、隨眠稠林、受生稠林、習氣相續稠林、三聚差別稠林。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bồ tát dĩ như thị trí tuệ, như thực tri chúng sanh tâm trù lâm, phiền não trù lâm, nghiệp trù lâm, căn trù lâm, giải trù lâm, tính trù lâm, lạc dục trù lâm, tùy miên trù lâm, thọ sanh trù lâm, tập khí tương tục trù lâm, tam tụ sai biệt trù lâm.</p>
 <p class="viet">Bồ Tát này dùng trí huệ như vậy, đúng thiệt mà biết những rừng rậm của chúng sanh: tâm, phiền não, nghiệp, căn, giải, tánh, dục lạc, tùy miên, thọ sanh, tập khí tương tục và rừng rậm tam tụ sai biệt.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202a19–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202a19–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Chữ rừng rậm (<span class="han">稠林</span>) là một hình ảnh đẹp: tâm, phiền não, nghiệp, thói quen (tập khí) đan vào nhau như cây cối dày đặc, khó thấy lối đi. Muốn giúp ai, trước hết phải hiểu khu rừng của họ. Kinh liệt kê tiếp các tướng của tâm: khởi lẫn lộn, chuyển rất nhanh, không có hình chất, không có bờ mé, như do huyễn tạo ra. Đây là quan sát tâm lý, gần với điều tâm lý học ngày nay mô tả về dòng ý nghĩ thay đổi liên tục.
@@ -39,7 +39,7 @@ Chữ rừng rậm (<span class="han">稠林</span>) là một hình ảnh đẹ
 <p class="han">所謂：法無礙智、義無礙智、辭無礙智、樂說無礙智。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sở vị: pháp vô ngại trí, nghĩa vô ngại trí, từ vô ngại trí, lạc thuyết vô ngại trí.</p>
 <p class="viet">Những gì là bốn? chính là pháp vô ngại trí, nghĩa vô ngại trí , từ vô ngại trí, lạc thuyết vô ngại trí.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202c17–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202c17–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Dasabhumika: địa thứ chín - Daśabhūmikasūtra DBh9.5</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Chữ rừng rậm (<span class="han">稠林</span>) là một hình ảnh đẹ
 <p class="han">此菩薩以法無礙智，知諸法自相；義無礙智，知諸法別相；辭無礙智，無錯謬說；樂說無礙智，無斷盡說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bồ tát dĩ pháp vô ngại trí, tri chư pháp tự tương; nghĩa vô ngại trí, tri chư pháp biệt tương; từ vô ngại trí, vô thác mậu thuyết; lạc thuyết vô ngại trí, vô đoạn tận thuyết.</p>
 <p class="viet">Bồ Tát này đúng pháp vô ngại trí biết tự tướng của các pháp. Dùng nghĩa vô ngại trí biết tướng sai biệt của các pháp. Dùng từ vô ngại trí nói không sai lầm. Dùng lạc thuyết vô ngại trí thuyết pháp vô đoạn vô tận .</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202c17–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202c17–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Bốn bản khớp nhau rõ: pháp (dharma-pratisaṃvid, <span class="han">法無礙</span>) biết đặc tính riêng (svalakṣaṇa, <span class="han">自相</span>); nghĩa (artha) biết sự phân loại, khác biệt; lời (nirukti, <span class="han">辭</span>) nói không lẫn lộn; biện tài (pratibhāna, <span class="han">樂說</span>) nói liền mạch không đứt. Người trẻ có thể nhận ra đây là bốn kỹ năng của một người dạy giỏi: nắm vững nội dung, hiểu ý nghĩa và cấu trúc, dùng từ chính xác, trình bày trôi chảy.
@@ -67,7 +67,7 @@ Bốn bản khớp nhau rõ: pháp (dharma-pratisaṃvid, <span class="han">法�
 <p class="han">能隨眾生根性、欲解、所行有異、諸聚差別，亦隨受生、煩惱、眠、縛、諸業習氣而為說法，令生信解，增益智慧，各於其乘而得解脫。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Năng tùy chúng sanh căn tính, dục giải, sở hành hữu dị, chư tụ sai biệt, diệc tùy thọ sanh, phiền não, miên, buộc, chư nghiệp tập khí nhi vi thuyết pháp, lệnh sanh tín giải, tăng ích trí tuệ, các ư kỳ thừa nhi đắc giải thoát.</p>
 <p class="viet">đều ở nơi thừa của mình mà được giải thoát.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202c12–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 202c12–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh nhấn mạnh mục đích của việc giảng: giúp người nghe sinh tin hiểu, thêm trí tuệ, và được giải thoát trên chính con đường hợp với họ. Không có một khuôn chung cho mọi người.

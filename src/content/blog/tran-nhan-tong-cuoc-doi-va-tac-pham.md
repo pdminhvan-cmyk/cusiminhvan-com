@@ -15,7 +15,7 @@ source: "Wikisource tiếng Việt"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Trần Nhân Tông (Trần Khâm, 1258–1308) là vua thứ ba nhà Trần, lãnh đạo hai cuộc kháng chiến chống Nguyên Mông (1285, 1288), nhường ngôi năm 1293, xuất gia ở Yên Tử và trở thành sơ tổ Thiền phái Trúc Lâm. Bài này tóm lược cuộc đời và dẫn tới các tác phẩm còn lại.
+> **Tóm tắt nhanh:** Phật hoàng Trần Nhân Tông (Trần Khâm, 1258–1308) là vua thứ ba nhà Trần, lãnh đạo hai cuộc kháng chiến chống Nguyên Mông (1285, 1288), nhường ngôi năm 1293, xuất gia ở Yên Tử và trở thành sơ tổ Thiền phái Trúc Lâm. Bài này tóm lược cuộc đời và dẫn tới các tác phẩm còn lại.
 
 ## Bối cảnh
 
@@ -77,13 +77,13 @@ Nguồn chính về cuộc đời Trần Nhân Tông là Đại Việt Sử Ký 
 - Thơ: [Xuân vãn](/blog/tran-nhan-tong-tho-xuan-van/)
 - Thơ: [Mai](/blog/tran-nhan-tong-tho-mai/)
 
-- Văn xuôi: [Thượng Sĩ Hành Trạng](/blog/tran-nhan-tong-thuong-si-hanh-trang/) (về Tuệ Trung Thượng Sĩ, bản Việt Thích Thanh Từ)
+- Văn xuôi: [Thượng Sĩ Hành Trạng](/blog/tran-nhan-tong-thuong-si-hanh-trang/) (về Tuệ Trung Thượng Sĩ, bản Việt Hòa thượng Thích Thanh Từ)
 
 Các tác phẩm chỉ còn tên hoặc chưa có văn bản đã kiểm trong kho: Thiền Lâm Thiết Chủy Ngữ Lục, Thạch Thất Mỵ Ngữ, Đại Hương Hải Ấn Thi Tập, Tăng Già Toái Sự (đều đã thất truyền hoặc chỉ còn tên).
 
 ## Tra cứu trong bài
 
-- [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
+- [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
 
 ## Đọc tiếp
 

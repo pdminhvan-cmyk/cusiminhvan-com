@@ -26,7 +26,7 @@ index: false
 <p class="han">以無著無縛解脫心，成就普賢自在力，能以一華莊嚴一切十方世界。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ vô trước vô buộc giải thoát tâm, thành tựu phổ hiền tự tại lực, năng dĩ nhất hoa trang nghiêm nhất thiết thập phương thế giới.</p>
 <p class="viet">Dùng tâm vô trước vô phược giải thoát này để thành tựu sức tự tại của Phổ Hiền, có thể dùng một cái bông để trang nghiêm tất cả thế giới ở mười phương.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 165b14–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 165b14–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây không phải chuyện phép thuật. Theo triết lý Hoa Nghiêm, mỗi sự vật đều nối với mọi sự vật khác qua duyên khởi, nên một đóa hoa cũng phản chiếu và góp phần làm nên cả thế giới, giống hình ảnh [lưới Đế Thích](/blog/hoa-nghiem-an-du-luoi-de-thich-va-vu-tru-quan/). Một việc làm nhỏ với tâm không bám chấp có thể lan xa hơn ta tưởng.
@@ -37,7 +37,7 @@ index: false
 <p class="han">以不可說劫為一念甚微細智、以一念為不可說劫甚微細智、以阿僧祇劫入一劫甚微細智、以一劫入阿僧祇劫甚微細智、</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ bất khả thuyết kiếp vi nhất niệm thậm vi tế trí, dĩ nhất niệm vi bất khả thuyết kiếp thậm vi tế trí, dĩ a tăng chỉ kiếp nhập nhất kiếp thậm vi tế trí, dĩ nhất kiếp nhập a tăng chỉ kiếp thậm vi tế trí,</p>
 <p class="viet">Trí đem bất khả thuyết kiếp làm một niệm rất vi tế, trí đem một niệm làm bất khả thuyết kiếp rất vi tế, trí đem vô số kiếp cho vào một kiếp rất vi tế, trí đem một kiếp cho vào vô số kiếp rất vi tế,</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 165b14–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 165b14–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh gọi đây là trí rất vi tế (<span class="han">甚微細智</span>). Có thể hiểu như một cách nói triết học về thời gian: dài hay ngắn tùy vào điểm nhìn và các điều kiện, không phải một khung cố định tồn tại độc lập. Người trẻ quen với ý tưởng thời gian tương đối trong vật lý sẽ thấy hình ảnh này gần gũi, dù kinh nói ở bình diện tâm và trí, không phải một lý thuyết vật lý.

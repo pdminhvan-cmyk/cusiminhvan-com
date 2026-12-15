@@ -25,7 +25,7 @@ Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại 
 
 ## Bối cảnh
 
-Kinh là bài thứ ba (<span class="han">自觀心經第三竟</span> <span class="hanviet-inline">(tự quán tâm kinh đệ tam cánh)</span>) của phẩm **Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>; bản Hán ghi <span class="han">林品第五</span> <span class="hanviet-inline">(lâm phẩm đệ ngũ)</span>, gồm mười kinh, thuộc tụng thứ hai <span class="han">第二小土城誦</span> <span class="hanviet-inline">(đệ nhị tiểu thổ thành tụng)</span>), nằm trong quyển 27 (<span class="han">中阿含經卷第二十七</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển đệ nhị thập thất)</span>, quyển này mở đầu từ MA107). Cuối kinh ghi kinh dài 635 chữ (<span class="han">六百三十五字</span> <span class="hanviet-inline">(lục bách tam thập ngũ tự)</span>) — một trong những bài ngắn của Trung A-hàm. Bản Hán do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); bản Việt ghi tên kinh là "Kinh Tự Quán Tâm (I)", vì kinh kế tiếp, MA110, cũng mang tên <span class="han">自觀心經</span> <span class="hanviet-inline">(tự quán tâm kinh)</span> (bài thứ tư của phẩm).
+Kinh là bài thứ ba (<span class="han">自觀心經第三竟</span> <span class="hanviet-inline">(tự quán tâm kinh đệ tam cánh)</span>) của phẩm **Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>; bản Hán ghi <span class="han">林品第五</span> <span class="hanviet-inline">(lâm phẩm đệ ngũ)</span>, gồm mười kinh, thuộc tụng thứ hai <span class="han">第二小土城誦</span> <span class="hanviet-inline">(đệ nhị tiểu thổ thành tụng)</span>), nằm trong quyển 27 (<span class="han">中阿含經卷第二十七</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển đệ nhị thập thất)</span>, quyển này mở đầu từ MA107). Cuối kinh ghi kinh dài 635 chữ (<span class="han">六百三十五字</span> <span class="hanviet-inline">(lục bách tam thập ngũ tự)</span>) — một trong những bài ngắn của Trung A-hàm. Bản Hán do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/); bản Việt ghi tên kinh là "Kinh Tự Quán Tâm (I)", vì kinh kế tiếp, MA110, cũng mang tên <span class="han">自觀心經</span> <span class="hanviet-inline">(tự quán tâm kinh)</span> (bài thứ tư của phẩm).
 
 Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức Kỳ-đà-lâm, Jetavana), vườn Cấp Cô Độc (<span class="han">給孤獨園</span> <span class="hanviet-inline">(Cấp Cô Độc viên)</span>). Người nghe là các Tỳ-kheo. Suốt kinh chỉ có Đức Phật nói; không ai hỏi, không có đối đáp, không có kệ. Đức Phật xưng "Ta" và gọi người nghe là "Tỳ-kheo".
 
@@ -41,7 +41,7 @@ Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span cla
 
 ## Không khéo xét tâm người thì khéo xét tâm mình
 
-Lời mở đầu của Đức Phật đặt hai việc cạnh nhau: xét tâm người khác (<span class="han">觀於他心</span> <span class="hanviet-inline">(quán ư tha tâm)</span>) và xét tâm chính mình (<span class="han">觀察於己心</span> <span class="hanviet-inline">(quán sát ư kỷ tâm)</span>). Kinh không chê việc thứ nhất; kinh chỉ nói: nếu Tỳ-kheo chưa khéo việc ấy (<span class="han">不能善觀於他心</span> <span class="hanviet-inline">(bất năng thiện quán ư tha tâm)</span>), thì hãy khéo việc này, và kết bằng câu quen thuộc "nên học như vậy" (<span class="han">應學如是</span> <span class="hanviet-inline">(ưng học như thị)</span>). Tuệ Sỹ chú cụm "thiện tự quán tâm" (<span class="han">善自觀心</span>) tương ứng với chữ Pāḷi *sacittapariyāyakusala* (*Kinh Trung A-hàm*, tập II, tr. ~856, chú thích 1 — cước chú chỉ ghi chữ Pāḷi); tạm hiểu là "thiện xảo trong việc thấu suốt tâm mình" (cách dịch của bài này).
+Lời mở đầu của Đức Phật đặt hai việc cạnh nhau: xét tâm người khác (<span class="han">觀於他心</span> <span class="hanviet-inline">(quán ư tha tâm)</span>) và xét tâm chính mình (<span class="han">觀察於己心</span> <span class="hanviet-inline">(quán sát ư kỷ tâm)</span>). Kinh không chê việc thứ nhất; kinh chỉ nói: nếu Tỳ-kheo chưa khéo việc ấy (<span class="han">不能善觀於他心</span> <span class="hanviet-inline">(bất năng thiện quán ư tha tâm)</span>), thì hãy khéo việc này, và kết bằng câu quen thuộc "nên học như vậy" (<span class="han">應學如是</span> <span class="hanviet-inline">(ưng học như thị)</span>). HT. Thích Tuệ Sỹ chú cụm "thiện tự quán tâm" (<span class="han">善自觀心</span>) tương ứng với chữ Pāḷi *sacittapariyāyakusala* (*Kinh Trung A-hàm*, tập II, tr. ~856, chú thích 1 — cước chú chỉ ghi chữ Pāḷi); tạm hiểu là "thiện xảo trong việc thấu suốt tâm mình" (cách dịch của bài này).
 
 <div class="kinh"><div class="kinh-head">Tự quán tâm mình - MA 109 ¶2</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「若有比丘不能善觀於他心者，當自善觀察於己心，應學如是。</p>
@@ -55,8 +55,8 @@ Lời mở đầu của Đức Phật đặt hai việc cạnh nhau: xét tâm n
 
 "Thế nào là khéo tự quán tâm?" Đức Phật đáp bằng một cách tự xét mà Ngài nói "chắc chắn được nhiều lợi ích" (<span class="han">必多所饒益</span> <span class="hanviet-inline">(tất đa sở nhiêu ích)</span>). Cách xét dựa trên hai phẩm chất:
 
-- **Chỉ nội tâm** (<span class="han">內止</span> <span class="hanviet-inline">(nội chỉ)</span>) — sự lắng yên của tâm bên trong. Tuệ Sỹ chú: "đây nói về chỉ quán pháp môn", tương đương Pāḷi *ajjhattacetosamatha* (chú thích 2).
-- **Quán pháp bằng tuệ tối thượng** (<span class="han">最上慧觀法</span> <span class="hanviet-inline">(tối thượng tuệ quán pháp)</span>) — Tuệ Sỹ chú tương đương Pāḷi *adhipaññādhammavipassanā*, "sự quán chiếu pháp bằng tuệ tăng thượng" (chú thích 3).
+- **Chỉ nội tâm** (<span class="han">內止</span> <span class="hanviet-inline">(nội chỉ)</span>) — sự lắng yên của tâm bên trong. HT. Thích Tuệ Sỹ chú: "đây nói về chỉ quán pháp môn", tương đương Pāḷi *ajjhattacetosamatha* (chú thích 2).
+- **Quán pháp bằng tuệ tối thượng** (<span class="han">最上慧觀法</span> <span class="hanviet-inline">(tối thượng tuệ quán pháp)</span>) — HT. Thích Tuệ Sỹ chú tương đương Pāḷi *adhipaññādhammavipassanā*, "sự quán chiếu pháp bằng tuệ tăng thượng" (chú thích 3).
 
 Ghép hai phẩm chất ấy thành **bốn câu tự hỏi**: (1) được chỉ mà chưa được quán? (2) được quán mà chưa được chỉ? (3) chưa được cả hai? (4) được cả hai?
 
@@ -119,7 +119,7 @@ Hai chỗ lệch nhỏ của bản Việt trong đoạn này: câu tự biết g
 
 ### 4. Được cả hai → cầu chứng lậu tận trí thông
 
-Trường hợp cuối: đã có cả chỉ lẫn quán. Vị ấy trú nơi pháp thiện này rồi mong cầu tự thân chứng ngộ **lậu tận trí thông** (<span class="han">漏盡智通作證</span> <span class="hanviet-inline">(lậu tận trí thông tác chứng)</span>) — trí biết các lậu hoặc đã dứt sạch. Tuệ Sỹ chú tương đương Pāḷi "āsavānaṃ khayāya yo karaṇīyo, nỗ lực dứt sạch các lậu" (chú thích 4).
+Trường hợp cuối: đã có cả chỉ lẫn quán. Vị ấy trú nơi pháp thiện này rồi mong cầu tự thân chứng ngộ **lậu tận trí thông** (<span class="han">漏盡智通作證</span> <span class="hanviet-inline">(lậu tận trí thông tác chứng)</span>) — trí biết các lậu hoặc đã dứt sạch. HT. Thích Tuệ Sỹ chú tương đương Pāḷi "āsavānaṃ khayāya yo karaṇīyo, nỗ lực dứt sạch các lậu" (chú thích 4).
 
 <div class="kinh"><div class="kinh-head">Được cả hai - MA 109 ¶7</div><div class="kinh-body">
 <p class="han">若比丘觀已，則知我得內止，亦得最上慧觀法。彼比丘住此善法已，當求漏盡智通作證。</p>
@@ -147,7 +147,7 @@ Ngay sau trường hợp thứ tư, Đức Phật hỏi "Vì sao vậy?" (<span 
 2. Loại X nào không được? — loại mà khi (cất chứa, quen thân) thì pháp ác bất thiện tăng trưởng, pháp thiện suy thoái.
 3. Loại X nào được? — loại mà khi (cất chứa, quen thân) thì pháp thiện tăng trưởng, pháp ác bất thiện suy thoái.
 
-Kinh giảng đủ khuôn này cho **y** và cho **con người**; ăn uống, giường chõng, thôn ấp chỉ được nói gọn là "cũng giống như vậy". Tuệ Sỹ dẫn câu Pāḷi tương ứng ở chú thích 5: *cīvarampāhaṃ bhikkhave duvidhena vadāmi sevitabbampi asevitabbampī ti* — "Y, Ta nói có hai loại: nên sử dụng và không nên sử dụng". Chữ Hán <span class="han">畜</span> <span class="hanviet-inline">(súc)</span> (cất chứa, giữ làm của mình) hẹp hơn chữ Pāḷi *sevati* (dùng, lui tới, thân cận).
+Kinh giảng đủ khuôn này cho **y** và cho **con người**; ăn uống, giường chõng, thôn ấp chỉ được nói gọn là "cũng giống như vậy". HT. Thích Tuệ Sỹ dẫn câu Pāḷi tương ứng ở chú thích 5: *cīvarampāhaṃ bhikkhave duvidhena vadāmi sevitabbampi asevitabbampī ti* — "Y, Ta nói có hai loại: nên sử dụng và không nên sử dụng". Chữ Hán <span class="han">畜</span> <span class="hanviet-inline">(súc)</span> (cất chứa, giữ làm của mình) hẹp hơn chữ Pāḷi *sevati* (dùng, lui tới, thân cận).
 
 <img src="/images/posts/ma109-nam-thu-v1.webp" alt="Sơ đồ năm thứ nên và không nên trong MA109: y, ăn uống, giường chõng, thôn ấp, con người; thước đo chung — dùng hay gần mà pháp ác bất thiện tăng, pháp thiện giảm thì không nên; pháp thiện tăng, pháp ác giảm thì nên" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -179,7 +179,7 @@ Ba thứ tiếp theo không được giảng riêng; một câu gom lại: như 
 
 ### 5. Con người — được quen thân hay không
 
-Với người, động từ đổi thành **quen thân** (<span class="han">狎習</span> <span class="hanviet-inline">(hiệp tập)</span>; Tuệ Sỹ chú tương đương Pāḷi *puggalampāham bhikkhave duvidhena vadāmi sevitabbampi asevitabbampī ti*, "người, Ta nói có hai loại: đáng thân cận và không đáng thân cận" — chú thích 6). Khuôn lặp đủ ba bước như với y: không được quen thân tất cả mọi người mà cũng được quen thân tất cả mọi người; người nào gần mà pháp ác bất thiện tăng, pháp thiện giảm thì không nên gần; người nào gần mà pháp thiện tăng, pháp ác bất thiện giảm thì nên gần.
+Với người, động từ đổi thành **quen thân** (<span class="han">狎習</span> <span class="hanviet-inline">(hiệp tập)</span>; HT. Thích Tuệ Sỹ chú tương đương Pāḷi *puggalampāham bhikkhave duvidhena vadāmi sevitabbampi asevitabbampī ti*, "người, Ta nói có hai loại: đáng thân cận và không đáng thân cận" — chú thích 6). Khuôn lặp đủ ba bước như với y: không được quen thân tất cả mọi người mà cũng được quen thân tất cả mọi người; người nào gần mà pháp ác bất thiện tăng, pháp thiện giảm thì không nên gần; người nào gần mà pháp thiện tăng, pháp ác bất thiện giảm thì nên gần.
 
 <div class="kinh"><div class="kinh-head">Con người - MA 109 ¶10–12</div><div class="kinh-body">
 <p class="han">我說不得狎習一切人，亦說得狎習一切人。云何人我說不得狎習？若狎習人便增長惡不善法、衰退善法者，如是人我說不得狎習。云何人我說得與狎習？若狎習人便增長善法、衰退惡不善法者，如是人我說得與狎習。</p>
@@ -202,7 +202,7 @@ Với người, động từ đổi thành **quen thân** (<span class="han">狎
 
 ## Biết như thật pháp nên tập, pháp không nên tập
 
-Đoạn cuối của lời dạy gom mọi thứ ở trên về một chữ chung: **pháp nên tập** (<span class="han">可習法</span> <span class="hanviet-inline">(khả tập pháp)</span>) và **pháp không nên tập** (<span class="han">不可習法</span> <span class="hanviet-inline">(bất khả tập pháp)</span>). Vị Tỳ-kheo biết đúng như thật hai loại ấy; biết rồi thì cái không nên tập không tập, cái nên tập thì tập; làm như vậy rồi thì pháp thiện tăng trưởng, pháp ác bất thiện suy thoái. Tuệ Sỹ chú tương đương Pāḷi *sevitabba, asevitabba*: "nên thân cận và không nên thân cận, nên sử dụng và không nên sử dụng, nên phục vụ và không nên phục vụ" (chú thích 7).
+Đoạn cuối của lời dạy gom mọi thứ ở trên về một chữ chung: **pháp nên tập** (<span class="han">可習法</span> <span class="hanviet-inline">(khả tập pháp)</span>) và **pháp không nên tập** (<span class="han">不可習法</span> <span class="hanviet-inline">(bất khả tập pháp)</span>). Vị Tỳ-kheo biết đúng như thật hai loại ấy; biết rồi thì cái không nên tập không tập, cái nên tập thì tập; làm như vậy rồi thì pháp thiện tăng trưởng, pháp ác bất thiện suy thoái. HT. Thích Tuệ Sỹ chú tương đương Pāḷi *sevitabba, asevitabba*: "nên thân cận và không nên thân cận, nên sử dụng và không nên sử dụng, nên phục vụ và không nên phục vụ" (chú thích 7).
 
 <div class="kinh"><div class="kinh-head">Pháp nên tập, không nên tập - MA 109 ¶13</div><div class="kinh-body">
 <p class="han">彼可習法知如真、不可習法亦知如真。彼可習法、不可習法知如真已，不可習法便不習，可習法便習，彼不可習不習，可習法習已，便增長善法，衰退惡不善法。</p>

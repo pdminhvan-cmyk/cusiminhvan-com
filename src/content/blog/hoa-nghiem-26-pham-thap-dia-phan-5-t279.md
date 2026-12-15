@@ -37,7 +37,7 @@ Bản Hán tương ứng nói Bồ-tát biết như thật đây là khổ thán
 <p class="han">此菩薩摩訶薩為利益眾生故，世間技藝靡不該習。所謂：文字、算數、圖書、印璽；地、水、火、風，種種諸論，咸所通達；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bồ tát ma ha tát vi lợi ích chúng sanh cố, thế gian kỹ nghệ my bất cai tập. Sở vị: văn tự, toán số, đồ thư, ấn tỷ; địa, thủy, hoả, phong, chủng chủng chư luận, hàm sở thông đạt;</p>
 <p class="viet">Ðại Bồ Tát này vì lợi ích chúng sanh nên gồm học tập tất cả kỹ nghệ thế gian , thông đạt cả những môn văn tự , toán số , đồ thơ , ấn loát , các sách luận về địa , thuỷ , hoả phong.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 192b08–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">CBETA T0279_036</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 192b08–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">CBETA T0279_036</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: các môn học vì lợi ích chúng sinh - Daśabhūmikasūtra DBh5.6</div><div class="kinh-body">

@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-Quyển 4 của *Bồ-đề hành kinh* gồm phẩm Bát-nhã (thứ bảy) và phẩm Hồi hướng (thứ tám) (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a>). Hai phẩm này ứng với chương 9 (trí tuệ) và chương 10 (hồi hướng) của bản Phạn (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Việt Thích Trí Siêu dịch chương 9 là Trí Huệ (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 9</a>); chương 10 lúc soạn bài không truy cập được, nên phần ấy chỉ đối chiếu bản Phạn.
+Quyển 4 của *Bồ-đề hành kinh* gồm phẩm Bát-nhã (thứ bảy) và phẩm Hồi hướng (thứ tám) (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a>). Hai phẩm này ứng với chương 9 (trí tuệ) và chương 10 (hồi hướng) của bản Phạn (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Việt Hòa thượng Thích Trí Siêu dịch chương 9 là Trí Huệ (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 9</a>); chương 10 lúc soạn bài không truy cập được, nên phần ấy chỉ đối chiếu bản Phạn.
 
 Chương 9 bản Phạn là phần lập luận Trung quán dài và khó. Bài chỉ chọn hai chỗ bản Hán còn bám được ý. Đây là bài 4/4; nên đọc cùng [Trung luận phẩm 24](/blog/trung-luan-pham-24-quan-tu-de/) về hai đế.
 
@@ -35,7 +35,7 @@ Chương 9 bản Phạn là phần lập luận Trung quán dài và khó. Bài 
 <span class="kinh-cite">Hán: CBETA, T32n1662, q.4, p.556c25-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 9.2: *"saṃvṛtiḥ paramārthaśca satyadvayamidaṃ mataṃ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Thích Trí Siêu: *"Có hai loại chân lý: chân lý bao phủ"* và *"chân lý tuyệt đối"* (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 9</a>, tụng 2). Bản Hán dịch hai đế thành <span class="han">真如</span> (chân như) và <span class="han">世間</span> (thế gian), và không giữ vế sau của tụng 9.2 (chân lý không phải cảnh giới của trí phân biệt; trí phân biệt thuộc thế tục). Xem thêm [Bát-nhã](/tra-cuu/bat-nha/).
+Tụng Phạn 9.2: *"saṃvṛtiḥ paramārthaśca satyadvayamidaṃ mataṃ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản HT. Thích Trí Siêu: *"Có hai loại chân lý: chân lý bao phủ"* và *"chân lý tuyệt đối"* (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">HT. Thích Trí Siêu, Bồ Tát Hạnh chương 9</a>, tụng 2). Bản Hán dịch hai đế thành <span class="han">真如</span> (chân như) và <span class="han">世間</span> (thế gian), và không giữ vế sau của tụng 9.2 (chân lý không phải cảnh giới của trí phân biệt; trí phân biệt thuộc thế tục). Xem thêm [Bát-nhã](/tra-cuu/bat-nha/).
 
 ## Tâm không tự thấy tâm
 

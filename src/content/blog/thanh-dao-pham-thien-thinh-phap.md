@@ -176,5 +176,5 @@ Kinh kể Phạm thiên như một vị trời có thật đến thỉnh. Bên c
 ## Nguồn tham khảo
 
 - Saṃyutta Nikāya 6.1 Brahmāyācanasutta; Majjhima Nikāya 26 Pāsarāsisutta: Pāli Mahāsaṅgīti, bản Anh Bhikkhu Sujato, bản Việt HT. Thích Minh Châu.
-- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka 5 (pli-tv-kd1): Pāli, bản Anh Bhikkhu Brahmali. Chưa có bản Việt Minh Châu; diễn ý không phải bản dịch.
+- Vinaya Piṭaka, Mahāvagga, Mahākhandhaka 5 (pli-tv-kd1): Pāli, bản Anh Bhikkhu Brahmali. Chưa có bản Việt HT. Thích Minh Châu; diễn ý không phải bản dịch.
 - Tăng Nhất A-hàm (T125) quyển 10, phẩm 19 kinh 1; Tứ Phần Luật (T1428) quyển 32: CBETA. Phiên âm Hán-Việt là phiên âm máy, chỉ để tham khảo.

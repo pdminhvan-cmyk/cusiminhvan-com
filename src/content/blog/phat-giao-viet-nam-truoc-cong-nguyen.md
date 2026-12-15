@@ -31,7 +31,7 @@ Lời Đàm Thiên chỉ nói Phật giáo có ở Giao Châu *trước* Giang �
 > "Điều đáng tiếc là Thông Biện không cho ta biết nền Phật giáo hoàn chỉnh này, với số chùa chiền kinh sách và Tăng sĩ như vậy, xuất hiện vào lúc nào."
 > — *Trích sách* Lịch sử Phật giáo Việt Nam, tập 1, Lê Mạnh Thát, tr. 18
 
-Ông dẫn tiếp tiểu sử Khương Tăng Hội: khi Tôn Quyền xưng đế ở Giang Tả (năm 222) thì "Phật giáo chưa lưu hành" ở đó (tr. 19). Như vậy, lời Đàm Thiên chỉ cho một mốc chắc chắn là **trước khoảng năm 220 sau Công nguyên**. Câu hỏi *trước Công nguyên hay không* phải tìm lời đáp ở những tư liệu khác.
+Ông dẫn tiếp tiểu sử Thiền sư Khương Tăng Hội: khi Tôn Quyền xưng đế ở Giang Tả (năm 222) thì "Phật giáo chưa lưu hành" ở đó (tr. 19). Như vậy, lời Đàm Thiên chỉ cho một mốc chắc chắn là **trước khoảng năm 220 sau Công nguyên**. Câu hỏi *trước Công nguyên hay không* phải tìm lời đáp ở những tư liệu khác.
 
 **Cách đọc bài này.** Chúng tôi tách ba lớp:
 
@@ -254,7 +254,7 @@ Bài này không trích kinh văn, nên không có khối đối chiếu Pāḷi
 - [Luy Lâu](/tra-cuu/luy-lau/): trị sở Giao Chỉ thời Hán, trung tâm Phật giáo thế kỷ II.
 - [Đức Phật](/tra-cuu/duc-phat/)
 
-<!-- coverage-sach: LMT t1 tr.17-19 Thông Biện/Đàm Thiên/Khương Tăng Hội=Bối cảnh; LMT tr.20-22 Quỳnh Viên-cửa Sót + khai quật=Luận điểm 1 + Tranh luận; LMT tr.22-23 niên đại LNCQ=Sử liệu 1; LMT tr.24-25 Hoàng Chi, giả thiết Phật Quang=Luận điểm 1 + Đường biển; LMT tr.26 truyện Nhất dạ trạch=Sử liệu 1; LMT tr.27-28 quốc tịch Phật Quang, "Phật tử đầu tiên có tên tuổi", linh thông=Luận điểm 1 + Nhận định 5; LMT tr.29-31 Hùng Vương, A-dục/Sona, Võ Cảnh, Hùng Nghị Vương=Luận điểm 1 + A-dục; LMT tr.32 Chân Nguyên, An Thiền=Sử liệu 1 + Luận điểm 1; LMT tr.33 Bát Nàn (KHÔNG dùng: sau CN, ngoài phạm vi); LMT tr.33-36 Uất kim hương=Sử liệu 4; LMT tr.36-42 Nê Lê, Giao Châu ký, phong trào tìm chùa A-dục=Sử liệu 3 + A-dục + Tranh luận; Nguyễn Lang tr.21-24 ba trung tâm, thương gia Ấn, Trần Văn Giáp=Luận điểm 2 + Đường biển; Nguyễn Lang tr.25-29 Lạc Dương/Bành Thành (tóm 1 câu, ngoài phạm vi trước CN); Thích Thiện Hoa tr.3-6=Luận điểm 3; giáo trình Ch.2 PDF tr.16-27=Luận điểm 4 + Sử liệu 5; SGK Phước Đạt tr.26-31=Luận điểm 4, 5 + A-dục + Sử liệu 5; SGK tr.32 đường bộ (KHÔNG dùng: không liên quan mốc trước CN); ĐVSKTT NK q.IV tr.37-38=Sử liệu 2; TUTA (Ngô Đức Thọ) PDF tr.70-71=Bối cảnh -->
+<!-- coverage-sach: LMT t1 tr.17-19 Thông Biện/Đàm Thiên/Khương Tăng Hội=Bối cảnh; LMT tr.20-22 Quỳnh Viên-cửa Sót + khai quật=Luận điểm 1 + Tranh luận; LMT tr.22-23 niên đại LNCQ=Sử liệu 1; LMT tr.24-25 Hoàng Chi, giả thiết Phật Quang=Luận điểm 1 + Đường biển; LMT tr.26 truyện Nhất dạ trạch=Sử liệu 1; LMT tr.27-28 quốc tịch Phật Quang, "Phật tử đầu tiên có tên tuổi", linh thông=Luận điểm 1 + Nhận định 5; LMT tr.29-31 Hùng Vương, A-dục/Sona, Võ Cảnh, Hùng Nghị Vương=Luận điểm 1 + A-dục; LMT tr.32 Chân Nguyên, An Thiền=Sử liệu 1 + Luận điểm 1; LMT tr.33 Bát Nàn (KHÔNG dùng: sau CN, ngoài phạm vi); LMT tr.33-36 Uất kim hương=Sử liệu 4; LMT tr.36-42 Nê Lê, Giao Châu ký, phong trào tìm chùa A-dục=Sử liệu 3 + A-dục + Tranh luận; Nguyễn Lang tr.21-24 ba trung tâm, thương gia Ấn, Trần Văn Giáp=Luận điểm 2 + Đường biển; Nguyễn Lang tr.25-29 Lạc Dương/Bành Thành (tóm 1 câu, ngoài phạm vi trước CN); HT. Thích Thiện Hoa tr.3-6=Luận điểm 3; giáo trình Ch.2 PDF tr.16-27=Luận điểm 4 + Sử liệu 5; SGK Phước Đạt tr.26-31=Luận điểm 4, 5 + A-dục + Sử liệu 5; SGK tr.32 đường bộ (KHÔNG dùng: không liên quan mốc trước CN); ĐVSKTT NK q.IV tr.37-38=Sử liệu 2; TUTA (Ngô Đức Thọ) PDF tr.70-71=Bối cảnh -->
 
 ## Nguồn tham khảo
 

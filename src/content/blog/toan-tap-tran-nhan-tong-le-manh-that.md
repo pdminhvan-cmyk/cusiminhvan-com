@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Toàn tập Trần Nhân Tông gồm phần nghiên cứu 9 chương (sử liệu, tuổi trẻ, hai cuộc kháng chiến 1285 và 1288, xây dựng hòa bình, xuất gia, tư tưởng, vị trí văn học, thiền phái Trúc Lâm) và phần tác phẩm (thơ, phú, bài giảng, ngữ lục, văn, văn thư ngoại giao) kèm nguyên bản. Tác giả cho biết toàn tập cơ bản xong từ năm 1977.
+> **Tóm tắt nhanh:** Toàn tập Phật hoàng Trần Nhân Tông gồm phần nghiên cứu 9 chương (sử liệu, tuổi trẻ, hai cuộc kháng chiến 1285 và 1288, xây dựng hòa bình, xuất gia, tư tưởng, vị trí văn học, thiền phái Trúc Lâm) và phần tác phẩm (thơ, phú, bài giảng, ngữ lục, văn, văn thư ngoại giao) kèm nguyên bản. Tác giả cho biết toàn tập cơ bản xong từ năm 1977.
 
 ## Bối cảnh
 
@@ -23,7 +23,7 @@ In năm 2000 (Nxb TP. Hồ Chí Minh, khoảng 530 trang), in lại năm 2006 (N
 
 Lời tựa nêu hai sự kiện văn hóa thời Trần Nhân Tông: lần đầu tiếng Việt được dùng như ngôn ngữ hành chính chính thức của triều đình bên cạnh tiếng Hán và được ghi lại bằng minh văn; và việc vua thành lập dòng thiền Trúc Lâm Yên Tử với chủ trương cư trần lạc đạo.
 
-<div class="kinh"><div class="kinh-head">Tựa - Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tựa - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Toàn tập này về cơ bản hoàn thành vào năm 1977, nhưng đến nay mới được công bố trọn vẹn.</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

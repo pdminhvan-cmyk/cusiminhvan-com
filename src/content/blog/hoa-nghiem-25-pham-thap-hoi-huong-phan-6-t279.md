@@ -26,7 +26,7 @@ index: false
 <p class="han">菩薩摩訶薩如是迴向時，不著內，不著外；不著能緣，不著所緣；不著因，不著果；不著法，不著非法；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát ma ha tát như thị hồi hướng thời, bất trước nội, bất trước ngoại; bất trước năng duyên, bất trước sở duyên; bất trước nhân, bất trước quả; bất trước pháp, bất trước phi pháp;</p>
 <p class="viet">Ðại Bồ Tát lúc hồi hướng như thế không chấp trong chấp ngoài, không chấp năng duyên, không chấp sở duyên, chẳng chấp nhơn, chẳng chấp quả, chẳng chấp pháp, chẳng chấp phi pháp,</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 155a25–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 155a25–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Năng duyên là cái tâm đang biết, sở duyên là đối tượng được biết. Không chấp cả hai nghĩa là không dựng lên một cái tôi đang làm phước đứng đối diện với một người được nhận phước. Ngay sau đó bản Hán giải thích lý do: các pháp không có tự tánh (<span class="han">無有自性</span>), không có pháp nào để nắm lấy.
@@ -60,7 +60,7 @@ Năng duyên là cái tâm đang biết, sở duyên là đối tượng đượ
 <p class="viet">Cũng chẳng nơi tâm mà trụ trước</p>
 <p class="viet">Trí huệ rõ biết không nghiệp tánh</p>
 <p class="viet">Vì do nhơn duyên, nghiệp chẳng mất.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 156b20–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 156b20–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây là một trong những đoạn rất gần với tư duy khoa học: không có một cái nghiệp cố định nằm sẵn trong thân hay trong tâm, nhưng vì nhân duyên vận hành nên kết quả của hành động không mất. Giống như một hệ thống không có phần tử trung tâm điều khiển, mà mọi kết quả vẫn nảy sinh từ các quan hệ. Theo Hoa Nghiêm, hiểu được điều này là bước vào pháp giới (<span class="han">法界</span>), tức cái nhìn duyên khởi trùng trùng, không phải đi vào một nơi chốn nào.

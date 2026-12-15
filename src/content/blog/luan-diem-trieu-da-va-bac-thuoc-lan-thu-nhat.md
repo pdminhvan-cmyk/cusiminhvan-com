@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát cho rằng nước ta chưa từng thuộc Nam Việt của Triệu Đà, và từ thời Hùng Vương vẫn độc lập cho đến năm 43, tức giai đoạn Bắc thuộc lần thứ nhất không tồn tại. Ông dựa trên Sử ký và Tiền Hán thư, những sử liệu Trung Quốc mà ông xem là sớm và đáng tin hơn.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát cho rằng nước ta chưa từng thuộc Nam Việt của Triệu Đà, và từ thời Hùng Vương vẫn độc lập cho đến năm 43, tức giai đoạn Bắc thuộc lần thứ nhất không tồn tại. Ông dựa trên Sử ký và Tiền Hán thư, những sử liệu Trung Quốc mà ông xem là sớm và đáng tin hơn.
 
 ## Bối cảnh
 

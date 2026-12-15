@@ -25,11 +25,11 @@ index: false
 
 ## Ba tập và phạm vi
 
-Tập 1 viết về thời kỳ khởi nguyên đến khi Lý Bôn xưng đế lập nước Vạn Xuân (544), gồm 12 chương, từ dấu vết Phật giáo thời Hùng Vương, Mâu Tử, Khương Tăng Hội đến các nhà sư thế kỷ V. Tập 2 viết về giai đoạn Lý Nam Đế đến Lý Thái Tông (1054), xoay quanh dòng thiền Pháp Vân, dòng Kiến Sơ và các thiền sư tham gia dựng nước như Khuông Việt, Pháp Thuận, Vạn Hạnh. Tập 3 viết về giai đoạn Lý Thánh Tông đến Trần Thánh Tông (1278), gồm dòng thiền Thảo Đường, các cư sĩ đắc pháp, Tuệ Trung Thượng Sĩ và vua Trần Thái Tông.
+Tập 1 viết về thời kỳ khởi nguyên đến khi Lý Bôn xưng đế lập nước Vạn Xuân (544), gồm 12 chương, từ dấu vết Phật giáo thời Hùng Vương, Mâu Tử, Thiền sư Khương Tăng Hội đến các nhà sư thế kỷ V. Tập 2 viết về giai đoạn Lý Nam Đế đến Lý Thái Tông (1054), xoay quanh dòng thiền Pháp Vân, dòng Kiến Sơ và các thiền sư tham gia dựng nước như Khuông Việt, Pháp Thuận, Vạn Hạnh. Tập 3 viết về giai đoạn Lý Thánh Tông đến Trần Thánh Tông (1278), gồm dòng thiền Thảo Đường, các cư sĩ đắc pháp, Tuệ Trung Thượng Sĩ và vua Trần Thái Tông.
 
 ## Năm thời kỳ lịch sử
 
-Theo trình bày của tác giả trong buổi thuyết trình tại Viện Trần Nhân Tông (ĐHQGHN) năm 2024, lịch sử Phật giáo Việt Nam chia thành 5 thời kỳ: (1) từ khởi nguyên đến khi Lý Bôn xưng đế; (2) từ Lý Nam Đế đến Lý Thái Tông; (3) từ Lý Thánh Tông đến Trần Thánh Tông; (4) từ Trần Nhân Tông đến chúa Nguyễn Phúc Thái; (5) từ chúa Nguyễn Phúc Chu đến khi Bảo Đại thoái vị năm 1945. Ba tập đã in ứng với ba thời kỳ đầu; giới thiệu của Chốn Thiêng cho biết bộ sách dự kiến 5 tập.
+Theo trình bày của tác giả trong buổi thuyết trình tại Viện Phật hoàng Trần Nhân Tông (ĐHQGHN) năm 2024, lịch sử Phật giáo Việt Nam chia thành 5 thời kỳ: (1) từ khởi nguyên đến khi Lý Bôn xưng đế; (2) từ Lý Nam Đế đến Lý Thái Tông; (3) từ Lý Thánh Tông đến Trần Thánh Tông; (4) từ Trần Nhân Tông đến chúa Nguyễn Phúc Thái; (5) từ chúa Nguyễn Phúc Chu đến khi Bảo Đại thoái vị năm 1945. Ba tập đã in ứng với ba thời kỳ đầu; giới thiệu của Chốn Thiêng cho biết bộ sách dự kiến 5 tập.
 
 ## Phương pháp
 

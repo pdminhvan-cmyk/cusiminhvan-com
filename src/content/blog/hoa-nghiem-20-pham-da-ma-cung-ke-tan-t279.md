@@ -48,7 +48,7 @@ Phẩm này tương ứng với [phẩm Tu Di Đảnh Kệ Tán](/blog/hoa-nghie
 <p class="viet">Khắp cùng mười phương cõi</p>
 <p class="viet">Việc này rất lạ lùng</p>
 <p class="viet">Thế gian rất hi hữu.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 100a03–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 100a03–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Tâm như họa sư
@@ -126,7 +126,7 @@ Phẩm này tương ứng với [phẩm Tu Di Đảnh Kệ Tán](/blog/hoa-nghie
 <p class="viet">Hay vẽ những thế gian</p>
 <p class="viet">Ngũ uẩn từ tâm sanh</p>
 <p class="viet">Không pháp gì chẳng tạo.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a11–a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a11–a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ được xây dựng từng bước. Người họa sĩ dùng màu để vẽ ra vô số hình; màu không nằm trong tâm, tâm không nằm trong màu, nhưng không có tâm thì không có bức tranh. Rồi kinh đẩy xa hơn: người họa sĩ không thấy được chính tâm mình, nhưng mọi nét vẽ đều do tâm mà có. Tâm cũng vậy, vẽ ra năm uẩn, vẽ ra các thế gian.
@@ -184,7 +184,7 @@ Cần đọc đúng tầm của câu này. Hoa Nghiêm không nói rằng thế 
 <p class="viet">Tất cả Phật ba đời</p>
 <p class="viet">Phải quán pháp giới tánh</p>
 <p class="viet">Tất cả duy tâm tạo.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 102a23–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** ở câu thứ sáu của đoạn trên, bản Hán ghi <span class="han">造</span> (tạo), bản Việt nguồn ghi Bảo khắp các thế gian. Chữ Bảo nhiều khả năng là lỗi chép của chữ Tạo; nghĩa đúng là tâm hành tạo ra khắp các thế gian. Bài giữ nguyên văn nguồn và ghi chú tại đây.

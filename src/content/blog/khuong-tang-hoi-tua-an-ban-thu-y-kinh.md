@@ -15,7 +15,7 @@ source: "CBETA T602, T2145 (Hán) · Linh Sơn Pháp Bảo Đại Tạng Kinh (V
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài tựa An Ban Thủ Ý Kinh là văn bản quan trọng nhất còn lại do chính Khương Tăng Hội viết. Ông xem An ban là "Đại thừa của chư Phật", dùng để trị sáu tình, mô tả các bậc thiền từ đếm hơi thở đến tâm sáng, và kể việc học kinh với ba thầy Hàn Lâm, Bì Nghiệp, Trần Tuệ.
+> **Tóm tắt nhanh:** Bài tựa An Ban Thủ Ý Kinh là văn bản quan trọng nhất còn lại do chính Thiền sư Khương Tăng Hội viết. Ông xem An ban là "Đại thừa của chư Phật", dùng để trị sáu tình, mô tả các bậc thiền từ đếm hơi thở đến tâm sáng, và kể việc học kinh với ba thầy Hàn Lâm, Bì Nghiệp, Trần Tuệ.
 
 ## Bối cảnh
 

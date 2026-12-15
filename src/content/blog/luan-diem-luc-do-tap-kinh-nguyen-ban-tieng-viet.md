@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Lê Mạnh Thát cho rằng Lục Độ Tập Kinh, do Khương Tăng Hội dịch sang chữ Hán, có nguyên bản bằng tiếng Việt chứ không phải tiếng Phạn. Ông dựa vào những câu văn Hán có cấu trúc theo ngữ pháp Việt và việc tập kinh giữ các chi tiết gắn với văn hóa Việt như tình tiết trăm trứng.
+> **Tóm tắt nhanh:** Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát cho rằng Lục Độ Tập Kinh, do Thiền sư Khương Tăng Hội dịch sang chữ Hán, có nguyên bản bằng tiếng Việt chứ không phải tiếng Phạn. Ông dựa vào những câu văn Hán có cấu trúc theo ngữ pháp Việt và việc tập kinh giữ các chi tiết gắn với văn hóa Việt như tình tiết trăm trứng.
 
 ## Bối cảnh
 

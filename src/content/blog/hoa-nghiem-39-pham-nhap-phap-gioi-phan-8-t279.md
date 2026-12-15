@@ -28,14 +28,14 @@ index: false
 <p class="han">隨其欲樂而為現身</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tùy kỳ dục lạc nhi vi hiện thân</p>
 <p class="viet">tùy chỗ sở thích của chúng sanh mà hiện thân.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 365c15–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 365c15–c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 68: nghe pháp thì lìa tham dục - T0279</div><div class="kinh-body">
 <p class="han">若有眾生欲意所纏來詣我所，我為說法，彼聞法已，則離貪欲，得菩薩無著境界三昧</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu chúng sanh dục ý sở triền lai nghệ ngã sở, ngã vi thuyết pháp, bỉ văn pháp dĩ, tắc ly tham dục, đắc bồ tát vô trước cảnh giới tam muội</p>
 <p class="viet">Nếu có người vì lòng dục mà đến tìm ta, gặp ta thuyết pháp, họ nghe pháp rồi thời hết tham dục được Bồ Tát vô trước cảnh giới tam muội.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 365c19–a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 365c19–a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kế đó ở thành Thiện Độ, cư sĩ Tỳ Sắc Chi La (<span class="han">鞞瑟胝羅</span>, vị thứ 27), người thường cúng dường tháp Phật Chiên Đàn Tòa, dạy rằng chư Phật không thật nhập Niết-bàn.
@@ -44,7 +44,7 @@ Kế đó ở thành Thiện Độ, cư sĩ Tỳ Sắc Chi La (<span class="han"
 <p class="han">我知十方一切世界諸佛如來，畢竟無有般涅槃者，唯除為欲調伏眾生而示現耳</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tri thập phương nhất thiết thế giới chư Phật Như Lai, tất cánh vô hữu ban Niết-bàn giả, duy trừ vi dục điệu phục chúng sanh nhi thị hiện nhĩ</p>
 <p class="viet">Ta biết mười phương tất cả thế giới chư Phật Như Lai rốt ráo không có Ðức Phật nào nhập Niết Bàn, chỉ trừ ra khi vì điều phục chúng sanh mà thị hiện thôi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 366a29–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 366a29–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Nhiếp người bằng những cách bình thường
@@ -53,7 +53,7 @@ Kế đó ở thành Thiện Độ, cư sĩ Tỳ Sắc Chi La (<span class="han"
 <p class="han">我住此大悲行門，常在一切諸如來所，普現一切眾生之前。或以布施，攝取眾生；或以愛語，或以利行，或以同事，攝取眾生</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã trú thử đại bi hành môn, thường tại nhất thiết chư Như Lai sở, phổ hiện nhất thiết chúng sanh chi tiền. Hoặc dĩ bố thí, nhiếp thủ chúng sanh; hoặc dĩ ái ngữ, hoặc dĩ lợi hành, hoặc dĩ đồng sự, nhiếp thủ chúng sanh</p>
 <p class="viet">Ta trụ nơi môn đại bi hạnh này thường ở chỗ tất cả chư Phật, hiện khắp trước tất cả chúng sanh. Hoặc dùng bố thí, hoặc dùng ái ngữ, lợi hành, đồng sự để nhiếp thủ chúng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 367a16–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 367a16–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Avalokiteśvara - Gaṇḍavyūhasūtra GV30.4</div><div class="kinh-body">
@@ -78,7 +78,7 @@ Quán Tự Tại kể một chuỗi dài những nỗi sợ mình nguyện giúp
 <p class="han">我以此方便，令諸眾生離怖畏已，復教令發阿耨多羅三藐三菩提心永不退轉</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã dĩ thử phương tiện, lệnh chư chúng sanh ly bố uý dĩ, phục giáo lệnh phát a nậu đa la tam miểu tam bồ đề tâm vĩnh bất thoái chuyển</p>
 <p class="viet">Ta dùng phương tiện này làm cho chúng sanh khỏi sự bố úy, lại dạy họ phát tâm Vô thượng Bồ đề trọn chẳng thối chuyển.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 367a23–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 367a23–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Anh (84000, dịch từ Tạng), chương 60 - Toh 44, Chapter 45: The Stem Array</div><div class="kinh-body">
@@ -98,7 +98,7 @@ Thần Đại Thiên chỉ Thiện Tài về Bồ-đề tràng nước Ma Kiệt
 <p class="han">我得菩薩解脫，名：不可壞智慧藏，常以此法成就眾生</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã đắc bồ tát giải thoát, danh: bất khả hoại trí tuệ tạng, thường dĩ thử pháp thành tựu chúng sanh</p>
 <p class="viet">Ta được Bồ Tát giải thoát tên là "Bất khả hoại trí huệ tạng", ta thường dùng pháp này để thành tựu chúng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 368c19–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 368c19–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Ý nghĩa

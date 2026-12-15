@@ -17,7 +17,7 @@ index: false
 
 ## Bối cảnh
 
-Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
+Tập 1 bộ Lịch sử Phật giáo Việt Nam của GS Lê Mạnh Thát (pháp danh Hòa thượng Thích Trí Siêu) in lần đầu năm 1999 (Nxb TP. Hồ Chí Minh), trình bày giai đoạn từ khởi nguyên đến thời Lý Nam Đế (544). Toàn văn 12 chương từng được đăng trên trang Đạo Phật Ngày Nay; bản tái bản có bổ sung ra mắt năm 2023. Bài này tóm lược nội dung một chương bằng lời của ban biên tập.
 
 ## Lý Hoặc Luận trong thư tịch
 
@@ -43,7 +43,7 @@ Tác giả đặt Lý Hoặc Luận vào khoảng cuối thế kỷ II tại Gia
 
 - [Tổng quan bộ Lịch sử Phật giáo Việt Nam](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/)
 - [Chương 3: Khâu Đà La, Man Nương và Phật Pháp Vân](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-3-man-nuong-phat-phap-van/)
-- [Chương 5: Khương Tăng Hội](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-5-khuong-tang-hoi/)
+- [Chương 5: Thiền sư Khương Tăng Hội](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-5-khuong-tang-hoi/)
 - [Mâu Tử Lý Hoặc Luận: tổng quan](/blog/mau-tu-ly-hoac-luan-tong-quan/)
 - [Luận điểm: Mâu Tử viết Lý Hoặc Luận tại Giao Châu](/blog/luan-diem-mau-tu-ly-hoac-luan-viet-tai-giao-chau/)
 - [HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)

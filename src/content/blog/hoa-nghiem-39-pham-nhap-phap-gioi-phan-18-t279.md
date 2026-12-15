@@ -26,14 +26,14 @@ index: false
 <p class="han">譬如有人，唯有一子，愛念情至，忽見被人割截肢體，其心痛切不能自安</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như hữu nhân, duy hữu nhất tử, ái niệm tình chí, hốt kiến bị nhân cắt tiệt chi thể, kỳ tâm thống tiếp bất năng tự an</p>
 <p class="viet">Ví như người chỉ có một con, nên rất thương yêu. Bỗng thấy con mình bị chặt tay chân, thời trong lòng đu đớn biết ngần nào.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 405c25–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 405c25–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 75: lòng Bồ Tát - T0279</div><div class="kinh-body">
 <p class="han">菩薩摩訶薩亦復如是，見諸眾生以煩惱業墮三惡趣受種種苦，心大憂惱</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát ma ha tát diệc phục như thị, kiến chư chúng sanh dĩ phiền não nghiệp đoạ tam ác thú thọ chủng chủng khổ, tâm đại ưu não</p>
 <p class="viet">Cũng vậy, Đại Bồ Tát thấy các chúng sanh vì nghiệp phiền não mà đọa ba ác thú chịu khổ, thời trong lòng rất đau xót.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 405c25–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 405c25–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ví dụ này dễ hiểu với bất cứ ai từng thương một người. Lòng bi của Bồ Tát không phải sự thương hại từ trên nhìn xuống, mà là cái đau của người thân khi thấy người mình thương bị tổn thương.
@@ -44,7 +44,7 @@ Ví dụ này dễ hiểu với bất cứ ai từng thương một người. L�
 <p class="han">聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何於生死中，而不為生死過患所染</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thánh giả! Ngã dĩ tiên phát a nậu đa la tam miểu tam bồ đề tâm, nhi vị tri bồ tát vân hà ư sanh tử trung, nhi bất vi sanh tử quá hoạn sở nhiễm</p>
 <p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô thượng Bồ đề, mà chưa biết Bồ Tát thế nào ở trong sanh tử mà chẳng bị lỗi sanh tử làm nhiễm ?</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c06–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c06–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Anh (từ Tạng) - Toh 44, Chapter 45: The Stem Array</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bồ Tát không trốn khỏi đời để giữ mình trong sạch. Câu hỏi
 <p class="han">若諸菩薩成就十法，則能圓滿因陀羅網普智光明菩薩之行</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược chư bồ tát thành tựu thập pháp, tắc năng viên mãn nhân đà la võng phổ trí quang minh bồ tát chi hành</p>
 <p class="viet">Nầy Thiện Nam Tử ! Nếu các Bồ Tát thành-tựu mười pháp thời có thể viên mãn hạnh Bồ Tát nhơn đà la võng phổ trí quang minh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c21–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c21–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối chiếu Anh (từ Tạng) - Toh 44, Chapter 45: The Stem Array</div><div class="kinh-body">
@@ -74,14 +74,14 @@ Bồ Tát không trốn khỏi đời để giữ mình trong sạch. Câu hỏi
 <p class="han">所謂：依善知識故，得廣大勝解故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sở vị: y thiện tri thức cố, đắc quảng đại thắng giải cố</p>
 <p class="viet">Vì nương thiện tri thức. Vì được thắng giải quảng đại.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c21–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c21–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 75: thân cận thiện tri thức - T0279</div><div class="kinh-body">
 <p class="han">若菩薩親近善知識，則能精進不退修習出生無盡佛法</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược bồ tát thân cận thiện tri thức, tắc năng tinh tiến bất thoái tu tập xuất sanh vô tận Phật pháp</p>
 <p class="viet">Nầy Thiện Nam Tử ! Nếu thân cận Thiện tri thức thời Bồ Tát có thể tinh tấn bất thối tu tập xuất sanh vô tận phật pháp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c29–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c29–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Hán mở câu bằng Phật tử (<span class="han">佛子</span>), bản Việt đổi thành Thiện Nam Tử.
@@ -92,7 +92,7 @@ Bồ Tát không trốn khỏi đời để giữ mình trong sạch. Câu hỏi
 <p class="han">於自身命無所顧惜，於世樂具心不貪求，知一切法性皆平等</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư tự thân mạng vô sở cố tích, ư thế lạc cụ tâm bất tham cầu, tri nhất thiết pháp tính giai bình đẳng</p>
 <p class="viet">Không đoái tiếc thân mạng mình. Lòng chẳng tham cầu sự vui thế gian. Biết tất cả pháp tánh đều bình đẳng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c29–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 406c29–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_075" target="_blank" rel="noopener">CBETA T0279_075</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Thờ thiện tri thức ở đây không phải là phục dịch một cá nhân. Ba điều đầu cho thấy ý chính: buông bớt cái tôi, bớt chạy theo hưởng thụ, và thấy mọi pháp bình đẳng. Người học nhờ vậy mới nghe được điều thầy bạn chỉ ra.

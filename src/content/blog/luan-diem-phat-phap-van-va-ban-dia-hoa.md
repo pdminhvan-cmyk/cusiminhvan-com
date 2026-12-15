@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Từ truyện Man Nương và tượng Phật Pháp Vân ở vùng Luy Lâu, Lê Mạnh Thát cho rằng Phật giáo sớm tiếp thu tín ngưỡng mây mưa của cư dân nông nghiệp Việt, và nhờ đó thâm nhập đời sống dân gian rồi dần chuyển hóa nó theo hướng Phật giáo.
+> **Tóm tắt nhanh:** Từ truyện Man Nương và tượng Phật Pháp Vân ở vùng Luy Lâu, Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát cho rằng Phật giáo sớm tiếp thu tín ngưỡng mây mưa của cư dân nông nghiệp Việt, và nhờ đó thâm nhập đời sống dân gian rồi dần chuyển hóa nó theo hướng Phật giáo.
 
 ## Bối cảnh
 

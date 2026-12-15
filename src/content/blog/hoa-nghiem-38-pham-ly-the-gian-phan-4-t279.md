@@ -26,7 +26,7 @@ index: false
 <p class="han">不樂聽聞諸波羅蜜，假使聞說而不修行，雖亦修行多生懈怠，以懈怠故，志意狹劣，不求無上大菩提法，是為魔業</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất lạc thính văn chư ba la mật, giả sử văn thuyết nhi bất tu hành, tuy diệc tu hành đa sanh giải đãi, dĩ giải đãi cố, chí ý hẹp liệt, bất cầu vô thướng đại bồ đề pháp, thị vi ma nghiệp</p>
 <p class="viet">Chẳng thích lắng nghe các môn Ba la mật, giả sử nghe nói mà chẳng tu hành, dầu cũng tu hành mà phần nhiều lười biếng. Vì lười biếng nên chí ý hèn kém chẳng cầu pháp đại Bồ đề Vô thượng. Ðây là ma nghiệp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 307c17–a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 307c17–a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Không có hình ảnh quỷ dữ nào ở đây. Ma nghiệp (<span class="han">魔業</span>) được định nghĩa bằng hành vi: nghe mà không làm, làm mà lười, lười đến mức chí hướng thu hẹp lại. Cách nói này giúp người đọc nhìn vào mình thay vì đổ lỗi cho thế lực bên ngoài.
@@ -38,7 +38,7 @@ Không có hình ảnh quỷ dữ nào ở đây. Ma nghiệp (<span class="han"
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư chúng hội trung văn thuyết diệu pháp, bất khẳng thán mỹ lệnh nhân tín thọ, thị mạn nghiệp; hảo khởi quá mạn, tự cao lăng vật, bất kiến kỷ thất, bất tri tự đoản, thị mạn nghiệp</p>
 <p class="viet">Ở trong chúng hội nghe thuyết diệu pháp chẳng chịu khen là hay cho người khác tin thọ. Ðây là mạn nghiệp.</p>
 <p class="viet">Ưa sanh lòng quá mạn, tự cao ngạo lấn người, chẳng thấy mình lỗi, chẳng biết mình dở. Ðây là mạn nghiệp.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 308b29–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 308b29–c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Hai biểu hiện rất quen: nghe điều hay mà không chịu khen, và không thấy chỗ yếu của mình. Kinh không dừng ở việc phê phán; đặt chúng trong danh sách của Bồ-tát nghĩa là ngay người tu lâu cũng cần soi lại. Một lời khen đúng lúc cho điều tốt của người khác đã là một cách bớt mạn.
@@ -51,7 +51,7 @@ Hai biểu hiện rất quen: nghe điều hay mà không chịu khen, và khôn
 <p class="han">為現通達一切世間文字、算計、圖書、印璽種種業故，處童子地</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vi hiện thông đạt nhất thiết thế gian văn tự, toán kế, đồ thư, ấn tỷ chủng chủng nghiệp cố, xử đồng tử địa</p>
 <p class="viet">Vì hiện thông đạt tất cả văn tự, toán số, đồ thơ, ấn tỷ, những nghề nghiệp thế gian, mà thị hiện ở thân đồng tử.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 311c23–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 311c23–a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Trong mười lý do Bồ-tát hiện làm đứa trẻ, lý do đầu tiên là để thông thạo chữ viết, toán số, các nghề của đời. Hoa Nghiêm không đặt tri thức thế gian đối lập với đạo; học giỏi việc đời cũng là một cách để giúp người.

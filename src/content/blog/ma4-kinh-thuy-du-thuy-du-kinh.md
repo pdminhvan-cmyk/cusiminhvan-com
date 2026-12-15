@@ -27,7 +27,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 ## Bối cảnh
 
-Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Khác MA1-MA3, kinh này có ba lần trình bày: Đức Phật nêu bảy hạng người dưới nước, nêu lại bảy hạng người theo ví dụ về nước, rồi các Tỳ-kheo thỉnh cầu và Ngài mới giải nghĩa từng hạng. Cuối kinh, bản Hán ghi <span class="han">水喻經第四竟</span> <span class="hanviet-inline">(thủy dụ kinh đệ tứ cánh)</span>, kèm số chữ là một nghìn ba trăm tám mươi tám chữ. Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
+Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Khác MA1-MA3, kinh này có ba lần trình bày: Đức Phật nêu bảy hạng người dưới nước, nêu lại bảy hạng người theo ví dụ về nước, rồi các Tỳ-kheo thỉnh cầu và Ngài mới giải nghĩa từng hạng. Cuối kinh, bản Hán ghi <span class="han">水喻經第四竟</span> <span class="hanviet-inline">(thủy dụ kinh đệ tứ cánh)</span>, kèm số chữ là một nghìn ba trăm tám mươi tám chữ. Bản Việt dùng trong bài là của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 4 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：</p>

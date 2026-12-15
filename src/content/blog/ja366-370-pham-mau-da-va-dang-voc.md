@@ -112,7 +112,7 @@ Thiên nga cảnh báo thần cây palāsa: cây đa mọc ở chạng ba sẽ c
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Ja 367: bản Việt "Con chim Sáo" (theo chữ <span class="pali">sāḷiya</span> trong kệ đầu, "chim sáo con"); Mahāsaṅgīti <span class="pali">Sāḷiyajātaka</span>; bản Minh Châu - Trần Phương Lan đặt tên "Vị Y Sĩ Già".
+- Ja 367: bản Việt "Con chim Sáo" (theo chữ <span class="pali">sāḷiya</span> trong kệ đầu, "chim sáo con"); Mahāsaṅgīti <span class="pali">Sāḷiyajātaka</span>; bản HT. Thích Minh Châu - Trần Phương Lan đặt tên "Vị Y Sĩ Già".
 - Ja 368: bản Việt kệ 804 in "bởi vỉ" (đúng là "bởi vì"), kệ 806 in "chắc chắc" (đúng là "chắc chắn"); giữ nguyên như trang nguồn.
 - Ja 369: kệ 810 dài sáu câu trong Pāḷi (bốn, tám, mười sáu, ba mươi hai).
 - Kệ 801, 813: trên trang song ngữ lời Việt văn xuôi bị ngắt dòng xen với thơ; lời trích ở đây ghép lại đủ câu.

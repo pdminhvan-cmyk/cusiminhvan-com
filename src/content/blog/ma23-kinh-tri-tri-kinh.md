@@ -128,7 +128,7 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 
 **1. Nói nghĩa, không nói chữ.** Tôn giả Xá-lợi-phất không chối, cũng không nhận đúng nguyên câu Hắc Xỉ kể. Ông chỉ nói mình nói về nghĩa. Đức Phật đáp: người thiện nam tùy phương tiện mà nói, đã chứng trí thì nói chứng trí. Rồi Ngài thử bằng câu hỏi, không bằng lời khai.
 
-**2. Chữ 受 trong chuỗi duyên khởi.** Bản Hán viết <span class="han">有者因受</span> <span class="hanviet-inline">(hữu giả nhân thọ)</span>: ở đây 受 ứng với thủ (chấp thủ), không phải thọ. Bản Việt Tuệ Sỹ dịch là "thủ". Còn cảm thọ thì bản Hán dùng chữ 覺 trong <span class="han">三覺</span> <span class="hanviet-inline">(tam giác (giáo))</span>.
+**2. Chữ 受 trong chuỗi duyên khởi.** Bản Hán viết <span class="han">有者因受</span> <span class="hanviet-inline">(hữu giả nhân thọ)</span>: ở đây 受 ứng với thủ (chấp thủ), không phải thọ. Bản Việt HT. Thích Tuệ Sỹ dịch là "thủ". Còn cảm thọ thì bản Hán dùng chữ 覺 trong <span class="han">三覺</span> <span class="hanviet-inline">(tam giác (giáo))</span>.
 
 **3. Lời đáp gọn nhất.** Đức Phật tóm cả chuỗi: <span class="han">所覺所為，即皆是苦</span> <span class="hanviet-inline">(sở giác (giáo) sở vi (vy, vị), tức giai thị khổ)</span>. Và một câu cho phần "giữ gìn": các kết mà Sa-môn nói đến, kết ấy không có nơi ta. Hai câu này nối thẳng với [vô thường](/tra-cuu/vo-thuong/) và [khổ](/tra-cuu/kho/) trong [mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/).
 

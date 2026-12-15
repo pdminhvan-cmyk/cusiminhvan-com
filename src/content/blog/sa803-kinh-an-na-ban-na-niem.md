@@ -20,7 +20,7 @@ index: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443). Bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. **An-na-ban-na niệm** (<span class="han">安那般那念</span> <span class="hanviet-inline">(an na bàn na niệm)</span>) là phiên âm *ānāpānasati*: *āna* – hơi thở vào, *apāna* – hơi thở ra, *sati* – niệm; tức "niệm hơi thở vào ra". Con số "(3)" ở tiêu đề bản Việt cho thấy đây là một trong chuỗi kinh cùng tên về đề mục này trong Tạp A-hàm. Khác với nhiều bài kinh, SA803 không có nhân vật thưa hỏi riêng: Thế Tôn chủ động gọi và dạy chung cho chúng Tỳ-kheo.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443). Bản Việt của Thích Đức Thắng, [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. **An-na-ban-na niệm** (<span class="han">安那般那念</span> <span class="hanviet-inline">(an na bàn na niệm)</span>) là phiên âm *ānāpānasati*: *āna* – hơi thở vào, *apāna* – hơi thở ra, *sati* – niệm; tức "niệm hơi thở vào ra". Con số "(3)" ở tiêu đề bản Việt cho thấy đây là một trong chuỗi kinh cùng tên về đề mục này trong Tạp A-hàm. Khác với nhiều bài kinh, SA803 không có nhân vật thưa hỏi riêng: Thế Tôn chủ động gọi và dạy chung cho chúng Tỳ-kheo.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 803 ¶1</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：</p>

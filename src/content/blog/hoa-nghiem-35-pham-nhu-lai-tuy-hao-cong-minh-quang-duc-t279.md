@@ -24,7 +24,7 @@ Sau khi Phổ Hiền nói biển tướng của Như Lai, Phật trực tiếp n
 <p class="han">爾時，世尊告寶手菩薩言：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo bảo thủ bồ tát ngôn:</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn bảo Bửu Thủ Bồ Tát rằng:</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 255c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 255c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 ## Tấm gương Năng Chiếu
@@ -33,7 +33,7 @@ Sau khi Phổ Hiền nói biển tướng của Như Lai, Phật trực tiếp n
 <p class="han">如有玻瓈鏡，名為：能照，清淨鑒徹，與十世界其量正等；無量無邊諸國土中，一切山川、一切眾生，乃至地獄、畜生、餓鬼，所有影像皆於中現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như hữu pha ly kính, danh vi: năng chiếu, thanh tịnh giám triệt, dữ thập thế giới kỳ lượng chánh đẳng; vô lượng vô biên chư quốc thổ trung, nhất thiết sơn xuyên, nhất thiết chúng sanh, nãi chí địa ngục, súc sanh, ngạ quỷ, sở hữu ảnh tượng giai ư trung hiện.</p>
 <p class="viet">Như có cái gương pha lê tên là Năng chiếu, gương này trong sạch sáng suốt, lớn vô lượng vô biên bằng mười thế giới. Trong các quốc độ, tất cả hình tượng của núi sông, của mọi loài, nhẫn đến ngạ quỷ, súc sanh, địa ngục đều hiện trong gương đó.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 256c02–a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 256c02–a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Hán nói gương lớn bằng mười thế giới, và cảnh của vô lượng vô biên cõi nước đều hiện trong gương; bản Việt nguồn gắn chữ vô lượng vô biên vào kích thước tấm gương.
@@ -46,7 +46,7 @@ Sau khi Phổ Hiền nói biển tướng của Như Lai, Phật trực tiếp n
 <p class="viet">Này chư Thiên Tử! Cũng vậy, tất cả các nghiệp dầu hay xuất sanh các quả báo mà không chỗ đến và đi.</p>
 <p class="viet">Ví như nhà huyễn thuật, huyễn hoặc mắt người. Phải biết các nghiệp cũng như vậy.</p>
 <p class="viet">Nếu biết được như trên đây, thời là chơn thiệt sám hối tất cả tội ác đều được thanh tịnh.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 256c02–a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 256c02–a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đoạn này cần đọc cẩn thận. Kinh không nói nghiệp không có quả: câu đầu khẳng định nghiệp vẫn sanh quả báo. Điều kinh phủ nhận là một thực thể nghiệp cố định đi vào, đi ra như vật. Bóng trong gương có thật hiện, nhưng không từ đâu vào gương. Hiểu nghiệp do duyên mà thành, không có tự tánh, là sám hối chân thật; vì thế sám hối ở đây là thấy rõ, không phải nghi thức hay sự mua chuộc tội lỗi.

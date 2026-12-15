@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Theo Cao Tăng Truyện, cha Khương Tăng Hội là người Khương Cư buôn bán ở Giao Chỉ. Lê Mạnh Thát giả thiết mẹ ông có thể là người Việt, ông sinh trưởng, xuất gia và học đạo tại Giao Chỉ trước khi sang Kiến Nghiệp năm 247, nên có thể xem là một thiền sư Việt Nam.
+> **Tóm tắt nhanh:** Theo Cao Tăng Truyện, cha Thiền sư Khương Tăng Hội là người Khương Cư buôn bán ở Giao Chỉ. Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát giả thiết mẹ ông có thể là người Việt, ông sinh trưởng, xuất gia và học đạo tại Giao Chỉ trước khi sang Kiến Nghiệp năm 247, nên có thể xem là một thiền sư Việt Nam.
 
 ## Bối cảnh
 

@@ -25,7 +25,7 @@ Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [
 
 ## Bối cảnh
 
-Một thời [Đức Phật](/tra-cuu/duc-phat/) ở nước [Xá-vệ](/tra-cuu/savatthi/) (Sāvatthī), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) (Jetavana, Kỳ-đà Lâm), vườn ông [Cấp cô độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika). Đây là bài kinh do chính Thế Tôn khởi xướng: Ngài gọi các Tỳ-kheo rồi thuyết giảng, không có người đến hỏi. Tên Hán của kinh là <span class="han">受法經</span> (Thọ Pháp Kinh); chữ "thọ pháp" nghĩa là *lãnh lấy, nhận giữ một pháp* — một lối sống hay lối tu mà người ta chấp nhận và thực hành. Trung A-hàm còn một **Kinh Thọ Pháp (II)** kế sau (MA175) khai triển rộng hơn; bài này là **Kinh Thọ Pháp (I)**. Bản Việt do [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch.
+Một thời [Đức Phật](/tra-cuu/duc-phat/) ở nước [Xá-vệ](/tra-cuu/savatthi/) (Sāvatthī), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) (Jetavana, Kỳ-đà Lâm), vườn ông [Cấp cô độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika). Đây là bài kinh do chính Thế Tôn khởi xướng: Ngài gọi các Tỳ-kheo rồi thuyết giảng, không có người đến hỏi. Tên Hán của kinh là <span class="han">受法經</span> (Thọ Pháp Kinh); chữ "thọ pháp" nghĩa là *lãnh lấy, nhận giữ một pháp* — một lối sống hay lối tu mà người ta chấp nhận và thực hành. Trung A-hàm còn một **Kinh Thọ Pháp (II)** kế sau (MA175) khai triển rộng hơn; bài này là **Kinh Thọ Pháp (I)**. Bản Việt do [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 174 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>

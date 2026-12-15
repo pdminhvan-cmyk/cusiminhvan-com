@@ -164,7 +164,7 @@ Nghe Thế Tôn khen Tôn giả Mahākaccāna, Tôn giả [Ānanda](/tra-cuu/ana
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN18 có bản song song trong Hán tạng là **MA115 — Kinh Mật Hoàn Dụ** (<span class="han">蜜丸喻經</span>, Trung A-hàm 115, Tuệ Sỹ dịch). Bài này chỉ đối chiếu với MA115 (đã đăng trên trang này: [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/)); các bản khác (nếu có trong danh mục SuttaCentral) **chưa đối chiếu**.
+Theo danh mục tương đương của SuttaCentral, MN18 có bản song song trong Hán tạng là **MA115 — Kinh Mật Hoàn Dụ** (<span class="han">蜜丸喻經</span>, Trung A-hàm 115, Hòa thượng Thích Tuệ Sỹ dịch). Bài này chỉ đối chiếu với MA115 (đã đăng trên trang này: [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/)); các bản khác (nếu có trong danh mục SuttaCentral) **chưa đối chiếu**.
 
 Phần **giáo lý cốt lõi** — chuỗi từ căn–cảnh–thức qua xúc đến hý luận/phân biệt, hai vế "có duyên thì thi thiết được / không duyên thì không", và ảnh dụ bánh mật đặt tên kinh — **trùng khớp** giữa hai bản. Khác nhau chủ yếu ở cách diễn đạt và vài chi tiết tự sự:
 

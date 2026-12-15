@@ -27,7 +27,7 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bồ tát ly ngã tưởng cố, thượng bất ái tự thân, hà huống tư tài, thị cố vô hữu bất hoạt uý; bất ư tha sở hy cầu cung dưỡng, duy chuyên cấp thí nhất thiết chúng sanh, thị cố vô hữu ác danh uý;</p>
 <p class="viet">Vì Bồ Tát này đã lìa ngã tưởng, thân mình còn không mến tiếc huống là của cải, vì thế nên không kinh sợ về sự không sống.</p>
 <p class="viet">Vì Bồ Tát này không trông cầu người khác cúng dường mình, chỉ chuyên cấp thí tất cả chúng sanh nên không kinh sợ về sự tiếng xấu.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 181a27–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 181a27–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: năm nỗi sợ - Daśabhūmikasūtra DBh1.80</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Năm nỗi sợ khớp nhau ở cả bốn bản: sợ không sống được (<
 <p class="han">所謂：眾生界盡、世界盡、虛空界盡、法界盡、涅槃界盡、佛出現界盡、如來智界盡、心所緣界盡、佛智所入境界界盡、世間轉法轉智轉界盡。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sở vị: chúng sanh giới tận, thế giới tận, hư không giới tận, pháp giới tận, Niết-bàn giới tận, Phật xuất hiện giới tận, Như Lai trí giới tận, tâm sở duyên giới tận, Phật trí sở nhập cảnh giới giới tận, thế gian chuyển pháp chuyển trí chuyển giới tận.</p>
 <p class="viet">Chúng sanh giới tận, thế giới tận, hư không giới tận, pháp giới tận, Như Lai giới tận, tâm sở duyên giới tận, Phật trí sở nhập cảnh giới giới tận, thế gian chuyển pháp chuyển trí chuyển giới tận.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 182b08–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 182b08–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Ngay sau đó bản Hán nói: vì cõi chúng sinh không thể cạn, nên đại nguyện và căn lành của Bồ-tát cũng không cạn. Đây không phải lời hứa phóng đại, mà là cách đặt mục tiêu: lòng thương không có hạn chót.

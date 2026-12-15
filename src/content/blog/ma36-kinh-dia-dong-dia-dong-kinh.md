@@ -31,7 +31,7 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 ## Bối cảnh
 
-Đức Phật ở nước Kim Cang. Bản Hán ghi <span class="han">城名曰地</span> <span class="hanviet-inline">(thành danh viết địa)</span>; bản Việt của Tuệ Sỹ dịch là "thành Viết-địa". Đất rung chuyển dữ dội, gió lớn nổi bốn phía, sao chổi hiện bốn phương, nhà cửa tường vách sụp đổ. A-nan sợ hãi, lông dựng, đến hỏi Đức Phật có mấy nhân duyên khiến đất động.
+Đức Phật ở nước Kim Cang. Bản Hán ghi <span class="han">城名曰地</span> <span class="hanviet-inline">(thành danh viết địa)</span>; bản Việt của Hòa thượng Thích Tuệ Sỹ dịch là "thành Viết-địa". Đất rung chuyển dữ dội, gió lớn nổi bốn phía, sao chổi hiện bốn phương, nhà cửa tường vách sụp đổ. A-nan sợ hãi, lông dựng, đến hỏi Đức Phật có mấy nhân duyên khiến đất động.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 

@@ -153,7 +153,7 @@ Bài kệ đầu hỏi nên chọn ai trong bốn người: người có vóc d�
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
 - Từ Nhóm Hai Kệ Ngôn, bản Việt đánh số bài kệ liên tục, không theo số chuyện; bài trên site ghi số kệ trong ngoặc.
-- Ja 199, bài kệ 249: trên trang song ngữ, lời Việt bị chen hai câu thơ của bản Minh Châu - Trần Phương Lan ("Cả hai, ta không nhẫn, / Cả hai, ta không ưa."); bài chỉ trích phần văn xuôi của Tỳ khưu Indacanda.
+- Ja 199, bài kệ 249: trên trang song ngữ, lời Việt bị chen hai câu thơ của bản HT. Thích Minh Châu - Trần Phương Lan ("Cả hai, ta không nhẫn, / Cả hai, ta không ưa."); bài chỉ trích phần văn xuôi của Tỳ khưu Indacanda.
 
 ## Ý nghĩa
 

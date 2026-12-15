@@ -27,7 +27,7 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà đẳng vi thập? Sở vị: chánh trực tâm, nhu nhuyễn tâm, kham năng tâm, điệu phục tâm, tịch tĩnh tâm, thuần thiện tâm, bất tạp tâm, vô cố luyến tâm, quảng tâm, đại tâm.</p>
 <p class="viet">Ðây là mười thứ thâm tâm:</p>
 <p class="viet">Tâm chánh trực, tâm nhu nhuyến, tâm kham năng, tâm điều phục, tâm tịch tịnh, tâm thuần thiện, tâm chẳng tạp, tâm không cố luyến, tâm rộng, tâm lớn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 185a16–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 185a16–a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: mười tâm ý lạc - Daśabhūmikasūtra DBh2.1</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Mười tâm khớp theo đúng thứ tự: chánh trực (<span class="han">正
 <p class="han">性自遠離一切殺生，不畜刀杖，不懷怨恨，有慚有愧，仁恕具足，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tính tự viễn ly nhất thiết sát sanh, bất súc đao trượng, bất hoài oán hận, hữu tàm hữu quý, nhân thứ cụ túc,</p>
 <p class="viet">Bồ Tát trụ Ly Cấu Ðịa thời tánh tự xa rời tất cả sát sanh, chẳng chứa dao gậy, chẳng có lòng oán hận, có tàm có quý, đầy đủ lòng nhơn thứ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 185a21–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 185a21–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Daśabhūmika: tự nhiên đủ mười nghiệp đạo lành - Daśabhūmikasūtra DBh2.2</div><div class="kinh-body">

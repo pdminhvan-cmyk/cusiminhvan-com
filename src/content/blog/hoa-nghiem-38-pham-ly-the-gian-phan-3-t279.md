@@ -28,7 +28,7 @@ index: false
 <p class="viet">Ðầu gánh đội chúng sanh, vì thành tựu tướng nhục kế trên đảnh.</p>
 <p class="viet">Ðầu chẳng khinh tiện người, vì ở tất cả chỗ thường là bực tôn thắng.</p>
 <p class="viet">Ðầu Bát nhã Ba la mật, vì trưởng dưỡng tất cả pháp công đức.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 302c08–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 302c08–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Cái đầu thường gắn với kiêu hãnh: ngẩng đầu, cúi đầu. Kinh đặt cái đầu tôn thắng cạnh cái đầu chẳng khinh người, như muốn nói sự cao quý thật sự không cần hạ thấp ai.
@@ -42,7 +42,7 @@ Cái đầu thường gắn với kiêu hãnh: ngẩng đầu, cúi đầu. Kinh
 <p class="viet">Nghe những hơi thơm, không cho đó là thơm.</p>
 <p class="viet">Thơm hôi đều nghe tâm Bồ Tát bình đẳng.</p>
 <p class="viet">Chẳng thơm chẳng hôi thời an trụ nơi xả.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 303a07–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 303a07–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Chữ Hán <span class="han">聞</span> vừa là nghe vừa là ngửi; bản Việt nguồn giữ chữ nghe. Ở đây nghĩa là ngửi.
@@ -57,7 +57,7 @@ Cái đầu thường gắn với kiêu hãnh: ngẩng đầu, cúi đầu. Kinh
 <p class="viet">Thạnh tịnh bi, không bạn bè, vì riêng mình phát tâm đó.</p>
 <p class="viet">Thạnh tịnh bi, không mỏi nhàm, vì thay thế tất cả chúng sanh thọ khổ chẳng cho là nhọc.</p>
 <p class="viet">Thạnh tịnh bi, thọ sanh ở xứ nạn, vì cứu độ chúng sanh nạn.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 305c19–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 305c19–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú bản dịch:** Bản Việt nguồn in Thạnh tịnh bi, đối chiếu Hán <span class="han">清淨悲</span> là thanh tịnh bi; giữ nguyên chánh tả nguồn trong khối trích.

@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Trong lời tựa tập 2, Lê Mạnh Thát phê bình hai lối phân kỳ cũ (theo dòng thiền và theo triều đại) và đề nghị chia lịch sử Phật giáo Việt Nam thành 5 thời kỳ: khởi nguyên đến Lý Nam Đế; Lý Nam Đế đến Lý Thái Tông; Lý Thánh Tông đến Trần Thánh Tông; Trần Nhân Tông đến chúa Nguyễn Phúc Thái; Nguyễn Phúc Chu đến 1945.
+> **Tóm tắt nhanh:** Trong lời tựa tập 2, Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát phê bình hai lối phân kỳ cũ (theo dòng thiền và theo triều đại) và đề nghị chia lịch sử Phật giáo Việt Nam thành 5 thời kỳ: khởi nguyên đến Lý Nam Đế; Lý Nam Đế đến Lý Thái Tông; Lý Thánh Tông đến Trần Thánh Tông; Phật hoàng Trần Nhân Tông đến chúa Nguyễn Phúc Thái; Nguyễn Phúc Chu đến 1945.
 
 ## Bối cảnh
 

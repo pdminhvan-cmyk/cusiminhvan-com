@@ -26,7 +26,7 @@ index: false
 <p class="han">佛子！譬如大海，能安、能受、能攝、能持一大龍王所霔大雨；若二、若三乃至無量諸龍王雨，於一念間一時霔下，皆能安、能受、能攝、能持。何以故？以是無量廣大器故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tử! Thí như đại hải, năng an, năng thọ, năng nhiếp, năng trì nhất đại long vương sở 霔 đại vũ; nhược nhị, nhược tam nãi chí vô lượng chư long vương vũ, ư nhất niệm gian nhất thời 霔 hạ, giai năng an, năng thọ, năng nhiếp, năng trì. Hà dĩ cố? Dĩ thị vô lượng quảng đại khí cố.</p>
 <p class="viet">Ví như đại hải có thể an thọ nhiếp trì trận mưa lớn của một Long Vương, hoặc hai, hoặc ba, nhẫn đến vô lượng Long Vương đồng thời làm mưa lớn. Vì đại hải rộng lớn vô lượng.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 206c19–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 206c19–a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Anh (84000, dịch từ Tạng), chương 31 - Toh 44, Chapter 31: The Ten Bhumis</div><div class="kinh-body">
@@ -42,7 +42,7 @@ Hán, Việt, Anh cùng một lý do: biển nhận được vì biển rộng l
 <p class="han">此地菩薩以自願力，起大悲雲，震大法雷，通、明、無畏以為電光，福德、智慧而為密雲，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử địa bồ tát dĩ tự nguyện lực, khởi đại bi vân, chấn đại pháp lôi, thông, minh, vô uý dĩ vi điện quang, phúc đức, trí tuệ nhi vi mật vân,</p>
 <p class="viet">Chư Phật tử! Bực Bồ Tát nầy dùng tự nguyện lực nổi mây phước đức đại bi, chấn sấm đại pháp, nháng chớp trí huệ vô úy,</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 207a16–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 207a16–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Anh (84000, dịch từ Tạng), chương 31 - Toh 44, Chapter 31: The Ten Bhumis</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Hán, Việt, Anh cùng một lý do: biển nhận được vì biển rộng l
 <p class="han">隨諸眾生心之所樂，霔甘露雨，滅除一切眾惑塵焰。是故此地名為：法雲。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tùy chư chúng sanh tâm chi sở lạc, 霔 cam lộ vũ, diệt trừ nhất thiết chúng hoặc trần diễm. Thị cố thử địa danh vi: pháp vân.</p>
 <p class="viet">tùy tâm sở thích của chúng sanh mà tuôn mưa đại pháp dập tắt lửa phiền hoặc. Do đây hiệu là Pháp Vân Ðịa.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 207a16–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 207a16–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Cả cảnh trời mưa được dùng làm ẩn dụ: mây là đại bi, sấm là tiếng pháp, chớp là trí tuệ và không sợ hãi, mưa là lời dạy làm mát lửa phiền não. Mưa rơi tùy theo điều chúng sinh ưa thích, nghĩa là lời dạy hợp với từng người.
@@ -67,7 +67,7 @@ Cả cảnh trời mưa được dùng làm ẩn dụ: mây là đại bi, sấm
 <p class="han">或隨心念，於一塵中置一世界須彌盧等一切山川，塵相如故，世界不減；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc tùy tâm niệm, ư nhất trần trung trí nhất thế giới tu di lô đẳng nhất thiết sơn xuyên, trần tương như cố, thế giới bất giảm;</p>
 <p class="viet">Hoặc tùy tâm niệm nơi trong một vi trần để một thế giới núi Tu Di, sông, biển, v.v… mà thể tướng của vi trần kia vẫn như cũ, trong đó tất cả thế giới đều hiện rõ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 207b07–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 207b07–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Đây không phải mô tả vật lý về kích thước. Hoa Nghiêm dùng hình ảnh một hạt bụi chứa cả thế giới để nói về duyên khởi trùng trùng: mỗi sự vật nhỏ đều mang dấu vết của toàn bộ các điều kiện làm nên nó, như [lưới Đế Thích](/blog/hoa-nghiem-an-du-luoi-de-thich-va-vu-tru-quan/) mỗi viên ngọc phản chiếu mọi viên khác. Người học khoa học có thể liên tưởng: một tế bào mang mã di truyền của cả cơ thể, nhưng đó chỉ là phép so sánh gợi ý, không phải điều kinh khẳng định.

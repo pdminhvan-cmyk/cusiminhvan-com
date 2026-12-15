@@ -102,7 +102,7 @@ Tôn giả Đại Ca-chiên-diên không nhận lời ngay. Ngài nêu một **t
 <span class="kinh-cite">MA 165 - T26 0697c02–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
-Ghi chú bản dịch: bản Hán kể **sáu** phẩm hiệu — <span class="han">是眼、是智、是義、是法，法主、法將</span> <span class="hanviet-inline">(thị nhãn, thị trí, thị nghĩa, thị pháp, pháp chủ, pháp tương)</span> (là Mắt, là Trí, là Nghĩa, **là Pháp**, Pháp chủ, Pháp tướng); bản Việt Tuệ Sỹ ở đây lược còn **năm** ("Con Mắt, Trí, Nghĩa, Pháp chủ, Pháp tướng"), bỏ chữ *là Pháp* (<span class="han">是法</span> <span class="hanviet-inline">(thị pháp)</span>). Danh sách này ngắn hơn hẳn **mười một** phẩm hiệu trong bản Pāḷi MN133.
+Ghi chú bản dịch: bản Hán kể **sáu** phẩm hiệu — <span class="han">是眼、是智、是義、是法，法主、法將</span> <span class="hanviet-inline">(thị nhãn, thị trí, thị nghĩa, thị pháp, pháp chủ, pháp tương)</span> (là Mắt, là Trí, là Nghĩa, **là Pháp**, Pháp chủ, Pháp tướng); bản Việt HT. Thích Tuệ Sỹ ở đây lược còn **năm** ("Con Mắt, Trí, Nghĩa, Pháp chủ, Pháp tướng"), bỏ chữ *là Pháp* (<span class="han">是法</span> <span class="hanviet-inline">(thị pháp)</span>). Danh sách này ngắn hơn hẳn **mười một** phẩm hiệu trong bản Pāḷi MN133.
 
 Các Tỳ-kheo đồng ý đúng là nên hỏi Phật, nhưng vẫn nài rằng Tôn giả được Thế Tôn tán thán, đủ sức giải thích, nên xin Ngài thương xót mà giảng rộng. Bấy giờ Tôn giả Đại Ca-chiên-diên mới nhận lời.
 

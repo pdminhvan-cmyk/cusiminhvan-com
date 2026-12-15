@@ -15,7 +15,7 @@ source: "Wikisource tiếng Việt"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Tảo mai II là một bài thất ngôn bát cú của Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo Wikisource tiếng Việt.
+> **Tóm tắt nhanh:** Bài thơ Tảo mai II là một bài thất ngôn bát cú của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo Wikisource tiếng Việt.
 
 ## Bối cảnh
 
@@ -62,7 +62,7 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 
 ## Tra cứu trong bài
 
-- [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
+- [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/)
 
 ## Đọc tiếp
 

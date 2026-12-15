@@ -120,7 +120,7 @@ Ba kệ đầu khen niềm ao ước: dây leo cõi trời nghìn năm mới có
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Ja 376: bản Việt "Gã Chèo Đò"; Mahāsaṅgīti <span class="pali">Avāriyajātaka</span> (kệ 850 nhắc "người cha của nàng Avāriyā"); bản Minh Châu - Trần Phương Lan dịch "Người Lái Đò".
+- Ja 376: bản Việt "Gã Chèo Đò"; Mahāsaṅgīti <span class="pali">Avāriyajātaka</span> (kệ 850 nhắc "người cha của nàng Avāriyā"); bản HT. Thích Minh Châu - Trần Phương Lan dịch "Người Lái Đò".
 - Ja 380: bản Việt "Nàng Āsaṅkā"; Mahāsaṅgīti <span class="pali">Āsaṅkajātaka</span>.
 - Lỗi in trên trang nguồn, giữ nguyên khi trích: kệ 854 "khổi vàng" (khối vàng), kệ 880 "đi dến"; kệ 857 đóng ngoặc bằng dấu " thẳng.
 

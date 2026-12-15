@@ -16,7 +16,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Trong Nghiên cứu về Thiền uyển tập anh, Lê Mạnh Thát khảo truyền bản và tác giả của sách. Ở lần tái bản, dựa vào văn bia đời Mạc, ông suy ra thiền sư Kim Sơn có thể đã sống ở tháp Kim Sơn trên núi Nguyệt Áng (vùng Hải Dương).
+> **Tóm tắt nhanh:** Trong Nghiên cứu về Thiền uyển tập anh, Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát khảo truyền bản và tác giả của sách. Ở lần tái bản, dựa vào văn bia đời Mạc, ông suy ra thiền sư Kim Sơn có thể đã sống ở tháp Kim Sơn trên núi Nguyệt Áng (vùng Hải Dương).
 
 ## Bối cảnh
 

@@ -26,7 +26,7 @@ Phẩm trước, Đại phẩm (MA117-141): bắt đầu từ [MA117 - Kinh Nhu 
 
 ## Bối cảnh
 
-Kinh thuộc **Chương 12 — Phẩm Phạm chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>) của Trung A-hàm, Hán dịch do ngài Tăng-già-đề-bà (Saṅghadeva) đời Đông Tấn, bản Việt HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi "<span class="han">二千九百八十八字</span> <span class="hanviet-inline">(nhị thiên cửu bách bát thập bát tự)</span>" — hai nghìn chín trăm tám mươi tám chữ. Chuyện mở ra tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng Lâm thuộc [vườn Cấp Cô Độc](/tra-cuu/anathapindika/). Hai nhân vật dẫn chuyện là **Dị học Ti-lô** (<span class="han">卑盧異學</span> <span class="hanviet-inline">(ti lư dị học)</span>; Pāḷi *Pilotika*, một du sĩ trẻ thuộc dòng họ Bà-ta — *Vacchāyana*) và **Bà-la-môn Sanh Văn** (<span class="han">生聞</span> <span class="hanviet-inline">(sinh văn)</span>; Pāḷi *Jāṇussoṇi*, một Bà-la-môn lỗi lạc thường ở Xá-vệ, hay đến thảo luận với Phật). Người ngoài giáo đoàn gọi Phật là "Sa-môn Cù-đàm".
+Kinh thuộc **Chương 12 — Phẩm Phạm chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>) của Trung A-hàm, Hán dịch do ngài Tăng-già-đề-bà (Saṅghadeva) đời Đông Tấn, bản Việt HT. [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi "<span class="han">二千九百八十八字</span> <span class="hanviet-inline">(nhị thiên cửu bách bát thập bát tự)</span>" — hai nghìn chín trăm tám mươi tám chữ. Chuyện mở ra tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng Lâm thuộc [vườn Cấp Cô Độc](/tra-cuu/anathapindika/). Hai nhân vật dẫn chuyện là **Dị học Ti-lô** (<span class="han">卑盧異學</span> <span class="hanviet-inline">(ti lư dị học)</span>; Pāḷi *Pilotika*, một du sĩ trẻ thuộc dòng họ Bà-ta — *Vacchāyana*) và **Bà-la-môn Sanh Văn** (<span class="han">生聞</span> <span class="hanviet-inline">(sinh văn)</span>; Pāḷi *Jāṇussoṇi*, một Bà-la-môn lỗi lạc thường ở Xá-vệ, hay đến thảo luận với Phật). Người ngoài giáo đoàn gọi Phật là "Sa-môn Cù-đàm".
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 146 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，卑盧異學平旦則從舍衛國出，往詣佛所，稽首作禮，却坐一面。佛為彼說法，勸發渴仰，成就歡喜，無量方便為彼說法，勸發渴仰，成就歡喜已，默然而住。</p>
@@ -57,7 +57,7 @@ Ti-lô đáp: hạng nào mới biết được Thế Tôn nơi vắng vẻ họ
 <span class="kinh-cite">MA 146 - T26 0656a29–0656b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma146/vi/tue_sy" target="_blank" rel="noopener">ma146/vi/tue_sy</a>)</span>
 </div></div>
 
-Chữ Hán dịch *bốn cú nghĩa* (<span class="han">四句義</span> <span class="hanviet-inline">(tứ cú nghĩa)</span>) từ Pāḷi *cattāri padāni*. Theo cước chú Tuệ Sỹ, *pada* vừa nghĩa là **dấu chân** vừa nghĩa là **câu văn**; bản Hán hiểu theo nghĩa "câu", nên "bốn dấu chân" của bản Pāḷi thành "bốn cú nghĩa" ở đây.
+Chữ Hán dịch *bốn cú nghĩa* (<span class="han">四句義</span> <span class="hanviet-inline">(tứ cú nghĩa)</span>) từ Pāḷi *cattāri padāni*. Theo cước chú HT. Thích Tuệ Sỹ, *pada* vừa nghĩa là **dấu chân** vừa nghĩa là **câu văn**; bản Hán hiểu theo nghĩa "câu", nên "bốn dấu chân" của bản Pāḷi thành "bốn cú nghĩa" ở đây.
 
 ## Khuôn chung của bốn cú nghĩa
 
@@ -224,7 +224,7 @@ Kế đó vị ấy **thủ hộ các căn**: mắt thấy sắc không chấp t
 <span class="kinh-cite">MA 146 - T26 0657c01–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma146/vi/tue_sy" target="_blank" rel="noopener">ma146/vi/tue_sy</a>)</span>
 </div></div>
 
-*Lưu ý bản dịch:* bản Hán ghi "không đắm nhiễm **vị** của sắc" (<span class="han">不味色</span> <span class="hanviet-inline">(bất vị sắc)</span>); theo cước chú Tuệ Sỹ, chữ Pāḷi gốc là *mā anuvyañjanaggāhī* — "chớ nắm bắt **tùy tướng** (chi tiết nhỏ)" — nhưng bản Hán hiểu *vyañjana* thành "vị/gia vị". Cụm "<span class="han">謂忿諍故</span> <span class="hanviet-inline">(vị phẫn tránh cố)</span>" (vì sự phẫn nộ, tranh cãi) cũng có thể do Hán dịch nhầm chữ *adhikaraṇa* (nguyên nhân) thành "tranh cãi".
+*Lưu ý bản dịch:* bản Hán ghi "không đắm nhiễm **vị** của sắc" (<span class="han">不味色</span> <span class="hanviet-inline">(bất vị sắc)</span>); theo cước chú HT. Thích Tuệ Sỹ, chữ Pāḷi gốc là *mā anuvyañjanaggāhī* — "chớ nắm bắt **tùy tướng** (chi tiết nhỏ)" — nhưng bản Hán hiểu *vyañjana* thành "vị/gia vị". Cụm "<span class="han">謂忿諍故</span> <span class="hanviet-inline">(vị phẫn tránh cố)</span>" (vì sự phẫn nộ, tranh cãi) cũng có thể do Hán dịch nhầm chữ *adhikaraṇa* (nguyên nhân) thành "tranh cãi".
 
 Rồi vị ấy **biết rõ chân chánh mọi oai nghi** (ra vào, co duỗi, cúi ngước, đắp y, đi đứng nằm ngồi ngủ nghỉ nói năng), và **sống cô độc nơi xa vắng** — rừng vắng, gốc cây, sườn non, động đá, bãi tha ma — trải ni-sư-đàn, ngồi kiết già, đoạn trừ tâm tham lam trước tài vật người khác.
 

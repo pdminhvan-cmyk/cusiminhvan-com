@@ -113,8 +113,8 @@ Người đánh bạc thua, gọi con khỉ là "bạn có khuôn mặt đẹp" 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
 - Ja 361: kệ 771 (bản Việt) giống hệt kệ 779 của Ja 363, Pāḷi cũng trùng (<span class="pali">Na so mitto yo sadā appamatto</span>).
-- Ja 365: Mahāsaṅgīti ghi <span class="pali">Ahituṇḍikajātaka</span>; bản Minh Châu - Trần Phương Lan ghi Ahigundika ("Người Luyện Rắn").
-- Kệ 772, 777, 782, 784, 785: trên trang song ngữ lời thơ bản Minh Châu - Trần Phương Lan (hoặc lời văn xuôi Anh-Việt) dính liền sau văn xuôi Indacanda; kệ 783 bị ngắt dòng. Lời trích ở đây chỉ lấy phần văn xuôi Indacanda.
+- Ja 365: Mahāsaṅgīti ghi <span class="pali">Ahituṇḍikajātaka</span>; bản HT. Thích Minh Châu - Trần Phương Lan ghi Ahigundika ("Người Luyện Rắn").
+- Kệ 772, 777, 782, 784, 785: trên trang song ngữ lời thơ bản HT. Thích Minh Châu - Trần Phương Lan (hoặc lời văn xuôi Anh-Việt) dính liền sau văn xuôi Indacanda; kệ 783 bị ngắt dòng. Lời trích ở đây chỉ lấy phần văn xuôi Indacanda.
 
 ## Ý nghĩa
 

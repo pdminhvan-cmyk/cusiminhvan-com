@@ -56,7 +56,7 @@ Hoa Nghiêm thường giảng một nội dung hai lần: một lần bằng vă
 <p class="viet">Hoặc pháp có tánh và vô tánh</p>
 <p class="viet">Các thứ sai biệt thuộc lẫn nhau</p>
 <p class="viet">Người này nghe được rồi rốt ráo.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 087b29–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 087b29–c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Người ở bậc Bất thối được nghe những điều tưởng chừng mâu thuẫn: Phật có hay không, trí Phật hết hay không hết, ba đời một tướng hay nhiều tướng. Bài kệ không chọn một vế, mà chỉ ra rằng các mặt ấy **nương nhau mà thành**. Một tức là nhiều, nhiều tức là một là câu cốt lõi của Hoa Nghiêm, có thể hiểu theo ngôn ngữ ngày nay: một sự vật là giao điểm của vô số quan hệ, và vô số quan hệ ấy chỉ hiện ra qua từng sự vật cụ thể. Văn tùy nghĩa, nghĩa tùy văn nhắc rằng lời và ý cần đọc cùng nhau, không bám vào chữ mà bỏ nghĩa.
@@ -124,7 +124,7 @@ Người ở bậc Bất thối được nghe những điều tưởng chừng m
 <p class="viet">Sung mãn tất cả cõi chúng sanh</p>
 <p class="viet">Chúng trí cùng nói không hết được</p>
 <p class="viet">Huống là bao nhiêu diệu hạnh khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088a17–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 088a17–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kinh dùng những phép so sánh cực đại: có người cân được mọi thế giới bằng một sợi lông, chấm cạn biển lớn bằng đầu sợi lông, đếm được số bụi của mọi thế giới, thì mới biết được công đức của vị Bồ-tát này. Đây là lối nói phóng đại có chủ ý của văn học Đại thừa, không nhằm đưa ra con số; ý nghĩa là giá trị của một quyết tâm hướng thiện chân thật vượt ngoài mọi thước đo vật chất. Ngay cả chư Phật, Độc Giác, Thanh Văn dùng hết biện tài cũng nói không hết.

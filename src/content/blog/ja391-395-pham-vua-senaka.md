@@ -119,7 +119,7 @@ Một con chim khen bạn mang ngọc ma-ni, râu tỉa đẹp; bạn khoe đã 
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Ja 391: bản Việt (theo BJT) "Phá Hủy Biểu Tượng"; Mahāsaṅgīti <span class="pali">Vijjādharajātaka</span>; bản Minh Châu - Trần Phương Lan dịch "Vị Tà Thuật Sư".
+- Ja 391: bản Việt (theo BJT) "Phá Hủy Biểu Tượng"; Mahāsaṅgīti <span class="pali">Vijjādharajātaka</span>; bản HT. Thích Minh Châu - Trần Phương Lan dịch "Vị Tà Thuật Sư".
 - Ja 392: bản Việt "Củ Sen và Hoa Sen"; Mahāsaṅgīti <span class="pali">Siṅghapupphajātaka</span>.
 - Ja 395: bản Việt (theo BJT) "Con Quạ"; Mahāsaṅgīti <span class="pali">Pārāvatajātaka</span> (chim bồ câu).
 - Lỗi in trên trang nguồn, giữ nguyên khi trích: kệ 956 "luôn cà", kệ 958 "lễ bái. thưa", kệ 965 "tạo sao", kệ 970 "thoài mái", kệ 980 "d0" (chữ số 0 thay chữ o).

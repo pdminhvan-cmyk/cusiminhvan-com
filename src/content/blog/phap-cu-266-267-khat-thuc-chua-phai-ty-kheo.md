@@ -47,7 +47,7 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 
 Chữ <span class="pali">bhikkhu</span> liên hệ với động từ <span class="pali">bhikkhati</span>, xin. Người Bà-la-môn trong chuyện suy luận rất thẳng: tôi xin ăn, vậy tôi là tỳ-kheo. Kệ 266 trả lời đúng vào chỗ ấy: <span class="pali">na tena bhikkhu so hoti, yāvatā bhikkhate pare</span> - không phải cứ xin người khác là thành tỳ-kheo.
 
-Kệ 267 đổi hẳn trọng tâm. Tỳ-kheo là người <span class="pali">puññañca pāpañca bāhetvā</span> - đã gạt sang một bên cả phước lẫn ác, nghĩa là không còn hành động để tích lũy gì nữa; sống phạm hạnh; và <span class="pali">saṅkhāya loke carati</span> - đi giữa đời với sự thẩm sát. Bản Minh Châu gói lại trong ba câu: "vượt qua thiện ác", "sống đời Phạm Hạnh", "sống thẩm sát ở đời".
+Kệ 267 đổi hẳn trọng tâm. Tỳ-kheo là người <span class="pali">puññañca pāpañca bāhetvā</span> - đã gạt sang một bên cả phước lẫn ác, nghĩa là không còn hành động để tích lũy gì nữa; sống phạm hạnh; và <span class="pali">saṅkhāya loke carati</span> - đi giữa đời với sự thẩm sát. Bản HT. Thích Minh Châu gói lại trong ba câu: "vượt qua thiện ác", "sống đời Phạm Hạnh", "sống thẩm sát ở đời".
 
 Câu trả lời của Đức Phật không hạ thấp người Bà-la-môn; Ngài chỉ không chấp nhận một danh xưng chỉ dựa vào hình thức. Điều này cũng nhắc người đang mặc y: cái bát trên tay không tự làm nên người tu.
 

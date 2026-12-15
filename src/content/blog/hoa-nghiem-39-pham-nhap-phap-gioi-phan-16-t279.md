@@ -27,7 +27,7 @@ index: false
 <p class="han">太子見已，心生悲愍，以無畏聲安慰之言：『汝莫憂惱！汝勿愁怖！我當令汝悉得解脫。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thái tử kiến dĩ, tâm sanh bi mẫn, dĩ vô uý thanh an ủy chi ngôn: ‘Nhữ mạc ưu não! Nhữ vật sầu bố! Ngã đương lệnh nhữ tất đắc giải thoát.’</p>
 <p class="viet">Quá xót thương, Thái Tử an ủi tội nhơn: các ngươi chớ lo sầu kinh sợ. Ta sẽ cứu thoát các ngươi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399a16–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399a16–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bản Việt dịch sát ý. Hán nói thái tử an ủi bằng tiếng nói không sợ hãi (<span class="han">以無畏聲</span>), chi tiết này bản Việt lược.
@@ -40,7 +40,7 @@ Kinh không nói các tù nhân vô tội: các quan tâu rằng họ trộm c�
 <p class="han">我若不救此眾生者，云何能救三界牢獄諸苦眾生</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã nhược bất cứu thử chúng sanh giả, vân hà năng cứu tam giới lao ngục chư khổ chúng sanh</p>
 <p class="viet">Vì nếu tôi không cứu được những tội nhơn nầy thời làm sao cứu được chúng sanh trong nhà ngục tam giới.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399a28–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399a28–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Câu này là chìa khóa của chuyện. Nhà ngục bằng gông xiềng là hình ảnh cho một nhà ngục khác: tham ái trói buộc, si mê che lấp. Ai cũng có thể đang ở trong đó mà không biết. Cứu người trước mắt là bước đầu của nguyện cứu tất cả.
@@ -49,7 +49,7 @@ Câu này là chìa khóa của chuyện. Nhà ngục bằng gông xiềng là h
 <p class="han">如汝所說，但放此人；隨其所應，可以治我</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như nhữ sở thuyết, đãn phóng thử nhân; tùy kỳ sở ưng, khả dĩ trị ngã</p>
 <p class="viet">Thái Tử buồn thương bảo các quan rằng: xin thả những người ấy, tôi đành chịu tội, dầu nát thân mất mạng tôi cũng cam, miễn tội nhơn được thoát khổ.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399a28–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399a28–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Đoạn trích Hán chỉ lấy vế đầu; vế nát thân mất mạng (<span class="han">粉身沒命，無所顧惜</span>) nằm ngay sau trong cùng câu Hán, bản Việt dịch gộp.
@@ -62,7 +62,7 @@ Câu chuyện là tiền thân Bồ-tát, mang tính biểu tượng cho đại 
 <p class="han">但為利益一切眾生，不著三界，不求果報，不貪名稱</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đãn vi lợi ích nhất thiết chúng sanh, bất trước tam giới, bất cầu quả báo, bất tham danh xứng</p>
 <p class="viet">Nầy Thiện Nam Tử! Nên biết rằng thuở ấy ta chỉ vì lợi ích tất cả chúng sanh, chẳng luyến tam giới, chẳng cầu quả báo, chẳng tham danh tiếng, chẳng muốn tự khen mà kinh hủy người khác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399c23–a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 399c23–a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Một việc tốt có thể bị làm hỏng bởi ý muốn được khen. Dạ thần nói rõ: không cầu quả báo, không tham tiếng tốt, không khen mình chê người. Đó là thước đo để tự xét mỗi khi làm việc thiện.

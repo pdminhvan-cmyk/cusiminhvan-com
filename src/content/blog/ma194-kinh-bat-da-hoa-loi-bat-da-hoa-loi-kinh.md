@@ -119,7 +119,7 @@ Thế Tôn không dừng ở việc nhận lỗi. Ngài chỉ cho Bạt-đà-hò
 <span class="kinh-cite">MA 194 - T26 0747a27–0747b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma194/vi/tue_sy" target="_blank" rel="noopener">ma194/vi/tue_sy</a>)</span>
 </div></div>
 
-*Ghi chú bản dịch:* ở hạng thứ bảy, bản Việt (Tuệ Sỹ) ghi "tùy ý hành", nhưng nguyên văn Hán là <span class="han">信行</span> (*tín hành*, tức **tùy tín hành**); phần văn trong bài dùng "tùy tín hành" theo Hán, giữ nguyên "tùy ý hành" trong khối trích.
+*Ghi chú bản dịch:* ở hạng thứ bảy, bản Việt (HT. Thích Tuệ Sỹ) ghi "tùy ý hành", nhưng nguyên văn Hán là <span class="han">信行</span> (*tín hành*, tức **tùy tín hành**); phần văn trong bài dùng "tùy tín hành" theo Hán, giữ nguyên "tùy ý hành" trong khối trích.
 
 Rồi Thế Tôn hỏi thẳng: lúc tuyên bố bất lực ấy, Bạt-đà-hòa-lợi có chứng được hạng nào trong bảy hạng không? — Thưa không. Vậy khi ấy ông chẳng khác nào một **ngôi nhà trống** (<span class="han">空屋</span> <span class="hanviet-inline">(không ốc)</span>) — chưa có nội chứng gì của bậc Thánh mà đã dám chống lại học giới.
 
@@ -360,7 +360,7 @@ Bản tương đương đầy đủ của MA194 là **MN65 (Kinh Bhaddāli)** tr
 | Mười pháp vô học | nói gọn "vô học chánh kiến… vô học chánh trí" | kê đủ 10 (Bát Chánh Đạo + chánh trí + chánh giải thoát) |
 | Kết | "hoan hỷ phụng hành" | "hoan hỷ tín thọ" |
 
-Bản dịch Việt của MA194 (Tuệ Sỹ) có vài chỗ lệch/sai chính tả so với nguyên văn Hán: ở **hạng thứ bảy**, bản Việt ghi "tùy ý hành" trong khi Hán là <span class="han">信行</span> (tùy tín hành) — đã ghi chú ngay cạnh khối trích ở trên; ngoài ra vài lỗi gõ nhỏ của bản Việt (¶3 "một ăn trong một lần ngồi" lặp chữ; ¶38 "chánh nhân" trong khi Hán <span class="han">聖人</span> là Thánh nhân) được giữ nguyên trong khối trích. Những nhận xét này dựa trên việc đối chiếu chữ Hán trong corpus.
+Bản dịch Việt của MA194 (HT. Thích Tuệ Sỹ) có vài chỗ lệch/sai chính tả so với nguyên văn Hán: ở **hạng thứ bảy**, bản Việt ghi "tùy ý hành" trong khi Hán là <span class="han">信行</span> (tùy tín hành) — đã ghi chú ngay cạnh khối trích ở trên; ngoài ra vài lỗi gõ nhỏ của bản Việt (¶3 "một ăn trong một lần ngồi" lặp chữ; ¶38 "chánh nhân" trong khi Hán <span class="han">聖人</span> là Thánh nhân) được giữ nguyên trong khối trích. Những nhận xét này dựa trên việc đối chiếu chữ Hán trong corpus.
 
 ## Tra cứu trong bài
 

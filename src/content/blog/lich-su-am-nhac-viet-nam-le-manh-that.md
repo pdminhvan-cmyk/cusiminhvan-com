@@ -14,7 +14,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Sách tái bản công trình in năm 1970 với nhan đề Vài tư liệu mới cho việc nghiên cứu âm nhạc Việt Nam trước năm 939, trình bày âm nhạc Việt Nam từ thời Hùng Vương đến Lý Nam Đế qua 6 chương: trống Đông Sơn, bài Việt ca, Mâu Tử, Sĩ Nhiếp và quân nhạc, Khương Tăng Hội với lễ nhạc Phật giáo, Đạo Cao và nhạc Tiên Sơn.
+> **Tóm tắt nhanh:** Sách tái bản công trình in năm 1970 với nhan đề Vài tư liệu mới cho việc nghiên cứu âm nhạc Việt Nam trước năm 939, trình bày âm nhạc Việt Nam từ thời Hùng Vương đến Lý Nam Đế qua 6 chương: trống Đông Sơn, bài Việt ca, Mâu Tử, Sĩ Nhiếp và quân nhạc, Thiền sư Khương Tăng Hội với lễ nhạc Phật giáo, Đạo Cao và nhạc Tiên Sơn.
 
 ## Bối cảnh
 
@@ -24,7 +24,7 @@ Bản 2001 (Nxb TP. Hồ Chí Minh, 305 trang).
 
 Tác giả cho biết sau gần một phần ba thế kỷ, phát hiện khảo cổ đáng kể nhất là chuông Thanh Mai đúc năm 798 (tìm thấy năm 1986) có khắc bài kệ thỉnh chuông; nhưng với giai đoạn sách bàn tới thì chưa có phát hiện làm thay đổi nhận định cũ, nên tập 1 giữ gần nguyên.
 
-<div class="kinh"><div class="kinh-head">Lời nói đầu - Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (lời tựa và mục lục)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời nói đầu - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (lời tựa và mục lục)</div><div class="kinh-body">
 <p class="viet">Tập sách này là một tái bản của Lịch sử âm nhạc Việt Nam 1 in lần thứ nhất vào năm 1970</p>
 <span class="kinh-cite">Trích: Lê Mạnh Thát, Lịch sử âm nhạc Việt Nam (lời tựa và mục lục) (<a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-268/Lich-Su-Am-Nhac-Viet-Nam.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 

@@ -26,14 +26,14 @@ index: false
 <p class="han">佛子！菩薩摩訶薩無異語、異作，有如語、如作。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tử! Bồ tát ma ha tát vô dị ngữ, dị tác, hữu như ngữ, như tác.</p>
 <p class="viet">Chư Phật tử! Đại Bồ Tát không dị ngữ dị tác, có như ngữ như tác.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 43: ví như kim cương - T0279</div><div class="kinh-body">
 <p class="han">譬如金剛，以不可壞而得其名，終無有時離於不壞；菩薩摩訶薩亦復如是，以諸行法而得其名，終無有時離諸行法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như kim cương, dĩ bất khả hoại nhi đắc kỳ danh, chung vô hữu thời ly ư bất hoại; bồ tát ma ha tát diệc phục như thị, dĩ chư hành pháp nhi đắc kỳ danh, chung vô hữu thời ly chư hành pháp.</p>
 <p class="viet">Ví như kim cang, do không bị hư hoại nên được tên là kim cang, trọn không lúc nào rời lìa bất hoại.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Kim cương (<span class="han">金剛</span>) mang tên ấy vì tính không thể phá; nếu mất tính ấy thì không còn là kim cương nữa. Kinh áp dụng cùng logic cho Bồ-tát: tên Bồ-tát không phải danh hiệu được trao, mà là tên của một cách sống. Ngừng sống như vậy thì tên gọi trở thành rỗng. Đây là bài học về sự chính trực: lời nói và việc làm là một.
@@ -44,28 +44,28 @@ Kim cương (<span class="han">金剛</span>) mang tên ấy vì tính không th
 <p class="han">譬如大地，以持一切而得其名，終無有時捨離能持；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như đại địa, dĩ trì nhất thiết nhi đắc kỳ danh, chung vô hữu thời xả ly năng trì;</p>
 <p class="viet">Ví như đại địa do giữ lấy tất cả mà được tên, trọn không lúc nào bỏ rời công năng giữ lấy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 43: Bồ-tát không rời đại bi - T0279</div><div class="kinh-body">
 <p class="han">菩薩摩訶薩亦復如是，以度一切而得其名，終無有時捨離大悲。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát ma ha tát diệc phục như thị, dĩ độ nhất thiết nhi đắc kỳ danh, chung vô hữu thời xả ly đại bi.</p>
 <p class="viet">Cũng vậy, đại Bồ Tát do độ tất cả mà được tên, trọn không lúc nào bỏ rời đại bi.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 43: ví như đại hải - T0279</div><div class="kinh-body">
 <p class="han">譬如大海，以含眾水而得其名，終無有時捨離於水；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như đại hải, dĩ hàm chúng thủy nhi đắc kỳ danh, chung vô hữu thời xả ly ư thủy;</p>
 <p class="viet">Ví như đại hải do chứa các dòng nước mà được tên , trọn không lúc nào bỏ rời nước.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quyển 43: ví như tướng quân - T0279</div><div class="kinh-body">
 <p class="han">譬如軍將，以能慣習戰鬪之法而得其名，終無有時捨離此能；</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như quân tương, dĩ năng quán tập chiến đấu chi pháp nhi đắc kỳ danh, chung vô hữu thời xả ly thử năng;</p>
 <p class="viet">Như tướng quân do giỏi quen tập phương pháp chiến đấu mà được tên, trọn không lúc nào bỏ rời công năng nầy.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 227c17–b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mỗi cặp ví dụ ghép một sự vật với một phẩm chất: đất với đại bi (nâng đỡ tất cả), biển với đại nguyện (chứa mọi dòng), người tướng với sự luyện tập thiền định (thành thạo nhờ thường xuyên). Ví dụ người tướng nhắc rằng định không phải món quà bất ngờ, mà là kỹ năng được rèn luyện đều đặn, giống như bất kỳ kỹ năng nào.

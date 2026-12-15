@@ -15,7 +15,7 @@ source: "CBETA T2059 (Hán) · Lê Mạnh Thát (Việt)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Theo Cao Tăng Truyện của Tuệ Hạo, Khương Tăng Hội có tổ tiên người Khương Cư, cha buôn bán dời sang Giao Chỉ; mồ côi lúc hơn mười tuổi, mãn tang thì xuất gia. Năm Xích Ô thứ 10 (247) ông đến Kiến Nghiệp, dựng am thờ tượng, được Tôn Quyền lập chùa Kiến Sơ, về sau đối đáp với Tôn Hạo.
+> **Tóm tắt nhanh:** Theo Cao Tăng Truyện của Tuệ Hạo, Thiền sư Khương Tăng Hội có tổ tiên người Khương Cư, cha buôn bán dời sang Giao Chỉ; mồ côi lúc hơn mười tuổi, mãn tang thì xuất gia. Năm Xích Ô thứ 10 (247) ông đến Kiến Nghiệp, dựng am thờ tượng, được Tôn Quyền lập chùa Kiến Sơ, về sau đối đáp với Tôn Hạo.
 
 ## Bối cảnh
 
@@ -28,7 +28,7 @@ Cao Tăng Truyện (T2059) do Tuệ Hạo soạn đầu thế kỷ 6, là nguồ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khang tăng hội, kỳ tiên khang cư nhân, thế cư thiên trúc, kỳ phụ nhân thương giả di vu giao chỉ. Hội niên thập dư tuế, nhị thân tịnh chung, chí hiếu phục tất, xuất gia.</p>
 <span class="kinh-cite">Hán: CBETA, T50, no. 2059, p. 325a13-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2059_001" target="_blank" rel="noopener">CBETA T2059_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Xuất thân - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Xuất thân - Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1</div><div class="kinh-body">
 <p class="viet">Khương Tăng Hội, tổ tiên người Khương Cư, mấy đời ở Thiên Trúc, cha nhân buôn bán, dời đến Giao Chỉ. Hội năm hơn 10 tuổi, song thân đều mất, khi chịu tang xong, bèn xuất gia, siêng năng hết mực.</p>
 <span class="kinh-cite">Việt: Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 (<a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 

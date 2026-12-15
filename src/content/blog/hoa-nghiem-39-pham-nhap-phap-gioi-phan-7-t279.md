@@ -29,7 +29,7 @@ Chi tiết này đáng dừng lại: trên đường học đạo, Thiện Tài 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã giai dĩ phương tiện thị đồng kỳ hình, tùy kỳ sở ưng nhi vi thuyết pháp. Chư chúng sanh đẳng, tất bất năng tri ngã thị hà nhân, tòng hà nhi chí, duy lệnh văn giả như thực tu hành</p>
 <p class="viet">ta đều dùng phương tiện thị hiện đồng thân hình như họ, để tùy cơ nghi mà thuyết pháp độ họ.</p>
 <p class="viet">Chúng nhơn ấy đều chẳng biết ta là ai, từ đâu đến, chỉ làm cho người nghe như thiệt tu hành.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 360b12–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 360b12–b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 **Ghi chú đối chiếu:** Bản Việt thêm hai chữ độ họ không có trong câu Hán tương ứng; ý chung không đổi. Đoạn này chưa tìm được câu Phạn và Anh tương ứng đủ chắc để đặt cạnh nên bài chỉ trích Hán và Việt.
@@ -45,7 +45,7 @@ Người không xưng danh, không cần ai biết mình, chỉ mong người ng
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã dĩ hảo thuyền vận chư thương chúng hành an ẩn đạo, phục vi thuyết pháp lệnh kỳ hoan hỷ, dẫn chí bảo châu dữ chư trân bảo hàm sử sung túc, nhiên hậu tương lãnh hoàn diêm phù đề. Thiện nam tử! Ngã tương đại thuyền như thị vãng lai, vị thủy lệnh kỳ nhất hữu tổn hoại</p>
 <p class="viet">Ta dùng thuyền tốt chở các thương gia đi đường yên ổn, lại thuyết pháp cho họ hoan hỷ. Ta đưa họ đến chỗ châu báu, cho họ đầy đủ châu báu. Rồi ta đưa họ về bổn xứ.</p>
 <p class="viet">Này Thiện Nam Tử! Ta đem thuyền lớn qua lại như vậy, chưa có lần nào bị tổn thất.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 362a14–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 362a14–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phạn Gaṇḍavyūha: Vaira - Gaṇḍavyūhasūtra GV25.2</div><div class="kinh-body">

@@ -36,7 +36,7 @@ Sau nhiều phẩm nói về cảnh giới Phật rộng lớn, quyển 49 trở
 <p class="viet">Tám là siêng năng tu tập vô ngại biện tài.</p>
 <p class="viet">Chín là giáo hóa chúng sanh không nhàm mỏi.</p>
 <p class="viet">Mười là trụ nơi tất cả thế giới không tâm nhiễm trước.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 258b02–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 258b02–b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Điều đáng chú ý là đối tượng của cơn sân: không phải kẻ thù, mà là người cùng đi một con đường (<span class="han">於餘菩薩起瞋心</span>). Những bất hòa trong một nhóm tu học, một tập thể làm việc thiện, thường âm thầm làm hỏng nhiều hơn mọi khó khăn bên ngoài. Mười pháp đối trị cũng rất cụ thể: không bỏ ai, xem người đồng hạnh như Phật, không chê bai giáo pháp, giáo hóa không mỏi.
@@ -57,7 +57,7 @@ Sau nhiều phẩm nói về cảnh giới Phật rộng lớn, quyển 49 trở
 <p class="viet">Tám là tất cả tưởng vào một tưởng, một tưởng vào tất cả tưởng.</p>
 <p class="viet">Chín là tất cả ngôn âm vào một ngôn âm, một ngôn âm vào tất cả ngôn âm.</p>
 <p class="viet">Mười là tất cả tam thế vào một thế, một thế vào tất cả tam thế.</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 258b25–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 258b25–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Mười cặp câu đều có dạng tất cả vào một, một vào tất cả: thế giới và lỗ lông, kiếp và niệm, mọi pháp và một pháp. Đây là cách Hoa Nghiêm diễn tả duyên khởi trùng trùng: mỗi phần tử mang dấu vết của toàn thể, toàn thể hiện trong từng phần tử. Nên đọc như một triết lý về sự tương liên, không phải mô tả vật lý.

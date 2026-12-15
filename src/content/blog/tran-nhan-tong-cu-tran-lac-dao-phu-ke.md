@@ -19,7 +19,7 @@ index: false
 
 ## Bối cảnh
 
-Đây là đoạn được trích dẫn nhiều nhất của Trần Nhân Tông, thường được xem là tuyên ngôn của Thiền Trúc Lâm.
+Đây là đoạn được trích dẫn nhiều nhất của Phật hoàng Trần Nhân Tông, thường được xem là tuyên ngôn của Thiền Trúc Lâm.
 
 ## Nguyên văn
 

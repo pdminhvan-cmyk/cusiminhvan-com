@@ -36,7 +36,7 @@ Kinh mở đầu rất gọn, không có câu chuyện dẫn nhập: [Đức Ph�
 <span class="kinh-cite">MA 85 - T26 0561a22–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
-*Ghi chú lệch dịch (§6.4):* chữ Hán <span class="han">諦聽，諦聽，善思念之</span> <span class="hanviet-inline">(đế thính, đế thính, thiện tư niệm chi)</span> nghĩa là "lắng nghe, lắng nghe, khéo tư niệm (suy niệm kỹ)"; bản Việt Tuệ Sỹ chép **"Hãy lắng nghe, hãy khéo hý luận"**. Bài giữ nguyên bản dịch trong khối trích và ghi chú tại đây.
+*Ghi chú lệch dịch (§6.4):* chữ Hán <span class="han">諦聽，諦聽，善思念之</span> <span class="hanviet-inline">(đế thính, đế thính, thiện tư niệm chi)</span> nghĩa là "lắng nghe, lắng nghe, khéo tư niệm (suy niệm kỹ)"; bản Việt HT. Thích Tuệ Sỹ chép **"Hãy lắng nghe, hãy khéo hý luận"**. Bài giữ nguyên bản dịch trong khối trích và ghi chú tại đây.
 
 <img src="/images/posts/mn113-khen-minh-che-nguoi-v1.webp" alt="Minh hoạ: hai vị Tỳ-kheo trong rừng — một người chắp tay khiêm cung, một người ngẩng mặt tự mãn nhìn xuống người kia" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 

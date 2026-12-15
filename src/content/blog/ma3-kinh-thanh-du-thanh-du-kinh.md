@@ -27,7 +27,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 ## Bối cảnh
 
-Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Bản Hán gọi thành này là <span class="han">王邊城</span> <span class="hanviet-inline">(vương (vượng) biên thành)</span>, tức thành của vua ở vùng biên giới, nơi luôn phải đề phòng giặc. Cuối kinh, bản Hán ghi <span class="han">城喻經第三竟</span> <span class="hanviet-inline">(thành dụ kinh đệ tam cánh)</span>, kèm số chữ là một nghìn chín trăm lẻ hai chữ. Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
+Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Bản Hán gọi thành này là <span class="han">王邊城</span> <span class="hanviet-inline">(vương (vượng) biên thành)</span>, tức thành của vua ở vùng biên giới, nơi luôn phải đề phòng giặc. Cuối kinh, bản Hán ghi <span class="han">城喻經第三竟</span> <span class="hanviet-inline">(thành dụ kinh đệ tam cánh)</span>, kèm số chữ là một nghìn chín trăm lẻ hai chữ. Bản Việt dùng trong bài là của [Hòa thượng Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 3 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
