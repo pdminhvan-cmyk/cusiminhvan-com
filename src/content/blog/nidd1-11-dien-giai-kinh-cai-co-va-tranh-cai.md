@@ -105,6 +105,6 @@ Kinh Cãi Cọ và Tranh Cãi dạy nhìn một cuộc cãi vã như một chu�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-11.htm](https://tamtangpaliviet.net/VHoc/35/35-11.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-11.htm).
 - Pāḷi: [suttacentral.net/mnd11/pli/ms](https://suttacentral.net/mnd11/pli/ms) (SuttaCentral chưa có bản Việt cho mnd11).
 - Kinh gốc: Kinh Tập Snp 4.11, xem bài [Snp 4.11 - Kinh Cãi Cọ và Tranh Cãi](/blog/snp4-11-kinh-cai-co-va-tranh-cai/).

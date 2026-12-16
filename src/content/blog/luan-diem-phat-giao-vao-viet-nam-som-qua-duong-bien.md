@@ -10,7 +10,7 @@ heroImage: "/images/posts/luan-diem-phat-giao-vao-viet-nam-som-qua-duong-bien-he
 heroAlt: "Minh họa bài Luận điểm: Phật giáo vào Việt Nam sớm qua đường biển"
 faq:
   - { q: "Phật giáo vào Việt Nam bằng đường nào theo Lê Mạnh Thát?", a: "Theo ông, chủ yếu bằng đường biển trực tiếp từ Ấn Độ, từ rất sớm." }
-source: "Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 · Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 · Wikipedia tiếng Việt, mục Lê Mạnh Thát"
+source: "Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 · Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1 · mục từ Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -43,7 +43,7 @@ Tác giả dẫn các ghi chép về tháp vua A Dục tại nước ta và xem 
 
 ## Quan điểm khác và tranh luận
 
-Truyện Chử Đồng Tử chép trong Lĩnh Nam chích quái, một văn bản hình thành muộn (khoảng thế kỷ XIV-XV), nên nhiều người chỉ xem việc định niên đại Phật giáo thời Hùng Vương là giả thuyết; chính tác giả cũng ghi nhận cần khảo cổ học để kiểm chứng. Wikipedia tiếng Việt ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác.
+Truyện Chử Đồng Tử chép trong Lĩnh Nam chích quái, một văn bản hình thành muộn (khoảng thế kỷ XIV-XV), nên nhiều người chỉ xem việc định niên đại Phật giáo thời Hùng Vương là giả thuyết; chính tác giả cũng ghi nhận cần khảo cổ học để kiểm chứng. giới nghiên cứu ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác.
 
 ## Tra cứu trong bài
 
@@ -60,5 +60,5 @@ Truyện Chử Đồng Tử chép trong Lĩnh Nam chích quái, một văn bản
 
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn1.htm" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">bản gốc</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

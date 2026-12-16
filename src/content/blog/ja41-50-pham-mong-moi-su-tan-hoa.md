@@ -13,7 +13,7 @@ faq:
   - { q: "Câu \"kẻ thù có trí còn hơn bạn ngu\" ở đâu trong Bổn Sanh?", a: "Ở Ja 44 (Bổn sanh Con Muỗi), và ý ấy lặp lại ở Ja 45 (Rohiṇī): đứa con ngu đánh muỗi cho cha mà đập vỡ đầu cha." }
   - { q: "Vì sao ba bài kệ đầu gần như giống nhau?", a: "Ja 41, 42, 43 dùng chung hai câu đầu về người không nghe lời khuyên của kẻ thương mình; chỉ câu cuối đổi hình ảnh (Mittaka, chim bồ câu, Veḷuka)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja41 đến ja50). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja41 đến ja50 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja41 đến ja50 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Hai bài cuối nhắm vào hai thói quen: cầu lợi bằng cách sai (Ja 48)
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01a.htm](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja41](https://suttacentral.net/ja41/pli/ms), [ja42](https://suttacentral.net/ja42/pli/ms), [ja43](https://suttacentral.net/ja43/pli/ms), [ja44](https://suttacentral.net/ja44/pli/ms), [ja45](https://suttacentral.net/ja45/pli/ms), [ja46](https://suttacentral.net/ja46/pli/ms), [ja47](https://suttacentral.net/ja47/pli/ms), [ja48](https://suttacentral.net/ja48/pli/ms), [ja49](https://suttacentral.net/ja49/pli/ms), [ja50](https://suttacentral.net/ja50/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-05.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-05.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-05.htm).

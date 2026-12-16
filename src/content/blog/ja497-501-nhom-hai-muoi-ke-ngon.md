@@ -13,7 +13,7 @@ faq:
   - { q: "Ruộng phước trong Ja 497 là gì?", a: "Kệ 2333-2334 nói những nơi không có kiêu hãnh về dòng dõi, ngã mạn, tham lam, sân hận, kiêu căng, si mê mới là thửa ruộng màu mỡ; kệ 2350 nói bố thí đến các bậc A-la-hán có lậu hoặc đã cạn kiệt thì có quả báu lớn lao, chứ không phải đến người chỉ thành tựu dòng dõi và chú thuật." }
   - { q: "Vua Sivi bố thí đôi mắt vì điều gì?", a: "Theo kệ 2392-2393, không vì danh tiếng, con trai, tài sản hay vương quốc; đó là pháp các bậc thiện nhân thực hành từ xưa, và vì \"quả vị Toàn Giác là yêu quý\". Kệ 2402-2404 kể đôi mắt trở lại nhờ lời chân thật của vua." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja497 đến ja501). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-20a.htm; Pāḷi Mahāsaṅgīti ja497 đến ja501 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja497 đến ja501 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -240,6 +240,6 @@ Ja 498 và Ja 500 cùng hỏi cái gì đáng giá hơn. Hai người bạn cũ,
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-20a.htm](https://tamtangpaliviet.net/VHoc/33/33-20a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-20a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja497](https://suttacentral.net/ja497/pli/ms), [ja498](https://suttacentral.net/ja498/pli/ms), [ja499](https://suttacentral.net/ja499/pli/ms), [ja500](https://suttacentral.net/ja500/pli/ms), [ja501](https://suttacentral.net/ja501/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-05.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-05.htm).

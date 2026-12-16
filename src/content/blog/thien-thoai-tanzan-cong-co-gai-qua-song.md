@@ -11,7 +11,7 @@ author: "Giai thoại Thiền Nhật Bản thời Minh Trị"
 work: "101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 14"
 heroImage: "/images/posts/thien-thoai-tanzan-cong-co-gai-qua-song-hero-v1.webp"
 heroAlt: "Bến sông vắng với cây cổ thụ và con đường đất, minh họa thiền thoại hai thiền sư cõng cô gái qua đường lầy"
-source: "Bản tiếng Anh: 101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 14 'Muddy Road', bản trực tuyến https://nkanaev.github.io/zen101/en/014/, kiểm 28/11/2026. Lời kể tiếng Việt do Cư sĩ Minh Vân site tự viết, không dịch nguyên văn bản tiếng Anh."
+source: "Bản tiếng Anh: 101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 14 'Muddy Road',, kiểm 28/11/2026. Lời kể tiếng Việt do Cư sĩ Minh Vân site tự viết, không dịch nguyên văn bản tiếng Anh."
 faq:
   - q: "Trong truyện gốc, thiền sư cõng cô gái qua sông hay qua đường?"
     a: "Trong bản 101 Zen Stories, Tanzan bế cô gái qua một đoạn đường lầy sau cơn mưa, không phải qua sông. Bản kể 'qua sông' là dị bản phổ biến về sau."
@@ -73,4 +73,4 @@ Truyện không có nguyên văn Hán. Bản sớm nhất chúng tôi kiểm đ�
 
 ## Nguồn tham khảo
 
-- Nyogen Senzaki, Paul Reps, *101 Zen Stories*, truyện số 14 "Muddy Road"; bản trực tuyến nkanaev.github.io/zen101 (kiểm 28/11/2026).
+- Nyogen Senzaki, Paul Reps, *101 Zen Stories*, truyện số 14 "Muddy Road"; bản trực tuyến <a href="https://nkanaev.github.io/zen101" target="_blank" rel="noopener">bản gốc</a> (kiểm 28/11/2026).

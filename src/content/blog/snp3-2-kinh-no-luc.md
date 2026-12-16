@@ -103,6 +103,6 @@ Ma Vương ở đây không dọa nạt mà khuyên nhủ, bằng một lý lẽ
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-01.htm#02](https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#02)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#02)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp3.2/pli/ms](https://suttacentral.net/snp3.2/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.2 (San Mvu 55, Lal 18, SN 4.24, Mnd 4/8/13, Cnd 11).

@@ -13,7 +13,7 @@ faq:
   - { q: "Sáu cánh cửa đưa đến tấn hóa trong Ja 84 là gì?", a: "Theo bản Việt Tỳ khưu Indacanda: sự không bệnh, giới hạnh, sự tùy thuận bậc trưởng thượng, sự lắng nghe, sự hành theo Giáo Pháp, và trạng thái không lui sụt." }
   - { q: "Ja 87 nói gì về điềm lành?", a: "Người đã nhổ bỏ việc tin điềm lành, sao băng, chiêm bao và dấu hiệu báo trước thì vượt qua cả điềm lành lẫn điềm xấu, chế ngự các ách và ràng buộc, không còn tái sanh." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja81 đến ja90). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja81 đến ja90 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja81 đến ja90 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Giữa phẩm là ba bài kệ về giới và lời nói: con rắn độc bi�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01b.htm](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja81](https://suttacentral.net/ja81/pli/ms), [ja82](https://suttacentral.net/ja82/pli/ms), [ja83](https://suttacentral.net/ja83/pli/ms), [ja84](https://suttacentral.net/ja84/pli/ms), [ja85](https://suttacentral.net/ja85/pli/ms), [ja86](https://suttacentral.net/ja86/pli/ms), [ja87](https://suttacentral.net/ja87/pli/ms), [ja88](https://suttacentral.net/ja88/pli/ms), [ja89](https://suttacentral.net/ja89/pli/ms), [ja90](https://suttacentral.net/ja90/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-09.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-09.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-09.htm).

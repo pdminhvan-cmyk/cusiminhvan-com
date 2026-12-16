@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-*Nhiếp Đại thừa luận bản* (T1594) gồm ba quyển, CBETA ghi Bồ-tát Vô Trước tạo, Tam tạng Huyền Trang dịch (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_001" target="_blank" rel="noopener">CBETA T1594_001</a>). Luận còn hai bản Hán khác (T1592 của Phật-đà-phiến-đa, T1593 của Chân Đế). Theo Wikipedia tiếng Anh, chưa tìm thấy bản Phạn; luận còn trong tạng Tây Tạng (Tohoku 4050) và các bản Hán (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>). Vì vậy bài không ghi Phạn văn.
+*Nhiếp Đại thừa luận bản* (T1594) gồm ba quyển, CBETA ghi Bồ-tát Vô Trước tạo, Tam tạng Huyền Trang dịch (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_001" target="_blank" rel="noopener">CBETA T1594_001</a>). Luận còn hai bản Hán khác (T1592 của Phật-đà-phiến-đa, T1593 của Chân Đế). Theo giới nghiên cứu, chưa tìm thấy bản Phạn; luận còn trong tạng Tây Tạng (Tohoku 4050) và các bản Hán (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>). Vì vậy bài không ghi Phạn văn.
 
 Không tìm được bản Việt trọn bộ trực tuyến; phần Việt trong bài là bản dịch của site. Đây là bài 1/4. Phần A-lại-da nên đọc cùng [Duy thức tam thập tụng 2](/blog/duy-thuc-tam-thap-tung-2-tung-3-4-a-lai-da-thuc/).
 
@@ -103,4 +103,4 @@ Luận ghi rõ tụng đầu dẫn từ *Giải thâm mật kinh* (p.133b25-b26)
 
 - **Hán văn:** CBETA, T31, no. 1594, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1594_001" target="_blank" rel="noopener">CBETA T1594_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>.

@@ -129,6 +129,6 @@ Phần giới thiệu dựng khung cho cả phẩm: mười sáu câu hỏi kế
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-01.htm#00](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#00)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#00)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.1/pli/ms](https://suttacentral.net/snp5.1/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.1 (Cnd 1, loại mention).

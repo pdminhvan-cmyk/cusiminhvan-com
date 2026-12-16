@@ -163,6 +163,6 @@ Hai điểm dễ bị hiểu lệch. Thứ nhất, cách thứ nhất **không p
 - Pāḷi: [suttacentral.net/mn20/pli/ms](https://suttacentral.net/mn20/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn20/vi/minh_chau](https://suttacentral.net/mn20/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn20/en/sujato](https://suttacentral.net/mn20/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 433–440: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 433–440: [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Bản Hán tương đương: [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · [suttacentral.net/ma101](https://suttacentral.net/ma101)
 - Trang kinh: [suttacentral.net/mn20](https://suttacentral.net/mn20)

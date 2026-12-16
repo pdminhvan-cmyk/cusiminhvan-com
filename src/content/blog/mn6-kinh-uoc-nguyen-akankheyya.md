@@ -315,4 +315,4 @@ Về **Chú giải**: bài có dẫn một số điểm từ Chú giải Trung B
 - English — Bhikkhu Sujato, *One Might Wish*: [suttacentral.net/mn6/en/sujato](https://suttacentral.net/mn6/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn6](https://suttacentral.net/mn6)
 - Bản Hán tương đương (đã đăng): [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · [suttacentral.net/ma105](https://suttacentral.net/ma105)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (phần Kinh Ước Nguyện; bài chỉ dẫn các điểm giải nghĩa, không trích nội dung vào khối Chánh tạng).
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (phần Kinh Ước Nguyện; bài chỉ dẫn các điểm giải nghĩa, không trích nội dung vào khối Chánh tạng).

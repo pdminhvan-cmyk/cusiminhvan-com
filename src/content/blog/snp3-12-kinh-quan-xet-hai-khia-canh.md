@@ -168,6 +168,6 @@ Kinh là một bản giáo khoa thu nhỏ: Tứ Thánh Đế được trình bà
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-11.htm#12](https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#12)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#12)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.12/pli/ms](https://suttacentral.net/snp3.12/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.12 (AN 4.9, Iti 15, Iti 105, Ja 493, SF 199, T 765.2, Ud 4.9, Uv 32, T 212.33, T 213.32, Iti 41, Iti 73, SN 5.6, SN 35.136).

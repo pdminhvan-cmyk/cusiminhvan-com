@@ -97,6 +97,6 @@ Phật Tự Thuyết khép lại bằng hình ảnh một tia lửa nguội. Câ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud8.10/pli/ms](https://suttacentral.net/ud8.10/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud8.10 (T212.31, T213.30, Uv 30, Thi-ap 17).

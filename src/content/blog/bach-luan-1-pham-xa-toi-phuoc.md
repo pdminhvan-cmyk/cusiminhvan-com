@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-*Bách luận* (百論, T1569) là bộ thứ ba trong nhóm Tam luận của Ngài Cưu-ma-la-thập, cùng với [Trung luận](/blog/trung-luan-pham-1-quan-nhan-duyen/) và [Thập nhị môn luận](/blog/thap-nhi-mon-luan-1-quan-nhan-duyen/). Bản Hán ghi Đề-bà (Thánh Thiên, Āryadeva) tạo, Bà-tẩu khai sĩ giải thích. Theo Wikipedia, tên Phạn *Śataśāstra* chỉ là tên phục dựng, luận chỉ còn bản Hán, được dịch năm 404; giới học thuật hiện xem nó như bản tóm lược của *Catuḥśataka* (Tứ bách luận) của Đề-bà, nhưng thứ tự đề tài và một số nội dung khác nhau, nên cũng có giả thuyết đây là cách hiểu của La-thập về Catuḥśataka (<a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Wikipedia, Śataśāstra</a>).
+*Bách luận* (百論, T1569) là bộ thứ ba trong nhóm Tam luận của Ngài Cưu-ma-la-thập, cùng với [Trung luận](/blog/trung-luan-pham-1-quan-nhan-duyen/) và [Thập nhị môn luận](/blog/thap-nhi-mon-luan-1-quan-nhan-duyen/). Bản Hán ghi Đề-bà (Thánh Thiên, Āryadeva) tạo, Bà-tẩu khai sĩ giải thích. Theo giới nghiên cứu, tên Phạn *Śataśāstra* chỉ là tên phục dựng, luận chỉ còn bản Hán, được dịch năm 404; giới học thuật hiện xem nó như bản tóm lược của *Catuḥśataka* (Tứ bách luận) của Đề-bà, nhưng thứ tự đề tài và một số nội dung khác nhau, nên cũng có giả thuyết đây là cách hiểu của La-thập về Catuḥśataka (<a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Śataśāstra</a>).
 
 Luận viết theo lối đối đáp: *Ngoại viết* (外曰) là lời phái ngoài, chủ yếu Số luận (Sāṃkhya, 僧佉) và Thắng luận (Vaiśeṣika, 衛世師); *Nội viết* (內曰) là lời đáp của người Phật giáo. Không tìm được bản Việt trọn bộ đăng trực tuyến, nên toàn bộ phần Việt trong loạt này là **bản dịch của site**.
 
@@ -121,4 +121,4 @@ Phẩm kết bằng lời Phật dạy về ba cửa giải thoát không, vô t
 
 - **Hán văn:** CBETA, T30, no. 1569, <a href="https://cbetaonline.dila.edu.tw/zh/T1569_001" target="_blank" rel="noopener">CBETA T1569_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site (không tìm được bản Việt trọn bộ trực tuyến).
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Wikipedia, Śataśāstra</a>; <a href="https://en.wikipedia.org/wiki/Aryadeva" target="_blank" rel="noopener">Wikipedia, Āryadeva</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Śataśāstra</a>; <a href="https://en.wikipedia.org/wiki/Aryadeva" target="_blank" rel="noopener">Āryadeva</a>.

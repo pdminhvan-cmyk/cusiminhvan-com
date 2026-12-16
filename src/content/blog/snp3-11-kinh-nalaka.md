@@ -121,6 +121,6 @@ Kinh nối liền hai thời điểm: ngày đản sanh và ngày Nālaka đư�
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-11.htm#11](https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#11)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-11.htm#11)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.11/pli/ms](https://suttacentral.net/snp3.11/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.11 (Mvu 102, Mū Kd 17, Dhp 129-145, P-Dhp, T 210.18, T 212.6, T 213.5, Uv 5).

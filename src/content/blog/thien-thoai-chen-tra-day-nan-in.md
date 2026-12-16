@@ -10,7 +10,7 @@ author: "Giai thoại Thiền Nhật Bản thời Minh Trị"
 work: "101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 1"
 heroImage: "/images/posts/thien-thoai-chen-tra-day-nan-in-hero-v1.webp"
 heroAlt: "Vị tăng đi một mình bên rừng già lúc chiều, minh họa thiền thoại Chén trà đầy của thiền sư Nan-in"
-source: "Bản tiếng Anh: 101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 1 'A Cup of Tea', bản trực tuyến https://nkanaev.github.io/zen101/en/001/, kiểm 28/11/2026. Lời kể tiếng Việt do Cư sĩ Minh Vân site tự viết, không dịch nguyên văn bản tiếng Anh."
+source: "Bản tiếng Anh: 101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 1 'A Cup of Tea',, kiểm 28/11/2026. Lời kể tiếng Việt do Cư sĩ Minh Vân site tự viết, không dịch nguyên văn bản tiếng Anh."
 faq:
   - q: "Thiền sư Nan-in có thật không?"
     a: "Theo tuyển tập 101 Zen Stories, Nan-in là thiền sư Nhật thời Minh Trị (1868–1912). Chúng tôi chưa tìm thấy nguồn tiếng Nhật gốc ghi chuyện này, nên xem đây là giai thoại truyền khẩu."
@@ -70,4 +70,4 @@ Truyện không có nguyên văn Hán. Bản sớm nhất chúng tôi kiểm đ�
 
 ## Nguồn tham khảo
 
-- Nyogen Senzaki, Paul Reps, *101 Zen Stories*, truyện số 1 "A Cup of Tea"; bản trực tuyến nkanaev.github.io/zen101 (kiểm 28/11/2026).
+- Nyogen Senzaki, Paul Reps, *101 Zen Stories*, truyện số 1 "A Cup of Tea"; bản trực tuyến <a href="https://nkanaev.github.io/zen101" target="_blank" rel="noopener">bản gốc</a> (kiểm 28/11/2026).

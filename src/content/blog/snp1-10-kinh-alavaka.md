@@ -100,6 +100,6 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-08.htm](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#10)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#10)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.10/pli/ms](https://suttacentral.net/snp1.10/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.10 (sn10.12, sa1326, sa603, sa-2.325).

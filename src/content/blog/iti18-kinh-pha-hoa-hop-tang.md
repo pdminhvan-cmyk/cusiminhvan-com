@@ -99,6 +99,6 @@ Phá hòa hợp Tăng là một trong năm tội nặng nhất theo giáo lý ch
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti18/pli/ms](https://suttacentral.net/iti18/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti18 (AN 10.39, pli-tv-kd17, T765.9; nhắc đến trong Kv 13.1, Kv 20.1).

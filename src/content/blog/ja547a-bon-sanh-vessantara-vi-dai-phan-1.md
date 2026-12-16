@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Vessantara bị trục xuất?", a: "Theo lời kệ, thái tử bố thí cho các Bà-la-môn \"con voi cao quý, có ngà như cán cày, xứng đáng để cỡi\" (6132); dân Sivi giận dữ đòi vua trục xuất. Vua Sañjaya nói \"trẫm không thể phản bội lại con trai trẫm, bởi vì nó có giới hạnh cao cả\" (6152) nhưng rồi phải chiều theo dân." }
   - { q: "Ja 547 trên site chia mấy bài?", a: "Bốn bài, theo các phẩm, đoạn của bản Việt: 6112-6333, 6334-6550, 6551-6728, 6729-6904. Đây là chuyện cuối và dài nhất của Bổn Sanh, 793 bài kệ theo bản Việt." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -268,7 +268,7 @@ Các kệ 6112-6124 (Mười Điều Ân Huệ): Thiên Chủ Sakka bảo nàng 
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Bổn Sanh Vessantara Vĩ Đại", chuyện thứ mười, cũng là chuyện cuối của Nhóm Lớn và của Bổn Sanh; Mahāsaṅgīti <span class="pali">Vessantarajātaka</span>, Ja 547. Budsas cũng đánh số 547. Số kệ: bản Việt 793 (6112-6904), Mahāsaṅgīti đánh 804 kệ.
+- Tên và vị trí: bản Việt "Bổn Sanh Vessantara Vĩ Đại", chuyện thứ mười, cũng là chuyện cuối của Nhóm Lớn và của Bổn Sanh; Mahāsaṅgīti <span class="pali">Vessantarajātaka</span>, Ja 547. bản gốc cũng đánh số 547. Số kệ: bản Việt 793 (6112-6904), Mahāsaṅgīti đánh 804 kệ.
 - Theo bản Việt, "Bổn Sanh Vessantara Vĩ Đại" có 793 bài kệ (6112-6904), chuyện dài nhất và là chuyện cuối của Bổn Sanh, nên site chia bốn bài theo các phẩm, đoạn của bản Việt: phần 1 kệ 6112-6333 (Mười Điều Ân Huệ, Phẩm Bố Thí), phần 2 kệ 6334-6550 (Phẩm Đi Vào Rừng, Đoạn Về Bà-la-môn Jūjaka, Mô Tả Khu Rừng Nhỏ và Khu Rừng Lớn), phần 3 kệ 6551-6728 (hai đứa trẻ và Đoạn Về Nàng Maddī), phần 4 kệ 6729-6904 (Đoạn Về Thiên Chủ Sakka, Đoạn Về Vị Đại Vương, phần kết). Phần Pāḷi trong bài là kệ 1-217 của ja547 trên SuttaCentral (Mahāsaṅgīti đánh 804 kệ cho cả chuyện); điểm chia được dò theo kệ Pāḷi in trong bản PDF ở kệ đầu mỗi phần.
 - Nguồn lời Việt: trang song ngữ của chuyện này không có (các trang 34-545, 34-546, 34-547 trả về 404). Toàn bộ lời Việt của Ja 547 lấy từ bản PDF 34_Ja_III.pdf cùng dịch giả; bài dùng số kệ PDF cộng 108, cùng cách đánh số với trang HTML các chuyện trước của tập này (ví dụ Ja 544 là 4914-5083). Chữ bị tách khi trích PDF đã được nối lại; tên phẩm, tên đoạn in liền cuối lời kệ đã tách ra; không có câu nào do người biên soạn tự dịch.
 - Bản PDF mất một chữ ở vài tên riêng (khi trích ra thành dấu gạch chéo ngược), như Maddī, Phusatī, Kaṇhājinā, Vaṅka, Ketumatī, Vessavaṇa, Sotumbarā; bài khôi phục theo cách viết cùng tên ở các kệ khác của bản Việt.
@@ -291,4 +291,4 @@ Tiếng nói đáng nhớ nhất ở phần này là của Maddī. Nàng không 
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja547](https://suttacentral.net/ja547/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-08.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).

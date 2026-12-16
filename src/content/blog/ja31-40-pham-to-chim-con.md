@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ Tổ Chim Con có ở đâu khác trong kinh?", a: "Có. Cùng bài kệ có trong Tương Ưng Bộ, Kinh Tổ Chim (SN 11.6): Sakka bảo Mātali quay xe để không phá tổ chim trong rừng Simbali." }
   - { q: "Chuyện chim cút con có liên hệ với Hạnh Tạng không?", a: "Có. Hạnh Tạng 29, Hạnh của Chim Cút Con, kể lại việc chim cút con trước ngọn lửa rừng; SuttaCentral ghi liên hệ giữa Cp 29 và Ja 35." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja31 đến ja40). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja31 đến ja40 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja31 đến ja40 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Phẩm cũng có những lời khuyên xử thế quen thuộc: đoàn kết th�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01a.htm](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja31](https://suttacentral.net/ja31/pli/ms), [ja32](https://suttacentral.net/ja32/pli/ms), [ja33](https://suttacentral.net/ja33/pli/ms), [ja34](https://suttacentral.net/ja34/pli/ms), [ja35](https://suttacentral.net/ja35/pli/ms), [ja36](https://suttacentral.net/ja36/pli/ms), [ja37](https://suttacentral.net/ja37/pli/ms), [ja38](https://suttacentral.net/ja38/pli/ms), [ja39](https://suttacentral.net/ja39/pli/ms), [ja40](https://suttacentral.net/ja40/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-04.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-04.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-04.htm).

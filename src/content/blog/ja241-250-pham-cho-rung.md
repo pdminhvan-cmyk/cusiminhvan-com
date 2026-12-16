@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ nào trong phẩm nói về ước muốn?", a: "Ja 244 (Bổn sanh Xa Lìa Ước Muốn): theo bản Việt của Tỳ khưu Indacanda, \"ước muốn có hành xứ là không giới hạn\", và lời kính lễ dành cho các vị đã xa lìa ước muốn." }
   - { q: "Ja 243 liên quan gì đến Chuyện Thiên Cung?", a: "SuttaCentral ghi Vv 33 (Thiên Cung của Guttila) có nhắc đến Ja 243: hai bài kệ thầy đàn cầu Kosiya giúp khi bị học trò thách đấu." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja241 đến ja250). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja241 đến ja250 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja241 đến ja250 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -171,6 +171,6 @@ Hai bài kệ Ja 244 là chỗ thuần giáo lý nhất của phẩm: ước mu�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02b.htm](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja241](https://suttacentral.net/ja241/pli/ms), [ja242](https://suttacentral.net/ja242/pli/ms), [ja243](https://suttacentral.net/ja243/pli/ms), [ja244](https://suttacentral.net/ja244/pli/ms), [ja245](https://suttacentral.net/ja245/pli/ms), [ja246](https://suttacentral.net/ja246/pli/ms), [ja247](https://suttacentral.net/ja247/pli/ms), [ja248](https://suttacentral.net/ja248/pli/ms), [ja249](https://suttacentral.net/ja249/pli/ms), [ja250](https://suttacentral.net/ja250/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-13.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-13.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-13.htm).

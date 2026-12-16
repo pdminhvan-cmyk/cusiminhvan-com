@@ -25,4 +25,4 @@ Trong [MN14 — Tiểu Kinh Khổ Uẩn](/blog/mn14-tieu-kinh-kho-uan-culadukkha
 **Đối chiếu ngôn ngữ.** Pāḷi *rājā māgadho seniyo bimbisāro* · Việt "vua Magadha Seniya Bimbisāra (Tần-bà-ta-la)" (HT. Thích Minh Châu) · English *King Seniya Bimbisāra of Magadha* (Sujato).
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 14](https://suttacentral.net/mn14); Chú Giải Trung Bộ Kinh, bản Việt ([vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 406).
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 14](https://suttacentral.net/mn14); Chú Giải Trung Bộ Kinh, bản Việt ([bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 406).

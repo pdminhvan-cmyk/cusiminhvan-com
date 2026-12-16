@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao lão Jūjaka đi tìm Vessantara?", a: "Theo lời kệ, người vợ trẻ bị các phụ nữ trong làng chê cười và đòi lão đi xin tôi trai, tớ gái; lão than \"Tôi già cả, yếu sức, và đoạn đường đi thì dài\" (6401) nhưng vẫn lên đường." }
   - { q: "Ai chỉ đường cho Jūjaka đến núi Vaṅka?", a: "Theo lời kệ, đầu tiên là gã thợ săn xứ Ceta (6429-6470), sau đó là ẩn sĩ Accuta; vị ẩn sĩ nghi \"Ông đi đến gặp đức vua xứ Sivi không có mục đích tốt lành\" (6481) nhưng vẫn tả đường qua núi Gandhamādana." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -287,4 +287,4 @@ Các nhân vật dọc đường cũng đáng chú ý: người dân Ceta muốn
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja547](https://suttacentral.net/ja547/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-08.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).

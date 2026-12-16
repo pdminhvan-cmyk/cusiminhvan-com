@@ -30,7 +30,7 @@ sources:
   - kinh: "Pháp Hoa huyền nghĩa (T1716), Trí Khải giảng"
     ref: "q10 tr. 806a-b"
     url: "https://cbetaonline.dila.edu.tw/zh/T1716_010"
-  - kinh: "Wikipedia, Zhiyi"
+  - kinh: "Zhiyi"
     ref: "ba loại giáo đốn, tiệm, bất định"
     url: "https://en.wikipedia.org/wiki/Zhiyi"
 relatedTerms: ["ngu-thoi-bat-giao", "hoa-phap-tu-giao", "don-giao-tiem-giao", "ngu-thoi", "phan-giao", "phuong-tien", "kinh-phap-hoa"]

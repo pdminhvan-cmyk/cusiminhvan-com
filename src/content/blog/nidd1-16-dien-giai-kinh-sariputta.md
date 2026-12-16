@@ -105,6 +105,6 @@ Kinh Sāriputta khép lại Phẩm Tám bằng những lời dạy rất đời 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-16.htm](https://tamtangpaliviet.net/VHoc/35/35-16.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-16.htm).
 - Pāḷi: [suttacentral.net/mnd16/pli/ms](https://suttacentral.net/mnd16/pli/ms) (SuttaCentral chưa có bản Việt cho mnd16).
 - Kinh gốc: Kinh Tập Snp 4.16, xem bài [Snp 4.16 - Kinh Sāriputta](/blog/snp4-16-kinh-sariputta/).

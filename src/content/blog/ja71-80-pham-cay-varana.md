@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ \"việc cần làm trước lại để sau\" có ở đâu khác?", a: "Có. Ja 71 (Bổn sanh Cây Varaṇa) cũng có trong Trưởng Lão Tăng Kệ, Thag 3.3 và 3.15, theo SuttaCentral." }
   - { q: "Chuyện con cá cầu mưa liên hệ gì với Hạnh Tạng?", a: "Hạnh Tạng 30, Hạnh của Vua Cá, kể lại chuyện Ja 75: Bồ-tát làm cá chúa, dùng lời chân thật cầu mưa cứu đàn cá khi ao cạn." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja71 đến ja80). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja71 đến ja80 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja71 đến ja80 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Cuối phẩm là những bức tranh đời thường: mười sáu giấc mộ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01b.htm](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja71](https://suttacentral.net/ja71/pli/ms), [ja72](https://suttacentral.net/ja72/pli/ms), [ja73](https://suttacentral.net/ja73/pli/ms), [ja74](https://suttacentral.net/ja74/pli/ms), [ja75](https://suttacentral.net/ja75/pli/ms), [ja76](https://suttacentral.net/ja76/pli/ms), [ja77](https://suttacentral.net/ja77/pli/ms), [ja78](https://suttacentral.net/ja78/pli/ms), [ja79](https://suttacentral.net/ja79/pli/ms), [ja80](https://suttacentral.net/ja80/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-08.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-08.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-08.htm).

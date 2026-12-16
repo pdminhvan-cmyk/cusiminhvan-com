@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 258 liên quan gì đến Kinh Pháp Cú?", a: "SuttaCentral ghi hai bài kệ cuối của Ja 258 (mưa tiền vàng không thỏa mãn dục; đệ tử bậc Chánh Đẳng Giác vui ở sự cạn kiệt tham ái) song song với Pháp Cú 186-187." }
   - { q: "\"Mũi tên\" trong Ja 251 là gì?", a: "Theo bản Việt của Tỳ khưu Indacanda, đó là mũi tên ái dục, được tưới bằng luyến ái cùng tư duy và nương vào suy tầm, không do thợ làm tên chế ra mà đâm vào tim." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja251 đến ja260). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja251 đến ja260 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja251 đến ja260 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -182,6 +182,6 @@ Phẩm Tư Duy mở Nhóm Ba Kệ Ngôn bằng một hình ảnh sâu: mũi tên
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-03.htm](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja251](https://suttacentral.net/ja251/pli/ms), [ja252](https://suttacentral.net/ja252/pli/ms), [ja253](https://suttacentral.net/ja253/pli/ms), [ja254](https://suttacentral.net/ja254/pli/ms), [ja255](https://suttacentral.net/ja255/pli/ms), [ja256](https://suttacentral.net/ja256/pli/ms), [ja257](https://suttacentral.net/ja257/pli/ms), [ja258](https://suttacentral.net/ja258/pli/ms), [ja259](https://suttacentral.net/ja259/pli/ms), [ja260](https://suttacentral.net/ja260/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-14.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-14.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-14.htm).

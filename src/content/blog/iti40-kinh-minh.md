@@ -98,6 +98,6 @@ Kinh đặt vô minh lên trước hổ thẹn: người không xấu hổ khi l
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti40/pli/ms](https://suttacentral.net/iti40/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti40 (T765.92).

@@ -105,6 +105,6 @@ Bài kinh cho thấy cách người đời xưa tìm hiểu một vị thầy: h
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-08.htm](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#09)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#09)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.9/pli/ms](https://suttacentral.net/snp1.9/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.9 (sa1329, sa-2.328, t198).

@@ -100,6 +100,6 @@ Kinh gói đời tu vào bốn chữ: học là lợi ích, tuệ là cao nhất
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti46/pli/ms](https://suttacentral.net/iti46/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti46 (SA 825, T765.91, T210.1, T212.1, T213.1, Uv 1, Uv-kg 1, G3dhp 51-60).

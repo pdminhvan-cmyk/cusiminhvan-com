@@ -81,6 +81,6 @@ Kinh đặt việc nghe Pháp trong một nếp sống: khiêm nhường trướ
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm#09](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.9/pli/ms](https://suttacentral.net/snp2.9/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.9 (Jātaka 420).

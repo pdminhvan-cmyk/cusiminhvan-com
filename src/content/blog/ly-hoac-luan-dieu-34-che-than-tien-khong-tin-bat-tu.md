@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: chê thần tiên, không tin bất tử
 faq:
   - { q: "Điều 34 Lý Hoặc Luận hỏi gì?", a: "Ông chê thần tiên, dập quái dị, không tin có đạo bất tử là đúng rồi. Cớ sao lại chỉ tin Phật đạo sẽ được độ thế?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngô tử san thần tiên ức cơ quái. Bất tín hữu bất tử chi đạo thị dã. Hà vi độc tín Phật đạo đương đắc độ thế hồ. Phật tại dị vực. Tử túc vị lý kỳ địa. Mục bất kiến kỳ sở. Đồ quán kỳ văn nhi tín kỳ hành. Phu quán hoa giả bất năng tri thực. Thị ảnh giả bất năng thẩm hình. Đãi kỳ bất thành hồ. Mưu tử viết. Khổng tử viết. Thị kỳ sở dĩ. Quán kỳ sở do. Sát kỳ sở an. Nhân yên sưu tai.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6b27-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 34 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 34 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Ông chê thần tiên, dập quái dị, không tin có đạo bất tử là đúng rồi. Cớ sao lại chỉ tin Phật đạo sẽ được độ thế? Phật ở cõi khác, chân ông chưa từng đạp đến đất đó, mắt không thấy nơi đó, chỉ xem văn tự của Ngài mà tin hành vi của Ngài. Kẻ xem hoa không thể biết quả, người nhìn bóng không thể xét hình, hẳn là không chân thực sao?”</p>
 <p class="viet">Mâu Tử đáp: “Khổng Tử nói: ‘Xem việc họ làm, xét do đâu họ làm, rõ chỗ họ an tâm, người ta giấu vào đâu được’. Xưa Lã Vọng, Chu Công hỏi về việc thi chính, đều biết kết cục về sau của nước kia. Ngày Nhan Uyên xem xe bốn ngựa chạy, thấy cách đánh xe của Đông Dã Tất liền biết xe sẽ đổ. Tử Cống xem cuộc hội thề Chu Lỗ, biết rõ lý do nước họ sẽ mất. Trọng Ni nghe tiếng đàn của Sư Khoáng mà nhận ra khúc dạo của Văn Vương.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

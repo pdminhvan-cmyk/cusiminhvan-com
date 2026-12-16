@@ -42,11 +42,11 @@ Phong cách dịch của Huyền Trang sát nghĩa và nhất quán về thuật
 
 ## Hình ảnh tư liệu
 
-![Tranh Ngài Huyền Trang mang kinh, tìm thấy ở Đôn Hoàng, khoảng 851-900 (phạm vi công cộng, Wikimedia Commons)](/images/references/huyen-trang-tl-01-tranh.webp)
+![Tranh Ngài Huyền Trang mang kinh, tìm thấy ở Đôn Hoàng, khoảng 851-900 (phạm vi công cộng, bản gốc)](/images/references/huyen-trang-tl-01-tranh.webp)
 
-![Đại Nhạn tháp (Tây An), nơi cất giữ kinh Ngài Huyền Trang thỉnh về (Ảnh: Alex Kwok, CC BY-SA 3.0, Wikimedia Commons)](/images/references/huyen-trang-tl-02-dai-nhan-thap.webp)
+![Đại Nhạn tháp (Tây An), nơi cất giữ kinh Ngài Huyền Trang thỉnh về (Ảnh: Alex Kwok, CC BY-SA 3.0, bản gốc)](/images/references/huyen-trang-tl-02-dai-nhan-thap.webp)
 
-![Tượng Ngài Huyền Trang trước Đại Nhạn tháp (Ảnh: Charlie, CC BY-SA 4.0, Wikimedia Commons)](/images/references/huyen-trang-tl-03-tuong.webp)
+![Tượng Ngài Huyền Trang trước Đại Nhạn tháp (Ảnh: Charlie, CC BY-SA 4.0, bản gốc)](/images/references/huyen-trang-tl-03-tuong.webp)
 
 ## Tác phẩm trên site
 

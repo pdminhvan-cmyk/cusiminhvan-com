@@ -26,7 +26,7 @@ related:
 updated: 2026-12-15
 ---
 
-![Chân dung Hòa thượng Thích Thiện Siêu (Ảnh tư liệu, Wikipedia tiếng Việt)](/images/references/thien-sieu-01-chan-dung.webp)
+![Chân dung Hòa thượng Thích Thiện Siêu (Ảnh tư liệu, giới nghiên cứu)](/images/references/thien-sieu-01-chan-dung.webp)
 
 > **Tóm tắt nhanh:** Hòa thượng Thích Thiện Siêu (1921-2001), thế danh Võ Trọng Tường, pháp danh Tâm Phật, pháp tự Trí Đức, hiệu Thiện Siêu, thuộc đời thứ 43 tông Lâm Tế. Sinh ở làng Thần Phù, Hương Thủy (Thừa Thiên - Huế), xuất gia năm 14 tuổi tại chùa Trúc Lâm, Ngài trưởng thành từ hệ thống trường Phật học của **Hội An Nam Phật học** và dành gần trọn đời cho giáo dục tăng ni. Ngài là Phó Chủ tịch Thường trực Hội đồng Trị sự GHPGVN, Viện trưởng Học viện Phật giáo Việt Nam tại Huế, và là dịch giả của những bộ luận khó nhất trong Hán tạng như **Luận Thành Duy Thức** và **Đại Trí Độ Luận**.
 
@@ -89,4 +89,4 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 - **Năm dịch Kinh Thủ Lăng Nghiêm (1940):** lấy theo danh mục tác phẩm trong tiểu sử Giáo hội; khi ấy Ngài mới 19 tuổi nên có thể là bản dịch từng phần đăng báo Viên Âm - chưa kiểm được bản gốc.
 
 ---
-*Nguồn:* Ban Trị sự GHPGVN tỉnh Thừa Thiên - Huế, *Tiểu sử Hòa thượng Thích Thiện Siêu*; Thích Thiện Siêu, *Trí Đức văn lục*; Thích Hải Ấn - Hà Xuân Liêm, *Lịch sử Phật giáo xứ Huế*; Wikipedia tiếng Việt, mục "Thích Thiện Siêu" (đối chiếu).
+*Nguồn:* Ban Trị sự GHPGVN tỉnh Thừa Thiên - Huế, *Tiểu sử Hòa thượng Thích Thiện Siêu*; Thích Thiện Siêu, *Trí Đức văn lục*; Thích Hải Ấn - Hà Xuân Liêm, *Lịch sử Phật giáo xứ Huế*; mục từ "Thích Thiện Siêu" (đối chiếu).

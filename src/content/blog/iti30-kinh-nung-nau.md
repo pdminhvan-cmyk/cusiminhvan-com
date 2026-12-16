@@ -100,6 +100,6 @@ Kinh gọi đúng tên một nỗi khổ ai cũng biết: sự dày vò sau khi 
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti30/pli/ms](https://suttacentral.net/iti30/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti30 (Dhp 129-145, AN 6.45, Iti 64, T210.18, T212.29, T213.28, Uv 28, Uv-kg 28, Uvs 28, T765.65).

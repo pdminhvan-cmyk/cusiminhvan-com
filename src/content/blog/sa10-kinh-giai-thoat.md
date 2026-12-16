@@ -85,7 +85,7 @@ Kinh số 10 thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (Taish�
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 10): [SA 10 — SuttaCentral](https://suttacentral.net/sa10/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 10 — SuttaCentral](https://suttacentral.net/sa10/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 1: [budsas.net/uni/u-kinh-aham-tap/tap01.htm](https://budsas.net/uni/u-kinh-aham-tap/tap01.htm)
+- Bản in Tạp A-hàm quyển 1: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap01.htm)
 - Bài liên quan: [SA9 - Kinh Yểm Ly](/blog/sa9-kinh-yem-ly/) · [MN35 - Tiểu Kinh Saccaka](/blog/mn35-tieu-kinh-saccaka-culasaccaka/)
 - Danh mục kinh tương đương: [suttacentral.net/sa10](https://suttacentral.net/sa10) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, cần soát trước khi đăng.

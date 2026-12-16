@@ -13,7 +13,7 @@ faq:
   - { q: "Cậu bé Sambhava trả lời câu hỏi về công lý thế nào?", a: "Theo kệ 2885-2889: khi lợi ích sanh khởi thì không để chuyện hôm nay sang ngày mai; không đi vào con đường sai trái; không vượt qua bản thân, không thọ trì phi pháp, không gắn bó điều không có lợi ích. Vị vua làm được như thế thì lớn mạnh như mặt trăng." }
   - { q: "Con khỉ trong Ja 516 đối xử với người phản bội ra sao?", a: "Theo kệ 2919-2926, con khỉ bị đập đá vào đầu vẫn không trả thù; nó mong người ấy chớ gánh chịu cảm thọ cay đắng, nói không còn tin người ấy nữa, rồi chỉ đường cho người ấy ra khỏi rừng." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja515 đến ja517). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-30a.htm, tamtangpaliviet.net/VHoc/33/33-30b.htm; Pāḷi Mahāsaṅgīti ja515 đến ja517 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja515 đến ja517 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -207,6 +207,6 @@ Ja 516 đứng giữa như một lời cảnh báo. Con khỉ cứu người, b�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-30a.htm](https://tamtangpaliviet.net/VHoc/33/33-30a.htm), [tamtangpaliviet.net/VHoc/33/33-30b.htm](https://tamtangpaliviet.net/VHoc/33/33-30b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-30a.htm), [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-30b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja515](https://suttacentral.net/ja515/pli/ms), [ja516](https://suttacentral.net/ja516/pli/ms), [ja517](https://suttacentral.net/ja517/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-08.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-08.htm).

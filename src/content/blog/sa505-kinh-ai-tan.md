@@ -115,7 +115,7 @@ Kinh thuộc quyển 19 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 505): [SA 505 — SuttaCentral](https://suttacentral.net/sa505/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 505 — SuttaCentral](https://suttacentral.net/sa505/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 19: [budsas.net/uni/u-kinh-aham-tap/tap19.htm](https://budsas.net/uni/u-kinh-aham-tap/tap19.htm)
+- Bản in Tạp A-hàm quyển 19: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap19.htm)
 - Bài song tạng: [MN37 - Tiểu Kinh Đoạn Tận Ái](/blog/mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya/) · [MA134 - Kinh Thích Vấn](/blog/ma134-kinh-thich-van-thich-van-kinh/)
 - Danh mục kinh tương đương: [suttacentral.net/sa505](https://suttacentral.net/sa505) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

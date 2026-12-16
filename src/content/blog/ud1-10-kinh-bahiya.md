@@ -88,6 +88,6 @@ Lời dạy cho Tôn giả Bāhiya là bài học về [vô ngã](/tra-cuu/vo-ng
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud1.10/pli/ms](https://suttacentral.net/ud1.10/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud1.10 (Uv 26, T 212.27, T 213.26, Tha-ap 538, SN 35.95, Ne 37).

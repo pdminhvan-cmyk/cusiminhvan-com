@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao vua Sivi từ chối nhận nàng Ummādantī?", a: "Kệ 3397-3421: vua nói sẽ hủy hoại phước báu; người làm ác dù giấu vẫn bị thần linh nhìn thấy; không đem khổ cho người khác; \"Trẫm không bao giờ ra sức để hủy hoại đạo đức bởi điều phi đạo đức\" (3411); và lời giáo huấn của các bậc thiện nhân là không thể vi phạm." }
   - { q: "Ví dụ con bò đầu đàn trong Ja 527 nói gì?", a: "Kệ 3429-3432: khi bầy bò qua sông, con bò đực dẫn đường đi quanh co thì cả bầy đi quanh co, đi ngay thẳng thì cả bầy đi ngay thẳng; cũng vậy, đức vua không công minh thì toàn bộ đất nước lầm than, đức vua công minh thì đất nước được hạnh phúc." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja527). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-50.htm; Pāḷi Mahāsaṅgīti ja527 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja527 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -137,6 +137,6 @@ Ví dụ con bò đực dẫn bầy qua sông đưa câu chuyện từ chuyện 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-50.htm](https://tamtangpaliviet.net/VHoc/33/33-50.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-50.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja527](https://suttacentral.net/ja527/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-02.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-02.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-02.htm).

@@ -27,4 +27,4 @@ updated: 2026-10-24
 **Đối chiếu ngôn ngữ.** Pāḷi *dhammadinnā bhikkhunī* · Việt "Tỷ-kheo-ni Dhammadinna" (HT. Thích Minh Châu) · Hán <span class="han">法樂比丘尼</span> "Tỳ-kheo-ni Pháp Lạc" (Trung A-hàm 210).
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 44](https://suttacentral.net/mn44); Chú Giải Trung Bộ Kinh, bản Việt ([vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–851).
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 44](https://suttacentral.net/mn44); Chú Giải Trung Bộ Kinh, bản Việt ([bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–851).

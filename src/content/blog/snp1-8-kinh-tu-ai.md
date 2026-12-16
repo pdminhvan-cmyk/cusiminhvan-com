@@ -89,6 +89,6 @@ Bài kệ đặt lòng từ trên một nền đạo đức cụ thể: ngay th�
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-08.htm](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.8/pli/ms](https://suttacentral.net/snp1.8/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.8 (kp9).

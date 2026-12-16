@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: vì sao gọi là phật"
 faq:
   - { q: "Điều 2 Lý Hoặc Luận hỏi gì?", a: "Tại sao gọi chính xác là Phật? Phật nghĩa là gì?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà dĩ chánh ngôn Phật. Phật vi hà vị hồ. Mưu tử viết. Phật giả gào thuỵ dã. Do danh tam hoàng thần ngũ đế thánh dã. Phật nãi đạo đức chi nguyên tổ. Thần minh chi tông tự. Phật chi ngôn giáo dã. Hoảng hốt biến hoa phân thân tản thể. Hoặc tồn hoặc vong. Năng tiểu năng đại. Năng viên năng phương. Năng lão năng thiểu. Năng ẩn năng chương. Đạo hoả bất thiêu. Lý nhận bất thương. Tại ô bất nhục. Tại hoạ vô ương.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2a07-a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 2 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 2 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Tại sao gọi chính xác là Phật? Phật nghĩa là gì?”</p>
 <p class="viet">Mâu Tử đáp: “Phật là thụy hiệu, giống như gọi Tam Hoàng là Thần, Ngũ Đế là Thánh vậy. Phật là nguyên tổ của đạo đức, là tông tự của thần minh. Chữ Phật nghĩa là Giác.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

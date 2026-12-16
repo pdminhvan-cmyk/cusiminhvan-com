@@ -9,7 +9,7 @@ tags: ["lê mạnh thát", "thích trí siêu", "lịch sử phật giáo việt
 work: "Danh mục tác phẩm HT. Thích Trí Siêu - Lê Mạnh Thát"
 heroImage: "/images/posts/le-manh-that-tac-pham-va-ban-dich-hero-v1.webp"
 heroAlt: "Minh họa bài HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch"
-source: "Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · Wikipedia tiếng Việt, mục Lê Mạnh Thát · Viện Trần Nhân Tông"
+source: "Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ Lê Mạnh Thát · Viện Trần Nhân Tông"
 draft: false
 index: false
 ---
@@ -18,7 +18,7 @@ index: false
 
 ## Bối cảnh
 
-Theo thư mục của Tu viện Quảng Đức và Wikipedia, ngài có hơn hai mươi công trình lớn từ 1970 đến nay. Mỗi bài dưới đây giới thiệu một tác phẩm bằng lời ban biên tập, có trích ngắn và dẫn nguồn.
+Theo thư mục của Tu viện Quảng Đức và ngài có hơn hai mươi công trình lớn từ 1970 đến nay. Mỗi bài dưới đây giới thiệu một tác phẩm bằng lời ban biên tập, có trích ngắn và dẫn nguồn.
 
 ## Tiểu sử
 
@@ -97,6 +97,6 @@ Theo thư mục của Tu viện Quảng Đức và Wikipedia, ngài có hơn hai
 ## Nguồn tham khảo
 
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Viện Phật hoàng Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

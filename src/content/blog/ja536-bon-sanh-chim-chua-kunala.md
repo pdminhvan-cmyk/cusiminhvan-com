@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn hạng không thể làm cho tràn đầy trong Ja 536 là gì?", a: "Kệ 4165: \"Bốn hạng này không thể làm cho tràn đầy: biển cả, vị Bà-la-môn, vị vua, và phụ nữ\". Kệ 4166-4169 giải thích từng hạng: sông chảy về mà biển không đầy, Bà-la-môn học xong vẫn muốn thêm kiến thức, vua chiếm cả trái đất vẫn muốn bên kia biển." }
   - { q: "Ja 536 kết thúc bằng điều gì?", a: "Ba kệ 4192-4194 nói về các nam nhân thực hành Phạm hạnh, không có sự tầm cầu các nữ nhân; kệ 4194 nói chốn an toàn (Niết Bàn) không phải là khó đạt được đối với các vị đã được tịch tịnh. Kệ 4195 nối chim chúa Kuṇāla với đức Phật." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja536). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80d.htm; Pāḷi Mahāsaṅgīti ja536 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja536 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -153,6 +153,6 @@ Ba kệ cuối cùng một mẫu câu, mỗi kệ nâng lên một bậc: từ h
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-80d.htm](https://tamtangpaliviet.net/VHoc/33/33-80d.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-80d.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja536](https://suttacentral.net/ja536/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-05.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).

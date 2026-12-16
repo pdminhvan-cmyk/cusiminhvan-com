@@ -76,6 +76,6 @@ Biết hổ thẹn là nền của tình bạn đạo: người biết hổ th�
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#03)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#03)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.3/pli/ms](https://suttacentral.net/snp2.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.3 (ja363, dhp205, uv28, t212.29, t213.28).

@@ -92,6 +92,6 @@ Ba kinh Ud 6.4 đến 6.6 đi từ hiện tượng đến gốc rễ. [Ud 6.4](/
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud6.6/pli/ms](https://suttacentral.net/ud6.6/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud6.6 (T212, T213, Uv 27).

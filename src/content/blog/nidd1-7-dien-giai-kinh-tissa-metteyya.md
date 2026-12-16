@@ -119,6 +119,6 @@ Kinh Tissa Metteyya nói với người xuất gia, nhưng người tại gia c�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-07.htm](https://tamtangpaliviet.net/VHoc/35/35-07.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-07.htm).
 - Pāḷi: [suttacentral.net/mnd7/pli/ms](https://suttacentral.net/mnd7/pli/ms) (SuttaCentral chưa có bản Việt cho mnd7).
 - Kinh gốc: Kinh Tập Snp 4.7, xem bài [Snp 4.7 - Kinh về Tissametteyya](/blog/snp4-7-kinh-ve-tissametteyya/).

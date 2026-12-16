@@ -92,6 +92,6 @@ Kinh là một lộ trình tu học trọn vẹn, bắt đầu từ chọn bạn
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#04)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#04)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.4/pli/ms](https://suttacentral.net/snp2.4/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.4 (kp5, t211.39).

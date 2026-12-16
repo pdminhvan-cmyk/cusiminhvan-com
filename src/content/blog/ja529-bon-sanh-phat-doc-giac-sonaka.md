@@ -13,7 +13,7 @@ faq:
   - { q: "Tám điều tốt đẹp của vị tỳ khưu trong Ja 529 là gì?", a: "Kệ 3519-3526: không cất giữ của cải; ăn miếng ăn không tội lỗi; ăn miếng ăn đã được quán xét; du hành không quyến luyến; thành phố cháy không có vật gì của mình bị cháy; quốc độ bị cướp không có gì bị cướp; đi qua đường có trộm cướp vẫn bình yên; đi về phương nào cũng không trông mong." }
   - { q: "Ví dụ con quạ trong Ja 529 muốn nói gì?", a: "Kệ 3532-3539: con quạ ăn thịt thây voi trôi trên sông Gaṅgā, không chịu rời đi, bị cuốn ra biển; khi hết thức ăn không bay về được bờ nào và bị cá ăn thịt. Soṇaka nói người thọ hưởng các dục rồi tham đắm mà không ói ra thì có sự hiểu biết tựa như trí tuệ của con quạ." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja529). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-60.htm; Pāḷi Mahāsaṅgīti ja529 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja529 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -138,6 +138,6 @@ Ví dụ con quạ là trung tâm của chuyện. Con quạ không sai khi ăn t
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-60.htm](https://tamtangpaliviet.net/VHoc/33/33-60.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-60.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja529](https://suttacentral.net/ja529/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-03.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-03.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-03.htm).

@@ -12,7 +12,7 @@ heroAlt: "Minh họa bài Lịch sử Phật giáo Việt Nam (Lê Mạnh Thát)
 faq:
   - { q: "Bộ Lịch sử Phật giáo Việt Nam của Lê Mạnh Thát có mấy tập?", a: "Đã in 3 tập, từ khởi nguyên đến Trần Thánh Tông (1278); tác giả chia lịch sử Phật giáo Việt Nam thành 5 thời kỳ." }
   - { q: "Bản tái bản ra năm nào?", a: "Cuối năm 2023, có bổ sung và phần lớn được viết lại." }
-source: "Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản · Viện Trần Nhân Tông · Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023"
+source: "báo Giác Ngộ, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản · Viện Trần Nhân Tông · Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023"
 draft: false
 index: false
 ---
@@ -57,7 +57,7 @@ Kho bài này tóm lược tập 1 theo từng chương (12 bài) và giới thi
 
 ## Nguồn tham khảo
 
-- Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>
+- báo Giác Ngộ, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>
 - Viện Trần Nhân Tông (ĐHQGHN), tin thuyết trình và ra mắt Tủ sách GS Lê Mạnh Thát: <a href="http://tnti.vnu.edu.vn/thuyet-trinh-khoa-hoc-nhung-phat-hien-moi-trong-nghien-cuu-lich-su-phat-giao-viet-nam-va-le-ra-mat-tu-sach-gs-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Chốn Thiêng, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản 2023: <a href="https://chonthieng.com/tu-lieu/le-manh-that-2023-lich-su-phat-giao-viet-nam-3-tap-tai-ban-va-bo-sung-nxb-dong-nai/" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>

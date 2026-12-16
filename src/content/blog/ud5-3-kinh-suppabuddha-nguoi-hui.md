@@ -104,6 +104,6 @@ Kinh cho thấy hai mặt của [nghiệp](/tra-cuu/nghiep/): một hành độn
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 5: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 5: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud5.3/pli/ms](https://suttacentral.net/ud5.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud5.3 (T212, T213, Uv 28, Ne 4).

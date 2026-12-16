@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 428 có liên hệ gì với Kinh Pháp Cú?", a: "Các kệ 1253-1256 và 1258-1260 trùng ý với Pháp Cú 3-6 và 328-330, như \"các sự thù hận không bao giờ được lặng yên bởi sự hận thù, và chúng được lặng yên bởi sự không thù hận; điều này là quy luật cổ xưa\" (kệ 1255). SuttaCentral ghi các đoạn song song này, cùng MN 128." }
   - { q: "Vì sao con két trong Ja 429 không bỏ cây khô?", a: "Theo kệ 1263-1264, bạn thật không bỏ bạn dù bạn khánh kiệt hay không; cây là thân quyến và bạn của nó, bỏ cây vì miếng ăn \"không phải là đạo lý\"." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja427 đến ja432). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-09.htm; Pāḷi Mahāsaṅgīti ja427 đến ja432 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja427 đến ja432 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -174,6 +174,6 @@ Ja 427 và Ja 431 cho thấy hai kiểu vượt giới hạn: chim con bay quá 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-09.htm](https://tamtangpaliviet.net/VHoc/32/32-09.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-09.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja427](https://suttacentral.net/ja427/pli/ms), [ja428](https://suttacentral.net/ja428/pli/ms), [ja429](https://suttacentral.net/ja429/pli/ms), [ja430](https://suttacentral.net/ja430/pli/ms), [ja431](https://suttacentral.net/ja431/pli/ms), [ja432](https://suttacentral.net/ja432/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-05.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-05.htm).

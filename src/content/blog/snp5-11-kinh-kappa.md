@@ -78,6 +78,6 @@ Người đứng giữa dòng lũ muốn một chỗ đất vững. Đức Phậ
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#10](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#10)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#10)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.11/pli/ms](https://suttacentral.net/snp5.11/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.11 (chỉ Cūḷaniddesa).

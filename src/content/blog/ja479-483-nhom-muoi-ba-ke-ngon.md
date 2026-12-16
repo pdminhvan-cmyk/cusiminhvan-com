@@ -13,7 +13,7 @@ faq:
   - { q: "Ẩn sĩ Akitti xin Sakka những ân huệ gì?", a: "Theo các kệ 1867-1882: tham ái và sân hận không ngụ nơi mình, không gặp kẻ ngu mà được gặp bậc sáng trí, được bố thí với tâm tịnh tín không hối tiếc, và cuối cùng xin Sakka đừng đến thăm nữa để khỏi xao lãng hạnh khắc khổ." }
   - { q: "Vì sao con voi của vua Kāliṅga không bước tới được?", a: "Kệ 1850-1853 nói đó là khu vực quanh cội Bồ Đề, nơi chư Phật Chánh Đẳng Giác chói sáng, voi dù nòi cao quý cũng không tiếp cận được; kệ 1856-1858 kể voi kêu lên, lui lại, ngồi xuống rồi ngã chết." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja479 đến ja483). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-13.htm; Pāḷi Mahāsaṅgīti ja479 đến ja483 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja479 đến ja483 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -191,6 +191,6 @@ Ja 482 và Ja 483 là hai chuyện về lòng biết ơn đặt cạnh nhau. Con
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-13.htm](https://tamtangpaliviet.net/VHoc/32/32-13.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-13.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja479](https://suttacentral.net/ja479/pli/ms), [ja480](https://suttacentral.net/ja480/pli/ms), [ja481](https://suttacentral.net/ja481/pli/ms), [ja482](https://suttacentral.net/ja482/pli/ms), [ja483](https://suttacentral.net/ja483/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-02.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-02.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-02.htm).

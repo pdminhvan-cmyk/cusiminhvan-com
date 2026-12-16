@@ -128,6 +128,6 @@ Kinh nhấn mạnh sức nặng của lời phỉ báng bậc Thánh. Hai vị �
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-08.htm#10](https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#10)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#10)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.10/pli/ms](https://suttacentral.net/snp3.10/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.10 (SN 6.9, SN 6.10, AN 10.89, AN 4.3, SA 1278, SA2 276, EA 21.5, Dhp 306, Dhp 125, Ud 4.8, Iti 48, SN 1.22, SN 7.4, Uv 8, Uv 28, T 210, T 212, T 213, Ja 367, Ne 37).

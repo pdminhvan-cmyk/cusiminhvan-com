@@ -75,4 +75,4 @@ Vì thế mới có hình ảnh cuối: <span class="pali">Ākāseva sakuntāna�
 - Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm A-la-hán.
 - Hán — Pháp Cú kinh T 210, phẩm A-la-hán: [suttacentral.net/t210.15/lzh/taisho](https://suttacentral.net/t210.15/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp93/en/sujato](https://suttacentral.net/dhp93/en/sujato)
-- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-kheo và nữ thần" (duyên khởi Anuruddhattheravatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends*, E. W. Burlingame): [budsas.org/uni/u-kinh-phapcu-ev/ttpc07.htm](https://www.budsas.org/uni/u-kinh-phapcu-ev/ttpc07.htm)
+- Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Tỳ-kheo và nữ thần" (duyên khởi Anuruddhattheravatthu); bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu (dịch theo *Buddhist Legends*, E. W. Burlingame): [bản gốc](https://www.budsas.org/uni/u-kinh-phapcu-ev/ttpc07.htm)

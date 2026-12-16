@@ -19,9 +19,9 @@ updated: 2026-10-28
 
 **Thành tựu.** Về Sunāparanta, chỉ trong một mùa an cư mùa mưa, ngài nhiếp độ khoảng **năm trăm nam cư sĩ** và **năm trăm nữ cư sĩ**, tự mình chứng [Tam minh](/tra-cuu/tam-minh/), rồi sau đó [nhập Niết-bàn](/tra-cuu/niet-ban/). Khi chư Tỷ-kheo hỏi về sanh thú, Đức Phật xác nhận ngài là bậc **Hiền trí** (*paṇḍita*), đã hành pháp và tùy pháp, đã viên tịch — tức đã chứng [A-la-hán](/tra-cuu/a-la-han/).
 
-**Theo Chú giải.** *Papañcasūdanī* (bản Thái–Việt, sudhamma.net) kể ngài vốn là một thương nhân Sunāparanta, nhân chuyến buôn đến Sāvatthī nghe một chữ "Phật" mà chấn động, phát tâm xuất gia; vì thấy Sāvatthī không thích hợp nên xin đề mục thiền để về quê. Chú giải thuật thêm nhiều giai thoại (cứu đoàn thương thuyền ở đảo trầm hương, dân chúng dựng giảng đường cúng Phật, dấu chân Thế Tôn in bên sông Nammadā) — các chi tiết này **nằm ngoài chánh văn** MN145, chỉ nêu để tham khảo.
+**Theo Chú giải.** *Papañcasūdanī* (bản Thái–Việt, <a href="https://sudhamma.net" target="_blank" rel="noopener">bản gốc</a>) kể ngài vốn là một thương nhân Sunāparanta, nhân chuyến buôn đến Sāvatthī nghe một chữ "Phật" mà chấn động, phát tâm xuất gia; vì thấy Sāvatthī không thích hợp nên xin đề mục thiền để về quê. Chú giải thuật thêm nhiều giai thoại (cứu đoàn thương thuyền ở đảo trầm hương, dân chúng dựng giảng đường cúng Phật, dấu chân Thế Tôn in bên sông Nammadā) — các chi tiết này **nằm ngoài chánh văn** MN145, chỉ nêu để tham khảo.
 
 **Đối chiếu ngôn ngữ.** Pāḷi *Puṇṇa (Sunāparantaka)* · Sanskrit *Pūrṇa* · Hán <span class="han">富樓那</span> (Phú-lâu-na) · English *Puṇṇa of Sunāparanta*.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn145), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Chú Giải Trung Bộ Kinh* (vietheravada.net / sudhamma.net). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn145), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Chú Giải Trung Bộ Kinh* (<a href="https://vietheravada.net" target="_blank" rel="noopener">bản gốc</a> / <a href="https://sudhamma.net" target="_blank" rel="noopener">bản gốc</a>). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

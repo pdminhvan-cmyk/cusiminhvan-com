@@ -82,6 +82,6 @@ Kinh đặt hai điều cạnh nhau: giá trị cao nhất của đời xuất g
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.6/pli/ms](https://suttacentral.net/snp2.6/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.6 (mil7.7.7).

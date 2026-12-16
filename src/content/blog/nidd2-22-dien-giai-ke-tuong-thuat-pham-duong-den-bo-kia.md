@@ -115,6 +115,6 @@ Phần tường thuật của Piṅgiya là đoạn văn có hơi ấm nhất c�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-17.htm](https://tamtangpaliviet.net/VHoc/36/36-17.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-17.htm).
 - Pāḷi: [suttacentral.net/cnd22/pli/ms](https://suttacentral.net/cnd22/pli/ms) (SuttaCentral chưa có bản Việt cho cnd22).
 - Kinh gốc: Kinh Tập Snp 5.19, xem bài [Snp 5.19 - Các Kệ Ngôn Tường Thuật](/blog/snp5-19-cac-ke-ngon-tuong-thuat/).

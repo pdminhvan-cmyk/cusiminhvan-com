@@ -11,7 +11,7 @@ author: "Giai thoại về thiền sư Hakuin (1686–1769)"
 work: "101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 3"
 heroImage: "/images/posts/thien-thoai-hakuin-the-a-hero-v1.webp"
 heroAlt: "Bóng một người ngồi thiền dưới trăng tròn bên mái nhà nhỏ, minh họa thiền thoại Thế à của thiền sư Hakuin"
-source: "Bản tiếng Anh: 101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 3 'Is That So?', bản trực tuyến https://nkanaev.github.io/zen101/en/003/, kiểm 28/11/2026. Lời kể tiếng Việt do Cư sĩ Minh Vân site tự viết, không dịch nguyên văn bản tiếng Anh."
+source: "Bản tiếng Anh: 101 Zen Stories (Nyogen Senzaki, Paul Reps), truyện số 3 'Is That So?',, kiểm 28/11/2026. Lời kể tiếng Việt do Cư sĩ Minh Vân site tự viết, không dịch nguyên văn bản tiếng Anh."
 faq:
   - q: "Chuyện Hakuin nuôi đứa trẻ có thật không?"
     a: "Hakuin Ekaku (1686–1769) là thiền sư Lâm Tế có thật. Riêng chuyện này chúng tôi chưa tìm thấy trong tiểu sử hay trước tác của ông, chỉ thấy trong tuyển tập 101 Zen Stories, nên xem là giai thoại truyền khẩu."
@@ -79,4 +79,4 @@ Truyện không có nguyên văn Hán. Bản sớm nhất chúng tôi kiểm đ�
 
 ## Nguồn tham khảo
 
-- Nyogen Senzaki, Paul Reps, *101 Zen Stories*, truyện số 3 "Is That So?"; bản trực tuyến nkanaev.github.io/zen101 (kiểm 28/11/2026).
+- Nyogen Senzaki, Paul Reps, *101 Zen Stories*, truyện số 3 "Is That So?"; bản trực tuyến <a href="https://nkanaev.github.io/zen101" target="_blank" rel="noopener">bản gốc</a> (kiểm 28/11/2026).

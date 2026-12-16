@@ -86,6 +86,6 @@ Câu hỏi hướng ra ngoài, câu đáp quay vào trong: phiền não không �
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#05)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#05)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.5/pli/ms](https://suttacentral.net/snp2.5/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.5 (sn10.3, sa1324, sa1314, sag11, mnd, cnd23, ne37).

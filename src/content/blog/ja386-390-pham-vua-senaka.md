@@ -13,7 +13,7 @@ faq:
   - { q: "\"Hồ nước không có bùn\" trong Ja 388 là gì?", a: "Theo chính lời kệ: Giáo Pháp là hồ nước không bùn, việc xấu xa là mồ hôi và cáu bẩn, giới hạnh là dầu thoa mới mà mùi thơm không bao giờ phai." }
   - { q: "Ja 390 dạy gì về của cải?", a: "Người gom nhiều tài sản mà không dùng cho mình và thân quyến thì cuối cùng của bị vua, trộm hay người thừa kế lấy mất, chỉ còn kêu than; bậc sáng trí dùng của giúp thân quyến, được danh tiếng và sanh cõi trời." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja386 đến ja390). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja386 đến ja390 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja386 đến ja390 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -138,6 +138,6 @@ Ja 386 nhắc không vì vật yêu quý mà bỏ quên bản thân; Ja 389 là 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-06.htm](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja386](https://suttacentral.net/ja386/pli/ms), [ja387](https://suttacentral.net/ja387/pli/ms), [ja388](https://suttacentral.net/ja388/pli/ms), [ja389](https://suttacentral.net/ja389/pli/ms), [ja390](https://suttacentral.net/ja390/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-14.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm).

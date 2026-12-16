@@ -312,4 +312,4 @@ Nội dung giáo lý (bốn pháp, hai kiến, bốn thủ, ba hạng đoạn th
 - Danh mục kinh tương đương: [suttacentral.net/mn11](https://suttacentral.net/mn11) (API parallels, tra ngày 23/10/2026)
 - Bản Hán tương đương trên site: [MA103 - Kinh Sư Tử Hống (Trung A-hàm 103)](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/)
 - Hán tạng tương đương — Trung A-hàm 103 (<span class="han">師子吼</span>): [suttacentral.net/ma103/lzh/taisho](https://suttacentral.net/ma103/lzh/taisho) · Tăng Nhất A-hàm 27.2: [suttacentral.net/ea27.2/lzh/taisho](https://suttacentral.net/ea27.2/lzh/taisho)
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī, tr. 344–361): [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī, tr. 344–361): [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

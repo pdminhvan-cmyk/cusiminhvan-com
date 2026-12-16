@@ -104,5 +104,5 @@ Kệ kế tiếp (p.816b17-b20) gom lại chín ví dụ ở [bài 3](/blog/bao-
 
 - **Hán văn:** CBETA, T31, no. 1611 - quyển 1 <a href="https://cbetaonline.dila.edu.tw/zh/T1611_001" target="_blank" rel="noopener">CBETA T1611_001</a>, quyển 4 <a href="https://cbetaonline.dila.edu.tw/zh/T1611_004" target="_blank" rel="noopener">CBETA T1611_004</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Wikipedia, Ratnagotravibhāga</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Ratnagotravibhāga</a>.
 - **Đối chiếu:** AN 1.49-52 (<a href="https://suttacentral.net/an1.49-52" target="_blank" rel="noopener">AN 1.49-52 (SuttaCentral)</a>), MN 22, Thắng Man kinh 5, Trung luận 24.

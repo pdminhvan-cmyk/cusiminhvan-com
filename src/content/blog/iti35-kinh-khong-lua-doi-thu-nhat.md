@@ -98,6 +98,6 @@ Kinh đặt một câu hỏi người tu nào cũng nên tự hỏi: mình sốn
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti35/pli/ms](https://suttacentral.net/iti35/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti35 (AN 4.25, Iti 36, T765.75, T765.76).

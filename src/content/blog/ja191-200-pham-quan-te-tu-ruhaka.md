@@ -13,7 +13,7 @@ faq:
   - { q: "Chuyện con ngựa bay (Ja 196) có trong kinh điển nào khác?", a: "SuttaCentral ghi Ja 196 tương ứng với Udānavarga và bản Hán T 213; trong Pāḷi, chuyện vua ngựa Valāhaka cứu thương buôn khỏi đảo nữ quỷ là phần Chú giải. Các bản ấy chưa có trên site." }
   - { q: "Ja 197 trùng với chuyện nào?", a: "SuttaCentral ghi hai bài kệ Ja 197 (Bạn và Thù) trùng với kệ trong Ja 473 (Bổn sanh Bạn Và Thù, kệ 1771 và 1775 bản Việt), nay có trên site." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja191 đến ja200). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja191 đến ja200 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja191 đến ja200 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -170,6 +170,6 @@ Giữa phẩm, Ja 196 nói thẳng về lời Phật dạy như con ngựa bay �
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02a.htm](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja191](https://suttacentral.net/ja191/pli/ms), [ja192](https://suttacentral.net/ja192/pli/ms), [ja193](https://suttacentral.net/ja193/pli/ms), [ja194](https://suttacentral.net/ja194/pli/ms), [ja195](https://suttacentral.net/ja195/pli/ms), [ja196](https://suttacentral.net/ja196/pli/ms), [ja197](https://suttacentral.net/ja197/pli/ms), [ja198](https://suttacentral.net/ja198/pli/ms), [ja199](https://suttacentral.net/ja199/pli/ms), [ja200](https://suttacentral.net/ja200/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-08.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm).

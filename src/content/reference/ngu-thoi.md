@@ -30,7 +30,7 @@ sources:
   - kinh: "Pháp Hoa huyền nghĩa (T1716), Trí Khải giảng"
     ref: "q10 tr. 806b, 812c"
     url: "https://cbetaonline.dila.edu.tw/zh/T1716_010"
-  - kinh: "Wikipedia, Zhiyi"
+  - kinh: "Zhiyi"
     ref: "Sekiguchi Shindai"
     url: "https://en.wikipedia.org/wiki/Zhiyi"
   - kinh: "Trung Bộ, Kinh Ưu-ba-ly (MN 56)"
@@ -55,7 +55,7 @@ Thời Lộc Uyển gợi đến [bài pháp đầu tiên ở Ba-la-nại](/tra-
 
 ### Sử học hiện đại
 
-Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Wikipedia, Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
+Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
 
 > *Lưu ý khi đọc:* Năm thời là cách một tông phái xếp kinh, không phải niên biểu. Kinh A-hàm và Nikāya được Phật giảng suốt đời, cho đến những ngày cuối ở Kusinārā (DN 16).
 

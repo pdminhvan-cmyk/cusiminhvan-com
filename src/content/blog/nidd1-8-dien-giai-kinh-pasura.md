@@ -119,6 +119,6 @@ Kinh Pasūra như bức tranh vẽ một cuộc tranh luận trên mạng: ai c�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-08.htm](https://tamtangpaliviet.net/VHoc/35/35-08.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-08.htm).
 - Pāḷi: [suttacentral.net/mnd8/pli/ms](https://suttacentral.net/mnd8/pli/ms) (SuttaCentral chưa có bản Việt cho mnd8).
 - Kinh gốc: Kinh Tập Snp 4.8, xem bài [Snp 4.8 - Kinh về Pasūra](/blog/snp4-8-kinh-ve-pasura/).

@@ -88,4 +88,4 @@ Câu-xá là luận Hữu bộ/Kinh lượng bộ; các luận Đại thừa k�
 
 - **Hán văn:** CBETA, T29, no. 1558, quyển 19, <a href="https://cbetaonline.dila.edu.tw/zh/T1558_019" target="_blank" rel="noopener">CBETA T1558_019</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm" target="_blank" rel="noopener">GRETIL, Vasubandhu: Abhidharmakośakārikā</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Wikipedia, Abhidharmakośabhāṣya</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Abhidharmakośabhāṣya</a>.

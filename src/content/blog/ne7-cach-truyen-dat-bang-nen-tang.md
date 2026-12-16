@@ -118,5 +118,5 @@ Cách truyền đạt bằng nền tảng dạy người đọc hỏi "pháp nà
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [https://tamtangpaliviet.net/TTPV/43_Net.pdf](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
+- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [bản gốc](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
 - Pāḷi: [suttacentral.net/ne7/pli/ms](https://suttacentral.net/ne7/pli/ms) (SuttaCentral chưa có bản Việt cho Ne).

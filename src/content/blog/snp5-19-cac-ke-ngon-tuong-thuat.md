@@ -98,6 +98,6 @@ Kinh Tập khép lại không bằng một bài giảng mới mà bằng lời c
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#17](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#17)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#17)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.19/pli/ms](https://suttacentral.net/snp5.19/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.19 (chỉ Cūḷaniddesa).

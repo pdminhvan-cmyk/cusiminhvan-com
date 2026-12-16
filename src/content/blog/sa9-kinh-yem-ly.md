@@ -85,6 +85,6 @@ Kinh thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 9): [SA 9 — SuttaCentral](https://suttacentral.net/sa9/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 9 — SuttaCentral](https://suttacentral.net/sa9/vi/tue_sy-thang) · SA10: [suttacentral.net/sa10/vi/tue_sy-thang](https://suttacentral.net/sa10/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 1: [budsas.net/uni/u-kinh-aham-tap/tap01.htm](https://budsas.net/uni/u-kinh-aham-tap/tap01.htm)
+- Bản in Tạp A-hàm quyển 1: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap01.htm)
 - Danh mục kinh tương đương: [suttacentral.net/sa9](https://suttacentral.net/sa9) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

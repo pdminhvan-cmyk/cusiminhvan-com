@@ -13,7 +13,7 @@ faq:
   - { q: "Thiên Chủ trả lời vua Nimi thế nào về Phạm hạnh?", a: "Kệ 4752: \"Với sự thực hành Phạm hạnh kém cỏi thì sanh vào dòng dõi Sát-đế-lỵ, trung bình thì sanh lên bản thể Thiên nhân, tối thượng thì trở nên thanh tịnh\". Các kệ 4753-4763 kể các vị vua đã bố thí và các ẩn sĩ đã vượt lên trên Dục giới." }
   - { q: "Vì sao vua Nimi không ở lại cõi trời?", a: "Kệ 4909-4911: \"Cỗ xe giống như vật vay mượn, tài sản giống như vật vay mượn\"; vua không thích việc do duyên ban phát từ người khác, vì \"Các phước báu đã được tự mình tạo ra, tài sản ấy là dành riêng cho trẫm\", và sẽ trở về cõi người làm nhiều việc thiện." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja541). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-541.htm; Pāḷi Mahāsaṅgīti ja541 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja541 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -240,6 +240,6 @@ Ja 541 đặt câu hỏi của vua Nimi, bố thí hay Phạm hạnh cái nào l
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [tamtangpaliviet.net/VHoc/34/34-541.htm](https://tamtangpaliviet.net/VHoc/34/34-541.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/34/34-541.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja541](https://suttacentral.net/ja541/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-02.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-02.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-02.htm).

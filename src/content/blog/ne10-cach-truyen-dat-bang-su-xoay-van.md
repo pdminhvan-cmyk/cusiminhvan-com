@@ -129,5 +129,5 @@ Sự xoay vần dạy người đọc không dừng ở một mặt của câu k
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [https://tamtangpaliviet.net/TTPV/43_Net.pdf](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
+- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [bản gốc](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
 - Pāḷi: [suttacentral.net/ne10/pli/ms](https://suttacentral.net/ne10/pli/ms) (SuttaCentral chưa có bản Việt cho Ne).

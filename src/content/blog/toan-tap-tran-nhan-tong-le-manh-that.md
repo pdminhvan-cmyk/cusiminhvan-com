@@ -8,7 +8,7 @@ tags: ["lê mạnh thát", "trần nhân tông", "trúc lâm yên tử", "thơ v
 work: "Toàn tập Trần Nhân Tông (Lê Mạnh Thát, Nxb TP. Hồ Chí Minh 2000; Nxb Tổng hợp TP. Hồ Chí Minh 2006)"
 heroImage: "/images/posts/toan-tap-tran-nhan-tong-le-manh-that-hero-v1.webp"
 heroAlt: "Minh họa bài Toàn tập Trần Nhân Tông (Lê Mạnh Thát)"
-source: "Lê Mạnh Thát, Toàn tập Trần Nhân Tông · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · Wikipedia tiếng Việt, mục Lê Mạnh Thát"
+source: "Lê Mạnh Thát, Toàn tập Trần Nhân Tông · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -51,5 +51,5 @@ Phần I: chương I vấn đề sử liệu; II tuổi trẻ; III, IV hai cuộ
 
 - Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

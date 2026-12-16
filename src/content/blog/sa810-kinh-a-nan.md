@@ -108,7 +108,7 @@ Kinh số 810 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 810): [SA 810 — SuttaCentral](https://suttacentral.net/sa810/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 810](https://suttacentral.net/sa810/vi/tue_sy-thang) · [SA 811](https://suttacentral.net/sa811/vi/tue_sy-thang) · [SA 812](https://suttacentral.net/sa812/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 29: [budsas.net/uni/u-kinh-aham-tap/tap29.htm](https://budsas.net/uni/u-kinh-aham-tap/tap29.htm)
+- Bản in Tạp A-hàm quyển 29: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap29.htm)
 - Bài song tạng: [MN118 - Kinh Nhập Tức Xuất Tức Niệm](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/)
 - Danh mục kinh tương đương: [suttacentral.net/sa810](https://suttacentral.net/sa810) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, cần soát trước khi đăng.

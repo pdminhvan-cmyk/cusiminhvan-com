@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao phẩm này có hai tên?", a: "Bản BJT mà Tỳ khưu Indacanda dịch gọi là Araññavagga (Phẩm Khu Rừng); bản Mahāsaṅgīti trên SuttaCentral gọi là Udapānavagga (Phẩm Giếng Nước), theo chuyện đầu Ja 271." }
   - { q: "Ja 278 liên quan gì đến Hạnh Tạng?", a: "SuttaCentral ghi Ja 278 (Con Trâu) tương ứng với Cp 15 (Hạnh của Con Trâu Chúa): con trâu nhẫn chịu con khỉ quấy phá, không trả đũa." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja271 đến ja280). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja271 đến ja280 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja271 đến ja280 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -182,6 +182,6 @@ Ja 278 là bài học nhẫn nại không cần trả đũa, tương ứng với
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-03.htm](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja271](https://suttacentral.net/ja271/pli/ms), [ja272](https://suttacentral.net/ja272/pli/ms), [ja273](https://suttacentral.net/ja273/pli/ms), [ja274](https://suttacentral.net/ja274/pli/ms), [ja275](https://suttacentral.net/ja275/pli/ms), [ja276](https://suttacentral.net/ja276/pli/ms), [ja277](https://suttacentral.net/ja277/pli/ms), [ja278](https://suttacentral.net/ja278/pli/ms), [ja279](https://suttacentral.net/ja279/pli/ms), [ja280](https://suttacentral.net/ja280/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-01.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-01.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-01.htm).

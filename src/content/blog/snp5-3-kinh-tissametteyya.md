@@ -77,6 +77,6 @@ Câu trả lời ngắn mà đủ: không phải người có nhiều, mà ngư�
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-01.htm#02](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#02)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#02)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.3/pli/ms](https://suttacentral.net/snp5.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.3 (AN 6.61).

@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: thành thực trong lời nói"
 faq:
   - { q: "Điều 18 Lý Hoặc Luận hỏi gì?", a: "Việc làm không gì hơn thành thực, lời nói không gì hơn chân thực. Lão Tử bỏ lời hoa mỹ trang sức, sùng bái lời chất phác. Kinh Phật nói không chỉ rõ sự việc, chỉ rộng lấy ví dụ." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phu sự mạc quá ư thành. Thuyết mạc quá ư thực. Lão tử trừ hoa sức chi từ. Sùng chất 䃼 chi ngữ. Phật kinh thuyết bất chỉ kỳ sự. Đồ quảng thủ thí dụ. Thí dụ phi đạo chi yêu. Cáp dị vi đồng phi sự chi diệu. Tuy từ đa ngữ bác. Do ngọc tiết nhất xa bất dĩ vi bảo hĩ. Mưu tử viết. Sự thường cộng kiến giả. Khả thuyết dĩ thực. Nhất nhân kiến nhất nhân bất kiến giả. Nan dữ thành ngôn dã. Tích nhân vị kiến lân.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 4b14-b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 18 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 18 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Việc làm không gì hơn thành thực, lời nói không gì hơn chân thực. Lão Tử bỏ lời hoa mỹ trang sức, sùng bái lời chất phác. Kinh Phật nói không chỉ rõ sự việc, chỉ rộng lấy ví dụ. Ví dụ không phải là điều cốt yếu của đạo, gộp cái khác làm cái giống nhau không phải là cái diệu của sự việc. Tuy lời lẽ nhiều và rộng, nhưng như một xe mảnh ngọc vụn, không thể coi là báu vật.”</p>
 <p class="viet">Mâu Tử đáp: “Sự việc thường cùng thấy thì có thể nói bằng sự thực. Một người thấy một người không thấy thì khó nói bằng lời thành thực vậy. Xưa có người chưa thấy con lân, hỏi người từng thấy: Lân thuộc loại nào? Người thấy nói: Lân giống như con lân vậy. Người hỏi nói: Nếu tôi từng thấy lân thì đã không hỏi ông; nay ông nói lân như lân, sao mà hiểu được?</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

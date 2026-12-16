@@ -13,7 +13,7 @@ faq:
   - { q: "Kệ đầu Ja 520 liên quan thế nào đến Pháp Cú?", a: "Kệ 3043 \"Sự không xao lãng là đạo lộ Bất Tử (Niết Bàn), sự xao lãng là con đường đưa đến sự chết\" là bài kệ SuttaCentral ghi tương đương Pháp Cú 21; trong Ja 520 đó là lời mở đầu chuỗi khuyên một vị vua xao lãng." }
   - { q: "Ja 518 dạy gì về việc giữ bí mật?", a: "Kệ 2969-2971 và 2983-2989: người nói lung tung điều cần giấu kín thì nguy hiểm đi theo; nên bảo vệ ý nghĩa cần giấu kín như của chôn giấu; không bày tỏ với phụ nữ, kẻ đối nghịch, kẻ có thể bị mua chuộc; càng nhiều người biết thì càng có nhiều kích động." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja518 đến ja520). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-30b.htm; Pāḷi Mahāsaṅgīti ja518 đến ja520 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja518 đến ja520 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -200,6 +200,6 @@ Ja 520 mở bằng kệ quen thuộc của Pháp Cú 21 về không xao lãng, n
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-30b.htm](https://tamtangpaliviet.net/VHoc/33/33-30b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-30b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja518](https://suttacentral.net/ja518/pli/ms), [ja519](https://suttacentral.net/ja519/pli/ms), [ja520](https://suttacentral.net/ja520/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-08.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-08.htm).

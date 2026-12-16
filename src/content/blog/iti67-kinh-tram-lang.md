@@ -98,6 +98,6 @@ Kinh này và [Iti 66](/blog/iti66-kinh-thanh-tinh/) chung một khuôn, chỉ �
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti67/pli/ms](https://suttacentral.net/iti67/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti67 (AN 3.122, Cnd 8, Mnd 2, Mnd 13).

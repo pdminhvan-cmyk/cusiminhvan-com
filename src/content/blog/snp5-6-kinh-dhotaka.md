@@ -84,6 +84,6 @@ Câu hỏi thứ năm của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-01.htm#05](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#05)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#05)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.6/pli/ms](https://suttacentral.net/snp5.6/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.6.

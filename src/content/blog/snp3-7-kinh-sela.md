@@ -145,6 +145,6 @@ Kinh đặt hai hình mẫu cạnh nhau: vua Chuyển Luân chinh phục bằng 
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-06.htm#07](https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#07)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#07)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.7/pli/ms](https://suttacentral.net/snp3.7/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.7 (MN 92, EA 49.6, Kd 6, SF 12, Lzh Dg Kd 7, Iti 100, Mvu, Thag 16.6, Snp 3.6).

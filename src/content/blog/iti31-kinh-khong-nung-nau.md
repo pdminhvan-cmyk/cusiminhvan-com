@@ -97,6 +97,6 @@ Kinh không hứa một niềm vui đặc biệt mà chỉ nói sự vắng mặ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti31/pli/ms](https://suttacentral.net/iti31/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti31 (T765.66, T765.122, Iti 65).

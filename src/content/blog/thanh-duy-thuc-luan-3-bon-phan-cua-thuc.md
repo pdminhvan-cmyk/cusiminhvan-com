@@ -33,7 +33,7 @@ Tụng 1 của *Tam thập tụng* nói ngã, pháp nương nơi thức biến h
 <span class="kinh-cite">Hán: CBETA, T31n1585, q.2, p.10b11-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T1585_002" target="_blank" rel="noopener">CBETA T1585_002</a>) - Việt: HT. Thích Thiện Siêu dịch (<a href="https://phapthihoi.org/kinh/Ebooks/Duy-Thuc-Tong/Luan/Thanh-Duy-Thuc-Luan-HT-Thien-Sieu-Dich.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Thành Duy Thức Luận (PDF)</a>, tr. 56)</span>
 </div></div>
 
-Ba phần được đặt theo khung của nhận thức luận (lượng): cái được đo (sở lượng), cái đo (năng lượng) và kết quả của việc đo (lượng quả). *Tập lượng luận* (Pramāṇasamuccaya) là tác phẩm của Trần-na (Dignāga); <a href="https://en.wikipedia.org/wiki/Cheng_Weishi_Lun" target="_blank" rel="noopener">Wikipedia, Cheng Weishi Lun</a> cũng ghi nhận lời chú của Khuy Cơ dựa trên nhận thức luận của Trần-na. Câu cuối của kệ nhấn mạnh: ba phần chỉ là ba mặt của một thể, không phải ba vật.
+Ba phần được đặt theo khung của nhận thức luận (lượng): cái được đo (sở lượng), cái đo (năng lượng) và kết quả của việc đo (lượng quả). *Tập lượng luận* (Pramāṇasamuccaya) là tác phẩm của Trần-na (Dignāga); <a href="https://en.wikipedia.org/wiki/Cheng_Weishi_Lun" target="_blank" rel="noopener">Cheng Weishi Lun</a> cũng ghi nhận lời chú của Khuy Cơ dựa trên nhận thức luận của Trần-na. Câu cuối của kệ nhấn mạnh: ba phần chỉ là ba mặt của một thể, không phải ba vật.
 
 ## Phần thứ tư: chứng tự chứng
 
@@ -76,4 +76,4 @@ Lập luận có hai bước. Thứ nhất, tự chứng phần cũng là một 
 
 - **Hán văn:** CBETA, T31, no. 1585, quyển 1-2, <a href="https://cbetaonline.dila.edu.tw/zh/T1585_001" target="_blank" rel="noopener">CBETA T1585_001</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T1585_002" target="_blank" rel="noopener">CBETA T1585_002</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Siêu dịch, *Thành Duy Thức Luận*, <a href="https://phapthihoi.org/kinh/Ebooks/Duy-Thuc-Tong/Luan/Thanh-Duy-Thuc-Luan-HT-Thien-Sieu-Dich.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Thành Duy Thức Luận (PDF)</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Cheng_Weishi_Lun" target="_blank" rel="noopener">Wikipedia, Cheng Weishi Lun</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Cheng_Weishi_Lun" target="_blank" rel="noopener">Cheng Weishi Lun</a>.

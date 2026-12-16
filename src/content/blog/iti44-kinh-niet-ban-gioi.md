@@ -102,6 +102,6 @@ Kinh trả lời một câu hỏi hay gặp: bậc A-la-hán còn sống thì đ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti44/pli/ms](https://suttacentral.net/iti44/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti44 (EA 16.2, T765.80).

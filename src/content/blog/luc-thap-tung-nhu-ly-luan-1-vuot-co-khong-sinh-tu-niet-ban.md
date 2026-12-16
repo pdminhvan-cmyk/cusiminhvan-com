@@ -123,4 +123,4 @@ Tụng Phạn tương ứng là tụng 19: *"tat tat prāpya yad utpannaṃ notp
 - **Hán văn:** CBETA, T30, no. 1575, <a href="https://cbetaonline.dila.edu.tw/zh/T1575_001" target="_blank" rel="noopener">CBETA T1575_001</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn (mảnh):** *Yuktiṣaṣṭikā*, Chr. Lindtner tập hợp, <a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>.
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://vi.wikipedia.org/wiki/Long_Th%E1%BB%A5" target="_blank" rel="noopener">Wikipedia tiếng Việt, Long Thụ</a>.
+- **Học thuật:** <a href="https://vi.wikipedia.org/wiki/Long_Th%E1%BB%A5" target="_blank" rel="noopener">Long Thụ</a>.

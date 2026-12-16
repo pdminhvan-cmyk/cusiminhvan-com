@@ -95,6 +95,6 @@ Kinh không phủ nhận nỗi đau mất mát mà chỉ ra rằng sầu muộn 
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-08.htm#08](https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#08)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#08)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.8/pli/ms](https://suttacentral.net/snp3.8/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.8 (Ja 461, Ja 538, Uv 1, G-Dhp, G3-Dhp, T 210.37, T 212.1, T 213.1, Mnd 6).

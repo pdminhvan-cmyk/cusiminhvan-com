@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Ja 111 và Ja 112 không gọi là \"Bổn sanh\"?", a: "Bản Việt Tỳ khưu Indacanda ghi theo tên Pāḷi Gadrabhapañho và Amarādevīpañho, tức \"câu hỏi\" (pañha): Câu hỏi về Con Lừa và Câu hỏi của Hoàng Hậu Amarā." }
   - { q: "Con cá suy nghĩ chừng mực ở Ja 114 dạy điều gì?", a: "Hai con cá Suy Nghĩ Nhiều và Suy Nghĩ Ít đều sa lưới; con cá Suy Nghĩ Chừng Mực cứu thoát cả hai. Bài kệ đề cao sự suy nghĩ vừa đủ." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja111 đến ja120). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja111 đến ja120 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja111 đến ja120 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Về lời nói, phẩm có ba lời răn: đừng tin lời kẻ say (Ja 113), 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01c.htm](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja111](https://suttacentral.net/ja111/pli/ms), [ja112](https://suttacentral.net/ja112/pli/ms), [ja113](https://suttacentral.net/ja113/pli/ms), [ja114](https://suttacentral.net/ja114/pli/ms), [ja115](https://suttacentral.net/ja115/pli/ms), [ja116](https://suttacentral.net/ja116/pli/ms), [ja117](https://suttacentral.net/ja117/pli/ms), [ja118](https://suttacentral.net/ja118/pli/ms), [ja119](https://suttacentral.net/ja119/pli/ms), [ja120](https://suttacentral.net/ja120/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-12.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-12.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-12.htm).

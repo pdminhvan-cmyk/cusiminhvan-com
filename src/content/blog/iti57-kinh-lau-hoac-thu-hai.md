@@ -97,6 +97,6 @@ Iti 56 dạy cách quán lậu hoặc; Iti 57 cho thấy kết quả: người �
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti57/pli/ms](https://suttacentral.net/iti57/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti57 (không ghi kinh tương đương).

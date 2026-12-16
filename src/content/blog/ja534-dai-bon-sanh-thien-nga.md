@@ -13,7 +13,7 @@ faq:
   - { q: "Sumukha trách đức vua xứ Kāsi điều gì?", a: "Kệ 3969-3972: nhà vua đã cho xây hồ nước Khemī và thông báo sự an toàn cho các loài chim, nhưng hai chim đến đó lại bị dính bẫy. Sumukha nói người xem trọng lời nói dối trá và tham lam sẽ bỏ qua sự kết nối với loài người lẫn chư Thiên." }
   - { q: "Mười pháp của nhà vua trong Ja 534 là gì?", a: "Kệ 3999-4000: bố thí, trì giới, thí xả, ngay thẳng, nhu hòa, khắc khổ, không giận dữ, không hãm hại, nhẫn nại, và không chống đối; nhà vua nói mình trụ vững ở mười thiện pháp này." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja534). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80b.htm; Pāḷi Mahāsaṅgīti ja534 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja534 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -174,6 +174,6 @@ Phần hỏi thăm giữa vua và chim chúa là một bức tranh ngắn về n
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-80b.htm](https://tamtangpaliviet.net/VHoc/33/33-80b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-80b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja534](https://suttacentral.net/ja534/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-05.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).

@@ -94,6 +94,6 @@ Kinh dạy rằng chỗ nương an toàn là [Tam Bảo](/tra-cuu/tam-bao/), và
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#01)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#01)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.1/pli/ms](https://suttacentral.net/snp2.1/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.1 (kp6, Mahāvastu).

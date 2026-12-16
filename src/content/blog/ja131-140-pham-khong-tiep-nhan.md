@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ Ja 138 có trong Kinh Pháp Cú không?", a: "Có. SuttaCentral ghi Ja 138 song song với Pháp Cú 394 (tóc bện, áo da dê, đánh bóng bên ngoài), cùng các bản Hán T210, T212, T213 và Udānavarga." }
   - { q: "Ja 134 và Ja 135 nói gì về thiền?", a: "Ja 134 nói cả cõi hữu tưởng lẫn vô tưởng đều chưa thoát khổ cảnh; Ja 135 nói người tu thiền không có tầm (nhị thiền) sanh về cõi Quang Âm Thiên." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja131 đến ja140). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja131 đến ja140 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja131 đến ja140 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Hai chuyện về lòng tham (Ja 136, Ja 137) và bài kệ Ja 138 về kẻ đ�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01c.htm](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja131](https://suttacentral.net/ja131/pli/ms), [ja132](https://suttacentral.net/ja132/pli/ms), [ja133](https://suttacentral.net/ja133/pli/ms), [ja134](https://suttacentral.net/ja134/pli/ms), [ja135](https://suttacentral.net/ja135/pli/ms), [ja136](https://suttacentral.net/ja136/pli/ms), [ja137](https://suttacentral.net/ja137/pli/ms), [ja138](https://suttacentral.net/ja138/pli/ms), [ja139](https://suttacentral.net/ja139/pli/ms), [ja140](https://suttacentral.net/ja140/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-02.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-02.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-02.htm).

@@ -380,4 +380,4 @@ Các thuật ngữ liên quan: người chưa thấy Pháp là [phàm phu](/tra-
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn48/vi/minh_chau](https://suttacentral.net/mn48/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn48/en/sujato](https://suttacentral.net/mn48/en/sujato)
 - Trung A-hàm 72 (Hán, Taishō T26) — bối cảnh Kosambī: [suttacentral.net/ma72/lzh/taisho](https://suttacentral.net/ma72/lzh/taisho) · Việt HT. Thích Tuệ Sỹ: [suttacentral.net/ma72/vi/tue_sy](https://suttacentral.net/ma72/vi/tue_sy)
-- Chú Giải Trung Bộ Kinh, bản Việt — https://vietheravada.net/ebook/chugiaitrungbokinh.pdf (Kosambiyasuttavaṇṇanā, tr. 903-926)
+- Chú Giải Trung Bộ Kinh, bản Việt — <a href="https://vietheravada.net/ebook/chugiaitrungbokinh.pdf" target="_blank" rel="noopener">bản gốc</a> (Kosambiyasuttavaṇṇanā, tr. 903-926)

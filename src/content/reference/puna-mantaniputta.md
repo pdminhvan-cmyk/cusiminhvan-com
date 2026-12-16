@@ -30,4 +30,4 @@ updated: 2026-10-23
 **Đối chiếu ngôn ngữ.** Pāḷi *Puṇṇa Mantāniputta* · Sanskrit *Pūrṇa Maitrāyaṇīputra* · Hán <span class="han">滿慈子</span> / 富樓那 · English *Puṇṇa son of Mantāṇī*.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn24), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Chú Giải Trung Bộ Kinh* (vietheravada.net). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn24), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Chú Giải Trung Bộ Kinh* (<a href="https://vietheravada.net" target="_blank" rel="noopener">bản gốc</a>). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

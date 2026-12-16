@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-Bài này lấy từ phần thứ tư của *Nhiếp Đại thừa luận bản* (T1594), quyển 2 (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_002" target="_blank" rel="noopener">CBETA T1594_002</a>). Bản Phạn chưa tìm thấy (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>). Phần Việt là bản dịch của site. Đây là bài 3/4. Bài trước đã trình bày [ba tự tánh](/blog/nhiep-dai-thua-luan-2-ba-tu-tanh-vi-du-dat-vang/); bài này nói cách ngộ nhập chúng.
+Bài này lấy từ phần thứ tư của *Nhiếp Đại thừa luận bản* (T1594), quyển 2 (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_002" target="_blank" rel="noopener">CBETA T1594_002</a>). Bản Phạn chưa tìm thấy (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>). Phần Việt là bản dịch của site. Đây là bài 3/4. Bài trước đã trình bày [ba tự tánh](/blog/nhiep-dai-thua-luan-2-ba-tu-tanh-vi-du-dat-vang/); bài này nói cách ngộ nhập chúng.
 
 ## Ai ngộ nhập
 
@@ -102,4 +102,4 @@ Ba tự tánh ở đây không còn chỉ là lý thuyết mà thành ba chặng
 
 - **Hán văn:** CBETA, T31, no. 1594, quyển 2, <a href="https://cbetaonline.dila.edu.tw/zh/T1594_002" target="_blank" rel="noopener">CBETA T1594_002</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>.

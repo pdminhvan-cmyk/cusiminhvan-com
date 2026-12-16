@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 363 liên hệ thế nào với Kinh Hổ Thẹn?", a: "SuttaCentral ghi các bài kệ Ja 363 song song với Snp 2.3 (Kinh Hổ Thẹn), về dấu hiệu người không phải là bạn; kệ cuối song song Pháp Cú 205 về vị độc cư và vị an tịnh." }
   - { q: "Ja 362 so sánh giới hạnh và kiến thức ra sao?", a: "Vị quan kết luận giới hạnh tốt hơn kiến thức: kiến thức, dòng dõi, thân quyến không đưa đến tương lai, chỉ giới hạnh trong sạch đem lại hạnh phúc đời sau." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja361 đến ja365). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja361 đến ja365 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja361 đến ja365 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -131,6 +131,6 @@ Ja 362 đặt giới hạnh lên trên kiến thức, dòng dõi và sắc đẹ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-05.htm](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja361](https://suttacentral.net/ja361/pli/ms), [ja362](https://suttacentral.net/ja362/pli/ms), [ja363](https://suttacentral.net/ja363/pli/ms), [ja364](https://suttacentral.net/ja364/pli/ms), [ja365](https://suttacentral.net/ja365/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-11.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).

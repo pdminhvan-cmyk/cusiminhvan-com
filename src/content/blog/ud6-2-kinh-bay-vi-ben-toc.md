@@ -101,6 +101,6 @@ Kinh dạy một nguyên tắc thực tế: đừng phán đoán người qua d�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud6.2/pli/ms](https://suttacentral.net/ud6.2/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud6.2 (SN 3.11, SA 1148, SA2 71, T212, T213, Uv 13).

@@ -98,6 +98,6 @@ Iti 70 và Iti 71 là một cặp, từng chữ đối nhau: ác đối thiện,
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti71/pli/ms](https://suttacentral.net/iti71/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti71 (không ghi).

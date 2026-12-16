@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 189 có phải là chuyện \"con lừa đội lốt sư tử\"?", a: "Đúng. Hai bài kệ Ja 189 (Sīhacammajātaka) kể con lừa trùm da sư tử, nhai rau xanh, lúa mạch đã lâu, đến khi hí lên thì tự làm hại mình." }
   - { q: "Vì sao tên phẩm là \"Không Thể Sánh Bằng\"?", a: "Phẩm lấy tên chuyện đầu, Ja 181, kể về hoàng tử Asadisa, tên có nghĩa \"không ai sánh bằng\", là cung thủ vô địch nhưng lâm trận mà không giết hại ai." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja181 đến ja190). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja181 đến ja190 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja181 đến ja190 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -171,6 +171,6 @@ Hai chuyện Ja 184 và Ja 186 cùng một ý: ta giống cái mình gần gũi,
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02a.htm](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja181](https://suttacentral.net/ja181/pli/ms), [ja182](https://suttacentral.net/ja182/pli/ms), [ja183](https://suttacentral.net/ja183/pli/ms), [ja184](https://suttacentral.net/ja184/pli/ms), [ja185](https://suttacentral.net/ja185/pli/ms), [ja186](https://suttacentral.net/ja186/pli/ms), [ja187](https://suttacentral.net/ja187/pli/ms), [ja188](https://suttacentral.net/ja188/pli/ms), [ja189](https://suttacentral.net/ja189/pli/ms), [ja190](https://suttacentral.net/ja190/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-07.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-07.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-07.htm).

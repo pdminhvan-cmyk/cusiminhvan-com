@@ -148,7 +148,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 785): [SA 785 — SuttaCentral](https://suttacentral.net/sa785/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 785 — SuttaCentral](https://suttacentral.net/sa785/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 28: [budsas.net/uni/u-kinh-aham-tap/tap28.htm](https://budsas.net/uni/u-kinh-aham-tap/tap28.htm)
+- Bản in Tạp A-hàm quyển 28: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap28.htm)
 - Bài song tạng: [MN117 - Đại Kinh Bốn Mươi](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/)
 - Danh mục kinh tương đương: [suttacentral.net/sa785](https://suttacentral.net/sa785) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, cần soát trước khi đăng.

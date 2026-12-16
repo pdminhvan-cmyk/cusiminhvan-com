@@ -13,7 +13,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** Nghiên cứu về Mâu Tử (Tu thư Vạn Hạnh, 1982, 520 trang; Wikipedia ghi 2 tập) là công trình chuyên khảo về Mâu Tử và Lý Hoặc Luận. Nội dung chính được tác giả đưa lại vào Lịch sử Phật giáo Việt Nam tập 1 (chương 4) và phần I Tổng tập Văn học Phật giáo Việt Nam tập 1: niên đại, cuộc đời Mâu Tử, bản dịch và dật văn.
+> **Tóm tắt nhanh:** Nghiên cứu về Mâu Tử (Tu thư Vạn Hạnh, 1982, 520 trang; giới nghiên cứu ghi 2 tập) là công trình chuyên khảo về Mâu Tử và Lý Hoặc Luận. Nội dung chính được tác giả đưa lại vào Lịch sử Phật giáo Việt Nam tập 1 (chương 4) và phần I Tổng tập Văn học Phật giáo Việt Nam tập 1: niên đại, cuộc đời Mâu Tử, bản dịch và dật văn.
 
 ## Bối cảnh
 

@@ -85,6 +85,6 @@ Phần kết biến mười sáu cuộc hỏi đáp thành một con đường: 
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#16](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.18/pli/ms](https://suttacentral.net/snp5.18/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.18 (chỉ Cūḷaniddesa).

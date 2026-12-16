@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao vị tỳ khưu trong Ja 392 bị gọi là \"kẻ trộm hương thơm\"?", a: "Vì hít hương hoa sen chưa được cho. Theo kệ, với người không ô nhiễm, thường tầm cầu thanh tịnh, lỗi nhỏ như đầu sợi lông cũng được xem như đám mây đen lớn; SuttaCentral ghi kệ này song song Thag 14.1, Thag 17.2 và SN 9.14." }
   - { q: "Theo Ja 393, ai là \"người ăn vật thực còn thừa\"?", a: "Là người cho Bà-la-môn, Sa-môn và người ăn xin trước, rồi mới ăn phần còn lại; không phải người ăn đồ bỏ lại của thú dữ." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja391 đến ja395). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja391 đến ja395 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja391 đến ja395 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -139,6 +139,6 @@ Ja 393 định nghĩa lại "ăn phần còn thừa" là cho trước rồi mớ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-06.htm](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja391](https://suttacentral.net/ja391/pli/ms), [ja392](https://suttacentral.net/ja392/pli/ms), [ja393](https://suttacentral.net/ja393/pli/ms), [ja394](https://suttacentral.net/ja394/pli/ms), [ja395](https://suttacentral.net/ja395/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-14.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-14.htm).

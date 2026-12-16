@@ -11,11 +11,11 @@ heroAlt: "Minh họa Cư Trần Lạc Đạo Phú đệ bát hội"
 faq:
   - { q: "Đệ bát hội mở đầu thế nào?", a: "Chưng ấy:." }
   - { q: "Cư Trần Lạc Đạo Phú viết bằng chữ gì?", a: "Chữ Nôm, riêng bài kệ cuối bằng chữ Hán." }
-source: "Wikisource tiếng Việt (chữ Nôm, quốc ngữ)"
+source: "bản dịch cộng đồng (chữ Nôm, quốc ngữ)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Đệ bát hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Chưng ấy:" và gồm 15 vế. Bài trích nguyên văn Nôm và quốc ngữ theo Wikisource.
+> **Tóm tắt nhanh:** Đệ bát hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Chưng ấy:" và gồm 15 vế. Bài trích nguyên văn Nôm và quốc ngữ theo bản dịch cộng đồng.
 
 ## Bối cảnh
 
@@ -23,32 +23,32 @@ Cư Trần Lạc Đạo Phú gồm mười hội (đoạn) viết bằng chữ N
 
 ## Mở đầu hội
 
-<div class="kinh"><div class="kinh-head">Đệ bát hội, chữ Nôm - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ bát hội, chữ Nôm - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">徵意</p>
 <p class="viet">㐱舍須煉</p>
 <p class="viet">渚年絕學</p>
 <p class="viet">來意識渚執澄澄</p>
 <p class="viet">裵念妄罵群觸觸</p>
 <p class="viet">功名忙(-)意全羅仍打疑(-)</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_b%C3%A1t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_b%C3%A1t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Đệ bát hội, quốc ngữ - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ bát hội, quốc ngữ - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">Chưng ấy:</p>
 <p class="viet">Chỉn xá tua rèn;</p>
 <p class="viet">Chớ nên tuyệt học.</p>
 <p class="viet">Lay ý thức chớ chấp chằng chằng;</p>
 <p class="viet">Nén niềm vọng mựa còn xóc xóc.</p>
 <p class="viet">Công danh mảng đắm, ấy toàn là những đứa ngây thơ;</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_b%C3%A1t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_b%C3%A1t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết hội
 
-<div class="kinh"><div class="kinh-head">Đệ bát hội, quốc ngữ (kết) - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ bát hội, quốc ngữ (kết) - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">Xem kinh đọc lục, làm cho bằng thửa thấy thửa hay;</p>
 <p class="viet">Trọng bụt tu thân, dùng mựa lỗi một tơ một tóc.</p>
 <p class="viet">Cùng nơi ngôn cú, chỉn chăng hề một phút ngại lo;</p>
 <p class="viet">Rất thửa cơ quan, mựa còn để tám hơi dọt lọc.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_b%C3%A1t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_b%C3%A1t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc hội này thế nào
 
@@ -65,7 +65,5 @@ Bài phú dùng nhiều điển Thiền tông và thuật ngữ Phật học Há
 - [Cư Trần Lạc Đạo Phú: tổng quan](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Trần Nhân Tông: cuộc đời và tác phẩm](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
 
-## Nguồn tham khảo
-
-- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -10,7 +10,7 @@ author: "Lưu An (chủ biên)"
 work: "Hoài Nam Tử, thiên Nhân gian huấn"
 heroImage: "/images/posts/truyen-tich-tai-ong-that-ma-hero-v1.webp"
 heroAlt: "Con ngựa phi trên đồng cỏ vùng biên ải, minh họa truyện Tái ông thất mã trong Hoài Nam Tử"
-source: "Nguyên văn: Hoài Nam Tử, Nhân gian huấn, https://zh.wikisource.org/wiki/淮南子/人間訓 (đối chiếu tài liệu giáo khoa của Cục Giáo dục Hồng Kông: https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/primary/lang/culture/03_032.pdf), kiểm 28/11/2026. Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site."
+source: "Nguyên văn: Hoài Nam Tử, Nhân gian huấn (đối chiếu tài liệu giáo khoa của Cục Giáo dục Hồng Kông), kiểm 28/11/2026. Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site."
 faq:
   - q: "Tái ông thất mã có phải là kinh Phật không?"
     a: "Không. Đây là ngụ ngôn trong sách Hoài Nam Tử do Lưu An (179–122 TCN) chủ biên đời Tây Hán, thuộc truyền thống Đạo gia và tạp gia, không thuộc Tam tạng."
@@ -86,7 +86,7 @@ Riêng người con trai nhà ấy, vì què chân nên không phải ra trận.
 <p><span class="han">故福之為禍，禍之為福，化不可極，深不可測也。</span></p>
 <p><span class="hanviet-inline">(Cố phúc chi vi họa, họa chi vi phúc, hóa bất khả cực, thâm bất khả trắc dã.)</span></p>
 <p class="viet">Cho nên phúc hóa thành họa, họa hóa thành phúc, sự biến hóa không có chỗ cùng, sâu xa không thể lường được.</p>
-<span class="kinh-cite">Nguyên văn: <a href="https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E4%BA%BA%E9%96%93%E8%A8%93" target="_blank" rel="noopener">Wikisource, Hoài Nam Tử/Nhân gian huấn</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
+<span class="kinh-cite">Nguyên văn: <a href="https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E4%BA%BA%E9%96%93%E8%A8%93" target="_blank" rel="noopener">Hoài Nam Tử/Nhân gian huấn</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
 </div></div>
 
 Ghi chú từ ngữ: *hà cự* là "sao biết được, há đâu"; *điếu* là chia buồn; *hạ* là chúc mừng; *bễ* là xương đùi; *bả* là què; *thập cửu* là mười phần chín. Thành ngữ "Tái ông thất mã, an tri phi phúc" (ông lão biên ải mất ngựa, sao biết chẳng phải phúc) là cách nói rút gọn của đời sau, không có nguyên câu trong Hoài Nam Tử.
@@ -113,5 +113,5 @@ Khác biệt cần nói rõ: Hoài Nam Tử dừng ở chỗ "họa phúc khó l
 
 ## Nguồn tham khảo
 
-- Hoài Nam Tử, thiên Nhân gian huấn, Wikisource tiếng Hoa (kiểm 28/11/2026).
+- Hoài Nam Tử, thiên Nhân gian huấn, bản dịch cộng đồng (kiểm 28/11/2026).
 - Tài liệu "Úc văn hoa chương", Cục Giáo dục Hồng Kông, bài 32 "Tái ông thất mã" (đối chiếu nguyên văn, kiểm 28/11/2026).

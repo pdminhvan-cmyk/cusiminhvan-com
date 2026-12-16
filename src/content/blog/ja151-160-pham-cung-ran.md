@@ -13,7 +13,7 @@ faq:
   - { q: "Câu \"lấy không giận thắng giận\" trong Ja 151 có phải Pháp Cú 223 không?", a: "Đúng. SuttaCentral ghi bài kệ thứ hai của Ja 151 song song với Pháp Cú 223: thắng giận bằng không giận, thắng xấu bằng tốt, thắng bỏn xẻn bằng bố thí, thắng dối bằng thật." }
   - { q: "Vì sao Ja 159 có bốn bài kệ?", a: "Con công tụng bài hộ trì hai lần mỗi ngày: sáng khi mặt trời mọc và chiều khi mặt trời lặn, mỗi lần hai bài kệ, nên chuyện này có bốn bài kệ thay vì hai." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja151 đến ja160). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja151 đến ja160 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja151 đến ja160 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -172,6 +172,6 @@ Phần còn lại của phẩm đi qua nhiều mặt của đời sống: làm v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02a.htm](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja151](https://suttacentral.net/ja151/pli/ms), [ja152](https://suttacentral.net/ja152/pli/ms), [ja153](https://suttacentral.net/ja153/pli/ms), [ja154](https://suttacentral.net/ja154/pli/ms), [ja155](https://suttacentral.net/ja155/pli/ms), [ja156](https://suttacentral.net/ja156/pli/ms), [ja157](https://suttacentral.net/ja157/pli/ms), [ja158](https://suttacentral.net/ja158/pli/ms), [ja159](https://suttacentral.net/ja159/pli/ms), [ja160](https://suttacentral.net/ja160/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-04.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-04.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-04.htm).

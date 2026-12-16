@@ -13,7 +13,7 @@ faq:
   - { q: "Long vương Saṅkhapāla có cung điện nhờ đâu?", a: "Kệ 3251-3256: không do ngẫu nhiên, không tự sanh, không do chư Thiên ban, mà nhờ các việc phước thiện; khi là vua Duyyodhana xứ Magadha, Long vương đã bố thí cơm nước, tràng hoa, đèn, chỗ ở, vải vóc cho Sa-môn, Bà-la-môn. Kệ 3256 nói cung điện ấy tồn tại lâu dài nhưng không vĩnh viễn." }
   - { q: "Vì sao Long vương để bọn trai làng lôi đi?", a: "Kệ 3259-3261: uy lực của Long vương không mất, nhưng vào ngày mười bốn và mười lăm Long vương thực hành ngày trai giới, nên chịu đựng khổ đau khi bị đâm thủng lỗ mũi và lôi đi, trong khi không làm hư hoại ngày trai giới." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja524). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40b.htm; Pāḷi Mahāsaṅgīti ja524 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja524 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -122,6 +122,6 @@ Chỗ lạ là một vị có đủ mọi dục lạc cõi trời lại mong đ�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-40b.htm](https://tamtangpaliviet.net/VHoc/33/33-40b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-40b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja524](https://suttacentral.net/ja524/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-01.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).

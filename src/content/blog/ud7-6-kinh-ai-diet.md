@@ -91,6 +91,6 @@ Bài kệ dùng hình ảnh cây: ái như rễ ăn xuống đất, mọc lá, m
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 7: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 7: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud7.6/pli/ms](https://suttacentral.net/ud7.6/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud7.6 (Dhp 230, AN 4.6, AN 4.28, AN 5.42, T210, T212, T213, Uv 22, 29).

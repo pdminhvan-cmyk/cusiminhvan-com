@@ -104,6 +104,6 @@ Kinh mở Chương Bốn Pháp bằng hình ảnh lật ngược các danh xưng
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti100/pli/ms](https://suttacentral.net/iti100/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti100 (không có).

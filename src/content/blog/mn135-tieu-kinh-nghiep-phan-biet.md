@@ -319,4 +319,4 @@ Phần **giáo lý** (bảy cặp nghiệp – quả và câu then chốt "nghi�
 - Danh mục kinh tương đương: [suttacentral.net/mn135](https://suttacentral.net/mn135) (API parallels, tra ngày 17/10/2026)
 - Hán tạng tương đương — Trung A-hàm 170: [suttacentral.net/ma170/lzh/taisho](https://suttacentral.net/ma170/lzh/taisho) · bài trên site: [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/)
 - Tham khảo tóm lược nhân duyên theo Chú giải (thứ cấp, chưa đối chiếu gốc): Piya Tan, *Cūḷa Kamma Vibhaṅga Sutta*, SD 4.15.
-- Chú Giải Trung Bộ Kinh, bản Việt — https://vietheravada.net/ebook/chugiaitrungbokinh.pdf (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50, phần MN135 chưa đối chiếu).
+- Chú Giải Trung Bộ Kinh, bản Việt — <a href="https://vietheravada.net/ebook/chugiaitrungbokinh.pdf" target="_blank" rel="noopener">bản gốc</a> (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50, phần MN135 chưa đối chiếu).

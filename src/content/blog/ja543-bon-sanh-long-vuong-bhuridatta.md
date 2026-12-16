@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 543 nói gì về lễ tế và kinh Vệ-đà?", a: "Kệ 5220-5267: \"các kiến thức từ Vệ-đà là điều tai họa đối với các bậc sáng trí\", \"ngọn lửa được thờ phụng không bảo vệ được người có nội tâm xấu xa\", và nếu kẻ giết hại được trong sạch, kẻ bị giết lên cõi Trời, thì \"các vị Bà-la-môn có thể giết vị Bà-la-môn\" (5241)." }
   - { q: "Ja 543 liên hệ thế nào với Hạnh Tạng?", a: "SuttaCentral ghi Cp 12 (Hạnh của Bồ-tát Bhūridatta) là bản kể lại của Ja 543. Cp 12 kể hạnh giữ giới của Bồ-tát; lời kệ Ja 543 thì kể chuyện bị gã bắt rắn bắt và cuộc tranh luận về tế lễ." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja543). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja543 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja543 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -250,7 +250,7 @@ Các kệ 5084-5096: lời cầu hôn từ long vương Dhataraṭṭha, nhà vu
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Bổn Sanh long vương Bhūridatta", chuyện thứ sáu của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Bhūridattajātaka</span>, Ja 543. Budsas cũng đánh số 543. Số kệ: bản Việt 199 (5084-5282), Mahāsaṅgīti đánh 205 kệ; bài giữ cách đánh số của bản Việt.
+- Tên và vị trí: bản Việt "Bổn Sanh long vương Bhūridatta", chuyện thứ sáu của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Bhūridattajātaka</span>, Ja 543. bản gốc cũng đánh số 543. Số kệ: bản Việt 199 (5084-5282), Mahāsaṅgīti đánh 205 kệ; bài giữ cách đánh số của bản Việt.
 - Nguồn lời Việt: trang song ngữ không có lời văn xuôi của Tỳ khưu Indacanda cho chuyện này (trang của chuyện thứ chín 34-546 không có trên site; các trang 34-543, 34-544 hầu như chỉ có Pāḷi và thơ của Giáo sư Trần Phương Lan). Toàn bộ lời Việt của Ja 543 lấy từ bản PDF 34_Ja_III.pdf cùng dịch giả (số kệ PDF cộng 108 bằng số trên trang HTML; bài dùng số trang HTML). Chữ bị tách khi trích PDF đã được nối lại; tên phẩm in liền cuối lời kệ đã tách ra; không có câu nào do người biên soạn tự dịch.
 - Tên phẩm in liền cuối lời kệ 5096, 5120, 5147, 5193, 5205, 5267 (như "Phẩm Làm Trò Tiêu Khiển (được chấm dứt)") đã tách ra khỏi lời kệ. Tên phẩm ở kệ 5205 in "Long Vương Subhaga", trong lời kệ là Subhoga.
 - Lỗi in bản Việt giữ nguyên: kệ 5096 "tình trang bị xáo trộn" (tình trạng).
@@ -272,4 +272,4 @@ Phần cuối là một cuộc tranh luận về tế lễ. Lời đáp Ariṭ�
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja543](https://suttacentral.net/ja543/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-04.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-04.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-04.htm).

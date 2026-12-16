@@ -474,7 +474,7 @@ Bài tổng quan không đối chiếu từng kinh — việc ấy làm trong b�
 
 ## Nguồn tham khảo
 
-- **Khung bài:** *Đề cương Kinh Trung Bộ — nửa học kỳ đầu, 2026, khóa XII*, TT. Thích Giác Hoàng biên soạn (trang Notion của lớp học, đọc ngày 19/10/2026). Ba phần I–III, chín chủ đề, các dòng "trọng tâm" và hai sơ đồ mạch tư tưởng của bài này lấy theo đề cương; hai sơ đồ trong bài được vẽ lại, không dùng nguyên ảnh của đề cương. Đề cương có kèm bốn video bài giảng "16 loại nghiệp" (YouTube) — bài này **không** dùng và **chưa xem** nội dung các video ấy.
+- **Khung bài:** *Đề cương Kinh Trung Bộ — nửa học kỳ đầu, 2026, khóa XII*, TT. Thích Giác Hoàng biên soạn (trang Notion của lớp học, đọc ngày 19/10/2026). Ba phần I–III, chín chủ đề, các dòng "trọng tâm" và hai sơ đồ mạch tư tưởng của bài này lấy theo đề cương; hai sơ đồ trong bài được vẽ lại, không dùng nguyên ảnh của đề cương. Đề cương có kèm bốn video bài giảng "16 loại nghiệp" — bài này **không** dùng và **chưa xem** nội dung các video ấy.
 - **Nguyên văn Pāḷi:** bản Mahāsaṅgīti trên SuttaCentral — [Majjhima Nikāya](https://suttacentral.net/mn). Cấu trúc ba phần, mười lăm phẩm kiểm từ các câu ghi cuối phẩm/cuối phần trong kho nguồn (mn10:47.6, mn20:8.17, mn30:24.5, mn40:14.7, mn50:31.22, mn50:33.5, mn60:57.7, mn70:27.12, mn80:17.5, mn90:18.3, mn100:43.7, mn100:45.5, mn110:25.4, mn120:37.12, mn130:30.20, mn142:14.24, mn152:18.6, mn152:20.5–20.6).
 - **Bản Việt:** HT. Thích Minh Châu, *Kinh Trung Bộ* — trên SuttaCentral (`mnN/vi/minh_chau`), dùng cho mọi khối trích.
 - **Bản Anh (tham khảo, không trích):** Bhikkhu Sujato, *Middle Discourses* — [SuttaCentral](https://suttacentral.net/mn).

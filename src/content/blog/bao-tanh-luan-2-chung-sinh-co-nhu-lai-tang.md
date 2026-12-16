@@ -42,7 +42,7 @@ index: false
 <span class="kinh-cite">Hán: CBETA, T31n1611, p.828a28-b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T1611_003" target="_blank" rel="noopener">CBETA T1611_003</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Ba nghĩa này thường được tóm là: *quả* (pháp thân của Phật thấm khắp), *thể* (chân như như nhau), và *nhân* (chủng tánh, gotra, nơi chúng sinh). Theo <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Wikipedia, Ratnagotravibhāga</a>, chính chữ *gotra* trong tên Phạn của luận chỉ cái tiềm năng bẩm sinh giúp mọi chúng sinh có thể thành Phật. Xem thêm [Phật tánh](/tra-cuu/phat-tanh/).
+Ba nghĩa này thường được tóm là: *quả* (pháp thân của Phật thấm khắp), *thể* (chân như như nhau), và *nhân* (chủng tánh, gotra, nơi chúng sinh). Theo <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Ratnagotravibhāga</a>, chính chữ *gotra* trong tên Phạn của luận chỉ cái tiềm năng bẩm sinh giúp mọi chúng sinh có thể thành Phật. Xem thêm [Phật tánh](/tra-cuu/phat-tanh/).
 
 ## Phàm, thánh, Phật: chân như không sai khác
 
@@ -113,5 +113,5 @@ Chữ *khách trần* (bụi khách) là điểm nối rõ nhất với kinh Nik
 
 - **Hán văn:** CBETA, T31, no. 1611 - quyển 1 <a href="https://cbetaonline.dila.edu.tw/zh/T1611_001" target="_blank" rel="noopener">CBETA T1611_001</a>, quyển 3 <a href="https://cbetaonline.dila.edu.tw/zh/T1611_003" target="_blank" rel="noopener">CBETA T1611_003</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Wikipedia, Ratnagotravibhāga</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Ratnagotravibhāga</a>.
 - **Đối chiếu:** AN 1.49-52 (<a href="https://suttacentral.net/an1.49-52" target="_blank" rel="noopener">AN 1.49-52 (SuttaCentral)</a>), SN 12.15.

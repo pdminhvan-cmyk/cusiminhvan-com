@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: giàu sang và nghèo hèn"
 faq:
   - { q: "Điều 19 Lý Hoặc Luận hỏi gì?", a: "Con người ở đời, không ai không thích phú quý mà ghét nghèo hèn, vui sướng an dật mà sợ lao nhọc mỏi mệt. Hoàng Đế nuôi tính, lấy năm món ăn làm trọng." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhân chi xử thế. Mạc bất hảo phú quý nhi ác bần tiện. Lạc hoan dật nhi đạn lao quyện. Hoàng đế dưỡng tính. Dĩ ngũ hào vi thướng. Khổng tử vân. Thực bất yếm tinh khoái bất yếm tế. Kim sa môn bị xích bố. Nhật nhất thực. Bế lục tình. Tự tất ư thế. Nhược tư hà liêu chi hữu. Mưu tử vân. Phú dữ quý thị nhân chi sở dục. Bất dĩ kỳ đạo đắc chi bất xử dã. Bần dữ tiện thị nhân chi sở ác.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 4c01-c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 19 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 19 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Con người ở đời, không ai không thích phú quý mà ghét nghèo hèn, vui sướng an dật mà sợ lao nhọc mỏi mệt. Hoàng Đế nuôi tính, lấy năm món ăn làm trọng. Khổng Tử nói: ‘Cơm không chê tinh, gỏi không chê thái nhỏ’. Nay Sa-môn khoác vải đỏ, ngày ăn một bữa, đóng sáu tình, tự khép mình ở đời. Như thế thì có gì là vui sống?”</p>
 <p class="viet">Mâu Tử đáp: “Giàu và sang là điều người ta muốn, nhưng không dùng đạo mà được thì không ở vậy. Nghèo và hèn là điều người ta ghét, nhưng không dùng đạo mà được thì không bỏ vậy. Lão Tử nói: ‘Năm màu khiến người ta mù mắt, năm âm khiến người ta điếc tai, năm vị khiến người ta tê lưỡi. Ruổi ngựa săn bắn khiến lòng người phát cuồng, của cải khó được khiến hành vi bị tổn hại. Cho nên thánh nhân vì bụng không vì mắt’.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

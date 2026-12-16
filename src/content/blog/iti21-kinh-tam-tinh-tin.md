@@ -98,6 +98,6 @@ Hai kinh 20 và 21 đặt cạnh nhau cho thấy hướng tái sanh không do m�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti21/pli/ms](https://suttacentral.net/iti21/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti21 (AN 1.41-50, T765.5; nhắc đến trong Ne 37).

@@ -11,7 +11,7 @@ heroImage: "/images/posts/luc-do-tap-kinh-va-lich-su-khoi-nguyen-dan-toc-ta-le-m
 heroAlt: "Minh họa bài Lục Độ Tập Kinh và lịch sử khởi nguyên dân tộc ta (1972)"
 faq:
   - { q: "Sách ra đời năm nào?", a: "Viết xong mùa đông 1971 tại Madison, Tu thư Đại học Vạn Hạnh in năm 1972." }
-source: "Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · Wikipedia tiếng Việt, mục Lê Mạnh Thát"
+source: "Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -40,7 +40,7 @@ Theo lời nói đầu, tác giả cho rằng: hệ truyền thừa họ Hồng 
 
 ## Quan điểm khác và tranh luận
 
-Đây là những giả thuyết gây tranh luận. Wikipedia tiếng Việt ghi lại ý kiến của nhà sử học Dương Trung Quốc rằng các phát hiện như vậy cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không nên chỉ dựa vào một bộ kinh mà phủ định đơn giản các nguồn sử liệu khác. Xem thêm bài luận điểm về truyện trăm trứng và An Dương Vương.
+Đây là những giả thuyết gây tranh luận. giới nghiên cứu ghi lại ý kiến của nhà sử học Dương Trung Quốc rằng các phát hiện như vậy cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không nên chỉ dựa vào một bộ kinh mà phủ định đơn giản các nguồn sử liệu khác. Xem thêm bài luận điểm về truyện trăm trứng và An Dương Vương.
 
 ## Tra cứu trong bài
 
@@ -57,5 +57,5 @@ Theo lời nói đầu, tác giả cho rằng: hệ truyền thừa họ Hồng 
 
 - Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

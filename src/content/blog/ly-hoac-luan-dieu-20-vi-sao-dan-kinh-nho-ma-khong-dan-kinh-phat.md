@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: vì sao dẫn kinh nho mà không dẫn 
 faq:
   - { q: "Điều 20 Lý Hoặc Luận hỏi gì?", a: "Nếu kinh Phật sâu nhiệm đẹp đẽ như thế, sao ông không bàn luận nơi triều đình, luận bàn với quân phụ, sửa trị nơi khuê môn, tiếp đãi nơi bạn bè? Sao lại còn học kinh truyền, đọc chư tử làm gì?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Phật kinh thâm diệu my ly. Tử hồ bất đàm chi ư triều đình. Luận chi ư quân phụ. Tu chi ư khuê môn. Tiếp chi ư bằng hữu. Hà phục học kinh truyền đậu chư tử hồ. Mưu tử viết. Vị đạt kỳ nguyên. Nhi vấn kỳ lưu dã. Phu trần 爼 đậu ư luỹ môn. Kiến 旍 kỳ ư triều đường. Y hồ cừu dĩ đương 𮒂 tân. Bị hy 𥿭 dĩ ngự hoàng chung. Phi bất ly dã. Quai kỳ xử phi kỳ thời dã.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 4c14-c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 20 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 20 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Nếu kinh Phật sâu nhiệm đẹp đẽ như thế, sao ông không bàn luận nơi triều đình, luận bàn với quân phụ, sửa trị nơi khuê môn, tiếp đãi nơi bạn bè? Sao lại còn học kinh truyền, đọc chư tử làm gì?”</p>
 <p class="viet">Mâu Tử đáp: “Chưa thấu nguồn của nó mà đã hỏi dòng của nó vậy. Kế bày thớt cúng nơi cửa lũy, dựng cờ xí nơi triều đường, mặc áo lông cáo để đón tiết Nhuy tân, khoác vải thưa để chống tiết Hoàng chung, không phải là không đẹp, nhưng trái chỗ sai thời vậy. Cho nên giữ thuật của Khổng Tử vào cửa Thương Ưởng, mang thuyết của Mạnh Kha đến sân Tô Trương, công không được phân tấc mà tội có trượng xích vậy.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

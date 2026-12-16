@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao phẩm này là phẩm cuối của Nhóm Một Kệ Ngôn?", a: "Nhóm Một Kệ Ngôn gồm 150 chuyện (Ja 1-150), chia 15 phẩm mỗi phẩm 10 chuyện. Phẩm Con Tắc Kè là phẩm thứ mười lăm; từ Ja 151 bắt đầu Nhóm Hai Kệ Ngôn, mỗi chuyện có hai bài kệ." }
   - { q: "Bài kệ Cây Có Một Lá (Ja 149) dạy điều gì?", a: "Cây mới một lá mà trái đã có vị độc thì lớn lên sẽ làm hại nhiều hơn. Bài kệ khuyên nhận ra cái ác từ khi còn nhỏ." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja141 đến ja150). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja141 đến ja150 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja141 đến ja150 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Bài kệ cây một lá (Ja 149) có lẽ là lời nhắc dễ nhớ nhất c�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01c.htm](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja141](https://suttacentral.net/ja141/pli/ms), [ja142](https://suttacentral.net/ja142/pli/ms), [ja143](https://suttacentral.net/ja143/pli/ms), [ja144](https://suttacentral.net/ja144/pli/ms), [ja145](https://suttacentral.net/ja145/pli/ms), [ja146](https://suttacentral.net/ja146/pli/ms), [ja147](https://suttacentral.net/ja147/pli/ms), [ja148](https://suttacentral.net/ja148/pli/ms), [ja149](https://suttacentral.net/ja149/pli/ms), [ja150](https://suttacentral.net/ja150/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-03.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-03.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-03.htm).

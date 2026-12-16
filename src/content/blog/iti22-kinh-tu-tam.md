@@ -103,6 +103,6 @@ Lời khuyên đừng sợ phước nhắm vào người tu nghĩ rằng làm ph
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti22/pli/ms](https://suttacentral.net/iti22/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti22 (AN 7.62, MA138, EA 10.7, T765.136, Iti 60; nhắc đến trong Ne 37).

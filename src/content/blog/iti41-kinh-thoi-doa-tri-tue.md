@@ -98,6 +98,6 @@ Kinh không đo đời sống bằng của cải hay địa vị mà bằng mộ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti41/pli/ms](https://suttacentral.net/iti41/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti41 (Snp 3.12, T210.28, T212.13, T213.12, Uv 12, Uv-kg 12, Uvs 12, Ne 37, Pe 2, Pe 3).

@@ -81,6 +81,6 @@ Tôn giả Posāla hỏi về người đã chứng tầng thiền vô sắc cao
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#14](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#14)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#14)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.15/pli/ms](https://suttacentral.net/snp5.15/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.15 (chỉ Cūḷaniddesa).

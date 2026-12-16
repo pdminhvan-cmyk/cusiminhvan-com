@@ -98,6 +98,6 @@ Kinh vừa đề cao vừa cảnh tỉnh. Đi khất thực là con đường ng
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti91/pli/ms](https://suttacentral.net/iti91/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti91 (SN 22.80, SA 272, MA 140, Dhp 307-308, Iti 48).

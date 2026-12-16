@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Alambusā sợ khi được sai đi?", a: "Kệ 3183-3184: nàng không thể không đi khi được vị chúa của chư Thiên sai phái, nhưng sợ xúc phạm vị ấy, vì vị Bà-la-môn có oai lực nổi bật; không ít người đã rơi vào địa ngục sau khi xúc phạm bậc ẩn sĩ." }
   - { q: "Isisiṅga phản ứng thế nào khi tỉnh lại?", a: "Kệ 3207-3215: sau ba năm, vị ấy than không còn cúng tế, trì tụng, ví mình như mất chiếc thuyền đầy châu báu ngoài biển; nhớ lời cha Kassapa dặn cảnh giác những phụ nữ như đóa hoa sen; và tự hỏi nên trở lại tu tập như trước hay chọn cái chết. Kệ 3218 vị ấy không giận, chúc nàng được an lành." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja523). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40a.htm; Pāḷi Mahāsaṅgīti ja523 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja523 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -118,6 +118,6 @@ Ja 523 kể sự sa ngã của một người tu giỏi mà không giấu đi ch
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-40a.htm](https://tamtangpaliviet.net/VHoc/33/33-40a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-40a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja523](https://suttacentral.net/ja523/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-01.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).

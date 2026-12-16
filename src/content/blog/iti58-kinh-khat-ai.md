@@ -98,6 +98,6 @@ Ba khát ái gồm cả hai chiều: muốn có, muốn còn mãi, và muốn kh
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti58/pli/ms](https://suttacentral.net/iti58/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti58 (AN 4.49, Uv 3.7-3.8, T 212, T 213).

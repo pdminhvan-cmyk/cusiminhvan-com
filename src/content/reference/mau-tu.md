@@ -29,7 +29,7 @@ Từ thế kỷ XVI, có học giả cho *Lý hoặc luận* là ngụy tác đ�
 
 ## Hình ảnh tư liệu
 
-![Chùa Dâu (Thuận Thành, Bắc Ninh), trung tâm Phật giáo Luy Lâu thời Mâu Tử (Ảnh: Bùi Thế Tâm, CC BY-SA 3.0, Wikimedia Commons)](/images/references/mau-tu-tl-01-chua-dau.webp)
+![Chùa Dâu (Thuận Thành, Bắc Ninh), trung tâm Phật giáo Luy Lâu thời Mâu Tử (Ảnh: Bùi Thế Tâm, CC BY-SA 3.0, bản gốc)](/images/references/mau-tu-tl-01-chua-dau.webp)
 
 ## Tác phẩm trên site
 

@@ -112,6 +112,6 @@ Bài kệ đầu cũng là [Pháp Cú 306](/blog/phap-cu-306-noi-lao-doa-dia-ngu
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud4.8/pli/ms](https://suttacentral.net/ud4.8/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud4.8 (Ud 2.4, Dhp 306-319, Snp 3.10, Iti 48, T210, T212, T213, Uv 8, Uv 32).

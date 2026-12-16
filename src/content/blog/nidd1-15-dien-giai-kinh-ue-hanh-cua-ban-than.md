@@ -105,6 +105,6 @@ Kinh Uế Hạnh của Bản Thân bắt đầu từ một cảm xúc rất ngư
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-15.htm](https://tamtangpaliviet.net/VHoc/35/35-15.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-15.htm).
 - Pāḷi: [suttacentral.net/mnd15/pli/ms](https://suttacentral.net/mnd15/pli/ms) (SuttaCentral chưa có bản Việt cho mnd15).
 - Kinh gốc: Kinh Tập Snp 4.15, xem bài [Snp 4.15 - Kinh Uế Hạnh của Bản Thân](/blog/snp4-15-kinh-ue-hanh-cua-ban-than/).

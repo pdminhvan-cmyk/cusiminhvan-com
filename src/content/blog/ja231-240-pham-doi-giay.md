@@ -13,7 +13,7 @@ faq:
   - { q: "\"Một chữ\" trong Ja 238 là chữ gì?", a: "Theo bản Việt của Tỳ khưu Indacanda, đó là \"sự khéo léo (tinh tấn)\", kết hợp với giới hạnh và nhẫn nại, đem hạnh phúc cho bạn bè và khổ đau cho kẻ thù." }
   - { q: "Vì sao Ja 240 có ba bài kệ?", a: "Ja 240 (Bổn sanh Vua Mahāpiṅgala) gồm câu hỏi vì sao người giữ cổng khóc, lời đáp sợ vua quay lại, và bài kệ thứ ba trấn an rằng vua đã bị thiêu, sẽ không trở lại." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja231 đến ja240). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja231 đến ja240 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja231 đến ja240 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -171,6 +171,6 @@ Ja 235 nêu những điều đời sống gia đình đòi hỏi mà không ph�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02b.htm](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja231](https://suttacentral.net/ja231/pli/ms), [ja232](https://suttacentral.net/ja232/pli/ms), [ja233](https://suttacentral.net/ja233/pli/ms), [ja234](https://suttacentral.net/ja234/pli/ms), [ja235](https://suttacentral.net/ja235/pli/ms), [ja236](https://suttacentral.net/ja236/pli/ms), [ja237](https://suttacentral.net/ja237/pli/ms), [ja238](https://suttacentral.net/ja238/pli/ms), [ja239](https://suttacentral.net/ja239/pli/ms), [ja240](https://suttacentral.net/ja240/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-12.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-12.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-12.htm).

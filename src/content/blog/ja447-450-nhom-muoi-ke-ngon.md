@@ -13,7 +13,7 @@ faq:
   - { q: "Câu \"thiện pháp hộ trì người hành thiện pháp\" nằm ở đâu?", a: "Ở Ja 447, kệ 1454-1455 (Pāḷi: Dhammo have rakkhati dhammacāriṁ). SuttaCentral ghi câu này cũng có trong Trưởng Lão Tăng Kệ Thag 4.10 và được Netti, Peṭakopadesa trích." }
   - { q: "Ja 450 giải thích vì sao tế lễ lớn không bằng bố thí ít?", a: "Kệ 1486: có người tham dự việc bất công, thiêu đốt, chém giết, gây sầu muộn rồi mới bố thí; việc cúng dường ấy \"có khuôn mặt đẫm nước mắt, có gậy gộc\", nên không bằng giá trị của việc bố thí đúng pháp, dù ít ỏi." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja447 đến ja450). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-10.htm; Pāḷi Mahāsaṅgīti ja447 đến ja450 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja447 đến ja450 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -139,6 +139,6 @@ Ja 449 dùng một yêu cầu vô lý (bánh xe bằng mặt trăng mặt trời
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-10.htm](https://tamtangpaliviet.net/VHoc/32/32-10.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-10.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja447](https://suttacentral.net/ja447/pli/ms), [ja448](https://suttacentral.net/ja448/pli/ms), [ja449](https://suttacentral.net/ja449/pli/ms), [ja450](https://suttacentral.net/ja450/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-08.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-08.htm).

@@ -83,6 +83,6 @@ Câu trả lời đi theo trình tự tu tập: dứt năm triền cái (dục, 
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#13](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#13)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#13)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.14/pli/ms](https://suttacentral.net/snp5.14/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.14 (Dhp 386, Snp 3.9, MN 98, AN 3.33, Sagāthāvagga).

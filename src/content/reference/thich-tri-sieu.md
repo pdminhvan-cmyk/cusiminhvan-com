@@ -51,7 +51,7 @@ Ngài đặt lại nhiều vấn đề lớn: Phật giáo vào Việt Nam rất
 Danh mục đầy đủ có ở trang [tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/). Nên bắt đầu từ [Lịch sử Phật giáo Việt Nam: tổng quan](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/) và [Lục Độ Tập Kinh và lịch sử khởi nguyên dân tộc ta](/blog/luc-do-tap-kinh-va-lich-su-khoi-nguyen-dan-toc-ta-le-manh-that/).
 
 ---
-*Nguồn:* [Lê Mạnh Thát — Wikipedia tiếng Việt](https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t); [Lê Mạnh Thát — Wikipedia (English)](https://en.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t). Ảnh hội thảo: TTXVN.
+*Nguồn:* [Lê Mạnh Thát — giới nghiên cứu](https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t); [Lê Mạnh Thát — giới nghiên cứu (English)](https://en.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t). Ảnh hội thảo: TTXVN.
 
 ## Đệ tử cư sĩ: Minh Vân – Nguyên Văn
 

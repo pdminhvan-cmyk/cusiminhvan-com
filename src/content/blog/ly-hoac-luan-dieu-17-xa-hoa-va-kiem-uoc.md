@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: xa hoa và kiệm ước"
 faq:
   - { q: "Điều 17 Lý Hoặc Luận hỏi gì?", a: "Khổng Tử khen: 'Xa hoa thì không khiêm tốn, tiết kiệm thì cố chấp, thà cố chấp còn hơn không khiêm tốn'. Thúc Tôn nói: 'Tiết kiệm là sự cung kính của đức, xa xỉ là cái lớn của ác'." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khổng tử xứng. Xa tắc bất tốn kiệm tắc cố. Dữ kỳ bất tốn dã ninh cố. Thúc tôn viết. Kiệm giả đức chi cung. Xỉ giả ác chi đại dã. Kim Phật gia dĩ không tài bố thí. Vi danh tận hoá dữ nhân vi quý. Khải hữu phúc tai. Mưu tử viết. Bỉ nhất thời dã. Thử nhất thời dã. Trọng ni chi ngôn. Tật xa nhi vô lễ. Thúc tôn chi luận. Thích công chi khắc doanh. Phi cầm bố thí dã. Thuấn canh lịch sơn.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 4a27-b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 17 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 17 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: "Khổng Tử khen: 'Xa hoa thì không khiêm tốn, tiết kiệm thì cố chấp, thà cố chấp còn hơn không khiêm tốn'. Thúc Tôn nói: 'Tiết kiệm là sự cung kính của đức, xa xỉ là cái lớn của ác'. Nay nhà Phật dốc hết tài sản để bố thí, đem hết của cải cho người là quý, liệu có phúc chăng?"</p>
 <p class="viet">Mâu Tử đáp: "Đó là một thời, đây là một thời. Lời của Trọng Ni là ghét sự xa hoa vô lễ; luận của Thúc Tôn là châm chọc việc chạm trổ cột nhà. Chứ không phải cấm bố thí. Vua Thuấn cày núi Lịch, ơn không đến được xóm giềng; Thái Công mổ trâu, huệ không đến được vợ con. Đến khi được trọng dụng, ơn lưu tám cõi, huệ ban bốn biển. Của cải nhiều thì quý ở chỗ biết cho; nghèo khổ túng thiếu thì quý ở chỗ giữ đạo.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

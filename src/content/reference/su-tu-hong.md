@@ -24,4 +24,4 @@ updated: 2026-10-23
 **Các kinh cùng chủ đề.** Ngoài MN11 (Tiểu Kinh Sư Tử Hống), tạng Pāḷi còn có MN12 (Đại Kinh Sư Tử Hống), và nhiều bài khác dùng cụm *sīhanāda* để chỉ lời xác quyết về sự chứng đắc hay về con đường.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn11), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Phần Chú giải mang tính tham khảo, trích theo bản Việt *Chú Giải Trung Bộ Kinh* (vietheravada.net).
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn11), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Phần Chú giải mang tính tham khảo, trích theo bản Việt *Chú Giải Trung Bộ Kinh* (<a href="https://vietheravada.net" target="_blank" rel="noopener">bản gốc</a>).

@@ -98,6 +98,6 @@ Phần văn xuôi chỉ nêu ba thời gian, còn bài kệ chuyển sang chuy�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti63/pli/ms](https://suttacentral.net/iti63/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti63 (SN 1.20, Sag 2.1).

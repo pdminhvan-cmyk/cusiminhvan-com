@@ -121,4 +121,4 @@ Vào lúc 9 giờ sáng ngày 1 tháng 9 năm 2012 (16-7 âm lịch, mùa Vu Lan
 Ngài là người anh cả — sáng lập viên tổ chức Gia đình Phật tử Việt Nam, bậc thực học chơn tu với sự nghiệp to lớn về giáo dục và **phiên dịch Đại Tạng Kinh Pāḷi – Việt**. Như lời tiểu sử: kinh sách của ngài không phân biệt Nam – Bắc tông, "trong *Tiểu* có *Đại*, trong *Đại* có *Tiểu*" — đó là giáo lý giải thoát ngài đã thuyết giảng hơn 70 năm không mệt mỏi.
 
 ---
-*Nguồn:* Toàn văn tiểu sử do Trung ương Giáo hội Phật giáo Việt Nam công bố (2-9-2012), đăng trên [Giác Ngộ Online](https://giacngo.vn/tieu-su-truong-lao-hoa-thuong-thich-minh-chau-1918-2012-post19020.html). Ảnh: Wikimedia Commons. Bản dịch kinh tra tại [SuttaCentral](https://suttacentral.net/).
+*Nguồn:* Toàn văn tiểu sử do Trung ương Giáo hội Phật giáo Việt Nam công bố (2-9-2012), đăng trên [báo Giác Ngộ](https://giacngo.vn/tieu-su-truong-lao-hoa-thuong-thich-minh-chau-1918-2012-post19020.html). Ảnh: bản gốc. Bản dịch kinh tra tại [SuttaCentral](https://suttacentral.net/).

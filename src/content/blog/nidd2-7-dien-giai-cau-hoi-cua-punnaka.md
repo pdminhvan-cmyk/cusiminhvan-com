@@ -95,6 +95,6 @@ Puṇṇaka đặt câu hỏi từ bên trong truyền thống tế lễ, và đ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-02-03.htm](https://tamtangpaliviet.net/VHoc/36/36-02-03.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-02-03.htm).
 - Pāḷi: [suttacentral.net/cnd7/pli/ms](https://suttacentral.net/cnd7/pli/ms) (SuttaCentral chưa có bản Việt cho cnd7).
 - Kinh gốc: Kinh Tập Snp 5.4, xem bài [Snp 5.4 - Kinh Puṇṇaka](/blog/snp5-4-kinh-punnaka/).

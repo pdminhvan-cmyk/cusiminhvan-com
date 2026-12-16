@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Kosiya trao thức ăn của thần tiên cho Hirī?", a: "Kệ 4105-4108: Kosiya thấy Sirī là ngu xuẩn, Saddhā là thất thường, còn liêm sỉ giữ người ta khỏi việc xấu, ví như bờ biển ngăn lực xô đẩy của biển cả: \"chính sự liêm sỉ này là pháp cản ngăn\"." }
   - { q: "Điệp khúc nào lặp lại trong phần đầu Ja 535?", a: "Kệ 4018, 4020, 4022, 4025, 4027: \"Ông hãy bố thí các vật thí và ông hãy hưởng thụ. Ông hãy bước lên đạo lộ cao thượng. Kẻ ăn một mình không đạt được hạnh phúc.\"" }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja535). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80c.htm; Pāḷi Mahāsaṅgīti ja535 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja535 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -169,6 +169,6 @@ Nửa sau đặt bốn đức tính thành bốn nàng tiên. May mắn, hy vọ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-80c.htm](https://tamtangpaliviet.net/VHoc/33/33-80c.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-80c.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja535](https://suttacentral.net/ja535/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-05.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).

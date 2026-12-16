@@ -109,6 +109,6 @@ Kinh không bác bỏ người Bà-la-môn mà đối chiếu họ với chính 
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#07)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#07)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.7/pli/ms](https://suttacentral.net/snp2.7/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.7 (ma156).

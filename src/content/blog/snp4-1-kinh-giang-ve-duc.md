@@ -85,6 +85,6 @@ Kinh ngắn mà đủ ba bước: thấy vị ngọt, thấy nguy hiểm, thấy
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-01.htm#01](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#01)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#01)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.1/pli/ms](https://suttacentral.net/snp4.1/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.1 (Sag, T 198, Ja 467, Uttarādhyayanasūtra 3, Mnd 1, Ne 4, Ne 15, Pe 2, Kd 5, Ud 5.6).

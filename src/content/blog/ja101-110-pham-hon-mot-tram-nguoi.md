@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 101 khác Ja 99 thế nào?", a: "Hai bài kệ cùng khung câu. Ja 99 nói hơn một ngàn người than khóc trăm năm; Ja 101 nói hơn một trăm người tham thiền trăm năm. Cả hai kết luận một người có trí tuệ hiểu nghĩa lời nói vẫn tốt hơn." }
   - { q: "Bánh xe quay trên đầu ở Ja 104 là gì?", a: "Theo lời kệ, đó là quả của kẻ bị ước muốn hành hạ: từ bốn đến tám, mười sáu, ba mươi hai, ham muốn quá lố nên nhận lấy bánh xe." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja101 đến ja110). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja101 đến ja110 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja101 đến ja110 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Hai bài Ja 107-108 đề cao việc học nghệ, Ja 109 nói tấm lòng quan 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01c.htm](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja101](https://suttacentral.net/ja101/pli/ms), [ja102](https://suttacentral.net/ja102/pli/ms), [ja103](https://suttacentral.net/ja103/pli/ms), [ja104](https://suttacentral.net/ja104/pli/ms), [ja105](https://suttacentral.net/ja105/pli/ms), [ja106](https://suttacentral.net/ja106/pli/ms), [ja107](https://suttacentral.net/ja107/pli/ms), [ja108](https://suttacentral.net/ja108/pli/ms), [ja109](https://suttacentral.net/ja109/pli/ms), [ja110](https://suttacentral.net/ja110/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-11.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-11.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-11.htm).

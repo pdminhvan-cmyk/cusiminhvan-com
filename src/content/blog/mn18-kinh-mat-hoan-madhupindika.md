@@ -199,4 +199,4 @@ Hai điểm đáng chú ý trong bản Hán: ở các mắt xích sau "tư" (<sp
 - English — Bhikkhu Sujato, *The Honey-Cake*: [suttacentral.net/mn18/en/sujato](https://suttacentral.net/mn18/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn18](https://suttacentral.net/mn18)
 - Hán tạng tương đương — Trung A-hàm 115 (HT. Thích Tuệ Sỹ dịch): [suttacentral.net/ma115/vi/tue_sy](https://suttacentral.net/ma115/vi/tue_sy) · bài trên trang này: [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 418–424 (bài có dẫn một số điểm từ Chú giải, ghi rõ "theo Chú giải" + số trang).
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 418–424 (bài có dẫn một số điểm từ Chú giải, ghi rõ "theo Chú giải" + số trang).

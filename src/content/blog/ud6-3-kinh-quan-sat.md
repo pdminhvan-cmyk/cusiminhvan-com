@@ -89,6 +89,6 @@ Kinh cho thấy việc tự xét không chỉ dành cho người mới tu. Đứ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud6.3/pli/ms](https://suttacentral.net/ud6.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud6.3 (T210, T212, T213, Uv 26).

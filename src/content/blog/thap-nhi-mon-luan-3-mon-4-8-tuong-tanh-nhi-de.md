@@ -111,4 +111,4 @@ Ví dụ đèn cũng có trong Trung luận phẩm 7 Quán tam tướng (chưa c
 
 - **Hán văn:** CBETA, T30, no. 1568, <a href="https://cbetaonline.dila.edu.tw/zh/T1568_001" target="_blank" rel="noopener">CBETA T1568_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Nhất Chân dịch, bản PDF <a href="https://phapthihoi.org/kinh/Ebooks/Dai-Tang-Kinh/Luan-Bac-Tong/Thap-Nhi-Mon-Luan-HT-Nhat-Chan.pdf" target="_blank" rel="noopener">bản gốc</a>.
-- **Học thuật:** <a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Wikipedia tiếng Việt, Thập nhị môn luận</a>.
+- **Học thuật:** <a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Thập nhị môn luận</a>.

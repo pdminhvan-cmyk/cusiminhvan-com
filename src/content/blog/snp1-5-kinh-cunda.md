@@ -84,6 +84,6 @@ Kinh trả lời một nỗi lo rất thực của người tại gia: thấy m�
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-04.htm#05](https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#05)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#05)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.5/pli/ms](https://suttacentral.net/snp1.5/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.5.

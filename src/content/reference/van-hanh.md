@@ -22,7 +22,7 @@ related:
 updated: 2026-12-15
 ---
 
-![Quang cảnh chùa Tiêu (Tiêu Sơn, Bắc Ninh), nơi truyền thuyết gắn với Thiền sư Vạn Hạnh và thời thơ ấu của Lý Công Uẩn (Ảnh: Viethavvh, CC BY-SA 3.0, Wikimedia Commons)](/images/references/van-hanh-01-chua-tieu.webp)
+![Quang cảnh chùa Tiêu (Tiêu Sơn, Bắc Ninh), nơi truyền thuyết gắn với Thiền sư Vạn Hạnh và thời thơ ấu của Lý Công Uẩn (Ảnh: Viethavvh, CC BY-SA 3.0, bản gốc)](/images/references/van-hanh-01-chua-tieu.webp)
 
 > **Tóm tắt nhanh:** Thiền sư Vạn Hạnh (萬行, ?-1018), họ Nguyễn, người hương Cổ Pháp (nay thuộc Từ Sơn, Bắc Ninh). Xuất gia năm 21 tuổi, học với Thiền Ông đạo giả ở chùa Lục Tổ, Ngài là truyền nhân đời thứ 12 của dòng Thiền **Tỳ-ni-đa-lưu-chi**. Ngài được vua Lê Đại Hành tôn kính, hỏi ý kiến việc nước, và là người thầy đã nuôi dạy **Lý Công Uẩn**, góp phần đưa ông lên ngôi mở ra nhà Lý (1009). Ngài thị tịch năm 1018, để lại bài kệ *Thị đệ tử* nổi tiếng: "Thân như điện ảnh hữu hoàn vô".
 

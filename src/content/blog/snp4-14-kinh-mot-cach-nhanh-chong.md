@@ -97,6 +97,6 @@ Phần đầu kinh rất trừu tượng (gốc rễ của ý niệm "Tôi là")
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-09.htm#14](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#14)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#14)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.14/pli/ms](https://suttacentral.net/snp4.14/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.14 (T 198).

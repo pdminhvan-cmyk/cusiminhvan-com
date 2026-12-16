@@ -89,6 +89,6 @@ Kinh là một định nghĩa gọn của [chánh ngữ](/tra-cuu/chanh-ngu/): �
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-01.htm#03](https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.3/pli/ms](https://suttacentral.net/snp3.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.3 (SN 8.5, SA 1218, SA2 253, Thag 21.1, Uv 8).

@@ -11,7 +11,7 @@ heroImage: "/images/posts/luan-diem-truyen-thuyet-tram-trung-va-an-duong-vuong-h
 heroAlt: "Minh họa bài Luận điểm: truyện trăm trứng và vấn đề An Dương Vương"
 faq:
   - { q: "Truyện trăm trứng xuất hiện sớm nhất ở đâu theo Lê Mạnh Thát?", a: "Ở truyện 23 của Lục Độ Tập Kinh, bản Hán dịch thế kỷ III." }
-source: "Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta · Wikipedia tiếng Việt, mục Lê Mạnh Thát · Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1"
+source: "Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta · mục từ Lê Mạnh Thát · Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1"
 draft: false
 index: false
 ---
@@ -20,7 +20,7 @@ index: false
 
 ## Bối cảnh
 
-Luận điểm nằm trong sách Lục Độ Tập Kinh và lịch sử khởi nguyên dân tộc ta, sau được nhắc lại trong Lịch sử Phật giáo Việt Nam tập 1 và được báo Thanh Niên giới thiệu năm 2008 (theo Wikipedia).
+Luận điểm nằm trong sách Lục Độ Tập Kinh và lịch sử khởi nguyên dân tộc ta, sau được nhắc lại trong Lịch sử Phật giáo Việt Nam tập 1 và được báo Thanh Niên giới thiệu năm 2008 (theo giới nghiên cứu).
 
 ## Nguồn gốc tình tiết trăm trứng
 
@@ -32,15 +32,15 @@ Tác giả cho rằng thay vì chỉ tranh luận tin hay không tin truyền th
 
 ## An Dương Vương và Mahabharata
 
-Theo tóm lược của Wikipedia, tác giả cho rằng chuyện An Dương Vương đánh bại Hùng Vương thứ 18 trong Đại Việt sử ký toàn thư không có thật, mà là một phiên bản truyện Mahabharata truyền vào thời Hùng Vương; con số 18 đời Hùng Vương có thể bắt nguồn từ 18 đạo quân trong trận Kuru.
+Theo tóm lược của tác giả cho rằng chuyện An Dương Vương đánh bại Hùng Vương thứ 18 trong Đại Việt sử ký toàn thư không có thật, mà là một phiên bản truyện Mahabharata truyền vào thời Hùng Vương; con số 18 đời Hùng Vương có thể bắt nguồn từ 18 đạo quân trong trận Kuru.
 
-<div class="kinh"><div class="kinh-head">Wikipedia tiếng Việt - Wikipedia tiếng Việt, mục Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">mục từ Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Cho rằng truyền thuyết trăm trứng có khởi nguồn từ Lục độ tập kinh , trước kia chỉ biết có truyền thuyết trăm trứng là hồn thiêng dân tộc, nhưng khởi nguồn thì không biết từ đâu.</p>
-<span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: mục từ Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
-Đây là giả thuyết gây nhiều tranh luận. Wikipedia tiếng Việt ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác. Ngược lại, ông Nguyễn Khoa Điềm (theo Wikipedia) cho rằng các giả thiết này đáng trân trọng và nên được trao đổi rộng rãi.
+Đây là giả thuyết gây nhiều tranh luận. giới nghiên cứu ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác. Ngược lại, ông Nguyễn Khoa Điềm (theo giới nghiên cứu) cho rằng các giả thiết này đáng trân trọng và nên được trao đổi rộng rãi.
 
 ## Tra cứu trong bài
 
@@ -56,6 +56,6 @@ Theo tóm lược của Wikipedia, tác giả cho rằng chuyện An Dương Vư
 ## Nguồn tham khảo
 
 - Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">bản gốc</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

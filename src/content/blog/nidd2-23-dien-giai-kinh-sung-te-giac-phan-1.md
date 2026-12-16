@@ -115,6 +115,6 @@ Phần đầu Kinh Sừng Tê Giác đi từ gốc rễ của ràng buộc: thư
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-18a.htm](https://tamtangpaliviet.net/VHoc/36/36-18a.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-18a.htm).
 - Pāḷi: [suttacentral.net/cnd23/pli/ms](https://suttacentral.net/cnd23/pli/ms) (SuttaCentral chưa có bản Việt cho cnd23).
 - Kinh gốc: Kinh Tập Snp 1.3, xem bài [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/).

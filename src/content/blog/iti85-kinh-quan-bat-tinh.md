@@ -98,6 +98,6 @@ Ba pháp ở đây đi từ thô đến tế. Quán thân bất tịnh làm dị
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti85/pli/ms](https://suttacentral.net/iti85/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti85 (T 765.134).

@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 166 liên quan gì đến Pháp Cú 260-261?", a: "SuttaCentral ghi bài kệ thứ hai của Ja 166 song song với Pháp Cú 260-261: cùng các chữ chân thật, pháp, không hãm hại, chế ngự, rèn luyện. Ở Pháp Cú đó là phẩm chất của bậc trưởng lão; ở Ja 166 là \"nơi không có người chết\"." }
   - { q: "Ja 167 có phải là kinh Samiddhi trong Tương Ưng Bộ?", a: "SuttaCentral ghi Ja 167 tương ứng với SN 1.20 (kinh Samiddhi): một vị thiên khuyên vị tỳ khưu trẻ hưởng dục trước rồi mới tu. Kinh SN 1.20 chưa có trên site." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja161 đến ja170). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja161 đến ja170 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja161 đến ja170 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -174,6 +174,6 @@ Giữa phẩm là hai bài kệ về cái chết: không có nơi nào chưa t�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02a.htm](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja161](https://suttacentral.net/ja161/pli/ms), [ja162](https://suttacentral.net/ja162/pli/ms), [ja163](https://suttacentral.net/ja163/pli/ms), [ja164](https://suttacentral.net/ja164/pli/ms), [ja165](https://suttacentral.net/ja165/pli/ms), [ja166](https://suttacentral.net/ja166/pli/ms), [ja167](https://suttacentral.net/ja167/pli/ms), [ja168](https://suttacentral.net/ja168/pli/ms), [ja169](https://suttacentral.net/ja169/pli/ms), [ja170](https://suttacentral.net/ja170/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-05.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm).

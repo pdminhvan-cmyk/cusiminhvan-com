@@ -13,7 +13,7 @@ faq:
   - { q: "Chất độc, vực thẳm, bãi lầy và rắn độc trong Ja 477 là gì?", a: "Theo kệ 1827-1831, rượu là chất độc, các người nữ là vực thẳm, lợi lộc, danh tiếng và sự cúng dường là bãi lầy, còn các vua chúa có quyền lực là rắn độc đối với đời sống Phạm hạnh." }
   - { q: "Vì sao người học trò trong Ja 474 mất chú thuật?", a: "Kệ 1786-1787 kể người thầy là người dòng dõi hạ tiện đã dặn đừng giấu danh tánh và dòng họ của thầy; khi bị vua hỏi trước công chúng, người ấy lại nói chú thuật là của một vị Bà-la-môn, nên chú thuật mất hiệu nghiệm." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja474 đến ja478). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-13.htm; Pāḷi Mahāsaṅgīti ja474 đến ja478 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja474 đến ja478 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -172,6 +172,6 @@ Ja 475 và Ja 477 là hai lời khuyên trực tiếp. Chuyện con gấu và c�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-13.htm](https://tamtangpaliviet.net/VHoc/32/32-13.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-13.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja474](https://suttacentral.net/ja474/pli/ms), [ja475](https://suttacentral.net/ja475/pli/ms), [ja476](https://suttacentral.net/ja476/pli/ms), [ja477](https://suttacentral.net/ja477/pli/ms), [ja478](https://suttacentral.net/ja478/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-01.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-01.htm).

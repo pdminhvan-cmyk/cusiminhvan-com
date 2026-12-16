@@ -103,6 +103,6 @@ Từ tâm ở đây không phải cảm xúc dễ chịu mà là một giải th
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti27/pli/ms](https://suttacentral.net/iti27/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti27 (AN 8.1, Ja 451, Mil 7.6.2, Pe 3, T765.50).

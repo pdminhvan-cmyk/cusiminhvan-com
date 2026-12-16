@@ -140,5 +140,5 @@ Phần này cho thấy người đọc kinh cần hỏi: câu này nói về vi�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Tam Tạng Chỉ Nam (Peṭakopadesapāḷi), Tam Tạng Pāḷi - Việt tập 44, bản PDF song ngữ: [https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf](https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf).
+- Việt: Tỳ khưu Indacanda, Tam Tạng Chỉ Nam (Peṭakopadesapāḷi), Tam Tạng Pāḷi - Việt tập 44, bản PDF song ngữ: [bản gốc](https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf).
 - Pāḷi: [suttacentral.net/pe2/pli/ms](https://suttacentral.net/pe2/pli/ms) (SuttaCentral chưa có bản Việt cho Pe).

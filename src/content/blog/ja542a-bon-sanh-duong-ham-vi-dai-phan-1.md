@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 542 trên site sao lại chia hai bài?", a: "Theo bản Việt của Tỳ khưu Indacanda, chuyện \"Bổn Sanh Đường Hầm Vĩ Đại\" có 313 bài kệ (5799-6111), dài nhất Bổn Sanh. Bài phần 1 là kệ 5799-5939, đến lúc vua Vedeha bị vây ở Pañcāla; phần 2 là kệ 5940-6111." }
   - { q: "Senaka và Mahosadha tranh luận điều gì?", a: "Kệ 5817-5837: vua hỏi người có trí tuệ mà thiếu uy quyền với người có danh vọng mà không có trí tuệ, ai tốt hơn. Senaka bênh người có uy quyền, Mahosadha bênh người có trí tuệ; kệ 5836: \"Uy quyền không bao giờ vượt hơn trí tuệ.\"" }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja542). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja542 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja542 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -192,7 +192,7 @@ Các kệ 5799-5816 là những câu hỏi đố và lời giải: vòng hoa có
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Bổn Sanh Đường Hầm Vĩ Đại", chuyện thứ chín của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Umaṅgajātaka</span>, Ja 542 (SuttaCentral). Budsas (bản kể Trần Phương Lan) đánh số 546, với tên Chuyện Đường Hầm Vĩ Đại (Tiền thân Mahā-Ummagga).
+- Tên và vị trí: bản Việt "Bổn Sanh Đường Hầm Vĩ Đại", chuyện thứ chín của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Umaṅgajātaka</span>, Ja 542 (SuttaCentral). bản gốc (bản kể Trần Phương Lan) đánh số 546, với tên Chuyện Đường Hầm Vĩ Đại (Tiền thân Mahā-Ummagga).
 - Bản Mahāsaṅgīti trên SuttaCentral chỉ có 195 kệ cho Ja 542, tương ứng phần "Phẩm Đường Hầm Vĩ Đại" của bản Việt (kệ 5881-6075; kệ MS 1 = kệ 5881). Các kệ câu hỏi trước đó (5799-5880) và đoạn "Câu Hỏi của Thủy Thần" cùng hai kệ kết (6076-6111) chỉ có trong bản Việt (BJT), không có Pāḷi đối chiếu trên SuttaCentral.
 - Nguồn lời Việt: trang song ngữ không có lời văn xuôi của Tỳ khưu Indacanda cho chuyện này (trang của chuyện thứ chín 34-546 không có trên site; các trang 34-543, 34-544 hầu như chỉ có Pāḷi và thơ của Giáo sư Trần Phương Lan). Toàn bộ lời Việt của Ja 542 lấy từ bản PDF 34_Ja_III.pdf cùng dịch giả (số kệ PDF cộng 108 bằng số trên trang HTML; bài dùng số trang HTML). Chữ bị tách khi trích PDF đã được nối lại; tên phẩm in liền cuối lời kệ đã tách ra; không có câu nào do người biên soạn tự dịch.
 - Lỗi in PDF: lời kệ 5899 in liền kệ kế tiếp, giữa hai đoạn có số 57922 (số PDF 5792 dính số chú thích 2); bài tách thành 5899 và 5900 theo số kệ.
@@ -215,4 +215,4 @@ Nửa sau cho thấy trí tuệ ấy vận hành thế nào khi có nguy hiểm 
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja542](https://suttacentral.net/ja542/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-07.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-07.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-07.htm).

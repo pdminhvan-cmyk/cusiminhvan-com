@@ -84,6 +84,6 @@ Kinh đi từ thái độ (tôn kính bậc thầy dù sống gần hằng ngày
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm#11](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.11/pli/ms](https://suttacentral.net/snp2.11/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.11 (không có).

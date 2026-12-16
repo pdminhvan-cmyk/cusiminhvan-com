@@ -13,7 +13,7 @@ faq:
   - { q: "Năm vị giữ trai giới trong Ja 490 là ai?", a: "Bồ câu, rắn, chó rừng, gấu và một vị Bà-la-môn; theo các kệ 2059-2074, mỗi vị giữ trai giới để chặn một điều: luyến ái, giận dữ, tham lam, cơn đói và ngã mạn." }
   - { q: "Vì sao các ẩn sĩ trong Ja 488 thề bằng những điều người đời mong muốn?", a: "Kệ 2024-2026 giải thích: các dục trói buộc, sanh khổ đau và nguy hiểm, khiến người ta làm ác và đi đến địa ngục; vì thấy điều bất lợi ấy nên các ẩn sĩ không ca ngợi các dục." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja488 đến ja492). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-14.htm; Pāḷi Mahāsaṅgīti ja488 đến ja492 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja488 đến ja492 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -208,6 +208,6 @@ Ja 489 cho thấy giới hạnh của một người tại gia được kể b�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-14.htm](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja488](https://suttacentral.net/ja488/pli/ms), [ja489](https://suttacentral.net/ja489/pli/ms), [ja490](https://suttacentral.net/ja490/pli/ms), [ja491](https://suttacentral.net/ja491/pli/ms), [ja492](https://suttacentral.net/ja492/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-04.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-04.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-04.htm).

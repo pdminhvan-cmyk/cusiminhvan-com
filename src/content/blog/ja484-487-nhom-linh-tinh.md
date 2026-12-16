@@ -13,7 +13,7 @@ faq:
   - { q: "Món nợ, món cho vay và của chôn giấu của chim két trong Ja 484 là gì?", a: "Theo kệ 1941-1944: nuôi chim con chưa mọc cánh là cho vay, mang lúa về nuôi cha mẹ già là trả nợ cũ, và cho lúa những con chim yếu ớt có cánh bị liệt là của chôn giấu." }
   - { q: "Theo Ja 487, thế nào mới là Bà-la-môn?", a: "Kệ 2001 bác bỏ quan niệm lấy lễ rưới nước làm sự trong sạch; kệ 2003 nói đó là người không ruộng vườn, không ích kỷ, không tham lam, đã cạn tham ái trong các hữu; kệ 2004-2007 nói người thuộc mọi giai cấp đều có thể được diệt tắt." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja484 đến ja487). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-14.htm; Pāḷi Mahāsaṅgīti ja484 đến ja487 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja484 đến ja487 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -174,6 +174,6 @@ Ja 485 là tiếng khóc dài nhất trong nhóm: mười hai kệ điệp cùng
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-14.htm](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja484](https://suttacentral.net/ja484/pli/ms), [ja485](https://suttacentral.net/ja485/pli/ms), [ja486](https://suttacentral.net/ja486/pli/ms), [ja487](https://suttacentral.net/ja487/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-03.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-03.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-03.htm).

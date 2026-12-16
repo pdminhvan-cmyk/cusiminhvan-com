@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao vua Kusa làm người đầu bếp ở xứ Madda?", a: "Theo lời kệ, vua bỏ đất nước vì say mê nàng Pabhāvatī (3643-3645) và nói với nàng: khi nàng cau mày nhìn thì \"ta là người đầu bếp ở hậu cung của đức vua xứ Madda\", khi nàng mỉm cười thì \"ta là đức vua Kusa\" (3650-3651)." }
   - { q: "Vua Kusa đánh tan bảy vị Sát-đế-lỵ thế nào?", a: "Kệ 3716-3720: vua cỡi voi, đưa Pabhāvatī ngồi phía sau, lao vào trận và rống tiếng rống sư tử; các vị Sát-đế-lỵ sợ hãi tẩu tán, quân lính dẫm đạp lẫn nhau. Sau đó vua bắt sống bảy vị và gả cho mỗi vị một cô con gái của vua Madda (3723-3729)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja531). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-70.htm; Pāḷi Mahāsaṅgīti ja531 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja531 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -162,6 +162,6 @@ Khúc ngoặt đến khi nàng Pabhāvatī đứng trước cái chết, nghĩ �
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-70.htm](https://tamtangpaliviet.net/VHoc/33/33-70.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-70.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja531](https://suttacentral.net/ja531/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-04.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-04.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-04.htm).

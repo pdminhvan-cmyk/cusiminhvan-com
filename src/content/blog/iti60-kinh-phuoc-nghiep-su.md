@@ -98,6 +98,6 @@ Ba phước nghiệp sự đi từ dễ đến khó: cho ra, giữ mình, tu tâ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti60/pli/ms](https://suttacentral.net/iti60/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti60 (AN 8.36, EA 10.7, T 765.136, Iti 22).

@@ -109,6 +109,6 @@ Kinh Tối Thắng chạm vào thói quen rất người: hễ có quan điểm 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-05.htm](https://tamtangpaliviet.net/VHoc/35/35-05.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-05.htm).
 - Pāḷi: [suttacentral.net/mnd5/pli/ms](https://suttacentral.net/mnd5/pli/ms) (SuttaCentral chưa có bản Việt cho mnd5).
 - Kinh gốc: Kinh Tập Snp 4.5, xem bài [Snp 4.5 - Kinh Nhóm Tám về Tối Thắng](/blog/snp4-5-kinh-nhom-tam-ve-toi-thang/).

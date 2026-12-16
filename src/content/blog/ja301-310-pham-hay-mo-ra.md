@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao phẩm này có hai tên?", a: "Bản BJT mà Tỳ khưu Indacanda dịch gọi là Vivaravagga (Phẩm Hãy Mở Ra), theo chữ đầu Ja 301; bản Mahāsaṅgīti trên SuttaCentral gọi là Kāliṅgavagga, theo tên Ja 301 (Cūḷakāliṅga)." }
   - { q: "Ja 303 liên quan gì đến Hạnh Tạng?", a: "SuttaCentral ghi Ja 303 (Vua Ekarāja) được kể lại trong Cp 34 (Hạnh của Bồ-tát Ekarāja): vua bị giam vẫn giữ nhẫn nại, không mất vẻ đẹp và sức mạnh." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja301 đến ja310). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja301 đến ja310 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja301 đến ja310 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -194,6 +194,6 @@ Ja 305 có câu kệ nổi tiếng: không có chỗ kín cho kẻ làm ác, nơ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-04.htm](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja301](https://suttacentral.net/ja301/pli/ms), [ja302](https://suttacentral.net/ja302/pli/ms), [ja303](https://suttacentral.net/ja303/pli/ms), [ja304](https://suttacentral.net/ja304/pli/ms), [ja305](https://suttacentral.net/ja305/pli/ms), [ja306](https://suttacentral.net/ja306/pli/ms), [ja307](https://suttacentral.net/ja307/pli/ms), [ja308](https://suttacentral.net/ja308/pli/ms), [ja309](https://suttacentral.net/ja309/pli/ms), [ja310](https://suttacentral.net/ja310/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-05.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-05.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-05.htm).

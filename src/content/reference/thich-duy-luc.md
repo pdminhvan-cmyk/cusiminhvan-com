@@ -86,4 +86,4 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 - **Dòng truyền thừa:** Ngài thuộc tông Tào Động qua Bổn sư Hoằng Tu, nhưng pháp môn hoằng dương là tham thoại đầu - vốn gắn với tông Lâm Tế từ Đại Huệ Tông Cảo. Đây là đặc điểm chung của Thiền Trung Hoa cận đại (như Hư Vân, Lai Quả) chứ không phải mâu thuẫn trong tiểu sử.
 
 ---
-*Nguồn:* Thích Duy Lực, *Duy Lực ngữ lục*, quyển Thượng; Thích Duy Lực, *Đường lối thực hành Tham Tổ Sư Thiền* (1994); Từ Ân Thiền Đường, *Tiểu sử Hòa thượng Thích Duy Lực* và *Tổng kết kinh sách*; Wikipedia tiếng Việt, mục "Thích Duy Lực" (đối chiếu).
+*Nguồn:* Thích Duy Lực, *Duy Lực ngữ lục*, quyển Thượng; Thích Duy Lực, *Đường lối thực hành Tham Tổ Sư Thiền* (1994); Từ Ân Thiền Đường, *Tiểu sử Hòa thượng Thích Duy Lực* và *Tổng kết kinh sách*; mục từ "Thích Duy Lực" (đối chiếu).

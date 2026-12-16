@@ -79,6 +79,6 @@ Bài kinh đặt nguyên tắc tự đặt mình vào chỗ người khác: mìn
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 2: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 2: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud2.3/pli/ms](https://suttacentral.net/ud2.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud2.3 (Dhp 129-145, PDhp 195-215, Uv 30, T 210.18, T 212.31, T 213.30, Ne 9, Ne 37).

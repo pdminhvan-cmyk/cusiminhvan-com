@@ -94,6 +94,6 @@ Kinh này không nói về thiền định hay giải thoát, mà nói về nh�
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-04.htm#06](https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.6/pli/ms](https://suttacentral.net/snp1.6/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.6 (không có bản ghi).

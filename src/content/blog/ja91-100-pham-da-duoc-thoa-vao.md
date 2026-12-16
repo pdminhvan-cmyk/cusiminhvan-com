@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ \"các hành là vô thường\" có trong Bổn Sanh không?", a: "Có. Đó là bài kệ Ja 95 (Bổn sanh Vua Mahāsudassana). SuttaCentral ghi cùng bài kệ có trong Trường Bộ 16, 17, Tương Ưng 6.15, 15.20 và Thag 20.1." }
   - { q: "Hình ảnh bát dầu đầy ở Ja 96 nói gì?", a: "Người hướng về Niết-bàn nên hộ trì tâm mình như người mang bát dầu đầy tới miệng, không để đổ một giọt." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja91 đến ja100). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja91 đến ja100 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja91 đến ja100 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Các bài còn lại là những lời răn đời thường: gian dối bị qu
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01b.htm](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja91](https://suttacentral.net/ja91/pli/ms), [ja92](https://suttacentral.net/ja92/pli/ms), [ja93](https://suttacentral.net/ja93/pli/ms), [ja94](https://suttacentral.net/ja94/pli/ms), [ja95](https://suttacentral.net/ja95/pli/ms), [ja96](https://suttacentral.net/ja96/pli/ms), [ja97](https://suttacentral.net/ja97/pli/ms), [ja98](https://suttacentral.net/ja98/pli/ms), [ja99](https://suttacentral.net/ja99/pli/ms), [ja100](https://suttacentral.net/ja100/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-10.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-10.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-10.htm).

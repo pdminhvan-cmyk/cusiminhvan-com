@@ -90,4 +90,4 @@ Tụng Phạn 9.17 dẫn lời Phật *"cittaṃ cittaṃ na paśyati"* (<a href
 - **Hán văn:** CBETA, T32, no. 1662, quyển 4, <a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>.
 - **Bản Việt đối chiếu:** HT. Trí Siêu dịch, *Bồ Tát Hạnh*, chương 9, <a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 9</a> (theo bản Phạn/Tạng); chương 10 chưa truy cập được. Phần dịch câu Hán và tụng 10.55-56 là bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Bodhicaryāvatāra</a>.

@@ -10,7 +10,7 @@ author: "Thẩm Ký Tế (đời Đường)"
 work: "Chẩm trung ký (Hoàng lương mộng, Hàm Đan mộng)"
 heroImage: "/images/posts/truyen-tich-lu-sinh-hoang-luong-mong-hero-v1.webp"
 heroAlt: "Người nằm ngủ trên chõng tre trong quán nhỏ dưới chân núi, minh họa giấc mộng Hoàng Lương của Lư Sinh"
-source: "Nguyên văn: Thẩm Ký Tế, Chẩm trung ký, https://zh.wikisource.org/wiki/枕中記, kiểm 28/11/2026. Âm Hán Việt, bản dịch và lời kể: Cư sĩ Minh Vân site."
+source: "Nguyên văn: Thẩm Ký Tế, Chẩm trung ký, kiểm 28/11/2026. Âm Hán Việt, bản dịch và lời kể: Cư sĩ Minh Vân site."
 faq:
   - q: "Giấc mộng Hoàng Lương và giấc mộng Hàm Đan có khác nhau không?"
     a: "Là một truyện. Hoàng lương là nồi kê vàng chủ quán đang nấu; Hàm Đan là nơi có quán trọ. Tên gốc của truyện là Chẩm trung ký (Chuyện trong chiếc gối) của Thẩm Ký Tế đời Đường."
@@ -110,10 +110,10 @@ Trọn một đời năm mươi năm vinh nhục, từ cưới vợ, đỗ đạ
 <p><span class="han">夫寵辱之道，窮達之運，得喪之理，死生之情，盡知之矣。此先生所以窒吾欲也。敢不受教！</span></p>
 <p><span class="hanviet-inline">(Phù sủng nhục chi đạo, cùng đạt chi vận, đắc táng chi lý, tử sinh chi tình, tận tri chi hĩ. Thử tiên sinh sở dĩ trất ngô dục dã. Cảm bất thụ giáo!)</span></p>
 <p class="viet">Đạo của vinh nhục, vận của cùng đạt, lẽ của được mất, tình của sống chết, tôi đã biết hết. Đó là cách tiên sinh dập tắt lòng ham muốn của tôi. Đâu dám không nhận lời dạy!</p>
-<span class="kinh-cite">Nguyên văn: <a href="https://zh.wikisource.org/wiki/%E6%9E%95%E4%B8%AD%E8%A8%98" target="_blank" rel="noopener">Wikisource, Chẩm trung ký</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
+<span class="kinh-cite">Nguyên văn: <a href="https://zh.wikisource.org/wiki/%E6%9E%95%E4%B8%AD%E8%A8%98" target="_blank" rel="noopener">Chẩm trung ký</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
 </div></div>
 
-Ghi chú: bản Wikisource ghi năm Khai Nguyên thứ bảy; một số bản khác ghi khác. Tên quan chức trong truyện được dịch thoáng cho dễ đọc.
+Ghi chú: bản bản dịch cộng đồng ghi năm Khai Nguyên thứ bảy; một số bản khác ghi khác. Tên quan chức trong truyện được dịch thoáng cho dễ đọc.
 
 ## Bài học
 
@@ -132,4 +132,4 @@ Truyện gốc mang màu Đạo gia, nhưng hình ảnh "đời như mộng" r�
 
 ## Nguồn tham khảo
 
-- Thẩm Ký Tế, *Chẩm trung ký* (truyền kỳ đời Đường). Nguyên văn đối chiếu Wikisource (zh.wikisource.org/wiki/枕中記), kiểm 28/11/2026.
+- Thẩm Ký Tế, *Chẩm trung ký* (truyền kỳ đời Đường). Nguyên văn đối chiếu bản gốc (<a href="https://zh.wikisource.org/wiki/枕中記" target="_blank" rel="noopener">bản gốc</a>), kiểm 28/11/2026.

@@ -102,6 +102,6 @@ Kinh cho thấy hai ý nghĩ thường trực của bậc giác ngộ đơn gi�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti38/pli/ms](https://suttacentral.net/iti38/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti38 (MN 26, MN 85, DN 14, SN 6.1, Kd 1, T212.22, T213.21, Uv 21, Uv-kg 21, T765.88).

@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 201 liên quan gì đến Pháp Cú 345-346?", a: "SuttaCentral ghi hai bài kệ Ja 201 song song với Pháp Cú 345-346 (và SN 3.10): xích sắt, cùm gỗ, dây thừng không phải trói buộc chắc chắn; luyến ái vợ con, châu báu mới là trói buộc chắc, và bậc sáng trí cắt đứt nó mà ra đi." }
   - { q: "Vì sao Ja 203 có sáu bài kệ?", a: "Ja 203 là một bài kệ hộ trì (paritta): rải tâm từ đến bốn dòng rắn chúa và mọi loài, nguyện không bị hãm hại, kính lễ Tam Bảo. SuttaCentral ghi tương ứng với AN 4.67, chưa có trên site." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja201 đến ja210). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja201 đến ja210 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja201 đến ja210 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -174,6 +174,6 @@ Bài kệ hộ trì Ja 203 là chỗ đặc biệt của phẩm: thay vì xua đ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02b.htm](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja201](https://suttacentral.net/ja201/pli/ms), [ja202](https://suttacentral.net/ja202/pli/ms), [ja203](https://suttacentral.net/ja203/pli/ms), [ja204](https://suttacentral.net/ja204/pli/ms), [ja205](https://suttacentral.net/ja205/pli/ms), [ja206](https://suttacentral.net/ja206/pli/ms), [ja207](https://suttacentral.net/ja207/pli/ms), [ja208](https://suttacentral.net/ja208/pli/ms), [ja209](https://suttacentral.net/ja209/pli/ms), [ja210](https://suttacentral.net/ja210/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-09.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-09.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-09.htm).

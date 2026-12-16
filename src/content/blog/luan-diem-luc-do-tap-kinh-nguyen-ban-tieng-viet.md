@@ -40,7 +40,7 @@ Tác giả chỉ ra những tổ hợp mà theo ông được viết theo trật
 
 ## Quan điểm khác và tranh luận
 
-Theo Wikipedia, đây là phát hiện do tác giả tuyên bố; giả thuyết nguyên bản tiếng Việt chưa được chấp nhận rộng rãi và còn chờ đối chiếu ngữ học độc lập. Wikipedia tiếng Việt ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác.
+Theo giới nghiên cứu, đây là phát hiện do tác giả tuyên bố; giả thuyết nguyên bản tiếng Việt chưa được chấp nhận rộng rãi và còn chờ đối chiếu ngữ học độc lập. giới nghiên cứu ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác.
 
 ## Tra cứu trong bài
 
@@ -58,5 +58,5 @@ Theo Wikipedia, đây là phát hiện do tác giả tuyên bố; giả thuyết
 - Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam): <a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn4.htm" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

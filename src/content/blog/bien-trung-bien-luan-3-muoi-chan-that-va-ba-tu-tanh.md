@@ -94,4 +94,4 @@ Số thủ thú là một cách Ngài Huyền Trang dịch chữ pudgala (ngư�
 - **Hán văn:** CBETA, T31, no. 1600, quyển 2, <a href="https://cbetaonline.dila.edu.tw/zh/T1600_002" target="_blank" rel="noopener">CBETA T1600_002</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>.
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Madhyanta-vibhaga-karika" target="_blank" rel="noopener">Wikipedia, Madhyānta-vibhāga-kārikā</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Madhyanta-vibhaga-karika" target="_blank" rel="noopener">Madhyānta-vibhāga-kārikā</a>.

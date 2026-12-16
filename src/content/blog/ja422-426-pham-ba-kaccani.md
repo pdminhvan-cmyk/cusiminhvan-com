@@ -13,7 +13,7 @@ faq:
   - { q: "Trong Ja 422, vua Cetiya bị gì vì nói dối?", a: "Theo kệ, kẻ cố tình trả lời sai sự thật thì mất vị thế ở không trung và lún dần vào đất; kệ 1204 kể vua Cetiya \"trước kia có sự di chuyển ở không trung, rồi đã bị hút vào trái đất\"." }
   - { q: "Ja 424 so sánh bố thí với gì?", a: "Với vật mang ra khỏi ngôi nhà đang cháy: thế gian bị già và chết đốt cháy, cái đã bố thí là cái \"đã được mang ra tốt đẹp\". Kệ 1218 còn so bố thí với chiến đấu: ít người có niềm tin cũng thắng được nhiều." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja422 đến ja426). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-08.htm; Pāḷi Mahāsaṅgīti ja422 đến ja426 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja422 đến ja426 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -157,6 +157,6 @@ Ja 425 dùng mười một hình ảnh phi lý để nói một lời từ chố
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-08.htm](https://tamtangpaliviet.net/VHoc/32/32-08.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-08.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja422](https://suttacentral.net/ja422/pli/ms), [ja423](https://suttacentral.net/ja423/pli/ms), [ja424](https://suttacentral.net/ja424/pli/ms), [ja425](https://suttacentral.net/ja425/pli/ms), [ja426](https://suttacentral.net/ja426/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-04.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-04.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-04.htm).

@@ -13,7 +13,7 @@ faq:
   - { q: "Theo Ja 401, việc gì khó làm hơn nuốt thanh gươm?", a: "Ba câu trả lời tăng dần: nói \"tôi bố thí\", bố thí rồi dứt khoát, và bố thí rồi không tiếc nuối. Kệ cuối khen câu đáp của Senaka (không tiếc nuối) vượt qua tất cả." }
   - { q: "Trong Ja 405, đức Phật nhắc những việc gì của Phạm Thiên Baka?", a: "Việc cho nước người khát, giải thoát dân chúng bị bắt ở bờ sông Eṇī, cứu chiếc thuyền khỏi con rồng ở sông Gaṅgā, và việc Baka từng là thầy của Kappa. SuttaCentral ghi chuyện này song song SN 6.4." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja401 đến ja405). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja401 đến ja405 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja401 đến ja405 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -143,6 +143,6 @@ Ja 404 dạy người làm đầu đàn phải xét giới, tuệ, kiến thức
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-07.htm](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja401](https://suttacentral.net/ja401/pli/ms), [ja402](https://suttacentral.net/ja402/pli/ms), [ja403](https://suttacentral.net/ja403/pli/ms), [ja404](https://suttacentral.net/ja404/pli/ms), [ja405](https://suttacentral.net/ja405/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-01.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm).

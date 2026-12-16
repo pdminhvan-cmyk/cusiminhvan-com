@@ -98,6 +98,6 @@ Ba tầm cầu bao trùm gần hết những gì con người đi tìm: khoái l
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti54/pli/ms](https://suttacentral.net/iti54/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti54 (SN 36.1, Iti 52, Iti 56).

@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 348 dạy nên thân cận người như thế nào?", a: "Thân cận người tin mình và được mình tin, biết lắng nghe, nhẫn nhịn, không làm sái quấy bằng thân, khẩu, ý; tránh người có tâm như tâm khỉ, mau thay đổi." }
   - { q: "Ja 345 nói gì về vội và chậm?", a: "Vội khi nên chậm và chậm khi nên vội thì hỏng việc như giẫm lá khô; chậm đúng lúc và vội đúng lúc thì việc tròn đầy như trăng đêm." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja341 đến ja350). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja341 đến ja350 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja341 đến ja350 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -192,6 +192,6 @@ Ja 349 cảnh tỉnh về lời đâm thọc: chia rẽ được cả sư tử v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-04.htm](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja341](https://suttacentral.net/ja341/pli/ms), [ja342](https://suttacentral.net/ja342/pli/ms), [ja343](https://suttacentral.net/ja343/pli/ms), [ja344](https://suttacentral.net/ja344/pli/ms), [ja345](https://suttacentral.net/ja345/pli/ms), [ja346](https://suttacentral.net/ja346/pli/ms), [ja347](https://suttacentral.net/ja347/pli/ms), [ja348](https://suttacentral.net/ja348/pli/ms), [ja349](https://suttacentral.net/ja349/pli/ms), [ja350](https://suttacentral.net/ja350/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-09.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-09.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-09.htm).

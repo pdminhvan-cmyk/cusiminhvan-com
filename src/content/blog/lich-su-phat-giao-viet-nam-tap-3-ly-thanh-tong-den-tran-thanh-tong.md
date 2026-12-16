@@ -11,7 +11,7 @@ heroImage: "/images/posts/lich-su-phat-giao-viet-nam-tap-3-ly-thanh-tong-den-tra
 heroAlt: "Minh họa bài Lịch sử Phật giáo Việt Nam tập 3: Lý Thánh Tông đến Trần Thánh Tông"
 faq:
   - { q: "Tập 3 có viết về Trần Nhân Tông không?", a: "Không, tập 3 dừng ở Trần Thánh Tông (1278); Trần Nhân Tông được nghiên cứu trong Toàn tập Trần Nhân Tông." }
-source: "Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 · Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát"
+source: "Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 · báo Giác Ngộ, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -38,9 +38,9 @@ Theo mục lục: (1) Vua Lý Thánh Tông và dòng thiền Thảo Đường; (
 
 Theo đoạn trích Giác Ngộ đăng lại, tác giả xem tư tưởng hòa quang đồng trần của Tuệ Trung là bước chuẩn bị cho nền Phật giáo mới của Phật hoàng Trần Nhân Tông. Bộ sách dừng ở Trần Thánh Tông; Trần Nhân Tông được tác giả nghiên cứu riêng trong [Toàn tập Trần Nhân Tông](/blog/toan-tap-tran-nhan-tong-le-manh-that/).
 
-<div class="kinh"><div class="kinh-head">Trích Lịch sử Phật giáo Việt Nam (Giác Ngộ đăng lại) - Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Trích Lịch sử Phật giáo Việt Nam (Giác Ngộ đăng lại) - báo Giác Ngộ, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản</div><div class="kinh-body">
 <p class="viet">Hệ tư tưởng ấy xác định cuộc sống giác ngộ chính là cuộc sống bụi bặm ở trần thế.</p>
-<span class="kinh-cite">Trích: Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản (<a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: báo Giác Ngộ, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản (<a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Tra cứu trong bài
 
@@ -57,6 +57,6 @@ Theo đoạn trích Giác Ngộ đăng lại, tác giả xem tư tưởng hòa q
 ## Nguồn tham khảo
 
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">bản gốc</a>
-- Giác Ngộ Online, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>
+- báo Giác Ngộ, giới thiệu bộ Lịch sử Phật giáo Việt Nam tái bản: <a href="https://giacngo.vn/giao-su-le-manh-that-voi-bo-lich-su-phat-giao-viet-nam-tai-ban-va-bo-chu-post69916.html" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

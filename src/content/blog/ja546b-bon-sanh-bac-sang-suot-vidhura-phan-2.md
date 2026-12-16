@@ -13,7 +13,7 @@ faq:
   - { q: "Vidhura thuyết phục Puṇṇaka bằng điều gì?", a: "Kệ 5712: \"Khi trú ngụ ở trong nhà của người nào dầu chỉ một đêm, và là người nhận được cơm ăn và nước uống ở nơi ấy, không nên suy nghĩ đến điều xấu xa đối với chủ nhà ấy, dầu chỉ bằng ý\". Kệ 5716 Puṇṇaka nhận đã ở nhà Vidhura ba ngày." }
   - { q: "Trái tim mà hoàng hậu loài rồng muốn là gì?", a: "Kệ 5776: \"Trí tuệ thật sự là trái tim của các bậc sáng suốt. Chúng tôi đây vô cùng hài lòng với trí tuệ của ngài.\"" }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja546). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja546 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja546 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -188,7 +188,7 @@ Các kệ 5662-5692: Vidhura từ giã đức vua và dặn: "Xin bệ hạ ch�
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Bổn Sanh Bậc Sáng Suốt Vidhura", chuyện thứ tám của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Vidhurajātaka</span>, Ja 546. Budsas đánh số 545.
+- Tên và vị trí: bản Việt "Bổn Sanh Bậc Sáng Suốt Vidhura", chuyện thứ tám của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Vidhurajātaka</span>, Ja 546. bản gốc đánh số 545.
 - Theo bản Việt, chuyện "Bổn Sanh Bậc Sáng Suốt Vidhura" có 323 bài kệ (5476-5798), nên site chia hai bài: phần 1 là kệ 5476-5661 (đến hết Phẩm Chốn Triều Đình), phần 2 là kệ 5662-5798. Phần Pāḷi trong bài là kệ 179-321 của ja546 trên SuttaCentral (Mahāsaṅgīti đánh 321 kệ cho cả chuyện); điểm chia được dò theo kệ Pāḷi in trong bản PDF ở kệ đầu mỗi phần.
 - Nguồn lời Việt: trang song ngữ của chuyện này không có (các trang 34-545, 34-546, 34-547 trả về 404). Toàn bộ lời Việt của Ja 546 lấy từ bản PDF 34_Ja_III.pdf cùng dịch giả; bài dùng số kệ PDF cộng 108, cùng cách đánh số với trang HTML các chuyện trước của tập này (ví dụ Ja 544 là 4914-5083). Chữ bị tách khi trích PDF đã được nối lại; tên phẩm, tên đoạn in liền cuối lời kệ đã tách ra; không có câu nào do người biên soạn tự dịch.
 - Tên phẩm in liền cuối lời kệ 5692, 5715, 5727 (Phần Giản Lược Đoạn Giữa, Phẩm Nguyên Tắc Của Người Đạo Đức, Phẩm Núi Kāḷāgiri) đã tách ra khỏi lời kệ. Bản Việt in "–(như trên)–" ở cuối kệ 5687, 5689: giữ nguyên.
@@ -211,4 +211,4 @@ Kết cục của chuyện trả lời câu hỏi ban đầu: thứ mà hoàng h
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja546](https://suttacentral.net/ja546/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-06.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-06.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-06.htm).

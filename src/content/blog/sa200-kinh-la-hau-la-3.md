@@ -131,7 +131,7 @@ Kinh thuộc quyển 8 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 200): [SA 200 — SuttaCentral](https://suttacentral.net/sa200/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 200 — SuttaCentral](https://suttacentral.net/sa200/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 8: [budsas.net/uni/u-kinh-aham-tap/tap08.htm](https://budsas.net/uni/u-kinh-aham-tap/tap08.htm)
+- Bản in Tạp A-hàm quyển 8: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap08.htm)
 - Bài song tạng: [MN147 - Tiểu Kinh Giáo Giới La-hầu-la](/blog/mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada/)
 - Danh mục kinh tương đương: [suttacentral.net/sa200](https://suttacentral.net/sa200) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

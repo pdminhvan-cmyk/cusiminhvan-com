@@ -99,6 +99,6 @@ Vô minh thường đứng đầu chuỗi [duyên khởi](/tra-cuu/duyen-khoi/),
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti14/pli/ms](https://suttacentral.net/iti14/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti14 (MA141, SN 3.17, SN 45.141-148, SA 1239, SA-2 66, T765.1, SF100).

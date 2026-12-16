@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Ja 522 nói nên nhẫn nhịn cả người thấp kém?", a: "Kệ 3146-3147: nhẫn lời người ưu tú vì sợ, nhẫn lời người ngang bằng vì sợ nguy hiểm, còn tha thứ lời người thấp kém mới là nhẫn nại tối thượng; và vì bậc thiện nhân có thể du hành trong dáng người tồi tàn, không biết được ai ưu tú hay thấp kém, nên nhẫn nhịn lời nói của tất cả mọi người." }
   - { q: "Ja 522 định nghĩa người có trí tuệ thế nào?", a: "Kệ 3157: người suy xét bằng tâm về câu hỏi thâm sâu, không làm hành động hung dữ và không có lợi ích, không bê trễ lời nói có lợi ích khi thời điểm đến. Kệ 3163 nói đường đến trí tuệ là thân cận bậc trưởng thượng, học tập, hỏi và cẩn thận lắng nghe." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja522). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40a.htm; Pāḷi Mahāsaṅgīti ja522 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja522 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -115,6 +115,6 @@ Phần sau đi từ người có giới, người có trí tuệ, đến bậc t
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-40a.htm](https://tamtangpaliviet.net/VHoc/33/33-40a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-40a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja522](https://suttacentral.net/ja522/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-01.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).

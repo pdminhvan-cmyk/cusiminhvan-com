@@ -11,7 +11,7 @@ heroAlt: "Minh họa Cư Trần Lạc Đạo Phú"
 faq:
   - { q: "Cư Trần Lạc Đạo Phú có mấy hội?", a: "Mười hội chữ Nôm và một bài kệ chữ Hán." }
   - { q: "Ai là tác giả?", a: "Trần Nhân Tông, sơ tổ Thiền phái Trúc Lâm." }
-source: "Wikisource tiếng Việt (chữ Nôm, quốc ngữ)"
+source: "bản dịch cộng đồng (chữ Nôm, quốc ngữ)"
 index: false
 ---
 
@@ -19,23 +19,23 @@ index: false
 
 ## Bối cảnh
 
-Bài phú được chép trong các tập sách Thiền Trúc Lâm khắc in về sau; văn bản quốc ngữ hiện hành là kết quả phiên âm của các nhà nghiên cứu. Wikisource tiếng Việt đăng song song chữ Nôm và quốc ngữ.
+Bài phú được chép trong các tập sách Thiền Trúc Lâm khắc in về sau; văn bản quốc ngữ hiện hành là kết quả phiên âm của các nhà nghiên cứu. bản dịch cộng đồng đăng song song chữ Nôm và quốc ngữ.
 
 ## Câu mở đầu
 
-<div class="kinh"><div class="kinh-head">Hội 1, chữ Nôm - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Hội 1, chữ Nôm - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">命憹城市</p>
 <p class="viet">涅用山林</p>
 <p class="viet">怺業朗安閑體性</p>
 <p class="viet">姅挧耒自在身心</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Hội 1, quốc ngữ - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Hội 1, quốc ngữ - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">Mình ngồi thành thị;</p>
 <p class="viet">Nết dụng sơn lâm.</p>
 <p class="viet">Muôn nghiệp lặng an nhàn thể tính;</p>
 <p class="viet">Nửa ngày rồi tự tại thân tâm.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Mục lục
 
@@ -66,7 +66,5 @@ Tác phẩm vừa là văn học Nôm vừa là thiền ngữ. Nhiều câu dùn
 - [Đắc Thú Lâm Tuyền Thành Đạo Ca](/blog/tran-nhan-tong-dac-thu-lam-tuyen-thanh-dao-ca/)
 - [Chứng Đạo Ca của Vĩnh Gia](/blog/vinh-gia-chung-dao-ca-tong-quan/)
 
-## Nguồn tham khảo
-
-- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

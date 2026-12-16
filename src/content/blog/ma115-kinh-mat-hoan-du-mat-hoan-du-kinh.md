@@ -223,4 +223,4 @@ Hai điểm đáng chú ý: ở bản Hán, chuỗi tâm dài hơn một bước
 - Danh mục kinh tương đương: [suttacentral.net/ma115](https://suttacentral.net/ma115)
 - Bản Pāḷi tương đương — MN18 (Madhupiṇḍika Sutta): [suttacentral.net/mn18/pli/ms](https://suttacentral.net/mn18/pli/ms) · bài trên trang này: [MN18 - Kinh Mật Hoàn](/blog/mn18-kinh-mat-hoan-madhupindika/)
 - English — Bhikkhu Anālayo đối chiếu MN18/MA115; bản dịch MN18 của Bhikkhu Sujato: [suttacentral.net/mn18/en/sujato](https://suttacentral.net/mn18/en/sujato)
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf): bài này **không** trích nội dung Chú giải; điểm khác biệt Hán–Pāḷi nêu trên dựa trên đối chiếu trực tiếp hai bản kinh, **chưa đối chiếu** chú giải Hán tạng.
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf): bài này **không** trích nội dung Chú giải; điểm khác biệt Hán–Pāḷi nêu trên dựa trên đối chiếu trực tiếp hai bản kinh, **chưa đối chiếu** chú giải Hán tạng.

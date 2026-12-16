@@ -93,6 +93,6 @@ Kinh theo lối truy nguyên từng bước, gợi nhớ cách trình bày của
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-09.htm#11](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#11)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#11)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.11/pli/ms](https://suttacentral.net/snp4.11/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.11 (T 198).

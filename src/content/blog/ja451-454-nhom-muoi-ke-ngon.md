@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 453 nói điềm lành thật sự là gì?", a: "Là những việc làm: có tâm từ với mọi loài, khiêm tốn và kham nhẫn, giữ tình bạn, vợ chồng hòa thuận, bố thí, gần các bậc có giới hạnh (kệ 1508-1515). Kệ 1516 kết: các điều ấy là nguồn an lạc, không có gì gọi là chân lý ở điềm lành." }
   - { q: "Ghata trong Ja 454 làm gì để anh mình thôi sầu muộn?", a: "Ghata đòi con thỏ từ mặt trăng; khi vua bảo đó là vật không thể mong, Ghata hỏi lại vì sao vua vẫn sầu muộn về đứa con đã chết, điều cũng không thể lấy lại bằng chú thuật, thuốc men hay tài sản (kệ 1522-1526)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja451 đến ja454). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-10.htm; Pāḷi Mahāsaṅgīti ja451 đến ja454 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja451 đến ja454 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -141,6 +141,6 @@ Ja 454 lặp lại cách của Ja 449: dùng một đòi hỏi vô lý (thỏ tr
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-10.htm](https://tamtangpaliviet.net/VHoc/32/32-10.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-10.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja451](https://suttacentral.net/ja451/pli/ms), [ja452](https://suttacentral.net/ja452/pli/ms), [ja453](https://suttacentral.net/ja453/pli/ms), [ja454](https://suttacentral.net/ja454/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-08.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-08.htm).

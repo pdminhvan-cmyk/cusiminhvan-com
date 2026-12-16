@@ -101,4 +101,4 @@ Tụng Phạn 1.23: *"prabhāsvaratvāccittasya kleśasyāgantukatvataḥ"* (<a 
 - **Hán văn:** CBETA, T31, no. 1600, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1600_001" target="_blank" rel="noopener">CBETA T1600_001</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>.
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Madhyanta-vibhaga-karika" target="_blank" rel="noopener">Wikipedia, Madhyānta-vibhāga-kārikā</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Madhyanta-vibhaga-karika" target="_blank" rel="noopener">Madhyānta-vibhāga-kārikā</a>.

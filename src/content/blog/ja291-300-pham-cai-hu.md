@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 293 nói gì về thân?", a: "Bài kệ quán thân: thân bệnh tàn tạ nhanh như hoa héo trên đất nóng; ai không thấy thân chứa vật ghê tởm thì coi không sạch là sạch; mê đắm thân thì bỏ quên đạo lộ đến cõi an vui." }
   - { q: "Bài học của Ja 300 là gì?", a: "Con sói thọ trì Trai giới nhưng phá ngay khi thấy con dê; kệ cuối nói có người yếu sức trong việc thọ trì cũng xem nhẹ bản thân như vậy." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja291 đến ja300). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja291 đến ja300 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja291 đến ja300 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -180,6 +180,6 @@ Xen giữa là hai bài kệ nghiêm trang: Ja 291 về người có của mà b
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-03.htm](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja291](https://suttacentral.net/ja291/pli/ms), [ja292](https://suttacentral.net/ja292/pli/ms), [ja293](https://suttacentral.net/ja293/pli/ms), [ja294](https://suttacentral.net/ja294/pli/ms), [ja295](https://suttacentral.net/ja295/pli/ms), [ja296](https://suttacentral.net/ja296/pli/ms), [ja297](https://suttacentral.net/ja297/pli/ms), [ja298](https://suttacentral.net/ja298/pli/ms), [ja299](https://suttacentral.net/ja299/pli/ms), [ja300](https://suttacentral.net/ja300/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-04.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-04.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-04.htm).

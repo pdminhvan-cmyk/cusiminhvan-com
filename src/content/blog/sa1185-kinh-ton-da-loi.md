@@ -88,7 +88,7 @@ Kinh thuộc **Tương ưng Bà-la-môn** trong [Tạp A-hàm](/blog/category/ki
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 1185): [SA 1185 — SuttaCentral](https://suttacentral.net/sa1185/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 1185 — SuttaCentral](https://suttacentral.net/sa1185/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 44: [budsas.net/uni/u-kinh-aham-tap/tap44.htm](https://budsas.net/uni/u-kinh-aham-tap/tap44.htm)
+- Bản in Tạp A-hàm quyển 44: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap44.htm)
 - Bài song tạng: [MN7 - Kinh Ví Dụ Tấm Vải](/blog/mn7-kinh-vi-du-tam-vai-vattha/) · [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/)
 - Danh mục kinh tương đương: [suttacentral.net/sa1185](https://suttacentral.net/sa1185) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

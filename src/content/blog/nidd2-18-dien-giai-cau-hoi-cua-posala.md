@@ -95,6 +95,6 @@ Câu hỏi của Posāla cho thấy một định chứng cao vẫn chưa phải
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-13-14.htm](https://tamtangpaliviet.net/VHoc/36/36-13-14.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-13-14.htm).
 - Pāḷi: [suttacentral.net/cnd18/pli/ms](https://suttacentral.net/cnd18/pli/ms) (SuttaCentral chưa có bản Việt cho cnd18).
 - Kinh gốc: Kinh Tập Snp 5.15, xem bài [Snp 5.15 - Kinh Posāla](/blog/snp5-15-kinh-posala/).

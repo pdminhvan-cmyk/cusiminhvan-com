@@ -92,6 +92,6 @@ Liên hệ [MN138](/blog/mn138-kinh-tong-thuyet-va-biet-thuyet-uddesavibhanga/) 
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 66): [SA 66 — SuttaCentral](https://suttacentral.net/sa66/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 66 — SuttaCentral](https://suttacentral.net/sa66/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 3: [budsas.net/uni/u-kinh-aham-tap/tap03.htm](https://budsas.net/uni/u-kinh-aham-tap/tap03.htm)
+- Bản in Tạp A-hàm quyển 3: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap03.htm)
 - Danh mục kinh tương đương: [suttacentral.net/sa66](https://suttacentral.net/sa66) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

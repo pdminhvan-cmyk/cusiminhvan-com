@@ -13,7 +13,7 @@ faq:
   - { q: "Phẩm Người Nữ có phải là lời chê phụ nữ?", a: "Theo Chú giải, các bài kệ này được nói cho các tỳ khưu đang muốn bỏ đời tu vì tham ái; nên đọc chúng như lời răn về dục, nói theo cách nhìn của thời cổ. Chính trong phẩm này, Ja 67 là lời khôn ngoan của một người phụ nữ." }
   - { q: "\"Chiến thắng không bị chiến bại\" ở Ja 70 là gì?", a: "Là chiến thắng không bao giờ bị lật lại; bản thơ HT Minh Châu hiểu là chiến thắng nội tâm, gần với Pháp Cú 103: thắng chính mình là chiến công tối thượng." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja61 đến ja70). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja61 đến ja70 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja61 đến ja70 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -34,7 +34,7 @@ Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [H�
 
 Phẩm Người Nữ (<span class="pali">Itthivagga</span>) là phẩm thứ bảy của Nhóm Một Kệ Ngôn. Nhiều bài kệ trong phẩm nói về người nữ theo cách nhìn của văn học Ấn Độ cổ, và theo Chú giải chúng được nói cho các tỳ khưu đang muốn bỏ đời sống [xuất gia](/tra-cuu/xuat-gia/) vì một người nữ. Nên đọc chúng như lời răn về tham ái của người tu, không như một nhận định chung về phụ nữ. Ja 61 là chuyện mà Hòa thượng Thích Minh Châu không có bản dịch Việt (trang budsas chỉ có bản tiếng Anh).
 
-Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): [Phẩm Người Nữ](http://budsas.net/uni/u-kinh-tieubo4/tb4-07.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu (Tiểu Bộ Kinh): <a href="http://budsas.net/uni/u-kinh-tieubo4/tb4-07.htm" target="_blank" rel="noopener">Phẩm Người Nữ</a>. Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
 
 ## Các bài kệ của Phẩm Người Nữ
 
@@ -155,6 +155,6 @@ Các bài cuối mở rộng sang những giá trị khác: tình anh em ruột 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01b.htm](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja61](https://suttacentral.net/ja61/pli/ms), [ja62](https://suttacentral.net/ja62/pli/ms), [ja63](https://suttacentral.net/ja63/pli/ms), [ja64](https://suttacentral.net/ja64/pli/ms), [ja65](https://suttacentral.net/ja65/pli/ms), [ja66](https://suttacentral.net/ja66/pli/ms), [ja67](https://suttacentral.net/ja67/pli/ms), [ja68](https://suttacentral.net/ja68/pli/ms), [ja69](https://suttacentral.net/ja69/pli/ms), [ja70](https://suttacentral.net/ja70/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-07.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-07.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-07.htm).

@@ -129,5 +129,5 @@ Phân biệt nhân và duyên giúp nhìn đúng chỗ cần sửa: đất, nư�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [https://tamtangpaliviet.net/TTPV/43_Net.pdf](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
+- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [bản gốc](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
 - Pāḷi: [suttacentral.net/ne18/pli/ms](https://suttacentral.net/ne18/pli/ms) (SuttaCentral chưa có bản Việt cho Ne).

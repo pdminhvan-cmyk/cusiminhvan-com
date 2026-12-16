@@ -100,6 +100,6 @@ Kinh đặt tàm quý làm nền của mọi trật tự luân lý: không phả
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti42/pli/ms](https://suttacentral.net/iti42/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti42 (AN 2.1-10, Thag 18.1, T765.87).

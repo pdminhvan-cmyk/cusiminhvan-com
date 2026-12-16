@@ -110,6 +110,6 @@ Kinh chia rõ hai con đường trong một hội chúng: người xuất gia gi
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm#14](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#14)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#14)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.14/pli/ms](https://suttacentral.net/snp2.14/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.14 (không có).

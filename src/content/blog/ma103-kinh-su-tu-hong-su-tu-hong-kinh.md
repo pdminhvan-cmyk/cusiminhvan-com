@@ -316,4 +316,4 @@ Bản tương đương đầy đủ là **[MN11](/blog/mn11-tieu-kinh-su-tu-hong
 - Danh mục kinh tương đương: [suttacentral.net/ma103](https://suttacentral.net/ma103) (API parallels, tra ngày 31/10/2026)
 - Bản Pāḷi tương đương: [MN11 - Tiểu Kinh Sư Tử Hống](/blog/mn11-tieu-kinh-su-tu-hong-culasihanada/) · [suttacentral.net/mn11](https://suttacentral.net/mn11)
 - Tăng Nhất A-hàm 27.2 (EA27.2, chưa đối chiếu): [suttacentral.net/ea27.2/lzh/taisho](https://suttacentral.net/ea27.2/lzh/taisho)
-- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī): [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải)
+- Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī): [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải)

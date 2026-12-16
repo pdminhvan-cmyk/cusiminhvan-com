@@ -91,6 +91,6 @@ Sau các kinh về tranh luận, kinh này vẽ chân dung tích cực: một ng
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-09.htm#10](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#10)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#10)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.10/pli/ms](https://suttacentral.net/snp4.10/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.10 (T 198).

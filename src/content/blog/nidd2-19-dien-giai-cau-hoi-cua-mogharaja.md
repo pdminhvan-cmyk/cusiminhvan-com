@@ -85,6 +85,6 @@ Lời dạy cho Mogharāja nối thẳng cách nhìn với sự sống chết. T
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-15-16.htm](https://tamtangpaliviet.net/VHoc/36/36-15-16.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-15-16.htm).
 - Pāḷi: [suttacentral.net/cnd19/pli/ms](https://suttacentral.net/cnd19/pli/ms) (SuttaCentral chưa có bản Việt cho cnd19).
 - Kinh gốc: Kinh Tập Snp 5.16, xem bài [Snp 5.16 - Kinh Mogharāja](/blog/snp5-16-kinh-mogharaja/).

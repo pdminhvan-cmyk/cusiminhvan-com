@@ -105,6 +105,6 @@ Kinh Sự Dàn Trận Lớn chỉ ra một cái bẫy tinh tế: ngay cả giớ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-13.htm](https://tamtangpaliviet.net/VHoc/35/35-13.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-13.htm).
 - Pāḷi: [suttacentral.net/mnd13/pli/ms](https://suttacentral.net/mnd13/pli/ms) (SuttaCentral chưa có bản Việt cho mnd13).
 - Kinh gốc: Kinh Tập Snp 4.13, xem bài [Snp 4.13 - Kinh Sự Dàn Trận Lớn](/blog/snp4-13-kinh-su-dan-tran-lon/).

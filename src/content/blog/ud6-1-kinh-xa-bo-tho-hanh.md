@@ -118,6 +118,6 @@ Cùng câu chuyện này được kể dài hơn trong Trường Bộ 16 và tro
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 6: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud6.1/pli/ms](https://suttacentral.net/ud6.1/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud6.1 (DN 16, SN 51.10, AN 8.70, MA 36, EA 42.5, T212, T213, Uv 26).

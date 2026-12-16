@@ -129,5 +129,5 @@ Sáu chương ngắn cho thấy cùng một câu kệ có thể được nhìn t
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [https://tamtangpaliviet.net/TTPV/43_Net.pdf](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
+- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [bản gốc](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
 - Pāḷi: [suttacentral.net/ne22/pli/ms](https://suttacentral.net/ne22/pli/ms), [suttacentral.net/ne23/pli/ms](https://suttacentral.net/ne23/pli/ms), [suttacentral.net/ne24/pli/ms](https://suttacentral.net/ne24/pli/ms), [suttacentral.net/ne25/pli/ms](https://suttacentral.net/ne25/pli/ms), [suttacentral.net/ne26/pli/ms](https://suttacentral.net/ne26/pli/ms), [suttacentral.net/ne27/pli/ms](https://suttacentral.net/ne27/pli/ms) (SuttaCentral chưa có bản Việt cho Ne).

@@ -13,7 +13,7 @@ faq:
   - { q: "Bài học về bạn bè trong Ja 397 là gì?", a: "Kệ cuối nói: giao hảo với kẻ hạ liệt thì bị tiêu hoại, với người tương đương thì không bị ruồng bỏ, hạ mình với vị cao thượng thì tiến bộ nhanh; vì thế nên quan hệ với người trội hơn mình. SuttaCentral ghi kệ này song song AN 3.26 và 3.27." }
   - { q: "Ai được lợi trong cuộc tranh cãi của hai con rái cá (Ja 400)?", a: "Theo kệ, người phân xử lấy phần thân cá, hai con rái cá chỉ được đầu và đuôi. Kệ cuối so sánh: khi dân chúng tranh cãi, tài sản của họ thất thoát còn công khố nhà vua tăng thêm." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja396 đến ja400). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja396 đến ja400 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja396 đến ja400 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -145,6 +145,6 @@ Ja 399 nói lòng hiếu thảo của chim kên kên với cha mẹ già, còn J
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-07.htm](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja396](https://suttacentral.net/ja396/pli/ms), [ja397](https://suttacentral.net/ja397/pli/ms), [ja398](https://suttacentral.net/ja398/pli/ms), [ja399](https://suttacentral.net/ja399/pli/ms), [ja400](https://suttacentral.net/ja400/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-01.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-01.htm).

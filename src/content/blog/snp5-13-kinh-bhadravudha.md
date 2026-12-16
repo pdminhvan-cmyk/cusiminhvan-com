@@ -78,6 +78,6 @@ Kinh chỉ ra cơ chế: Ma Vương không cần đuổi theo ai bằng sức m�
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#12](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#12)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#12)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.13/pli/ms](https://suttacentral.net/snp5.13/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.13 (chỉ Cūḷaniddesa).

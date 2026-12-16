@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao rồng chúa Campeyya trong Ja 506 lại tu khổ hạnh?", a: "Theo kệ 2603 và 2606, rồng không mong con cái, tài sản hay tuổi thọ, mà mong được làm người, vì ngoài cõi người không nơi nào có sự trong sạch và tự kiềm chế, và có thân người mới chấm dứt được sanh tử." }
   - { q: "Đạo binh của Thần Chết trong Ja 510 là gì?", a: "Là hình ảnh lặp trong kệ 2690-2710: vua chúa, voi say, cung thủ, Dạ-xoa, thú dữ, rắn độc, thầy thuốc hay nhà ảo thuật có thể thắng nhiều thứ, nhưng không ai đánh lui, xoa dịu hay trốn được cái chết; vì thế người nói quyết thực hành pháp tu tập." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja506 đến ja510). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-20b.htm; Pāḷi Mahāsaṅgīti ja506 đến ja510 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja506 đến ja510 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -251,6 +251,6 @@ Ja 507 và Ja 509 kể sự từ bỏ theo hai chiều. Hoàng tử từ cõi Ph
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-20b.htm](https://tamtangpaliviet.net/VHoc/33/33-20b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-20b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja506](https://suttacentral.net/ja506/pli/ms), [ja507](https://suttacentral.net/ja507/pli/ms), [ja508](https://suttacentral.net/ja508/pli/ms), [ja509](https://suttacentral.net/ja509/pli/ms), [ja510](https://suttacentral.net/ja510/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-06.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-06.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-06.htm).

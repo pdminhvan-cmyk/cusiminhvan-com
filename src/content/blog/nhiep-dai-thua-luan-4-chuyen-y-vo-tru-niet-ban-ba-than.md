@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-Bài này lấy từ phần thứ mười và mười một của *Nhiếp Đại thừa luận bản* (T1594), quyển 3 (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_003" target="_blank" rel="noopener">CBETA T1594_003</a>). Bản Phạn chưa tìm thấy (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>). Phần Việt là bản dịch của site. Đây là bài 4/4. Các phần 5-9 (sáu ba-la-mật, mười địa, giới, định, tuệ) chưa có bài trên trang.
+Bài này lấy từ phần thứ mười và mười một của *Nhiếp Đại thừa luận bản* (T1594), quyển 3 (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_003" target="_blank" rel="noopener">CBETA T1594_003</a>). Bản Phạn chưa tìm thấy (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>). Phần Việt là bản dịch của site. Đây là bài 4/4. Các phần 5-9 (sáu ba-la-mật, mười địa, giới, định, tuệ) chưa có bài trên trang.
 
 ## Quả đoạn: Niết-bàn vô trụ
 
@@ -101,4 +101,4 @@ Ngay sau đó luận nêu năm tướng của pháp thân, đứng đầu là *c
 
 - **Hán văn:** CBETA, T31, no. 1594, quyển 3, <a href="https://cbetaonline.dila.edu.tw/zh/T1594_003" target="_blank" rel="noopener">CBETA T1594_003</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>.

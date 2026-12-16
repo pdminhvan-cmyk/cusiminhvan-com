@@ -87,6 +87,6 @@ Quán bất tịnh ở đây không nhằm ghê sợ thân, mà nhằm thấy "�
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-08.htm](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#11)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#11)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.11/pli/ms](https://suttacentral.net/snp1.11/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.11 (không có).

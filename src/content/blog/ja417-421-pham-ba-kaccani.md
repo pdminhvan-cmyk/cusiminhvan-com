@@ -13,7 +13,7 @@ faq:
   - { q: "Trong Ja 421, cái gì đốt cháy người hơn cát nóng?", a: "Theo kệ 1184, \"Sức nóng không đốt cháy thần, các dục khiến thần bị đốt cháy.\" Kệ 1185 nói thêm: dục vọng sinh ra suy tầm; không suy tầm về nó thì nó không hình thành." }
   - { q: "Ja 420 dạy gì về việc xử phạt?", a: "Người cầm quyền không nên xử phạt khi đang nóng giận; phải tự xét mình rồi mới định hình phạt tương xứng, và dùng hình phạt \"thuận theo lòng thương xót\" (kệ 1173-1178)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja417 đến ja421). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-08.htm; Pāḷi Mahāsaṅgīti ja417 đến ja421 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja417 đến ja421 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -150,6 +150,6 @@ Ja 417 và Ja 419 là hai cách nhìn về người phụ nữ: một bà mẹ c
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-08.htm](https://tamtangpaliviet.net/VHoc/32/32-08.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-08.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja417](https://suttacentral.net/ja417/pli/ms), [ja418](https://suttacentral.net/ja418/pli/ms), [ja419](https://suttacentral.net/ja419/pli/ms), [ja420](https://suttacentral.net/ja420/pli/ms), [ja421](https://suttacentral.net/ja421/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-03.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-03.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-03.htm).

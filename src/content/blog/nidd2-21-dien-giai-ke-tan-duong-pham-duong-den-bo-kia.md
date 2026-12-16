@@ -105,6 +105,6 @@ Bờ bên này là phiền não, các uẩn và các hành; đạo lộ tối th
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-17.htm](https://tamtangpaliviet.net/VHoc/36/36-17.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-17.htm).
 - Pāḷi: [suttacentral.net/cnd21/pli/ms](https://suttacentral.net/cnd21/pli/ms) (SuttaCentral chưa có bản Việt cho cnd21).
 - Kinh gốc: Kinh Tập Snp 5.18, xem bài [Snp 5.18 - Kệ Tán Dương Phẩm Đi Đến Bờ Kia](/blog/snp5-18-ke-tan-duong-pham-di-den-bo-kia/).

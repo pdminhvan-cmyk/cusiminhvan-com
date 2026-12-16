@@ -130,5 +130,5 @@ Kết thúc sách, Ngài Mahākaccāyana gom cả việc học kinh về vài kh
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Tam Tạng Chỉ Nam (Peṭakopadesapāḷi), Tam Tạng Pāḷi - Việt tập 44, bản PDF song ngữ: [https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf](https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf).
+- Việt: Tỳ khưu Indacanda, Tam Tạng Chỉ Nam (Peṭakopadesapāḷi), Tam Tạng Pāḷi - Việt tập 44, bản PDF song ngữ: [bản gốc](https://www.tamtangpaliviet.net/TTPV/ttpv_44_Pet.pdf).
 - Pāḷi: bản BJT in song ngữ trong PDF trên (trang chẵn). Bản Mahāsaṅgīti trên SuttaCentral ([suttacentral.net/pe8/pli/ms](https://suttacentral.net/pe8/pli/ms)) dừng ở pe8:313, không có Lãnh Vực VIII.

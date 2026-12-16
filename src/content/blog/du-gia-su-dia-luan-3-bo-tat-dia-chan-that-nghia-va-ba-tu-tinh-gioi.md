@@ -14,7 +14,7 @@ faq:
   - { q: "Ba tụ tịnh giới là gì?", a: "Là ba nhóm giới của Bồ-tát theo phẩm Giới của Bồ-tát địa: luật nghi giới (bảy chúng biệt giải thoát), nhiếp thiện pháp giới (gom mọi điều thiện vì đại Bồ-đề) và nhiêu ích hữu tình giới (làm lợi ích chúng sinh)." }
   - { q: "Luật nghi giới của Bồ-tát gồm những giới nào?", a: "Bảy chúng biệt giải thoát: tỳ-kheo, tỳ-kheo-ni, chánh học, sa-di, sa-di-ni, cận sự nam, cận sự nữ, chia theo hai phần tại gia và xuất gia." }
   - { q: "Bồ-tát địa có được lưu hành riêng không?", a: "Có. Bồ-tát địa (Bodhisattvabhūmi) được lưu hành như một bộ riêng; có bản dịch tiếng Anh của Artemus Engle." }
-source: "CBETA, T30, no. 1579, q.36, q.40 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch; học thuật: Wikipedia"
+source: "CBETA, T30, no. 1579, q.36, q.40 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch; học thuật: giới nghiên cứu"
 draft: false
 index: false
 ---
@@ -23,7 +23,7 @@ index: false
 
 ## Bối cảnh
 
-Theo <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Wikipedia, Yogācārabhūmi-Śāstra</a>, Bồ-tát địa cũng được lưu hành như một bộ riêng, và có bản tiếng Anh của Artemus Engle. Trong khung [mười bảy địa](/blog/du-gia-su-dia-luan-1-muoi-bay-dia-ban-do-cua-nguoi-tu/), địa này nối tiếp Thanh văn địa và Độc giác địa. Bản Việt là của **Ngài Thích Giác Phổ và Trần Phá Nhạc** (<a href="https://kinh.viengiac.info/Kinh_Luat_Luan/DuGiaSuDiaLuan/2_Tap_2/DuGiaSuDiaLuan%202%20Q36-40%20TRANG%20606-814.pdf" target="_blank" rel="noopener">Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch, Du Già Sư Địa Luận tập II, q.36-40 (Viên Giác, PDF)</a>). Bản này là PDF quét; site chỉ sửa lỗi nhận dạng chữ.
+Theo <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Yogācārabhūmi-Śāstra</a>, Bồ-tát địa cũng được lưu hành như một bộ riêng, và có bản tiếng Anh của Artemus Engle. Trong khung [mười bảy địa](/blog/du-gia-su-dia-luan-1-muoi-bay-dia-ban-do-cua-nguoi-tu/), địa này nối tiếp Thanh văn địa và Độc giác địa. Bản Việt là của **Ngài Thích Giác Phổ và Trần Phá Nhạc** (<a href="https://kinh.viengiac.info/Kinh_Luat_Luan/DuGiaSuDiaLuan/2_Tap_2/DuGiaSuDiaLuan%202%20Q36-40%20TRANG%20606-814.pdf" target="_blank" rel="noopener">Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch, Du Già Sư Địa Luận tập II, q.36-40 (Viên Giác, PDF)</a>). Bản này là PDF quét; site chỉ sửa lỗi nhận dạng chữ.
 
 ## Bốn loại chân thật
 
@@ -86,4 +86,4 @@ Các luận Duy Thức khác trên trang: [Nhiếp Đại thừa luận 1](/blog
 
 - **Hán văn:** CBETA, T30, no. 1579, <a href="https://cbetaonline.dila.edu.tw/zh/T1579_036" target="_blank" rel="noopener">CBETA T1579_036</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T1579_040" target="_blank" rel="noopener">CBETA T1579_040</a> (CBETA, CC BY-NC-SA).
 - **Việt:** Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch, <a href="https://kinh.viengiac.info/Kinh_Luat_Luan/DuGiaSuDiaLuan/2_Tap_2/DuGiaSuDiaLuan%202%20Q36-40%20TRANG%20606-814.pdf" target="_blank" rel="noopener">Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch, Du Già Sư Địa Luận tập II, q.36-40 (Viên Giác, PDF)</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Wikipedia, Yogācārabhūmi-Śāstra</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Yogācārabhūmi-Śāstra</a>.

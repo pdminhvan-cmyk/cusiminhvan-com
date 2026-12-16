@@ -13,7 +13,7 @@ faq:
   - { q: "Theo Ja 382, may mắn ở với người như thế nào?", a: "Với người chịu đựng nóng lạnh đói khát, siêng năng không bỏ lỡ việc đúng lúc, không giận, thân thiện, rộng rãi, có giới, ngay thẳng, khiêm tốn và không nói lời thô; kệ cuối nói mỗi người tự tạo may mắn hay bất hạnh cho mình." }
   - { q: "Ja 384 có liên hệ gì với Kinh Pháp Cú?", a: "Kệ đầu Ja 384, \"người thực hành đạo đức nằm ngủ thoải mái ở đời này và đời sau\", được SuttaCentral ghi song song Pháp Cú 168-169." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja381 đến ja385). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja381 đến ja385 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja381 đến ja385 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -149,6 +149,6 @@ Ja 384 cảnh giác người khoác vẻ đạo đức mà làm điều ác; Ja 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-06.htm](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja381](https://suttacentral.net/ja381/pli/ms), [ja382](https://suttacentral.net/ja382/pli/ms), [ja383](https://suttacentral.net/ja383/pli/ms), [ja384](https://suttacentral.net/ja384/pli/ms), [ja385](https://suttacentral.net/ja385/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-13.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm).

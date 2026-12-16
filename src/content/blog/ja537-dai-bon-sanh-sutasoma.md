@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao vua Sutasoma trở lại với kẻ ăn thịt người?", a: "Kệ 4225-4226: Sutasoma nói mình không than vãn về bản thân, vợ con, tài sản hay đất nước, mà \"trẫm hối tiếc về sự hứa hẹn ấy với vị Bà-la-môn\"; sau khi hoàn thành lời hứa, \"trẫm sẽ tự mình quay trở lại\". Kệ 4229-4234 là lời thề trở lại." }
   - { q: "Bốn câu kệ trong Ja 537 nói gì?", a: "Kệ 4236-4239 (lặp ở 4270-4273): việc gặp gỡ với những người tốt dầu chỉ một lần cũng hộ trì; hãy thân cận với người tốt; các cỗ vương xa khéo được tô điểm cũng trở thành cũ kỹ; và \"Bầu trời là xa vời, và trái đất là xa vời\", nhưng pháp của các bậc thiện nhân và của những kẻ xấu xa còn xa vời hơn thế nữa." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja537). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80e.htm; Pāḷi Mahāsaṅgīti ja537 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja537 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -195,6 +195,6 @@ Bốn câu kệ ở trung tâm chuyện đều nói về việc gặp gỡ: mộ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-80e.htm](https://tamtangpaliviet.net/VHoc/33/33-80e.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-80e.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja537](https://suttacentral.net/ja537/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-05.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).

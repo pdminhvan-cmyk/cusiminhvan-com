@@ -273,6 +273,6 @@ Như vậy, hai bậc cao đức ấy cùng nhau khéo nói, cùng nhau tùy h�
 - Pāḷi: [suttacentral.net/mn24/pli/ms](https://suttacentral.net/mn24/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn24/vi/minh_chau](https://suttacentral.net/mn24/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn24/en/sujato](https://suttacentral.net/mn24/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 498–536: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 498–536: [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Bài song tạng Hán: [MA9 - Kinh Thất Xa (Trung A-hàm 9)](/blog/ma9-kinh-that-xa-that-xa-kinh/) · nguyên văn [suttacentral.net/ma9/lzh/taisho](https://suttacentral.net/ma9/lzh/taisho)
 - Trang kinh: [suttacentral.net/mn24](https://suttacentral.net/mn24)

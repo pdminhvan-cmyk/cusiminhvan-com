@@ -97,7 +97,7 @@ Kinh thuộc quyển 37 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 1032): [SA 1032 — SuttaCentral](https://suttacentral.net/sa1032/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 1032 — SuttaCentral](https://suttacentral.net/sa1032/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 37: [budsas.net/uni/u-kinh-aham-tap/tap37.htm](https://budsas.net/uni/u-kinh-aham-tap/tap37.htm)
+- Bản in Tạp A-hàm quyển 37: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap37.htm)
 - Bài song tạng: [MN143](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/) · [MA28](/blog/ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh/)
 - Danh mục kinh tương đương: [suttacentral.net/sa1032](https://suttacentral.net/sa1032) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

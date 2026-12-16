@@ -97,6 +97,6 @@ Gièm pha khó thấy ở mình hơn ở người. Liễu tri nó nghĩa là b�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti13/pli/ms](https://suttacentral.net/iti13/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti13 (T765.40).

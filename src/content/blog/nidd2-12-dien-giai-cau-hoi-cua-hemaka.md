@@ -85,6 +85,6 @@ Câu hỏi của Hemaka phản ánh nỗi mệt mỏi với lý thuyết suông.
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm](https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm).
 - Pāḷi: [suttacentral.net/cnd12/pli/ms](https://suttacentral.net/cnd12/pli/ms) (SuttaCentral chưa có bản Việt cho cnd12).
 - Kinh gốc: Kinh Tập Snp 5.9, xem bài [Snp 5.9 - Kinh Hemaka](/blog/snp5-9-kinh-hemaka/).

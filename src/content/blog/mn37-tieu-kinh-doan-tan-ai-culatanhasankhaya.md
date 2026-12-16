@@ -220,6 +220,6 @@ Phần tự sự không chỉ để trang trí. Việc Sakka ban đầu lảng t
 - Pāḷi: [suttacentral.net/mn37/pli/ms](https://suttacentral.net/mn37/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn37/vi/minh_chau](https://suttacentral.net/mn37/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn37/en/sujato](https://suttacentral.net/mn37/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 746–760: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 746–760: [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [suttacentral.net/mn37](https://suttacentral.net/mn37)
 - Bài song tạng (bản Hán, trùng đoạn cuối): [MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên](/blog/ma83-kinh-truong-lao-thuong-ton-thuy-mien/)

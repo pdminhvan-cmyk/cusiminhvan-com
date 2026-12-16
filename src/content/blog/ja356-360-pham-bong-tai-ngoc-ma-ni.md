@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 357 (Chim Cút) dạy điều gì?", a: "Kệ cuối nói quạ, chim cút, ếch và nhặng xanh đã giết voi chúa; người có thù hận đưa đến thù hận, vì thế không nên tạo ra thù hận với bất cứ ai." }
   - { q: "Trong Ja 356, việc san phẳng trái đất ví cho điều gì?", a: "Người học trò nói: một người không thể san phẳng trái đất bằng tay, cũng vậy người thầy không thể hướng dẫn được những người có quan điểm khác biệt." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja356 đến ja360). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja356 đến ja360 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja356 đến ja360 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -134,6 +134,6 @@ Ja 358 và Ja 359 nói về tình thương chịu hy sinh: người phụ nữ x
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-05.htm](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja356](https://suttacentral.net/ja356/pli/ms), [ja357](https://suttacentral.net/ja357/pli/ms), [ja358](https://suttacentral.net/ja358/pli/ms), [ja359](https://suttacentral.net/ja359/pli/ms), [ja360](https://suttacentral.net/ja360/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-10.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm).

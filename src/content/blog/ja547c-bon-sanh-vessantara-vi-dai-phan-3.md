@@ -13,7 +13,7 @@ faq:
   - { q: "Jāli nói gì khi bị Jūjaka đánh?", a: "Kệ 6597: \"Việc (bị đánh đập) như thế này không là điều khổ sở đối với con, bởi vì việc này loài người có thể nhận lãnh. Và việc con không còn nhìn thấy mẹ, việc ấy đối với con là khổ sở hơn việc (bị đánh đập) này.\"" }
   - { q: "Maddī phản ứng thế nào khi biết hai con đã được bố thí?", a: "Theo lời kệ, nàng đi tìm con suốt đêm rồi ngất xỉu; khi nghe chồng kể, nàng tùy hỷ với vật bố thí ấy (6725-6728)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -252,4 +252,4 @@ Câu của Jāli đáng dừng lại: bị đánh không khổ bằng không cò
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja547](https://suttacentral.net/ja547/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-08.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).

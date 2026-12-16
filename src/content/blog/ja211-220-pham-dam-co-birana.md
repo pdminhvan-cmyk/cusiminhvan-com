@@ -13,7 +13,7 @@ faq:
   - { q: "Chuyện con rùa nói nhiều nằm ở đâu?", a: "Ja 215 (Bổn sanh Con Rùa): con rùa đang được giữ khúc cây ở miệng, thốt ra lời mà tự hại chết mình; bài kệ thứ hai khuyên vua nói lời tốt lành, không chiếm quá nhiều thời gian." }
   - { q: "Phẩm này có kinh song song không?", a: "SuttaCentral không ghi kinh song song nào cho mười chuyện Ja 211-220." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja211 đến ja220). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja211 đến ja220 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja211 đến ja220 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -170,6 +170,6 @@ Ngọn lửa luyến ái của con cá (Ja 216) và lời khinh tài sản của
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02b.htm](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja211](https://suttacentral.net/ja211/pli/ms), [ja212](https://suttacentral.net/ja212/pli/ms), [ja213](https://suttacentral.net/ja213/pli/ms), [ja214](https://suttacentral.net/ja214/pli/ms), [ja215](https://suttacentral.net/ja215/pli/ms), [ja216](https://suttacentral.net/ja216/pli/ms), [ja217](https://suttacentral.net/ja217/pli/ms), [ja218](https://suttacentral.net/ja218/pli/ms), [ja219](https://suttacentral.net/ja219/pli/ms), [ja220](https://suttacentral.net/ja220/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-10.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-10.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-10.htm).

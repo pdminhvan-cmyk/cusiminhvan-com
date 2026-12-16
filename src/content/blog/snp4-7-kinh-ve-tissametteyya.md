@@ -87,6 +87,6 @@ Kinh đặt hạnh sống một mình trong một khung rộng hơn chuyện gi�
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-01.htm#07](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#07)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#07)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.7/pli/ms](https://suttacentral.net/snp4.7/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.7 (T 198).

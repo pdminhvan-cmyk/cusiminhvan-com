@@ -81,7 +81,7 @@ Bộ ba Ud 1.1-1.3 đi từ biết nhân, đến biết diệt, đến tự do t
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud1.3/pli/ms](https://suttacentral.net/ud1.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud1.3 (Kd 1, Mvu, Uv 33, SF 259, T 212.34, T 213.33).
 

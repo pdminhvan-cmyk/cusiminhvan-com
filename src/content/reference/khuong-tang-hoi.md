@@ -21,7 +21,7 @@ Tác phẩm gắn với ông còn lại gồm *Lục độ tập kinh*, bài t�
 
 ## Hình ảnh tư liệu
 
-![Tranh vẽ Ngài Khương Tăng Hội (tranh cổ, không rõ tác giả, phạm vi công cộng, Wikimedia Commons)](/images/references/khuong-tang-hoi-tl-01.webp)
+![Tranh vẽ Ngài Khương Tăng Hội (tranh cổ, không rõ tác giả, phạm vi công cộng, bản gốc)](/images/references/khuong-tang-hoi-tl-01.webp)
 
 ## Tác phẩm trên site
 

@@ -78,7 +78,7 @@ Kinh nằm trong **Tương ưng Niệm xứ** của [Tạp A-hàm](/blog/categor
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 612): [SA 612 — SuttaCentral](https://suttacentral.net/sa612/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 612 — SuttaCentral](https://suttacentral.net/sa612/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 24: [budsas.net/uni/u-kinh-aham-tap/tap24.htm](https://budsas.net/uni/u-kinh-aham-tap/tap24.htm)
+- Bản in Tạp A-hàm quyển 24: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap24.htm)
 - Bài song tạng: [MN12 - Đại Kinh Sư Tử Hống](/blog/mn12-dai-kinh-su-tu-hong-mahasihanada/)
 - Danh mục kinh tương đương: [suttacentral.net/sa612](https://suttacentral.net/sa612) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

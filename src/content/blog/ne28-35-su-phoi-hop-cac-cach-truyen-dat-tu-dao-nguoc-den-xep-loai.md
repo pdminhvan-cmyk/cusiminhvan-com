@@ -149,5 +149,5 @@ Tám chương cuối như một bài tập ôn: cùng câu kệ được lật n
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [https://tamtangpaliviet.net/TTPV/43_Net.pdf](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
+- Việt: Tỳ khưu Indacanda, Cẩm Nang Học Phật (Nettippakaraṇapāḷi), Tam Tạng Pāḷi - Việt tập 43, bản PDF song ngữ: [bản gốc](https://tamtangpaliviet.net/TTPV/43_Net.pdf).
 - Pāḷi: [suttacentral.net/ne28/pli/ms](https://suttacentral.net/ne28/pli/ms), [suttacentral.net/ne29/pli/ms](https://suttacentral.net/ne29/pli/ms), [suttacentral.net/ne30/pli/ms](https://suttacentral.net/ne30/pli/ms), [suttacentral.net/ne31/pli/ms](https://suttacentral.net/ne31/pli/ms), [suttacentral.net/ne32/pli/ms](https://suttacentral.net/ne32/pli/ms), [suttacentral.net/ne33/pli/ms](https://suttacentral.net/ne33/pli/ms), [suttacentral.net/ne34/pli/ms](https://suttacentral.net/ne34/pli/ms), [suttacentral.net/ne35/pli/ms](https://suttacentral.net/ne35/pli/ms) (SuttaCentral chưa có bản Việt cho Ne).

@@ -88,6 +88,6 @@ Kinh tả rất thực tâm lý của cuộc tranh luận: cả thắng lẫn th
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-01.htm#08](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#08)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#08)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.8/pli/ms](https://suttacentral.net/snp4.8/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.8 (T 198).

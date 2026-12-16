@@ -13,7 +13,7 @@ faq:
   - { q: "Ba con chim trong Ja 521 khuyên nhà vua điều gì?", a: "Vessantara: trước hết ngăn sự không chân thật, giận dữ, cười giỡn (3083); Kuṇḍalinī: đạt được cái chưa đạt được và bảo vệ cái đã đạt được (3095); Jambuka: trong năm sức mạnh, sức mạnh của trí tuệ là đứng đầu (3110)." }
   - { q: "Mười kệ \"hãy thực hành pháp\" trong Ja 521 nói gì?", a: "Kệ 3119-3128 khuyên nhà vua thực hành pháp đối với cha mẹ, vợ con, bạn bè và đồng nghiệp, quân lính, thôn làng, đất nước, Sa-môn và Bà-la-môn, loài thú và loài chim, rồi thiện pháp nói chung; pháp được thực hành là nguồn đem lại niềm an lạc và đưa đến cõi Trời." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja521). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40a.htm; Pāḷi Mahāsaṅgīti ja521 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja521 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -119,6 +119,6 @@ Mười kệ cuối, đều mở bằng "hãy thực hành pháp", kéo lời kh
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-40a.htm](https://tamtangpaliviet.net/VHoc/33/33-40a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-40a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja521](https://suttacentral.net/ja521/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-01.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).

@@ -91,6 +91,6 @@ Kinh Dhaniya không chê đời sống gia đình đủ đầy; kinh cho thấy 
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-01.htm#02](https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#02)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#02)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.2/pli/ms](https://suttacentral.net/snp1.2/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.2.

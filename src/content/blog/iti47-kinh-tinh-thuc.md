@@ -100,6 +100,6 @@ Thức ở đây không chỉ là không ngủ mà là tâm luôn tỉnh trướ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti47/pli/ms](https://suttacentral.net/iti47/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti47 (T765.82, T210.6, T212.16, T213.15, Uv 15, Uv-kg 15, Uvs 15).

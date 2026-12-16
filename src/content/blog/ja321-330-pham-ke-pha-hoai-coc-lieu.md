@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ Ja 329 về lợi lộc và danh tiếng nói gì?", a: "Lợi lộc, không lợi lộc, không danh tiếng, có danh tiếng, chê bai, ca ngợi, hạnh phúc, khổ đau: các pháp này không bền vững ở con người, vì thế chớ sầu muộn." }
   - { q: "Ja 325 liên quan gì đến Kinh Pháp Cú?", a: "SuttaCentral ghi bài kệ thứ hai của Ja 325 (\"có ích gì với những búi tóc bện...\") song song với Pháp Cú 394 và với Ja 138." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja321 đến ja330). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja321 đến ja330 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja321 đến ja330 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -190,6 +190,6 @@ Ja 328 và Ja 329 là hai bài học về vô thường: tuổi thọ dứt tron
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-04.htm](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja321](https://suttacentral.net/ja321/pli/ms), [ja322](https://suttacentral.net/ja322/pli/ms), [ja323](https://suttacentral.net/ja323/pli/ms), [ja324](https://suttacentral.net/ja324/pli/ms), [ja325](https://suttacentral.net/ja325/pli/ms), [ja326](https://suttacentral.net/ja326/pli/ms), [ja327](https://suttacentral.net/ja327/pli/ms), [ja328](https://suttacentral.net/ja328/pli/ms), [ja329](https://suttacentral.net/ja329/pli/ms), [ja330](https://suttacentral.net/ja330/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-07.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-07.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-07.htm).

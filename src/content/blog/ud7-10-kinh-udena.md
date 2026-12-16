@@ -95,6 +95,6 @@ Kinh đặt cạnh nhau hai cách nhìn một cái chết. Người đời chỉ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 7: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 7: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud7.10/pli/ms](https://suttacentral.net/ud7.10/pli/ms)
 - Kinh liên quan: SuttaCentral /api/parallels/ud7.10 (nhắc đến trong Nettippakaraṇa 14).

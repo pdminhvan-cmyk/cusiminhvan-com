@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ con bò đầu đàn (Ja 334) nói gì?", a: "Bầy bò qua sông theo con bò đầu đàn: nó đi quanh co thì cả đàn quanh co, nó đi thẳng thì cả đàn đi thẳng. Vua bất chính thì cả nước lầm than, vua công chính thì cả nước hạnh phúc." }
   - { q: "Ja 331 dạy gì về lời nói?", a: "Kẻ nói quá thời hạn bị hại như chim cu con; lời nói vụng làm hại nhanh hơn dao và thuốc độc; ai nói đúng thời, vừa phải, có suy xét thì thâu phục được kẻ thù." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja331 đến ja340). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja331 đến ja340 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja331 đến ja340 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -191,6 +191,6 @@ Ja 335 cảnh tỉnh sự tự lượng sức; Ja 339 so sánh sự xuất hiệ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-04.htm](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja331](https://suttacentral.net/ja331/pli/ms), [ja332](https://suttacentral.net/ja332/pli/ms), [ja333](https://suttacentral.net/ja333/pli/ms), [ja334](https://suttacentral.net/ja334/pli/ms), [ja335](https://suttacentral.net/ja335/pli/ms), [ja336](https://suttacentral.net/ja336/pli/ms), [ja337](https://suttacentral.net/ja337/pli/ms), [ja338](https://suttacentral.net/ja338/pli/ms), [ja339](https://suttacentral.net/ja339/pli/ms), [ja340](https://suttacentral.net/ja340/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-08.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-08.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-08.htm).

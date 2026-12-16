@@ -98,6 +98,6 @@ Iti 9 đến Iti 13 lặp lại năm phiền não của Iti 1 đến Iti 5 theo 
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti9/pli/ms](https://suttacentral.net/iti9/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti9 (T765.37).

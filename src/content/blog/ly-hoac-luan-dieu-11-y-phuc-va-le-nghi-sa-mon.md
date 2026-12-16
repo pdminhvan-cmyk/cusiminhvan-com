@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: y phục và lễ nghi sa-môn"
 faq:
   - { q: "Điều 11 Lý Hoặc Luận hỏi gì?", a: "Hoàng Đế buông vạt áo làm xiêm xướng, chế định phục sức; Cơ Tử bày ra Hồng Phạm, tướng mạo đứng đầu năm việc; Khổng Tử làm Hiếu Kinh, trang phục là khởi đầu của ba đức." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoàng đế thuỳ y thường chế phục sức. Cơ tử trần hồng phạm mạo vi ngũ sự thủ. Khổng tử tác hiếu kinh phục vi tam đức thủy. Hựu viết. Chánh kỳ y quán tôn kỳ chiêm thị. Nguyên hiến tuy bần bất ly hoa quán. Tử lộ ngộ nan bất vong kết anh. Kim sa môn thế đầu phát phi xích bố. Kiến nhân vô quỵ khởi chi lễ nghi. Vô bàn hoàn chi dung chỉ. Hà kỳ vi mạo phục chi chế. Quai tấn thân chi sức dã. Mưu tử viết. Lão tử vân.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 3a23-b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 11 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 11 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Hoàng Đế buông vạt áo làm xiêm xướng, chế định phục sức; Cơ Tử bày ra Hồng Phạm, tướng mạo đứng đầu năm việc; Khổng Tử làm Hiếu Kinh, trang phục là khởi đầu của ba đức. Lại nói: sửa sang y quan, tôn nghiêm tầm nhìn. Nguyên Hiến tuy nghèo nhưng không rời mũ hoa; Tử Lộ gặp nạn không quên thắt dải mũ.</p>
 <p class="viet">Mâu Tử đáp: “Lão Tử nói: ‘Bậc thượng đức không hiển lộ đức, cho nên có đức; bậc hạ đức không rời bỏ đức, cho nên không có đức’. Thời Tam Hoàng, ăn thịt mặc da, ở tổ trong hang để tôn sùng chất phác; há lại cần đến mũ chương phủ, áo lông cừu cong để trang sức sao? Thế nhưng người thời đó được khen là có đức, thuần hậu, thành thực và vô vi.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

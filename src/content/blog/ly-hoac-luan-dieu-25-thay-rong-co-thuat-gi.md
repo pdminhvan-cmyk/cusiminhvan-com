@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: thấy rộng có thuật gì"
 faq:
   - { q: "Điều 25 Lý Hoặc Luận hỏi gì?", a: "Thấy rộng có phương thuật gì chăng?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · Wikisource tiếng Việt (Việt)"
+source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kiến bác kỳ hữu thuật hồ. Mưu tử viết. Do Phật kinh dã. Ngô vị giải Phật kinh chi thời. Hoặc thậm ư tử. Tuy tụng ngũ kinh thích dĩ vi hoa. Vị thành thực hĩ. Ký ngô đổ Phật kinh chi thuyết. Lãm lão tử chi yêu. Thủ điềm đảm chi tính. Quán vô vi chi hành. Hoàn thị thế sự. Do lâm thiên tỉnh nhi khuy khê cốc. Đăng tung đại nhi kiến khâu điệt hĩ. Ngũ kinh tắc ngũ vị. Phật đạo tắc ngũ cốc hĩ.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5b22-b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 25 - Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 25 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
 <p class="viet">Hỏi: “Thấy rộng có phương thuật gì chăng?”</p>
 <p class="viet">Mâu Tử đáp: “Nhờ vào kinh Phật vậy. Khi tôi chưa hiểu kinh Phật, lòng còn mê muội hơn ông. Tuy tụng Ngũ Kinh nhưng chỉ coi đó là hoa mỹ, chưa thành quả thực. Từ khi tôi xem lời thuyết của kinh Phật, duyệt qua điều cốt yếu của Lão Tử, giữ tính khí điềm đạm, xem hành vi vô vi, nhìn lại việc đời như đứng bên giếng trời mà nhìn xuống khe núi, lên núi Tung núi Thái mà nhìn xuống gò đống vậy.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt, Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt Wikisource là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận, Wikisource tiếng Việt (bản dịch cộng đồng, giấy phép tự do).
+- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

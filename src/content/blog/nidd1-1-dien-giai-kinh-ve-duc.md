@@ -119,6 +119,6 @@ Kinh về Dục chỉ có sáu câu kệ, nhưng phần diễn giải cho thấy
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-01.htm](https://tamtangpaliviet.net/VHoc/35/35-01.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-01.htm).
 - Pāḷi: [suttacentral.net/mnd1/pli/ms](https://suttacentral.net/mnd1/pli/ms) (SuttaCentral chưa có bản Việt cho mnd1).
 - Kinh gốc: Kinh Tập Snp 4.1, xem bài [Snp 4.1 - Kinh Giảng về Dục](/blog/snp4-1-kinh-giang-ve-duc/).

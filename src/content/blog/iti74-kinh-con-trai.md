@@ -103,6 +103,6 @@ Kinh đặt giá trị người con ở đức hạnh: con vượt cha mẹ khi 
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti74/pli/ms](https://suttacentral.net/iti74/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti74 (SA 874, T 765.126).

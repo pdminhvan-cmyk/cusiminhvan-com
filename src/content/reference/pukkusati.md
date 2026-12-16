@@ -27,4 +27,4 @@ Nghe trọn Kinh Giới Phân Biệt, Pukkusāti nhận ra bậc Đạo Sư và 
 **Đối chiếu ngôn ngữ.** Pāḷi *pukkusāti nāma kulaputto* — Việt "Thiện gia nam tử Pukkusati" (HT. Thích Minh Châu) — English *a gentleman named Pukkusāti* (Bhikkhu Sujato).
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 140](https://suttacentral.net/mn140); Chú Giải Trung Bộ Kinh, bản Việt ([vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)).
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 140](https://suttacentral.net/mn140); Chú Giải Trung Bộ Kinh, bản Việt ([bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)).

@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao thần cây trong Ja 465 muốn bị chặt từng khúc?", a: "Vì các thân quyến của thần mọc yên ổn bên cạnh; nếu cây bị đốn ngã nguyên thân thì sẽ đè lên và làm hại họ (kệ 1671-1672). Vua khen và ban cho sự không sợ hãi." }
   - { q: "Mười điều hối tiếc trong Ja 468 là gì?", a: "Không tìm tài sản, không học nghề, sống giả dối, đâm thọc, thô lỗ, sát sanh, quyến rũ vợ người, không bố thí, không nuôi cha mẹ già, khinh cha và thầy, không hộ độ Sa-môn, Bà-la-môn và không hành trì khắc khổ (kệ 1699-1708)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja464 đến ja468). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-12.htm; Pāḷi Mahāsaṅgīti ja464 đến ja468 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja464 đến ja468 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -166,6 +166,6 @@ Ja 467 là chỗ sâu nhất của bài: dục được đáp ứng thì lớn t
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-12.htm](https://tamtangpaliviet.net/VHoc/32/32-12.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-12.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja464](https://suttacentral.net/ja464/pli/ms), [ja465](https://suttacentral.net/ja465/pli/ms), [ja466](https://suttacentral.net/ja466/pli/ms), [ja467](https://suttacentral.net/ja467/pli/ms), [ja468](https://suttacentral.net/ja468/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-11.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-11.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-11.htm).

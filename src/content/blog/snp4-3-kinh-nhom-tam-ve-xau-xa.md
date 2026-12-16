@@ -85,6 +85,6 @@ Kinh dạy hai điều song hành: không phản ứng với lời chê và khô
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-01.htm#03](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#03)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#03)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.3/pli/ms](https://suttacentral.net/snp4.3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.3 (T 198; Mnd 3, Kd 5, Ud 5.6 loại mention).

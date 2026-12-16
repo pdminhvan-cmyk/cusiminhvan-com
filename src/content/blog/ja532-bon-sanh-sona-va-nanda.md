@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Soṇa không muốn nhường việc phụng dưỡng cha mẹ cho Nanda?", a: "Kệ 3787-3790: Soṇa nói người huynh trưởng bỏ bê truyền thống gia đình sẽ tái sanh vào địa ngục; mẹ, cha, anh em, thân quyến, \"tất cả các trách nhiệm ấy là thuộc về huynh trưởng\", và mình như người thủy thủ không xao lãng bổn phận." }
   - { q: "Bốn pháp đối xử trong Ja 532 là gì?", a: "Kệ 3819-3820: việc biếu tặng, lời nói trìu mến, việc làm hữu ích, và tính chất bình đẳng; các pháp ấy ở thế gian tựa như cái chốt đinh ở trục bánh xe, nếu không có thì cha mẹ không nhận được sự kính trọng từ người con." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja532). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-70.htm; Pāḷi Mahāsaṅgīti ja532 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja532 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -163,6 +163,6 @@ Người giải quyết là người mẹ, bằng một lời rất người: b�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-70.htm](https://tamtangpaliviet.net/VHoc/33/33-70.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-70.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja532](https://suttacentral.net/ja532/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-04.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-04.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-04.htm).

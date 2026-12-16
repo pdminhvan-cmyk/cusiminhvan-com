@@ -96,6 +96,6 @@ Kinh dạy hai điều. Với người bị nói: đừng vội quy cho ác ý, 
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 3: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 3: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud3.6/pli/ms](https://suttacentral.net/ud3.6/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud3.6 (Snp 3.4, Uv 33, T212, T213, Pe 1).

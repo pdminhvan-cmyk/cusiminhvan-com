@@ -429,4 +429,4 @@ Câu chuyện con chó không có trong chánh văn MN135; theo các tóm lượ
 - Bản Pāḷi tương đương: [MN135 - Tiểu Kinh Nghiệp Phân Biệt](/blog/mn135-tieu-kinh-nghiep-phan-biet/) · [suttacentral.net/mn135](https://suttacentral.net/mn135)
 - Kinh Anh Vũ (1), MA152 (để phân biệt): [suttacentral.net/ma152](https://suttacentral.net/ma152)
 - Tóm lược nhân duyên theo truyền thống Chú giải Pāḷi (thứ cấp, chưa đối chiếu gốc): Piya Tan, *Cūḷa Kamma Vibhaṅga Sutta*, SD 4.15.
-- Chú Giải Trung Bộ Kinh, bản Việt — https://vietheravada.net/ebook/chugiaitrungbokinh.pdf (bài này **không** trích nội dung Chú giải; phần MN135 chưa đối chiếu).
+- Chú Giải Trung Bộ Kinh, bản Việt — <a href="https://vietheravada.net/ebook/chugiaitrungbokinh.pdf" target="_blank" rel="noopener">bản gốc</a> (bài này **không** trích nội dung Chú giải; phần MN135 chưa đối chiếu).

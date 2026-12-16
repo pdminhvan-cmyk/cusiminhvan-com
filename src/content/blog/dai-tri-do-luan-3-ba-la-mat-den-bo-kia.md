@@ -23,7 +23,7 @@ index: false
 
 ## Bối cảnh
 
-Sáu Ba-la-mật được giải trong phần giải thích phẩm đầu kinh Đại phẩm Bát-nhã. Theo tiêu đề các chương trong CBETA, bố thí (檀) ở quyển 11-12, trì giới (尸羅) quyển 13-14, nhẫn nhục (羼提) quyển 14-15, tinh tấn (毘梨耶) quyển 15-16, thiền (禪) quyển 17, Bát-nhã quyển 18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1509_011" target="_blank" rel="noopener">CBETA T1509_011</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T1509_012" target="_blank" rel="noopener">CBETA T1509_012</a>). Theo <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Wikipedia, Da Zhidu Lun</a>, La-thập dịch đủ 34 quyển đầu, nên phần này là bản dịch không lược.
+Sáu Ba-la-mật được giải trong phần giải thích phẩm đầu kinh Đại phẩm Bát-nhã. Theo tiêu đề các chương trong CBETA, bố thí (檀) ở quyển 11-12, trì giới (尸羅) quyển 13-14, nhẫn nhục (羼提) quyển 14-15, tinh tấn (毘梨耶) quyển 15-16, thiền (禪) quyển 17, Bát-nhã quyển 18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1509_011" target="_blank" rel="noopener">CBETA T1509_011</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T1509_012" target="_blank" rel="noopener">CBETA T1509_012</a>). Theo <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Da Zhidu Lun</a>, La-thập dịch đủ 34 quyển đầu, nên phần này là bản dịch không lược.
 
 Bài này chỉ đọc phần bố thí, vì ở đó luận định nghĩa chữ Ba-la-mật dùng chung cho cả sáu. Bản Việt là của HT. Thích Thiện Siêu (<a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>). Lưu ý: bản Việt đánh số chương khác với tiêu đề trong CBETA (ví dụ CBETA ghi <span class="han">檀相義第十九</span>, bản Việt ghi Chương 19; nhưng phần Bát-nhã CBETA ghi thứ 29, bản Việt ghi Chương 27).
 
@@ -36,7 +36,7 @@ Bài này chỉ đọc phần bố thí, vì ở đó luận định nghĩa ch�
 <span class="kinh-cite">Hán: CBETA, T25n1509, q.11, p.140c16-c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T1509_011" target="_blank" rel="noopener">CBETA T1509_011</a>) - Việt: HT. Thích Thiện Siêu dịch (<a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>, tr. 240; Hán là 觀眾生樂而心生慈 - thấy chúng sinh vui mà sinh tâm từ, bản Việt ghi *không vui... thương*)</span>
 </div></div>
 
-Ba thuyết đi từ trong ra ngoài: bố thí là một tâm sở (tư thiện), là hành động thân và miệng do tâm ấy khởi, hoặc là sự hội đủ ba điều kiện (lòng tin, ruộng phước, của cải) làm sinh tâm buông xả. Cách phân tích theo tâm sở, theo cõi (Dục, Sắc, không hệ thuộc) ở đoạn kế cho thấy luận dùng khung A-tỳ-đàm; điều này phù hợp với nhận xét của GS. Lamotte rằng tác giả thông A-tỳ-đàm (<a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Wikipedia, Da Zhidu Lun</a>). Xem [Bố thí](/tra-cuu/bo-thi/).
+Ba thuyết đi từ trong ra ngoài: bố thí là một tâm sở (tư thiện), là hành động thân và miệng do tâm ấy khởi, hoặc là sự hội đủ ba điều kiện (lòng tin, ruộng phước, của cải) làm sinh tâm buông xả. Cách phân tích theo tâm sở, theo cõi (Dục, Sắc, không hệ thuộc) ở đoạn kế cho thấy luận dùng khung A-tỳ-đàm; điều này phù hợp với nhận xét của GS. Lamotte rằng tác giả thông A-tỳ-đàm (<a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Da Zhidu Lun</a>). Xem [Bố thí](/tra-cuu/bo-thi/).
 
 ## Ba-la-mật: đến bờ kia
 
@@ -101,4 +101,4 @@ Câu trả lời giữ cả hai mặt: bố thí vẫn được làm và vẫn c
 
 - **Hán văn:** CBETA, T25, no. 1509, quyển 11 <a href="https://cbetaonline.dila.edu.tw/zh/T1509_011" target="_blank" rel="noopener">CBETA T1509_011</a>, quyển 12 <a href="https://cbetaonline.dila.edu.tw/zh/T1509_012" target="_blank" rel="noopener">CBETA T1509_012</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Siêu dịch, *Luận Đại Trí Độ*, Tập 1, <a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Wikipedia, Da Zhidu Lun</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Da Zhidu Lun</a>.

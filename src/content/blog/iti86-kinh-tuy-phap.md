@@ -99,6 +99,6 @@ Tu đúng pháp được kinh định nghĩa rất cụ thể: lời nói đúng
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti86/pli/ms](https://suttacentral.net/iti86/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti86 (Dhp 364, Thag 17.3, Uv 32).

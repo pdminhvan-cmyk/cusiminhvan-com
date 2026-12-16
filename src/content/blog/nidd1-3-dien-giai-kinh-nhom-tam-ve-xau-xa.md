@@ -109,6 +109,6 @@ Kinh này rất hợp với thời mạng xã hội: bị nói xấu thì muốn
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-03.htm](https://tamtangpaliviet.net/VHoc/35/35-03.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-03.htm).
 - Pāḷi: [suttacentral.net/mnd3/pli/ms](https://suttacentral.net/mnd3/pli/ms) (SuttaCentral chưa có bản Việt cho mnd3).
 - Kinh gốc: Kinh Tập Snp 4.3, xem bài [Snp 4.3 - Kinh Nhóm Tám về Xấu Xa](/blog/snp4-3-kinh-nhom-tam-ve-xau-xa/).

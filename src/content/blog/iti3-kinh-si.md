@@ -98,6 +98,6 @@ Có một điều đáng để ý: muốn thấy rõ si mê thì đã phải b�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti3/pli/ms](https://suttacentral.net/iti3/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti3 (EA 11.3, T765.17).

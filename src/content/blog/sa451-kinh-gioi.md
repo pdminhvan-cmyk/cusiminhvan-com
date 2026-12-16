@@ -99,7 +99,7 @@ Bản Phạn tương đương: *Arthaviniścaya-sūtra §3 Aṣṭādaśa dhāta
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 451): [SA 451 — SuttaCentral](https://suttacentral.net/sa451/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 451 — SuttaCentral](https://suttacentral.net/sa451/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 16: [budsas.net/uni/u-kinh-aham-tap/tap16.htm](https://budsas.net/uni/u-kinh-aham-tap/tap16.htm)
+- Bản in Tạp A-hàm quyển 16: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap16.htm)
 - Bài song tạng: [MN115 - Kinh Đa Giới](/blog/mn115-kinh-da-gioi-bahudhatuka/)
 - Danh mục kinh tương đương: [suttacentral.net/sa451](https://suttacentral.net/sa451) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

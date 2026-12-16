@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Ja 287 có kệ trùng với chuyện khác?", a: "Hai bài kệ \"thật xấu hổ thay danh vọng và tài sản có được bằng sai pháp\" và \"thà cầm bát sống không nhà\" của Ja 287 được SuttaCentral ghi là lặp lại trong Ja 309, Ja 310 và Ja 433." }
   - { q: "Kệ Ja 282 nói gì về tâm từ?", a: "Bài kệ nói kết giao với một người (bằng tâm từ ái) đã cứu một trăm người khỏi chết, và kết giao với cả thế gian thì mỗi người có thể sanh về cõi trời." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja281 đến ja290). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja281 đến ja290 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja281 đến ja290 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -181,6 +181,6 @@ Phẩm khép lại bằng Ja 290, ba bài kệ ngắn gọn khen giới: giới 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-03.htm](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja281](https://suttacentral.net/ja281/pli/ms), [ja282](https://suttacentral.net/ja282/pli/ms), [ja283](https://suttacentral.net/ja283/pli/ms), [ja284](https://suttacentral.net/ja284/pli/ms), [ja285](https://suttacentral.net/ja285/pli/ms), [ja286](https://suttacentral.net/ja286/pli/ms), [ja287](https://suttacentral.net/ja287/pli/ms), [ja288](https://suttacentral.net/ja288/pli/ms), [ja289](https://suttacentral.net/ja289/pli/ms), [ja290](https://suttacentral.net/ja290/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-03.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-03.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-03.htm).

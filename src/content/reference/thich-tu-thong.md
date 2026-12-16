@@ -64,7 +64,7 @@ Trưởng lão Hòa thượng thuận thế vô thường thâu thần viên t�
 </div>
 
 ---
-*Nguồn:* [Tiểu sử Trưởng lão Hòa thượng Thích Từ Thông — khatsi.com](https://khatsi.com/blog/tieu-su-thich-tu-thong/) (theo tiểu sử chính thức do GHPGVN cung cấp). Ảnh tư liệu: giacngo.vn, khatsi.com.
+*Nguồn:* [Tiểu sử Trưởng lão Hòa thượng Thích Từ Thông](https://khatsi.com/blog/tieu-su-thich-tu-thong/) (theo tiểu sử chính thức do GHPGVN cung cấp). Ảnh tư liệu: <a href="https://giacngo.vn" target="_blank" rel="noopener">bản gốc</a>, <a href="https://khatsi.com" target="_blank" rel="noopener">bản gốc</a>.
 
 ## Xuất xứ pháp danh Minh Vân
 

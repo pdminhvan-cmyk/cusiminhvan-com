@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-*Thập nhị môn luận* (T1568) là luận một quyển, CBETA ghi Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch thời Dao Tần. Cùng *Trung luận* và *Bách luận*, đây là một trong ba bộ luận căn bản của tông Tam luận. Phần văn xuôi giải thích do ai viết thì có nhiều ý kiến: Cát Tạng cho là Bồ-tát Long Thọ tự giải, có người cho là Thanh Mục, như Wikipedia tiếng Việt tóm lược (<a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Wikipedia tiếng Việt, Thập nhị môn luận</a>). Bài này là bài 1/4 trên trang; bản Việt trích từ bản dịch của HT. Thích Nhất Chân.
+*Thập nhị môn luận* (T1568) là luận một quyển, CBETA ghi Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch thời Dao Tần. Cùng *Trung luận* và *Bách luận*, đây là một trong ba bộ luận căn bản của tông Tam luận. Phần văn xuôi giải thích do ai viết thì có nhiều ý kiến: Cát Tạng cho là Bồ-tát Long Thọ tự giải, có người cho là Thanh Mục, như giới nghiên cứu tóm lược (<a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Thập nhị môn luận</a>). Bài này là bài 1/4 trên trang; bản Việt trích từ bản dịch của HT. Thích Nhất Chân.
 
 Luận không chia phẩm mà chia *môn* (cửa). Mỗi môn mở bằng một bài kệ ngắn rồi biện luận theo lối hỏi đáp. Phần lớn các môn kết lại bằng cùng một chuỗi: pháp hữu vi không, nên pháp vô vi không, nên ngã cũng không.
 
@@ -112,4 +112,4 @@ Ví dụ lửa và củi (<span class="han">可然</span>, vật đốt được
 
 - **Hán văn:** CBETA, T30, no. 1568, <a href="https://cbetaonline.dila.edu.tw/zh/T1568_001" target="_blank" rel="noopener">CBETA T1568_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Nhất Chân dịch, bản PDF <a href="https://phapthihoi.org/kinh/Ebooks/Dai-Tang-Kinh/Luan-Bac-Tong/Thap-Nhi-Mon-Luan-HT-Nhat-Chan.pdf" target="_blank" rel="noopener">bản gốc</a>.
-- **Học thuật:** <a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Wikipedia tiếng Việt, Thập nhị môn luận</a>.
+- **Học thuật:** <a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Thập nhị môn luận</a>.

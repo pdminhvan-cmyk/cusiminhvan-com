@@ -26,7 +26,7 @@ related:
 updated: 2026-12-15
 ---
 
-![Trang đầu sách "Thái Tông hoàng đế ngự chế Khóa hư tập", bản khắc in cổ (phạm vi công cộng, Wikimedia Commons)](/images/references/tran-thai-tong-02-khoa-hu.webp)
+![Trang đầu sách "Thái Tông hoàng đế ngự chế Khóa hư tập", bản khắc in cổ (phạm vi công cộng, bản gốc)](/images/references/tran-thai-tong-02-khoa-hu.webp)
 
 > **Tóm tắt nhanh:** Vua Trần Thái Tông (陳太宗, 1218-1277), tên thật Trần Cảnh, lên ngôi năm 1225 khi mới tám tuổi nhờ cuộc chuyển giao quyền lực từ nhà Lý do Trần Thủ Độ sắp đặt. Năm 1236, giữa những bi kịch cung đình, vua bỏ kinh thành lên núi Yên Tử xin tu với **Quốc sư Phù Vân** (Thiền sư Đạo Viên), được khuyên "Phật ở trong tâm" rồi trở về làm vua. Từ đó vua vừa trị nước - lãnh đạo cuộc kháng chiến chống Mông Cổ năm 1258 - vừa tu Thiền, để lại **Khóa Hư Lục**, **Thiền tông chỉ nam**, **Lục thời sám hối khoa nghi**. Sau khi nhường ngôi (1258), Ngài làm Thái thượng hoàng đến khi mất năm 1277.
 
@@ -67,9 +67,9 @@ Trên trang:
 
 ## Hình ảnh tư liệu
 
-![Lăng vua Trần Thái Tông (Chiêu Lăng) ở Thái Bình (Ảnh: Pvloc90, CC BY-SA 3.0, Wikimedia Commons)](/images/references/tran-thai-tong-01-lang.webp)
+![Lăng vua Trần Thái Tông (Chiêu Lăng) ở Thái Bình (Ảnh: Pvloc90, CC BY-SA 3.0, bản gốc)](/images/references/tran-thai-tong-01-lang.webp)
 
-![Đền Trần Thái Bình, nơi thờ các vua Trần (Ảnh: Kien1980v, phạm vi công cộng, Wikimedia Commons)](/images/references/tran-thai-tong-03-den-tran.webp)
+![Đền Trần Thái Bình, nơi thờ các vua Trần (Ảnh: Kien1980v, phạm vi công cộng, bản gốc)](/images/references/tran-thai-tong-03-den-tran.webp)
 
 ## Niên biểu
 

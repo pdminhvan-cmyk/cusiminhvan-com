@@ -78,6 +78,6 @@ Tôn giả Hemaka đến từ một truyền thống dựa vào lời truyền k
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-01.htm#08](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#08)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#08)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.9/pli/ms](https://suttacentral.net/snp5.9/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.9 (chỉ Cūḷaniddesa).

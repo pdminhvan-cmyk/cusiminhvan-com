@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 180 \"Vật Khó Cho\" có trong Tương Ưng Bộ không?", a: "SuttaCentral ghi Ja 180 song song với SN 1.32 (kinh Keo Kiệt), cùng với kệ trong Ja 450 và Ja 547. Các bài ấy chưa có trên site." }
   - { q: "Vì sao phẩm này có nhiều chuyện con khỉ?", a: "Bốn chuyện Ja 173-176 đều có con khỉ; mỗi chuyện dùng nó để chỉ một tật: giả làm người tu, vô ơn, được khen nhầm, và tham nhỏ mất lớn." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja171 đến ja180). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja171 đến ja180 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja171 đến ja180 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -170,6 +170,6 @@ Con rùa luyến bãi bùn (Ja 178) là hình ảnh của sự bám víu chỗ q
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02a.htm](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja171](https://suttacentral.net/ja171/pli/ms), [ja172](https://suttacentral.net/ja172/pli/ms), [ja173](https://suttacentral.net/ja173/pli/ms), [ja174](https://suttacentral.net/ja174/pli/ms), [ja175](https://suttacentral.net/ja175/pli/ms), [ja176](https://suttacentral.net/ja176/pli/ms), [ja177](https://suttacentral.net/ja177/pli/ms), [ja178](https://suttacentral.net/ja178/pli/ms), [ja179](https://suttacentral.net/ja179/pli/ms), [ja180](https://suttacentral.net/ja180/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-06.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm).

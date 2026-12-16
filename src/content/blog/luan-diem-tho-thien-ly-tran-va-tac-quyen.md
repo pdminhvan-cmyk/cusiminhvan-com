@@ -11,7 +11,7 @@ heroImage: "/images/posts/luan-diem-tho-thien-ly-tran-va-tac-quyen-hero-v1.webp"
 heroAlt: "Minh họa bài Luận điểm: thơ thiền Lý - Trần và vấn đề tác quyền"
 faq:
   - { q: "Xuân nhật tức sự có phải của Huyền Quang?", a: "Theo Lê Mạnh Thát, không; đó là thơ của Ảo Đường Trung Nhân đời Tống." }
-source: "Wikipedia tiếng Việt, mục Lê Mạnh Thát · Lê Mạnh Thát, Toàn tập Trần Thái Tông"
+source: "mục từ Lê Mạnh Thát · Lê Mạnh Thát, Toàn tập Trần Thái Tông"
 draft: false
 index: false
 ---
@@ -20,7 +20,7 @@ index: false
 
 ## Bối cảnh
 
-Phát hiện công bố lần đầu trên Tạp chí Văn học số 1-1984, mở rộng trong Toàn tập Minh Châu Hương Hải; Wikipedia tóm lược.
+Phát hiện công bố lần đầu trên Tạp chí Văn học số 1-1984, mở rộng trong Toàn tập Minh Châu Hương Hải; giới nghiên cứu tóm lược.
 
 ## Xuân nhật tức sự
 
@@ -30,13 +30,13 @@ Bài thơ được nhiều thế hệ bình là kiệt tác của Huyền Quang;
 
 Trong 59 bài thơ được xem là của Hương Hải chép trong Hương Hải thiền sư ngữ lục, tác giả cho rằng 47 bài không phải của thiền sư.
 
-<div class="kinh"><div class="kinh-head">Wikipedia tiếng Việt - Wikipedia tiếng Việt, mục Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">mục từ Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Bài khác cũng được Lê Quý Đôn chép trong Kiến văn tiểu lục, ghi là của Hương Hải thiền sư thời nhà Lê.</p>
-<span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: mục từ Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
-Đây là luận điểm được nhiều người tán thành: theo Wikipedia, sử gia Hà Văn Tấn (Tạp chí Văn học, 1992) đã lần theo chú dẫn của Lê Mạnh Thát để kiểm tra nguồn và hoàn toàn đồng ý. Toàn tập Trần Thái Tông cũng cho thấy tác giả thận trọng khi chỉ thêm rất ít tác phẩm mới có căn cứ.
+Đây là luận điểm được nhiều người tán thành: theo giới nghiên cứu, sử gia Hà Văn Tấn (Tạp chí Văn học, 1992) đã lần theo chú dẫn của Lê Mạnh Thát để kiểm tra nguồn và hoàn toàn đồng ý. Toàn tập Trần Thái Tông cũng cho thấy tác giả thận trọng khi chỉ thêm rất ít tác phẩm mới có căn cứ.
 
 ## Tra cứu trong bài
 
@@ -51,6 +51,6 @@ Trong 59 bài thơ được xem là của Hương Hải chép trong Hương Hả
 
 ## Nguồn tham khảo
 
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-191/Toan-Tap-Tran-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

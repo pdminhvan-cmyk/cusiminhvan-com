@@ -30,7 +30,7 @@ related:
 updated: 2026-12-15
 ---
 
-![Tượng Hòa thượng Thích Thanh Từ (Ảnh: Bùi Thụy Đào Nguyên, CC BY-SA 3.0, Wikimedia Commons)](/images/references/thanh-tu-01-tuong.webp)
+![Tượng Hòa thượng Thích Thanh Từ (Ảnh: Bùi Thụy Đào Nguyên, CC BY-SA 3.0, bản gốc)](/images/references/thanh-tu-01-tuong.webp)
 
 > **Tóm tắt nhanh:** Hòa thượng Thích Thanh Từ (sinh 1924), thế danh Trần Hữu Phước, sinh ở làng Tích Thiện, tỉnh Cần Thơ cũ (nay thuộc Vĩnh Long). Xuất gia năm 1949 với Hòa thượng Thích Thiện Hoa, Ngài học và dạy Phật học nhiều năm ở miền Nam, là giảng sư nổi tiếng thập niên 1950-1960. Từ năm 1966 Ngài nhập thất tu Thiền, rồi từ 1971 lập các thiền viện Chân Không, Thường Chiếu, Trúc Lâm Đà Lạt, Trúc Lâm Yên Tử... với chủ trương **phục hưng Thiền tông Việt Nam theo đường lối Trúc Lâm**. Ngài để lại hàng trăm đầu sách dịch, giảng kinh luận và ngữ lục Thiền.
 
@@ -101,4 +101,4 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 - **Pháp Lạc thất:** có bài ghi trên "núi Lớn", tiểu sử chính thức ghi núi Tương Kỳ (Vũng Tàu).
 
 ---
-*Nguồn:* Thiền viện Thường Chiếu, *Đôi nét về Hòa thượng Ân sư*; Thích Thanh Từ, *Thiền Tông Việt Nam cuối thế kỷ 20*; Thích Thanh Từ, *Thanh Từ toàn tập*; Wikipedia tiếng Việt, mục "Thích Thanh Từ" (đối chiếu); tin Phật sự về lễ mừng thọ 2024; Nguyễn Lang, *Việt Nam Phật giáo sử luận*, tập III.
+*Nguồn:* Thiền viện Thường Chiếu, *Đôi nét về Hòa thượng Ân sư*; Thích Thanh Từ, *Thiền Tông Việt Nam cuối thế kỷ 20*; Thích Thanh Từ, *Thanh Từ toàn tập*; mục từ "Thích Thanh Từ" (đối chiếu); tin Phật sự về lễ mừng thọ 2024; Nguyễn Lang, *Việt Nam Phật giáo sử luận*, tập III.

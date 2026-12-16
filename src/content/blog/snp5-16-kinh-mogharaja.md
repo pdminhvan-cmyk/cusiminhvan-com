@@ -83,6 +83,6 @@ Câu trả lời ngắn nhưng trọn: thấy thế giới là trống không, g
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#15](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#15)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#15)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.16/pli/ms](https://suttacentral.net/snp5.16/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.16 (Dhp 170, P-Dhp 239-260, T 210.22, T 212.28, T 213.27, Uv 27; Tha Ap 542).

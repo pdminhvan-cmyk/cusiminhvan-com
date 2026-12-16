@@ -251,6 +251,6 @@ Một điểm về từ ngữ: "đồ lọc sữa" trong bản Việt dịch ch�
 - Pāḷi: [suttacentral.net/mn23/pli/ms](https://suttacentral.net/mn23/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn23/vi/minh_chau](https://suttacentral.net/mn23/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn23/en/sujato](https://suttacentral.net/mn23/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 477–497: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 477–497: [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Bài song tạng Hán tương đương: [SA1079 - Kinh Bạt-chẩn (Tạp A-hàm 1079)](/blog/sa1079-kinh-bat-chan/)
 - Trang kinh: [suttacentral.net/mn23](https://suttacentral.net/mn23)

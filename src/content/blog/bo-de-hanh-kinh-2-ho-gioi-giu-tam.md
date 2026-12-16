@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-Phẩm thứ ba của *Bồ-đề hành kinh* (T1662) mang tên Hộ giới (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_001" target="_blank" rel="noopener">CBETA T1662_001</a>). Các đoạn trích dưới đây ứng với chương 5 của bản Phạn *Bodhicaryāvatāra*, chương mà bản Phạn trên GRETIL kết bằng tên *saṃprajanyarakṣaṇa* (giữ gìn tỉnh giác) (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>) và bản Việt Hòa thượng Thích Trí Siêu gọi là Giữ Gìn Tâm Ý (<a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 5</a>). Như bài 1 đã nói, bản Hán ghi Bồ-tát Long Thọ tập tụng, còn truyền thống bản Phạn gán cho Tịch Thiên (<a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>).
+Phẩm thứ ba của *Bồ-đề hành kinh* (T1662) mang tên Hộ giới (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_001" target="_blank" rel="noopener">CBETA T1662_001</a>). Các đoạn trích dưới đây ứng với chương 5 của bản Phạn *Bodhicaryāvatāra*, chương mà bản Phạn trên GRETIL kết bằng tên *saṃprajanyarakṣaṇa* (giữ gìn tỉnh giác) (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>) và bản Việt Hòa thượng Thích Trí Siêu gọi là Giữ Gìn Tâm Ý (<a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 5</a>). Như bài 1 đã nói, bản Hán ghi Bồ-tát Long Thọ tập tụng, còn truyền thống bản Phạn gán cho Tịch Thiên (<a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Bodhicaryāvatāra</a>).
 
 Đây là bài 2/4. Chủ đề giữ tâm có thể đọc cùng [Chánh niệm](/tra-cuu/chanh-niem/) và [Bồ-tát giới](/tra-cuu/bo-tat-gioi/).
 
@@ -91,4 +91,4 @@ Tụng Phạn 5.13-14: *"bhūmiṃ chādayituṃ sarvāṃ kutaścarma bhaviṣy
 - **Hán văn:** CBETA, T32, no. 1662, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1662_001" target="_blank" rel="noopener">CBETA T1662_001</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>.
 - **Bản Việt đối chiếu:** HT. Trí Siêu dịch, *Bồ Tát Hạnh*, chương 5, <a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 5</a> (theo bản Phạn/Tạng). Phần dịch câu Hán là bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Bodhicaryāvatāra</a>.

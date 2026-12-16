@@ -13,7 +13,7 @@ faq:
   - { q: "Câu \"đừng chán nản, hãy tinh tấn\" của vua Janaka ở đâu?", a: "Ở Ja 52 (Tiểu Bổn sanh Janaka): \"Con người cần phải tinh tấn, bậc sáng suốt không nên chán nản.\" Bài kệ này cũng có trong chuyện lớn Mahājanaka (Ja 539)." }
   - { q: "Ja 59 và Ja 60 dạy điều gì?", a: "Sự chừng mực: đánh trống hay thổi tù và vừa phải thì được lợi, làm quá mức thì mất hết." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja51 đến ja60). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja51 đến ja60 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja51 đến ja60 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -155,6 +155,6 @@ Hai bài kệ Ja 55-56 đặc biệt vì dùng thẳng ngôn ngữ tu giải tho
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01b.htm](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja51](https://suttacentral.net/ja51/pli/ms), [ja52](https://suttacentral.net/ja52/pli/ms), [ja53](https://suttacentral.net/ja53/pli/ms), [ja54](https://suttacentral.net/ja54/pli/ms), [ja55](https://suttacentral.net/ja55/pli/ms), [ja56](https://suttacentral.net/ja56/pli/ms), [ja57](https://suttacentral.net/ja57/pli/ms), [ja58](https://suttacentral.net/ja58/pli/ms), [ja59](https://suttacentral.net/ja59/pli/ms), [ja60](https://suttacentral.net/ja60/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [budsas.net/uni/u-kinh-tieubo4/tb4-06.htm](http://budsas.net/uni/u-kinh-tieubo4/tb4-06.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-06.htm).

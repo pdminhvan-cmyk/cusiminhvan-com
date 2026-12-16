@@ -11,10 +11,10 @@ heroImage: "/images/posts/luan-du-gia-01-hero-v1.webp"
 heroAlt: "Du-già sư địa luận bài 1 - con đường quanh co dẫn lên núi trong sương, tranh mực nâu nhạt"
 faq:
   - { q: "Du-già sư địa luận gồm những địa nào?", a: "Luận mở đầu bằng mười bảy địa: năm thức thân tương ưng, ý, có tầm có tứ, không tầm chỉ tứ, không tầm không tứ, tam-ma-hí-đa, phi tam-ma-hí-đa, hữu tâm, vô tâm, văn sở thành, tư sở thành, tu sở thành, Thanh văn, Độc giác, Bồ-tát, hữu dư y và vô dư y." }
-  - { q: "Ai là tác giả Du-già sư địa luận?", a: "Bản Hán của Huyền Trang ghi Di-lặc Bồ-tát thuyết; theo [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/yogacara/), luận theo truyền thống thường được quy cho Vô Trước. Giới học thuật hiện nay phần lớn xem đây là tập hợp nhiều tầng văn bản soạn qua thời gian dài." }
+  - { q: "Ai là tác giả Du-già sư địa luận?", a: "Bản Hán của Huyền Trang ghi Di-lặc Bồ-tát thuyết; theo Stanford Encyclopedia of Philosophy, luận theo truyền thống thường được quy cho Vô Trước. Giới học thuật hiện nay phần lớn xem đây là tập hợp nhiều tầng văn bản soạn qua thời gian dài." }
   - { q: "Luận dài bao nhiêu và ai dịch?", a: "Bản Hán T1579 gồm 100 quyển, do Huyền Trang dịch. Mười bảy địa thuộc phần thứ nhất là Bản địa phần, chiếm quyển 1 đến 50." }
   - { q: "Có bản tiếng Việt không?", a: "Có. Bài này dùng bản của Thích Giác Phổ và Trần Phá Nhạc." }
-source: "CBETA, T30, no. 1579 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch; học thuật: Stanford Encyclopedia of Philosophy, Wikipedia"
+source: "CBETA, T30, no. 1579 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch; học thuật: Stanford Encyclopedia of Philosophy, giới nghiên cứu"
 draft: false
 index: false
 ---
@@ -23,7 +23,7 @@ index: false
 
 ## Tác giả và bản dịch
 
-Đầu bản Hán ghi 彌勒菩薩說 (Di-lặc Bồ-tát thuyết), 三藏法師玄奘奉詔譯 (Tam tạng Pháp sư Huyền Trang phụng chiếu dịch) (<a href="https://cbetaonline.dila.edu.tw/zh/T1579_001" target="_blank" rel="noopener">CBETA T1579_001</a>, p.279a05-a06). Ngoài bản Hán, luận thường được quy cho Vô Trước. Bộ Stanford Encyclopedia of Philosophy viết: "The Yogācārabhūmi is traditionally ascribed to Asaṅga (or, according to the Chinese tradition, to Asaṅga’s teacher, Maitreya)" (<a href="https://plato.stanford.edu/entries/yogacara/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy, Yogācāra</a>). Cùng mục ấy cho biết phần lớn học giả hiện nay xem luận là tập hợp nhiều tầng văn bản soạn trong một thời gian dài; <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Wikipedia, Yogācārabhūmi-Śāstra</a> cũng ghi như vậy. Site không chọn bên nào, chỉ ghi lại các quan điểm.
+Đầu bản Hán ghi 彌勒菩薩說 (Di-lặc Bồ-tát thuyết), 三藏法師玄奘奉詔譯 (Tam tạng Pháp sư Huyền Trang phụng chiếu dịch) (<a href="https://cbetaonline.dila.edu.tw/zh/T1579_001" target="_blank" rel="noopener">CBETA T1579_001</a>, p.279a05-a06). Ngoài bản Hán, luận thường được quy cho Vô Trước. Bộ Stanford Encyclopedia of Philosophy viết: "The Yogācārabhūmi is traditionally ascribed to Asaṅga (or, according to the Chinese tradition, to Asaṅga’s teacher, Maitreya)" (<a href="https://plato.stanford.edu/entries/yogacara/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy, Yogācāra</a>). Cùng mục ấy cho biết phần lớn học giả hiện nay xem luận là tập hợp nhiều tầng văn bản soạn trong một thời gian dài; <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Yogācārabhūmi-Śāstra</a> cũng ghi như vậy. Site không chọn bên nào, chỉ ghi lại các quan điểm.
 
 Đối chiếu tiếng Việt dùng **bản dịch của Ngài Thích Giác Phổ và cư sĩ Trần Phá Nhạc, Ngài Thích Lệ Quang hiệu đính** (NXB Thanh Niên), file PDF trên <a href="https://kinh.viengiac.info/Kinh_Luat_Luan/DuGiaSuDiaLuan/1_Tap_1/DuGiaSuDiaLuan%201%20Q1-6%20TRANG%2011-209.pdf" target="_blank" rel="noopener">Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch, Du Già Sư Địa Luận tập I, q.1-6 (Viên Giác, PDF)</a>. File là bản quét. Site chép theo bản ấy và chỉ sửa các lỗi nhận dạng chữ rõ ràng (dấu, chữ dính), không sửa lời dịch.
 
@@ -90,4 +90,4 @@ Các luận Duy Thức khác trên trang: [Nhiếp Đại thừa luận 1](/blog
 
 - **Hán văn:** CBETA, T30, no. 1579, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1579_001" target="_blank" rel="noopener">CBETA T1579_001</a> (CBETA, CC BY-NC-SA).
 - **Việt:** Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch, Ngài Thích Lệ Quang hiệu đính, <a href="https://kinh.viengiac.info/Kinh_Luat_Luan/DuGiaSuDiaLuan/1_Tap_1/DuGiaSuDiaLuan%201%20Q1-6%20TRANG%2011-209.pdf" target="_blank" rel="noopener">Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch, Du Già Sư Địa Luận tập I, q.1-6 (Viên Giác, PDF)</a>.
-- **Học thuật:** <a href="https://plato.stanford.edu/entries/yogacara/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy, Yogācāra</a>; <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Wikipedia, Yogācārabhūmi-Śāstra</a>.
+- **Học thuật:** <a href="https://plato.stanford.edu/entries/yogacara/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy, Yogācāra</a>; <a href="https://en.wikipedia.org/wiki/Yog%C4%81c%C4%81rabh%C5%ABmi-%C5%9A%C4%81stra" target="_blank" rel="noopener">Yogācārabhūmi-Śāstra</a>.

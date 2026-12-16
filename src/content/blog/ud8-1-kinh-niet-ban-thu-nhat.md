@@ -93,6 +93,6 @@ Ud 8.1 là một trong số rất ít đoạn kinh Pāli mô tả thẳng [Niế
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud8.1/pli/ms](https://suttacentral.net/ud8.1/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud8.1 (T210.36, T213.26, Uv 26).

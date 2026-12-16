@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 435 khuyên nên thân cận người như thế nào?", a: "Người có thể tin con và được con tin, biết lắng nghe và nhẫn nhịn; người không có việc làm sai trái bằng thân, bằng khẩu, bằng ý; người cư xử đúng pháp, không tự cao, có trí tuệ (kệ 1321-1323). Còn người tâm chao đảo như khỉ thì không nên gần." }
   - { q: "Theo Ja 434, sắc đẹp và sức mạnh do đâu mà có?", a: "Kệ 1318: nếu thọ hưởng dù chút ít mà bình yên, không do bạo lực, không hãm hại người khác thì sắc đẹp và sức mạnh sẽ có, vì không phải toàn bộ sắc đẹp chỉ do vật thực tạo thành." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja433 đến ja438). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-09.htm; Pāḷi Mahāsaṅgīti ja433 đến ja438 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja433 đến ja438 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -169,6 +169,6 @@ Ja 433 và Ja 436 là hai cảnh luyến ái: một vị ẩn sĩ suýt bỏ h�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-09.htm](https://tamtangpaliviet.net/VHoc/32/32-09.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-09.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja433](https://suttacentral.net/ja433/pli/ms), [ja434](https://suttacentral.net/ja434/pli/ms), [ja435](https://suttacentral.net/ja435/pli/ms), [ja436](https://suttacentral.net/ja436/pli/ms), [ja437](https://suttacentral.net/ja437/pli/ms), [ja438](https://suttacentral.net/ja438/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-06.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-06.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-06.htm).

@@ -81,6 +81,6 @@ Người hỏi là một vị già, sợ chết khi tâm còn mê. Đức Phật
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#16](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.17/pli/ms](https://suttacentral.net/snp5.17/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.17 (chỉ Cūḷaniddesa).

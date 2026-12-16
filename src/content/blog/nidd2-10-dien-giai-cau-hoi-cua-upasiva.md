@@ -95,6 +95,6 @@ Câu hỏi của Upasīva chạm đến điều nhiều người thắc mắc: b
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-05-06.htm](https://tamtangpaliviet.net/VHoc/36/36-05-06.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-05-06.htm).
 - Pāḷi: [suttacentral.net/cnd10/pli/ms](https://suttacentral.net/cnd10/pli/ms) (SuttaCentral chưa có bản Việt cho cnd10).
 - Kinh gốc: Kinh Tập Snp 5.7, xem bài [Snp 5.7 - Kinh Upasīva](/blog/snp5-7-kinh-upasiva/).

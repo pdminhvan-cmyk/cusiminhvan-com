@@ -75,6 +75,6 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 
 - Nguyên văn Hán: [SA 324](https://suttacentral.net/sa324/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 324](https://suttacentral.net/sa324/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 13: [budsas.net/uni/u-kinh-aham-tap/tap13.htm](https://budsas.net/uni/u-kinh-aham-tap/tap13.htm)
+- Bản in Tạp A-hàm quyển 13: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap13.htm)
 - Bài song tạng: [MN148 - Kinh Sáu Sáu](/blog/mn148-kinh-sau-sau-chachakka/)
 - Âm Hán-Việt do chuyển tự tự động, cần soát trước khi đăng.

@@ -87,6 +87,6 @@ Ud 8.1 mô tả Niết-bàn bằng những chữ không; Ud 8.2 nói vì sao đi
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud8.2/pli/ms](https://suttacentral.net/ud8.2/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud8.2 (T210.36, T212.27, T213.26, Uv 26).

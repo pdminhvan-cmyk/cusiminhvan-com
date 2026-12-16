@@ -65,7 +65,7 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 
 ## Hình ảnh tư liệu
 
-![Đài kỷ niệm sự kiện Phật giáo năm 1963 tại Huế (Ảnh: Lưu Ly, CC BY 3.0, Wikimedia Commons)](/images/references/tri-quang-02-hue-1963.webp)
+![Đài kỷ niệm sự kiện Phật giáo năm 1963 tại Huế (Ảnh: Lưu Ly, CC BY 3.0, bản gốc)](/images/references/tri-quang-02-hue-1963.webp)
 
 ## Niên biểu
 
@@ -85,8 +85,8 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 
 - **Nơi sinh:** tài liệu cũ ghi Đồng Hới, Quảng Bình; sau sắp xếp địa giới hành chính, một số trang ghi "Đồng Hới, Quảng Trị".
 - **Tuổi thọ:** báo chí ghi "95 năm trụ thế" (tuổi tròn) hoặc 97 tuổi (tuổi ta).
-- **Năm thọ Tỳ-kheo:** Wikipedia ghi "năm sau" khi học xong (tức 1945); *Tự truyện* là nguồn nên ưu tiên khi đối chiếu.
+- **Năm thọ Tỳ-kheo:** giới nghiên cứu ghi "năm sau" khi học xong (tức 1945); *Tự truyện* là nguồn nên ưu tiên khi đối chiếu.
 - **Vai trò chính trị:** xem mục "Các đánh giá trái chiều" - các nguồn Mỹ, Việt Nam Cộng hòa và miền Bắc mô tả khác nhau.
 
 ---
-*Nguồn:* Thích Trí Quang, *Trí Quang tự truyện* (2011); James McAllister, "'Only Religions Count in Vietnam': Thich Tri Quang and the Vietnam War", *Modern Asian Studies* 42/4 (2008); Robert Topmiller, *The Lotus Unleashed* (2006); Buswell - Lopez, *Princeton Dictionary of Buddhism* (2013), mục Thich Tri Quang; Wikipedia tiếng Việt, mục "Thích Trí Quang" (đối chiếu).
+*Nguồn:* Thích Trí Quang, *Trí Quang tự truyện* (2011); James McAllister, "'Only Religions Count in Vietnam': Thich Tri Quang and the Vietnam War", *Modern Asian Studies* 42/4 (2008); Robert Topmiller, *The Lotus Unleashed* (2006); Buswell - Lopez, *Princeton Dictionary of Buddhism* (2013), mục Thich Tri Quang; mục từ "Thích Trí Quang" (đối chiếu).

@@ -23,4 +23,4 @@ updated: 2026-10-24
 **Đối chiếu ngôn ngữ.** Pāḷi *visākho upāsako* · Việt "nam cư sĩ Visākha" (HT. Thích Minh Châu) · Hán <span class="han">鞞舍佉優婆夷</span> "Ưu-bà-di Tì-xá-khư" (Trung A-hàm 210, giới tính nữ).
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 44](https://suttacentral.net/mn44); Chú Giải Trung Bộ Kinh, bản Việt ([vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–851).
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 44](https://suttacentral.net/mn44); Chú Giải Trung Bộ Kinh, bản Việt ([bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–851).

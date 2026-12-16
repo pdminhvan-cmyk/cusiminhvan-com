@@ -95,6 +95,6 @@ Kinh Rắn đặt nền cho cả Kinh Tập: buông là việc tự nhiên của
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-01.htm](https://tamtangpaliviet.net/VHoc/29/29-01-01.htm)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-01-01.htm)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.1/pli/ms](https://suttacentral.net/snp1.1/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp1.1.

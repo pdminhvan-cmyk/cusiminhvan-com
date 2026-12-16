@@ -50,7 +50,7 @@ Người kể xưng "tôi" ở đây là Trần Nhân Tông. Câu "phản quan t
 
 ## Ý nghĩa
 
-Hành Trạng vừa là tiểu sử vừa là lời tri ân của học trò với thầy. Bài kết bằng các bài tán của môn đệ; bài tán của Trúc Lâm Đại Đầu-đà có trên Wikisource: [Tán Tuệ Trung thượng sĩ](/blog/tran-nhan-tong-tho-tan-tue-trung-thuong-si/).
+Hành Trạng vừa là tiểu sử vừa là lời tri ân của học trò với thầy. Bài kết bằng các bài tán của môn đệ; bài tán của Trúc Lâm Đại Đầu-đà có: [Tán Tuệ Trung thượng sĩ](/blog/tran-nhan-tong-tho-tan-tue-trung-thuong-si/).
 
 ## Tra cứu trong bài
 

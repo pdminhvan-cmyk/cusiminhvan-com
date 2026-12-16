@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao vua Sādhīna trong Ja 494 không ở lại cõi Trời?", a: "Theo kệ 2145-2147, vua xem sự thành đạt ở cõi Trời như vật vay mượn, do người khác ban cho; vua chỉ muốn phước tự mình làm ra, nên xin về cõi người để bố thí, tự chế ngự và rèn luyện." }
   - { q: "Mười hạng Bà-la-môn trong Ja 495 là những ai?", a: "Vidhura kể những người mang danh Bà-la-môn nhưng sống như thầy thuốc, người hầu, người thâu thuế, người đào gốc cây, thương buôn, đồ tể, kẻ giữ bò, thợ săn, thợ cạo; vua đều gạt đi. Hạng cuối là người có giới hạnh, ăn một bữa, không uống chất say, mới đáng thỉnh mời (kệ 2196-2198)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja493 đến ja496). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-14.htm; Pāḷi Mahāsaṅgīti ja493 đến ja496 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja493 đến ja496 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -203,6 +203,6 @@ Ja 494 và Ja 495 hỏi về phước và người xứng đáng nhận. Vua Sā
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-14.htm](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja493](https://suttacentral.net/ja493/pli/ms), [ja494](https://suttacentral.net/ja494/pli/ms), [ja495](https://suttacentral.net/ja495/pli/ms), [ja496](https://suttacentral.net/ja496/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-04.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-04.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-04.htm).

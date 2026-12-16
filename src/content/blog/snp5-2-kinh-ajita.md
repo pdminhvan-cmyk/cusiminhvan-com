@@ -85,6 +85,6 @@ Bốn câu hỏi ngắn đi từ chẩn đoán (vô minh, tham muốn, khổ) đ
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-01.htm#01](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#01)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#01)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.2/pli/ms](https://suttacentral.net/snp5.2/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.2 (không ghi nhận).

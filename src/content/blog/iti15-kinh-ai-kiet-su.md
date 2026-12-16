@@ -98,6 +98,6 @@ Hai kinh 14 và 15 là cặp đôi nền tảng của luân hồi: vô minh khi�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti15/pli/ms](https://suttacentral.net/iti15/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti15 (Snp 3.12, AN 4.9, Iti 105, Ja 493, SF199, T765.2).

@@ -102,6 +102,6 @@ Kinh chỉ ra ba bước sa ngã: muốn điều ác, gần bạn ác, và thỏ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti89/pli/ms](https://suttacentral.net/iti89/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti89 (Vin Cv 7, Uv 14).

@@ -100,6 +100,6 @@ Không chỉ Đức Phật mới đem lợi ích cho đời. Kinh xếp cạnh N
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti84/pli/ms](https://suttacentral.net/iti84/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti84 (T 765.138).

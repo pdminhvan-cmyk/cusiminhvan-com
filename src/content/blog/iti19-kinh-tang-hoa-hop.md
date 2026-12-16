@@ -99,6 +99,6 @@ Iti 18 và 19 cho thấy Tăng không chỉ là việc riêng của người xu�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti19/pli/ms](https://suttacentral.net/iti19/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti19 (AN 10.40, pli-tv-kd17, T765.10).

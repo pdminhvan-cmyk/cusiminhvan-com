@@ -120,5 +120,5 @@ Chi tiết *đợi nguội* (p.816a14: người thợ đúc biết đã hết n�
 
 - **Hán văn:** CBETA, T31, no. 1611 - quyển 1 <a href="https://cbetaonline.dila.edu.tw/zh/T1611_001" target="_blank" rel="noopener">CBETA T1611_001</a>, quyển 3 <a href="https://cbetaonline.dila.edu.tw/zh/T1611_003" target="_blank" rel="noopener">CBETA T1611_003</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Wikipedia, Ratnagotravibhāga</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Ratnagotravibhāga</a>.
 - **Đối chiếu:** AN 1.49-52 (<a href="https://suttacentral.net/an1.49-52" target="_blank" rel="noopener">AN 1.49-52 (SuttaCentral)</a>).

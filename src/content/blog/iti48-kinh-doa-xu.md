@@ -100,6 +100,6 @@ Kinh nhắm vào hai lỗi của người tu: giả làm người phạm hạnh,
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti48/pli/ms](https://suttacentral.net/iti48/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti48 (Dhp 306-319, Snp 3.10, Ud 4.8, Iti 91, Pli-tv-bu-vb-pj4, T210.30, T212.9, T213.8, T765.94, T765.95, Uv 8, Uv 9, Uv 11).

@@ -41,7 +41,7 @@ Bài tựa của Tăng Duệ, học trò La-thập, cho biết bản dịch khô
 <span class="kinh-cite">Hán: CBETA, T25n1509, tựa, p.57b22-b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T1509_001" target="_blank" rel="noopener">CBETA T1509_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Về tác giả, theo <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Wikipedia, Da Zhidu Lun</a>: truyền thống quy luận cho Bồ-tát Long Thọ, nhưng GS. Étienne Lamotte và Paul Demiéville cho rằng tác giả có lẽ là một vị tăng xuất thân Nhất thiết hữu bộ ở Tây Bắc Ấn, thông A-tỳ-đàm, về sau theo Đại thừa và Trung quán. Hikata Ryūshō cho rằng có một lõi cổ có thể của Bồ-tát Long Thọ cùng nhiều phần thêm vào; gần đây Chou Po-kan cho rằng luận mang dấu biên tập của Tăng Duệ. Cũng theo trang này, La-thập dịch đủ 34 quyển đầu và lược phần còn lại. Không có bản Phạn để đối chiếu.
+Về tác giả, theo <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Da Zhidu Lun</a>: truyền thống quy luận cho Bồ-tát Long Thọ, nhưng GS. Étienne Lamotte và Paul Demiéville cho rằng tác giả có lẽ là một vị tăng xuất thân Nhất thiết hữu bộ ở Tây Bắc Ấn, thông A-tỳ-đàm, về sau theo Đại thừa và Trung quán. Hikata Ryūshō cho rằng có một lõi cổ có thể của Bồ-tát Long Thọ cùng nhiều phần thêm vào; gần đây Chou Po-kan cho rằng luận mang dấu biên tập của Tăng Duệ. Cũng theo trang này, La-thập dịch đủ 34 quyển đầu và lược phần còn lại. Không có bản Phạn để đối chiếu.
 
 Bản Việt trích trong loạt bài là của HT. Thích Thiện Siêu (<a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>; số trang theo bản PDF). Loạt *Đại trí độ luận* chỉ chọn bốn chủ đề trong 100 quyển. Đây là bài 1/4.
 
@@ -115,4 +115,4 @@ Câu mở đầu đặt tin và trí thành một cặp: tin để *vào*, trí 
 
 - **Hán văn:** CBETA, T25, no. 1509, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1509_001" target="_blank" rel="noopener">CBETA T1509_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Siêu dịch, *Luận Đại Trí Độ*, Tập 1, <a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Wikipedia, Da Zhidu Lun</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Da Zhidu Lun</a>.

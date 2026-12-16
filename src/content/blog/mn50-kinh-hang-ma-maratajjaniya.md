@@ -335,7 +335,7 @@ Hình ảnh **lửa** ở đoạn cuối gói trọn giáo lý: quả báo khôn
 - Pāḷi: [suttacentral.net/mn50/pli/ms](https://suttacentral.net/mn50/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn50/vi/minh_chau](https://suttacentral.net/mn50/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn50/en/sujato](https://suttacentral.net/mn50/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 947–960: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 947–960: [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Hán — Trung A-hàm 131 (Kinh Hàng Ma): [suttacentral.net/ma131/lzh/taisho](https://suttacentral.net/ma131/lzh/taisho)
 - Bài song tạng (Hán) trên trang: [MA131 - Kinh Hàng Ma (Trung A-hàm 131)](/blog/ma131-kinh-hang-ma-hang-ma-kinh/)
 - Trang kinh: [suttacentral.net/mn50](https://suttacentral.net/mn50)

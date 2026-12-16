@@ -22,7 +22,7 @@ definition: |
 origin: |
   Có ba hệ thống phán giáo được biết nhiều nhất: [ngũ thời bát giáo](/tra-cuu/ngu-thoi-bat-giao/) của tông Thiên Thai, [tam thời giáo](/tra-cuu/tam-thoi-giao/) của Pháp Tướng (Duy Thức) dựa trên kinh Giải Thâm Mật, và [Hoa Nghiêm ngũ giáo](/tra-cuu/hoa-nghiem-ngu-giao/) của Pháp Tạng. Mỗi hệ thống đặt kinh căn bản của tông mình ở đỉnh.
 
-  Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Wikipedia, Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
+  Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
 sources:
   - kinh: "Pháp Hoa huyền nghĩa (T1716), Trí Khải giảng"
     ref: "q1 tr. 683b; q10 tr. 806a"
@@ -39,7 +39,7 @@ sources:
   - kinh: "Trung Bộ, Kinh Ví Dụ Con Rắn (MN 22)"
     ref: "ví dụ chiếc bè"
     url: "https://suttacentral.net/mn22/vi/minh_chau"
-  - kinh: "Wikipedia, Zhiyi"
+  - kinh: "Zhiyi"
     ref: "Sekiguchi Shindai về ngũ thời bát giáo"
     url: "https://en.wikipedia.org/wiki/Zhiyi"
 relatedTerms: ["ngu-thoi-bat-giao", "ngu-thoi", "hoa-nghi-tu-giao", "hoa-phap-tu-giao", "tam-thoi-giao", "hoa-nghiem-ngu-giao", "don-giao-tiem-giao", "lieu-nghia", "chuyen-phap-luan", "phuong-tien", "kinh-phap-hoa"]

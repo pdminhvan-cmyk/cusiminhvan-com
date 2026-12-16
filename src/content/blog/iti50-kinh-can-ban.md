@@ -96,6 +96,6 @@ Kệ dùng hình ảnh cây lau ra quả thì tự chết: tham sân si mọc t�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti50/pli/ms](https://suttacentral.net/iti50/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti50 (SN 3.2, SN 3.23, Cnd 23, Mnd 1, Mnd 14, Mnd 16, G3dhp 61-70).

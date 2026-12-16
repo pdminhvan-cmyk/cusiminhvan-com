@@ -98,6 +98,6 @@ Kinh không nói nói láo là tội nặng nhất mà nói nó mở cửa: ai �
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti25/pli/ms](https://suttacentral.net/iti25/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti25 (Dhp 167-178, PDhp 278-305, T210.21, T212.10, T213.9, Uv 9, Uv-kg 9, Uvs 9, T765.56).

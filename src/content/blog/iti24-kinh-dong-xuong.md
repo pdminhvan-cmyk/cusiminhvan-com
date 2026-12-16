@@ -101,6 +101,6 @@ Hình ảnh đống xương không nhằm gây sợ mà để đo độ dài c�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti24/pli/ms](https://suttacentral.net/iti24/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti24 (SN 15.10, SA 947, SA-2 340, SA-3 11, EA-2 30, T765.3, Dhp 179-196, Thig 7.2, 7.3, 13.3, 13.4, Thag 21.1, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Divy; nhắc đến trong Ne 37, Kv 1.1).

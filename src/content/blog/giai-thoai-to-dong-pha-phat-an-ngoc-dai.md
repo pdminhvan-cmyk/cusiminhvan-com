@@ -10,7 +10,7 @@ author: "Phổ Tế (biên tập Ngũ đăng hội nguyên, đời Tống)"
 work: "Ngũ đăng hội nguyên, quyển 16"
 heroImage: "/images/posts/giai-thoai-to-dong-pha-phat-an-ngoc-dai-hero-v1.webp"
 heroAlt: "Thiền sư ngồi thiền bất động dưới tán rừng cổ thụ, minh họa giai thoại bát phong xuy bất động của Tô Đông Pha và Phật Ấn"
-source: "Chuyện đai ngọc: Ngũ đăng hội nguyên q.16, CBETA X80n1565, tr. 331ca–b, https://cbetaonline.dila.edu.tw/zh/X1565_016 (văn bản lấy qua API CBETA https://cbdata.dila.edu.tw/stable/juans?work=X1565&juan=16), kiểm 28/11/2026. Giai thoại bát phong: bản kể hiện đại, ví dụ https://www.ctworld.org.tw/disciple/feeling/174.htm, không tìm thấy trong sách Tống. Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site."
+source: "Chuyện đai ngọc: Ngũ đăng hội nguyên q.16, CBETA X80n1565, tr. 331ca–b, https://cbetaonline.dila.edu.tw/zh/X1565_016 (văn bản lấy qua API CBETA https://cbdata.dila.edu.tw/stable/juans?work=X1565&juan=16), kiểm 28/11/2026. Giai thoại bát phong: bản kể hiện đại, ví dụ, không tìm thấy trong sách Tống. Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site."
 faq:
   - q: "Chuyện 'bát phong xuy bất động, nhất thí đả quá giang' có thật không?"
     a: "Chưa tìm thấy trong sách đời Tống. Đây là giai thoại truyền khẩu, chỉ thấy trong các bản kể hiện đại. Chuyện có ghi chép sớm hơn là chuyện Tô Đông Pha thua đai ngọc, chép trong Ngũ đăng hội nguyên."

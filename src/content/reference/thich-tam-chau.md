@@ -20,7 +20,7 @@ related:
 updated: 2026-12-15
 ---
 
-![Chân dung Đại lão Hòa thượng Thích Tâm Châu (Ảnh tư liệu, Wikimedia Commons, phạm vi công cộng)](/images/references/tam-chau-01-chan-dung.webp)
+![Chân dung Đại lão Hòa thượng Thích Tâm Châu (Ảnh tư liệu, bản gốc, phạm vi công cộng)](/images/references/tam-chau-01-chan-dung.webp)
 
 > **Tóm tắt nhanh:** Hòa thượng Thích Tâm Châu (1921-2015), thế danh Doãn Văn Hoành, sinh ở Ninh Bình. Xuất gia năm 11 tuổi, trưởng thành trong Phật giáo miền Bắc, Ngài vào Nam năm 1954 và là một trong những vị lãnh đạo chủ chốt của Phật giáo miền Nam thập niên 1960: **Chủ tịch Ủy ban Liên phái bảo vệ Phật giáo** năm 1963, **Viện trưởng đầu tiên Viện Hóa Đạo** của Giáo hội Phật giáo Việt Nam Thống nhất (1964-1967), người dựng Việt Nam Quốc Tự. Sau 1975 Ngài hoằng pháp ở Pháp và Canada, làm Thượng thủ Giáo hội Phật giáo Việt Nam trên Thế giới. Ngài dịch nhiều kinh, trong đó có **Kinh Bách Dụ**.
 
@@ -55,7 +55,7 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 
 ## Hình ảnh tư liệu
 
-![Bảo tháp Việt Nam Quốc Tự, Sài Gòn (Ảnh: Phương Huy, CC BY-SA 4.0, Wikimedia Commons)](/images/references/tam-chau-02-viet-nam-quoc-tu.webp)
+![Bảo tháp Việt Nam Quốc Tự, Sài Gòn (Ảnh: Phương Huy, CC BY-SA 4.0, bản gốc)](/images/references/tam-chau-02-viet-nam-quoc-tu.webp)
 
 ## Niên biểu
 
@@ -79,4 +79,4 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 - **Đánh giá về sự chia rẽ hai khối:** *Bạch thư* 1993 của Ngài và các tài liệu phía Ấn Quang trình bày khác nhau; trang này chỉ ghi nhận có sự khác biệt.
 
 ---
-*Nguồn:* Giáo hội Phật giáo Việt Nam trên Thế giới, *Tiểu sử Đại lão Hòa thượng Thích Tâm Châu* (2015); Thích Tâm Châu, *Bạch thư về vấn đề chia rẽ giữa Ấn Quang với Việt Nam Quốc Tự* (1993); Thư mục trước tác của Hòa thượng Thích Tâm Châu (trang Giáo hội, lưu trữ 2008); Wikipedia tiếng Việt, mục "Thích Tâm Châu" (đối chiếu).
+*Nguồn:* Giáo hội Phật giáo Việt Nam trên Thế giới, *Tiểu sử Đại lão Hòa thượng Thích Tâm Châu* (2015); Thích Tâm Châu, *Bạch thư về vấn đề chia rẽ giữa Ấn Quang với Việt Nam Quốc Tự* (1993); Thư mục trước tác của Hòa thượng Thích Tâm Châu (trang Giáo hội, lưu trữ 2008); mục từ "Thích Tâm Châu" (đối chiếu).

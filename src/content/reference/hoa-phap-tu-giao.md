@@ -30,7 +30,7 @@ sources:
   - kinh: "Pháp Hoa huyền nghĩa (T1716), Trí Khải giảng"
     ref: "q10"
     url: "https://cbetaonline.dila.edu.tw/zh/T1716_010"
-  - kinh: "Wikipedia, Zhiyi"
+  - kinh: "Zhiyi"
     ref: "Sekiguchi Shindai"
     url: "https://en.wikipedia.org/wiki/Zhiyi"
 relatedTerms: ["ngu-thoi-bat-giao", "hoa-nghi-tu-giao", "ngu-thoi", "phan-giao", "tam-tang", "thanh-van", "doc-giac-phat", "bo-tat", "nhat-thua", "tam-thua"]
@@ -49,7 +49,7 @@ Chữ *tạng giáo* là cách gọi của tông Thiên Thai. Kinh A-hàm và [T
 
 ### Sử học hiện đại
 
-Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Wikipedia, Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
+Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
 
 > *Lưu ý khi đọc:* Bốn giáo là bậc thang trong hệ thống của một tông. Đọc kinh Pāḷi bằng nhãn *tạng giáo* dễ hiểu lệch lời Phật; nên đọc chính văn trước, rồi mới xem tông phái xếp nó ở đâu.
 

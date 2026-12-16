@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Sumukha không bay đi khi chim chúa dính bẫy?", a: "Kệ 3826-3834: Sumukha nói đã kề cận chim chúa khi hạnh phúc thì không thể bỏ rơi khi khổ đau; chết cùng chim chúa tốt hơn sống mà không có chim chúa; và không bỏ rơi bạn bè trong cơn hoạn nạn \"là pháp của các bậc thiện nhân\"." }
   - { q: "Gã thợ săn trong Ja 533 đã làm gì với hai con chim?", a: "Kệ 3850-3857: gã cho Sumukha đi, rồi khi Sumukha xin chết thay, gã thả luôn chim chúa. Theo lời Sumukha, gã đưa hai chim không bị giam cầm đến trình đức vua (3861-3865) và được vua ban nhiều của cải (3894-3895)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja533). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80a.htm; Pāḷi Mahāsaṅgīti ja533 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja533 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -159,6 +159,6 @@ Phần ở triều đình cho thấy một nét khác của Sumukha: biết lúc
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-80a.htm](https://tamtangpaliviet.net/VHoc/33/33-80a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-80a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja533](https://suttacentral.net/ja533/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-05.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-05.htm).

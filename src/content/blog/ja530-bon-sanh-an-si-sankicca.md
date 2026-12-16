@@ -13,7 +13,7 @@ faq:
   - { q: "Ẩn sĩ Saṅkicca kể tên tám địa ngục nào?", a: "Kệ 3589-3590: Sañjīva, Kāḷasutta, Saṅghāta, hai địa ngục Roruva, Mahāvīci, Tapana và Patāpana; mỗi địa ngục bằng mười sáu địa ngục Ussada." }
   - { q: "Vì sao Ja 530 khuyên không được công kích các vị ẩn sĩ?", a: "Kệ 3599-3604 ví các vị đạo sĩ khổ hạnh như con rắn có nọc độc không nên công kích, rồi kể Ajjuna, vua Daṇḍakī, vua xứ Mejjha, các con của Andhakaveṇhu và vua Cetiya đều bị tiêu diệt sau khi công kích hoặc có tâm ý xấu xa với các vị ẩn sĩ." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja530). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-60.htm; Pāḷi Mahāsaṅgīti ja530 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja530 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -136,6 +136,6 @@ Các kệ cũng cho thấy lối nhìn của Bổn Sanh về nghiệp: mỗi lo�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-60.htm](https://tamtangpaliviet.net/VHoc/33/33-60.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-60.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja530](https://suttacentral.net/ja530/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-03.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-03.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-03.htm).

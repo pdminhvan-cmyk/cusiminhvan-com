@@ -13,7 +13,7 @@ faq:
   - { q: "Kệ \"bụi tung ngược gió\" trong Ja 367 nói gì?", a: "Kẻ nào làm điều xấu xa đến người trong sạch, không ô nhiễm, điều ác ấy quay lại nung nấu chính kẻ ngu, như bụi li ti tung ra ngược gió. SuttaCentral ghi song song Pháp Cú 125." }
   - { q: "Bánh xe trong Ja 369 tượng trưng cho gì?", a: "Theo kệ, bánh xe quay trên đầu kẻ bị ước muốn hành hạ: ước muốn quá to lớn khó lấp đầy, ai thèm muốn như vậy thì mang bánh xe trên đầu." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja366 đến ja370). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja366 đến ja370 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja366 đến ja370 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -132,6 +132,6 @@ Ja 368 dạy thái độ trước nghịch cảnh: làm hết sức bằng phư�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-05.htm](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja366](https://suttacentral.net/ja366/pli/ms), [ja367](https://suttacentral.net/ja367/pli/ms), [ja368](https://suttacentral.net/ja368/pli/ms), [ja369](https://suttacentral.net/ja369/pli/ms), [ja370](https://suttacentral.net/ja370/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-11.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).

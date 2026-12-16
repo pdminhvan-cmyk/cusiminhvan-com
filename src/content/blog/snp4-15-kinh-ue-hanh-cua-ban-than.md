@@ -97,6 +97,6 @@ Kinh nối hình ảnh mũi tên của [Snp 3.8](/blog/snp3-8-kinh-mui-ten/) v�
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-09.htm#15](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#15)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#15)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.15/pli/ms](https://suttacentral.net/snp4.15/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.15 (T 198).

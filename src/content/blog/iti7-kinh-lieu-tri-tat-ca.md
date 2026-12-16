@@ -98,6 +98,6 @@ Kinh nối hai loại kinh trong bộ: loại dạy bỏ và loại dạy biết
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti7/pli/ms](https://suttacentral.net/iti7/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti7 (SN 35.26, T765.49; nhắc đến trong Kv 2.2).

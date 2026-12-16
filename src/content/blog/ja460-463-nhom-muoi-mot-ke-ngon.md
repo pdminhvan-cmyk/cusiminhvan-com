@@ -13,7 +13,7 @@ faq:
   - { q: "Rāma trong Ja 461 giải thích vì sao không khóc cha?", a: "Vì khóc lóc không giữ lại được người đã mất, chỉ làm mình gầy ốm; ai sanh ra cũng có cái chết như trái chín luôn có thể rụng, nên người trí dập tắt sầu muộn như lấy nước dập lửa (kệ 1615-1621)." }
   - { q: "Suppāraka trong Ja 463 cứu con tàu bằng gì?", a: "Bằng một lời nói chân thật: từ khi biết nhớ, ông không cố tình hãm hại một sinh mạng nào, và nguyện do lời ấy con tàu quay về an toàn (kệ 1649)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja460 đến ja463). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-11.htm; Pāḷi Mahāsaṅgīti ja460 đến ja463 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja460 đến ja463 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -145,6 +145,6 @@ Ja 462 cho thấy vì sao một vị vua được lòng người: khiêm tốn t
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-11.htm](https://tamtangpaliviet.net/VHoc/32/32-11.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-11.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja460](https://suttacentral.net/ja460/pli/ms), [ja461](https://suttacentral.net/ja461/pli/ms), [ja462](https://suttacentral.net/ja462/pli/ms), [ja463](https://suttacentral.net/ja463/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-10.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-10.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-10.htm).

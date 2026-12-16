@@ -87,4 +87,4 @@ Hai trí sau hướng ra ngoài: Diệu quán sát trí phân biệt đúng tự
 
 - **Hán văn:** CBETA, T31, no. 1585, quyển 10, <a href="https://cbetaonline.dila.edu.tw/zh/T1585_010" target="_blank" rel="noopener">CBETA T1585_010</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Siêu dịch, *Thành Duy Thức Luận*, <a href="https://phapthihoi.org/kinh/Ebooks/Duy-Thuc-Tong/Luan/Thanh-Duy-Thuc-Luan-HT-Thien-Sieu-Dich.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Thành Duy Thức Luận (PDF)</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Cheng_Weishi_Lun" target="_blank" rel="noopener">Wikipedia, Cheng Weishi Lun</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Cheng_Weishi_Lun" target="_blank" rel="noopener">Cheng Weishi Lun</a>.

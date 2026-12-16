@@ -98,6 +98,6 @@ Ba căn vẽ ra con đường hiểu biết từ lúc mới vào đạo đến l
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti62/pli/ms](https://suttacentral.net/iti62/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti62 (AN 3.85, AN 4.16, Iti 102, Pe 3, T 765.132).

@@ -11,7 +11,7 @@ heroImage: "/images/posts/luan-diem-trieu-da-va-bac-thuoc-lan-thu-nhat-hero-v1.w
 heroAlt: "Minh họa bài Luận điểm: Triệu Đà và thời Bắc thuộc lần thứ nhất"
 faq:
   - { q: "Lê Mạnh Thát nói gì về Triệu Đà?", a: "Ông cho rằng Triệu Đà không đánh chiếm nước ta; nước ta độc lập đến năm 43." }
-source: "Wikipedia tiếng Việt, mục Lê Mạnh Thát · Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta · Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1"
+source: "mục từ Lê Mạnh Thát · Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta · Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1"
 draft: false
 index: false
 ---
@@ -20,15 +20,15 @@ index: false
 
 ## Bối cảnh
 
-Luận điểm được nêu từ sách 1972 (phụ lục tư liệu cổ sử trích Sử ký, Tiền Hán thư) và được Wikipedia tóm lược theo loạt bài báo Thanh Niên năm 2008.
+Luận điểm được nêu từ sách 1972 (phụ lục tư liệu cổ sử trích Sử ký, Tiền Hán thư) và được giới nghiên cứu tóm lược theo loạt bài báo Thanh Niên năm 2008.
 
 ## Lập luận về sử liệu
 
 Tác giả nhận xét chuyện Triệu Đà đánh An Dương Vương dựa vào bốn tài liệu như Giao châu ngoại vực ký, Quảng Châu ký, Nam Việt chí, Nhật Nam truyện, phần lớn không rõ nguồn gốc. Còn Sử ký và Tiền Hán thư không chép việc ấy, lại cho biết khi Triệu Đà và con cháu làm vua Nam Việt, nước ta vẫn có vua riêng. Lá thư Triệu Đà gửi Hán Văn đế khoảng năm 179 trước Công nguyên được ông dùng làm chứng cứ.
 
-<div class="kinh"><div class="kinh-head">Wikipedia tiếng Việt - Wikipedia tiếng Việt, mục Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">mục từ Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Nước ta từ thời Hùng Vương vẫn là một nước độc lập kéo dài cho đến năm 43, nghĩa là giai đoạn Bắc thuộc lần thứ nhất không tồn tại.</p>
-<span class="kinh-cite">Trích: Wikipedia tiếng Việt, mục Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: mục từ Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Luật Việt thời Mã Viện
 
@@ -36,7 +36,7 @@ Tác giả còn dẫn Hậu Hán thư chép việc Mã Viện tâu luật Việt
 
 ## Quan điểm khác và tranh luận
 
-Luận điểm đi ngược cách chép truyền thống từ Đại Việt sử lược, Đại Việt sử ký toàn thư. Wikipedia tiếng Việt ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác. Cũng theo Wikipedia, chính tác giả thừa nhận sự kiện trong sử chính thống Trung Quốc không nên được tin cậy hoàn toàn, nhưng vẫn đáng tin hơn các tài liệu xuất hiện sau Sử ký hàng trăm năm.
+Luận điểm đi ngược cách chép truyền thống từ Đại Việt sử lược, Đại Việt sử ký toàn thư. giới nghiên cứu ghi ý kiến nhà sử học Dương Trung Quốc: các phát hiện kiểu này cần được xét trên độ tin cậy của sử liệu, phương pháp phân tích và đặt trong tổng thể các nguồn khác, không thể chỉ dựa vào một bộ kinh mà phủ định đơn giản những nguồn sử liệu khác. Cũng theo giới nghiên cứu, chính tác giả thừa nhận sự kiện trong sử chính thống Trung Quốc không nên được tin cậy hoàn toàn, nhưng vẫn đáng tin hơn các tài liệu xuất hiện sau Sử ký hàng trăm năm.
 
 ## Tra cứu trong bài
 
@@ -51,7 +51,7 @@ Luận điểm đi ngược cách chép truyền thống từ Đại Việt sử
 
 ## Nguồn tham khảo
 
-- Wikipedia tiếng Việt, mục Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn2.htm" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

@@ -93,6 +93,6 @@ Kinh là một bản liệt kê phẩm chất của người xuất gia, sắp t
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm#13](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#13)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#13)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.13/pli/ms](https://suttacentral.net/snp2.13/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.13 (chỉ có Pe 2 nhắc đến).

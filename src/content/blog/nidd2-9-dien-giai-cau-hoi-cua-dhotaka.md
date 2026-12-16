@@ -95,6 +95,6 @@ Câu hỏi của Dhotaka cho thấy rõ tinh thần tự lực trong lời Phậ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-05-06.htm](https://tamtangpaliviet.net/VHoc/36/36-05-06.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-05-06.htm).
 - Pāḷi: [suttacentral.net/cnd9/pli/ms](https://suttacentral.net/cnd9/pli/ms) (SuttaCentral chưa có bản Việt cho cnd9).
 - Kinh gốc: Kinh Tập Snp 5.6, xem bài [Snp 5.6 - Kinh Dhotaka](/blog/snp5-6-kinh-dhotaka/).

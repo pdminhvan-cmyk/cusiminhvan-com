@@ -111,7 +111,7 @@ Bản Hán khác SA1032 (cũng về Cấp Cô Độc lâm chung, Xá-lợi-phấ
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 593): [SA 593 — SuttaCentral](https://suttacentral.net/sa593/lzh/taisho)
 - Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 593 — SuttaCentral](https://suttacentral.net/sa593/vi/tue_sy-thang)
-- Bản in Tạp A-hàm quyển 22: [budsas.net/uni/u-kinh-aham-tap/tap22.htm](https://budsas.net/uni/u-kinh-aham-tap/tap22.htm)
+- Bản in Tạp A-hàm quyển 22: [bản gốc](https://budsas.net/uni/u-kinh-aham-tap/tap22.htm)
 - Bài song tạng: [MN143 - Kinh Giáo Giới Cấp Cô Độc](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/)
 - Danh mục kinh tương đương: [suttacentral.net/sa593](https://suttacentral.net/sa593) (tra ngày 04/12/2026)
 - Âm Hán-Việt do chuyển tự tự động, đã soát thuật ngữ chính.

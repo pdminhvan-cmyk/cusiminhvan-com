@@ -13,7 +13,7 @@ faq:
   - { q: "Câu \"Con người cần phải hy vọng\" trong Ja 539 nằm ở đâu?", a: "Kệ 4455-4456: \"Con người cần phải hy vọng, bậc sáng suốt không nên chán nản\"; kệ 4457-4458 đổi thành \"cần phải nỗ lực\". Kệ 4459-4460 nói không nên cắt đứt niềm hy vọng, vì việc không nghĩ đến lại xảy ra, việc được nghĩ đến lại tiêu hoại." }
   - { q: "Hai cây xoài dạy nhà vua điều gì?", a: "Kệ 4591-4595: cây xoài có trái bị hủy hoại, cây không có trái vẫn còn; nhà vua nghĩ vương quyền cũng có nhiều chông gai như cây có trái, và nói \"Cây xoài có trái và cây không có trái ấy, cả hai đều là bậc đạo sư của ta\"." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja539). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-539.htm; Pāḷi Mahāsaṅgīti ja539 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja539 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -224,6 +224,6 @@ Hình ảnh trung tâm là hai cây xoài: cây có trái bị phá vì có trá
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [tamtangpaliviet.net/VHoc/34/34-539.htm](https://tamtangpaliviet.net/VHoc/34/34-539.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/34/34-539.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja539](https://suttacentral.net/ja539/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-06.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-06.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-06.htm).

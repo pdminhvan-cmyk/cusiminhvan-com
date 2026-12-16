@@ -25,7 +25,7 @@ index: false
 
 Đây là bài 1/6 của loạt Đại thừa khởi tín luận. Bản dùng ở đây là T1666 trong Đại Chánh tạng, một quyển, đề *Mã Minh Bồ-tát tạo, Lương Tây Ấn Độ Tam tạng pháp sư Chân Đế dịch*; Taishō còn bản thứ hai T1667 do Thật-xoa-nan-đà dịch. Toàn luận chỉ hơn mười một nghìn chữ Hán nhưng là nền cho Hoa Nghiêm, Thiền và Tịnh độ ở Đông Á. Phần Việt trích từ bản **Chân Hiền Tâm dịch và giải**.; mỗi khối ghi link tới đúng trang nguồn.
 
-**Ghi chú học thuật.** Lời tựa của Trí Khải in kèm bản Ngài Chân Đế (T32n1666, p.575a06-b05) kể Bồ-tát Mã Minh soạn luận khoảng sáu trăm năm sau Phật nhập diệt và Ngài Chân Đế dịch thời nhà Lương. Học giới hiện đại không đồng thuận: không có bản Phạn nào còn lại, nhiều học giả cho rằng luận được soạn tại Trung Hoa thế kỷ 6, có người quy cho Ngài Chân Đế hay học trò của ông, có người (như Takasaki Jikidō) nhấn mạnh nguồn gốc Ấn Độ trong tư tưởng Như Lai tạng của luận. Xem tổng hợp ở <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Wikipedia, Awakening of Faith in the Mahayana</a>. Loạt bài này trình bày luận như một văn bản triết học Phật giáo Đông Á, không tuyên bố tác giả.
+**Ghi chú học thuật.** Lời tựa của Trí Khải in kèm bản Ngài Chân Đế (T32n1666, p.575a06-b05) kể Bồ-tát Mã Minh soạn luận khoảng sáu trăm năm sau Phật nhập diệt và Ngài Chân Đế dịch thời nhà Lương. Học giới hiện đại không đồng thuận: không có bản Phạn nào còn lại, nhiều học giả cho rằng luận được soạn tại Trung Hoa thế kỷ 6, có người quy cho Ngài Chân Đế hay học trò của ông, có người (như Takasaki Jikidō) nhấn mạnh nguồn gốc Ấn Độ trong tư tưởng Như Lai tạng của luận. Xem tổng hợp ở <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Awakening of Faith in the Mahayana</a>. Loạt bài này trình bày luận như một văn bản triết học Phật giáo Đông Á, không tuyên bố tác giả.
 
 ## Kệ quy kính
 
@@ -120,5 +120,5 @@ Bộ ba thể, tướng, dụng về sau thành khung tư duy phổ biến của
 
 - **Hán văn:** CBETA, T32, no. 1666, 大乘起信論 - <a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** Chân Hiền Tâm dịch và giải, *Đại Thừa Khởi Tín Luận*, đăng tại <a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam" target="_blank" rel="noopener">bản gốc</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Wikipedia, Awakening of Faith in the Mahayana</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Awakening of Faith in the Mahayana</a>.
 - **Đối chiếu:** AN 1.49-52 (<a href="https://suttacentral.net/an1.49-52" target="_blank" rel="noopener">AN 1.49-52 (SuttaCentral)</a>), MN 1.

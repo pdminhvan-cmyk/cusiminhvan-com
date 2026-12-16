@@ -76,6 +76,6 @@ Người hỏi muốn biết giải thoát trông ra sao, như thể nó là m�
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-05-09.htm#09](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#09)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#09)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp5.10/pli/ms](https://suttacentral.net/snp5.10/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp5.10 (chỉ Cūḷaniddesa).

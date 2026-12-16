@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 503 nói gì về việc thân cận người xấu?", a: "Kệ 2508-2513: khi thân cận người nào thì ta trở thành như người ấy; như mũi tên tẩm độc làm nhiễm túi tên, như cá thối bọc bằng cỏ thì cỏ cũng hôi, gỗ thơm bọc bằng lá thì lá cũng thơm; vì thế người sáng suốt nên thân cận bậc thiện nhân." }
   - { q: "Đôi nhân điểu trong Ja 504 khóc vì điều gì?", a: "Theo kệ 2521-2532, chỉ vì một đêm bị nước sông dâng ngăn cách, hai người phải đứng hai bên bờ nhìn nhau; họ tiếc đêm ấy đã gần bảy trăm năm trong tuổi thọ một ngàn năm của mình." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja502 đến ja505). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-20a.htm, tamtangpaliviet.net/VHoc/33/33-20b.htm; Pāḷi Mahāsaṅgīti ja502 đến ja505 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja502 đến ja505 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -204,6 +204,6 @@ Ja 504 và Ja 505 nhắc về thời gian và sự vội vàng. Đôi nhân đi�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-20a.htm](https://tamtangpaliviet.net/VHoc/33/33-20a.htm), [tamtangpaliviet.net/VHoc/33/33-20b.htm](https://tamtangpaliviet.net/VHoc/33/33-20b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-20a.htm), [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-20b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja502](https://suttacentral.net/ja502/pli/ms), [ja503](https://suttacentral.net/ja503/pli/ms), [ja504](https://suttacentral.net/ja504/pli/ms), [ja505](https://suttacentral.net/ja505/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [budsas.net/uni/u-kinh-tieubo8/tb8-05.htm](http://budsas.net/uni/u-kinh-tieubo8/tb8-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-05.htm).

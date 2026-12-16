@@ -101,6 +101,6 @@ Bộ kinh khép lại bằng một bài giải thích danh hiệu Như Lai. Ngà
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti112/pli/ms](https://suttacentral.net/iti112/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti112 (AN 4.23, MA 137).

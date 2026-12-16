@@ -19,4 +19,4 @@ updated: 2026-10-23
 **Trong MN18.** Ông là người đặt câu hỏi mở đầu kinh: "Sa-môn có quan điểm thế nào, giảng thuyết những gì?" Chú giải cho biết ông thuộc nhóm thân [Devadatta](/tra-cuu/devadatta/), đến hỏi với tâm không cầu học, chỉ chào xã giao chứ không đảnh lễ. Khi nghe Thế Tôn đáp rằng Ngài "không tranh luận với một ai ở đời", ông lắc đầu, lè lưỡi, nhíu trán nổi ba đường nhăn rồi chống gậy bỏ đi — cử chỉ bày tỏ sự không chấp nhận.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn18). Phần Chú giải trích theo bản Việt *Chú Giải Trung Bộ Kinh* (vietheravada.net).
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn18). Phần Chú giải trích theo bản Việt *Chú Giải Trung Bộ Kinh* (<a href="https://vietheravada.net" target="_blank" rel="noopener">bản gốc</a>).

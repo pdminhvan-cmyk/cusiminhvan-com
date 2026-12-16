@@ -105,6 +105,6 @@ Kinh Một Cách Nhanh Chóng cho thấy an tịnh không phải trạng thái h
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-14.htm](https://tamtangpaliviet.net/VHoc/35/35-14.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-14.htm).
 - Pāḷi: [suttacentral.net/mnd14/pli/ms](https://suttacentral.net/mnd14/pli/ms) (SuttaCentral chưa có bản Việt cho mnd14).
 - Kinh gốc: Kinh Tập Snp 4.14, xem bài [Snp 4.14 - Kinh Một Cách Nhanh Chóng](/blog/snp4-14-kinh-mot-cach-nhanh-chong/).

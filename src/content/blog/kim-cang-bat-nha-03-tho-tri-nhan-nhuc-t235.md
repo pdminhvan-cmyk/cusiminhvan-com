@@ -142,4 +142,4 @@ Nhẫn ở đây không phải nén chịu, mà là thấy rõ cơn giận cũng
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 749c23–750c06 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">Thư Viện Hoa Sen</a>. Chính tả giữ theo nguồn.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Phật nói Kinh Kim-Cang Bát-nhã Ba-la-mật" — trích từ <a href="https://linhsontu.com/detail/kinh-kim-cang-bat-nha-ba-la-mat.html" target="_blank" rel="noopener">bản gốc</a>; cùng bản đăng tại <a href="https://www.thuvienhoasen.org/a758/kinh-kim-cang-bat-nha-ba-la-mat" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.

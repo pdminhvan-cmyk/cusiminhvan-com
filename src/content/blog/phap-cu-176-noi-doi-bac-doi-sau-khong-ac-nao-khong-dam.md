@@ -74,7 +74,7 @@ Tích truyện là phép thử sống động cho chuỗi ấy. Ciñcā không p
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp167-178/pli/ms](https://suttacentral.net/dhp167-178/pli/ms)
-- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian: [budsas.org/uni/u-kinh-tieubo1/tb12-pc2.htm](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc2.htm)
+- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Thế Gian: [bản gốc](https://www.budsas.org/uni/u-kinh-tieubo1/tb12-pc2.htm)
 - Hán — Pháp Cú kinh T 210, phẩm Thế Tục: [suttacentral.net/t210.21/lzh/taisho](https://suttacentral.net/t210.21/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp176/en/sujato](https://suttacentral.net/dhp176/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng Ciñcamāṇavikā (bản Việt "Tích Truyện Pháp Cú", Thiền viện Viên Chiếu; đối chiếu ).

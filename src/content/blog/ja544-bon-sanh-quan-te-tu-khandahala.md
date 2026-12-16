@@ -13,7 +13,7 @@ faq:
   - { q: "Cha mẹ vua Ekarāja khuyên điều gì?", a: "Kệ 4932-4933: \"Đạo lộ ấy đưa đến các địa ngục, đạo lộ ấy thật sự không đưa đến các cõi Trời\"; \"con hãy ban phát các vật thí và sự không hãm hại đến tất cả sinh linh và các loài đang hiện hữu. Đạo lộ ấy đưa đến nhàn cảnh, không phải đạo lộ với việc hiến dâng những người con trai\"." }
   - { q: "Vì sao Ja 544 trên SuttaCentral tên là Candakumāra?", a: "Mahāsaṅgīti gọi chuyện theo hoàng tử Canda (<span class=\"pali\">Candakumārajātaka</span>), bản Việt của Tỳ khưu Indacanda gọi theo quan tế tự là \"Bổn Sanh Quan Tế Tự Khaṇḍahāla\". SuttaCentral ghi Cp 7 (Hạnh của Hoàng Tử Canda) là bản kể lại của chuyện này." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja544). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-542.htm; Pāḷi Mahāsaṅgīti ja544 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja544 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -221,7 +221,7 @@ Kệ mở đầu: ở thành Pupphavatī "có vị vua hung bạo tên là Ekar�
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Bổn Sanh Quan Tế Tự Khaṇḍahāla", chuyện thứ năm của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Candakumārajātaka</span> (chuyện hoàng tử Canda), Ja 544. Budsas đánh số 542, với tên Chuyện Tế Sư Khandahàla. Số kệ: bản Việt 170 (4914-5083), Mahāsaṅgīti đánh 172 kệ; bài giữ cách đánh số của bản Việt.
+- Tên và vị trí: bản Việt "Bổn Sanh Quan Tế Tự Khaṇḍahāla", chuyện thứ năm của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Candakumārajātaka</span> (chuyện hoàng tử Canda), Ja 544. bản gốc đánh số 542, với tên Chuyện Tế Sư Khandahàla. Số kệ: bản Việt 170 (4914-5083), Mahāsaṅgīti đánh 172 kệ; bài giữ cách đánh số của bản Việt.
 - Nguồn lời Việt: trang song ngữ 34-542. Trang này in thơ của Giáo sư Trần Phương Lan liền sau lời Indacanda ở một số kệ (4926, 4965, 5043, 5073); bài chỉ giữ phần lời Indacanda, đối chiếu với bản PDF 34_Ja_III.pdf.
 - Trang HTML và bản PDF khác lời ở vài kệ: 4969 HTML "Không có bất cứ người dân nào cùng với ta nói lên sự bất bình về việc này", PDF "dân chúng không lên tiếng về đức hạnh của ta"; 5071 PDF thêm "là những người không tồi bại"; 5083 HTML "hoàng tộc đã có nhiều sự vui mừng", PDF "mọi người đã vô cùng vui mừng, thành phố đã tràn ngập tiếng trống hân hoan". Bài theo trang HTML.
 - Lỗi in bản Việt giữ nguyên: "Bệ hãy hãy ban chúng con" (Bệ hạ hãy) ở các kệ van xin 4941-4944 và các kệ lặp lại.
@@ -241,6 +241,6 @@ Phần lớn bài kệ là tiếng van xin, lặp đi lặp lại, cho thấy m�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [tamtangpaliviet.net/VHoc/34/34-542.htm](https://tamtangpaliviet.net/VHoc/34/34-542.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/34/34-542.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja544](https://suttacentral.net/ja544/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-03.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-03.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-03.htm).

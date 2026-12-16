@@ -85,6 +85,6 @@ Câu hỏi của Nanda đặt lại vấn đề trong sạch đến từ đâu. 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm](https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-07-08-09.htm).
 - Pāḷi: [suttacentral.net/cnd11/pli/ms](https://suttacentral.net/cnd11/pli/ms) (SuttaCentral chưa có bản Việt cho cnd11).
 - Kinh gốc: Kinh Tập Snp 5.8, xem bài [Snp 5.8 - Kinh Nanda](/blog/snp5-8-kinh-nanda/).

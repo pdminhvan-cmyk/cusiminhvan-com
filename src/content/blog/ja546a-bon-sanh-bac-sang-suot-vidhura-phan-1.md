@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao Ja 546 trên site chia hai bài?", a: "Theo bản Việt, chuyện có 323 bài kệ (5476-5798). Phần 1 là kệ 5476-5661, đến hết Phẩm Chốn Triều Đình; phần 2 là kệ 5662-5798." }
   - { q: "Vidhura dạy người tại gia điều gì?", a: "Kệ 5596: \"Không nên xâm phạm vợ của người khác, không nên ăn vật ngon ngọt một mình, không nên thích thú việc trò chuyện liên hệ thế tục\"; kệ 5597 kể tiếp các đức tính như có giới hạnh, không xao lãng, khiêm tốn, mềm mỏng." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja546). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja546 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja546 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -237,7 +237,7 @@ Kệ 5476-5485: chúa loài rồng, chim thần Venateyya, vua Càn-thát-bà v�
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Bổn Sanh Bậc Sáng Suốt Vidhura", chuyện thứ tám của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Vidhurajātaka</span>, Ja 546. Budsas đánh số 545, với tên Chuyện Bậc Đại Trí Vô Song (Vidhurapaṇḍita). Số kệ: bản Việt 323 (5476-5798), Mahāsaṅgīti đánh 321 kệ.
+- Tên và vị trí: bản Việt "Bổn Sanh Bậc Sáng Suốt Vidhura", chuyện thứ tám của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Vidhurajātaka</span>, Ja 546. bản gốc đánh số 545, với tên Chuyện Bậc Đại Trí Vô Song (Vidhurapaṇḍita). Số kệ: bản Việt 323 (5476-5798), Mahāsaṅgīti đánh 321 kệ.
 - Theo bản Việt, chuyện "Bổn Sanh Bậc Sáng Suốt Vidhura" có 323 bài kệ (5476-5798), nên site chia hai bài: phần 1 là kệ 5476-5661 (đến hết Phẩm Chốn Triều Đình), phần 2 là kệ 5662-5798. Phần Pāḷi trong bài là kệ 1-178 của ja546 trên SuttaCentral (Mahāsaṅgīti đánh 321 kệ cho cả chuyện); điểm chia được dò theo kệ Pāḷi in trong bản PDF ở kệ đầu mỗi phần.
 - Nguồn lời Việt: trang song ngữ của chuyện này không có (các trang 34-545, 34-546, 34-547 trả về 404). Toàn bộ lời Việt của Ja 546 lấy từ bản PDF 34_Ja_III.pdf cùng dịch giả; bài dùng số kệ PDF cộng 108, cùng cách đánh số với trang HTML các chuyện trước của tập này (ví dụ Ja 544 là 4914-5083). Chữ bị tách khi trích PDF đã được nối lại; tên phẩm, tên đoạn in liền cuối lời kệ đã tách ra; không có câu nào do người biên soạn tự dịch.
 - Tên phẩm in liền cuối lời kệ 5536, 5577, 5592, 5601, 5614, 5661 (Phẩm Chứng Bệnh Khao Khát, Phẩm Viên Ngọc Ma-ni, Phẩm Trò Đổ Xúc Xắc, Câu Hỏi về Cuộc Sống Tại Gia, Phẩm Thăm Nom, Phẩm Chốn Triều Đình) đã tách ra khỏi lời kệ.
@@ -259,4 +259,4 @@ Hai đoạn dạy trong phần này rất thực tế. Lời dạy cho người 
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja546](https://suttacentral.net/ja546/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-06.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-06.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-06.htm).

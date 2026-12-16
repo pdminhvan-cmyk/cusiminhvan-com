@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao con voi trong Ja 455 không ăn?", a: "Theo các kệ 1534-1537, voi không nhận nắm thức ăn vì nhớ người mẹ già mù lòa ở gần núi Caṇḍoraṇa; khi biết bà ấy là mẹ của nó, vua ra lệnh thả voi về nuôi mẹ (kệ 1538)." }
   - { q: "Năm người trong Ja 459 xuất gia vì những lỗi gì?", a: "Uống nước của bạn khi không được cho, khởi dục khi thấy vợ người, nói sai sự thật khi bị cướp hỏi về cha, cho phép giết hại trong lễ tế Soma, và cho phép dân làng bày rượu (kệ 1590-1595)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja455 đến ja459). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-11.htm; Pāḷi Mahāsaṅgīti ja455 đến ja459 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja455 đến ja459 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -176,6 +176,6 @@ Ja 457-459 đi từ con đường ra ngoài đến đời sống bên trong. Ch�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-11.htm](https://tamtangpaliviet.net/VHoc/32/32-11.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-11.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja455](https://suttacentral.net/ja455/pli/ms), [ja456](https://suttacentral.net/ja456/pli/ms), [ja457](https://suttacentral.net/ja457/pli/ms), [ja458](https://suttacentral.net/ja458/pli/ms), [ja459](https://suttacentral.net/ja459/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-09.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-09.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-09.htm).

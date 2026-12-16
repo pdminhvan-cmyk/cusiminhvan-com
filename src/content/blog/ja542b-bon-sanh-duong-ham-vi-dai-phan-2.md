@@ -13,7 +13,7 @@ faq:
   - { q: "Mahosadha cứu vua Vedeha bằng cách nào?", a: "Theo lời kệ: Mahosadha cho mở lối vào đường hầm (5985), vua Vedeha đi giữa Senaka và Mahosadha ra khỏi đường hầm rồi bước lên thuyền (5987-5988); kệ 5989-5991 cho biết hoàng gia Pañcāla và công chúa Pañcālacaṇḍī cũng ở đó. Kệ 6053-6055 Mahosadha chỉ đường hầm cho vua Pañcāla xem." }
   - { q: "Kệ kết Ja 542 nhận diện những ai?", a: "Kệ 6110-6111 của bản Việt: Uppalavaṇṇā là nữ du sĩ Bherī, Suddhodana là người cha, Mahāmāyā là người mẹ, Bimbasundarī là Amarā, Ānanda là con két, Sāriputta là vua Cūḷanī, đấng Bảo Hộ Thế Gian là Mahosadha. Mahāsaṅgīti trên SuttaCentral không có hai kệ này." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja542). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja542 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja542 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -223,7 +223,7 @@ Nhà vua thấy mình bị vây thì "Trái tim của trẫm bị khuấy độn
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Bổn Sanh Đường Hầm Vĩ Đại", chuyện thứ chín của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Umaṅgajātaka</span>, Ja 542 (SuttaCentral). Budsas đánh số 546.
+- Tên và vị trí: bản Việt "Bổn Sanh Đường Hầm Vĩ Đại", chuyện thứ chín của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Umaṅgajātaka</span>, Ja 542 (SuttaCentral). bản gốc đánh số 546.
 - Bản Mahāsaṅgīti trên SuttaCentral chỉ có 195 kệ cho Ja 542, tương ứng phần "Phẩm Đường Hầm Vĩ Đại" của bản Việt (kệ 5881-6075; kệ MS 1 = kệ 5881). Các kệ câu hỏi trước đó (5799-5880) và đoạn "Câu Hỏi của Thủy Thần" cùng hai kệ kết (6076-6111) chỉ có trong bản Việt (BJT), không có Pāḷi đối chiếu trên SuttaCentral.
 - Nguồn lời Việt: trang song ngữ không có lời văn xuôi của Tỳ khưu Indacanda cho chuyện này (trang của chuyện thứ chín 34-546 không có trên site; các trang 34-543, 34-544 hầu như chỉ có Pāḷi và thơ của Giáo sư Trần Phương Lan). Toàn bộ lời Việt của Ja 542 lấy từ bản PDF 34_Ja_III.pdf cùng dịch giả (số kệ PDF cộng 108 bằng số trên trang HTML; bài dùng số trang HTML). Chữ bị tách khi trích PDF đã được nối lại; tên phẩm in liền cuối lời kệ đã tách ra; không có câu nào do người biên soạn tự dịch.
 - Kệ 5944-5946 lặp lại nguyên văn kệ 5897-5899 (lời can con cá và lưỡi câu), nay Mahosadha nhắc lại; kệ 5973-5974 lặp kệ 5940-5941. Các kệ lặp giữ đủ theo bản Việt.
@@ -246,4 +246,4 @@ Câu trả lời với vua Pañcāla cũng đáng nhớ: được ban thưởng 
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja542](https://suttacentral.net/ja542/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-07.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-07.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-07.htm).

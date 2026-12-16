@@ -358,4 +358,4 @@ Danh mục bản song song đầy đủ trên SuttaCentral (`/api/parallels/mn11
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn110/vi/minh_chau](https://suttacentral.net/mn110/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Shorter Discourse on the Full-Moon Night*: [suttacentral.net/mn110/en/sujato](https://suttacentral.net/mn110/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn110](https://suttacentral.net/mn110) (API parallels, chưa đối chiếu trong bài)
-- Chú giải (Papañcasūdanī — Cūḷapuṇṇamasuttavaṇṇanā), bản Thái–Việt tham khảo: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-110-giai-thich-tieu-kinh-man-nguyet.html) · Chú Giải Trung Bộ Kinh (bản Việt): https://vietheravada.net/ebook/chugiaitrungbokinh.pdf
+- Chú giải (Papañcasūdanī — Cūḷapuṇṇamasuttavaṇṇanā), bản Thái–Việt tham khảo: [](https://sudhamma.net/chu-giai-thai-viet/kinh-so-110-giai-thich-tieu-kinh-man-nguyet.html) · Chú Giải Trung Bộ Kinh (bản Việt): <a href="https://vietheravada.net/ebook/chugiaitrungbokinh.pdf" target="_blank" rel="noopener">bản gốc</a>

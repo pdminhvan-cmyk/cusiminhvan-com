@@ -23,9 +23,9 @@ index: false
 
 ## Câu-xá luận là luận gì, và vì sao đặt ở mục này
 
-*A-tì-đạt-ma Câu-xá luận* (Abhidharmakośabhāṣya) do Bồ-tát Thế Thân (Vasubandhu) soạn, Ngài Huyền Trang dịch ra Hán văn thành 30 quyển, CBETA xếp số T1558. **Đây không phải luận Đại thừa.** Luận trình bày hệ thống A-tì-đạt-ma của Thuyết nhất thiết hữu bộ (Sarvāstivāda, phái Tì-bà-sa ở Ca-thấp-di-la), và ở nhiều chỗ Bồ-tát Thế Thân phê bình Hữu bộ theo lập trường Kinh lượng bộ (Sautrāntika) (<a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Wikipedia, Abhidharmakośabhāṣya</a>). Site vẫn đặt chung mục với các luận Đại thừa vì Câu-xá là nền tảng của Duy Thức: thuật ngữ uẩn, xứ, giới, tâm sở, tùy miên, chủng tử mà [Thành duy thức luận](/blog/thanh-duy-thuc-luan-2-chung-tu-sau-nghia/) dùng phần lớn được định nghĩa ở đây.
+*A-tì-đạt-ma Câu-xá luận* (Abhidharmakośabhāṣya) do Bồ-tát Thế Thân (Vasubandhu) soạn, Ngài Huyền Trang dịch ra Hán văn thành 30 quyển, CBETA xếp số T1558. **Đây không phải luận Đại thừa.** Luận trình bày hệ thống A-tì-đạt-ma của Thuyết nhất thiết hữu bộ (Sarvāstivāda, phái Tì-bà-sa ở Ca-thấp-di-la), và ở nhiều chỗ Bồ-tát Thế Thân phê bình Hữu bộ theo lập trường Kinh lượng bộ (Sautrāntika) (<a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Abhidharmakośabhāṣya</a>). Site vẫn đặt chung mục với các luận Đại thừa vì Câu-xá là nền tảng của Duy Thức: thuật ngữ uẩn, xứ, giới, tâm sở, tùy miên, chủng tử mà [Thành duy thức luận](/blog/thanh-duy-thuc-luan-2-chung-tu-sau-nghia/) dùng phần lớn được định nghĩa ở đây.
 
-Về bản Việt: HT. Tuệ Sỹ đã dịch phẩm 1-2 từ bản Sanskrit (*A-tì-đạt-ma Câu-xá luận I*, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">HT. Thích Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I (Thư Viện Hoa Sen)</a>), nhưng trang này chặn truy cập tự động nên bài không trích được nguyên văn bản ấy. Các câu Việt trong bài là **bản dịch của site**, dịch từ Hán văn Ngài Huyền Trang.
+Về bản Việt: HT. Tuệ Sỹ đã dịch phẩm 1-2 từ bản Sanskrit (*A-tì-đạt-ma Câu-xá luận I*, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">HT. Thích Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I</a>), nhưng trang này chặn truy cập tự động nên bài không trích được nguyên văn bản ấy. Các câu Việt trong bài là **bản dịch của site**, dịch từ Hán văn Ngài Huyền Trang.
 
 ## Vì sao phải trạch pháp
 
@@ -98,5 +98,5 @@ Câu-xá là luận Hữu bộ/Kinh lượng bộ; các luận Đại thừa k�
 
 - **Hán văn:** CBETA, T29, no. 1558, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1558_001" target="_blank" rel="noopener">CBETA T1558_001</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm" target="_blank" rel="noopener">GRETIL, Vasubandhu: Abhidharmakośakārikā</a>.
-- **Bản Việt khác:** HT. Tuệ Sỹ dịch phẩm 1-2 từ Sanskrit, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">HT. Thích Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I (Thư Viện Hoa Sen)</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Wikipedia, Abhidharmakośabhāṣya</a>.
+- **Bản Việt khác:** HT. Tuệ Sỹ dịch phẩm 1-2 từ Sanskrit, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">HT. Thích Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Abhidharmakośabhāṣya</a>.

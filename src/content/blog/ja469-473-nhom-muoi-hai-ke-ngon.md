@@ -13,7 +13,7 @@ faq:
   - { q: "Điệp khúc của Ja 470 dạy gì về bố thí?", a: "Có chút ít thì cho chút ít, vừa phải thì cho vừa phải, nhiều thì cho nhiều; không bố thí là không thích đáng, vì \"kẻ ăn một mình không thể đạt được hạnh phúc\" (kệ 1723-1724)." }
   - { q: "Ja 473 nêu những dấu hiệu nào của người bạn?", a: "Nhớ khi mình đi xa, vui khi mình trở về; giao thiệp với bạn mình, tránh kẻ thù của mình; ngăn người chê, khen người khen; nói và giữ điều bí mật; vui khi mình thành công; có món ngon liền nghĩ đến mình (kệ 1777-1781)." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja469 đến ja473). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-12.htm; Pāḷi Mahāsaṅgīti ja469 đến ja473 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja469 đến ja473 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -178,6 +178,6 @@ Ja 471-473 nói về việc nhìn cho đúng. Các bậc trí cần nơi thanh v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-12.htm](https://tamtangpaliviet.net/VHoc/32/32-12.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-12.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja469](https://suttacentral.net/ja469/pli/ms), [ja470](https://suttacentral.net/ja470/pli/ms), [ja471](https://suttacentral.net/ja471/pli/ms), [ja472](https://suttacentral.net/ja472/pli/ms), [ja473](https://suttacentral.net/ja473/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-12.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-12.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-12.htm).

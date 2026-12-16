@@ -119,6 +119,6 @@ Kinh Hang dùng một hình ảnh rất gần: ta sống trong cái thân như s
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-02.htm](https://tamtangpaliviet.net/VHoc/35/35-02.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-02.htm).
 - Pāḷi: [suttacentral.net/mnd2/pli/ms](https://suttacentral.net/mnd2/pli/ms) (SuttaCentral chưa có bản Việt cho mnd2).
 - Kinh gốc: Kinh Tập Snp 4.2, xem bài [Snp 4.2 - Kinh Nhóm Tám về Hang](/blog/snp4-2-kinh-nhom-tam-ve-hang/).

@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao hoàng tử trong Ja 538 giả câm, điếc và què?", a: "Kệ 4353-4355: hoàng tử nhớ lại kiếp trước đã trị vì đất nước hai mươi năm rồi bị nung nấu ở địa ngục đến tám mươi ngàn năm, nên khiếp sợ vương quyền, nghĩ \"Chớ để họ làm lễ phong vương cho ta\". Kệ 4320 là lời nữ thần khuyên hãy tỏ ra ngu khờ trước tất cả chúng sanh." }
   - { q: "Hoàng tử nói gì khi vua cha mời về trị vì?", a: "Các kệ 4416-4427 và 4435-4441: tuổi trẻ cũng có thể chết, thân này bị hành hạ bởi sự chết và vây hãm bởi sự già, tuổi thọ trôi qua như dòng sông không quay ngược. Kệ 4440: sự nhiệt tâm là việc cần làm ngay hôm nay, vì không có sự giao ước với Tử Thần." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja538). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-538.htm; Pāḷi Mahāsaṅgīti ja538 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja538 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -193,6 +193,6 @@ Phần sau của chuyện là cuộc đối thoại giữa vua cha và người 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [tamtangpaliviet.net/VHoc/34/34-538.htm](https://tamtangpaliviet.net/VHoc/34/34-538.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/34/34-538.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja538](https://suttacentral.net/ja538/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-06.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-06.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-06.htm).

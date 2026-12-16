@@ -98,6 +98,6 @@ Kinh không nói về hành động mà về trạng thái tâm lúc lâm chung.
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti20/pli/ms](https://suttacentral.net/iti20/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti20 (AN 1.41-50, T765.4; nhắc đến trong Ne 37).

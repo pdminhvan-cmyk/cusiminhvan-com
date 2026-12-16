@@ -28,4 +28,4 @@ updated: 2026-10-23
 **Đối chiếu ngôn ngữ.** Pāḷi *papañca* · Sanskrit **prapañca** · Hán thường dịch **hý luận** · English *proliferation* (Sujato), *mental proliferation* (Ñāṇananda, *Concept and Reality*).
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn11), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Phần Chú giải trích theo bản Việt *Chú Giải Trung Bộ Kinh* (vietheravada.net).
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn11), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Phần Chú giải trích theo bản Việt *Chú Giải Trung Bộ Kinh* (<a href="https://vietheravada.net" target="_blank" rel="noopener">bản gốc</a>).

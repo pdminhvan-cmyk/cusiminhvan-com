@@ -93,4 +93,4 @@ Cách chia hữu quả và vô quả trùng với môn 2 của [Thập nhị mô
 
 - **Hán văn:** CBETA, T30, no. 1569, <a href="https://cbetaonline.dila.edu.tw/zh/T1569_001" target="_blank" rel="noopener">CBETA T1569_001</a>; <a href="https://cbetaonline.dila.edu.tw/zh/T1569_002" target="_blank" rel="noopener">CBETA T1569_002</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Wikipedia, Śataśāstra</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Śataśāstra</a>.

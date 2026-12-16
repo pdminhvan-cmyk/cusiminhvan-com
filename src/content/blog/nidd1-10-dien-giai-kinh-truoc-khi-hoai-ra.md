@@ -105,6 +105,6 @@ Kinh Trước Khi Hoại Rã vẽ một chân dung hơn là đưa ra một lý t
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-10.htm](https://tamtangpaliviet.net/VHoc/35/35-10.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-10.htm).
 - Pāḷi: [suttacentral.net/mnd10/pli/ms](https://suttacentral.net/mnd10/pli/ms) (SuttaCentral chưa có bản Việt cho mnd10).
 - Kinh gốc: Kinh Tập Snp 4.10, xem bài [Snp 4.10 - Kinh Trước Khi Hoại Rã](/blog/snp4-10-kinh-truoc-khi-hoai-ra/).

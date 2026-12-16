@@ -82,6 +82,6 @@ Kinh nói về trách nhiệm hai phía: người dạy phải tự mình qua s�
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.8/pli/ms](https://suttacentral.net/snp2.8/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.8 (không có).

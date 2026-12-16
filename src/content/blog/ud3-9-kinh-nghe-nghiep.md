@@ -91,6 +91,6 @@ Nghề là cách đổi kỹ năng lấy sinh kế và danh tiếng. Người xu
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 3: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 3: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud3.9/pli/ms](https://suttacentral.net/ud3.9/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud3.9 (Uv 32, T212, T213).

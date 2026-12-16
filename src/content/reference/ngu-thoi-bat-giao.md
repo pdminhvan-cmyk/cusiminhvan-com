@@ -22,7 +22,7 @@ definition: |
 origin: |
   Năm thời được kể: "言五時者：一華嚴時；二鹿苑時；三方等時；四般若時；五法華涅槃時。" ([T1931, tr. 774c](https://cbetaonline.dila.edu.tw/zh/T1931_001)). Tám giáo chia hai nhóm, sách ví: "頓等四教是化儀，如世藥方；藏等四教名化法，如辨藥味。" (bốn giáo đốn... là hóa nghi, như toa thuốc; bốn giáo tạng... là hóa pháp, như phân biệt vị thuốc) ([T1931, tr. 774c](https://cbetaonline.dila.edu.tw/zh/T1931_001)).
 
-  Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Wikipedia, Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
+  Sử học Phật giáo hiện đại xem các hệ thống này là sản phẩm của Phật giáo Trung Hoa, không phải lời Phật tự chia. Học giả Nhật Sekiguchi Shindai chỉ ra Trí Khải không dùng cụm "Five Periods and Eight Teachings"; hệ thống hoàn chỉnh là công của Trạm Nhiên và các nhà Thiên Thai đời sau ([Zhiyi](https://en.wikipedia.org/wiki/Zhiyi)). Nghiên cứu về địa vị kinh Pháp Hoa trong phán giáo cũng ghi công thức gọn *ngũ thời bát giáo* là của Đế Quán, không phải của Trí Khải ([Journal of Chinese Religions 42.1](https://www.tandfonline.com/doi/abs/10.1179/0737769X14Z.0000000009)).
 stories:
   - title: "Gã cùng tử và năm thời (phẩm Tín Giải, đọc theo T1931)"
     summary: |
@@ -38,7 +38,7 @@ sources:
   - kinh: "Pháp Hoa huyền nghĩa (T1716), Trí Khải giảng"
     ref: "q10 tr. 806a-809a"
     url: "https://cbetaonline.dila.edu.tw/zh/T1716_010"
-  - kinh: "Wikipedia, Zhiyi"
+  - kinh: "Zhiyi"
     ref: "Sekiguchi Shindai: Trí Khải không dùng cụm ngũ thời bát giáo"
     url: "https://en.wikipedia.org/wiki/Zhiyi"
   - kinh: "Journal of Chinese Religions 42.1"

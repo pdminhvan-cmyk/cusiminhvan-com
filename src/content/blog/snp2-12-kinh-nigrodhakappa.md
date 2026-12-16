@@ -100,6 +100,6 @@ Kinh ghi lại nỗi băn khoăn rất thật của người học trò sau khi 
 
 ## Nguồn tham khảo
 
-- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm#12](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#12)
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#12)
 - Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.12/pli/ms](https://suttacentral.net/snp2.12/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp2.12 (Theragāthā 21.1).

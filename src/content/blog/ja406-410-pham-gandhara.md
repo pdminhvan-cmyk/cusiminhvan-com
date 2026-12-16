@@ -13,7 +13,7 @@ faq:
   - { q: "Bốn vị vua trong Ja 408 đã thấy gì mà xuất gia?", a: "Theo kệ: cây xoài trĩu quả bị phá vì trái, cặp vòng tay phát tiếng khi đeo hai chiếc, bầy chim tranh miếng thịt, và con bò mộng bị húc ngã vì dục vọng. Kệ 1080 kể tên: Karaṇḍu, Naggaji, Nimi và Dummukha." }
   - { q: "Thiên Chủ Sakka khuyên gì vị ẩn sĩ khóc con voi (Ja 410)?", a: "Sầu muộn về kẻ đã chết là không tốt với người xuất gia; nếu than khóc làm người chết sống lại thì mọi người đã cùng khóc. Các bậc thiện nhân nói khóc lóc là vô ích." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja406 đến ja410). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja406 đến ja410 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja406 đến ja410 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -144,6 +144,6 @@ Ja 407 là hình ảnh người lãnh đạo hy sinh cho những người mình 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-07.htm](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja406](https://suttacentral.net/ja406/pli/ms), [ja407](https://suttacentral.net/ja407/pli/ms), [ja408](https://suttacentral.net/ja408/pli/ms), [ja409](https://suttacentral.net/ja409/pli/ms), [ja410](https://suttacentral.net/ja410/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-02.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm).

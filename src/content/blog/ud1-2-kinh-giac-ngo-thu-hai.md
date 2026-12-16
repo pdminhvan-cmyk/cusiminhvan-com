@@ -79,7 +79,7 @@ Hai bài đặt cạnh nhau cho thấy duyên khởi không chỉ để giải t
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud1.2/pli/ms](https://suttacentral.net/ud1.2/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud1.2 (Kd 1, Mvu, Uv 33, SF 259, T 210.35, T 212.34, T 213.33).
 

@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 443 ví sự giận dữ với gì?", a: "Với lửa: thanh gỗ cọ xát sanh ra lửa và chính lửa ấy đốt thanh gỗ; sự giận dữ khởi lên ở kẻ ngu rồi đốt nóng chính kẻ ấy (kệ 1410-1411). Kẻ giận thì danh tiếng khuyết như trăng hạ huyền, người lặng giận thì tròn như trăng thượng huyền." }
   - { q: "Ja 446 nói gì về việc phụng dưỡng cha mẹ?", a: "Kệ 1439-1440: kẻ hãm hại mẹ hoặc cha không đồi bại thì sau khi chết đi đến địa ngục; người phụng dưỡng mẹ hoặc cha với cơm ăn nước uống thì đi đến cảnh giới an vui." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja443 đến ja446). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-10.htm; Pāḷi Mahāsaṅgīti ja443 đến ja446 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja443 đến ja446 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -139,6 +139,6 @@ Ja 444 thú nhận điều ít ai dám nói: tu, bố thí, sống chung đều 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-10.htm](https://tamtangpaliviet.net/VHoc/32/32-10.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-10.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja443](https://suttacentral.net/ja443/pli/ms), [ja444](https://suttacentral.net/ja444/pli/ms), [ja445](https://suttacentral.net/ja445/pli/ms), [ja446](https://suttacentral.net/ja446/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-07.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-07.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-07.htm).

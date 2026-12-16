@@ -98,6 +98,6 @@ Hai kinh 35-36 cộng lại thành bốn mục đích: chế ngự, đoạn tậ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti36/pli/ms](https://suttacentral.net/iti36/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti36 (Iti 35, AN 4.25, T765.75, T765.76).

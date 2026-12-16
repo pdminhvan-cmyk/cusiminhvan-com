@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao vua Sutasoma quyết xuất gia?", a: "Kệ 3275: vua thấy trên đầu đã có sợi tóc bạc. Kệ 3303-3304: mạng sống được đưa đi như chút ít nước trên tấm màng lọc, vô cùng ít ỏi, không có thời gian để xao lãng; chỉ những kẻ ngu mới xao lãng." }
   - { q: "Hoàng hậu Candā xin vua điều gì?", a: "Kệ 3285-3287: hoàng hậu đang mang thai, xin vua đừng để mình một mình, góa phụ, cho đến lúc sanh. Kệ 3288-3289 vua bảo nàng hãy sanh đứa con, rồi sau khi lìa bỏ nó vua sẽ xuất gia, và khuyên nàng chớ khóc lóc." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja525). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40b.htm; Pāḷi Mahāsaṅgīti ja525 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja525 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -121,6 +121,6 @@ Lý do của vua chỉ có một: mạng sống như chút nước đọng trên
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-40b.htm](https://tamtangpaliviet.net/VHoc/33/33-40b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-40b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja525](https://suttacentral.net/ja525/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-01.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-01.htm).

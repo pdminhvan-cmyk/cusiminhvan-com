@@ -98,6 +98,6 @@ Kinh cho thấy độc cư không phải là trốn đời mà là điều kiệ
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti45/pli/ms](https://suttacentral.net/iti45/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti45 (MN 26, MA 204, T765.83, Lal 16, San-mu-kd 17, Sht-sutta 60).

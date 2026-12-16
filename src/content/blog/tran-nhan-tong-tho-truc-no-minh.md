@@ -10,12 +10,12 @@ heroImage: "/images/posts/tran-nhan-tong-tho-truc-no-minh-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Trúc nô minh của Trần Nhân Tông"
 faq:
   - { q: "\"Trúc nô minh\" là thể thơ gì?", a: "thơ chữ Hán." }
-  - { q: "Nguồn văn bản?", a: "Wikisource tiếng Việt." }
-source: "Wikisource tiếng Việt"
+  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
+source: "bản dịch cộng đồng"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Trúc nô minh là một bài thơ chữ hán của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo Wikisource tiếng Việt.
+> **Tóm tắt nhanh:** Bài thơ Trúc nô minh là một bài thơ chữ hán của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản dịch cộng đồng.
 
 ## Bối cảnh
 
@@ -23,30 +23,30 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 
 ## Nguyên văn và bản dịch
 
-<div class="kinh"><div class="kinh-head">Trúc nô minh, Nguyên văn chữ Hán - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Trúc nô minh, Nguyên văn chữ Hán - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">傲雪心虛，</p>
 <p class="viet">凌霜節勁。</p>
 <p class="viet">假爾為奴，</p>
 <p class="viet">恐非天性。</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Tr%C3%BAc_n%C3%B4_minh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Tr%C3%BAc_n%C3%B4_minh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Trúc nô minh, Phiên âm Hán Việt - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Trúc nô minh, Phiên âm Hán Việt - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">Ngạo tuyết tâm hư,</p>
 <p class="viet">Lăng sương tiết kính.</p>
 <p class="viet">Giả nhĩ vi nô,</p>
 <p class="viet">Khủng phi thiên tính.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Tr%C3%BAc_n%C3%B4_minh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Tr%C3%BAc_n%C3%B4_minh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Trúc nô minh, Dịch nghĩa - Wikisource tiếng Việt</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Trúc nô minh, Dịch nghĩa - bản dịch cộng đồng</div><div class="kinh-body">
 <p class="viet">Trải tuyết lạnh mà tâm thông suốt,</p>
 <p class="viet">Dầu giải trong sương mà đốt cứng cỏi.</p>
 <p class="viet">Mượn ngươi làm tôi đòi,</p>
 <p class="viet">Sợ rằng trái với tính tự nhiên của nhà ngươi.</p>
-<span class="kinh-cite">Việt: Wikisource tiếng Việt (<a href="https://vi.wikisource.org/wiki/Tr%C3%BAc_n%C3%B4_minh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Tr%C3%BAc_n%C3%B4_minh" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
-Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, trăng, mai, chùa) để gợi tâm cảnh an nhiên. Bản dịch nghĩa trên Wikisource là bản cộng đồng; nên đối chiếu thêm Thơ văn Lý - Trần (Viện Văn học).
+Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, trăng, mai, chùa) để gợi tâm cảnh an nhiên. Bản dịch nghĩa là bản cộng đồng; nên đối chiếu thêm Thơ văn Lý - Trần (Viện Văn học).
 
 ## Tra cứu trong bài
 
@@ -58,7 +58,5 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo
-
-- Wikisource tiếng Việt, văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -105,6 +105,6 @@ Kinh Māgandiya cho thấy hai lớp buông bỏ: buông dục, cụ thể đế
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-09.htm](https://tamtangpaliviet.net/VHoc/35/35-09.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-09.htm).
 - Pāḷi: [suttacentral.net/mnd9/pli/ms](https://suttacentral.net/mnd9/pli/ms) (SuttaCentral chưa có bản Việt cho mnd9).
 - Kinh gốc: Kinh Tập Snp 4.9, xem bài [Snp 4.9 - Kinh Māgandiya](/blog/snp4-9-kinh-magandiya/).

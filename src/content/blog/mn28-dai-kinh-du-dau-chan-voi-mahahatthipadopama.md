@@ -276,7 +276,7 @@ Nửa sau về sáu nội xứ nối thẳng [vô ngã](/tra-cuu/vo-nga/) với 
 - Pāḷi: [suttacentral.net/mn28/pli/ms](https://suttacentral.net/mn28/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn28/vi/minh_chau](https://suttacentral.net/mn28/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn28/en/sujato](https://suttacentral.net/mn28/en/sujato)
-- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 624–642: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 624–642: [bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Hán — Trung A-hàm 30: [suttacentral.net/ma30/lzh/taisho](https://suttacentral.net/ma30/lzh/taisho)
 - Bài song tạng Hán: [MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/)
 - Trang kinh: [suttacentral.net/mn28](https://suttacentral.net/mn28)

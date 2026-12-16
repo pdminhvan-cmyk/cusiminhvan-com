@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 121 khuyên kết bạn với ai?", a: "Với người ngang bằng, người tốt hơn, và cả người kém hơn mình, vì lúc bất hạnh ai cũng có thể giúp hết sức, như thần cây cỏ ống Kusa đã giúp thần cây Rucā." }
   - { q: "Vì sao Ja 129 không có số kệ trong bản Việt?", a: "Trang song ngữ của Tỳ khưu Indacanda in lời Việt Ja 129 không kèm số \"129.\" như các bài khác. Bài trên site vẫn trích nguyên văn và ghi chú chỗ này." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja121 đến ja130). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja121 đến ja130 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja121 đến ja130 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -159,6 +159,6 @@ Nửa sau phẩm tập trung vào sự giả dối: lấy đạo đức làm v�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-01c.htm](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja121](https://suttacentral.net/ja121/pli/ms), [ja122](https://suttacentral.net/ja122/pli/ms), [ja123](https://suttacentral.net/ja123/pli/ms), [ja124](https://suttacentral.net/ja124/pli/ms), [ja125](https://suttacentral.net/ja125/pli/ms), [ja126](https://suttacentral.net/ja126/pli/ms), [ja127](https://suttacentral.net/ja127/pli/ms), [ja128](https://suttacentral.net/ja128/pli/ms), [ja129](https://suttacentral.net/ja129/pli/ms), [ja130](https://suttacentral.net/ja130/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-01.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-01.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-01.htm).

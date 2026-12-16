@@ -119,6 +119,6 @@ Kinh Trong Sạch nhắc một điều dễ quên: nghi lễ, giới luật, hay
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-04.htm](https://tamtangpaliviet.net/VHoc/35/35-04.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-04.htm).
 - Pāḷi: [suttacentral.net/mnd4/pli/ms](https://suttacentral.net/mnd4/pli/ms) (SuttaCentral chưa có bản Việt cho mnd4).
 - Kinh gốc: Kinh Tập Snp 4.4, xem bài [Snp 4.4 - Kinh Nhóm Tám về Trong Sạch](/blog/snp4-4-kinh-nhom-tam-ve-trong-sach/).

@@ -90,6 +90,6 @@ Nhiều kinh dạy quán sự chết để bớt dính mắc. Kinh này đi theo
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud4.9/pli/ms](https://suttacentral.net/ud4.9/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud4.9 (Snp 3.12, T212, T213, Uv 16, Uv 32).

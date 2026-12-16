@@ -71,7 +71,7 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 ## Chỗ khác nhau giữa bản Việt và Pāli
 
 - Pāli <span class="pali">Munino monapathesu sikkhato</span> là bậc ẩn sĩ học tập trên những con đường của sự tịch mặc (hiền trí); bản Việt gộp thành "Không phóng dật, tu tập, Trên con đường chánh trí".
-- Pāli <span class="pali">Sokā na bhavanti tādino</span> là sầu muộn không có nơi bậc như vậy (<span class="pali">tādin</span>); bản Việt dịch "Vị ấy không cầu muộn" (giữ nguyên chữ trong bản budsas, có lẽ là chữ sầu muộn).
+- Pāli <span class="pali">Sokā na bhavanti tādino</span> là sầu muộn không có nơi bậc như vậy (<span class="pali">tādin</span>); bản Việt dịch "Vị ấy không cầu muộn" (giữ nguyên chữ trong bản dịch, có lẽ là chữ sầu muộn).
 - Pāli <span class="pali">Upasantassa sadā satīmato</span>: bậc an tịnh, luôn có chánh niệm.
 
 ## Ý nghĩa
@@ -90,6 +90,6 @@ Kinh này và kinh trước làm thành một cặp: cùng khung cảnh, cùng t
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud4.7/pli/ms](https://suttacentral.net/ud4.7/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud4.7 (Thag 1.68, Pc 22, T210, T212, T213, Uv 4).

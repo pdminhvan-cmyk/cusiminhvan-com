@@ -95,6 +95,6 @@ Câu hỏi của Ajita gọn mà đủ một lộ trình: thấy thế giới b�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-01.htm](https://tamtangpaliviet.net/VHoc/36/36-01.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-01.htm).
 - Pāḷi: [suttacentral.net/cnd5/pli/ms](https://suttacentral.net/cnd5/pli/ms) (SuttaCentral chưa có bản Việt cho cnd5).
 - Kinh gốc: Kinh Tập Snp 5.2, xem bài [Snp 5.2 - Kinh Ajita](/blog/snp5-2-kinh-ajita/).

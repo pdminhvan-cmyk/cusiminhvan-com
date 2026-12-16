@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 528 bác bỏ những học thuyết nào?", a: "Năm học thuyết được gom lại ở kệ 3482: học thuyết không nguyên nhân, tin vào sự sáng tạo của vị chúa tể, quan niệm do việc đã làm kiếp trước, thuyết đoạn diệt, và thuyết vua chúa. Kệ 3483 gọi những người theo các thuyết ấy là kẻ phi chân nhân, có thể làm điều ác rồi xúi người khác làm." }
   - { q: "Vì sao vị Bà-la-môn trong Ja 528 muốn ra đi?", a: "Kệ 3450-3461: sau mười hai năm, con chó hung nhe răng với vị ấy vì vua và hoàng hậu không còn tin; cơm trắng thành gạo đỏ, chỗ ngồi bị dời ra ngoài. Vị ấy nói nên tự ra đi trước khi bị tống khứ, vì \"Do việc cư ngụ quá lâu mà người yêu quý không còn được yêu quý\"." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja528). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-50.htm; Pāḷi Mahāsaṅgīti ja528 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja528 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -129,6 +129,6 @@ Từ đó các kệ quay về đời sống thường: vì có nỗ lực, có n
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-50.htm](https://tamtangpaliviet.net/VHoc/33/33-50.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-50.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja528](https://suttacentral.net/ja528/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-02.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-02.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-02.htm).

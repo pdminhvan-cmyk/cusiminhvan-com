@@ -13,7 +13,7 @@ faq:
   - { q: "Vessantara nói vì sao mình bố thí vợ con?", a: "Kệ 6745: \"Cả hai đứa con không có bị ta ghét bỏ, hoàng hậu Maddī không có bị ta ghét bỏ, đối với ta quả vị Toàn Giác là yêu quý; vì thế ta đã bố thí những người thân yêu.\"" }
   - { q: "Bổn Sanh kết thúc thế nào?", a: "Kệ 6904, kệ cuối của Ja 547 theo bản Việt: \"Từ đó, đức vua Vessantara, vị Sát-đế-lỵ đã ban phát vật thí. Do sự hoại rã của thân, vị có trí tuệ ấy đã tái sanh vào cõi Trời.\" Bản Việt ghi tiếp: Nhóm Lớn được chấm dứt, Bổn Sanh được đầy đủ." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -247,4 +247,4 @@ Kết cục của chuyện là đoàn tụ và nhận lỗi: vua Sañjaya nói c
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja547](https://suttacentral.net/ja547/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-08.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-08.htm).

@@ -25,4 +25,4 @@ Trong [MN14 — Tiểu Kinh Khổ Uẩn](/blog/mn14-tieu-kinh-kho-uan-culadukkha
 **Đối chiếu ngôn ngữ.** Pāḷi *Mahānāmo sakko* · Việt "Mahānāma, dòng họ Sakka" (HT. Thích Minh Châu) · English *Mahānāma the Sakyan* (Sujato).
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 14](https://suttacentral.net/mn14); Chú Giải Trung Bộ Kinh, bản Việt ([vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 403). Chi tiết dòng dõi theo Chú giải mang tính tham khảo truyền thống.
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 14](https://suttacentral.net/mn14); Chú Giải Trung Bộ Kinh, bản Việt ([bản gốc](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 403). Chi tiết dòng dõi theo Chú giải mang tính tham khảo truyền thống.

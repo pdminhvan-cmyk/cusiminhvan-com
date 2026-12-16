@@ -13,7 +13,7 @@ faq:
   - { q: "Isisiṅga nghĩ công chúa Nalinikā là ai?", a: "Trong lời kệ, Isisiṅga gọi nàng là \"cậu\" và mời ăn củ, trái cây (3337); khi kể với cha, vị ấy gọi nàng là \"một đạo sĩ bện tóc\" (3353) và \"vị Phạm hạnh\" (3373-3374), chưa hề biết đó là một phụ nữ." }
   - { q: "Người cha khuyên Isisiṅga điều gì?", a: "Kệ 3378-3381: do cộng trú mà bạn bè gắn bó, không cộng trú thì tình bạn lụi tàn; nếu còn gặp, còn trò chuyện với \"vị hành Phạm hạnh\" ấy, con sẽ mau chóng đánh mất công đức khổ hạnh, tựa như mùa màng bị lũ lớn cuốn đi." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja526). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-50.htm; Pāḷi Mahāsaṅgīti ja526 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33); Pāḷi Mahāsaṅgīti ja526 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -126,6 +126,6 @@ Lời người cha ở cuối là lời dạy thực tế về sự gắn bó: d
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [tamtangpaliviet.net/VHoc/33/33-50.htm](https://tamtangpaliviet.net/VHoc/33/33-50.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-50.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja526](https://suttacentral.net/ja526/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [budsas.net/uni/u-kinh-tieubo9/tb9-02.htm](http://budsas.net/uni/u-kinh-tieubo9/tb9-02.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VI, [bản gốc](http://budsas.net/uni/u-kinh-tieubo9/tb9-02.htm).

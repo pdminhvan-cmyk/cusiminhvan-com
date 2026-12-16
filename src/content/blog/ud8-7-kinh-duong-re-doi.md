@@ -102,6 +102,6 @@ Câu chuyện ngắn cho thấy cái giá của sự cứng đầu: Tôn giả N
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 8: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt3.htm)
 - Pāli Mahāsaṅgīti: [suttacentral.net/ud8.7/pli/ms](https://suttacentral.net/ud8.7/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/ud8.7 (T212.29, T213.28, Uv 28).

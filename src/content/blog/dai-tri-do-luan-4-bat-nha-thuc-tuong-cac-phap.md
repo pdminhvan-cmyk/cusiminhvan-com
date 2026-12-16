@@ -101,4 +101,4 @@ Bốn câu nghịch nhau có chủ ý. Hai câu kế (190c17-c18) tự giải: <
 
 - **Hán văn:** CBETA, T25, no. 1509, quyển 18, <a href="https://cbetaonline.dila.edu.tw/zh/T1509_018" target="_blank" rel="noopener">CBETA T1509_018</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Siêu dịch, *Luận Đại Trí Độ*, Tập 1, <a href="https://hoangphap.org/wp-content/uploads/2021/06/Thich-Thien-Sieu-Luan-Dai-Tri-Do-Tap-I.pdf" target="_blank" rel="noopener">HT. Thích Thiện Siêu dịch, Luận Đại Trí Độ, Tập 1 (PDF)</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Wikipedia, Da Zhidu Lun</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Da_Zhidu_Lun" target="_blank" rel="noopener">Da Zhidu Lun</a>.

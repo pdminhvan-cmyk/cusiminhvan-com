@@ -13,7 +13,7 @@ faq:
   - { q: "Ja 316 liên quan gì đến Hạnh Tạng?", a: "SuttaCentral ghi Ja 316 (Con Thỏ) được kể lại trong Cp 10 (Hạnh của Con Thỏ Hiền Trí): con thỏ không có gì để cúng dường nên hiến chính thân mình." }
   - { q: "Bài kệ Ja 313 nói gì?", a: "Bị chặt tay chân, tai mũi, vị thuyết về nhẫn nại vẫn chúc vị vua ấy sống lâu, vì \"những người như ta không nổi giận\"; hai kệ sau nói vua Kāsi chịu quả cay đắng trong địa ngục." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja311 đến ja320). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja311 đến ja320 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja311 đến ja320 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -191,6 +191,6 @@ Ja 314 và Ja 317 nhắc đến hậu quả của sự keo kiệt và tính vô 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-04.htm](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja311](https://suttacentral.net/ja311/pli/ms), [ja312](https://suttacentral.net/ja312/pli/ms), [ja313](https://suttacentral.net/ja313/pli/ms), [ja314](https://suttacentral.net/ja314/pli/ms), [ja315](https://suttacentral.net/ja315/pli/ms), [ja316](https://suttacentral.net/ja316/pli/ms), [ja317](https://suttacentral.net/ja317/pli/ms), [ja318](https://suttacentral.net/ja318/pli/ms), [ja319](https://suttacentral.net/ja319/pli/ms), [ja320](https://suttacentral.net/ja320/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-06.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-06.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-06.htm).

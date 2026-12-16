@@ -74,7 +74,7 @@ Trong câu chuyện, mối oán đã đi qua bốn cặp thân phận mà không
 ## Nguồn tham khảo
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp1-20/pli/ms](https://suttacentral.net/dhp1-20/pli/ms)
-- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Song Yếu: [thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich](https://thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich/)
+- Việt — Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Song Yếu: [bản gốc](https://thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich/)
 - Hán — Pháp Cú kinh T 210, phẩm Song Yếu: [suttacentral.net/t210.9/lzh/taisho](https://suttacentral.net/t210.9/lzh/taisho) · CBETA: [.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English — Bhikkhu Sujato: [suttacentral.net/dhp5/en/sujato](https://suttacentral.net/dhp5/en/sujato)
 - Tích truyện — *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện nàng dạ-xoa Kāḷī (bản Việt HT Pháp Minh; *Tích Truyện Pháp Cú*, Thiền viện Viên Chiếu).

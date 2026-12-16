@@ -85,6 +85,6 @@ Kinh không có văn xuôi; gồm kệ 792-799 theo TTPV. Kệ 792 có lỗi gõ
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-04-01.htm#04](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#04)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#04)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp4.4/pli/ms](https://suttacentral.net/snp4.4/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp4.4 (T 198; Mnd 4, Kd 5, Ud 5.6 loại mention).

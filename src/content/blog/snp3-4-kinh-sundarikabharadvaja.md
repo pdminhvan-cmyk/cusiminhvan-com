@@ -126,6 +126,6 @@ Kinh đổi câu hỏi về dòng dõi thành câu hỏi về cách sống. Ví 
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-01.htm#04](https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#04)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#04)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.4/pli/ms](https://suttacentral.net/snp3.4/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.4 (Snp 1.4, SN 7.8, SN 7.9, SN 7.11, Ud 3.6, Uv 33).

@@ -13,7 +13,7 @@ faq:
   - { q: "Sāma sống lại nhờ điều gì?", a: "Kệ 4704-4721: cha, mẹ của Sāma và nữ thần ở núi Gandhamādana lần lượt nói lời chân thật về đức hạnh của Sāma, mỗi kệ kết bằng \"mong rằng chất độc ở Sāma hãy được tiêu tan\". Kệ 4722: Sāma đã tức thời sống lại." }
   - { q: "Sāma khuyên nhà vua điều gì?", a: "Kệ 4733-4742: thực hành pháp đối với cha mẹ, vợ con, bạn bè và các quan, binh đội, thôn làng, đất nước, Sa-môn và Bà-la-môn, loài thú và loài chim; \"(Thiện) pháp được thực hành là nguồn đem lại niềm an lạc\"." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja540). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-540.htm; Pāḷi Mahāsaṅgīti ja540 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja540 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -196,6 +196,6 @@ Phép lạ ở cuối chuyện không đến từ thần chú mà từ lời nó
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [tamtangpaliviet.net/VHoc/34/34-540.htm](https://tamtangpaliviet.net/VHoc/34/34-540.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/34/34-540.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja540](https://suttacentral.net/ja540/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-01.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-01.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-01.htm).

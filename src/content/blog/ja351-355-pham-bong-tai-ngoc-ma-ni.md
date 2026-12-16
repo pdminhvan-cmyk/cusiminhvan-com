@@ -13,7 +13,7 @@ faq:
   - { q: "Bài kệ Ja 354 (Con Rắn) nói gì về cái chết?", a: "Năm lời đáp lần lượt giải thích vì sao không khóc: người chết như rắn bỏ da già, đến không ai gọi, đi không xin phép; khóc chỉ làm mình tiều tụy; người bị thiêu không biết thân quyến than khóc." }
   - { q: "Ja 352 liên quan gì đến Chuyện Ngạ Quỷ?", a: "SuttaCentral ghi Ja 352 có liên hệ với Pv 8, Pv 17, Pv 18, Pv 25 và Vv 83, cùng khuôn chuyện rút mũi tên sầu muộn cho người thân." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja351 đến ja355). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja351 đến ja355 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja351 đến ja355 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -139,6 +139,6 @@ Ja 355 khép lại bằng lời giải thích đơn giản: sầu muộn không 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-05.htm](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja351](https://suttacentral.net/ja351/pli/ms), [ja352](https://suttacentral.net/ja352/pli/ms), [ja353](https://suttacentral.net/ja353/pli/ms), [ja354](https://suttacentral.net/ja354/pli/ms), [ja355](https://suttacentral.net/ja355/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [budsas.net/uni/u-kinh-tieubo6/tb6-10.htm](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm).
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm).

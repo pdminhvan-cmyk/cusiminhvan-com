@@ -103,6 +103,6 @@ Lòng tin ở đây không mơ hồ: nó hướng về ba đối tượng đư�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti90/pli/ms](https://suttacentral.net/iti90/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti90 (AN 4.34, AN 5.32, SN 45.139, EA 21.1, SA 902-904).

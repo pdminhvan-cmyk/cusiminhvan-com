@@ -13,7 +13,7 @@ faq:
   - { q: "Trong Ja 414, \"ngủ giữa những người đang thức\" nghĩa là gì?", a: "Theo kệ, những vị đã dứt trừ luyến ái, sân hận và vô minh là người đang thức; so với các vị ấy, người đáp tự nhận mình như đang ngủ. Còn với người không biết giáo pháp, sự chế ngự và sự rèn luyện, người đáp là người thức." }
   - { q: "Ja 415 kể về quả báu của việc gì?", a: "Của việc dâng phần cháo đặc khô, không dầu không muối, đến bốn vị Sa-môn không còn lậu hoặc với tâm tịnh tín; người làm thuê ấy về sau được làm vua. Hoàng hậu cũng kể việc dâng phần ăn đến vị tỳ khưu khất thực." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja411 đến ja416). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja411 đến ja416 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32); Pāḷi Mahāsaṅgīti ja411 đến ja416 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -163,6 +163,6 @@ Ja 412 và Ja 413 là hai lời khuyên thực tế: phòng nguy hiểm từ lú
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-07.htm](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-07.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja411](https://suttacentral.net/ja411/pli/ms), [ja412](https://suttacentral.net/ja412/pli/ms), [ja413](https://suttacentral.net/ja413/pli/ms), [ja414](https://suttacentral.net/ja414/pli/ms), [ja415](https://suttacentral.net/ja415/pli/ms), [ja416](https://suttacentral.net/ja416/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [budsas.net/uni/u-kinh-tieubo7/tb7-02.htm](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-02.htm).

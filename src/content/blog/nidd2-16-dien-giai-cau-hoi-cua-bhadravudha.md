@@ -95,6 +95,6 @@ Lời dạy cho Bhadrāvudha nối tham ái với cái chết: điều gì ta ch
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm](https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Tiểu Diễn Giải (Cūḷaniddesapāḷi), Tam Tạng Pāḷi - Việt tập 36: [bản gốc](https://tamtangpaliviet.net/VHoc/36/36-10-11-12.htm).
 - Pāḷi: [suttacentral.net/cnd16/pli/ms](https://suttacentral.net/cnd16/pli/ms) (SuttaCentral chưa có bản Việt cho cnd16).
 - Kinh gốc: Kinh Tập Snp 5.13, xem bài [Snp 5.13 - Kinh Bhadrāvudha](/blog/snp5-13-kinh-bhadravudha/).

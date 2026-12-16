@@ -98,6 +98,6 @@ Iti 28 và 29 đặt hai lối sống cạnh nhau, khác nhau chỉ ở hai đi�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti29/pli/ms](https://suttacentral.net/iti29/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti29 (T765.64, T212.8, T213.7, Uv 7, Uv-kg 7, Uvs 7).

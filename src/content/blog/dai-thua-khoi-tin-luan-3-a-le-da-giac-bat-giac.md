@@ -118,5 +118,5 @@ Ba tướng vi tế (về sau gọi là *tam tế*) cùng sáu tướng thô k�
 
 - **Hán văn:** CBETA, T32, no. 1666, 大乘起信論 - <a href="https://cbetaonline.dila.edu.tw/zh/T1666_001" target="_blank" rel="noopener">CBETA T1666_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** Chân Hiền Tâm dịch và giải, trang *Tâm sanh diệt (Giác)* - <a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-tam-sanh-diet-%28giac%29" target="_blank" rel="noopener">bản gốc</a> và *Tâm sanh diệt (Bất giác)* - <a href="https://thientruclam.info/cac-vi-khac/dai-thua-khoi-tin-luan-dich-va-giai-chan-hien-tam/iiiphan-giai-thich-hien-thi-chanh-nghia-tam-sanh-diet-%28bat-giac%29" target="_blank" rel="noopener">bản gốc</a>.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Wikipedia, Awakening of Faith in the Mahayana</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Awakening of Faith in the Mahayana</a>.
 - **Đối chiếu:** MN 19, MN 20, SN 12.15, AN 1.49-52 (<a href="https://suttacentral.net/an1.49-52" target="_blank" rel="noopener">AN 1.49-52 (SuttaCentral)</a>).

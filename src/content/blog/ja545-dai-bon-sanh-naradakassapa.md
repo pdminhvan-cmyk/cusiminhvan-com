@@ -13,7 +13,7 @@ faq:
   - { q: "Đạo sĩ Guṇa trong Ja 545 dạy điều gì?", a: "Kệ 5317: \"Không có quả báo thiện ác cho người đã thực hành pháp. Tâu bệ hạ, không có đời sau\"; các kệ sau nói mọi người được trong sạch theo thời hạn tám mươi bốn đại kiếp, kệ 5326: \"Dầu đã thực hành nhiều điều tốt đẹp, họ vẫn không được trong sạch khi thời hạn chưa đến\"." }
   - { q: "Ví dụ cỗ xe của Nārada nói gì?", a: "Kệ 5463: \"Thân thể của bệ hạ được xem như là cỗ xe, tâm ý nhẹ nhàng là người đánh xe, sự không hãm hại là trục xe được xoay chuyển, sự san sẻ bố thí là trần xe\"; các kệ 5464-5472 kể tiếp các bộ phận khác của cỗ xe." }
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja545). SuttaCentral chưa có bản Việt cho Jātaka." }
-source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja545 trên SuttaCentral"
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34); Pāḷi Mahāsaṅgīti ja545 trên SuttaCentral"
 draft: false
 index: false
 ---
@@ -244,7 +244,7 @@ Các kệ 5283-5299: vào đêm rằm, vua Aṅgāti hỏi ba quan Vijaya, Sunā
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
-- Tên và vị trí: bản Việt "Đại Bổn Sanh Nāradakassapa", chuyện thứ bảy của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Mahānāradakassapajātaka</span>, Ja 545. Budsas đánh số 544, với tên Chuyện Bậc Đại Trí Mahānārada-Kassapa. Số kệ: bản Việt 193 (5283-5475), Mahāsaṅgīti đánh 194 kệ; bài giữ cách đánh số của bản Việt.
+- Tên và vị trí: bản Việt "Đại Bổn Sanh Nāradakassapa", chuyện thứ bảy của Nhóm Lớn; Mahāsaṅgīti <span class="pali">Mahānāradakassapajātaka</span>, Ja 545. bản gốc đánh số 544, với tên Chuyện Bậc Đại Trí Mahānārada-Kassapa. Số kệ: bản Việt 193 (5283-5475), Mahāsaṅgīti đánh 194 kệ; bài giữ cách đánh số của bản Việt.
 - Nguồn lời Việt: trang song ngữ của chuyện này không có (các trang 34-545, 34-546, 34-547 trả về 404). Toàn bộ lời Việt của Ja 545 lấy từ bản PDF 34_Ja_III.pdf cùng dịch giả; bài dùng số kệ PDF cộng 108, cùng cách đánh số với trang HTML các chuyện trước của tập này (ví dụ Ja 544 là 4914-5083). Chữ bị tách khi trích PDF đã được nối lại; tên phẩm, tên đoạn in liền cuối lời kệ đã tách ra; không có câu nào do người biên soạn tự dịch.
 
 ## Ý nghĩa
@@ -264,4 +264,4 @@ Câu trả lời của công chúa Rujā không phải là lý thuyết mà là 
 
 - Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja545](https://suttacentral.net/ja545/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
-- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [budsas.net/uni/u-kinh-tieubo10/tb10-05.htm](http://budsas.net/uni/u-kinh-tieubo10/tb10-05.htm).
+- Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-05.htm).

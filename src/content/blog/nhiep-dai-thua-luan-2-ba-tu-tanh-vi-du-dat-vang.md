@@ -22,7 +22,7 @@ index: false
 
 ## Bối cảnh
 
-Bài này lấy từ phần thứ ba của *Nhiếp Đại thừa luận bản* (T1594), quyển 2 (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_002" target="_blank" rel="noopener">CBETA T1594_002</a>). Bản Phạn chưa tìm thấy (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>). Phần Việt là bản dịch của site. Đây là bài 2/4. Học thuyết ba tự tánh cũng là chủ đề của [Duy thức tam thập tụng 4](/blog/duy-thuc-tam-thap-tung-4-tung-17-30-tam-tanh-chuyen-y/); xem thêm [Tam tánh](/tra-cuu/tam-tanh/).
+Bài này lấy từ phần thứ ba của *Nhiếp Đại thừa luận bản* (T1594), quyển 2 (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_002" target="_blank" rel="noopener">CBETA T1594_002</a>). Bản Phạn chưa tìm thấy (<a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>). Phần Việt là bản dịch của site. Đây là bài 2/4. Học thuyết ba tự tánh cũng là chủ đề của [Duy thức tam thập tụng 4](/blog/duy-thuc-tam-thap-tung-4-tung-17-30-tam-tanh-chuyen-y/); xem thêm [Tam tánh](/tra-cuu/tam-tanh/).
 
 ## Ba tướng và tướng y tha khởi
 
@@ -100,4 +100,4 @@ Chữ *nghĩa* (義) ở đây chỉ đối tượng bên ngoài. Định nghĩa
 
 - **Hán văn:** CBETA, T31, no. 1594, quyển 2, <a href="https://cbetaonline.dila.edu.tw/zh/T1594_002" target="_blank" rel="noopener">CBETA T1594_002</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site.
-- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Wikipedia, Mahāyānasaṃgraha</a>.
+- **Học thuật:** <a href="https://en.wikipedia.org/wiki/Mah%C4%81y%C4%81nasa%E1%B9%83graha" target="_blank" rel="noopener">Mahāyānasaṃgraha</a>.

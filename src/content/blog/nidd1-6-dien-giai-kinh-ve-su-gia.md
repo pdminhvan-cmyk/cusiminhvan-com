@@ -119,6 +119,6 @@ Kinh về Sự Già không nói gì xa lạ: ai cũng biết đời ngắn và n
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [https://tamtangpaliviet.net/VHoc/35/35-06.htm](https://tamtangpaliviet.net/VHoc/35/35-06.htm).
+- Việt: Tỳ khưu Indacanda và các cộng sự, Đại Diễn Giải (Mahāniddesapāḷi), Tam Tạng Pāḷi - Việt tập 35: [bản gốc](https://tamtangpaliviet.net/VHoc/35/35-06.htm).
 - Pāḷi: [suttacentral.net/mnd6/pli/ms](https://suttacentral.net/mnd6/pli/ms) (SuttaCentral chưa có bản Việt cho mnd6).
 - Kinh gốc: Kinh Tập Snp 4.6, xem bài [Snp 4.6 - Kinh về Sự Già](/blog/snp4-6-kinh-ve-su-gia/).

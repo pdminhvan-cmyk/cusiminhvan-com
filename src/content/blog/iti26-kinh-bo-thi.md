@@ -99,6 +99,6 @@ Kinh đặt gốc của keo kiệt ở chỗ không biết chứ không ở ch�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti26/pli/ms](https://suttacentral.net/iti26/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti26 (EA 10.6, T765.53).

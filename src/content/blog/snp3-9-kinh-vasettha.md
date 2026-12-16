@@ -150,6 +150,6 @@ Kinh là một trong những văn bản rõ nhất về quan điểm của đứ
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-08.htm#09](https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#09)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#09)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.9/pli/ms](https://suttacentral.net/snp3.9/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.9 (MN 98, Dhp 396-423, Uv 33, T 210.35, T 212.34, T 213.33, G-Dhp, P-Dhp, Uttarādhyayanasūtra 25, MN 91, Iti 99, AN 3.58, AN 3.59, SN 7.8, SN 7.13, Thig 4.1, Thag 12.2).

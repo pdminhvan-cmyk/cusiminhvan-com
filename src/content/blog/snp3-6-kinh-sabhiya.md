@@ -134,6 +134,6 @@ Kinh là một bản định nghĩa lại các danh xưng tôn giáo đương th
 
 ## Nguồn tham khảo
 
-- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-06.htm#06](https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#06)
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [bản gốc](https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#06)
 - Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.6/pli/ms](https://suttacentral.net/snp3.6/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/snp3.6 (San Mvu, T 190.39, DN 2, DN 21, MN 92, Snp 3.7, Thag 16.6).

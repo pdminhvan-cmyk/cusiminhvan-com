@@ -95,6 +95,6 @@ Kinh nói đến bốn vật tối thiểu mà ai cũng có thể có: vải b�
 
 ## Nguồn tham khảo
 
-- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm)
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [bản gốc](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv3.htm)
 - Pāḷi Mahāsaṅgīti: [suttacentral.net/iti101/pli/ms](https://suttacentral.net/iti101/pli/ms)
 - Kinh tương đương: SuttaCentral /api/parallels/iti101 (không có).
