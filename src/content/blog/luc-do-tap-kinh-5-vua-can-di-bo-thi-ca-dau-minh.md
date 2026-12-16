@@ -65,6 +65,41 @@ Có kẻ lợi dụng lòng tốt để hại người tốt; câu chuyện ghi 
 
 Đặt trong chương Bố thí độ vô cực, chuyện này cho thấy bố thí trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 5: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5</div><div class="kinh-body">
+<p class="viet">5- Thuở xưa có vị Bồ-tát làm bậc đại quốc vương, nước tên Càn-di, vua hiệu là Thiên Duyệt, trong sáng, ngoài nhân, nét mặt luôn hiền hòa, thẳng thắn, muôn dân thuận theo đức giáo hóa của vua, ngục tù đều trống rỗng, dân chúng nghèo thiếu xin gì cũng cho, đức từ thấm nhuần, ân như Đế Thích. Các Thệ tâm nơi nước khácđều kính phục sự nhân từ, luôn bố thí theo ý muốn của mọi người của vua. Bọn tà ganh ghét, đem ngụy hủy chân, bèn đến cửa cung, nói:</p>
+<p class="viet">-Ta nghe bậc vua sáng cứu giúp dân chúng nghèo thiếu như ân trời phủ khắp mọi nơi.</p>
+<p class="viet">Rồi chúng bảo vệ sĩ:</p>
+<p class="viet">-Ngươi có thể trình tấu lên vua chăng?</p>
+<p class="viet">Cận thần tâu lên, vua liền xuất hiện, Thệ tâm đến thưa:</p>
+<p class="viet">-Đức vua sáng suốt, lòng nhân thấm đến bốn cõi, các loài hữu thức, không loài nào là không khen ngợi. Dám xin chấp nhận nguyện vọng mà tôi muốn tâu lên.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Rất tốt.</p>
+<p class="viet">Thệ tâm tâu:</p>
+<p class="viet">-Vua trời ưa bố thí, nếu cầu xin chắc không trái ý. Lúc này, tôi cần đầu người để làm một việc, nguyện xin đầu của đức vua để thỏa điều mong ước.</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Đầu ta có gì tốt đẹp mà ngươi muốn xin? Ta có nhiều châu báu cho ngươi lợi hơn.</p>
+<p class="viet">Thệ tâm không nhận. Nhà vua lại sai thợ khéo tạo ra đầu bằng bảy thứ châu báu, số lượng có đến mấy trăm cái để cho Thệ tâm.</p>
+<p class="viet">Thệ tâm nói:</p>
+<p class="viet">-Ta chỉ muốn cái đầu của nhà vua mà thôi.</p>
+<p class="viet">Vua chưa từng trái ý người xin, liền tự bước xuống khỏi điện, dùng tóc buộc vào cây, bảo:</p>
+<p class="viet">-Ta đưa đầu cho ngươi đây!</p>
+<p class="viet">Thệ tâm rút dao nhanh chân bước đến. Thần cây thấy sự việc giận kẻ vô đạo kia, nên dùng tay tát vào má hắn, thân hắn liền xoay vòng, mặt bị trẹo ngược, buông tay rơi dao. Nhà vua được bình an, thần dân đến chúc thọ, vui buồn lẫn lộn. Chư Thiên tán thán công đức của vua: “Đáng gọi là nội thí”. Bốn vua trời ủng hộ, các độc tiêu tan, trong nước không tật bệnh, lúa thóc được mùa, nhà tù phá bỏ hết, vua tôi đều vui vẻ.</p>
+<p class="viet">Phật bảo các vị Sa-môn:</p>
+<p class="viet">-Vua nước Càn-di lấc đó là thân Ta, Thệ tâm kia là Điều-đạt.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưthế.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 1, chuyện (5)</div><div class="kinh-body">
+<p class="han">（五）「昔者菩薩為大國王，國名乾夷，王號偏悅，內明外仁，顏和正平，民從其化，獄無繫囚，黎民貧乏恣所求索，慈惠和潤，恩如帝釋。「他國逝心服王仁施從眾所欲，群邪妬嫉以偽毀真，詣宮門曰：『吾聞明王濟黎民之困乏，猶天潤之普覆。』告衛士曰：『爾可聞乎？』近臣以聞，王即現矣。「逝心現曰：『明王仁澤被于四國，有識之類靡不咨嗟，敢執所願欲以上聞。』王曰：『大善！』逝心曰：『天王尚施，求則無違。時宜應用人首為事，願乞王首以副望矣。』王曰：『吾首何好而欲得之乎？吾有眾寶益以惠子。</p>
+<p class="han">』逝心不受，又使工匠作七寶首，各數百枚，以與逝心。逝心曰：『唯欲王首耳。』「王未甞逆人，即自下殿以髮纏樹曰：『吾以首惠子。』逝心拔刀疾步而進，樹神覩之忿其無道，以手搏其頰，身即繚戾，面為反向，手垂刀隕。王得平康，臣民稱壽，悲喜交集，諸天歎德，可謂內施乎！四王擁護，眾毒消歇，境界無病，五穀豐熟，牢獄裂毀，君民欣欣。」佛告諸沙門：「時乾夷國王者，即吾身也。逝心者，調達是。菩薩慈惠度無極行布施如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [bố thí](/tra-cuu/bo-thi/) · [Điều-đạt](/tra-cuu/devadatta/)

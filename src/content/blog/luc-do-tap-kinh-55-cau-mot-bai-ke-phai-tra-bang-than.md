@@ -60,6 +60,40 @@ Mở đầu chương Tinh tấn: sự quý trọng một câu pháp trong thời
 
 Đặt trong chương Tinh tấn độ vô cực, chuyện này cho thấy tinh tấn trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 55: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 55</div><div class="kinh-body">
+<p class="viet">55- Thuở xưa, có Bồ-tát khi làm người phàm, nghe được danh hiệu, tướng tốt và đạo lực của Phật, công đức lồng lộng, chư Thiên đều ngưỡng mộ. Người theo cao hạnh thì các khổ đều diệt. Bồ-tát luôn nhớ tưởng, than khóc không yên nói:</p>
+<p class="viet">-Ta làm sao được đọc tụng tu tập kinh điển của bậc Thầy trời người, phụng hành cho đến khi được thành Phật, để cứu lành bệnh của chúng sinh, khiến họ trở về với bản tánh thanh tịnh đây?</p>
+<p class="viet">Thời đó Phật nhập diệt đã lâu xa, không có chúng Tỳ-kheo, không biết dựa vào đâu để được nghe, thọ trì. Hàng xóm có một kẻ phàm phu tánh tình tham tàn, thấy Bồ-tát tinh tấn luyện chí, nên nói:</p>
+<p class="viet">-Ta biết một chương gồm ba giới của Phật, ông muốn vâng thọ không?</p>
+<p class="viet">Bồ-tát nghe nói lòng mừng vô cùng, cúi đầu đảnh lễ nơi chân, quỳ mọp xuống xin nghe giới. Người biết kệ nói:</p>
+<p class="viet">-Đây là giáo lý tinh yếu của Đức Như Lai Vô Sở Trước Chánh Chân Giác Đạo Pháp Ngự Thiên Nhân Sư, ông muốn nghe suông, há được vậy sao?</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Xin cho biết nghi thức hỏi pháp, nghĩa ấy như thế nào?</p>
+<p class="viet">Người kia nói:</p>
+<p class="viet">-Nếu ngươi thật thành khẩn muốn nghe pháp, thì nơi mỗi lỗ chân lông một kim chích vào, máu chảy thân đau mà lòng không chút hối hận thì giáo pháp tôn quý mới có thể nghe được.</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Nghe kinh Phật rồi chết, tôi cũng vui lòng làm, huống chi chích vào thân mà vẫn còn sống!</p>
+<p class="viet">Rồi đi chợ mua kim, tự chích vào khắp thân mình, máu tuôn như suối chảy. Bồ-tát vui mừng nghe pháp, chứng được pháp định dứt mọi đau đớn. Trời Đế Thích thấy Bồ-tát dốc sức luyện chí mà đem lòng thương xót, nên hóa khiến trên toàn thân của Bồ-tát mỗi lỗ chân lông đều có một cây kim. Người kia thấy rõ chí cao cả của Bồ-tát, liền trao lời kinh:</p>
+<p class="viet">-Giữ gìn miệng, nhiếp phục tâm ý, thân không phạm ác. Trừ được ba hạnh này thì được hội nhập vào con đường Hiền thánh. Đó là giáo pháp chân chánh của các Đấng Như Lai Vô Sở Trước Chánh Chân Tôn Tối Chánh Giác đã giảng nói.</p>
+<p class="viet">Bồ-tát nghe giới hoan hỷ cúi đầu, ngoái nhìn thì kim châm trên thân bỗng biến mất hết. Bóng dáng ngài sừng sững, khí lực hơn trước nhiều. Trời, Người, Quỷ, Rồng không ai là không khen ngợi. Chí tiến hạnh cao của Bồ-tát luôn nối tiếp cho đến khi thành Phật cứu vớt mọi chúng sinh.</p>
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Người trao kệ cho Bồ-tát nay là Điều-đạt. Điều-đạt tuy biết kệ của Phật trước, nhưng giống như người mù cầm đuốc soi cho kẻ khác mà bản thân thì không thấy sáng, thử hỏi có ích gì cho mình. Bồ-tát luyện chí Độ vô cực, đã hành tinh tấn như vậy.</p>
+<p class="viet">* *</p>
+<p class="viet">*</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (55)</div><div class="kinh-body">
+<p class="han">（五五）「昔者菩薩，時為凡人，聞佛名號、相好、道力、功德巍巍，諸天共宗，則高行者眾苦都滅矣。菩薩存想，吟泣無寧，曰：『吾從得天師經典翫誦，執行以致為佛，愈眾生病令還本淨乎？』時佛去世，無除饉眾，莫由受聞。隣有凡夫其性貪殘，覩菩薩精進志銳，曰：『吾知佛三戒一章，爾欲稟乎？』菩薩聞之，其喜無量，稽首足下，伏地請戒。知偈者曰：『斯為無上正真、最正覺、道法御、天人師之要教也，子欲徒聞之，豈其然乎？』答曰：『請問法儀，厥義何之？』曰：『爾審懇誠者，身毛一孔一針刺之，血流身痛心不悔者，尊教可聞矣。</p>
+<p class="han">』答曰：『聞佛則殞，吾欣為之，豈況刺身而生存者乎？』即布針以刺身，血若流泉，菩薩喜於聞法，得無痛之定。「天帝釋覩菩薩志銳，為其愴然，化令舉身一毛孔者有一針矣。其人覩之照厥志高，即授之曰：『守口攝意，身無犯惡，除是三行，得賢徑度。是諸如來、無所著、正真尊、最正覺戒真說也。』菩薩聞戒歡喜稽首，顧視身針霍然不現，顏景弈弈，氣力踰前，天人鬼龍靡不歎懿。志進行高，踵指相尋，遂致得佛，拯濟眾生。」佛告諸比丘：「授菩薩偈者，今調達是。調達雖先知佛偈，猶盲執燭炤，彼不自明，何益於己？菩薩銳志度無極精進如是。</p>
+<p class="han">」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [tinh tấn](/tra-cuu/tinh-tan/) · [Điều-đạt](/tra-cuu/devadatta/)

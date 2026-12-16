@@ -59,6 +59,42 @@ Truyện gần với tích khỉ và cá sấu quen thuộc; ở đây được 
 
 Đặt trong chương Giới độ vô cực, chuyện này cho thấy trì giới trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 36: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36</div><div class="kinh-body">
+<p class="viet">36- Xưa, có Bồ-tát, trong vô số kiếp, anh em lo mua bán kiếm lời, nuôi dưỡng cha mẹ. Đi đến một nước khác, người anh bảo em đem châu báu dâng lên vua nước ấy. Nhà vua thấy người em vóc dáng đẹp đẽ nên mừng rỡ ưng ý, hứa gả công chúa cho. Kiếm được rất nhiều ngọc rồi, người em trở về nói lại với anh. Người anh tìm đến chỗ vua. Nhà vua thấy người anh dung mạo đường hoàng, nói năng hợp Thánh điển, hình tướng nho nhã khó ai bằng, nên càng mừng rỡ hơn, đổi ý đem công chúa hứa gả cho người anh. Người anh lòng nghĩ: “Anh của chồng như cha, em dâu như con! Ta với cô này có tình thân như cha con, há có chuyện thành vợ chồng được sao! Vua nước này ở địa vị nhân vương mà xử sự theo hành vi của loài cầm thú.</p>
+<p class="viet">Bèn dẫn em đi về. Công chúa lên đài cao nhìn theo nói:</p>
+<p class="viet">-Ta sẽ làm quỷ độc ăn gan người anh này mới đáng.</p>
+<p class="viet">Lần hồi trong cõi sinh tử, một kiếp kia, người anh làm con vượn, công chúa và người em làm một cặp vợ chồng ba ba. Một hôm ba ba vợ bệnh, thèm ăn gan vượn. Con đực đi tìm, thấy vượn xuống uống nước, bèn nói:</p>
+<p class="viet">-Người đã từng nghe nhạc chưa?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Chưa!</p>
+<p class="viet">Ba ba nói:</p>
+<p class="viet">-Nhà ta cổ nhạc hay, ngươi muốn nghe không?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Muốn chứ.</p>
+<p class="viet">Ba ba nói:</p>
+<p class="viet">-Ngươi lên lưng ta, ta đưa ngươi về nghe.</p>
+<p class="viet">Vượn lên lưng ba ba, đi theo được nửa dòng suối, ba ba nói:</p>
+<p class="viet">-Vợ ta thèm ăn gan ngươi, chứ trong suối làm gì có nhạc.</p>
+<p class="viet">Lòng vượn có chút thẹn, nghĩ: “Phàm giới là đạo thường để giữ điều lành, quyền biến là việc lớn để cứu nạn.” Bèn nói:</p>
+<p class="viet">-Ấy! Sao ngươi không nói sớm, ta đã đem gan treo lên cây kiarồi.</p>
+<p class="viet">Ba ba tin thật, quay lại chỗ cây. Vượn nhảy lên bờ, nói:</p>
+<p class="viet">-Đồ ba ba chết tiệt! Há có chuyện gan ở trong bụng mà lại đem treo ở trên cây sao?</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Người anh là thân Ta, thường giữ lòng trinh sạch, trọn không phạm điều dâm loạn, nghiệp cuối của kiếp trước còn tai ương nên phải đọa làm thân vượn. Người em và con gái vua đều làm thân loài ba ba. Con đực là Điều-đạt, con cái là vợ của Điều-đạt.</p>
+<p class="viet">Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 4, chuyện (36)</div><div class="kinh-body">
+<p class="han">（三六）「昔者菩薩，無數劫時，兄弟資貨求利養親。之于異國，令弟以珠現其國王。王覩弟顏華，欣然可之，以女許焉，求珠千萬。弟還告兄，兄追之王所，王又覩兄容貌堂堂，言輙聖典，雅相難齊。王重嘉焉，轉女許之。女情泆豫，兄心存曰：『壻伯即父，叔妻即子，斯有父子之親，豈有嫁娶之道乎？斯王處人君之尊，而為禽獸之行。』即引弟退。女登臺望曰：『吾為𩲱蠱，食兄肝可乎？』展轉生死，兄為獼猴，女與弟俱為鼈。鼈妻有疾，思食獼猴肝，雄行求焉。覩獼猴下飲，鼈曰：『爾甞覩樂乎？』答曰：『未也。</p>
+<p class="han">』曰：『吾舍有妙樂，爾欲觀乎？』曰：『然。』鼈曰：『爾昇吾背，將爾觀矣。』昇背隨焉。半谿，鼈曰：『吾妻思食爾肝。水中何樂之有乎？』獼猴心恧然曰：『夫戒守善之常也，權濟難之大矣。』曰：『爾不早云？吾以肝懸彼樹上。』鼈信而還。獼猴上岸曰：『死鼈蟲，豈有腹中肝而當懸樹者乎？』」佛告諸比丘：「兄者，即吾身是也，常執貞淨，終不犯淫亂，畢宿餘殃墮獼猴中。弟及王女俱受鼈身，雄者調達是，雌者調達妻是。菩薩執志度無極行持戒如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [trì giới](/tra-cuu/tri-gioi/) · [Điều-đạt](/tra-cuu/devadatta/)

@@ -61,6 +61,108 @@ Tương đương Ud6.4; bản Hán có thêm kệ với câu chỉ giữ giới 
 
 Đặt trong chương Minh độ vô cực, chuyện này cho thấy trí tuệ trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 89: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 89</div><div class="kinh-body">
+<p class="viet">89- Kinh Vua Kính Diện.</p>
+<p class="viet">Nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong khu lâm viên Kỳ-đà Cấp cô độc thuộc nước Xá-vệ. Đến giờ ăn, chúng Tỳ-kheo mang bình bát vào thành khất thực, mà trời chưa đứng bóng nên lòng đều nghĩ nói: “Vào thành sớm quá, chúng ta nên đến giảng đường của Phạm chí đạo khác ngồi nghỉ chốc lát”. Mọi người đều nói: “Được”. Rồi họ liền kéo đến chỗ đó, cùng các Phạm chí hỏi thăm nhau, rồi ngồi vào chỗ. Khi ấy, các Phạm chí cùng nhau tranh cãi về kinh điển, phần khúc mắc không giải được, chuyển sang oán giận, bài bác nhau, nói:</p>
+<p class="viet">-Ta biết pháp ấy, ông biết pháp nào? Điều ta biết là hợp với đạo, còn chỗ ông biết thì không hợp đạo. Đạo pháp của ta nên thi hành, còn đạo pháp ông thì khó gần gũi được, điều đáng nói trước thì đem nói sau, điều đáng nói sau lại đem nói trước. Nhiều pháp nói sai, như gánh nặng không thể cất lên nổi. Tôi vì ông giảng giải nghĩa lý mà ông không thể hiểu. Ông chẳng biết, ông thật không có được gì cả? Sao lại bức bách ta?</p>
+<p class="viet">Trả lời thì dùng lưỡi sỉ vả, thành ra hại nhau, bị một lời độc thì đáp lại bằng ba.</p>
+<p class="viet">Các vị Tỳ-kheo nghe họ nói những lời dữ như vậy, cũng không đồng tình với lời nói kiểu ấy, nhưng cũng không chứng minh được chúng phải. Các vị Tỳ-kheo đều đứng dậy, đi vào thành Xá-vệ khất thực. Thọ trai xong, cất bát, trở lại khu lâm viên Kỳ-đà, làm lễ Đức Phật, xong đều ngồi sang một bên, đem sự việc trên bạch với Đức Phật, nghĩ rằng đám Phạm chí ấy tự làm khổ với cái học như thế. Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Không biết tới khi nào hiểu được? Đám dị học đó không phải chỉ ngu tối một đời.</p>
+<p class="viet">Này các Tỳ-kheo, vào thời quá khứ xa xưa, ở cõi Diêm-phù-đề này có vị vua tên là Kính Diện, thường đọc tụng các kinh quan trọng của Phật, trí tuệ như cát sông Hằng, đa sốthần dân không tụng đọc,lại ưa thích sách nhảm, tin theo vết sáng của đom đóm mà nghi ngờ cái thấy xa của mặt trời, mặt trăng. Bèn đem người mù để dẫn dụ, muốn họ từ biệt vũng nước nhỏ mà đi vào biển lớn. Liền lệnh sứ giả đi khắp trong nước, bắt những người mù bẩm sinh đem về cửa cung vua. Sứ giả phụng mệnh thi hành, đem hết cả những người mù trong nước về cung, rồi tâu lên vua:</p>
+<p class="viet">-Chúng thần đã bắt được những người mù mắt, hiện đang chờ dưới điện.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Đem họ đi xem voi.</p>
+<p class="viet">Quan phụng mệnh vua, dẫn những mù ấy đến chỗ voi, dắt tay chỉ voi cho họ xem. Trong bọn họ có người sờ được chân voi, có người sờ được phần ngọn của đuôi voi, có người sờ được bụng, có người sờ bên sườn, có người sờ lưng, có người sờ tai, sờ đầu, sờ ngà, sờ mũi… Bọn người mù ở chỗ voi tranh cãi nhau om sòm. Ai cũng cho rằng mình đúng, còn người khác sai. Sứ giả dẫn họ trở về, đem đến chỗ của nhà vua. Vua hỏi:</p>
+<p class="viet">-Các ngươi thấy voi chưa?</p>
+<p class="viet">Họ tâu:</p>
+<p class="viet">-Chúng tôi đều thấy cả.</p>
+<p class="viet">Nhà vua hỏi:</p>
+<p class="viet">-Voi giống như cái gì?</p>
+<p class="viet">Người sờ được chân, tâu:</p>
+<p class="viet">-Thưa minh vương nó giống như cái thùng sơn.</p>
+<p class="viet">Người sờ được phần cuối đuôi, tâu:</p>
+<p class="viet">-Voi như cái chổi quét rác.</p>
+<p class="viet">Người sờ gốc đuôi, tâu:</p>
+<p class="viet">-Voi như cây gậy.</p>
+<p class="viet">Người sờ bụng, tâu:</p>
+<p class="viet">-Voi như cái trống.</p>
+<p class="viet">Người sờ hông, tâu:</p>
+<p class="viet">-Voi như bức vách.</p>
+<p class="viet">Người sờ được lưng, tâu:</p>
+<p class="viet">-Voi như cái ghế cao.</p>
+<p class="viet">Người tóm được tai, tâu:</p>
+<p class="viet">-Voi như cái nia để gạo.</p>
+<p class="viet">Người sờ đầu, tâu:</p>
+<p class="viet">-Voi như cái đâu lớn.</p>
+<p class="viet">Người nắm phải ngà tâu:</p>
+<p class="viet">-Voi như cái sừng.</p>
+<p class="viet">Người sờ được vòi voi, tâu:</p>
+<p class="viet">-Thưa minh vương, voi như sợi dây kéo lớn.</p>
+<p class="viet">Rồi chúng lại ở trước mặt vua cùng tranh cãi nhau, ai cũngbảo:</p>
+<p class="viet">-Voi đúng như lời con thưa.</p>
+<p class="viet">Vua Kính Diện cười, bảo chúng:</p>
+<p class="viet">-Những kẻ mù kia ơi! Những kẻ mù kia ơi! Lũ ngươi cũng như người không hiểu kinh Phật vậy.</p>
+<p class="viet">Bèn nói bài kệ:</p>
+<p class="viet">Nay bọn đui mù này</p>
+<p class="viet">Cãi suông, tự cho đúng</p>
+<p class="viet">Thấy một cho khác sai</p>
+<p class="viet">Ngồi một voi cùng oán.</p>
+<p class="viet">Nhà vua lại nói:</p>
+<p class="viet">-Phàm chuyên chú vào đám sách vở nhảm bậy thì không thấy được kinh Phật mênh mông, không gì hơn, chân chánh ngất trời, không gì che phủ, khác nào bọn người không mắt.</p>
+<p class="viet">Từ đấy, cả nước trên dưới lớn nhỏ đều đọc tụng kinh Phật.</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Vua Kính Diện ấy là thân Ta, còn những người mù mắt kia là đám Phạm chí ở giảng đường. Lúc ấy, bọn họ vô trí, mù nên tranh cãi nhau, nay cãi nhau cũng vì mờ tối, ngồi tranh cãi nhau một cách vô ích.</p>
+<p class="viet">Bấy giờ, Đức Phật kiểm đầy đủ sách ấy, khiến các đệ tử giải thích, vì đời sau làm rõ ràng, để cho kinh đạo được trụ thế lâu dài.</p>
+<p class="viet">Đức Phật bèn nói kinh đủ nghĩa này:</p>
+<p class="viet">Mình mù, nói họ chẳng bằng ta</p>
+<p class="viet">Ngày một nặng si, lúc nào rõ</p>
+<p class="viet">Mình không đạo, bảo là học hết</p>
+<p class="viet">Đảo loạn không tu, bao giờ tỏ?</p>
+<p class="viet">Hạnh quý thường làm tự biết</p>
+<p class="viet">Hạnh tự thấy nghe khó sánh</p>
+<p class="viet">Đã đọa năm nhà đời buộc</p>
+<p class="viet">Thêu dệt há thắng người ngay!</p>
+<p class="viet">Ôm si đứng ngóng nẻo thiện</p>
+<p class="viet">Học tà mà mong được độ</p>
+<p class="viet">Chân lý thấy nghe, suy nghĩ</p>
+<p class="viet">Tuy giữ giới chớ chấp trước.</p>
+<p class="viet">Thấy việc đời chớ thuận làm</p>
+<p class="viet">Chỉ tuệ, niệm mới nên ham</p>
+<p class="viet">Với bốn đẳng nên kính giữ</p>
+<p class="viet">Chớ sinh tưởng không kịp người.</p>
+<p class="viet">Dứt thế, đời sau nghiệp dứt</p>
+<p class="viet">Bỏ vọng tưởng đi riêng mình</p>
+<p class="viet">Chớ tự biết cho rằng sáng</p>
+<p class="viet">Tuy thấy nghe, chỉ dốc quán.</p>
+<p class="viet">Cả hai mặt đều vô nguyện</p>
+<p class="viet">Thai, không thai cũng xa lìa</p>
+<p class="viet">Hai chốn cũng vô sở trụ</p>
+<p class="viet">Dốc quán chỉ đạt các pháp.</p>
+<p class="viet">Chỗ thấy, nghe, ý thọ hành</p>
+<p class="viet">Nẻo niệm tà chớ hề tưởng</p>
+<p class="viet">Tuệ quán pháp ý cùng hợp</p>
+<p class="viet">Từ đấy buông xả, đời không xa.</p>
+<p class="viet">Tự không có, chỗ nào đợi?</p>
+<p class="viet">Hạnh gốc, cầu mong phép mầu</p>
+<p class="viet">Dốc giữ giới, chưa phải tuệ</p>
+<p class="viet">Vượt bờ chẳng lại qua mau.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 8, chuyện (89)</div><div class="kinh-body">
+<p class="han">（八九）鏡面王經聞如是：一時佛在舍衛國祇樹給孤獨園。眾比丘以食時持應器入城求食，而日未中，心俱念言：「入城甚早，我曹寧可俱到異學梵志講堂坐須臾乎！」僉然曰：「可。」即俱之彼，與諸梵志更相勞來，便就座坐。是時梵志自共爭經，生結不解，轉相謗怨：「我知是法，汝知何法？我所知合於道，汝所知不合道。我道法可施行，汝道法難可親。當前說說著後，當後說反前說，多法說非，與重擔不能舉，為汝說義不能解，汝空知、汝極無所有、汝迫復何？」對以舌戟，轉相中害，被一毒報以三。</p>
+<p class="han">諸比丘聞子曹惡言如是，亦不善子曹言、不證子曹正，各起坐到舍衛求食。食竟藏應器，還到祇樹，為佛作禮，悉坐一面，如事說之。念是曹梵志，其學自苦，何時當解？佛告比丘言：「是曹異學非一世癡冥。比丘！過去久遠，是閻浮提地有王，名曰鏡面，諷佛要經，智如恒沙。臣民多不誦，帶鎖小書，信螢灼之明，疑日月之遠見，目瞽人以為喻，欲使彼捨行潦遊巨海矣。勅使者，令行國界，取生盲者皆將詣宮門。臣受命行，悉將國界無眼人到宮所，白言：『已得諸無眼者，今在殿下。』王曰：『將去，以象示之。</p>
+<p class="han">』臣奉王命，引彼瞽人將之象所，牽手示之。中有持象足者，持尾者，持尾本者，持腹者，持脇者，持背者，持耳者，持頭者，持牙者，持鼻者，瞽人於象所爭之紛紛，各謂己真彼非。使者牽還，將詣王所。王問之曰：『汝曹見象乎？』對言：『我曹俱見。』王曰：『象何類乎？』持足者對言：『明王！象如漆筩。』持尾者言如掃箒，持尾本者言如杖，持腹者言如鼓，持[＊]脇者言如壁，持背者言如高机，持耳者言如簸箕，持頭者言如魁，持牙者言如角，持鼻者對言：『明王！象如大索。』復於王前共訟言：『大王！象真如我言。</p>
+<p class="han">』「鏡面王大笑之曰：『瞽乎瞽乎！爾猶不見佛經者矣。』便說偈言：「『今為無眼曹，空諍自謂諦，覩一云餘非，坐一象相怨。』「又曰：『夫專小書，不覩佛經汪洋無外、巍巍無蓋之真正者，其猶無眼乎！』於是尊卑並誦佛經。」佛告比丘：「鏡面王者，即吾身是。無眼人者，即講堂梵志是。是時子曹無智，坐盲致諍；今諍亦冥，坐諍無益。」佛是時具撿此卷，令弟子解：「為後作明，令我經道久住，說是義足經。「自冥言是彼不及，著癡日漏何時明？自無道謂學悉爾，倒亂無行何時解？常自覺行尊行，自聞見行無比，已墮繫世五宅，自可綺行勝彼。</p>
+<p class="han">抱癡住望致善，以邪學蒙得度，所見聞諦受思，雖持戒莫謂可。見世行莫悉隨，雖黠念亦彼行，與行等亦敬持，莫生想不及過。是以斷後亦盡，亦棄想獨行得，莫自知以致黠，雖見聞但行觀。悉無願於兩面，胎亦胎合遠離，亦兩處無所住，悉觀法得正止。意受行所見聞，所邪念小不想，慧觀法意見意，從是得捨世空。自無有何所待？本行法求義諦，但守戒未為慧，度無極終不還。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [trí tuệ](/tra-cuu/tue-panna/)

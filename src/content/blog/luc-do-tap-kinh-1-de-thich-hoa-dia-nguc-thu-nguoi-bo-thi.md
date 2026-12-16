@@ -65,6 +65,44 @@ Bố thí của Bồ-tát không đặt trên cuộc mặc cả phước báo; n
 
 Đặt trong chương Bố thí độ vô cực, chuyện này cho thấy bố thí trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 1: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 1</div><div class="kinh-body">
+<p class="viet">1- Xưa có vị Bồ-tát lòng thông nẻo chánh, thấy đời vô thường, mạng sống khó giữ nên đem hết của cải bố thí. Trời Đế Thích thấy Bồ-tát đem lòng Từ nuôi dưỡng muôn loài, bố thí cứu giúp mọi người, công cao vòi vọi, đức dội mười phương, ông sợ Bồ-tát đoạt mất ngôi vị của mình nên hóa ra cảnh địa ngục trước mặt Ngài, rồi hiện đến nói:</p>
+<p class="viet">-Bố thí giúp người, sau khi chết thần hồn đi vào địa ngục Thái sơn, bị thiêu nấu vạn lần đau khổ. Bố thí mà phải chịu hại như vậy thì ông bố thí làm gì?</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Lẽ nào người có công đức bố thí mà phải vào địa ngục Thái-sơn?</p>
+<p class="viet">Đế Thích bảo:</p>
+<p class="viet">-Bồ-tát không tin thì cứ hỏi tội nhân.</p>
+<p class="viet">Bồ-tát hỏi tội nhân:</p>
+<p class="viet">-Ông vì sao mà vào địa ngục?</p>
+<p class="viet">Tội nhân thưa:</p>
+<p class="viet">-Tôi ở đời đem hết của cải ra giúp kẻ bần cùng, cứu vớt ách nạn cho mọi người, nên nay phải chịu tội ở trong địa ngục Thái sơn!</p>
+<p class="viet">Bồ-tát hỏi Đế Thích:</p>
+<p class="viet">-Người nhân đức bố thí thì chuốc lấy tai ương, còn người thọ của bố thí thì sao?</p>
+<p class="viet">Đế Thích đáp:</p>
+<p class="viet">-Kẻ thọ thí thì mạng chung sẽ sinh lên trời!</p>
+<p class="viet">Bồ-tát nói:</p>
+<p class="viet">-Ta cứu giúp chỉ vì chúng sinh, nếu như lời ông nói là thật thì với sở nguyện của ta, dù từ bi bố thí mà phải chịu tội, ta cũng quyết làm. Cứu vớt người, nguy hại mình, đó là chí cao cả của Bồ-tát!</p>
+<p class="viet">Đế Thích hỏi:</p>
+<p class="viet">-Tại sao chí nguyện của ông lại chuộng các hạnh cao ấy?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Ta muốn cầu thành Phật để cứu vớt chúng sinh, đưa họ đến Nê-hoàn, không còn bị sinh tử nữa.</p>
+<p class="viet">Đế Thích nghe rõ tâm nguyện của bậc Thánh liền cúi đầuthưa:</p>
+<p class="viet">-Thật sự không có việc bố thí, thương giúp chúng sinh mà xa phước, bị họa đọa vào địa ngục Thái sơn ấy đâu! Vì đức của Ngài động cả đất trời, sợ đoạt mất ngôi vị, nên tôi hiện ra cảnh địa ngục để mê hoặc chí Ngài thôi! Ngu si lừa dối Thánh nhân,nguyện xin tha tội nặng ấy.</p>
+<p class="viet">Đế Thích sám hốì tội lỗi xong, liền cúi đầu từ tạ.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 1, chuyện (1)</div><div class="kinh-body">
+<p class="han">（一）「昔者菩薩，其心通真，覩世無常，榮命難保，盡財布施。天帝釋覩菩薩慈育群生布施濟眾，功勳巍巍，德重十方，懼奪己位，因化為地獄，現于其前曰：『布施濟眾，命終魂靈入于太山地獄，燒煮萬毒。為施受害也，爾惠為乎？』菩薩報曰：『豈有施德而入太山地獄者乎？』釋曰：『爾其不信，可問辜者。』菩薩問曰：『爾以何緣處地獄乎？』罪人曰：『吾昔處世，空家濟窮，拯拔眾厄，今受重辜處太山獄。』菩薩問曰：『仁惠獲殃，受施者如之乎？』釋曰：『受惠者，命終昇天。』菩薩報曰：『吾之拯濟，唯為眾生；假如子云，誠吾願矣。</p>
+<p class="han">慈惠受罪，吾必為之。危己濟眾，菩薩上志也。』釋曰：『爾何志願，尚斯高行？』答曰：『吾欲求佛，擢濟眾生，令得泥洹不復生死。』釋聞聖趣，因却叩頭曰：『實無布施慈濟眾生，遠福受禍入太山獄者也。子德動乾坤，懼奪吾位，故示地獄以惑子志耳。愚欺聖人，原其重尤。』既悔過畢，稽首而退。菩薩慈惠度無極行布施如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [bố thí](/tra-cuu/bo-thi/) · [Đế Thích](/tra-cuu/sakka/)

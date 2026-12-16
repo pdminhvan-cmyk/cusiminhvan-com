@@ -62,6 +62,29 @@ Một chuyện rất ngắn về liêm chính trong công việc làm thuê.
 
 Đặt trong chương Giới độ vô cực, chuyện này cho thấy trì giới trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 34: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34</div><div class="kinh-body">
+<p class="viet">34- Thuở xưa, Bồ-tát giữ giới ở ẩn, không chuộng nẻo vinh hoa, nương náu nơi nhà giàu làm người giữ nghĩa địa cho họ. Nếu có ai đến chôn cất, ngài liền ra sức giúp đỡ, tang chủ cảm động, đem của báu biếu cho. Có được ít nhiều đều đem nộp lại cho chủ. Nhà giàu nói:</p>
+<p class="viet">-Ông ra sức mới có được của báu này, sao lại đem đưa cho ta?</p>
+<p class="viet">Đạo sĩ trả lời:</p>
+<p class="viet">-Tôi giữ đất cho ông, người ta đến mai táng trên đất của ông, luận theo đại nghĩa thì của báu ấy là của ông.</p>
+<p class="viet">Người giàu khen:</p>
+<p class="viet">-Hay thay! Người hiền thuở trước há có thể vượt được ông ư?</p>
+<p class="viet">Bèn lựa trong đám con hầu một cô đức hạnh hiền thục, có nhan sắc, gả làm vợ, chia cho gia tài, để vợ chồng sinh sống. Đạo sĩ nói:</p>
+<p class="viet">-Hạnh ấy càng tiến, đức ấy càng cao!</p>
+<p class="viet">Đạo sĩ nghèo lúc bấy giờ là thân Ta, người vợ là Cừu-di.</p>
+<p class="viet">Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 4, chuyện (34)</div><div class="kinh-body">
+<p class="han">（三四）「昔者菩薩，守戒隱居，不慕時榮，依蔭四姓為其守墓，若有喪葬，輙展力助。喪主感焉，以寶惠之，所獲多少，輙還四姓。四姓曰：『子展力致此寶，胡為相還？』道士曰：『吾守君野，彼葬君地，大義論之，寶即君有也。』四姓歎曰：『善哉！古之賢者豈能踰子乎？』即擇青衣中有賢行兼華色者，給之為妻，分家財以成其居。道士曰：『進其行，高其德。』爾時，貧道士者，吾身是也。妻者，裘夷是。菩薩執志度無極行持戒如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [trì giới](/tra-cuu/tri-gioi/)

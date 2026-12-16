@@ -60,6 +60,29 @@ Truyện nhấn mạnh sự tin vào giới và lòng từ hơn là tin cầu c�
 
 Đặt trong chương Giới độ vô cực, chuyện này cho thấy trì giới trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 33: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 33</div><div class="kinh-body">
+<p class="viet">33- Thuở xưa, Bồ-tát sống đời bần cùng, làm thuê cho thương nhân, theo họ vào biển tìm lấy tài lợi. Một hôm thuyền dừng lại không chịu đi, bọn thương nhân lớn nhỏ ai nấy đều sợ hãi, cầu đảo thần linh trên dưới giúp đỡ. Riêng người làm thuê này chỉ hướng về Tam bảo, giữ giới không phạm, ăn năn, tự trách lỗi của mình, mỗi ngày đêm ba lần, đem tâm Từ thệ nguyện:</p>
+<p class="viet">-Nguyện cho mười phương chúng sinh không còn sợ hãi như hôm nay. Sau này ta thành Phật sẽ độ hết các loài ấy.</p>
+<p class="viet">Mãi đến bảy ngày, thuyền vẫn không di chuyển được. Thần biển hiện mộng gạt chủ hàng, nói:</p>
+<p class="viet">-Ngươi bỏ người nghèo này đi, ta sẽ cho thuyền ngươi chạy.</p>
+<p class="viet">Chủ hàng được báo mộng, lòng xót xa thương người làm thuê, nên bí mật bàn với nhau. Người nghèo kia biết rõ hết việc đó, nói:</p>
+<p class="viet">-Không vì một thân tôi mà làm tiêu tan mạng của mọi người!</p>
+<p class="viet">Chủ hàng làm bè, cấp lương thực cho người ấy, rồi hạ bè xuống đẩy ra xa. Sau đó, có con cá lớn lật thuyền, nuốt hết các thương nhân. Còn người nghèo kia theo gió tấp vào bờ, trở về được nước mình, bà con quyến thuộc mừng rỡ. Người nghèo ấy nhờ công đức quy y Tam bảo, thọ trì năm giới, mười thiện, ăn chay và sám hối tâm từ luôn thương xót đến chúng sinh nên được phước.</p>
+<p class="viet">Người nghèo ấy là thân Ta.</p>
+<p class="viet">Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 4, chuyện (33)</div><div class="kinh-body">
+<p class="han">（三三）「昔者菩薩，處世貧困，為商人賃，入海採利。船住不行，商人巨細靡不恐懼，請禱神祇，上下賙拯。貧人[＊]唯三自歸，守戒不犯，悔過自責，日夜各三。慈心誓願：『十方眾生莫有恐怖，如吾今日也；吾後得佛，當度斯類矣。』乃至七日船不移邁，海神訛與貨主夢曰：『汝棄貧人，吾與汝去。』貨主得夢，愴然悼之，私密言議。貧人微察，具照所以，曰：『無以吾一人之體，喪眾命也。』貨主作𮆛，給其糇粮，下著𮆛上，推𮆛遠之。大魚覆船盡吞商人，貧人隨風得岸，還其本土，九族欣懌。</p>
+<p class="han">貧人以三自歸、五戒、十善，奉齋懺悔、慈向眾生，故得是福。貧人者，我身是也。菩薩執志度無極行持戒如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [trì giới](/tra-cuu/tri-gioi/)

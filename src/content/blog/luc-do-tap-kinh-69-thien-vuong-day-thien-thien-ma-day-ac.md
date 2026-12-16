@@ -60,6 +60,38 @@ Một cuộc đối thoại thiện ác khá trực diện.
 
 Đặt trong chương Tinh tấn độ vô cực, chuyện này cho thấy tinh tấn trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 69: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69</div><div class="kinh-body">
+<p class="viet">69- Kinh Điều-đạt Dạy Người Làm Ác.</p>
+<p class="viet">Thuở xưa có vị Bồ-tát ở ngôi thiên vương, giữ hạnh tinh chuyên, chí tiến như nước chảy, mỗi lần đến ngày trai, cỡi ngựa đi tuần du bốn phương, tuyên giảng nghĩa lý sâu xa của kinh Phật, giáo hóa chúng sinh, tiêu trừ những lầm lỗi nhơ bẩn, khiến họ tôn sùng đạo giáo quý của Đức Như Lai ứng Nghi Chánh Chân Giác, bậc trời trong các trời, vua trong các Thánh, lìa bỏ gốc các khổ trong ba đường.</p>
+<p class="viet">Điều-đạt khi ấy cũng làm vua trời trong cõi Ma, đi khắp bốn cõi thiên hạ dạy người làm ác, tùy theo ý muốn, không có quả báo ương họa nơi Thái sơn. Trên đường đi gặp Bồ-tát, Điều-đạt hỏi:</p>
+<p class="viet">-Ông đi đâu vậy?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Đi dạy dân thờ Phật, tu tập theo đức của bậc Thánh cao tột.</p>
+<p class="viet">Điều-đạt nói:</p>
+<p class="viet">-Ta dạy dân buông thả, theo dục, đời sau không họa, làm thiện nhọc chí không ích gì cho mình.</p>
+<p class="viet">Bồ-tát nói:</p>
+<p class="viet">-Ngươi tránh đường cho ta!</p>
+<p class="viet">Điều-đạt đáp:</p>
+<p class="viet">-Ông làm thiện giống như vàng bạc, ta làm ác giống như gang sắt, gang sắt có thể cắt được vàng bạc, chứ vàng bạc không thể cắt được gang sắt. Ông không bỏ đường ấy, ta sẽ chém đầu ông!</p>
+<p class="viet">Điều-đạt làm ác càng nhiều lên, thành họa, phải vào ngục Thái sơn ngay khi còn sống.</p>
+<p class="viet">Phàm người làm ác, sau khi chết đều bị đọa vào ba đường. Trong ba đường mà dốc làm lành, thì không ai là không sinh lên cõi trời. Tuy ở chỗ sang quý mà ôm lòng ác dữ không bằng ở nơi ba đường mà nhớ một lời Phật dạy.</p>
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Thiên vương dạy người làm thiện là thân Ta, còn Thiên ma dắt người làm ác là Điều-đạt.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<p class="viet">* **</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (69)</div><div class="kinh-body">
+<p class="han">（六九）調達教人為惡經「昔者菩薩，位為天王，精存微行，志進若流，每到齋日，乘于馬車巡四天下，宣佛奧典開化眾生，消其瑕穢，令崇如來、應儀、正真覺、天中之天、眾聖中王、道教之尊，可離三塗眾苦之原。調達亦為魔天王，行四天下，教人為惡從心所欲，無有太山殃禍之報。行逢菩薩，問曰：『子何行乎？』答曰：『教民奉佛，修上聖德。』調達曰：『吾教民恣欲，二世無禍；為善勞志，無益於己。』菩薩曰：『爾避吾道。』答曰：『子為善猶金銀，吾尚惡猶剛鐵。剛鐵能截金銀，金銀不能截剛鐵，子不下道，吾斬子矣。</p>
+<p class="han">』調達惡盛禍成，生入太山。夫人為惡，皆死入三塗，三塗執善靡不昇天，雖處尊榮而懷元惡，不如三塗懷佛一言也。」佛告諸比丘：「教人行善天王者，吾身是也。導人為惡魔天者，調達是。菩薩銳志度無極精進如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [tinh tấn](/tra-cuu/tinh-tan/) · [Điều-đạt](/tra-cuu/devadatta/)

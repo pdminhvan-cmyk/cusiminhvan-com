@@ -60,6 +60,20 @@ Kinh đặt mạng sống của dân lên trên quyền vị của người cai 
 
 Đặt trong chương Bố thí độ vô cực, chuyện này cho thấy bố thí trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 11: Hán văn (CBETA T152, quyển 2)</summary>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 2, chuyện (11)</div><div class="kinh-body">
+<p class="han">（一一）波耶王經「昔者波羅㮈國王名波耶，治國以仁，干戈廢，杖楚滅，囹圄毀，路無呼嗟，群生得所，國豐民熾，諸天歎仁。王城廣長四百里，圍千六百里，王日飯此中人，皆從其願。鄰國聞其國豐熟，災害消滅，與臣謀曰：『彼國豐熟兆民富樂，吾欲得之，往必剋矣。』臣妾僉曰：『喜從王願。』即興師之仁國。「仁國群臣以聞，欲距之矣。仁王慘然而曰：『以吾一人之身，戮兆民身，愛吾一人命，杌兆民之命，一口再食、一身數衣，與時何諍？而去春天之德，取豺狼之殘乎？吾寧去一世之命，不去大志，恕己安群生，蓋天之仁也。</p>
+<p class="han">』權謂臣曰：『各退，明日更議。』夜則踰城，遁邁入山坐一樹下。「有梵志來，其年六十，問王曰：『彼仁國王萬福無恙乎？』答曰：『彼王已喪命矣。』梵志聞之頓地哀慟。王問之曰：『汝哀何甚重乎？』答曰：『吾聞彼王，仁逮群生潤如帝釋，故馳歸命；而彼凋喪，吾老窮矣。』王曰：『彼仁王者，我則是也。隣國王聞吾國豐熟，民熾寶多，命其武士曰：「得吾首者，賞男女之使各千人，馬千疋、牛千頭，金銀各千斤。」今子取吾首，金冠及劒為明證，之彼王所，賞重多，可為傳世之資。</p>
+<p class="han">吾心欣然也。』答曰：『不仁逆道，寧死不為也。』王曰：『斯翁恃吾以活，而令窮哉？吾今以首惠汝，令汝無罪。』起稽首十方，流涕誓曰：『群生危者，吾當安之；背真向邪者，吾當令歸命三尊。今以首拔子之窮，令子無罪矣。』引劒自毀，以濟彼難。「梵志以首冠劒詣彼王所，王問舊臣：『仁王力當千人，而為此子所獲乎？』舊臣頓首躃地，哀慟痛莫能對。更問梵志，梵志本末陳之。兆民路踊巷哭，或吐血者，或息絕而尸視者。彼王逮臣武士，巨細靡不噢咿。王仰天長嘆曰：『吾無道哉！殘天仁子矣。</p>
+<p class="han">』取仁王尸及首，連之以金薄，其身坐著殿上，三十二年為天子，後乃立其子為王。隣國靡不子愛之也。仁王壽終即生天上。」佛告諸比丘：「仁王者，我身是。隣國王者，目連是。其國群臣者，今諸比丘是。菩薩慈惠度無極行布施如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [bố thí](/tra-cuu/bo-thi/)

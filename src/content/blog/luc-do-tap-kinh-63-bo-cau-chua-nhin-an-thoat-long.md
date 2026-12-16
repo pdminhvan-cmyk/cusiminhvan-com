@@ -59,6 +59,32 @@ Gần với truyện 29; lặp mô-típ để nhấn mạnh giữ giới với m
 
 Đặt trong chương Tinh tấn độ vô cực, chuyện này cho thấy tinh tấn trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 63: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63</div><div class="kinh-body">
+<p class="viet">63-Bồ-tát thuở xưa, thân làm vua bồ câu, cả đàn có năm trăm con, bay lượn đến nơi vườn vua để kiếm ăn. Nhà vua trông thấy chúng nên ra lệnh cho người chăn nuôi chăng lưới bắt hết, lớn nhỏ không sót con nào, đem nhốt chúng vào lồng, nuôi bằng gạo ngon, con nào béo lên thì thái quan đem làm món ăn dâng vua. Bồ câu chúa bị bắt thì một lòng niệm Phật, ăn năn lỗi lầm, dấy lên lòng Từ, nguyện xin cho chúng sinh bị bắt được giải thoát, chóng xa lìa tám nạn, không bị như mình hôm nay. Rồi bồ câu chúa bảo các bồ câu kia:</p>
+<p class="viet">-Các giới của kinh Phật, tham là đầu mối. Tham để được vinh hoa, như người đói được uống thứ nước độc, niềm vui đắc chí kia chỉ mau như chớp, còn các khốn khổ mà mình phải chịu thì đến hàng ức đời. Các ngươi bỏ ăn thì thân mạng toàn vẹn vậy.</p>
+<p class="viet">Đàn bồ câu đáp:</p>
+<p class="viet">-Bị bắt bỏ lồng, muôn khác sao được?</p>
+<p class="viet">Vua bồ câu nói:</p>
+<p class="viet">-Trái lời Phật dạy, mặc sức tham muốn, không ai là không mất thân.</p>
+<p class="viet">Rồi tự mình bỏ ăn, đói làm cho cơ thể mỗi ngày một héo hon, chui ra khỏi nơi giam giữ, ngoái lại gọi bọn còn bị nhốt:</p>
+<p class="viet">-Diệt tham, bỏ ăn, thì được như ta.</p>
+<p class="viet">Nói rồi liền bay đi.</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Bồ câu chúa ngày ấy là thân Ta.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (63)</div><div class="kinh-body">
+<p class="han">（六三）「昔者菩薩，身為鴿王，徒眾五百，於國王苑翱翔索食。國王覩之，勅令牧夫率網張捕，其眾巨細無有子遺，籠而閉之，食以粳米肥肉，太官以供肴膳。鴿王見拘，一心念佛，悔過興慈，願：『令眾生拘者得解，疾離八難無如我也。』謂諸鴿曰：『佛經眾戒，貪為元首，貪以致榮者，猶餓夫獲毒飲矣。得志之樂其久若電，眾苦困己其有億載。爾等捐食，身命可全矣。』眾對之曰：『見拘處籠，將欲何冀乎？』王曰：『違替佛教縱情貪欲，靡不喪身者也。』己自捐食，肥體日耗，間關得出，顧謂餘曰：『除貪捐食可如我也。</p>
+<p class="han">』言畢飛去。」佛告諸比丘：「鴿王者，吾身是也。菩薩銳志度無極精進如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [tinh tấn](/tra-cuu/tinh-tan/)

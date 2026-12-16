@@ -60,6 +60,28 @@ Nhìn thấy dấu hiệu nhỏ và hành động kịp thời cũng là tinh t�
 
 Đặt trong chương Tinh tấn độ vô cực, chuyện này cho thấy tinh tấn trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 61: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 61</div><div class="kinh-body">
+<p class="viet">61-Bồ-tát thuở xưa thân làm vua rùa, ngày đêm tinh tấn nghĩ ra các phương tiện lành để khiến cho thần tánh của chúng sinh được trở về với bản thể không. Lại có một vua rùa khác, cũng cùng ở nơi rừng sâu này, hằng ngày đều thấy những con tắc kè leo lên cây rồi lao mình xuống. Như thế thật là không yên. Bồ-tát dự đoán, nói:</p>
+<p class="viet">-Đây là hiện tượng sẽ nguy hại đến thân mạng, chúng ta phải sớm tránh xa là tốt.</p>
+<p class="viet">Vua rùa kia ngu si, tự chuyên theo ý mình, không nghe lời chân thật. Bồ-tát tận tâm cứu giúp những con theo mình khiến chúng được khỏi nạn.</p>
+<p class="viet">Mười ngày sau, voi chúa cùng cả đàn voi tập trung đến gốc cây nghỉ ngơi, thì tắc kè lao mình vào trong lỗ tai voi. Đàn voi kinh hãi kêu rống, chạy nhảy tứ tung, đạp chết các rùa. Vua rùa kia tức giận, nói:</p>
+<p class="viet">-Biết việc như thế mà không chỉ ra, ta chết, ngươi sống, thế thì lòng lành ở đâu? Nhiều kiếp ta sẽ tìm ngươi, hễ bắt gặp là giết hại.</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Vua rùa giỏi đoán biết việc là thân Ta, còn vua rùa tự chuyên không chịu đi là Điều-đạt.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (61)</div><div class="kinh-body">
+<p class="han">（六一）「昔者菩薩，身為龜王，晝夜精進思善方便，令眾生神得還本無。又有龜王，共處深山，俱覩蝘蜒登樹自投，如斯無寧。菩薩占曰：『斯危身之象矣，吾等宜早避之為善。』其一龜王，專愚自由，不從真言。菩薩盡心，濟其從者令得免難。十日之後，象王徒眾就樹燕息，蝘蜒自投墮象耳中，則驚啼呼！羣象犇赴，其來縱橫踐殺諸龜。龜王恚曰：『知事若茲而不指云，吾死爾生，於心善乎？累劫尋爾，逢必殘戮。』」佛告諸比丘：「善占龜者，吾身是也。自專不去者，調達是也。菩薩銳志度無極精進如是。</p>
+<p class="han">」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [tinh tấn](/tra-cuu/tinh-tan/) · [Điều-đạt](/tra-cuu/devadatta/)

@@ -59,6 +59,25 @@ Một truyện ngắn về sự tỉnh táo giữa hoảng loạn.
 
 Đặt trong chương Tinh tấn độ vô cực, chuyện này cho thấy tinh tấn trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 60: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 60</div><div class="kinh-body">
+<p class="viet">60- Bồ-tát thuở xưa, thân làm vua cá, có hai bề tôi tả hữu, đều là những bậc có hạnh cao, thường ghi nhớ lời Phật dạy, khi ăn lúc thở đều không hề xao lãng. Vua tôi ăn rong nơi nước tạm để nuôi sống thân mạng, nhân từ nuôi dưỡng đàn cá nhỏ như tự nuôi chính bản thân mình, theo nước triều dạo chơi, đem giới hạnh của Phật để dạy bảo. Không ngờ bị người đánh cá tung lưới bắt đượcẺ Cả đàn cá lớn nhỏ không con nào là không sợ cái họa bị đem nấu nướng. Vua cá thương xót bảo:</p>
+<p class="viet">-Thận trọng đừng nên sợ hãi. Cứ một lòng niệm Phật, nguyện cho chúng sinh được an lành, thề lớn thương khắp, trời sẽ cứu độ như vang ứng tiếng. Hãy mau tìm lại bên nhau, ta sẽ cứu các ngươi.</p>
+<p class="viet">Nói rồi vua cá liền đâm đầu vào bùn, dùng đuôi nâng lưới lên cho cá mau ra hết. cả đàn cá được sống, không con nào là không đội ân.</p>
+<p class="viet">Đức Phật bảo các thầy Tỳ-kheo:</p>
+<p class="viet">-Vua cá khi đó là thân Ta, hai bề tôi tả hữu là Thu Lộ Tử và Mục-kiền-liên.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (60)</div><div class="kinh-body">
+<p class="han">（六〇）「昔者菩薩，身為魚王，有左右臣，皆懷高行，常存佛教，食息不替，食水生菜苟以全命；慈育群小，猶護自身，尋潮遊戲，誨以佛戒。不覺漁人以網挾之，群魚巨細靡不惶灼。魚王愍曰：『慎無恐矣，一心念佛願眾生安，普慈弘誓，天祐猶響，疾來相尋。吾濟爾等。』魚王以首倒殖泥中，住尾舉綱，眾皆馳出，群魚得活靡不附親。」佛告諸比丘：「時魚王者，吾身是也。左右臣者，鶖鷺子、大目揵連是。菩薩銳志度無極精進如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [tinh tấn](/tra-cuu/tinh-tan/)

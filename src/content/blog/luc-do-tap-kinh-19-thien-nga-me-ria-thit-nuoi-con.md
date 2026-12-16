@@ -60,6 +60,27 @@ Truyện ngắn nhất chương bố thí, đặt tình mẹ và lòng hiếu c�
 
 Đặt trong chương Bố thí độ vô cực, chuyện này cho thấy bố thí trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 19: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 19</div><div class="kinh-body">
+<p class="viet">19- Thuở xưa, Bồ-tát làm thân thiên nga, sinh được ba con. Gặp lúc trời hạn hán, không có gì nuôi con, thiên nga mẹ đành rỉa thịt dưới nách để cứu mạng các con. Ba con nghĩ: “Thịt này mùi vị cùng với hơi hướng nơi thân mẹ ta không khác. Không lẽ mẹ đã dùng thịt mình làm đồ ăn cho chúng ta?” Ba con xót xa lòng đầy bi thương, lại nói:</p>
+<p class="viet">-Thà mất mạng chúng ta cứ không thể mất mạng mẹ. Thề rồi chúng ngậm miệng không ăn. Mẹ thấy con không ăn thì lại rỉa thêm thịt. Thiên thần khen:</p>
+<p class="viet">-Mẹ hiền thương cho khó có ai hơn được, còn con hiếu kính thật là ít có.</p>
+<p class="viet">Rồi chư Thiên giúp đỡ, nguyện xin gì đều được thỏa.</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Thiên nga mẹ là thân Ta đó, ba con ấy là Xá-lợi-phất, Mục- kiền-liên và A-nan.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<p class="viet">(Chương này trong bản khác xếp ở sau kinh Duy Lam).</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 3, chuyện (19)</div><div class="kinh-body">
+<p class="han">（一九）「昔者菩薩身為鵠鳥，生子有三。時，國大旱，無以食之，裂腋下肉以濟其命。三子疑曰：『斯肉氣味與母身氣相似無異，得無吾母以身肉飡吾等乎？』三子愴然有悲傷之情。又曰：『寧殞吾命，不損母體也。』於是閉口不食。母覩不食而更索焉。天神歎曰：『母慈惠難喻，子孝希有也。』諸天祐之，願即從心。」佛告諸比丘：「鵠母者，吾身是也。三子者，舍利弗、目連、阿難是也。菩薩慈惠度無極行布施如是。」此章，別本在〈維藍章〉後</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [bố thí](/tra-cuu/bo-thi/) · [hiếu đạo](/tra-cuu/hieu-dao/)

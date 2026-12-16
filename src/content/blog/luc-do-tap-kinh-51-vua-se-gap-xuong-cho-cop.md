@@ -60,6 +60,32 @@ Tương đương truyện Javasakuṇa; giúp người không có nghĩa là ng�
 
 Đặt trong chương Nhẫn nhục độ vô cực, chuyện này cho thấy nhẫn nhục trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 51: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 51</div><div class="kinh-body">
+<p class="viet">51- Kinh Vua sẻ.</p>
+<p class="viet">Thuở xưa, Bồ-tát thân làm vua sẻ, lòng Từ luôn cứu giúp chúne sinh, hơn cả mẹ hiền thương các con gian khổ, thân sơ bình đẳng, thây người thọ nhận đạo pháp thì vui mừng như chính mình làm được, thương yêu nuôi dưỡng muôn loài như tự chăm sóc vết thương nơi thân mình.</p>
+<p class="viet">Có một con cọp ăn thịt thú vật, xương mắc vào răng, bệnh khốn sắp chết. Chim sẻ thấy thế động lòng Từ bi, nghĩ: “Chư Phật cho ăn uống là tai họa, việc ấy quả nhiên!”. Rồi sẻ chui vào miệng cọp mổ rỉa lấy xương, cứ ngày ngày như vậy nên mỏ chim sẻ bị thương, thân thể trở nên gầy ốm. Lấy được xương ra, cọp bình phục lại. Chim sẻ bay lên cây nói:</p>
+<p class="viet">-Kinh Phật dạy rằng sát sinh là hung ngược, việc ác ấy không nhỏ. Nếu kẻ khác giết mình, há vui được sao! Phải biết quên mình độ người, là có tấm lòng nhân của trời đất. Người nhân thương khắp, cứu giúp quả lành ứng liền, hung ngược giết hại chúng sinh thì họa liền theo như bóng. Ngươi hãy ghi nhớ lời ta.</p>
+<p class="viet">Cọp nghe chim sẻ răn dạy, đột nhiên tức giận nói:</p>
+<p class="viet">-Ngươi vừa mới rời khỏi miệng ta, mà còn dám nhiều lời ư?</p>
+<p class="viet">Chim sẻ thấy không hóa độ được cọp, lòng bùi ngùi thương xót liền vội bay đi.</p>
+<p class="viet">Đức Phật bảo các thầy Tỳ-kheo:</p>
+<p class="viet">-Vua sẻ là thân Ta, cọp là Điều-đạt. Bậc Khai sĩ đời đời có lòng thương cứu giúp chúng sinh, lấy việc người lo lắng như tự lo cho chính bản thân.</p>
+<p class="viet">Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
+<p class="viet">* *</p>
+<p class="viet">*</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 5, chuyện (51)</div><div class="kinh-body">
+<p class="han">（五一）雀王經「昔者菩薩身為雀王，慈心濟眾有尚慈母，悲彼艱苦情等親離，覩眾稟道喜若己寧，愛育眾生猶護身瘡。有虎食獸，骨柱其齒，病困將終。雀覩其然，心為悲楚曰：『諸佛以食為禍，其果然矣。』入口啄骨，日日若茲。雀口生瘡，身為瘦疵，骨出虎穌。雀飛登樹，說佛經曰：『殺為兇虐，其惡莫大；若彼殺己，豈悅之乎？當恕己度彼，即有春天之仁。仁者普慈，祐報響應；兇虐殘眾，禍尋影追。爾思吾言矣。』虎聞雀誡，勃然恚曰：『爾始離吾口而敢多言乎？』雀覩其不可化，愴然愍之，即速飛去。</p>
+<p class="han">」佛告諸比丘：「雀王者，吾身是也。虎者，調達是也。開士世世慈心濟眾，以為惶務猶自憂身。菩薩法忍度無極行忍辱如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [nhẫn nhục](/tra-cuu/nhan-nhuc/) · [Điều-đạt](/tra-cuu/devadatta/)

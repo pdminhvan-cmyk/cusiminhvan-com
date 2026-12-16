@@ -61,6 +61,53 @@ Một trong số ít truyện Bồ-tát làm thân nữ; tinh tấn giữa hoàn
 
 Đặt trong chương Tinh tấn độ vô cực, chuyện này cho thấy tinh tấn trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 72: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">72- Kinh Người Nữ cầu Nguyện.</p>
+<p class="viet">Bồ-tát thuở xưa, thân làm nữ nhân, có chồng tánh khí ngu ác, hay ghen. Mỗi lần đi buôn bán hắn đem vợ gởi cho bà góa lối xóm. Mẹ góa này vâng giữ giới luật của Phật, tu hạnh thanh tín. Khi Đức Phật vào nước đó, vua cùng thần dân không ai là không thọ giới. Người mẹ góa nghe kinh, trở về nhà nói lại cho người đàn bà ấy nghe. Người đàn bà vui mừng nói:</p>
+<p class="viet">-Đây chắc là Đấng Vô Thượng Chánh Chân Đạo Tối Chánh Giác.</p>
+<p class="viet">Bèn theo bà mẹ góa đi nghe Đức Phật thuyết giảng kinh pháp. Từ xa thấy Phật liền đảnh lễ. Đến ngày chay, người mẹ góa hỏi: Hôm nay con đến chỗ Đức Phật nghe pháp được không? Người đàn bà mừng nói:</p>
+<p class="viet">-Được.</p>
+<p class="viet">Vừa đi ra ngoài thành, người đàn bà chợt nhớ đến tánh hay ghen của chồng, nên bùi ngùi không vui, về lại nhà bà tự khinh mình, bảo: “Họa của ta nặng thế sao!”. Người mẹ góa nghe về, thuật lại:</p>
+<p class="viet">-Hôm nay, trời, rồng, quỷ thần, đế vương, thần dân đi nghe kinh, có người chứng bốn quả Sa-môn. Hoặc nhận thọ ký Bồ-tát… thời có Phật khó gặp, kinh pháp khó được nghe, sao con lại quay về?</p>
+<p class="viet">Người đàn bà nghe nói về công đức của Phật thì rơi lệ thuật rõ tánh cả ghen của chồng. Người mẹ góa nói:</p>
+<p class="viet">-Cứ thử đi một lần xem sao?</p>
+<p class="viet">Người đàn bà đáp:</p>
+<p class="viet">-Xin vâng.</p>
+<p class="viet">Rạng ngày bà theo người mẹ góa ra đi, thấy Phật bà liền gieo năm vóc xuống đất làm lễ, rồi đứng sang một bên, tâm thanh tịnh nhìn thấy tướng Phật tốt đẹp, nghĩ đến tâm thanh tịnh của Phật, bà quả quyết đây là bậc được trời tôn kính. Đức Phật hỏi người đàn bà:</p>
+<p class="viet">-Con đến đây có ước nguyện gì?</p>
+<p class="viet">Người đàn bà cúi đầu thưa:</p>
+<p class="viet">-Con nghe Đức Phật là Đấng Vô Thượng Chánh Chân Đạo Tối Chánh Giác Đạo Pháp Ngự Thiên Nhân Sư, đức nhiều như cát sông Hằng, trí như hư không, sáu thông, bốn đạt, chứng Nhất Thiết Trí, nay mới có dịp đến viếng Đức Thế Tôn, xin Đức Phật thương xót tới con.</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">-Phật vì tất cả chúng sinh mà cứu độ, con có sở nguyện gì cứ việc nói ra.</p>
+<p class="viet">Người đàn bà cúi đầu thưa:</p>
+<p class="viet">-Phàm người ở đời, chưa hiểu được gốc không, thì đều vì tham dục mà thành vợ chồng ăn ở với nhau. Nay con nguyện đời đời cùng với người chí đức kết đôi sống với nhau, đồng lòng, không có hành vi ghen tuông. Hai là thân, khẩu, ý nết hạnh luôn đoan chánh hơn đời. Ba là thờ kính ba ngôi báu, lòng trần ngày một tiêu trừ, tiến tu đạo pháp không biết mệt mỏi, được chư Phật giúp sức, các tà ngụy không ngăn cản, sẽ đạt được Nhất thiết trí, cứu nạn cho chúng sinh.</p>
+<p class="viet">Đức Phật khen:-Hay thay, hay thay! Mong người sẽ đạt được những ước nguyện ấy.</p>
+<p class="viet">Người đàn bà rất vui mừng, cúi đầu làm lễ, rồi trở lại nơi ở của mình. Người chồng buôn bán trở về, đi thuyền theo đường thủy, lẽ ra đến nơi đúng vào hôm ấy. Trời Đế Thích thấy người đàn bà đức hạnh cao cả phát nguyện không ai hơn, bèn giúp vui khen lành, làm nổi gió mưa, khiến thuyền kia phải chậm lại, sáng ngày mai mới về tới. Sau khi người đàn bà mạng chung, thần hồn sinh về gia đình có đạo đức, nhan sắc tươi đẹp, đến tuổi trưởng thành, xuất giá làm vợ một nho sĩ trong nướe, được cả nước khen là cao hiền. Khi người chồng vào biển tìm kiếm của báu, để cứu giúp dân nghèo, người vợ ở nhà dùng lễ tự giữ mình như bức thành bảo vệ chống giặc cướp. Hậu, phi của quốc vương, thê thiếp của đại thần không ai là không ngưỡng mộ, họ đến cửa như mây nhóm để học theo nếp đức của người đàn bà ấy. Người đó đêm ngủ tỉnh giấc, nghĩ: “Đời là vô thường, vinh hoa phú quý như huyễn, ai còn được mãi đâu! Thân là thuyền mục, thần hồn phải chở, như người được bóng trăng mà mong — được vật báu của trời, nhọc lòng khổ thân nào có ích gì cho mình đâu! Mộng huyễn đều không, thì đời sang quý của trời thần cũng đều quy về đấy. Sáng mai ta sẽ đi tìm Đấng Vô Thượng Chánh Chân, Bậc Trời trong trời ấy làm Thầy cho ta!”.</p>
+<p class="viet">Sáng dậy, đã thấy ngôi tháp đá trước sân, tượng Phật vàng ánh, vách tháp chạm viết kinh ca ngợi Đức Phật là thầy của các thánh, đi một mình trong ba cõi, người đàn bà vui mừng khen: Đây chắc là Đấng Như Lai Ứng Nghi Chánh Chân Đạo Tối Chánh Giác?</p>
+<p class="viet">Liền gieo năm vóc xuống đất, làm lễ, rồi nhiễu quanh tháp ba vòng, tung hoa, đốt hương, thắp đèn, treo lụa, sớm tối kính cẩn cúi đầu cúng lễ. Vương hậu và những phi nữ trong nước đều đến noi theo phong thái trong sạch, bỏ tà vạy, chuộng chánh chân.</p>
+<p class="viet">Gần nhà có một tên buôn bán hung dữ, gặp người chồng nói:</p>
+<p class="viet">-Vợ ông theo yêu mị, dối lập miếu quỷ, sớm chiều xông hương, bùa chú yêu ma cầu cho ông chết, thật là chuyện chẳng lành! Chồng về, vợ thưa:</p>
+<p class="viet">-Một đêm trước đây, thiếp hiểu ra được đời vô thường, sáng dậy thấy trong sân có bức tượng tuyệt đẹp của Đấng Tôn Linh Vô Thượng Chánh Chân, nên thiếp nay cúng thờ đốt hương, thắp đèn, treo lụa, dâng hoa, sớm chiều lễ bái, cúi đầu tự quy y, vậy chàng hãy thờ kính đi, ắt hợp với pháp Thánh.</p>
+<p class="viet">Người chồng rất vui mừng, một lòng cung kính. Người trong nước lớn nhỏ thảy đều vâng theo, như thế đến tám vạn bốn ngàn năm.</p>
+<p class="viet">Đức Phật bảo Tôn giả Thu Lộ Tử:</p>
+<p class="viet">-Người đàn bà lúc bấy giờ là thân Ta, người chồng khi ấy là Di-lặc, người mẹ góa là Thu Lộ Tử, còn người đàn ông hung ác gần nhà ấy là Điều-đạt.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (72)</div><div class="kinh-body">
+<p class="han">（七二）女人求願經「昔者菩薩，身為女人，厥婿稟氣兇愚妬忌，每出商行，以妻囑隣獨母，母奉佛戒為清信行。時佛入國，王逮臣民靡不受戒，獨母聞經，還為婦說之。婦喜歎曰：『斯即無上正真道、最正覺者也。』從母聞佛，即遙稽首。齋日母曰：『可往聽化乎？』婦喜曰：『可。』尋之城外，忽存婿妬，悵然不悅，旋居自鄙：『吾殃重乎？』母還為陳：『天龍鬼神、帝王臣民聽經，或得沙門四道者，或受菩薩決者。佛時難值，經法難聞，爾還為乎？』婦聞佛德，流淚具陳婿妬之意。母曰：『可試一行。</p>
+<p class="han">』婦曰：『敬諾。』明日即隨母行覩佛，五體投地却立靜心，視佛相好念佛清淨真是天尊。佛問女：『爾來何願？』即稽首而對：『我聞佛為無上正真道、最正覺、道法御、天人師，德如恒沙，智若虛空，六通四達得一切智，勢來請尊，願佛哀我。』世尊告曰：『佛為一切護，恣汝所願。』女人稽首曰：『夫人處世未獲本無者，皆以欲故為匹偶居，令我世世與至德偶居，同志無嫉妬行。二曰，身口意行端正絕世。三曰，世世虔奉三尊，心垢日消，進道無倦，諸佛祐助，眾邪不能遏，必獲一切智，濟眾生難。</p>
+<p class="han">』眾祐歎曰：『善哉，善哉！令汝得之。』婦大歡喜稽首，退歸本居。厥婿賈還，乘舟水行，當以斯日至。天帝覩婦高行，發願無雙，助喜歎善，為興風雨，住其舟行明日乃臻。「婦後壽終，神生有道之家，容華光世，年長出適為國儒士之妻，國稱高賢。時，婿入海採寶欲濟窮民，婦居家以禮自衛，猶城衛寇，國王后妃大臣妻妾靡不仰則，詣門雲集稟婦德儀。婦夜寐覺，憶世無常：『榮富猶幻孰獲長存，躬為坏舟我神載之，猶獲月影望天寶者也。勞心苦身何益於己？夢幻皆空，天神世榮其歸若茲矣。</p>
+<p class="han">明晨當索無上正真、天中之天為吾師焉。』晨興即覩石塔在庭，佛像金耀，琢壁書經，歎佛為眾聖之師三界獨步。婦喜歎曰：『是則如來、應儀、正真道、最正覺者乎！』即五體投地遶廟三匝，散華燒香，然燈懸繒，晨夜肅虔，稽首恭禮。王后國婦請承清風退邪崇真。隣有兇夫賈逢婦婿，曰：『子妻造妖，虛立鬼廟，朝暮香熏呪咀妖蠱，願令爾喪，不祥之甚。』婿歸，婦啟曰：『妾前一夜覺世無常，晨覩宗靈，無上正真絕妙之像來在中庭，妾今供事，燒香然燈，懸繒奉華，朝夕禮拜，稽首自歸，子當事之，必合聖則。</p>
+<p class="han">』婿大歡喜，一心肅虔，國人巨細僉然承風，如是八萬四千餘歲。」佛告鶖鷺子：「爾時婦人者，吾身是也。時婿者，彌勒是也，獨母者，鶖鷺子是也。隣兇夫者，調達是也。菩薩銳志度無極精進如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [tinh tấn](/tra-cuu/tinh-tan/)

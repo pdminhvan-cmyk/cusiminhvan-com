@@ -61,6 +61,50 @@ Một câu nói ngắn gói trọn lý tưởng vua nhân từ của Lục Độ
 
 Đặt trong chương Bố thí độ vô cực, chuyện này cho thấy bố thí trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 15: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">15- Nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc, thuộc nước Xá-vệ. Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Thuở xưa có vị quốc vương hiệu là Hòa Mặc. Nhà vua thi hành chính sách nhân từ, bình đẳng, thương dân như con, theo đúng pháp trị nước, nên dân chúng không hờn oán. Đất nước ấy rất rộng lớn, nhiều quận, huyện, mọi xứ đều sung túc, ngũ cốc được mùa, trong nước không có thiên tai độc hại, con người sống đến tám vạn tuổi. Hòa Mặc là bậc vua Thánh, mệnh lệnh luôn rõ ràngẾ Hoàng hậu, quý nhân, bá quan, người hầu… đều phải chấp hành đúng kỷ cương của phận làm tôi, đem chánh pháp dạy cho bộ phận của mình quản lý. Nhà vua thường thể hiện tâm từ, thương tưởng chúng sinh, buồn cho họ vì ngu mê điên đảo để tự đọa lạc, nên dốc tìm giữ nguồn đạo, thương yêu cứu giúp, muôn loài như trời Đế Thích. Tâm sát sinh, trộm cấp, dâm dật, nói hai lưỡi, nói lời độc dữ, nói dối, nói thêu dệt, ganh ghét, sân hận, ngu si… những điều hung ác như thế không còn. Hiếu thuận với cha mẹ, kính yêu tộc họ, tìm theo người hiền, quý trọng bậc Thánh, tin Phật, tin Pháp, tin theo lời dạy của bậc Sa-môn, tin làm lành thì được phước, làm ác thì bị họa, lấy mười điều thiện-trumg chánh ấy làm pháp sáng, tự mình chấp hành. Ngoài ra, còn ban lệnh từ hoàng hậu, cung phi xuống đến tiện thiếp, đều khiến tuân theo, cùng nhau làm điều lành, bố cáo cho thần dân lớn nhỏ khắp bôn trấn mang đọc, lòng ghi nhớ để tu tập.</p>
+<p class="viet">Bấy giờ, trong nước có một người nghèo khổ không chịu nổi cảnh khôn cùng, chẳng còn kế gì nên đi ăn trộm, người chủ tóm được đem đến tâu vua. Nhà vua hỏi:</p>
+<p class="viet">-Ngươi ăn trộm phải không?</p>
+<p class="viet">Kẻ trộm tâu:</p>
+<p class="viet">-Quả thật là con ăn trộm!</p>
+<p class="viet">Vua hỏi:</p>
+<p class="viet">-Vì sao ngươi đi ăn trộm?</p>
+<p class="viet">Kẻ trộm thưa:</p>
+<p class="viet">-Con thật quá cùng khốn, không có gì để nuôi thân, đành trái phép sáng của bậc Thánh, đạp lửa mà đi ăn trộm.</p>
+<p class="viet">Nhà vua thương xót kẻ ấy, khen là thành thật, nhưng trong lòng cảm thấy hổ thẹn, bèn than dài:</p>
+<p class="viet">-Dân đói tức là ta đói, dân lạnh tức như ta không có gì để chethân.</p>
+<p class="viet">Lại nói:</p>
+<p class="viet">-Thế lực của ta có thể làm cho nước không còn người nghèo. Cái khổ, cái vui của dân đều do nơi ta mà thôi.</p>
+<p class="viet">Nhà vua liền đại xá cho cả nước, lệnh xuất châu báu trong kho bố thí cho kẻ nghèo thiếu, người đói khát liền được ăn uống, người rét được áo, kẻ bệnh được cấp thuốc men, ruộng vườn, nhà cửa, vàng bạc, châu báu, xe ngựa, trâu tiền. Vua cứ cho theo ý của dân xin. Các loài chim bay, thú chạy, cho tới côn trùng, cả đến ngũ cốc, cỏ cây cũng theo sở thích của chúng.</p>
+<p class="viet">Từ khi nhà vua thực hành bố thí thì nước mạnh, dân giàu, cùng thúc đẩy nhau giữ đạo. Dân không có người sát sinh, trộm cắp của người khác, gian dâm đối với phụ nữ, nói hai lưỡi, nói lời ác, nói dối, nói lời thêu dệt, ganh ghét, sân hận, ngu si. Lòng hung ác, ngu muội lặng lẽ tiêu mất. Nhân dân đều tin Phật, tin Pháp, tin Sa-môn, tin làm lành được phước, làm ác bị họa. cả nước đều vui, roi gậy không thi hành, kẻ cừu địch đến xưng thần, dụng cụ chiến tranh mục nát trong kho, lao ngục không còn nhốt tù nhân, dân chúng đều khen hay:</p>
+<p class="viet">-Ta sinh ra gặp thời!</p>
+<p class="viet">Trời, Rồng, Quỷ thần đều vui vẻ giúp đỡ, ủng hộ đất nước ấy. Độc hại tiêu sạch, năm thứ lúa thóc được mùa, nhà nhà có dư. Lòng vua riêng vui mừng liền được năm phước là:</p>
+<p class="viet">Sống lâu.</p>
+<p class="viet">Sắc diện ngày một thêm đẹp đẽ.</p>
+<p class="viet">Đức độ vang đến mọi chôn mọi nơi.</p>
+<p class="viet">Không bệnh hoạn, khí lực ngày một tăng.</p>
+<p class="viet">Bốn cõi luôn an ổn, lòng thường vui vẻ.</p>
+<p class="viet">Nhà vua khi lâm chung vẫn như một người cường tráng, ăn no, nằm an tĩnh chốc lát được sinh lên cõi trời Đao-lợi. Dân chúng trong nước đều vâng giữ mười giới của vua ban dạy, khi mạng chung đều được sinh lên cõi trời, không bị đọa vào ba đường ác: địa ngục, ngạ quỷ, súc sinh.</p>
+<p class="viet">Đức Phật bảo các vị Sa-môn:</p>
+<p class="viet">-Vua Hòa Mặc thời đó là thân Ta.</p>
+<p class="viet">Các vị Sa-môn nghe kinh xong đều rất hoan hỷ, lễ Phật và luira.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 3, chuyện (15)</div><div class="kinh-body">
+<p class="han">（一五）聞如是：一時佛在舍衛國祇樹給孤獨園，佛告諸比丘：「昔者有國王號和默，王行仁平，愛民若子，正法治國，民無怨心。其國廣大郡縣甚多，境界熾盛，五穀豐熟，國無災毒，壽八萬歲。和默聖王明令宮中，皇后貴人百官侍者，執綱維臣，教以正法，各理所部。王常慈心愍念眾生，悲其愚惑狂悖自墜，尋存道原喜無不加，哀護眾生如天帝釋，殺、盜、淫泆、兩舌、惡口、妄言、綺語、嫉妒、恚、癡，如此之凶無餘在心。孝順父母敬愛九親，尋追賢者尊戴聖人，信佛、信法、信沙門言，信善有福為惡有殃，以斯忠政十善明法自身執行。</p>
+<p class="han">重勅后妃下逮賤妾，皆令尊奉相率為善，布告四鎮臣民巨細，皆令帶誦心執修行。「國有貧者，不任窮困，失計行盜，財主得之，將以啟聞。王曰：『爾盜乎？』盜者曰：『實盜。』王曰：『爾何緣盜乎？』盜者曰：『實貧困無以自活，違聖明法蹈火行盜。』王悵愍之，嘉其至誠，恧然內愧，長歎而云：『民之飢者即吾餓之，民之寒者即吾裸之。』重曰：『吾勢能令國無貧者，民之苦樂在我而已。』即大赦其國，出藏珍寶布施困乏，飢渴之人即飲食之，寒者衣之，病者給藥，田園舍宅、金銀珠璣、車馬牛錢恣意所索，飛鳥走獸都及眾蟲，五穀蒭草亦從所好。</p>
+<p class="han">「自王布施之後，國豐民富相率以道，民無殺者，盜人財物、婬人婦女、兩舌、惡口、妄言、綺語、嫉妬、恚、癡，兇愚之心，寂而消滅，皆信佛、信法、信沙門，信為善有福、作惡有殃。舉國和樂，鞭杖不行，仇敵稱臣，戰器朽于藏，牢獄無繫囚，人民稱善，我生遇哉。天龍鬼神無不助喜，祐護其國，毒害消竭，五穀豐熟，家有餘財，王內獨喜，即得五福：一者長壽，二者顏華日更好色，三者德勳八方上下，四者無病氣力日增，五者四境安隱心常歡喜。「王後壽終，如強健人，飽食快臥，忽然上生忉利天上。</p>
+<p class="han">其國人民奉王十戒，無入地獄、餓鬼、畜生道中者，壽終魂靈皆得上天。」佛告諸沙門：「時和默王者，吾身是也。」諸沙門聞經皆大歡喜，為佛作禮而去。</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [bố thí](/tra-cuu/bo-thi/)

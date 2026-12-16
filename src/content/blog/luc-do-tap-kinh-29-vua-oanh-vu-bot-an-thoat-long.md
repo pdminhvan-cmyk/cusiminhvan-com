@@ -60,6 +60,33 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 
 Đặt trong chương Giới độ vô cực, chuyện này cho thấy trì giới trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 29: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 29</div><div class="kinh-body">
+<p class="viet">29- Thuở xưa, Bồ-tát làm vua Oanh vũ, thường vâng theo lời Phật dạy, quy mạng ba ngôi báu. Khi phải chết thì chết không hề phạm mười điều ác, đem lòng Từ giáo hóa, luôn lấy sáu độ làm đầu.</p>
+<p class="viet">Bây giờ, quốc vương thích ăn thịt chim Oanh vũ, thợ săn tranh nhau tìm bắt, thấy đàn chim ấy, họ dùng lưới chăng bắt sạch hết chúng, đem dâng cho thái quan. Người lo việc giết thịt thâu nhận, con nào béo liền làm thịt nâu thức ăn dâng vua. Vua Oanh vũ thầm nghĩ:</p>
+<p class="viet">-Chúng sinh quay cuồng vào ngục, mất thân, luân hồi trong ba cõi đều do ăn mà ra cả!</p>
+<p class="viet">Rồi vua Oanh vũ bảo cả đàn:</p>
+<p class="viet">-Bỏ tham, bớt ăn, thân gầy khổ ít thôi, toàn mạng mới là điều đáng mong. Kẻ ngu tham-ăn uống, lòng không lo xa, giống như người keo kiệt tham chút mật dính nơi lưỡi dao mà không biết cái họa bị đứt lưỡi. Ta nay bớt ăn các người hãy làm theo.</p>
+<p class="viet">Vua Oanh vũ ngày một gầy đi, nhờ thế từ mắc cáo lồng nhảy thoát được ra ngoài. Rồi chim đứng trên lồng nói:</p>
+<p class="viet">-Phàm tội lớn của tham ác chính là không muốn có được cảnh thiện.</p>
+<p class="viet">Lại nói tiếp:</p>
+<p class="viet">-Chư Phật cho tham là ngục, là lưới buộc, là thuốc độc, là đao gươm! Các ngươi cứ bỏ ăn thì sẽ được như ta.</p>
+<p class="viet">Từ đó, Bồ-tát nếu làm người phàm thì ăn uống đạm bạc để giữ mạng sống, mặc đơn sơ để che thân, lấy tham để răn lòng, không một ngày lãng quên. Khi phước đến, được làm đế vương, liền dùng trí Phật để xem xét cách trị nước, phước cao rộng ấy thật khó tính toán hết được. Cuộc đời là vô thường không chắc chắn, chỉ khổ không vui, vừa có là mất ngay, thân là giả huyễn, khó giữ như trứng, khó thuần dưỡng như sói, người có mắt nhìn thấy không ai là không run sợ. Bồ-tát đời đời lấy giới làm hạnh, nên mới thành tựu đạo quả Như Lai Vô Sở Trước Chánh Chân Đạo Tối Chánh Giác, làm Thầy trời người.</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Vua Oanh vũ khi đó là thân Ta, quốc vương ấy là Điều-đạt.</p>
+<p class="viet">Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 4, chuyện (29)</div><div class="kinh-body">
+<p class="han">（二九）「昔者菩薩，為鸚鵡王，常奉佛教，歸命三尊。時當死，死不犯十惡，慈心教化，六度為首。爾時，國王好食鸚鵡，獵士競索，覩鸚鵡群，以網收之，盡獲其眾，貢于太官。宰夫收焉，肥即烹之為肴。鸚鵡王深惟，眾生擾擾赴獄喪身，迴流三界靡不由食。告從者曰：『除貪捐食，體疵小苦，命可冀矣。愚者饕餮，心無遠慮，猶若慳子貪刀刃之尠蜜，不知有截舌之患。吾今裁食，爾等則焉。』鸚鵡王日瘦，由其籠目勢踊得出，立籠上曰：『夫貪惡之大，無欲善之，景矣。』重曰：『諸佛以貪為獄為網、為毒為刃，爾等損食可如余焉。</p>
+<p class="han">』菩薩自斯，若為凡人，麤食供命，弊衣蓋形，以貪戒心，無日不存。福為帝王，輙以佛智觀國之累，福高弘多，其為難算矣。非常無牢，唯苦無樂，夫有輙滅，身為偽幻，難保猶卵，難養若狼。有眼覩焉，靡不寒慄。菩薩世世以戒為行，遂成如來、無所著、正真道、最正覺，為天人師。」佛告諸比丘：「時鸚鵡王者，吾身是也。人王者，調達是也。菩薩執志度無極行持戒如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [trì giới](/tra-cuu/tri-gioi/)

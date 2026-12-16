@@ -59,6 +59,49 @@ Sự can đảm và trí khôn của một đứa trẻ trước quyền lực v
 
 Đặt trong chương Tinh tấn độ vô cực, chuyện này cho thấy tinh tấn trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 68: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 68</div><div class="kinh-body">
+<p class="viet">68- Thuở xưa, có Bồ-tát làm con một người mẹ góa, sớm tìm đến chùa, bỏ tà, chuộng chân, đảnh lễ Sa-môn, thọ nhận sự thần hóa của Đức Phật, sáng học hỏi, chiều lo tu tập. Bình minh, mặt trời mọc, tìm hiểu các kinh, những gương Hiền thánh, hiếu hạnh xưa luôn tinh thành ngưỡng mộ, như người đói mơ thấy được ăn. Nước của Bồ-tát sống có quốc vương vô đạo, tham tài, trọng sắc, bạc đãi người hiền, khinh rẻ dân chúng. Nhà vua nhớ đến vô thường, nên tự nghĩ:</p>
+<p class="viet">-Ta làm những việc bất thiện thì chết sẽ vào ngục Thái sơn thôi! Sao ta không tích tụ vàng để dâng cho vua ngục Thái sơn?</p>
+<p class="viet">Từ đó vua thu góp vàng của dân, ban lệnh nghiêm ngặt rằng:</p>
+<p class="viet">-Nếu ai giấu dù chỉ một phân vàng thôi thì cũng phải tội chết.</p>
+<p class="viet">Lệnh ra như vậy chỉ ba năm thì vàng của dân chúng đều hết sạch. Nhà vua vờ treo giải:</p>
+<p class="viet">-Ai có chút vàng đem dâng, thì vua sẽ gả con gái út và ban cho tước vị cao.</p>
+<p class="viet">Đứa bé thưa với mẹ:</p>
+<p class="viet">-Trước đây mẹ đã đem một đồng tiền vàng đặt trong miệng cha khi mất, dùng để đút lót cho ngục Thái sơn, nay chắc hãy còn, vậy nên lấy đem dâng lên vua.</p>
+<p class="viet">Bà mẹ nói:</p>
+<p class="viet">-Được.</p>
+<p class="viet">Bé lấy đem dâng lên. Vua ra lệnh tra hỏi do đâu được vàng. Bé tâu:</p>
+<p class="viet">-Khi cha tôi chết, mẹ đem vàng đặt vào miệng chôn, là muốn hối lộ cho vua ngục Thái sơn, nay nghe lệnh đại vương đặt tước, kiếm vàng, nên mới đào mộ, gỡ gỗ để lấy.</p>
+<p class="viet">Vua hỏi:</p>
+<p class="viet">-Từ ngày tang cha đến nay bao nhiên năm rồi?</p>
+<p class="viet">Bé tâu:</p>
+<p class="viet">-Đã mười một năm.</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Cha ngươi không đem hối lộ cho vua ngục Thái sơn sao?</p>
+<p class="viet">Bé đáp:</p>
+<p class="viet">-Sách vở Thánh hiền, chỉ có lời Đức Phật dạy là chân chánh. Kinh Phật dạy: “Làm thiện phước đuổi theo, làm ác họa tìm đến. Họa theo phước đến như bóng theo hình, như vang ứng tiếng.” Chạy thân để tránh bóng, vỗ núi để dứt tiếng vang, làm thế được chăng?</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Không thể được.</p>
+<p class="viet">Bé tâu:</p>
+<p class="viet">-Phàm thân do bốn đại tạo nên, khi mạng chung bốn đại lìa tan, hồn linh ra đi, biến hóa theo nghiệp mình đã làm, hối lộ phỏng có ích gì? Đời trước nhà vua bố thí, tạo phước đức, nay được làm vua, nếu ngài lại chuộng nhân ái, ân thấm nhuần khắp xa gần, thì tuy chưa đắc đạo, đời sau ắt được làm vua.</p>
+<p class="viet">Vua nghe lòng hoan hỷ, bèn đại xá ngục tù, trả lại số vàng đoạt của dân.</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Khi vua muốn lấy vàng còn trong dân mà giết hại người vô tội, Bồ-tát thấy dân khóc than, kêu ca, do vậy gạt lệ, lao mình vào chốn việc nước hà khắc, để cứu dân khỏi nạn lầm than. Dân cảm ân nhuần ấy mà thờ Phật, giữ giới, đất nước trở nên no đủ giàu có. Đứa bé khi ấy là thân Ta.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (68)</div><div class="kinh-body">
+<p class="han">（六八）「昔者菩薩，為獨母子，朝詣佛廟捐邪崇真，稽首沙門，稟佛神化，朝益暮誦，景明日昇，採識眾經。古賢孝行，精誠仰慕，猶餓夢食。所處之國，其王無道，貪財重色，薄賢賤民。王念無常，自惟曰：『吾為不善，死將入太山乎？何不聚金以貢太山王耶？』於是斂民金，設重令曰：『若有匿銖兩之金，其罪至死。』如斯三年，民金都盡。王訛募曰：『有獲少金以貢王者，妻以季女，賜之上爵。』童子啟母曰：『昔以金錢一枚著亡父口中，欲以賂太山王，今必存矣，可取以獻王也。』母曰：『可。</p>
+<p class="han">』兒取獻焉。王令錄，問所由獲金。對曰：『父喪亡時，以金著口中，欲賂太山，實聞大王設爵求金，始者掘塚發木取金。』王曰：『父喪來有年乎？』對曰：『十有一年。』曰：『爾父不賂太山王耶？』對曰：『眾聖之書，唯佛教真。佛經曰：「為善福追，作惡禍隨，禍之與福猶影響焉。」走身以避影，撫山以關響，其可獲乎？』王曰：『不可。』曰：『夫身即四大也，命終四大離，靈逝變化，隨行所之，何賂之有？大王前世布施為德，今獲為王，又崇仁愛澤及遐邇，雖未得道，後世必復為王。</p>
+<p class="han">』王心歡喜，大赦獄囚，還所奪金。」佛告諸比丘：「時王欲以民間餘金殘戮害無罪者，菩薩覩民哀號，為之揮淚，投身命乎厲政，濟民難於塗炭。民感其潤，奉佛至戒，國遂豐沃。時，童子者，吾身是也。菩薩銳志度無極精進如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [tinh tấn](/tra-cuu/tinh-tan/) · [hiếu đạo](/tra-cuu/hieu-dao/)

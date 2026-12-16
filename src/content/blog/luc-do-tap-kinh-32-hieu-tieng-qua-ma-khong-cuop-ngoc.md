@@ -59,6 +59,32 @@ Giới không chỉ là không làm ác khi bị bắt gặp, mà là không là
 
 Đặt trong chương Giới độ vô cực, chuyện này cho thấy trì giới trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 32: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32</div><div class="kinh-body">
+<p class="viet">32- Thuở xưa, Bồ-tát làm kẻ phàm phu, học rộng kinh Phật rõ sâu tội phước, các môn về y thuật, cả đến tiếng kêu hót của các loài cầm thú thảy đều thấu tỏ. Thấy đời rối loạn nhơ nhớp, nên ngài ở ẩn không ra làm quan, chuộng thờ giới cấm của Phật, chỉ tin theo điều chân chánh. Cuộc đời nghèo khốn, phải làm thuê vác đồ cho thương nhân. Một hôm, đến bên bờ sông ăn uống, đàn quạ kêu vang, khiến người lái buôn lo sợ nổi da gà, còn Bồ-tát thì mỉm cười. Ăn uống xong, liền ra đi.</p>
+<p class="viet">Khi về lại nước mình, người chủ nhìn kỹ người gánh thuê, hỏingay:</p>
+<p class="viet">-Quạ kêu ngươi cười, là có ý gì?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Quạ kêu nói rằng: “Chủ có ngọc trắng quý, giá trị rất lớn, ngươi siết hắn lấy ngọc ấy, còn bọn ta thì ăn thịt hắn”, vì thế nên tôi cười.</p>
+<p class="viet">Người chủ nói:</p>
+<p class="viet">-Ngươi không giết ta vì sao vậy?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Kẻ không thấy kinh Phật, thì làm ác đầy trời mà cho là không có tai họa, đó chỉ là tự lừa dối mình. Ta học kinh sách vô thượng chánh chân, quan sát hạnh nhân từ thanh tịnh của Bồ-tát, nên đối với loài vật bò, bay, máy, cựa, đều thương yêu không giết hại, còn rau cỏ nếu không phải của mình thì không lấy. Phàm kẻ ưa giết hại là bất nhân, ưa lấy của phi nghĩa là không trong sạch. Ta kiếp trước vì ham thích lấy nhiều, nên nay chịu tai ương, cuộc sống nghèo khốn, hèn mọn, phải làm thuê cho khách… giờ không lẽ phạm nữa, gieo nhân tội lỗi vô lượng thì không phải là đệ tử của Phật. Ta thà giữ đạo chịu nghèo hèn mà chết chứ không làm việc vô đạo, được giàu sang mà sống.</p>
+<p class="viet">Người chủ nói:</p>
+<p class="viet">-Hay thay! Chỉ có lời Phật dạy là chân chánh.</p>
+<p class="viet">Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 4, chuyện (32)</div><div class="kinh-body">
+<p class="han">（三二）「昔者菩薩，時為凡夫，博學佛經，深解罪福，眾道醫術，禽獸鳴啼，靡不具照。覩世憒濁，隱而不仕，尊尚佛戒[＊]唯正是從。處貧窮困，為商賃擔。過水邊飯，群烏眾噪，商人心懼，森然毛竪，菩薩笑之。飯已即去，還其本土，雇其賃直曰：『烏鳴爾笑，將有以乎！』答曰：『烏云：「彼有白珠，其價甚重。汝殺取其珠，吾欲食其肉。」故笑之耳。』曰：『爾不殺為乎？』答曰：『夫不覩佛經者，為滔天之惡，而謂之無殃，斯為自欺矣。吾覩無上正真之典籍，觀菩薩之清仁，蜎飛蚑行蠕動之類，愛而不殺，草芥非己有即不取。</p>
+<p class="han">夫好殺者不仁，好取者不清，吾前世為好取之穢，今獲其殃，處困陋之貧，為子賃客；今又犯之，種無量之罪，非佛弟子矣。吾寧守道貧賤而死，不為無道富貴而生也。』貨主曰：『善哉！[＊]唯佛教真。』菩薩執志度無極行持戒如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [trì giới](/tra-cuu/tri-gioi/)

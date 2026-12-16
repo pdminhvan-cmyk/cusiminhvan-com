@@ -59,6 +59,26 @@ Mở đầu chương Nhẫn với một chuyện ngắn: nhẫn là thấy đư�
 
 Đặt trong chương Nhẫn nhục độ vô cực, chuyện này cho thấy nhẫn nhục trong Lục Độ Tập Kinh không chỉ là một đức tính cá nhân mà gắn với lòng thương chúng sinh và chí nguyện thành Phật để cứu người. Khi đọc truyện tiền thân, nên phân biệt phần kể chuyện mang tính biểu tượng với bài học đạo đức mà kinh muốn chuyển tải.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn chuyện 42: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 42</div><div class="kinh-body">
+<p class="viet">42- Thuở xưa, có vị Bồ-tát thấy đời dơ đục, vua tôi vô đạo, bỏ chân theo tà, khó đem đạo pháp ra hóa độ, nên mới che khôn giấu bóng, ẩn thân nơi một nghĩa địa để tu tập hạnh nhẫn. Trong nghĩa địa có con trâu nghé, Bồ-tát thường lấy phân và nước tiểu của nó làm đồ ăn, thức uống kéo dài mạng sống. Dung mạo đen xấu, mọi người đều gớm ghiếc, người trong nước thấy ngài thường bảo nhau:</p>
+<p class="viet">-Đất này có quỷ.</p>
+<p class="viet">Nhìn thấy Bồ-tát không ai là không thóa mạ, lại ném cả đất đá nữa. Nhưng Bồ-tát không mảy may giận dữ, còn lấy tâm Từ thương xót:</p>
+<p class="viet">-Khổ thay! Vì những người này không hiểu biết kinh Phật nên làm những việc ác ấy.</p>
+<p class="viet">Bèn thề:</p>
+<p class="viet">-Khi ta thành Như Lai Vô Sở Trước Chánh Chân Giác Đạo, ta quyết độ hết họ.</p>
+<p class="viet">Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 5, chuyện (42)</div><div class="kinh-body">
+<p class="han">（四二）「昔者菩薩，覩世穢濁，君臣無道，背真向邪，難以導化，故隱明藏影處于塚間，習其忍行。塚間有牛犢子，常取其屎尿以為飲食，連其軀命暴露精思，顏貌醜黑人皆惡焉。國人覩之，更相告曰：『斯土有鬼。』見者靡不唾罵，土石撲之。菩薩無絲髮之恚，慈心愍曰：『痛夫斯人，不覩佛經而為斯惡。』誓曰：『吾為如來、無所著、正真覺道者，必度茲焉。』菩薩法忍度無極行忍辱如是。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) · [Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) · [ba-la-mật](/tra-cuu/ba-la-mat/) · [nhẫn nhục](/tra-cuu/nhan-nhuc/)
