@@ -83,6 +83,7 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 <p class="viet">Trong nhà đó lại tự nhiên có năm trăm món đồ bằng thất bửu, mọi vật đều đựng đầy trong đó. Những là: trong chậu kim cang đựng tất cả thứ hương thơm. Trong chậu hương đựng các thứ y phục. Trong bát mỹ ngọc đựng các thứ thực phẩm thượng diệu. Trong bát ma ni đựng đầy những thứ trân bửu đẹp lạ. Bình vàng đựng bạc. Bình bạc đựng vàng. Trong bình vàng bạc đựng đầy ngọc lưu ly và ma ni. Trong bình pha lê đựng đầy xa cừ. Trong bình xa cừ đựng đầy pha lê. Trong bình mã não đựng đầy chơn châu. Trong bình chơn châu đựng đầy mã não. Bình hỏa ma ni đựng đầy thủy ma ni. Bình thủy ma ni đựng đầy hỏa ma ni. Năm trăm đồ đựng châu bửu như vậy tự nhiên xuất hiện. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0332b07–0332c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh kể về sự ra đời của Thiện Tài: sau mười tháng, đồng tử sanh ra với thân hình tay chân đoan chánh. Ngay lúc ấy bảy kho báu từ đất trồi lên sáng rực, mỗi kho vuông vức bảy thước tay, trong nhà tự nhiên có năm trăm món đồ bằng thất bảo.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -110,6 +111,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài đồng tử được nghe pháp nơi ngài Văn Thù Sư Lợi Bồ Tát, được nghe những công đức của chư Phật như vậy, liền nhứt tâm cần cầu Vô thượng Bồ đề, đi theo ngài Văn Thù Sư Lợi Bồ Tát mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0332c03–0332c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù Sư Lợi Bồ-tát tùy nghi thuyết pháp cho đại chúng rồi rời rừng mà đi. Thiện Tài đồng tử nghe pháp và nghe công đức của chư Phật, liền nhứt tâm cầu Vô thượng Bồ-đề và đi theo Văn Thù Sư Lợi Bồ-tát.</p>
 
 ### Đoạn 3/7 · quyển 62 · văn xuôi
 
@@ -142,6 +144,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ba cõi làm thành quách<br>Kiêu mạn làm tường vách<br>Các loài làm cửa nẻo<br>Nước ái làm hào ao<br>Tối ngu si đậy che<br>Lửa tham sân cháy rực<br>Ma Vương làm quân chủ<br>Trẻ khờ ở trong đó.<br>Tham ái làm dây trói<br>Dua dối làm cương yên<br>Nghi hoặc che đôi mắt<br>Thẳng vào những đường tà.<br>Vì đầy tham ganh kiêu <em>(… còn 125 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0333a29–0333b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bài kệ của Thiện Tài ví ba cõi như một thành quách: kiêu mạn là tường vách, nước ái là hào, ngu si che tối, lửa tham sân cháy rực, Ma vương làm chủ, còn kẻ khờ dại ở bên trong. Tham ái là dây trói, dua dối là cương yên, nghi hoặc che mắt.</p>
 
 ### Đoạn 7/7 · quyển 62 · văn xuôi
 
@@ -153,6 +156,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cúi xin đức Thánh vì tôi mà dạy Bồ Tàt phải học Bồ Tát hạnh thế nào? Phải tu Bồ Tát hạnh thế nào? phải đến Bồ Tát hạnh thế nào? Phật thật hành Bồ Tát hạnh thế nào? Phải tịnh Bồ Tát hạnh thế nào? Phải nhập Bồ Tát hạnh thế nào? Phải thành tựu Bồ Tát hạnh thế nào? Phải tùy thuận Bồ Tát hạnh thế nào? Phải ghi nhớ Bồ Tát hạnh thế nào? Phải thêm rộng Bồ Tát hạnh thế nào? Phải làm thế nào cho Phổ Hiền hạnh mau được viên mãn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0333b15–0333b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù Sư Lợi Bồ-tát dạy: thân cận cúng dường thiện tri thức là nhân duyên đầu tiên để đầy đủ Nhứt thiết trí, nên chớ mỏi nhàm việc ấy. Thiện Tài bạch xin được dạy Bồ-tát phải học hạnh Bồ-tát như thế nào.</p>
 
 <!-- VIETLAI:END -->
 

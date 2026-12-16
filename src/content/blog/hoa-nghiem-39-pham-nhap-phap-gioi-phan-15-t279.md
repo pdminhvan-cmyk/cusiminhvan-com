@@ -214,7 +214,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện Nam Tử! Trong đạo tràng nầy có một Dạ Thần tên là Đại Nguyện Tinh Tấn Lực Cứu Hộ Nhứt Thiết Chúng Sanh.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào giáo hóa chúng sanh khiến đến vô thượng bồ đề? Thế nào nghiêm tịnh tất cả cõi Phật? Thế nào thừa sự tất cả Như Lai? Thế nào tu hành tất cả Phật pháp ?</p>
 <p class="viet">Thiện Tài đồng tử đảnh lễ chân Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Thiện Tài đến chỗ Dạ Thần Đại Nguyện Tinh Tấn Lực Cứu Hộ Nhứt Thiết Chúng Sanh. Thấy Dạ Thần nầy ở trong đại chúng ngồi tòa sư tử Phổ Hiện Nhứt Thiết Cung Điện Ma Ni Vương Tạng. Lưới ma ni bửu che phía trên. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0396a28–0396b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -587,7 +587,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện Nam Tử! Trong đạo tràng nầy có một Dạ Thần tên là Đại Nguyện Tinh Tấn Lực Cứu Hộ Nhứt Thiết Chúng Sanh.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào giáo hóa chúng sanh khiến đến vô thượng bồ đề? Thế nào nghiêm tịnh tất cả cõi Phật? Thế nào thừa sự tất cả Như Lai? Thế nào tu hành tất cả Phật pháp ?</p>
 <p class="viet">Thiện Tài đồng tử đảnh lễ chân Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 73</div><div class="kinh-body">

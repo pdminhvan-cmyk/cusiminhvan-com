@@ -1223,7 +1223,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Muốn ban vô tận công đức tạng</p>
 <p class="viet">Muốn diệt chúng sanh tất cả khổ</p>
 <p class="viet">Phải nên mau phát bồ đề tâm.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

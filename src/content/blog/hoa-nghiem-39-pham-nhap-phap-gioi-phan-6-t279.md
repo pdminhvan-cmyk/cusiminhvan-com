@@ -777,7 +777,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ta thế nào biết được nói được công đức hạnh ấy.</p>
 <p class="viet">Này Thiện Nam Tử! Phương Nam đây có một đại thành tên là Vô Lượng Ðô Tát La. Trong thành đó có một xuất gia ngoại đạo tên là Biến Hành.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ Tát hạnh, thế nào tu Bồ Tát đạo?</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Thiện Tài đồng tử đảnh lễ nơi chân Bất Ðộng Ưu bà di, hữu nhiễu vô lượng vòng, ân cần chiêm ngưỡng, từ tạ mà đi.</p>
 <p class="viet">Thiện Tài Ðồng tử được nghe pháp nơi Bất Ðộng Ưu bà di rồi, chuyên tâm nghĩ nhớ lời dạy thảy đều tin thọ tư duy quán sát, đi lần đến thành Ðô Tát La. Lúc vào thành mặt trời đã lặn, Thiện Tài đi khắp phố phường, khắp các ngã đường tìm Biến Hành.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0359c20–0360a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
@@ -1000,7 +1000,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ta thế nào biết được nói được công đức hạnh ấy.</p>
 <p class="viet">Này Thiện Nam Tử! Phương Nam đây có một đại thành tên là Vô Lượng Ðô Tát La. Trong thành đó có một xuất gia ngoại đạo tên là Biến Hành.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ Tát hạnh, thế nào tu Bồ Tát đạo?</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 67</div><div class="kinh-body">

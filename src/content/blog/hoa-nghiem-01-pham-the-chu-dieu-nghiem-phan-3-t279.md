@@ -652,7 +652,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Tất cả trí lực đều viên mãn</p>
 <p class="viet">Thuận theo thế pháp ứng chúng sanh</p>
 <p class="viet">Ðại Quang Phổ Chiếu đã được thấy.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 4</div><div class="kinh-body">

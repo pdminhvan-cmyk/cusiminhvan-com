@@ -74,6 +74,7 @@ Phần này đi lần lượt qua **toàn bộ 11 đoạn kinh** mà bài phụ 
 <p class="viet">Tánh tự chẳng trộm cắp. Với của cải mình Bồ Tát thường biết vừa đủ, với người thời thương yêu tha thứ chẳng hề xâm tổn. Nếu đồ vật thuộc người khác thời tưởng là của người khác, trọn không sanh lòng trộm cắp, nhẫn đến lá cây của người không cho thời không lấy, huống là đồ vật dụng khác. Tánh tự chẳng tà dâm. Với tự thê, Bồ Tát tri túc chẳng mong vợ người. Với thê thiếp của người cùng con gái của người, trọn không móng lòng tham nhiễm, huống là tùng sự dâm dục, huống là nơi phi đạo. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0185a16–0185b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nhờ mười thâm tâm, Bồ-tát vào Ly Cấu Địa. Ở địa này, tánh Bồ-tát tự xa lìa sát sanh, không chứa dao gậy, không oán hận, có tàm quý và lòng nhơn thứ; đến ý muốn não hại chúng sanh còn không có, huống là cố ý giết hại.</p>
 
 ### Đoạn 2/11 · quyển 35 · văn xuôi
 
@@ -83,6 +84,7 @@ Phần này đi lần lượt qua **toàn bộ 11 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Ðại Bồ Tát này lại nghĩ rằng: Mười nghiệp đạo ác là nhơn thọ sanh nơi địa ngục, súc sanh và ngạ quỷ. Mười nghiệp đạo lành là nhơn thọ sanh nơi loài người cõi Trời. Lại thượng phẩm mười nghiệp đạo lành này dùng trí huệ để tu tập, vì tâm hẹp kém, vì sợ sanh tử, vì thiếu đại bị, vì theo người Thanh Văn khác mà tỏ ngộ thời thành Thanh Văn thừa. Lại thượng phẩm mười nghiệp đạo lành này tu tập thanh tịnh, chẳng do người khác dạy mà tự giác ngộ, vì chẳng đủ đại bi phương tiện, mà tỏ ngộ pháp nhơn duyên thậm thâm thời thành Ðộc Giác thừa. Lại thượng phẩm mười nghiệp đạo lành này tu tập thanh tịnh, vì tâm rộng vô lượng, vì đầy đủ bi mẫn, vì phương tiện nhiếp thọ, vì phát sanh đại nguyện, vì chẳng bỏ chúng sanh, vì mong cầu Phật trí, vì tu tập trí địa của Bồ Tát, vì tịnh tu tất cả Ba la mật, mà thành hạnh quảng đại của Bồ Tát. Lại thượng thượng phẩm mười nghiệp đạo lành này, vì Nhứt thiết chủng thanh tịnh nhẫn đến chứng Thập lực, Tứ vô úy nên tất cả Phật pháp đều được thành tựu. Vì những lẽ trên đây nên tôi bình đẳng thật hành mười nghiệp lành làm cho tất cả đều thanh tịnh đầy đủ.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0185b25–0185c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát giữ mười nghiệp đạo lành không gián đoạn và suy nghĩ: chúng sanh đọa ác đạo đều do mười nghiệp ác. Vì vậy Bồ-tát phải tự tu chánh hạnh rồi mới khuyên người khác, bởi mình không tu thì không thể bảo người tu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -118,6 +120,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tội trộm cấp cũng làm cho chúng sanh đọa ba ác đạo. Nếu sanh trong loài người thời mắc hai quả báo: Nghèo cùng và tài sản chung không được tự do dùng. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0185c16–0186a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh phân mười nghiệp ác theo ba phẩm: thượng phẩm là nhân địa ngục, trung phẩm là nhân súc sanh, hạ phẩm là nhân ngạ quỷ. Rồi kinh kể quả báo còn sót lại khi sanh làm người, như tội sát sanh khiến mạng ngắn và nhiều bệnh.</p>
 
 ### Đoạn 4/11 · quyển 35 · văn xuôi
 
@@ -128,6 +131,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát lại nghĩ rằng: Tất cả chúng sanh tham lấy không biết nhàm, chỉ cầu của cải tự sống bằng cách tà mạng. Tôi phải làm cho họ an trụ trong chánh pháp thân, ngữ, ý thanh tịnh chánh mạng. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186a12–0186b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát thương chúng sanh lạc trong rừng tà kiến nên nguyện đưa họ về chánh kiến. Thấy chúng sanh phân biệt ta người, tranh đấu sân hận, Bồ-tát nguyện cho họ an trụ trong đại từ; thấy họ tham lấy không biết đủ, Bồ-tát cũng phát nguyện cứu giúp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -211,6 +215,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ở chỗ Chư Phật, Bồ Tát này dùng tâm quảng đại thâm tâm cung kính tôn trọng phụng thờ, cúng dường những thứ y phục, ăn uống, thuốc men, ngọa cụ, tất cả đồ dùng. Và cũng cúng dường tất cả chúng Tăng. Ðem công đức này hồi hướng Vô thượng Bồ đề. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186b25–0186c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Giữ giới như vậy khiến tâm từ bi thêm lớn. Ở Ly Cấu Địa, do nguyện lực Bồ-tát thấy vô số Đức Phật, đem tâm quảng đại cung kính cúng dường y phục, ăn uống, thuốc men, ngọa cụ và mọi đồ dùng.</p>
 
 ### Đoạn 6/11 · quyển 35 · văn xuôi
 
@@ -221,6 +226,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát trụ bực này, phần nhiều hiện thân làm Chuyển Luân Thánh Vương, làm Ðại pháp chủ, đầy đủ thất bửu, có sức tự tại, có thể trừ cấu nhiễm tham, sân, phá giới của tất cả chúng sanh. Dùng phương tiện khéo làm cho họ an trụ trong mười nghiệp đạo lành. Làm vị đại thí chủ châu ấp vô tận. Bao nhiêu công hạnh như bố thí, ái ngữ, lợi hành, đồng sự đều không rời niệm Phật, niệm Pháp, niệm Tăng, nhẫn đến chẳng rời niệm Nhứt thiết chủng trí. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186c11–0186c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong bốn nhiếp pháp, Bồ-tát địa này thiên về ái ngữ; trong mười Ba-la-mật, thiên về trì giới. Trụ địa này, Bồ-tát phần nhiều làm Chuyển Luân Thánh Vương, dùng phương tiện trừ cấu nhiễm tham, sân và phá giới cho chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -241,6 +247,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kim Cang Tạng Bồ Tát muốn tuyên lại nghĩa này bèn nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186c26–0187a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kim Cang Tạng Bồ-tát dùng kệ để tuyên lại nghĩa của Ly Cấu Địa.</p>
 
 ### Đoạn 8/11 · quyển 35 · văn xuôi
 
@@ -265,6 +272,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chất trực, nhu nhuyến và kham năng<br>Ðiều phục, tịch tịnh và thuần thiện<br>Ý rộng lớn mau thoát sanh tử<br>Do mười tâm vào đệ Nhị địa.<br>Ở đây thành tựu giới công đức<br>Xa lìa sát sanh chẳng não hại<br>Cũng lìa trộm cắp và tà dâm<br>Lìa hẳn vọng, ác, ly, ỷ ngữ.<br>Chẳng tham của cải thường xót thương <em>(… còn 74 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0187b02–0187b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nhắc lại mười tâm vào đệ Nhị địa: chất trực, nhu nhuyến, kham năng, điều phục, tịch tịnh, thuần thiện và ý rộng lớn. Ở đây Bồ-tát thành tựu giới công đức, lìa sát sanh, trộm cắp, tà dâm và các lỗi về lời nói.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -282,6 +290,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tâm thanh tịnh, tâm an trụ, tâm nhàm bỏ, tâm lìa tham, tâm bất thối, tâm kiên cố, tâm minh thạnh, tâm dũng mãnh, tâm rộng, tâm lớn. Bồ Tát do mười tâm này mà được vào đệ Tam địa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0187b13–0187b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chuyển sang đệ Tam địa, Kim Cang Tạng Bồ-tát nêu mười thâm tâm cần phát: thanh tịnh, an trụ, nhàm bỏ, lìa tham, bất thối, kiên cố, minh thạnh, dũng mãnh, rộng và lớn. Do mười tâm này mà Bồ-tát vào được địa thứ ba.</p>
 
 <!-- VIETLAI:END -->
 

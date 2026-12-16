@@ -747,7 +747,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Cách đây không xa, có Chủ Dạ Thần tên là Tịch Tịnh Âm Hải, ngồi trên tòa liên hoa ma ni quang tràng trang nghiêm. Có trăm vạn a tăng kỳ Chủ Dạ Thần vây quanh.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ Tát hạnh, tu Bồ Tát đạo?</p>
 <p class="viet">Thiện Tài đồng tử đảnh lễ chân Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ ta mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Bấy giờ Thiện Tài Đồng Tử ở chỗ Dạ Thần Phổ Cứu Chúng Sanh Diệu Đức, nghe pháp môn giải thoát bồ tát phổ hiện nhất thiết thế gian điều phục chúng sanh. Thiện Tài biết rõ tin hiểu tự tại an trụ trong môn giải thoát đó.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0384a07–0384a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -1159,7 +1159,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Cách đây không xa, có Chủ Dạ Thần tên là Tịch Tịnh Âm Hải, ngồi trên tòa liên hoa ma ni quang tràng trang nghiêm. Có trăm vạn a tăng kỳ Chủ Dạ Thần vây quanh.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ Tát hạnh, tu Bồ Tát đạo?</p>
 <p class="viet">Thiện Tài đồng tử đảnh lễ chân Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ ta mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 71</div><div class="kinh-body">

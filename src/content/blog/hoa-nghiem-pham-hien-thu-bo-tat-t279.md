@@ -1024,7 +1024,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第十五</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0080c01–0080c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -1610,7 +1610,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đều nói như vậy đủ tất cả</p>
 <p class="viet">Biết cảnh giới lời bất tư nghị</p>
 <p class="viet">Đây là thuyết pháp tam muội lực.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 15</div><div class="kinh-body">
@@ -2485,7 +2485,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu tụng trì được phẩm kinh này</p>
 <p class="viet">Phước này tối thắng hơn người trước.</p>
 <p class="viet">Lúc Hiền Thủ Bồ Tát nói kệ này rồi, thập phương thế giới chấn động sáu cách, cung ma ẩn khuất, ác đạo thôi dứt. Thập phương chư Phật đều hiện ra trước đồng đưa tay hữu xoa đảnh ngài và đồng tiếng khen: "Lành thay! Ông khéo nói pháp này. Chúng tinh tấn tất cả đều tùy hỷ".</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

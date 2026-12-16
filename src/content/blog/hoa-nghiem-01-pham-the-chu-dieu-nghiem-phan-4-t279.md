@@ -587,7 +587,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第五</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0026a13–0026a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_005" target="_blank" rel="noopener">CBETA T0279_005</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslmskd_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -1059,7 +1059,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ánh sáng đều viên mãn.</p>
 <p class="viet">Pháp giới chiếu khắp cùng</p>
 <p class="viet">Hiển bày công hạnh Phật.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 5</div><div class="kinh-body">
@@ -1627,7 +1627,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhẫn đến thần thông các cảnh giới</p>
 <p class="viet">Do nơi Phật lực tuyên nói được.</p>
 <p class="viet">Lúc đó Hoa Tạng Thế Giới trang nghiêm do thần lực của Phật, khắp nơi chấn động sáu cách mười tám tướng: động, biến động, phổ biến động; khởi, biến khởi, phổ biến khởi; dũng, biến dũng, phổ biến dũng; chấn, biến chấn, phổ biến chấn; hống, biến hống, phổ biến hống; kích, biến kích, phổ biến kích. Các Thế Chủ trên đây mỗi vị đều hiện bất tư nghì những cụm mây báu cúng dường rưới xuống nơi chúng hội đạo tràng của Như Lai: những mây hoa hương trang nghiêm, những mây ma ni tốt đẹp, những mây lưới báu rực rỡ, những mây vô biên các loại châu ma ni sáng chói, những mây chơn châu nhiều mầu, những mây hương chiên đàn, những mây bửu cái, những mây châu ma ni vang ra tiếng vi diệu thanh tịnh, những mây chuỗi ngọc ma ni sáng như mặt nhựt, những mây các thứ đồ trang nghiêm sai khác. Như trong thế giới này mỗi vị Thế Chủ hoan hỷ cúng dường như vậy, trong hoa tạng thế giới trang nghiêm tất cả thế chủ cũng cúng dường như vậy. Trong tất cả thế giới, đều có Như Lai ngồi đạo tràng, mỗi vị Thế Chủ đều riêng tin hiểu, đều riêng cảnh duyên, đều riêng tu tập pháp trợ đạo, đều riêng thành tựu, đều riêng hoan hỷ, đều riêng chứng nhập, đều riêng ngộ hiểu các pháp môn, đều riêng nhập cảnh giới thần thông của Như Lai, đều riêng vào cảnh giới trí lực của Như Lai, đều riêng nhập môn giải thoát của Như Lai. Như Hoa Tạng Thế Giới này, thập phương tận pháp giới hư không giới trong tất cả thế giới cũng đều như vậy.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslmskd_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_005" target="_blank" rel="noopener">CBETA T0279_005</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

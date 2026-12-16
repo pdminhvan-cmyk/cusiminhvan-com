@@ -197,7 +197,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Đây là đại Bồ Tát trụ mười môn đại tam muội trong Phổ Hiền hạnh.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0229c08–0229c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -261,7 +261,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Đại Bồ Tát an trụ pháp hạnh nguyện quảng đại của Phổ Hiền như vậy, phải biết người nầy tâm được thanh tịnh.</p>
 <p class="viet">Trên đây là trí quảng đại tâm thù thắng vô ngại luân đại tam muội thứ mười của đại Bồ Tát.</p>
 <p class="viet">Chư Phật tử! Đây là đại Bồ Tát trụ mười môn đại tam muội trong Phổ Hiền hạnh.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

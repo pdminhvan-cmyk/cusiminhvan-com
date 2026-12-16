@@ -632,7 +632,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第三十二</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn do tu tập pháp thí mà hồi hướng như vầy:</p>
 <p class="viet">Nguyện tất cả cõi Phật thảy đều thanh tịnh, dùng bất khả thuyết bất khả thuyết đồ tốt đẹp để trang nghiêm. Mỗi mỗi cõi Phật rộng lớn như pháp giới, thuần thiện, vô ngại, thanh tịnh, sáng suốt, Chư Phật hiện thành bực Vô thượng Chánh giác ở trong đó. Cảnh giới thanh tịnh trong một cõi Phật đều có thể hiện tất cả cõi Phật. Như một cõi Phật, tất cả cõi Phật cũng như vậy. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0174b26–0175c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
@@ -1175,7 +1175,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Các pháp công đức cũng như vậy.</p>
 <p class="viet">Ðã chứng Như Lai hạnh vô thượng</p>
 <p class="viet">Ðều biết Chư Phật sức tự tại.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 32</div><div class="kinh-body">
@@ -1229,7 +1229,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát phương tiện dùng những thân thanh tịnh vi diệu như vậy để nhiếp thủ tất cả chúng sanh, làm cho họ đều thành tựu thân Nhứt thiết trí công đức thanh tịnh.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn do pháp thí phát sanh mà hồi hướng như vầy:</p>
 <p class="viet">Nguyện thân tôi tùy ở thế giới nào mà tu hạnh Bồ Tát, chúng sanh được thấy thời đều chẳng luống uổng, họ đều phát tâm Bồ đề trọn không thối chuyển, thuận theo nghĩa chơn thiệt không bị lay động, nới tất cả thế giới, tột kiếp vi lai luôn an trụ nơi đạo Bồ Tát không hề mỏi nhàm, đại bi tràn khắp lượng đồng pháp giới, biết căn tánh của chúng sanh, thuyết pháp phải thời luôn không thôi nghỉ. Ðối với các bực thiện tri thức tâm thường chánh niệm, nhẫn đến chẳng bỏ rời khoảng một sát na. Tất cả Chư Phật thường hiện tiền lòng vững chánh niệm chưa hề tạm thời giải đãi. Tu những thiện căn không chút hư đối. Ðặt để chúng sanh nơi Nhứt thiết trí làm cho họ không thối chuyển, đủ tất cả ánh sáng Phật pháp, giữ mây đại pháp, thọ mưa đại pháp, tu hạnh Bồ Tát, vào tất cả chúng sanh, vào tất cả Phật độ, vào tất cả pháp, vào tất cả ba đời, vào trí nghiệp báo của tất cả chúng sanh, vào trí phương tiện khéo léo của tất cả Bồ Tát, vào trí xuất sanh của tất cả Bồ Tát, vào trí cảnh giới thanh tịnh của tất cả Bồ Tát, vào thần thông tự tại của tất cả Phật, vào tất cả vô biên pháp giới an trụ nơi đây để tu hạnh Bồ Tát.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 33</div><div class="kinh-body">

@@ -363,7 +363,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第五十八</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thị hiện ở thai mẹ có mười sự:</p>
 <p class="viet">Ðại Bồ Tát vì muốn thành tựu những chúng sanh tâm nhỏ hiểu kém, chẳng muốn cho họ nghĩ rằng: Nay đức Bồ Tát này tự nhiên hóa sanh trí huệ thiện căn đều tự được chẳng từ công phu tu tập. Vì cớ đây nên Bồ Tát thị hiện ở thai mẹ. Ðây là sự thứ nhứt.</p>
 <p class="viet">Ðại Bồ Tát vì thành thục phụ mẫu và các quyến thuộc, những chúng sanh đồng tu thiện căn từ đời trước nên thị hiện ở thai mẹ. Tại sao vậy?Vì những người này cần phải thấy Bồ Tát ở thai mẹ mới thành thục những thiện căn mà họ đã có. Ðây là sự thứ hai. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
@@ -849,7 +849,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát ở trời Ðâu Suất lúc sắp giáng sanh, từ dưới hai chân phóng đại quang minh tên là Thiện Trụ. Nếu chư Thiên Tử và các Phạm Thiên sắp lâm chung được quang minh chạm đến thân thời đều được trụ thọ mạng cúng dường đại Bồ Tát từ lúc mới hạ sanh nhẫn đến nhập Niết Bàn. Ðây là sự thị hiện thứ chín.</p>
 <p class="viet">Ðại Bồ Tát ở trời Ðâu Suất lúc sắp giáng sanh từ trong tùy hình hảo phóng đại quang minh tên là Nhựt nguyệt trang nghiêm, thị hiện những công nghiệp củ Bồ Tát. Bấy giờ người và trời hoặc thấy Bồ Tát ở cung Ðâu Suất, hoặc thấy nhập thai, hoặc thấy sơ sanh, hoặc thấy xuất gia, hoặc thấy Thành đạo hoặc thấy hàng ma, hoặc thấy chuyển Pháp luân, hoặc thấy nhập Niết Bàn. Ðây là sự thị hiện thứ muời.</p>
 <p class="viet">Ðại Bồ Tát nơi thân, nơi tòa, nơi cung điện, trong lâu các phóng trăm muôn vô số đại quang minh như vậy đều hiển hiện những sự nghiệp của đại Bồ Tát. Thị hiện sự nghiệp này rồi, vì đầy đủ tất cả công đức nên từ cung trời Ðâu Suất sanh xuống nhơn gian.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 59</div><div class="kinh-body">

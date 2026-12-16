@@ -91,6 +91,7 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Bồ Tát này không thối chuyển vô thượng Ðẳng Chánh Giác, an trụ trong cảnh giới của Bồ Tát trí, vào chỗ của Ðức Phật vào, siêng tu không ngớt, hay khéo hiển hiện những sự thần thông, giáo hóa điều phục tất cả chúng sanh rất đúng thời. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0178b25–0179a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phẩm Thập Địa mở ra ở cõi trời Tha Hóa Tự Tại, nơi Đức Thế Tôn ngự trong điện Ma Ni Bửu Tạng. Hội chúng là các đại Bồ-tát từ phương khác đến, đều không còn thối chuyển nơi Vô thượng Đẳng Chánh Giác và khéo giáo hóa chúng sanh đúng thời.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -120,6 +121,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì khiến nhập trí địa, vì nhiếp tất cả thiện căn, vì khéo lựa chọn tất cả Phật pháp, vì biết rộng các pháp, vì khéo hay thuyết pháp, vì vô phân biệt trí thanh tịnh, vì tất cả thế pháp chẳng nhiễm, vì thiện căn xuất thế thanh tịnh, vì được cảnh giới trí bất tư nghì, vì được cảnh giới trí của bực Nhứt thiết trí. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0179a08–0179b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật mười phương cùng gia hộ Kim Cang Tạng Bồ-tát. Kinh nói rõ ba nguồn sức: bổn nguyện và oai thần của đức Tỳ Lô Giá Na, cùng thắng trí của chính Bồ-tát, để Ngài tuyên nói pháp cho chúng hội, khiến họ vào được trí địa.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -144,6 +146,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì được tam muội này thời tất nhiên như vậy, vì bổn nguyện phát khởi, vì thâm tâm thiện tịnh, vì trí luân thiện tịnh, vì khéo chứa nhóm trợ đạo, vì khéo tu sửa công hạnh, vì nhớ vô lượng pháp khí, vì biết tín giải thanh tịnh, vì được tổng trì không lầm lộn, vì khéo ấn khả với pháp giới trí ấn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0179b03–0179b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn này giải thích vì sao Bồ-tát được gia hộ: được tam muội ấy thì tự nhiên như vậy, lại do bổn nguyện, thâm tâm thanh tịnh, khéo chứa nhóm trợ đạo và tu sửa công hạnh. Mỗi lý do đều được kinh kể ra theo lối liệt kê nối nhau.</p>
 
 ### Đoạn 4/14 · quyển 34 · văn xuôi
 
@@ -155,6 +158,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Những gì là trí địa của đại Bồ Tát? <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0179b14–0179b30 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật đưa tay xoa đầu, Kim Cang Tạng Bồ-tát xuất định và bắt đầu nói với đại chúng. Ngài nói thệ nguyện của Bồ-tát rộng như pháp giới, rốt ráo như hư không, rồi nêu câu hỏi then chốt: trí địa của đại Bồ-tát là những gì.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -176,6 +180,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giải thoát Nguyệt Bồ Tát biết tâm niệm của chúng Bồ Tát, liền nói kệ để hỏi Kim Cang Tạng Bồ Tát:<br>Cớ sao bực Tịnh Giác<br>Ðủ niệm trí công đức<br>Nói tên mười Trí Ðịa<br>Biết rõ chẳng giải thoát?<br>Tất cả đều quyết định<br>Dũng mãnh không khiếp nhược<br>Cớ sao nói tên Ðịa<br>Rồi im không giải thích? <em>(… còn 13 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0179c01–0179c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Giải Thoát Nguyệt Bồ-tát biết tâm niệm của đại chúng nên dùng kệ thưa hỏi. Điều vị ấy thắc mắc là vì sao Kim Cang Tạng Bồ-tát đã nêu tên mười trí địa mà lại im lặng, không giải thích.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -208,6 +213,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hạnh địa của Bồ Tát<br>Gốc tối thượng của Phật<br>Giải thích nói rõ ràng<br>Hy hữu khó thứ nhứt.<br>Vi tế khó thấy được<br>Ly niệm siêu tâm địa<br>Phát sanh cảnh giới Phật<br>Người nghe sẽ mê lầm.<br>Gìn lòng như Kim Cang<br>Tin chắc nơi Phật trí<br>Biết tâm địa vô ngã<br>Thời nghe được pháp này.<br>Như màu vẽ trên không <em>(… còn 8 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0179c13–0179c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói hạnh địa của Bồ-tát là gốc tối thượng của Phật, vi tế khó thấy, vượt ngoài tâm niệm, người nghe dễ mê lầm. Chỉ ai giữ lòng vững như kim cang, tin chắc nơi Phật trí và biết tâm địa vô ngã thì mới nghe được pháp này.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -231,6 +237,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thưa Phật tử! xin Ngài nên thừa oai thần của Phật, vì chúng mà diễn nói. Ðại chúng Bồ Tát đây đối với chỗ thậm thâm như vậy đều có thể chứng biết.<br>Giải thoát Nguyệt Bồ Tát muốn tuyên lại nghĩa này bèn nói kệ rằng:<br>Xin nói hạnh Bồ Tát<br>Vô thượng rất an ổn<br>Phân biệt rõ các địa <em>(… còn 6 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0179c27–0180a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Giải Thoát Nguyệt Bồ-tát thỉnh Kim Cang Tạng Bồ-tát nương oai thần của Phật mà nói, vì đại chúng có thể chứng biết chỗ sâu xa ấy. Rồi vị ấy lại nói kệ, xin phân biệt rõ các địa của hạnh Bồ-tát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -261,6 +268,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kim Cang Tạng Bồ Tát muốn tuyên lại nghĩa này mà nói kệ rằng:<br>Dầu chúng đây trí rộng thanh tịnh<br>Pháp sâu trí lẹ hay hiểu thấu<br>Tâm họ bất động như Sơn Vương<br>Chẳng thể úy nghiên dường đại hải.<br>Có hạng mới tu hiểu chưa tới<br>Theo thức phân biệt chẳng theo trí<br>Nghe đây sanh nghi đọa ác đạo <em>(… còn 2 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0180a08–0180a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kim Cang Tạng Bồ-tát đáp bằng kệ: đại chúng ở đây trí rộng, tâm bất động như núi chúa. Nhưng có người mới tu, hiểu theo thức phân biệt chứ chưa theo trí, nghe pháp này có thể sanh nghi mà đọa ác đạo; đó là lý do Ngài dè dặt.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -284,6 +292,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giải thoát Nguyệt Bồ Tát muốn tuyên lại nghĩa này mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0180a20–0180b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh lấy ví dụ chữ viết: mọi chữ đều lấy mẫu tự làm gốc. Cũng vậy, tất cả Phật pháp lấy Thập Địa làm căn bổn, và tu Thập Địa rốt ráo thì thành tựu Nhứt thiết chủng trí; vì thế người nghe sẽ được Như Lai hộ niệm mà tin nhận.</p>
 
 ### Đoạn 10/14 · quyển 34 · kệ tụng, 33 câu
 
@@ -292,6 +301,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lành thay Phật tử xin diễn thuyết<br>Các trí địa đưa vào Bồ đề<br>Mười phương tất cả đấng Tự Tại<br>Thảy đều hộ niệm trí căn bổn.<br>An trụ trí này cũng rốt ráo<br>Tất cả Phật pháp từ đây sanh<br>Ví như viết chữ do mẫu tự<br>Cũng thế, Phật pháp y trí địa.<br>Lúc đó chúng đại Bồ Tát đồng thời ứng tiếng hướng về Kim Cang Tạng Bồ Tát mà nói kệ rằng: <em>(… còn 24 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0180b02–0180b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Giải Thoát Nguyệt Bồ-tát nhắc lại ý ấy bằng kệ: các bậc Tự Tại mười phương đều hộ niệm trí căn bổn, và Phật pháp nương trí địa như chữ viết nương mẫu tự. Kế đó cả đại chúng Bồ-tát cùng lúc hướng về Kim Cang Tạng Bồ-tát mà nói kệ thỉnh cầu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -328,6 +338,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Ðức Thế Tôn từ chặng mày phóng quang minh thanh tịnh tên là Bồ Tát Lực Diệm Minh, kèm theo vô số trăm ngàn quang minh chiếu khắp tất cả thế giới mười phương. Ba ác đạo đều được hết khổ. Quang Minh này lại chiếu suốt tất cả chúng hội của tất cả Phật, hiển hiện thần lực bất tư nghì của Phật. Lại chiếu đến thân Bồ Tát được Phật gia hộ thuyết pháp trong tất cả thế giới khắp mười phương. Quang Minh này là những sự trên đây rồi kết thành đài lưới mây rất sáng chói dừng ở trên không. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0180b16–0180c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Thế Tôn phóng quang minh từ chặng mày, tên là Bồ-tát Lực Diệm Minh, chiếu khắp mười phương. Ánh sáng làm ba ác đạo hết khổ, chiếu khắp các hội chúng của chư Phật, rồi kết thành đài lưới mây sáng chói dừng trên hư không.</p>
 
 ### Đoạn 12/14 · quyển 34 · kệ tụng, 21 câu
 
@@ -336,6 +347,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật Vô đẳng đẳng như hư không<br>Thập lực vô lượng thắng công đức<br>Tối thắng vô thượng trong thế gian<br>Thích Ca Như Lai gia hộ đó.<br>Phật tử nên thừa thần lực Phật<br>Giải bày tạng tối thắng tối tôn<br>Trí địa quảng đại hạnh thắng diệu<br>Nương Phật oai thần phân biệt nói.<br>Nếu được Như Lai gia hộ cho <em>(… còn 12 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0180c03–0180c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ tán thán Phật vô đẳng đẳng như hư không, đủ thập lực và công đức tối thắng. Kệ khuyên Phật tử nương thần lực Phật mà mở bày tạng pháp tối tôn, tức trí địa rộng lớn và hạnh thắng diệu.</p>
 
 ### Đoạn 13/14 · quyển 34 · văn xuôi
 
@@ -352,6 +364,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðạo lớn của Như Lai<br>Vi diệu khó biết được<br>Lìa niệm chẳng phải niệm<br>Cầu thấy chẳng thể được<br>Không sanh cũng không diệt<br>Tánh tịnh thường vắng lặng<br>Người ly cấu thông huệ<br>Ðang đi trong cảnh đó.<br>Tự tánh vốn không tịch<br>Vô nhị cũng vô tận<br>Giải thoát khỏi các loài<br>Trụ Niết Bàn bình đẳng. <em>(… còn 37 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0181a01–0181a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kim Cang Tạng Bồ-tát nói kệ về đạo lớn của Như Lai: vi diệu khó biết, lìa niệm mà cũng chẳng phải niệm, không sanh không diệt, tánh vốn tịch tĩnh. Chỉ người đã lìa cấu nhiễm, trí tuệ thông suốt mới đi trong cảnh giới ấy.</p>
 
 <!-- VIETLAI:END -->
 

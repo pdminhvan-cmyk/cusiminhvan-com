@@ -489,7 +489,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện Nam Tử! Diêm Phù Đề nầy có một viên lâm tên là Lâm Tỳ Ni. Trong vườn ấy có thần tên là Diệu Đức Viên Mãn.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào tu bồ tát hạnh sanh nhà Như Lai, làm ánh sáng cho đời tận kiếp vị lai mà không nhàm mỏi?</p>
 <p class="viet">Bấy giờ Thiện Tài Đồng Tử đảnh lễ chân Chủ Dạ Thần, hữu nhiểu vô lượng vòng, chắp tay chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Thiện-Tài đã được môn bồ-tát giải thoát nơi Chủ-Dạ-Thần Đại-Nguyện-Tinh-Tấn-Lực-Cứu-Hộ Nhứt-Thiết Chúng-Sanh, ghi nhớ tu tập thấu rõ tăng trưởng, đi lần đến vườn Lam-Tỳ-Ni tìm Thần Diệu-Đức-Viên-Mãn. Thấy Thần nầy ở trong lâu các Nhất-Thiết-Bửu-Thọ-Trang-nghiêm, ngồi trên tòa sư-tử Bửu-Liên-Hoa, có hai mươi ức na-do-tha chư Thiên cung kính vây quanh. Thần Diệu-Đức vì chư Thiên mà nói kinh Bồ-Tát-Thọ-Sanh-Hải, khiến chư Thiên đều được sanh nhà Như-Lai, thêm lớn biển đại công-đức của Bồ-Tát.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0401c04–0401c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -750,7 +750,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện Nam Tử! Diêm Phù Đề nầy có một viên lâm tên là Lâm Tỳ Ni. Trong vườn ấy có thần tên là Diệu Đức Viên Mãn.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào tu bồ tát hạnh sanh nhà Như Lai, làm ánh sáng cho đời tận kiếp vị lai mà không nhàm mỏi?</p>
 <p class="viet">Bấy giờ Thiện Tài Đồng Tử đảnh lễ chân Chủ Dạ Thần, hữu nhiểu vô lượng vòng, chắp tay chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 74</div><div class="kinh-body">

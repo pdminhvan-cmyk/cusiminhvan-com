@@ -431,7 +431,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第五十七</span></p>
-<p class="viet">Tải về dạng file RTF<br>Chư Phật tử! Ðại Bồ Tát có mười pháp thanh tịnh thí:<br>Bình đẳng bố thí, vì chẳng lựa chúng sanh.<br>Tùy ý bố thí, vì thoả mãn chỗ nguyện cầu.<br>Chẳng loạn bố thí, vì làm cho được lợi ích.<br>Tùy nghi bố thí, vì biết thượng trung hạ.<br>Chẳng trụ bố thí, vì chẳng cầu quả báo. <em>(… còn 10 câu, xem Toàn văn)</em></p>
+<p class="viet"><br>Chư Phật tử! Ðại Bồ Tát có mười pháp thanh tịnh thí:<br>Bình đẳng bố thí, vì chẳng lựa chúng sanh.<br>Tùy ý bố thí, vì thoả mãn chỗ nguyện cầu.<br>Chẳng loạn bố thí, vì làm cho được lợi ích.<br>Tùy nghi bố thí, vì biết thượng trung hạ.<br>Chẳng trụ bố thí, vì chẳng cầu quả báo. <em>(… còn 10 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0304c15–0305a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -993,7 +993,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tôi sẽ rõ biết tất cả pháp không ngã, không chúng sanh, không thọ mạng, không bổ đặc già la, trống không, vô tướng, vô nguyện, sạch như hư không. Ðây là vô sanh pháp nhẫn đại sư tử hống.</p>
 <p class="viet">Tối hậu sanh Bồ Tát chấn động tất cả Phật độ đều làm cho trang nghiêm thanh tịnh. Bấy giờ tất cả Ðế Thích, Phạm Vương, Tứ Thiên Vương đều đến tán thán khuyến thỉnh: "Ngưỡng mong Bồ Tát dùng pháp vô sanh mà thị hiện thọ sanh". Bồ Tát liền dùng huệ nhãn vô ngại quán sát khắp thế gian tất cả chúng sanh không ai bằng ta. Liền thị hiện đản sanh ở vương cung tự đi bảy bước đại sư tử hống: Ta là tối thắng đệ nhứt ở thế gian. Ta sẽ hết hẳn biên tế sanh tử. Ðây là như thuyết mà làm đại sư tử hống.</p>
 <p class="viet">Nếu chư Bồ Tát an trụ pháp này thời được đại sư tử hống của Như Lai.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_057" target="_blank" rel="noopener">CBETA T0279_057</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 58</div><div class="kinh-body">

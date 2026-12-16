@@ -997,7 +997,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mười thứ nhẫn như vậy</p>
 <p class="viet">Trí huệ và công hạnh</p>
 <p class="viet">Chúng sanh chẳng lường được.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

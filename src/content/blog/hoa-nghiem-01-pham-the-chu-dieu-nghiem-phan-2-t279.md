@@ -1113,7 +1113,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Mây pháp thế gian che trùm khắp</p>
 <p class="viet">Người thấy kẻ nghe đều vui mừng</p>
 <p class="viet">Ðại Oai Ðức Thiên được giải thoát.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 3</div><div class="kinh-body">

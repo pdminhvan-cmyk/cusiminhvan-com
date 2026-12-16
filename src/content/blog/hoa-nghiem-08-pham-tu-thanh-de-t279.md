@@ -266,7 +266,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第十二</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0062b09–0062b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -347,7 +347,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở Chấn Âm thế giới, về khổ diệt đạo thánh đế, hoặc gọi là quan sát, là năng tồi địch, là liễu tri ấn, là năng nhập tánh, là nan địch đối, là vô hạn nghĩa, là năng nhập trí, là hòa hiệp đạo, là hằng bất động, là thù thắng nghĩa.</p>
 <p class="viet">Chư Phật tử! Về tứ thánh đế, ở Chấn Âm thế giới có bốn trăm ức mười ngàn danh từ như vậy, tùy tâm ý của chúng sanh khiến họ điều phục.</p>
 <p class="viet">Chư Phật tử! Như cõi Ta Bà này nói tứ thánh đế có bốn trăm ức mười ngàn danh hiệu, cũng vậy, mười phương tất cả vô lượng, vô biên, bất khả thuyết thế giới, tận pháp giới hư không giới, trong mỗi thế giới nói tứ thánh đế đều có bốn trăm ức mười ngàn danh từ, tùy tâm ý của chúng sanh khiến họ được điều phục.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

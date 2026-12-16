@@ -549,7 +549,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第四十七</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0251b18–0251b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -689,7 +689,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tám là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả thần thông.</p>
 <p class="viet">Chín là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả chúng sanh.</p>
 <p class="viet">Mười là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả Phật sự.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

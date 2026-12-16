@@ -1204,7 +1204,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Ðều đồng như chư Phật,</p>
 <p class="viet">Phải phát kim cang nguyện.</p>
 <p class="viet">Học hạnh công đức này.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

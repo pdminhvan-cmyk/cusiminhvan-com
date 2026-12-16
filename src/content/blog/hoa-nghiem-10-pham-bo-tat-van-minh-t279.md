@@ -729,9 +729,7 @@ Các mục kinh liệt kê (theo bản Việt):
 9. Cũng lại chẳng thể hết.
 10. Tùy tâm trí huệ mình
 11. Khuyến tấn đều khiến lợi.
-12. Tải về dạng file RTF
-
-<!-- VIETLAI:END -->
+12. <!-- VIETLAI:END -->
 
 ## Ý nghĩa
 
@@ -1138,7 +1136,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cũng lại chẳng thể hết.</p>
 <p class="viet">Tùy tâm trí huệ mình</p>
 <p class="viet">Khuyến tấn đều khiến lợi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

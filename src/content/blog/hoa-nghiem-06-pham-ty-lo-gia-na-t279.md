@@ -383,7 +383,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第十一</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0057c16–0057c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -767,7 +767,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Trong đạo tràng Ma Ni Hoa Chi Luân, sau đó lại có Phật xuất thế hiệu là Danh Xưng Phổ Văn Liên Hoa Nhãn Tràng. Ðại Oai Quang Vương băng trong thời kỳ này, rồi sanh trong Thiên thành Tịch Tịnh Bửu Cung trên núi Tu Di, làm Ðại Thiên Vương hiệu là Ly Cấu Phước Ðức Tràng, cùng Thiên chúng đồng đến chỗ Phật rải hoa báu cúng dường.</p>
 <p class="viet">Lúc đó, Ðức Phật Danh Xưng Phổ Văn Liên Hoa Nhãn Tràng vì Thiên Vương mà diễn nói khế kinh Quảng Ðại Phương Tiện Phổ Môn Biến Chiếu, và thế giới hải vi trần số khế kinh khác.</p>
 <p class="viet">Nghe kinh xong, Thiên Vương và Thiên chúng được tam muội tên Phổ Môn Hoan Hỉ Tạng. Do sức tam muội, nên được nhập thật tướng hải của tất cả pháp. Sau đó Thiên Vương và Thiên chúng lễ Phật, rời đạo tràng trở về bổn cung.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

@@ -571,7 +571,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Phương Nam đây có một nước tên là Hiểm Nạn. Nước đó có thành tên là Bửu Trang Nghiêm. Trong thành ấy có một nử nhơn tên là Bà Tu Mật Ða.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ Tát hạnh, thế nào tu Bồ Tát đạo?</p>
 <p class="viet">Thiện Tài đồng tử đảnh lễ chân Sư Tử Tần Thân Tỳ Kheo Ni hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Thiện Tài được đại trí quang minh soi mở tâm, tư duy quán sát thấy tánh của các pháp. Ðược môn đà la ni rõ biết tất cả ngôn âm. Ðược môn đà la ni thọ trì tất cả pháp luân. Ðược sức đại bi làm chỗ quy y cho tất cả chúng sanh. Ðược môn quang minh quán sát nghĩa lý của tất cả pháp. Ðược thanh tịnh nguyện sung mãn pháp giới. Ðược trí quang minh chiếu khắp mười phương tất cả pháp. Ðược sức tự tại khắp trang nhgiêm tất cả thế giới. Ðược viên mãn nguyện khắp phát khởi tất cả Bồ Tát hạnh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0365a16–0365b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -820,7 +820,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Phương Nam đây có một nước tên là Hiểm Nạn. Nước đó có thành tên là Bửu Trang Nghiêm. Trong thành ấy có một nử nhơn tên là Bà Tu Mật Ða.</p>
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ Tát hạnh, thế nào tu Bồ Tát đạo?</p>
 <p class="viet">Thiện Tài đồng tử đảnh lễ chân Sư Tử Tần Thân Tỳ Kheo Ni hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcggqt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_067" target="_blank" rel="noopener">CBETA T0279_067</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 68</div><div class="kinh-body">

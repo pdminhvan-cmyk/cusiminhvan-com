@@ -1159,7 +1159,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Người cầu đều toại theo sở thích</p>
 <p class="viet">Chúng sanh không tin chẳng thấy Phật</p>
 <p class="viet">Chẳng phải Thiện Thệ quên bỏ họ.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 51</div><div class="kinh-body">

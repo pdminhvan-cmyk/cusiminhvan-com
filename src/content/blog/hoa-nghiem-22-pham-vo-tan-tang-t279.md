@@ -509,7 +509,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Mười tạng vô tận nầy có mười pháp vô tận khiến chư Bồ Tát rốt ráo thành vô thượng bồ đề.</p>
 <p class="viet">Ðây là mười pháp: vì lợi ích tất cả chúng sanh, vì bổn nguyện khéo hồi hướng, vì tất cả kiếp không đoạn tuyệt, vì tận hư không giới đều khai ngộ tâm vô hạn, vì hồi hướng hữu vi mà không tham trước, vì cảnh giới một niệm tất cả pháp vô tận, vì tâm đại nguyện không đổi khác, vì khéo nhiếp thủ các đà la ni, vì tất cả chư Phật hộ niệm, vì rõ tất cả pháp đều như huyễn.</p>
 <p class="viet">Mười pháp vô tận nầy có thể khiến chỗ thật hành của tất cả thế gian trọn được rốt ráo tạng lớn vô tận.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkqsdm_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_021" target="_blank" rel="noopener">CBETA T0279_021</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

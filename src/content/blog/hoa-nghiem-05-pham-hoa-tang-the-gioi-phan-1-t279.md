@@ -505,7 +505,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第八</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát lại bảo đại chúng: "Chư Phật tử! Phương đông của biển Vô biên diệu hoa hương thủy này, giáp biển Ly cấu diệm tạng hương thủy, có đại liên hoa tên Nhứt thiết hương ma ni vương diệu trang nghiêm. Trên đại liên hoa này có thế giới chủng tên Biến chiếu sát triền, dùng Bồ Tát hạnh hống âm làm thể. Trong đây, phương dưới hết, có thế giới tên Cung điện trang nghiêm tràng hình vuông, một Phật sát vi trần số thế giới bao quanh, thuần thanh tịnh. Phật hiệu My Gian Quang Biến Chiếu. <em>(… còn 29 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0044a02–0044c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -622,7 +622,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第九</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Phổ Hiền Bồ Tát lại bảo đại chúng rằng: "Chư Phật tử! Phương đông của biển Ly cấu diệm tạng hương thủy giáp biển Biến hóa vi diệu thân hương thủy, có thế giới chủng tên Thiện Bố Sai Biệt Phương.</p>
 <p class="viet">Kế đó là biển Kim cang nhãn tràng hương thủy, có thế giới chủng tên Trang Nghiêm Pháp Giới Kiều.</p>
 <p class="viet">Kế đó là biển Chủng chủng liên hoa diệu trang nghiêm hương thủy, có thế giới chủng tên Hằng Xuất Thập Phương Biến Hóa. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
@@ -1143,7 +1143,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mười Phật sát vi trần số thế giới hình xoay chuyển. Mười Phật sát vi trần số thế giới hình giang hà. Mười Phật sát vi trần số thế giới hình nước xoáy. Mười Phật sát vi trần số thế giới hình trục xe. Mười Phật sát vi trần số thế giới hình lễ đàn. Mười Phật sát vi trần số thế giới hình rừng cây. Mười Phật sát vi trần số thế giới hình nhà lầu. Mười Phật sát vi trần số thế giới hình tràng thi la. Mười Phật sát vi trần số thế giới hình khắp vuông. Mười Phật sát vi trần số thế giới hình thai tạng. Mười Phật sát vi trần số hình khư lặc ca. Mười Phật sát vi trần số thế giới hình các loại chúng sanh. Mười Phật sát vi trần số thế giới Phật tướng. Mười Phật sát vi trần số hình viên quang. Mười Phật sát vi trần số thế giới hình mây. Mười Phật sát vi trần số thế giới hình lưới. Mười Phật sát vi trần số thế giới hình ngạch cửa.</p>
 <p class="viet">Có bất khả thuyết Phật sát vi trần số thế giới như vậy. Mỗi thế giới này đều có mười Phật sát vi trần số thế giới rộng lớn bao quanh. Mỗi thế giới sau đây lại có vi trần số thế giới là quyến thuộc.</p>
 <p class="viet">Tất cả thế giới đã thuyết trình trên đây đều ở nơi biển vô biên diệu hoa hương thủy và trong sông hương thủy bao quanh biển này.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 9</div><div class="kinh-body">
@@ -1341,7 +1341,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Vô Lượng Diệu Quang Luân, Phật hiệu Ðại Oai Lực Trí Hải Tạng.</p>
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Minh kiến thập phương, Phật hiệu Tịnh Tu Nhứt Thiết Công Ðức Tràng.</p>
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Khả ái nhạo phạm âm, hai mươi Phật sát vi trần số thế giới bao quanh, thuần thanh tịnh, Phật hiệu Phổ Chiếu Pháp Giới Vô Ngại Quang.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 10</div><div class="kinh-body">

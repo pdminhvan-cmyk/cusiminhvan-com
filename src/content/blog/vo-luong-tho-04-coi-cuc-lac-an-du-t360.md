@@ -31,9 +31,7 @@ Cách đọc biểu tượng là lựa chọn của bài; người theo các tru
 
 <div class="kinh"><div class="kinh-head">A-nan hỏi: Pháp Tạng đã thành Phật chưa? - T0360</div><div class="kinh-body">
 <p class="han">阿難白佛：「法藏菩薩為已成佛而取滅度、為未成佛？為今現在？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan bạch Phật: “Pháp tạng Bồ-tát vi dĩ thành Phật nhi thủ diệt độ, vi vị thành Phật? Vi kim hiện tại?”</p>
 <p class="han">佛告阿難：「法藏菩薩今已成佛，現在西方，去此十萬億剎，其佛世界名曰安樂。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Pháp tạng Bồ-tát kim dĩ thành Phật, hiện tại tây phương, khứ thử thập vạn ức sát, kỳ Phật thế giới danh viết an lạc.”</p>
 <p class="viet">A Nan bạch Phật rằng:</p>
 <p class="viet">- Bồ Tát Pháp Tạng đã được thành Phật và được diệt độ hay chưa thành Phật và chưa được diệt độ?</p>
 <p class="viet">Phật bảo A Nan:</p>
@@ -43,7 +41,6 @@ Cách đọc biểu tượng là lựa chọn của bài; người theo các tru
 
 <div class="kinh"><div class="kinh-head">Thành Phật đã mười kiếp; đất bằng bảy báu - T0360</div><div class="kinh-body">
 <p class="han">阿難又問：「其佛成道已來為經幾時？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan hựu vấn: “Kỳ Phật thành đạo dĩ lai vi kinh cơ thời?”</p>
 <p class="han">佛言：「成佛已來凡歷十劫。其佛國土自然七寶——金、銀、琉璃、珊瑚、琥珀、車𤦲、瑪瑙——合成為地，恢廓曠蕩不可限極。悉相雜廁，轉相入間，光赫焜耀，微妙奇麗，清淨莊嚴超踰十方一切世界眾寶中精，其寶猶如第六天寶。又其國土無須彌山及金剛圍一切諸山，亦無大海、小海、溪渠、井谷。佛神力故，欲見則見。亦無地獄、餓鬼、畜生諸難之趣。亦無四時——春、秋、冬、夏——不寒、不熱，常和調適。」</p>
 <p class="viet">A Nan lại hỏi:</p>
 <p class="viet">- Ðức Phật ấy thành Phật đến nay đã trải qua bao nhiêu kiếp rồi?</p>
@@ -58,15 +55,10 @@ Cách đọc biểu tượng là lựa chọn của bài; người theo các tru
 
 <div class="kinh"><div class="kinh-head">A-nan hỏi về núi Tu-di; "hạnh nghiệp quả báo không thể nghĩ bàn" - T0360</div><div class="kinh-body">
 <p class="han">爾時，阿難白佛言：「世尊！若彼國土無須彌山，其四天王及忉利天依何而住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, A-nan bạch Phật ngôn: “Thế Tôn! Nhược bỉ quốc thổ vô Tu-di sơn, kỳ tứ thiên vương cập đao lợi thiên y hà nhi trú?”</p>
 <p class="han">佛語阿難：「第三炎天乃至色究竟天皆依何住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngữ A-nan: “Đệ tam viêm thiên nãi chí sắc cứu cánh thiên giai y hà trú?”</p>
 <p class="han">阿難白佛：「行業果報不可思議。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan bạch Phật: “Hành nghiệp quả báo bất khả tư nghị.”</p>
 <p class="han">佛語阿難：「行業果報不可思議，諸佛世界亦不可思議。其諸眾生功德善力住行業之地，故能爾耳。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngữ A-nan: “Hành nghiệp quả báo bất khả tư nghị, chư Phật thế giới diệc bất khả tư nghị. Kỳ chư chúng sanh công đức thiện lực trú hành nghiệp chi địa, cố năng nhĩ nhĩ.”</p>
 <p class="han">阿難白佛：「我不疑此法，但為將來眾生欲除其疑惑，故問斯義。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan bạch Phật: “Ngã bất nghi thử pháp, đãn vi tương lai chúng sanh dục trừ kỳ nghi hoặc, cố vấn tư nghĩa.”</p>
 <p class="viet">Bấy giờ, A Nan bạch Phật rằng:</p>
 <p class="viet">- Bạch Thế Tôn! Nếu cõi nước kia không có núi Tu Di thì bốn vị Thiên Vương và cõi Trời Ðao Lợi nương tựa vào đâu?</p>
 <p class="viet">Phật bảo A Nan:</p>
@@ -93,9 +85,7 @@ Cách đọc biểu tượng là lựa chọn của bài; người theo các tru
 
 <div class="kinh"><div class="kinh-head">Ánh sáng của Phật Vô Lượng Thọ: ba cấu tiêu tan, thân tâm nhu hòa - T0360</div><div class="kinh-body">
 <p class="han">佛告阿難：「無量壽佛威神光明最尊第一，諸佛光明所不能及。或有佛光照百佛世界、或千佛世界，取要言之，乃照東方恒沙佛剎，南、西、北方四維，上、下亦復如是。或有佛光照于七尺，或照一由旬，二、三、四、五由旬，如是轉倍乃至照一佛剎。是故，無量壽佛號無量光佛、無邊光佛、無礙光佛、無對光佛、炎王光佛、清淨光佛、歡喜光佛、智慧光佛、不斷光佛、難思光佛、無稱光佛、超日月光佛。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Vô lượng thọ Phật uy thần quang minh tối tôn đệ nhất, chư Phật quang minh sở bất năng cập. Hoặc hữu Phật quang chiếu bách Phật thế giới, hoặc thiên Phật thế giới, thủ yêu ngôn chi, nãi chiếu đông phương hằng sa Phật sát, nam, tây, bắc phương tứ duy, thướng, hạ diệc phục như thị. Hoặc hữu Phật quang chiếu vu thất xích, hoặc chiếu nhất do tuần, nhị, tam, tứ, ngũ do tuần, như thị chuyển bội nãi chí chiếu nhất Phật sát. Thị cố, vô lượng thọ Phật gào vô lượng quang Phật, vô biên quang Phật, vô ngại quang Phật, vô đối quang Phật, viêm vương quang Phật, thanh tịnh quang Phật, hoan hỷ quang Phật, trí tuệ quang Phật, bất đoạn quang Phật, nan tư quang Phật, vô xứng quang Phật, siêu nhật nguyệt quang Phật.</p>
 <p class="han">「其有眾生遇斯光者，三垢消滅，身意柔軟，歡喜踊躍，善心生焉。若在三塗勤苦之處，見此光明，皆得休息，無復苦惱；壽終之後皆蒙解脫。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Kỳ hữu chúng sanh ngộ tư quang giả, tam cấu tiêu diệt, thân ý nhu nhuyễn, hoan hỷ dũng dược, thiện tâm sanh yên. Nhược tại tam đồ cần khổ chi xử, kiến thử quang minh, giai đắc hưu tức, vô phục khổ não; thọ chung chi hậu giai mông giải thoát.</p>
 <p class="viet">Ðức Phật bảo A Nan:</p>
 <p class="viet">- Ánh sáng oai thiêng của Ðức Phật Vô Lượng Thọ cao quý bậc nhất, ánh sáng của các Ðức Phật đều không thể sánh kịp, dù chiếu đến trăm thế giới Phật, hoặc ngàn thế giới Phật, nhẫn đến chiếu tới các cõi Phật về phương Ðông nhiều như số cát sông Hằng, rồi đến phương Nam, phương Tây, phương Bắc và bốn phương kề cận: hoặc có ánh sáng tỏa ra bảy thước, hoặc một do tuần, hoặc ba, bốn, năm do tuần, cứ gấp lên cho đến khi tỏa sáng khắp tất cả thế giới các cõi Phật cũng không sánh kịp. Vì thế, Ðức Phật Vô Lượng Thọ có những tên hiệu là: Vô Lượng Quang Phật, Vô Biên Quang Phật, Vô Ngại Quang Phật, Vô Ðối Quang Phật, Viêm Vương Quang Phật, Thanh Tịnh Quang Phật, Hoan Hỷ Quang Phật, Trí Tuệ Quang Phật, Bất Ðoạn Quang Phật, Nan Tư Quang Phật, Vô Xứng Quang Phật, Siêu Nhật Nguyệt Quang Phật.</p>
 <p class="viet">Nếu có chúng sinh nào gặp ánh sáng ấy thì ba cấu (tham, sân, si) đều tiêu tan hết, thân tâm nhẹ nhàng, vui mừng hớn hở, phát lòng Bồ Ðề. Dù họ đọa nơi ba đường (địa ngục, ngã quỷ, súc sanh) vô cùng đau khổ mà thấy ánh sáng ấy đều được nghỉ ngơi không còn khổ não. Sau khi chết đi, cũng nhờ đó mà được giải thoát.</p>
@@ -144,7 +134,6 @@ So hai bản văn:
 
 <div class="kinh"><div class="kinh-head">Thấy cây đạo tràng thì được ba pháp nhẫn - T0360</div><div class="kinh-body">
 <p class="han">「阿難！若彼國人天見此樹者，得三法忍：一者、音響忍，二者、柔順忍，三者、無生法忍。此皆無量壽佛威神力故、本願力故、滿足願故、明了願故、堅固願故、究竟願故。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược bỉ quốc nhân thiên kiến thử thụ giả, đắc tam pháp nhẫn: nhất giả, âm hưởng nhẫn, nhị giả, nhu thuận nhẫn, tam giả, vô sanh pháp nhẫn. Thử giai vô lượng thọ Phật uy thần lực cố, bản nguyện lực cố, mãn túc nguyện cố, minh liễu nguyện cố, kiên cố nguyện cố, cứu cánh nguyện cố.”</p>
 <p class="viet">Này ông A Nan! Trời và Người ở cõi kia nếu ai trông thấy cây ấy thì được ba Pháp nhẫn là: Âm Hưởng nhẫn, Nhu Thuận Nhẫn và Vô Sinh Pháp Nhẫn. Ðó là nhờ vào sức oai thần và sức bản nguyện: nguyện mãn túc, nguyện minh liễu, nguyện kiên cố và nguyện cứu kính của đức Phật Vô Lượng Thọ Phật.</p>
 <span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 271a13–a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -153,7 +142,6 @@ So hai bản văn:
 
 <div class="kinh"><div class="kinh-head">Cõi An Lạc gần với đạo Niết-bàn vô vi - T0360</div><div class="kinh-body">
 <p class="han">「彼佛國土清淨安隱，微妙快樂，次於無為泥洹之道。其諸聲聞、菩薩、人、天，智慧高明，神通洞達。咸同一類，形無異狀，但因順餘方，故有人、天之名。顏貌端正，超世希有，容色微妙，非天、非人，皆受自然虛無之身、無極之體。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Bỉ Phật quốc thổ thanh tịnh an ẩn, vi diệu khoái lạc, thứ ư vô vi Nê-hoàn chi đạo. Kỳ chư thanh văn, Bồ-tát, nhân, thiên, trí tuệ cao minh, thần thông động đạt. Hàm đồng nhất loại, hình vô dị trạng, đãn nhân thuận dư phương, cố hữu nhân, thiên chi danh. Nhan mạo đoan chánh, siêu thế hy hữu, dung sắc vi diệu, phi thiên, phi nhân, giai thọ tự nhiên hư vô chi thân, vô cực chi thể.”</p>
 <p class="viet">Các hàng Bồ Tát, Thanh Văn, Trời và Người ở cõi ấy, trí tuệ cao minh, thần thông diệu dụng, hình trạng giống nhau, không hề sai khác. Bởi vì, thuận theo hạnh nguyện khác nhau nên mới có cái tên Trời, Người. Lại nữa, diện mạo đoan chính, trên đời hiếm có, dáng dấp nhiệm mầu, chẳng phải Trời, chẳng phải Người, hưởng thụ cái thân vô hư, cái thể vô cực của tự nhiên.</p>
 <span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 271c04–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -233,4 +221,3 @@ Câu này là chìa khóa để đọc toàn bộ phần mô tả: cõi An Lạc
 - **Hán văn T360:** CBETA, T12, no. 360, 佛說無量壽經, 曹魏 康僧鎧譯, quyển thượng, p. 270a–271c — <a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Bản Việt T360:** Ngài Tuệ Đăng dịch, "Kinh Vô Lượng Thọ Phật", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn.
 - **Pāli DN 17:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/dn17/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Trường Bộ.
-- Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

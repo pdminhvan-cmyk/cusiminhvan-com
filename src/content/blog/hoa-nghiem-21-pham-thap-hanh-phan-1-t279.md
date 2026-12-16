@@ -413,7 +413,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第十九</span></p>
 <p class="viet">Ðây gọi là Bồ-Tát Thiện-Hiện-Hạnh thứ sáu.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Những gì là Bồ-Tát Thiện-Hiện-Hạnh ?</p>
 <p class="viet">Chư Phật-tử ! Bồ-Tát này dùng tâm vô-trước, ở trong mỗi niệm sẽ nhập vô-số thế-giới, nghiêm-tịnh vô-số thế-giới, với các thế-giới tâm không chấp-rước.</p>
 <p class="viet">Bồ-Tát này qua đến chỗ của vô-số Như-Lai mà kính lễ công-đức. Dùng vô-số hoa, tràng-hoa, hương, hương bột, hương thoa, y-phục, trân-bửu, tràng-phan, lọng đẹp, đồ trang-nghiêm đều vô-số để cúng-dường chư Như-Lai. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
@@ -832,7 +832,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ-Tát này quán-sát những chúng-sanh rồi nghĩ rằng : nếu những chúng-sanh này chưa thành-thục, chưa điều-phục, tôi bỏ họ mà chứng vô-thượng bồ-đề thời không nên. Tôi sẽ trước giáo hóa chúng-sanh trong bất-khả-thuyết bất-khả-thuyết kiếp thật hành hạnh Bồ-Tát. Kẻ chưa thành-thục trước làm cho được thành-thục, kẻ chưa điều-phục trước làm cho được điều-phục.</p>
 <p class="viet">Bồ-Tát này lúc trụ hạnh trên đây, hàng chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, tất cả thế-gian, Càn-thát-bà, A-tu-la v.v... Nếu có ai được thấy và tạm thời đồng ở chung với Bồ-Tát này, rồi kính trọng cúng-dường, và tạm nghe qua tai một phen để tâm, đều không luốn uổng, tất định sẽ thành vô-thượng bồ-đề.</p>
 <p class="viet">Ðây gọi là Bồ-Tát Thiện-Hiện-Hạnh thứ sáu.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 20</div><div class="kinh-body">

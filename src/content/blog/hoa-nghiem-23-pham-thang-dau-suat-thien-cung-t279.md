@@ -441,7 +441,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第二十二</span></p>
 <p class="viet">Tất cả Ðâu Suất thiên cung ở mười phương đều như thế cả.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0121a06–0121a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -547,7 +547,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bất khả thuyết chúng Bồ Tát đều từ những quốc độ phương khác cùng đến nhóm họp.</p>
 <p class="viet">Chúng hội thanh tịnh, pháp thân không hai, không sở y mà có thể tự tại khởi thân hạnh của Phật. Khi chúng hội an tọa xong, trong điện Bửu Trang Nghiêm tự nhiên có vô lượng vô số đồ đẹp lạ hơn những đồ cúng dường của chư Thiên, những là tràng hoa, y phục hương thoa, hương bột, lọng báu, tràng phan, kỹ nhạc, ca tán, tất cả đều chẳng thể đếm kể được, dùng tâm quảng đại cung kính cúng dường Ðức Phật.</p>
 <p class="viet">Tất cả Ðâu Suất thiên cung ở mười phương đều như thế cả.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

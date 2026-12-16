@@ -1034,7 +1034,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Biến hóa như mây đều cùng khắp</p>
 <p class="viet">Phật dùng thần thông độ chúng sanh</p>
 <p class="viet">Thập phương quốc độ vô.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

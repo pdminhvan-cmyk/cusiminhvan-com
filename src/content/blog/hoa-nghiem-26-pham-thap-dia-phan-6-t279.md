@@ -74,6 +74,7 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 <p class="viet">Thế gian thọ sanh đều do chấp ngã.Nếu lìa chấp ngã thời không chỗ sanh .</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0193c07–0193c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Quán các pháp tự tánh thanh tịnh như vậy, Bồ-tát vào đệ Lục Hiện Tiền Địa, được minh lợi tùy thuận nhẫn nhưng chưa được vô sanh pháp nhẫn. Rồi với đại bi tăng thượng, Bồ-tát quán sự sanh diệt của thế gian và suy nghĩ về nguyên do thế gian thọ sanh.</p>
 
 ### Đoạn 2/18 · quyển 37 · văn xuôi
 
@@ -82,6 +83,7 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 <p class="viet">Lại nghĩ rằng: phàm phu không trí huệ chấp lấy ngã thường tìm có không , suy xét bất chánh, khởi vọng hạnh, làm đạo tà, nghiệp tội, nghiệp bất động tích tập thêm lớn.Ở trong các nghiệp hành trồng hột giống tâm hửu lậu hữu thú, lại khởi hậu hữu: sanh và lão tử.Chính là: nghiệp làm đồng ruộng, thức làm hột giống, vô minh che rợp, nước ái thấm nhuần, ngã mạn tưới bón, lưới chấp kiến thêm lớn, mọc mầm danh sắc, danh sắc thêm lớn nẩy chồi ngũ căn , các căn đối nhau sanh ra xúc, xúc đối sanh có thọ, sau khi thọ rồi mong cầu sanh có ái , ái tăng thêm sanh ra thủ, thêm lớn thủ sanh ra hữu, đã sanh hữu thời ở trong các loài khởi thân ngũ uẩn gọi là sanh,suy biển gọi là lão,chết mất gọi là tử. Lúc lão tử sanh ra những nhiệt não .Do nhiệt não nên đủ thứ khổ ưu sầu, buồn than tập họp lại .Ðây là do duyên mà tập họp chớ không có cái tập họp.Lần lượt mà diệt chớ không có cái diệt . <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0193c17–0194a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát thấy phàm phu không trí huệ chấp ngã, suy xét bất chánh, tạo nghiệp và tích tập thêm lớn, rồi lại khởi đời sau với sanh và lão tử. Kinh dùng ví dụ: nghiệp là ruộng, thức là hạt giống, vô minh che phủ, nước ái tưới tẩm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -112,6 +114,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thọ cũng có hai nghiệp: một là hay lãnh thọ các sự yêu ghét , hai là làm nhơn sanh khởi cho ái . <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0194a20–0194b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh giảng mỗi chi duyên khởi đều có hai việc. Thức một mặt khiến các hữu nối tiếp, mặt khác làm nhân sanh danh sắc; danh sắc giúp nhau thành và làm nhân sanh lục nhập; lục nhập mỗi thứ lấy cảnh của mình và làm nhân sanh xúc; các chi sau cũng như vậy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -131,6 +134,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ba đạo như vậy lìa ngã, lìa ngã sở, chỉ có sanh diệt dường như bó lau . <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0194b07–0194b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chiều diệt của duyên khởi: vô minh diệt thì hành diệt, cho đến sanh diệt thì lão tử diệt, vì chi trước không còn làm duyên cho chi sau. Kinh xếp các chi thành ba đường: vô minh, ái, thủ là phiền não đạo; hành và hữu là nghiệp đạo; các chi còn lại là khổ đạo.</p>
 
 ### Đoạn 5/18 · quyển 37 · văn xuôi
 
@@ -140,6 +144,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát dùng mười tướng như vậy quán các duyên khởi biết là vô ngã, vô nhơn, vô thọ mạng, tự tánh không, chẳng có tác giả, không có thọ giả, liền được môn không giải thoát hiện tiền . <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0194b24–0194c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát quán duyên khởi theo chiều nghịch và thuận bằng mười cách: các chi nối tiếp, cùng thâu về một tâm, nghiệp riêng sai khác, ba đường chẳng dứt, quán ba đời, ba khổ tụ tập, nhân duyên sanh diệt, sanh diệt ràng buộc, quán vô sở hữu và quán tận.</p>
 
 ### Đoạn 6/18 · quyển 37 · văn xuôi
 
@@ -149,6 +154,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Bồ Tát như vậy quán sát các pháp hữu vi có nhiều lỗi ác, không có tự tánh, không sanh không diệt mà hằng khởi đại bi chẳng bỏ chúng sanh , liền được bát nhã ba la mật hiện tiền, gọi là vô chướng ngại trí quang minh . <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0194c08–0194c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát nhận ra: pháp hữu vi có hòa hiệp, có duyên nhóm thì chuyển, không có thì không chuyển. Biết pháp hữu vi nhiều lỗi họa, Bồ-tát muốn dứt sự hòa hiệp ấy; nhưng vì phải thành tựu chúng sanh nên vẫn không dứt các công hạnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -168,6 +174,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mười môn vô tướng không tam muội, mười môn vô nguyện tam muội như vậy làm đầu , kế đó trăm ngàn môn vô tướng, vô nguyện đều hiện tiền cả . <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0194c19–0194c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trụ Hiện Tiền Địa, Bồ-tát được các môn không tam-muội: không tam-muội, tự tánh không, đệ nhứt không, hiệp không, khởi không, như thật bất phân biệt không, bất xả ly không. Lấy mười môn ấy làm đầu, trăm ngàn môn không tam-muội đều hiện tiền.</p>
 
 ### Đoạn 8/18 · quyển 37 · văn xuôi
 
@@ -177,6 +184,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Bồ Tát trụ trong bực hiện tiền địa này được tăng thượng hạnh bát nhã ba la mật , được đệ tam minh lợi thuận nhẫn, vì tuỳ thuận không trái với tướng như thiệt của các pháp . <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0195a01–0195a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Dùng các tâm ấy, Bồ-tát thuận theo Phật Bồ-đề, không sợ dị luận, lìa đường nhị thừa và đi thẳng đến Phật trí; ma phiền não không làm hư hoại được. Bồ-tát khéo tu ba môn không, vô tướng, vô nguyện, trí huệ và phương tiện luôn đi cùng nhau.</p>
 
 ### Đoạn 9/18 · quyển 37 · văn xuôi
 
@@ -186,6 +194,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả công hạnh bố thí, ái ngữ, lợi hành, đồng sự đều chẳng rời niệm Phật, niệm pháp, niệm tăng, nhẫn đến chẳng rời niệm đầy đủ Nhứt thiết chủng trí. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0195a24–0195b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát đệ Lục địa thường làm Thiện Hóa Thiên Vương, việc làm tự tại; những vấn nạn của hàng Thanh văn không làm Ngài thối khuất được. Bồ-tát giúp chúng sanh trừ ngã mạn và thâm nhập duyên khởi.</p>
 
 ### Đoạn 10/18 · quyển 37 · văn xuôi
 
@@ -194,6 +203,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kim Cang Tạng Bồ Tát muốn tuyên lại nghĩa này mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0195b05–0195b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kim Cang Tạng Bồ-tát dùng kệ để tuyên lại nghĩa của Hiện Tiền Địa.</p>
 
 ### Đoạn 11/18 · quyển 37 · văn xuôi
 
@@ -242,6 +252,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát viên mãn Ngũ Ðịa rồi<br>Quán pháp vô tướng cũng vô tánh<br>Vô sanh vô diệt vốn thanh tịnh<br>Không có hỷ luân không thủ xả.<br>Thể tướng tịch diệt như huyễn thảy<br>Hữu vô bất nhị rời phân biệt<br>Tùy thuận pháp tánh quán như vậy<br>Trí này được thành nhập Lục Ðịa.<br>Ðầy đủ trí minh lợi thuận nhẫn <em>(… còn 131 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0196a14–0196b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói Bồ-tát viên mãn Ngũ địa rồi quán pháp vô tướng, vô tánh, vô sanh vô diệt, vốn thanh tịnh, không hý luận, không thủ xả. Thấy thể tướng tịch diệt như huyễn, có và không chẳng hai, tùy thuận pháp tánh mà quán như vậy thì vào Lục địa.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -342,6 +353,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật tử! đại Bồ Tát an trụ đệ thất địa này rồi, thời vào vô lượng chúng sanh giới, vào vô lượng công nghiệp giáo hóa chúng sanh của Chư Phật , vào vô lượng thế giới võng, vào vô lượng quốc độ thanh tịnh của Chư Phật, vào vô lượng pháp sai biệt, vào vô lượng hiện giác trí của Chư Phật, vào vô lượng kiếp số, vào vô lượng trí giác liễu tam thế của Chư Phật, vào vô lượng tín giải sai biệt của chúng sanh, vào vô lượng các loại thân danh sắc của Chư Phật thị hiện, vào vô lượng căn tánh sở thích sai biệt của chúng sanh, vào vô lượng ngữ ngôn âm thanh làm cho chúng sanh hoan hỷ của chư Phật,vào vô lượng các loại tâm hành của chúng sanh, vào vô lượng trí rõ biết rộng lớn của Chư Phật, vào vô lượng tín giải của thinh văn thừa, vào vô lượng trí đạo của Chư Phật dạy khiến tín giải, vào vô lượng pháp thành tựu của bích chi Phật, vào vô lượng môn terí huệ thâm thâm của chư Phật dạy khiến thẳng vào, vào vô lượng hạnh phương tiện của chư Bồ Tát, vào vô lượng sự tập thành của đại thừa của Chư Phật dạy làm cho Bồ Tát được vào . <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0196b07–0196b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> An trụ đệ Thất địa, Bồ-tát vào vô lượng: vô lượng cõi chúng sanh, vô lượng việc giáo hóa của chư Phật, vô lượng thế giới và quốc độ thanh tịnh, vô lượng pháp sai biệt và vô lượng kiếp số. Kinh liệt kê lần lượt những chỗ Bồ-tát thâm nhập.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -375,6 +387,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tại sao vậy ? vì mỗi niệm, Bồ Tát này đều lấy đại bi làm trước để tu hành Phật pháp hướng đến Phật trí. Những thiện căn đã có đều vì cầu Phật trí mà bố thí cho chúng sanh, đây gọi là đàn ba la mật. Hay diệt trừ những lửa phiền não, đây gọi là thi la ba la mật. Từ bi làm dđầu không tổn hại chúng sanh, đây gọi là sằn đề ba la mật. Cầu pháp thắng thiện không nhàm đủ, đây gọi là tỳ lê gia ba la mật. Nhứt thiết trí đạo thường hiện tiền chưa từng tán loạn, đây gọi là thiền na ba la mật. Hay nhẫn thọ các pháp bất sanh bất diệt, đây gọi là bát nhã ba la mật. Hay xuất sanh vô lượng trí, đây gọi là phương tiện ba la mật, hay cầu thượng thượng thắng trí, đây gọi là nguyện ba la mật. Tất cả dị luận và các ma chúng không trở hoại, đây gọi là lực ba la mật. Rõ biết các pháp đúng thật đây gọi là trí ba la mật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0196b21–0196c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_037" target="_blank" rel="noopener">CBETA T0279_037</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát dùng thâm trí quán sát như vậy, thường tu phương tiện huệ, không một niệm bỏ phế. Đi, đứng, ngồi, nằm cho đến lúc ngủ mộng cũng không tương ưng với chướng, luôn giữ các quán niệm trên.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

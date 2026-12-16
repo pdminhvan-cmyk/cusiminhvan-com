@@ -599,7 +599,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Từ nơi Phật pháp mà hóa sanh</p>
 <p class="viet">Bồ Tát hồi hướng khéo như vậy</p>
 <p class="viet">Thế gian nghi hoặc đều trừ diệt.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 30</div><div class="kinh-body">
@@ -739,7 +739,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðem hạnh như vậy mà hồi hướng</p>
 <p class="viet">Thương xót tất cả các chúng sanh</p>
 <p class="viet">Khiến tánh tu duy nơi thiệt pháp.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 31</div><div class="kinh-body">

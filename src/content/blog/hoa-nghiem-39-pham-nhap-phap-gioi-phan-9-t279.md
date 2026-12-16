@@ -335,7 +335,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第六十八</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Lúc đó Thiện Tài biết rõ Dạ Thần Bà San Bà Diễn Ðể khi mới phát tâm Vô thượng Bồ đề, phát sanh Bồ Tát tạng, thệ phát Bồ Tát nguyện, thanh tịnh Bồ Tát độ, nhập Bồ Tát địa, tu Bồ Tát hạnh, hành xuất ly đạo, quang minh nhứt thiết trí, tâm cứu khắp chúng sanh, nổi mây đại bi khắp nơi, thường có thể xuất sanh hạnh nguyện Phổ Hiền tận thuở vị lai nơi tất cả Phật độ.</p>
 <p class="viet">Thiện Tài đi lần đến chỗ Dạ Thần Phổ Ðức Tịnh Quang, đảnh lễ nơi chân, hữu nhiễu vô số vòng, chắp tay cung kính thưa rằng: <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0372a03–0372a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
@@ -957,7 +957,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kiếp số có cùng tận</p>
 <p class="viet">Ðức Ngài không cùng tận</p>
 <p class="viet">Thiện Tài nói kệ xong, đảnh lễ nơi chân Dạ Thần, hữu nhiễu vô lượng vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgcscds_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_068" target="_blank" rel="noopener">CBETA T0279_068</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 69</div><div class="kinh-body">

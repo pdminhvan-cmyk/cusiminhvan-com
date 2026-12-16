@@ -203,7 +203,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第四十八</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257c03–0257c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -272,7 +272,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật nói: Như vậy! Như vậy! Như lời của ngươi nói này. Bửu Thủ! Nếu có Thiện Nam Tử thiện nữ nhơn nghe ví dụ này mà sanh lòng tin thời ta thọ ký cho người ấy quyết định sẽ thành Vô Thượng Chánh Ðẳng Chánh Giác. Sẽ được Như Lai Vô Thượng trí huệ.</p>
 <p class="viet">Này Bửu Thủ! Giả sử lại có người đem ngàn ức Phật sát vi trần số Phật độ rộng lớn như trên đã nói nghiền làm vi trần, rồi đem vi trần này y theo ví dụ trước mỗi mỗi bỏ xuống nhẫn đến hiệp làm một Phật độ. Lại nghiền làm vi trần. Thứ đệ như vậy lần lượt đến tám mươi lần. Tất cả Phật độ quảng đại như vậy có bao nhiêu vi trần, nhục nhãn thanh tịnh nghiệp báo của Bồ Tát, trong một niệm đều có thể thấy rõ. Cũng thấy trăm ức Phật sát rộng lớn vi trần số Phật như gương pha lê trong sạch sáng suốt chiếu mười phương Phật sát vi trần số thế giới.</p>
 <p class="viet">Này Bửu Thủ! Như vậy đều là phước đức thiện căn của thanh tịnh kim võng Chuyển luân vương tam muội làm thành.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

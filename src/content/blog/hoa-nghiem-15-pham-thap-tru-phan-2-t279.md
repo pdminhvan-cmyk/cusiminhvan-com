@@ -883,7 +883,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Sung mãn tất cả cõi chúng sanh</p>
 <p class="viet">Chúng trí cùng nói không hết được</p>
 <p class="viet">Huống là bao nhiêu diệu hạnh khác.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

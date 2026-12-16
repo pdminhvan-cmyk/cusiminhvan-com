@@ -375,7 +375,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="hanviet"><span class="han">「善男子！</span></p>
 <p class="viet">Này Thiện Nam Tử! Trong chúng hội đây có một Dạ Thần tên là Phổ Cứu Chúng Sanh Diệu Ðức. Ngươi đến đó hỏi Bồ Tát thế nào nhập Bồ Tát hạnh, tịnh Bồ Tát đạo?</p>
 <p class="viet">Bấy giờ Thiện Tài đồng tử đảnh lễ chân Hỉ Mục Quán Sát Chúng Sanh Chủ Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">Thiện Tài được nghe phổ hỉ Tràng giải thoát môn, thời tin hiểu xu nhập biết rõ tùy thuận tư duy tu tập. Nhớ lời dạy của thiện tri thức không tạm bỏ, chẳng tán động, nhứt tâm nguyện được gặp thiện tri thức, siêng tìm cầu khắp mười phương chẳng lười trễ. Nguyện thường được thân cận thiện tri thức để phát sanh những công đức. Cùng thiện tri thức đồng một thiện căn được công hạnh thiện xảo phương tiện của thiện tri thức. Nương thiện tri thức vào biển tinh tấn trong vô lượng kiếp thường chẳng xa lìa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0378a14–0378a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -812,7 +812,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ta thế nào biết được nói được công đức hạnh đó.</p>
 <p class="viet">Này Thiện Nam Tử! Trong chúng hội đây có một Dạ Thần tên là Phổ Cứu Chúng Sanh Diệu Ðức. Ngươi đến đó hỏi Bồ Tát thế nào nhập Bồ Tát hạnh, tịnh Bồ Tát đạo?</p>
 <p class="viet">Bấy giờ Thiện Tài đồng tử đảnh lễ chân Hỉ Mục Quán Sát Chúng Sanh Chủ Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 70</div><div class="kinh-body">

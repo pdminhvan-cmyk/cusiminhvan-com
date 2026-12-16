@@ -969,7 +969,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第一</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <p class="viet">(...)II. CHƯ THIÊN VƯƠNG GIẢI THOÁT MÔN.</p>
 <p class="viet">Diệu Diệm Hải Ðại Tự Tại Thiên Vương được giải thoát môn có sức phương tiện tịch tịnh khắp pháp giới hư không giới.</p>
 <p class="viet">Tự Tại Danh Xưng Quang Thiên Vương được giải thoát môn quan sát khắp tất cả pháp đều tự tại.</p>
@@ -1089,7 +1089,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Biến Tịnh Thiên Vương: Thanh Tịnh Danh Xưng Thiên Vương, Tối Thắng Kiến Thiên Vương, Tịch Tịnh Ðức Thiên Vương, Tu Di Âm Thiên Vương, Tịnh Niệm Nhãn Thiên Vương, Khả Ái Nhạo Tối Thắng Quang Chiếu Thiên Vương, Thế Gian Tự Tại Chúa Thiên Vương, Quang Diệm Tự Tại Thiên Vương, Nhạo Tư Duy Pháp Biến Hóa Thiên Vương, Biến Hóa Tràng Thiên Vương, Tinh Tú Âm Diệu Trang Nghiêm Thiên Vương, có vô lượng Biến Tịnh Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều đã an trụ pháp môn rộng lớn, siêng làm lợi ích cho thế gian.</p>
 <p class="viet">Lại có vô lượng Quảng Quả Thiên Vương: Ái Nhạo Pháp Quang Minh Tràng Thiên Vương, Thanh Tịnh Trang Nghiêm Hải Thiên Vương, Tối Thắng Huệ Quang Minh Thiên Vương, Tự Tại Trí Huệ Tràng Thiên Vương, Nhạo Tịch Tịnh Thiên Vương, Phổ Trí Nhãn Thiên Vương, Nhạo Triền Huệ Thiên Vương, Thiện Chủng Huệ Quang Minh Thiên Vương, Vô Cấu Tịch Tịnh Quang Thiên Vương, Quảng Ðại Thanh Tịnh Quang Thiên Vương, có vô số lượng Quảng Quả Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều dùng pháp tịch tịnh mà làm cung điện và an trụ trong đó.</p>
 <p class="viet">Lại có vô số Ðại Tự Tại Thiên Vương: Diệu Diệm Hải Thiên Vương, Tự Tại Danh Xưng Quang Thiên Vương, Thanh Tịnh Công Ðức Nhãn Thiên Vương, Khả Ái Nhạo Ðại Huệ Thiên Vương, Bất Ðộng Quang Tự Tại Thiên Vương, Diệu Trang Nghiêm Nhãn Thiên Vương, Thiện Tư Duy Quang Minh Thiên Vương, Khả Ái Nhạo Ðại Trí Thiên Vương, Phổ Âm Trang Nghiêm Tràng Thiên Vương, Cực Tinh Tấn Danh Xưng Quang Thiên Vương, có vô số Ðại Tự Tại Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều siêng quán sát pháp vô tướng, chỗ thật hành bình đẳng.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 2</div><div class="kinh-body">

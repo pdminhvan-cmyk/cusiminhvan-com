@@ -765,7 +765,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Công đức phương tiện bất khả thuyết</p>
 <p class="viet">Hay khiến trong thế giới mười phương</p>
 <p class="viet">Tất cả Chư Phật đều khen ngợi.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 24</div><div class="kinh-body">

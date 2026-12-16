@@ -80,6 +80,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Ví như có người trong giấc mơ thấy mình té trong sông lớn, vì muốn thoát nạn nên phát đại dũng mãnh, hành đại phương tiện. Do đại dũng mãnh và đại phương tiện nên liền được thức tỉnh. Khi đã thức giấc thời những việc làm trong giấc mơ liền dứt cả. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0199a11–0199a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bát địa xa lìa huyên náo tranh luận, tịch diệt thường hiện tiền. Kinh ví như vị tỳ-kheo đủ thần thông nhập diệt tận định, mọi tâm động và phân biệt đều dừng; Bồ-tát trụ Bất Động Địa cũng bỏ hết công dụng hạnh, được pháp vô công dụng.</p>
 
 ### Đoạn 2/17 · quyển 38 · văn xuôi
 
@@ -90,6 +91,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Lại này Thiện Nam Tử! những pháp,pháp tánh này, hoặc Phật xuất thế hay không xuất thế, luôn thường trụ không khác. Chư Phật chẳng do được pháp này mà gọi là Như Lai. Tất cả hàng nhị thừa cũng có thể được pháp vô phân biệt này. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0199a28–0199b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật nhắc Bồ-tát: dù đã được tịch diệt giải thoát, phàm phu vẫn chưa chứng, còn đủ phiền não, nên phải thương xót họ. Chư Phật cũng khuyên Bồ-tát nhớ lại bổn nguyện làm lợi ích khắp chúng sanh, đưa họ vào môn trí huệ.</p>
 
 ### Đoạn 3/17 · quyển 38 · văn xuôi
 
@@ -99,6 +101,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Do Chư Phật ban vô lượng vô biên khởi trí môn như vậy nên khoảng một niệm Bồ Tát này phát sanh trí nghiệp, đem công đức hạnh tu hành trí nghiệp, đem công hạnh tu hành từ sơ phát tâm đến bực đệ thất địa để so sánh thời trăm phần không bằng một, nhẫn đến trăm ngàn ức na do tha phần không bằng một, vô số phần, ca la phần, phần, toán phần, số phần, dụ phần, ưu ba ni sa đà phần cũng chẳng bằng một. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0199b20–0199c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh nói nếu chư Phật không ban môn khởi trí ấy, Bồ-tát sẽ nhập cứu cánh Niết-bàn mà bỏ việc lợi ích chúng sanh. Nhờ chư Phật ban vô lượng môn khởi trí, trong khoảng một niệm Bồ-tát phát sanh trí nghiệp vượt xa công hạnh trước đó.</p>
 
 ### Đoạn 4/17 · quyển 38 · văn xuôi
 
@@ -107,6 +110,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Bồ Tát trụ bực đệ bát địa dùng trí đại phương tiện thiện xảo, phát khởi vô công dụng giác huệ quán cảnh sở hành nhứt thiết chủng trí. Như là quán thế gian thành, thế gian hoại, do nghiệp này họp mà thành, do nghiệp này hết hoại, bao nhiêu thời gian thành, bao nhiêu thời gian hoại, bao nhiêu thời gian thành trụ, bao nhiêu thời gian hoại trụ, đều biết đúng như thiệt. Lại rõ biết địa giới tướng nhỏ, tướng lớn, vô lượng tướng, sai biệt tướng. Biết thủy, hỏa, phong giới nhỏ lớn v.v… cũng như vậy.biết vi trần tướng vi tế, tướng sai biệt, vô lượng tướng sai biệt. Tùy trong thế giới nào có nhóm vi trần và vi trần tướng sai biệt đều biết như thiệt. Tùy trong thế giới nào có bao nhiêu địa, thủy, hoả, phong giới đều có bao nhiêu vi trần, thân chúng sanh có bao nhiêu vi trần, thân quốc độ có bao nhiêu vi trần đều biết như thiệt. Biết thân lớn thân nhỏ của chúng sanh đều có bao nhiêu vi trần thành. Biết thân địa ngục, thân súc sanh, thân ngạ quỷ, than a tu la, thân trời người đều có bao nhiêu vi trần họp thành. Ðược trí biết vi trần sai biệt như vậy. Lại biết dục giới, sắc giới, vô sắc giới thành, dục, sắc, vô sắc giới hoại. Biết dục, sắc, vô sắc giới tướng nhỏ, tướng lớn, tướng vô lượng, tướng sai biệt. Ðược trí quán tam giới sai biệt như vậy .</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0199c12–0199c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở Bát địa, Bồ-tát dùng trí phương tiện thiện xảo khởi giác huệ vô công dụng, quán cảnh giới của Nhứt thiết chủng trí. Bồ-tát quán thế gian thành và hoại: do nghiệp gì họp mà thành, do nghiệp gì hết mà hoại, thành bao lâu, hoại bao lâu.</p>
 
 ### Đoạn 5/17 · quyển 38 · văn xuôi
 
@@ -116,6 +120,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Bực Bồ Tát này nơi tam thiên đại thiênthế giới, tùy chúng sanh thân tín giải sai khác, dùng trí quang minh khắp hiện thọ sanh. Như thế hoặc hai hoặc ba nhẫn đến trăm ngàn cho đến bất khả thuyết đại thiên thế giới, tùy chúng sanh thân tín giải sai khác thị hiện thọ sanh khắp trong đó. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0199c27–0200a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát khởi trí sáng để giáo hóa: khéo biết thân chúng sanh sai khác, quán chỗ họ sanh ra, rồi tùy chỗ đáng độ mà hiện thân giúp họ thành thục. Trong tam thiên đại thiên thế giới, Bồ-tát tùy tín giải khác nhau của chúng sanh mà thị hiện.</p>
 
 ### Đoạn 6/17 · quyển 38 · văn xuôi
 
@@ -127,6 +132,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Lại biết tâm sở thích của các chúng sanh, Bồ Tát này có thể lấy quốc độ thân làm thân mình, cũng làm thân mình, cũng làm thân chúng sanh, thân nghiệp báo, nhẫn đến thân hư không. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0200a19–0200b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Giữa mọi thân tướng sai biệt, Bồ-tát vẫn trụ nơi bình đẳng. Bồ-tát biết các loại thân: thân chúng sanh, thân quốc độ, thân nghiệp báo, thân Thanh văn, Độc giác, Bồ-tát, Như Lai, trí thân, pháp thân, hư không thân, và biết tâm ưa thích của chúng sanh để thị hiện.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -151,6 +157,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát này nhập như vậy rồi, thành tựu như vậy rồi thời được thân nghiệp, khẩu nghiệp, ý nghiệp rốt ráo không lỗi. Thân ngữ ý luôn hiện hành theo trí. Bát nhã ba An Lạc mật tăng thượng, đại bi làm đầu, phương tiện thiện xảo, khéo hay phân biệt,khéo khởi đại nghuyện, Phật lực gia hộ, thường siêng tu tập trí lợi ích chúng sanh, ở khắp vô biên thế giới sai khác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0200b19–0200c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thành tựu thân trí ấy, Bồ-tát được mười môn tự tại, như mạng, tâm, tài, nghiệp, sanh, nguyện, như ý, trí và pháp tự tại. Nhờ mười tự tại, Bồ-tát thành bậc trí bất tư nghì, vô lượng, quảng đại, không gì hoại được.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -173,6 +180,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! trí địa của Bồ Tát này gọi là bất động địa không bị trở hoại. Gọi là bất thoái chuyển địa vì trí huệ bất thối. Gọi là nan đắc vì tất cả thế gian không lường được. Gọi là đồng chơn địa lìa tất cả lỗi lầm. Gọi là sanh địa vì tùy thích tự tại. Gọi là thành địa vì không còn sở tác.gọi là cứu cánh địa vì trí huệ quyết định. Gọi là biến hoá địa vì tùy nguyện thành tựu. Gọi là lực trì địa vì người khác chẳng làm động được.Gọi là công dụng địa vì trước đã thành tựu. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0200c07–0200c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Được trí lực như vậy, mọi việc Bồ-tát làm đều không lỗi. Kinh giải thích các tên của địa này: Bất Động vì không bị phá hoại, Bất Thối Chuyển vì trí huệ không thối, Nan Đắc vì thế gian không lường được, Đồng Chơn vì lìa mọi lỗi lầm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -195,6 +203,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu có ai đến vấn nạn những sự như thế giới sai biệt v.v.. không ai khuất phục Bồ Tát này được. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0200c24–0201a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trụ Bất Động Địa, nhờ sức tam-muội Bồ-tát thường thấy vô lượng chư Phật và không rời việc phụng thờ cúng dường. Trong mỗi kiếp, mỗi thế giới, Bồ-tát thấy vô lượng trăm ngàn ức na-do-tha Phật và đều kính trọng cúng dường.</p>
 
 ### Đoạn 10/17 · quyển 38 · văn xuôi
 
@@ -205,6 +214,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát trụ bực này phần nhiều làm đại phạm thiên vương chủ ngàn thế giới, tối thắng tự tại, giỏi giảng thiết các nghĩa. Có thể ban đạo ba la mật cho hàng thanh văn, bích chi Phật, chư Bồ Tát . <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0201a15–0201a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát Bát địa thiên về nguyện Ba-la-mật, các môn khác tùy sức tu tập. Kinh nói đây chỉ là lược nói, nói rộng thì vô lượng kiếp không hết. Bồ-tát trụ địa này phần nhiều làm Đại Phạm Thiên Vương làm chủ ngàn thế giới.</p>
 
 ### Đoạn 11/17 · quyển 38 · văn xuôi
 
@@ -213,6 +223,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu dùng nguyện lực tự tại thù thắng để thị hiện thời hơn số trên đây, nhẫn đến trăm ngàn ức na do tha kiếp chẳng thể đếm biết được.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0201a26–0201b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_038" target="_blank" rel="noopener">CBETA T0279_038</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sckmmls_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nếu dùng nguyện lực tự tại thù thắng mà thị hiện thì còn hơn số kể trên, đến trăm ngàn ức na-do-tha kiếp cũng không đếm biết được.</p>
 
 ### Đoạn 12/17 · quyển 38 · văn xuôi
 

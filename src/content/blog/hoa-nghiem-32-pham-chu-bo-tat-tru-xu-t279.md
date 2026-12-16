@@ -100,7 +100,7 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第四十五</span></p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0241c26–0241c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -146,7 +146,7 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 <p class="viet">Thành Tăng Trưởng Hoan Hỷ có một xứ tên là Tôn Giả Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
 <p class="viet">Nước An Phù Lê Ma có một xứ tên là Kiến Ức Tạng Quang Minh, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
 <p class="viet">Nước Càn Ðà La có một xứ tên là Chiêm Bà La Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
-<p class="viet">Tải về dạng file RTF</p>
+<p class="viet"></p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
