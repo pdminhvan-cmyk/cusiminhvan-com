@@ -23,36 +23,43 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Quỷ nữ trên đảo dụ thương nhân rồi ăn thịt họ. Ngựa chúa Khu-da kêu gọi ai muốn vượt biển; ai tin và giữ chặt thì được đưa về, ai luyến tiếc quỷ nữ thì bị ăn thịt.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 59</div><div class="kinh-body">
+<p class="viet">59- Bồ-tát thuở xưa, thân làm ngựa chúa, tên là Khu-da, thường ở ven biển để độ người nổi trôi.</p>
+<p class="viet">Bấy giờ, ở bờ bên kia, có bọn quỷ dâm nữ rất đông. Chúng thấy các lái buôn đi qua, liền hóa làm thành quách, nơi ở, vườn tược, kỹ nhạc, đồ ăn thức uống, rồi biến làm người đẹp, nhan sắc rực rỡ, gọi mời đám thương nhân ấy, rượu nhạc vui chơi. Quỷ mị mê hoặc bao người, khiến họ đều lưu lại ăn ở với chúng. Chừng khoảng một năm thì quỷ dâm nhàm chán, dùng dao sắt đâm vào cổ họng họ để uống máu, ăn thịt, hút tủy. Ngựa chúa xa trông thấy bọn quỷ dâm ăn thịt người mà rơi nước mắt, nhân bay qua biển đến bờ bên kia, kiếm được gạo giả trắng, ngựa chúa ăn uống xong, lên núi kêu lớn tiếng:</p>
+<p class="viet">-Ai muốn vượt qua biển không?</p>
+<p class="viet">Kêu như thế ba lần. Đám thương nhân nghe lời kêu, vui mừng, nói:</p>
+<p class="viet">-Thường nghe ngựa thần hay thương xót cứu độ ách nạn, nay được gặp rồi sao?</p>
+<p class="viet">Họ vui mừng đến với ngựa thần, nói:</p>
+<p class="viet">-Xin thương xót cứu giúp chúng tôi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 59; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 59 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，身為馬王，名曰駈耶，常處海邊渡漂流人。時，海彼岸有婬女鬼，其數甚多，若覩商人，即化為城郭居處，田園伎樂飲食，變為美人，顏華暐曄，要請商人，酒樂娛之。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thân vi mã vương, danh viết khu da, thường xử hải biên độ phiêu lưu nhân. Thời, hải bỉ ngạn hữu dâm nữ quỷ, kỳ số thậm đa, nhược đổ thương nhân, tức hoa vi thành quách cư xử, điền viên kỹ lạc ẩm thực, biến vi mỹ nhân, nhan hoa vĩ diệp, yêu thỉnh thương nhân, tửu lạc ngu chi.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 33b24-c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm ngựa chúa Khu-da ở ven biển cứu người trôi nổi. Bên bờ kia, bọn quỷ dâm nữ hóa thành quách, kỹ nhạc, người đẹp để giữ các lái buôn, khoảng một năm thì đâm cổ họng họ uống máu ăn thịt. Ngựa chúa thương khóc, bay qua biển, lên núi kêu ba lần ai muốn vượt biển, và các thương nhân mừng rỡ xin cứu.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 59 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Bồ-tát thuở xưa, thân làm ngựa chúa, tên là Khu-da, thường ở ven biển để độ người nổi trôi.</p>
-<p class="viet">Bấy giờ, ở bờ bên kia, có bọn quỷ dâm nữ rất đông. Chúng thấy các lái buôn đi qua, liền hóa làm thành quách, nơi ở, vườn tược, kỹ nhạc, đồ ăn thức uống, rồi biến làm người đẹp, nhan sắc rực rỡ, gọi mời đám thương nhân ấy, rượu nhạc vui chơi. Quỷ mị mê hoặc bao người, khiến họ đều lưu lại ăn ở với chúng.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 59</div><div class="kinh-body">
+<p class="viet">Ngựa nói:</p>
+<p class="viet">-Các ngươi ra đi thì bọn quỷ dâm ắt sẽ bế con đến đưa cho các ngươi, rồi kêu khóc đuổi theo. Kẻ nào có lòng luyến ái ở lại, thì khi ta đi rồi bọn quỷ ắt sẽ dùng dao sắt đâm vào cổ họng các ngươi mà uống máu, ăn thịt. Còn ai lòng ngay nghĩ lành thì sẽ được toàn mạng. Phàm ai muốn trở về thì hãy cỡi lên lưng ta, níu lấy bờm, đuôi, ôm lấy cổ đầu, tự do bám vào rồi níu vịn lẫn nhau, thì ắt được sống gặp lại người thân.</p>
+<p class="viet">Những thương nhân tin lời của ngựa thần, đều được toàn mạng, trở về gặp lại những người thân yêu. Còn bọn mê theo dâm nữ, tin quỷ yêu độc hại thì không ai là không bị chúng ăn thịt. Hễ kẻ nào tin theo chánh pháp, bỏ tà ngụy thì suốt đời này mãi được an lành.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 59; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 59 kết như sau:
+Ngựa dặn khi đi bọn quỷ sẽ bế con khóc theo, ai luyến ái ở lại sẽ bị ăn thịt, còn ai muốn về thì cưỡi lên lưng, níu bờm, đuôi, cổ mà bám nhau. Những người tin lời ngựa thần được toàn mạng gặp lại người thân, còn kẻ mê dâm nữ đều bị ăn thịt; kinh nói ai theo chánh bỏ tà thì suốt đời an lành.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 59 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「時馬王者，吾身是也。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Thời mã vương giả, ngô thân thị dã. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 33c13-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 59 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Ngựa chúa ngày ấy là thân Ta. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 59</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Ngựa chúa ngày ấy là thân Ta.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 59; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho các Tỳ-kheo biết ngựa chúa thuở ấy là thân Ngài. Chuyện kết: Bồ-tát luyện chí độ vô cực, luôn tinh tấn như vậy.
 
 ## Ý nghĩa
 
@@ -102,4 +109,3 @@ Cùng mô-típ truyện 37; ngựa chúa là biểu tượng của chánh pháp 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

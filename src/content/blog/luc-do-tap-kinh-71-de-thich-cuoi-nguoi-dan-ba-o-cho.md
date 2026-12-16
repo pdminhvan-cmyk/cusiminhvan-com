@@ -23,36 +23,87 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đế Thích hóa làm lái buôn đứng ở chợ và cười trước nhiều cảnh: người đàn bà đánh con, đứa trẻ đánh trống, người giết trâu tế quỷ cho cha bệnh. Ngài giải thích từng cảnh bằng nhân duyên và vô thường, khiến người đàn bà tỉnh ngộ. Người đàn bà ấy là Di-lặc.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">71- Kinh Di-lặc Làm Thân Nữ Nhân.</p>
+<p class="viet">Thuở xưa có vị Bồ-tát làm trời Đế Thích, ngôi vị sang quý cao tột, nhưng chí vẫn nhớ về vô thường, khổ, không, vô ngã. Ngồi thì tư duy, đi thì giáo hóa, thương xót người ngu, yêu mến kẻ trí, đem trí tuệ dạy bảo, tinh tấn không ngừng nghỉ. Bồ-tát quan sát thấy người bạn xưa ấy nay làm thân người nữ, làm vợ một người giàu có, mê nơi tài sắc, không hiểu về vô thường, sông nơi chợ bán quán. Trời Đế Thích hóa làm người lái buôn, giả vờ đi chợ, đến đứng trước người đàn bà. Bà ta vui vẻ, vội sai con về nhà lấy ghế ra định mời ngồi. Người lái buôn mới ngắm nhìn người đàn bà mà mỉm cười. Người đàn bà giữ tiết hạnh cao, ý lay làm lạ về người lái buôn đứng cười không phải cách. Đứa bé đi lấy ghế ngồi trễ nên khi đem lại liền bị đánh, người lái buôn lại đứng cười. Bên cạnh có một đứa trẻ đang rung trống cơm nhảy đùa chơi, người lái buôn lại cười. Có một người cha bị bệnh, người con đem trâu đi tế quỷ, ông lái buôn cũng cười. Có một người đàn bà bổng con nâng niu đi dạo trong chợ, đứa bé cào rách mặt mẹ, máu chảy quanh cổ, người lái buôn lại cười nữa. Khi ấy, vợ người nhà giàu hỏi:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 71 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，為天帝釋，位尊榮高，其志恒存非常、苦、空、非身之想。坐則思惟，遊則教化，愍愚愛智，誨以智慧，精進無休。覩其宿友，受婦人身為富姓妻，惑乎財色，不覺無常，居市坐肆。釋化為商人，佯有所市，至婦人前住。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, vi thiên Đế Thích, vị tôn vinh cao, kỳ chí hằng tồn phi thường, khổ, không, phi thân chi tưởng. Tọa tắc tư duy, du tắc giáo hoa, mẫn ngu ái trí, hối dĩ trí tuệ, tinh tiến vô hưu. Đổ kỳ túc hữu, thọ phụ nhân thân vi phú tính thê, hoặc hồ tài sắc, bất giáo vô thường, cư thị tọa tứ. Thích hoa vi thương nhân, dương hữu sở thị, chí phụ nhân tiền trú.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 37b24-38a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+Đây là Kinh Di-lặc Làm Thân Nữ Nhân. Bồ-tát làm trời Đế Thích, ngôi cao mà vẫn nhớ vô thường, khổ, không, vô ngã. Thấy bạn xưa nay làm vợ nhà giàu, mê tài sắc, ngồi bán ở chợ, Ngài hóa làm lái buôn đứng trước bà mà cười: cười khi bà đánh đứa con lấy ghế chậm, khi đứa trẻ đánh trống cơm, khi người con giết trâu tế quỷ cho cha bệnh, khi đứa bé cào rách mặt mẹ.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 71 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Di-lặc Làm Thân Nữ Nhân.</p>
-<p class="viet">Thuở xưa có vị Bồ-tát làm trời Đế Thích, ngôi vị sang quý cao tột, nhưng chí vẫn nhớ về vô thường, khổ, không, vô ngã. Ngồi thì tư duy, đi thì giáo hóa, thương xót người ngu, yêu mến kẻ trí, đem trí tuệ dạy bảo, tinh tấn không ngừng nghỉ. Bồ-tát quan sát thấy người bạn xưa ấy nay làm thân người nữ, làm vợ một người giàu có, mê nơi tài sắc, không hiểu về vô thường, sông nơi chợ bán quán.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">-Ông đứng trước tôi, mỉm cười không dừng. Tôi đánh đứa bé, ấy là tại ông, vì sao ông cười?</p>
+<p class="viet">Người lái buôn nói:</p>
+<p class="viet">-Bà là bạn tốt của ta, nay quên nhau rồi sao?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 71 kết như sau:
+Người đàn bà hỏi vì sao ông cứ cười, khiến bà phải đánh con. Lái buôn đáp bà là bạn tốt của mình, sao nay đã quên nhau.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 71 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告鶖鷺子：「爾時婦人者，彌勒是也。天帝釋者，吾身是也。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo thu lộ tử: “Nhĩ thời phụ nhân giả, di lặc thị dã. Thiên Đế Thích giả, ngô thân thị dã. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 38a08-a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 71 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đức Phật bảo Thu Lộ Tử: -Người đàn bà bấy giờ là Di-lặc, còn trời Đế Thích là thân Ta. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">Người đàn bà buồn bã, ý không vui và lấy làm lạ về lời nói của người lái buôn. Ông ấy lại nói tiếp:</p>
+<p class="viet">-Sở dĩ tôi cười về việc nàng đánh con, vì đứa bé ấy là cha nàng, vì thương cảm nên đầu thai làm con nàng. Chỉ cách một đời mà cha con không biết nhau, huống chi là lâu dài! Đứa trẻ rung trống cơm đó vốn là con trâu. Trâu chết phách linh của nó trở về làm con người, chủ nhà dùng da trâu để bịt trống, nay đứa trẻ đem trống cơm ra đánh, nhảy nhót, múa đùa, không biết da ấy là thân thể của mình, nên tôi cười. Còn người giết trâu đem tế, xin khỏi bệnh cho cha, cầu sống mà giết hại thì việc rất chẳng lành, khác nào uống chất độc của chim chấm để chữa bệnh. Người cha ấy vừa chết, chết thì làm trâu, nhiều đời bị đâm giết, thọ họa không thôi, nay đem trâu tế, trâu chết, hồn về, sẽ thọ thân người, thoát hết sầu khổ, do đó ta lại cười. Đứa trẻ cào cấu mặt mẹ vốn là người vợ nhỏ, người mẹ là vợ lớn. Tình nữ chuyên dâm, nên lòng mang ghen ghét, thường gây bạo ác, nên người vợ nhỏ ngậm hờn, sau khi chết hồn sinh làm con vợ lớn, nay lại báo thù, cào cấu vào mặt, gây thương tích cho thân thể mà người vợ lớn không dám than oán, ta cười là vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
+
+Bà buồn và lấy làm lạ. Lái buôn giải thích: đứa bé bị đánh vốn là cha bà; đứa trẻ đánh trống vốn là con trâu mà da bịt trống; người cha bệnh chết sẽ làm trâu bị giết nhiều đời, còn trâu bị tế lại được làm người; đứa bé cào mặt mẹ vốn là vợ nhỏ bị vợ lớn ghen hại, nay sinh làm con để báo thù. Chỉ cách một đời mà cha con không biết nhau.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">Phàm tâm của chúng sinh vốn nó không thường, luôn thay đổi, xưa ghét nay yêu, có gì là thường mãi? Đây chỉ là một đời, thấy mặt còn không nhận ra nhau, huống chi là trải qua nhiều kiếp.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
+
+Tâm chúng sinh không thường, xưa ghét nay yêu. Chỉ một đời mà gặp mặt còn không nhận ra, huống chi trải qua nhiều kiếp.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">Kinh nói:</p>
+<p class="viet">-Người vì sắc tự vùi thân thì không thấy được đạo lớn, kẻ chuyên nghe tiếng tà thì không nghe được tiếng vang của Phật, ta cười chính là thế. Sang giàu của cuộc đời như chớp, chợt lóe liền tắt ngay, phải biết vô thường, chớ theo lũ ngu dại. Nên trau dồi nết đức và diệu hạnh của sáu độ. Ta nay trở về, ngày sau sẽ đến nhà ngươi.</p>
+<p class="viet">Nói xong bỗng nhiên biết mất. Người đàn bà bùi ngùi lui về nhà, dốc trai giới nghiêm túc, ngóng trông ngưỡng mộ. Cả nước đều nghe chuyện này, từ vua đến bá quan không ai là không khâm phục.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
+
+Dẫn lời kinh: kẻ vì sắc vùi thân thì không thấy đạo lớn, kẻ nghe tiếng tà thì không nghe tiếng Phật; sang giàu như chớp lóe rồi tắt, phải biết vô thường và trau dồi sáu độ. Nói hẹn ngày sau sẽ đến rồi biến mất; người đàn bà về giữ trai giới nghiêm túc, cả nước từ vua đến quan đều khâm phục.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">Người lái buôn ngày sau quả đã đến nhà người đàn bà ấy, với hình dáng xấu xa, quần áo tồi tàn, nói với người nhà:</p>
+<p class="viet">-Bạn ta ở trong ấy, ngươi gọi ra giúp ta!</p>
+<p class="viet">Người nhà vào báo đầy đủ về hình dáng và lời nói của người này. Người đàn bà ra nói:</p>
+<p class="viet">-Ngươi không phải là bạn của ta.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
+
+Hôm sau lái buôn đến nhà với hình dáng xấu, áo quần tồi tàn, nhờ người nhà gọi bạn ra. Người đàn bà ra nhìn và nói ông không phải bạn mình.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">Đế Thích mỉm cười nói:</p>
+<p class="viet">-Đổi hình dạng, thay quần áo, nàng còn không nhận biết, huống chi đời khác bỏ thân này, thọ thân kia sao?</p>
+<p class="viet">Lại nói tiếp:</p>
+<p class="viet">-Nàng siêng thờ Phật, thời có Phật khó gặp, Tỳ-kheo hạnh cao khó được cúng dường, mạng người như hơi thở, không nên mê hoặc theo nẻo thế tục.</p>
+<p class="viet">Nói rồi thì biết mất. Cả nước vui mừng khen ngợi, mọi người đều vâng giữ, hành theo hạnh cao diệu của sáu độ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích cười: đổi hình, thay áo mà bà còn không nhận ra, huống chi bỏ thân này thọ thân khác. Ngài khuyên bà siêng thờ Phật, vì Phật khó gặp, Tỳ-kheo hạnh cao khó được cúng dường, mạng người như hơi thở, đừng mê theo thế tục; rồi biến mất, cả nước vâng theo sáu độ.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Thu Lộ Tử:</p>
+<p class="viet">-Người đàn bà bấy giờ là Di-lặc, còn trời Đế Thích là thân Ta. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo Thu Lộ Tử: người đàn bà là Di-lặc, trời Đế Thích là thân Ngài. Bồ-tát luyện chí độ vô cực, luôn tinh tấn như vậy.
 
 ## Ý nghĩa
 
@@ -113,4 +164,3 @@ Một truyện có tính hài hước nhẹ, nói về sự mù quáng trước 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

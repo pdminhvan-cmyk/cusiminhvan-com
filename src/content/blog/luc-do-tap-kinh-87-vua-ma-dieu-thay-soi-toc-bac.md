@@ -23,37 +23,158 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Minh độ vô cực: các chuyện 83–91](/blog/luc-do-tap-kinh-tri-tue-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đức Phật mỉm cười và kể về Thánh vương Ma-điều cai trị bốn châu, dặn người hầu báo khi thấy sợi tóc bạc đầu tiên. Khi tóc bạc xuất hiện, vua lập con làm vua rồi xuất gia; truyền thống ấy được giữ qua 1.084 đời.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 87 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時眾祐在無夷國，坐于樹下，顏華韑韑，有踰紫金，欣然而笑，口光五色。當時見者靡不踊豫，咸共歎曰：「真所謂天中天者也。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời chúng hữu tại vô di quốc, tọa vu thụ hạ, nhan hoa 韑 韑, hữu du tử kim, hân nhiên nhi tiếu, khẩu quang ngũ sắc. Đương thời kiến giả my bất dũng dự, hàm cộng thán viết: “Chân sở vị thiên trung thiên giả dã.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 48b26-c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 87 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kỉnh Vua Ma-điều.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">87- Kỉnh Vua Ma-điều.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Thế Tôn ở nước Vô-di, ngồi bên gốc cây, dung mạo rực rỡ hơn cả vàng tía, vui vẻ mà cười, miệng phóng hào quang năm sắc. Bấy giờ, ai trông thấy, không ai là không vui thích, đều ca ngợi:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Thật đúng là Đấng Thiên Trung Thiên!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Vua Ma-điều. Đức Thế Tôn ngồi dưới gốc cây ở nước Vô-di, dung mạo rực rỡ, mỉm cười, miệng phóng hào quang năm sắc; ai thấy cũng vui và ca ngợi Ngài là Đấng Thiên Trung Thiên.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trí tuệ "như vậy". Chuyện 87 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 87 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">諸比丘歡喜，作禮而去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Tỳ-kheo hoan hỷ, tác lễ nhi khứ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 49b22-b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan sửa lại y phục, cúi đầu thưa:</p>
+<p class="viet">-Đức Thế Tôn cười hẳn là muốn cứu độ chúng sinh tối tăm?</p>
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Lành thay! Đúng như lời Tôn giả nói, Ta không cười suông, đó là nhằm nêu pháp. Tôn giả muốn biết ý nghĩa của nụ cười ấy chăng?</p>
+<p class="viet">Tôn giả A-nan thưa:</p>
+<p class="viet">-Chúng con luôn khao khát Thánh điển, thật không bao giờ gọi là no đủ cả.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 87 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Đức Phật luôn thương xót chúng sinh, ân thấm nhuần đến như thế, công đức bất hủ, nên nay thành tựu đạo quả Phật, làm bậc tôn quý trong ba cõi, chư Thiên, Tiên thánh không ai là không tôn kính. Các Tỳ-kheo hoan hỷ làm lễ rồi lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Tôn giả A-nan thưa Thế Tôn cười hẳn là để cứu độ chúng sinh. Đức Phật xác nhận Ngài không cười suông mà để nêu pháp; A-nan thưa đại chúng luôn khao khát Thánh điển không biết no đủ.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Thuở xưa, có vị Thánh vương tên là Ma-điều, khi làm Phi hành hoàng đế cai trị bốn châu thiên hạ, lòng chánh, hạnh ngay, dân không riêng oán, từ bi vui giúp, lòng như trời Đế Thích. Thời ấy thọ mạng của dân lâu đến tám vạn tuổi. Nhà vua có bảy món báu là: Bánh xe quay bằng vàng tía, voi trắng biết bay, ngựa thần màu xanh biếc, ngọc thần Minh nguyệt, vợ Thánh ngọc nữ, quan Thánh coi kho báu, quan Thánh coi về quan binh. Hoàng đế có một ngàn người con, đoan chánh nhân hậu, thanh bạch, thấu rõ việc quá khứ, đoán được việc vị lai, người có hiểu biết không ai là không kính mộ.</p>
+<p class="viet">Hoàng đế muốn du hành, dạo xem khắp Đông, Tây, Nam, Bắc, ý vừa dấy niệm thì xe vàng đã ở trước mặt, đi đâu tùy theo ý, bảy báu đều như thế. Chúng bay trước dẫn đường cho thánh vương, trời rồng, thiện thần không ai là không theo phòng vệ, tung các hoa báu, chúc thọ vô lượng. Hoàng đế ra lệnh cho cận thần coi về khăn lược:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật kể: xưa Thánh vương Ma-điều làm Phi hành hoàng đế cai trị bốn châu, lòng chánh hạnh ngay, dân thọ tám vạn tuổi, vua có bảy báu và một ngàn người con hiền. Vua muốn du hành đâu thì xe vàng và bảy báu liền theo ý, trời rồng thiện thần theo phòng vệ.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">-Khi nào ngươi thấy tóc nơi đầu ta bạc thì phải tâu ngay. Hễ tóc bạc, sắc hủy, chứng tỏ là sắp chết, lúc ấy ta muốn dẹp bỏ các công việc dơ tục của dòng đời mà thực hành hạnh đạm bạc thanh tinh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua dặn quan coi khăn lược hễ thấy tóc vua bạc thì tâu ngay, vì tóc bạc là dấu sắp chết, lúc ấy vua muốn bỏ việc đời dơ tục mà sống đạm bạc thanh tịnh.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Quan cận thần y theo lệnh, sau đó, thây đầu vua bạc liền tâu lên. Lòng hoàng đế vui mừng, triệu thái tử đến nói:</p>
+<p class="viet">-Đầu ta đã bạc, tóc bạc là chứng tín của vô thường, không nên buông thả niệm trong cuộc đời vô ích này. Nay ta lập con làm hoàng đế cai trị bốn châu thiên hạ. Thần dân giao mạng cho con, con phải thương xót họ, theo phép tắc của ta đã làm thì khỏi sa vào nẻo ác. Đến khi tóc bạc thì hãy bỏ nước đi làm Sa-môn, lập con lên làm vua, dạy bảo nó phải lấy bốn thứ tâm, năm giới mười thiện làm đầu.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Thấy tóc bạc, vua vui mừng gọi thái tử, nói tóc bạc là chứng tín của vô thường; lập thái tử làm hoàng đế, dặn thương xót thần dân, theo phép tắc cũ, và khi tóc bạc cũng bỏ nước làm Sa-môn, truyền ngôi cho con.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Lời dạy rõ ràng vừa xong, vua liền bỏ đất nước, đến nơi lều tranh bên gốc cây, cạo bỏ râu tóc, mặc pháp phục làm Sa-môn. Quần thần dân chung thương mến vật vã khóc than cảm động… Con cháu của Pháp vương Ma-điều nối truyền nhau được một ngàn tám mươi bốn đời. Chánh pháp của thánh hoàng vào đời sau cùng muốn suy giảm, Thánh vương Ma-điều lại bỏ cõi trời, thần hồn giáng xuống sinh vào nhà vua sau cùng, cũng làm Phi hành hoàng đế, hiệu là Nam. Chánh pháp lại hưng thịnh. Vuara minh lệnh cho hoàng hậu, quý nhân trong cung phải giữ tám giới và hàng tháng sáu ngày chay. Tám giới là:</p>
+<p class="viet">Phải có lòng Từ bi thương xót, yêu chuộng sự sống của chúng sinh</p>
+<p class="viet">Là cẩn thận không trộm cắp, giàu có phải cứu giúp kẻ nghèo thiếu.</p>
+<p class="viet">Là phải giữ lòng trinh thanh tịnh, tuân giữ nẻo chân chánh.</p>
+<p class="viet">Là phải giữ thành tín, nói năng theo lời dạy của Phật.</p>
+<p class="viet">Là phải hết lòng hiếu thảo, không uống rượu</p>
+<p class="viet">Là không nằm giường cao, màn gấm.</p>
+<p class="viet">Là vào buổi chiều, thức ăn không qua miệng.</p>
+<p class="viet">Là hương hoa phấn sáp nên thận trọng đừng để gần mình,Ca dâm, nhạc tà không để làm nhơ đức hạnh, tâm không nghĩ đến, miệng không nói tới, thân không làm ra.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua vào lều tranh cạo tóc làm Sa-môn; con cháu nối truyền một ngàn tám mươi bốn đời. Khi chánh pháp sắp suy, Ma-điều từ cõi trời sinh vào nhà vua sau cùng, làm Phi hành hoàng đế hiệu Nam, ra lệnh trong cung giữ tám giới và sáu ngày chay hàng tháng. Tám giới gồm: từ bi không giết, không trộm và cứu người nghèo, giữ trinh, nói thành tín, không uống rượu, không nằm giường cao màn gấm, quá chiều không ăn, tránh hương hoa phấn sáp và ca nhạc dâm tà.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Nhà vua còn ra lệnh cho các bề tôi thánh, danh sĩ đạo hạnh xuống đến dân thường, người không phân biệt sang hèn đều phải vâng giữ sáu ngày trai, xem đọc tám giới, mang nó bên mình, mỗi ngày đọc tụng ba lần, hiếu thuận với cha mẹ, kính vâng người già cả, tôn trọng hết lòng, khiến họ đến nghe kinh, những người quan, quả, trẻ đi ăn xin, đều được cứu giúpCấp của, kẻ bệnh tật thì thuốc men, áo quần ăn uống giúp nhau. Người nghèo khó không có gì, thì khiến đến cửa cung, xin những gì mình thiếu. Ai không nghe theo lời thì bắt làm công việc nặng nhọc, cứ một nhà có một người hiền ở trong thì bao gồm năm nhà khiến năm giáo hóa một, ai thuận trước thì được thưởng, còn quan phò tá việc cai trị thì chọn dùng người hiền, chứ không dùng quý tộc.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua còn lệnh cho mọi tầng lớp giữ sáu ngày trai, tụng tám giới, hiếu thuận cha mẹ, kính người già; cứu giúp người góa bụa, trẻ ăn xin, người bệnh; mỗi nhà hiền giáo hóa năm nhà, và chọn người hiền chứ không chọn quý tộc làm quan.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Từ khi pháp sáng của vua được thi hành trở về sau, dân trong bốn châu thiên hạ đem lòng Từ hòa hướng về nhau, tâm Ưa giết hại diệt hết, nên luôn được giúp đỡ, đêm không đóng cửa, trinh khiết thanh tịnh, không phải vợ mình thì không ham muốn, một không nói hai, nói dạy nhân từ, thương xót, thấy điều không thường là thật, lời không thêu dệt, thấy người khác được phước lợi thì lòng hoan hỷ, nói lời khuyến trợ, hành hóa đạo lớn, hung độc đều tiêu diệt, tin Phật, tin Pháp, tin Sa-môn, nói năng không còn điều nghi ngờ, khúc mắc. Ân từ nhuận của vua Nam thấm đượm khắp nơi, không đâu là không đến, tám phương trên dưới không đâu là không khen ngợi công đức. Vua trời thứ hai và bốn Thiên vương, mặt trời, mặt trăng, tinh tú, rồng biển, thần đất hàng ngày cùng nhau bàn luận:</p>
+<p class="viet">-Vua người của thế gian có lòng Từ, bốn thứ tâm bố thí, ân đức thấm khắp vượt hơn chư Thiên!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Từ đó dân bốn châu hòa hướng về nhau, đêm không đóng cửa, giữ trinh khiết, nói thật, tin Phật, Pháp, Sa-môn. Vua trời thứ hai, bốn Thiên vương và các thần cùng khen vua người có lòng Từ, ân đức vượt hơn chư Thiên.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Trời Đế Thích bảo chư Thiên:</p>
+<p class="viet">-Các ngươi muốn thấy vua Nam không?</p>
+<p class="viet">Chư Thiên đáp:</p>
+<p class="viet">-Đó là nguyện vọng lâu nay của chúng tôi! Xin lời dạy sángsuốt!</p>
+<p class="viet">Trời Đế Thích chỉ trong khoảnh khắc, đã đến trên điện Từ tuệ của vua Nam, yết kiến vua Nam, nói:</p>
+<p class="viet">-Thưa Thánh vương đức lớn, chư Thiên từ lâu khao khát, nghĩ muốn được gặp không ngày nào là không mong. Thánh vương có muốn thăm cõi trời Đao-lợi không? Trên đó tự nhiên không nguyện gì là không đạt được.</p>
+<p class="viet">Vua Nam nói:</p>
+<p class="viet">-TốtTa nghĩ cũng muốn có một chuyến dạo chơi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích hỏi chư Thiên có muốn gặp vua Nam không; chư Thiên mong đã lâu. Đế Thích đến điện Từ tuệ mời vua lên thăm cõi trời Đao-lợi, vua nhận lời.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Đế Thích trở về trời bảo người đánh xe tên là Ma-lâu:</p>
+<p class="viet">-Đem xe báu ngàn ngựa của ta đón vua Nam đến.</p>
+<p class="viet">Người đánh xe vâng lệnh lấy xe trời tới rước vua Nam. Xe trời đến dừng ở dưới cửa cung, quần thần, dân chúng không ai là không ngạc nhiên, cho đó là điềm lành của vua Thánh, ca ngợi là chưa từng có, nên cùng nhau tuyên dương, xưng tụng, cả nước đều vui: -Vua ta lòng Từ bao la, ân đức thấm nhuần khắp chúng sinh, tự tu tám giới, hàng tháng thọ sáu ngày, lại đem những điều đó dạy dân, phước đức rất lớn, nên khiến trời Đế Thích yêu kính đến nghênh đón.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích sai người đánh xe Ma-lâu đem xe báu ngàn ngựa xuống đón. Quần thần dân chúng ngạc nhiên cho là điềm lành của vua Thánh và cùng xưng tụng lòng Từ của vua.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Vua Nam lên xe, ngựa xe đều bay, bồi hồi dùng dằng, muốn cho dân cùng thấy. Vua bảo người đánh xe:</p>
+<p class="viet">-Hãy đem ta đến xem người ác ở hai đường địa ngục, ngạ quỷ, bị thiêu nấu đánh khảo, chịu tội đời trước.</p>
+<p class="viet">Người đánh xe làm theo lệnh xong, bèn đưa lên trời.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua lên xe, dùng dằng cho dân được thấy, rồi bảo người đánh xe đưa đi xem kẻ ác chịu tội ở địa ngục và ngạ quỷ trước khi lên trời.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Trời Đế Thích hoan hỷ, xuống điện ra nghinh tiếp, nói:</p>
+<p class="viet">-Ngài đã nhọc lòng ngược xuôi lo việc cứu độ chúng sinh, thực thi sự nghiệp rộng lớn của Bồ-tát. Bốn đẳng tâm, sáu độ, nên chư Thiên mong muốn được gặp.</p>
+<p class="viet">Đế Thích đi tới, cầm tay cùng ngồi. Thân thể vua Nam lại biến thành thơm tho, thanh khiết, dung mạo đoan chánh, không khác gì Đế Thích. Rồi ở Thiên cung tấu lên kỹ nhạc hay lạ, âm thanh vang vọng không lường, các hoa báu, hương thơm được tung lên đón mừng, thật hiếm thấy trên đời. Trời Đế Thích lại nói:</p>
+<p class="viet">-Thận trọng, chớ nên luyến tiếc chỗ ở thế gian, các thú vui trên đời, vua Thánh đều có cả.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích ra đón, khen vua nhọc lòng cứu độ chúng sinh, thực hành bốn đẳng tâm, sáu độ. Thân vua trở nên thơm sạch, dung mạo như Đế Thích; Thiên cung tấu nhạc, tung hoa, và Đế Thích khuyên vua đừng luyến tiếc thế gian.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Vua Nam lòng nhằm giáo hóa kẻ ngu tôi, diệt hết lũ tâm tà, khiến mọi người biết phụng thờ ba ngôi báu, nên đáp lời Đế Thích: -Ví như mượn vật của người, phải tính trả lại cho chủ. Nay, ngôi trời này, không phải là chỗ tôi thường ở, xin tạm trở về thế gian, dạy dỗ đám con cháu, đem pháp sáng của Đức Phật, theo tâm chánh trị nước, khiến cho sự hiếu thuận luôn nối nhau, giới đủ, hạnh cao, khi bỏ thân người, sinh lên cõi trời, cùng với Đế Thích vui thú Đức Phật bảo Tôn giả A-nan:</p>
+<p class="viet">-Vua Nam ấy là thân Ta, con cháu truyền nhau đến một ngàn tám mươi bốn đời, lập con làm vua, cha làm Sa-môn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua Nam muốn giáo hóa kẻ ngu tối, đáp rằng ngôi trời như vật mượn phải trả lại, xin về dạy con cháu trị nước theo pháp Phật. Đức Phật bảo A-nan: vua Nam là thân Ngài, con cháu truyền một ngàn tám mươi bốn đời, lập con làm vua, cha làm Sa-môn.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
+<p class="viet">Tôn giá A-nan vui vẻ cúi đầu nói:</p>
+<p class="viet">-Đức Phật luôn thương xót chúng sinh, ân thấm nhuần đến như thế, công đức bất hủ, nên nay thành tựu đạo quả Phật, làm bậc tôn quý trong ba cõi, chư Thiên, Tiên thánh không ai là không tôn kính.</p>
+<p class="viet">Các Tỳ-kheo hoan hỷ làm lễ rồi lui ra.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan vui mừng khen Đức Phật thương xót chúng sinh, công đức bất hủ nên nay thành Phật, được ba cõi tôn kính. Các Tỳ-kheo hoan hỷ làm lễ lui ra.
 
 ## Ý nghĩa
 
@@ -146,4 +267,3 @@ Tương đương truyện Makhādeva và kinh MN83; tóc bạc là sứ giả c�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
 - Việt: Kinh Lục Độ Tập. (quyển 8).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

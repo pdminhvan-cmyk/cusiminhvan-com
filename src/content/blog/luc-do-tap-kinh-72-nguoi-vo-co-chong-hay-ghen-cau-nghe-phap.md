@@ -24,36 +24,116 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Người phụ nữ có chồng ghen tuông, được gửi ở nhà một bà mẹ góa giữ giới. Nghe kể về Đức Phật, bà rất muốn đi nghe pháp nhưng sợ chồng; bà vẫn tìm cách đến với Phật và phát nguyện. Đức Phật cho biết người phụ nữ ấy là tiền thân của Ngài.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 72 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，身為女人，厥婿稟氣兇愚妬忌，每出商行，以妻囑隣獨母，母奉佛戒為清信行。時佛入國，王逮臣民靡不受戒，獨母聞經，還為婦說之。婦喜歎曰：『斯即無上正真道、最正覺者也。』從母聞佛，即遙稽首。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thân vi nữ nhân, quyết tế bẩm khí hung ngu đố kỵ, mỗi xuất thương hành, dĩ thê chúc lân độc mẫu, mẫu phụng Phật giới vi thanh tín hành. Thời Phật nhập quốc, vương đãi thần dân my bất thọ giới, độc mẫu văn kinh, hoàn vi phụ thuyết chi. Phụ hỷ thán viết: ‘Tư tức vô thướng chánh chân đạo, tối chánh giáo giả dã.’ Tòng mẫu văn Phật, tức dao kê thủ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 38a11-b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 72 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Người Nữ cầu Nguyện.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">72- Kinh Người Nữ cầu Nguyện.</p>
 <p class="viet">Bồ-tát thuở xưa, thân làm nữ nhân, có chồng tánh khí ngu ác, hay ghen. Mỗi lần đi buôn bán hắn đem vợ gởi cho bà góa lối xóm. Mẹ góa này vâng giữ giới luật của Phật, tu hạnh thanh tín. Khi Đức Phật vào nước đó, vua cùng thần dân không ai là không thọ giới. Người mẹ góa nghe kinh, trở về nhà nói lại cho người đàn bà ấy nghe. Người đàn bà vui mừng nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Đây chắc là Đấng Vô Thượng Chánh Chân Đạo Tối Chánh Giác.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Người Nữ Cầu Nguyện. Bồ-tát khi ấy làm thân nữ, có người chồng ngu ác hay ghen, mỗi lần đi buôn lại gửi vợ cho bà mẹ góa giữ giới Phật. Nghe bà mẹ góa thuật lời kinh, người đàn bà vui mừng nhận ra đây chắc là Đấng Vô Thượng Chánh Chân Đạo Tối Chánh Giác.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 72 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 72 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告鶖鷺子：「爾時婦人者，吾身是也。時婿者，彌勒是也，獨母者，鶖鷺子是也。隣兇夫者，調達是也。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo thu lộ tử: “Nhĩ thời phụ nhân giả, ngô thân thị dã. Thời tế giả, di lặc thị dã, độc mẫu giả, thu lộ tử thị dã. Lân hung phu giả, điệu đạt thị dã. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 38b29-c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Bèn theo bà mẹ góa đi nghe Đức Phật thuyết giảng kinh pháp. Từ xa thấy Phật liền đảnh lễ. Đến ngày chay, người mẹ góa hỏi: Hôm nay con đến chỗ Đức Phật nghe pháp được không? Người đàn bà mừng nói:</p>
+<p class="viet">-Được.</p>
+<p class="viet">Vừa đi ra ngoài thành, người đàn bà chợt nhớ đến tánh hay ghen của chồng, nên bùi ngùi không vui, về lại nhà bà tự khinh mình, bảo: “Họa của ta nặng thế sao!”. Người mẹ góa nghe về, thuật lại:</p>
+<p class="viet">-Hôm nay, trời, rồng, quỷ thần, đế vương, thần dân đi nghe kinh, có người chứng bốn quả Sa-môn. Hoặc nhận thọ ký Bồ-tát… thời có Phật khó gặp, kinh pháp khó được nghe, sao con lại quay về?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 72 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Người đàn bà lúc bấy giờ là thân Ta, người chồng khi ấy là Di-lặc, người mẹ góa là Thu Lộ Tử, còn người đàn ông hung ác gần nhà ấy là Điều-đạt. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Đến ngày chay, bà nhận lời đi nghe pháp, nhưng ra khỏi thành lại nhớ tánh ghen của chồng nên quay về, tự than họa mình nặng. Bà mẹ góa kể hôm ấy có người chứng bốn quả Sa-môn, có người được thọ ký Bồ-tát, và hỏi vì sao Phật khó gặp, pháp khó nghe mà lại quay về.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Người đàn bà nghe nói về công đức của Phật thì rơi lệ thuật rõ tánh cả ghen của chồng. Người mẹ góa nói:</p>
+<p class="viet">-Cứ thử đi một lần xem sao?</p>
+<p class="viet">Người đàn bà đáp:</p>
+<p class="viet">-Xin vâng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Người đàn bà rơi lệ kể rõ tánh ghen của chồng. Bà mẹ góa khuyên cứ thử đi một lần, bà vâng lời.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Rạng ngày bà theo người mẹ góa ra đi, thấy Phật bà liền gieo năm vóc xuống đất làm lễ, rồi đứng sang một bên, tâm thanh tịnh nhìn thấy tướng Phật tốt đẹp, nghĩ đến tâm thanh tịnh của Phật, bà quả quyết đây là bậc được trời tôn kính. Đức Phật hỏi người đàn bà:</p>
+<p class="viet">-Con đến đây có ước nguyện gì?</p>
+<p class="viet">Người đàn bà cúi đầu thưa:</p>
+<p class="viet">-Con nghe Đức Phật là Đấng Vô Thượng Chánh Chân Đạo Tối Chánh Giác Đạo Pháp Ngự Thiên Nhân Sư, đức nhiều như cát sông Hằng, trí như hư không, sáu thông, bốn đạt, chứng Nhất Thiết Trí, nay mới có dịp đến viếng Đức Thế Tôn, xin Đức Phật thương xót tới con.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Sáng hôm sau, thấy Phật bà gieo năm vóc làm lễ, tâm thanh tịnh ngắm tướng tốt, quả quyết đây là bậc được trời tôn kính. Đức Phật hỏi ước nguyện; bà tán thán đức Phật nhiều như cát sông Hằng, trí như hư không, và xin Ngài thương xót.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">-Phật vì tất cả chúng sinh mà cứu độ, con có sở nguyện gì cứ việc nói ra.</p>
+<p class="viet">Người đàn bà cúi đầu thưa:</p>
+<p class="viet">-Phàm người ở đời, chưa hiểu được gốc không, thì đều vì tham dục mà thành vợ chồng ăn ở với nhau. Nay con nguyện đời đời cùng với người chí đức kết đôi sống với nhau, đồng lòng, không có hành vi ghen tuông. Hai là thân, khẩu, ý nết hạnh luôn đoan chánh hơn đời. Ba là thờ kính ba ngôi báu, lòng trần ngày một tiêu trừ, tiến tu đạo pháp không biết mệt mỏi, được chư Phật giúp sức, các tà ngụy không ngăn cản, sẽ đạt được Nhất thiết trí, cứu nạn cho chúng sinh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn bảo cứ nói sở nguyện. Bà nguyện: một là đời đời kết đôi với người chí đức, đồng lòng, không ghen tuông; hai là thân, khẩu, ý đoan chánh hơn đời; ba là thờ kính ba ngôi báu, tiến tu không mỏi, đạt Nhất thiết trí để cứu nạn chúng sinh.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Đức Phật khen:-Hay thay, hay thay! Mong người sẽ đạt được những ước nguyện ấy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật khen hay thay và chúc bà đạt được các nguyện ấy.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Người đàn bà rất vui mừng, cúi đầu làm lễ, rồi trở lại nơi ở của mình. Người chồng buôn bán trở về, đi thuyền theo đường thủy, lẽ ra đến nơi đúng vào hôm ấy. Trời Đế Thích thấy người đàn bà đức hạnh cao cả phát nguyện không ai hơn, bèn giúp vui khen lành, làm nổi gió mưa, khiến thuyền kia phải chậm lại, sáng ngày mai mới về tới. Sau khi người đàn bà mạng chung, thần hồn sinh về gia đình có đạo đức, nhan sắc tươi đẹp, đến tuổi trưởng thành, xuất giá làm vợ một nho sĩ trong nướe, được cả nước khen là cao hiền. Khi người chồng vào biển tìm kiếm của báu, để cứu giúp dân nghèo, người vợ ở nhà dùng lễ tự giữ mình như bức thành bảo vệ chống giặc cướp. Hậu, phi của quốc vương, thê thiếp của đại thần không ai là không ngưỡng mộ, họ đến cửa như mây nhóm để học theo nếp đức của người đàn bà ấy. Người đó đêm ngủ tỉnh giấc, nghĩ: “Đời là vô thường, vinh hoa phú quý như huyễn, ai còn được mãi đâu! Thân là thuyền mục, thần hồn phải chở, như người được bóng trăng mà mong — được vật báu của trời, nhọc lòng khổ thân nào có ích gì cho mình đâu! Mộng huyễn đều không, thì đời sang quý của trời thần cũng đều quy về đấy. Sáng mai ta sẽ đi tìm Đấng Vô Thượng Chánh Chân, Bậc Trời trong trời ấy làm Thầy cho ta!”.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Bà vui mừng trở về. Đế Thích khen nguyện lành, làm nổi gió mưa cho thuyền chồng về chậm một ngày. Sau khi mạng chung, bà sinh vào nhà có đạo đức, làm vợ một nho sĩ, giữ lễ như thành lũy khi chồng vào biển tìm báu cứu dân nghèo, được hậu phi trong nước đến học theo. Một đêm bà tỉnh giấc quán vô thường, thân như thuyền mục, sang quý như mộng huyễn, quyết tìm Đấng Vô Thượng Chánh Chân làm Thầy.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Sáng dậy, đã thấy ngôi tháp đá trước sân, tượng Phật vàng ánh, vách tháp chạm viết kinh ca ngợi Đức Phật là thầy của các thánh, đi một mình trong ba cõi, người đàn bà vui mừng khen: Đây chắc là Đấng Như Lai Ứng Nghi Chánh Chân Đạo Tối Chánh Giác?</p>
+<p class="viet">Liền gieo năm vóc xuống đất, làm lễ, rồi nhiễu quanh tháp ba vòng, tung hoa, đốt hương, thắp đèn, treo lụa, sớm tối kính cẩn cúi đầu cúng lễ. Vương hậu và những phi nữ trong nước đều đến noi theo phong thái trong sạch, bỏ tà vạy, chuộng chánh chân.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Sáng ra bà thấy trước sân có tháp đá, tượng Phật vàng và kinh khắc ca ngợi Phật là thầy các thánh. Bà làm lễ, nhiễu tháp, dâng hoa, hương, đèn, lụa sớm tối; vương hậu và phi nữ đều noi theo, bỏ tà chuộng chánh.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Gần nhà có một tên buôn bán hung dữ, gặp người chồng nói:</p>
+<p class="viet">-Vợ ông theo yêu mị, dối lập miếu quỷ, sớm chiều xông hương, bùa chú yêu ma cầu cho ông chết, thật là chuyện chẳng lành! Chồng về, vợ thưa:</p>
+<p class="viet">-Một đêm trước đây, thiếp hiểu ra được đời vô thường, sáng dậy thấy trong sân có bức tượng tuyệt đẹp của Đấng Tôn Linh Vô Thượng Chánh Chân, nên thiếp nay cúng thờ đốt hương, thắp đèn, treo lụa, dâng hoa, sớm chiều lễ bái, cúi đầu tự quy y, vậy chàng hãy thờ kính đi, ắt hợp với pháp Thánh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Một kẻ buôn hung dữ gần nhà vu cho bà lập miếu quỷ, bùa chú cầu chồng chết. Chồng về, bà kể đêm ngộ vô thường, sáng thấy tượng Đấng Tôn Linh nên thờ lễ quy y, và khuyên chồng cùng kính thờ.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Người chồng rất vui mừng, một lòng cung kính. Người trong nước lớn nhỏ thảy đều vâng theo, như thế đến tám vạn bốn ngàn năm.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Người chồng vui mừng một lòng cung kính; người trong nước lớn nhỏ đều vâng theo suốt tám vạn bốn ngàn năm.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả Thu Lộ Tử:</p>
+<p class="viet">-Người đàn bà lúc bấy giờ là thân Ta, người chồng khi ấy là Di-lặc, người mẹ góa là Thu Lộ Tử, còn người đàn ông hung ác gần nhà ấy là Điều-đạt.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo Tôn giả Thu Lộ Tử: người đàn bà là thân Ngài, người chồng là Di-lặc, bà mẹ góa là Thu Lộ Tử, kẻ ác gần nhà là Điều-đạt. Bồ-tát luyện chí độ vô cực, luôn tinh tấn như vậy.
 
 ## Ý nghĩa
 
@@ -123,4 +203,3 @@ Một trong số ít truyện Bồ-tát làm thân nữ; tinh tấn giữa hoàn
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

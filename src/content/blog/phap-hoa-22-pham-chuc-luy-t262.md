@@ -22,45 +22,58 @@ Trong bản Hán T262 (Ngài Cưu-ma-la-thập), Chúc Lụy là phẩm 22, đ�
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Ba lần xoa đầu
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Phó chúc pháp khó được - T262 phẩm 22</div><div class="kinh-body">
-<p class="han">爾時，釋迦牟尼佛從法座起，現大神力，以右手摩無量菩薩摩訶薩頂，而作是言：我於無量百千萬億阿僧祇劫，修習是難得阿耨多羅三藐三菩提法，今以付囑汝等。汝等應當一心流布此法，廣令增益。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thích-ca Mâu-ni Phật tùng pháp tọa khởi, hiện đại thần lực, dĩ hữu thủ ma vô lượng Bồ-tát ma-ha-tát đỉnh, nhi tác thị ngôn: Ngã ư vô lượng bách thiên vạn ức a-tăng-kỳ kiếp, tu tập thị nan đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề pháp, kim dĩ phó chúc nhữ đẳng. Nhữ đẳng ưng đương nhất tâm lưu bố thử pháp, quảng lệnh tăng ích.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 22</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Thích Ca Mâu Ni Phật từ nơi pháp tòa đứng dậy, hiện sức thần thông lớn, dùng tay mặt xoa đảnh của vô lượng Bồ Tát mà nói rằng:</p>
 <p class="viet">Ta ở trong vô lượng trăm nghìn muôn ức vô số kiếp tu tập pháp Vô thượng Chánh đẳng Chánh giác khó được này, nay đem phó chúc cho các ông, các ông nên phải một lòng lưu bố pháp này làm cho thêm nhiều rộng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 52c04-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-28-chuc-luy/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 22; trích nguyên văn trọn đoạn</span></div></div>
 
-Xoa đầu là cử chỉ của người thầy với người con, đầy thân thiết. Điều được trao là "pháp Vô thượng Chánh đẳng Chánh giác khó được" - không phải chức vị, không phải y bát. Kinh Pali ([MN 108, Kinh Gopaka-Moggallāna](/blog/mn108-kinh-gopaka-moggallana-gopakamoggallana/)) kể sau khi Phật nhập diệt, Tôn giả A-nan xác nhận Đức Phật không chỉ định ai làm chỗ nương thay Ngài; Tăng chúng nương vào Pháp. Phó chúc, ở cả hai truyền thống, là trao Pháp cho cộng đồng gìn giữ.
+Đức Thích Ca Mâu Ni Phật rời pháp tòa, hiện thần thông, dùng tay phải xoa đảnh vô lượng Bồ Tát. Ngài nói pháp Vô thượng Chánh đẳng Chánh giác khó được này, tu tập qua vô số kiếp, nay phó chúc cho các vị, và dạy một lòng lưu bố cho thêm rộng.
 
-## Đại thí chủ không bỏn sẻn
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Vì sao phó chúc - T262 phẩm 22 - T262 phẩm 22</div><div class="kinh-body">
-<p class="han">所以者何？如來有大慈悲，無諸慳悋，亦無所畏，能與眾生，佛之智慧、如來智慧、自然智慧，如來是一切眾生之大施主。汝等亦應隨學如來之法，勿生慳悋。於未來世，若有善男子、善女人，信如來智慧者，當為演說此法華經，使得聞知，為令其人得佛慧故。若有眾生不信受者，當於如來餘深法中，示教利喜。汝等若能如是，則為已報諸佛之恩。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sở dĩ giả hà? Như Lai hữu đại từ bi, vô chư xan lận, diệc vô sở úy, năng dữ chúng sinh, Phật chi trí tuệ, Như Lai trí tuệ, tự nhiên trí tuệ, Như Lai thị nhất thiết chúng sinh chi đại thí chủ. Nhữ đẳng diệc ưng tùy học Như Lai chi pháp, vật sinh xan lận. Ư vị lai thế, nhược hữu thiện nam tử, thiện nữ nhân, tín Như Lai trí tuệ giả, đương vi diễn thuyết thử Pháp-Hoa kinh, sử đắc văn tri, vi lệnh kỳ nhân đắc Phật tuệ cố. Nhược hữu chúng sinh bất tín thọ giả, đương ư Như Lai dư thâm pháp trung, thị giáo lợi hỷ. Nhữ đẳng nhược năng như thị, tắc vi dĩ báo chư Phật chi ân.</p>
-<p class="viet">Vì sao? Đức Như Lai có lòng từ bi lớn, không có tánh bỏn sẻn, cũng không sợ sệt, có thể cho chúng sanh trí huệ của Phật, trí huệ của Như Lai, trí huệ tự nhiên. Như Lai là đại thí chủ cho tất cả chúng sanh, các ông cũng nên thọ học pháp của Như Lai, chớ sanh lòng bỏn sẻn. Ở đời vị lai nếu có người Thiện nam tử, Thiện nữ nhơn nào tin trí huệ của Như Lai, thời các ông phải vì đó diễn nói kinh Diệu Pháp Liên Hoa này khiến đều được nghe biết, vì muốn cho người đó được trí huệ của Phật vậy.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 22</div><div class="kinh-body">
+<p class="viet">Phật ba phen xoa đảnh các Đại Bồ tát như thế mà nói rằng:</p>
+<p class="viet">Ta ở trong vô lượng trăm nghìn muôn ức vô số kiếp tu tập pháp Vô thượng Chánh đẳng Chánh giác khó được này, nay đem phó chúc cho các ông; các ông phải thọ trì, đọc tụng rộng tuyên nói pháp này cho tất cả chúng sanh đều được nghe biết.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 22; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật xoa đảnh ba lần như thế, lặp lại lời phó chúc, dặn phải thọ trì, đọc tụng và rộng tuyên nói cho tất cả chúng sanh đều được nghe biết.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 22</div><div class="kinh-body">
+<p class="viet">Vì sao? Đức Như Lai có lòng từ bi lớn, không có tánh bỏn sẻn, cũng không sợ sệt, có thể cho chúng sanh trí huệ của Phật, trí huệ của Như Lai, trí huệ tự nhiên. Như Lai là đại thí chủ cho tất cả chúng sanh, các ông cũng nên thọ học pháp của Như Lai, chớ sanh lòng bỏn sẻn. Ở đời vị lai nếu có người Thiện nam tử, Thiện nữ nhơn nào tin trí huệ của Như Lai, thời các ông phải vì đó diễn nói kinh Diệu Pháp Liên Hoa này khiến đều được nghe biết, vì muốn cho người đó được trí huệ của Phật vậy.</p>
 <p class="viet">Nếu có chúng sanh nào chẳng tin nhận thì phải ở trong pháp sâu khác của Như Lai chỉ dạy cho được lợi ích vui mừng, các ông nếu được như thế thì là đã báo được ơn của các Đức Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 52c12-c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-28-chuc-luy/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 22; trích nguyên văn trọn đoạn</span></div></div>
 
-Như Lai "không có tánh bỏn sẻn" - kinh Pali cũng ghi lời Phật nói với Tôn giả A-nan trước khi nhập diệt: Như Lai không có "nắm tay của thầy" (*ācariyamuṭṭhi*), không giấu điều gì (DN 16). Câu sau rất thực tế: ai chưa tin nhận kinh này thì dùng "pháp sâu khác" của Như Lai mà chỉ dạy. Không ép, không chê; tùy người mà trao đúng phần. Báo ân Phật không phải bằng lễ vật, mà bằng việc trao lại Pháp.
+Lý do: Như Lai có lòng từ bi lớn, không bỏn sẻn, không sợ sệt, là đại thí chủ ban trí huệ Phật cho chúng sanh; nên các vị cũng chớ bỏn sẻn, gặp người tin trí huệ Như Lai thì diễn nói kinh Diệu Pháp Liên Hoa. Ai chưa tin nhận thì dùng pháp sâu khác của Như Lai mà chỉ dạy cho được lợi ích; làm được vậy là đã báo ơn chư Phật.
 
-## Các Bồ-tát vâng lời
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Ba lần thưa nhận - T262 phẩm 22 - T262 phẩm 22</div><div class="kinh-body">
-<p class="han">時諸菩薩摩訶薩，聞佛作是說已，皆大歡喜遍滿其身，益加恭敬，曲躬、低頭，合掌向佛，俱發聲言：如世尊勅，當具奉行。唯然，世尊！願不有慮。諸菩薩摩訶薩眾，如是三反，俱發聲言：如世尊勅，當具奉行。唯然，世尊！願不有慮。爾時釋迦牟尼佛令十方來諸分身佛各還本土，而作是言：諸佛各隨所安，多寶佛塔還可如故。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời chư Bồ-tát ma-ha-tát, văn Phật tác thị thuyết dĩ, giai đại hoan hỷ biến mãn kỳ thân, ích gia cung kính, khúc cung, đê đầu, hợp chưởng hướng Phật, câu phát thanh ngôn: Như Thế Tôn sắc, đương cụ phụng hành. Duy nhiên, Thế Tôn! Nguyện bất hữu lự. Chư Bồ-tát ma-ha-tát chúng, như thị tam phản, câu phát thanh ngôn: Như Thế Tôn sắc, đương cụ phụng hành. Duy nhiên, Thế Tôn! Nguyện bất hữu lự. Nhĩ thời Thích-ca Mâu-ni Phật lệnh thập phương lai chư phân thân Phật các hoàn bản thổ, nhi tác thị ngôn: Chư Phật các tùy sở an, đa bảo Phật tháp hoàn khả như cố.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 22</div><div class="kinh-body">
 <p class="viet">Lúc đó, các vị Đại Bồ tát nghe Phật nói thế rồi, đều rất vui mừng khắp đầy nơi thân càng thêm cung kính, nghiêng mình cúi đầu chấp tay hướng Phật, đồng lên tiếng bạch rằng:</p>
 <p class="viet">Như lời Thế Tôn dạy, chúng con sẽ vâng làm đầy đủ, kính xin Thế Tôn chớ có lo.</p>
 <p class="viet">Các chúng Đại Bồ tát ba phen như thế, đều lên tiếng bạch rằng:</p>
 <p class="viet">Như lời Thế Tôn dạy, chúng con sẽ vâng làm đầy đủ, kính xin Đức Thế Tôn chớ có lo.</p>
-<p class="viet">Khi đó Đức Thích Ca Mâu Ni Phật khiến các Đức Phật phân thân ở mười phương đến, đều trở về bổn độ mà nói rằng:</p>
-<p class="viet">Các Phật đều về yên chỗ, tháp của Phật Đa Bảo được hoàn như cũ.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 52c21-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-28-chuc-luy/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 22; trích nguyên văn trọn đoạn</span></div></div>
 
-"Kính xin Thế Tôn chớ có lo" được thưa ba lần - đáp lại ba lần xoa đầu. Sau đó các Phật phân thân trở về cõi mình, tháp Đa Bảo trở lại như cũ: pháp hội vĩ đại bắt đầu từ [phẩm 11](/blog/phap-hoa-11-pham-hien-buu-thap-t262/) khép lại. Lời dặn cuối cùng của Phật trong DN 16 cũng là một lời giao phó: "Hãy tự mình là hòn đảo của chính mình, lấy Pháp làm hòn đảo", và "Pháp và Luật ta đã dạy sẽ là thầy của các ông".
+Các Đại Bồ tát nghe xong vui mừng khắp thân, càng cung kính, cúi đầu chắp tay, ba lần đồng thưa sẽ vâng làm đầy đủ như lời Thế Tôn dạy, xin Thế Tôn chớ lo.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 22</div><div class="kinh-body">
+<p class="viet">Khi đó Đức Thích Ca Mâu Ni Phật khiến các Đức Phật phân thân ở mười phương đến, đều trở về bổn độ mà nói rằng:</p>
+<p class="viet">Các Phật đều về yên chỗ, tháp của Phật Đa Bảo được hoàn như cũ.</p>
+<p class="viet">Phật nói lời đó rồi, vô lượng các Đức Phật phân thân ở mười phương ngồi trên tòa sư tử dưới cây báu, và Phật Đa Bảo, cùng vô biên vô số đại chúng Bồ tát, bậc thượng hạnh thảy, ngài Xá Lợi Phất,… bốn chúng hàng Thanh văn và tất cả trong đời: trời, người, A tu la,… nghe Phật nói rồi đều rất vui mừng.</p>
+<p class="viet">NAM MÔ TỐI THƯỢNG THỪA VIÊN GIÁO DIỆU PHÁP LIÊN HOA KINH PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 22; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật Thích Ca cho các Phật phân thân mười phương trở về bổn độ, tháp Phật Đa Bảo trở lại như cũ. Chư Phật, Phật Đa Bảo, đại chúng Bồ tát, ngài Xá Lợi Phất, bốn chúng Thanh văn cùng trời, người, A tu la nghe Phật nói đều rất vui mừng.
 
 ## Ý nghĩa
 

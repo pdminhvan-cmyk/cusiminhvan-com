@@ -23,36 +23,104 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Minh độ vô cực: các chuyện 83–91](/blog/luc-do-tap-kinh-tri-tue-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vua Sát Vi muốn cho dân hiểu thần thức đi tái sinh. Vua cho một ông lão sửa giày uống say, mặc áo vua cho ông làm vua một ngày; tỉnh dậy ông ngơ ngác không biết mình là ai. Câu chuyện dùng để giảng việc thần thức bỏ thân cũ nhận thân mới mà không nhận ra.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">90-Kinh Vua Sát Vi.</p>
+<p class="viet">Thuở xưa, Bồ-tát làm đại quốc vương tên là Sát Vi, chí trong hạnh sạch, chỉ quy y ba ngôi báu, xem đọc kinh Phật lắng lòng hiểu nghĩa, thấy rõ nguồn gốc của con người vốn tự vô sinh. Nguyên khímạnh là đất, mềm nhuyễn là nước, nóng là lửa, lay động là gió, bốn thứ ấy hòa hợp thần thức sinh ra, bậc Thượng trí có thể biết, nên ngừng dục, rỗng lòng, thần thức trở về với gốc không. Nhân đó, ngài bèn thề:</p>
+<p class="viet">-Ta phải giác ngộ cho đám người không biết: ‘Thần thức dựa vào bốn thứ ấy mà lập, lòng nhân lớn thì làm trời, lòng nhân nhỏ thì làm người, các hạnh uế tạp thì làm các loài động vật bò bay máy cựa, do nghiệp thọ thân nên có thiên hình vạn trạng. Thức cùng nguyện khí nhỏ nhiệm khó thấy, không mảy may dáng hình thì ai có thể nấm bắt được, nhưng thần thức ấy bỏ thân cũ, nhận thân mới, trước sau thật vôcùng”.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 90 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大國王，名曰察微，志清行淨唯歸三尊，稟翫佛經靖心存義，深覩人原始自本無生。元氣強者為地，軟者為水，煖者為火，動者為風，四者和焉識神生焉。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại quốc vương, danh viết sát vi, chí thanh hành tịnh duy quy tam tôn, bẩm ngoạn Phật kinh tĩnh tâm tồn nghĩa, thâm đổ nhân nguyên thủy tự bản vô sanh. Nguyên khí cường giả vi địa, nhuyễn giả vi thủy, noãn giả vi hoả, động giả vi phong, tứ giả hòa yên thức thần sanh yên.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 51b08-b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
+Đây là Kinh Vua Sát Vi. Bồ-tát làm đại quốc vương Sát Vi, quy y ba ngôi báu, đọc kinh Phật hiểu rằng con người do đất, nước, lửa, gió hòa hợp mà thần thức sinh ra. Vua muốn giác ngộ cho người chưa biết: thần thức dựa bốn đại mà lập, lòng nhân lớn thì làm trời, nhỏ thì làm người, hạnh uế tạp thì làm các loài, thần thức bỏ thân cũ nhận thân mới.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 90 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Vua Sát Vi.</p>
-<p class="viet">Thuở xưa, Bồ-tát làm đại quốc vương tên là Sát Vi, chí trong hạnh sạch, chỉ quy y ba ngôi báu, xem đọc kinh Phật lắng lòng hiểu nghĩa, thấy rõ nguồn gốc của con người vốn tự vô sinh.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">Nhà vua đem việc hồn linh biến hóa làm thân vô thường, luân chuyển trong năm đường, triền miên không dứt, để giải thích cho đám quần thần hiểu, nhưng họ tối tăm không hiểu, vẫn còn nghi ngờ, thưa:</p>
+<p class="viet">-Thân chết, thần sinh lại thọ thân khác, bọn thần phần nhiều ít biết được kiếp trước.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Bàn luận chưa đủ hết cấc mối thì sao có thể biết được sự việc nhiều kiếp? Nhìn không thấy tăm hơi thì ai có thể thấy được linh hồn biến hóa?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trí tuệ "như vậy". Chuyện 90 kết như sau:
+Vua giải thích việc hồn linh luân chuyển năm đường, nhưng quần thần vẫn nghi, thưa rằng ít ai biết được kiếp trước. Vua nói không thấy tăm hơi thì ai thấy được linh hồn biến hóa.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 90 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「時王者，是我身也。菩薩普智度無極行明施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Thời vương giả, thị ngã thân dã. Bồ tát phổ trí độ vô cực hành minh thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 51c26-c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 90 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Vua khi ấy là thân Ta. Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">Nhân một hôm nhàn rỗi, vua mặc áo vải thô đi ra khỏi cung,gặp một ông lão sửa giầy, hỏi đùa:</p>
+<p class="viet">-Người trong cả nước ai là kẻ vui sướng nhất?</p>
+<p class="viet">Ông già đáp:</p>
+<p class="viet">-Chỉ có vua là vui sướng.</p>
+<p class="viet">Vua hỏi:</p>
+<p class="viet">-Vì sao cho là vui sướng?</p>
+<p class="viet">Ông già đáp:</p>
+<p class="viet">-Vua được bá quan cung phụng, triệu dân dâng hiến, muốn gì cũng được nấy, thế là không phải vui sướng sao?</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Để xem thử đúng như lời ông nói không.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
+
+Một hôm vua mặc áo thô ra ngoài, hỏi ông lão sửa giày ai vui sướng nhất nước; ông đáp chỉ có vua, vì được bá quan cung phụng, muốn gì được nấy. Vua nói để thử xem có đúng không.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">Vua liền đem rượu bồ đào cho ông ấy uống đến say mèm không biết gì, rồi khiêng về đặt trong cung, gọi hoàng hậu, bảo:</p>
+<p class="viet">-Ông lão sửa giầy này cho rằng làm vua vui sướng, ta nay muốn đùa hãy lấy vương phục mặc vào, khiến nghe việc nước, các người đừng sợ.</p>
+<p class="viet">Hoàng hậu đáp:</p>
+<p class="viet">-Kính vâng.</p>
+<p class="viet">Hôm ông già tỉnh rượu,thị nữ vờ nói:</p>
+<p class="viet">-Đại vương vừa say, mọi việc tồn đọng quá nhiều, nên phải xem xét, sắp ra lâm triều.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua cho ông uống rượu bồ đào say mèm, khiêng vào cung, dặn hoàng hậu mặc vương phục cho ông và cho nghe việc nước. Khi ông tỉnh, thị nữ giả nói đại vương say, việc tồn đọng nhiều, sắp phải lâm triều.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">Bá quan giục ông làm việc, ông ngơ ngơ ngác ngác không biết chuyện gì. Quốc sử ghi lỗi công thần kêu ca. Ngồi trên ngai cả ngày, thân thể đau nhừ, ăn không biết ngon, ngày một gầy sút. Cung nhân vờ nói:</p>
+<p class="viet">-Sắc diện đại vương có hơi gầy, vì sao vậy?</p>
+<p class="viet">Ông đáp:</p>
+<p class="viet">-Ta nằm mơ làm ông lão sửa giầy, nhọc thân kiếm ăn, rất là khó tả, nên mới bị ốm.</p>
+<p class="viet">Mọi người không ai là không lén cười. Đêm nằm không ngủ trăn trở nghĩ: “Ta là ông lão sửa giầy hay là Thiên tử thật? Nếu là Thiên tử, thì sao da thịt thô xấu thế này? Nếu vốn là ông lão sửa giầy thì cớ gì lại ở trong cung vua? Lòng ta hoang mang hay mắt ta loạn rồi? Thân ở hai nơi, không rõ ai là thật đây!”</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
+
+Bá quan giục làm việc, ông ngơ ngác; quốc sử ghi lỗi, quần thần kêu ca, ngồi ngai cả ngày đau nhừ, ăn không ngon, gầy sút. Hỏi vì sao gầy, ông bảo nằm mơ làm ông lão sửa giày nhọc thân kiếm ăn. Đêm nằm ông hoang mang không biết mình là ông lão sửa giày hay Thiên tử thật.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">Hoàng hậu vờ nói:</p>
+<p class="viet">-Đại vương không được vui, xin tấu kỹ nhạc, dâng rượu bồđào.</p>
+<p class="viet">Ông lão lại say mèm không biết gì. Lại mặc cho quần áo cũ, đưa về nhà, đặt nằm trên cái giường thô xấu của lão. Tỉnh rượu, lão thấy mình ở trong ngôi nhà tồi tàn, quần áo xoàng xĩnh như cũ, toàn thân đau nhừ như bị đánh đập. Sau vài ngày, nhà vua lại đến. Ông lão nói:</p>
+<p class="viet">-Hôm trước uống rượu của ông, say mê man không còn biết gì nay mới tỉnh dậy, trong say mơ thấy ở ngôi vua, xét đoán các quan, quốc sử ghi lỗi, quần thần kêu ca, trong lòng hoảng sợ, đau nhừ toàn thân như bị đánh roi, không thể đứng dậy. Mộng còn như thế huống chi làm vua thật! Chuyện tôi nói hôm trước nhất định là không đúng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
+
+Hoàng hậu lại dâng nhạc và rượu cho ông say, rồi đưa về nhà cũ. Tỉnh dậy trong nhà tồi tàn, toàn thân đau nhừ, mấy ngày sau gặp vua, ông kể trong say mơ thấy làm vua mà hoảng sợ, đau đớn; mộng còn vậy huống chi làm vua thật, nên lời mình nói trước là không đúng.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">Vua trở về cung, kể cho quần thần chuyện ấy, ai cũng cười ngất. Nhà vua gọi quần thần bảo:</p>
+<p class="viet">-Chỉ một thân này, đang còn thấy nghe đây, mà nay còn không tự biết, huống chi là đời khác, bỏ cũ nhận mới, trải các gian khổ, yêu quỷ ngăn che, đau đớn khốn khó, mà nói muốn biết nơi hồn linh đi thọ thân há không khó sao. Kinh dạy rằng: “Người ngu ôm lòng tà vạy mà muốn thấy hồn linh, chẳng khác nào đi trong đêm tối mà ngước lên nhìn trăng sao, chỉ khổ thân chết xác chứ khi nào thấy được!”</p>
+<p class="viet">Từ đấy, quần thần cùng dân chúng cả nước mới rõ được hồn linh cùng nguyên khí hiệp nhau, đến chết rồi lại sinh, luân chuyển không cùng, nên tin sống chết, họa phúc có nẻo hướng tới:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua kể lại cho quần thần, ai cũng cười. Vua dạy: chỉ một thân này còn không tự biết, huống chi đời khác bỏ cũ nhận mới; kinh nói người ngu ôm tà mà muốn thấy hồn linh như đi đêm ngước nhìn trăng sao. Từ đó cả nước hiểu hồn linh và nguyên khí hiệp nhau, chết rồi lại sinh, tin có họa phúc.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Vua khi ấy là thân Ta.</p>
+<p class="viet">Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
+<p class="viet">* **</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo các Tỳ-kheo: vua khi ấy là thân Ngài. Trí tuệ độ vô cực của Bồ-tát luôn sáng suốt như vậy.
 
 ## Ý nghĩa
 
@@ -131,4 +199,3 @@ Một ví dụ sinh động về sự quên lãng giữa các đời; cách gi�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
 - Việt: Kinh Lục Độ Tập. (quyển 8).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

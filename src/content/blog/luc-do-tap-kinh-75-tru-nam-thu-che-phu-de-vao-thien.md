@@ -23,35 +23,67 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Thiền độ vô cực: các chuyện 74–82](/blog/luc-do-tap-kinh-thien-dinh-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một Tỳ-kheo vào núi sâu ngồi gốc cây, nhất tâm dẹp tạp niệm, trừ năm thứ che phủ. Kinh so sánh tâm thoát triền cái như người trả xong nợ, nô tỳ được tự do, người bệnh khỏi bệnh, tù được tha. Sau đó lần lượt qua bốn thiền.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75</div><div class="kinh-body">
+<p class="viet">75–Thuở xưa có vị Tỳ-kheo ăn xong rửa tay, súc miệng, đi vào núi sâu, nơi gò mả, bên gốc cây mà ngồi, chấp tay, cúi thấp đầu, nhất tâm diệt tạp niệm, trong tâm ý quyết tiêu trừ năm thứ phủ che. Năm thứ ấy diệt rồi thì tâm kia bừng sáng, tối tăm lui mất, sáng suốt hoàn toàn ngự trị. Bèn nhìn lại thương xót trời người, các loại bò bay máy cựa, thương chúng ngu si mê hoặc mãi ôm nặng năm thứ phủ che, ngăn dứt cái tâm lành sáng suốt. Trừ bỏ năm thứ che phủ thì các thiện liền mạnh, giống như người nghèo vay nợ để làm ăn, được lợi trả nợ, của cải còn dư dùng sửa nhà ở, hàng ngày có lợi thu vào, lòng người ấy vui mừng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 75 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者比丘，飯畢澡漱，入深山丘墓間樹下坐，叉手低頭，一心滅念。內意心中消去五蓋，五蓋滅後，其心煚然，冥退明存。顧愍天人蜎飛蚑行蠕動之類，傷其愚惑懷斯五蓋，遏絕明善之心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả Tỳ-kheo, phạn tất táo súc, nhập thâm sơn khâu mộ gian thụ hạ tọa, xoa thủ đê đầu, nhất tâm diệt niệm. Nội ý tâm trung tiêu khứ ngũ cái, ngũ cái diệt hậu, kỳ tâm quýnh nhiên, minh thoái minh tồn. Cố mẫn thiên nhân quyên phi 蚑 hành nhu động chi loại, thương kỳ ngu hoặc hoài tư ngũ cái, át tuyệt minh thiện chi tâm.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 39c03-40a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+Vị Tỳ-kheo ăn xong vào núi sâu, ngồi nơi gò mả hay gốc cây, nhất tâm diệt tạp niệm, quyết trừ năm thứ phủ che. Năm thứ ấy diệt thì tâm bừng sáng; vị ấy thương chúng sinh vì ngu si còn ôm năm thứ che lấp tâm lành. Trừ được chúng thì các thiện mạnh lên, ví như người nghèo vay nợ làm ăn, trả xong nợ còn dư mà vui mừng.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 75 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa có vị Tỳ-kheo ăn xong rửa tay, súc miệng, đi vào núi sâu, nơi gò mả, bên gốc cây mà ngồi, chấp tay, cúi thấp đầu, nhất tâm diệt tạp niệm, trong tâm ý quyết tiêu trừ năm thứ phủ che. Năm thứ ấy diệt rồi thì tâm kia bừng sáng, tối tăm lui mất, sáng suốt hoàn toàn ngự trị.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75</div><div class="kinh-body">
+<p class="viet">Lại như hàng nô tỳ được thoát làm người dân lương thiện, kẻ khỏi được bệnh khốn cùng, họ hàng ngày một đông đảo, như kẻ bị tội nặng giam cầm trong ngục, gặp dịp ân xá được thoát khỏi.</p>
+<p class="viet">Lại như người đi tìm châu báu qua biển, trải nhiều hiểm nguy được về đến nhà, gặp lại người thân, vui sướng không lường.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh thiền định "như vậy". Chuyện 75 kết như sau:
+Kinh còn ví như nô tỳ được làm dân lương thiện, người khỏi bệnh khốn cùng, tù nặng được ân xá, và người qua biển tìm báu trải hiểm nguy mà về gặp lại người thân.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 75 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一禪耳聲止，進至二禪，二禪念滅，進至三禪，三禪歡喜滅，進至四禪，四禪喘息滅得空定。菩薩禪度無極一心如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thiền nhĩ thanh chỉ, tiến chí nhị thiền, nhị thiền niệm diệt, tiến chí tam thiền, tam thiền hoan hỷ diệt, tiến chí tứ thiền, tứ thiền suyễn tức diệt đắc không định. Bồ tát thiền độ vô cực nhất tâm như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 39c03-40a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 75 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thiền thứ hai, tâm bị niệm làm loạn. Thiền thứ ba, tâm bị hoan hỷ làm loạn. Thiền thứ tư tâm bị hơi thở làm loạn. Thiền thứ nhất tai ngừng tiếng loạn thì tiến đến Thiền thứ hai. Thiền thứ hai niệm diệt hết thì tiến đến Thiền thứ ba. Thiền thứ ba hoan hỷ diệt thì tiến đến Thiền thứ tư. Thiền thứ tư hơi thở diệt thì chứng được pháp Định không. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75</div><div class="kinh-body">
+<p class="viet">Lòng mang năm thứ che phủ như bị năm cái khổ ấy. Tỳ-kheo thấy rõ sự thật, lìa bỏ năm thứ che phủ, giống như những người phàm kia thoát khỏi năm nạn trên. Năm thứ che phủ lùi thì trí sáng tiến, các ác thảy đều bị tiêu diệt, chí đạo cường thịnh, liền chứng được Thiền thứ nhất, từ Thiền thứ nhất đến Thiền thứ hai, thường có ba hạnh:</p>
+<p class="viet">Một là Cần lực.</p>
+<p class="viet">Hai là Sổ niệm.</p>
+<p class="viet">Ba là Tư duy.</p>
+<p class="viet">Từ ba việc này thành được Thiền thứ tư. Đi từ Thiền thứ nhất đến Thiền thứ hai, từ Thiền thứ hai đến Thiền thứ ba, từ Thiền thứ ba đến Thiền thứ tư. Thiền thứ tư hơn Thiền thứ ba, Thiền thứ ba hơn Thiền thứ hai, Thiền thứ hai hơn Thiền thứ nhất, ở bậc Thiền thứ nhất thì mười ác lui, năm thiện tiến lên.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75; trích nguyên văn trọn đoạn</span></div></div>
+
+Mang năm thứ che phủ như chịu năm cái khổ ấy; lìa bỏ chúng thì như thoát năm nạn. Che phủ lùi thì trí sáng tiến, chứng Thiền thứ nhất, rồi nhờ ba hạnh Cần lực, Sổ niệm, Tư duy mà lần lượt lên đến Thiền thứ tư, bậc sau hơn bậc trước. Ở Thiền thứ nhất, mười ác lui và năm thiện tiến.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75</div><div class="kinh-body">
+<p class="viet">Mười ác gồm những gì?</p>
+<p class="viet">Mắt ưa sắc đẹp, tai ưa tiếng hay, mũi ưa hương thơm, miệng ưa vị ngon, thân ưa chạm tốt, cộng thêm với năm thứ che phủ ở trên, gọi là mười ác.</p>
+<p class="viet">Năm thiện gồm những gì?</p>
+<p class="viet">Một là kế, hai là niệm, ba là ái, bốn là lạc, năm là nhất tâm. Đây là năm thiện ở bên trong.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75; trích nguyên văn trọn đoạn</span></div></div>
+
+Mười ác là năm thứ ưa thích của mắt, tai, mũi, miệng, thân cộng với năm thứ che phủ. Năm thiện bên trong là kế, niệm, ái, lạc và nhất tâm.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75</div><div class="kinh-body">
+<p class="viet">Ở bậc Thiền thứ hai thì không còn kế, niệm nữa. Chế ngự tâm quán sát bên trong, hạnh thiện ở bên trong, không còn do tai, mắt, mũi, miệng ra vào nữa nên hai hạnh thiện, ác không còn can thiệp vào nhau, tâm trụ ở trong chi có hoan hỷ. Hạnh Thiền thứ ba trừ bỏ hoan hỷ, tâm hướng về thanh tịnh, trong lặng tịch tĩnh. Đức Thế Tôn, chư Phật, A-la-hán dạy:</p>
+<p class="viet">-Những ai có thể diệt dục, làm sạch cõi lòng thì thân trọn đời luôn an ổn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75; trích nguyên văn trọn đoạn</span></div></div>
+
+Ở Thiền thứ hai không còn kế, niệm; tâm quán bên trong, không còn do các căn ra vào, chỉ còn hoan hỷ. Thiền thứ ba bỏ hoan hỷ, tâm hướng về thanh tịnh, lặng lẽ. Kinh dẫn lời Phật và A-la-hán: ai diệt dục, làm sạch lòng thì trọn đời an ổn.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75</div><div class="kinh-body">
+<p class="viet">Bậc Thiền thứ tư thì tâm hỷ bỏ đi, chứng được định, tịch tĩnh. Thiền thứ nhất, tai bị tiếng làm loạn. Thiền thứ hai, tâm bị niệm làm loạn. Thiền thứ ba, tâm bị hoan hỷ làm loạn. Thiền thứ tư tâm bị hơi thở làm loạn. Thiền thứ nhất tai ngừng tiếng loạn thì tiến đến Thiền thứ hai. Thiền thứ hai niệm diệt hết thì tiến đến Thiền thứ ba. Thiền thứ ba hoan hỷ diệt thì tiến đến Thiền thứ tư. Thiền thứ tư hơi thở diệt thì chứng được pháp Định không.</p>
+<p class="viet">Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75; trích nguyên văn trọn đoạn</span></div></div>
+
+Thiền thứ tư bỏ tâm hỷ, được định tịch tĩnh. Mỗi bậc có cái làm loạn riêng: tiếng, niệm, hoan hỷ, hơi thở; diệt cái ấy thì tiến lên bậc trên, đến khi hơi thở diệt thì chứng pháp Định không. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.
 
 ## Ý nghĩa
 
@@ -105,4 +137,3 @@ Một bản giảng thiền ngắn gọn, gần với các kinh Pāli về năm 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
 - Việt: Kinh Lục Độ Tập. (quyển 7).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

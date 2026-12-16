@@ -23,35 +23,42 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Bồ câu chúa cùng đàn bị bắt nhốt, con nào béo thì bị làm thịt. Bồ câu chúa niệm Phật, dạy tham là đầu mối khổ, rồi tự nhịn ăn cho gầy để lách ra khỏi lồng, gọi bầy: diệt tham bỏ ăn thì được như ta.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63</div><div class="kinh-body">
+<p class="viet">63-Bồ-tát thuở xưa, thân làm vua bồ câu, cả đàn có năm trăm con, bay lượn đến nơi vườn vua để kiếm ăn. Nhà vua trông thấy chúng nên ra lệnh cho người chăn nuôi chăng lưới bắt hết, lớn nhỏ không sót con nào, đem nhốt chúng vào lồng, nuôi bằng gạo ngon, con nào béo lên thì thái quan đem làm món ăn dâng vua. Bồ câu chúa bị bắt thì một lòng niệm Phật, ăn năn lỗi lầm, dấy lên lòng Từ, nguyện xin cho chúng sinh bị bắt được giải thoát, chóng xa lìa tám nạn, không bị như mình hôm nay. Rồi bồ câu chúa bảo các bồ câu kia:</p>
+<p class="viet">-Các giới của kinh Phật, tham là đầu mối. Tham để được vinh hoa, như người đói được uống thứ nước độc, niềm vui đắc chí kia chỉ mau như chớp, còn các khốn khổ mà mình phải chịu thì đến hàng ức đời. Các ngươi bỏ ăn thì thân mạng toàn vẹn vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 63 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，身為鴿王，徒眾五百，於國王苑翱翔索食。國王覩之，勅令牧夫率網張捕，其眾巨細無有子遺，籠而閉之，食以粳米肥肉，太官以供肴膳。鴿王見拘，一心念佛，悔過興慈，願：『令眾生拘者得解，疾離八難無如我也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thân vi cáp vương, đồ chúng ngũ bách, ư quốc vương uyển ngao tường sách thực. Quốc vương đổ chi, sắc lệnh mục phu luật võng trương bắt, kỳ chúng cự tế vô hữu tử di, lồng nhi bế chi, thực dĩ canh mễ phì nhục, thái quan dĩ cung hào thiện. Cáp vương kiến câu, nhất tâm niệm Phật, hối quá hưng từ, nguyện: ‘Lệnh chúng sanh câu giả đắc giải, tật ly bát nan vô như ngã dã.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 34a27-b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm vua bồ câu có đàn năm trăm con, vào vườn vua kiếm ăn thì bị giăng lưới bắt hết, nhốt lồng nuôi béo để làm món ăn. Bồ câu chúa niệm Phật, ăn năn, khởi lòng Từ nguyện chúng sinh bị bắt được giải thoát, rồi bảo đàn rằng theo giới kinh Phật, tham là đầu mối; vui vì tham chỉ chớp nhoáng mà khổ đến ức đời, nên bỏ ăn thì thân được toàn.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 63 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Bồ-tát thuở xưa, thân làm vua bồ câu, cả đàn có năm trăm con, bay lượn đến nơi vườn vua để kiếm ăn. Nhà vua trông thấy chúng nên ra lệnh cho người chăn nuôi chăng lưới bắt hết, lớn nhỏ không sót con nào, đem nhốt chúng vào lồng, nuôi bằng gạo ngon, con nào béo lên thì thái quan đem làm món ăn dâng vua. Bồ câu chúa bị bắt thì một lòng niệm Phật, ăn năn lỗi lầm, dấy lên lòng Từ, nguyện xin cho chúng sinh bị bắt được giải thoát, chóng xa lìa tám nạn, không bị như mình hôm nay.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63</div><div class="kinh-body">
+<p class="viet">Đàn bồ câu đáp:</p>
+<p class="viet">-Bị bắt bỏ lồng, muôn khác sao được?</p>
+<p class="viet">Vua bồ câu nói:</p>
+<p class="viet">-Trái lời Phật dạy, mặc sức tham muốn, không ai là không mất thân.</p>
+<p class="viet">Rồi tự mình bỏ ăn, đói làm cho cơ thể mỗi ngày một héo hon, chui ra khỏi nơi giam giữ, ngoái lại gọi bọn còn bị nhốt:</p>
+<p class="viet">-Diệt tham, bỏ ăn, thì được như ta.</p>
+<p class="viet">Nói rồi liền bay đi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 63 kết như sau:
+Đàn bồ câu nói đã bị nhốt thì muốn khác cũng không được; vua bồ câu đáp trái lời Phật mà mặc sức tham thì ai cũng mất thân. Vua tự nhịn ăn, thân gầy dần, chui ra khỏi lồng, ngoái lại bảo diệt tham, bỏ ăn thì được như mình, rồi bay đi.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 63 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「鴿王者，吾身是也。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Cáp vương giả, ngô thân thị dã. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 34b10-b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 63 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Bồ câu chúa ngày ấy là thân Ta. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Bồ câu chúa ngày ấy là thân Ta.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết bồ câu chúa thuở ấy là thân Ngài. Chuyện kết: Bồ-tát luyện chí độ vô cực, luôn tinh tấn như vậy.
 
 ## Ý nghĩa
 
@@ -100,4 +107,3 @@ Gần với truyện 29; lặp mô-típ để nhấn mạnh giữ giới với m
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

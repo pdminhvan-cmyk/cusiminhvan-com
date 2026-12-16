@@ -22,45 +22,77 @@ Các Bồ-tát từ đất vọt lên ở [phẩm 15](/blog/phap-hoa-15-pham-tun
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Lời nguyện của Bồ-tát tùng địa
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nguyện hoằng kinh sau khi Phật diệt độ - T262 phẩm 21</div><div class="kinh-body">
-<p class="han">爾時，千世界微塵等菩薩摩訶薩，從地踊出者，皆於佛前一心合掌，瞻仰尊顏，而白佛言：世尊！我等於佛滅後，世尊分身所在國土滅度之處，當廣說此經。所以者何？我等亦自欲得是真淨大法，受持、讀誦、解說、書寫，而供養之。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, thiên thế giới vi trần đẳng Bồ-tát ma-ha-tát, tùng địa dũng xuất giả, giai ư Phật tiền nhất tâm hợp chưởng, chiêm ngưỡng tôn nhan, nhi bạch Phật ngôn: Thế Tôn! Ngã đẳng ư Phật diệt hậu, Thế Tôn phân thân sở tại quốc thổ diệt độ chi xứ, đương quảng thuyết thử kinh. Sở dĩ giả hà? Ngã đẳng diệc tự dục đắc thị chân tịnh đại pháp, thọ trì, độc tụng, giải thuyết, thư tả, nhi cúng dưỡng chi.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, các vị Đại Bồ tát như số vi trần trong nghìn thế giới từ dưới đất vọt lên đó, đều ở trước Đức Phật một lòng chấp tay, chiêm ngưỡng dung nhan của Phật mà bạch cùng Phật rằng:</p>
 <p class="viet">Thế Tôn! Sau khi Phật diệt độ, ở nơi cõi nước của đức Thế Tôn phân thân diệt độ, chúng con sẽ rộng nói kinh này.</p>
 <p class="viet">Vì sao? Chúng con cũng tự muốn được pháp lớn thanh tịnh này để thọ trì, đọc tụng, giải nói, biên chép mà cúng dường đó.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51c09-c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-21-nhu-lai-than-luc/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 21; trích nguyên văn trọn đoạn</span></div></div>
 
-Các Bồ-tát nói lý do rất thật: "chúng con cũng tự muốn được pháp lớn thanh tịnh này để thọ trì". Hoằng pháp bắt đầu từ chính nhu cầu tu học của mình, không phải từ ý muốn làm thầy. Kinh Pali cũng dạy người tự điều phục mới giúp được người khác điều phục: ai còn lún trong bùn không kéo được ai lên (MN 8).
+Các Đại Bồ tát từ dưới đất vọt lên, đông như vi trần nghìn thế giới, chắp tay chiêm ngưỡng Phật và phát nguyện: sau khi Phật diệt độ, ở các cõi nước Phật phân thân diệt độ, các vị sẽ rộng nói kinh này. Lý do là chính các vị cũng muốn được pháp lớn thanh tịnh ấy để thọ trì, đọc tụng, giải nói, biên chép và cúng dường.
 
-## Tướng lưỡi rộng dài
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Như Lai hiện thần lực - T262 phẩm 21 - T262 phẩm 21</div><div class="kinh-body">
-<p class="han">爾時世尊，於文殊師利等無量百千萬億舊住娑婆世界菩薩摩訶薩，及諸比丘、比丘尼、優婆塞、優婆夷，天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽、人非人等，一切眾前，現大神力，出廣長舌上至梵世，一切毛孔放於無量無數色光，皆悉遍照十方世界。眾寶樹下、師子座上諸佛，亦復如是，出廣長舌，放無量光。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Thế Tôn, ư Văn-thù-sư-lợi đẳng vô lượng bách thiên vạn ức cựu trụ Ta-bà thế giới Bồ-tát ma-ha-tát, cập chư Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di, thiên, long, Dạ-xoa, Càn-thát-bà, A-tu-la, Ca-lâu-la, Khẩn-na-la, Ma-hầu-la-già, nhân phi nhân đẳng, nhất thiết chúng tiền, hiện đại thần lực, xuất quảng trường thiệt thượng chí phạm thế, nhất thiết mao khổng phóng ư vô lượng vô số sắc quang, giai tất biến chiếu thập phương thế giới. Chúng bảo thụ hạ, sư tử tọa thượng chư Phật, diệc phục như thị, xuất quảng trường thiệt, phóng vô lượng quang.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
 <p class="viet">Lúc đó, Thế Tôn ở trước Ngài Văn Thù Sư Lợi,… vô lượng trăm nghìn muôn ức vị Đại Bồ tát cửu trụ ở cõi Ta Bà và các Tỳ kheo, Tỳ kheo ni, Ưu ba tắc, Ưu bà di, trời, rồng, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn, phi nhơn,… trước tất cảc chúng, hiện sức thần thông lớn: bày tướng lưỡi rộng dài lên đến trời Phạm Thế, tất cả lỗ chân lông phóng ra vô lượng vô số tia sáng đủ màu sắc, thảy đều khắp soi cả cõi nước trong mười phương.</p>
 <p class="viet">Các Đức Phật ngồi trên tòa sư tử dưới cây báu cũng lại như thế: bày tướng lưỡi rộng dài phóng vô lượng tia sáng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51c14-c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-21-nhu-lai-than-luc/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Lúc Đức Thích Ca Mâu Ni Phật và các Đức Phật dưới cây báu hiện sức thần thông mãn trăm nghìn năm như vậy sau mới hoàn nhiếp tướng lưỡi, đồng thời tằng hắng cùng chung khảy móng tay, hai tiếng vang đó khắp đến cõi nước của các Đức Phật trong mười phương, đất đều sáu điệu vang động, chúng sanh trong đó: trời, rồng, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn, phi nhơn,… nhờ sức thần của Phật đều thấy trong cõi Ta Bà này vô lượng cô biên trăm nghìn muôn ức các Đức Phật ngồi trên tòa sư tử dưới những cây báu và thấy Đức Thích Ca Mâu Ni Phật cùng Đức Đa Bảo Như Lai, ngồi trên tòa sư tử trong tháp báu. Lại thấy vô lượng vô biên trăm nghìn muôn ức vị Đại Bồ tát và hàng tứ chúng cung kính vây quanh Đức Thích Ca Mâu Ni Phật, đã thấy thế rồi đều rất vui mừng được chưa từng có.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 21; trích nguyên văn trọn đoạn</span></div></div>
 
-Tướng lưỡi rộng dài là một trong [ba mươi hai tướng đại nhân](/tra-cuu/dai-nhan-tuong/), được mô tả cả trong kinh Pali ([MN 91 Brahmāyu](/blog/mn91-kinh-brahmayu-brahmayu/)). Trong truyền thống Ấn Độ, lưỡi dài che mặt là biểu tượng của lời nói chân thật. "Lên đến cõi Phạm" vì thế là cách nói: lời này đáng tin đến tận cùng. Đọc như biểu tượng sẽ đúng ý hơn là hình dung một phép lạ thị giác.
+Trước Ngài Văn Thù Sư Lợi, các Bồ tát cõi Ta Bà và tám bộ chúng, Thế Tôn hiện thần thông lớn: tướng lưỡi rộng dài lên đến trời Phạm Thế, lỗ chân lông phóng vô số tia sáng soi khắp mười phương; chư Phật dưới cây báu cũng vậy. Mãn trăm nghìn năm, các Ngài thâu tướng lưỡi, cùng tằng hắng và khảy móng tay, tiếng vang khắp mười phương, đất sáu điệu vang động; chúng sanh mười phương nhờ thần lực đều thấy chư Phật cõi Ta Bà, Phật Thích Ca và Đa Bảo Như Lai trong tháp báu, và rất vui mừng.
 
-## Chỗ ấy là đạo tràng
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Như thuyết tu hành - T262 phẩm 21 - T262 phẩm 21</div><div class="kinh-body">
-<p class="han">爾時，佛告上行等菩薩大眾：諸佛神力如是，無量無邊、不可思議，若我以是神力，於無量無邊百千萬億阿僧祇劫，為囑累故，說此經功德，猶不能盡。以要言之，如來一切所有之法、如來一切自在神力、如來一切祕要之藏、如來一切甚深之事，皆於此經宣示顯說。是故汝等於如來滅後，應一心受持、讀誦、解說、書寫、如說修行。所在國土，若有受持、讀誦、解說、書寫、如說修行，若經卷所住之處，若於園中、若於林中、若於樹下、若於僧坊、若白衣舍、若在殿堂、若山谷曠野，是中皆應起塔供養。所以者何？當知是處、即是道場，諸佛於此得阿耨多羅三藐三菩提，諸佛於此轉于法輪，諸佛於此而般涅槃。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Phật cáo thượng hành đẳng Bồ-tát đại chúng: Chư Phật thần lực như thị, vô lượng vô biên, bất khả tư nghị, nhược ngã dĩ thị thần lực, ư vô lượng vô biên bách thiên vạn ức a-tăng-kỳ kiếp, vi chúc lụy cố, thuyết thử kinh công đức, do bất năng tận. Dĩ yếu ngôn chi, Như Lai nhất thiết sở hữu chi pháp, Như Lai nhất thiết tự tại thần lực, Như Lai nhất thiết bí yếu chi tàng, Như Lai nhất thiết thậm thâm chi sự, giai ư thử kinh tuyên thị hiển thuyết. Thị cố nhữ đẳng ư Như Lai diệt hậu, ưng nhất tâm thọ trì, độc tụng, giải thuyết, thư tả, như thuyết tu hành. Sở tại quốc thổ, nhược hữu thọ trì, độc tụng, giải thuyết, thư tả, như thuyết tu hành, nhược kinh quyển sở trụ chi xứ, nhược ư viên trung, nhược ư lâm trung, nhược ư thụ hạ, nhược ư tăng phường, nhược bạch y xá, nhược tại điện đường, nhược sơn cốc khoáng dã, thị trung giai ưng khởi tháp cúng dưỡng. Sở dĩ giả hà? Đương tri thị xứ, tức thị đạo tràng, chư Phật ư thử đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề, chư Phật ư thử chuyển vu pháp luân, chư Phật ư thử nhi bát-Niết-bàn.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
+<p class="viet">Tức thời hàng chư thiên ở giữa hư không lớn tiếng xướng rằng:</p>
+<p class="viet">Cách đây vô lượng vô biên trăm nghìn muôn ức vô số thế giới có nước tên Ta Bà trong đó có Phật hiệu Thích Ca Mâu Ni hiện nay vì các Đại Bồ tát nói kinh Đại thừa tên Diệu Pháp Liên Hoa là pháp giáo hóa Bồ tát được chư Phật hộ niệm, các ông phải thâm tâm tùy hỷ, cũng nên lễ bái cúng dường Đức Thích Ca Mâu Ni Phật.</p>
+<p class="viet">Các chúng sanh đó nghe tiếng nói giữa hư không rồi, chấp tay xoay về cõi Ta Bà nói thế này:</p>
+<p class="viet">Nam Mô Thích Ca Mâu Ni Phật, Nam Mô Thích Ca Mâu Ni Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 21; trích nguyên văn trọn đoạn</span></div></div>
+
+Chư thiên trên hư không xướng rằng: ở cõi Ta Bà, Phật Thích Ca Mâu Ni đang nói kinh Đại thừa Diệu Pháp Liên Hoa, được chư Phật hộ niệm; hãy tùy hỷ, lễ bái cúng dường Ngài. Chúng sanh mười phương chắp tay hướng về Ta Bà niệm Nam Mô Thích Ca Mâu Ni Phật.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
+<p class="viet">Dùng các món các món hoa hương, chuỗi ngọc, phan lọng và các đồ trang nghiêm nơi thân, những vật tốt bằng trân báu, đều đồng vói rải vào cõi Ta Bà. Các vật rải đó từ mười phương đến thí như mây nhóm, biến thành màn báu trùm khắp trên Đức Phật ở trong đấy. Bấy giờ mười phương cõi nước thông đạt không ngại như một cõi Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 21; trích nguyên văn trọn đoạn</span></div></div>
+
+Họ rải hoa hương, chuỗi ngọc, phan lọng và vật báu về cõi Ta Bà; các thứ ấy nhóm như mây, thành màn báu trùm trên chư Phật, và mười phương cõi nước thông suốt như một cõi Phật.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
 <p class="viet">Khi đó, Phật bảo đại chúng bậc thượng hạnh Bồ tát thảy:</p>
 <p class="viet">Thần lực của các Đức Phật vô lượng vô biên bất khả tư nghì như thế; nếu ta dùng thần lực đó trong vô lượng vô biên trăm nghìn muôn ức vô sô kiếp, vì để chúc lụy mà nói công đức của kinh này vẫn chẳng hết được.</p>
 <p class="viet">Tóm lại đó, tất cả pháp của Như Lai có, tất cả thần lực tự tại của Như Lai, tất cả tạng bí yếu của Như Lai, tất cả việc rất sâu của Như Lai, đều tuyên bài rõ nói trong kinh này, cho nên các ông sau khi Như Lai diệt độ, phải một lòng thọ trì, đọc tụng giải nói, biên chép, đúng như lời nói mà tu hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 21; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật bảo các Bồ tát bậc thượng hạnh: thần lực chư Phật bất khả tư nghì, dù dùng thần lực ấy vô số kiếp để nói công đức kinh này vẫn không hết. Tóm lại, mọi pháp, thần lực tự tại, tạng bí yếu và việc rất sâu của Như Lai đều được nói rõ trong kinh này, nên sau khi Như Lai diệt độ phải một lòng thọ trì, đọc tụng, giải nói, biên chép và tu hành đúng như lời.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
 <p class="viet">Cõi nước chỗ nào nếu có người thọ trì, đọc tụng, giải nói, biên chép, đúng như lời tu hành, hoặc là chỗ có quyển kinh, hoặc trong vườn, hoặc trong rừng, hoặ dưới cây, hoặc Tăng phường, hoặc nhà bạch y hoặc ở điện đường, hoặc núi hang đồng trống, trong đó đều nên dựng tháp cúng dường.</p>
 <p class="viet">Vì sao? Phải biết chỗ đó, chính là đạo tràng, các Đức Phật ở đây mà được Vô thượng Chánh đẳng Chánh giác, các Đức Phật ở đây mà nhập Niết bàn.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 52a13-a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-21-nhu-lai-than-luc/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Lúc đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 21; trích nguyên văn trọn đoạn</span></div></div>
 
-Đây là trái tim của phẩm. Bồ-đề đạo tràng không chỉ là một cội cây ở Bồ-đề Đạo Tràng: nơi nào có người thọ trì, giải nói, "như thuyết tu hành" thì chư Phật thành đạo, chuyển pháp luân và nhập Niết-bàn ở đó. Kinh Đại Bát Niết-bàn Pali (DN 16) nói cùng tinh thần: người tỳ-kheo, cư sĩ sống đúng Pháp và tùy Pháp mới là người cung kính Như Lai bậc nhất. Đạo tràng là nơi [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) được sống, không phải nơi chốn địa lý.
+Bất cứ nơi nào có người thọ trì, tu hành kinh này hoặc có quyển kinh, dù là vườn, rừng, dưới cây, Tăng phường, nhà bạch y, điện đường hay hang núi, đều nên dựng tháp cúng dường, vì nơi ấy chính là đạo tràng, nơi chư Phật thành Vô thượng Chánh đẳng Chánh giác và nhập Niết bàn. Rồi Thế Tôn nói kệ để tuyên lại nghĩa trên.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
+<p class="viet">Các Phật, đấng cứu thế<br>Trụ trong thần thông lớn<br>Vì vui đẹp chúng sanh<br>Hiện vô lượng thần lực:<br>Tướng lưỡi đến Phạm Thiên<br>Thân phóng vô số quang<br>Vì người cầu Phật đạo<br>Hiện việc ít có này.<br>Tiếng tằng hắng của Phật<br>Cùng tiếng khảy móng tay<br>Khắp vang mười phương cõi<br>Đất đều sáu món động.<br>Sau khi Phật diệt độ<br>Người trì được kinh này<br>Các Phật đều vui mừng<br>Hiện vô lượng thần lực.<br>Vì chúc lụy kinh này<br>Khen ngợi người thọ trì<br>Ở trong vô lượng kiếp<br>Vẫn còn chẳng hết được.<br>Công đức của người đó<br>Vô biên vô cùng tận<br>Như mười phương hư không<br>Chẳng thể được ngằn mé.<br>Người trì được kinh này<br>Thời là đã thấy Ta<br>Cũng thấy Phật Đa Bảo<br>Và các Phật phân thân.<br>Lại thấy ta ngày nay<br>Giáo hóa các Bồ tát<br>Người trì được kinh này<br>Khiến ta và phân thân<br>Phật Đa Bảo diệt độ<br>Tất cả đều vui mừng.<br>Mười phương Phật hiện tại<br>Cùng quá khứ vị lai<br>Cũng thấy cũng cúng dường<br>Cũng khiến đặng vui mừng.<br>Các Phật ngồi đạo tràng<br>Pháp bí yếu đã được.<br>Người trì đọc kinh này<br>Chẳng lâu cũng sẽ được<br>Người trì được kinh này<br>Nơi nghĩa của các pháp<br>Danh tự và lời lẽ<br>Ưa nói không cùng tận.<br>Như gió trong hư không<br>Tất cả không chướng ngại.<br>Sau khi Như Lai diệt<br>Biết kinh của Phật nói<br>Nhân duyên và thứ đệ<br>Theo nghĩa nói như thật.<br>Như ánh sáng nhật nguyệt<br>Hay trừ các tối tăm<br>Người đó đi trong đời<br>Hay dứt tối chúng sanh<br>Dạy vô lượng Bồ tát<br>Rốt ráo trụ nhứt thừa.<br>Cho nên người có trí<br>Nghe công đức lợi này<br>Sau khi ta diệt độ<br>Nên thọ trì kinh này<br>Người đó ở Phật đạo<br>Quyết định không có nghi.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 21; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ nhắc lại các thần lực vừa hiện và nói công đức người trì kinh vô biên như hư không. Người trì kinh này là đã thấy Phật Thích Ca, Phật Đa Bảo và các Phật phân thân, khiến chư Phật ba đời vui mừng; ưa nói nghĩa các pháp không cùng tận, vô ngại như gió trong hư không, dứt tối tăm cho chúng sanh như ánh nhật nguyệt, dạy Bồ tát rốt ráo trụ nhứt thừa. Vì vậy người có trí nên thọ trì kinh này, ở Phật đạo quyết định không nghi.
 
 ## Ý nghĩa
 

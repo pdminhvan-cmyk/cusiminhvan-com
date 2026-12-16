@@ -23,35 +23,65 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Thiền độ vô cực: các chuyện 74–82](/blog/luc-do-tap-kinh-thien-dinh-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Thái tử trải cỏ ngồi gốc cây, thề không thành Phật không đứng dậy. Ngài qua bốn thiền, ba canh đêm chứng ba minh. Sau đó một con rồng che mưa cho Phật và quy y; kinh ghi đó là con vật đầu tiên được Phật hóa độ.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79</div><div class="kinh-body">
+<p class="viet">79- Khi Thái tử chưa đắc đạo, lấy cỏ rơm trải đất bên gốc cây, rồi chắp tay ngồi ngay thẳng, loại bỏ các ý niệm dơ bẩn, làm trong sạch tâm, chuyên nhất chí, tự nghĩ: “Bắt đầu từ hôm nay, dù cho thịt gân khô nát tại nơi đây, nếu ta không thành Phật, nhất định không đứng dậy.”</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 79 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">太子未得道時，取地槀草，於樹下叉手正坐，棄眾垢念，清其心，一其志。自念曰：「今日為始，肌筋枯腐，於此不得佛者，吾終不起。」菩薩即得一禪，二三至四禪，即於一夜得一術闍，知無數劫父母兄弟妻子九族。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thái tử vị đắc đạo thời, thủ địa cảo thảo, ư thụ hạ xoa thủ chánh tọa, khí chúng cấu niệm, thanh kỳ tâm, nhất kỳ chí. Tự niệm viết: “Kim nhật vi thủy, cơ cân khô hủ, ư thử bất đắc Phật giả, ngô chung bất khởi.” Bồ tát tức đắc nhất thiền, nhị tam chí tứ thiền, tức ư nhất dạ đắc nhất thuật đồ, tri vô số kiếp phụ mẫu huynh đệ thê tử cửu tộc.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 42a13-a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+Khi chưa đắc đạo, thái tử trải cỏ ngồi dưới gốc cây, làm sạch tâm, nguyện dù gân thịt khô nát, chưa thành Phật thì không đứng dậy.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 79 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Khi Thái tử chưa đắc đạo, lấy cỏ rơm trải đất bên gốc cây, rồi chắp tay ngồi ngay thẳng, loại bỏ các ý niệm dơ bẩn, làm trong sạch tâm, chuyên nhất chí, tự nghĩ: “Bắt đầu từ hôm nay, dù cho thịt gân khô nát tại nơi đây, nếu ta không thành Phật, nhất định không đứng dậy.”</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79</div><div class="kinh-body">
+<p class="viet">Bồ-tát liền đắc Thiền thứ nhất, thứ hai, thứ ba đến Thiền thứ tư. Trong đêm thứ nhất chứng được ‘Thuật đồ thứ nhất”, biết được cha mẹ, anh em, vợ con, họ hàng của mình từ vô số kiếp. Trong đêm thứ hai chứng được ‘Thuật đồ thứ hai” tự biết chúng sinh từ vô số kiếp, giàu nghèo sang hèn, cao thấp, tốt xấu, trong tâm chúng sinh có niệm hay không niệm, không gì là không biết. Trong đêm thứ ba chứng được “Thuật đồ thứ ba”, ba độc đều diệt. Lúc đêm trở về sáng, Phật đạo đã thành, Ngài trầm lặng suy nghĩ: “Ta nay thành Phật, hết mực sâu xa, hết sức sâu xa, khó hiểu khó biết, nhỏ nhiệm nhất trong mọi nhỏ nhiệm, huyền diệu nhất trong mọi huyền diệu. Phật đạo nay đã thành, không đâu là không thông tỏ.”, bèn đứng dậy đi đến cung rồng, rồng tên là Văn Lân, chỗ ở của nó bên sông có cây. Đức Phật ngồi bên gốc cây nội: ‘Thuở xưa, Đức Phật Định Quang trao cho Ta ấn quyết tôn quý, là sẽ làm Phật hiệu Thích-ca Văn, thật đúng như điều đã nghe. Ta nay được thành Phật là do từ vô số kiếp đến giờ, dốc tu sáu độ: Bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ, nguyện tích lũy công đức nay mới chứng quả cực quý, làm thiện phước theo về, không hề mất công sức của ta”. Đức Phật vừa nghĩ đến đó, thì vào thiền định vượt bực. Bên bờ sông, Đức Phật phóng hào quang chiếu suốt đến chỗ rồng ở. Rồng thấy bóng ánh sáng, vẩy vi đều dựng ngược. Rồng đã từng được thấy ba Đức Phật là Phật Câu-lũ-tần, Phật Câu-na-hàm Mâu-ni và Phật Ca-diếp. Ba Đức Phật này đều ngồi tại đây thành đạo, ánh sáng đều chiếu đến chỗ của rồng. Nay rồng thấy ánh sáng liền nghĩ: “Ánh sáng này cùng với ánh sáng của ba Đức Phật trước như nhau. Thế gian lại có Phật ra đời nữa ư?”Rồng rất hoan hỷ ra khỏi nước, quay nhìn hai bên phải trái, thấy Đức Phật ngồi bên gốc cây, thân có ba mươi hai tướng tốt, màu sắc vàng tía, ánh sáng rực rỡ hơn cả mặt trời, mặt trăng, tướng tốt đoan chánh như cây cố hoa. Rồng đến trước Đức Phật, đầu mặt đảnh lễ sát đất, rồi đi quanh Đức Phật bảy vòng, thân rồng lùi cách Đức Phật bốn mươi dặm, dùng bảy đầu che trên Phật, rồi rồng vui mừng làm mưa gió bảy ngày, bảy đêm. Đức Phật ngồi ngay thẳng, không lay động, không hít thở. Bảy ngày không ăn thì được thành Phật, lòng mừng đều dứt mọi tưởng. Rồng rất vui mừng, cũng không ăn suốt bảy ngày mà không có ý niệm về đói khát. Hết bảy ngày, gió mưa tạnh. Đức Phật từ thiền định xuất, rồng hóa làm một Phạm chí trẻ tuổi, ăn mặc tươm tất, quỳ thẳng chắp tay cúi đầu hỏi:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh thiền định "như vậy". Chuyện 79 kết như sau:
+Bồ-tát lần lượt đắc bốn thiền. Đêm thứ nhất biết thân quyến mình từ vô số kiếp; đêm thứ hai biết chúng sinh qua vô số kiếp và tâm niệm của họ; đêm thứ ba diệt ba độc, đến sáng thành Phật đạo. Ngài nhớ lời thọ ký của Đức Phật Định Quang, biết quả này do vô số kiếp tu sáu độ. Hào quang Phật chiếu đến chỗ rồng Văn Lân, rồng từng thấy ba Đức Phật Câu-lũ-tần, Câu-na-hàm Mâu-ni, Ca-diếp thành đạo nơi ấy, nên mừng ra lễ, nhiễu bảy vòng, dùng bảy đầu che Phật suốt bảy ngày mưa gió; xong rồng hóa làm Phạm chí trẻ hỏi Phật.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 79 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告龍：「方有眾聖，其誓應儀欲除饉苦，亦當豫自歸之。」龍曰：「諾。」自歸除饉眾。畜生之中歸佛先化，斯龍為首。菩薩禪度無極一心如是。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo long: “Phương hữu chúng thánh, kỳ thệ ưng nghi dục trừ cận khổ, diệc đương dự tự quy chi.” Long viết: “Nặc.” Tự quy trừ cận chúng. Súc sanh chi trung quy Phật tiên hoa, tư long vi thủ. Bồ tát thiền độ vô cực nhất tâm như thị.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 42b13-b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 79 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Trong loài súc sinh, rồng ấy là con vật được Phật hóa độ theo về trước tiên. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79</div><div class="kinh-body">
+<p class="viet">-Ngài đạt đến trạng thái không lạnh, không nóng, không đói, không khát, công đức hội tụ, các độc không hại, ở đời làm Phật, ba cõi đặc biệt tôn trọng, há không thích sao?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79; trích nguyên văn trọn đoạn</span></div></div>
+
+Phạm chí hỏi: Ngài đã đến chỗ không lạnh nóng, đói khát, các độc không hại, làm Phật được ba cõi tôn trọng, há không thích sao?
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo rồng:</p>
+<p class="viet">-Kinh điển của các Đức Phật thời quá khứ nói: chúng sinh lìa ba đường ác được làm người là thích. Ớ đời sống an nhàn, giữ chí đạo là thích. Điều xưa từng nghe, nay đều hiểu được là thích thú. Ở đời có lòng Từ bi, không hại chúng sinh là thích thú. Thiên ma, độc dữ đều tiêu diệt hết là thích thú. Đạm bạc, vô dục, không ham sang giàu là thích thú. Ớ đời đắc đạo, làm bậc thầy cả trời người, tâm đạt được định không, bất nguyện, vô tướng. Thân hữu lậu của các dục, trở về với bản thể không, trường tồn với cõi tịch tĩnh, cùng với sự khổ vĩnh viễn dứt hẳn, đó là niềm thích thú vô thượng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dẫn kinh của chư Phật quá khứ: lìa ba đường ác được làm người, giữ chí đạo, hiểu điều đã nghe, có lòng Từ không hại chúng sinh, diệt Thiên ma, đạm bạc vô dục đều là thích. Đắc đạo làm thầy trời người, tâm đạt định không, bất nguyện, vô tướng, trở về bản thể không và dứt hẳn khổ là niềm thích thú vô thượng.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79</div><div class="kinh-body">
+<p class="viet">Rồng cúi đầu thưa:</p>
+<p class="viet">-Từ nay về sau, con xin tự quy y Phật, quy y Pháp.</p>
+<p class="viet">Đức Phật bảo rồng:</p>
+<p class="viet">-Vừa có Thánh chúng, các bậc quyết chí đạt A-la-hán, các Tỳ- kheo khổ hạnh, cũng nên tự quy y với họ.</p>
+<p class="viet">Rồng đáp:</p>
+<p class="viet">-Vâng, con xin tự quy y chúng Sa-môn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79; trích nguyên văn trọn đoạn</span></div></div>
+
+Rồng xin quy y Phật, quy y Pháp. Đức Phật dạy còn có Thánh chúng, các Tỳ-kheo khổ hạnh, nên cũng quy y; rồng vâng lời quy y chúng Sa-môn.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79</div><div class="kinh-body">
+<p class="viet">Trong loài súc sinh, rồng ấy là con vật được Phật hóa độ theo về trước tiên.</p>
+<p class="viet">Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
+<p class="viet">* * *</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 79; trích nguyên văn trọn đoạn</span></div></div>
+
+Trong loài súc sinh, rồng ấy là con vật đầu tiên được Phật hóa độ. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.
 
 ## Ý nghĩa
 
@@ -104,4 +134,3 @@ Có thể so với bài Đêm Thành Đạo dựa trên kinh Pāli và Hán khá
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
 - Việt: Kinh Lục Độ Tập. (quyển 7).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,37 +23,66 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Thiền độ vô cực: các chuyện 74–82](/blog/luc-do-tap-kinh-thien-dinh-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Thầy tướng đoán thái tử hoặc làm Chuyển luân vương hoặc làm thầy trời người. Vua xây cung điện ba mùa, đầy kỹ nữ, canh giữ nghiêm ngặt. Năm mười bảy tuổi thái tử vẫn vượt thành ra đi; chư thiên khiến cả nước không hay biết.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 78 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">太子初生，王令師相，師曰：「處國必為飛行皇帝；捐國作沙門者，當為天人師也。」王興三時殿，春夏冬各自異殿，殿有五百妓人，不肥不瘦，長短無訶，顏華鮮明，皆齊桃李，各兼數伎，姿態傾賢，以樂太子。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thái tử sơ sanh, vương lệnh sư tương, sư viết: “Xử quốc tất vi phi hành hoàng đế; quyên quốc tác sa môn giả, đương vi thiên nhân sư dã.” Vương hưng tam thời điện, xuân hạ đông các tự dị điện, điện hữu ngũ bách kỹ nhân, bất phì bất sấu, trường đoản vô ha, nhan hoa tiên minh, giai tề đào lý, các kiêm số kỹ, tư thái khuynh hiền, dĩ lạc thái tử.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 41b24-c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 78 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Lúc thái tử mới sinh, vua bảo thầy xem tướng. Thầy tướngtâu:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78</div><div class="kinh-body">
+<p class="viet">78- Lúc thái tử mới sinh, vua bảo thầy xem tướng. Thầy tướngtâu:</p>
 <p class="viet">-Ở lại trị nước ắt sẽ làm Phi hành hoàng đế, nếu bỏ nước đi làm Sa-môn thì sẽ làm bậc thầy của trời người.</p>
-<p class="viet">Vua cho xây dựng cung điện ba mùa, xuân, hạ, đông, mỗi mùa có một cung điện khác nhau. Mỗi cung điện có năm trăm kỹ nữ, không mập, không gầy, cao thấp hài hòa, nhan sắc tươi sáng đều như đào mận. Mỗi cô đều rành một ít môn nhạc, dáng vẻ dịu hiền, để làm vui thái tử.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Khi thái tử mới sinh, thầy tướng tâu: ở lại trị nước sẽ làm Phi hành hoàng đế, bỏ nước làm Sa-môn sẽ làm thầy của trời người.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh thiền định "như vậy". Chuyện 78 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 78 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">諸天𥜒王，一國無知。所以然者，欲令太子早得佛道。太子棄金輪王七寶之位，忍眾苦度眾生，菩薩禪度無極一心如是。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư thiên 𥜒 vương, nhất quốc vô tri. Sở dĩ nhiên giả, dục lệnh thái tử tảo đắc Phật đạo. Thái tử khí kim luân vương thất bảo chi vị, nhẫn chúng khổ độ chúng sanh, bồ tát thiền độ vô cực nhất tâm như thị.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 41c22-42a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78</div><div class="kinh-body">
+<p class="viet">Vua cho xây dựng cung điện ba mùa, xuân, hạ, đông, mỗi mùa có một cung điện khác nhau. Mỗi cung điện có năm trăm kỹ nữ, không mập, không gầy, cao thấp hài hòa, nhan sắc tươi sáng đều như đào mận. Mỗi cô đều rành một ít môn nhạc, dáng vẻ dịu hiền, để làm vui thái tử. Trước điện, vua cho trồng từng hàng cây ăn quả ngon ngọt, hương hoa thơm phức, xây ao trong sạch, trong có đủ các thứ hoa, các loài chim khác lạ tiếng hót hòa nhau, cửa cung đóngmở tiếng nghe xa đến bốn chục dặm, trung thần vệ sĩ tuần tra không chút lơ là. Các chim báo động như Giao thanh, Uyên ương, có điều gì khác thường là kêu liên tục. Năm mười bảy tuổi, thái tử không kinh điển gì mà không thông thạo, thầy phải quay lại bái phục thọ giáo. Nhà vua cưới vợ cho thái tử, vợ tên Cừu-di, dung nhan như hoa sánh với Thiên nữ. Sức mạnh của thái tử có thể quật ngã một lúc sáu chục con voi lớn. Năm lên mười chín tuổi, thái tử tập hợp hết kỹ nữ của ba cung điện, gồm một ngàn năm trăm người về ở một điện, buộc họ tấu các món kỹ nhạc, khiến họ mệt mỏi ngủ say để tiện bề ra đi. Trời khiến mọi người chơi nhạc đều ngủ say không biết gì. Thái tử lặng nghĩ, nhìn các kỹ nữ giống như người gỗ, xương cốt đều rỗng trông như đốt tre, tay chân rũ xuổng đất, nước mắt, nước mũi chảy ra, miệng trào nước dải hoen bẩn cả má, đầu rối, gối trống.Người tấu nhạc đều mang vòng khuyên ngọc quý lủng lẳng, khi đi đong đưa màu sắc lấp lánh. Hạt châu, chuỗi ngọc, vòng côn đẹp, khéo lụa là thêu hoa văn năm màu trên quần áo vua ban. Các nhạc khí như đàn cầm, đàn sắt, đàn tranh, sáo, kèn, ống tiêu tất cả đều để ; ngổn ngang trên mặt đất. Các chim báo động và đám người bảo vệ đều ngủ cả không biết gì. Thái tử dùng đôi mắt sáng suốt quan sát khắp mọi thân, lại nhìn vợ mình, từ đầu tóc, sọ, xương, răng, móng tay da thịt, máu, mủ, tủy não, gân mạch tim mật, lá lách, thận, gan, phổi, ruột, bao tử, nước mắt, phân, nước tiểu, nước dãi… Bên trong xem như xương khô, bên ngoài trông như bị thịt, tất cả không chút đáng quý, nơi nơi toàn là đồ bất tịnh hôi thối. Thấy đó nhớ lại cũng đủ thấy người buồn nôn, như ngoài mặt trang điểm áo quần lụa là hoa văn sặc sỡ, xông thoa hương thơm mà bên trong thì chứa đầy ; phân, nước tiểu, mủ máu. Người ngu tin cái bày bên ngoài, còn người sáng suốt thì thấy rõ bên trong nên họ lìa xa muôn dặm, hãy còn nhắm mắt lại.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 78 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Ngựa vừa ra khỏi cửa, cửa liền phát ra tiếng động, ngựa nghẹn ngào kêu đau thương, nước mắt chảy quanh má. Chư Thiên giấu vua, cả nước không hay biết, sở dĩ như vậy là muốn cho thái tử sớm được đắc đạo. Thái tử bỏ ngôi vị Kim luân vương bảy báu, chịu các khổ sở để cứu độ chúng sinh. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Vua xây ba cung điện cho ba mùa, mỗi nơi năm trăm kỹ nữ, vườn cây, ao hoa, cửa cung mở đóng vang xa bốn chục dặm, vệ sĩ và chim báo động canh giữ. Thái tử mười bảy tuổi thông hết kinh điển, cưới Cừu-di; mười chín tuổi, Ngài cho kỹ nữ tấu nhạc đến mệt ngủ say. Nhìn họ nằm ngổn ngang như người gỗ, nhạc khí bỏ dưới đất, Ngài quán thân người, kể cả thân vợ, chỉ là xương thịt và đồ bất tịnh; người ngu tin cái bày bên ngoài, người sáng suốt thấy rõ bên trong.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78</div><div class="kinh-body">
+<p class="viet">Thái tử thấy chúng như là huyễn mộng, khó giữ lâu dài được, ở đời tam mượn, ắt sẽ trả về cho chủ, người nằm ngổn ngang giống như thây chết, không có gì vui. Dốc một lòng được thiền, từ thiền tỉnh ra, ngước nhìn sao trời, biết đã nửa đêm, chư Thiên hiện ra đầy bên cạnh, đang chắp tay làm lễ, tung hoa hương, tấu kỹ nhạc, cất lời nguyện vô lượng. Thái tử thấy chư Thiên cúi đầu làm lễ liền nói kinh rằng:</p>
+<p class="viet">-Dâm dật rất ác, khiến người say cuồng. Chê chánh, khen tà, lấy tôi làm sáng. Thế nên chư Phật, Bích-chi, La-hán, chẳng khen là hay, phải mau xa tránh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử thấy tất cả như huyễn mộng, thân là của mượn, người nằm như thây chết, nên dốc lòng được thiền. Tỉnh ra lúc nửa đêm, chư Thiên đầy quanh làm lễ; Ngài nói kinh: dâm dật rất ác khiến người say cuồng, chê chánh khen tà, nên chư Phật, Bích-chi, La-hán bảo phải mau xa tránh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78</div><div class="kinh-body">
+<p class="viet">Suy đi nghĩ lại, bèn gọi Xa-nặc bảo:</p>
+<p class="viet">-Hãy mau thắng ngựa Kiền-trắc.</p>
+<p class="viet">Rồi lại tự nghĩ: “Cửa thành đóng mở, nghe xa đến bốn chục dặm, biết làm sao đây?”. Chư Thiên đều nói:</p>
+<p class="viet">-Kính thưa Thế Tôn, chúng tôi ngăn cửa, khiến nó không động, để người trong cung không biết!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài gọi Xa-nặc thắng ngựa Kiền-trắc, lo cửa thành mở ra sẽ vang xa; chư Thiên thưa sẽ giữ cửa không động để trong cung không ai biết.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78</div><div class="kinh-body">
+<p class="viet">Chân ngựa tuyệt nhiên không nghe một tiếng nhỏ. Thái tử lên ngựa, trăm ức Đế Thích, bốn trăm ức Tứ đại Thiên vương, Trời, Rồng, Quỷ, Thần bay theo dẫn đường. Đường đi bằng phẳng, nhạc trời vịnh ca: “Đấng Vô Thượng lồng lộng. Chúng ta sinh gặp Ngài. Ánh thiêng được thấy rồi. Tiêu diệt lòng trần bẩn. Trọn đời chẳng suy phai. Khổ đau thay tám nạn. Đáng thương phải xa Ngài!”</p>
+<p class="viet">Chư Thiên lại nói:</p>
+<p class="viet">-May mắn thay cho chúng ta gặp Ngài!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78; trích nguyên văn trọn đoạn</span></div></div>
+
+Chân ngựa không phát tiếng; Đế Thích, Tứ đại Thiên vương, Trời, Rồng, Quỷ, Thần bay theo dẫn đường. Nhạc trời ca ngợi Đấng Vô Thượng, chư Thiên mừng được gặp Ngài.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78</div><div class="kinh-body">
+<p class="viet">Ngựa vừa ra khỏi cửa, cửa liền phát ra tiếng động, ngựa nghẹn ngào kêu đau thương, nước mắt chảy quanh má. Chư Thiên giấu vua, cả nước không hay biết, sở dĩ như vậy là muốn cho thái tử sớm được đắc đạo. Thái tử bỏ ngôi vị Kim luân vương bảy báu, chịu các khổ sở để cứu độ chúng sinh.</p>
+<p class="viet">Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
+<p class="viet">* **</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78; trích nguyên văn trọn đoạn</span></div></div>
+
+Ra khỏi cửa thì cửa mới phát tiếng, ngựa nghẹn ngào rơi lệ; chư Thiên giấu vua để thái tử sớm đắc đạo. Thái tử bỏ ngôi Kim luân vương bảy báu, chịu khổ để cứu độ chúng sinh. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.
 
 ## Ý nghĩa
 
@@ -107,4 +136,3 @@ Phiên bản Hán sớm của câu chuyện xuất gia.
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
 - Việt: Kinh Lục Độ Tập. (quyển 7).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

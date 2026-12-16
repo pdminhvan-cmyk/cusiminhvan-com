@@ -23,38 +23,165 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Minh độ vô cực: các chuyện 83–91](/blog/luc-do-tap-kinh-tri-tue-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Hoàng hậu nước Già-la không con, được Đế Thích cho đĩa quả rồi sinh thái tử dung mạo xấu xí nhưng thông minh, sức mạnh. Vợ là Nguyệt Quang chỉ gặp chồng ban đêm; khi thấy mặt thì bỏ đi. Thái tử dùng trí và đức để lấy lại lòng vợ.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 84 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者，遮羅國王嫡后無嗣，王甚悼焉，命曰：『爾歸女宗，以求有嗣之術，還吾不尤也。』后泣辭退，誓命自捐，投隕山險，遂之林藪。天帝釋感曰：『斯王元后，故世吾姉也，今以無嗣捐軀山險。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả, già la quốc vương đích hậu vô tự, vương thậm điệu yên, mạng viết: ‘Nhĩ quy nữ tông, dĩ cầu hữu tự chi thuật, hoàn ngô bất vưu dã.’ Hậu khấp từ thoái, thệ mạng tự quyên, đầu vẫn sơn hiểm, toại chi lâm tẩu. Thiên Đế Thích cảm viết: ‘Tư vương nguyên hậu, cố thế ngô tỷ dã, kim dĩ vô tự quyên khu sơn hiểm.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 46b06-c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 84 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Vua Nước Già-La.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">84- Kinh Vua Nước Già-La.</p>
 <p class="viet">Thuở xưa, vua nước Già-la, vì người chánh hậu không con nối dối, nên rất buồn rầu, ra lệnh:</p>
 <p class="viet">-Bà về bên nhà cha mẹ, tìm phép gì cho có con nối dõi, trở lại đây ta sẽ không làm tội.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Đây là Kinh Vua Nước Già-la. Vua buồn vì chánh hậu không có con nối dõi, bảo bà về nhà cha mẹ tìm cách có con rồi trở lại sẽ không bị tội.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
 <p class="viet">Hoàng hậu khóc lóc từ giã, thề sẽ quyên sinh, bèn gieo mình xuống núi sâu, rớt vào rừng rậm. Trời Đế Thích cảm động, nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Hoàng hậu của vua này đời trước là chị của ta, nay không con nối dõi mà phải bỏ thân nơi núi hiểm.</p>
+<p class="viet">Đế Thích buồn thương, bỗng nhiên hiện xuống, lấy đĩa đầy trái cây đưa cho hoàng hậu, nói:</p>
+<p class="viet">-Này chị, ăn đĩa quả này ắt có con Thánh nối dòng, sẽ là bậc anh hùng thế gian. Nếu nhà vua có nghi ngờ thì lấy đĩa ấy cho xem. Đĩa thần của vua trời này là vật làm chứng tốt nhất.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Hoàng hậu khóc từ giã, gieo mình xuống núi sâu. Đế Thích cảm động vì bà đời trước là chị mình, hiện xuống trao đĩa trái cây, bảo ăn vào sẽ sinh con Thánh, và nếu vua nghi thì đưa đĩa thần ấy làm chứng.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trí tuệ "như vậy". Chuyện 84 kết như sau:
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 84 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">母者，吾母舍妙是。天帝釋者，彌勒是。開士世世憂念眾生拯濟塗炭。菩薩普智度無極行明施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Mẫu giả, ngô mẫu xá diệu thị. Thiên Đế Thích giả, di lặc thị. Khai sĩ thế thế ưu niệm chúng sanh chửng tể đồ thán. Bồ tát phổ trí độ vô cực hành minh thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 47b08-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Nguyên hậu ngẩng đầu lên trời ăn trái cây, bỗng nhiên không thấy Đế Thích ở đó nữa. Bà cảm thấy thân nặng, trở về cung, gặp vua, đem việc ấy thành thật tâu lên đầy đủ. Đủ ngày bà sinh được một hoàng nam, dung mạo xấu xí, trong đời ít thấy, ở tuổi ấu thơ, thái tử đã tỏ ra thông minh biết rộng, mưu trí vượt chúng, sức có thể vật ngã voi, chạy đuổi theo bắt được chim ưng bay, phát tiếng nói ngân vang như sư tử rống, tiếng đồn xa gần, tám phương đều khen ngợi. Nhà vua cưới con gái vua nước bên cạnh cho thái tử; nàng tên là Nguyệt Quang, xinh đẹp đoan chánh, đầy đủ nết tốt trên đời. Sau nàng còn có bảy người em gái cũng rất xinh đẹp. Hoàng hậu sợ Nguyệt Quang không ưa diện mạo của thái tử nên nói dối:</p>
+<p class="viet">-Theo lễ nghi xưa của nước ta, vợ chồng không được gặp nhau lúc ban ngày. Lễ là điều quan trọng, phi không được trái với tục xưa. Nguyệt Quang thưa:</p>
+<p class="viet">-Kính vâng, con không dám quên lời dạy quý báu ấy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 84 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Nếu trước lấy đi mà sau ban cho thì đời sau thọ báo trước nghèo hèn mà sau lớn lên thì giàu sang. Thái tử ấy là thân Ta, người vợ là Câu-di, phụ vương là vua Bạch Tịnh, người mẹ nay là Xá Diệu, mẹ ta; trời Đế Thích là Di-lặc. Bậc Khai sĩ đời đời thương nhớ chúng sinh, dốc cứu vớt họ ra khỏi cảnh lầm than. Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Hoàng hậu ăn trái cây, về cung tâu thật với vua, đủ ngày sinh hoàng nam xấu xí nhưng thông minh, mưu trí, sức vật ngã voi, tiếng như sư tử rống. Vua cưới cho thái tử nàng Nguyệt Quang xinh đẹp, có bảy em gái; hoàng hậu sợ nàng chê chồng nên dối rằng theo lễ xưa vợ chồng không được gặp nhau ban ngày, Nguyệt Quang vâng lời.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Từ đó về sau, thái tử vào ra chưa từng thấy mặt. Thái tử thầm ” nghĩ: “Nước mình cùng bảy nước là thù địch, nếu dùng sức để tranh thì không ổn, muôn dân ta thán, vậy ta phải quyền biến để đem lại yên lành”. Lòng tự suy nghĩ: “Thân tướng ta rất xấu, vợ thấy ắt lánh xa, nàng lánh xa thì thiên hạ an ổn, dân chúng an lành. ”</p>
+<p class="viet">Bèn vui mừng thưa với hoàng hậu xin được gặp vợ một lần để ngắm dung nhan nàng. Hoàng hậu nói:</p>
+<p class="viet">-Diện mạo của con xấu xí, còn vợ con thì dung mạo tươi đẹp, diễm lệ, sánh ngang Thiên nữ, nó mà biết được chắc là bỏ đi ngaythôi, con phải trọn đời cô đổc;Thái tử lại xin, hoàng hậu thương con nên phải chấp nhận theo ý nguyện, đem hoàng phi ra xem ngựa. Thái tử giả làm người chăn, hoàng phi thấy, hỏi:</p>
+<p class="viet">-Người chăn sao mà xấu thế?</p>
+<p class="viet">Hoàng hậu nói:</p>
+<p class="viet">-Đây là người chăn của tiên vương đấy.</p>
+<p class="viet">Sau đó đưa đi xem voi, hoàng phi lại thấy thái tử nên ngờ, nghĩ: “Nơi ta dạo đến đều thấy người này, có lẽ là thái tử chăng?” Bèn thưa với hoàng hậu:-</p>
+<p class="viet">-Xin cho con được thấy mặt thái tử.</p>
+<p class="viet">Hoàng hậu liền quyền biến, bảo anh em đi du hành trong nước. Thái tử cùng quan liêu có đám tùy tùng theo hầu, hoàng hậu và hoàng phi nhìn thấy lòng có chút vui vẻ. Sau đó, lại đi vào khu thượng uyển, thái tử leo lên cây hái trái ném vào lưng vợ, hoàng phi nói:</p>
+<p class="viet">-Đây nhất định là thái tử. Đêm đến, rình lúc thái tử ngủ, hoàng phi lặng lẽ lấy đèn soi thấy được tướng mạo thái tử, hoảng sợ nên bỏ chạy về nước. Hoàng hậu giận nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử nghĩ nước mình có bảy nước thù địch, dùng sức tranh thì muôn dân than oán, nên phải quyền biến; tướng mình xấu, vợ thấy ắt bỏ đi. Ngài xin gặp vợ, giả làm người chăn ngựa, chăn voi, rồi trèo cây ném trái vào lưng nàng; nàng đoán ra, đêm lấy đèn soi thấy tướng mạo thái tử thì hoảng sợ bỏ về nước.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">-Sao lại để cho vợ con bỏ về thế?</p>
+<p class="viet">Thái tử đáp:</p>
+<p class="viet">-Vợ con bỏ đi thì đó là nền tảng cho thiên hạ thái bình, dân chúng trọn đạo nuôi nấng cha mẹ mình.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Hoàng hậu giận trách, thái tử đáp vợ bỏ đi chính là nền tảng cho thiên hạ thái bình, dân được trọn đạo nuôi cha mẹ.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Rồi thái tử vào bái biệt vua cha và hoàng hậu lên đường tìm vợ mình. Đến đất nước của hoàng phi, thái tử giả làm thợ gốm, đi làm đồ gốm thuê. Đồ gốm làm ra đẹp nhất nước, chủ lò gốm thấy đẹp nên mang đến dâng lên vua. Nhà vua được đồ đẹp mừng lắm, ban cho cô gái út, cô bèn đem đến cho các chị mình xem. Nguyệt Quang biết là đồ của chồng mình làm, nên ném xuống đất cho vỡ đi. Thái tử lại vào thành đi nhuộm thuê các thứ vải lụa, chọn lấy một xấp lụa nhuộm thành các thứ đẹp lạ, đầy đủ kỹ thuật tinh xảo, xem ra trên đời ít thấy. Chủ lò nhuộm mừng rỡ lấy làm lạ, lại đem dâng lên vua. Vua lại đẹp lòng, đem đưa cho tám người con gái xem, Nguyệt Quang biết đó là của chồng mình nên bỏ đi không nhìn. Thái tử lại đi làm người nuôi ngựa thuê cho một vị đại thần, nuôikhéo ngựa đã mập lại thuần. Vị đại thần hỏi:</p>
+<p class="viet">-Ngươi còn có tài nghệ nào nữa chăng?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Các món mà một thái quan phải làm, tôi đều biết đầy đủ cả.</p>
+<p class="viet">Vị đại thần bảo chàng làm các món ăn để dâng lên vua. Ăn xong, nhà vua hỏi:</p>
+<p class="viet">-Ai đã làm các món ăn này?</p>
+<p class="viet">Vị đại thần cứ sự thật tâu lên. Vua ra lệnh cho chàng làm thái quan, coi sóc công việc ăn uống của vua. Một hôm, thái tử đem canh vào nội cung dâng cho tám người con gái của vua. Muốn đạt được sự quyền biến, thái tử giả vờ làm đổ canh vào người, các cô gái đều kinh sợ, riêng Nguyệt Quang không thèm ngó đến. Trời Đế Thích hoan hỷ khen:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử từ biệt cha mẹ đi tìm vợ, giả làm thợ gốm, thợ nhuộm làm đồ đẹp dâng vua; Nguyệt Quang biết là của chồng nên ném vỡ, bỏ không nhìn. Ngài nuôi ngựa khéo cho một đại thần, rồi nhận làm thái quan lo ăn uống cho vua; giả làm đổ canh, các cô gái đều sợ, riêng Nguyệt Quang không thèm ngó.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">-Bồ-tát lo cứu độ chúng sinh đến như thế sao! Ta phải quyền biến giúp đỡ.</p>
+<p class="viet">Bèn khiêu khích bảy nước thù địch, tụ hội tại thủ đô của nước hoàng phi, nói với hoàng phi: “Chính ngươi sẽ dứt được gốc tai họa cho hàng triệu dân”.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích khen Bồ-tát lo cứu chúng sinh đến thế, bèn khiêu khích bảy nước thù địch tụ về kinh đô nước hoàng phi, bảo nàng sẽ dứt được gốc họa cho hàng triệu dân.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Rồi hóa làm tờ thư do chính tay phụ vương của Nguyệt Quang viết, đem Nguyệt Quang gả cho bảy nước. Bảy nước đều sắm lễ vật đến kinh đô nước của Nguyệt Quang để rước dâu. Họ gặp gỡ, cùng hỏi thăm nhau đến đây làm gì? Ai cũng trả lời rằng đến để xin cưới người con gái của vua tên Nguyệt Quang. Tranh cãi nhau rối rít, họ đều lấy thư tay của vua đưa ra, rồi cùng lên tiếng oán hận, nói:</p>
+<p class="viet">-Sẽ diệt cả họ của ngươi, việc không thể lầm được!</p>
+<p class="viet">Liền khiến sứ giả trả lại thư, cùng hỏi vặn:</p>
+<p class="viet">-Ông đem một người con gái ra đùa cợt với bảy nước chúng ta, các nước oán hận cùng hưng binh, nước mất ngay hôm nay đấy!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích hóa thư tay của vua cha gả Nguyệt Quang cho cả bảy nước. Bảy vua cùng đến rước dâu, thấy bị lừa thì oán hận, dọa diệt cả họ và hưng binh mất nước.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Vua cha sợ hãi nói: “Họa này lớn quá, chắc do nghiệp từ đời trước gây ra! Bèn gọi Nguyệt Quang bảo:</p>
+<p class="viet">-Con làm vợ người ta, chồng dẫu khôn ngu, lành dữ, tốt xấu, đều do nghiệp từ trước, ai có thể bỏ đi được, mà không trinh nhất, một lòng tận hiếu vâng thờ, lại bỏ chồng trở về nước, để họa đến thế này! Ta nay phải phân thây con ra làm bảy phần, để tạ tội với vua bảy nước.</p>
+<p class="viet">Nguyệt Quang khóc thưa:</p>
+<p class="viet">-Xin cha tha mạng con trong chốc lát, để con tìm người tài trí, ắt có thể đẩy lui được các họa bảy nước ấy…</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua cha sợ, trách con làm vợ không trinh nhất, bỏ chồng về gây họa, định phân thây làm bảy phần tạ tội bảy nước. Nguyệt Quang khóc xin tha chốc lát để tìm người tài trí trừ họa.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Nhà vua liền treo giải:</p>
+<p class="viet">-Ai có thể trừ được họa này, thì sẽ gả Nguyệt Quang và nuôi dưỡng bằng phước lớn.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">-Hãy mau làm đài cao, ta sẽ trừ hết giặc.</p>
+<p class="viet">Đài cao làm xong, thái tử giả bị bệnh, bước một chân nghiêng xuống đất, cần Nguyệt Quang đến cõng thì mới đẩy lui được quânđịch. Nguyệt Quang hoảng hốt, sợ thấy cảnh chém giết, nên phải đỡ nâng thái tử lên đài, chỉ biết đứng sững. Thái tử lớn tiếng gọi vua bảy nước, âm vang chấn động xa như sư tử rống, đem lời Phật dạy mà dẫn dụ:</p>
+<p class="viet">-Làm bậc trời coi sóc muôn dân phải dùng đạo nhân từ, mà nay các ông nổi giận, giận lớn là họa to, hỏa to thì thân mất, hễ mất thân thì mất nước, ấy đều do danh, sắc cả!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua treo giải: ai trừ được họa sẽ được gả Nguyệt Quang. Thái tử bảo dựng đài cao, giả bệnh để Nguyệt Quang cõng lên đài, rồi lớn tiếng gọi bảy vua: làm bậc coi sóc muôn dân phải dùng đạo nhân từ, giận lớn là họa to, mất thân rồi mất nước, đều do danh sắc mà ra.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Binh hùng bảy nước không ai là không ngây người bất động, giây lát sau tỉnh lại, đều muốn trở về nước mình. Thái tử tâu với vua:</p>
+<p class="viet">-Việc hôn nhân không ai bằng các vua này, sao không đem bảy cô con gái gả cho con của bảy vua kia! Có con rể che chở thì nhà vua được an lành, thần dân được vui vẻ, cha mẹ được nuôi dưỡng.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hay thay! Đây là niềm vui lớn!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Bảy đạo binh ngây người, rồi muốn về nước. Thái tử khuyên vua gả bảy cô con gái cho con bảy vua để có con rể che chở, nước an dân vui; vua khen hay.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Bèn gọi bảy vua đến đem bảy cô con gái gả cho. Tám chàng rể dâng lễ hậu hỹ, vua tôi hớn hở. Đến lúc đó vua và thần dân mới biết thái tử là chồng cũ của Nguyệt Quang. Vua liền tuyển chọn quan hiền, võ sĩ theo hầu, mọi người đều trở về nước. Chín nước đều hòa bình an ổn, dân chúng múa hát, thảy đều ca ngợi.</p>
+<p class="viet">-Trời giáng xuống làm cha ta! Phàm là Thánh nhân quyền biến thì chẳng phải người phàm biết được! Nay đức tụ công thành, vậy mới rõ ràng, không chê bai.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Bảy vua nhận gả, vua tôi hớn hở, lúc ấy mới biết thái tử là chồng cũ của Nguyệt Quang. Chín nước hòa bình, dân múa hát; Nguyệt Quang khen Thánh nhân quyền biến người phàm không biết được.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Trở về nước chừng hơn một năm, vua cha băng hà, thái tử thay ngôi cha đại xá các tội, đem năm giới, sáu độ, tám trai, mười thiệngiáo hóa muôn dân, tai họa đều dứt, nước giàu dân an, nền đạo hóa lớn lưu hành, mọi người đều phụng thờ ba ngôi báu, đức lớn phước về, các bệnh đều tiêu diệt, dung mạo thái tử trở nên rực rỡ, đẹp hơn cả hoa đào. Sở dĩ như vậy là vì thọ mạng đời trước của Bồ-tát. Vợ chồng đều cùng đi cày, một hôm sai vợ về lấy cơm, trông thấy vợ trở lại, cùng đi với một vị Bích-chi-phật, khuất sau sườn núi, lâu mà không thấy đến. Lòng sinh nghi ngờ, nổi giận cầm cây muốn đi đến đánh. Tới nơi, thấy vợ mình đang lấy phần cơm cúng dường vị Sa- môn, rồi lui lại chắp tay đứng. Vị Sa-môn ăn xong, ném bát lên hư không, bát phát ra ánh sáng chói lòa, rồi bay đi mất. Lòng người chồng vừa xấu hổ, vừa hối hận, nghĩ: “Vợ mình có đức mới gặp được bậc đáng tôn kính ấy! Còn mình quá ngu chắc sẽ bị họa”. Liền gọi vợ nói:</p>
+<p class="viet">-Phước cúng dường của nàng ta sẽ chung với, phần cơm còn lại hai ta cùng ăn, xin nàng chớ giận!</p>
+<p class="viet">Đến khi mạng chung, mỗi người đều sinh vào gia đình vương giả, người vợ có lòng thuần từ bố thí nên sinh ra đã đoan chánh. Còn người chồng, trước giận dữ, nhưng sau thì có lòng Từ, nên mới sinh thì xấu xí mà sau thì đẹp đẽ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Về nước hơn một năm, vua cha băng, thái tử lên ngôi, đem năm giới, sáu độ, tám trai, mười thiện giáo hóa, nước giàu dân an, dung mạo vua trở nên rực rỡ. Đời trước hai vợ chồng đi cày, vợ đem phần cơm cúng một vị Bích-chi-phật; chồng nghi ngờ cầm gậy định đánh, thấy bát bay lên phát sáng thì hối hận, xin chung phước. Vì vậy vợ sinh ra đã đoan chánh, chồng mới sinh thì xấu mà sau thì đẹp.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Hễ con người tạo nghiệp, trước ban cho sau lấy lại, thì đời sau lúc mới sinh ra thì giàu có nhưng lớn lên thì nghèo khổ. Nếu trước lấy đi mà sau ban cho thì đời sau thọ báo trước nghèo hèn mà sau lớn lên thì giàu sang. Thái tử ấy là thân Ta, người vợ là Câu-di, phụ vương là vua Bạch Tịnh, người mẹ nay là Xá Diệu, mẹ ta; trời Đế Thích là Di-lặc. Bậc Khai sĩ đời đời thương nhớ chúng sinh, dốc cứu vớt họ ra khỏi cảnh lầm than.</p>
+<p class="viet">Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy: trước cho sau lấy lại thì đời sau trước giàu sau nghèo; trước lấy sau cho thì trước nghèo sau giàu. Thái tử là thân Ngài, vợ là Câu-di, vua cha là vua Bạch Tịnh, mẹ là Xá Diệu, Đế Thích là Di-lặc. Trí tuệ độ vô cực của Bồ-tát luôn sáng suốt như vậy.
 
 ## Ý nghĩa
 
@@ -156,4 +283,3 @@ Tương đương truyện Kusa; trí tuệ và đức hạnh quý hơn dung mạ
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
 - Việt: Kinh Lục Độ Tập. (quyển 8).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -22,41 +22,94 @@ Sau câu chuyện [Đề-bà-đạt-đa và Long nữ](/blog/phap-hoa-12-pham-de
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Lời thệ của hai vạn Bồ-tát
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Khởi sức nhẫn lớn - T262 phẩm 13</div><div class="kinh-body">
-<p class="han">爾時藥王菩薩摩訶薩及大樂說菩薩摩訶薩，與二萬菩薩眷屬俱，皆於佛前作是誓言：唯願世尊不以為慮。我等於佛滅後，當奉持、讀誦、說此經典。後惡世眾生，善根轉少，多增上慢，貪利供養，增不善根，遠離解脫。雖難可教化，我等當起大忍力，讀誦此經，持說、書寫、種種供養，不惜身命。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời dược vương Bồ-tát ma-ha-tát cập đại lạc thuyết Bồ-tát ma-ha-tát, dữ nhị vạn Bồ-tát quyến thuộc câu, giai ư Phật tiền tác thị thệ ngôn: Duy nguyện Thế Tôn bất dĩ vi lự. Ngã đẳng ư Phật diệt hậu, đương phụng trì, độc tụng, thuyết thử kinh điển. Hậu ác thế chúng sinh, thiện căn chuyển thiểu, đa tăng thượng mạn, tham lợi cúng dưỡng, tăng bất thiện căn, viễn ly giải thoát. Tuy nan khả giáo hóa, ngã đẳng đương khởi đại nhẫn lực, độc tụng thử kinh, trì thuyết, thư tả, chủng chủng cúng dưỡng, bất tích thân mạng.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Dược Vương Đại Bồ tát và Ngài Đại Nhạo Thuyết Bồ tát Ma ha tát cùng chung với quyến thuộc hai muôn vị Bồ tát đều ở trước Phật nói lời thệ rằng:</p>
 <p class="viet">Cúi mong Đức Thế Tôn chớ lo, sau khi Phật diệt độ chúng con sẽ phụng trì đọc tụng nói kinh điển này, đời ác sau, chúng sanh căn lành càng ít, nhiều kẻ tăng thượng mạn tham lợi dưỡng cúng dường, thêm lớn căn chẳng lành, xa lìa đạo giải thoát, dầu khó có thể giáo hóa, chúng con sẽ khởi sức nhẫn lớn đọc tụng kinh này, thọ trì giải nói biên chép, dùng các món cúng dường cho đến chẳng tiếc thân mạng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 35c28-36a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-13-tri/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
 
-Mô tả "đời ác" ở đây quen thuộc với kinh Pali: trong AN 5.79-80, Đức Phật báo trước những hiểm họa tương lai - Tỳ-kheo ham y bát tốt, ưa sống gần làng, ham danh lợi, khiến Chánh pháp suy. Lời đáp của các Bồ-tát không phải là than phiền mà là "khởi sức nhẫn lớn" (<span class="han">起大忍力</span>). Nhẫn ở đây không thụ động; nó là sức chịu đựng có trí tuệ, để tiếp tục làm điều đúng khi hoàn cảnh không thuận.
+Ngài Dược Vương và Ngài Đại Nhạo Thuyết cùng hai muôn Bồ tát quyến thuộc thệ trước Phật: sau khi Phật diệt độ, dù đời ác chúng sanh ít căn lành, nhiều tăng thượng mạn, tham lợi dưỡng, khó giáo hóa, các vị sẽ khởi sức nhẫn lớn để thọ trì, đọc tụng, giải nói, biên chép kinh này, chẳng tiếc thân mạng.
 
-## Di mẫu Đại Ái Đạo được thọ ký
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Nhứt Thiết Chúng Sanh Hỷ Kiến - T262 phẩm 13</div><div class="kinh-body">
-<p class="han">於時世尊告憍曇彌：何故憂色而視如來，汝心將無謂我不說汝名，授阿耨多羅三藐三菩提記耶？憍曇彌！我先總說一切聲聞皆已授記，今汝欲知記者，將來之世，當於六萬八千億諸佛法中為大法師，及六千學、無學比丘尼俱為法師。汝如是漸漸具菩薩道，當得作佛，號一切眾生喜見如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thời Thế Tôn cáo kiêu đàm di: Hà cố ưu sắc nhi thị Như Lai, nhữ tâm tương vô vị ngã bất thuyết nhữ danh, thụ A-nậu-đa-la Tam-miệu Tam-bồ-đề ký da? Kiêu đàm di! Ngã tiên tổng thuyết nhất thiết Thanh văn giai dĩ thụ ký, kim nhữ dục tri ký giả, tương lai chi thế, đương ư lục vạn bát thiên ức chư Phật pháp trung vi đại pháp sư, cập lục thiên học, vô học Tỳ-kheo-ni câu vi pháp sư. Nhữ như thị tiệm tiệm cụ Bồ-tát đạo, đương đắc tác Phật, hiệu nhất thiết chúng sinh hỷ kiến Như Lai, ưng cúng, chính biến tri, minh hành túc, thiện thệ, thế gian giải, vô thượng sĩ, điều ngự trượng phu, thiên nhân sư, Phật, Thế Tôn.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
+<p class="viet">Lúc đó, trong chúng có năm trăm vị A la hán đã được thọ ký đồng bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng tự thệ nguyện ở nơi cõi khác rộng nói kinh này.</p>
+<p class="viet">Lại có bậc học và Vô học tám nghìn người đã được thọ ký đồng từ chỗ ngồi đứng dậy, chấp tay hướng về phía Phật nói lời thệ rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng sẽ ở cõi khác rộng nói kinh này.</p>
+<p class="viet">Vì sao? Vì người trong nước Ta Bà nhiều điều tệ ác, ôm lòng tăng thượng mạn, công đức cạn mỏng, giận hờn, tà vạy tâm không chơn thật. Khi đó, dì của Phật là Đại Ái Đạo Tỳ kheo ni cùng chung với bậc Hữu học và Vô học Tỳ kheo ni sáu nghìn người đồng từ chỗ ngồi đứng dậy chấp tay chiêm ngưỡng dung nhan của Phật mắt chẳng tạm rời.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Năm trăm A la hán và tám nghìn vị Hữu học, Vô học đã được thọ ký cũng thệ sẽ rộng nói kinh này ở cõi khác, vì người cõi Ta Bà nhiều tệ ác, tăng thượng mạn, công đức mỏng, tâm không chơn thật. Khi ấy dì của Phật là Đại Ái Đạo Tỳ kheo ni cùng sáu nghìn Tỳ kheo ni đứng dậy chắp tay, nhìn Phật không rời mắt.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
 <p class="viet">Bấy giờ, Thế Tôn bảo Kiều Đàm Di:</p>
 <p class="viet">Cớ chi có sắc buồn mà nhìn Như Lai, tâm ngươi toan không cho rằng ta chẳng nói đến tên ngươi, để thọ ký thành Vô thượng Chánh đẳng Chánh giác ư?</p>
 <p class="viet">Kiều Đàm Di! Ta trước tổng nói tất cả Thanh văn đều đã được thọ ký, nay ngươi muốn biết thọ ký đó, đời tương lai sau ngươi sẽ ở trong Pháp hội của sáu muôn tám nghìn ức Đức Phật làm vị đại Pháp sư và sáu nghìn vị Hữu học, Vô học Tỳ kheo ni đều làm Pháp sư. Ngươi lần lần đủ đạo hạnh Bồ tát như thế sẽ được thành Phật hiệu là Nhứt Thiết Chúng Sanh Hỷ Kiến Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 36a14-a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-13-tri/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Kiều Đàm Di! Đức Nhứt Thiết Chúng Sanh Hỷ Kiến Phật đó và sáu nghìn Bồ Tát tuần tự thọ ký được đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
 
-Mahāpajāpatī Gotamī là người nuôi nấng Thái tử sau khi hoàng hậu Māyā mất, và là vị Tỳ-kheo-ni đầu tiên; Luật tạng Pali (Cullavagga 10) và AN 8.51 ghi lại việc Thánh ni xin xuất gia. Chi tiết Đức Phật nhận ra "sắc buồn" của Thánh ni rất nhân bản: Thánh ni nghĩ mình bị bỏ sót. Lời đáp "Ta trước đã tổng nói tất cả Thanh văn đều được thọ ký" nhắc rằng không ai bị loại trừ - nhưng Ngài vẫn gọi tên riêng từng người. Ngay sau đó Da-du-đà-la, mẹ của [La-hầu-la](/tra-cuu/rahula/), cũng được thọ ký.
+Thế Tôn hỏi Kiều Đàm Di có phải buồn vì nghĩ mình chưa được nêu tên thọ ký. Ngài nói trước đã thọ ký chung cho Thanh văn, nay thọ ký riêng: bà sẽ làm đại Pháp sư trong pháp hội của sáu muôn tám nghìn ức Đức Phật, rồi thành Phật hiệu Nhứt Thiết Chúng Sanh Hỷ Kiến Như Lai; sáu nghìn Tỳ kheo ni cũng làm Pháp sư và lần lượt được thọ ký.
 
-## Mặc giáp nhẫn nhục
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Kệ hai mươi câu thệ - T262 phẩm 13</div><div class="kinh-body">
-<p class="han">唯願不為慮，於佛滅度後，恐怖惡世中，我等當廣說。有諸無智人，惡口罵詈等，及加刀杖者，我等皆當忍。惡世中比丘，邪智心諂曲，未得謂為得，我慢心充滿。或有阿練若，納衣在空閑，自謂行真道，輕賤人間者。貪著利養故，與白衣說法，為世所恭敬，如六通羅漢。是人懷惡心，常念世俗事，假名阿練若，好出我等過，而作如是言：此諸比丘等，為貪利養故，說外道論議；自作此經典，誑惑世間人，為求名聞故，分別於是經。常在大眾中，欲毀我等故，向國王大臣，婆羅門居士，及餘比丘眾，誹謗說我惡，謂是邪見人，說外道論議。我等敬佛故，悉忍是諸惡。為斯所輕言，汝等皆是佛，如此輕慢言，皆當忍受之。濁劫惡世中，多有諸恐怖，惡鬼入其身，罵詈毀辱我。我等敬信佛，當著忍辱鎧，為說是經故，忍此諸難事。我不愛身命，但惜無上道，我等於來世，護持佛所囑，世尊自當知。濁世惡比丘，不知佛方便，隨宜所說法，惡口而顰蹙，數數見擯出，遠離於塔寺。如是等眾惡，念佛告勅故，皆當忍是事。諸聚落城邑，其有求法者，我皆到其所，說佛所囑法。我是世尊使，處眾無所畏，我當善說法，願佛安隱住。我於世尊前，諸來十方佛，發如是誓言，佛自知我心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Duy nguyện bất vi lự, ư Phật diệt độ hậu, khủng bố ác thế trung, ngã đẳng đương quảng thuyết. Hữu chư vô trí nhân, ác khẩu mạ lị đẳng, cập gia đao trượng giả, ngã đẳng giai đương nhẫn. Ác thế trung Tỳ-kheo, tà trí tâm siểm khúc, vị đắc vị vi đắc, ngã mạn tâm sung mãn. Hoặc hữu a luyện nhược, nạp y tại không nhàn, tự vị hành chân đạo, khinh tiện nhân gian giả. Tham trước lợi dưỡng cố, dữ bạch y thuyết pháp, vi thế sở cung kính, như lục thông la hán. Thị nhân hoài ác tâm, thường niệm thế tục sự, giả danh a luyện nhược, hảo xuất ngã đẳng quá, nhi tác như thị ngôn: Thử chư Tỳ-kheo đẳng, vi tham lợi dưỡng cố, thuyết ngoại đạo luận nghị; tự tác thử kinh điển, cuống hoặc thế gian nhân, vị cầu danh văn cố, phân biệt ư thị kinh. Thường tại đại chúng trung, dục hủy ngã đẳng cố, hướng quốc vương đại thần, bà la môn cư sĩ, cập dư Tỳ-kheo chúng, phỉ báng thuyết ngã ác, vị thị tà kiến nhân, thuyết ngoại đạo luận nghị. Ngã đẳng kính Phật cố, tất nhẫn thị chư ác. Vi tư sở khinh ngôn, nhữ đẳng giai thị Phật, như thử khinh mạn ngôn, giai đương nhẫn thọ chi. Trược kiếp ác thế trung, đa hữu chư khủng bố, ác quỷ nhập kỳ thân, mạ lị hủy nhục ngã. Ngã đẳng kính tín Phật, đương trước nhẫn nhục khải, vi thuyết thị kinh cố, nhẫn thử chư nan sự. Ngã bất ái thân mạng, đãn tích vô thượng đạo, ngã đẳng ư lai thế, hộ trì Phật sở chúc, Thế Tôn tự đương tri. Trược thế ác Tỳ-kheo, bất tri Phật phương tiện, tùy nghi sở thuyết pháp, ác khẩu nhi tần xúc, số số kiến bấn xuất, viễn ly ư tháp tự. Như thị đẳng chúng ác, niệm Phật cáo sắc cố, giai đương nhẫn thị sự. Chư tụ lạc thành ấp, kỳ hữu cầu pháp giả, ngã giai đáo kỳ sở, thuyết Phật sở chúc pháp. Ngã thị Thế Tôn sử, xứ chúng vô sở úy, ngã đương thiện thuyết pháp, nguyện Phật an ổn trụ. Ngã ư Thế Tôn tiền, chư lai thập phương Phật, phát như thị thệ ngôn, Phật tự tri ngã tâm.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
+<p class="viet">Bấy giờ, mẹ của La Hầu La là bà Da Du Đà LA Tỳ kheo ni nghĩ rằng:</p>
+<p class="viet">Thế Tôn ở nơi trong hội thọ ký riêng chẳng nói đến tên tôi.</p>
+<p class="viet">Phật bảo bà Da Du Đà La:</p>
+<p class="viet">Ngươi ở đời sau trong Pháp hội của trăm nghìn muôn ức Đức Phật, tu hạnh Bồ tát, làm vị đại Pháp sư, lần lần đầy đủ Phật đạo ở trong cõi Thiện Quốc sẽ được thành Phật hiệu là Cụ Túc Thiên Vạn Quang Tướng Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Phật sống lâu vô lượng vô số kiếp.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Mẹ của La Hầu La là Da Du Đà La Tỳ kheo ni nghĩ mình chưa được nêu tên. Phật thọ ký bà sẽ tu hạnh Bồ tát trong pháp hội của trăm nghìn muôn ức Đức Phật, thành Phật ở cõi Thiện Quốc hiệu Cụ Túc Thiên Vạn Quang Tướng Như Lai, sống lâu vô số kiếp.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
+<p class="viet">Lúc đó bà Đại Ái Đạo Tỳ kheo ni và bà Da Du Đà LA Tỳ kheo ni cùng cả quyến thuộc đều rất vui mừng được việc chưa từng có, liền ở trước Phật mà nói kệ rằng:</p>
+<p class="viet">Đấng Thế Tôn Đạo sư<br>Làm an ổn trời người<br>Chúng con nghe thọ ký<br>Lòng an vui đầy đủ.</p>
+<p class="viet">Các vị Tỳ kheo ni nói kệ đó rồi, bạch Phật rằng:</p>
+<p class="viet">Chúng con cũng có thể ở cõi nước phương khác rộng tuyên nói kinh này.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai vị Tỳ kheo ni cùng quyến thuộc vui mừng nói kệ: nghe thọ ký, lòng an vui đầy đủ; rồi thưa cũng sẽ rộng nói kinh này ở cõi nước phương khác.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn nhìn tám mươi muôn ức na do tha vị Đại Bồ tát, các vị Bồ tát đó đều là bậc Bất thối chuyển, Chuyển pháp luân bất thối được các pháp tổng trì, liền từ chỗ ngồi đứng dậy, đến trước Phật một lòng chấp tay mà nghĩ rằng:</p>
+<p class="viet">Nếu Đức Thế Tôn dạy bảo chúng ta nói kinh này, thời chúng ta sẽ như là Phật dạy rộng tuyên nói pháp này.</p>
+<p class="viet">Các vị đó lại nghĩ:</p>
+<p class="viet">Nay Đức Phật yên lặng chẳng thấy dạy bảo, chúng ta phải làm thế nào?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn nhìn tám mươi muôn ức na do tha Đại Bồ tát bậc Bất thối chuyển; các vị đứng dậy chắp tay, nghĩ nếu Phật bảo thì sẽ rộng nói kinh này, nhưng Phật đang yên lặng thì phải làm sao.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
+<p class="viet">Lúc đó, các vị Bồ Tát kính thuận ý của Phật, và muốn tự thỏa mãn bổn nguyện, bèn ở trước Phật nói lớn tiếng mà phát lời thệ rằng:</p>
+<p class="viet">Thế Tôn, sau khi Như Lai diệt độ, chúng con đi giáp vòng qua lại khắp mười phương thế giới hay khiến chúng sanh biên chép kinh này, thọ trì, đọc tụng, giải nói nghĩa lý, nghĩ nhớ chơn chánh, đúng như pháp mà tu hành, như thế đều là sức oai thần của Phật.</p>
+<p class="viet">Cúi mong Đức Thế Tôn ở phương khác xa giữ gìn cho.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Kính thuận ý Phật và để thỏa bổn nguyện, các vị lớn tiếng thệ: sau khi Như Lai diệt độ, sẽ đi khắp mười phương khiến chúng sanh biên chép, thọ trì, đọc tụng, giải nói và tu hành đúng pháp, đều nhờ oai thần của Phật; xin Thế Tôn ở phương khác hộ trì.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
+<p class="viet">Tức thời các vị Bồ tát đều đồng tiếng mà nói kệ rằng:</p>
 <p class="viet">Cúi mong Phật chớ lo<br>Sau khi Phật diệt độ<br>Trong đời ác ghê sợ<br>Chúng con sẽ rộng nói.<br>Có những người vô trí<br>Lời ác mắng rủa thảy<br>Và dao gậy đánh đập<br>Chúng con đều phải nhẫn.<br>Tỳ kheo trong đời ác<br>Trí tà lòng dua vạy<br>Chưa được nói đã được<br>Lòng ngã mạn dẫy đầy,<br>Hoặc người mặc áo nạp<br>Lặng lẽ ở chỗ vắng<br>Tự nói tu chơn đạo<br>Khinh rẻ trong nhân gian<br>Vì ham ưa danh lợi<br>Nói pháp cho bạch y<br>Được người đời cung kính<br>Như lục thông La hán<br>Người đó ôm lòng ác<br>Thường nghĩ việc thế tục<br>Giả danh A luyện nhã<br>Ưa nói lỗi chúng con<br>Mà nói như thế này<br>Các bọn Tỳ kheo này<br>Vì lòng tham lợi dưỡng<br>Nói luận nghĩa ngoại đạo<br>Tự làm kinh điển đó<br>Dối lầm người trong đời<br>Vì muốn cầu danh tiếng<br>Mà giải nói kinh đó<br>Thường ở trong đại chúng<br>Vì muốn phá chúng con<br>Đến quốc vương, quan lớn<br>Bà la môn, cư sĩ<br>Và chúng Tỳ kheo khác<br>Chê bai nói xấu con<br>Đó là người tà kiến<br>Nói luận nghĩa ngoại đạo<br>Chúng con vì kính Phật<br>Đều nhẫn các ác đó<br>Bị người đó khinh rằng<br>Các ngươi đều là Phật<br>Lời khinh mạn dường ấy<br>Đều sẽ nhẫn thọ đó.<br>Trong đời ác kiếp trược<br>Nhiều các sự sợ sệt<br>Quỷ dữ nhập thân kia<br>Mắng rủa hủy nhục con<br>Chúng con kính tin Phật<br>Sẽ mặc giáp nhẫn nhục<br>Vì để nói kinh này<br>Nên nhẫn các việc khó,<br>Con chẳng mến thân mạng<br>Chỉ tiếc đạo vô thượng.<br>Chúng con ở đời sau<br>Hộ trì lời Phật dặn<br>Thế Tôn tự nên biết<br>Tỳ kheo đời ác trược<br>Chẳng biết Phật phương tiện<br>Tùy cơ nghi nói pháp<br>Chau mày nói lời ác<br>Luôn luôn bị xua đuổi<br>Xa rời nơi chùa tháp<br>Các điều ác như thế<br>Nhớ lời Phật dặn bảo<br>Đều sẽ nhẫn việc đó<br>Các thành ấp xóm làng<br>Kia có người cầu pháp<br>Con đều đến chỗ đó<br>Nói pháp của Phật dặn.<br>Con là sứ của Phật<br>Ở trong chúng không sợ<br>Con sẽ khéo nói pháp<br>Xin Phật an lòng ở<br>Con ở trước Thế Tôn<br>Mười phương Phật đến nhóm<br>Phát lời thệ như thế<br>Phật tự rõ lòng con.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 36b21-37a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-13-tri/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 13; trích nguyên văn trọn đoạn</span></div></div>
 
-Bài kệ vẽ chân dung khá sắc nét của những người tu giả: "giả danh A-luyện-nhã", "chưa được nói đã được", "vì ham danh lợi nói pháp cho bạch y". Đó cũng là lời cảnh tỉnh cho chính người đọc. Hình ảnh "mặc giáp nhẫn nhục" (<span class="han">著忍辱鎧</span>) tương ứng với lời dạy trong [Kinh Ví dụ cái cưa (MN 21)](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/) và trong Pháp Cú: "Nhẫn nhục là khổ hạnh tối thượng" (Dhp 184). Câu "con chẳng mến thân mạng, chỉ tiếc đạo vô thượng" (<span class="han">我不愛身命，但惜無上道</span>) là một trong những câu được thuộc lòng nhiều nhất của kinh Pháp Hoa.
+Kệ của các Bồ tát: trong đời ác sẽ nhẫn chịu lời mắng rủa, dao gậy; nhẫn những Tỳ kheo tà trí, ngã mạn, giả làm A luyện nhã, vì danh lợi mà vu cho các vị nói luận ngoại đạo trước vua quan, cư sĩ; nhẫn cả bị xua đuổi xa chùa tháp. Các vị mặc giáp nhẫn nhục, không tiếc thân mạng, chỉ tiếc đạo vô thượng; làm sứ của Phật, đến nơi có người cầu pháp để nói pháp, và xin Phật an lòng.
 
 ## Ý nghĩa
 

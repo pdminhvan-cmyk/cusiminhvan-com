@@ -23,36 +23,55 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Bồ-tát làm thiên vương đi khắp nơi dạy người làm thiện; Điều-đạt làm thiên ma đi dạy người buông thả, bảo làm ác không bị họa. Hai bên gặp nhau, đối đáp. Kinh kết: ở chỗ sang quý mà lòng ác không bằng ở ba đường ác mà nhớ một lời Phật dạy.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69</div><div class="kinh-body">
+<p class="viet">69- Kinh Điều-đạt Dạy Người Làm Ác.</p>
+<p class="viet">Thuở xưa có vị Bồ-tát ở ngôi thiên vương, giữ hạnh tinh chuyên, chí tiến như nước chảy, mỗi lần đến ngày trai, cỡi ngựa đi tuần du bốn phương, tuyên giảng nghĩa lý sâu xa của kinh Phật, giáo hóa chúng sinh, tiêu trừ những lầm lỗi nhơ bẩn, khiến họ tôn sùng đạo giáo quý của Đức Như Lai ứng Nghi Chánh Chân Giác, bậc trời trong các trời, vua trong các Thánh, lìa bỏ gốc các khổ trong ba đường.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 69 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，位為天王，精存微行，志進若流，每到齋日，乘于馬車巡四天下，宣佛奧典開化眾生，消其瑕穢，令崇如來、應儀、正真覺、天中之天、眾聖中王、道教之尊，可離三塗眾苦之原。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, vị vi thiên vương, tinh tồn vi hành, chí tiến nhược lưu, mỗi đáo trai nhật, thừa vu mã xa tuần tứ thiên hạ, tuyên Phật ảo điển khai hoa chúng sanh, tiêu kỳ hà uế, lệnh sùng Như Lai, ưng nghi, chánh chân giáo, thiên trung chi thiên, chúng thánh trung vương, đạo giáo chi tôn, khả ly tam đồ chúng khổ chi nguyên.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 36c29-37a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+Đây là Kinh Điều-đạt Dạy Người Làm Ác. Bồ-tát làm thiên vương tinh chuyên, mỗi ngày trai cưỡi ngựa đi bốn phương giảng kinh Phật, giúp chúng sinh trừ lỗi, tôn sùng đạo của Như Lai.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 69 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Điều-đạt Dạy Người Làm Ác.</p>
-<p class="viet">Thuở xưa có vị Bồ-tát ở ngôi thiên vương, giữ hạnh tinh chuyên, chí tiến như nước chảy, mỗi lần đến ngày trai, cỡi ngựa đi tuần du bốn phương, tuyên giảng nghĩa lý sâu xa của kinh Phật, giáo hóa chúng sinh, tiêu trừ những lầm lỗi nhơ bẩn, khiến họ tôn sùng đạo giáo quý của Đức Như Lai ứng Nghi Chánh Chân Giác, bậc trời trong các trời, vua trong các Thánh, lìa bỏ gốc các khổ trong ba</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69</div><div class="kinh-body">
+<p class="viet">Điều-đạt khi ấy cũng làm vua trời trong cõi Ma, đi khắp bốn cõi thiên hạ dạy người làm ác, tùy theo ý muốn, không có quả báo ương họa nơi Thái sơn. Trên đường đi gặp Bồ-tát, Điều-đạt hỏi:</p>
+<p class="viet">-Ông đi đâu vậy?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Đi dạy dân thờ Phật, tu tập theo đức của bậc Thánh cao tột.</p>
+<p class="viet">Điều-đạt nói:</p>
+<p class="viet">-Ta dạy dân buông thả, theo dục, đời sau không họa, làm thiện nhọc chí không ích gì cho mình.</p>
+<p class="viet">Bồ-tát nói:</p>
+<p class="viet">-Ngươi tránh đường cho ta!</p>
+<p class="viet">Điều-đạt đáp:</p>
+<p class="viet">-Ông làm thiện giống như vàng bạc, ta làm ác giống như gang sắt, gang sắt có thể cắt được vàng bạc, chứ vàng bạc không thể cắt được gang sắt. Ông không bỏ đường ấy, ta sẽ chém đầu ông!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 69 kết như sau:
+Điều-đạt làm vua trời cõi Ma, đi khắp nơi dạy người làm ác tùy ý, bảo không có quả báo. Gặp nhau trên đường, Điều-đạt nói làm thiện chỉ nhọc chí vô ích; Bồ-tát bảo tránh đường, Điều-đạt nói thiện như vàng bạc, ác như gang sắt, gang sắt cắt được vàng bạc, và dọa chém đầu.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 69 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「教人行善天王者，吾身是也。導人為惡魔天者，調達是。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Giáo nhân hành thiện thiên vương giả, ngô thân thị dã. Đạo nhân vi ác ma thiên giả, điệu đạt thị. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 37a14-a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 69 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Thiên vương dạy người làm thiện là thân Ta, còn Thiên ma dắt người làm ác là Điều-đạt. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69</div><div class="kinh-body">
+<p class="viet">Điều-đạt làm ác càng nhiều lên, thành họa, phải vào ngục Thái sơn ngay khi còn sống.</p>
+<p class="viet">Phàm người làm ác, sau khi chết đều bị đọa vào ba đường. Trong ba đường mà dốc làm lành, thì không ai là không sinh lên cõi trời. Tuy ở chỗ sang quý mà ôm lòng ác dữ không bằng ở nơi ba đường mà nhớ một lời Phật dạy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69; trích nguyên văn trọn đoạn</span></div></div>
+
+Điều-đạt làm ác càng nhiều nên còn sống đã vào ngục Thái Sơn. Kinh dạy người làm ác chết đọa ba đường, còn ở ba đường mà dốc làm lành thì sinh lên trời; ở chỗ sang quý mà ôm lòng ác không bằng ở ba đường mà nhớ một lời Phật dạy.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Thiên vương dạy người làm thiện là thân Ta, còn Thiên ma dắt người làm ác là Điều-đạt.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<p class="viet">* **</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: thiên vương dạy thiện là thân Ngài, Thiên ma dạy ác là Điều-đạt. Chuyện kết: Bồ-tát luyện chí độ vô cực, luôn tinh tấn như vậy.
 
 ## Ý nghĩa
 
@@ -107,4 +126,3 @@ Một cuộc đối thoại thiện ác khá trực diện.
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,36 +23,74 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Nhẫn nhục độ vô cực: các chuyện 42–54](/blog/luc-do-tap-kinh-nhan-nhuc-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một Phạm chí lỡ uống nước ao của người khác không xin phép, tự xin vua trị tội. Vua bận việc quên mất, để vị ấy chờ đói khát sáu ngày trong vườn ngự. Kinh giải thích sáu năm khổ hạnh của Đức Phật về sau là quả của sáu ngày lơ đãng ấy.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 53 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大國王，歸命三尊具奉十善，德被遐邇靡不承風，兵刃不施，牢獄無有，風雨時節國豐民富，四表康休，路無怨嗟，華偽小書舉國絕口，六度真化靡人不誦。時有梵志，執操清淨，閑居山林不豫流俗，唯德是務。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại quốc vương, quy mạng tam tôn cụ phụng thập thiện, đức bị hà nhĩ my bất thừa phong, binh nhận bất thí, lao ngục vô hữu, phong vũ thời tiết quốc phong dân phú, tứ biểu khang hưu, lộ vô oán ta, hoa nguỵ tiểu thư cử quốc tuyệt khẩu, lục độ chân hoa my nhân bất tụng. Thời hữu phạn chí, chấp thao thanh tịnh, nhàn cư sơn lâm bất dự lưu tục, duy đức thị vụ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 30a11-b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 53 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Sáu Năm Nhịn Đói Trả Xong Tội.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53</div><div class="kinh-body">
+<p class="viet">53- Kinh Sáu Năm Nhịn Đói Trả Xong Tội.</p>
 <p class="viet">Thuở xưa, Bồ-tát làm vua nước lớn, quy kính ba ngôi báu, phụng giữ đủ mười điều thiện, đức bao trùm gần xa, không ai là không thuận theo. Binh đao không dấy, lao ngục không có, gió mưa đúng thời, nước mạnh dân giàu, bốn phương bình an, trên đường không lời ta thán. Sách tà nhảm nhí cả nước không đọc, lời chân của sáu độ mọi người đều tụng.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Sáu Năm Nhịn Đói Trả Xong Tội. Bồ-tát làm vua quy kính Tam bảo, giữ đủ mười điều thiện; nước không binh đao, không lao ngục, mưa gió đúng thời, cả nước tụng lời sáu độ.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh nhẫn nhục "như vậy". Chuyện 53 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 53 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">愚夫重闇不明去就，以惡心向佛、沙門、梵志，截手拔舌者，斯一世之苦；妄以手捶，虛以口謗，死入太山，太山之鬼拔出其舌，著於熱沙，以牛耕上，又以然釘釘其五體，求死不得。殃惡若此，順行無邪。菩薩法忍度無極行忍辱如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngu phu trùng ám bất minh khứ tựu, dĩ ác tâm hướng Phật, sa môn, phạn chí, tiệt thủ bạt thiệt giả, tư nhất thế chi khổ; vọng dĩ thủ chuỷ, hư dĩ khẩu báng, tử nhập thái sơn, thái sơn chi quỷ bạt xuất kỳ thiệt, trước ư nhiệt sa, dĩ ngưu canh thướng, hựu dĩ nhiên đinh đinh kỳ ngũ thể, cầu tử bất đắc. Ương ác nhược thử, thuận hành vô tà. Bồ tát pháp nhẫn độ vô cực hành nhẫn nhục như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 30b15-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53</div><div class="kinh-body">
+<p class="viet">Bấy giờ có một người Phạm chí giữ khí tiết thanh tịnh, sống ẩn nơi núi rừng, không dự vào vòng tục lụy, chỉ lấy việc tu đức làm chính. Một đêm kia, khát nước nên đi uống, uống nhầm nước ao trồng sen của người trong nước. Uống rồi tự nghĩ: “Người kia mua ao này lấy hoa dâng cúng chùa, đền Phật, còn quả thì tự dùng. Ta uống nước ấy mà không xin chủ, tức là uống trộm. Phàm tạo cái họa ăn trộm thì trước phải vào ngục Thái sơn, thứ đến là làm súc sinh bị mổ thịt đem ra chợ bán để đền nợ kiếp trước, rồi nếu được làm người phải chịu kiếp nô tỳ, chẳng bằng ngay đời này ta sớm trả hết, không để họa về sau”.</p>
+<p class="viet">Bèn đến thẳng cung vua tự cáo:</p>
+<p class="viet">-Tôi đã phạm tội ăn trộm, cúi xin đại vương dùng luật pháp mà trị, đền xong đời này đời sau khỏi tội.</p>
+<p class="viet">Nhà vua bảo:</p>
+<p class="viet">-Đó là nước tự nhiên, không phải là vật báu, làm gì có tội? Thưa:</p>
+<p class="viet">-Phàm mua nhà tức là có giếng, chiếm ruộng tức là có cỏ. Múc nước, cắt cỏ, không báo cho chủ là không lấy. Tôi không báo cho chủ mà uống nước, há chẳng phải là ăn trộm sao? Xin vua xét xử.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Việc nước còn nhiều, ông vào vườn ngự mà chờ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 53 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Chặt tay, cắt mũi thì đó chỉ khổ một đời. Dối dùng tay đánh, dùng miệng chê bai càn bậy thì khi chết sẽ đọa vào địa ngục Thái sơn, bị quỷ kéo lưỡi ra đặt vào cát nóng, rồi đem trâu đến cày trên đó, lại còn dùng đinh cháy đóng lên năm vóc, muốn chết cũng không được. Họa dữ như thế, nên phải thận trọng, đừng làm theo nẻo tà vạy. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Một Phạm chí sống ẩn trong núi, đêm khát nước uống nhầm ao sen của người khác, nghĩ uống không xin chủ là trộm, sợ họa đời sau nên đến cung tự thú. Vua bảo nước là của tự nhiên, nhưng ông nói mua nhà thì có giếng, không báo chủ mà lấy là trộm; vua bảo ông vào vườn ngự chờ xét.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53</div><div class="kinh-body">
+<p class="viet">Thái tử bảo Phạm chí vào sâu trong vườn ngồi chờ. Nhà vua vì bận bịu công việc nên quên bang đến sáu ngày. Bỗng nhiên vua nhớ ra, hỏi:</p>
+<p class="viet">-Vị Phạm chí còn ở đó ư? Mau gọi ông ấy lại đây!</p>
+<p class="viet">Phạm chí giữ giới, đói khát sáu ngày, đến đứng trước mặt vua, thân thể gầy gò, đứng dậy mà muốn ngã xuống đất. Nhà vua nhìn thấy rơi nước mắt, nói:-Lỗi ta nặng lắm!</p>
+<p class="viet">Hoàng hậu mỉm cười. Nhà vua sai người tắm rửa cho Phạm chí, sắm đủ các món ngon, rồi đích thân vua cúng dường, cúi đầu hối lỗi, nói:</p>
+<p class="viet">-Ta làm vua, để dân đói tức là ta đói, dân rét tức là ta lạnh, huống chi lại tỏ ra sơ sót đôi với bậc giữ đạo thi đức! Phước của thiện sĩ cả nước không bằng cái đức của bậc hiền giả hạnh cao. Đất nước, dân chúng, được an ổn, bốn mùa thuận hợp, lúa thóc dồi dào, nếu không phải do đức của giới hạnh thì ai có thể làm được?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử đưa Phạm chí vào sâu trong vườn, vua bận việc quên mất sáu ngày; khi nhớ ra, Phạm chí giữ giới đói khát đến gần ngã. Vua khóc nhận lỗi nặng, hoàng hậu mỉm cười; vua cho tắm rửa, tự tay cúng dường, nói dân đói tức là mình đói, và nước được an là nhờ đức của người giữ giới hạnh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53</div><div class="kinh-body">
+<p class="viet">Rồi vua nói với đạo sĩ:</p>
+<p class="viet">-Ưống nước không báo, tội còn như thế, huống gì là thực sự ăn trộm thì không có tội nặng hay sao? Vì vậy, ta tha cho ngài, ắt sau không còn họa nữa.</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">-Tốt lắm, xin đội ân lớn của vua.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua nói uống nước không báo mà còn tự nhận tội như thế, huống chi trộm thật, rồi tha cho Phạm chí để sau không còn họa. Phạm chí đội ơn vua.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53</div><div class="kinh-body">
+<p class="viet">Từ đó về sau, luân chuyển trong cõi sinh tử không bờ. Mãi đến khi sắp thành Phật, phải không ăn sáu năm, tội hết đạo thành. Do Câu-di tự giải, La-vân mới sinh ra. Thái tử bỏ nước, chuyên ở chốn núi rừng, bọn tà kiến đều cho là điên cuồng, tiếng bài báng không phải ít. Thái tử nghe được, nhịn nhục những lời chê bai ấy, dùng lòng Từ bi tế độ để đáp lại, phước đức nhiều lên, đạo quả được thành, chư Thiên nhóm lại cúi đầu vâng theo, vua chúa, thần dân không ai là không quy mạng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53; trích nguyên văn trọn đoạn</span></div></div>
+
+Từ đó trôi lăn trong sinh tử, đến khi sắp thành Phật thì phải nhịn ăn sáu năm mới hết tội; Câu-di mang thai, La-vân mới sinh ra. Thái tử bỏ nước vào rừng, bị người tà kiến chê là điên cuồng, nhưng nhẫn chịu và đáp bằng lòng từ bi, nhờ đó đạo quả được thành.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các thầy Tỳ-kheo:</p>
+<p class="viet">-Đức vua thời đó là thân Ta, phu nhân ấy là Câu-di, thái tử là La-vân. Phàm chuộng ác thì họa theo liền, thi ân đức thì phước về ngay, có thể không cẩn thận ư! Nhà vua quên đạo sĩ, khiến đói sáu ngày, nên phải chịu tội nhịn đói sáu năm mới dứt. Sáu ngày sau vua đích thân cúng dường, nên nay sáu năm tai ương qua rồi, đạt thành đạo quả. Câu-di mỉm cười nên nay phải mang thai La- vân sáu năm bệnh nặng. Thái tử đem Phạm chí vào ở sâu trong vườn ngự, nên phải ở sáu năm nơi chốn tối tăm. Người ngu mê muội không rõ đường đi lối về, đem tâm ác đối với Phật, Sa-môn, Phạm chí. Chặt tay, cắt mũi thì đó chỉ khổ một đời. Dối dùng tay đánh, dùng miệng chê bai càn bậy thì khi chết sẽ đọa vào địa ngục Thái sơn, bị quỷ kéo lưỡi ra đặt vào cát nóng, rồi đem trâu đến cày trên đó, lại còn dùng đinh cháy đóng lên năm vóc, muốn chết cũng không được. Họa dữ như thế, nên phải thận trọng, đừng làm theo nẻo tà vạy.</p>
+<p class="viet">Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: vua là thân Ngài, phu nhân là Câu-di, thái tử là La-vân. Ngài giải thích: quên Phạm chí sáu ngày nên nhịn đói sáu năm, Câu-di cười nên mang thai sáu năm, thái tử đưa Phạm chí vào sâu trong vườn nên ở sáu năm chỗ tối tăm; ai đem tâm ác đánh hay chê bai Phật, Sa-môn thì đọa địa ngục Thái Sơn, nên phải thận trọng.
 
 ## Ý nghĩa
 
@@ -114,4 +152,3 @@ Một truyện giải thích nhân quả cho sáu năm khổ hạnh; cũng là b
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
 - Việt: Kinh Lục Độ Tập. (quyển 5).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

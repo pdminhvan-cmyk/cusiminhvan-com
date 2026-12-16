@@ -23,37 +23,273 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Minh độ vô cực: các chuyện 83–91](/blog/luc-do-tap-kinh-tri-tue-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Xá-lợi-phất hỏi vì sao Xa-nặc có công giúp thái tử xuất gia. Đức Phật kể chuyện tiền kiếp làm hoàng tôn ở nước Ni-ha-biến, cùng các nhân vật là tiền thân của Xá-lợi-phất, Mục-liên, Xa-nặc, ngựa Kiền-trắc, vua Bạch Tịnh.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 83 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時，佛在舍衛國祇樹給孤獨園，與千二百五十比丘俱，菩薩萬人共坐。第一弟子鶖鷺子，前稽首長跪白言：「車匿宿命有何功德？菩薩處家當為飛行皇帝，而勸棄國入山學道，自致為佛，拯濟眾生，功勳巍巍乃至滅度。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật tại Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên, dữ thiên nhị bách ngũ thập Tỳ-kheo câu, bồ tát vạn nhân cộng tọa. Đệ nhất đệ tử thu lộ tử, tiền kê thủ trường quỵ bạch ngôn: “Xa nặc túc mạng hữu hà công đức? Bồ tát xử gia đương vi phi hành hoàng đế, nhi khuyến khí quốc nhập sơn học đạo, tự trí vi Phật, chửng tể chúng sanh, công huân nguy nguy nãi chí diệt độ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 44b12-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 83 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Nghe như vầy:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">83-Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ, với một ngàn hai trăm vị Tỳ-kheo, một vạn vị Bồ-tát cùng an tọa. Đệ tử thứ nhất là Thu Lộ Tử, đến trước Đức Phật cúi đầu quỳ gốì, bạch:</p>
 <p class="viet">-Xa-nặc từ kiếp xưa có công sức gì mà khi Bồ-tát ở nhà sẽ làm Phi hành hoàng đế, lại khuyên bỏ nước vào núi học đạo, tự chứng đắc quả vị Phật, cứu vớt chúng sinh, công đức vòi vọi, đến cõi diệt độ? Nguyện xin Đức Thế Tôn nói rõ nguồn gốc.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">Đức Phật khen ngợi:</p>
+<p class="viet">-Lành thay, lành thay! Thu Tử đã hỏi hay lắm! Công đức của Xa-nặc nhiều đời nhiều kiếp thật không thể lường hết. Các ông hãy lắng nghé, Ta sẽ nói ra đây.</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Xin vâng.</p>
+<p class="viet">Đức Phật nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đức Phật ở vườn Kỳ-đà Cấp Cô Độc nước Xá-vệ. Tôn giả Thu Lộ Tử hỏi Xa-nặc đời trước có công gì mà khuyên được Bồ-tát bỏ ngôi Phi hành hoàng đế vào núi học đạo, thành Phật cứu chúng sinh. Đức Phật khen câu hỏi, nói công đức của Xa-nặc nhiều kiếp không lường, rồi bảo đại chúng lắng nghe.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trí tuệ "như vậy". Chuyện 83 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 83 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛說經竟，諸菩薩四輩弟子，天龍鬼神及質諒神，靡不歡喜，作禮而去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết kinh cánh, chư bồ tát tứ bối đệ tử, thiên long quỷ thần cập chất lượng thần, my bất hoan hỷ, tác lễ nhi khứ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 46b02-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">-Thuở xưa Ta làm Bồ-tát tại nước Ni-ha-biến. Quốc vương nước ấy nghe lời người bày vẽ, hoặc cho tu đạo thì được lên trời hoặc thờ thần thì được lên trời. Nhà vua từ thuở nhỏ đến giờ thường ước nguyện được lên trời, nhưng chưa biết cách. Nước ấy có hơn bốn vạn Phạm chí. Nhà vua đòi họ đến gặp, hỏi:</p>
+<p class="viet">-Ta muốn lên trời thì phải dùng phương cách nào?</p>
+<p class="viet">Người Phạm chí lớn tuổi nhất tâu:</p>
+<p class="viet">-Lành thay câu hỏi ấy! Nhà vua muôn đem thân này lên trời chăng? Có đem hồn đi không?</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Ta muốn ngồi như vầy mà được lên trời ngay.</p>
+<p class="viet">Đạo sĩ nói:</p>
+<p class="viet">-Phải lập đàn cúng tế trời thần thật lớn mới được.</p>
+<p class="viet">Nhà vua mừng vô cùng, truyền lấy hai ngàn cân vàng bạc ban choPhạm chí được của báu trở về nhà cùng nhau vui chơi. Của báu hết, chúng bàn với nhau: “Chúng ta sẽ khiến vua chọn lấy đồng nam, đồng nữ, đẹp đẽ hơn người, mỗi loại một trăm đứa, voi, ngựa, các súc vật khác mỗi thứ cùng trăm con, trước đãi chúng ta ăn uống tiếp theo thì giết người và súc vật, lấy xương thịt chúng để làm bệ lên trời.”</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 83 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Bồ-tát nhiều đời đem lòng Từ với bốn tâm rộng lớn, cùng sáu hạnh Độ vô cực để cứu độ chúng sinh, khó mà tính kể xiết. Đức Phật thuyết giảng xong, các vị Bồ-tát, bốn chúng đệ tử, các vị Trời, Rồng, Quỷ, Thần và thần Chất lượng, không ai là không hoan hỷ, làm lễ lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Xưa Bồ-tát ở nước Ni-ha-biến. Vua nước ấy ao ước lên trời, hỏi bốn vạn Phạm chí; Phạm chí lớn tuổi bảo phải lập đàn tế trời thần thật lớn. Vua ban cho họ hai ngàn cân vàng bạc; tiêu hết, họ bàn bảo vua chọn trăm đồng nam, trăm đồng nữ và mỗi loài súc vật trăm con để giết lấy xương thịt làm bệ lên trời.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Bàn rồi thì đem việc này tâu lên vua. Vua nói:</p>
+<p class="viet">-Rất tốt.</p>
+<p class="viet">Nhà vua liền ra lệnh cho quan ở ngoài mau chóng sắm sửa đầy đủ. Tất cả những người, vật được chọn đều đem tống giam vào ngục, khiến đông đảo người khóc than đầy đường. Người trong nước đều nói:</p>
+<p class="viet">-Làm vua mà bỏ lời dạy chân chánh của Đức Phật, lại sùng chuộng yêu tà thì đó là nguyên nhân mất nước.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua chấp thuận, sai bắt người và vật tống ngục, tiếng khóc than đầy đường. Người trong nước nói làm vua bỏ lời dạy chân chánh của Phật mà chuộng yêu tà là nguyên nhân mất nước.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Đám Phạm chí lại tâu:</p>
+<p class="viet">-Nếu như giết hết các mạng ấy mà nhà vua không được lên trời, thì chúng ta bị phanh thây bêu nơi chợ, việc ấy chắc chắn thôi!</p>
+<p class="viet">Rồi chúng lại bàn mưu với nhau:</p>
+<p class="viet">-Trong Hương sơn có người kỹ nữ là vua trời, tên là Tợ Nhân Hình Thần, Thần thánh cũng khó bắt được. Chúng ta nên khiến nhà vua cầu tìm người ấy, nếu tìm không được thì mọi việc đều xong, chúng ta mới khỏi tội.</p>
+<p class="viet">Lại đến chỗ vua tâu:</p>
+<p class="viet">-Trong núi Hương có nữ nhạc của trời, phải lấy được máu người ấy hợp với người và súc vật dùng làm cái bệ thì ngài mới lên trời được.</p>
+<p class="viet">Nhà vua mừng rỡ nói:</p>
+<p class="viet">-Sao không nói sớm, nay đã bốn tháng trôi qua rồi mới nói?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Pháp thuật của chúng tôi từ gốc đến ngọn là thế. Xin nhà vua lệnh cho dân chúng trong nước tụ hội lại, hứa ban thưởng lớn, rượunhạc đầy đủ cho ai có thể tìm được thần nữ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Sợ giết xong vua không lên trời thì mình bị phanh thây, bọn Phạm chí bày thêm: phải lấy máu thần nữ Tợ Nhân Hình Thần ở núi Hương, thứ khó bắt được, để mong việc không thành mà thoát tội. Vua trách sao không nói sớm, rồi hứa thưởng lớn cho ai tìm được thần nữ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Bấy giờ dân chúng có người biết, tâu:</p>
+<p class="viet">-Trong núi thứ bảy có hai đạo sĩ, một tên là Xà-lê, một tên là Ưu-bôn, biết chỗ ở của thần nữ ấy.</p>
+<p class="viet">Vua bảo:</p>
+<p class="viet">-Hãy gọi họ đến.</p>
+<p class="viet">Sứ giả vâng mệnh ra đi, vài ngày liền đem đạo sĩ về. Nhà vua vui vẻ bày tiệc, rượu nhạc suốt bảy ngày, rồi nói:</p>
+<p class="viet">-Các ngươi vì ta bắt được thần nữ về đây, ta lên trời thì sẽ đem đất nước này cho các ngươi.</p>
+<p class="viet">Họ đáp:</p>
+<p class="viet">-Chúng tôi tất nhiên là hết sức cố gắng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Có người tâu hai đạo sĩ Xà-lê và Ưu-bôn ở núi thứ bảy biết chỗ thần nữ. Vua mời đến, bày tiệc bảy ngày và hứa lên trời được sẽ trao nước cho họ; hai người nhận lời.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Họ trở về chỗ, tìm kiếm hơn hai tháng trời, trải qua bảy lớp núi mới đến được Hương sơn. Họ thấy một hồ nước lớn, dọc ngang ba chục dặm, đất bằng bên hồ có ngôi thành báu đồ sộ nguy nga, dài, rộng, cao, mỗi chiều tám chục dặm. Cây báu vây quanh thành rực rỡ sáng cả nước. Trong hồ đầy hoa sen, mỗi hoa có đến ngàn cánh, cánh có năm màu, cùng sáng rỡ lấp lánh, nhiều thứ chim lạ líu lo ca hót. Cửa thành bảy lớp, trong thành lầu, gác, cung, điện san sát nhau, cờ phướn lộng lẫy, chuông, linh rung năm âm vang vọng, Vua trời ở trong cung cùng ca nữ vui chơi. Sau bảy ngày, Đế Thích ra ngoài đi dạo, đến hồ tắm, vui thích đã xong, phải về lên trời. Bên gốc cây cạnh hồ có vị Phạm chí thánh, trong ngoài không dơ, đã được sự sáng suốt của năm thông. Hai đạo sĩ tiến đến, cúi đầu thưa:</p>
+<p class="viet">-Nhạc này tuyệt diệu, đem làm vui cho ai vậy?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Đầu Ma Vương nữ cùng hơn một ngàn người khác du chơi ở đây. Họ mới vừa đến, các ngươi hãy sớm lui đi.</p>
+<p class="viet">Hai đạo sĩ lui về tìm chỗ ẩn thân, bàn với nhau:</p>
+<p class="viet">-Vị Phạm chí này đạo đức thiêng linh, chúng ta sẽ dùng cách gì để đến gần Thiên nữ đây? Chỉ có cách phải dùng đạo quỷ, kết cỏ ếm chú, rồi đem ném vào hồ nước, khiến thân vị Phạm chí chồng lên mình Thiên nữ thì thiêng linh sẽ tiêu tan.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Qua bảy lớp núi, họ đến hồ lớn bên thành báu ở Hương sơn, nơi vua trời vui chơi. Một Phạm chí năm thông bên hồ cho biết con gái Đầu Ma Vương cùng hơn ngàn người đang dạo chơi. Hai người lui ra, bàn dùng đạo quỷ kết cỏ ếm chú ném xuống hồ.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Liền kết cỏ ném vào nước, dùng đạo yêu chú yếm. Đế Thíchthoát khỏi quay về trời, chư Thiên cũng vậy, chỉ có Thiên nữ không thể bay lên được. Hai đạo sĩ nhảy vào hồ cởi áo trói Thiên nữ lại.</p>
+<p class="viet">Thiên nữ nói:</p>
+<p class="viet">-Các ngươi định làm gì ta?</p>
+<p class="viet">Hai đạo sĩ đáp như đã nói ở trên. Dùng tre bẻ để ghi tính thì đi suốt bảy ngày mới về tới vương quốc.</p>
+<p class="viet">Họ đến thẳng vương cung, tự nhiên thấy sọ. Thấy được Thiên nữ, nhà vua mừng rỡ, bày tiệc ăn uống, ủy lạo các đạo sĩ, nói:</p>
+<p class="viet">-Ta được lên trời thì sẽ đem nước này cho các người.</p>
+<p class="viet">Người con đầu của vua tên là Nan-la-thi, làm vua ở một nước khác, có thái tử tên là Tu-la, con người vợ trước, nhân từ, hòa nhã, thông minh thấu rõ cả, thấy trước việc chưa xảy ra của chúng sinh ở đời, không chỗ sâu xa nào mà không thấy, không cái nhỏ nhặt nào mà không đạt, hạnh cao sáu độ không rời khỏi lòng, tự thề cầu cho được quả Như Lai Vô sở Trước Chánh Chân Giác Đạo Pháp Ngự Nhân Thiên Sư, Thiện Thệ Thế Gian Giải, đạt đến gốc không. Vua nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích và chư Thiên bay về trời, riêng Thiên nữ không bay lên được; hai đạo sĩ trói nàng, đi bảy ngày về dâng vua. Vua mừng, đãi tiệc. Cháu vua là Tu-la, con trưởng của Nan-la-thi, nhân từ, thông minh, tự thề cầu quả Như Lai; vua gọi đến để từ giã vì sắp lên trời.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">-Ta sắp lên trời, gọi hoàng tôn đến để từ giã.</p>
+<p class="viet">Hoàng tôn đến, cúi đầu lạy, nhận lời từ giã xong, lui lại ghế ngồi. Vua hỏi:</p>
+<p class="viet">-Cha mẹ con cùng dân chúng an ổn cả chứ?</p>
+<p class="viet">Hoàng tôn đáp:</p>
+<p class="viet">-Nhờ ân nhuần thấm của vua nên khắp chốn đều yên ổn.</p>
+<p class="viet">Rồi cháu vua nói:</p>
+<p class="viet">-Nếu ta không cầu xin Tiên nữ về làm phi thì vua ắt giết đi!</p>
+<p class="viet">Có người nghe được đem tâu, nhà vua nói:</p>
+<p class="viet">-Ta sẽ dùng máu của Thiên nữ để làm bệ lên trời.</p>
+<p class="viet">Hoàng tôn liền tuyệt thực, lui về nghĩ ngợi, lòng không vui.</p>
+<p class="viet">Vua sợ cháu chết, liền đem Thiên nữ cho làm phi. Trong ngoài mừng rỡ, các hoạn đều tan hết. Sau bốn tháng, các Phạm chí lại tâu:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Hoàng tôn đáp lời thăm hỏi, rồi nói nếu không xin được Tiên nữ làm phi thì vua sẽ giết nàng. Nghe vua định lấy máu nàng làm bệ, hoàng tôn tuyệt thực buồn bã; vua sợ cháu chết, liền gả Thiên nữ cho.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">-Bây giờ phải đào hố để giết các súc sinh, lấp đầy hố, rồi lấy máu Thần nữ bôi lên miệng hố, chọn ngày tốt làm lễ tế trời.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hay thay!</p>
+<p class="viet">Rồi truyền lệnh các người già cả trong nước, cùng quan, dân phải tham dự cuộc tế lễ ấy. Hoàng tôn nghe được việc đó, bùi ngùi không vui, gạn hỏi Phạm chí:</p>
+<p class="viet">-Phép thuật cúng tế này xuất phát từ Thánh điển nào?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Phàm làm việc cúng tế như vậy sẽ được lên trời.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Bốn tháng sau, Phạm chí tâu đào hố giết súc sinh, bôi máu thần nữ để tế trời; vua chấp thuận. Hoàng tôn hỏi phép tế ấy từ Thánh điển nào; họ chỉ đáp cúng tế như vậy sẽ lên trời.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Hoàng tôn vạch ra:</p>
+<p class="viet">-Hễ giết là hại mạng chúng sih. Hại mạng chúng sinh là đứng đầu trong các tội nghịch ác, họa ấy không cùng, hồn linh chuyển hóa lại hiềm oán nhau, dùng gươm độc giết hại nhau, đời đời không dứt, chết phải vào địa ngục Thái sơn, thiêu nấu, băm vằm chịu đủ các thứ độc hại. Rồi được ra thì hoặc làm súc sinh lại liền bị chết về dao chém, hoặc về sau được làm người thì phải bị họa phân thây, đều do giết hại mà ra cả. Há có chuyện làm bạo ngược mà được lên trời sao?</p>
+<p class="viet">Phạm chí đáp:</p>
+<p class="viet">-Ngươi tuổi mới lớn, trí nghĩ tới đâu mà bắt bẻ chúng ta?</p>
+<p class="viet">Hoàng tôn nói:</p>
+<p class="viet">-Thọ mạng đời trước của ta, năm trăm đời liền được sinh ra trong nhà Phạm chí, rành kinh sách đạo của ngươi, lấy thanh chân làm đầu, các ngươi xảo dối, há hợp với diệu ý của kinh?</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">-Ngươi biết đạo của ta sao không trình bày ra?</p>
+<p class="viet">Hoàng tôn nói rõ:</p>
+<p class="viet">-Nguyên tắc lớn của Phạm chí là cõi Thánh hết mực thanh tịnh, mà các ngươi thì dơ đục, tàn khốc, tham ăn, dối đem cúng tế tà vạy, giết người hại vật, uống rượu dâm loạn, dối trời khổ dân, khiến dân bỏ Phật, trái pháp xa hiền, chẳng bà con mà đem hết của cải cúng cho quỷ, còn người thân thì đói rét, há hợp với Thánh ý, cao hạnh của Sa-môn sao?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Hoàng tôn vạch ra: giết hại là tội nghịch đứng đầu, oán thù đời đời, chết vào địa ngục Thái sơn, ra làm súc sinh bị chém giết. Bị chê là trẻ tuổi, ngài nói năm trăm đời từng sinh trong nhà Phạm chí, rành kinh của họ vốn lấy thanh chân làm đầu; còn họ thì tham ăn, giết hại, uống rượu, dối trời khổ dân, trái Thánh ý.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Đám Phạm chí hổ thẹn cúi đầu mà lui. Hoàng tôn liền vì vua ông trình bày lời tin chí thành của Đấng Vô Thượng Chánh Chân Tối Chánh Giác:</p>
+<p class="viet">-Hễ muốn lên trời phải quy y ba ngôi báu, hiểu rõ về bốn vô thường, dứt hết tham lam keo kiệt, nuôi chí thanh tịnh, quên mình cứu người, ân nhuần khắp chúng sinh. Đó là một.</p>
+<p class="viet">Thương xót mọi sinh mạng, rộng lòng mình để cứu người, chí hằng biết đủ, không phải của mình thì không nhận lấy, giữ trinh không dâm dật, tin không lừa dối, rượu là loạn độc làm khô nát đạo hiếu, tuân giữ mười đức, dùng chánh đạo dắt dẫn người thân. Đó là hai.</p>
+<p class="viet">Nhịn nhục đối với chúng sinh, thương xót kẻ cuồng say, độc tới buồn đi, cứu mà không hại, đem ba ngôi báu để dẫn dụ, hiểu được rồi liền giúp vui, thương nuôi cùng giúp đỡ, ân ngang trời đất. Đó là ba.</p>
+<p class="viet">Tinh tấn luyện chí, dốc cầu theo hạnh cao. Đó là bốn.</p>
+<p class="viet">Bỏ tà dứt cấu nhiễm, chí lặng như hư không. Đó là năm.</p>
+<p class="viet">Học rộng, không gì ngăn che mong đạt đến nhất thiết trí. Đó làsáu.</p>
+<p class="viet">Ôm giữ đức rộng lớn này, trước sau. không lầm lỗi, cầu làm bậc pháp vương ba cõi thì có thể được lên trời, khó gì? Còn trái với lời dạy từ bi của Đức Phật, chuộng sự hung ác, giết hại mạng chúng sinh, nhạc dâm, tế tà, sống thì trời bỏ, chết phải vào ba đường dữ, lại giết hại lẫn nhau, mang họa vô cùng. Đem ác dữ ấy mà mong lên trời, ví như người làm trái lệnh vua mà muốn được ngôi vị cao.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Phạm chí hổ thẹn lui ra. Hoàng tôn trình lời Phật cho vua: muốn lên trời phải quy y ba ngôi báu và giữ sáu điều: bố thí cứu người, giữ giới, nhẫn nhục, tinh tấn, chí lặng như hư không, học rộng mong đạt nhất thiết trí. Trái lời Phật mà giết hại tế tà để mong lên trời thì như trái lệnh vua mà mong ngôi cao.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Vua nói:</p>
+<p class="viet">-Hay thay lời tin ấy!</p>
+<p class="viet">Vua bèn mở ngục đại xá, đuổi hết các yêu tà, đem của báu cả nước sai cháu làm phước đức. Hoàng tôn được của báu, đều đem chia cho người nghèo, bố thí suốt bảy ngày, không kẻ thiếu thốn nào là không no đủ. Sau khi bố thí, lại khuyên dân giữ giới, mọi người đều cảm nhận ân nhuần, không ai là không tuân theo. Trời, Rồng, Quỷ, Thần đều khen hay, làm mưa nhiều thứ báu, lụa là, lúa gạo, hoa màu. Các nước lân cận ngưỡng mộ đức hóa theo về như các dòng sông chảy về biển cả. Hoàng tôn từ giã người thân, đem nàng phi lui về.</p>
+<p class="viet">Về đến nước, thái tử chỉ lo đóng cửa, bỏ việc, cùng nàng vui chơi. Quần thần tâu lên vua:</p>
+<p class="viet">-Không bỏ người phi ấy thì việc nước sẽ hư nát.</p>
+<p class="viet">Vua cha nói:</p>
+<p class="viet">-Vợ là do ông nội ban cho, đâu được bỏ đi!</p>
+<p class="viet">Bèn triệu thái tử đến để giam lại, người phi nghe thế nên hổ thẹn, liền bay về chỗ ở cũ, nơi núi thứ bảy. Thấy ưu-bôn và các người khác bà dặn:</p>
+<p class="viet">-Chồng ta có đến thì hãy vì ta mà đuổi đi.</p>
+<p class="viet">Rồi để lại chiếc nhẫn vàng làm tin.</p>
+<p class="viet">Vua cha nghe nàng phi đi rồi mới cho thái tử về nước. Thái tử không thấy người phi của mình, nên buồn bã rơi nước mắt. Thần giữ cung nói:</p>
+<p class="viet">-Thái tử không nên thương tiếc, ta chỉ cho đường đi. Người phi đang ở nơi núi thứ bảy, hãy mau đến tìm cho kịp.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua khen, đại xá, đuổi yêu tà, giao của báu cho cháu làm phước; hoàng tôn bố thí bảy ngày, khuyên dân giữ giới, rồi đưa nàng phi về nước. Về nước ngài bỏ việc vui chơi với nàng; quần thần tâu, vua cha giam thái tử, nàng phi hổ thẹn bay về núi thứ bảy, để lại nhẫn vàng nhờ Ưu-bôn. Thần giữ cung chỉ đường cho thái tử đi tìm.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Hoàng tôn nghe lời, liền mặc áo ngọc, mang kiếm, cầm cung đi ngay. Áo báu chiếu sáng đến bốn mươi dặm. Hôm đến núi thứ bảy, thấy vợ bẻ cành cây quăng xuống đất để làm dấu cho biết. Thái tử gặp trước hai đạo sĩ, hỏi:</p>
+<p class="viet">-Người phi của ta có đi qua đây không?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Có.</p>
+<p class="viet">Rồi họ đem nhẫn vàng trao cho, cùng đi theo giúp, lấy cây bắc cầu đi qua sông nhỏ, đến núi thứ tám, thấy Phạm chí đạt được bốn Thiền, liền gieo năm vóc xuống đất, cúi đầu làm lễ, thưa:</p>
+<p class="viet">-Đạo sĩ có thấy vợ tôi đi qua đây chăng?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Có đi qua đây! Hãy ngồi đây giây lát, tôi chỉ chỗ cho.</p>
+<p class="viet">Bây giờ trời Đế Thích hóa làm con vượn lớn, oai linh chấn động cả núi rừng. Hoàng tôn rất sợ. Phạm chí nói:</p>
+<p class="viet">-Đừng sợ, nó đến cúng dường đó.</p>
+<p class="viet">Con vượn thấy ba đạo sĩ thì nghi ngại nên đứng lại, không dám bước tới. Phạm chí gọi:</p>
+<p class="viet">-Đến đây.</p>
+<p class="viet">Vượn liền đi đến, lấy trái cây cúng dường. Phạm chí nhận trái cây, rồi bốn người cùng ăn, gọi vượn bảo:</p>
+<p class="viet">-Đem ba người này đến chỗ nàng Tợ nhân Hình thần.</p>
+<p class="viet">Vượn hỏi:</p>
+<p class="viet">-Đây là người nào mà khiến lên trời vậy?</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">-Thái tử của quốc vương là bậc đứng đầu hàng Khai sĩ, sẽ làĐấng Như Lai Vô sở Trước Chánh Chân Đạo Tối Chánh Giác Đạo Pháp Ngự Thiên Nhân Sư, chúng sinh sẽ nhờ ân lớn ấy mà được trở về với gốc không.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử mặc áo ngọc, mang cung kiếm lên đường, gặp hai đạo sĩ nhận nhẫn vàng, cùng đến núi thứ tám gặp Phạm chí đắc bốn Thiền. Đế Thích hóa vượn lớn đến cúng trái cây; Phạm chí bảo vượn đưa ba người đến chỗ Tợ Nhân Hình Thần, vì thái tử sẽ thành Như Lai cứu độ chúng sinh.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Vượn ca ngợi:</p>
+<p class="viet">-Lành thay, bậc Khai sĩ! Nếu ngài được thành Phật, tôi xin làm ngựa cho ngài.</p>
+<p class="viet">Ưu-bôn hai người, một người nguyện làm nô bộc, một người nguyện làm La-hán. Vị Khai sĩ nói:</p>
+<p class="viet">-Rất tốt!</p>
+<p class="viet">Rồi tất cả cùng lên trời.</p>
+<p class="viet">Trên đường đi có năm trăm vị Duyên giác, đều đến cúi lạy, sai vượn trở lại lấy hoa, tung lên cúng dường chư Phật, nguyện:</p>
+<p class="viet">-Mong tôi chóng thành Bậc Chánh Giác, dẫn dắt chúng sinh, diệt hết sinh tử, thần thức trở về với gốc không.</p>
+<p class="viet">Ba người lại phát nguyện như trước, xin đều làm Phật, cúi lạy mà đi. Đến ngoài cửa thành của Tợ Nhân Hình Thần, vượn cúi đầu xin lui. Ba người đều ngồi nghỉ. Bấy giờ có người áo xanh đi ra lấy nước. Vị Khai sĩ hỏi:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Vượn nguyện khi ngài thành Phật sẽ làm ngựa; hai đạo sĩ, một nguyện làm nô bộc, một nguyện làm La-hán. Trên đường gặp năm trăm vị Duyên giác, họ tung hoa cúng dường, nguyện mau thành Chánh Giác; đến cửa thành, vượn xin lui.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">-Chị lấy nước làm gì?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Lấy nước cho vương nữ tắm. Vị Khai sĩ cởi chiếc nhẫn bỏ vào thùng nước ấy. Thiên nữ thấy chiếc nhẫn thì dừng không tắm, thưa với cha mẹ:</p>
+<p class="viet">-Chồng con đi tìm, nay đã đến đây!</p>
+<p class="viet">Người cha tên Đầu Ma, vui mừng vội ra gặp nhau. Khai sĩ cúi đầu theo lễ của người rễ, còn hai đạo sĩ thì cúi đầu lễ rồi lui. Vua mời Khai sĩ vào trong, tay dắt con gái trao cho, chung quanh thị nữ có hơn ngàn người, hòa nhạc trời vui thích. Lưu lại nơi đó bảy năm, lòng nhớ ân sinh dưỡng của cha mẹ, vị Khai sĩ nghẹn ngào nói lời từ biệt xin trở về nước. Thiên vương nói:</p>
+<p class="viet">-Tất cả đất nước này, nay ta đem giao phó cho con, làm sao mà con đành ra đi?</p>
+<p class="viet">Khai sĩ lại nói như trước. Vua bảo:</p>
+<p class="viet">-Hãy lưu lại đây thêm bảy ngày nữa để tận hưởng vui thú vớinhau.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Khai sĩ bỏ nhẫn vào thùng nước tắm của vương nữ; nàng thấy nhẫn liền báo chồng đã đến. Vua Đầu Ma ra đón, gả con, ngài ở lại bảy năm rồi nhớ ơn cha mẹ xin về; vua trời muốn trao cả nước, xin ngài ở thêm bảy ngày.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Sau bảy ngày, có vị Đại thần vương đến chỗ vua trời chúc mừng:</p>
+<p class="viet">-Con gái của vua đã về, lại được người chồng thánh.</p>
+<p class="viet">Vua trời nói:</p>
+<p class="viet">-Con gái hèn mọn của ta được người chồng hùng thánh, người ấy nay lại nhớ về người thân sinh dưỡng, vậy phiền ông lo việc tiễn đưa.</p>
+<p class="viet">Quỷ vương kính vâng, rồi lấy báu trời làm cung điện, đền đài bảy tầng, các vật báu, nhạc trời, trên đời ít thấy. Quỷ vương tay nâng, đưa về nước cũ, xong cúi đầu chào lui đi. Khai sĩ gặp lại cha mẹ, lời thành hỏi thăm đầy đủVua ông vui vẻ truyền ngôi.</p>
+<p class="viet">Thiên nữ, quỷ, rồng không ai là không khen ngợi. Thái tử đại xá các tội, đem hết của nước bố thí cho dân chúng khắp bốn phương và đến cả mọi chúng sinh, đều giúp những người bần cùng, thiếu thốn, thỏa mãn theo lời cầu xin của họ. Chúng sinh mừng rỡ, không ai là không ca ngợi, khen Phật giáo hóa theo nẻo nhân, ân thấm nhuần hơn cả trời đất, tám phương chuộng đức kéo nhau vào đất nước, như con thơ đến nương nhờ mẹ hiền. Vua ông sau khi mạng chung, liền được sinh lên trời.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Một Đại thần vương đến mừng, vua trời nhờ ông đưa tiễn. Quỷ vương dựng cung điện báu, đưa về nước cũ; vua ông truyền ngôi. Thái tử đại xá, đem của nước bố thí khắp nơi, tám phương theo về như con về với mẹ; vua ông mạng chung được sinh lên trời.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả Thu Lộ Tử:</p>
+<p class="viet">-Hoàng tôn ấy là thân Ta, Phạm chí chứng được bôn Thiền là Thu Lộ Tử, Ưu-bôn là Mục-liên, Xà-lê là Xa-nặc, trời Đế Thích (hóa làm vượn) ấy nay là Kiền-đức (ngựa Kiền-trắc), vua cha là Ca- diếp, vua ông nay là vua Bạch Tịnh, mẹ là Xá Diệu mẹ Ta, vợ là Câu-di.</p>
+<p class="viet">Bồ-tát nhiều đời đem lòng Từ với bốn tâm rộng lớn, cùng sáu hạnh Độ vô cực để cứu độ chúng sinh, khó mà tính kể xiết.</p>
+<p class="viet">Đức Phật thuyết giảng xong, các vị Bồ-tát, bốn chúng đệ tử, các vị Trời, Rồng, Quỷ, Thần và thần Chất lượng, không ai là không hoan hỷ, làm lễ lui ra.</p>
+<p class="viet">* **</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo Thu Lộ Tử: hoàng tôn là thân Ngài, Phạm chí bốn Thiền là Thu Lộ Tử, Ưu-bôn là Mục-liên, Xà-lê là Xa-nặc, Đế Thích hóa vượn là ngựa Kiền-trắc, vua cha là Ca-diếp, vua ông là vua Bạch Tịnh, mẹ là Xá Diệu, vợ là Câu-di. Bồ-tát nhiều đời dùng bốn tâm và sáu độ cứu chúng sinh; đại chúng nghe xong đều hoan hỷ làm lễ lui ra.
 
 ## Ý nghĩa
 
@@ -247,4 +483,3 @@ Mở đầu chương Minh độ, truyện giải thích các mối duyên quanh 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
 - Việt: Kinh Lục Độ Tập. (quyển 8).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

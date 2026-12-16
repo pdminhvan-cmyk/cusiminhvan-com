@@ -23,36 +23,162 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Nhẫn nhục độ vô cực: các chuyện 42–54](/blog/luc-do-tap-kinh-nhan-nhuc-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Truyện dài kể về việc dòng họ Thích bị tàn sát, được giải thích bằng nghiệp cũ từ đời xa xưa, cùng các âm mưu của ngoại đạo nhằm bôi nhọ Đức Phật. Phần cuối nói về chí của Bồ-tát dù gặp nước sôi lửa bỏng vẫn hoan hỷ cứu chúng sinh.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">54- Kinh Nhà Họ Thích Hết Tội.</p>
+<p class="viet">Thuở xưa có Bồ-tát giữ giới hạnh thanh tịnh, tích lũy công đức, nên mới chứng được đạo quả Như Lai Vô Sở Trước Chánh Chân Giác Đạo Tối Chánh Giác. Khi đi du hóa ở nước Xá-vệ, trời, rồng, quỷ thần, vua chúa, thần dân, không ai là không theo về với ngài. Đạo tà, thuật quấy gặp thời Phật hưng thịnh, giống như trước ánh mặt trời thì lửa đom đóm phải tàn lụi. Tham lam ganh ghét nổi lên, không thấy lửa cháy đốt mất thân, bàn mưu kết với bọn xấu xúi giục nữ đệ tử, tên là Hảo Thủ đến hủy hoại Đấng Thiên Tôn. Người trong nước những kẻ chưa hiểu được lẽ thật, có vẻ trầm ngâm ngờ vực, lòng nghi các vị Sa-môn, vua cũng lấy làm dạ. Bọn đạo tà tham bẩn, tranh của cải tố cáo nhau. Uế trược hiện ra, tai họa theo ngay, tức thời bị phế bộ. Trinh chân chiếu rõ, người trời ngợi khen. Nhà vua đến tinh xá cúi đầu hối lỗi, do đó có lòng hổ thẹn, nên nhờ mai mối, thưa hỏi xin được kết hôn với cô em gái Đức Phật để dứt tuyệt mối oán hờn với dòng họ Thích. Đức Thế Tôn nói:</p>
+<p class="viet">-Ta đã bỏ nhà làm Sa-môn, không can dự vào việc đời, mọi chuyện cưới xin nhất nhất đều do phụ vương Ta.</p>
+<p class="viet">Nhà vua sai sứ giả đem lời kết thân đến kính báo. Mọi người trong họ Thích đều không chấp thuận. Vua họ Thích nói:</p>
+<p class="viet">-Đức Phật đang ở xứ ấy, do vậy các ông qua lại, người sáng suốt thì không nên oán, chỉ kẻ ngu mới kết thù. Con gái ta chẳng qua là con của người thiếp hèn mọn, làm sao đủ để gây oán hận?</p>
+<p class="viet">Rồi nhà vua hứa:</p>
+<p class="viet">-Được.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 54 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩守戒行淨，積功累德，遂獲如來、無所著、正真道、最正覺，遊處舍衛國。天龍鬼神、帝王臣民靡不歸宗，蠱道邪術值佛影隆，猶日明盛螢火隱退。貪嫉之興，不覩亡身之火，邪黨搆謀，勸女弟子名曰好首，以毀天尊。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát thủ giới hành tịnh, tích công luỵ đức, toại hoạch Như Lai, vô sở trước, chánh chân đạo, tối chánh giáo, du xử Xá-vệ quốc. Thiên long quỷ thần, đế vương thần dân my bất quy tông, cổ đạo tà thuật trị Phật ảnh long, do nhật minh thịnh huỳnh hoả ẩn thoái. Tham tật chi hưng, bất đổ vong thân chi hoả, tà đảng cấu mưu, khuyến nữ đệ tử danh viết hảo thủ, dĩ huỷ thiên tôn.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 30b29-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+Đây là Kinh Nhà Họ Thích Hết Tội. Khi Đức Phật du hóa ở Xá-vệ, ngoại đạo ganh ghét xúi nữ đệ tử Hảo Thủ đến vu hại, nhưng sự thật được chiếu rõ, vua đến tinh xá hối lỗi và xin kết hôn với em gái Đức Phật. Ngài nói việc cưới xin do phụ vương; họ Thích không chịu, nhưng vua họ Thích cho rằng người sáng suốt không nên gây oán, đem gả người con của một thiếp hèn, và vua nhận lời.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 54 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Nhà Họ Thích Hết Tội.</p>
-<p class="viet">Thuở xưa có Bồ-tát giữ giới hạnh thanh tịnh, tích lũy công đức, nên mới chứng được đạo quả Như Lai Vô Sở Trước Chánh Chân Giác Đạo Tối Chánh Giác. Khi đi du hóa ở nước Xá-vệ, trời, rồng, quỷ thần, vua chúa, thần dân, không ai là không theo về với ngài. Đạo tà, thuật quấy gặp thời Phật hưng thịnh, giống như trước ánh mặt trời thì lửa đom đóm phải tàn lụi.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Sau đó, cuộc hôn nhân liền thành, sinh được một người con trai nối dòng. Một hôm, người con ấy xin được gặp các cậu của mình, nên đi về nước của họ Thích. Họ Thích mừng rỡ lo xây dựng tinh xá cho Phật. Họ đào đất sâu ba thước, đem hương chiên-đàn lấp đầy vào đó, gom góp các vật báu trong nước làm tinh xá cho Phật, nguy nga rực rỡ như là Thiên cung, tiếng đồn vang khắp các nước láng giềng, không ai là không náo nức, tò mò Đức Phật chưa vào ngồi trên tòa ở tinh xá, thì thái tử nhân dịp về thăm các cậu vào xem và nói:</p>
+<p class="viet">-Tinh xá này đẹp, các thứ báu lộng lẫy, chỉ có cung vua trời mới sánh được thôi.</p>
+<p class="viet">Lại nói:</p>
+<p class="viet">-Đức Phật chưa đến đây, ta được một lần ngồi lên tòa này, dù có mất mạng cũng không ân hận.</p>
+<p class="viet">Thái tử có một người bạn thân tên là Đầu-khư-ma, đáp:</p>
+<p class="viet">-Ừ có mất gì đâu!</p>
+<p class="viet">Thái tử liền lên tòa ngồi. Các hùng sĩ họ Thích lớn tiếng mắng: Chỗ Đức Thế Tôn ngồi, vua trời còn không dám, con của kẻ hèn mọn sao dám lên tòa ngồi? Bèn phá đi để làm lại.</p>
+<p class="viet">Thái tử đi ra gọi người bạn, nói:</p>
+<p class="viet">-Nhục này không gì hơn. Nếu ta được làm vua, người đừng quên đây nhé.</p>
+<p class="viet">Người bạn đáp:</p>
+<p class="viet">-Hẳn nhiên.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh nhẫn nhục "như vậy". Chuyện 54 kết như sau:
+Cuộc hôn nhân sinh một con trai; người con về thăm họ ngoại đúng lúc họ Thích dựng tinh xá rực rỡ cho Phật. Cậu ngồi lên tòa của Phật khi Ngài chưa đến, bị các hùng sĩ họ Thích mắng là con kẻ hèn, phá tòa làm lại; cậu dặn bạn là Đầu-khư-ma nếu mình làm vua thì đừng quên nỗi nhục này.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 54 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">𦵔𨽁𢞎箒𣫍</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> 𦵔 𨽁 𢞎 chổi 𣫍</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 32a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 54 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Làm thiện phước theo, làm ác họa tìm, như vang đáp tiếng, như bóng đuổi hình. Thấy những biến hóa như thế, nên thận trọng chớ có trái với lòng nhân từ của trời đất mà chuộng thói hung tàn của loài lang sói. Đức Phật nói kinh xong, bốn chúng đệ tử, Trời, Rồng, Quỷ, Thần, muôn loài đều rất vui mừng, cúi đầu đảnh lễ và lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Trở về nước mình, đòi mẹ muốn được làm thái tử. Người mẹ dùng lời yêu mị cầu vua, theo sở nguyện của con. Nhà vua nói:</p>
+<p class="viet">-Chuyện này xưa nay ta chưa từng nghe, không nên bày đặt lời rồ dại, chỉ chuốc lấy điều xấu hổ.</p>
+<p class="viet">Yêu độc ở bên trong, nịnh thần dùng lời lẽ khéo léo, nhà vua bèn lập hai con, chia dân để cai trị. Vua cha băng hà, hai thái tử lên ngôi lập thành hai nước, dân theo sở thích nhân từ hoặc hung bạo mà chia dòng. Người nhân từ liền theo phụng sự người anh, kẻ hung bạo thì vội tìm đến người em. Người bạn được vua em phong làm tướng quốc, sửa soạn chiến tranh, chuẩn bị quân đội, rồi đem chuyện cũ tâu lên. Vua nói:</p>
+<p class="viet">-Được.</p>
+<p class="viet">Rồi họ chọn binh hùng tướng mạnh xuất phát.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Về nước, cậu nhờ mẹ xin làm thái tử; vua lập hai con chia dân cai trị, người nhân từ theo người anh, kẻ hung bạo theo người em. Người bạn làm tướng quốc của vua em, nhắc chuyện cũ, và vua em chọn binh xuất phát.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Thấy Phật ngồi bên đường, cạnh gốc cây nửa khô nửa tươi, nhà vua đến cúi đầu. thưa:</p>
+<p class="viet">-Đức Phật sao Ngài không ngồi dưới bóng cây thuần tươi tốt, mà lại ở bên gốc cây nửa khô nửa tươi như thế?</p>
+<p class="viet">Đức Phật đáp:</p>
+<p class="viet">-Cây này tên là Thích, Ta yêu tên ấy, nên đem lòng nhân cứu nạn cho nó, làm cho phần khô được tươi lại, cho nó sự sống trọn vẹn.</p>
+<p class="viet">Nhà vua bùi ngùi, trong lòng hổ thẹn, nói:</p>
+<p class="viet">-Lòng nhân từ của Phật rộng khắp, ban đến cả cỏ cây, huổng chi là người.</p>
+<p class="viet">Thế là nhà vua cho quân quay về. Tướng quốc ngửa mặt xem thiên văn, thấy họ Thích phước xưa đã hết, tai họa đang lên, bèn đem việc này tâu lên. Nhà vua lại xuất quân, đi chưa đến thành họ Thích, thì nghe tiếng cung nỏ tên đạn trong thành kêu vang như gió mưa, cờ phướn dù lọng gãy cán, cột đứt, giáp rách, dàn ngựa rời ra… binh sĩ ngựa nghẽo tuôn chạy, không ai là không sợ hết hồn. Nhà vua lại thâu binh chạy trở về. Người họ Thích hỏi Phật phải chống giặc ấy như thế nào? Đức Phật bảo:</p>
+<p class="viet">-Giữ chặt cửa ải, phế bỏ cầu hào.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Gặp Đức Phật ngồi dưới gốc cây nửa khô nửa tươi, vua hỏi vì sao; Ngài nói cây tên là Thích, Ngài thương tên ấy. Vua hổ thẹn rút quân, nhưng tướng quốc xem thiên văn thấy phước họ Thích đã hết, vua lại xuất quân, nghe tiếng cung nỏ trong thành như mưa gió thì sợ chạy về. Họ Thích hỏi cách chống giặc, Đức Phật dạy giữ chặt cửa ải, phá bỏ cầu hào.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Nhà vua kia lại xuất quân. Tôn giả Mục-liên thưa Phật:</p>
+<p class="viet">-Con muốn đem uy lực của La-hán hóa làm lưới trời che phủ mặt thành bốn mươi dặm, vua làm gì được người họ Thích?</p>
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Không làm sao khỏi tội được.</p>
+<p class="viet">Tôn giả Mục-liên lại nói:</p>
+<p class="viet">-Hay là chạy trốn sang nước khác.</p>
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Không làm sao khỏi tội được.</p>
+<p class="viet">Mục-liên thưa:</p>
+<p class="viet">-Con có thể cứu việc hữu hình, chứ không thể làm gì để cứu tội vô hình sao?</p>
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Gieo ác thì họa sinh, ai có thể cứu được. Hãy lấy một người con của họ Thích đặt dưới bát của ta, để chứng thật điều ấy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả Mục-liên xin dùng thần lực che thành hoặc đưa họ Thích trốn đi, Đức Phật đều nói không thể khỏi tội. Ngài dạy gieo ác thì họa sinh, không ai cứu được, và bảo đặt một người họ Thích dưới bát của Ngài để làm chứng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Tôn giả Mục-liên làm y theo lời. Các hàng kỳ lão họ Thích vâng lời, lo giữ cửa. Ma hóa làm kẻ quen đức độ, đến la rầy người họ Thích:</p>
+<p class="viet">-Giả như nhà vua mượn đường đi qua, các ngươi lại tuyệt đường ông ấy, cái ác về sau sẽ thêm nặng. Đệ tử của Đức Phật đi có được chăng?</p>
+<p class="viet">Ma thừa thế rút khóa mở cửa, binh sĩ tràn vào như nước ùa đê vỡ. Thích-ma-nam làm đại tướng quân, từng cùng với tiên vương của nhà vua học một thầy, đã có ước thề làm bạn sinh tử có nhau, gọi vua lại nói:</p>
+<p class="viet">-Hãy dừng binh sĩ hung bạo của ông trong chốc lát, để người trong thành đi ra được toàn mạng.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Được.</p>
+<p class="viet">Đại tướng quân đến bên bờ hào, hướng về Đức Phật, cúi đầu rơi nước mắt, nói:</p>
+<p class="viet">-Đem cái mạng nhỏ của con, xin người trẻ tuổi kia, nguyện cho quần sinh trong mười phương vâng lời Phật dạy, quên mình cứu người, nhuần thấm cả trời đất, không làm điều độc ác của loài chó sói, rắn hổ mang, giết người chúng sinh như ông vua vô đạo này.</p>
+<p class="viet">Rồi ông nhảy xuống nước, lấy tóc cột vào rễ cây, trong giây lát thì chết. Vua sai sứ giả vào xem, sứ trở về tâu lên việc đã thấy đúng như thế. Binh sĩ vào thành đào đất chôn nửa người họ Thích, rồi đặt cây ngang cho voi kéo giết sạch hết, rồi hoặc cho ngựa giẫm, hoặc cho binh sĩ dùng dao chém. Trong khi ấy thì Đức Phật nhức đầu, nổi đau đớn khó mà kể xiết. Phạm vương, Đế Thích, Tứ đại Thiên vương đều chắp tay đứng hầu, thấy vậy lòng càng đau đớn. Người dòng họ Thích, có người tự quy mạng ba ngôi báu, có người tụng kinh, có người khởi tâm Từ… Họ Thích có ba thành, việc chinh phạt chưa hết, nhà vua nhớ lại việc Thích-ma-nam sát thân để xin cứu mạng cho mọi người, nên lấy làm buồn bã, bèn bãi binh quay trở về, sai sứ đến kính thưa với Phật:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Ma hóa người quen trách họ Thích chặn đường vua rồi rút khóa mở cửa, quân tràn vào. Đại tướng Thích-ma-nam xin vua tạm dừng quân để người trong thành ra thoát, rồi nguyện cho chúng sinh vâng lời Phật, nhảy xuống nước buộc tóc vào rễ cây mà chết. Quân lính chôn nửa người họ Thích rồi cho voi kéo, ngựa giẫm; lúc ấy Đức Phật nhức đầu, chư thiên đứng hầu đau lòng, người họ Thích có người quy y, tụng kinh, khởi tâm Từ.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">-Quân mệt nhọc, xin quay về nước nghỉ binh. Một ngày khác sẽ xin kính cẩn đến cúi đầu lễ dưới chân.</p>
+<p class="viet">Đức Phật dạy:</p>
+<p class="viet">-Cảm tạ nhà vua đã tự thương mình.</p>
+<p class="viet">Sứ giả lui về. Đức Phật nhìn theo. Tôn giả A-nan sửa lại pháp nhục, cúi đầu bạch:</p>
+<p class="viet">-Phật không hề nhìn suông, ắt có nguyên do gì chăng?</p>
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Họ Thích đã hết tội, còn nhà vua thì tội đang đến.</p>
+<p class="viet">Sau đó bảy ngày, quỷ của địa ngục Thái sơn dùng lửa thiêu đốt ông và thần dân nước ấy. Tội vua đó khó cứu như họa của họ Thích khó trừ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Nhớ Thích-ma-nam xả thân, vua bãi binh, sai sứ báo Phật sẽ trở lại lễ; Đức Phật cảm tạ vua đã tự thương mình. Ngài nói với Tôn giả A-nan họ Thích đã hết tội, còn tội vua đang đến; bảy ngày sau lửa địa ngục thiêu đốt vua và thần dân nước ấy.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả A-nan nâng bát, người dưới bát cũng đã chết. Đức Phật dẫn các Sa-môn đến giảng đường của Phạm chí. Đường đi qua chỗ đất các người họ Thích chết, có người đã chết, có người gãy đứt chân, tay. Thấy Đức Phật đến, họ tự vả vào má ngậm ngùi.</p>
+<p class="viet">-Chúng con xin quy mạng Phật, quy mạng Pháp, quy mạng Thánh chúng, nguyện cho mười phương chúng sinh được an lành mãi, không như bọn chúng con.</p>
+<p class="viet">Lúc ấy, tự nhiên giường từ dưới đất hiện ra, đất không kẽ hở, các Sa-môn đều ngồi xuống. Đức Phật nói:</p>
+<p class="viet">-Vua này bội nghịch, gây nên tội to lớn như thế!</p>
+<p class="viet">Lại hỏi các Sa-môn:</p>
+<p class="viet">-Có ai thấy các người đồ tể, thợ săn, người chài lưới mà làm Phi hành hoàng đế không?</p>
+<p class="viet">Các thầy đáp:</p>
+<p class="viet">-Thưa không thấy.</p>
+<p class="viet">Đức Phật nói;</p>
+<p class="viet">-Hay thay! Ta cũng không thấy. Do vì họ không có bốn thứ tâm rộng lớn, thi ân cứu giúp quần sinh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Người dưới bát cũng đã chết. Đức Phật đi qua chỗ họ Thích bị giết, những người còn sống quy mạng Tam bảo, nguyện chúng sinh được an lành. Ngài hỏi các Sa-môn có thấy đồ tể, thợ săn, người chài lưới nào làm Phi hành hoàng đế không, và dạy rằng vì họ không có bốn tâm rộng lớn.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Nhà vua đến bên bờ hồ, quân sĩ vào hồ tắm, thần hồ hóa làm rắn độc cắn bọn họ. Chất độc làm cho thân thể bị thâm đen, hoặc có người chết ngay trong nước, hoặc có người đi được trăm bước, được một dặm rồi mới chết. Còn được một nửa số lượng về đến nước. Quỷ dữ tụ tập ở trong cung, đêm đến tiếng người la, tiếng vật kêu, tụ lại giữ nhau, đợi sáng làm theo lệnh. Nhật nguyệt ăn nhau nên mịt mờ, tinh tú mất độ, đầu cuối khắp nước đều quái dị, không ai là không oán vua. Nhà vua nghe Phật dạy về cái kỳ lạ của lửa biến, trong lòng nóng như nước sôi đốt, bèn sai sứ giả đến hỏi việc ấy. Đức Phật cũng nói như trên, sứ trở về tâu lại đầy đủ, cả nước chấn động, ngói gạch vỡ tan. Nhà vua hội các quần thần bàn nói:</p>
+<p class="viet">-Hoặc ở núi, hoặc ở cả nước.</p>
+<p class="viet">Họ liền quyết định ngồi thuyền vào biển, người mạnh, người giàu được đi theo, còn người nghèo, người ốm phải ở lại trong nước. Người trong cung vua mặc áo đẹp lên thuyền, trông xa thấy lửa bèn cởi áo, cởi viên ngọc dương toại gắn trên quần áo. Ngày hôm đó mây nổi ùn ùn, trời tối mù mịt, gió mưa lớp lớp, bè đứt thuyền trôi, thần dân đều nói:</p>
+<p class="viet">-Vua tối tăm làm việc bạo ngược mới bị cái họa dữ như vậy.</p>
+<p class="viet">Đến giữa trưa, mặt trời xuất hiện, đun nóng viên ngọc dương toại, làm phát ra lửa, bắt đầu cháy từ thuyền của vua. Quỷ thần của ngục Thái sơn nhóm hợp ầm ĩ như tiếng sấm sét liên hồi. Cả nước còn sống mà sinh vào địa ngục Thái sơn. Người còn ở lại trên bờ tuy có chút sợ hãi mà an toàn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Quân vua tắm trong hồ bị rắn độc cắn, chỉ nửa số về đến nước; quỷ dữ tụ trong cung, trời đất quái dị, dân oán vua. Nghe lời Phật, vua cùng người giàu mạnh xuống thuyền ra biển; giữa trưa mặt trời đốt nóng viên ngọc dương toại làm lửa cháy từ thuyền vua, cả đoàn còn sống mà vào địa ngục, còn người ở lại trên bờ thì an toàn.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
+<p class="viet">Vào ngày hôm ấy Đức Phật khởi pháp định tâm Từ. Các vị Sa- môn hỏi Tôn giả A-nan:</p>
+<p class="viet">-Đức Phật không ra sao?</p>
+<p class="viet">Tôn giá đáp:</p>
+<p class="viet">-Nước có tang lớn, nên Phật khởi pháp định tâm từ bi nên không ra.</p>
+<p class="viet">Sáng sớm hôm sau, Đức Phật xuất hiện, các vị Sa-môn đều cúi đầu đảnh lễ. Đế Thích, Phạm vương, Tứ thiên vương, các rồng, thần, quỷ, Đế vương thần dân đều cung nghinh đảnh lễ rồi an tọa. Tôn giả A-nan sửa lại y phục, hỏi Đức Phật nguyên nhân họa biến của hai nước, xin Đức Phật cởi bỏ mối nghi của mọi người, để cho quần sinh hiểu rõ căn do của họa phước.</p>
+<p class="viet">Đức Phật bảo Tôn giả A-nan:</p>
+<p class="viet">-Thuở xưa có ba vương quốc gần nhau. Thời đó Phật nhập diệt đã lâu, kinh điển không người tu tập, học hỏi. Nước thuận chỗ Bồ- tát sinh sống, đến chỗ có nhiều ao hồ đánh bất được vô số cá. Nước ở bên cạnh nghe được thì vui mừng, đem tiền đến mua, nhìn cá đã hết nên buồn bã trở về, còn quốc gia ở xa thì không hay biết, cũng không có ý muốn mua. Các người đánh bắt cá đó nay là ba ức người họ Thích bị chết. Còn nước vui mừng mua cá ấy nay là những người họ Thích trong một thành sợ lính bỏ chạy mất hết của cải. Nước ở xa không nghe bắt được cá, nay là những người họ Thích trong một thành không biết vua đến. Còn Ta khi đó, nhìn thấy đạp đầu cá mà không một lời can ngăn, nên nay dù đã thành Phật, làm Đấng Chí Tôn của ba cõi cũng còn không khỏi cái nạn bị đau đầu, huống gì người phàm! Này các đệ tử, hãy giữ lòng mình luôn đoan chánh, dấy lên đức từ bi đem lại mọi an ổn cho quần sinh, quên mình cứu người, cẩn thận không sát sinh, không trộm cắp của người ta, khổng gian dâm với vợ người khác, khổng nói dốì, nói thêu dệt, nói hai lưỡi, nói lời ắc độc ganh ghét, sân si, bài báng Tam bảo, họa lớn nhất không gì hơn mười điều ác, cái tôn quý nhất của phước báu chỉ có mười điều lành. Giết hại vật là giết mình, cứu vật là cứu mình. Nhọc lòng nghĩ ác, miệng nói lời ác, thân làm việc ác không bằng nhọc lòng nghĩ về đạo, miệng nói lời đạo, thân làm việc đạo. Làm thiện phước theo, làm ác họa tìm, như vang đáp tiếng, như bóng đuổi hình. Thấy những biến hóa như thế, nên thận trọng chớ có trái với lòng nhân từ của trời đất mà chuộng thói hung tàn của loài lang sói.</p>
+<p class="viet">Đức Phật nói kinh xong, bốn chúng đệ tử, Trời, Rồng, Quỷ, Thần, muôn loài đều rất vui mừng, cúi đầu đảnh lễ và lui ra.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54; trích nguyên văn trọn đoạn</span></div></div>
+
+Hôm ấy Đức Phật nhập định tâm Từ vì nước có tang lớn. Sáng hôm sau, Ngài giảng túc duyên: xưa ba nước gần nhau, người bắt cá nay là họ Thích bị chết, người vui mừng mua cá nay mất của, người ở xa không biết thì nay không biết vua đến; Ngài thấy đầu cá bị đạp mà không can nên nay còn bị nhức đầu. Ngài dạy giữ mười điều lành, giết vật là giết mình, cứu vật là cứu mình, và đại chúng vui mừng đảnh lễ.
 
 ## Ý nghĩa
 
@@ -182,4 +308,3 @@ Truyện khó và nặng nề; đọc như cách kinh lý giải bi kịch lịc
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
 - Việt: Kinh Lục Độ Tập. (quyển 5).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

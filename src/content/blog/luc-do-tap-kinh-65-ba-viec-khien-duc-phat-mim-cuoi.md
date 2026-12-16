@@ -23,36 +23,60 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đức Phật mỉm cười khi thấy ông lão bán cá khóc đứa con đã chết, rồi thấy con heo lấm phân trên đường, cùng một việc nữa. A-nan hỏi, Ngài giải thích từng chuyện bằng nhân duyên nhiều đời, và nói nhờ nhiều kiếp thọ trì kinh điển nên được công đức như thế.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65</div><div class="kinh-body">
+<p class="viet">65- Kinh Đức Phật Lấy Ba Việc Để Cười.</p>
+<p class="viet">Thuở xưa, Bồ-tát làm Thanh tín sĩ, quy mạng ba ngôi báu, nhân từ rộng khắp, quên mình cứu giúp quần sinh, giữ trong sạch không trộm cắp, bố thí đến cùng, trinh thuận không dâm dật, quán xét từ bỏ lòng dâm, đức tin giống bốn mùa, nặng như Tu-di, tuyệt không uống rượu, tôn trọng hiếu đạo, khuyến dụ người thân, tháng giêng giữ vẹn chay sáu ngày, tinh tấn không mệt mỏi. Sinh đời gặp Phật nên đức hạnh ngày một tăng thêm, rồi chứng được đạo quả Như Lai Vô Sở Trước Chánh Chân Giác Đạo Pháp Ngự Thiên Nhân sư, giáo hóa khắp chốn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 65 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，為清信士，歸命三尊，慈弘仁普，恕濟群生，守清不盜，布施等至，貞淨不妷，觀捐內婬，信同四時、重如須彌，絕酒不飲，尊孝喻親，以正月奉六齋精進無倦，所生遇佛，德行日隆，遂成如來、無所著、正真覺、道法御、天人</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, vi thanh tín sĩ, quy mạng tam tôn, từ hoằng nhân phổ, thứ tể quần sanh, thủ thanh bất đạo, bố thí đẳng chí, trinh tịnh bất 妷, quán quyên nội dâm, tín đồng tứ thời, trùng như tu di, tuyệt tửu bất ẩm, tôn hiếu dụ thân, dĩ chánh nguyệt phụng lục trai tinh tiến vô quyện, sở sanh ngộ Phật, đức hành nhật long, toại thành Như Lai, vô sở trước, chánh chân giáo, đạo pháp ngự, thiên nhân</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 35a13-a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+Đây là Kinh Đức Phật Lấy Ba Việc Để Cười. Bồ-tát xưa làm Thanh tín sĩ quy mạng Tam bảo, giữ giới không trộm, không dâm, không rượu, hiếu thuận và giữ trai sáu ngày, nhờ gặp Phật mà đức hạnh tăng dần đến khi thành Như Lai.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 65 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Đức Phật Lấy Ba Việc Để Cười.</p>
-<p class="viet">Thuở xưa, Bồ-tát làm Thanh tín sĩ, quy mạng ba ngôi báu, nhân từ rộng khắp, quên mình cứu giúp quần sinh, giữ trong sạch không trộm cắp, bố thí đến cùng, trinh thuận không dâm dật, quán xét từ bỏ lòng dâm, đức tin giống bốn mùa, nặng như Tu-di, tuyệt không uống rượu, tôn trọng hiếu đạo, khuyến dụ người thân, tháng giêng giữ vẹn chay sáu ngày, tinh tấn không mệt mỏi.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65</div><div class="kinh-body">
+<p class="viet">Một hôm đi qua chợ, thấy một ông lão lường đấu bán cá buồn thảm than thở:</p>
+<p class="viet">-Oan quá! Trời ơi! Con ta tội gì mà sớm chết đi? Nếu nó còn bán cá thì ta đâu khổ nhọc thế này?</p>
+<p class="viet">Đức Phật thấy thế, liền mỉm cười, miệng phát hào quang năm sắc. Qua khỏi chợ giây lát, lại thấy một con heo lớn lấm đầy phân đi trên đường, Đức Phật lại mỉm cười nữa. Tôn giả A-nan sửa lại y phục, cúi đầu thưa:</p>
+<p class="viet">-Vừa rồi Đức Thế Tôn cười, vì có nhiều người nên con không tiện hỏi nguyên do, nay lại cười nữa, ắt có điều dạy bảo. Nguyện xin Đức Phật mở điều nghi của mọi người để làm khuôn phép cho đời sau.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 65 kết như sau:
+Đi qua chợ, Đức Phật thấy một ông lão bán cá than trời vì con chết sớm, nếu con còn bán cá thì mình đâu khổ, và Ngài mỉm cười, miệng phát hào quang năm sắc. Lát sau thấy một con heo lớn lấm phân, Ngài lại cười; Tôn giả A-nan xin Ngài giải bày nguyên do.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 65 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告阿難：「吾累劫稟經採義，親樂沙門，獲斯巍巍矣。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Ngô luỵ kiếp bẩm kinh thái nghĩa, thân lạc sa môn, hoạch tư nguy nguy hĩ. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 35b19-b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 65 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Trong nhiều kiếp thọ trì kinh điển, thâu thái nghĩa lý, thân cận Sa-môn, nên đạt được công đức như thế. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">-Này A-nan, Ta cười có ba lý do. Một là xem thấy cái ngu của ông lão kia thật là to lớn. Hằng ngày giăng lưới đánh cá, tàn hại mạng quần sinh, lòng không chút trắc ẩn, họa lây con chết thì lại đi oán trời, kêu khóc kinh động, đó là cái hạnh của kẻ hạ ngu, không phải là lòng nhân của trời đất, lòng khoan thứ của Hiền thánh, do đó mà Ta cười.</p>
+<p class="viet">Thuở xưa, Phi hành hoàng đế, trồng phước vòi vọi, mà chí kiêu ngạo, hạnh thì phóng dật, nên nay phải làm cá cho người đong bán, đấy là lý do thứ hai khiến ta cười. Chẳng nhớ nghĩ đến trời người, dù thọ tới tám mươi ức bốn ngàn vạn kiếp, ý chuyên chấp trước vào không, chẳng có thể bỏ đi cái không không tưởng, để trở về với bản thể vô vi, nên phước hết thì phải thọ tội, ngày nay đang ở trong đấu cá ấy, đó là lý do khiến Ta cười.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài nói cười vì ba lẽ. Thứ nhất, ông lão ngày ngày đánh cá hại mạng mà không chút trắc ẩn, họa đến con thì lại oán trời, thật là ngu. Thứ hai, có vị Phi hành hoàng đế xưa phước lớn mà kiêu ngạo phóng dật, nay làm cá trong đấu của người bán; và một vị trời sống lâu vô số kiếp mà chấp vào không, không trở về được bản thể vô vi, hết phước thì nay cũng ở trong đấu cá ấy.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan lại hỏi:</p>
+<p class="viet">-Phi hành hoàng đế so với vị trời đáng tôn kính kia, đức cao lồng lộng, cớ sao không thoát tội được?</p>
+<p class="viet">Đức Thế Tôn dạy:</p>
+<p class="viet">-Họa phước không phải chân thật thì làm sao thường còn mãi được! Phàm ở nơi tôn quý mà thi ân bốn đẳng, hiểu rõ bốn vô thường thì thoát được những nạn kia. Nếu tự thỏa mãn với cái nhân quý báu, lòng chuộng nẻo tà thì khi hưởng hết phước phải chịu tội. Đó là quy luật tự nhiên từ xưa đến nay. Họa, phước đuổi theo mình như bóng tìm hình, như vang đáp tiếng, đâu có phân biệt sang hèn! Còn nữa, đời trước Ta làm Thanh tín sĩ, có một người hàng xóm ưa phụng thờ ma quỷ, đánh bạn với lũ yêu quái ác hại, không tin làm ác họa sẽ đến ngay, như vang ứng tiếng. Mỗi khi đến ngày trai giới, Ta bảo nên vào chùa thờ Phật chánh chân, nghe các vị Sa-môn giảng thuyết pháp thanh tịnh, làm căn bản cho đức hạnh, phòng dứt họa dữ, nhưng nó là một kẻ dâm hoang, dối rằng có việc cần không đi được. Ta đến chùa Phật, còn nó thì đi theo đường tà. Từ đó về sau Ta sinh ra gặp Phật, nghe pháp, cùng sánh chí với các bậc Sa-môn, đức hạnh ngày một tăng thêm, thành tựu quả Như Lai Vô Sở Trước Chánh Chân Đạo Tối Chánh Giác Đạo Pháp Ngự Thiên Nhân Sư, làm bậc tôn quý trong ba cõi, hiệu là Pháp vương. Còn người hàng xóm kia ưa việc quỷ thuật, tàn hại quần sinh, buông theo nữ sắc, rượu chè điên loạn, không biết hiếu thuận mà tự cho là đắc chí thỏa lòng, nên phải luân chuyển trong ba đường ác, khổ sở không lường. Ta nay đã làm Phật, còn kẻ ấy thì vẫn tiếp tục làm con vật hôi thối, do vậy mà Ta cười.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan hỏi vì sao bậc đức cao như thế không thoát tội; Ngài dạy họa phước không thường còn, ở chỗ tôn quý mà thi ân bốn đẳng, hiểu bốn vô thường thì thoát nạn, còn tự mãn theo tà thì hết phước phải chịu tội. Lẽ thứ ba: thuở làm Thanh tín sĩ, Ngài khuyên người hàng xóm thờ quỷ vào chùa nghe pháp nhưng hắn từ chối; Ngài theo Phật mà thành Pháp vương, còn hắn sát hại, dâm loạn, rượu chè, trôi lăn ba đường ác, nay vẫn làm con vật hôi thối kia.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả A-nan:</p>
+<p class="viet">-Trong nhiều kiếp thọ trì kinh điển, thâu thái nghĩa lý, thân cận Sa-môn, nên đạt được công đức như thế.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy nhờ nhiều kiếp thọ trì kinh điển, thâu thái nghĩa lý, thân cận Sa-môn mà đạt công đức như thế. Chuyện kết: Bồ-tát luyện chí độ vô cực, luôn tinh tấn như vậy.
 
 ## Ý nghĩa
 
@@ -107,4 +131,3 @@ Nụ cười của Đức Phật trong kinh luôn đi kèm một bài học về
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

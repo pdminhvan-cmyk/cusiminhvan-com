@@ -23,38 +23,62 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Minh độ vô cực: các chuyện 83–91](/blog/luc-do-tap-kinh-tri-tue-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đức Phật ví người tu đức như nông phu có ruộng tốt, cày bừa kỹ, gieo đúng lúc. Ngài kể đời trước bảy năm nuôi lòng từ cứu giúp chúng sinh, nên được làm vua Phạm thiên bảy lần thành hoại, rồi làm Chuyển luân vương nhiều đời.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 91 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時佛在舍衛國祇樹給孤獨園。佛告諸比丘：「汝等修德奉行眾善，必獲景福。譬如農夫宿有良田，耕犁調熟，雨潤和適，下種以時，應節而生。芸除草穢，又無災害，何懼不獲？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời Phật tại Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Phật cáo chư Tỳ-kheo: “Nhữ đẳng tu đức phụng hành chúng thiện, tất hoạch cảnh phúc. Thí như nông phu túc hữu lương điền, canh lê điệu thục, vũ nhuận hòa thích, hạ chủng dĩ thời, ưng tiết nhi sanh. Vân trừ thảo uế, hựu vô tai hại, hà cụ bất hoạch?</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 52a01-a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 91 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Vua Phạm Ma.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91</div><div class="kinh-body">
+<p class="viet">91- Kinh Vua Phạm Ma.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở nơi khu lâm viên Kỳ-đà cấp cô độc, thuộc nước Xá-vệ. Đức Phật bảo các vị Tỳ-kheo:</p>
 <p class="viet">-Các ông tu đức, phụng hành các điều lành ắt được phước lớn. Ví như nông phu, trước có ruộng tốt, cày bừa kỹ càng, mưa thấm thích hợp điều hòa, gieo hạt đúng lúc, lúc mọc lên gặp tiết, làm sạch cỏ rác, lại không bị tai hại, thì lo gì mà không thu hoạch tốt.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Vua Phạm Ma. Tại vườn Kỳ-đà Cấp Cô Độc, Đức Phật dạy các Tỳ-kheo tu đức, làm lành ắt được phước lớn, như nông phu có ruộng tốt, cày bừa kỹ, mưa thuận, gieo đúng lúc, nhổ sạch cỏ thì chắc được mùa.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trí tuệ "như vậy". Chuyện 91 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 91 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">𥜒𧞣𥱼[穀-(一/禾)+釆][泛-之+友]𠍜𦾨𨽁𧹞箒[病-丙+(ㄙ/月)][懃-力+艮]</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> 𥜒 𧞣 𥱼 [ cốc - ( nhất / hòa ) + biện ] [ phiếm - chi + hữu ] 𠍜 𦾨 𨽁 𧹞 chổi [ bệnh - bính + ( ㄙ / nguyệt ) ] [ cần - lực + cấn ]</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 52b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91</div><div class="kinh-body">
+<p class="viet">Thuở xưa, vào đời trước, khi Ta chưa thành Phật, lòng yêu thương rộng rãi cùng khắp, cứu giúp chúng sinh như mẹ hiền nuôi con đỏ. Ta làm như thế suốt bảy năm, lòng nhân công đức tỏ rõ, nên khi mạng chung, hồn linh được sinh lên làm vua Phạm thiên hiệu là Phạm Ma. ở ngôi trời ấy trải qua bảy lần thành hoại của trời đất. Khi kiếp muốn hoại, Ta liền sinh lên cõi trời Ước tịnh thứ mười lăm, Sau đó thay đổi, lại về cõi Phạm thiên thanh tịnh không dục. Chốn ấy an nhiên, sau xuống cõi trời Đao-lợi làm vua ba mươi sáu phen, cung điện bảy báu, ăn uống, quần áo, âm nhạc thảy đều an nhiên</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 91 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Các Tỳ-kheo nghe kinh, hoan hỷ lễ Phật lui ra. Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Ngài kể đời trước, khi chưa thành Phật, Ngài thương giúp chúng sinh như mẹ hiền nuôi con suốt bảy năm, nên mạng chung làm vua Phạm thiên hiệu Phạm Ma qua bảy lần thành hoại của trời đất, lên cõi trời Ước tịnh, rồi xuống làm vua cõi trời Đao-lợi ba mươi sáu phen.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91</div><div class="kinh-body">
+<p class="viet">Rồi lại trở về thế gian làm Phi hành hoàng đế, bảy báu luôn bên mình là:</p>
+<p class="viet">Bánh xe quay bằng vàng tía</p>
+<p class="viet">Ngọc thần Minh Nguyệt.</p>
+<p class="viet">Voi trắng biết bay.</p>
+<p class="viet">Ngựa lông biếc, bờm đỏ.</p>
+<p class="viet">Vợ ngọc nữ.</p>
+<p class="viet">Quan coi giữ các báu.</p>
+<p class="viet">Quan thánh giúp đỡ.</p>
+<p class="viet">Mỗi thứ có tám mươi bốn ngàn. Vua có một ngàn người con trai đều đoan chánh, tươi đẹp, nhân từ, vũ dũng, một người đương đầu được hàng ngàn người. Bây giờ nhà vua đem năm giáo pháp để trị nước, dẫn dạy dân chúng nghe theo: Một là nhân từ không giết hại, mà ban ân khắp quần sinh. Hai là trong sạch, nhường nhịn, không trộm cắp, quên mình cứu người. Ba là trinh chánh không dâm dật, không phạm các dục. Bốn là thành tín không lừa dốì, lời nói không thêu dệt. Năm là vâng giữ đạo hiếu không say sưa, hạnh không cấu nhiễm.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91; trích nguyên văn trọn đoạn</span></div></div>
+
+Rồi Ngài trở lại thế gian làm Phi hành hoàng đế với bảy báu: bánh xe vàng tía, ngọc Minh Nguyệt, voi trắng biết bay, ngựa lông biếc bờm đỏ, vợ ngọc nữ, quan giữ báu, quan thánh giúp đỡ; vua có một ngàn người con nhân từ, vũ dũng. Vua trị nước bằng năm giáo pháp: không giết hại, không trộm cắp, không dâm dật, không lừa dối, giữ đạo hiếu không say sưa.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91</div><div class="kinh-body">
+<p class="viet">Thời ấy không xây lao ngục, không dùng roi gậy phạt người, mưa gió đúng thời, ngũ cốc dồi dào, tai họa không dâ^y, đời được thái bình, dân trong bốn châu thiên hạ cùng dắt nhau giữ đạo, tin làm thiện được phước, làm ác mang họa, nên khi chết đều được sinh lên cõi trời, không ai bị vào ba đường dữ. Đức Phật bảo các vị Tỳ- kheo:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91; trích nguyên văn trọn đoạn</span></div></div>
+
+Thời ấy không có lao ngục, roi gậy; mưa gió thuận, mùa màng dồi dào, dân bốn châu giữ đạo, tin thiện được phước ác mang họa, nên chết đều sinh lên trời, không ai vào ba đường dữ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91</div><div class="kinh-body">
+<p class="viet">-Vào thuở xa xưa ở kiếp trước, Ta dốc thực hành bốn đẳng tâm, công đức bảy năm ấy nên được lên làm vua trời Phạm thiên, xuống làm Đế Thích, trở lại thế gian làm Phi hành hoàng đế cai trị bốn châu thiên hạ đến hàng mấy trăm ngàn đời, công đức đủ đầy, các ác lắng diệt, các thiện nhóm về, thành Phật ở đời, riẽng lời một bước, ba cõi hết mực tôn quý.</p>
+<p class="viet">Các Tỳ-kheo nghe kinh, hoan hỷ lễ Phật lui ra.</p>
+<p class="viet">Trí tuệ độ vô cực rộng khắp của Bồ-tát luôn thể hiện sự sáng suốt như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 91; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật kết: nhờ bảy năm thực hành bốn đẳng tâm mà Ngài làm Phạm thiên, Đế Thích, Phi hành hoàng đế hàng trăm ngàn đời, công đức đủ đầy nên thành Phật, được ba cõi tôn quý. Các Tỳ-kheo hoan hỷ lễ Phật lui ra. Trí tuệ độ vô cực của Bồ-tát luôn sáng suốt như vậy.
 
 ## Ý nghĩa
 
@@ -110,4 +134,3 @@ Truyện cuối của Lục Độ Tập Kinh; gần với kinh Pāli nói về p
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
 - Việt: Kinh Lục Độ Tập. (quyển 8).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

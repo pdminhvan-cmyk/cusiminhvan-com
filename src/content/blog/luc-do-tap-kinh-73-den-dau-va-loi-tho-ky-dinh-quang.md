@@ -23,36 +23,92 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một vị Sa-môn già ít học nhưng giới hạnh cao, đi xin dầu để thắp đèn cúng Phật; một bà mẹ góa bán dầu ngày ngày dâng dầu đầy đủ. Đức Phật thọ ký vị Sa-môn sau thành Phật Định Quang. Bà mẹ góa cũng xin được thọ ký, và bà là tiền thân Đức Phật.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 73 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，身為女人，少寡守節，歸命三尊，處貧樂道，精進不倦，蠲除兇利，賣膏為業。時有沙門，年在西夕，志存高行，不遑文學，內否之類謂之無明矣。禮敬有偏，終始無就，分衛麻油以供佛前，獨母照然，貢不缺日。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thân vi nữ nhân, thiểu quả thủ tiết, quy mạng tam tôn, xử bần lạc đạo, tinh tiến bất quyện, quyên trừ hung lợi, mại cao vi nghiệp. Thời hữu sa môn, niên tại tây tịch, chí tồn cao hành, bất hoàng văn học, nội phủ chi loại vị chi vô minh hĩ. Lễ kính hữu thiên, chung thủy vô tựu, phân vệ ma dầu dĩ cung Phật tiền, độc mẫu chiếu nhiên, cống bất khuyết nhật.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 38c05-39a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 73 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Người Thắp Đèn Được Thọ Ký.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">73- Kinh Người Thắp Đèn Được Thọ Ký.</p>
 <p class="viet">Bồ-tát thuở xưa, thân làm người nữ, trẻ đã góa bụa, thủ tiết, quy y ba ngôi báu, sống đời nghèo, vui đạo pháp, tinh tấn không mệt mỏi, từ bỏ những thứ lợi dữ, lấy việc bán dầu làm nghề nghiệp.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Người Thắp Đèn Được Thọ Ký. Bồ-tát khi ấy là người nữ góa bụa từ trẻ, thủ tiết, quy y ba ngôi báu, sống nghèo mà vui đạo, bỏ nghề lợi dữ, chỉ bán dầu sinh sống.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 73 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 73 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">𩣩[(卄/(日/(句-口+匕)))*毛][絅-口+又]𧔦𮔞𦌘𦾨𠛑𧈱</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> 𩣩 [ ( nhập / ( nhật / ( câu - khẩu + chuỷ ) ) ) * mao ] [ quýnh - khẩu + hựu ] 𧔦 𮔞 𦌘 𦾨 𠛑 𧈱</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 39a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Bấy giờ, có một vị Sa-môn tuổi đã xế bóng, lòng giữ hạnh cao, không thông văn học, hạng người hay khen chê cho là không trí, nghiêng về kính lễ, thiếu trước hụt sau, đi xin dầu mè, để cúng dường trước Phật. Người mẹ góa biết rõ như thế, nên hàng ngày đem dầu dâng lên đầy đủ. Có một vị Tỳ-kheo, cúi đầu lễ nơi chân : Đức Phật, chắp tay thưa:</p>
+<p class="viet">-Vị Tỳ-kheo già đó tuy ít trí tuệ nhưng giới đủ hạnh cao, thắp đèn cúng dường, về sau được phước như thế nào?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 73 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Bây giờ, chính người ấy khuyến dạy dẫn dắt quần sinh, số không kể hết. Đức Phật bảo Thu Lộ Tử: -Vị Tỳ-kheo già thời ấy là Đức Phật Định Quang, người mẹ góa là thân Ta.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Có vị Sa-môn già giữ hạnh cao nhưng không thông văn học, bị người chê là không trí, đi xin dầu mè để thắp đèn trước Phật. Bà mẹ góa biết vậy nên ngày ngày dâng dầu đầy đủ. Một Tỳ-kheo hỏi Đức Phật vị Tỳ-kheo già ấy giới đủ hạnh cao, thắp đèn cúng dường thì sau được phước gì.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn khen:</p>
+<p class="viet">-Lành thay lời hỏi ấy! Vị Tỳ-kheo già đó, trải qua vô số kiếp sẽ thành Đấng Như Lai Vô Sở Trước Chánh Chân Đạo Tối Chánh Giác, cổ có hai vòng hào quang, sẽ dắt dẫn ba cõi, chúng sinh được độ không kể xiết.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn khen câu hỏi và thọ ký: vị Tỳ-kheo già trải vô số kiếp sẽ thành Như Lai Vô Sở Trước Chánh Chân Đạo Tối Chánh Giác, cổ có hai vòng hào quang, dắt dẫn ba cõi, độ chúng sinh không kể xiết.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Người mẹ góa nghe được lời ấy, vội vàng đến chỗ Đức Phật, cúi lạy, trình bày:</p>
+<p class="viet">-Vị Tỳ-kheo ấy thắp đèn, dầu do con cúng, vị ấy chứng Vô Thượng Chánh Chân Đạo, sẽ dắt dẫn chúng sinh, hồn về với gốc không, Trời, Người, Quỷ, Rồng không ai là không vui mừng. Kính mong Đức Phật thương xót thêm mà thọ ký cho con.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe vậy, bà mẹ góa đến lạy Phật, thưa rằng dầu thắp đèn ấy do bà cúng, và xin Đức Phật thương xót thọ ký cho bà.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo người đàn bà ấy:</p>
+<p class="viet">-Thân nữ không được làm Phật, Duyên giác, Phạm thiên vương, Đế Thích, Thiên ma, Phi hành hoàng đế… Những ngôi vị ấy tôn quý vòi vọi, thân nữ không làm được. Phàm muốn đạt được những ngôi vị trên, thì phải bỏ tấm thân ô uế, thọ thân thanh tịnh. Người đàn bà cúi đầu bạch:</p>
+<p class="viet">-Hôm nay con sẽ bỏ nó!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy thân nữ không làm được Phật, Duyên giác, Phạm thiên vương, Đế Thích, Thiên ma, Phi hành hoàng đế; muốn đạt các ngôi ấy phải bỏ thân ô uế, thọ thân thanh tịnh. Bà thưa ngay hôm nay sẽ bỏ thân ấy.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Rồi bà trở về chỗ ở, tắm gội sạch sẽ, từ xa hướng về Đức Phật bái lạy thưa: “Phàm thân có là do bốn đại, ta không thể giữ lâu mãi.” Rồi bà lên lầu phát nguyện:</p>
+<p class="viet">-Nay đem tấm thân ô uế này cho những chúng sinh bị đói khát, xin được làm thân nam để nhận thọ ký làm Phật. Như có đời dơ đục, chúng sinh mờ tôi, bỏ chánh theo tà, không biết đến Phật, con nguyện sẽ ở trọn đời đó mà cứu vớt họ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
+
+Bà về tắm gội, hướng về Phật lạy, quán thân do bốn đại không thể giữ lâu, rồi lên lầu phát nguyện: đem thân này cho chúng sinh đói khát, xin được thân nam để nhận thọ ký làm Phật; nếu có đời dơ đục, chúng sinh bỏ chánh theo tà, nguyện ở trọn đời ấy để cứu vớt.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Rồi từ lầu cao nhảy xuống, người xem lạnh run. Đức Phật đã biết ý chí thành, nên hóa khiến đất mềm như tơ trời. Cả thân không bị hại, còn hóa làm thân nam, nên vui mừng không xiết, vội đến chỗ Đức Phật hớn hở bạch:</p>
+<p class="viet">-Chịu ân Đức Thế Tôn, con đã được thân trong sạch, kính mong Đức Thế Tôn thương xót thọ ký cho con.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
+
+Bà nhảy từ lầu cao xuống; Đức Phật biết chí thành nên hóa đất mềm như tơ trời, thân không bị hại mà còn hóa thành thân nam. Người ấy vui mừng đến xin Thế Tôn thọ ký.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Đức Phật khen ngợi:</p>
+<p class="viet">-Con thật dũng mãnh, đời thật ít người có, nhất định sẽ được thành Phật, không còn hồ nghi nữa. Khi vị Tỳ-kheo thắp đèn kia được thành Phật, sẽ trao danh hiệu Phật cho con.</p>
+<p class="viet">Trời, Người, Quỷ, Rồng nghe người ấy sẽ thành Phật đều hướng về bái lạy, chúc mừng. Trở về nơi ở, họ vẫn còn khen ngợi, ai nấy đều thêm tinh tấn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật khen người ấy dũng mãnh hiếm có, chắc chắn sẽ thành Phật; khi vị Tỳ-kheo thắp đèn thành Phật sẽ trao danh hiệu Phật cho. Trời, Người, Quỷ, Rồng nghe vậy đều lạy mừng và thêm tinh tấn.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
+<p class="viet">Bây giờ, chính người ấy khuyến dạy dẫn dắt quần sinh, số không kể hết. Đức Phật bảo Thu Lộ Tử:</p>
+<p class="viet">-Vị Tỳ-kheo già thời ấy là Đức Phật Định Quang, người mẹ góa là thân Ta.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73; trích nguyên văn trọn đoạn</span></div></div>
+
+Người ấy về sau khuyến dạy quần sinh không kể xiết. Đức Phật bảo Thu Lộ Tử: vị Tỳ-kheo già là Đức Phật Định Quang, bà mẹ góa là thân Ngài.
 
 ## Ý nghĩa
 
@@ -111,4 +167,3 @@ Truyện cuối chương Tinh tấn; người ít học vẫn được thọ ký
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

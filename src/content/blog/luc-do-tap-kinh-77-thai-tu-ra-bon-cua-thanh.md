@@ -23,21 +23,14 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Thiền độ vô cực: các chuyện 74–82](/blog/luc-do-tap-kinh-thien-dinh-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Thái tử dạo chơi, lần lượt gặp người già, người bệnh, người chết do chư thiên hóa ra, rồi gặp vị Sa-môn. Mỗi lần trở về, ngài suy nghĩ một lòng và được thiền. Vua cha tìm đến, thấy uy đức của thái tử mà cúi lạy.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 77 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">太子出遊，王勅國內無令眾穢當彼王道。太子出城，第二天帝化為老人，當其車前，頭白背僂，倚杖羸步。太子曰：「斯人何乎？」御使對曰：「老人矣！」「何謂為老？」曰：「四大根熟，餘命無幾。」太子曰：「吾後亦當老乎？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thái tử xuất du, vương sắc quốc nội vô lệnh chúng uế đương bỉ vương đạo. Thái tử xuất thành, đệ nhị thiên đế hoa vi lão nhân, đương kỳ xa tiền, đầu bạch bối lâu, ỷ trượng luy bộ. Thái tử viết: “Tư nhân hà hồ?” Ngự sử đối viết: “Lão nhân hĩ!” “Hà vị vi lão?” Viết: “Tứ đại căn thục, dư mạng vô cơ.” Thái tử viết: “Ngô hậu diệc đương lão hồ?”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 41a21-b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 77 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thái tử ra ngoài dạo chơi, nhà vua ra lệnh cho trong nước dẹp hết các thứ ô uế có trên đường thái tử đi qua. Thái tử ra khỏi thành, vua cõi trời thứ hai hóa làm một người già, đứng ở trước xe, đầu bạc, lưng còng, chống gậy lần bước đi. Thái tử hỏi:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">77- Thái tử ra ngoài dạo chơi, nhà vua ra lệnh cho trong nước dẹp hết các thứ ô uế có trên đường thái tử đi qua. Thái tử ra khỏi thành, vua cõi trời thứ hai hóa làm một người già, đứng ở trước xe, đầu bạc, lưng còng, chống gậy lần bước đi. Thái tử hỏi:</p>
 <p class="viet">-Đây là người gì?</p>
 <p class="viet">Người đánh xe thưa:</p>
 <p class="viet">-Đó là người già.</p>
@@ -45,20 +38,111 @@ Phần trên là tóm lược của người biên tập, không phải bản d�
 <p class="viet">-Sao gọi là già?</p>
 <p class="viet">Thưa:</p>
 <p class="viet">-Bốn đại trong các căn đã rệu rã, mạng sống còn lại khổng bao nhiêu!</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Thái tử ra ngoài dạo chơi, vua ra lệnh dẹp hết thứ ô uế trên đường. Ra khỏi thành, vua cõi trời thứ hai hóa làm ông già tóc bạc, lưng còng, chống gậy đứng trước xe. Người đánh xe đáp đó là người già, bốn đại trong các căn đã rệu rã, mạng còn chẳng bao nhiêu.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh thiền định "như vậy". Chuyện 77 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 77 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">王尋所之，遙覩無上聖德之靈，悲喜交集，不識投身，稽首為禮，太子亦俱稽首于地。父子辭畢，王還于宮，太子一心入禪。菩薩禪度無極一心如是。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vương tầm sở chi, dao đổ vô thướng thánh đức chi linh, bi hỷ giao tập, bất thức đầu thân, kê thủ vi lễ, thái tử diệc câu kê thủ vu địa. Phụ tử từ tất, vương hoàn vu cung, thái tử nhất tâm nhập thiền. Bồ tát thiền độ vô cực nhất tâm như thị.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 41b15-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Thái tử hỏi:</p>
+<p class="viet">-Ta sau này cũng sẽ già ư?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Từ xưa ai cũng phải già, không Thánh nào tránh khỏi.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">-Ta được gọi là bậc sang quý, so với kẻ phàm có khác, mà đều không tránh, như thế thì giàu sang có ích gì cho mình đâu?</p>
+<p class="viet">Trở về cung, lòng nghĩ mãi về đều ấy. Một lòng nghĩ vậy thì được thiền.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 77 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Khi mặt trời lên cao nắng chiếu vào thân thái tử, cây liền rũ thấp cành xuống che, không cho mặt trời thiêu đốt. Vua cha tìm đến chỗ thái tử, từ xa trông thấy uy linh của bậc Thánh đức vô thượng, lòng buồn vui lẫn lộn, bất giác gieo mình cúi đầu làm lễ. Thái tử cũng cúi đầu sát đất. Cha con thăm hỏi nhau xong, Vua trở về cung, thái tử dốc lòng nhập thiền. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Thái tử hỏi mình sau này cũng già ư; người đánh xe đáp xưa nay ai cũng phải già, không Thánh nào tránh khỏi. Thái tử nghĩ bậc sang quý cũng không tránh được thì giàu sang có ích gì; về cung nghĩ mãi về điều ấy, một lòng nghĩ vậy thì được thiền.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Nhà vua hỏi người theo hầu:</p>
+<p class="viet">-Thái tử đi dạo chơi, xem đất nước có vui không?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Trên đường đi thái tử thấy người già, cảm nhận đời vô thường nên lòng không vui.</p>
+<p class="viet">Nhà vua sợ thái tử bỏ nước đi tu, nên tăng thêm mọi sự hoan lạc, dung vinh hoa để mê hoặc, đem âm nhạc để làm loạn chí, nhằm phá lòng tìm đạo, khiến ở lại giữ ngôi báu. Sau đó thái tử lại đi dạo, vua ra lệnh:</p>
+<p class="viet">-Không được để bất cứ người già yếu nào ở ven đường.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe người hầu kể thái tử thấy người già mà không vui, vua sợ thái tử bỏ nước đi tu, liền tăng thêm hoan lạc, vinh hoa, âm nhạc để giữ chân. Lần sau thái tử đi dạo, vua ra lệnh không để người già yếu nào ở ven đường.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Vị Đế Thích trước đây lại hóa làm người bệnh với thân thể mệt mỏi, hơi sức yếu ớt, da bọc xương, nước bẩn bôi trét lên thân, đứng tựa bên cửa.</p>
+<p class="viet">Thái tử hỏi:</p>
+<p class="viet">-Đây lại là người gì?</p>
+<p class="viet">Người hầu thưa:</p>
+<p class="viet">-Đó là người bệnh.</p>
+<p class="viet">Hỏi:</p>
+<p class="viet">-Sao gọi là bệnh?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Ăn uống không điều độ, thức ngủ không giờ giấc, nên bị bệnh. Bệnh thì có thể hết, cũng có thể chết.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích lại hóa làm người bệnh da bọc xương, thân trét nước bẩn, đứng tựa bên cửa. Người hầu giải thích đó là người bệnh, do ăn uống không điều độ, thức ngủ không giờ giấc; bệnh có thể khỏi, cũng có thể chết.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Thái tử nói:</p>
+<p class="viet">-Ta cũng ăn uống không điều độ, nằm dậy cũng không giờ giấc, nên lại cũng bị bệnh ư?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Có thân tức là có bệnh, không ai khỏi được cái nạn ấy.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">-Ta không tránh khỏi được nạn này, về sau ắt cũng bị như thế.</p>
+<p class="viet">Trở về cung, trong lòng mãi nhớ nghĩ về điều ấy mà một lòng vào thiền.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử hỏi mình cũng ăn ngủ không điều độ thì cũng bị bệnh ư; người hầu đáp có thân là có bệnh, không ai khỏi. Thái tử biết mình không tránh được nạn ấy, về cung nhớ nghĩ mãi mà một lòng vào thiền.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Sau lại ra đi dạo nữa. Trời Đế Thích lại hóa làm người chết, người khiêng xác, kẻ vác cờ, thương khóc đầy cả lối đi.</p>
+<p class="viet">Thái tử hỏi:</p>
+<p class="viet">-Đây lại là người gì?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Đó là người chết.</p>
+<p class="viet">Hỏi:</p>
+<p class="viet">-Sao gọi là người chết?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Khi mạng chung, thần hồn lìa khỏi xác, hình hài bị tiêu tan, cùng người thân xa lìa mãi, đau đớn khôn xiết.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
+
+Lần khác Đế Thích hóa làm người chết, có người khiêng xác, vác cờ, khóc than đầy đường. Người hầu giải thích chết là thần hồn lìa xác, hình hài tiêu tan, xa lìa người thân mãi mãi.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Thái tử nói:</p>
+<p class="viet">-Ta rồi cũng vậy sao?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Ngay cả bậc Thượng thánh, đức độ thuần thục cũng khổng khỏi nạn ấy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử hỏi mình rồi cũng vậy sao; người hầu đáp ngay bậc Thượng thánh đức độ thuần thục cũng không khỏi nạn ấy.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Thái tử cho quay xe trở về cung, rồi dốc lòng nhập thiền. Sau đó, lại ra dạo, đi đến nhà trực của ruộng vua, ngồi bên gốc cây, thấy người cày ruộng lật đất bày trùng ra, con thì bị thương, con thì chết, chim chóc đuổi theo mổ ăn, trong lòng buồn bã, than dài:</p>
+<p class="viet">-Ôi, chúng sinh thật rối rắm, thống khổ thế này mà chịu được.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử quay xe về cung, dốc lòng nhập thiền. Lần sau, Ngài ngồi dưới gốc cây bên ruộng vua, thấy người cày lật đất làm trùng bị thương, bị chết, chim chóc đuổi mổ ăn, liền than chúng sinh thống khổ biết bao.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
+<p class="viet">Nghĩ rồi buồn thương một lòng nhập thiền. Khi mặt trời lên cao nắng chiếu vào thân thái tử, cây liền rũ thấp cành xuống che, không cho mặt trời thiêu đốt. Vua cha tìm đến chỗ thái tử, từ xa trông thấy uy linh của bậc Thánh đức vô thượng, lòng buồn vui lẫn lộn, bất giác gieo mình cúi đầu làm lễ. Thái tử cũng cúi đầu sát đất. Cha con thăm hỏi nhau xong, Vua trở về cung, thái tử dốc lòng nhập thiền.</p>
+<p class="viet">Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử buồn thương, một lòng nhập thiền; nắng lên cao, cây rũ cành xuống che cho Ngài. Vua cha tìm đến, từ xa thấy uy linh bậc Thánh đức mà bất giác cúi đầu làm lễ, thái tử cũng cúi sát đất đáp lễ. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.
 
 ## Ý nghĩa
 
@@ -150,4 +234,3 @@ Lục Độ Tập Kinh đặt chuyện bốn cửa vào chương thiền, nhấn
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
 - Việt: Kinh Lục Độ Tập. (quyển 7).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,36 +23,55 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Thuyền năm trăm thương nhân gặp bão. Bồ-tát biết thần biển ghét xác chết, bảo mọi người nắm lấy thân mình rồi tự tử để biển dạt thuyền vào bờ. Đức Phật nói năm trăm thương nhân ấy nay là năm trăm vị ứng chân.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 67 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，與五百商人，俱入巨海欲採眾寶。入海數月，其所獲寶，重載盈舟。將旋本土，道逢飄風，雷電震地，水神雲集，四周若城，眼中出火，波涌灌山，眾人嚾啼曰：『吾等死矣！』恐怖易色，仰天求哀。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, dữ ngũ bách thương nhân, câu nhập cự hải dục thái chúng bảo. Nhập hải số nguyệt, kỳ sở hoạch bảo, trùng tải doanh chu. Tương hoàn bản thổ, đạo phùng phiêu phong, lôi điện chấn địa, thủy thần vân tập, tứ chu nhược thành, nhãn trung xuất hoả, ba dũng quán sơn, chúng nhân 嚾 đề viết: ‘Ngô đẳng tử hĩ!’ Khủng bố dịch sắc, ngưỡng thiên cầu ai.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 36b01-b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 67 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Giết Mình Cứu Người Đi Buôn.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67</div><div class="kinh-body">
+<p class="viet">67- Kinh Giết Mình Cứu Người Đi Buôn.</p>
 <p class="viet">Thuở xưa, có Bồ-tát cùng năm trăm thương nhân đi vào biển cả để tìm các của báu. Họ vào biển mấy tháng, kiếm được nhiều châu báu, chở nặng đầy thuyền. Lúc sắp quay về quê cũ, thì gặp gió bão, sấm chớp chấn động đất trời, thần nước tụ lại vây kín như thành lũy, mắt họ như tóe lửa, sóng vỗ ướt núi, mọi người than khóc:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Chúng ta chắc chết!</p>
+<p class="viet">Họ sợ hãi biến sắc, ngửa mặt lên trời kêu cứu.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Giết Mình Cứu Người Đi Buôn. Bồ-tát cùng năm trăm thương nhân vào biển tìm châu báu, chở đầy thuyền; lúc sắp về thì gặp bão, sấm chớp, thần nước vây kín, mọi người sợ hãi kêu trời.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 67 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 67 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「殺身濟眾者，吾身是也。天帝釋者，彌勒是。五百商人者，今坐中五百應真是也。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Sát thân tể chúng giả, ngô thân thị dã. Thiên Đế Thích giả, di lặc thị. Ngũ bách thương nhân giả, kim tọa trung ngũ bách ưng chân thị dã. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 36b24-b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67</div><div class="kinh-body">
+<p class="viet">Bồ-tát bùi ngùi, lòng nảy ra kế:</p>
+<p class="viet">-Ta cầu làm Phật chỉ vì chúng sinh. Thần biển vốn ghét nhất là gặp thây chết, Ta phải vì họ, hy sinh thân mình để cứu mọi người, đó mới là sự nghiệp của bậc Khai sĩ. Ta không đem máu mình đổ xuống biển, thì thần biển làm dữ, chắc thuyền nhân không qua đến bờ.</p>
+<p class="viet">Rồi gọi mọi người, bảo:</p>
+<p class="viet">-Các ngươi đan tay nhau lại rồi cùng nắm lấy thân Ta.</p>
+<p class="viet">Mọi người làm theo lệnh, Bồ-tát liền rút dao tự đâm chết mình, thần biển ghét bỏ đi, đẩy thuyền trôi vào bờ, mọi người đều được cứu. Thuyền nhân ôm thây Bồ-tát gào khóc kêu trời:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 67 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Người tự giết mạng mình để cứu mọi người là thân Ta, trời Đế Thích là Đức Di-lặc, năm trăm thương nhân ấy nay là năm trăm vị ứng chân đang ngồi trong pháp hội này. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Bồ-tát nghĩ mình cầu thành Phật chính vì chúng sinh, và thần biển ghét nhất là thây chết, nên phải xả thân cứu mọi người. Ngài bảo mọi người đan tay nắm lấy thân mình rồi tự đâm chết; thần biển ghét bỏ đi, đẩy thuyền vào bờ, cả đoàn được cứu.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67</div><div class="kinh-body">
+<p class="viet">-Đây ắt là Bồ-tát chứ không phải là hạng tầm thường.</p>
+<p class="viet">Rồi họ vật vã kêu trời nữa:</p>
+<p class="viet">-Thà để chúng tôi mất mạng ở đây, chứ không để chết bậc Sĩ đức cao trọng.</p>
+<p class="viet">Lời nói chân thành cảm động đến chư Thiên. Trời Đế Thích thấy lòng nhân từ rộng lớn của Bồ-tát, xem ra trên đời ít có, nên đích thân hiện xuống nói:</p>
+<p class="viet">-Đây là bậc Bồ-tát chí đức sẽ là Đấng Thánh Hùng, nay ta tự cứu sống lại.</p>
+<p class="viet">Rồi dùng thuốc trời để vào trong miệng và thoa khắp thân thể. Bồ-tát liền sống lại, bỗng nhiên ngồi dậy cùng mọi người hỏi han. Trời Đế Thích đem cho các thứ báu danh tiếng đầy thuyền họ, nhiều gấp ngàn lần trước đó. Tất cả liền trở về quê quán, gặp lại bà con họ hàng, không ai là không vui mừng. Bồ-tát đem của cải cứu giúp kẻ bần cùng, thiếu thốn, ban ân khắp mọi chúng sinh, thuyết giảng kinh Phật, khai hóa những kẻ ngu si tối tăm. Quốc vương nước ấy cảm phục đức hạnh của Bồ-tát nên tìm đến để thọ nhận sự giáo hóa thanh tịnh. Vua nhân, tôi trung, cả nước giữ giới, nhà có con hiếu, nước giàu, nạn hết, dân chúng mừng vui, mạng chung đều được sinh lên cõi trời, xa lìa hẳn các khổ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67; trích nguyên văn trọn đoạn</span></div></div>
+
+Thuyền nhân ôm thây Bồ-tát khóc, nói thà mình chết chứ không để bậc đức cao chết. Lòng thành ấy cảm động chư Thiên; Đế Thích hiện xuống dùng thuốc trời cứu sống Bồ-tát và ban châu báu đầy thuyền gấp ngàn lần. Về quê, Bồ-tát đem của cứu người nghèo, giảng kinh Phật; vua và cả nước thọ giáo, giữ giới, khi chết đều sinh lên trời.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67</div><div class="kinh-body">
+<p class="viet">Bồ-tát nhiều kiếp tinh tấn không dừng nghỉ nên đã thành Phật. Đức Phật bảo các thầy Tỳ-kheo:</p>
+<p class="viet">-Người tự giết mạng mình để cứu mọi người là thân Ta, trời Đế Thích là Đức Di-lặc, năm trăm thương nhân ấy nay là năm trăm vị ứng chân đang ngồi trong pháp hội này.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67; trích nguyên văn trọn đoạn</span></div></div>
+
+Kinh nói Bồ-tát nhiều kiếp tinh tấn không nghỉ nên thành Phật. Đức Phật nhận diện: người xả thân cứu chúng là thân Ngài, Đế Thích là Đức Di-lặc, năm trăm thương nhân nay là năm trăm vị Ứng chân trong pháp hội.
 
 ## Ý nghĩa
 
@@ -108,4 +127,3 @@ Biểu tượng của việc không tiếc thân vì người khác.
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

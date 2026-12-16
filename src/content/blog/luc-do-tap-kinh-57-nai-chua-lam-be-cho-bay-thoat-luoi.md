@@ -23,37 +23,62 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Tinh tấn độ vô cực: các chuyện 55–73](/blog/luc-do-tap-kinh-tinh-tan-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Bầy nai bị vây gần vườn vua. Nai chúa quỳ bên mép lưới cho bầy giẫm lên lưng nhảy ra; thân nó rách nát. Nhà vua hỏi chuyện, cảm phục, từ đó bỏ săn giết.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 57 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，身為鹿王，力勢踰眾，仁愛普覆，群鹿慕從，所遊近苑。牧人以聞，王率士眾合圍逼之。鹿王乃知，垂泣而曰：『爾等斯厄，厥尤由我也。吾將沒命，濟爾群小。』鹿王就索，下前兩足曰：『登吾踊出，爾等可全矣。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thân vi lộc vương, lực thế du chúng, nhân ái phổ phúc, quần lộc mộ tòng, sở du cận uyển. Mục nhân dĩ văn, vương luật sĩ chúng cáp vi bức chi. Lộc vương nãi tri, thuỳ khấp nhi viết: ‘Nhĩ đẳng tư ách, quyết vưu do ngã dã. Ngô tương một mạng, tể nhĩ quần tiểu.’ Lộc vương tựu sách, hạ tiền lưỡng túc viết: ‘Đăng ngô dũng xuất, nhĩ đẳng khả toàn hĩ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 32c11-33a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 57 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát thân làm nai chúa, sức lực vượt hơn đồng loại, nhân ái trùm khắp, lũ nai ái mộ theo về. Một hôm, bầy nai dạo chơi gần vườn ngự, người giữ việc chăn nuôi thấy được, tâu lên vua. Nhà vua đốc suất quân sĩ bao vây đuổi bắt. Nai chúa rơi nước mắt nói:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57</div><div class="kinh-body">
+<p class="viet">57- Thuở xưa, Bồ-tát thân làm nai chúa, sức lực vượt hơn đồng loại, nhân ái trùm khắp, lũ nai ái mộ theo về. Một hôm, bầy nai dạo chơi gần vườn ngự, người giữ việc chăn nuôi thấy được, tâu lên vua. Nhà vua đốc suất quân sĩ bao vây đuổi bắt. Nai chúa rơi nước mắt nói:</p>
 <p class="viet">-Các ngươi bị ách nạn này là do ta cả. Ta sẽ hy sinh thân mình để cứu các ngươi.</p>
 <p class="viet">Rồi nai chúa đến bên mép lưới, quỳ hai chân trước xuống, bảo:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Hãy leo lên mình ta nhảy ra, các ngươi sẽ được toàn mạng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Bồ-tát làm nai chúa nhân ái, được bầy nai mến theo. Bầy nai dạo gần vườn ngự, vua đem quân vây bắt; nai chúa khóc nhận ách nạn là do mình, đến bên lưới quỳ hai chân trước, bảo bầy leo lên mình mà nhảy ra.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh tinh tấn "như vậy". Chuyện 57 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 57 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告鶖鷺子：「鹿王者，吾身是也。五百鹿者，今五百比丘是也。人王者，阿難是。菩薩銳志度無極精進如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo thu lộ tử: “Lộc vương giả, ngô thân thị dã. Ngũ bách lộc giả, kim ngũ bách Tỳ-kheo thị dã. Nhân vương giả, A-nan thị. Bồ tát nhuệ chí độ vô cực tinh tiến như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 33a03-a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_006" target="_blank" rel="noopener">CBETA T0152_006</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57</div><div class="kinh-body">
+<p class="viet">Bầy nai làm theo lời nai chúa nên đều được khỏi chết. Riêng thịt trên thân nai chúa đều bị rách nát, máu chảy như suối, ngã xuống đất chết giấc, đau đớn khó nói hết. Cả bầy nai than khóc, quanh quẩn chẳng chịu đi. Vua người thấy thân thể nai chúa tàn tạ, máu chảy đỏ đất mà không thấy bầy nai, mới hỏi:</p>
+<p class="viet">-Con này sao thế?</p>
+<p class="viet">Nai chúa đáp:</p>
+<p class="viet">-Giữ tiết không tròn nên phải nhận thân mạng làm loài thú, tìm kiếm cỏ non để bảo toàn mạng sống nhỏ hèn này, nên phạm đến cõi nước vua, tội rất nặng. Thịt trên thân tuy hết, nhưng thịt hai đùi vẫn còn đầy đủ, xin để thái quan làm bữa dâng vua.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 57 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Chúa nai là thân Ta, năm trăm con nai nay là năm trăm vị Tỳ-kheo, còn vua trời là A-nan. Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q6/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Bầy nai thoát hết, còn thân nai chúa rách nát, máu chảy, ngã xuống chết giấc, bầy nai quanh quẩn khóc không chịu đi. Vua hỏi, nai chúa nhận tội phạm vào cõi nước vua và xin dâng thịt hai đùi còn nguyên cho vua dùng.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57</div><div class="kinh-body">
+<p class="viet">Nhà vua hỏi:-Ngươi vì duyên cớ gì mà đến nỗi như vậy?</p>
+<p class="viet">Chúa nai tâu đầu đuôi sự việc đã xảy ra. Vua nghe qua bùi ngùi rơi nước mắt, nói:</p>
+<p class="viet">-Ngươi là súc sinh mà có lòng nhân từ rộng như trời đất, hủy bỏ thân mạng mình để cứu giúp đồng loại. Ta làm vua người, lại hiếu sát tàn hại các sinh vật của trời!</p>
+<p class="viet">Liền ban bốlệnh nghiêm, bảo cho dân chúng trong nước: từ nay cấm tuyệt việc săn bắn, không ăn thịt nai.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe đầu đuôi, vua khóc, nói loài súc sinh mà có lòng nhân rộng như trời đất, xả thân cứu đồng loại, còn mình làm vua người lại hiếu sát. Vua ban lệnh cấm săn bắn và không ăn thịt nai.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57</div><div class="kinh-body">
+<p class="viet">Nhà vua cho người mở dây lưới, đem nai thả nơi chỗ đất bằng phẳng. Đàn nai thấy vua của chúng, thảy đều ngẩng lên trời khóc than. Rồi chúng đến trước nai chúa liếm nơi vết thương, lại chia nhau hái thuốc nhai nhỏ rịt vào thân nai chúa. Vua người thấy vậy, một lần nữa gạt lệ, nói:</p>
+<p class="viet">-Vua đem tình cha đối với con để thương yêu, nuôi dưỡng dân chúng thì dân chúng dùng tình con đối với ân sâu của cha mẹ mà mến mộ vua của họ. Đạo làm vua đâu có thể bất nhân được!</p>
+<p class="viet">Từ đó nhà vua hết giết hại, ưa chuộng nẻo từ, trời liền độ giúp, nước giàu dân vui, xa gần đều ca tụng đức nhân, dân theo về như nước.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua cho mở lưới thả nai; bầy nai liếm vết thương, nhai thuốc rịt cho nai chúa. Vua lại gạt lệ, nói vua thương dân như cha thương con thì dân mến vua như con mến cha mẹ, đạo làm vua không thể bất nhân; từ đó vua bỏ giết hại, nước giàu dân vui.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả Thu Lộ Tử:</p>
+<p class="viet">-Chúa nai là thân Ta, năm trăm con nai nay là năm trăm vị Tỳ-kheo, còn vua trời là A-nan.</p>
+<p class="viet">Bồ-tát luyện chí độ vô cực, đã luôn tinh tấn như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho Tôn giả Thu Lộ Tử biết nai chúa là thân Ngài, năm trăm nai nay là năm trăm Tỳ-kheo, vua là A-nan. Chuyện kết: Bồ-tát luyện chí độ vô cực, luôn tinh tấn như vậy.
 
 ## Ý nghĩa
 
@@ -109,4 +134,3 @@ Tinh tấn ở đây là sức bền của lòng thương, chịu đau đến c�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 6, bản CBETA (.tw/zh/T0152_006).
 - Việt: Kinh Lục Độ Tập. (quyển 6).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

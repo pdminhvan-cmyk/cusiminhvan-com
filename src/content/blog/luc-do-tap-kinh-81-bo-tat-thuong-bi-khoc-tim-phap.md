@@ -23,36 +23,106 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Thiền độ vô cực: các chuyện 74–82](/blog/luc-do-tap-kinh-thien-dinh-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Bồ-tát Thường Bi sống vào thời không có Phật và kinh pháp, vừa đi vừa khóc vì thương chúng sinh. Ngài nằm mơ thấy Phật nói pháp, nhập định thấy chư Phật mười phương; xuất định không còn thấy nữa thì lại buồn khóc.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">81- Đức Phật tự kể:</p>
+<p class="viet">-Khi Ta còn làm Bồ-tát tên là Thường Bi. Bồ-tát Thường Bi thường vừa đi vừa rơi nước mắt. Đời bấy giờ không có Phật, kinh điển đều mất hết, không gặp được chúng Sa-môn Hiền thánh, mà Bồ-tát thường ao ước được thấy Phật, nghe diệu chỉ của kinh điển. Đời khi ấy uế trược, quay lưng với chánh, theo tà, ưa dối ham lợi, như loài thiêu thân thíchlửa. Đâu biết Tứ đẳng tâm, Sáu độ làm cho nhà cửa an lành mãi, mà đời thì bỏ pháp ấy của Phật, chuốc lấy tai họa hiểm nguy kia để tự phá tan nát mình. Vì thế Bồ-tát mới buồn bã vừa đi vừa khóc.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 81 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">眾祐自說，為菩薩時，名曰常悲。常悲菩薩，常流淚且行。時世無佛，經典悉盡，不覩沙門賢聖之眾，常思覩佛聞經妙旨。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chúng hữu tự thuyết, vi bồ tát thời, danh viết thường bi. Thường bi bồ tát, thường lưu lệ thả hành. Thời thế vô Phật, kinh điển tất tận, bất đổ sa môn hiền thánh chi chúng, thường tư đổ Phật văn kinh diệu chỉ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 43a13-b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+Đức Phật kể tiền thân Ngài là Bồ-tát Thường Bi, thường vừa đi vừa khóc. Đời ấy không có Phật, kinh điển mất hết, không gặp Sa-môn Hiền thánh; người đời bỏ chánh theo tà, ham lợi như thiêu thân thích lửa, không biết Tứ đẳng tâm và Sáu độ, nên Bồ-tát buồn bã khóc mãi.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 81 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đức Phật tự kể:</p>
-<p class="viet">-Khi Ta còn làm Bồ-tát tên là Thường Bi. Bồ-tát Thường Bi thường vừa đi vừa rơi nước mắt. Đời bấy giờ không có Phật, kinh điển đều mất hết, không gặp được chúng Sa-môn Hiền thánh, mà Bồ-tát thường ao ước được thấy Phật, nghe diệu chỉ của kinh điển.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">Thuở xưa có Đức Phật hiệu Ảnh Pháp Vô Uế Như Lai Vương, diệt độ đã lâu, nên kinh pháp đều mất hết. Bồ-tát Thường Bi nằm mơ thấy Đức Phật ấy vì mình mà nói pháp:</p>
+<p class="viet">-Cẩn thận đừng công cao, học hỏi hạnh của kẻ sĩ, trừ bỏ sự nhơ bẩn của lòng ân ái, không bị câu nhiễm những bụi bặm của sáu tình, không để sót lại các ái dục nhỏ như tơ tóc trong tâm ngươi. Các niệm luôn lắng trong tịch tĩnh, đó là vô vi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh thiền định "như vậy". Chuyện 81 kết như sau:
+Đức Phật Ảnh Pháp Vô Uế Như Lai Vương diệt độ đã lâu; Bồ-tát nằm mơ thấy Ngài dạy: đừng tự cao, trừ nhơ bẩn của ân ái, không nhiễm bụi sáu tình, không sót chút ái dục nào, các niệm lắng trong tịch tĩnh, đó là vô vi.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 81 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">菩薩禪度無極一心如是。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ tát thiền độ vô cực nhất tâm như thị.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 39a15-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 81 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Ánh sáng linh thiêng của chư Phật từ đâu đến, nay lại đi về đâu như thế? Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">Bồ-tát theo Đức Phật nghe pháp ấy, như người đói được ăn món ngon, vui mừng vô hạn, tâm cấu uế đã dứt trừ, vào được thanh tịnh. Liền rời gia đình, vợ con, vào chỗ núi sâu ở chỗ vắng lặng, dùng nước suối, trái cây rừng để nuôi thân. Trong chốn núi sâu ấy ngài dùng tay đấm ngực kêu than:</p>
+<p class="viet">-Con sinh vào thời buổi đáng oán thay! Không gặp được đời có Phật, không nghe được kinh Phật! Đấng Thế Tôn Chí Chân của chúng sinh hiện tại khắp mười phương luôn nhìn suốt, nghe thông, đều biết hết tất cả, biến hiện phảng phất, nhưng ánh sáng soi tỏ không đâu là không tới. Xin hiện tôn linh khiến con thấy được Phật, nghe được ý thú tột đỉnh của đạo lớn pháp sáng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe pháp ấy như người đói được ăn, Bồ-tát rời nhà vào núi sâu sống bằng nước suối, trái rừng, đấm ngực than mình sinh không gặp Phật, và cầu chư Phật mười phương hiện tôn linh cho mình được thấy Phật, nghe đạo lớn.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">Tiếng thỉnh cầu bi ai vừa dứt thì Thiên thần hiện xuống, nói: Kẻ sĩ sáng suốt chớ kêu than nữa! Đức Phật có pháp lớn gọi là ánh sáng của trí tuệ vượt bờ. Các Đức Phật quá khứ, hiện tại và vị lai đều do pháp ấy mà thành. Người phải tìm để đọc tụng tập kinhvăn ấy, tìm hiểu diệu nghĩa để phụng trì, tu tập. Người ắt sẽ được bốn vô sở úy, mười lực, mười tám pháp bất cộng, thân màu vàng tía, quanh cổ có hào quang vô hạn. Kinh giáo mười phương, người sẽ làm Bậc minh chủ, Bậc tôn quý trong các Thánh, làm Thầy của trời người, các Phật, A-la-hán có chỗ không có.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Thiên thần hiện xuống bảo đừng kêu than: Phật có pháp lớn là ánh sáng của trí tuệ vượt bờ, chư Phật ba đời đều do pháp ấy mà thành. Tìm đọc tụng và tu tập theo đó thì sẽ được bốn vô sở úy, mười lực, mười tám pháp bất cộng, làm Thầy của trời người.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">Bồ-tát Thường Bi ngẩng đầu nhìn, đáp:</p>
+<p class="viet">-Tôi phải theo ai để được pháp quý ấy? Phải dùng phương tiện gì và đi đến đất nước nào? Vị thầy đó tên họ là gì?</p>
+<p class="viet">Vị trời kia đáp:</p>
+<p class="viet">-Ngươi từ đây đi thẳng về hướng Đông, không nhớ nghĩ đến sắc, thống (thọ), tưởng, hành, thức; không nghĩ tới khổ vui, thiện ác. Tai, mắt, mũi, miệng, thân, tâm, ta, người và cả việc đời trước đã trải, việc đời sau sắp đến. Đừng nhớ tới đất, nước, gió, lửa, hư không; các sắc xanh, vàng, trắng, đen và các màu; các nẻo tham dâm, giận dữ, ngu si, ganh ghét, nam nữ, họ hàng, phải trái trước sau, cao thấp, chậm mau, không nghĩ đến có Phật, không Phật, có kinh đạo, không kinh đạo, có Thánh hiền, không Thánh hiền… tâm ý người phải rỗng không, dứt hết các ước nguyện, ngươi dốc giữ lòng, không trái lời chỉ dẫn của ta thì sẽ thấy được Thánh điển của trí tuệ vượt bờ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát hỏi phải theo ai, đi đến nước nào. Vị trời dạy cứ đi thẳng về hướng Đông, không nhớ nghĩ năm ấm, khổ vui, thiện ác, các căn, ta người, quá khứ vị lai, bốn đại, các màu, tham sân si, có Phật hay không Phật; tâm ý phải rỗng không, dứt hết ước nguyện thì sẽ thấy Thánh điển trí tuệ vượt bờ.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">Bồ-tát Thường Bi ngẩng đầu thưa:</p>
+<p class="viet">-Vâng xin trọn đời giữ.</p>
+<p class="viet">Vị trời lại nói:</p>
+<p class="viet">-Phải siêng năng nhớ lấy.</p>
+<p class="viet">Nói xong, vị trời chợt biến mất. Bồ-tát nhận lời chỉ dạy, lòng ngay ý sạch, nhắm hướng Đông đi tìm. Đi được vài ngày, bèn dừng lại tự nghĩ: “Ta trước vốn phước mỏng, sinh không gặp Phật, đời không có Sa-môn, vua tôi mờ mịt không biết có Phật là Bậc có trí tuệ vượt bờ, là Bậc Thầy tôn quý đã dứt bóng tối.” Cách đấy mấy dặm, lúc chưa thấy gì, trong lòng buồn thương hết mực, vừa đi vừa khóc, tâm thành như thế nên cảm động đến chư Phật. Đức Phật từ phương trên bay đến trước mặt, thân màu vàng tía, tướng tốt tuyệt vời hơn cả Thánh, mặt như trăng tròn, quanh đầu cổ có hào quang sáng như mặt trời. Chư Thiên theo hầu mang màn báu, lọng đẹp, tấu nhạc, tung hoa, chắp tay cúi đầu. Đức Phật khen ngợi Bồ-tát:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát xin trọn đời giữ lời; vị trời dặn siêng nhớ rồi biến mất. Đi được vài ngày, Bồ-tát dừng lại than mình phước mỏng, vừa đi vừa khóc; tâm thành cảm động chư Phật, Đức Phật từ phương trên bay đến, thân vàng tía, có chư Thiên theo hầu.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">-Lành thay! Lành thay! Chí dốc cầu đạo của ngươi thật ít có trên đời.</p>
+<p class="viet">Bồ-tát gặp Đức Phật, trong lòng vừa vui vừa buồn, cúi đầuthưa:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật khen chí cầu đạo của Bồ-tát thật hiếm có. Bồ-tát vừa vui vừa buồn, xin Phật cởi trói buộc, mở mắt mù tối và thuyết pháp cho mình.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">-Nguyện xin Đức Phật thương con! Dứt hết mọi hệ lụy, cởi hết mọi trói buộc giúp con, mở mất mù tối cùng chữa lành bệnh cho con, vì con mà thuyết giảng kinh pháp.</p>
+<p class="viet">Đức Phật bảo:</p>
+<p class="viet">-Ba cõi đều không, phàm cái gì có đều là không, vạn vật như huyễn, vừa sinh liền diệt, giống như bọt nước, thấy rõ cuộc đời như vậy ngươi hãy nghĩ về điều ấy, Ta vì ngươi mà thuyết giảng kinh pháp, hãy giữ lòng ngay dốc lắng nghe, cẩn thận đừng quên. Từ đây đi về phương Đông hai dặm, có đất nước tên là Kiền-đà-việt, là thành trì của các vị Bồ-tát. cả nước toàn là những bậc Thượng sĩ, không có người phàm tục. Nếu muốn nói về công đức của các vị Bồ-tát thì dù có kể đến hết kiếp, công đức ấy vẫn còn. Có vị Bồ-tát đức cao chí tôn tên là Pháp Lai. Ở trong các thánh, khác nào chòm sao có thêm vầng trăng, luôn ghi nhớ kinh điển, trí tuệ vô hạn, thường diễn giảng về trí tuệ vượt bờ, dạy người liên tục. Các vị Bồ- tát có người nghe kinh, người tụng, người chép, người san định nguyên bản của kinh, ngươi đến sẽ thấy họ, họ ắt làm thầy ngươi, khuyên ngươi tìm Phật. Hãy mau đến đó, tự họ sẽ vì ngươi nói toàn bộ về đức lớn của trí tuệ vượt bờ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy ba cõi đều không, vạn vật như huyễn, như bọt nước. Ngài chỉ đi về phương Đông đến nước Kiền-đà-việt, thành trì của các Bồ-tát, nơi có Bồ-tát Pháp Lai thường diễn giảng trí tuệ vượt bờ; vị ấy sẽ làm thầy và nói trọn đức lớn của pháp ấy cho Bồ-tát.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">Bồ-tát Thường Bi nghe Đức Phật khen ngợi danh đức của các vị Bồ-tát kia, tâm nhập vào pháp hỷ, đắc định hiện tại, các tưởng đều lặng, thấy hết chư Phật vì mình thuyết giảng công đức của trí tuệ vượt bờ, khen mình có công tinh tấn, dốc chí tìm Phật, nên đều khen:</p>
+<p class="viet">-Lành thay! Chí đi tìm Phật, ngươi đã gặp rồi đó! Ta ở đời quá khứ, khi mới phát tâm cũng đều như thế. Các vị Phật quá khứ, đương lai và hiện tại cũng đều dốc cầu tìm như ngươi cả. Ngươi ắt sẽ thành Phật, tế độ tất cả chúng sinh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe vậy, Bồ-tát vào pháp hỷ, đắc định hiện tại, thấy chư Phật khen công tinh tấn của mình. Chư Phật nói thuở mới phát tâm các Ngài cũng dốc cầu như thế, và Bồ-tát ắt sẽ thành Phật, tế độ tất cả chúng sinh.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
+<p class="viet">Bồ-tát Thường Bi từ định xuất, ngoái nhìn hai bên không thấy chư Phật hiện nữa, lòng liền lại buồn, rơi nước mắt nói:</p>
+<p class="viet">-Ánh sáng linh thiêng của chư Phật từ đâu đến, nay lại đi về đâu như thế?</p>
+<p class="viet">Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.</p>
+<p class="viet">* **</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81; trích nguyên văn trọn đoạn</span></div></div>
+
+Xuất định, không còn thấy chư Phật, Bồ-tát lại buồn rơi lệ, hỏi ánh sáng linh thiêng của chư Phật từ đâu đến, đi về đâu. Thiền độ vô cực của Bồ-tát luôn nhất tâm như vậy.
 
 ## Ý nghĩa
 
@@ -120,4 +190,3 @@ Gần với hình tượng Bồ-tát Thường Đề (Sadāprarudita) trong văn
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
 - Việt: Kinh Lục Độ Tập. (quyển 7).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

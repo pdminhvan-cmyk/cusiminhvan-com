@@ -22,11 +22,13 @@ Phẩm 26 nằm trong quyển 7 của T262, ngay sau [Phổ Môn](/blog/pham-pho
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Phước của người thọ trì
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Câu hỏi của Dược Vương - T262 phẩm 26</div><div class="kinh-body">
-<p class="han">爾時，藥王菩薩即從座起，偏袒右肩，合掌向佛，而白佛言：世尊！若善男子、善女人，有能受持法華經者——若讀誦通利，若書寫經卷——得幾所福？佛告藥王：若有善男子、善女人，供養八百萬億那由他恒河沙等諸佛。於汝意云何？其所得福，寧為多不？甚多，世尊。佛言：若善男子、善女人，能於是經，乃至受持一四句偈，讀誦、解義、如說修行，功德甚多。爾時藥王菩薩白佛言：世尊！我今當與說法者陀羅尼呪，以守護之。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, dược vương Bồ-tát tức tùng tọa khởi, thiên đản hữu kiên, hợp chưởng hướng Phật, nhi bạch Phật ngôn: Thế Tôn! Nhược thiện nam tử, thiện nữ nhân, hữu năng thọ trì Pháp-Hoa kinh giả: nhược độc tụng thông lợi, nhược thư tả kinh quyển: đắc kỷ sở phúc? Phật cáo dược vương: Nhược hữu thiện nam tử, thiện nữ nhân, cúng dưỡng bát bách vạn ức na-do-tha Hằng hà sa đẳng chư Phật. Ư nhữ ý vân hà? Kỳ sở đắc phúc, ninh vi đa phủ? Thậm đa, Thế Tôn. Phật ngôn: Nhược thiện nam tử, thiện nữ nhân, năng ư thị kinh, nãi chí thọ trì nhất tứ cú kệ, độc tụng, giải nghĩa, như thuyết tu hành, công đức thậm đa. Nhĩ thời dược vương Bồ-tát bạch Phật ngôn: Thế Tôn! Ngã kim đương dữ thuyết pháp giả đà la ni chú, dĩ thủ hộ chi.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Dược Vương Bồ tát liền từ chỗ ngồi đứng dậy, trệch áo bày vai hữu chấp tay hướng Phật mà bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Nếu có Thiện nam tử, Thiện nữ nhơn hay thọ trì được kinh Pháp Hoa này, hoặc đọc tụng thông lẹ, hoặc biên chép quyển kinh, được bao nhiêu phước đức?</p>
 <p class="viet">Phật bảo Ngài Dược Vương:</p>
@@ -34,49 +36,110 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <p class="viet">Ý ông nghĩ sao? Người đó được phước đức có nhiều chăng?</p>
 <p class="viet">Đáp:</p>
 <p class="viet">Thưa Thế Tôn! Rất nhiều.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Dược Vương Bồ tát đứng dậy hỏi Phật: người thọ trì, đọc tụng hay biên chép kinh Pháp Hoa được bao nhiêu phước đức. Phật hỏi lại: người cúng dường tám trăm muôn ức na do tha hằng hà sa Đức Phật thì phước có nhiều không; Ngài Dược Vương đáp rất nhiều.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
 <p class="viet">Phật nói:</p>
 <p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn ở nơi kinh này có thể thọ trì nhẫn đến một bài kệ bốn câu đọc tụng giải nghĩa, đúng như lời mà tu hành thì công đức rất nhiều.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật dạy: người thọ trì kinh này dù chỉ một bài kệ bốn câu, đọc tụng, giải nghĩa và tu hành đúng như lời thì công đức rất nhiều.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
 <p class="viet">Lúc đó, Ngài Dược Vương Bồ tát bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Con nay sẽ cho người nói kinh Pháp Hoa chú Đà la ni để giữ gìn đó.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58b09-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<p class="viet">Liền nói chú rằng:</p>
+<p class="viet">Aniê Maniê Manê Màmanê Kittê Càritê Samê Samitàvi Santê Muttê Múttatàmê Samê Avisamê Samasamê Gadê Sadê Asìnê Săntêsani Đaràni Alôkabàsê Racha Vêsàni Niđìni Abyantaravisìtê Utcùlê Mutkùlê Asàdê Paràđê Sucănsi Asamasamê Butđavì Lôkìtê Đacma Pàrisìtê Sanganìgôsàni Nìgô Sàni Bada Bada Sôđàni Mantrê Mantra Sadàtê Ruta Côsalìê Asàdê Asavanatàda Vacùlê Valồđa Amanyantàya.</p>
+<p class="viet">Thế Tôn! Thần chú Đà la ni này là của 62 ức hằng hà sa các Đức Phật nói. Nếu có người xâm hủy vị Pháp sư này, thì là xâm hủy các Đức Phật rồi.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
 
-Điều kiện Phật nêu rất cụ thể: thọ trì, đọc tụng, **hiểu nghĩa** và **làm đúng như lời dạy** (như thuyết tu hành). Phước không nằm ở số trang kinh, mà ở chỗ lời dạy đi vào đời sống. Kinh Pali có cùng tinh thần: người thuộc nhiều kinh mà không thực hành thì như kẻ chăn bò đếm bò cho người khác (Dhp 19-20); còn người nghe ít mà sống đúng Pháp mới là người "thấm Pháp". [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) còn cảnh báo: học Pháp mà không quán sát ý nghĩa bằng trí tuệ thì như bắt rắn đằng đuôi.
+Ngài Dược Vương xin nói chú Đà la ni để giữ gìn người nói kinh Pháp Hoa, rồi nói chú. Ngài thưa chú này do sáu mươi hai ức hằng hà sa Đức Phật nói, ai xâm hủy vị Pháp sư ấy là xâm hủy chư Phật.
 
-## Ai hủy người nói pháp là hủy chư Phật
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Lời của Trì Quốc Thiên vương - T262 phẩm 26</div><div class="kinh-body">
-<p class="han">世尊！是陀羅尼神呪，四十二億諸佛所說，若有侵毀此法師者，則為侵毀是諸佛已。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Thị đà la ni thần chú, tứ thập nhị ức chư Phật sở thuyết, nhược hữu xâm hủy thử pháp sư giả, tắc vi xâm hủy thị chư Phật dĩ.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
+<p class="viet">Lúc đó, Đức Thích Ca Mâu Ni Phật khen Dược Vương Bồ tát rằng:</p>
+<p class="viet">Hay thay! Hay thay! Dược Vương! Ông thương xót muốn ủng hộ vị Pháp sư đó, nên nói chú Đà la ni này, được nhiều lợi ích ở nơi các chúng sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thích Ca Mâu Ni Phật khen Ngài Dược Vương vì thương xót, muốn ủng hộ Pháp sư mà nói chú, đem lại nhiều lợi ích cho chúng sanh.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Ngài Dõng Thí Bồ tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con cũng vì ủng hộ người đọc tụng thọ trì kinh Pháp Hoa mà nói chú Đà la ni. Nếu vị Pháp sư đó được chú Đà la ni này, hoặc Dạ xoa, La sát hoặc Phú đan na hoặc Cát giá, hoặc Cưu bàn trà, hoặc ngạ quỷ,… rình tìm chỗ dở của Pháp sư không thể được tiện lợi.</p>
+<p class="viet">Liền ở trước Phật mà nói chú rằng:</p>
+<p class="viet">Valê Mahavalê Útkê Mutkê Ađê Ađavàti Trichê Tricha Vàti Ichìni Vichìni Kichìni Tritti Tricha Vàti Xoaha.</p>
+<p class="viet">Thế Tôn! Thần chú Đà la ni này của hằng hà sa các Đức Phật nói, cũng đều tùy hỷ. Nếu có người xâm hủy vị Pháp sư này thì là xâm hủy các Đức Phật đó rồi.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Dõng Thí Bồ tát cũng nói chú để Dạ xoa, La sát, ngạ quỷ và các loài quỷ khác không thể rình tìm chỗ sơ hở của Pháp sư; chú này cũng do hằng hà sa chư Phật nói và tùy hỷ.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Tỳ Sa Môn Thiên vương, vì trời hộ đời bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con cũng vì thương tưởng chúng sanh ủng hộ vị Pháp sư đó mà nói Đà la ni này.</p>
+<p class="viet">Liền nói chú rằng:</p>
+<p class="viet">Áttê Náttê Vanáttê Anađê Nađi Cùnađi Xoaha.</p>
+<p class="viet">Thế Tôn! Dùng thần chú này ủng hộ Pháp sư, con cũng tự phải ủng hộ người trì kinh này, làm cho trong khoảng trăm do tuần không có các điều tai hoạn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Tỳ Sa Môn Thiên vương, vị trời hộ đời, nói chú ủng hộ Pháp sư, và tự hứa giữ cho người trì kinh trong khoảng trăm do tuần không có tai hoạn.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
+<p class="viet">Bấy giờ Trì Quốc Thiên vương ở trong hội này cùng với nghìn muôn ức na do tha chúng Càn thát bà cung kính vây quanh đến trước chỗ Phật, chấp tay bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con cũng dùng thần chú Đà la ni ủng hộ người trì kinh Pháp Hoa.</p>
+<p class="viet">Liền nói chú rằng:</p>
+<p class="viet">Aganê Ganê Gôri Ganđàri Kanđàli Matăngi Bùcasi Sanculê Rùxaly Xoaha.</p>
 <p class="viet">Thế Tôn! Thần chú Đà la ni này là của bốn mươi hai ức các Đức Phật nói, nếu có người xâm hủy vị Pháp sư này thì là xâm hủy các Đức Phật đó rồi.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59a20-a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
 
-Câu này lặp lại sau mỗi lần nói chú. Ý chính không phải là một lời đe dọa, mà là sự đồng nhất: người đang truyền Pháp là nơi Pháp còn sống, nên làm hại họ là làm hại chính dòng Pháp mà chư Phật để lại. Trong kinh Pali cũng có cảnh các vị Tứ Đại Thiên vương đến dâng bài kệ hộ trì cho tăng ni, cư sĩ tu tập nơi rừng vắng - kinh Āṭānāṭiya (DN 32). Hình ảnh các vị trời hộ pháp xuất hiện ở cả hai truyền thống, như biểu tượng cho sự nâng đỡ tự nhiên dành cho người sống thiện.
+Trì Quốc Thiên vương cùng chúng Càn thát bà đến trước Phật, cũng nói chú ủng hộ người trì kinh Pháp Hoa; chú do bốn mươi hai ức Đức Phật nói, ai xâm hủy Pháp sư là xâm hủy chư Phật.
 
-## Những La-sát nữ quay về hộ pháp
+### Đoạn 8
 
-<div class="kinh"><div class="kinh-head">Lời nguyện và lời khen - T262 phẩm 26</div><div class="kinh-body">
-<p class="han">諸羅剎女說此偈已，白佛言：世尊！我等亦當身自擁護受持、讀誦、修行是經者，令得安隱，離諸衰患，消眾毒藥。佛告諸羅剎女：善哉，善哉！汝等但能擁護受持法華名者，福不可量，何況擁護具足受持，供養經卷——華、香、瓔珞，末香、塗香、燒香，幡蓋、伎樂；燃種種燈：酥燈、油燈、諸香油燈、蘇摩那華油燈、瞻蔔華油燈、婆師迦華油燈、優鉢羅華油燈，如是等百千種供養者。睪帝！汝等及眷屬應當擁護如是法師。說是陀羅尼品時，六萬八千人得無生法忍。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư La-sát nữ thuyết thử kệ dĩ, bạch Phật ngôn: Thế Tôn! Ngã đẳng diệc đương thân tự ủng hộ thọ trì, độc tụng, tu hành thị kinh giả, lệnh đắc an ổn, ly chư suy hoạn, tiêu chúng độc dược. Phật cáo chư La-sát nữ: Thiện tai, thiện tai! Nhữ đẳng đãn năng ủng hộ thọ trì Pháp-Hoa danh giả, phúc bất khả lượng, hà huống ủng hộ cụ túc thọ trì, cúng dưỡng kinh quyển: hoa, hương, anh lạc, mạt hương, đồ hương, thiêu hương, phan cái, kỹ lạc; nhiên chủng chủng đăng: Tô đăng, du đăng, chư hương du đăng, tô ma na hoa du đăng, chiêm bặc hoa du đăng, bà sư ca hoa du đăng, ưu bát la hoa du đăng, như thị đẳng bách thiên chủng cúng dưỡng giả. Cao đế! Nhữ đẳng cập quyến thuộc ưng đương ủng hộ như thị pháp sư. Thuyết thị đà la ni phẩm thời, lục vạn bát thiên nhân đắc vô sinh pháp nhẫn.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
+<p class="viet">Bấy giờ có những La sát nữ: một, tên Lam Bà; hai, tên Tỳ Lam Bà; ba, tên Khúc Xỉ; bốn, tên Hoa Xỉ; năm, tên Hắc Xỉ; sáu, tên Đa Phát; bảy, tên Vô Yếm Túc; tám, tên Trì Anh Lạc; chín, tên Cao Đế; mười, tên Đoạt Nhứt Thiết Chúng Sanh Tinh Khí. Mười vị La sát nữ đó cùng với quỷ Tử Mẫu, con và quyến thuộc đều đến chỗ Phật, đồng tiếng bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng muốn ủng hộ người đọc tụng thọ trì kinh Pháp Hoa, trừ sự khổ hoạn cho người đó. Nếu có kẻ rình tìm chỗ dở của Pháp sư, thì làm cho chẳng được tiện lợi.</p>
+<p class="viet">Liền ở trước Phật mà nói chú rằng:</p>
+<p class="viet">Ichìmê Ichìmê Ichìmê Ichìmê Ichìmê Nìmê Nìmê Nìmê Nìmê Nìmê Rùhê Rùhê Rùhê Rùhê Rùhê Stùhê Stùhê Stùhê Stùhê Stùhê Xoaha.</p>
+<p class="viet">Thà trèo lên đầu chúng con, chớ đừng não hại Pháp sư, hoặc Dạ xoa, hoặc La sát, hoặc ngạ quỷ hoặc Phú đan na, hoặc Cát giá hoặc Tỳ đà la, hoặc Kiền đà hoặc Ô ma lặc đà, hoặc A bạt ma la, hoặc Dạ xoa cát giá, hoặc Nhân cát giá, hoặc quỷ làm bệnh nóng, hoặc một ngày, hoặc hai ngày, hoặc ba ngày, hoặc bốn ngày, hoặc đến bảy ngày, hoặc làm bệnh nóng luôn, hoặc hình trai, hoặc hình gái, hoặc hình đồng nam, hoặc hình đồng nữ, nhẫn đến trong chiêm bao cũng lại chớ não hại.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Mười vị La sát nữ cùng quỷ Tử Mẫu và quyến thuộc đến trước Phật, nguyện ủng hộ người trì kinh, trừ khổ hoạn, khiến kẻ rình rập không được tiện lợi, rồi nói chú. Họ thưa thà trèo lên đầu họ chứ đừng não hại Pháp sư, kể cả các loài quỷ gây bệnh sốt.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
+<p class="viet">Liền ở nơi trước Phật mà nói kệ rằng:</p>
+<p class="viet">Nếu chẳng thuận chú ta<br>Não loạn người nói pháp<br>Đầu vỡ làm bảy phần<br>Như nhánh cây A lê<br>Như tội giết cha mẹ<br>Cũng như họa ép dầu<br>Cân lường khi dối người<br>Tội Điều đạt phá Tăng<br>Kẻ phạm Pháp sư đây<br>Sẽ mắc họa như thế.</p>
 <p class="viet">Những La sát nữ nói kệ đó rồi, bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Chúng con cũng sẽ tự mình ủng hộ người thọ trì đọc tụng tu hành kinh này, làm cho được an ổn, lìa các sự khổ hoạn, tiêu các thuốc độc.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Họ nói kệ: kẻ không thuận chú mà não loạn người nói pháp sẽ bị đầu vỡ làm bảy phần như nhánh cây A lê, mắc tội như giết cha mẹ, ép dầu, cân lường dối người, như Điều đạt phá Tăng. Rồi họ hứa tự mình ủng hộ người trì kinh được an ổn, lìa khổ hoạn, tiêu thuốc độc.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
 <p class="viet">Phật bảo các La sát nữ:</p>
 <p class="viet">Hay thay! Hay thay! Các người chỉ có thể ủng hộ người thọ trì tên kinh Pháp Hoa phước chẳng thể lường được rồi, huống là ủng hộ người thọ trì toàn bộ cúng dường quyển kinh, hoa hương, chuỗi ngọc, hương bột, hương xoa, hương đốt, phan, lọng, kỹ nhạc, thắp các thứ đèn: đèn nến, đèn dầu, các thứ đèn dầu thơm, đèn dầu hoa Tô na ma, đèn dầu hoa chiêm bặc, đèn dầu hoa Bà sư ca, đèn dầu hoa Ưu bát la, nghìn trăm thứ cúng dường như thế.</p>
 <p class="viet">Cao Đế! Các người cùng quyến thuộc phải nên ủng hộ những Pháp sư như thế.</p>
 <p class="viet">Lúc nói phẩm Đà la ni này, có sáu muôn tám nghìn người được Vô sanh Pháp nhẫn.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59b17-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 26; trích nguyên văn trọn đoạn</span></div></div>
 
-La-sát nữ vốn là loài hút "tinh khí" chúng sanh; ở đây họ cùng Quỷ Tử Mẫu đến trước Phật nguyện bảo vệ người trì kinh. Đọc theo nghĩa tu tập, đây là hình ảnh của sự chuyển hóa: chính những năng lượng dữ dằn, đáng sợ trong tâm, khi được Pháp điều phục, trở thành sức giữ gìn. Kinh Pali kể chuyện Đức Phật điều phục dạ-xoa Āḷavaka bằng câu trả lời về đức tin, tinh tấn và trí tuệ (Snp 1.10, SN 10.12) - không bằng phép lạ, mà bằng Pháp.
-
-Lời Phật đáp cũng đáng chú ý: ủng hộ người chỉ giữ tên kinh đã có phước, huống là người "thọ trì đầy đủ". Sự hộ trì thật nhất là Pháp được sống trọn vẹn. Kệ Theragāthā nói gọn: "Pháp hộ trì người sống theo Pháp" (*dhammo have rakkhati dhammacāriṃ*, Thag 303).
-
-## Đà-la-ni: nắm giữ, không phải bùa chú
-
-Thần chú trong phẩm này là âm phiên, các bản Hán không dịch nghĩa. Truyền thống Đại Thừa vẫn trì tụng như một phương tiện nhiếp tâm. Nhưng nếu hiểu chú như bùa trừ tà, đổi lấy an toàn mà không cần sửa mình, thì đã đi ngược điều chính phẩm này dạy: phước đến từ "như thuyết tu hành".
-
-Hiểu theo gốc chữ, đà-la-ni gần với **niệm** (*sati*) trong kinh Pali: khả năng giữ điều thiện trong tâm, không để quên mất. Kinh Pali dạy: tự hộ trì mình bằng tu tập niệm xứ là hộ trì người khác, hộ trì người khác bằng nhẫn nại, từ tâm là hộ trì mình (SN 47.19 Sedaka). Lời khuyên dùng tâm từ để được che chở cũng có trong AN 4.67 và kinh Từ Bi (Snp 1.8). Đó là "thần chú" mà ai cũng trì được.
+Phật khen: chỉ ủng hộ người thọ trì tên kinh Pháp Hoa đã được phước không lường, huống là ủng hộ người thọ trì trọn bộ và cúng dường kinh; Ngài bảo Cao Đế cùng quyến thuộc nên ủng hộ những Pháp sư như thế. Khi nói phẩm này, sáu muôn tám nghìn người được Vô sanh Pháp nhẫn.
 
 ## Ý nghĩa
 

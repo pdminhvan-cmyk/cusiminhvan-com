@@ -23,38 +23,89 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Minh độ vô cực: các chuyện 83–91](/blog/luc-do-tap-kinh-tri-tue-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Các Tỳ-kheo bàn về mạng người ngắn ngủi. Đức Phật kể về A-ly-niệm-di, vị thầy dạy đệ tử rằng mạng người như sương trên ngọn cỏ, như bọt nước, như dòng thác, nên phải tu học không chậm trễ.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 88 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時佛在舍衛國優梨聚中。時，諸比丘，中飯之後坐於講堂，私共講議：「人命致短，身安無幾，當就後世。天人眾物無生不死。愚闇之人，慳貪不施，不奉經道，謂善無福，惡無重殃。恣心快志，惡無不至，違於佛教，後悔何益？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời Phật tại Xá-vệ quốc ưu lê tụ trung. Thời, chư Tỳ-kheo, trung phạn chi hậu tọa ư giảng đường, tư cộng giảng nghị: “Nhân mạng trí đoản, thân an vô cơ, đương tựu hậu thế. Thiên nhân chúng vật vô sanh bất tử. Ngu ám chi nhân, khan tham bất thí, bất phụng kinh đạo, vị thiện vô phúc, ác vô trùng ương. Tứ tâm khoái chí, ác vô bất chí, vi ư Phật giáo, hậu hối hà ích?”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 49b25-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 88 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh A-ly-niệm-di.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">88- Kinh A-ly-niệm-di.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại xóm Ưu-lê thuộc Xá-vệ. Lúc ấy, sau bữa ngọ trai, các Tỳ-kheo ngồi lại ở giảng đường, riêng cùng bàn luận:</p>
-<p class="viet">-Mạng người ngắn ngủi, thân yên ổn không được bao lâu, sẽ phải đến đời sau rồi! Trời, người, các vật…</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Mạng người ngắn ngủi, thân yên ổn không được bao lâu, sẽ phải đến đời sau rồi! Trời, người, các vật… không gì sinh ra mà không chết, những người ngu tối, keo kiệt khổng biết bố thí, không vâng giữ kinh đạo, cho làm thiện không phúc, làm ác không bị họa nặng, buông lòng, thả chí, không việc ác nào mà không làm, trái lời Phật dạy, về sau dù hối hận phỏng có ích gì!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh A-ly-niệm-di. Đức Phật ở xóm Ưu-lê thuộc Xá-vệ; sau bữa ngọ trai, các Tỳ-kheo bàn rằng mạng người ngắn ngủi, không gì sinh ra mà không chết, kẻ ngu keo kiệt, không giữ kinh đạo, buông lòng làm ác thì sau hối hận cũng vô ích.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trí tuệ "như vậy". Chuyện 88 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 88 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛說經已，諸比丘無不歡喜，為佛作禮而去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết kinh dĩ, chư Tỳ-kheo vô bất hoan hỷ, vi Phật tác lễ nhi khứ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 50b28-c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_008" target="_blank" rel="noopener">CBETA T0152_008</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">Đức Phật dùng thiên nhĩ, xa nghe các vị Tỳ-kheo bàn luận về chuyện vô thường không gì hơn. Đức Thế Tôn liền đứng dậy, đến chỗ các vị Tỳ-kheo, lên tòa ngồi an tọa rồi hỏi:</p>
+<p class="viet">-Các vị vừa bàn luận việc gì?</p>
+<p class="viet">Các Tỳ-kheo quỳ gối, thưa:</p>
+<p class="viet">-Sau bữa ăn, chúng con cùng nhau bàn luận về vấn đề mạng người thoáng chốc, không bao lâu phải sang đời sau… như trên đã nói.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 88 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Những điều Ta phải vì các thầy Tỳ-kheo thuyết giảng đều đã thuyết giảng rồi, những sở cầu của chí Ta đều đã thành tựu. Còn Tỳ-kheo các vị sở cầu, chí nguyện rồi cũng sẽ thành tựu, ở nơi núi đầm hay chốn tông miếu đều phải giảng kinh, nhớ đạo, không được biếng trễ. Kẻ sĩ đã quyết tâm sau này, không có gì phải hối. Đức Phật nói kinh xong, các vị Tỳ-kheo không ai là không hoan hỷ, lễ Phật mà lui ra.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q8/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Đức Phật dùng thiên nhĩ nghe được, đến giảng đường hỏi các vị bàn chuyện gì; các Tỳ-kheo thưa đang bàn về mạng người thoáng chốc.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn khen:</p>
+<p class="viet">-Lành thay! Lành thay! Rất thú vị! Đang khi các ông bỏ nhà học đạo, chí phải trong sạch, chỉ có điều thiện mới nên nhớ nghĩ. Tỳ-kheo đứng ngồi, phải luôn tâm niệm hai việc: Một là phải giảng kinh, hai là phải thiền định. Các vị có muốn nghe Ta giảng kinh không?</p>
+<p class="viet">Các vị Tỳ-kheo đáp:</p>
+<p class="viet">-Thưa vâng, chúng con nguyện vui thích lãnh hội.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn khen, dạy người xuất gia chí phải trong sạch, đứng ngồi luôn nhớ hai việc: giảng kinh và thiền định; rồi hỏi các vị có muốn nghe kinh không, các Tỳ-kheo vui mừng xin nghe.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn kể:</p>
+<p class="viet">-Thuở xưa có vị quốc vương tên là Câu-lạp. Nước ấy có một loại cây lớn, tên là Tu-ba-hoàn, chu vi thân cây năm trăm sáu chục dặm, rễ dưới bốn phía rộng đến tám trăm bốn chục dặm, cao bốn ngàn dặm, cành tỏa ra bốn phía đến hai ngàn dặm. Cây ấy có năm mặt:</p>
+<p class="viet">Mặt thứ nhất, vua và cung nhân cùng ăn. Mặt thứ hai, bá quan ăn. Mặt thứ ba, dân chúng ăn. Mặt thứ tư, đạo nhân, Sa-môn ăn. Mặt thứ năm, chim thú ăn. Quả của cây to bằng cái bình hai đấu, vị ngọt như mật, không có người giữ gìn, cũng không ai xâm phạm phá phách. Con người thời ấy đều thọ đến tám mươi bốn ngàn tuổi, họ đều có chín thứ bệnh: Lạnh, nóng, đói, khát, đại tiểu tiện, ái dục, ăn nhiều, tuổi già, thân suy. Họ có chín thứ bệnh ấy, con gái đến năm trăm tuổi mới đi lấy chồng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài kể thời vua Câu-lạp có cây Tu-ba-hoàn rất lớn, năm mặt cho vua, quan, dân, Sa-môn và chim thú ăn, quả ngọt như mật, không ai giữ mà cũng không ai phá. Người thời ấy thọ tám mươi bốn ngàn tuổi, chỉ có chín thứ bệnh như lạnh, nóng, đói, khát, già yếu.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">Bấy giờ, có vị trưởng giả tên là A-ly-niệm-di, của cải nhiều vô số. Niệm-di tự nghĩ: “Thọ mạng rất ngắn, không gì có sinh mà không có tử. Của báu nào phải là của mình, nhiều lần đem tai họa đến, chẳng bằng ta đem bô” thí, cứu giúp kẻ nghèo đói, thiếu thốn. Đời sang tuy vui, nhưng không tồn tại lâu, chi bằng ta xa lìa nhà vứt bỏ mọi uế trược, giữ hạnh trong sạch, mặc ca-sa làm Sa-môn”. Bèn đến chỗ chúng Tăng thọ giới Sa-môn. Những người thường thấy Niệm-di làm Sa-môn, có hơn mấy ngàn người, nghe lời dạy của bậc Thánh ấy, đủ hiểu rõ về lẽ vô thường, có thịnh tức có suy, không gì còn mãi mà không mất, chỉ có đạo là đáng quý, nên họ đều xin làm Sa-môn, thuận theo sự giáo hóa của ông. Niệm-di vì các đệ tử nói kinh:</p>
+<p class="viet">-Mạng người ngắn ngủi, thoáng chốc vô thường, phải bỏ thân này, đến với đời sau, không có gì sống mà không chết, đâu được lâu dài! Vậy nên phải dứt tuyệt lòng keo kiệt, bố thí cho kẻ nghèo cùng thiếu thôn, thu nhiếp tình dục, không phạm các điều ác. Sống ở đời, mạng người trôi qua rất nhanh. Mạng người ví như giọt sương mai trên đầu ngọn cỏ, giây lát đã rơi, mạng người như thế nào được lâu dài! Mạng người ví như trời mưa nước xuống, bọt nổi liền tiêu, mạng trôi qua nhanh hơn cả bọt nước. Mạng người ví như sấm chớp loáng nhanh, giây lát diệt ngay, mạng trôi qua nhanh, hơn cả sấm chớp. Mạng người ví như dùng gậy đập xuống nước, nhắc gậy lên nước liền lại ngay, mạng trôi qua nhanh còn hơn cả việc này. Mạng người ví như chút dầu xào trên lửa mạnh, để trong giây lát là cháy rụi, mạng trôi qua nhanh hơn cả chút dầu cháy ấy. Mạng người ví như máy dệt, sợi liền qua lại chỉ một chút liền giảm tới hết. Mạng người ngày đêm hao mòn như vậy, nhiều buồn lắm đau nào được lâu dài. Mạng người ví như dắt trâu ra chợ mổ thịt, trâu dời một bước là gần đến chỗ chết một bước. Người sống một ngày như trâu bước một bước. Mạng sống trôi qua còn nhanh hơn như thế. Mạng người như nước từ núi đổ xuống, ngày đêm tuôn mau, không phút giây ngừng nghĩ. Mạng người qua đi còn nhanh hơn thế. Ngày đêm hướng đến cõi chết, nhanh lẹ không dừng. Người ở thế gian lắm khổ cực, nhiều lo nghĩ. Mạng người khó được, vì lẽ đó, nên phải vâng theo chánh đạo, giữ giới, nghe kinh, không được chê bỏ, bố thí kẻ nghèo cùng, thiếu thốn, người sống ở đời không ai là không chết.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
+
+Trưởng giả A-ly-niệm-di giàu vô số, nghĩ thọ mạng ngắn, của báu đem lại tai họa, nên bố thí cứu người nghèo rồi xuất gia làm Sa-môn; mấy ngàn người theo ông. Ông dạy: mạng người như sương trên ngọn cỏ, như bọt nước mưa, như chớp, như vết gậy trên nước, như dầu trên lửa, như sợi trên khung dệt, như trâu dắt đi mổ mỗi bước gần chỗ chết thêm một bước; nên phải dứt keo kiệt, bố thí, thu nhiếp tình dục.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">Niệm-di đã dạy các đệ tử như thế. Rồi lại nói tiếp:</p>
+<p class="viet">-Ta bỏ lòng tham dâm, sân giận, ngu si, ca múa, đàn xướng, ngủ nghỉ, tà vạy, mà giữ lòng thanh tịnh, lìa xa ái dục, bỏ các hạnh ác, trong rửa sạch tâm cấu uế, ngoài diệt các niệm vọng, thấy thiện không mừng, gặp ác không lo, khổ vui không hại, hạnh ấy trong sạch, nhất tâm bất loạn, chứng được Thiền thứ tư. Ta dùng tâm Từ , giáo hóa người, vật, khiến biết đường thiện, sinh lên trên cõi trời, : thương mến xót xa sợ họ bị đọa vào cõi ác. Ta đã chứng đắc bốn Thiền và các pháp tịnh, không gì là không thấu đạt, lòng hoan hỷ. Đem chỗ chứng đạt ấy giáo hóa muôn vật khiến thấy được pháp thâm diệu về thiền định, Phật sự. Như có ai chứng đắc ta cũng vui giúp, nuôi dưỡng giúp đỡ muôn vật như tự giữ thân mình. Thực hành bốn việc ấy thì lòng chân chánh, bình đẳng, mắt nhìn thấy các sắc xấu đẹp, tai nghe lời khen tiếng chê, mũi ngửi mùi thơm, thối, lưỡi:! nếm vị ngon ngọt, đắng cay, thân chạm xúc mượt mà, thô ráp, nguyện ước vừa ý hay phiền não trái lòng, tót không mừng rỡ, xấu không oán giận. Giữ sáu hạnh này đến lúc đạt đạo quả Vô thượng Chánh chân. Các vị cũng dốc thực hành sáu hạnh này để đạt đạo quả ứng chân.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
+
+Niệm-di nói mình đã bỏ tham, sân, si và các thú vui tà vạy, rửa sạch tâm, nhất tâm chứng Thiền thứ tư, và dùng tâm Từ giáo hóa người vật biết đường thiện để sinh lên cõi trời.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">Niệm-di là bậc Tôn sư của các Thánh trong ba cõi, trí tuệ thông đạt, không chỗ sâu xa nào mà không thấu tỏ. Các đệ tử, tuy chưa tức thời đắc được đạo ửng chân, nhưng chắc chắn là sau khi mạng chung, đều được sinh lên cõi trời. Kẻ tâm vắng chí lặng, chuộng thiền định, đều sinh lên cõi trời Phạm thiên. Thứ đến là sinh lên cõi trời Hóa ứng thanh, thứ đến sinh lên cõi trời Bất kiêu lạc, kế tiếp sinh lên cõi trời Đao-lợi, kế tiếp sinh lên cõi trời Đệ nhất, thứ đến nữa là sinh vào các nhà vương hầu ở thế gian. Hạnh cao được cao, hạnh thấp được thấp, giàu nghèo sang hèn, sống lâu hay chết yểu, đều do từ kiếp trước. Những kẻ vâng lời các giới của Niệm-di thì không còn khốn khổ. Niệm-di ấy là thân Ta. Các Sa- môn tu hành tinh tấn nên thoát được cái khổ của sinh, lão, bệnh, tử, ưu não, chứng được đạo lớn Ứng chân giải thoát. Người không đủ năng lực tu hành trọn vẹn thì ít ra cũng đạt được đạo Câu cảng, Tần lai, Bất hoàn. Người sáng suốt suy nghĩ sâu xa: “Mạng người vổ thường, thoáng chốc không lâu. Sống một trăm tuổi thì có người được, người không. Trong một trăm năm gồm có ba trăm mùa, xuân, hạ, đông, mỗi mùa có được một trăm. Lại trong số một ngàn hai trăm tháng, các tiết xuân, hạ, đông mỗi thứ có được bốn trăm tháng. Trong ba mươi sáu ngàn ngày, mùa xuân được mười hai ngàn ngày. Trong một trăm năm, phàm một ngày ăn hai bữa thì có được bảy mươi hai ngàn bữa, các mùa xuân, hạ, đông mỗi mùa tính được hai mươi bốn ngàn bữa. Trừ đi lúc còn nhỏ, chỉ bú mớm chưa thể ăn được, những lúc nghỉ ăn, hoặc ốm đau, hoặc sân giận, hoặc ngồi thiền, hoặc trai giới hoặc trường hợp nghèo khốn thiếu ăn, đều ở trong bảy mươi hai ngàn bữa ăn. Trong một trăm năm, đêm ngủ trừ đi năm chục năm, lúc còn bé trừ đi mười năm, thời gian bệnh trừ đi mười năm, lo nghĩ việc gia đình và các việc khác trừ đi hai chục năm, thì con người thọ một trăm năm chỉ được chừng mười năm vui mà thôi.”</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
+
+Đệ tử của Niệm-di dù chưa đắc đạo Ứng chân, sau khi mạng chung đều sinh lên các cõi trời tùy hạnh cao thấp. Đức Phật cho biết Niệm-di là thân Ngài; Sa-môn tinh tấn thì giải thoát khổ sinh lão bệnh tử, chứng Ứng chân, kém hơn thì cũng đạt Câu cảng, Tần lai, Bất hoàn. Người sáng suốt quán mạng người vô thường, trăm năm cũng chẳng bao lâu.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Ta đã nói về thân mạng con người, nói về năm, tháng, ngày, về ăn uống, về tuổi thọ. Những điều Ta phải vì các thầy Tỳ-kheo thuyết giảng đều đã thuyết giảng rồi, những sở cầu của chí Ta đều đã thành tựu. Còn Tỳ-kheo các vị sở cầu, chí nguyện rồi cũng sẽ thành tựu, ở nơi núi đầm hay chốn tông miếu đều phải giảng kinh, nhớ đạo, không được biếng trễ. Kẻ sĩ đã quyết tâm sau này, không có gì phải hối.</p>
+<p class="viet">Đức Phật nói kinh xong, các vị Tỳ-kheo không ai là không hoan hỷ, lễ Phật mà lui ra.</p>
+<p class="viet">* **</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 88; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy những gì cần nói về thân mạng, năm tháng, ăn uống, tuổi thọ Ngài đã nói xong; Tỳ-kheo dù ở núi đầm hay tông miếu đều phải giảng kinh, nhớ đạo, không biếng trễ thì sau không hối hận. Các Tỳ-kheo hoan hỷ lễ Phật lui ra.
 
 ## Ý nghĩa
 
@@ -121,4 +172,3 @@ Gần với kinh Araka trong Tăng Chi Bộ; một bài giảng vô thường b�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 8, bản CBETA (.tw/zh/T0152_008).
 - Việt: Kinh Lục Độ Tập. (quyển 8).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

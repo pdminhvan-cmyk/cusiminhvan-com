@@ -23,35 +23,102 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Thiền độ vô cực: các chuyện 74–82](/blog/luc-do-tap-kinh-thien-dinh-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Hai đạo sĩ Na-lại và Đề-kỳ-la ở núi hơn sáu mươi năm, đủ bốn thiền và năm thần thông. Thương dân một nước mê tối không biết Tam bảo, hai vị dùng biến hóa để mở mắt họ. Na-lại là tiền thân Đức Phật, Đề-kỳ-la là Di-lặc.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">82- Thuở xưa, có hai vị Bồ-tát, chí hạnh thanh tịnh, bên trong lặng, vô dục, bên ngoài như vàng trời, lìa bỏ lũ uế trược, vào sông nơi núi đầm, khoét đá làm nhà, ở yên chí tịnh, áo cỏ, chiếu rơm, ăn trái cây, uống nước suối, thanh tịnh vô vi, tâm ý như hư không, gồm đủ bốn Thiền, chứng được trí năm thông: Một là có thể nhìn thấu suốt, không chỗ xa nào là không thấy. Hai là có thể nghe thổng, không tiếng nhỏ nào là không nghe. Ba là có thể bay lượn vào ra, khống gì ngăn trở được. Bốn là có thể biết rõ các ý niệm trong lòng chúng sinh khắp mười phương. Năm là có thể tự biết những thay đổi của đời mình từ vô số kiếp đến nay. Phạm vương, Đế Thích, Tiên thánh các Trời, Rồng, Quỷ… không ai là không cúi đầu đảnh lễ. Hai vị ở trong núi đầm đã hơn sáu mươi năm, thương xót nghĩ đến chúng sinh trôi nổi trong cảnh ngu tối, không biết làm ác, sau có tai ương nặng, hạn chế tình, từ bỏ dục, kính phụng ba ngôi báu, phước ứng liền ngay, ắt được giàu sang. Hai vị Phạm chí ấy, một tên là Đề-kỳ- la, một tên Na-lại. Đề-kỳ-la đêm dậy tụng kinh, mệt quá nằm ngủ, khi ấy Na-lại cũng dậy tụng kinh, lỡ đạp nhầm đầu của Đề-kỳ-la. Đề-kỳ-la liền thức dậy, nói:</p>
+<p class="viet">-Ai đạp đầu ta, sáng mai khi mặt trời mọc một sào, ta sẽ đập bể đầu người ấy làm bảy phần, được chăng?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 82 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔有兩菩薩，志清行淨，內寂無欲，表如天金，去穢濁之群，處山澤，鑿石為室。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích hữu lưỡng bồ tát, chí thanh hành tịnh, nội tịch vô dục, biểu như thiên kim, khứ uế trọc chi quần, xử sơn trạch, tạc thạch vi thất.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 43c21-44b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+Hai vị Bồ-tát chí hạnh thanh tịnh, vào núi đầm khoét đá làm nhà, ăn trái uống suối, đủ bốn Thiền và chứng năm thông: thấy suốt, nghe suốt, bay lượn vô ngại, biết tâm chúng sinh mười phương, biết đời mình từ vô số kiếp. Hai vị là Phạm chí Đề-kỳ-la và Na-lại. Một đêm Na-lại dậy tụng kinh, lỡ đạp đầu Đề-kỳ-la đang ngủ; Đề-kỳ-la thề sáng mai mặt trời mọc một sào sẽ đập vỡ đầu người ấy làm bảy phần.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 82 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, có hai vị Bồ-tát, chí hạnh thanh tịnh, bên trong lặng, vô dục, bên ngoài như vàng trời, lìa bỏ lũ uế trược, vào sông nơi núi đầm, khoét đá làm nhà, ở yên chí tịnh, áo cỏ, chiếu rơm, ăn trái cây, uống nước suối, thanh tịnh vô vi, tâm ý như</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">Na-lại nói:</p>
+<p class="viet">-Tôi lỡ đạp nhằm đầu ông, sao nỡ rủa thề nặng thế? Phàm các thứ đồ vật không biết đi còn có khi đụng chạm, huống chi con người ở chung với nhau suốt cả đời mà không có lầm lỗi sao? Lời ông thường đúng! Sáng mai mặt trời mọc, đầu tôi ắt vỡ làm bảy phần. Vậy tôi phải ngăn mặt trời không cho nó mọc.</p>
+<p class="viet">Mặt trời bèn không mọc trong khoảng năm ngày. Cả nước tối tăm, đèn đuốc phải thắp liên tục, các quan không đi làm được, vua dân hoảng hốt, họp các quan lại, mời đạo sĩ, vua nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh thiền định "như vậy". Chuyện 82 kết như sau:
+Na-lại nói mình lỡ chân, đồ vật còn có lúc đụng nhau huống chi người ở chung cả đời; vì lời Đề-kỳ-la thường linh nghiệm, ông ngăn không cho mặt trời mọc. Cả nước tối tăm năm ngày, vua dân hoảng hốt, vua họp quan và mời đạo sĩ hỏi nguyên do.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 82 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">𡱁𭶥𥜒𧞣</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> 𡱁 𭶥 𥜒 𧞣</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 44b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_007" target="_blank" rel="noopener">CBETA T0152_007</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 82 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Na-lại ấy là thân Ta, Đề-kỳ-la là Di-lặc. Thiền độ vô cực của Bồ-tát luôn một lòng như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q7/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">-Mặt trời không mọc lỗi ấy tại đâu?</p>
+<p class="viet">Trong số đạo sĩ ấy, người chứng được năm thông tâu:</p>
+<p class="viet">-Hai vị đạo sĩ trong núi có chút tranh chấp, nên đã ngăn mặt trời không cho mọc.</p>
+<p class="viet">Nhà vua hỏi:</p>
+<p class="viet">-Họ tranh chấpduyên cớ gì?</p>
+<p class="viet">Vị đạo sĩ thuật rõ đầu đuôi câu chuyện cho vua biết. Vua nói: Vậy phải làm sao đây?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
+
+Một đạo sĩ chứng năm thông tâu rằng hai đạo sĩ trong núi tranh chấp nên ngăn mặt trời, rồi thuật lại đầu đuôi cho vua.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">Đáp:</p>
+<p class="viet">-Vua nên đốc suất các quan cùng dân chúng không kể lớn nhỏmau đến chỗ họ cúi đầu xin hòa giải, thì họ ắt sẽ tự hòa giải.</p>
+<p class="viet">Nhà vua liền xuống chiếu, theo như lời đạo sĩ. Rồi vua đến chỗ núi đầm, cúi đâu thưa:</p>
+<p class="viet">-Nước giàu dân an là nhờ ân nhuần của hai vị, mà nay hai vị , bất hòa làm cho đất nước mất chỗ trông nhờ, lỗi ấy tại ta, dân chúng không có tội gì, vậy xin xá cho.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
+
+Đạo sĩ khuyên vua dẫn quan và dân đến cúi đầu xin hòa giải. Vua làm theo, đến núi thưa rằng nước giàu dân an là nhờ hai vị, lỗi là tại vua, dân không có tội, xin hai vị xá cho.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">Na-lại nói:</p>
+<p class="viet">-Nhà vua nên hiểu ý của vị kia, nếu ý ông ấy đã mở thì tôi thả mặt trời ra ngay.</p>
+<p class="viet">Vua đến chỗ Đề-kỳ-la, nói lại ý của Na-lại. Vua lại nói:</p>
+<p class="viet">-Khiến vị kia lây bùn đắp lên đầu, rồi thả mặt trời ra, bùn trên đầu vỡ làm bảy phần, còn đầu Na-lại thì không hề gì.</p>
+<p class="viet">Vua, tôi, lê dân không ai là không vui mừng. Hai đạo sĩ vì vuanói rộng về phương pháp trị nước:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
+
+Na-lại bảo nếu Đề-kỳ-la mở lòng thì sẽ thả mặt trời ngay. Vua đến nói với Đề-kỳ-la, rồi bày cách cho Na-lại lấy bùn đắp lên đầu; khi mặt trời mọc, bùn vỡ làm bảy phần mà đầu Na-lại không hề gì. Vua quan và dân đều vui mừng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">-Phải dùng lòng Từ của bốn tâm khổng bị ngăn che, khuyêndân vâng giữ năm giới, thực hành mười nẻo thiện.</p>
+<p class="viet">Vua và thần dân thảy đều cùng thọ giới. Nhà vua trở về kinh đô xuống chiếu:</p>
+<p class="viet">-Người trong nước, chẳng kể là hàng tôn quý hay thấp hèn,đều phải mang kinh năm giới, mười thiện dùng làm chính sách của nước.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai đạo sĩ dạy vua trị nước bằng lòng Từ của bốn tâm, khuyên dân giữ năm giới, làm mười điều thiện. Vua dân đều thọ giới; vua về xuống chiếu cả nước lấy kinh năm giới, mười thiện làm chính sách.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">Từ đó về sau, ân vua thấm nhuần đến cây cỏ, tôi trung vừa thành thật vừa trong sạch, khiêm tốn; cha đúng phép, mẹ hợp nghi,</p>
+<p class="viet">vợ chồng đều chuộng giữ đạo trinh tín, nhà có con hiếu.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
+
+Từ đó ân vua thấm đến cây cỏ, quan trung thực khiêm tốn, cha mẹ đúng phép, vợ chồng giữ trinh tín, nhà có con hiếu.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">Đức Phât nói:</p>
+<p class="viet">-Hai vị Bồ-tát thấy vua nước ấy không biết ba ngôi báu, quan dân mờ tối, bi tà kiến ngăn che, giống như trong nẻo tối bịt mắt màđi, các vị thương họ đến chết không thấy kinh Phật, nên biến hóa như thế là muốn cho họ thấy được ánh sáng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói hai vị Bồ-tát thấy vua dân không biết ba ngôi báu, bị tà kiến che như bịt mắt đi trong tối, thương họ nên biến hóa như thế để họ thấy ánh sáng.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Na-lại ấy là thân Ta, Đề-kỳ-la là Di-lặc.</p>
+<p class="viet">Thiền độ vô cực của Bồ-tát luôn một lòng như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo các Tỳ-kheo: Na-lại là thân Ngài, Đề-kỳ-la là Di-lặc. Thiền độ vô cực của Bồ-tát luôn một lòng như vậy.
 
 ## Ý nghĩa
 
@@ -121,4 +188,3 @@ Truyện cuối chương Thiền nói về việc dùng năng lực thiền đ�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 7, bản CBETA (.tw/zh/T0152_007).
 - Việt: Kinh Lục Độ Tập. (quyển 7).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
