@@ -35,6 +35,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Trong nhà không có y phục, đồ uống ăn và không có tất cả đồ tư sanh khác. Chỉ trước mặt Ưu bà di này để một cái bát nhỏ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0351b19–0351c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài gặp Ưu bà di Cụ Túc ngồi trên tòa báu, tuổi lớn, đoan trang, mặc y trắng, rũ tóc, không đeo chuỗi ngọc. Kinh nói oai đức của bà, trừ Phật và đại Bồ Tát, không ai sánh kịp. Vẻ giản dị bề ngoài đi cùng oai đức lớn bên trong.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -68,6 +69,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giả sử có trăm chúng sanh, ngàn chúng sanh nhẫn đến bất khả thuyết bất khả thuyết chúng sanh, giả sử có Diêm Phù Ðề vi trần số chúng sanh tứ thiên hạ vi trần số chúng sanh, Tiểu Thiên thế giới, Trung Thiên thế giới, Ðại Thiên thế giới, nhẫn đến bất khả thuyết bất khả thuyết Phật sát vi trần số chúng sanh, giả sử tất cả chúng sanh cùng khắp mười phương thế giới, cũng đều tùy sở thích làm cho họ được no đủ cả. Mà trong bát nhỏ này, đồ dùng không cùng tận, không giảm ít. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0351c09–0351c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ưu bà di nói bà được môn giải thoát Bồ Tát vô tận công đức tạng. Từ một cái bát nhỏ, bà có thể xuất hiện các thứ thức ăn tùy theo sở thích của tất cả chúng sanh. Cái bát nhỏ mà cho ra vô tận là hình ảnh của công đức vô tận.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -101,6 +103,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Ngươi thấy mười ngàn đồng nữ đây chăng ? Ðây là những bậc thượng thủ, tất cả quyến thuộc có đến trăm vạn a tăng kỳ đồng nữ, đều cùng ta đồng hạnh, đồng nguyện, đồng thiện căn, đồng một đạo xuất ly, đồng thanh tịnh giải, đồng thanh tịnh niệm, đồng thanh tịnh thú, đồng vô lượng giác, đồng được thiện căn, đồng tâm quảng đại, đồng cảnh sở hành, đồng lý, đồng nghĩa, đồng minh liễu pháp, đồng tịnh sắc tướng, đồng vô lượng lực, đồng tối tinh tần, đồng chánh pháp âm, đồng tùy loại âm, đồng thanh tịnh đệ nhất âm, đồng tán dương vô lượng công đức thanh tịnh, đồng nghiệp thanh tịnh, đồng báo thanh tịnh, đồng đại từ cứu hộ khắp tất cả, đồng đại bi khắp thành thục chúng sanh, đồng thân nghiệp thanh tịnh tùy duyên tập khởi làm cho người thấy vui mừng, đồng khẩu nghiệp thanh tịnh tùy theo ngữ ngôn thế gian mà tuyên bố pháp hóa, đồng qua đạo tràng chúng hội của tất cả chư Phật, đồng đến tất cả Phật độ cúng dường chư Phật, đồng có thể hiện thấy tất cả pháp môn, đồng trụ Bồ Tát thanh tịnh hạnh địa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0351c28–0352a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Không chỉ phương Đông mà cả chín phương đều vậy. Bậc nhất sanh bổ xứ Bồ Tát trong vô số thế giới đều nhận thực phẩm của bà. Sự bố thí của bà trải đến cả những bậc sắp thành Phật.</p>
 
 ### Đoạn 4/17 · quyển 65 · văn xuôi
 
@@ -111,6 +114,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Chờ giây lát ngươi sẽ tự thấy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0352a09–0352a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mười ngàn đồng nữ quyến thuộc của bà, trong một sát na, lấy thức ăn từ bát nhỏ đi khắp mười phương cúng dường Bồ Tát tối hậu thân, Thanh Văn, Độc Giác, cho đến bố thí các loài ngạ quỷ. Bố thí ở đây trải từ bậc cao nhất đến loài khổ nhất.</p>
 
 ### Đoạn 5/17 · quyển 65 · văn xuôi
 
@@ -121,6 +125,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như chư đại Bồ Tát, tất cả công đức dường như đại hải rất sâu vô tận, dường như hư không rộng lớn vô tế, dường như châu như ý thỏa mãn nguyện vọng của chúng sanh, như tụ lạc lớn cầu chi cũng được, như núi Tu Di nhóm đủ các báu, như áo tạng thường đựng pháp tài, như đèn sáng phá những tối tăm,như lọng cao che mát quần sanh. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0352a27–0352b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ưu bà di nói bà chỉ biết môn giải thoát vô tận phước đức tạng. Công đức của chư đại Bồ Tát thì như biển sâu vô tận, như hư không vô tế, như châu như ý thỏa mãn mọi người.</p>
 
 ### Đoạn 6/17 · quyển 65 · văn xuôi
 
@@ -129,6 +134,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài đi lần đến thành Ðại Hưng tìm Cư sĩ Minh Trí. Với thiện tri thức lòng rất khát ngưỡng. Ðem thiện tri thức huân tập tâm mình. Nơi thiện tri thức chí muốn kiên cố. Phương tiện tìm thấy thiện tri thức lòng chẳng thối chuyển. Nguyện được phụng thờ chư thiện tri thức tâm không mỏi lười. Vì biết do y chỉ thiện tri thức mà được thành mãn các pháp lành. Vì biết do y chỉ thiện tri thức nên có thể sanh những phước đức. Vì biết do y chỉ thiện tri thức nên có thể thêm lớn công hạnh. Vì biết do y chỉ thiện tri thức nên chẳng do người khác dạy mà tự mình có thể thờ kính tất cả thiện hữu. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0352b12–0352c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đến thành Đại Hưng tìm Cư sĩ Minh Trí, lòng khát ngưỡng thiện tri thức, chí kiên cố, không thối chuyển. Kinh dành nhiều câu tả tâm thái người cầu thầy trước khi gặp.</p>
 
 ### Đoạn 7/17 · quyển 65 · văn xuôi
 
@@ -139,6 +145,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bạch đức Thánh! Tôi vì lợi ích tất cả chúng sanh. Vì làm cho tất cả chúng sanh khỏi những nạn khổ. Vì làm cho tất cả chúng sanh được rốt ráo an vui. Vì làm cho tất cả chúng sanh ra khỏi biển sanh tử. Vì làm cho tất cả chúng sanh ở châu pháp bửu. Vì làm cho tất cả chúng sanh khô cạn sông ái dục. Vì làm cho tất cả chúng sanh khởi đại từ bi. Vì làm cho tất cả chúng sanh bỏ lìa ái dục. Vì làm cho tất cả chúng sanh khát ngưỡng Phật trí. Vì làm cho tất cả chúng sanh ra khỏi đồng hoang sanh tử. Vì làm cho tất cả chúng sanh thích công đức của chư Phật. Vì làm cho tất cả chúng sanh ra khỏi thành tam giới. Vì làm cho tất cả chúng sanh nhập thành Nhứt thiết trí. Nên tôi đã phát tâm Vô thượng Bồ đề, mà chưa biết Bồ Tát thế nào học Bồ Tát hạnh tu Bồ Tát đạo, để có thể làm chỗ y chỉ cho tất cả chúng sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0352c01–0352c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cư sĩ Minh Trí có mười ngàn quyến thuộc đoan nghiêm vây quanh, ai cũng đã thành tựu chí nguyện Bồ Tát. Một cư sĩ tại gia mà có hội chúng đông và thanh tịnh như vậy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -166,6 +173,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Rất khó có người phát được tâm Vô thượng Bồ đề. Nếu có thể phát tâm ấy, thời người đó có thể cầu Bồ Tát hạnh gặp gỡ thiện tri thức hằng chẳng nhàm đủ. Gần gũi thiện tri thức hằng không mỏi nhọc. Cúng dường thiện tri thức hằng không biến lười. Cấp thị thiện tri thức chẳng có lòng ưu sầu. Tìm cầu thiện tri thức trọn chẳng thối chuyển. Mến nhớ thiện tri thức trọn chẳng buông bỏ. Phụng thờ thiện tri thức không tạm thôi nghỉ. Chiêm ngưỡng thiện tri thức không lúc nào ngừng ngớt. Thật hành lời dạy của thiện tri thức chưa từng lười biếng. Bẩm thọ tâm của thiện tri thức không có sai lầm.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0352c13–0352c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cư sĩ khen Thiện Tài phát được tâm Vô thượng Bồ đề và nói rất khó có người phát được tâm ấy. Phát được tâm rồi mới có thể cầu Bồ Tát hạnh và gặp thiện tri thức.</p>
 
 ### Đoạn 9/17 · quyển 65 · văn xuôi
 
@@ -174,6 +182,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Ngươi xem đại chúng của ta đây. Ta đã khiến họ phát tâm Vô thượng Bồ đề, sanh nhà Như Lai, thêm lớn pháp lành, an trụ vô lượng Ba la mật, học Phật thập lực, rời giống thế gian mà trụ giống Như Lai, bỏ sanh tử luân mà chuyển chánh pháp luân, diệt tam ác thú mà trụ chánh pháp thú, đều có thể cứu hộ tất cả chúng sanh như chư Bồ Tát.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0352c25–0353a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cư sĩ chỉ đại chúng của mình: ngài đã khiến họ phát tâm Bồ đề, sanh nhà Như Lai, an trụ các Ba la mật, học Phật thập lực, bỏ bánh xe sanh tử. Hội chúng ấy là thành quả giáo hóa của ngài.</p>
 
 ### Đoạn 10/17 · quyển 65 · văn xuôi
 
@@ -185,6 +194,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cư sĩ nói xong, có vô lượng chúng sanh từ các phương, các thế giới, các quốc độ, các thành ấp, hình loại khác nhau, chỗ mến thích chẳng đồng, số đông vô biên đều do Bồ Tát nguyện lực thuở xưa, đều vân tập đến, đều riêng có chỗ mong muốn mà cầu xin.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0353a05–0353a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cư sĩ được môn giải thoát tùy ý xuất sanh phước đức tạng: mọi thứ người cần đều thỏa mãn, như y phục, xe cộ, hoa hương, ẩm thực, thuốc thang, nhà cửa, đèn đuốc. Đây là phước đức dùng để đáp ứng nhu cầu cụ thể của chúng sanh.</p>
 
 ### Đoạn 11/17 · quyển 65 · văn xuôi
 
@@ -194,6 +204,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Sau đó Cư sĩ lại vì họ mà thuyết pháp. vì những người được món ăn ngon no đủ mà nói những hạnh chứa phước đức, hạnh lìa nghèo cùng, hạnh biết các pháp, hạnh thành tựu món ăn pháp hỉ thiền duyệt, hạnh tu tập đầy đủ các tướng hảo, hạnh tăng trưởng hảo, hạnh tăng trưởng thành tựu khó khuất phục, hạnh có thể khéo rõ thấy món ăn vô thượng, hạnh thành tựu vô tận đại oai đức lực hàng phục ma oán. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0353a16–0353b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Biết đại chúng đã đủ, cư sĩ nhiếp niệm giây lát, ngước nhìn hư không; liền đó mọi đồ cần dùng từ trên không rơi xuống, ai cũng được đủ theo ý muốn. Kinh kể việc ấy như cư sĩ thị hiện ngay trước mắt Thiện Tài.</p>
 
 ### Đoạn 12/17 · quyển 65 · văn xuôi
 
@@ -203,6 +214,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như chư đại Bồ Tát thành tựu bửu thủ trùm khắp tất cả quốc độ mười phương, dùng sức tự tại mưa khắp tất cả đồ tư sanh. Như là mưa các thứ báu nhiều màu, anh lạc nhiều màu, mão báu nhiều màu, y phục nhiều màu, âm nhạc nhiều màu, hoa nhiều màu, hương nhiều màu, hương bột nhiều màu, hương đốt nhiều màu, lọng báu nhiều màu, tràng phan nhiều màu. Mưa các thức như vậy đầy khắp tất cả chỗ ở của chúng sanh và chúng hội đạo tràng của Như Lai. Hoặc để thành thục tất cả chúng sanh, hoặc để cúng dường tất cả chư Phật. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0353b04–0353b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cư sĩ nói ngài chỉ biết môn giải thoát này. Chư đại Bồ Tát thành tựu bửu thủ trùm khắp mười phương, mưa đủ mọi đồ tư sanh. Lời khiêm tốn lại mở ra một cảnh giới rộng hơn.</p>
 
 ### Đoạn 13/17 · quyển 65 · văn xuôi
 
@@ -213,6 +225,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Do Cư sĩ này hộ niệm cho tôi, khiến tôi được thấy đạo nhất thiết trí, chẳng dứt sự mến nhớ được thấy thiện tri thức, chẳng hoại tâm tôn trọng thiện tri thức, thường hay tùy thuận lời dạy của thiện tri thức, quyết định tin sâu lời nói của thiện tri thức, hằng phát thâm tâm thờ thiện tri thức. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0353b14–0353c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_065" target="_blank" rel="noopener">CBETA T0279_065</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtcqqd_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài vui mừng, giữ lễ đệ tử với cư sĩ và tự nghĩ: nhờ cư sĩ hộ niệm, tôi được thấy đạo nhất thiết trí. Thiện Tài luôn ghi nhận ơn của mỗi vị thầy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -231,6 +244,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Trưởng giả cầm tay Thiện Tài, dắt đến chỗ ông ở, chỉ nhà của ông mà bảo Thiện Tài xem. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0353c04–0353c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đến thành Sư Tử tìm Trưởng giả Bửu Kế và gặp ông ở trong chợ. Thiện Tài vội đảnh lễ và thưa hỏi. Thiện tri thức có thể ở ngay giữa chốn chợ búa.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -253,6 +267,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy từng thứ năm có chư Bồ Tát nhẫn đến Ngũ địa Bồ Tát vân tập, diễn nói các pháp lợi ích chúng sanh, thành tựu tất cả đà la ni môn các tam muội ấn, các tam muội hạnh, trí huệ quang minh. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0353c15–0354a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nhà Trưởng giả có mười tầng, tám cửa. Thiện Tài quán sát theo thứ tự: tầng dưới thí đồ ăn uống, tầng hai thí y báu, tầng ba thí đồ trang nghiêm… Các tầng nhà như các bậc bố thí đi từ thấp lên cao.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -285,6 +300,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thường thấy chư Phật và thiện tri thứ. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0354a23–0354b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi gieo căn lành gì mà được như vậy. Trưởng giả kể thuở quá khứ, ở thế giới Viên Mãn Trang Nghiêm, có Phật hiệu Vô Biên Quang Minh Pháp Giới Phổ Trang Nghiêm Vương Như Lai. Quả báo hiện tại được nối về nhân duyên với Phật thuở xưa.</p>
 
 ### Đoạn 17/17 · quyển 66 · văn xuôi
 
@@ -295,6 +311,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Thiện Tài được nghe môn giải thoát Bồ Tát vô lượng phước đức bửu tạng nơi Bửu Kế Trưởng giả rồi, được thâm nhập vô lượng tri kiến của chư Phật, an trụ vô lượng thắng hạnh của Bồ Tát, thấy rõ vô lượng phương tiện của Bồ Tát, mong cầu vô lượng pháp môn của Bồ Tát, thanh tịnh vô lương tín giải của Bồ Tát, minh lợi vô lượng căn của Bồ Tát, thành tựu vô lượng dục lạc của Bồ Tát, thông đạt vô lượng hạnh môn của Bồ Tát, tăng trưởng vô lượng nguyện lực của Bồ Tát, kiến lập tràng vô năng thắng của Bồ Tát, khởi trí Bồ Tát, chiếu pháp Bồ Tát.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0354b09–0354b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_066" target="_blank" rel="noopener">CBETA T0279_066</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgtpmgc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trưởng giả chỉ đường cho Thiện Tài đến vị thiện tri thức kế tiếp. Thiện Tài đảnh lễ, hữu nhiễu, chiêm ngưỡng rồi từ tạ, mang theo môn giải thoát vừa được nghe.</p>
 
 <!-- VIETLAI:END -->
 

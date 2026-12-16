@@ -35,6 +35,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Này Thiện Nam Tử! Lúc nhập tam muội này, thời rõ biết tất cả thế giới không chướng ngại. Qua đến tất cả thế giới không chướng ngại. Vượt qua tất cả thế giới không chướng ngại. Trang nghiêm tất cả thế giới không chướng ngại. Tu trị tất cả thế giới không chướng ngại. Nghiêm tịnh tất cả thế giới không chướng ngại. Thấy tất cả Phật không chướng ngại. Quán tất cả chư Phật oai đức quảng đại không chướng ngại. Biết tất cả chư Phật thần lực tự tại không chướng ngại. Chứng tất cả chư Phật quảng đại lực không chướng ngại. Nhập tất cả chư Phật những công đức hải không chướng ngại. Thọ tất cả chư Phật vô lượng diệu pháp không chướng ngại. Nhập trong tất cả Phật pháp tu tập diệu hạnh không chướng ngại. Chứng trí tất cả chư Phật chuyển pháp luân bình đẳng không chướng ngại. Nhập tất cả chư Phật chúng hội đạo tràng không chướng ngại. Quán Phật pháp mười phương không chướng ngại. Ðại bi nhiếp thọ chúng sanh mười phương không chướng ngại. Thường khởi đại từ sung mãn mười phương không chướng ngại. Thấy thập phương chư Phật lòng không nhàm đủ, không chướng ngại. Nhập tất cả chúng sanh hải không chướng ngại. Biết căn tánh hải của tất cả chúng sanh không chướng ngại. Biết những căn sai biệt trí của tất cả chúng sanh không chướng ngại. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0342b21–0342c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi cảnh giới rốt ráo của tam muội chỉ như vậy sao. Tỳ Kheo Hải Tràng đáp: khi nhập tam muội này thì rõ biết, qua đến, vượt qua tất cả thế giới đều không chướng ngại. Những gì Thiện Tài vừa thấy mới là một phần cảnh giới ấy.</p>
 
 ### Đoạn 2/15 · quyển 63 · văn xuôi
 
@@ -44,6 +45,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Bấy giờ Thiện Tài đồng tử ở chỗ Hải Tràng Tỳ Kheo được thân kiên cố, được của diệu pháp, nhập thâm cảnh giới, trí huệ sáng suốt, tam muội chiếu sáng, trụ thanh tịnh giải, thấy pháp thậm thâm, tâm an trụ trong các môn thanh tịnh, trí huệ quang minh sung mãn mười phương.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0342c13–0342c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài Hải Tràng chỉ Thiện Tài về phương Nam, xứ Hải Triều, vườn Phổ Trang Nghiêm, hỏi Ưu bà di Hưu Xá cách học Bồ Tát hạnh, tu Bồ Tát đạo. Vị thiện tri thức kế tiếp là một nữ cư sĩ tại gia.</p>
 
 ### Đoạn 3/15 · quyển 63 · văn xuôi
 
@@ -52,6 +54,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Thiện Tài đồng tử rất vui mừng hớn hở vô lượng. Năm vóc gieo xuống đất đảnh lễ chân Hải Tràng Tỳ Kheo, hữu nhiễu vô lượng vòng, cung kính chiêm ngưỡng tư duy quán sát ngậm ngùi luyến mộ. Nhớ danh hiệu của Hải Tràng Tỳ Kheo. Tưởng dung nhan cử chỉ của Hải Tràng Tỳ Kheo. Ghi âm thanh của Hải Tràng Tỳ Kheo. Suy gẫm tam muội của Hải Tràng Tỳ Kheo và đại nguyện cùng cảnh giới. Thọ lấy trí huệ quang minh thanh tịnh của Hải Tràng Tỳ Kheo, sao đó từ tạ mà đi. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0342c23–0343a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài vui mừng vô lượng, năm vóc gieo xuống đất đảnh lễ, hữu nhiễu vô lượng vòng, ngậm ngùi luyến mộ. Ngài nhớ danh hiệu và dung nhan cử chỉ của Tỳ Kheo Hải Tràng. Lòng biết ơn thầy được kinh tả rất cụ thể.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -69,6 +72,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vừa suy gẫm vừa đi lần qua phương Nam đền xứ Hải Triều, thấy vườn Phổ Trang Nghiêm, tường rào bằng các thứ bửu bao bọc. Tất cả cây báu hàng liệt trang nghiêm. Tất cả cây bửu hoa rải những diệu hoa trải trên mặt đất. Tất cả cây bửu hương mùi thơm ngào ngạt xông khắp mười phương. Tất cả cây tràng hoa báu mưa tràng hoa báu lớn rủ xuống khắp nơi. Tất cả cây ma ni bửu vương mưa báu đại ma ni rải đầy khắp nơi. Tất cả cây bửu y mưa y phục nhiều màu tùy sở nghi giăng trải quanh vườn. Tất cả cây âm nhạc gió động thành tiếng êm dụi hơn thiên nhạc. Tất cả cây đồ trang nghiêm mưa những vật trân ngoạn kỳ dụi trần thiết nghiêm sức khắp nơi. Mặt đất trong vườn thanh tịnh không có cao thấp. Trong vườn có trăm vạn điện đường xây bằng đại ma ni bửu. Có trăm vạn lâu các, vàng diêm phù đàn che trùm phía trên. Trăm vạn cung điện, tỳ lô giá na ma ni bửu xen lẫn trang nghiêm. Một vạn ao tắm các báu hiệp thành. Lan thuẫn bảy báu bao bọc giáp vòng, thềm đường bảy báu phân bố bốn phía. Nước tám công đức đứng lặng đầy ao, hơi thơm như thiên chiên đàn. Cát vàng trải đáy ao. Bửu châu thủy thanh xem lẫn khắp nơi. Nhiều loại chim đẹp du ngoạn trong đó hót tiếng, hòa nhã. Cây bửu đa la hàng liệt bao vòng, bửu võng giăng trùm, thòng những linh vàng, gió nhẹ rung thường vang tiếng dịu. Giăng màn đại bửu. Dựng vô số ma ni bửu tràng quang minh chiếu khắp trăm ngàn do tuần. Trong đó lại có trăm vạn ao, bùn hắc chiên đàn ngưng đọng đáy ao. Tất cả diệu bửu làm hoa sen nở trên mặt nước. Hoa đại ma ni màu sáng chiếu rực rở. Trong ao lại có cung điện rộng lớn tên là trang nghiêm tràng hải tạng, diệu bửu làm nền, tỳ lưu ly bửu làm cột, diêm phù đàn kim che trên, quang tạng ma ni dùng trang nghiêm, vô số bửu vương ánh sáng rực rở. Lầu nhiều từng giáp với gác nhiều thứ trang sức a lô na hương vương, giác ngộ hương vương, đều phát ra diệu hương xông khắp nơi.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0343a08–0343a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vừa suy gẫm vừa đi, Thiện Tài đến xứ Hải Triều, thấy vườn Phổ Trang Nghiêm có tường báu bao quanh, cây báu hàng lối, hoa và hương ngào ngạt. Kinh tả cảnh vườn kỹ lưỡng như cảnh giới của một vị Bồ Tát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -115,6 +119,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong cung điện đó lại có vô lượng tòa bửu liên hoa trần thiết giáp vòng. Như là tòa bửu liên hoa ma ni chiếu sáng mười phương. Tòa tỳ lô giá na ma ni bửu liên hoa. Tòa ma ni bửu liên hoa chiếu sáng thế gian. Tòa diệu tạng ma ni bửu liên hoa. Tòa sư tử tạng ma ni bửu liên hoa. Tòa ly cấu tạng ma ni bửu liên hoa. Tòa phổ môn ma ni bửu liên hoa. Tòa quang nghiêm ma ni bửu liên hoa. Tòa an trụ đại hải tạng thanh tịnh ma ni vương bửu liên hoa. Tòa kim cang sư tử ma ni bửu liên hoa. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0343b06–0343b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong cung điện có vô lượng tòa sen báu trần thiết khắp vòng: tòa ma ni chiếu sáng mười phương, tòa tỳ lô giá na ma ni, tòa sư tử tạng ma ni… Cảnh trang nghiêm nơi Ưu bà di ở được liệt kê theo từng loại báu.</p>
 
 ### Đoạn 7/15 · quyển 64 · văn xuôi
 
@@ -124,6 +129,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có trăm vạn đại quang minh chiếu sáng. Như Lai quang minh diệm quang ma ni bửu. Quang minh nhựt ma ni bửu. Quang minh nguyệt tràng ma ni bửu. Quang minh hương diệm ma ni bửu. Quang minh thắng tạng ma ni bửu. Quang minh liên hoa tạng ma ni bửu. Quang minh diệm tràng ma ni bửu. Quang minh đại đăng ma ni bửu. Quang minh ma ni bửu chiếu khắp mười phương. Quang minh hương quang ma ni bửu. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0343b17–0343c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phía trên có trăm vạn lưới báu giăng che: lưới bửu linh, lưới chơn châu, lưới nguyệt quang ma ni, lưới bửu anh lạc. Lối liệt kê nhiều tầng cho thấy chỗ ở ấy được trang nghiêm đầy đủ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -160,6 +166,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Có ai thấy Ưu bà di này thời tất cả bệnh khổ đều trừ diệt, lìa phiền não hết kiến chấp, xô núi chướng ngại, nhập nơi cảnh giới vô ngại thanh tịnh, thêm lớn tất cả những thiện căn, trưởng dưỡng các căn, vào tất cả môn trí huệ, vào tất cả môn tổng trì, tất cả môn tam muội, tất cả môn đại nguyện, tất cả môn diệu hạnh, tất cả môn công đức đều được hiện tiền. Tâm họ rộng lớn đầy đủ thần thông, thân không chướng ngại đến khắp mọi xứ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0343c08–0343c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng từ phương Đông đến chỗ Ưu bà di: Phạm Thiên, Đại Phạm Thiên, Tự Tại Thiên cho đến mọi hạng người và phi nhơn; chín phương kia cũng vậy. Ai thấy Ưu bà di thì bệnh khổ đều trừ diệt. Công đức của ngài làm lợi ích ngay cho người được thấy.</p>
 
 ### Đoạn 9/15 · quyển 64 · văn xuôi
 
@@ -173,6 +180,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Có chúng sanh nào được thấy ta thời đều được chẳng thối chuyển Vô thượng Bồ đề. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0343c21–0344a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ưu bà di Hưu Xá nói ngài chỉ được một môn giải thoát của Bồ Tát. Ai thấy, nghe, nhớ nghĩ, ở chung hay cung cấp cho ngài đều không luống công. Mọi duyên gặp gỡ với ngài đều thành lợi ích.</p>
 
 ### Đoạn 10/15 · quyển 64 · văn xuôi
 
@@ -184,6 +192,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trước đó ở chỗ đức Diệu Tràng Phật. Trước nữa ở chỗ Thắng Tu Di Phật. Trước nữa ở chỗ đức Liên Hoa Ðức Tạng Phật. Trước nữa ở chỗ đức Tỳ Lô Giá Na Phật. Trước nữa chỗ đức Phổ Nhãn Phật. Trước nữa ở chỗ đức Phạm Thọ Phật. Trước nữa ở chỗ đức Kim Cang Tê Phật. Trước nữa ở chỗ đức Bà Lâu Na Thiên Phật. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0344a03–0344a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi ngài phát tâm Bồ đề đã bao lâu. Ưu bà di kể nhớ ở chỗ Phật Nhiên Đăng tu phạm hạnh, cúng dường nghe pháp; trước nữa ở chỗ Phật Ly Cấu xuất gia học đạo. Ngài lần ngược từng vị Phật đã gặp, cho thấy công phu kéo dài qua rất nhiều đời.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -208,6 +217,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát biện tài lực không hạn lượng, vì một âm thanh mà tất cả đều hiểu. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0344a20–0344b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài giảng các thứ “không hạn lượng” của Bồ Tát: tu hành không hạn lượng vì tu trong mọi cõi, mọi kiếp; tam muội lực không hạn lượng vì làm đạo chẳng thối chuyển; tổng trì lực không hạn lượng vì nhiếp trì tất cả thế gian. Mỗi sức đều nêu lý do của nó.</p>
 
 ### Đoạn 12/15 · quyển 64 · văn xuôi
 
@@ -218,6 +228,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chẳng vì cúng dường một Ðức Như Lai, nhẫn đến bất khả thuyết bất khả thuyết Ðức Như Lai mà phát Bồ đề tâm. <em>(… còn 20 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0344b02–0344c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ưu bà di nói Bồ Tát chẳng phát Bồ đề tâm chỉ vì giáo hóa chúng sanh trong một thế giới, hay một số lượng chúng sanh nhất định, dù đến bất khả thuyết. Tâm Bồ đề không đặt giới hạn số lượng nào.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -247,6 +258,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì thế nên Thiện Nam Tử! Khi nghiêm tịnh hết tất cả thế giới thời nguyện của tôi mới hết. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0344c12–0344c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát phát Bồ đề tâm vì muốn diệt hết biển phiền não và biển tập khí phiền não của tất cả chúng sanh, không sót. Ngài tóm lại: Bồ Tát dùng vô lượng phương tiện hạnh như vậy mà phát tâm. Đoạn này nói rõ cái đích trọn vẹn của tâm Bồ đề.</p>
 
 ### Đoạn 14/15 · quyển 64 · văn xuôi
 
@@ -257,6 +269,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Thiện Tài đồng tử đảnh lễ chân Hưu Xả Ưu bà di, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng, buồn khóc rơi lệ. Tự nghĩ rằng được Bồ đề khó, gần thiện tri thức khó, gặp thiện tri thức khó, được gặp đồng hành thiện tri thức khó, đúng lý quán sát khó, y giáo tu hành khó, Bồ Tát căn khó, tịnh Bồ Tát căn khó, gặp gở xuất sanh thiện tâm phương tiện khó, gặp gở thêm lớnNhứt thiết trí pháp quang minh khó. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0344c27–0345a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ưu bà di khiêm tốn nói chẳng biết hết, nói hết công đức ấy. Ngài chỉ Thiện Tài đến nước Na La Tố, hỏi tiên nhơn Tỳ Mục Cù Sa. Vị thiện tri thức kế tiếp lại là một tiên nhân.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -279,6 +292,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài đồng tử lần lần du hành đến nước Na La Tố tìm tiên nhơn Tỳ Mục Cù Sa, thấy một khu rừng lớn, vô số cây trang nghiêm. Như là những cây lá rậm rợp che mát, những cây nở hoa sặc sỡ, những cây đơm trái chín tiếp nối. Lại có những cây báu mưa trái ma ni, những cây chiên đàn lớn bày hàng khắp nơi, những cây trầm thủy thường thoảng hương thơm, những cây duyệt ý hương thơm tho trang nghiêm, những cây ba tra la bao bọc bốn phía, những cây ni câu luật cao vút, những cây diêm phù đàn thường mưa trái ngọt, những bông sen xanh, bông sen đỏ trang nghiêm ao hồ.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0345a12–0345a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_064" target="_blank" rel="noopener">CBETA T0279_064</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdsmcgg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đến nước Na La Tố, thấy khu rừng lớn với vô số cây: cây lá rậm che mát, cây nở hoa, cây trái chín tiếp nối, cây báu mưa trái ma ni. Cảnh rừng được tả trước khi Thiện Tài gặp vị tiên nhân.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
