@@ -52,7 +52,7 @@ Ngày mồng 1 tháng 11 năm Bính Ngọ (âm lịch), tại Trúc Lâm Giác H
 ## Liên hệ kết nối
 
 - Facebook: <a href="https://www.facebook.com/cusiminhvan.facebook" target="_blank" rel="me noopener">facebook.com/cusiminhvan.facebook</a>
-- Kênh video: <a href="https://youtube.com/@cusiminhvan" target="_blank" rel="me noopener">@cusiminhvan</a>
+- YouTube: <a href="https://youtube.com/@cusiminhvan" target="_blank" rel="me noopener">youtube.com/@cusiminhvan</a>
 - Email: [admin@cusiminhvan.com](mailto:admin@cusiminhvan.com)
 
 *Nguyện đem công đức này hướng về khắp tất cả, đệ tử và chúng sinh đều trọn thành Phật đạo.*
