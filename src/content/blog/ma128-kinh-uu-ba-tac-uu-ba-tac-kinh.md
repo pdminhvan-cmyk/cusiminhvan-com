@@ -59,6 +59,39 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 128 - T26 0616b15–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
 
+## Pháp thứ hai: lìa lấy của không cho
+
+<div class="kinh"><div class="kinh-head">Lìa lấy của không cho - MA 128</div><div class="kinh-body">
+<p class="han">「復次，舍梨子！白衣聖弟子離不與取、斷不與取，與而後取，樂於與取，常好布施，歡喜無恡，不望其報，不以偷所覆，常自護已。彼於不與取淨除其心，白衣聖弟子善護行，此第二法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, Xá-lê-tử! Bạch y thánh đệ tử ly bất dữ thủ, đoạn bất dữ thủ, dữ nhi hậu thủ, lạc ư dữ thủ, thường hảo bố thí, hoan hỷ vô lận, bất vọng kỳ báo, bất dĩ thâu sở phúc, thường tự hộ dĩ. Bỉ ư bất dữ thủ tịnh trừ kỳ tâm, bạch y thánh đệ tử thiện hộ hành, thử đệ nhị pháp.</p>
+<p class="viet">“Lại nữa, này Xá-lợi-phất, bạch y Thánh đệ tử xa lìa việc lấy của không cho, dứt trừ việc lấy của không cho. Khi nào cho mới lấy, vui với việc cho mới lấy, thường ưa bố thí, hoan hỷ không keo kiết, không mong đền trả, không tham lam, thấy tài vật của kẻ khác không lấy về mình. Người ấy đối với việc không cho mà lấy tâm đã tịnh trừ. Đó là pháp thứ hai mà bạch y Thánh đệ tử đã giữ gìn và thực hành một cách hoàn hảo.</p>
+<span class="kinh-cite">MA 128 - T26 0616b20–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
+</div></div>
+
+Cho rồi mới lấy, vui với việc cho; tâm đối với việc lấy của không cho đã tịnh trừ.
+
+## Pháp thứ ba: lìa tà dâm
+
+<div class="kinh"><div class="kinh-head">Lìa tà dâm - MA 128</div><div class="kinh-body">
+<p class="han">「復次，舍梨子！白衣聖弟子離邪婬、斷邪婬，彼或有父所護，或母所護，或父母所護，或兄弟所護，或姉妹所護，或婦父母所護，或親親所護，或同姓所護，或為他婦女，有鞭罰恐怖，及有名雇債至華鬘親，不犯如是女。彼於邪淫淨除其心，白衣聖弟子善護行，此第三法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, Xá-lê-tử! Bạch y thánh đệ tử ly tà dâm, đoạn tà dâm, bỉ hoặc hữu phụ sở hộ, hoặc mẫu sở hộ, hoặc phụ mẫu sở hộ, hoặc huynh đệ sở hộ, hoặc tỷ muội sở hộ, hoặc phụ phụ mẫu sở hộ, hoặc thân thân sở hộ, hoặc đồng tính sở hộ, hoặc vi tha phụ nữ, hữu tiên phạt khủng bố, cập hữu danh cố trái chí hoa man thân, bất phạm như thị nữ. Bỉ ư tà dâm tịnh trừ kỳ tâm, bạch y thánh đệ tử thiện hộ hành, thử đệ tam pháp.</p>
+<p class="viet">“Lại nữa, Xá-lợi-phất, bạch y Thánh đệ tử xa lìa tà dâm, dứt trừ tà dâm. Người nữ kia hoặc có cha giữ gìn, hoặc có mẹ giữ, hoặc cả cha cả mẹ cùng giữ, hoặc anh em giữ, hoặc chị em giữ, hoặc gia nương giữ, hoặc thân tộc giữ, hoặc người cùng họ giữ, hoặc là vợ của người khác, hoặc có phạt gậy, khủng bố, hoặc đã có ước hẹn bằng tài hóa, cho đến bằng một tràng hoa; đối với tất cả những người nữ ấy, không xâm phạm đến. Người ấy đối với tà dâm, tâm đã tịnh trừ. Đó là pháp thứ ba mà bạch y Thánh đệ tử đã giữ gìn và thực hành một cách hoàn hảo.</p>
+<span class="kinh-cite">MA 128 - T26 0616b24–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
+</div></div>
+
+Không xâm phạm người nữ có cha mẹ, anh em, thân tộc giữ gìn, hay là vợ của người khác.
+
+## Pháp thứ tư: lìa nói dối
+
+<div class="kinh"><div class="kinh-head">Lìa nói dối - MA 128</div><div class="kinh-body">
+<p class="han">「復次，舍梨子！白衣聖弟子離妄言、斷妄言，真諦言，樂真諦，住真諦不移動，一切可信，不欺世間。彼於妄言淨除其心，白衣聖弟子善護行，此第四法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, Xá-lê-tử! Bạch y thánh đệ tử ly vọng ngôn, đoạn vọng ngôn, chân đế ngôn, lạc chân đế, trú chân đế bất di động, nhất thiết khả tín, bất khi thế gian. Bỉ ư vọng ngôn tịnh trừ kỳ tâm, bạch y thánh đệ tử thiện hộ hành, thử đệ tứ pháp.</p>
+<p class="viet">“Lại nữa, Xá-lợi-phất, bạch y Thánh đệ tử xa lìa nói dối, dứt trừ nói dối; nói lời chân thật, ưa sự chân thật, an trụ nơi sự chân thật, không dời đổi sai chạy. Tất cả những lời nói đều đáng tin, không lừa dối thế gian. Người ấy đối với sự nói dối, tâm đã tịnh trừ. Đó là pháp thứ tư mà bạch y Thánh đệ tử giữ gìn và thực hành một cách hoàn hảo.</p>
+<span class="kinh-cite">MA 128 - T26 0616c01–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
+</div></div>
+
+Nói lời chân thật, an trụ nơi chân thật, đáng tin cậy, không lừa dối thế gian.
+
 ## Pháp thứ năm: lìa rượu
 
 <div class="kinh"><div class="kinh-head">Lìa rượu - MA 128</div><div class="kinh-body">
@@ -76,6 +109,17 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Đó là bạch y Thánh đệ tử niệm tưởng Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Nhớ nghĩ Như Lai như vậy rồi, nếu có những ác dục liền được tiêu diệt. Trong tâm có những điều bất thiện, nhớp nhơ, sầu khổ, âu lo cũng được tiêu diệt. Bạch y Thánh đệ tử nương vào Như Lai, tâm tịnh được hỷ, nếu có những điều ác dục liền được tiêu diệt. Trong tâm có những điều bất thiện nhớp nhơ, sầu khổ, âu lo cũng được tiêu diệt. Như vậy, bạch y Thánh đệ tử được tâm tăng thượng thứ nhất, hiện pháp lạc trú, dễ được chứ không phải khó được.</p>
 <span class="kinh-cite">MA 128 - T26 0616c07–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
+
+## Tăng thượng tâm thứ ba: niệm Chúng Tăng
+
+<div class="kinh"><div class="kinh-head">Niệm Chúng Tăng - MA 128</div><div class="kinh-body">
+<p class="han">「復次，舍梨子！白衣聖弟子念眾，如來聖眾善趣正趣，向法次法，順行如法，彼眾實有阿羅訶、趣阿羅訶，有阿那含、趣阿那含，有斯陀含、趣斯陀含，有須陀洹、趣須陀洹，是謂四雙八輩。謂如來眾成就尸賴，成就三昧，成就般若，成就解脫，成就解脫知見，可敬可重，可奉可供，世良福田。彼如是念如來眾，若有惡欲即便得滅，心中有不善、穢污、愁苦、憂慼亦復得滅。白衣聖弟子攀緣如來眾，心靖得喜，若有惡欲即便得滅，心中有不善、穢污、愁苦、憂慼亦復得滅。白衣聖弟子是謂得第三增上心，現法樂居，易不難得。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, Xá-lê-tử! Bạch y thánh đệ tử niệm chúng, Như Lai thánh chúng thiện thú chánh thú, hướng pháp thứ pháp, thuận hành như pháp, bỉ chúng thực hữu a la ha, thú a la ha, hữu a na hàm, thú a na hàm, hữu tư đà hàm, thú tư đà hàm, hữu tu đà hoàn, thú tu đà hoàn, thị vị tứ song bát bối. Vị Như Lai chúng thành tựu thi lại, thành tựu tam muội, thành tựu ban nhược, thành tựu giải thoát, thành tựu giải thoát tri kiến, khả kính khả trùng, khả phụng khả cung, thế lương phúc điền. Bỉ như thị niệm Như Lai chúng, nhược hữu ác dục tức tiện đắc diệt, tâm trung hữu bất thiện, uế ô, sầu khổ, ưu thích diệc phục đắc diệt. Bạch y thánh đệ tử phan duyên Như Lai chúng, tâm tĩnh đắc hỷ, nhược hữu ác dục tức tiện đắc diệt, tâm trung hữu bất thiện, uế ô, sầu khổ, ưu thích diệc phục đắc diệt. Bạch y thánh đệ tử thị vị đắc đệ tam tăng thướng tâm, hiện pháp lạc cư, dịch bất nan đắc.</p>
+<p class="viet">“Lại nữa, Xá-lợi-phất, bạch y Thánh đệ tử niệm Chúng Tăng, Thánh Chúng của Như Lai là những bậc thiện thú hướng, chánh thú hướng, như lý hành, pháp tùy pháp hành, chúng ấy thật có A-la-hán hướng, A-la-hán quả, có A-na-hàm hướng, A-na-hàm quả, có Tư-đà-hàm hướng, Tư-đà-hàm quả, có Tu-đà-hoàn hướng, Tu-đà-hoàn quả. Đó là bốn cặp tám bậc, là Chúng của Như Lai thành tựu giới, thành tựu định, thành tựu trí tuệ, thành tựu giải thoát, thành tựu giải thoát tri kiến, đáng kính, đáng trọng, đáng phụng, đáng cúng, là ruộng phước an lành của thế gian. Người ấy nhớ nghĩ Chúng của Như Lai như vậy, nếu có những điều ác dục liền được tiêu diệt. Trong tâm có những điều bất thiện, nhớp nhơ, âu lo, cũng được tiêu diệt. Bạch y Thánh đệ tử duyên vào Chúng của Như Lai, tâm được hoan hỷ, nếu có những điều ác dục liền được tiêu diệt. Trong tâm có những điều bất thiện, nhớp nhơ, sầu khổ, âu lo cũng được tiêu diệt. Như vậy, bạch y Thánh đệ tử được tâm tăng thượng thứ ba, hiện pháp lạc trú dễ được chứ không phải khó được.</p>
+<span class="kinh-cite">MA 128 - T26 0616c23–0617a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma128/vi/tue_sy" target="_blank" rel="noopener">ma128/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
+</div></div>
+
+Niệm Thánh Chúng của Như Lai: bậc thiện thú hướng, chánh thú hướng, ruộng phước an lành của thế gian.
 
 ## Tăng thượng tâm thứ tư: tự niệm giới
 

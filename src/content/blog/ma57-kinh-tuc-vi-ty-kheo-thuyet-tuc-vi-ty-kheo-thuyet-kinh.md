@@ -52,6 +52,28 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 Pháp thứ hai là giữ giới, pháp thứ ba là được nghe những điều đáng nói.
 
+## Pháp thứ hai: giữ giới
+
+<div class="kinh"><div class="kinh-head">Thủ hộ Biệt giải thoát - MA 57</div><div class="kinh-body">
+<p class="han">復次，比丘！修習禁戒，守護從解脫，又復善攝威儀禮節，見纖芥罪，常懷畏怖，受持學戒，心解脫未熟，欲令熟者，是謂第二習法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, Tỳ-kheo! Tu tập cầm giới, thủ hộ tòng giải thoát, hựu phục thiện nhiếp uy nghi lễ tiết, kiến tiêm giới tội, thường hoài uý bố, thọ trì học giới, tâm giải thoát vị thục, dục lệnh thục giả, thị vị đệ nhị tập pháp.</p>
+<p class="viet">“Lại nữa, Tỳ-kheo, tu tập cấm giới, thủ hộ Biệt giải thoát, lại phải khéo thâu nhiếp oai nghi lễ tiết, thấy tội lỗi nhỏ nhặt cũng thường sanh lòng lo sợ, thọ trì học giới. Tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ hai.</p>
+<span class="kinh-cite">MA 57 - T26 0492a20–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+Pháp thứ hai là giữ giới: thủ hộ Biệt giải thoát, giữ oai nghi, thấy lỗi nhỏ cũng sợ.
+
+## Pháp thứ ba: được nghe lời đáng nói
+
+<div class="kinh"><div class="kinh-head">Lời nói hợp nghĩa Thánh - MA 57</div><div class="kinh-body">
+<p class="han">復次，比丘！謂所可說聖有義，令心柔軟，使心無蓋，謂說戒、說定、說慧、說解脫、說解脫知見、說漸損、說不樂聚會、說少欲、說知足、說斷、說無欲、說滅、說燕坐、說緣起，得如是比沙門所說，具得易，不難得，心解脫未熟，欲令熟者，是謂第三習法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, Tỳ-kheo! Vị sở khả thuyết thánh hữu nghĩa, lệnh tâm nhu nhuyễn, sử tâm vô cái, vị thuyết giới, thuyết định, thuyết tuệ, thuyết giải thoát, thuyết giải thoát tri kiến, thuyết tiêm tổn, thuyết bất lạc tụ hội, thuyết thiểu dục, thuyết tri túc, thuyết đoạn, thuyết vô dục, thuyết diệt, thuyết yên tọa, thuyết duyên khởi, đắc như thị tỷ sa môn sở thuyết, cụ đắc dịch, bất nan đắc, tâm giải thoát vị thục, dục lệnh thục giả, thị vị đệ tam tập pháp.</p>
+<p class="viet">“Lại nữa, Tỳ-kheo, nên nói điều đáng nói, phù hợp nghĩa của bậc Thánh, khiến tâm nhu nhuyến, làm cho tâm không bị che lấp, tức là nói về giới, nói về định, nói về tuệ, nói về giải thoát, nói về giải thoát tri kiến, nói về sự tổn giảm lần lần, nói về việc không ưa tụ họp, nói về thiểu dục, nói về tri túc, nói về pháp đoạn trừ, nói về vô dục, nói về pháp diệt, nói về tĩnh tọa, nói về duyên khởi. Có được những điều được nói như vậy của Sa-môn, được trọn đủ, dễ được chứ không khó. Tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ ba.</p>
+<span class="kinh-cite">MA 57 - T26 0492a23–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+Pháp thứ ba là dễ được nghe những lời đáng nói của bậc Sa-môn: nói về giới, định, tuệ, giải thoát, giải thoát tri kiến, ít muốn, biết đủ, ngồi thiền, duyên khởi...
+
 ## Pháp thứ tư và thứ năm
 
 <div class="kinh"><div class="kinh-head">Tinh tấn và trí tuệ - MA 57</div><div class="kinh-body">

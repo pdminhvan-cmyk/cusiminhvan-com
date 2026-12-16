@@ -50,6 +50,15 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 
 *Ghi chú dị bản:* bản Việt có thêm câu nhận thức được tâm, thấu suốt cội gốc, hiểu rõ pháp vô vi và câu chặt đứt ái dục như chặt tứ chi, không có trong T784.
 
+## Chương 2: Đoạn dục tuyệt chứng
+
+<div class="kinh"><div class="kinh-head">Dứt tham dục, ngộ pháp vô vi - Tứ thập nhị chương</div><div class="kinh-body">
+<p class="viet">Phật dạy: "Bậc Sa-môn xuất-gia, dứt tham-dục, bỏ ái-nhiễm, biết nguồn tâm của mình, suốt lý sâu của Phật, ngộ pháp vô-vi; bên trong, không có chỗ nào gọi là chứng-đắc bên ngoài, không có chỗ nào gọi là cầu được; tâm không hệ- thuộc với đạo và cũng không kết nghiệp, không suy-niệm, không tạo-tác, chẳng phải tu, chẳng phải chứng, không trải qua các quả-vị mà tự thể-nhập diệu-quả cao thượng, đó gọi là "đạo".</p>
+<span class="kinh-cite">Bản dịch HT. Thích Tâm Châu (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+*Ghi chú dị bản:* chương này không có trong bản Hán Đại Chánh tạng T784 (bản Cao Ly); CBETA ghi ở phần hiệu khám rằng bản đời Minh có đoạn tương ứng (<a href="https://cbetaonline.dila.edu.tw/zh/T0784_001" target="_blank" rel="noopener">CBETA T0784_001</a>, chú thích p. 724a18), nên ở đây chỉ trích bản Việt. Ý chương: người xuất gia dứt dục, bỏ ái, biết nguồn tâm, không cầu chứng đắc bên ngoài; chính đó gọi là đạo.
+
 ## Chương 3: Cắt ái bỏ tham
 
 <div class="kinh"><div class="kinh-head">Cạo tóc làm Sa-môn - T0784</div><div class="kinh-body">
