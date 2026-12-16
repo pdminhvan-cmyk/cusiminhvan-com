@@ -116,3 +116,5 @@ Kinh Tứ Thập Nhị Chương có nhiều dị bản. Bài này trích bản H
 - **Bản Hán:** Tứ Thập Nhị Chương Kinh, Ca-diếp Ma-đằng và Pháp Lan dịch, CBETA T17n0784 - <a href="https://cbetaonline.dila.edu.tw/T0784" target="_blank" rel="noopener">bản gốc</a>.
 - **Bản Việt:** HT. Thích Tâm Châu dịch, Kinh Bốn Mươi Hai Chương - <a href="https://rongmotamhon.net/xem-kinh_kinh-bon-muoi-hai-chuong_cpscsmgg_viet4.html" target="_blank" rel="noopener">bản gốc</a>.
 - **Phiên âm Hán Việt** trong các khối trích: do máy sinh, chỉ để tham khảo.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=đã soát tay: chương 10 trình bày theo dị bản -->

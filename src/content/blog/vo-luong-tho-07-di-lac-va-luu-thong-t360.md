@@ -120,11 +120,49 @@ So hai kinh:
 - **Thân người khó được, Phật khó gặp:** Tương Ưng, SN 56.48.
 - **Năm điều ác ở cõi đời này:** [Kinh Vô Lượng Thọ, bài 6](/blog/vo-luong-tho-06-nam-dieu-ac-t360/).
 
+
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
+<summary>Toàn văn bản Việt (Ngài Thích Tuệ Đăng) và Hán văn (CBETA) (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">- Nếu có chúng sinh tu các công đức, nguyện sinh về cõi kia, nhưng đem lòng ngờ vực thì chẳng rõ được trí của Phật, trí chẳng thể nghĩ bàn, trí chẳng thể ngợi khen, trí đại thặng rộng lớn, trí trên hơn hết, không có trí nào sánh bằng. Ðối với các thứ trí ấy, ngờ vực chẳng tin. Song còn biết tin tội tin phúc, tu tập điều lành, nguyện sinh về cõi Cực Lạc.</p>
+<p class="viet">Những chúng sinh đó khi mệnh chung lại được sinh nơi cung điện kia, thọ năm trăm tuổi, thường chẳng thấy Phật, chẳng nghe kinh Pháp, chẳng thấy Bồ Tát, Thanh Văn, Thánh chúng. Bởi thế, ở cõi nước kia gọi là thai sinh. Nếu có chúng sinh, tin rõ Phật trí cho đến Thắng trí, làm mọi công đức, lòng tin hồi hướng, sẽ được hóa sinh trong hoa thất bảo, ngồi xếp bằng tròn, trong khoảng giây phút, thân tướng trang nghiêm, công đức trí tuệ, đều trọn đủ cả, như các Bồ Tát vậy.</p>
+<p class="viet">Lại nữa, Từ Thị! Các Ðại Bồ Tát ở phương khác phát tâm muốn được thấy đức Phật Vô Lượng Thọ và các chúng Bồ Tát, Thanh Văn bên nước của Ngài để cung kính cúng dường, thì các Bồ Tát ấy, khi mệnh chung được sinh về cõi Phật Vô Lượng Thọ, tự nhiên hóa sinh, trong hoa thất bảo. Di Lặc nên biết: Bậc hóa sinh thì có trí tuệ rộng lớn. Còn hạng thai sinh thì trí tuệ thấp kém, trong năm trăm năm chẳng được thấy Phật, chẳng nghe kinh Pháp, chẳng thấy Bồ Tát, các chúng Thanh Văn; không được cúng dường chư Phật, chẳng biết phép tắc Bồ Tát, chẳng được tu tập công đức. Hạng người này, bởi đời trước không có trí tuệ, ngờ vực trong lúc tu nhân, nên hậu quả là như vậy.</p>
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Ví như Chuyển Luân Thánh Vương có nhà tù bằng bảy tứ báu, trang hoàng đẹp đẽ, trần thiết giường mùng, treo các dây lọng. Nếu có Thái Tử phạm tội với Vua, liền bị giam vào trong đó, cột bằng khóa vàng, rồi cung cấp cho mọi thứ: cơm nước, áo quần, giường nệm, hoa hương, kỹ nhạc, giống như vua Chuyển Luân, không thiếu thứ gì. Vậy theo ý ông, các vị Thái Tử có thích ở nơi ấy chăng?</p>
+<p class="viet">- Bạch đức thế Tôn! Chắc hẳn không thích. Chỉ muốn tìm đủ mọi cách, cầu mọi thế lực, mong được ra khỏi chốn ấy.</p>
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Chúng sinh tu phúc, cũng giống như thế, vì còn ngờ vực trí tuệ của Phật, nên tuy sinh vào cung điện bảy báu, không có hình phạt, không có khổ sở. Nhưng trong năm trăm năm, chẳng thấy Tam Bảo, chẳng được cúng dường, chẳng được tu các nhân lành, nên lấy đó làm khổ. Tuy vui có thừa, nhưng cũng chẳng vui bằng cõi Phật Vô Lượng Thọ. Nếu chúng sinh ấy biết được lỗi mình, ăn năn tự trách, cầu lìa khỏi đấy liền được như ý, dần được đến chỗ cõi Phật Vô Lượng Thọ và vô lượng vô số các cõi Phật khác, cung kính cúng dường và tu mọi công đức. Di Lặc nên biết: Hễ có Bồ Tát nào sinh tâm ngờ vực là mất lợi lớn. Vì thế, nên phải hiểu rõ và tin tưởng vào trí tuệ tuyệt vời của chư Phật.</p>
+<p class="viet">Bồ Tát Di Lạc bạch Phật rằng:</p>
+<p class="viet">- Bạch Ðức Thế Tôn! Ở thế giới Sa Bà có được bao nhiêu vị Bất Thoái Bồ Tát, sinh về cõi Phật Vô Lượng Thọ?</p>
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Ở thế giới này có sáu mươi bảy ức vị Bất Thoái Bồ Tát vãng sinh sang cõi nước ấy. Mỗi một vị Bồ Tát đã từng cúng dường vô số chư Phật, gần bằng sự cúng dường của Di Lặc vậy. Còn các tiểu hạnh Bồ Tát và người tu tập công đức còn ít thì số vãng sinh chẳng thể kể xiết.</p>
+<p class="viet">Chẳng những ở cõi ta, mà các cõi Phật phương khác cũng đều có các Bồ Tát vãng sinh sang cõi Cực Lạc.</p>
+<p class="viet">Một là cõi Phật Viễn Chiếu, cõi ấy có một trăm tám mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Hai là cõi Phật Bảo Tạng, cõi ấy có chín mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Ba là cõi Phật Vô Lượng Âm, cõi ấy có hai trăm hai mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Bốn là cõi Phật Cam Lộ Vị, cõi ấy có hai trăm năm mươi Bồ Tát, đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Năm là cõi Phật Long Thắng, cõi ấy có mười bốn ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Sáu là cõi Phật Thắng Lực, cõi ấy có một vạn bốn ngàn Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Bảy là cõi Phật Sư Tử, cõi ấy có năm trăm Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Tám là cõi Phật Ly Cấu Quang, cõi ấy có tám mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Chín là cõi Phật Ðức Thủ, cõi ấy có sáu mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười là cõi Phật Diệu Ðức Sơn, cõi ấy có sáu mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười một là cõi Phật Nhân Vương, cõi ấy có mười ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười hai là cõi Phật Vô Thượng Hoa, cõi ấy có vô số các bậc Bất Thoái Bồ Tát, trí tuệ dũng mãnh, đã từng cúng dường vô số chư Phật, Chỉ trong bảy ngày mà thu nhiếp được các pháp kiên cố của các Ðại Sĩ đã từng tu tập trăm ngàn ức kiếp. Các Bồ Tát ấy đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười ba là cõi Phật Vô Úy, cõi ấy có bảy trăm chín mươi ức Ðại Bồ Tát, còn Tiểu Bồ Tát và các Tỉ Khưu chẳng thể kể xiết, đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Chẳng những chỉ có các vị Bồ Tát trong mười bốn cõi Phật ấy được vãng sinh, mà còn rất nhiều Bồ Tát ở mười phương thế giới cõi Phật, số được vãng sinh, cũng nhiều như vậy. Nay ta chỉ nói lược danh hiệu chư Phật mười phương và các Bồ Tát, Tỉ Khưu được sinh sang cõi ấy. Nếu nói rộng ra thì suốt đêm ngày, trong cả một kiếp, cũng không thể hết được.</p>
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Nếu có người được nghe danh hiệu của Ðức Phật Vô Lượng Thọ sinh tâm vui mừng chỉ trong một niệm, cũng biết người ấy, được lợi ích lớn, công đức tròn đầy.</p>
+<p class="viet">Này Di Lặc! Nếu có lửa dữ, đầy khắp ba ngàn Ðại Thiên thế giới, gắng sức vượt qua, được nghe Kinh này, vui mừng tin ưa, chịu giữ đọc tụng, theo như Phật dạy mà tu hành thì được lợi ích không thể kể xiết.</p>
+<p class="viet">Vì sao vậy? Vì có nhiều Bồ Tát muốn được nghe kinh này. Nếu lại có người, được nghe kinh này thì đạo Vô Thượng quyết không lui chuyển. Do đó, nên phải chuyên tâm tin chịu, trì tụng, khiến được thấy Phật Vô Lượng Thọ và tất cả cảnh vật kỳ diệu ở cõi nước Cực Lạc.</p>
+<p class="viet">Nay Như Lai vì chúng sinh mà nói kinh này, nếu làm điều gì, trước nên cầu thỉnh và thực hành ngay. Ðừng để khi ta diệt độ rồi, lại sinh tâm ngờ vực. Như Lai đem lòng từ bi thương xót nói cho ông rõ: Về đời mạt pháp, kinh giáo diệt hết, chỉ còn riêng kinh này trụ lại một trăm năm, nếu có người nào gặp được kinh này, tùy theo ý nguyện, đều được độ thoát.</p>
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Như Lai ra đời, khó gặp khó thấy, kinh giáo của Phật khó được khó nghe, thắng pháp của Bồ Tát, các pháp Ba La Mật, cũng khó được nghe; gặp bậc thiện tri thức, được nghe pháp mà tu hành cũng lại là rất khó. Nếu người nghe Kinh này mà tín tâm chịu giữ thì lại càng khó, chẳng gì khó hơn. Vì thế, pháp của Như Lai, làm như vậy, nói như vậy, dạy như vậy, phải tin theo, đúng pháp mà tu hành.</p>
+</div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 360</div><div class="kinh-body">
 <p class="han">爾時，慈氏菩薩白佛言：「世尊！何因何緣彼國人民胎生化生？」佛告慈氏：「若有眾生以疑惑心修諸功德，願生彼國，不了佛智、不思議智、不可稱智、大乘廣智、無等無倫最上勝智，於此諸智疑惑不信；然猶信罪福，修習善本，願生其國。此諸眾生生彼宮殿，壽五百歲，常不見佛、不聞經法、不見菩薩聲聞聖眾，是故於彼國土謂之胎生。若有眾生明信佛智乃至勝智，作諸功德信心迴向，此諸眾生於七寶華中自然化生，加趺而坐，須臾之頃，身相光明，智慧功德如諸菩薩具足成就。</p>
 <p class="han">「復次，慈氏！他方諸大菩薩發心欲見無量壽佛，恭敬供養及諸菩薩聲聞之眾。彼菩薩等命終得生無量壽國，於七寶華中自然化生。彌勒當知，彼化生者智慧勝故。其胎生者皆無智慧，於五百歲中常不見佛、不聞經法、不見菩薩諸聲聞眾，無由供養於佛、不知菩薩法式、不得修習功德，當知此人宿世之時無有智慧，疑惑所致。」</p>

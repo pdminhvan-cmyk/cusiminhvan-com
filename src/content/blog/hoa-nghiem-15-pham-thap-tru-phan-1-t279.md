@@ -51,6 +51,56 @@ Từ đỉnh Tu-di, sau khi [mười Bồ-tát Huệ nói kệ](/blog/hoa-nghiem
 
 Điều đáng chú ý là những nhân duyên khiến người ta phát [tâm bồ-đề](/tra-cuu/bo-de-tam/): có người cảm động trước vẻ đẹp và oai lực của Phật, có người nghe lời dạy, nhưng cũng có người vì **thấy chúng sanh chịu khổ quá mức**. Và việc đầu tiên được khuyên học không phải là điều cao siêu, mà là cúng dường, không chán sanh tử, dìu dắt người khác bỏ điều ác.
 
+## Trụ thứ hai: trị địa
+
+<div class="kinh"><div class="kinh-head">Quyển 16: Trị địa trụ - T0279</div><div class="kinh-body">
+<p class="han">「佛子！云何為菩薩治地住？此菩薩於諸眾生發十種心。何者為十？所謂：利益心、大悲心、安樂心、安住心、憐愍心、攝受心、守護心、同己心、師心、導師心。是為十。佛子！此菩薩應勸學十法。何者為十？所謂：誦習多聞、虛閑寂靜、近善知識、發言和悅、語必知時、心無怯怖、了達於義、如法修行、遠離愚迷、安住不動。何以故？欲令菩薩於諸眾生增長大悲；有所聞法，即自開解，不由他教故。</p>
+<p class="viet">Chư Phật tử! Thế nào là bực Bồ Tát trị địa trụ?</p>
+<p class="viet">Vị Bồ Tát này đối với chúng sanh phát mười thứ tâm:</p>
+<p class="viet">Tâm lợi ích, tâm đại bi, tâm an lạc, tâm an trụ, tâm lân mẫn, tâm nhiếp thọ, tâm thủ hộ, tâm đồng với mình, tâm là thầy, tâm làm đạo sư.</p>
+<p class="viet">Chư Phật tử! nên khuyên vị Bồ Tát này học mười thứ pháp:</p>
+<p class="viet">Tụng tập học rộng, rảnh rang tịch tịnh, gần thiện tri thức, nói lời hòa vui, nói tất biết thời, lòng không khiếp sợ, rõ thấu các nghĩa, tu hành đúng pháp, xa lìa ngu mê, an trụ bất động.</p>
+<p class="viet">Do học mười pháp trên đây, vị Bồ Tát này đối với chúng sanh, thêm lớn đại bi, có được nghe pháp liền tự hiểu chẳng do người khác dạy.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, quyển 16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Trụ thứ ba: tu hành
+
+<div class="kinh"><div class="kinh-head">Quyển 16: Tu hành trụ - T0279</div><div class="kinh-body">
+<p class="han">「佛子！云何為菩薩修行住？此菩薩以十種行觀一切法。何等為十？所謂：觀一切法無常、一切法苦、一切法空、一切法無我、一切法無作、一切法無味、一切法不如名、一切法無處所、一切法離分別、一切法無堅實。是為十。佛子！此菩薩應勸學十法。何者為十？所謂：觀察眾生界、法界、世界，觀察地界、水界、火界、風界，觀察欲界、色界、無色界。何以故？欲令菩薩智慧明了；有所聞法，即自開解，不由他教故。</p>
+<p class="viet">Chư Phật tử! Thế nào là Bồ Tát tự tại hành trụ?</p>
+<p class="viet">Vị Bồ Tát này dùng mười hạnh để quan sát tất cả pháp:</p>
+<p class="viet">Quán tất cả pháp vô thường, tất cả pháp khổ, tất cả pháp không, tất cả pháp vô ngã, tất cả pháp vô tác, tất cả pháp vô vị, tất cả pháp bất như danh, tất cả pháp vô xứ sở, tất cả pháp rời phân biệt, tất cả pháp không kiên thiệt.</p>
+<p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp:</p>
+<p class="viet">Quan sát chúng sanh giới, pháp giới, thế giới, quan sát địa giới, thủy giới, hỏa giới, phong giới, quan sát dục giới, sắc giới, vô sắc giới. Vì muốn vị Bồ Tát này được trí huệ sáng tỏ, có được nghe pháp liền tự hiểu, chẳng do người khác dạy.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, quyển 16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Trụ thứ tư: sanh quý
+
+<div class="kinh"><div class="kinh-head">Quyển 16: Sanh quý trụ - T0279</div><div class="kinh-body">
+<p class="han">「佛子！云何為菩薩生貴住？此菩薩從聖教中生，成就十法。何者為十？所謂：永不退轉於諸佛所，深生淨信，善觀察法，了知眾生、國土、世界、業行、果報、生死、涅槃。是為十。佛子！此菩薩應勸學十法。何者為十？所謂：了知過去、未來、現在一切佛法，修集過去、未來、現在一切佛法，圓滿過去、未來、現在一切佛法，了知一切諸佛平等。何以故？欲令增進於三世中，心得平等；有所聞法，即自開解，不由他教故。</p>
+<p class="viet">Chư Phật tử! Thế nào là Bồ Tát sanh quý trụ?</p>
+<p class="viet">Vị Bồ Tát này từ thánh giáo sanh, thành tựu mười pháp:</p>
+<p class="viet">Trọn chẳng thối chuyển nơi Phật đạo, sanh lòng tin sâu thanh tịnh, khéo quan sát pháp, rõ biết chúng sanh, quốc độ, thế giới, nghiệp hạnh, quả báo, sanh tử, Niết Bàn.</p>
+<p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp:</p>
+<p class="viet">Rõ biết tất cả Phật pháp thời quá khứ, thời vị lai, thời hiện tại; tu tập tất cả Phật pháp thời quá khứ, vị lai, hiện tại; viên mãn tất cả Phật pháp quá khứ, vị lai, hiện tại; biết rõ tất cả Phật bình đẳng. Ðây là vì muốn cho vị Bồ Tát này được thăng tiến, nơi trong tam thế tâm được bình đẳng, có được nghe pháp liền tự hiểu, chẳng do người khác dạy.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, quyển 16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Trụ thứ năm: cụ túc phương tiện
+
+<div class="kinh"><div class="kinh-head">Quyển 16: Cụ túc phương tiện trụ - T0279</div><div class="kinh-body">
+<p class="han">「佛子！云何為菩薩具足方便住？此菩薩所修善根，皆為救護一切眾生，饒益一切眾生，安樂一切眾生，哀愍一切眾生，度脫一切眾生，令一切眾生離諸災難，令一切眾生出生死苦，令一切眾生發生淨信，令一切眾生悉得調伏，令一切眾生咸證涅槃。佛子！此菩薩應勸學十法。何者為十？所謂：知眾生無邊、知眾生無量、知眾生無數、知眾生不思議、知眾生無量色、知眾生不可量、知眾生空、知眾生無所作、知眾生無所有、知眾生無自性。何以故？欲令其心轉復增勝，無所染著；有所聞法，即自開解，不由他教故。</p>
+<p class="viet">Chư Phật tử! Thế nào là Bồ Tát cụ túc phương tiện trụ?</p>
+<p class="viet">Vị Bồ Tát này trọn đủ mười pháp:</p>
+<p class="viet">Căn lành tu tập đều vì cứu hộ tất cả chúng sanh, lợi ích tất cả chúng sanh, an lạc tất cả chúng sanh, ai mẫn tất cả chúng sanh, độ thoát tất cả chúng sanh, khiến tất cả chúng sanh lìa những tai nạn, khiến tất cả chúng sanh thoát khổ sanh tử, khiến tất cả chúng sanh phát sanh tịnh tín, khiến tất cả chúng sanh đều được điều phục, khiến tất cả chúng sanh đều chứng Niết Bàn.</p>
+<p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp:</p>
+<p class="viet">Biết chúng sanh vô biên, vô lượng, vô số, biết chúng sanh bất tư nghị, vô lượng sắc, bất khả lượng, biết chúng sanh không, vô sở tác, vô sở hữu, vô tự tánh.</p>
+<p class="viet">Vì muốn vị Bồ Tát này, tâm lại càng tăng thắng hơn không bị nhiễm trước, có được nghe pháp liền tự hiểu, chẳng do người khác dạy.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, quyển 16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 ## Trụ thứ sáu: tâm định chẳng động trước khen chê
 
 <div class="kinh"><div class="kinh-head">Quyển 16: Chánh tâm trụ - T0279</div><div class="kinh-body">

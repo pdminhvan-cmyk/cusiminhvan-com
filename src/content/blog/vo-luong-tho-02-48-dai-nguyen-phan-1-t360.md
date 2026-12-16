@@ -188,6 +188,61 @@ Nguyện 22 dài nhất trong nhóm và có một chỗ quan trọng: các Bồ-
 - **Phần mở đầu và câu chuyện Pháp Tạng:** [Kinh Vô Lượng Thọ, bài 1](/blog/vo-luong-tho-01-phap-hoi-va-phap-tang-t360/).
 - **Bố thí không trụ tướng (hạnh Bồ-tát):** [Kinh Kim Cang, bài 1](/blog/kim-cang-bat-nha-01-phap-hoi-t235/).
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (Ngài Thích Tuệ Đăng) và Hán văn (CBETA) (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Ðiều nguyện thứ ba: Nếu con được thành Phật mà tất cả Trời, Người trong cõi nước con thân không giống màu vàng y thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ tư: Nếu con được thành Phật mà tất cả Trời, Người trong cõi nước con thân hình còn có kẻ đẹp, người xấu thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ năm: Nếu con được thành Phật mà Trời, Người trong cõi nước con không biết rõ túc mệnh của mình và những việc đã xảy ra trong trăm ngàn ức na do tha các cõi Phật thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ sáu: Nếu con được thành Phật mà Trời, Người trong cõi nước con không được phép Thiên Nhãn, cho đến không thấy rõ trăm ngàn ức na do tha các cõi Phật thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ bảy: Nếu con được thành Phật mà Trời, Người trong cõi nước con không được phép Thiên Nhĩ, không được nghe và thọ trì hết thảy lời thuyết pháp của trăm ngàn ức na do tha các Ðức Phật thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ tám: Nếu con được thành Phật mà Trời, Người trong cõi nước con, không được thấy tâm trí kẻ khác, cho đến không biết rõ tâm niệm của hết thảy chúng sinh trong trăm ngàn ức na do tha các cõi Phật thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ chín: Nếu con được thành Phật mà Trời, Người trong cõi nước con, không được phép thần túc, trong một khoảng một niệm, cho đến không vượt qua được trăm ngàn ức na do tha các cõi Phật thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười: Nếu con được thành Phật mà Trời, Người trong cõi nước con còn có ý niệm tham chấp thân hình thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười một: Nếu con được thành Phật mà Trời, Người trong cõi nước con không trụ vào chính định và chứng quả Niết Bàn thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười hai: Nếu con được thành Phật mà ánh sáng còn có hạn lượng, không soi thấu được trăm ngàn ức na do tha các cõi Phật thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười ba: Nếu con được thành Phật mà thọ mệnh còn có hạn lượng, chỉ được trăm ngàn ức na do tha kiếp thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười bốn: Nếu con được thành Phật mà hàng Thanh Văn trong cõi nước con còn có thể tính đếm được và chúng sinh trong ba ngàn Ðại Thiên thế giới ở trong trăm ngàn kiếp thành bậc Duyên Giác hết, rồi tính đếm mà biết được số đó là bao nhiêu thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười lăm: Nếu con được thành Phật mà Trời, Người trong cõi nước con thọ mệnh còn có hạn lượng, trừ phi những bản nguyện riêng của họ muốn dài, ngắn đều được tự tại. Nếu không được như vậy thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười sáu: Nếu con được thành Phật mà Trời, Người trong cõi nước con còn có ai nghe thấy tiếng chẳng lành thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười bảy: Nếu con được thành Phật mà vô lượng chư Phật ở mười phương thế giới không ngợi khen danh hiệu của con thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ mười tám: Nếu con được thành Phật mà chúng sinh trong mười phương dốc lòng tin tưởng, muốn sinh về cõi nước con chỉ trong mười niệm, nếu không được toại nguyện thì con chẳng trụ ở ngôi Chính Giác, trừ kẻ phạm năm tội nghịch và gièm chê chính pháp.</p>
+<p class="viet">Ðiều nguyện thứ mười chín: Nếu con được thành Phật mà chúng sinh mười phương phát tâm Bồ Ðề, tu các công đức, dốc lòng phát nguyện, muốn sinh về cõi nước con, tới khi thọ chung mà con chẳng cùng đại chúng hiện ra chung quanh trước mặt người ấy thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ hai mươi: Nếu con được thành Phật mà chúng sinh trong mười phương nghe danh hiệu của con, để lòng nhớ nghĩ đến nước con, tu trồng các công đức, dốc lòng hồi hướng, cầu sinh về cõi nước con mà không được vừa lòng thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ hai mươi mốt: Nếu con được thành Phật mà Trời, Người trong cõi nước con chẳng được đầy đủ ba mươi hai tướng của bậc đại nhân thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ hai mươi hai: Nếu con được thành Phật, hết thảy chúng Bồ Tát ở cõi Phật phương khác sinh về cõi nước con, sau đó sẽ tới bậc Nhất Sinh Bổ Xứ, trừ bản nguyện riêng của mỗi vị tự tại hóa hiện, vì thương xót chúng sinh mà rộng lớn, bền chắc như áo giáp, tu các công đức, độ thoát hết thảy, rồi qua khắp các cõi Phật, tu hạnh Bồ Tát và cúng dường mười phương chư Phật, khai hóa vô số chúng sinh khiến lập nên đạo Vô Thượng Chính Giác. Chư vị vượt ngoài công hạnh, thông thường ở các địa vị mà tu tập theo hạnh nguyện của đức Phổ Hiền. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ hai mươi ba: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con, nương sức thần của Phật đi cúng dường các đức Phật trong khoảng thời gian một bữa ăn mà không tới được vô số, vô lượng ức na do tha các cõi Phật thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ hai mươi bốn: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con ở trước chư Phật hiện ra công đức, muốn có muôn vàn vật dụng để cúng dường. Nếu không được như ý thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ hai mươi lăm: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con không diễn thuyết được Nhất Thiết Trí thì con chẳng trụ ở ngôi Chính Giác.</p>
+<p class="viet">Ðiều nguyện thứ hai mươi sáu: Nếu con được thành Phật, các Bồ Tát trong cõi nước con không được thân Kim Cương Na La Diên thì con chẳng trụ ở ngôi Chính Giác.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 360</div><div class="kinh-body">
+<p class="han">「『設我得佛，國中人天形色不同有好醜者，不取正覺。「『設我得佛，國中人天不悉識宿命，下至知百千億那由他諸劫事者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天不得天眼，下至見百千億那由他諸佛國者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天不得天耳，下至聞百千億那由他諸佛所說不悉受持者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天不得見他心智，下至知百千億那由他諸佛國中眾生心念者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天不得神足於一念頃，下至不能超過百千億那由他諸佛國者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天若起想念貪計身者，不取正覺。「『設我得佛，國中人天不住定聚必至滅度者，不取正覺。</p>
+<p class="han">「『設我得佛，光明有能限量，下至不照百千億那由他諸佛國者，不取正覺。</p>
+<p class="han">「『設我得佛，壽命有能限量，下至百千億那由他劫者，不取正覺。</p>
+<p class="han">「『設我得佛，國中聲聞有能計量，乃至三千大千世界眾生緣覺於百千劫悉共計挍知其數者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天壽命無能限量——除其本願脩短自在——若不爾者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天乃至聞有不善名者，不取正覺。「『設我得佛，十方世界無量諸佛不悉咨嗟稱我名者，不取正覺。</p>
+<p class="han">「『設我得佛，十方眾生至心信樂欲生我國，乃至十念，若不生者，不取正覺，唯除五逆、誹謗正法。</p>
+<p class="han">「『設我得佛，十方眾生發菩提心修諸功德，至心發願欲生我國，臨壽終時，假令不與大眾圍遶現其人前者，不取正覺。</p>
+<p class="han">「『設我得佛，十方眾生聞我名號、係念我國，殖諸德本、至心迴向欲生我國，不果遂者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人天不悉成滿三十二大人相者，不取正覺。「『設我得佛，他方佛土諸菩薩眾來生我國，究竟必至一生補處——除其本願自在所化，為眾生故，被弘誓鎧，積累德本度脫一切；遊諸佛國修菩薩行，供養十方諸佛如來；開化恒沙無量眾生，使立無上正真之道；超出常倫諸地之行，現前修習普賢之德——若不爾者，不取正覺。</p>
+<p class="han">「『設我得佛，國中菩薩承佛神力供養諸佛，一食之頃不能遍至無量無數億那由他諸佛國者，不取正覺。</p>
+<p class="han">「『設我得佛，國中菩薩在諸佛前現其德本，諸所求欲供養之具若不如意者，不取正覺。</p>
+<p class="han">「『設我得佛，國中菩薩不能演說一切智者，不取正覺。「『設我得佛，國中菩薩不得金剛那羅延身者，不取正覺。</p>
+<p class="han">「『設我得佛，國中人、天、一切萬物嚴淨光麗，形色殊特，窮微極妙，無能稱量。其諸眾生乃至逮得天眼，有能明了辨其名數者，不取正覺。</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tịnh độ](/tra-cuu/tinh-do/) · [Ba đường ác](/tra-cuu/tam-ac-dao/) · Thần thông · [Vô ngã](/tra-cuu/vo-nga/) · [Niết-bàn](/tra-cuu/niet-ban/) · Năm tội nghịch · [Hồi hướng](/tra-cuu/hoi-huong/) · [Bồ-tát](/tra-cuu/bo-tat/) · Bồ-đề

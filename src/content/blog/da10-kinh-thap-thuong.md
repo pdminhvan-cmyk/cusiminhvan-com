@@ -315,3 +315,5 @@ Bản Phạn tương đương: *Daśottarasūtra*, ấn bản K. Mittal (1957), 
 - Danh mục kinh tương đương: [suttacentral.net/da10](https://suttacentral.net/da10)
 - Pāḷi tương đương: [suttacentral.net/dn34](https://suttacentral.net/dn34)
 - Âm Hán-Việt trong bài do máy chuyển tự (src/gen.py), chưa ghi các âm khác của chữ nhiều âm — cần soát trước khi đăng.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=đã soát tay: các pháp còn lại thuộc nhóm đã trình bày, heading không đánh số liền -->

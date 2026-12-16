@@ -132,3 +132,5 @@ Cõi Lưu Ly "không có ác đạo, không có tiếng khổ", đất bằng l�
 - **Hán văn:** CBETA, T14, no. 450, 藥師琉璃光如來本願功德經, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0450_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
 - **Bản Việt:** HT. Thích Trí Quang dịch, Dược Sư Kinh Sám - trích phần kinh văn từ <a href="https://www.hongnhu.org/duoc-su-kinh-sam/" target="_blank" rel="noopener">bản gốc</a>, đối chiếu bản PDF tại <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duoc-Su/Duoc-Su-Kinh-Sam-HT-Tri-Quang-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích kinh văn, bỏ số chú thích; chính tả giữ theo nguồn.
 - **Đối chiếu:** MN 61 Ambalaṭṭhikārāhulovāda, Dhammapada 1-2, 204.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=đã soát tay: đủ 12 nguyện trong phần trích/toàn văn -->

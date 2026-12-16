@@ -65,7 +65,27 @@ Hai điều này đi thành cặp: **thiểu dục** (<span class="han">少欲</
 
 Câu đầu ngắn mà sắc: **giải đãi là sa đọa** (<span class="han">懈怠墜落</span>). Không cần làm điều ác mới đi xuống; chỉ cần dừng lại là đã trôi xuống rồi.
 
-Các điều thứ năm đến thứ bảy, không trích ở đây, lần lượt nói: **ngu si** là gốc sinh tử, nên Bồ-tát học rộng nghe nhiều để tăng trí tuệ và giáo hóa mọi người; **nghèo khổ** sinh nhiều oán hận, nên Bồ-tát bố thí, nhìn oán và thân như nhau, không nhớ lỗi cũ; **năm dục** có nhiều tai họa, nên dù là người tại gia cũng không nhiễm vui đời, luôn nghĩ đến ba y, bình bát và chí nguyện xuất gia.
+## Điều thứ năm đến thứ bảy: học rộng, bố thí, xa năm dục
+
+<div class="kinh"><div class="kinh-head">Điều giác ngộ thứ năm - T779</div><div class="kinh-body">
+<p class="han">第五覺悟：愚癡生死。菩薩常念，廣學多聞，增長智慧，成就辯才，教化一切，悉以大樂。</p>
+<p class="viet">Điều Giác Ngộ Thứ Năm: Ngu si dẫn đến sanh tử. Vì lẽ đó nên Bồ-Tát luôn ở trong chánh niệm cùng đa văn học rộng để trí tuệ tăng trưởng và thành tựu biện tài. Giáo hóa chúng sanh là niềm vui lớn nhất của các ngài.</p>
+<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b16–b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Điều giác ngộ thứ sáu - T779</div><div class="kinh-body">
+<p class="han">第六覺知：貧苦多怨，橫結惡緣。菩薩布施，等念冤親，不念舊惡，不憎惡人。</p>
+<p class="viet">Điều Giác Ngộ Thứ Sáu: Bần cùng khốn khổ nảy sanh nhiều oán hận và kết ác duyên ngang trái. Bởi vậy nên Bồ-Tát luôn thực hành bố thí. Họ cư xử oan gia và thân thuộc bình đẳng như nhau. Các ngài không ôm lòng tà ác hay căm ghét người xấu.</p>
+<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b16–b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Điều giác ngộ thứ bảy - T779</div><div class="kinh-body">
+<p class="han">第七覺悟：五欲過患。雖為俗人，不染世樂；常念三衣，瓦鉢法器；志願出家，守道清白；梵行高遠，慈悲一切。</p>
+<p class="viet">Điều Giác Ngộ Thứ Bảy: Ngũ dục dẫn đến lỗi lầm và hoạn nạn. Cho dù là người tại gia thì cũng đừng bị dục lạc của thế gian làm nhiễm ô. Phải luôn tưởng nhớ đến ba y, bát sành, và Pháp khí. Phải lập chí nguyện xuất gia, thanh tịnh tu Đạo, sống Phạm hạnh cao thượng và từ bi với tất cả.</p>
+<span class="kinh-cite">Hán: CBETA, T17, no. 779, p. 715b16–b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0779_001" target="_blank" rel="noopener">CBETA T0779</a>) · Bản dịch Nguyên Thuận (nguồn: <a href="https://phatphapungdung.com/phap-bao/kinh-tam-dieu-giac-ngo-cua-bac-dai-nhan-bat-dai-nhan-giac-165343.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+Ba điều này lần lượt chỉ ra: **ngu si** là gốc sinh tử, nên Bồ-tát học rộng nghe nhiều để tăng trí tuệ và giáo hóa mọi người; **nghèo khổ** sinh nhiều oán hận, nên Bồ-tát bố thí, nhìn oán và thân như nhau, không nhớ lỗi cũ; **năm dục** có nhiều tai họa, nên dù là người tại gia cũng không nhiễm vui đời, luôn nghĩ đến ba y, bình bát và chí nguyện xuất gia.
 
 ## Điều thứ tám: phát tâm Đại Thừa
 

@@ -132,3 +132,5 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma124/vi/tue_sy](https://suttacentral.net/ma124/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma124](https://suttacentral.net/ma124)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=đã soát tay: tám nạn đã kể đủ trong thân bài -->

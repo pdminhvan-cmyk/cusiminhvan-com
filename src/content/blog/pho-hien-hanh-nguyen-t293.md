@@ -20,7 +20,7 @@ index: false
 
 Kinh Hoa Nghiêm kết thúc bằng phẩm Nhập Pháp Giới: hành trình của chàng trai **Thiện Tài** (<span class="han">善財</span>, Sudhana) đi tham vấn năm mươi ba vị thiện tri thức. Vị cuối cùng là Bồ-tát **Phổ Hiền** (<span class="han">普賢</span>, Samantabhadra). Bản Hoa Nghiêm 40 quyển (T293) chỉ dịch riêng phẩm Nhập Pháp Giới, và thêm vào cuối một quyển không có trong các bản 60 và 80 quyển: chính là phẩm Phổ Hiền Hạnh Nguyện này. Vì vậy, khi các chùa tụng "Phẩm Phổ Hiền Hạnh Nguyện" cùng với bản Hoa Nghiêm, phẩm này thường được đặt làm phẩm thứ 40.
 
-Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh**. Mỗi khối trích ghi rõ xuất xứ bản dịch. Bài chỉ trích một số đoạn; các nguyện từ hai đến tám được tóm lược.
+Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh**. Mỗi khối trích ghi rõ xuất xứ bản dịch. Bài trích đủ mười nguyện; đoạn nguyện thứ chín trích phần giữa.
 
 ## Mười hạnh nguyện rộng lớn
 
@@ -60,7 +60,76 @@ Nguyện thứ nhất là khuôn mẫu cho cả mười nguyện. Mỗi nguyện
 
 Câu kết lặp lại ở cả mười nguyện này nói lên tinh thần của hạnh Bồ-tát: không đặt ra điểm dừng. Người tu không làm việc thiện "cho đủ" rồi nghỉ; nguyện được đo bằng kích thước của khổ đau và phiền não trong thế gian.
 
-Các nguyện thứ hai đến thứ tám đi theo cùng khuôn ấy: xưng tán Như Lai bằng "biển âm thanh" không cùng tận; cúng dường, mà cao nhất là cúng dường bằng pháp; sám hối các nghiệp ác do tham, sân, si gây ra qua thân, khẩu, ý từ vô thủy; tùy hỷ với mọi công đức, từ của chư Phật đến của chúng sinh trong sáu đường; thỉnh chư Phật nói pháp; thỉnh chư Phật đừng nhập Niết-bàn; và học theo cuộc đời tu hành của Đức Phật, kể cả những việc khó như bỏ thân mạng.
+Các nguyện thứ hai đến thứ tám (trích ngay dưới đây) đi theo cùng khuôn ấy: xưng tán Như Lai bằng "biển âm thanh" không cùng tận; cúng dường, mà cao nhất là cúng dường bằng pháp; sám hối các nghiệp ác do tham, sân, si gây ra qua thân, khẩu, ý từ vô thủy; tùy hỷ với mọi công đức, từ của chư Phật đến của chúng sinh trong sáu đường; thỉnh chư Phật nói pháp; thỉnh chư Phật đừng nhập Niết-bàn; và học theo cuộc đời tu hành của Đức Phật, kể cả những việc khó như bỏ thân mạng.
+
+## Nguyện thứ hai: xưng tán Như Lai
+
+<div class="kinh"><div class="kinh-head">Xưng tán Như Lai - T293 quyển 40</div><div class="kinh-body">
+<p class="han">復次，善男子！言稱讚如來者：所有盡法界、虛空界十方三世一切剎土所有極微一一塵中，皆有一切世界極微塵數佛，一一佛所皆有菩薩海會圍遶，我當悉以甚深勝解，現前知見；各以出過辯才天女微妙舌根，一一舌根出無盡音聲海，一一音聲出一切言辭海，稱揚讚歎一切如來諸功德海，窮未來際相續不斷，盡於法界無不周遍。如是虛空界盡、眾生界盡、眾生業盡、眾生煩惱盡，我讚乃盡。而虛空界乃至煩惱無有盡故，我此讚歎無有窮盡，念念相續，無有間斷，身、語、意業無有疲厭。</p>
+<p class="viet">Lại này thiện nam tử! "Nói "Khen ngợi đức Như Lai" là như vầy:</p>
+<p class="viet">Bao nhiêu số cực vi trần trong cõi nước khắp cùng hư không pháp giới mười phương ba đời, trong mỗi cực vi đều có các đức Phật nhiều như số cực vi trong tất cả thế gian. Nơi mỗi đức Phật, đều có rất đông Bồ Tát vây quanh nhóm họp. Tôi phải trọn dùng sức thậm thâm thắng giải tri kiến hiện tiền, đều dùng lưỡi vi diệu hơn Biện Tài Thiên Nữ. Mỗi lưỡi phát xuất vô tận âm thinh hải. Mỗi âm thinh phát xuất tất cả ngôn từ hải, khen ngợi các công đức hải của tất cả đức Như Lai, ca ngợi đến tột đời vị lai nối luôn không dứt, khắp cả pháp giới, không sót chỗ nào. Như vậy hư không giới, chúng sanh giới, chúng sanh nghiệp, chúng sanh phiền não đều hết, thời sự khen ngợi công đức chư Phật của tôi đây mới cùng tận. Nhưng cõi hư không kia cho đến phiền não của chúng sanh chẳng cùng tận, nên sự khen ngợi của tôi cũng không cùng tận, nên sự khen ngợi của tôi cũng không cùng tận, niệm niệm nối luôn không hở, ba nghiệp thân, khẩu, ý không hề nhàm mỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, quyển 40 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293 quyển 40</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://chuatulam.net/a558/pha-m-40-pho-hie-n-ha-nh-nguye-n" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Nguyện thứ ba: rộng tu cúng dường
+
+<div class="kinh"><div class="kinh-head">Quảng tu cúng dường - T293 quyển 40</div><div class="kinh-body">
+<p class="han">復次，善男子！言廣修供養者：所有盡法界、虛空界十方三世一切佛剎極微塵中，一一各有一切世界極微塵數佛，一一佛所種種菩薩海會圍遶，我以普賢行願力故，起深信解，現前知見，悉以上妙諸供養具而為供養。所謂：華雲、鬘雲、天音樂雲、天傘蓋雲、天衣服雲、天種種香、塗香、燒香、末香，如是等雲，一一量如須彌山王；然種種燈，酥燈、油燈、諸香油燈，一一燈炷如須彌山，一一燈油如大海水，以如是等諸供養具常為供養。善男子！諸供養中，法供養最。所謂：如說修行供養、利益眾生供養、攝受眾生供養、代眾生苦供養、勤修善根供養、不捨菩薩業供養、不離菩提心供養。善男子！如前供養無量功德，比法供養一念功德百分不及一，千分不及一，百千俱胝那由他分、迦羅分、算分、數分、諭分、優婆尼沙陀分亦不及一。何以故？以諸如來尊重法故，以如說修行出生諸佛故。若諸菩薩行法供養，則得成就供養如來，如是修行是真供養故。此廣大最勝供養虛空界盡、眾生界盡、眾生業盡、眾生煩惱盡，我供乃盡。而虛空界乃至煩惱不可盡故，我此供養亦無有盡，念念相續，無有間斷，身、語、意業無有疲厭。</p>
+<p class="viet">Lại này thiện nam tử! "Nói "Rộng sắm đồ cúng dường" là như vầy:</p>
+<p class="viet">Bao nhiêu số vi trần trong khắp cõi Phật cùng hư không pháp giới mười phương ba đời, trong mỗi cực vi trần đều có chư Phật như số cực vi trong tất cả thế giới, nơi mỗi đức Phật có vô số Bồ Tát vây quanh nhóm họp. Tôi dùng sức hạnh nguyện của Ngài Phổ Hiền mà khởi lòng tín giải rất sâu và hiện tiền tri kiến, đều đem đồ cúng dường thượng diệu mà cúng dường pháp hội của Phật. Như là mây hoa, mây tràng hoa, mây âm nhạc cõi trời, mây tàn lọng cõi trời, mây y phục cõi trời, các thứ hương trời: hương xoa, hương đốt, hương bột. Các thứ mây trên đây thảy đều nhiều lớn như núi Tu Di. Lại thắp các thứ đèn, đèn tô lạc, đèn dầu, các thứ đèn dầu thơm mỗi tim đèn lớn như núi Tu Di, dầu trong đèn như nước bể cả. Đem các thứ đồ cúng dường như trên để thường cúng dường.</p>
+<p class="viet">Thiện nam tử ! Trong các thứ cúng dường, pháp cúng dường là hơn hết. Pháp cúng dường là: Tu hành đúng theo lời Phật dạy để cúng dường, làm lợi ích cho chúng sanh để cúng dường, chịu khổ thế cho chúng sanh để cúng dường, nhiếp thọ chúng sanh để cúng dường, siêng năng tu tập căn lành để cúng dường, không bỏ hạnh Bồ Tát để cúng dường, chẳng rời tâm Bồ Đề để cúng dường.</p>
+<p class="viet">Thiện nam tử ! Như vô lượng công đức của sự cúng dường trước kia sánh với một niệm công đức của pháp cúng dường, thời không bằng một phần trăm, không bằng một phần ngàn, không bằng một phần trăm ngàn, cu chi na do tha, một phần ca la, một phần toán, một phần số, một phần dụ, cũng chẳng bằng một phần ưu ba ni sa đà. Vì sao? Vì các đức Như Lai tôn trọng chánh Pháp. Vì theo đúng như lời Phật dạy mà tu hành thì sanh ra các đức Phật. Nếu các Bồ Tát thật hành pháp cúng dường, thì trọn nên sự cúng dường Phật. Tu hành như vậy mới thật là sự cúng dường. Nên Pháp cúng dường là sự cúng dường rộng lớn hơn tất cả. Cõi hư không cùng tận cõi chúng sanh cùng tận, nghiệp chúng sanh cùng tận, phiền não chúng sanh cùng tận, sự cúng dường của tôi mới cùng tận, nhưng cõi hư không cho đến phiền não chẳng cùng tận nên sự cúng dường của tôi cũng không cùng tận, niệm niệm nối luôn không hở, thân, khẩu, ý nghiệp không hề nhàm mỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, quyển 40 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293 quyển 40</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://chuatulam.net/a558/pha-m-40-pho-hie-n-ha-nh-nguye-n" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Nguyện thứ tư: sám hối nghiệp chướng
+
+<div class="kinh"><div class="kinh-head">Sám hối nghiệp chướng - T293 quyển 40</div><div class="kinh-body">
+<p class="han">復次，善男子！言懺除業障者：菩薩自念我於過去無始劫中，由貪、瞋、癡發身、口、意，作諸惡業無量無邊。若此惡業有體相者，盡虛空界不能容受。我今悉以清淨三業，遍於法界極微塵剎一切諸佛菩薩眾前，誠心懺悔，後不復造，恒住淨戒一切功德。如是虛空界盡、眾生界盡、眾生業盡、眾生煩惱盡，我懺乃盡。而虛空界乃至眾生煩惱不可盡故，我此懺悔無有窮盡，念念相續，無有間斷，身、語、意業無有疲厭。</p>
+<p class="viet">Lại này thiện nam tử! Nói "Sám hối nghiệp chướng" là như vầy:</p>
+<p class="viet">Bồ Tát tự nghĩ rằng: Tôi từ vô thỉ kiếp về qúa khứ, do lòng tham lam, giận dữ, ngu si khiến thân, khẩu, ý tạo vô lượng vô biên nghiệp ác. Nếu các nghiệp ác này mà có hình tướng, thì khắp cõi hư không cũng chẳng thể đựng chứa hết được. Nay tôi đem trọn cả ba nghiệp trong sạch đối trước các đức Phật và chúng Bồ Tát khắp cực vi trần cõi nước trong Pháp giới, thành tâm sám hối, về sau không tái phạm nữa, thường an trụ nơi giới pháp trong sạch đầy đủ công đức lành. Như vậy hư không giới cùng tận, chúng sanh giới cùng tận, chúng sanh nghiệp cùng tận, chúng sanh phiền não cùng tận, thì sự sám hối của tôi mới cùng tận, nhưng hư không giới cho đến chúng sanh phiền não chẳng cùng tận, nên sự sám hối của tôi đây cũng không cùng tận, niệm niệm nối luôn không hở thân, khẩu, ý ba nghiệp không hề nhàm mỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, quyển 40 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293 quyển 40</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://chuatulam.net/a558/pha-m-40-pho-hie-n-ha-nh-nguye-n" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Nguyện thứ năm: tùy hỷ công đức
+
+<div class="kinh"><div class="kinh-head">Tùy hỷ công đức - T293 quyển 40</div><div class="kinh-body">
+<p class="han">復次，善男子！言隨喜功德者：所有盡法界、虛空界十方三世一切佛剎極微塵數諸佛如來，從初發心為一切智，勤修福聚，不惜身命，經不可說不可說佛剎極微塵數劫，一一劫中捨不可說不可說佛剎極微塵數頭、目、手、足，如是一切難行、苦行，圓滿種種波羅蜜門，證入種種菩薩智地，成就諸佛無上菩提及般涅槃，分布舍利，所有善根，我皆隨喜。及彼十方一切世界，六趣、四生一切種類所有功德，乃至一塵我皆隨喜。十方三世一切聲聞及辟支佛、有學、無學所有功德，我皆隨喜。一切菩薩所修無量難行、苦行，志求無上正等菩提廣大功德，我皆隨喜。如是虛空界盡、眾生界盡、眾生業盡、眾生煩惱盡，我此隨喜無有窮盡，念念相續，無有間斷，身、語、意業無有疲厭。</p>
+<p class="viet">Lại này thiện nam tử! "Nói "Tùy hỉ công đức" là như vầy:</p>
+<p class="viet">Bao nhiêu đức Phật như số vi trần trong tất cả cõi Phật khắp hư không pháp giới mười phương ba đời, từ khi mới phát tâm vì muốn chúng sanh Nhứt thiết trí mà siêng tu cội phước chẳng tiếc thân mạng, trải qua số kiếp như số cực vi trần trong bất khả thuyết bất khả thuyết cõi Phật. Mỗi kiếp đều thí xả đầu, mắt, tay, chân v.v...nhiều như số cực vi trong bất khả thuyết bất khả thuyết cõi Phật, làm tất cả những hạnh khó làm như vậy, đầy đủ các món ba la mật, chứng nhập các trí địa của Bồ Tát, trọn nên qủa Vô Thượng Bồ Đề của chư Phật, cho đến nhập Niết Bàn phân chia xá lợi. Bao nhiêu căn lành ấy tôi đều tùy hỷ cả.</p>
+<p class="viet">Đến các loài lục thú, tứ sanh trong tất cả mười phương thế giới kia có bao nhiều công đức, dầu nhỏ như mảy trần, tôi đều tùy hỷ.</p>
+<p class="viet">Mười phương ba đời tất cả các vị Thanh Văn, Bích Chi Phật, hữu học và vô học có bao nhiêu công đức tôi đều tùy hỷ.</p>
+<p class="viet">Tất cả chư Bồ Tát tu hạnh cần khổ khó làm, chí cầu qủa Vô Thượng Chánh Đẳng Bồ Đề công đức rộng lớn, tôi đều tùy hỷ. Như vậy, hư không giới cùng tận, chúng sanh giới cùng tận, chúng sanh nghiệp cùng tận, chúng sanh phiền não cùng tận, sự tùy hỷ của tôi đây không có cùng tận, niệm niệm nối luôn không hở, ba nghiệp thân, khẩu, ý không hề nhàm mỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, quyển 40 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293 quyển 40</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://chuatulam.net/a558/pha-m-40-pho-hie-n-ha-nh-nguye-n" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Nguyện thứ sáu: thỉnh chuyển pháp luân
+
+<div class="kinh"><div class="kinh-head">Thỉnh chuyển pháp luân - T293 quyển 40</div><div class="kinh-body">
+<p class="han">復次，善男子！言請轉法輪者：所有盡法界、虛空界十方三世一切佛剎極微塵中，一一各有不可說不可說佛剎極微塵數廣大佛剎，一一剎中念念有不可說不可說佛剎極微塵數一切諸佛成等正覺，一切菩薩海會圍遶，而我悉以身、口、意業種種方便，慇懃勸請轉妙法輪。如是虛空界盡、眾生界盡、眾生業盡、眾生煩惱盡，我常勸請一切諸佛轉正法輪無有窮盡，念念相續，無有間斷，身、語、意業無有疲厭。</p>
+<p class="viet">Lại này thiện nam tử ! Nói "Thỉnh đức Phật thuyết pháp" là thế này:</p>
+<p class="viet">Trong số cực vi khắp hư không pháp giới mười phương ba đời tất cả cõi Phật. Mỗi cực vi đều có cõi Phật rộng lớn nhiều như số cực vi trong bất khả thuyết bất khả thuyết cõi Phật. Mỗi cõi trong một niệm đều có tất cả chư Phật thành Chánh Đẳng Chánh Giác số đông như số cực vi trong bất khả thuyết bất khả thuyết cõi Phật, tất cả chúng Bồ Tát nhóm họp vây quanh. Tôi đều đem thân, khẩu, ý ba nghiệp dùng những phương tiện ân cần khuyên mời tất cả Phật nói pháp nhiệm mầu. Như vậy, hư không giới cùng tận, chúng sanh nghiệp cùng tận, chúng sanh phiền não cùng tận, tôi luôn khuyên mời tất cả các đức Phật chuyển pháp luân chơn chánh không cùng tận, niệm niệm nối ý luôn không hở, ba nghiệp thân, khẩu, ý không hề nhàm mỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, quyển 40 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293 quyển 40</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://chuatulam.net/a558/pha-m-40-pho-hie-n-ha-nh-nguye-n" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Nguyện thứ bảy: thỉnh Phật trụ thế
+
+<div class="kinh"><div class="kinh-head">Thỉnh Phật trụ thế - T293 quyển 40</div><div class="kinh-body">
+<p class="han">復次，善男子！言請佛住世者：所有盡法界、虛空界十方三世一切佛剎極微塵數諸佛如來將欲示現般涅槃者，及諸菩薩、聲聞、緣覺、有學、無學，乃至一切諸善知識，我悉勸請莫入涅槃，經於一切佛剎極微塵數劫，為欲利樂一切眾生。如是虛空界盡、眾生界盡、眾生業盡、眾生煩惱盡，我此勸請無有窮盡，念念相續，無有間斷，身、語、意業無有疲厭。</p>
+<p class="viet">Lại này thiện nam tử! "Nói "Thỉnh Phật ở lại đời" là như vầy:</p>
+<p class="viet">Các đức Như Lai như số cực vi trong tất cả cõi Phật khắp hư không pháp giới mười phương ba đời toan muốn thị hiện nhập Niết Bàn, cùng các Bồ Tát, Thinh Văn, Duyên Giác, hữu học, vô học, cho đến tất cả các bậc thiện tri thức, tôi đều khuyên mời xin đừng nhập Niết Bàn, xin ở lại đời trải qua số kiếp như vi trần trong tất cả cõi Phật, vì muốn cho tất cả chúng sanh được lợi lạc. Như vậy, cõi hư không cùng tận, cõi chúng sanh cùng tận, nghiệp chúng sanh cùng tận, phiền não chúng sanh cùng tận, sự khuyên mời của tôi đây vẫn không cùng tận, niệm niệm nối luôn không hở, ba nghiệp thân, khẩu, ý không hề nhàm mỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, quyển 40 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293 quyển 40</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://chuatulam.net/a558/pha-m-40-pho-hie-n-ha-nh-nguye-n" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+## Nguyện thứ tám: thường theo Phật học
+
+<div class="kinh"><div class="kinh-head">Thường tùy Phật học - T293 quyển 40</div><div class="kinh-body">
+<p class="han">復次，善男子！言常隨佛學者：如此娑婆世界毘盧遮那如來，從初發心精進不退，以不可說不可說身命而為布施；剝皮為紙，折骨為筆，刺血為墨，書寫經典，積如須彌，為重法故，不惜身命，何況王位、城邑、聚落、宮殿、園林一切所有，及餘種種難行、苦行，乃至樹下成大菩提，示種種神通，起種種變化，現種種佛身，處種種眾會：或處一切諸大菩薩眾會道場，或處聲聞及辟支佛眾會道場，或處轉輪聖王、小王眷屬眾會道場，或處剎利及婆羅門、長者、居士眾會道場，乃至或處天龍八部、人、非人等眾會道場。處於如是種種眾會，以圓滿音，如大雷震，隨其樂欲，成熟眾生，乃至示現入於涅槃。如是一切，我皆隨學。如今世尊毘盧遮那，如是盡法界、虛空界十方三世一切佛剎所有塵中一切如來皆亦如是，於念念中，我皆隨學。如是虛空界盡、眾生界盡、眾生業盡、眾生煩惱盡，我此隨學無有窮盡，念念相續，無有間斷，身、語、意業無有疲厭。</p>
+<p class="viet">Lại này thiện nam tử! "Nói "Thường học tập theo Phật" là như vầy:</p>
+<p class="viet">Như đấng Tỳ Lô Giá Na Phật ở cõi Ta Bà đây, từ khi mới phát tâm tinh tấn không trễ lui, đem bất khả thuyết bất khả thuyết thân mạng ra mà bố thí. Lột da làm giấy, chẻ xương làm viết, chích máu làm mực, dùng biên chép kinh điển chất cao như núi Tu Di, vì tôn trọng chánh pháp nên Phật không tiếc thân mạng, huống là ngôi vua, thành ấp, cung điện, vườn, rừng v.v..</p>
+<p class="viet">Cùng thật hành bao nhiều hạnh khó làm khác, nhẫn đến ngồi dưới cây thành qủa đại Bồ Đề, thị hiện các thứ thần thông, khởi các sự biến hóa, hiện các thân Phật ở trong những chúng hội: hoặc ở trong chúng hội đạo tràng của các vị đại Bồ Tát, hoặc ở trong đạo tràng của chúng hội Thinh Văn, Duyên Giác, hoặc ở trong đạo tràng của Chuyển Luân Vương, các vị Tiểu Vương cùng quyến thuộc, hoặc ở trong đạo tràng của chúng hội Cư Sĩ, Trưởng Giả, Bà La Môn cùng Sát Đế Lợi, nhẫn đến hoặc ở trong đạo tràng của chúng hội Thiên, Long, Bát Bộ, Nhơn, Phi Nhơn v.v...ở trong các chúng hội như vậy, dùng tiếng viên mãn như đại lôi chấn, tùy theo căn tánh của mỗi loại mà giáo hóa cho chúng sanh đều được thành thục. Nhẫn đến thị hiện nhập Niết Bàn. Cả thảy hạnh đức như thế tôi đều học tập theo. Như đức Thế Tôn Tỳ Lô Giá Na hiện nay, các đức Phật Như Lai như số vi trần trong tất cả cõi Phật khắp hư không pháp giới mười phương ba đời cũng như thế ấy, trong mỗi niệm tôi đều học tập theo. Như vậy, cõi hư không cùng tận, cõi chúng sanh cùng tận, nghiệp chúng sanh cùng tận, phiền não chúng sanh cùng tận, sự tùy học của tôi đây vẫn không cùng tận niệm niệm nối luôn không hở, ba nghiệp thân, khẩu, ý không hề nhàm mỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 293, quyển 40 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293 quyển 40</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://chuatulam.net/a558/pha-m-40-pho-hie-n-ha-nh-nguye-n" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
 
 ## Nguyện thứ chín: hằng thuận chúng sinh
 

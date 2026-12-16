@@ -64,6 +64,14 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 95 - T26 0577b16–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma95/vi/tue_sy" target="_blank" rel="noopener">ma95/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
+## Khi thấy mình còn nhiều điều ác
+
+<div class="kinh"><div class="kinh-head">Thấy mình còn nhiều cấu uế - MA 95</div><div class="kinh-body">
+<p class="han">「若比丘觀時，則知我多行增伺、瞋恚心、睡眠纏、調貢高、疑惑、身諍、穢污心、不信、懈怠、無念、無定、多行惡慧者，彼比丘欲滅此惡不善法故，便以速求方便，學極精勤，正念正智，忍不令退。</p>
+<p class="viet">“Nếu khi Tỳ-kheo quán mà biết mình sống nhiều với tham lam, sân nhuế tâm, thùy miên triền, trạo cử và cống cao, nghi hoặc, thân tránh, cấu uế tâm, bất tín, giải đãi, vô niệm, vô định và sống với nhiều ác tuệ, thì Tỳ-kheo ấy vì muốn diệt trừ các pháp ác bất thiện này nên gấp rút tìm phương tiện học hỏi, hết sức tinh cần chánh niệm, chánh trí, nhẫn, không để thoái lui.</p>
+<span class="kinh-cite">MA 95 - T26 0577b26–c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma95/vi/tue_sy" target="_blank" rel="noopener">ma95/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+</div></div>
+
 ## Như cứu lửa cháy đầu
 
 <div class="kinh"><div class="kinh-head">Lửa cháy đầu - MA 95</div><div class="kinh-body">
@@ -74,6 +82,15 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 </div></div>
 
 Ví dụ này lặp lại hai lần: một lần cho người thấy mình còn nhiều điều ác, một lần cho người thấy mình đã có điều lành mà muốn giữ.
+## Khi thấy mình đã có điều lành
+
+<div class="kinh"><div class="kinh-head">Giữ và tăng tiến pháp lành - MA 95</div><div class="kinh-body">
+<p class="han">「若比丘觀時，則知我多行無貪伺、無瞋恚心、無睡眠纏、無調貢高、無疑惑、無身諍、無穢污心、有信、有進、有念、有定、多行無惡慧者，彼比丘欲住此善法，不忘、不退修行廣布故，便以速求方便，學極精勤，正念正智，忍不令退。猶人為火燒頭、燒衣，急求方便救頭、救衣。如是比丘欲住此善法，不忘、不退修行廣布故，便以速求方便，學極精勤，正念正智，忍不令退。」</p>
+<p class="viet">“Nếu khi Tỳ-kheo quán mà biết mình sống không nhiều tham lam, không nhiều sân nhuế tâm, không nhiều thùy miên triền, không nhiều trạo cử cống cao, không nghi hoặc, không thân tránh, không cấu uế tâm, có tín, có tấn, có niệm, có định và sống với nhiều không ác tuệ, thì vị Tỳ-kheo ấy vì muốn trụ nơi thiện pháp này, không quên mất, không thoái lui, tu hành phát triển, nên gấp rút cầu phương tiện học, hết sức tinh cần, chánh niệm, chánh trí, nhẫn, không để thoái lui.</p>
+<p class="viet">“Như người bị lửa cháy đầu, cháy áo, gấp rút cầu phương tiện cứu đầu cứu áo. Cũng như thế, vị Tỳ-kheo vì muốn an trụ nơi thiện pháp này, không quên mất, không thoái lui, tu hành phát triển, nên vị Tỳ-kheo ấy gấp rút cầu phương tiện học, hết sức tinh cần, chánh niệm, chánh trí, nhẫn, không để thoái lui”.</p>
+<span class="kinh-cite">MA 95 - T26 0577c05–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma95/vi/tue_sy" target="_blank" rel="noopener">ma95/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+</div></div>
+
 ## Kết kinh
 
 Đoạn kết của kinh:
