@@ -96,6 +96,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát thừa thần lực của Phật, quán sát tất cả đại chúng mười phương, khắp đến pháp giới, rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0313c22–0314a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? B? T?t m??i ph??ng khen Ph? Hi?n ?? kh?o h?c, kh?o n?i ph?p n?y v? d?ng oai l?c h? tr?. R?i Ph? Hi?n n?i k? d?i t?m l?i to?n ph?m.</p>
 
 ### Đoạn 2/30 · quyển 59 · văn xuôi
 
@@ -328,6 +329,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Trong vô lượng kiếp tu khổ hạnh<br>Từ vô lượng Phật chánh pháp sanh.<br>Khiến vô lượng chúng trụ Bồ đề<br>Hạnh vô đẳng kia nghe tôi nói.<br>Cúng vô lượng Phật mà xả chấp<br>Rộng độ quần sanh chẳng nghĩ tưởng<br>Cầu Phật công đức tâm vô y<br>Hạnh thắng diệu kia nay tôi nói.<br>Lìa ma ba cõi nghiệp tna <em>(… còn 846 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0318c16–0318c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdpgcgp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i B? T?t trong v? l??ng ki?p tu kh? h?nh, t? ch?nh ph?p c?a v? l??ng Ph?t m? sanh, khi?n v? l??ng ch?ng sanh tr? n?i b? ??.</p>
 
 <!-- VIETLAI:END -->
 

@@ -161,6 +161,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát do thần lực của Phật, do sức thiện căn của mình, quán sát mười phương đến cả pháp giới, muốn khai thị Bồ Tát hạnh, muốn tuyên thuyết Bồ Ðề giới của Như Lai, muốn nói đại nguyện giới, muốn nói tất cả thế giới kiếp số, muốn thuyết minh chư Phật tùy thời nghi mà xuất thế, muốn nói Như Lai tùy chúng sanh căn cơ thuần thục mà xuất hiện cho họ cúng dường, muốn nói rõ Ðức Như Lai xuất thế chẳng uổng công, muốn nói rõ đã gieo thiện căn tất được quả báo, muốn thuyết minh đại oai đức Bồ Tát vì tất cả chúng sanh mà hiện hình thuyết pháp cho họ khai ngộ, nên nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0259a20–0259b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? B? T?t m??i ph??ng n?i: ch?ng t?i th?a oai th?n Ph?t ??n ??o tr?ng n?y ch?ng minh cho Ph?t t?, v? kh?p m??i ph??ng c?ng nh? v?y. R?i Ph? Hi?n B? T?t n?i k? d?i t?m l?i h?nh Ph? Hi?n.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -305,6 +306,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật tử phải hoan hỷ<br>Bỏ lìa những chướng cái<br>Nhứt tâm cung kính nghe<br>Hạnh nguyện của Bồ Tát<br>Thưở xưa, chư Bồ Tát<br>Tối Thắng Nhơn Sư Tử<br>Như kia đã tu hành<br>Tôi sẽ tuần tự nói<br>Cũng nói những kiếp số<br>Thế giới và các nghiệp<br>Và đến đấng Vô Ðẳng<br>Ở đó mà xuất thế<br>Quá khứ Phật như vậy <em>(… còn 472 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0261c24–0262a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? khuy?n Ph?t t? hoan h?, b? c?c ch??ng c?i, nh?t t?m cung k?nh nghe h?nh nguy?n c?a ch? B? T?t thu? x?a. H?nh Ph? Hi?n ???c trao l?i nh? con ???ng chung c?a m?i B? T?t.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

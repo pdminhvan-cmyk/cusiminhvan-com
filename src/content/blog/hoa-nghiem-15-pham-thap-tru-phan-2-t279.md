@@ -156,6 +156,7 @@ Phần này đi lần lượt qua **toàn bộ 24 đoạn kinh** mà bài phụ 
 <p class="viet">Vì muốn vị Bồ Tát này tâm lại càng thêm tăng tiến được chẳng thối chuyển vô sanh pháp nhãn. Có được nghe pháp liền tự hiểu chẳng do người khác dạy. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085a14–0085b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát ở trụ này nên học mười pháp: các pháp vô tướng, vô thể, chẳng tự tại… Học về tánh không của các pháp để tâm không còn chỗ chấp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -193,6 +194,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì muốn khiến vị Bồ Tát này tăng tiến, nơi tất cả pháp khéo hay xuất ly, có được nghe pháp liền tự hiểu chẳng do người khác dạy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085b03–0085b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nên học mười pháp quảng đại: nói một chính là nhiều, nói nhiều chính là một; văn tùy nơi nghĩa. Đây là lý một và nhiều dung thông của Hoa Nghiêm.</p>
 
 ### Đoạn 3/24 · quyển 16 · văn xuôi
 
@@ -205,6 +207,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Biết tất cả Phật sát, động tất cả Phật sát, trì tất cả Phật sát, quán tất cả Phật sát, đến tất cả Phật sát, du hành vô số thế giới, lãnh thọ vô số Phật pháp, hiện thân biến hóa tự tại, nói ra tiếng quảng đại biến mãn, trong một sát na thừa sự cúng dường vô số Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085b15–0085b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đồng Chơn Trụ: Bồ Tát trụ mười hạnh nghiệp, thân, ngữ, ý không lỗi. “Đồng chơn” là tâm hồn nhiên trong sạch như trẻ thơ.</p>
 
 ### Đoạn 4/24 · quyển 16 · văn xuôi
 
@@ -216,6 +219,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp: <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085b26–0085c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Pháp Vương Tử Trụ: Bồ Tát khéo biết mười pháp, như biết chúng sanh thọ sanh, biết phiền não khởi. Bồ Tát như vương tử sắp nối ngôi Pháp Vương.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -251,6 +255,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tam thế trí, Phật pháp trí, pháp giới vô ngại trí, Phật giới vô biên trí, sung mãn nhứt thiết thế giới trí, phổ chiếu nhứt thiết thế giới trí, trụ trì nhứt thiết thế giới trí, tri nhứt thiết chúng sanh trí, tri nhứt thiết pháp trí tri vô biên chư Phật trí. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085c12–0085c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở Quán Đảnh Trụ, thân nghiệp, thần thông, trí ba đời, cảnh giới thành tựu cõi Phật của Bồ Tát đều không ai biết được. Đây là trụ thứ mười, được thọ quán đảnh như thái tử lên ngôi.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -268,6 +273,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chúng tôi đồng tên Pháp Huệ, quốc độ đồng hiệu Pháp Vân, Như Lai ở các cõi đó đều hiệu Diệu Pháp, Nơi pháp hội của Thế Tôn chúng tôi cũng giảng thuyết thập trụ, câu văn nghĩa lý và chúng hội quyến thuộc cũng đồng như nơi đây, không có tăng giảm. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085c28–0086a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như ở thế giới này, mười phương thế giới nơi điện Đế Thích cũng nói pháp thập trụ và hiện thần biến như vậy. Pháp hội Hoa Nghiêm diễn ra đồng thời khắp nơi.</p>
 
 ### Đoạn 7/24 · quyển 16 · văn xuôi
 
@@ -412,6 +418,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy thân vi diệu đấng Thắng Trí<br>Tướng hảo đoan nghiêm đều đầy đủ<br>Tôn trọng như vậy rất khó gặp<br>Bồ Tát dũng mãnh sơ phát tâm.<br>Thấy đại thần thông không ai bằng<br>Nghe lời thọ ký và dạy bảo<br>Các loài chúng sanh khổ vô lượng<br>Do đây Bồ Tát sơ phág tâm.<br>Nghe chư Như Lai đấng Phổ Thắng <em>(… còn 362 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0088a23–0088a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: thấy thân vi diệu, tướng hảo đoan nghiêm đầy đủ của đấng Thắng Trí, tôn trọng vì rất khó gặp, đó là Bồ Tát dũng mãnh sơ phát tâm. Bài kệ dài tóm lại mười trụ, bắt đầu từ phát tâm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

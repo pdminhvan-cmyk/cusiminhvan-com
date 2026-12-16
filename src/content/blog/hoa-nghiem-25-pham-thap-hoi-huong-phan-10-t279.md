@@ -175,6 +175,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <p class="viet">Bồ Tát thành tựu pháp trí huệ<br>Ngộ giải vô biên chánh pháp môn<br>Là pháp quang minh Ðiều Ngự Sư<br>Biết rõ pháp chơn thiệt vô ngại.<br>Bồ Tát là pháp đại Ðạo Sư<br>Khai thị pháp thậm thâm khó được<br>Dẫn đạo vô lượng chúng mười phương<br>Ðiều khiến an trụ trong chánh pháp.<br>Bồ Tát đã uống biển Phật pháp <em>(… còn 180 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0178b19–0178b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? k?t th?c to?n ph?m: B? T?t th?nh t?u ph?p tr? tu?, ng? gi?i v? bi?n ph?p m?n, l? ?nh s?ng ph?p c?a ?i?u Ng? S?, bi?t r? ph?p ch?n th?t v? ng?i. M??i h?i h??ng kh?p l?i b?ng tr? tu? th?u su?t ph?p t?nh.</p>
 
 <!-- VIETLAI:END -->
 

@@ -146,6 +146,7 @@ Phần này đi lần lượt qua **toàn bộ 24 đoạn kinh** mà bài phụ 
 <p class="viet">Phật bảo Tâm Vương Bồ Tát: "Lành thay! Lành thay! Nầy Thiện Nam Tử! Nay ngươi muốn cho các thế gian nhập vào nghĩa số lượng của Phật đã biết mà hỏi Ðức Như Lai Ứng Ðẳng Chánh Giác. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0237b04–0237b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> T?m V??ng B? T?t b?ch Ph?t v? c?c con s? a t?ng k?, v? l??ng, v? bi?n, b?t kh? thuy?t. ??c Ph?t l?n l??t n?i c?c ??n v? s?, m?i s? l? b?nh ph??ng c?a s? tr??c, cho ??n b?t kh? thuy?t b?t kh? thuy?t chuy?n. C?c con s? d?ng ?? g?i t? c?ng ??c v? c?nh gi?i Ph? Hi?n v??t m?i ?o l??ng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

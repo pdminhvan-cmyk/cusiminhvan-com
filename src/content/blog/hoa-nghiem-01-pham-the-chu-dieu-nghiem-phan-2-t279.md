@@ -184,6 +184,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Rõ biết pháp tánh là vô ngại<br>Hiện khắp mười phương vô lượng cõi<br>Nơi cảnh giới Phật chẳng nghĩ bàn<br>Khiến chúng đồng quy biển giải thoát.<br>Như Lai ở đời vô sở y<br>Hiện trong các cõi như vang bóng<br>Pháp tánh rốt ráo không khởi sanh<br>Thắng Kiến Thiên Vương được ngộ nhập.<br>Từ vô lượng kiếp tu phương tiện <em>(… còn 37 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0006c14–0006c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói Phật rõ biết pháp tánh vô ngại, hiện khắp vô lượng cõi mười phương, khiến chúng sanh cùng về biển giải thoát. Cảnh giới Phật chẳng thể nghĩ bàn mà vẫn dẫn dắt được chúng sanh.</p>
 
 ### Đoạn 3/50 · quyển 2 · văn xuôi
 
@@ -195,6 +196,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Thiện Tư Duy Âm Thiên Vương được giải thoát môn có thể trải qua kiếp số diễn thuyết nghĩa và phương tiện của tất cả địa. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0006c25–0007a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tự Tại Âm Thiên Vương được môn giải thoát trong một niệm hiện khắp năng lực phước đức cho chúng sanh trong vô biên kiếp. Kinh tiếp tục kể chỗ chứng của từng vị trời.</p>
 
 ### Đoạn 4/50 · quyển 2 · văn xuôi
 
@@ -211,6 +213,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Tôi nhớ Như Lai thuở trước tu<br>Kính thờ cúng dường vô biên Phật<br>Như hạnh thanh tịnh tính tâm xưa<br>Thừa Phật oai thần nay điều thấy.<br>Thân Phật vô tướng lìa cấu nhiễm<br>Thường trụ từ bi luôn xót thương<br>Thế gian ưu khổ đều khiến trừ<br>Diệu Quang Thiên Vương được giải thoát.<br>Phật pháp rộng lớn không ngàn mé <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0007a23–0007b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: tôi nhớ Như Lai thuở trước tu hành, kính thờ cúng dường vô biên Đức Phật; nương oai thần Phật nay đều được thấy. Vị trời nói kệ nhớ lại hạnh tu nhiều đời của Phật.</p>
 
 ### Đoạn 6/50 · quyển 2 · văn xuôi
 
@@ -223,6 +226,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Tịch Tịnh Quang Minh Nhãn Phạm Vương được giải thoát môn hiện tất cả tướng nghiệp báo thế gian đều sai khác. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0007b05–0007b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Huệ Quang Phạm Vương được môn giải thoát khiến chúng sanh nhập chánh thiền định; Thiện Tư Huệ Quang Minh Phạm Vương được môn khác. Các vị Phạm Vương chứng những pháp gắn với thiền định.</p>
 
 ### Đoạn 7/50 · quyển 2 · văn xuôi
 
@@ -231,6 +235,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Thi Khí Ðại Phạm Vương thừa oai lực của Phật quán sát khắp tất cả thiên chúng Phạm Chúng Thiên, Phạm Phụ Thiên, Ðại Phạm Thiên, rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0007b18–0007b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thi Khí Đại Phạm Vương nương oai lực Phật quán sát chúng Phạm Chúng Thiên, Phạm Phụ Thiên, Đại Phạm Thiên rồi nói kệ. Vị đứng đầu thay mặt chúng mình tán thán Phật.</p>
 
 ### Đoạn 8/50 · quyển 2 · văn xuôi
 
@@ -247,6 +252,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Thân Phật thanh tịnh thường tịch diệt<br>Quang minh chói sáng khắp thế gian<br>Không tướng không hành không hình bóng<br>Ví như mây nổi giữa không gian.<br>Phật thân như vậy cảnh giới định<br>Tất cả chúng sanh không thể lường<br>Thị hiện phương tiện khó nghĩ bàn<br>Huệ Quang Thiên Vương đã ngộ được <em>(… còn 40 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0007c11–0007c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: thân Phật thanh tịnh thường tịch diệt, quang minh chiếu khắp thế gian, không tướng, không hành, không hình bóng, như mây nổi giữa hư không. Thân Phật hiện rõ mà không thể nắm bắt.</p>
 
 ### Đoạn 10/50 · quyển 2 · văn xuôi
 
@@ -257,6 +263,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Tự Tại Thiên Vương thừa oai lực của Phật quan sát khắp tất cả Tha Hóa Tự Tại Thiên Chúng rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0007c24–0008a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hoa Quang Huệ Thiên Vương được môn giải thoát tùy tâm niệm chúng sanh mà hiện khắp thành chánh giác. Phật hiện thành đạo tùy theo tâm người thấy.</p>
 
 ### Đoạn 11/50 · quyển 2 · kệ tụng, 48 câu
 
@@ -265,6 +272,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Phật thân cùng khắp đồng pháp giới<br>Khắp ứng chúng sanh đều hiện tiền<br>Các thứ giáo môn thường dạy trao<br>Nơi pháp tự tại hai khai ngộ.<br>Thế gian chỗ có các điều vui<br>Thánh tịch diệt lạc là hơn hết<br>Trụ trong pháp tánh lớn mênh mông<br>Diệu Nhãn Thiên Vương quan sát thấy.<br>Như Lai xuất hiện khắp mười phương <em>(… còn 39 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0008a06–0008a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: thân Phật cùng khắp đồng pháp giới, ứng hiện trước chúng sanh, thường trao các thứ giáo môn, khiến họ khai ngộ nơi pháp tự tại.</p>
 
 ### Đoạn 12/50 · quyển 2 · văn xuôi
 
@@ -276,6 +284,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Thiện Hóa Thiên Vương, thừa oai lực của Phật, quan sát khắp tất cả Hóa Lạc Thiên Chúng rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0008a29–0008b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hỷ Huệ Thiên Vương được môn giải thoát sức tinh tấn khiến mọi công việc không ai phá hoại được. Mỗi vị trời được một phần công đức của Phật.</p>
 
 ### Đoạn 13/50 · quyển 2 · kệ tụng, 45 câu
 
@@ -284,6 +293,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Thế gian nghiệp tánh chẳng nghĩ bàn<br>Phật vì quần mê đều khai thị<br>Khéo nói lý chơn thật nhơn duyên<br>Tất cả chúng sanh nghiệp sai khác.<br>Các môn quán Phật vô sở Hữu<br>Mười phương tìm cầu bất khả đắc<br>Pháp tánh thị hiện không chơn thật<br>Tịch Âm Thiên Vương thấy pháp này.<br>Công hạnh Phật vô lượng kiếp <em>(… còn 36 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0008b11–0008c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: nghiệp tánh thế gian chẳng thể nghĩ bàn, Phật vì chúng sanh mê lầm mà khai thị, khéo nói lý nhân duyên chơn thật, vì nghiệp của chúng sanh sai khác. Phật giảng nhân quả cho người mê.</p>
 
 ### Đoạn 14/50 · quyển 2 · văn xuôi
 
@@ -295,6 +305,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Tinh Tú Tràng Thiên Vương được giải thoát môn chư Phật xuất thế đều thân cận quan sát phương tiện điều phục chúng sanh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0008c04–0008c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bửu Phong Nguyệt Thiên Vương được môn giải thoát tạng vô tận thường hiện tiền giáo hóa thế gian; Dũng Kiện Lực Thiên Vương được môn khác.</p>
 
 ### Đoạn 15/50 · quyển 2 · văn xuôi
 
@@ -314,6 +325,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Thời Phần Thiên Vương được giải thoát môn phát khởi thiện căn của chúng sanh khiến họ lìa hẳn ưu não. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0008c15–0009a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Như Lai rộng lớn khắp pháp giới, bình đẳng với mọi chúng sanh, ứng khắp quần sanh mà giảng pháp mầu, khiến vào pháp thanh tịnh khó nghĩ.</p>
 
 ### Đoạn 16/50 · quyển 2 · văn xuôi
 
@@ -330,6 +342,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Phật nơi vô lượng kiếp lâu xa<br>Ðã cạn thế gian biển ưu não<br>Mở rộng đạo ly trần sạch trong<br>Soi sáng chúng sanh đèn trí huệ.<br>Như Lai pháp thân rất rộng lớn<br>Thập phương biên tế bất khả đắc<br>Tất cả phương tiện không thể lường<br>Diệu Quang Thiên Vương trí khéo nhập<br>Sanh lão bịnh tử, ưu bi khổ <em>(… còn 43 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0009a20–0009b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật trải vô lượng kiếp đã làm cạn biển ưu não của thế gian, mở đạo lìa trần thanh tịnh, dùng đèn trí huệ soi sáng chúng sanh.</p>
 
 ### Đoạn 18/50 · quyển 2 · văn xuôi
 
@@ -354,6 +367,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Tôi nhớ tất cả tam thế Phật<br>Bao nhiêu cảnh giới đều bình đẳng<br>Các quốc độ kia hoại hoặc thành<br>Oai thần của Phật đều được thấy.<br>Phật thân rộng lớn khắp mười phương<br>Tướng hảo quần sanh đều lợi ích<br>Quang minh chói sáng khắp mọi nơi<br>Ðạo này, Phổ Xưng đã được thấy.<br>Ðại từ phương tiện của Như Lai <em>(… còn 46 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0009c10–0009c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: tôi nhớ chư Phật ba đời, cảnh giới đều bình đẳng; các cõi dù thành hay hoại, nương oai thần Phật đều được thấy.</p>
 
 ### Đoạn 21/50 · quyển 2 · văn xuôi
 
@@ -362,6 +376,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó, Nhựt Thiên Tử thừa oai lực của Phật quan sát khắp tất cả chúng Nhựt Thiên Tử rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0009c27–0010a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nhựt Thiên Tử nương oai lực Phật quán sát chúng Nhựt Thiên Tử rồi nói kệ. Các vị trời mặt trời cũng tán thán Phật.</p>
 
 ### Đoạn 22/50 · quyển 2 · văn xuôi
 
@@ -378,6 +393,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Trí huệ quang Như Lai rộng lớn<br>Chiếu khắp mười phương các quốc độ<br>Chúng sanh đều thấy Ðức Như Lai<br>Ðiều phục quần mê nhiều phương tiện.<br>Như Lai sắc tướng thật vô biên<br>Hiện thân theo lòng chúng sanh thích<br>Khắp mở trí huệ cho thế gian<br>Diệm Nhãn Thiên Tử quan sát thấy.<br>Phật thân vô tỉ không ai bằng <em>(… còn 44 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0010a20–0010b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: ánh sáng trí huệ Như Lai rộng lớn chiếu khắp mười phương; chúng sanh đều thấy Như Lai dùng nhiều phương tiện điều phục người mê. Hình ảnh ánh sáng hợp với vị trời mặt trời.</p>
 
 ### Đoạn 24/50 · quyển 2 · văn xuôi
 
@@ -387,6 +403,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Nguyệt Thiên Tử thừa oai lực của Phật quan sát khắp tất cả chư thiên trong nguyệt cung điện rồi kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0010b06–0010b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đại Oai Đức Quang Minh Thiên Tử được môn giải thoát dứt tất cả nghi hoặc. Rồi Nguyệt Thiên Tử nương oai lực Phật quán sát chúng mình và nói kệ.</p>
 
 ### Đoạn 25/50 · quyển 2 · văn xuôi
 
@@ -403,6 +420,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Phật phóng quang minh khắp thế gian<br>Chiếu sáng mười phương các quốc độ<br>Chuyển pháp rộng lớn bất tư nghì<br>Phá hẳn chúng sanh nghiệp si ám.<br>Cảnh giới vô biên lại vô tận<br>Trong vô lượng kiếp thường khai thị<br>Thần lực tự tại độ quần sanh<br>Hoa Kế như vậy quan sát Phật.<br>Tâm niệm chúng sanh niệm niệm khác. <em>(… còn 44 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0010b28–0010c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật phóng quang minh khắp thế gian, chiếu sáng mười phương, chuyển pháp rộng lớn bất tư nghì, phá hẳn nghiệp si ám của chúng sanh.</p>
 
 ### Đoạn 27/50 · quyển 3 · văn xuôi
 
@@ -419,6 +437,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật cảnh giới vô lượng môn<br>Tất cả chúng sanh chẳng vào được<br>Phật tánh thanh tịnh như hư không<br>Vì khắp thế gian khai chánh đạo.<br>Mỗi mỗi chưn lông của Như Lai<br>Ðầy đủ công đức như biển cả<br>Tất cả thế gian đều an vui<br>Thọ Quang Vương đây đã thấy được.<br>Biển khổ rộng lớn của thế gian <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0011a01–0011a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: cảnh giới chư Phật có vô lượng môn, chúng sanh không vào được; Phật tánh thanh tịnh như hư không, vì thế gian mà mở chánh đạo.</p>
 
 ### Đoạn 29/50 · quyển 3 · văn xuôi
 
@@ -431,6 +450,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Diệu Trang Nghiêm Cưu Bàn Trà Vương được giải thoát môn tiêu trừ biển ái dục của tất cả chúng sanh. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0011a12–0011a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Long Chúa Cưu Bàn Trà Vương được môn giải thoát tu tập vô biên công hạnh; Trang Nghiêm Tràng Cưu Bàn Trà Vương được môn khác. Kinh chuyển sang các loài quỷ thần.</p>
 
 ### Đoạn 30/50 · quyển 3 · văn xuôi
 
@@ -439,6 +459,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Tăng Trưởng Cưu Bàn Trà Vương, thừa oai lực của Phật, quan sát khắp tất cả chúng Cưu Bàn Trà mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0011a23–0011b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tăng Trưởng Cưu Bàn Trà Vương nương oai lực Phật quán sát chúng Cưu Bàn Trà rồi nói kệ.</p>
 
 ### Đoạn 31/50 · quyển 3 · văn xuôi
 
@@ -455,6 +476,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Thành tựu nhẫn lực Thế Ðạo Sư<br>Vì người tu hành vô lượng kiếp<br>Lìa hẳn kiêu mạn cùng mê lầm<br>Nên thân của Phật rất nghiêm tịnh.<br>Từ xưa Ðức Phật đã tu hành<br>Giáo hóa thập phương vô lượng chúng<br>Các thứ phương tiện lợi quần sanh<br>Môn giải thoát này Long Chúa được.<br>Phật dùng đại trí cứu chúng sanh <em>(… còn 42 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0011b17–0011b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Đạo Sư thành tựu nhẫn lực, vì người mà tu vô lượng kiếp, lìa hẳn kiêu mạn và mê lầm nên thân Phật rất nghiêm tịnh. Thân Phật trang nghiêm là quả của nhẫn nhục.</p>
 
 ### Đoạn 33/50 · quyển 3 · văn xuôi
 
@@ -463,6 +485,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Tỳ Lâu Bát Xoa Long Vương thừa oai lực của Phật quan sát khắp tất cả long chúng rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0011b29–0011c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Lâu Bát Xoa Long Vương nương oai lực Phật quán sát long chúng rồi nói kệ.</p>
 
 ### Đoạn 34/50 · quyển 3 · văn xuôi
 
@@ -479,6 +502,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Quan sát Như Lai pháp chơn thường<br>Tất cả chúng sanh đều lợi ích<br>Dùng lòng đại từ luôn xót thương<br>Cứu kẻ trôi chìm lo sợ khổ.<br>Tất cả chúng sanh đều sai khác<br>Một chưn lông Phật đủ thị hiện<br>Thần thông biến hóa khắp thế gian<br>Ta Kiệt Long Vương quan sát thấy.<br>Phật dùng thần thông không hạn lượng <em>(… còn 43 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0011c23–0012a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: quán pháp chơn thường của Như Lai làm lợi ích chúng sanh; Phật dùng đại từ thương xót, cứu kẻ trôi chìm lo sợ khổ.</p>
 
 ### Đoạn 36/50 · quyển 3 · văn xuôi
 
@@ -488,6 +512,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Ða Văn Ðại Dạ Xoa Vương thừa oai lực của Phật quan sát khắp tất cả chúng Dạ Xoa rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0012a08–0012a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Lực Hoại Cao Sơn Dạ Xoa Vương được môn giải thoát tùy thuận ức niệm xuất sanh trí lực quang minh của Phật. Rồi Đa Văn Đại Dạ Xoa Vương nương oai lực Phật nói kệ.</p>
 
 ### Đoạn 37/50 · quyển 3 · văn xuôi
 
@@ -504,6 +529,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Chúng sanh tội ác đã quá sâu<br>Trăm ngàn kiếp qua chẳng thấy Phật<br>Trôi chìm sanh tử thọ khổ nhiều<br>Vì cứu chúng sanh Phật xuất thế.<br>Như Lai cứu hộ các thế gian<br>Tất cả chúng sanh hiện trước họ<br>Dứt khổ luân chuyển hết sợ lo<br>Tự Tại Âm Vương đã ngộ nhập.<br>Chúng sanh tạo ác nghiệp, chướng nhiều <em>(… còn 41 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0012b01–0012b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: chúng sanh tội ác quá sâu, trăm ngàn kiếp chẳng thấy Phật, trôi chìm sanh tử chịu nhiều khổ; vì cứu họ mà Phật ra đời.</p>
 
 ### Đoạn 39/50 · quyển 3 · văn xuôi
 
@@ -512,6 +538,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó, Thiện Huệ Ma Hầu La Già Vương thừa oai lực của Phật quan sát khắp tất cả chúng Ma Hầu La Gia rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0012b16–0012b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Huệ Ma Hầu La Già Vương nương oai lực Phật quán sát chúng Ma Hầu La Già rồi nói kệ.</p>
 
 ### Đoạn 40/50 · quyển 3 · kệ tụng, 40 câu
 
@@ -520,6 +547,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Ông xem Như Lai tánh thanh tịnh<br>Phổ hiện oai quang lợi quần phẩm<br>Khai đạo cam lồ khiến thanh lương<br>Các khổ dứt hẳn không còn sót.<br>Tất cả chúng sanh ở biển khổ<br>Các nghiệp hoặc ác tự ràng buộc<br>Ðem pháp tịch tịnh dạy chúng sanh<br>Tịnh Oai Âm Vương khéo rõ biết.<br>Phật trí vô đẳng bất tư nghì <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0012b27–0012c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: hãy xem tánh thanh tịnh của Như Lai, hiện oai quang lợi ích quần sanh, mở đạo cam lồ cho mát mẻ, các khổ dứt hẳn không sót.</p>
 
 ### Đoạn 41/50 · quyển 3 · văn xuôi
 
@@ -531,6 +559,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Duyệt Ý Hống Thinh Vương được giải thoát môn thường nói ra tất cả tiếng duyệt ý khiến người nghe lìa khỏi ưu bố. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0012c09–0012c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Huệ Quang Minh Thiên Khẩn Na La Vương được môn giải thoát sanh khắp công hạnh hỷ lạc; Diệu Hoa Tràng Khẩn Na La Vương được môn khác.</p>
 
 ### Đoạn 42/50 · quyển 3 · văn xuôi
 
@@ -539,6 +568,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó, Thiện Huệ Quang Minh Vương thừa oai lực của Phật quan sát khắp tất cả chúng Khẩn Na La rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0012c22–0013a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Huệ Quang Minh Vương nương oai lực Phật quán sát chúng Khẩn Na La rồi nói kệ.</p>
 
 ### Đoạn 43/50 · quyển 3 · kệ tụng, 40 câu
 
@@ -547,6 +577,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Thế gian tất cả sự an vui<br>Tất cả đều do Phật xuất thế<br>Ðạo Sư lợi ích các chúng sanh<br>Khắp làm chỗ quy y cứu hộ.<br>Xuất sanh tất cả những hỷ lạc<br>Thế gian đều được không cùng tận<br>Hay khiến người thấy chẳng luống qua<br>Diệu Hoa Tràng Vương được tỏ ngộ.<br>Biển công Ðức Phật không cùng tận <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013a05–0013a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: mọi an vui thế gian đều do Phật ra đời; Đạo Sư lợi ích chúng sanh, làm chỗ quy y cứu hộ cho khắp mọi loài.</p>
 
 ### Đoạn 44/50 · quyển 3 · văn xuôi
 
@@ -559,6 +590,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Ðại Hải Xứ Nhiếp Trì Lực Vương được giải thoát môn vào biển công hạnh trí huệ rộng lớn của Phật. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013a16–0013a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đại Tốc Tật Lực Ca Lâu La Vương được môn giải thoát mắt vô ngại vô trước quán khắp chúng sanh giới. Ca Lâu La là chim cánh vàng, có mắt nhìn xa.</p>
 
 ### Đoạn 45/50 · quyển 3 · văn xuôi
 
@@ -575,6 +607,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Phật nhãn rộng lớn không ngằn mé<br>Thấy khắp mười phương các quốc độ<br>Trong đó chúng sanh chẳng thể lường<br>Hiện đại thần thông đều điều phục.<br>Thần thông của Phật sức vô ngại<br>Ngồi khắp mười phương cội bồ đề<br>Thuyết pháp như mây đều khắp đầy<br>Bửu Kế lóng nghe lòng tin thuận.<br>Phật thuở xa xưa tự tại các hạnh <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013b09–0013b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: mắt Phật rộng lớn không bờ, thấy khắp mười phương, chúng sanh trong đó không lường được, Phật hiện đại thần thông điều phục tất cả.</p>
 
 ### Đoạn 47/50 · quyển 3 · văn xuôi
 
@@ -588,6 +621,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Kiên Cố Hạnh Diệu Trang Nghiêm Vương được giải thoát môn khắp họp thiện căn sạch các nhiễm trước chẳng thể phá hoại. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013b20–0013c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Ma Chất Đa A Tu La Vương được môn giải thoát thị hiện vô lượng kiếp; Xảo Huyễn Thuật Vương được môn tiêu diệt khổ của chúng sanh. Ngay loài A Tu La cũng có chỗ chứng.</p>
 
 ### Đoạn 48/50 · quyển 3 · văn xuôi
 
@@ -604,6 +638,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Tất cả mười phương quảng đại chúng<br>Phật thù đặc nhứt trong tất cả<br>Quang minh chiếu khắp đồng hư không<br>Trước các chúng sanh đều khắp hiện.<br>Trăm ngàn muôn kiếp các quốc độ<br>Trong một sát na đều hiện rõ<br>Phóng quang độ người đồng khắp đều<br>Tùy Ma Chất Ða vui khen ngợi.<br>Như Lai cảnh giới không ai bằng <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013c14–0013c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật thù thắng bậc nhất giữa đại chúng mười phương, quang minh chiếu khắp như hư không, hiện ra trước mọi chúng sanh.</p>
 
 ### Đoạn 50/50 · quyển 3 · văn xuôi
 
@@ -612,6 +647,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó, Thị Hiện Cung Ðiện Thần thừa oai lực của Phật quan sát khắp tất cả chúng Chủ Trú Thần rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013c25–0014a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thị Hiện Cung Điện Thần nương oai lực Phật quán sát chúng Chủ Trú Thần rồi nói kệ. Danh sách các vị thần tiếp tục.</p>
 
 <!-- VIETLAI:END -->
 

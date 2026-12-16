@@ -33,6 +33,7 @@ Phần này đi lần lượt qua **toàn bộ 13 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thấy có người đến xin, thịt và tủy nơi thân thể mình, liền hoan hỷ dịu dàng bảo người xin rằng: Thịt và tủy nơi thân tôi đây tùy ý Ngài lấy dùng, như Nhiêu Ích Bồ Tát, Nhứt Thiết Thí Vương Bồ Tát và vô lượng Bồ Tát khác. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0146c11–0147a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? m?u, B? T?t d?ng t?m ??i th?a, t?m thanh t?nh, qu?ng ??i, vui th?ch, hoan h?. S? x? th?n kh?ng ?i k?m kh? n?o m? ?i k?m ni?m vui c?a ng??i th?.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -67,6 +68,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc Bồ Tát đem tim mình cho người xin, thời học tâm bố thí tự tại, tu tâm bố thí tất cả, tập tâm Ðàn Ba la mật, thành tựu tâm Ðàn Ba la mật, học tâm bố thí của tất cả Bồ Tát, tâm vô tận thí xả tất cả, tâm tập quán đều bố thí tất cả, tâm thật hành bố thí gánh vác tất cả của Bồ Tát, tâm chánh niệm tất cả Chư Phật hiện tiền, tâm cúng dường tất cả người đến xin không hề đoạn tuyệt. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0147a15–0147b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? th?t v? t?y, B? T?t h?i h??ng v? c?u nh?t thi?t tr?, mu?n ch?ng sanh ???c th?n v? l??ng thanh t?nh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -101,6 +103,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc bố thí những vật trên đây, thấy người đến xin, lòng Bồ Tát hoan hỷ kính mến, vì cầu đạo Bồ đề, nên đều bố thí đúng theo ý người xin, chẳng hối tiếc, quan sát thân này không bền chắc, tôi nên đem bố thí cho họ để được thân kiên cố. Bồ Tát lại suy nghĩ thân của tôi đây liền sẽ hư rã ai thấy cũng nhàm, sẽ là món ăn của chồn, sói, thân này là vật vô thường rồi cũng phải bỏ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0147b10–0147c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? qu? tim, B? T?t h?i h??ng ?? ch?ng sanh kh?ng nhi?m th? gian v? tr?n ?? t?m Th?p l?c c?a Nh? Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -124,6 +127,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc thấy người đến xin những lóng xương của mình, đại Bồ Tát rất hoan hỷ kính mến họ. Lòng Bồ Tát luôn an lạc thanh tịnh dũng mãnh, vững lòng tin, thêm lòng từ mẫn, lòng vô ngại, bố thí đúng theo chỗ nhu cầu của người xin. Bồ Tát đem thiện căn này hồi hướng như vầy: <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0147c06–0148a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? t?ng ph?, B? T?t h?i h??ng ?? ch?ng sanh th?n t?m thanh t?nh, an tr? trong tr? tu? v? ng?i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -156,6 +160,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thấy có người cầm dao bén xin da nơi thân mình, thời rất hoan hỷ xem như là có trọng ân đối với mình. Bồ Tát liền tiếp rước mời ngồi tòa cao, rồi đem thân dâng nạp cho người xin làm vừa ý họ với lòng kính mến, như Thanh Tịnh Tạng Bồ Tát, Kim Hiếp Lộc Vương Bồ Tát và vô lượng Bồ Tát khác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0148a06–0148a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? x??ng, B? T?t h?i h??ng ?? ch?ng sanh ???c nh?t thi?t tr? b?n v?ng m?i m?i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -174,6 +179,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc bố thí, Bồ Tát hòa nhan vui vẻ, lòng an lành không điên đảo, chẳng cầu tư lợi chẳng chuộng tiếng tăm, an trụ nơi Ðại thừa phát ý quảng đại, lìa bỏ lòng ganh ghét bỏn xẻn và tất cả phiền não, chuyên hướng đến diệu pháp vô thượng của Như Lai. Bồ Tát đem thiện căn này hồi hướng như vầy: <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0148a28–0148b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? da, B? T?t h?i h??ng ?? ch?ng sanh ???c t?t c? c?i Ph?t trang nghi?m thanh t?nh.</p>
 
 ### Đoạn 7/13 · quyển 27 · văn xuôi
 
@@ -185,6 +191,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh đều được móng tướng đồng đỏ như Phật. Nguyện tất cả chúng sanh được móng bóng láng trang nghiêm xinh đẹp chói sáng đệ nhứt. Nguyện tất cả chúng sanh được móng Nhứt thiết trí toàn vẹn tướng đại nhơn, không nhiễm trước thế gian, không gì sánh bằng. Nguyện tất cả chúng sanh được móng diệu trang nghiêm chói sáng tất cả thế gian. Nguyện tất cả chúng sanh được móng bất hoại thanh tịnh không kém khuyết. Nguyện tất cả chúng sanh được móng đủ tướng phương tiện vào tất cả Phật pháp, trí huệ rộng lớn thảy đều thanh tịnh. Nguyện tất cả chúng sanh được móng thiện sanh, đầy đủ nghiệp quả tịnh diệu của Bồ Tát. Nguyện tất cả chúng sanh được móng Nhứt thiết trí đại Ðạo Sư, phóng tạng quang minh vô lượng sắc vi diệu. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0148b17–0148c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? ng?n tay, B? T?t h?i h??ng ?? ch?ng sanh ???c t?m thanh t?nh. Kinh l?n l??t ?i qua t?ng ph?n th?n ?? ch? r? kh?ng c? g? B? T?t gi? l?i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -207,6 +214,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh lìa các hiểm nạn, hưởng thọ sự an vui của Phật. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0148c06–0148c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c?u ph?p t?ng c?a Ph?t h?t l?ng cung k?nh, d? ph?i nh?y v?o h?m l?a s?u ?? ???c nghe ch?nh ph?p c?ng cam l?ng. Ph?p ???c xem tr?ng h?n th?n m?ng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -234,6 +242,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh được vui pháp hỷ dứt hẳn các sự khổ. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0148c28–0149a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi v? ph?p m? ch?u kh?, B? T?t h?i h??ng nguy?n ch?ng sanh l?a h?n kh? n?o b?c b?ch v? th?nh t?u an l?c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -260,6 +269,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh có lòng ham thích pháp lành, luôn vui thích chánh pháp của Phật. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0149a19–0149b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t nguy?n ch?ng sanh th??ng th?ch b? th? m?i th? m?nh c? m? kh?ng h?i ti?c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -282,6 +292,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát làm đại Quốc Vương được tự tại, ban chỉ dụ trừ bỏ nghiệp sát sanh. Cấm dứt sự giết thịt trong toàn thể quốc nội. Những sanh vật không chân, hai chân, bốn chân, nhiều chân, tất cả đều ban cho sự vô úy. Không lòng khi đoạt, rộng tu tất cả hạnh Bồ Tát, nhơn từ che chở mọi loài, chẳng xâm não, phát tâm làm an ổn chúng sanh, lập quán trí rất thích đối với Chư Phật, thường tự an trụ nơi ba Tụ tịnh giới và cũng làm cho chúng sanh an trụ như vậy. Ðại Bồ Tát khiến các chúng sanh trụ nơi Ngũ giới, dứt hẳn nghiệp sát sanh. Ðem thiện căn này hồi hướng như vầy: <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0149b16–0149c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t l?m v? Qu?c V??ng t? t?i, ban ch? d? c?m s?t sanh, d?t vi?c gi?t m? trong c? n??c. Quy?n l?c th? gian ???c d?ng ?? che ch? s? s?ng.</p>
 
 ### Đoạn 12/13 · quyển 27 · văn xuôi
 
@@ -291,6 +302,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Bồ Tát đem thiện căn này hồi hướng như vầy: <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0149c10–0150a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát thấy có chúng sanh vì lòng tàn nhẫn làm tổn hại người và thú vật nên phải chịu thân hình thiếu khuyết. Ngài khởi lòng thương xót, dùng phương tiện cứu giúp và hồi hướng cho họ được thân tướng đầy đủ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -317,6 +329,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Làm cho mọi loài chúng sanh được nghe danh hiệu của Phật mà rời bỏ tất cả ngã mạn hí luận.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0150a13–0150a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y Nh? Lai xu?t th? thuy?t ph?p, B? T?t l?n ti?ng b?o cho t?t c? ch?ng sanh bi?t, khi?n h? ??n g?p Ph?t nghe ph?p.</p>
 
 <!-- VIETLAI:END -->
 

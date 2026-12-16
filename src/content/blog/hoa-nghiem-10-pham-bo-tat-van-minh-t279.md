@@ -163,6 +163,7 @@ Phần này đi lần lượt qua **toàn bộ 21 đoạn kinh** mà bài phụ 
 <p class="viet">Giác Thủ Bồ Tát nói kệ để đáp:<br>Nay ngài hỏi nghĩa này<br>Vì Liễu ngộ quần mông<br>Cứ tánh kia, tôi đáp<br>Xin ngài lóng nghe cho.<br>Các pháp không tác dụng<br>Cũng không có thể tánh<br>Vì thế nên các pháp<br>Ðều chẳng biết được nhau.<br>Ví như nước trong sông<br>Các dòng đua nhau chảy<br>Chúng đều chẳng biết nhau <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0066b08–0066b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Giác Thủ nói kệ đáp câu hỏi của Văn Thù: tôi sẽ đáp theo tánh thật của các pháp để chúng sanh mê được tỏ ngộ. Phẩm Bồ Tát Vấn Minh là chuỗi hỏi đáp giữa Văn Thù và mười vị Bồ Tát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -228,6 +229,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tài Thủ Bồ Tát nói kệ đáp rằng:<br>Ðây là cảnh của bực<br>Ða Văn thích tịch diệt,<br>Nay tôi vì ngài đáp<br>Xin ngài chú ý nghe.<br>Phân biệt quán nội thân<br>Trong đây gì là ta?<br>Nếu hiểu được như vậy<br>Thời biết ta không.<br>Thân này là giả tạo<br>Chỗ trụ không nơi chỗ<br>Người thiệt biết thân này<br>Trong đây không chấp trước. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0066c07–0066c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Tài Thủ đáp: đây là cảnh giới của bậc đa văn ưa tịch diệt; ngài bắt đầu nói về sự phân biệt và quán sát. Mỗi vị Bồ Tát đáp một vấn đề riêng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -292,6 +294,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bửu Thủ Bồ Tát nói kệ đáp rằng:<br>Cứ theo nghiệp đã tạo<br>Sanh quả báu như vậy<br>Ðều không có tác giả<br>Ðây là lời chư Phật.<br>Như mặt gương sáng sạch<br>Tùy theo cảnh đối tượng<br>Hiện bóng sai khác nhau<br>Nghiệp tánh cũng như vậy.<br>Cũng như ruộng gieo giống<br>Chúng đều chẳng biết nhau<br>Tự nhiên mọc lên cây <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067a06–0067a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Bửu Thủ đáp: tùy nghiệp đã tạo mà sanh quả báo, nhưng đều không có tác giả, đó là lời chư Phật; như mặt gương hiện bóng theo vật. Nghiệp quả vận hành mà không có cái ta làm chủ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -357,6 +360,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðức Thủ Bồ Tát nói kệ đáp rằng:<br>Nghĩa của Phật tử hỏi<br>Rất sâu khó rõ được<br>Người trí biết nghĩa này<br>Thường chứa công Ðức Phật.<br>Như đất chỉ một tánh<br>Mọi loài ở riêng chỗ<br>Ðất không nghĩ đồng khác<br>Pháp chư Phật như vậy.<br>Cũng như một đại hải<br>Ngàn vạn lượng sóng trào<br>Nước biển vẫn duy nhứt <em>(… còn 26 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067b11–0067b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Đức Thủ đáp: nghĩa Phật tử hỏi rất sâu khó rõ; người trí biết nghĩa này thì thường chứa công đức Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -400,6 +404,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhưng Ðức Phật đối với họ, tâm Phật thường bình đẳng, không có quan niệm riêng khác?</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067b23–0067c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Câu hỏi nêu sự sai khác của chúng sanh: nhiều loại sắc, thân, căn, nhà, chủ, quyến thuộc, quan chức. Vì sao cùng gặp Phật mà quả báo khác nhau.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -420,6 +425,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mục Thủ Bồ Tát nói kệ đáp rằng:<br>Như tất cả vẫn là một<br>Theo giống mọc mầm khác<br>Ðất không ý thân sơ<br>Phật phước điền cũng vậy.<br>Lại như nước một vị<br>Nhơn đồ đựng có khác<br>Phật phước điền vẫn một<br>Do tâm người thành khác.<br>Như nhà ảo thuật khéo<br>Làm mọi người hoan hỉ<br>Phật phước điền cũng vậy <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067c09–0067c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Mục Thủ đáp: như đất chỉ là một mà theo giống mọc ra mầm khác nhau; đất không có ý thân sơ, ruộng phước của Phật cũng vậy. Sai khác do hạt giống của mỗi người.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -462,6 +468,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Văn Thù Sư Lợi Bồ Tát hỏi Cần Thủ Bồ Tát: "Phật tử! Phật giáo là một, chúng sanh được thấy biết, cớ sao không liền đều dứt trừ tất cả phiền não hệ phược mà được xuất ly? Nhưng nơi chúng sanh, sắc, thọ, tưởng, hành và thức, năm uẩn, dục, sắc, vô sắc, ba cõi, vô minh, tham ái đều không sai khác. Như thế thời Phật giáo, đối với chúng sanh, hoặc có lợi ích, hoặc không có lợi ích?</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067c21–0068a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù hỏi Bồ Tát Cần Thủ: Phật giáo là một, chúng sanh được thấy biết, vì sao không đều liền dứt phiền não. Câu hỏi về sự chênh lệch giữa nghe pháp và giải thoát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -499,6 +506,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cần Thủ Bồ Tát nói kệ đáp rằng:<br>Phật tử khéo lóng nghe<br>Nay tôi cứ thiệt đáp<br>Hoặc có mau giải thoát<br>Hoặc có khó xuất ly.<br>Nếu muốn cầu dứt trừ<br>Vô lượng những lỗi ác<br>Nên ở trong Phật pháp<br>Dũng mãnh thường tinh tấn.<br>Ví như chút ít lửa<br>Ðốt ướt thời chóng tắt<br>Ở nơi trong Phật pháp <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0068a18–0068b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Cần Thủ đáp: có người mau giải thoát, có người khó ra khỏi; nếu muốn ra khỏi thì phải tinh tấn. Pháp như nhau, chỗ khác là sự siêng năng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -549,6 +557,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Pháp Thủ Bồ Tát nói kệ đáp rằng:<br>Phật tử khéo lóng nghe<br>Thật nghĩa ngài đã hỏi<br>Vì chẳng phải đa văn<br>Mà vào được Phật pháp.<br>Như người trôi giữa dòng<br>Sợ chìm mà chết khát<br>Nơi pháp chẳng tu hành<br>Ða văn cũng như vậy.<br>Như trần thiết vật thực<br>Chẳng ăn phải đói<br>Nơi pháp chẳng tu hành <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0068b16–0068c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Pháp Thủ đáp: chẳng phải chỉ nhờ đa văn mà vào được Phật pháp; như người đếm của báu cho người khác mà mình không có phần. Nghe nhiều mà không thực hành thì không được lợi ích.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -615,6 +624,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí Thủ Bồ Tát nói kệ đáp rằng:<br>Phật tử rất hi hữu<br>Biết rõ tâm chúng sanh<br>Xin lóng nghe tôi đáp<br>Những nghĩa ngài đã hỏi.<br>Chư Phật thuở quá khứ<br>Hiện tại và vị lai<br>Không có nói một pháp<br>Mà chứng được đạo quả.<br>Phật biết tâm chúng sanh<br>Tánh phận đều chẳng đồng<br>Tùy chỗ họ đáng thọ <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0068c14–0068c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Trí Thủ đáp: Phật tử rất hy hữu, biết rõ tâm chúng sanh; ngài bắt đầu nói về pháp tu của chư Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -657,6 +667,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Không có vị nào chẳng đủ tất cả Phật pháp mà được thành vô thượng bồ đề?</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0068c29–0069a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Câu hỏi: có vị Phật nào không đủ tất cả Phật pháp mà thành vô thượng bồ đề chăng.</p>
 
 ### Đoạn 19/21 · quyển 13 · kệ tụng, 41 câu
 
@@ -665,6 +676,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hiền Thủ Bồ Tát nói kệ đáp rằng:<br>Thưa ngài! Pháp thường vậy<br>Pháp Vương pháp duy nhất<br>Tất cả chư Như Lai<br>Một đạo mà giải thoát.<br>Thân của tất cả Phật chỉ là một pháp thân<br>Nhứt tâ, nhứt trí huệ<br>Lực vô úy cũng vậy.<br>Như trước đến bồ đề<br>Bao nhiêu tâm hồi hướng<br>Ðược cõi nước như vậy <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069a11–0069a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Hiền Thủ đáp: pháp thường như vậy, Pháp Vương chỉ có một pháp, chư Như Lai đều do một đạo mà giải thoát. Đạo của chư Phật là một.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -707,6 +719,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những gì là cảnh giới của Phật ? Những gì là nhơn của cảnh giới Phật? Những gì là sự nhập vào của cảnh giới Phật? Những gì là trí của cảnh giới Phật? Những gì là pháp của cảnh giới Phật? Những gì là ngôn thuyết của cảnh giới Phật? những gì là sự hiểu biết của cảnh giới Phật? Những gì là sự chứng của cảnh giới Phật? Những gì là sự hiện ở của cảnh giới Phật? Những gì là sự rộng lớn của cảnh giới Phật?</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069a26–0069b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Câu hỏi sau cùng gửi đến Văn Thù: cảnh giới Phật là gì, nhân của cảnh giới Phật là gì, nhập vào cảnh giới Phật thế nào, trí của cảnh giới Phật là gì.</p>
 
 ### Đoạn 21/21 · quyển 13 · kệ tụng, 12 câu
 
@@ -715,6 +728,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Văn Thù Sư Lợi Bồ Tát nói kệ đáp rằng:<br>Như Lai cảnh giới sâu<br>Lượng đó khắp hư không<br>Tất cả chúng sanh vào<br>Mà thật không chỗ nhập.<br>Như Lai cảnh giới sâu<br>Bao nhiêu nhơn thắng diệu<br>Ức kiếp thường tuyên nói<br>Cũng lại chẳng thể hết.<br>Tùy tâm trí huệ mình<br>Khuyến tấn đều khiến lợi. <em>(… còn 1 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069b11–0069b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù đáp: cảnh giới Như Lai sâu, lượng khắp hư không; chúng sanh vào đó mà thật không có chỗ vào. Cảnh giới Phật không thể định vị bằng trong ngoài.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

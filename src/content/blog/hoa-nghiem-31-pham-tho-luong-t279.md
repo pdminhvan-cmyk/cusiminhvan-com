@@ -62,6 +62,7 @@ Phần này đi lần lượt qua **toàn bộ 1 đoạn kinh** mà bài phụ t
 <p class="viet">Ðức Thế Tôn vì Tâm Vương Bồ Tát mà nói kệ rằng:<br>Bất khả ngôn thuyết bất khả thuyết<br>Sung mãn tất cả bất khả thuyết<br>Trong những kiếp bất khả ngôn thuyết<br>Nói bất khả thuyết chẳng hết được.<br>Bất khả ngôn thuyết các cõi Phật<br>Thảy đều nghiền nát làm vi trần<br>Trong một trần, bất khả thuyết cõi <em>(… còn 484 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0241a16–0241b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Th? T?n n?i k? cho T?m V??ng B? T?t v? c?nh gi?i b?t kh? thuy?t. Ph?m Th? L??ng ti?p theo n?i th?i gian c?c c?i Ph?t: m?t ki?p ? c?i n?y ch? l? m?t ng?y ??m ? c?i k? ti?p, n?i m?i ??n c?i c?a Hi?n Th?ng Nh? Lai, n?i Ph? Hi?n v? ch? B? T?t ??y kh?p.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -89,6 +89,7 @@ Phần này đi lần lượt qua **toàn bộ 6 đoạn kinh** mà bài phụ t
 <p class="viet">Ví như chơn kim, bởi có diệu sắc mà được tên, trọn không lúc nào rời những thiện nghiệp. <em>(… còn 20 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0227c17–0228b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t si?ng tu, tr? n?i t?m quy?t ??nh, t?m kh?ng ??i kh?c; suy ngh?, h?nh ??ng v? r?t r?o ??u nh? v?y.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -134,6 +135,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những là được các tướng hảo trang nghiêm đồng với chư Phật. Hay phóng đại quang minh thanh tịnh đồng với chư Phật. Thần thông biến hóa điều phục chúng sanh đồng với chư Phật. Sắc thân vô biên, thanh âm thanh tịnh đồng với chư Phật. Tùy chúng sanh nghiệp mà hiện tịnh cõi Phật đồng với chư Phật. Bao ngôn ngữ của tất cả chúng sanh đều có thể nhiếp trì chẳng quên chẳng mất đồng với chư Phật. Biện tài vô tận tùy tâm chúng sanh mà chuyển pháp luân cho họ sanh trí huệ đồng với chư Phật. Đại sư tử hống không khiếp sợ, dùng vô lượng pháp khai ngộ chúng sanh đồng với chư Phật. Trong khoảng một niệm dùng đại thần thông vào khắp tam thế đồng với chư Phật. Hay khắp khai thị cho tất cả chúng sanh: chư Phật trang nghiêm, chư Phật oai lực, chư Phật cảnh giới đồng với chư Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0228b08–0228b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tr? tam mu?i n?y, B? T?t ???c m??i ph?p ??ng v?i ch? Ph?t ba ??i, nh? t??ng h?o trang nghi?m ??ng v?i ch? Ph?t.</p>
 
 ### Đoạn 3/6 · quyển 43 · văn xuôi
 
@@ -142,6 +144,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Phổ Nhãn Bồ Tát bạch Phổ Hiền Bồ Tát rằng: "Thưa Phật tử! Đại Bồ Tát nầy được pháp như vậy đồng với chư Phật, sao lại chẳng gọi là Phật? ". Cớ sao chẳng gọi là thập lực? Cớ sao chẳng gọi là mhứt thiết trí Cớ sao chẳng gọi là bực chứng bồ đề trong tất cả pháp. Cớ sao chẳng được gọi là phổ nhãn? Cớ sao chẳng gọi là bực thấy vô ngại trong tất cả cảnh? Cớ sao chẳng gọi là giác tất cả pháp? Cớ sao chẳng gọi là bực cùng tam thế chư Phật ở một chỗ? Cớ sao chẳng gọi là bực trụ thiệt tế? Cớ sao tu hạnh nguyện Phổ Hiền vẫn chưa thôi nghỉ? Cớ sao chẳng có thể rốt ráo pháp giới bỏ đạo Bồ Tát?" <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0228b21–0228c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Nh?n B? T?t h?i Ph? Hi?n B? T?t: B? T?t ???c ph?p ??ng v?i ch? Ph?t nh? v?y, sao kh?ng g?i l? Ph?t? Ph? Hi?n gi?i th?ch B? T?t tuy ??ng ph?p m? v?n kh?ng b? h?nh B? T?t.</p>
 
 ### Đoạn 4/6 · quyển 43 · văn xuôi
 
@@ -150,6 +153,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ví như Y La Bát Na tượng vương ở núi Kim Hiếp trong hang thất bửu. Chư vị hang đó đều dùng thất bửu làm lan can. Cây đa la báu thành hàng ngay thẳng. Mành lưới chơn kim giăng che trên đó. Thân voi trắng sạch dường như ngọc kha tuyết. Trên dựng tràng vàng, anh lạc bằng vàng, lưới báu tùm vòi, linh báu thòng xuống, bảy chi thành tựu, đủ sáu ngà, đoan chánh toàn vẹn, ai thấy cũng mến thích, tâm tánh đều thiện không hề hung trái. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0228c27–0229b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Hi?n d?ng v? d? Y La B?t Na t??ng v??ng ? hang th?t b?o n?i Kim Hi?p, khi ??n cung tr?i th? bi?n h?a v? s? th?n ??u m? b?n th?n kh?ng ??i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -191,6 +195,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tại sao vậy? Vì muốn dùng thần lực tự tại Phổ Hiền điều phục tất cả chúng sanh. Và làm cho bất khả thuyết bất khả thuyết chúng sanh được thanh tịnh. Vì làm cho họ dứt hẳn vòng sanh tử. Vì nghiêm tịnh các thế giới rộng lớn. Vì thường thấy tất cả Phật. Vì thâm nhập tất cả Phật pháp. Vì ghi nhớ tam thế Phật chủng. Vì ghi nhớ chánh pháp và pháp thân của tất cả Phật mười phương. Vì tu khắp tất cả bồ tát hạnh khiến viên mãn. Vì nhập hàng Phổ Hiền tự tại có thể chứng nhứt thiết trí. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0229b15–0229c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c?ng v?y, b?n th?n kh?ng m?t, do s?c h?nh nguy?n m? bi?n hi?n kh?p n?i. V? mu?n d?ng th?n l?c gi?o h?a ch?ng sanh n?n kh?ng b? h?nh B? T?t.</p>
 
 ### Đoạn 6/6 · quyển 43 · văn xuôi
 
@@ -200,6 +205,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0229c08–0229c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??y l? m??i m?n ??i tam mu?i trong h?nh Ph? Hi?n m? B? T?t an tr?. Ph?m Th?p ??nh kh?p l?i t?i ??y.</p>
 
 <!-- VIETLAI:END -->
 

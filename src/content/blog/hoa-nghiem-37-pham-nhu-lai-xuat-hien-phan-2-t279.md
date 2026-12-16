@@ -135,6 +135,7 @@ Phần này đi lần lượt qua **toàn bộ 24 đoạn kinh** mà bài phụ 
 <p class="viet">Phổ Hiền đại Bồ Tát muốn rõ lại nghĩa này mà nói kệ rằng:<br>Ðại Thiên thế giới lúc sắp hoại<br>Do phước chúng sanh có tiếng bảo<br>Tứ thiền tịch tịnh không sự khổ<br>Khiến ai được nghe đều ly dục.<br>Thập Lực Thế Tôn cũng như vậy<br>Phát diệu âm thanh khắp pháp giới<br>Vì nói các hạnh khổ vô thường <em>(… còn 77 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0271a14–0271a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i ??i thi?n th? gi?i l?c s?p ho?i, do ph??c ch?ng sanh m? v?n c? ti?ng b?o tr??c. Ti?p ?? Ph? Hi?n n?i v? t?m v? tr? c?a Nh? Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -180,6 +181,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như Lai trí huệ cũng như vậy, hằng xuất sanh tất cả trí huệ thế gian và xuất thế gian, mà Như Lai trí huệ không tăng không giảm. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0271a25–0271b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tr? Nh? Lai l? ch? n??ng c?a m?i tr? th? gian v? xu?t th? gian, m? ch?nh tr? Nh? Lai kh?ng n??ng v?o ??u.</p>
 
 ### Đoạn 6/24 · quyển 51 · văn xuôi
 
@@ -190,6 +192,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Biển đại trí huệ của Ðức Như Lai Ðẳng Chánh Giác cũng như vậy, trong đó có bốn đại trí bửu châu đầy đủ vô lượng phước trí công đức. Do đây có thể sanh tất cả trí huệ của chúng sanh, của Thanh Văn, Ðộc Giác, bực hữu học, vô học và trí huệ của chư Bồ Tát. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0271b12–0271c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh nêu bốn viên ngọc báu trong biển như Tích Tập Bảo, Vô Tận Tạng, Viễn Ly Xí Nhiên, dùng làm ví dụ cho các trí của Như Lai.</p>
 
 ### Đoạn 7/24 · quyển 51 · văn xuôi
 
@@ -200,6 +203,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu trong đại hải không có bốn đại bửu này thời nước sẽ ngập tràn từ bốn châu thiên hạ lên đến Hữu Ðảnh. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0271c01–0271c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bi?n l?n c? b?n b?u s?ng ch?i t?nh r?t n?ng ? ??y, h?t n??c ?? bi?n kh?ng tr?n. Tr? Nh? Lai c?ng v?y, ti?u dung d?ng phi?n n?o.</p>
 
 ### Đoạn 8/24 · quyển 51 · văn xuôi
 
@@ -210,6 +214,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như Lai trí huệ cũng như vậy. Hoặn Thanh Văn trí, hoặc Ðộc Giác trí, hoặc Bồ Tát trí, hoặc hữu vi hạnh trí, hoặc vô vi hạnh trí, tất cả đều nương Như Lai trí mà khởi mà trụ. Vì trí huệ của Như Lai khắp tất cả. Dầu dung khắp tất cả vô lượng trí huệ, mà Như Lai trí huệ vẫn không phân biệt. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0271c29–0272a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??y l? t??ng th? n?m c?a t?m Nh? Lai. V? d? ti?p theo ?i t? th?y t? l?n ??n c?i tr?i.</p>
 
 ### Đoạn 9/24 · quyển 51 · văn xuôi
 
@@ -218,6 +223,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nữa, chư Phật tử! Như đảnh núi Tuyết có cây Dược Vương tên là Vô Tận Căn. Rễ cây Dược Vương này mọc từ thủy luân tế suốt thấu kim cang địa sâu mười sáu vạn tám ngàn do tuần. Lúc cây Dược Vương này mọc rễ thời tất cả ở Diêm Phù Ðề mọc rễ, lúc thân cây Dược Vương mọc lên thời tất cả thân cây ở Diêm Phù Ðề mọc lên, nhánh lá bông trái cũng như vậy. Cây Dược Vương này, gốc hay sanh cây, cây hay sanh gốc rễ. Gốc rễ không cùng tận nên gọi là Vô Tận Căn. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0272a09–0272b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tr?n ??nh n?i Tuy?t c? c?y D??c V??ng t?n V? T?n C?n, r? m?c t? t?n ??y. Tr? Nh? Lai nh? c?y ?y, l?m sanh tr??ng c?n l?nh c?a m?i ch?ng sanh.</p>
 
 ### Đoạn 10/24 · quyển 51 · văn xuôi
 
@@ -227,6 +233,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nữa, chư Phật tử! Ví như Ðại Thiên thế giới, lúc kiếp hỏa khởi đốt cháy tất cả cây cỏ lùm rừng, nhẫn đến núi Thiết Vi, núi Ðại Thiết Vi đều cháy không thừa sót. Giả sử có người cầm cỏ khô ném vào trong lửa đó tất là phải cháy hết. Nhưng cũng cho là cỏ đó được chẳng cháy. Chớ còn không thể nói rằng trí huệ của Ðức Như Lai phân biệt không biết hết tam thế tất cả chúng sanh, tất cả quốc độ, tất cả kiếp số, tất cả các pháp. Vì trí huệ Như Lai bình đẳng thấu rõ tất cả. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0272b12–0272c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??y l? t??ng th? b?y c?a t?m Nh? Lai, ti?p theo l? v? d? v? ??i thi?n th? gi?i.</p>
 
 ### Đoạn 11/24 · quyển 51 · văn xuôi
 
@@ -236,6 +243,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như có quyển sách lớn bằng Ðại Thiên thế giới biên chép hết cả những sự trong Ðại Thiên thế giới. Những là biên chép hết những sự trong Ðại Thiết Vi Sơn thời lượng bằng núi Ðại Thiết Vi, biên chép những sự trong đại địa thời lượng bằng đại địa, biên chép những sự trong Trung Thiên thế giới thời lượng bằng Trung Thiên thế giới, biên chép những sự trong Tiểu Thiên thế giới thời lượng bằng Tiểu Thiên thế giới. Như vậy nhẫn đến biên chép những sự trong bốn châu thiên hạ, trong đại hải, trong Tu Di Sơn, trong cung điện của Ðịa Cư Thiên, của Không Cư Thiên, của Sắc Giới Thiên, của Vô Sắc Giới Thiên, biên chép mỗi xứ thời lượng của sách cũng bằng như vậy. Quyển sách lớn này dầu lượng bằng Ðại Thiên thế giới mà toàn ở tại trong một vi trần. Như một vi trần, tất cả vi trần cũng đều như vậy. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0272c04–0273a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tr? tu? Nh? Lai kh?ng ch? n?o kh?ng ??n, v? kh?ng m?t ch?ng sanh n?o kh?ng ?? tr? tu? Nh? Lai, ch? do v?ng t??ng ch?p tr??c m? kh?ng ch?ng ???c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -255,6 +263,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phổ Hiền đại Bồ Tát muốn nói rõ lại nghĩa này mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0273a04–0273a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??y l? t??ng th? m??i c?a t?m Nh? Lai. ??i B? T?t ph?i d?ng v? l??ng tr? ?? bi?t t?m Nh? Lai.</p>
 
 ### Đoạn 13/24 · quyển 51 · văn xuôi
 
@@ -279,6 +288,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Muốn biết tâm chư Phật<br>Nên quán trí huệ Phật<br>Phật trí không chỗ nương<br>Như hư không vô y<br>Chúng sanh mọi điều vui<br>Và những trí phương tiện<br>Ðều nương Phật trí huệ<br>Phật trí không y chỉ<br>Thanh Văn và Ðộc Giác<br>Cùng chư Phật giải thoát<br>Ðều nương nơi pháp giới<br>Pháp giới không tăng giảm <em>(… còn 87 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0273b19–0273c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i mu?n bi?t t?m ch? Ph?t th? n?n qu?n tr? tu? Ph?t; tr? Ph?t kh?ng ch? n??ng nh? h? kh?ng.</p>
 
 ### Đoạn 16/24 · quyển 52 · văn xuôi
 
@@ -288,6 +298,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong đại hải lại có Thập Quang Minh Long Vương mưa nước nhiều gấp bội nước sông. Lại có Bá Quang Minh Long Vương mưa nước nhiều gấp bội nước mưa trên. Lại có Ðại Trang Nghiêm Long Vương, Ma Na Tư Long Vương, Lôi Chấn long Vương, Nan Ðà Long Vương, Bạt Nan Ðà Long Vương, Vô Lượng Quang Minh Long Vương, Liên Chú Bất Ðoạn Long Vương, Ðại Thắng Long Vương, Ðại Phấn Tấn Long Vương, có tám mươi ức đại Long Vương như vậy đều làm mưa xuống đại hải và đều tuần tự nhiều gấp bội. Thái Tử của Ta Kiệt La Long Vương tên là Diêm Phù Tràng mưa xuống đại hải lại hơn gấp bội Long Vương trên. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0273c25–0274a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> V? d? c?c s?ng ch?y v?o ??i h?i t? b?n ch?u: Nam Di?m Ph? ?? c? hai ng?n n?m tr?m s?ng, T?y C?u Gia Ni c? n?m ng?n s?ng. Bi?n kh?ng t?ng gi?m, c?ng nh? c?nh gi?i Nh? Lai.</p>
 
 ### Đoạn 17/24 · quyển 52 · văn xuôi
 
@@ -299,6 +310,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát vì nhập vô lượng trí huệ lợi ích tất cả chúng sanh, ở nơi cảnh giới của Ðức Như Lai Ðẳng Chánh Giác phải biết như vậy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0274a22–0274b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kho b?u c?a Nh? Lai v? l??ng v? h?t gi?ng Tam B?o v? c?c ph?p B? ?? ph?n kh?ng ?o?n d?t.</p>
 
 ### Đoạn 18/24 · quyển 52 · kệ tụng, 25 câu
 
@@ -307,6 +319,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phổ Hiền đại Bồ Tát muốn rõ lại nghĩa này mà nói kệ rằng:<br>Như tâm cảnh giới vô biên lượng<br>Chư Phật cảnh giới cũng như vậy<br>Như tâm cảnh giới từ ý sanh<br>Phật cảnh như vậy phải quán sát<br>Như Long chẳng rời khỏi cung điện<br>Do tâm oai lực tuôn mưa lớn<br>Nước mưa dầu không chỗ đến đi <em>(… còn 17 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0274b05–0274b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i c?nh gi?i t?m v? bi?n l??ng th? c?nh gi?i ch? Ph?t c?ng v? bi?n. Ti?p theo l? ph?n h?nh c?a Nh? Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -350,6 +363,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðức Như Lai Ðẳng Chánh Giác trụ hạnh vô ngại, không có chỗ trụ mà hay khắp vì tất cả chúng sanh thị hiện công hạnh. Làm cho họ thấy rồi được vượt hơn tất cả đạo chướng ngại. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0274b16–0274c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? chim bay trong h? kh?ng tr?m n?m, ch? ?? bay v? ch?a bay ??u kh?ng ?o ???c. H?nh c?a Nh? Lai c?ng kh?ng th? l??ng.</p>
 
 ### Đoạn 20/24 · quyển 52 · kệ tụng, 23 câu
 
@@ -358,6 +372,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phổ Hiền đại Bồ Tát muốn rõ lại nghĩa này mà nói kệ rằng:<br>Ví như chơn như chẳng sanh diệt<br>Không có nơi chỗ không thể thấy<br>Bực Ðại Nhiêu Ích, hạnh như vậy<br>Vượt hơn tam thế chẳng lường được<br>Pháp giới: chẳng giới, chẳng không giới<br>Chẳng phải hữu lượng chẳng vô lượng<br>Ðấng Ðại Công Ðức hạnh cũng vậy <em>(… còn 15 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0274c16–0274c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i h?nh Nh? Lai nh? ch?n nh? kh?ng sanh di?t, kh?ng c? n?i ch?n. Ti?p theo l? ph?n th?nh ch?nh gi?c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -392,6 +407,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Phật Bồ Ðề; tất cả văn tự chẳng tuyên được, tất cả âm thanh chẳng đến được, tất cả ngôn ngữ chẳng nói được, chỉ tùy chỗ sở nghi mà phương tiện khai thị. <em>(… còn 15 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0274c28–0275b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như đại hải in hiện hình tượng sắc thân của chúng sanh khắp bốn châu thiên hạ, bồ đề của Như Lai cũng in hiện khắp tâm niệm, căn tánh của tất cả chúng sanh mà không có gì để hiện.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -433,6 +449,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phổ Hiền đại Bồ Tát muốn rõ lại nghĩa này mà nói kệ rằng:<br>Chánh Giác biết rõ tất cả pháp<br>Không hai lìa hai đều bình đẳng<br>Tự tánh thanh tịnh như hư không<br>Ngã cùng phi ngã chẳng phân biệt<br>Như biển ấn hiện thân chúng sanh<br>Do đây gọi biển là đại hải<br>Bồ Ðề ấn khắp các tâm hành <em>(… còn 18 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0275b29–0275c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i Ch?nh Gi?c bi?t r? t?t c? ph?p, kh?ng hai, l?a hai. Ti?p theo l? ph?n chuy?n ph?p lu?n.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -469,6 +486,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát phải biết như vầy: Ðức Như Lai dùng sức tâm tự tại không khởi không chuyển mà chuyển pháp luân, vì biết tất cả pháp thường không khởi. Dùng ba thứ chuyển dứt chỗ đáng dứt mà chuyển pháp luân, vì biết tất cả pháp lìa biên kiến. Lìa dục tế phi tế mà chuyển pháp luân. Vì nhập tất cả pháp hư không tế. Không có ngôn thuyết mà chuyển pháp luân, vì biết tất cả pháp chẳng thể nói. Rốt ráo tịch diệt mà chuyển pháp luân, vì biết tất cả pháp là tánh Niết Bàn. Dùng tất cả văn tự, tất cả ngữ ngôn mà chuyển pháp luân, vì âm thanh của Như Lai không chỗ nào chẳng đến. Biết tiếng như vang mà chuyển pháp luân, vì rõ tánh chơn thiệt của các pháp. Trong một âm thanh phát ra tất cả âm thanh mà chuyển pháp luân, vì rốt ráo không chủ. Không sót không hết mà chuyển pháp luân, vì trong ngoài không nhiễm trước. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0275c11–0276a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? Lai d?ng s?c t?m t? t?i, kh?ng kh?i kh?ng chuy?n m? chuy?n ph?p lu?n, v? bi?t t?t c? ph?p v?n kh?ng kh?i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -492,6 +510,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Người biết được Ðức Như Lai chuyển pháp luân như vậy, phải biết người này đã tùy thuận tất cả Phật pháp. Không biết như vậy thời chẳng phải là tùy thuận. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0276a06–0276a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? Lai c? tam mu?i t?n C?u C?nh V? Ng?i V? ?y; nh?p tam mu?i r?i, m?i th?n ph?n ??u ph?ng quang v? thuy?t ph?p.</p>
 
 <!-- VIETLAI:END -->
 

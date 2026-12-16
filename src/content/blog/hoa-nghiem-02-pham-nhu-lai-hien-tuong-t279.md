@@ -132,6 +132,7 @@ Phần này đi lần lượt qua **toàn bộ 39 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc bấy giờ, chư Bồ Tát và tất cả Thế Gian Chủ nghĩ rằng: "Thế nào là địa vị của chư Phật? Thế nào là cảnh giới của chư Phật? Thế nào là chư Phật gia trì? Thế nào là chỗ làm của chư Phật? Thế nào là lực của chư Phật? Thế nào là vô sở úy của chư Phật? Thế nào là tam muội của chư Phật? Thế nào là thần thông của chư Phật? Thế nào là chư Phật tự tại? Thế nào là chư Phật không ai nhiếp thủ được? Thế nào là mắt của chư Phật? Thế nào là tai của chư Phật? Thế nào là mũi của chư Phật? Thế nào là lưỡi của chư Phật? Thế nào là thân của chư Phật? Thế nào là ý của chư Phật? Thế nào là thân quang của chư Phật? Thế nào là quang minh của chư Phật? Thế nào là tiếng của chư Phật? Thế nào là trí của chư Phật? Mong Ðức Thế Tôn xót thương chúng tôi mà khai diễn cho. Lại thập phương chư Phật đều vì chư Bồ Tát mà diễn thuyết thế giới hải, chúng sanh hải, pháp giới an lập hải, Phật hải, Phật ba la mật hải, Phật giải thoát hải, Phật biến hóa hải, Phật diễn thuyết hải, Phật danh hiệu hải, Phật thọ lượng hải, và diễn nói Bồ Tát thệ nguyện hải, Bồ Tát phát thu hải, Bồ Tát trợ đạo hải, Bồ Tát thừa hải, Bồ Tát hạnh hải, Bồ Tát xuất ly hải, Bồ Tát thần thông hải, Bồ Tát ba la mật hải, Bồ Tát địa hải, Bồ Tát trí hải. Mong Ðức Thế Tôn cũng vì chúng tôi mà diễn thuyết như vậy". Lúc đó, do thần lực của chư Bồ Tát, nơi trong tất cả lùm mây đồ cúng dường tự nhiên vang ra tiếng nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0026a16–0026b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mở đầu phẩm Như Lai Hiện Tướng, chư Bồ Tát và các Thế Gian Chủ thầm nghĩ, mong được Phật khai thị về các địa, cảnh giới, công đức của chư Phật. Pháp hội bắt đầu từ những câu hỏi trong tâm đại chúng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -174,6 +175,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vô lượng kiếp tu hành viên mãn<br>Dưới cội bồ đề thành chánh giác<br>Vì độ chúng sanh khắp hiện thân<br>Như mây đầy khắp vị lai tế.<br>Chúng sanh có nghi đều khiến dứt<br>Tin hiểu rộng lớn đều khiến phát<br>Vô biên khổ não đều khiến trừ<br>An lạc của Phật đều khiến chứng.<br>Vô số Bồ Tát đồng sát trần <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0026b18–0026b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: vô lượng kiếp tu hành viên mãn, dưới cội bồ đề thành chánh giác; vì độ chúng sanh mà hiện thân khắp nơi, như mây phủ đến tận vị lai.</p>
 
 ### Đoạn 4/39 · quyển 6 · văn xuôi
 
@@ -182,6 +184,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc bấy giờ Ðức Thế Tôn biết tâm niệm của chư Bồ Tát liền từ trên mặt, trong răng phóng ra vi trần số quang minh. Những là quang minh bửu hoa khắp soi sáng, những quang minh các thứ tiếng trang nghiêm pháp giới, những quang minh giăng bủa mây vi diệu, những quang minh thập phương chư Phật ngồi đạo tràng hiện thần biến, những quang minh mây lọng báu, những quang minh đầy khắp pháp giới vô ngại, những quang minh trang nghiêm khắp soi tất cả cõi Phật, những quang minh kiến lập bửu tràng kim cang thanh tịnh, những quang minh khắp trang nghiêm chúng hội đạo tràng Bồ Tát, những quang minh diệu âm xưng dương tất cả danh hiệu chư Phật. Phật phóng ra vi trần số quang minh như vậy. Mỗi quang minh này lại có vi trần số quang minh làm quyến thuộc. Tất cả quang minh đủ màu báu đẹp, chiếu khắp mười phương đều một ức Phật sát vi trần số thế giới. Chúng Bồ Tát trong những thế giới đó từ nơi quang minh đều được thấy Hoa Tạng thế giới trang nghiêm này. Do thần lực của Phật, quang minh đó ở trước tất cả chúng hội Bồ Tát xướng kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0026b29–0026c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Biết tâm niệm của chư Bồ Tát, Thế Tôn từ trong răng nơi mặt phóng ra vô số quang minh. Phật trả lời câu hỏi thầm bằng ánh sáng trước khi có lời.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -222,6 +225,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong vô lượng kiếp chỗ tu hành<br>Cúng dường thập phương vô lượng Phật<br>Hóa độ tất cả loài chúng sanh<br>Nay thành đấng Thế Tôn Diệu Giác.<br>Trong chân lông Phật tuôn mây báu<br>Quang minh chiếu khắp mười phương cõi<br>Người đáng được độ đều thấy hiểu<br>Khiến đến bồ đề không chướng ngại. <em>(… còn 34 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0027a06–0027a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: trong vô lượng kiếp tu hành, cúng dường vô lượng Phật mười phương, hóa độ mọi loài chúng sanh, nay thành đấng Thế Tôn. Kệ nói nhân tu và quả thành của Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -246,6 +250,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương nam của Hoa Tạng thế giới hải này có thế giới tên Nhứt Thiết Bửu Nguyệt Quang Minh Trang Nghiêm Tạng. Trong thế giới chủng này có quốc độ tên Vô Biên Quang Viên Mãn Trang Nghiêm. Phật hiệu Phổ Trí Quang Minh Ðức Tu Di Vương. Trong đại chúng của Như Lai đó có Ðại Bồ Tát tên Phổ Chiếu Pháp Hải Huệ cùng vi trần số Bồ Tát đồng đến chỗ Phật, đều hiện mười thứ mây báu ma ni châu vương trang nghiêm sáng chói đầy khắp hư không mà chẳng tan mất. Lại hiện mười thứ mây ma ni bửu châu hiện ra đồ trang nghiêm. Lại hiện mười thứ mây ma ni bửu châu xưng dương hồng danh của Phật. Lại hiện mười thứ mây ma ni bửu châu nói tất cả Phật pháp. Lại hiện mười thứ mây ma ni bửu châu những cây đẹp trang nghiêm đạo tràng. Lại hiện mười thứ mây ma ni bửu châu hiện các Hóa Phật. Lại hiện mười thứ mây ma ni bửu châu khắp hiện hình tượng trang nghiêm của tất cả đạo tràng. Lại hiện mười thứ mây ma ni bửu châu nói cảnh giới của chư Phật. Lại hiện mười thứ mây hình tượng vô số cung điện bất tư nghì. Lại hiện mười thứ mây khắp hiện thân tượng của tam thế Phật. Hiện vô số mây ma ni châu vương như vậy đầy khắp hư không mà chẳng tan mất. Chư Bồ Tát này hướng Phật kính lễ cúng dường rồi ở phương nam hóa làm vi trần số tòa sư tử đế thanh bửu diêm phù đàn Kim liên hoa tạng, đồng ngồi kiết già trên bửu tòa ấy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0027a20–0027b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương nam của biển thế giới Hoa Tạng có thế giới Nhứt Thiết Bửu Nguyệt Quang Minh Trang Nghiêm Tạng; từ đó có Bồ Tát và đại chúng đến dự hội. Kinh lần lượt kể các phương.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -272,6 +277,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương tây của Hoa Tạng thế giới hải này có thế giới hải tên Khả Ái Nhạo Bửu Quang Minh. Trong thế giới chủng đó quốc độ tên Xuất Sanh Thượng Diệu Tư Thân Cụ. Phật hiệu Hương Diệm Công Ðức Bửu Trang Nghiêm. Trong đại chúng của Như Lai đó có Ðại Bồ Tát tên Nguyệt Quang Hương Diệm Phổ Trang Nghiêm cùng vi trần số Bồ Tát đồng đến chỗ Phật, đều hiện mười thứ mây lầu các châu bảo tốt đẹp thơm sáng, khắp hư không chẳng tan mất. Lại hiện mười thứ mây lầu các vô biên sắc tướng. Lại hiện mười thứ mây lầu các đèn báu sáng chói. Lại hiện mười thứ mây lầu các chơn châu. Lại hiện mười thứ mây lầu các hoa báu. Lại hiện mười thứ mây lầu các chuỗi ngọc báu trang nghiêm. Lại hiện mười thứ mây lầu các trang nghiêm sáng chói hiện khắp mười phương. Lại hiện mười thứ mây lầu các những bột báu xen lẫn trang nghiêm. Lại hiện mười thứ mây lầu các những châu báu cùng khắp mười phương. Lại hiện mười thứ mây lầu các cửa đẹp lưới báu. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0027b10–0027b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương tây có biển thế giới Khả Ái Nhạo Bửu Quang Minh; Bồ Tát và đại chúng ở đó cũng đến.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -296,6 +302,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương bắc của Hoa Tạng thế giới hải này, có thế giới hải tên Tỳ Lưu Ly Liên Hoa Quang Viên Mãn Tạng. Trong thế giới chủng đó có quốc độ tên Ưu Bát La Hoa Trang Nghiêm. Phật hiệu Phổ Trí Tràng Âm Vương. Trong đại chúng của Như Lai đó có Ðại Bồ Tát Sư Tử Phấn Tấn Quang Minh cùng vi trần số Bồ Tát đồng đến chỗ Phật. Chư Bồ Tát này đều hiện mười thứ mây những cây đẹp ma ni thơm tho khắp hư không, chẳng tan mất. Lại hiện mười thứ mây những cây trang nghiêm hóa hiện vô biên sắc tướng. Lại hiện mười thứ mây những cây trang nghiêm hoa đẹp. Lại hiện mười thứ mây cây trang nghiêm ánh sáng báu. Lại hiện mười thứ mây những cây trang nghiêm hóa hiện thân Bồ Tát. Lại hiện mười thứ mây những cây trang nghiêm hiển hiện chỗ đạo tràng bất tư nghì thuở trước. Lại hiện mười thứ mây cây báu y phục sáng như mặt trời. Lại hiện mười thứ mây cây phát ra tất cả âm thanh vừa ý. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0027b26–0027c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương bắc có biển thế giới Tỳ Lưu Ly Liên Hoa Quang Viên Mãn Tạng; đại chúng phương bắc cũng về.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -336,6 +343,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương đông nam của Hoa Tạng thế giới hải này, có thế giới hải tên Kim Trang Nghiêm Lưu Ly Quang Phổ Chiếu. Trong thế giới chủng đó có quốc độ tên Thanh Tịnh Hương Quang Minh. Phật hiệu Phổ Hỷ Thâm Tín Vương. Trong đại chúng của Như Lai đó có Ðại Bồ Tát tên Huệ Ðăng Phổ Minh cùng vi trần số Bồ Tát đồng đến chỗ Phật. Chư Bồ Tát này đều hiện mười thứ mây màn trướng tất cả châu ma ni khắp hư không chẳng tan mất. Lại hiện mười thứ mây màn trướng tất cả hương. Lại hiện mười thứ mây màn trướng bửu đăng. Lại hiện mười thứ mây màn trướng thị hiện Phật thần thông thuyết pháp. Lại hiện mười thứ mây màn trướng hiển hiện tất cả y phục trang nghiêm. Lại hiện mười thứ mây màn trướng tất cả bửu hoa. Lại hiện mười thứ mây màn trướng lưới báu khua tiếng lạc tiếng linh. Lại hiện mười thứ mây màn trướng đài liên hoa lưới ma ni. Lại hiện mười thứ mây màn trướng tất cả đồ trang nghiêm bất tư nghì. Chư Bồ Tát này hiện ra vi trần số mây màn lưới báu như vậy rồi hướng Phật kính lễ cúng dường, liền ở phương đông nam đều hóa làm tòa sư tử bửu liên hoa, rồi ngồi trên bửu tòa đó.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0027c14–0028a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương đông nam có biển thế giới Kim Trang Nghiêm Lưu Ly Quang Phổ Chiếu; đại chúng phương này cũng đến.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -361,6 +369,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương tây nam của Hoa Tạng thế giới hải này có thế giới hải tên Nhựt Quang Biến Chiếu. Trong thế giới chủng đó có quốc độ tên Sư Tử Nhựt Quang Minh. Phật hiệu Phổ Trí Quang Minh Âm. Trong đại chúng của Ðức Phật đó có Ðại Bồ Tát tên Phổ Hoa Quang Diệm Kế cùng vi trần số Bồ Tát đồng đến chỗ Phật. Chư Bồ Tát này đều hiện mười thứ mây bửu cái vi diệu trang nghiêm khắp hư không chẳng tan mất. Lại hiện mười thứ mây bửu cái đẹp trang nghiêm sáng chói. Lại hiện mười thứ mây bửu cái tạng chơn châu vô biên sắc. Lại hiện mười thứ mây bửu cái châu ma ni vang ra tiếng bi mẫn của tất cả Bồ Tát. Lại hiện mười thứ mây bửu cái tràng hoa đẹp báu. Lại hiện mười thứ mây bửu cái rủ lưới lục lạc. Lại hiện mười thứ mây bửu cái cây ma ni nhánh trang nghiêm. Lại hiện mười thứ mây bửu cái châu ma ni chói sáng như mặt nhựt. Lại hiện mười thứ cây bửu cái tất cả hương thoa hương đốt. Lại hiện mười thứ mây bửu cái tạng chiên đàn. Lại hiện mười thứ mây bửu cái cảnh giới Phật rộng lớn khắp sáng chói. Chư Bồ Tát này hiện vi trần số mây bửu cái như vậy rồi hướng Phật kính lễ cúng dường, liền ở phương tây nam đều hóa làm tòa sư tử đế thanh bửu trang nghiêm sáng rỡ rồi ngồi kiết già trên đó.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028a03–0028a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương tây nam có biển thế giới Nhựt Quang Biến Chiếu; đại chúng phương này cũng đến.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -388,6 +397,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương tây bắc của Hoa Tạng thế giới hải này, có thế giới hải tên Bửu Quang Chiếu Diệu. Trong thế giới chủng đó có quốc độ tên Chúng Hương Trang Nghiêm. Phật hiệu Vô Lượng Công Ðức Hải Quang Minh. Trong đại chúng của Như Lai đó có Ðại Bồ Tát tên Vô Tận Quang Ma Ni Vương cùng vi trần số Bồ Tát đồng đến chỗ Phật. Chư Bồ Tát này đều hiện mười thứ mây viên mãn quang tất cả châu bửu khắp hư không chẳng tan mất. Lại hiện mười thứ mây viên mãn quang tất cả bửu diệm. Lại hiện mười thứ mây viên mãn quang tát cả diệu hoa. Lại hiện mười thứ mây viên mãn quang tất cả hóa Phật. Lại hiện mười thứ mây viên mãn quang mười phương Phật độ. Lại hiện mười thứ mây viên mãn quang Phật cảnh giới. Lại hiện mười thứ mây viên mãn quang tất cả lưu ly bửu ma ni. Lại hiện mười thứ mây viên mãn quang trong một niệm hiện vô biên tướng chúng sanh. Lại hiện mười thứ mây viên mãn quang tiếng diễn thuyết nói đại nguyện của tất cả Như Lai. Lại hiện mười thứ mây mười thứ mây viên mãn quang ma ni vương tiếng diễn hóa tất cả chúng sanh. Chư Bồ Tát này hiện vi trần số mây viên mãn quang như vậy rồi hướng Phật kính lễ cúng dường, liền ở phương tây bắc đều hóa làm tòa sư tử vô tận quang minh oai đức tạng rồi ngồi kiết già trên bửu tòa ấy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028a20–0028b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương tây bắc có biển thế giới Bửu Quang Chiếu Diệu; đại chúng phương này cũng đến.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -414,6 +424,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương dưới của Hoa Tạng thế giới hải này có thế giới hải tên Liên Hoa Hương Diệu Ðức Tạng. Trong thế giới hải đó có quốc độ tên Bửu Sư Tử Quang Minh Chiếu Diệu. Phật hiệu Pháp Giới Quang Diệm Huệ cùng vi trần số Bồ Tát đồng đến chỗ Phật. Chư Bồ Tát này đều hiện mười thứ mây quang minh tất cả tạng ma ni, khắp hư không chẳng tan mất. Lại hiện mười thứ mây quang minh tất cả hương. Lại hiện mười thứ mây quang minh tất cả bửu diệm. Lại hiện mười thứ mây quang minh vang tiếng thuyết pháp của tất cả Phật. Lại hiện mười thứ mây quang minh tất cả Phật độ trang nghiêm. Lại hiện mười thứ mây quang minh tất cả diệu hoa lầu các. Lại hiện mười thứ mây quang minh việc chư Phật giáo hóa chúng sanh trong tất cả kiếp. Lại hiện mười thứ mây quang minh hoa nhụy vô tận bửu. Lại hiện mười thứ mây quang minh bửu tòa quang minh. Chư Bồ Tát này hiện mười thứ mây quang minh như vậy rồi hướng Phật kính lễ cúng dường, liền ở nơi phương dưới đều hóa làm tòa sư tử liên hoa bửu diệm rồi ngồi kiết già trên đó.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028b07–0028b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương dưới có biển thế giới Liên Hoa Hương Diệu Đức Tạng; đại chúng phương dưới cũng về.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -438,6 +449,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phương trên của Hoa Tạng thế giới hải này có thế giới hải tên Ma Ni Bửu Chiếu Diệu Trang Nghiêm. Trong thế giới chủng đó có quốc độ tên Vô Tướng Diệu Quang Minh, Phật hiệu Vô Ngại Công Ðức Quang Minh Vương. Trong đại chúng của Như Lai đó có Bồ Tát tên Vô Ngại Lực Tinh Tấn Huệ cùng vi trần số Bồ Tát đồng đến chỗ Phật. Chư Bồ Tát này đều hiện mây quang diệm báu vô biên sắc tướng đầy hư không mà chẳng tan mất. Lại hiện mười thứ mây quang diệm lưới báu ma ni. Lại hiện mười thứ mây quang diệm tất cả Phật độ trang nghiêm rộng lớn. Lại hiện mười thứ mây quang diệm tất cả diệu hương. Lại hiện mười thứ mây quang diệm tất cả trang nghiêm. Lại hiện mười thứ mây quang diệm chư Phật biến hóa. Lại hiện mười thứ mây quang diệm các cây hoa đẹp. Lại hiện mười thứ mây quang diệm tất cả kim cang. Lại hiện mười thứ mây quang diệm châu ma ni hiện công hạnh của vô biên Bồ Tát. Lại hiện mười thứ mây quang diệm tất cả đèn chơn châu. Chư Bồ Tát hiện vi trần số mây quang diệm như vậy rồi hướng Phật kính lễ cúng dường, liền ở nơi thượng phương đều hóa làm tòa sư tử liên hoa quang minh diễn thinh âm của Phật, rồi ngồi trên bửu tòa đó.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028b24–0028c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương trên có biển thế giới Ma Ni Bửu Chiếu Diệu Trang Nghiêm; đủ mười phương đều đến dự hội.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -463,6 +475,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong mười ức Phật sát vi trần số thế giới hải như vậy có mười ức vi trần số đại Bồ Tát, mỗi Ðại Bồ Tát có thế giới hải vi trần số chúng Bồ Tát đồng đến tập hội. Mỗi Bồ Tát đều hiện thế giới hải vi trần số mây, các thứ đồ trang nghiêm cúng dường đều khắp hư không mà chẳng tan mất. Hiện những mây như thế rồi, chư Bồ Tát đồng hướng Phật kính lễ, cúng dường. Tùy theo phương hướng của mình đến, chư Bồ Tát đều hóa làm các thứ bửu tòa sư tử trang nghiêm rồi ngồi kiết già trên bửu tòa đó.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028c10–0028c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong mười ức biển thế giới như vậy có vô số đại Bồ Tát, mỗi vị có vô số Bồ Tát quyến thuộc theo cùng. Pháp hội bao trùm pháp giới.</p>
 
 ### Đoạn 17/39 · quyển 6 · văn xuôi
 
@@ -474,6 +487,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong mỗi vi trần đó đều có mười thế giới vi trần số những cõi rộng lớn. Trong mỗi cõi này đều có tam thế chư Phật Thế Tôn. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028c26–0029b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Sau khi ngồi, trong mỗi lỗ chân lông của chư Bồ Tát hiện vô số quang minh nhiều màu báu. Thân Bồ Tát cũng là nơi hiện cảnh giới.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -515,6 +529,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó, chư Bồ Tát, ở trong quang minh, đồng thời nói kệ:<br>Trong các quang minh vang diệu âm<br>Cùng khắp mười phương tất cả nước<br>Diễn thuyết Phật tử các công đức<br>Hay vào đạo bồ đề vi diệu.<br>Kiếp hải tu hành không mõi nhàm<br>Khiến chúng sanh khổ được giải thoát<br>Tâm không hạ liệt không nhọc nhằn <em>(… còn 35 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0029b24–0029c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát trong quang minh đồng nói kệ: trong ánh sáng vang diệu âm, khắp mười phương các cõi diễn nói công đức của Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -572,6 +587,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thắng Âm Bồ Tát này rõ pháp giới, lòng rất hoan hỷ, nhập sở hành của Phật trí không nghi trệ, vào biển pháp thân chẳng thể lường của Phật, qua tất cả cõi chỗ của các Như Lai. Các chưn lông đều hiện thần thông, niệm niệm đều quán khắp tất cả pháp giới. Thập phương chư Phật đồng ban thần lực khiến chư Bồ Tát này khắp an trụ tất cả tam muội, cùng tận kiếp vị lai thường thấy thân vô biên pháp giới công đức hải của Phật, nhẫn đến tất cả tam muội, giải thoát thần thông biến hóa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0029c14–0029c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi hoa sen hiện ra, trong một niệm từ tướng bạch hào của Như Lai xuất hiện đại Bồ Tát Nhứt Thiết cùng quyến thuộc. Bạch hào là tướng lông trắng giữa hai chân mày của Phật.</p>
 
 ### Đoạn 21/39 · quyển 6 · văn xuôi
 
@@ -580,6 +596,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Bồ Tát này liền ở trong chúng, thừa oai thần của Phật, quan sát mười phương mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0029c25–0030a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát ấy nương oai thần Phật quán sát mười phương rồi nói kệ.</p>
 
 ### Đoạn 22/39 · quyển 6 · văn xuôi
 
@@ -596,6 +613,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật thân đầy khắp nơi pháp giới<br>Hiện khắp trước tất cả chúng sanh<br>Tùy duyên phó cảm đều khắp cùng<br>Mà hằng ở tòa bồ đề này.<br>Trong mỗi chưn lông của Như Lai<br>Tất cả sát trần chư Phật ngồi<br>Chúng hội Bồ Tát cùng vây quanh<br>Diễn nói thắng hạnh của Phổ Hiền.<br>Như Lai ngồi yên nơi Bồ Ðề <em>(… còn 41 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0030a18–0030a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: thân Phật đầy khắp pháp giới, hiện trước mọi chúng sanh, tùy duyên mà ứng khắp, mà vẫn thường ở tòa bồ đề này. Phật đi khắp mà không rời chỗ.</p>
 
 ### Đoạn 24/39 · quyển 6 · văn xuôi
 
@@ -612,6 +630,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như Lai trí rất sâu<br>Vào khắp nơi pháp giới<br>Hay chuyển theo ba đời<br>Vì đời làm Minh Ðạo.<br>Chư Phật đồng pháp thân<br>Vô y, vô sai biệt<br>Tùy theo ý chúng sanh<br>Khiến thấy thân hình Phật.<br>Ðầy đủ nhứt thiết trí<br>Biết khắp tất cả pháp<br>Trong tất cả quốc độ<br>Tất cả đều hiện đủ.<br>Thân Phật và quang minh <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0030b15–0030b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: trí Như Lai rất sâu, vào khắp pháp giới, chuyển theo ba đời, làm đèn sáng cho đời; chư Phật đồng một pháp thân, không nương tựa, không sai biệt.</p>
 
 ### Đoạn 26/39 · quyển 6 · kệ tụng, 41 câu
 
@@ -620,6 +639,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật thân thường hiển hiện<br>Pháp giới đều đầy đủ<br>Hằng diễn quảng đại âm<br>Chấn động mười phương cõi.<br>Như Lai khắp hiện thân<br>Thế gian đều vào khắp<br>Tùy chúng sanh thích ưa<br>Hiển thị thần thông lực.<br>Phật tùy tâm chúng sanh<br>Hiện khắp ở trước họ<br>Chúng sanh chỗ được thấy<br>Ðều là Phật thần lực. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0030c01–0030c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: thân Phật thường hiển hiện đầy đủ pháp giới, thường diễn tiếng lớn chấn động mười phương; Như Lai hiện thân khắp thế gian.</p>
 
 ### Đoạn 27/39 · quyển 6 · văn xuôi
 
@@ -636,6 +656,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát trong hội này<br>Vào Phật địa khó lường<br>Mỗi mỗi đều được thấy<br>Thần lực của chư Phật.<br>Trí thân khắp vào được<br>Tất cả vi trần cõi<br>Thấy thân ở trong đó<br>Thấy khắp các Ðức Phật.<br>Như bóng hiện các cõi<br>Tất cả chỗ Như Lai<br>Trong tất cả chỗ đó<br>Ðều hiện sự thần thông.<br>Phổ Hiền các hạnh nguyện <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0031a01–0031a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Bồ Tát trong hội vào Phật địa khó lường, mỗi vị đều thấy thần lực chư Phật; trí thân vào được mọi cõi nhiều như vi trần.</p>
 
 ### Đoạn 29/39 · quyển 6 · kệ tụng, 41 câu
 
@@ -644,6 +665,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tỳ Lô Giá Na Phật<br>Hay chuyển chánh pháp luân<br>Pháp giới các cõi nước<br>Như mây đều cùng khắp.<br>Trong mười phương chỗ có<br>Những thế giới rộng lớn<br>Phật nguyện lực thần thông<br>Chuyển pháp luân khắp chỗ.<br>Tất cả những cõi nước<br>Trong chúng hội rộng lớn<br>Danh hiệu đều chẳng đồng<br>Tùy ưng diễn diệu pháp. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0031a15–0031a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật Tỳ Lô Giá Na chuyển chánh pháp luân khắp các cõi pháp giới như mây che khắp.</p>
 
 ### Đoạn 30/39 · quyển 6 · văn xuôi
 
@@ -660,6 +682,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật tử trong hội này<br>Khéo tu các trí huệ<br>Người này đã vào được<br>Môn phương tiện như vậy.<br>Trong tất cả cõi nước<br>Khắp diễn quảng đại âm<br>Nói công hạnh Phật làm<br>Nghe khắp mười phương cõi.<br>Trong mỗi mỗi tâm niệm<br>Xem khắp tất cả pháp<br>An trụ chơn như địa<br>Rõ thấu biển chánh pháp. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0031b16–0031c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật tử trong hội khéo tu trí huệ nên vào được môn phương tiện này, khắp các cõi diễn nói pháp rộng lớn.</p>
 
 ### Đoạn 32/39 · quyển 6 · kệ tụng, 41 câu
 
@@ -668,6 +691,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả chư Như Lai<br>Xa lìa các hình tướng<br>Nếu biết được pháp này<br>Mới thấy đấng Ðạo Sư.<br>Bồ Tát trong chánh định<br>Huệ Quang khắp sáng rõ<br>Biết được tất cả Phật<br>Thể tánh vốn tự tại.<br>Thấy Phật thể chơn thật<br>Thời hộ pháp thậm thâm<br>Khắp quan sát pháp giới<br>Tùy nguyện mà thọ thân.<br>Từ nơi biển phước sanh <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0031c01–0031c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: chư Như Lai xa lìa các hình tướng; ai biết được pháp này mới thấy được Đạo Sư. Thấy Phật là thấy pháp, không chấp tướng.</p>
 
 ### Đoạn 33/39 · quyển 6 · văn xuôi
 
@@ -684,6 +708,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong tất cả quốc độ<br>Khắp diễn tiếng vi diệu<br>Ca ngợi công Ðức Phật<br>Pháp giới đều đầy đủ.<br>Phật dùng pháp làm thân<br>Thanh tịnh như hư không<br>Hiện ra những sắc hình<br>Khiến vào trong pháp đó.<br>Nếu có người tin mừng<br>Và được Phật nhiếp thọ<br>Nên biết người như vầy<br>Sanh được Phật trí huệ. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0032a02–0032a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: khắp các cõi diễn tiếng vi diệu ca ngợi công đức Phật; Phật dùng pháp làm thân, thanh tịnh như hư không.</p>
 
 ### Đoạn 35/39 · quyển 6 · văn xuôi
 
@@ -700,6 +725,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong mỗi mỗi cõi Phật<br>Nơi nơi ngồi đạo tràng<br>Chúng hội đồng bao quanh<br>Ma quân đều xô dẹp.<br>Thân Phật phóng quang minh<br>Ðầy khắp cả mười phương<br>Tùy ưng mà thị hiện<br>Sắc tướng hiện nhiều thứ.<br>Trong mỗi mỗi vi trần<br>Quang minh đều đầy đủ<br>Thấy khắp mười phương cõi<br>Chúng loại đều sai khác. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0032b02–0032b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: trong mỗi cõi Phật đều ngồi đạo tràng, chúng hội vây quanh, ma quân bị dẹp; thân Phật phóng quang minh đầy khắp.</p>
 
 ### Đoạn 37/39 · quyển 6 · kệ tụng, 40 câu
 
@@ -708,6 +734,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như Lai thân vi diệu<br>Sắc tướng chẳng nghĩ bàn<br>Người thấy lòng vui mừng<br>Cung kính tin Phật pháp.<br>Phật thân tất cả tướng<br>Ðều hiện vô lượng Phật<br>Vào khắp mười phương cõi<br>Trong mỗi mỗi vi trần.<br>Thập phương những quốc độ<br>Vô lượng vô biên Phật<br>Ðều riêng hiện thần thông.<br>Chư Bồ Tát đại trí <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0032b17–0032c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: thân Như Lai vi diệu, sắc tướng chẳng nghĩ bàn; người thấy vui mừng, cung kính tin Phật pháp.</p>
 
 ### Đoạn 38/39 · quyển 6 · văn xuôi
 
@@ -724,6 +751,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật diễn một diệu âm<br>Nghe khắp mười phương cõi<br>Các tiếng đều đầy đủ<br>Pháp vũ đều cùng khắp.<br>Tất cả biển ngôn từ<br>Tất cả tiếng tùy loại<br>Trong tất cả Phật độ<br>Chuyển pháp luân thanh tịnh.<br>Tất cả các cõi nước<br>Ðều thấy Phật thần biến<br>Nghe pháp âm Phật nói<br>Nghe rồi đến bồ đề.<br>Pháp giới các cõi nước <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0032c19–0032c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật diễn một diệu âm mà mười phương đều nghe, đủ mọi tiếng, mưa pháp khắp nơi; tùy loại mà mỗi người hiểu theo ngôn ngữ mình. Đây là ý “một âm mà chúng sanh tùy loại đều hiểu”.</p>
 
 <!-- VIETLAI:END -->
 

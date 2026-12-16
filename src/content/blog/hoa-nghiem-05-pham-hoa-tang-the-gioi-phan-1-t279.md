@@ -136,6 +136,7 @@ Phần này đi lần lượt qua **toàn bộ 42 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Hoa tạng thế giới trang nghiêm này, có tu di sơn vi trần số phong luân nhiếp trì. Phong luân dưới chót tên bình đẳng trụ có thể nhiếp trì phong luân trên, trang nghiêm với vô số ngọn lửa báu sáng rực rỡ. Phong luân kế trên tên Xuất sanh chủng chủng bửu trang nghiêm có thể nhiếp trì từng trên tràng ma ni vương sáng rỡ. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0039a12–0039b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phẩm Hoa Tạng Thế Giới mở đầu khi Phổ Hiền bảo đại chúng rằng biển thế giới Hoa Tạng trang nghiêm này là do Tỳ Lô Giá Na Như Lai thuở xưa tu hạnh Bồ Tát mà nghiêm tịnh. Cõi nước là quả của hạnh nguyện Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -167,6 +168,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này thừa oai thần của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0039b09–0039b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền nương oai thần Phật quán sát mười phương rồi nói kệ.</p>
 
 ### Đoạn 3/42 · quyển 8 · kệ tụng, 41 câu
 
@@ -175,6 +177,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thế Tôn thuở xưa nơi các cõi<br>Chỗ chư Phật ngự tu tịnh nghiệp<br>Nên được các thứ bửu quang minh<br>Hoa tạng trang nghiêm thế giới hải.<br>Từ bi rộng lớn khắp tất cả<br>Xả thân vô lượng số vi trần<br>Do xưa nhiều kiếp sức tu hành<br>Nay thế giới này không cấu nhiễm.<br>Phóng đại quang minh trụ không gian <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0039b21–0039c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Thế Tôn thuở xưa ở các cõi, nơi chư Phật ngự, tu tịnh nghiệp, nên được ánh sáng báu và biển thế giới Hoa Tạng trang nghiêm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -201,6 +204,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật, quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0039c10–0039c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 5/42 · quyển 8 · kệ tụng, 41 câu
 
@@ -209,6 +213,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thế giới đại hải vô lượng biên<br>Bửu luân thanh tịnh nhiều màu sắc<br>Những sự trang nghiêm đều đẹp lạ<br>Ðây do thần lực của Như Lai.<br>Ma ni bửu luân diệu hương luân<br>Nhẫn đến chơn châu như đèn sáng<br>Các thứ diệu bửu dùng trang nghiêm<br>Thanh tịnh bửu luân chỗ an trụ.<br>Ma ni kiên cố dùng làm tạng <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0039c21–0040a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: biển thế giới lớn vô biên, luân báu thanh tịnh nhiều màu, mọi trang nghiêm đẹp lạ đều do thần lực Như Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -234,6 +239,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa thần lực của Phật, quan sát mười phương mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0040a12–0040a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đại địa của biển thế giới này có vô số sự trang nghiêm như vậy. Phổ Hiền lại nói kệ.</p>
 
 ### Đoạn 7/42 · quyển 8 · kệ tụng, 41 câu
 
@@ -242,6 +248,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại địa bằng phẳng rất thanh tịnh<br>An trụ kiên cố không hư hoại<br>Khắp chốn, ma ni dùng trang nghiêm<br>Trong đó các báu cùng xen lẫn.<br>Kim cang làm đất rất đáng thích<br>Bửu luân bửu võng trang nghiêm đủ<br>Hoa sen trải trên đều viên mãn<br>Diệu y giăng trùm đều cùng khắp.<br>Thiên quang anh lạc chuỗi ngọc báu <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0040a24–0040b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: đại địa bằng phẳng, rất thanh tịnh, an trụ kiên cố không hư hoại, khắp nơi ma ni trang nghiêm, các báu xen lẫn.</p>
 
 ### Đoạn 8/42 · quyển 8 · văn xuôi
 
@@ -250,6 +257,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa thần lực của Phật, quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0040b21–0040c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nương thần lực Phật nói kệ.</p>
 
 ### Đoạn 9/42 · quyển 8 · kệ tụng, 41 câu
 
@@ -258,6 +266,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại địa trong thế giới này<br>Có hương thủy hải ma ni đẹp<br>Diệu bửu thanh tịnh trải đáy biển<br>Ở trên kim cang chẳng hư hoại.<br>Hương tạng ma ni xây thành bờ<br>Châu luân nhựt diệm như mây bủa<br>Diệu bửu liên hoa làm anh lạc<br>Nơi nơi trang nghiêm rất thanh tịnh;<br>Nước thơm đựng trong đủ các màu <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0040c03–0040c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: trên đại địa có biển nước thơm ma ni đẹp, diệu bửu thanh tịnh trải đáy, nằm trên kim cang không hư hoại.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -277,6 +286,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0040c25–0041a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong nước thơm thường xuất sanh ánh lửa báu, mây sáng nối nhau không dứt; nói rộng thì mỗi con sông đều có vô số trang nghiêm. Kinh tả các dòng sông thơm.</p>
 
 ### Đoạn 11/42 · quyển 8 · kệ tụng, 41 câu
 
@@ -285,6 +295,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Dòng nước thơm trong đầy cả sông<br>Kim cang diệu bửu làm bờ bực<br>Mạt báu làm luân trải đáy sông<br>Những thứ nghiêm sức đều báu đẹp.<br>Thềm báu liệt hàng đẹp trang nghiêm<br>Lan can bao vòng rất tráng lệ<br>Chơn châu làm tạng những hoa đẹp<br>Những tràng chuỗi ngọc đồng rũ xuống.<br>Nước thơm sáng báu màu thanh tịnh <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0041a07–0041b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: dòng nước thơm đầy sông, kim cang diệu bửu làm bờ, bột báu trải đáy, mọi thứ nghiêm sức đều báu đẹp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -305,6 +316,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát, muốn tuyên lại nghĩa này, thừa thần lực của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0041b03–0041b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 13/42 · quyển 8 · văn xuôi
 
@@ -321,6 +333,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðất kia bằng phẳng, rất thanh tịnh<br>Chơn kim ma ni đồng nghiêm sức<br>Cây báu thẳng hàng che trong đó<br>Cao vọi buông nhành rợp như mây.<br>Nhánh lá toàn bằng báu trang nghiêm<br>Hoa nở phóng quang chiếu bốn phía<br>Trái bằng ma ni như mây giăng<br>Khiến khắp mười phương thường hiện thấy. <em>(… còn 34 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0041b28–0041c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: đất bằng phẳng thanh tịnh, chơn kim ma ni cùng nghiêm sức, cây báu thẳng hàng, cao vọi rợp như mây.</p>
 
 ### Đoạn 15/42 · quyển 8 · văn xuôi
 
@@ -337,6 +350,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả chỗ trong sát hải này<br>Ðều trang sức với nhiều thứ báu<br>Phát sáng trên không, bủa như mây<br>Quang minh rổng suốt, thường giăng đậy.<br>Ma ni tuôn mây không cùng tận<br>Ảnh Phật mười phương hiện trong đó<br>Thần thông biến hóa chẳng tạm dừng<br>Tất cả Bồ Tát đồng vân tập.<br>Những ngọc ma ni diễn Phật âm <em>(… còn 34 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0041c22–0042a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: mọi chỗ trong biển cõi này đều trang sức nhiều thứ báu, phát sáng trên không giăng như mây, quang minh thường chiếu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -359,6 +373,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Các thế giới chủng này, hoặc có nương đại liên hoa hải mà an trụ, hoặc có nương vô biên sắc bửu hoa hải mà an trụ, hoặc có nương nhứt thiết chơn châu tạng bửu anh lạc hải mà an trụ, hoặc có nương hương thủy hải mà an trụ, hoặc có nương nhứt thiết hoa hải mà an trụ, hoặc có nương ma ni bửu võng hải mà an trụ, hoặc có nương triền lưu quang hải mà an trụ, hoặc có Bồ Tát bửu trang nghiêm quan hải mà an trụ, hoặc có nương chủng chủng chúng sanh thân hải mà an trụ, hoặc có nương nhứt thiết Phật âm thinh ma ni vương hải mà an trụ. Có thế giới hải vi trần số sự an trụ như vậy. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0042a07–0042b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các thế giới chủng hoặc nương biển sen lớn, hoặc nương biển hoa báu vô biên màu sắc mà an trụ. Kinh nói chỗ nương của các thế giới chủng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -426,6 +441,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa thần lực của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0042b01–0042b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 19/42 · quyển 8 · văn xuôi
 
@@ -455,6 +471,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhiều loại vô biên màu thanh tịnh <em>(… còn 47 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0042b23–0043c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: thế giới chủng kiên cố, diệu trang nghiêm, rộng lớn thanh tịnh, an trụ nơi biển sen báu hoặc biển nước thơm.</p>
 
 ### Đoạn 21/42 · quyển 8 · văn xuôi
 
@@ -465,6 +482,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mười Phật sát vi trần số thế giới hình xoay chuyển. Mười Phật sát vi trần số thế giới hình giang hà. Mười Phật sát vi trần số thế giới hình nước xoáy. Mười Phật sát vi trần số thế giới hình trục xe. Mười Phật sát vi trần số thế giới hình lễ đàn. Mười Phật sát vi trần số thế giới hình rừng cây. Mười Phật sát vi trần số thế giới hình nhà lầu. Mười Phật sát vi trần số thế giới hình tràng thi la. Mười Phật sát vi trần số thế giới hình khắp vuông. Mười Phật sát vi trần số thế giới hình thai tạng. Mười Phật sát vi trần số hình khư lặc ca. Mười Phật sát vi trần số thế giới hình các loại chúng sanh. Mười Phật sát vi trần số thế giới Phật tướng. Mười Phật sát vi trần số hình viên quang. Mười Phật sát vi trần số thế giới hình mây. Mười Phật sát vi trần số thế giới hình lưới. Mười Phật sát vi trần số thế giới hình ngạch cửa. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0043c09–0044a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới chủng Biến Chiếu Thập Phương Xí Nhiên Bửu Quang Minh có vô số thế giới rộng lớn. Từ đây kinh kể từng thế giới trong thế giới chủng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -509,6 +527,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát lại bảo đại chúng: "Chư Phật tử! Phương đông của biển Vô biên diệu hoa hương thủy này, giáp biển Ly cấu diệm tạng hương thủy, có đại liên hoa tên Nhứt thiết hương ma ni vương diệu trang nghiêm. Trên đại liên hoa này có thế giới chủng tên Biến chiếu sát triền, dùng Bồ Tát hạnh hống âm làm thể. Trong đây, phương dưới hết, có thế giới tên Cung điện trang nghiêm tràng hình vuông, một Phật sát vi trần số thế giới bao quanh, thuần thanh tịnh. Phật hiệu My Gian Quang Biến Chiếu. <em>(… còn 29 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0044a02–0044c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_008" target="_blank" rel="noopener">CBETA T0279_008</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspkcqs_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền bảo đại chúng về các biển nước thơm ở phương đông, giáp nhau theo thứ tự, mỗi biển có một thế giới chủng. Bản đồ Hoa Tạng được vẽ ra từng lớp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -532,6 +551,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Bửu Quang Minh, Phật hiệu Nhứt Thiết Trí Hư Không Ðăng. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0044c29–0045b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Qua vô số thế giới có thế giới Phổ Quang Minh Trang Nghiêm, Phật hiệu Thắng Trí Đại Thương Chủ. Kinh tiếp tục liệt kê theo thứ tự từ dưới lên: cứ qua vô số thế giới lại có một thế giới với danh hiệu Đức Phật ở đó.</p>
 
 ### Đoạn 24/42 · quyển 9 · văn xuôi
 
@@ -543,6 +563,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Diệu Trang Nghiêm Kim Cang Tòa, Phật hiệu Pháp Giới Trí Ðại Quang Minh. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0045b06–0045c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới Diệm Vân Tràng, Phật hiệu Diễn Thuyết Bất Thối Luân. Kinh tiếp tục liệt kê theo thứ tự từ dưới lên: cứ qua vô số thế giới lại có một thế giới với danh hiệu Đức Phật ở đó.</p>
 
 ### Đoạn 25/42 · quyển 9 · văn xuôi
 
@@ -554,6 +575,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Thanh Tịnh Nguyệt, Phật hiệu Tu Di Quang Trí Huệ Lực. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0045c15–0046a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới Nhơn Đà La Hoa Nguyệt, Phật hiệu Pháp Tự Tại Trí Huệ Tràng. Kinh tiếp tục liệt kê theo thứ tự từ dưới lên: cứ qua vô số thế giới lại có một thế giới với danh hiệu Đức Phật ở đó.</p>
 
 ### Đoạn 26/42 · quyển 9 · văn xuôi
 
@@ -565,6 +587,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Phổ Kiến Thọ Phong, Phật hiệu Phổ Hiện Chúng Sanh Tiền. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0046a26–0046c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới Thọ Hoa Tràng, Phật hiệu Vô Biên Trí Pháp Giới Âm. Kinh tiếp tục liệt kê theo thứ tự từ dưới lên: cứ qua vô số thế giới lại có một thế giới với danh hiệu Đức Phật ở đó.</p>
 
 ### Đoạn 27/42 · quyển 9 · văn xuôi
 
@@ -576,6 +599,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Chúng hạnh Quang Trang Nghiêm, Phật hiệu Nhứt Thiết Trí Phổ Thắng Tôn. <em>(… còn 15 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0046c03–0047a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới Diệu Quang Luân, Phật hiệu Pháp Giới Quang Âm Giác Ngộ Huệ. Kinh tiếp tục liệt kê theo thứ tự từ dưới lên: cứ qua vô số thế giới lại có một thế giới với danh hiệu Đức Phật ở đó.</p>
 
 ### Đoạn 28/42 · quyển 9 · văn xuôi
 
@@ -587,6 +611,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Biến hóa quang, Phật hiệu Thanh Tịnh Không Trí Huệ Nguyệt. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0047a14–0047b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới Hỷ Kiến Âm, Phật hiệu Sanh Hỷ Lạc. Kinh tiếp tục liệt kê theo thứ tự từ dưới lên: cứ qua vô số thế giới lại có một thế giới với danh hiệu Đức Phật ở đó.</p>
 
 ### Đoạn 29/42 · quyển 9 · văn xuôi
 
@@ -598,6 +623,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Diệu Hoa Trang Nghiêm, Phật hiệu Vô Lượng Lực Tối Thắng Trí. <em>(… còn 16 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0047b19–0047c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới Xí Nhiên Diệu Trang Nghiêm, Phật hiệu Liên Hoa Huệ Thần Thông Vương. Kinh tiếp tục liệt kê theo thứ tự từ dưới lên: cứ qua vô số thế giới lại có một thế giới với danh hiệu Đức Phật ở đó.</p>
 
 ### Đoạn 30/42 · quyển 9 · văn xuôi
 
@@ -609,6 +635,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trên đó, quá Phật sát vi trần số thế giới, có thế giới tên Liên hoa thắng Âm, Phật hiệu Trí Quang Phổ Khai Ngộ. <em>(… còn 15 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0048a01–0048b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế giới Diệu Cái, Phật hiệu Pháp Tự Tại Huệ. Danh hiệu mỗi Đức Phật đều gợi một công đức riêng.</p>
 
 ### Đoạn 31/42 · quyển 9 · văn xuôi
 
@@ -617,6 +644,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Vòng qua phía hữu của biển Kim cang bửu điệp hương thủy, có thế giới chủng tên Ðăng diệm quang minh, dùng phổ thị bình đẳng pháp luân âm thinh làm thể. Trong đó, phương dưới hết, có thế giới tên Bửu nguyệt quang diệm luân, hình như đồ trang nghiêm, y biển Bửu trang nghiêm hoa mà trụ, mây lưu ly sắc sư tử tòa giăng che, một Phật sát vi trần số thế giới bao quanh, thuần thanh tịnh, Phật hiệu Nhựt Nguyệt Tự Tại Quang. <em>(… còn 17 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0048b09–0048c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vòng qua phía hữu của biển nước thơm Kim Cang Bửu Điệp có thế giới chủng Đăng Diệm Quang Minh. Kinh chuyển sang các biển nước thơm kế bên.</p>
 
 ### Đoạn 32/42 · quyển 9 · văn xuôi
 
@@ -628,6 +656,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Chủng chủng liên hoa diệu trang nghiêm hương thủy, có thế giới chủng tên Hằng Xuất Thập Phương Biến Hóa. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0048c17–0049a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_009" target="_blank" rel="noopener">CBETA T0279_009</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qspssgq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền bảo đại chúng về các biển nước thơm ở phương đông của biển Ly Cấu Diệm Tạng, nối nhau theo thứ tự.</p>
 
 ### Đoạn 33/42 · quyển 10 · văn xuôi
 
@@ -640,6 +669,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Chiên đàn diệu quang minh hương thủy, có thế giới chủng tên Bửu Diệm Luân. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0049a20–0049b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó là biển nước thơm Quang Diệu Cái với thế giới chủng Vô Biên Phổ Trang Nghiêm, rồi biển Diệu Bửu Trang Nghiêm. Các biển và thế giới chủng được kể nối nhau.</p>
 
 ### Đoạn 34/42 · quyển 10 · văn xuôi
 
@@ -651,6 +681,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Diệu bửu y phục hương thủy, có thế giới chủng tên Tịnh Châu Luân. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0049b11–0049c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngoài biển Kim Cang Diệm Quang Minh, đến biển Nhứt Thiết Trang Nghiêm Cụ Oanh Sức Tràng có một thế giới chủng. Danh sách tiếp tục mở rộng.</p>
 
 ### Đoạn 35/42 · quyển 10 · văn xuôi
 
@@ -662,6 +693,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Cung điện sắc quang minh vân hương thủy, có thế giới chủng tên Bửu Luân Diệu Trang Nghiêm. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0049c04–0049c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Qua bảy lần vô số thế giới, ở phương trên cùng của thế giới chủng này có thế giới Nhựt Quang Minh Y Phục Tràng. Mỗi thế giới chủng đều được kể đến tầng trên cùng.</p>
 
 ### Đoạn 36/42 · quyển 10 · văn xuôi
 
@@ -673,6 +705,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Chúng diệu hương nhựt ma ni hương thủy, có thế giới chủng tên Phổ Hiện Thập Phương. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0049c26–0050a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương trên cùng của thế giới chủng này có thế giới Phạm Âm Diệu Trang Nghiêm, Phật hiệu Liên Hoa Khai Phu Quang Minh Vương.</p>
 
 ### Đoạn 37/42 · quyển 10 · văn xuôi
 
@@ -684,6 +717,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Tỳ lưu ly trúc mật diệm vân, có thế giới chủng tên Phổ Xuất thập phương âm. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0050a09–0050a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó là biển Chiên Đàn Lan Thuẩn Âm Thinh Tạng với thế giới chủng Hoánh Xuất Tràng, rồi biển Diệu Hương Bửu Vương. Các biển thơm nối tiếp không dứt.</p>
 
 ### Đoạn 38/42 · quyển 10 · văn xuôi
 
@@ -694,6 +728,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ngoài biển Tích Tập Bửu Hương Tạng hương thủy, đến biển Bửu quang minh biến chiếu hương thủy, có thế giới chủng tên Vô Cấu Xưng Trang Nghiêm. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0050b01–0050b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở tầng ngang với thế giới Ta Bà có thế giới Kim Cang Mật Trang Nghiêm, Phật hiệu Ta La Vương Tràng. Thế giới Ta Bà của chúng ta là một mốc trong bản đồ này.</p>
 
 ### Đoạn 39/42 · quyển 10 · văn xuôi
 
@@ -705,6 +740,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Mật bố bửu liên hoa hương thủy, có thế giới chủng tên Tối Thắng Ðăng Trang Nghiêm. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0050b23–0050c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương trên cùng có thế giới Ma Ni Hương Sơn Tràng, Phật hiệu Quảng Đại Thiện Nhãn Tịnh Trừ Nghi.</p>
 
 ### Đoạn 40/42 · quyển 10 · văn xuôi
 
@@ -716,6 +752,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Diệu Bửu Vân Hương Thủy, có thế giới chủng tên Bửu Trang Nghiêm Quang Minh Biến Chiếu. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0050c15–0051a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phương trên cùng có thế giới Hoa Tràng Hải, Phật hiệu Vô Tận Biến Hóa Diệu Huệ Vân.</p>
 
 ### Đoạn 41/42 · quyển 10 · văn xuôi
 
@@ -727,6 +764,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó là biển Bửu trần lộ hương thủy, có thế giới chủng tên Phổ Nhập Vô Lượng Triền. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0051a07–0051b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngang với thế giới Ta Bà có thế giới Thập Phương Quang Minh Diệu Hoa Tạng, Phật hiệu Sư Tử Nhãn Quang Diệm Vân.</p>
 
 ### Đoạn 42/42 · quyển 10 · văn xuôi
 
@@ -735,6 +773,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Trong mười bất khả thuyết Phật sát vi trần số hương thủy hải như vậy, có mười bất khả thuyết Phật sát vi trần số thế giới chủng, đều y hiện nhứt thiết Bồ Tát hình ma ni vương tràng trang nghiêm liên hoa mà trụ, đều riêng bửu tế trang nghiêm không gián đoạn, đều riêng phóng bửu sắc quang minh, đều riêng quang minh vân giăng che, đều riêng trang nghiêm, đều riêng kiếp sai khác, đều riêng Phật xuất hiện, đều riêng diễn pháp hải, đều riêng chúng sanh khắp đầy dẫy, đều riêng vào đến khắp mười phương, đều riêng sự gia trì của thần lực chư Phật. Trong mỗi thế giới chủng này, tất cả thế giới đều y các loại trang nghiêm mà trụ, liên tiếp lẫn nhau thành thế giới võng, kiến lập nhiều loại sai khác khắp cùng nơi Hoa Tạng Trang Nghiêm Thế Giới Hải.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0051b04–0051b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền kết: trong vô số biển nước thơm như vậy có vô số thế giới chủng. Biển Hoa Tạng là vô tận, và mỗi nơi đều có Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

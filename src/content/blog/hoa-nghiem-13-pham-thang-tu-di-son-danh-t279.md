@@ -110,6 +110,7 @@ Phần này đi lần lượt qua **toàn bộ 4 đoạn kinh** mà bài phụ t
 <p class="viet">Lúc đó Thiên Ðế ở trước điện Diệu Thắng thấy vọi Phật đến, liền dùng thần lực trang nghiêm điện này; trần thiết tòa sư tử Phổ quang minh tạng, đều dùng diệu bửu làm thành: mười ngàn từng cấp cao vọi trang nghiêm, mười ngàn lưới vàng giăng che phía trên, mười ngàn thứ màn, mười ngàn thứ lọng bày trí giáp vòng, mười ngàn lụa màu thắt tụi thòng rủ, mười ngàn chuỗi bửu châu xen kết, mười ngàn y phục trải trên tòa, mười ngàn Thiên tử, mười ngàn Phạm Vương đứng hầu sau trước, mười ngàn ánh sáng chiếu rực. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0080c04–0080c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phẩm Thăng Tu Di Sơn Đảnh mở hội thứ ba: nhờ thần lực Như Lai, khắp mười phương đều thấy Phật ngồi dưới cội bồ đề, đồng thời Phật không rời chỗ ấy mà lên đảnh núi Tu Di. Phật đi lên cõi trời mà vẫn không rời đạo tràng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -135,6 +136,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiên Ðế liền tự nhớ đến những căn lành của Ðức Phật đã tu thời quá khứ, nên nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0080c21–0081a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật nhận lời thỉnh vào điện Diệu Thắng; mười phương thế giới đều đồng như vậy. Nhờ thần lực Phật, âm nhạc trong cung tự lặng yên.</p>
 
 ### Đoạn 3/4 · quyển 16 · văn xuôi
 
@@ -151,6 +153,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ca Diếp Như Lai đủ đại bi<br>Trong những cát tường rất vô thượng<br>Phật ấy từng đến cung điện này<br>Thế nên chốn này rất cát tường.<br>Câu Na Mâu Ni thấy vô ngại<br>Trong những cát tường rất vô thượng<br>Phật ấy từng đến cung điện này<br>Thế nên chốn này rất cát tường.<br>Câu Lưu Tôn Phật như núi vàng <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0081a14–0081a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ của Đế Thích: Ca Diếp Như Lai đủ đại bi, là bậc cát tường vô thượng, từng đến cung điện này nên nơi đây rất cát tường; Câu Na Hàm Mâu Ni cũng vậy. Đế Thích nhớ lại các Đức Phật quá khứ từng đến cung mình.</p>
 
 <!-- VIETLAI:END -->
 

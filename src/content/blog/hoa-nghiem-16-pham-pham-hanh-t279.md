@@ -85,6 +85,7 @@ Phần này đi lần lượt qua **toàn bộ 2 đoạn kinh** mà bài phụ t
 <p class="viet">Ðây là mười pháp: thân, thân nghiệp, ngữ, ngữ nghiệp, ý, ý nghiệp, Phật, Pháp, Tăng và giới. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0088b02–0088c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiên tử Chánh Niệm hỏi Bồ Tát Pháp Huệ: người xuất gia tu phạm hạnh thì phải tu thế nào để thanh tịnh. Pháp Huệ dạy dùng mười pháp làm cảnh để tác ý quán sát: thân, thân nghiệp, ngữ, ngữ nghiệp, ý, ý nghiệp, Phật, Pháp, Tăng và giới. Phạm hạnh được xét tận gốc qua từng đối tượng ấy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -110,6 +111,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thưa Phật tử! Bồ Tát sơ phát bồ đề tâm được bao nhiêu công đức? <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0088c21–0089a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nào tương ứng với quán hạnh ấy, không sanh hai kiến giải nơi các pháp, thì Phật pháp mau hiện tiền; khi mới phát tâm liền được vô thượng bồ đề. Đây là ý “sơ phát tâm tiện thành chánh giác” của Hoa Nghiêm.</p>
 
 <!-- VIETLAI:END -->
 

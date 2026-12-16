@@ -77,6 +77,7 @@ Phần này đi lần lượt qua **toàn bộ 13 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Thượng phương cũa cõi Ta Bà này có thế giới tên Chấn Âm. Ðức Như Lai ở đó hoặc hiệu Dũng Mãnh Tràng, hoặc hiệu Vô Lượng Bửu, hoặc hiệu Lạc Ðại Thí, hoặc hiệu Thiên Quang, hoặc hiệu Cát Hưng, hoặc hiệu Siêu Cảnh Giới, hoặc hiệu Nhứt Thiết Chủ, hoặc hiệu Bất Thối Luân, hoặc hiệu Ly Chúng Ác, hoặc hiệu Nhứt Thiết Trí, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0060a13–0060b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phần cuối phẩm Như Lai Danh Hiệu: phương dưới cõi Ta Bà có thế giới Quan Thược, Như Lai ở đó hiệu Phát Khởi Diệm, Điều Phục… Danh hiệu Phật được kể đủ mười phương.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -147,6 +148,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Khổ Tập Thánh Ðế, cõi Ta Bà này, hoặc gọi là trói buộc, là diệt hoại, là ái trước, là vọng niệm, là thú nhập, là quyết định, là lưới, là hí luận, là tùy hành, là gốc điên đảo. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0060b02–0060b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phẩm Tứ Thánh Đế bắt đầu: Văn Thù bảo chư Bồ Tát rằng ở cõi Ta Bà này, khổ thánh đế có nhiều tên gọi khác nhau. Cùng một chân lý mà được gọi bằng nhiều tên.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -173,6 +175,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Về khổ tập thánh đế, trong thế giới Mật Huấn, hoặc gọi là thuận sanh tử, là nhiễm trước, là đốt cháy, là lưu chuyển, là gốc bại hoại, là mối hữu lậu, là ác hạnh, là ái trước, là nguồn bịnh, là phân số. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0060b19–0060c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở cõi Ta Bà, tứ thánh đế có bốn trăm ức mười ngàn danh từ, theo tâm ý chúng sanh mà nói để họ được điều phục. Tên gọi nhiều là vì căn cơ chúng sanh nhiều.</p>
 
 ### Đoạn 4/13 · quyển 12 · văn xuôi
 
@@ -183,6 +186,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Về khổ tập thánh đế, ở thế giới Tối Thắng, hoặc gọi là bại hoại, là si căn, là đại oan, là dao bén, là dứt mùi vị, là cừu thù, là chẳng phải vật của mình, là ác đạo dẫn, là thêm đen tối, là hư lợi lành. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0060c07–0060c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Mật Huấn, tứ thánh đế cũng có bốn trăm ức mười ngàn danh từ như vậy, tùy tâm ý chúng sanh mà điều phục.</p>
 
 ### Đoạn 5/13 · quyển 12 · văn xuôi
 
@@ -193,6 +197,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở thế giới Ly Cấu, vể khổ diệt thánh đế, hoặc gọi là vô đẳng đẳng, là khắp trừ sạch, là ly cấu, là tối thắng căn, là xưng hội, là không tư đãi, là diệt hoặc, là tối thượng, là tất cánh, là phá noãn. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0060c24–0061a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Ly Cấu, khổ thánh đế được gọi là hối hận, là tư đãi, là triển chuyển… Mỗi tên nhấn một khía cạnh của khổ.</p>
 
 ### Đoạn 6/13 · quyển 12 · văn xuôi
 
@@ -203,6 +208,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở thế giới Phong Dật, về khổ diệt đạo thánh đế, hoặc gọi là hạnh tịch diệt, là hạnh xuất ly, là siêng tu chứng, là đi an ổn, là vô lượng thọ, là khéo rõ biết, là đạo cứu cánh, là khó tu tập, là đến bờ kia, là vô năng thắng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0061a13–0061a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Phong Dật, khổ tập thánh đế được gọi là đáng ghét, là danh tự, là vô tận, là chẳng đáng ưa. Tập là nguyên nhân của khổ.</p>
 
 ### Đoạn 7/13 · quyển 12 · văn xuôi
 
@@ -213,6 +219,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở thế giới Nhiếp Thủ, về khổ diệt đạo thánh đế, hoặc gọi là ly ngôn, là vô tránh, là giáo đạo, là thiện hồi hướng, là đại thiện xảo, là sai biệt phương tiện, là như hư không, là tịch tịnh hạnh, là thắng trí, là năng liễu nghĩa. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0061b01–0061b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Nhiếp Thủ, khổ tập thánh đế được gọi là tham trước, là ác thành biện, là quá ác, là tốc tật. Tham trước là gốc của khổ.</p>
 
 ### Đoạn 8/13 · quyển 12 · văn xuôi
 
@@ -223,6 +230,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở thế giới Nhiêu Ích, về khổ diệt đạo thánh đế, hoặc gọi là đạt vô sở hữu, là nhứt thiết ấn, là tam muội tạng, là đắc quang minh, là bấtt thối pháp, là năng tận hữu, là quảng đại lộ, là năng điều phục, là hữu an ổn, là gốc bất lưu chuyển. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0061b18–0061c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Nhiêu Ích, khổ tập thánh đế được gọi là bại hoại, là hỗn trược, là thối thất, là vô lực, là táng thất.</p>
 
 ### Đoạn 9/13 · quyển 12 · văn xuôi
 
@@ -232,6 +240,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở Tiển Thiểu thế giới, về khổ diệt đạo thánh đế, hoặc gọi là đại quang minh, là diễn thuyết hải, là giản trạch nghĩa, là hòa hiệp pháp, là ly thủ trước, là đoạn tương tục, là quảng đại lộ, là bình đẳng nhơn, là tịnh phương tiện, là tối thắng kiến. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0061c06–0061c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Tiển Thiểu, khổ diệt thánh đế được gọi là sung mãn, là bất tử, là vô ngã, là tự tánh. Diệt là sự chấm dứt khổ.</p>
 
 ### Đoạn 10/13 · quyển 12 · văn xuôi
 
@@ -241,6 +250,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở thế giới Hoan Hỉ, về khổ diệt đạo thánh đế, hoặc gọi là nhập thắng giới, là đoạn tập, là siêu đẳng loại, là quảng đại tánh, là phân biệt tận, là thần lực đạo, là chúng phương tiện, là chánh niệm hạnh, là thường tịch lộ, là nhiếp giải thoát. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0061c22–0062a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Hoan Hỉ, khổ diệt thánh đế được gọi là phá y chỉ, là bất phóng dật, là chơn thật, là bình đẳng.</p>
 
 ### Đoạn 11/13 · quyển 12 · văn xuôi
 
@@ -251,6 +261,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở Chấn Âm thế giới, về khổ thánh đế, hoặc gọi là dấu lỗi, là thế gian, là sở y, là ngạo mạn, là tánh nhiễm trước, là dòng chảy mau, là chẳng vui được, là che dấu, là mau diệt, là khó điều. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0062a10–0062a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Quan Thược, khổ diệt đạo thánh đế được gọi là an ổn hạnh, là ly dục, là cứu cánh thật, là nhập nghĩa. Đạo là con đường đưa đến diệt khổ.</p>
 
 ### Đoạn 12/13 · quyển 12 · văn xuôi
 
@@ -261,6 +272,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Như cõi Ta Bà này nói tứ thánh đế có bốn trăm ức mười ngàn danh hiệu, cũng vậy, mười phương tất cả vô lượng, vô biên, bất khả thuyết thế giới, tận pháp giới hư không giới, trong mỗi thế giới nói tứ thánh đế đều có bốn trăm ức mười ngàn danh từ, tùy tâm ý của chúng sanh khiến họ được điều phục.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0062a27–0062b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Chấn Âm, khổ diệt đạo thánh đế được gọi là quán sát, là năng tồi địch, là liễu tri ấn. Bốn đế được gọi muôn tên mà nghĩa không đổi.</p>
 
 ### Đoạn 13/13 · quyển 12 · văn xuôi
 

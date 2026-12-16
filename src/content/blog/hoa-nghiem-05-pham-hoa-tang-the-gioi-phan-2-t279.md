@@ -189,6 +189,7 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó, Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật, mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0051b13–0051b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền nương oai lực Phật nói kệ tuyên lại nghĩa của phẩm Hoa Tạng Thế Giới. Bài kệ dài này (bản Việt gộp nhiều đoạn) tóm lại toàn cảnh biển thế giới đã kể.</p>
 
 ### Đoạn 2/14 · quyển 10 · văn xuôi
 
@@ -293,6 +294,7 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <p class="viet">Hoa Tạng thế giới hải<br>Pháp giới đồng không khác<br>Trang nghiêm rất thanh tịnh<br>An trụ nơi hư không.<br>Trong thế giới hải này<br>Sát chủng khó nghĩ bàn<br>Mỗi mỗi đều tự tại<br>Ðều riêng không tạp loạn.<br>Biển Hoa Tạng Thế Giới<br>Sát chủng khéo an bày<br>Hình khác, trang nghiêm khác<br>Các loại tướng không đồng. <em>(… còn 390 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0053c05–0053c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: biển thế giới Hoa Tạng đồng với pháp giới không khác, trang nghiêm rất thanh tịnh, an trụ nơi hư không. Cõi Hoa Tạng không tách rời pháp giới.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

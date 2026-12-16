@@ -124,6 +124,7 @@ Phần này đi lần lượt qua **toàn bộ 23 đoạn kinh** mà bài phụ 
 <p class="viet">Trong thế giới hải này có thế giới tên Thắng Âm, y biển ma ni võng mà trụ, có tu điều phục sơn vi trần số thế giới bao quanh, hình tròn và bằng phẳng. Cõi này đủ vô lượng sự trang nghiêm. Ba trăm lớp bửu thọ Luân vi sơn bao bọc. Những bửu vân giăng che. Thanh tịnh không nhơ uế, ánh sáng rực rỡ. Thành ấp cung điện như Tu Di Sơn. Y phục cùng thức ăn uống tùy niệm hiện đến. Kiếp đó tên Chủng chủng trang nghiêm. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0053c17–0053c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phẩm Tỳ Lô Giá Na mở đầu khi Phổ Hiền kể chuyện thuở xưa, cách vô số thế giới và vô số kiếp. Câu chuyện nói về nhân tu thuở trước của Đức Tỳ Lô Giá Na.</p>
 
 ### Đoạn 2/23 · quyển 11 · văn xuôi
 
@@ -133,6 +134,7 @@ Phần này đi lần lượt qua **toàn bộ 23 đoạn kinh** mà bài phụ 
 <p class="viet">Phía đông của khu rừng có đại thành Diệm Quang Minh, chỗ đóng đô của Nhơn Vương, vòng quanh có trăm muôn ức na do tha thành, ngang rộng đều bảy ngàn do tuần, xây dựng bằng những diệu bửu thanh tịnh, quách bằng bảy báu, những lầu tháp ngừa giặc đều tráng lệ, bảy lớp hào báu đầy những hương thủy, nơi đây hoa sen bốn màu xanh, vàng, đỏ, trắng đua nở khoe xinh. Cây đa la báu bao bọc bảy lớp. Lâu các cung điện đều bằng châu báu, trên đó, lưới báu che giăng. Hoa hương thơm sáng rải khắp nơi. Có trăm muôn ức na do tha cửa lớn, đều bằng châu báu. Trước mỗi cửa đều có bốn mươi chín tràng thi la, bày hàng thứ tự. Lại có trăm muôn ức khu vườn bao vòng. Trong đây đều có nhiều loại cây tạp hương, cây ma ni hương, mùi thơm lan khắp nơi. Bày chim đẹp hòa hót, ai nghe cũng đẹp ý cả.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0053c29–0054a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Có trăm muôn ức na do tha thành bao quanh, dân chúng ở trong đó; phía đông khu rừng có đại thành Diệm Quang Minh. Kinh dựng lại bối cảnh câu chuyện.</p>
 
 ### Đoạn 3/23 · quyển 11 · văn xuôi
 
@@ -146,6 +148,7 @@ Phần này đi lần lượt qua **toàn bộ 23 đoạn kinh** mà bài phụ 
 <p class="viet">Kế đó là A Tu La thành tên Bửu Luân. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0054a18–0054a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cư dân trong đại thành đều sanh ra đã có thần thông, bay đi tự tại, nết hạnh như chư thiên, cần gì đều được. Đây là cõi nước phước báo lớn.</p>
 
 ### Đoạn 4/23 · quyển 11 · văn xuôi
 
@@ -155,6 +158,7 @@ Phần này đi lần lượt qua **toàn bộ 23 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Thế giới Thắng Âm, trong kiếp tối sơ, có mười tu di sơn vi trần số Như Lai ra đời. Ðệ nhứt là đức Nhất Thiết Công Ðức Sơn Tu Di Thắng Vân.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0054a28–0054b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trước đạo tràng có biển Hương Ma Ni Kim Cang, trong đó có hoa sen lớn Hoa Nhụy Diệm Luân rộng trăm ức do tuần. Hoa sen là nơi Phật sẽ thị hiện.</p>
 
 ### Đoạn 5/23 · quyển 11 · văn xuôi
 
@@ -163,6 +167,7 @@ Phần này đi lần lượt qua **toàn bộ 23 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Trước lúc Ðức Phật đó xuất thế một trăm năm, trong rừng Ma Ni Hoa Chi Luân, tất cả đều trang nghiêm thanh tịnh. Những là xuất hiện mây bửu diệm, vang tiếng ca ngợi công đức của Phật, diễn nói âm thinh của vô số Phật. Phóng ánh sáng như lưới giăng che mười phương. Cung điện lâu các chiếu sáng lẫn nhau. Hoa báu sáng bay nhóm thành mây. Lại vang ra tiếng vi diệu trình bày căn lành quảng đại của chúng sanh tu hành từ thuở trước, kể danh hiệu của tam thế chư Phật, thuật đạo cứu cánh và hạnh nguyện của Bồ Tát tu hành, nói những lời của Như Lai chuyển pháp luân. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0054b08–0054c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Một trăm năm trước khi Đức Phật ấy ra đời, rừng Ma Ni Hoa Chi Luân đã trang nghiêm thanh tịnh, các điềm lành hiện ra. Điềm báo xuất hiện từ rất sớm.</p>
 
 ### Đoạn 6/23 · quyển 11 · văn xuôi
 
@@ -172,6 +177,7 @@ Phần này đi lần lượt qua **toàn bộ 23 đoạn kinh** mà bài phụ 
 <p class="viet">Một là môn Chư Phật công đức luân tam muội. Hai là môn Chư Phật pháp phổ môn đà la ni. Ba là môn Quảng đại phương tiện tạng bát nhã ba la mật. Bốn là môn Ðiều phục chúng sanh đại trang nghiêm đại từ. Năm là môn Phổ vân âm đại bình đẳng. Sáu là môn Sanh vô biên công đức tối thắng tâm đại hỉ. Bảy là môn Như thật giác ngộ nhứt thiết pháp đại xả. Tám là môn Quảng đại phương tiện bình đẳng tạng đại thần thông. Chín là môn Tăng trưởng tín giải lực đại nguyện. Mười là môn Phổ nhập nhứt thiết trí quang minh biện tài. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0054c11–0054c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy quang minh của Phật, nhờ căn lành tu từ trước, Thái tử Đại Oai Quang liền chứng mười pháp môn. Căn lành đời trước gặp duyên liền nảy nở.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -201,6 +207,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thế Tôn ngồi đạo tràng<br>Ðại quang minh thanh tịnh<br>Như ngàn mặt nhựt mọc<br>Chiếu khắp cõi hư không.<br>Vô lượng ức ngàn kiếp<br>Phật mới hiện một lần<br>Nay Phật hiện ra đời<br>Mọi người đều mến kính.<br>Xem trong quang minh Phật<br>Hóa Phật bất tư nghì<br>Trong tất cả cung điện<br>Tịch tịch mà chánh thọ. <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0055a09–0055a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Thế Tôn ngồi đạo tràng, quang minh lớn thanh tịnh như ngàn mặt trời cùng mọc, chiếu khắp hư không; vô lượng ức kiếp Phật mới ra đời một lần.</p>
 
 ### Đoạn 9/23 · quyển 11 · văn xuôi
 
@@ -217,6 +224,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hỡi tất cả chư Vương<br>Vương tử và Ðại thần<br>Các Tể quan thành ấp<br>Phải mau họp lại đây!<br>Phổ cáo trong các thành<br>Mau đánh trống truyền rao<br>Họp tất cả mọi người<br>Ðồng đến ra mắt Phật!<br>Tất cả các nẻo đường<br>Ðều phải rung lạc báu<br>Dắt vợ con quyến thuộc<br>Ðồng đến lễ Như Lai.<br>Tất cả các thành quách <em>(… còn 43 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0055b09–0055c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: hỡi các vua, vương tử, đại thần, quan lại thành ấp, hãy mau họp lại; hãy báo khắp các thành, đánh trống truyền tin. Có Phật ra đời thì phải báo cho mọi người cùng đến.</p>
 
 ### Đoạn 11/23 · quyển 11 · văn xuôi
 
@@ -226,6 +234,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chứng được trí quang minh tất cả pháp tụ bình đẳng tam muội, trí quang minh tất cả pháp đều vào trụ trong tâm bồ đề tối sơ, trí quang minh thập phương pháp giới phổ quang minh tạng thanh tịnh nhãn, trí quang minh quan sát tất cả Phật pháp đại nguyện hải, trí quang minh vào vô biên công đức hải thanh tịnh hạnh, trí quang minh hướng đến bất thối chuyển đại lực tốc tật tạng, trí quang minh sức vô lượng biến hóa trong pháp giới xuất ly luân, trí quang minh quyết định vào biển vô lượng công đức viên mãn, trí quang minh rõ biết biển thần thông hiện trước tất cả chúng sanh của vô biên Phật trong pháp giới, trí quang minh rõ biết pháp lực vô sở úy của chư Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0055c04–0055c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nghe pháp xong, Bồ Tát Đại Oai Quang liền chứng được biển pháp quang minh mà Đức Phật Thắng Vân đã tích tập từ đời trước. Nghe pháp mở ra cả kho công đức đời trước.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -255,6 +264,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tôi nghe Phật pháp vi diệu<br>Mà được trí quang minh<br>Do đây thấy Thế Tôn<br>Việc đã làm thuở trước.<br>Tất cả chỗ sanh ra<br>Danh diệu thân sai khác<br>Và cúng dường nơi Phật<br>Như vậy tôi đều thấy.<br>Thuở xưa chỗ chư Phật<br>Ðều kính thờ tất cả<br>Vô lượng kiếp tu hành<br>Nghiêm tịnh các thế giới.<br>Thí xả chính thân mình <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0056a04–0056a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: tôi nghe Phật pháp vi diệu mà được trí quang minh, nhờ vậy thấy những việc Thế Tôn đã làm thuở trước, thấy mọi chỗ Phật sanh ra.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -287,6 +297,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lành thay Ðại Oai Quang<br>Phước tạng danh tiếng lớn<br>Vì lợi ích chúng sanh<br>Hướng đến bồ đề đạo.<br>Ông được trí quang minh<br>Pháp giới đều đầy khắp<br>Phước huệ đều rộng lớn<br>Sẽ được biển trí sâu.<br>Trong một cõi tu hành<br>Trải qua sát trần kiếp<br>Như ông thấy nơi Phật<br>Sẽ được trí như vậy. <em>(… còn 36 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0056b06–0056b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: lành thay Đại Oai Quang, kho phước danh tiếng lớn, vì lợi ích chúng sanh mà hướng đến bồ đề; ông được trí quang minh soi khắp pháp giới.</p>
 
 ### Đoạn 16/23 · quyển 11 · văn xuôi
 
@@ -303,6 +314,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong số bất tư nghì ức kiếp<br>Ðấng Ðại Ðạo Sư khó gặp gỡ<br>Cõi này chúng sanh nhiều lợi hành<br>Nên nay được thấy đệ nhị Phật.<br>Thân Phật khắp phóng đại quang minh<br>Sắc tướng vô biên rất thanh tịnh<br>Như mây đầy khắp tất cả cõi<br>Mọi nơi ca ngợi công Ðức Phật.<br>Phật quang chiếu đến đều hoan hỷ <em>(… còn 36 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0056c11–0057a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: trong vô số ức kiếp, bậc Đại Đạo Sư khó gặp; chúng sanh cõi này nhiều lợi lành nên nay được thấy Đức Phật thứ hai.</p>
 
 ### Đoạn 18/23 · quyển 11 · văn xuôi
 
@@ -319,6 +331,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lành thay biển công đức trí huệ<br>Phát tâm thu hướng đại bồ đề<br>Ông sẽ thành Phật bất tư nghì<br>Khắp vì chúng sanh làm chỗ tựa.<br>Ông đã xuất sanh biển đại trí<br>Ðều hay rõ khắp tất cả pháp<br>Sẽ dùng vô lượng diệu phương tiện<br>Vào cảnh vô tận của Phật làm.<br>Ðã thấy mây công đức của Phật <em>(… còn 36 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0057a20–0057b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: lành thay biển công đức trí huệ, phát tâm hướng đại bồ đề; ông sẽ thành Phật bất tư nghì, làm chỗ nương cho khắp chúng sanh. Đây là lời thọ ký.</p>
 
 ### Đoạn 20/23 · quyển 11 · văn xuôi
 
@@ -335,6 +348,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Ðức Phật vì Ðại Oai Quang Vương mà nói kệ rằng:<br>Lành thay Ðại Oai Quang phước đức<br>Các ông nay đến chỗ Phật ngự<br>Xót thương tất cả chúng sanh hải<br>Phát tâm bồ đề thắng đại nguyện.<br>Ông vì tát cả chúng sanh khổ<br>Khởi tâm đại bi khiến giải thoát<br>Sẽ làm chỗ tựa cho quần mê <em>(… còn 38 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0057b24–0057c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật nói kệ cho Đại Oai Quang Vương: lành thay phước đức của Đại Oai Quang, các ông nay đến chỗ Phật ngự, vì thương chúng sanh mà cầu đạo.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -378,6 +392,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nghe kinh xong, Thiên Vương và Thiên chúng được tam muội tên Phổ Môn Hoan Hỉ Tạng. Do sức tam muội, nên được nhập thật tướng hải của tất cả pháp. Sau đó Thiên Vương và Thiên chúng lễ Phật, rời đạo tràng trở về bổn cung.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0057c06–0057c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_011" target="_blank" rel="noopener">CBETA T0279_011</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật Danh Xưng Phổ Văn Liên Hoa Nhãn Tràng vì Thiên Vương mà diễn nói khế kinh Quảng Đại Phương Tiện Phổ Môn Biến Chiếu. Câu chuyện khép lại với một bài kinh được Phật thuyết.</p>
 
 ### Đoạn 23/23 · quyển 11 · văn xuôi
 

@@ -111,6 +111,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Bấy giờ Kim Cang Tràng Bồ Tát nương thần lực của Phật quán sát khắp mười phương mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0160b03–0160b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kim Cang Tr?ng B? T?t n??ng th?n l?c Ph?t qu?n s?t m??i ph??ng r?i n?i k? t?m l?i h?i h??ng th? b?y.</p>
 
 ### Đoạn 2/16 · quyển 29 · văn xuôi
 
@@ -135,6 +136,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Bồ Tát tu hành những công đức<br>Vi diệu rộng lớn rất sâu xa<br>Nhẫn đến một niệm mà tu hành<br>Ðều hay hồi hướng vô biên lượng.<br>Bao nhiêu sở hữu của Bồ Tát<br>Nhiều thứ dẫy đầy vô lượng ức<br>Hương tượng, bửu mã để thắng xe<br>Y phục, châu báu đều đẹp lạ,<br>Hoặc đem đều, mắt và tay chân, <em>(… còn 76 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0160c07–0160c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t tu c?ng ??c vi di?u r?ng l?n s?u xa, d? ch? tu trong m?t ni?m c?ng h?i h??ng v? bi?n l??ng.</p>
 
 ### Đoạn 5/16 · quyển 29 · văn xuôi
 
@@ -144,6 +146,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Ðại Bồ Tát này chánh niệm rõ ràng, tâm vững chắc, xa rời mê lầm, chuyên tâm tu hành, thâm tâm chẳng lay động, thành nghiệp chẳng hư hoại, thẳng đến Nhứt thiết trí trọn không thối chuyển, chí cầu Ðại thừa, dũng mãnh vô úy, trồng các cội lành, an ổn khắp thế gian sanh căn lành tối thắng, tu pháp lành thanh tịnh, thêm lớn đức đại bi, thành tựu tâm bửu, thường niệm Chư Phật, hộ trì chánh pháp, tin chắc đạo Bồ Tát, thành tựu vô lượng thiện căn vi diệu thanh tịnh, siêng tu tập tất cả công đức trí huệ, là Ðiều Ngự Dư sanh những pháp lành, dùng trí phương tiện đem hồi hướng. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0160c18–0161b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> H?i h??ng th? t?m l? t??ng ch?n nh?. B? T?t ch?nh ni?m r? r?ng, t?m v?ng ch?c, xa l?a m? l?m, h?i h??ng m?i c?n l?nh theo ??ng nh? ch?n nh?.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -177,6 +180,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh lìa hẳn tất cả địa ngục, súc sanh, ngạ quỷ. Nguyện tất cả chúng sanh trừ diệt tất cả nghiệp chướng ngại. Nguyện tất cả chúng sanh được trí huệ bình đẳng tâm bao khắp mọi nơi. Nguyện tất cả chúng sanh đối với kẻ oán người thân đều bình đẳng nhiếp thọ, đều làm cho an vui trí huệ thanh tịnh. Nguyện tất cả chúng sanh trí huệ viên mãn, tịnh quang soi khắp. Nguyện tất cả chúng sanh tư huệ thành tựu viên mãn rõ nghĩa chơn thật. Nguyện tất cả chúng sanh dùng chí nguyện thanh tịnh thẳng cầu Bồ đề được trí vô lượng. Nguyện tất cả chúng sanh có thể hiện khắp chỗ ở an ổn. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0161b02–0161b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t d?ng c?n l?nh nguy?n trang nghi?m t?t c? c?i Ph?t, ??n kh?p t?t c? th? gi?i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -209,6 +213,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thấy những thứ đáng ưa thích, như cõi nước, vườn, rừng, cỏ cây, bông trái, hương thơm, y phục đẹp, châu báu, các vật trang sức, thôn xóm, tụ lạc. Hoặc thấy bực Ðế vương oai đức tự tại, hoặc thấy chỗ ở không ồn náo. Khi thấy xong, Bồ Tát dùng Phật trí siêng năng tu tập trọn nên vô lượng công đức thắng diệu. Bồ Tát vì chúng sanh mà cần cầu pháp lành, không phóng dật, chứa nhiều điều lành rộng như biển và che khắp tất cả, là chỗ y tựa của các pháp lành. Bồ Tát đem các căn lành phương tiện hồi hướng mà không phân biệt, khai thị vô lượng các môn thiện căn, khai thị vô lượng các môn thiện căn. Trí của Bồ Tát thường quán sát tất cả chúng sanh, tâm luôn nghĩ nhớ cảnh giới căn lành, đem thiện căn chơn như bình đẳng không ngớt hồi hướng cho chúng sanh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0161b22–0162a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y nh?ng g? ??ng ?a th?ch nh? c?i n??c, v??n r?ng, hoa tr?i, h??ng th?m, y ph?c, ch?u b?u, B? T?t ??u ?em h?i h??ng c?ng d??ng ch? Ph?t v? ch?ng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -251,6 +256,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát đem căn lành này hồi hướng như vầy: <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0162a10–0164b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tu c?n l?nh nh? v?y, B? T?t ???c tr? tu? s?ng su?t, ???c thi?n tri th?c nhi?p th? v? Ph?t tr? chi?u soi.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -424,6 +430,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát trụ nơi bực hồi hướng này chứng được vô lượng pháp môn thanh tịnh, có thể làm Như Lai Ðại Sư Tử hống tự tại vô úy, dùng thiện phương tiện giáo hóa thành tựu vô lượng Bồ Tát khắp trong tất cả thời gian không ngừng nghỉ. Ðược vô lượng thân viên mãn của Phật, mỗi thân bao khắp tất cả thế giới. Ðược vô lượng âm thanh viên mãn của Phật, mỗi âm thanh khai ngộ tất cả chúng sanh. Ðược vô lượng sức viên mãn của Phật, trong mỗi chân lông có thể dung nạp khắp tất cả cõi nước. Ðược vô lượng thần thông viên mãn của Phật, để các chúng sanh trong một vi trần. Ðược vô lượng giải thoát viên mãn của Phật, nơi thân một chúng sanh thị hiện tất cả cảnh giới của Chư Phật thành Vô thượng Giác. Ðược vô lượng tam muội viên mãn của Phật, trong mỗi tam muội có thể hiện khắp tất cả tam muội. Ðược vô lượng biện tài viên mãn của Phật, diễn nói một câu pháp cùng tận kiếp vị lai vẫn không hết, trừ sạch tất cả sự nghi lầm của chúng sanh. Ðược đủ mười trí lực của Phật, thị hiện thành Chánh giác khắp chúng sanh giới.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0164b13–0164b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??y l? h?i h??ng th? t?m, t??ng ch?n nh?. Tr? b?c n?y, B? T?t ch?ng v? l??ng ph?p m?n thanh t?nh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -445,6 +452,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Kim Cang Tràng Bồ Tát thừa oai lực của Phật, quan sát khắp mười phương mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0164b27–0164c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kim Cang Tr?ng B? T?t k?t l?i: ?em t?t c? c?n l?nh thu?n theo t??ng ch?n nh? m? h?i h??ng, r?i th?a oai l?c Ph?t n?i k?.</p>
 
 ### Đoạn 12/16 · quyển 30 · văn xuôi
 
@@ -485,6 +493,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát chí nguyện thường an trụ<br>Chánh niệm kiên cố lìa mê lầm<br>Tâm Ngài lành mềm luôn sạch mát<br>Chứa nhóm vô biên hạnh công đức.<br>Bồ Tát khiêm thuận không trái nghịch<br>Bao nhiêu chí nguyện đều thanh tịnh<br>Ðã được trí huệ quang minh lớn<br>Khéo hay soi rõ tất cả nghiệp.<br>Bồ Tát tư duy hạnh rộng lớn <em>(… còn 108 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0165a24–0165b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_030" target="_blank" rel="noopener">CBETA T0279_030</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scttmmp_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i B? T?t ch? nguy?n th??ng an tr?, ch?nh ni?m ki?n c? l?a m? l?m, t?m l?nh m?m m?t, gom g?p v? bi?n c?ng ??c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -163,6 +163,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Có mười thế giới vi trần số đại Bồ Tát theo hầu quanh Phật. Danh hiệu của các ngài là: Phổ Hiền Bồ Tát, Phổ Ðức Tói Thắng Ðăng Quang Chiếu Bồ Tát, Phổ Quang Sư Tử Tràng Bồ Tát, Phổ Bảo Diệm Diệu Quang Bồ Tát, Phổ Âm Công Ðức Hải Tràng Bồ Tát, Phổ Trí Quang Chiếu Như Lai Cảnh Bồ Tát, Phổ Bảo Kế Hoa Tràng Bồ Tát, Phổ Thanh Tịnh Vô Tận Phước Quang Bồ Tát, Phổ Quang Minh Tướng Bồ Tát, Hải Nguyệt Quang Ðại Minh Bồ Tát, Vân Âm Hải Quang Vô Cấu Tạng Bồ Tát, Công Ðức Bảo Kế Trí Sanh Bồ Tát, Công Ðức Tự Tại Vương Ðại Quang Bồ Tát, Thiện Dũng Mãnh Liên Hoa Kế Bồ Tát, Phổ Trí Vân Nhựt Tràng Bồ Tát, Ðại Tinh Tấn Kim Cang Tê Bồ Tát, Hương Diệm Quang Tràng Bồ Tát, Ðại Minh Ðức Thâm Mỹ Âm Bồ Tát, Ðại Phước Quang Trí Sanh Bồ Tát, có mười thế giới vi trần số đại Bồ Tát như vậy làm bực thượng thủ. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0001b22–0001c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mở đầu pháp hội, kinh nêu số đại Bồ Tát theo hầu Phật nhiều như vi trần của mười thế giới, đứng đầu là Bồ Tát Phổ Hiền. Danh hiệu các Ngài được kể ra để cho thấy pháp hội trang nghiêm đến mức nào.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -203,6 +204,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có thế giới vi trần số Chấp Kim Cang Thần: Diệu Sắc Na La Diên Thần, Nhựt Luân Tốc Tật Tràng Thần, Tu Di Hoa Quang Thần, Thanh Tịnh Vân Âm Thần, Chư Căn Mỹ Diệu Thần, Khả Ái Lạc Quang Minh Thần, Ðại Thọ Lôi Âm Thần, Sư Tử Vương Quang Minh Thần, Mật Diệm Thắng Mục Thần, Liên Hoa Quang Ma Ni Kế Thần, Thế giới vi trần số Kim Cang thần như vậy làm bực tối thượng thủ. Chư thần này thường phát nguyện lớn trong vô lượng kiếp quá khứ: nguyện thường gần gũi cúng dường chư Phật, nguyện hạnh đã được viên mãn, đã đến bỉ ngạn, chứa nhóm vô biên phước nghiệp thanh tịnh, đã thông đạt cảnh giới của các môn tam muội, đã được thần thông theo ở bên Như Lai, nhập cảnh giới bất khả tư nghì giải thoát, oai quang các ngài rất hùng mãnh nơi chúng hội, tùy theo chúng sanh mà hiện thân để điều phục, tất cả chư Phật hóa thân ở chỗ nào thời các cũng hóa thân theo qua, chỗ cũa tất cả Như Lai ở các ngài thường siêng năng hộ vệ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0002a11–0002b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó là vô số Chấp Kim Cang Thần, như Diệu Sắc Na La Diên Thần, Nhựt Luân Tốc Tật Tràng Thần. Đây là các vị thần cầm chày kim cang hộ trì Phật pháp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -256,6 +258,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có thế giới vi trần số Ðạo Tràng Thần: Tịnh Trang Nghiêm Tràng Thần, Tu Di Bảo Quang Thần, Lôi Âm Tràng Tướng Thần, Vũ Hoa Diệu Nhãn Thần, Hoa Anh Quang Kế Thần, Vũ Bửu Trang Nghiêm Thần, Kim Cang Thể Vân Thần, Liên Hoa Quang Minh Thần, Diệu Quang Chiếu Diệu Thần, có thế giới vi trần số Ðạo Tràng Thần như vậy làm bực thượng thủ. Thuở quá khứ, chư thần này đã gặp vô lượng Phật thành tựu nguyện lực thường cúng dường Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0002b13–0002b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đến các Đạo Tràng Thần, như Tịnh Trang Nghiêm Tràng Thần, Tu Di Bảo Quang Thần. Các vị thần giữ gìn đạo tràng nơi Phật thành đạo.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -295,6 +298,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có thế giới vi trần số Chủ Ðịa Thần: Phổ Ðức Tịnh Hoa Thần, Kiên Phước Trang Nghiêm Thần, Diệu Hoa Nghiêm Thọ Thần, Phổ Tán Chúng Bửu Thần, Tịnh Mục Quán Thời Thần, Diệu Sắc Thắng Nhãn Thần, Hương Mao Phát Quang Thần, Duyệt Ý Âm Thinh Thần, Diệu Hoa Triền Kế Thần, Kim Cang Nghiêm Thể Thần, có thế giới vi trần số Chủ Ðịa Thần như vậy làm bực thượng thủ. Chư thần này thuở xưa phát nguyện rộng lớn thường gần gũi chư Phật đồng tu phước nghiệp. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0002b27–0002c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Chủ Địa Thần như Phổ Đức Tịnh Hoa Thần, Kiên Phước Trang Nghiêm Thần cũng có mặt. Thần đất là chứng nhân của nơi Phật thành đạo.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -334,6 +338,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Chủ Dược Thần: Cát Tường Thần, Chiên Ðàn Lâm Thần, Thanh Tịnh Quang Minh Thần, Danh Xưng Phổ Văn Thần, Mao Khổng Quang Minh Thần, Phổ Trị Thanh Tịnh Thần, Tế Nhựt Quang Tràng Thần, Minh Kiến Thập Phương Thần, vô lượng Chủ Dược Thần như vậy làm bực thượng thủ. Chư thần này đều lìa cấu nhiễm, lòng nhơn từ cứu giúp muôn vật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0002c12–0002c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vô số Chủ Lâm Thần như Bố Hoa Như Vân Thần, Sanh Nha Phát Diệu Thần. Thần rừng cây cũng về dự hội.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -386,6 +391,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Chủ Hải Thần: Xuất Hiện Bửu Quang Thần, Thành Kim Cang Tràng Thần, Viễn Ly Trần Cấu Thần, Phổ Thủy Cung Ðiện Thần, Cát Tường Bửu Nguyệt Thần, Diệu Hoa Long Kế Thần, Phổ Trì Quang Vị Thần, Bửu Diệm Hoa Quang Thần, Kim Cang Diệu Kế Thần, Hải Triều Lôi Âm Thần, có vô lượng Chủ Hải thần như vậy làm bực thượng thủ. Chư thần này đều dùng biển cả công đức của Như Lai để đầy đủ thân mình.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0002c26–0003a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Chủ Hà Thần như Phổ Phát Tánh Lưu Thần, Cứu Hộ Chúng Sanh Thần. Các vị thần sông ngòi có tên gắn với việc làm lợi ích.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -425,6 +431,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô số Chủ Hỏa Thần: Phổ Quang Diệm Tàng Thần, Phổ Tập Quang Tàng Thần, Ðại Quang Phổ Chiếu Thần, Chúng Diệu Cung Ðiện Thần, Vô Tận Quang Kế Thần, Chủng Chủng Diệm Nhãn Thần, Thập Phương Cung Ðiện như Tu Di Sơn Thần, Oai Quang Tự Tại Thần, Quang Minh Phá Ám Thần, Lôi Âm Ðiển Quang Thần, có vô số Chủ Hoả thần như vậy làm bực thượng thủ. Chư thần này đều có thể thị hiện các thứ quang minh làm cho chúng sanh dứt trừ những nhiệt não.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0003a10–0003a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Chủ Thủy Thần như Phổ Hưng Vân Tràng Thần, Hải Triều Vân Âm Thần. Thần nước tiếp nối trong danh sách thiên nhiên.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -463,6 +470,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Chủ Phong Thần: Vô Ngại Quang Minh Thần, Phổ Hiện Dũng Nghiệp Thần, Phiêu Kích Vân Tràng Thần, Tịnh Quang Trang Nghiêm Thần, Lực Năng Kiệt Thủy Thần, Ðại Thinh Biến Hống Thần, Thọ Sóc Thùy Kế Thần, Sở Hành Vô Ngại Thần, Chủng Chủng Cung Ðiện Thần, Ðại Quang Phổ Chiếu Thần, có vô lượng Chủ Phong thần như vậy làm bực thượng thủ. Chư thần này đều siêng năng làm tan dứt tâm ngã mạn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0003a23–0003b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Chủ Phong Thần như Vô Ngại Quang Minh Thần, Phổ Hiện Dũng Nghiệp Thần. Thần gió cũng về dự hội.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -487,6 +495,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Chủ Phương Thần: Biến Trụ Nhứt Thiết Thần, Phổ Hiện Quang Minh Thần, Quang Hạnh Trang Nghiêm Thần, Châu Hành Bất Ngại Thần, Vĩnh Ðoạn Mê Hoặc Thần, Phổ Du Tịnh Không Thần, Ðại Vân Tràng Âm Thần, Kế Mục Vô Loạn Thần, Phổ Quán Thế Nghiệp Thần, Châu Biến Du Lãm Thần, có vô lượng Chủ Phương thần như vậy làm bực thượng thủ. Chư thần này có thể dùng phương tiện phóng quang minh thường chiếu khắp mười phương chẳng dứt.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0003b06–0003b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Chủ Không Thần như Tịnh Quang Phổ Chiếu Thần, Ly Chướng An Trụ Thần. Từ đất, nước, gió đến hư không đều có thần hộ trì.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -526,6 +535,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Chủ Trú Thần: Thị Hiện Cung Ðiện Thần, Phát Khởi Huệ Hương Thần, Lạc Thắng Trang Nghiêm Thần, Hương Hoa Diệu Quang Thần, Phổ Tập Diệu Dược Thần, Nhạo Tác Hỷ Mục Thần, Phổ Hiện Chư Phương Thần, Ðại Bi Quang Minh Thần, Thiện Căn Quang Chiếu Thần, Diệu Hoa Anh Lạc Thần, có vô lượng Chủ Trú thần như vậy làm bực thượng thủ. Chư thần này có thể sanh lòng tin hiểu nơi diệu pháp, thường cùng nhau siêng năng nghiêm sức cung điện.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0003b18–0003c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Chủ Dạ Thần như Phổ Đức Tịnh Quang Thần, Hỷ Nhãn Quán Thế Thần. Nhiều vị trong số này sẽ trở lại làm thiện tri thức trong phẩm Nhập Pháp Giới.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -567,6 +577,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có bất tư nghì số Ca Lâu La Vương: Ðại Tốc Tật Lực Vương, Vô Năng Hoại Bảo Cái Vương, Thanh Tịnh Tốc Tật Vương, Tâm Bất Thối Chuyển Vương, Ðại Hải Xứ Nhiếp Trì Lực Vương, Kiên Cố Tịnh Quang Vương, Xảo Nghiêm Quang Kế Vương, Phổ Thiệp Thị Hiện Vương, Phổ Quán Hải Vương, Phổ Âm Quãng Mục Vương, có bất tư nghì số Ca Lâu La Vương như vậy làm thượng thủ. Các Ca Lâu La Vương này đều đã thành tựu sức phương tiện lớn, có thể cứu hộ tất cả chúng sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0003c03–0003c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vô lượng A Tu La Vương như La Hầu Vương, Tỳ Ma Chất Đa La Vương cũng về dự. Ngay cả loài A Tu La hay tranh đấu cũng có mặt trong pháp hội.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -607,6 +618,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Ma Hầu La Già Vương: Thiện Huệ Vương, Thanh Tịnh Oai Âm Vương, Thắng Huệ Trang Nghiêm Kế Vương, Diệu Mục Chủ Vương, Như Ðăng Tràng Vi Chúng Sở Quy Vương, Tói Thắng Quang Minh Tràng Vương, Sư Tử Ức Vương, Chúng Diệu Trang Nghiêm Âm Vương, Tu Di Kiên Cố Vương, Khả Ái Nhạo Quang Minh Vương, có vô lượng Ma Hầu La Già Vương như vậy làm bực thượng thủ. Các Ma Hầu La Già Vương này đều siêng tu tập phương tiện rộng lớn làm cho chúng sanh dứt hẳn ngu si.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0003c16–0003c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Khẩn Na La Vương như Thiện Huệ Quang Minh Thiên Vương, Diệu Hoa Tràng Vương. Khẩn Na La là loài thần âm nhạc.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -645,6 +657,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Ðại Long Vương: Tỳ Lâu Bát Xoa Vương, Ta Kiệt La Vương, Vân Âm Diệu Tràng Vương, Diệm Khẩu Hải Quang Vương, Phổ Cao Vân Tràng Vương, Ðức Xoa Ca Vân Tràng Vương, Phổ Vận Ðại Thinh Vương, Vô Nhiệt Não Vương, có vô lượng Ðại Long Vương như vậy làm bực thượng thủ. Các Long Vương này đều siêng năng kéo mây rưới mưa làm tiêu trừ sự phiền não cho chúng sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0003c29–0004a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Dạ Xoa Vương như Tỳ Sa Môn Vương, Tự Tại Âm Vương. Tỳ Sa Môn là vị Thiên Vương giữ phương Bắc.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -681,6 +694,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Cưu Bàn Trà Vương: Tăng Trưởng Vương, Long Chúa Vương, Thiện Trang Nghiêm Tràng Vương, Phổ Nhiêu Ích Hành Vương, Thậm Khả Bố Úy Vương, Mỹ Mục Trang Nghiêm Vương, Cao Phong Huệ Vương, Dũng Kiện Tý Vương, Vô Biên Tịnh Hoa Nhãn Vương, Quảng Ðại Thiên Diệu A Tu La Nhãn Vương, có vô lượng Cưu Bàn Trà Vương như vậy làm bực thượng thủ. Các Cưu Bàn Trà Vương này đều siêng tu học pháp môn vô ngại phóng quang minh lớn. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0004a15–0004a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Cưu Bàn Trà Vương như Tăng Trưởng Vương, Long Chúa Vương. Danh sách các loài quỷ thần còn tiếp nối.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -721,6 +735,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Nguyệt Thiên Tử: Nguyệt Thiên Tử, Hoa Vương Kế Quang Minh Thiên Tử, Chúng Diệu Tịnh Quang Minh Thiên Tử, An Lạc Thế Gian Tâm Thiên Tử, Thọ Vương Nhãn Quang Minh Thiên Tử, Thị Hiện Thanh Tịnh Quang Thiên Tử, Phổ Du Bất Ðộng Quang Thiên Tử, Tinh Tú Vương Tự Tại Thiên Tử, Tịnh Giác Nguyệt Thiên Tử, Ðại Oai Ðức Quang Minh Thiên Tử, có vô lượng Nguyệt Thiên Tử như vậy làm bực thượng thủ. Chư Thiên Tử này đều siêng năng mở bày tâm bửu của chúng sanh. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0004b01–0004b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Nguyệt Thiên Tử như Nguyệt Thiên Tử, Hoa Vương Kế Quang Minh Thiên Tử. Kinh chuyển sang các vị trời.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -760,6 +775,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Ðao Lợi Thiên Vương: Thích Ca Nhơn Ðà La Thiên Vương, Phổ Xưng Mãn Âm Thiên Vương, Từ Mục Bửu Kế Thiên Vương, Bửu Quang Tràng Danh Xưng Thiên Vương, Phát Sanh Hỷ Lạc Kế Thiên Vương, Khả Ái Nhạo Chánh Niệm Thiên Vương, Tu Di Thắng Âm Thiên Vương, Thành Tựu Niệm Thiên Vương, Khả Ái Nhạo Tịnh Hoa Quang Thiên Vương, Tự Tại Quang Minh Năng Giác Ngộ Thiên Vương, có vô lượng Ðao Lợi Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều siêng phát khởi phước nghiệp rộng lớn của tất cả thế gian. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0004b13–0004b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Đao Lợi Thiên Vương, đứng đầu là Thích Ca Nhơn Đà La Thiên Vương (Đế Thích). Cõi trời Đao Lợi là cõi thứ hai của cõi dục.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -799,6 +815,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có bất tư nghì số Ðâu Suất Thiên Vương: Tri Túc Thiên Vương, Hỷ Lạc Hải Kế Thiên Vương, Tối Thắng Công Ðức Tràng Thiên Vương, Tịch Tịnh Quang Thiên Vương, Khả Ái Nhạo Diệu Mục Thiên Vương, Bửu Phong Tịnh Nguyệt Thiên Vương, Tói Thắng Dũng Kiện Lực Thiên Vương, Kim Cang Diệu Quang Minh Thiên Vương, Tinh Tú Trang Nghiêm Tràng Thiên Vương, Khả Ái Nhạo Trang Nghiêm Thiên Vương, có bất tư nghì Ðâu Suất Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều siêng trì niệm danh hiệu của tất cả chư Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0004b28–0004c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Đâu Suất Thiên Vương như Tri Túc Thiên Vương. Đâu Suất là cõi trời nơi Bồ Tát Nhất sanh bổ xứ an trú.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -822,6 +839,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Hóa Lạc Thiên Vương: Thiện Biến Hóa Thiên Vương, Tịch Tịnh Âm Quang Minh Thiên Vương, Biến Hóa Lực Quang Minh Thiên Vương, Trang Nghiêm Chủ Thiên Vương, Niệm Quang Thiên Vương, Tói Thượng Vân Âm Thiên Vương, Chúng Diệu Tối Thắng Quang Thiên Vương, Diệu Kế Quang Minh Thiên Vương, Thành Tựu Hỷ Huệ Thiên Vương, Hoa Quang Kế Thiên Vương, Phổ Kiến Thập Phương Thiên Vương, có vô lượng Hóa Lạc Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều siêng điều phục tất cả chúng sanh cho họ được giải thoát. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0004c12–0004c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Hóa Lạc Thiên Vương như Thiện Biến Hóa Thiên Vương. Danh sách đi dần lên các tầng trời cao hơn.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -861,6 +879,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô số Ðại Phạm Thiên Vương: Thi Khí Thiên Vương, Huệ Quang Thiên Vương, Thiện Huệ Quang Minh Thiên Vương, Phổ Vân Âm Thiên Vương, Quán Thế Ngôn Âm Tự Tại Thiên Vương, Tịch Tịnh Quang Minh Nhãn Thiên Vương, Quang Biến Thập Phương Thiên Vương, Biến Hóa Âm Thiên Vương, Quang Minh Chiếu Diệu Nhãn Thiên Vương, Duyệt Ý Hải Âm Thiên Vương, có vô số Phạm Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều đủ đại từ thương xót chúng sanh, phóng quang chiếu khắp làm cho chúng sanh đều vui đẹp.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0004c25–0005a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Đại Phạm Thiên Vương như Thi Khí Thiên Vương, Huệ Quang Thiên Vương. Từ đây là các vị trời cõi sắc.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -885,6 +904,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Quang Âm Thiên Vương: Khả Ái Nhạo Quang Minh Thiên Vương, Thanh Tịnh Diệu Quang Thiên Vương, Năng Tự Tại Âm Thiên Vương, Tối Thắng Niệm Trí Thiên Vương, Khả Ái Nhạo Thanh Tịnh Diệu Âm Thiên Vương, Thiện Tư Duy Âm Thiên Vương, Phổ Âm Biến Chiếu Thiên Vương, Thậm Thâm Quang Âm Thiên Vương, Vô Cấu Xưng Quang Minh Thiên Vương, Tối Thắng Tịnh Huệ Quang Thiên Vương, có vô lượng Quang Âm Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều an trụ nơi pháp môn hỉ lạc tịch tịnh rộng lớn vô ngại.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0005a08–0005a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Quang Âm Thiên Vương như Khả Ái Nhạo Quang Minh Thiên Vương. Quang Âm thuộc tầng thiền thứ hai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -908,6 +928,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô lượng Biến Tịnh Thiên Vương: Thanh Tịnh Danh Xưng Thiên Vương, Tối Thắng Kiến Thiên Vương, Tịch Tịnh Ðức Thiên Vương, Tu Di Âm Thiên Vương, Tịnh Niệm Nhãn Thiên Vương, Khả Ái Nhạo Tối Thắng Quang Chiếu Thiên Vương, Thế Gian Tự Tại Chúa Thiên Vương, Quang Diệm Tự Tại Thiên Vương, Nhạo Tư Duy Pháp Biến Hóa Thiên Vương, Biến Hóa Tràng Thiên Vương, Tinh Tú Âm Diệu Trang Nghiêm Thiên Vương, có vô lượng Biến Tịnh Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều đã an trụ pháp môn rộng lớn, siêng làm lợi ích cho thế gian. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0005a20–0005b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Biến Tịnh Thiên Vương như Thanh Tịnh Danh Xưng Thiên Vương. Biến Tịnh thuộc tầng thiền thứ ba.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -948,6 +969,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có vô số Ðại Tự Tại Thiên Vương: Diệu Diệm Hải Thiên Vương, Tự Tại Danh Xưng Quang Thiên Vương, Thanh Tịnh Công Ðức Nhãn Thiên Vương, Khả Ái Nhạo Ðại Huệ Thiên Vương, Bất Ðộng Quang Tự Tại Thiên Vương, Diệu Trang Nghiêm Nhãn Thiên Vương, Thiện Tư Duy Quang Minh Thiên Vương, Khả Ái Nhạo Ðại Trí Thiên Vương, Phổ Âm Trang Nghiêm Tràng Thiên Vương, Cực Tinh Tấn Danh Xưng Quang Thiên Vương, có vô số Ðại Tự Tại Thiên Vương như vậy làm bực thượng thủ. Chư Thiên Vương này đều siêng quán sát pháp vô tướng, chỗ thật hành bình đẳng.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0005b04–0005b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các Đại Tự Tại Thiên Vương như Diệu Diệm Hải Thiên Vương. Đây là tầng trời cao nhất được kể, khép lại danh sách đại chúng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -977,6 +999,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Khả Ái Nhạo Ðại Huệ Thiên Vương được giải thoát môn biển trí huệ hiện thấy thật tướng của tất cả pháp. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0005b17–0005c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_001" target="_blank" rel="noopener">CBETA T0279_001</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsggskm_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ đây kinh nói môn giải thoát mà mỗi vị Thiên Vương chứng được. Diệu Diệm Hải Đại Tự Tại Thiên Vương được môn giải thoát có sức phương tiện tịch tịnh khắp pháp giới hư không. Mỗi vị đến dự hội đều có chỗ chứng riêng.</p>
 
 ### Đoạn 25/30 · quyển 2 · văn xuôi
 
@@ -986,6 +1009,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ, Diệu Diệm Hải Thiên Vương, nương oai lực của Phật, quan sát khắp các chúng Ðại Tự Tại Thiên, rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0005c06–0005c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Danh Xưng Quang Thiện Tinh Tấn Thiên Vương được môn giải thoát an trụ nơi chỗ tự ngộ mà dùng vô biên cảnh giới làm sở duyên. Sau đó các vị nương thần lực Phật nói kệ.</p>
 
 ### Đoạn 26/30 · quyển 2 · kệ tụng, 41 câu
 
@@ -994,6 +1018,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thân Phật phổ biến các đại hội<br>Ðầy khắp pháp giới không cùng tận<br>Tịch diệt vô tánh bất khả thủ<br>Vì cứu thế gian mà xuất hiện.<br>Như Lai Pháp Vương xuất thế gian<br>Thắp đèn diệu pháp chiếu cõi đời<br>Cảnh giới Vô biên cũng vô tận<br>Ðây, chỗ chứng của Tự Tại Danh.<br>Phật bất tư nghị rời phân biệt <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0005c19–0006a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói: thân Phật đầy khắp các đại hội, khắp pháp giới không cùng; tịch diệt, vô tánh, không thể nắm bắt, mà vì cứu thế gian nên xuất hiện. Kệ nói lên hai mặt của thân Phật: tịch diệt mà vẫn hiện ra.</p>
 
 ### Đoạn 27/30 · quyển 2 · văn xuôi
 
@@ -1005,6 +1030,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhạo Tịch Tịnh Thiên Vương được giải thoát môn nơi một lỗ chân lông hiện bất tư nghì Phật độ không chướng ngại. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0006a02–0006a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tịnh Trang Nghiêm Hải Thiên Vương được môn giải thoát tùy tưởng niệm mà khiến được thấy Phật; Tối Thắng Huệ Quang Minh Thiên Vương được một môn giải thoát khác. Kinh tiếp tục kể các vị trời và chỗ chứng.</p>
 
 ### Đoạn 28/30 · quyển 2 · văn xuôi
 
@@ -1021,6 +1047,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cảnh giới của Phật bất tư nghì<br>Tất cả chúng sanh chẳng lường được<br>Khiến chúng sanh kia đều tin hiểu<br>Ý nguyện rộng lớn không cùng tận.<br>Nếu có chúng sanh kham thọ pháp<br>Thần lực của Phật dìu dắt họ<br>Khiến họ thường thấy Phật hiện tiền<br>Nghiêm Hải Thiên Vương thấy như vậy.<br>Tất cả pháp tánh vô sở y <em>(… còn 36 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0006b08–0006b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói: cảnh giới Phật bất tư nghì, chúng sanh không lường được, nhưng Phật khiến họ tin hiểu, ý nguyện rộng lớn không cùng. Lòng tin là cửa vào cảnh giới không thể nghĩ bàn.</p>
 
 ### Đoạn 30/30 · quyển 2 · văn xuôi
 
@@ -1032,6 +1059,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhạo Tư Duy Pháp Biến Hóa Thiên Vương được giải thoát môn chứng nhập công hạnh điều phục của tất cả bồ tát vô biên vô tận như hư không. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0006b19–0006c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khả Ái Nhạo Phổ Chiếu Thiên Vương được môn giải thoát Đà La Ni vô lượng phổ môn thường diễn thuyết; Thế Gian Tự Tại Chủ Thiên Vương được môn giải thoát khác. Danh sách chỗ chứng tiếp tục.</p>
 
 <!-- VIETLAI:END -->
 

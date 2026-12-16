@@ -297,6 +297,7 @@ Phần này đi lần lượt qua **toàn bộ 67 đoạn kinh** mà bài phụ 
 <p class="viet">Ngủ nghỉ phải thời, nên nguyện chúng sanh, thân được an ổn, lòng không động loạn. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0072a22–0072b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ?o?n k?t c?a c?c nguy?n T?nh H?nh: ?i nhi?u th?p Ph?t, nhi?u ba v?ng, khen ng?i c?ng ??c Ph?t, cho ??n l?c ng? v? th?c. B? T?t d?ng t?m nh? th? th? ???c c?ng ??c th?ng di?u, tr?i, ng??i, ma, Ph?m ??u kh?ng ph? ho?i ???c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -318,6 +319,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Văn Thù Sư Lợi Bồ Tát nói hạnh thanh tịnh không trược loạn đại công đức rồi, vì muốn hiển thị công đức của bồ đề tâm, nên nói kệ hỏi Hiền Thủ Bồ Tát:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0072b05–0072b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> V?n Th? S? L?i B? T?t n?i xong h?nh thanh t?nh, li?n mu?n hi?n th? c?ng ??c c?a t?m b? ?? n?n n?i k? h?i Hi?n Th? B? T?t. Ph?m n?y v? th? n?i ti?p T?nh H?nh: t? h?nh nguy?n h?ng ng?y ?i ??n c?ng ??c s?u r?ng c?a t?n t?m v? b? ?? t?m.</p>
 
 ### Đoạn 3/67 · quyển 14 · văn xuôi
 
@@ -510,6 +512,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nay tôi đã vì chư Bồ Tát<br>Nói hạnh thanh tịnh Phật đã tu<br>Ngài cũng nên ở trong hội này<br>Diễn đạt tu hành công đức lớn.<br>Lúc đó Hiền Thủ Bồ Tát nói kệ đáp:<br>Lành thay xin ngài lóng nghe đây<br>Những công đức đó chẳng lường được<br>Nay tôi tùy sức, nói ít phần<br>Như một giọt nước trong biển lớn. <em>(… còn 541 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0075b08–0075b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hi?n Th? B? T?t ??p b?ng k?: c?ng ??c c?a t?m b? ?? v? l??ng, kh?ng th? n?i h?t, ch? xin n?i m?t ph?n nh?. Ng?i d?y t?n l? ngu?n ??o, m? c?a c?ng ??c, nu?i l?n t?t c? ph?p l?nh, d?t l??i nghi v? m? b?y ??o v? th??ng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -898,6 +901,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Có thắng tam muội tên an lạc<br>Hay khắp cứu độ các quần sanh<br>Phóng đại quang minh bất tư nghị<br>Khiến ai được thấy đều điều phục.<br>Quang minh đã phóng tên thiện hiện<br>Nếu có ai gặp quang minh này<br>Tất được lợi ích chẳng luống uổng<br>Nhơn đây được thành trí vô thượng,<br>Bồ Tát trước hiện nơi chư Phật <em>(… còn 862 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0080b17–0080b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hi?n Th? B? T?t k? c?c tam mu?i th? th?ng nh? tam mu?i an l?c, c? th? ph?ng quang minh b?t t? ngh?, khi?n ai th?y c?ng ???c ?i?u ph?c. M?i quang minh c? t?n ri?ng, m?i t?n ?ng v?i m?t h?nh c?a B? T?t ?? tu trong qu? kh?, cho th?y c?ng ??c hi?n b?y t? nh?n tu t?p.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

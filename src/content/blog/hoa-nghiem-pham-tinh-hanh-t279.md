@@ -276,6 +276,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc bấy giờ Trí Thủ Bồ Tát hỏi Văn Thù Sư Lợi Bồ Tát: "Phật tử! Bồ Tát làm thế nào thân, ngữ, ý, ba nghiệp được không lỗi lầm? Thân, ngữ, ý, ba nghiệp được chẳng tổn hại ? Thân, ngữ, ý, ba nghiệp được không thể bị hủy hoại? Thân, ngữ, ý, ba nghiệp được chẳng dao động? Thân, ngữ, ý ba nghiệp được thù thắng ? Thân, ngữ, ý, ba nghiệp được vô nhiễm? Thân, ngữ, ý, ba nghiệp được trí dẫn đạo? <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069b16–0069c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tr? Th? B? T?t h?i V?n Th? S? L?i B? T?t m?t lo?t c?u h?i: l?m sao cho th?n, ng?, ? ba nghi?p kh?ng l?i l?m, kh?ng b? t?n h?i, kh?ng th? b? h?y ho?i, v? ??y ?? m?i c?ng ??c. C?u h?i bao tr?m to?n b? h?nh tu c?a B? T?t, t? gi? g?n ba nghi?p cho ??n th?nh t?u tr? tu?, th?n l?c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -421,6 +422,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật tử! Bồ Tát dụng tâm thế nào mà có thể được tất cả thắng diệu công đức? <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069c23–0070a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> V?n Th? S? L?i B? T?t ??p g?n: n?u B? T?t kh?o d?ng t?m th? ???c t?t c? c?ng ??c th?ng di?u. R?i Ng?i ch? c?ch d?ng t?m c? th?: ? trong m?i ho?n c?nh h?ng ng?y, m?i vi?c l?m ??u kh?i m?t l?i nguy?n cho ch?ng sanh.</p>
 
 ### Đoạn 3/17 · quyển 14 · văn xuôi
 
@@ -434,6 +436,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đeo trang sức, nên nguyện chúng sanh, bỏ tư trang giả, đến chỗ chơn thật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070a04–0070a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nh?ng l?i nguy?n ??u thu?c ??i s?ng t?i gia: th? cha m?, v? con h?i h?p, ???c ng? d?c, ? ch?n vui ch?i. M?i c?nh th? gian ??u ???c chuy?n th?nh nguy?n cho ch?ng sanh l?a tham tr??c, k?nh th? ch? Ph?t.</p>
 
 ### Đoạn 4/17 · quyển 14 · văn xuôi
 
@@ -447,6 +450,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thoát bỏ tục nhãn, nên nguyện chúng sanh, siêng tu căn lành, bỏ những tội ách. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070a17–0070a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> T? l?c g?p ?ch n?n, b? nh? xu?t gia, v?o t?ng gi? lam, c?o t?c, m?c ca sa, th? gi?i, m?i b??c ?i v?o ??i s?ng xu?t gia ??u k?m m?t l?i nguy?n cho ch?ng sanh ???c gi?i tho?t, xu?t gia v? ng?i.</p>
 
 ### Đoạn 5/17 · quyển 14 · văn xuôi
 
@@ -460,6 +464,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thọ Hòa Thượng dạy, nên nguyện chúng sanh, vào trí vô sanh, đến chỗ vô y. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070a29–0070b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ba l?i t? quy y Ph?t, Ph?p, T?ng l? nh?ng nguy?n quen thu?c nh?t c?a ph?m n?y: n?i th?nh Ph?t ch?ng, s?u v?o kinh t?ng tr? hu? nh? bi?n, th?ng l? ??i ch?ng h?t th?y kh?ng ng?i. Ti?p theo l? nguy?n khi th? h?c gi?i, khi v?o nh?, khi tr?i t?a ng?i.</p>
 
 ### Đoạn 6/17 · quyển 14 · văn xuôi
 
@@ -473,6 +478,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc để chân đứng, nên nguyện chúng sanh, tâm được giải thoát, an trụ bất động. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070b13–0070b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> C?c nguy?n g?n v?i ng?i thi?n: ng?i ngay th?ng, ng?i ki?t gi?, tu ??nh, qu?n s?t c?c ph?p. M?i t? th? tu t?p ??u ???c h??ng v? b? ?? t?a, c?n l?nh ki?n c? v? tr? tu? th?y r? th?t t??ng.</p>
 
 ### Đoạn 7/17 · quyển 14 · văn xuôi
 
@@ -486,6 +492,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Việc rồi đến nước, nên nguyện chúng sanh, trong pháp xuất thế, qua đến mau chóng. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070b26–0070c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> C?c nguy?n khi m?c y, ??p t?ng gi? l?, c?m nh?nh d??ng, s?c mi?ng, ??i ti?u ti?n, r?a r?y. Nh?ng vi?c th??ng nh?t nh? nh?t c?ng ???c d?ng ?? nh?c t?m nguy?n cho ch?ng sanh ???c thanh t?nh, ??n b? ph?p kia.</p>
 
 ### Đoạn 8/17 · quyển 14 · văn xuôi
 
@@ -499,6 +506,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy lên đường cao, nên nguyện chúng sanh, khỏi hẳn ba cõi, tâm không khiếp nhược. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070c09–0070c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> C?c nguy?n khi c?m t?ch tr??ng, c?m b?nh b?t, b??c ch?n l?n ???ng, ?i tr?n ???ng. H?nh trang c?a ng??i xu?t gia v? m?i b??c kh?t th?c ??u ???c bi?n th?nh nguy?n cho ch?ng sanh th?nh ph?p kh?, ?i tr?n ??o thanh t?nh.</p>
 
 ### Đoạn 9/17 · quyển 14 · văn xuôi
 
@@ -512,6 +520,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu thấy trụ lớn, nên nguyện chúng sanh, lìa tâm chấp ngã, không có phẩn hận. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070c22–0071a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nh?ng c?nh th?y tr?n ???ng: ???ng th?ng, ???ng nhi?u b?i, ???ng kh?ng b?i, ???ng d?c, ???ng gai g?c. M?i c?nh b?n ngo?i ???c B? T?t d?ng l?m ?n d? ?? nguy?n cho t?m ch?ng sanh ch?nh tr?c, l?a b?i phi?n n?o.</p>
 
 ### Đoạn 10/17 · quyển 14 · văn xuôi
 
@@ -525,6 +534,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu thấy bờ đầm, nên nguyện chúng sanh, chóng ngộ diệu pháp, nhứt vị của Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071a06–0071a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y c?y l? r?m, hoa n?, c?y hoa, tr?i c?y, B? T?t ??u nguy?n cho ch?ng sanh: d?ng ??nh gi?i tho?t l?m b?ng m?t, th?n th?ng n? nh? hoa, t??ng t?t nh? c?y hoa, ch?ng qu? b? ??. Thi?n nhi?n tr? th?nh b?i h?c tu t?p.</p>
 
 ### Đoạn 11/17 · quyển 14 · văn xuôi
 
@@ -538,6 +548,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy người nghiêm sức, nên nguyện chúng sanh, trang nghiêm thân đẹp, ba mươi hai tướng. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071a18–0071b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y c?u ???ng, n??c ch?y, v??n t??c, r?ng c?y, n?i cao, B? T?t nguy?n cho ch?ng sanh ?? t?t c? nh? c?u ??, r?a nh? phi?n n?o, nh? c? d?c, l?n ??nh thi?n c?n.</p>
 
 ### Đoạn 12/17 · quyển 14 · văn xuôi
 
@@ -551,6 +562,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy người xấu xí, nên nguyện chúng sanh, với điều bất thiện, chẳng ưa chẳng thích. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071b02–0071b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y ng??i vui, ng??i kh?, ng??i kh?e, ng??i b?nh, ng??i ??p, ng??i x?u, ng??i bi?t ?n, ng??i b?i ?n, B? T?t ??u kh?i nguy?n t??ng ?ng. Th?y kh? th? nguy?n d?t kh?, th?y vui th? nguy?n ???c an vui c?ng d??ng Ph?t.</p>
 
 ### Đoạn 13/17 · quyển 14 · văn xuôi
 
@@ -564,6 +576,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy không võ trang, nên nguyện chúng sanh, lìa hẳn tất cả, những nghiệp bất thiện. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071b15–0071b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y Sa M?n, B? La M?n, ng??i kh? h?nh, ng??i tu h?nh, ng??i m?c gi?p tr?, ng??i kh?ng m?c, ng??i b?n lu?n, B? T?t nguy?n cho ch?ng sanh ?i?u nhu t?ch t?nh, gi? ph?m h?nh v? ??t ??n ?? nh?t ngh?a.</p>
 
 ### Đoạn 14/17 · quyển 14 · văn xuôi
 
@@ -577,6 +590,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy ở rừng vắng, nên nguyện chúng sanh, đáng được trời người, ca ngợi kính ngưỡng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071b27–0071c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y vua, v??ng t?, tr??ng gi?, ??i th?n, th?nh qu?ch, cung ?i?n, B? T?t nguy?n cho ch?ng sanh l?m ph?p v??ng, t? ph?p h?a sanh, gi? ch?nh ni?m, th?n gi? v?ng nh? th?nh. ??a v? th? gian ???c chuy?n th?nh c?ng ??c xu?t th?.</p>
 
 ### Đoạn 15/17 · quyển 14 · văn xuôi
 
@@ -590,6 +604,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu được cung kính, nên nguyện chúng sanh, cung kính tu hành, tất cả Phật pháp. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071c11–0071c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> C?c nguy?n khi v?o nh? ng??i kh?t th?c: g?p ng??i kh?ng cho, ng??i cho, ???c b?t tr?ng, b?t ??y, g?p ng??i cung k?nh hay kh?ng cung k?nh. M?i k?t qu? ??u ???c ti?p nh?n b?ng t?m nguy?n, kh?ng sinh tham hay s?n.</p>
 
 ### Đoạn 16/17 · quyển 14 · văn xuôi
 
@@ -603,6 +618,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc thọ mùi vị, nên nguyện chúng sanh, được Phật hương vị, cam lộ đầy đủ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071c24–0072a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> C?c nguy?n khi th? th?c: ???c m?n ngon, m?n d?, m?n m?m, m?n th?, khi ?n xong, khi thuy?t ph?p cho th? ch?. B?a ?n tr? th?nh l?c nguy?n cho ch?ng sanh ???c ph?p v? tam mu?i v? ?? ??y ph?p h?.</p>
 
 ### Đoạn 17/17 · quyển 14 · văn xuôi
 
@@ -616,6 +632,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu được thấy Phật, nên nguyện chúng sanh, được vô ngại nhãn, thấy tất cả Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0072a07–0072a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các nguyện khi xuống nước, tắm rửa thân thể, gặp mùa nắng nóng hay trời lạnh, đọc tụng kinh, thấy Phật. Thân tâm được tắm rửa thì nguyện cho chúng sanh trong ngoài sáng sạch; nóng lạnh thì nguyện lìa lửa phiền não, được mát mẻ của Niết Bàn.</p>
 
 <!-- VIETLAI:END -->
 

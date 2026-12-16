@@ -139,6 +139,7 @@ Phần này đi lần lượt qua **toàn bộ 29 đoạn kinh** mà bài phụ 
 <p class="viet">Quan sát xong, Phổ Hiền Bồ Tát bảo khắp tất cả chư Bồ Tát trong chúng hội đạo tràng rằng: "Chư Phật tử! Chư Phật Thế Tôn có trí huệ thanh tịnh bất tư nghì biết tất cả thế giới hải thành hoại, biết tất cả chúng sanh nghiệp hải, biết tất cả pháp giới an lập hải, nói tất cả vô biên Phật hải, vào tất cả căn dục hải, một niệm biết khắp tất cả tam thế, hiển thị tất cả Như Lai vô lượng nguyện hải, thị hiện tất cả Phật thần biến hải, chuyển pháp luân, kiến lập diễn thuyết hải, thanh tịnh Phật thân, vô biên sắc tướng hải Phổ chiếu minh, tướng hảo và tùy hình hảo đều thanh tịnh, vô biên sắc tướng quang minh luân hải, cụ túc thanh tịnh, các thứ sắc tướng quang minh vân hải, thù thắng bửu diệm hải, thành tựu ngôn âm hải, thị hiện ba thứ tự tại điều phục thành thục tất cả chúng sanh, dũng mãnh điều phục chúng sanh hải không luống qua, an trụ Phật địa, vào cảnh giới Như Lai, oai lực hộ trì, quan sát tất cả chỗ làm của Phật trí, trí lực viên mãn không ai điều phục được, công đức vô úy không ai hơn, trụ nơi tam muội vô sai biệt, thần thông biến hóa, trí thanh tịnh tự tại, tất cả Phật pháp không ai hủy hoại được. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0034b09–0034c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền quán sát xong, bảo chư Bồ Tát trong đạo tràng rằng trí huệ của chư Phật Thế Tôn chẳng thể nghĩ bàn. Phẩm Thế Giới Thành Tựu bắt đầu bằng lời giới thiệu ấy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -204,6 +205,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí huệ công đức biển rất sâu<br>Hiện khắp mười phương vô lượng cõi<br>Tùy các chúng sanh chỗ nên thấy<br>Quang minh soi khắp chuyển pháp luân.<br>Thập phương quốc độ bất tư nghì<br>Phật vô lượng kiếp đều nghiêm tịnh<br>Vì độ chúng sanh khiến thành thục<br>Xuất hiện tất cả các quốc độ.<br>Phật cảnh rất sâu khó nghĩ được <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0034c27–0035a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: biển trí huệ công đức rất sâu, hiện khắp vô lượng cõi mười phương, tùy chỗ chúng sanh nên thấy mà quang minh soi khắp, chuyển pháp luân.</p>
 
 ### Đoạn 4/29 · quyển 7 · văn xuôi
 
@@ -214,6 +216,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Lược nói thế giới hải có mười việc này. Nếu nói rộng ra thời đồng với thế giới hải vi trần số mà tam thế chư Phật đã nói, hiện nói và sẽ nói. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0035a09–0035a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền nêu mười điều về biển thế giới: nhân duyên khởi, chỗ nương trụ, hình trạng, thể tánh… Đây là dàn ý cho toàn phẩm.</p>
 
 ### Đoạn 5/29 · quyển 7 · văn xuôi
 
@@ -223,6 +226,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật, quan sát mười phương mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0035a25–0035b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền nói đó là nói lược mười nhân duyên; nếu nói rộng thì nhiều như vi trần của biển thế giới. Rồi ngài nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 6/29 · quyển 7 · văn xuôi
 
@@ -239,6 +243,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðã nói vô biên sát độ hải<br>Tỳ Lô Gía Na đều nghiêm tịnh<br>Thế Tôn cảnh giới bất tư nghì<br>Trí huệ thần thông lực như vậy.<br>Bồ Tát tu hành những nguyện hải<br>Khắp tùy chúng sanh tâm chỗ muốn<br>Chúng sanh tâm hạnh rộng vô biên<br>Bồ Tát quốc độ khắp mười phương<br>Bồ Tát thẳng đến nhứt thiết trí <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0035b16–0035c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: vô biên biển cõi đã nói đều được Tỳ Lô Giá Na nghiêm tịnh; cảnh giới Thế Tôn bất tư nghì, trí huệ thần thông như vậy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -284,6 +289,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Khắp cả mười phương cõi hư không<br>Chỗ có tất cả những quốc độ<br>Như Lai thần lực thường gia trì<br>Khắp nơi hiện tiền đều thấy được.<br>Hoặc có các thứ những quốc độ<br>Ðều do ly cấu bửu làm thành<br>Ma ni thanh tịnh rất tốt xinh<br>Quang minh sáng rỡ khắp hiển hiện.<br>Hoặc có cõi nước sáng thanh tịnh <em>(… còn 80 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0036a08–0036a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: khắp các cõi trong hư không mười phương đều được thần lực Như Lai gia trì, nơi nơi hiện tiền đều thấy được.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -308,6 +314,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa thừa oai lực của Phật, quan sát mười phương, rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0036a19–0036a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền nương oai lực Phật, quán sát mười phương rồi nói kệ về chỗ nương trụ của các thế giới.</p>
 
 ### Đoạn 13/29 · quyển 7 · văn xuôi
 
@@ -324,6 +331,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vô lượng quốc độ sai khác nhau<br>Vô lượng trang nghiêm vô lượng trụ<br>Hình trạng sai khác khắp mười phương<br>Các ngài đều nên đồng quan sát.<br>Hình kia hoặc tròn hoặc vuông vức<br>Hoặc có ba góc và tám cạnh<br>Hình châu ma ni hình liên hoa<br>Tất cả đều do nghiệp mà khác.<br>Có cõi thanh tịnh sáng trang nghiêm <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0036b12–0036c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: vô lượng quốc độ sai khác, vô lượng trang nghiêm, vô lượng chỗ trụ, hình trạng khác nhau khắp mười phương; các ngài nên cùng quán sát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -365,6 +373,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hoặc có những quốc độ<br>Diệu bửu hiệp lại thành<br>Bền chắc không hư hoại<br>Ðều ở bửu liên hoa.<br>Hoặc là bửu quang minh<br>Xuất sanh chẳng biết được<br>Tất cả quang trang nghiêm<br>Nương hư không mà ở.<br>Hoặc tịnh quang làm thể<br>Lại nương quang minh ở<br>Mây sáng làm trang nghiêm<br>Chỗ Bồ Tát đi đến. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0036c16–0037a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: có những cõi do diệu bửu hợp thành, bền chắc không hư hoại, đều ở trên sen báu; có cõi sanh từ ánh sáng báu. Kệ tả hình trạng và chất liệu của các cõi.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -387,6 +396,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát, muốn tuyên lại nghĩa này, thừa oai lực của Phật quan sát khắp mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0037a03–0037a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nương oai lực Phật quán sát mười phương và nói kệ.</p>
 
 ### Đoạn 18/29 · quyển 7 · kệ tụng, 41 câu
 
@@ -395,6 +405,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Sát hải rộng lớn vô lượng biên<br>Thành nên đều do nghiệp thanh tịnh<br>Nhiều thứ trang nghiêm nhiều nơi ở<br>Tất cả mười phương đều đầy khắp.<br>Vô biên sắc tướng mây báu sáng<br>Rộng lớn trang nghiêm chẳng phải một<br>Mười phương sát hải thường xuất hiện<br>Khắp dùng diệu âm mà thuyết pháp. <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0037a15–0037b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: biển cõi rộng lớn vô biên đều thành do nghiệp thanh tịnh, nhiều thứ trang nghiêm đầy khắp mười phương. Cõi nước là quả của nghiệp.</p>
 
 ### Đoạn 19/29 · quyển 7 · văn xuôi
 
@@ -403,6 +414,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0037b05–0037b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 20/29 · quyển 7 · kệ tụng, 37 câu
 
@@ -411,6 +423,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả cõi nước những trang nghiêm<br>Do nguyện lực phương tiện sanh ra<br>Tất cả quốc độ thường chói sáng<br>Vô lượng nghiệp thanh tịnh hiện thành.<br>Bồ Tát lâu xa gần trí thức<br>Ðồng tu nghiệp lành đều thanh tịnh<br>Từ bi rộng lớn khắp chúng sanh<br>Dùng dây trang nghiêm các quốc độ.<br>Tất cả pháp môn những tam muội <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0037b16–0037c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: mọi trang nghiêm của các cõi đều do nguyện lực và phương tiện sanh ra; các cõi thường chói sáng do vô lượng nghiệp thanh tịnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -433,6 +446,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này thừa oai lực của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0037c02–0037c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 22/29 · quyển 7 · kệ tụng, 41 câu
 
@@ -441,6 +455,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật có các môn phương tiện<br>Xuất hiện tất cả những quốc độ<br>Ðều tùy sở thích của chúng sanh<br>Ðây là Như Lai quyền lực khéo.<br>Pháp thân chư Phật bất tư nghì<br>Không sắc, không hình, không ảnh tượng<br>Vì chúng sanh hiện tướng sai khác<br>Theo lòng họ ưa khiến họ thấy.<br>Hoặc vì chúng sanh hiện đoản thọ <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0037c14–0038a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: chư Phật có các môn phương tiện, hiện ra mọi quốc độ tùy sở thích của chúng sanh; đó là quyền lực khéo léo của Như Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -463,6 +478,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát, muốn tuyên lại nghĩa này, thừa oai lực của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0038a01–0038a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 24/29 · quyển 7 · kệ tụng, 41 câu
 
@@ -471,6 +487,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong thế giới hải nhiều kiếp trụ<br>Phương tiện rộng lớn để trang nghiêm<br>Mười phương cõi nước đều xem thấy<br>Số lượng sai khác đều rành rẽ.<br>Tôi thấy mười phương thế giới hải<br>Kiếp số vô lượng đồng chúng sanh<br>Hoặc dài hoặc vắn hoặc vô biên<br>Dùng Phật thinh âm nay diễn nói.<br>Hoặc thấy mười phương những quốc độ <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0038a13–0038b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: trong biển thế giới trụ qua nhiều kiếp, dùng phương tiện rộng lớn để trang nghiêm; số lượng sai khác của các cõi đều thấy rõ.</p>
 
 ### Đoạn 25/29 · quyển 7 · văn xuôi
 
@@ -479,6 +496,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật, quan sát mười phương mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0038b07–0038b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 26/29 · quyển 7 · kệ tụng, 40 câu
 
@@ -487,6 +505,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả những quốc độ<br>Ðều tùy nghiệp lực sanh<br>Các ngài nên quan sát<br>Tướng chuyển biến như vậy.<br>Những chúng sanh nhiễm ô<br>Nghiệp phiền não đáng sợ<br>Tâm họ khiến quốc độ<br>Tất cả thành nhiễm ô.<br>Nếu có tâm thanh tịnh<br>Tu những hạnh phước đức<br>Tâm họ khiến quốc độ<br>Tạp nhiễm và thanh tịnh. <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0038b23–0038c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: mọi quốc độ đều tùy nghiệp lực mà sanh; hãy quán tướng chuyển biến ấy; chúng sanh nhiễm ô vì nghiệp phiền não thì thấy cõi nhiễm. Cõi tịnh hay nhiễm tùy nghiệp của người ở.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -510,6 +529,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền Bồ Tát, muốn tuyên lại nghĩa này, thừa oai lực của Phật quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0038c15–0038c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền lại nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 28/29 · quyển 7 · kệ tụng, 25 câu
 
@@ -518,6 +538,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong một vi trần nhiều sát hải<br>Chỗ nơi riêng khác đều nghiêm tịnh<br>Vô lượng như vậy và một cõi<br>Mỗi mỗi chia khác không xen tạp.<br>Trong mỗi vi trần vô lượng Phật<br>Tùy tâm chúng sanh khắp hiện tiền<br>Tất cả quốc độ đều cùng khắp<br>Phương tiện như vậy vô sai biệt.<br>Trong mỗi vi trần những thọ vương <em>(… còn 16 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0038c26–0039a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: trong một vi trần có nhiều biển cõi, mỗi nơi đều nghiêm tịnh, vô lượng cõi và một cõi phân biệt rõ, không xen tạp. Đây là cảnh “một trong tất cả” của Hoa Nghiêm.</p>
 
 ### Đoạn 29/29 · quyển 7 · văn xuôi
 

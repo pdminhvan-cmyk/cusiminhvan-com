@@ -33,6 +33,7 @@ Phần này đi lần lượt qua **toàn bộ 8 đoạn kinh** mà bài phụ t
 <p class="viet">Bồ Tát lại ở trong vô lượng kiếp như vậy mà trụ nơi tam muội nầy: cũng nhập, cũng khởi, cũng thành tựu thế giới, cũng điều phục chúng sanh, cũng rõ khắp pháp giới, cũng biết khắp tam thế, cũng diễn thuyết các pháp, cũng hiện đại thần thông các thứ phương tiện vô trước vô ngại, vì nơi pháp giới được tự tại. Khéo phân biệt nhãn, khéo phân biệt nhĩ, tỷ, thiệt, thân, khéo phân biệt ý. Các thứ sai biệt chẳng đồng như vậy đều khéo phân biệt tột ngằn mé. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0220c19–0221a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t ? trong c?c th? gi?i kh?ng ng?ng tu h?nh B? T?t, m?t ki?p, tr?m ki?p cho ??n v? s? ki?p. Th?i gian d?i kh?ng l?m Ng?i m?i m?t.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -79,6 +80,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Đại Bồ Tát trụ tam muội nầy được đông phương mười ngàn vô số Phật sát vi trần số danh hiệu chư Phật nhiếp thọ. Mỗi mỗi danh hiệu Phật nầy lại có mười ngàn vô số Phật sát vi trần số Phật đều riêng khác. Như đông phương, chín phương kia cũng như vậy. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0221a18–0221b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nh?ng c?ng ??c ?y B? T?t ??u ?? l?m xong, ?? gom g?p, ?? trang nghi?m, ?? thanh t?nh. Tu h?nh trong tam mu?i l? tu tr?n v?n.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -156,6 +158,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Đại Bồ Tát trụ tam muội nầy được mười thứ "hải ". Những là được chư Phật hải, vì đều xem thấy. Được chư pháp hải, vì hay dùng trí huệ trọn biết rõ. Được chúng sanh hải, vì trọn điều phục. Được chư sát hải, vì dùng thần thông vô tánh vô tác đều qua đến. Được công đức hải, vì tất cả tu hành trọn viên mãn. Được thần thông hải, vì hay rộng thị hiện khiến khai ngộ. Được chư căn hải, vì những căn tánh chẳng đồng đều khéo biết. Được chư tâm hải, vì biết vô lượng tâm chủng loại sai biệt của tất cả chúng sanh. Được chư hạnh hải, vì hay dùng nguyện lực đều viên mãn. Được chư nguyện hải, vì đều làm cho thành tựu trọn thanh tịnh. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0221b25–0222a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tr? tam mu?i ph?p gi?i t? t?i, B? T?t ???c m??i th? bi?n, nh? bi?n ch? Ph?t v? ??u ???c th?y, bi?n c?c ph?p v? ??u th?u r?.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -220,6 +223,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Đại Bồ Tát trụ nơi tam muội nầy có thể rõ biết vô số vô lượng vô biên vô đẳng bất khả sổ bất khả xưng bất khả tư bất khả lượng bất khả thuyết bất khả thuyết bất khả thuyết tất cả tam muội. Cảnh giới của mỗi mỗi tam muội đó quảng đại vô lượng. Trong cảnh giới đó hoặc nhập, hoặc xuất, hoặc trụ, chỗ có tướng trạng, chỗ có thị hiện, chỗ có hành xứ, chỗ có đẳng lưu, chỗ có tự tánh,chỗ có trừ diệt, chỗ có xuất ly, tất cả như vậy đều thấy rõ cả. <em>(… còn 48 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0222a12–0223b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t bi?t r? v? s?, v? l??ng, v? bi?n, kh?ng th? ??m, kh?ng th? n?i nh?ng tam mu?i v? c?nh gi?i. Ng?n ng? ch? c? th? d?ng c?c con s? b?t kh? ?? g?i t?.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -295,6 +299,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cũng vậy, đại bồ Tát dầu vào khắp tất cả thế gian mà rời tưởng thế gian. Dầu siêng độ tất cả chúng sanh mà rời tưởng chúng sanh. Dầu sâu biết tất cả pháp mà rời tưởng các pháp. Dầu thích thấy chư Phật mà rời tưởng chư Phật. Dầu khéo nhập các thứ tam muội mà biết tất cả pháp tự tánh đều như không chỗ nhiễm trước. Dầu dùng vô biên biện tài diễn vô tận pháp cú mà tâm luôn trụ nơi pháp lìa văn tự. Dầu thích quán sát pháp không ngôn thuyết mà luôn thị hiện âm thanh thanh tịnh. Dầu trụ tất cả pháp tế ly ngôn mà luôn thị hiện các thứ sắc tướng. Dầu giáo hóa chúng sanh mà biết tất cả pháp rốt ráo tánh không. Dầu siêng tu đại bi độ thoát chúng sanh mà biết chúng sanh giới vô tận vô tán. Dầu rõ thấu pháp giới thường trụ bất biến mà dùng tam luân điều phục chúng sanh luôn chẳng thôi nghỉ. Dầu thường an trụ chỗ trụ của Như Lai, mà trí huệ thanh tịnh tâm không sợ hãi phân biệt diễn thuyết các thứ pháp, chuyển pháp luân thường chẳng thôi nghỉ. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0223b04–0223b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? h? kh?ng dung ch?a m?i v?t m? kh?ng r?i c? v? kh?ng, B? T?t v?o kh?p th? gian m? v?n l?a t??ng th? gian.</p>
 
 ### Đoạn 7/8 · quyển 42 · văn xuôi
 
@@ -305,6 +310,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đại Bồ Tát nhập tam muội nầy thời trụ nơi thân nghiệp vô ngại, ngữ nghiệp vô ngại, ý nghiệp vô ngại. Trụ nơi Phật độ vô ngại. Được trí vô ngại thành tựu chúng sanh. Được trí vô ngại điều phục chúng sanh. Phóng quang minh vô ngại. Hiện lưới quang minh vô ngại. Bày biến hóa vô ngại quảng đại. Chuyển pháp luân vô ngại thanh tịnh. Được Bồ Tát vô ngại tự tại. Vào khắp Phật lực, trụ khắp Phật trí. Làm chỗ làm của Phật. Tịnh chỗ tịnh của Phật. Hiện Phật thần thông. Làm cho Phật hoan hỉ. Thật hành hạnh Như Lai. Trụ đạo Như Lai. Thường được gần gũi vô lượng Phật. Làm những Phật sự. Nối thạnh Phật chủng. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0223b29–0223c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tam mu?i th? m??i l? v? ng?i lu?n. Nh?p tam mu?i n?y, B? T?t tr? n?i th?n nghi?p, ng? nghi?p, ? nghi?p v? ng?i.</p>
 
 ### Đoạn 8/8 · quyển 43 · văn xuôi
 
@@ -314,6 +320,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như có người đem châu ma ni để trong lớp lụa màu, châu ma ni dầu đồng màu với lụa nhưng chẳng bỏ bổn chất. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0223c14–0224a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_043" target="_blank" rel="noopener">CBETA T0279_043</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scplktk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> V? B? T?t th?nh t?u ??i nguy?n trong c?c ph?p, th?c h?nh ??i th?a, v?o bi?n ph??ng ti?n l?n c?a Ph?t ph?p, n?n c?c nghi?p ??u v? ng?i.</p>
 
 <!-- VIETLAI:END -->
 

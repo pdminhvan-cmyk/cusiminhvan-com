@@ -77,6 +77,7 @@ Phần này đi lần lượt qua **toàn bộ 9 đoạn kinh** mà bài phụ t
 <p class="viet">Bấy giờ Ðức Thế Tôn ở trong đạo tràng Bồ Đề tại nước Ma Kiệt Đề vừa thành bực chánh giác, nơi điện Phổ Quang Minh nhập tam muội tên Sát Na Tế Chư Phật, dùng sức nhứt thiết trí tự thần thông hiện thân Như Lai thanh tịnh vô ngại không chỗ y tựa, không chỗ nhiễm trước, có thể làm cho người thấy đều được khai ngộ. Tùy nghi xuất hiện chẳng lỗi thời. Hằng trụ một tướng, chính là vô tướng. Cùng với mười Phật sát vi trần số đại Bồ Tát câu hội. Chư Bồ Tát này đều là bực Quán Đảnh đầy đủ hạnh Bồ Tát đồng như pháp giới vô lượng vô biên, đã được Phổ Kiến tam muội, đại bi an ổn tất cả chúng sanh, thần thông tự tại, thâm nhập trí huệ đồng với Như Lai, diễn nghĩa chân thiệt, đủ nhứt thiết trí hàng phục chúng ma. Dầu nhập thế gian mà tâm luôn tịch tịnh, an trụ nơi giải thoát vô trụ của Bồ Tát. Danh hiệu của các người là: <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0211a02–0211b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Th? T?n ? ??o tr?ng B? ?? n??c Ma Ki?t ??, v?a th?nh ch?nh gi?c, t?i ?i?n Ph? Quang Minh, c?ng v? s? ??i B? T?t. Ph? Nh?n B? T?t th?a oai l?c Ph?t ??ng d?y xin h?i v? tam mu?i v? h?nh nguy?n c?a Ph? Hi?n B? T?t.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -190,6 +191,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phổ Nhãn Bồ Tát thưa: "Bạch Ðức Thế Tôn! Phổ Hiền Bồ Tát và chúng Bồ Tát an trụ nơi hạnh nguyện Phổ Hiền, thành tựu bao nhiêu tam muội giải thoát, mà hoặc nhập, hoặc xuất, hoặc có lúc an trụ nơi các đại tam muội của Bồ Tát. Vì khéo nhập xuất nơi các đại tam muội quảng đại bất tư nghì của Bồ Tát nên có thể ở nơi tất cả tam muội thần thông biến hóa tự tại không thôi nghỉ?". <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0211b20–0211c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Ph?t cho ph?p Ph? Nh?n h?i. Ph? Nh?n B? T?t th?a v? Ph? Hi?n B? T?t v? c?c B? T?t th?nh t?u h?nh nguy?n Ph? Hi?n, xin Ph?t n?i c?c tam mu?i ?y.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -210,6 +212,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật nói: "Nầy Phổ Nhãn! Phổ Hiền Bồ Tát hiện đương ngồi gần bên ta không hề dời chỗ." <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0211c08–0211c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? B? T?t t?n tr?ng kh?t ng??ng mu?n th?y Ph? Hi?n B? T?t, nh?n kh?p m?i n?i m? kh?ng th?y, c?ng kh?ng th?y t?a ng?i c?a Ng?i. ??y l? d?u hi?u Ph? Hi?n ? kh?p m? kh?ng c? ch? ?? n?m b?t.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -231,6 +234,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Phổ Nhãn! Như ý ngươi nghĩ sao? Có người nào nói được trụ xứ của các huyễn tướng ở trong huyễn thuật văn tự chăng?" <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0211c29–0212a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Nh?n B? T?t xu?t tam mu?i th?a: con ?? nh?p m??i ng?n v? s? tam mu?i ?? t?m Ph? Hi?n B? T?t m? v?n kh?ng th?y. ??c Ph?t gi?i th?ch Ph? Hi?n tr? n?i c?nh gi?i s?u xa kh?ng th? th?y b?ng c?ch th?ng th??ng.</p>
 
 ### Đoạn 5/9 · quyển 40 · văn xuôi
 
@@ -241,6 +245,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật bảo Phổ Nhãn Bồ Tát và đại chúng: "Chư Phật tử! Các ngươi lại phải kính lễ Phổ Hiền Bồ Tát ân cần cầu thỉnh. Rồi phải chuyên tâm quan sát mười phương, tưởng thân Phổ Hiền hiện ở trước mình. Suy gẫm như vậy khắp cả pháp giới, thâm tâm tín giải, nhàm lìa tất cả, thệ đồng một hạnh nguyện với Phổ Hiền Bồ Tát vào nơi pháp chơn thiệt bất nhị, thân mình hiện khắp tất cả thế gian, biết rõ các căn tánh sai biệt của chúng sanh, khắp mọi nơi tập họp đạo Phổ Hiền. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0212a21–0212b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Nh?n v? ch?ng B? T?t kh?t ng??ng, ??ng x??ng l?n quy m?ng ch? Ph?t v? Ph? Hi?n B? T?t, nhi?u l?n ?n c?n c?u th?y. L?ng t?n k?nh ch?n th?nh l? ?i?u ki?n ?? ???c th?y Ph? Hi?n.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -261,6 +266,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Phổ Hiền Bồ Tát liền dùng sức giải thoát thần thông theo chỗ đáng hiện mà hiện sắc thân, làm cho tất cả chúng Bồ Tát đều thấy Phổ Hiền Bồ Tát ngồi trên tòa liên hoa gần Ðức Như Lai. Cũng thấy nơi tất cả thế giới khác, chỗ tất cả chư Phật, Phổ Hiền Bồ Tát tuần tự nối tiếp mà đến. Cũng thấy nơi tất cả chư Phật kia diễn thuyết tất cả hạnh bồ tát khai thị đạo nhứt thiết chủng trí xiển minh tất cả thần thông của Bồ Tát, phân biệt tất cả oai đức của Bồ Tát thị hiện tất cả tam thế chư Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0212b04–0212b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Hi?n B? T?t d?ng s?c gi?i tho?t th?n th?ng, t?y ch? ??ng hi?n m? hi?n s?c th?n, khi?n t?t c? ch?ng B? T?t ??u th?y Ng?i ng?i tr?n t?a hoa sen g?n Nh? Lai.</p>
 
 ### Đoạn 7/9 · quyển 40 · văn xuôi
 
@@ -270,6 +276,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bất khả thuyết thế giới chấn động sáu cách, trổi các thứ nhạc trời, tiếng vang xa đến bất khả thuyết thế giới. Phóng quang minh chiếu khắp bất khả thuyết thế giới làm cho ba ác đạo đều được thoát khổ. Nghiêm tịnh bất khả thuyết thế giới làm cho bất khả thuyết Bồ Tát nhập hạnh Phổ Hiền, bất khả thuyết Bồ Tát viên mãn hạnh nguyện Phổ Hiền thành bực vô thượng chánh giác. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0212b13–0212b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Do th?n l?c Ph?t, s?c t?n gi?i c?a ch?ng B? T?t v? b?n nguy?n c?a Ph? Hi?n B? T?t, t? nhi?n m?a xu?ng m??i ng?n th? m?y trang nghi?m. Ba nh?n duy?n ?y h?i ?? th? c?nh gi?i Ph? Hi?n hi?n l?.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -306,6 +313,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật bảo Phổ Hiền Bồ Tát rằng: "Phổ Hiền! Ngươi nên vì Phổ Nhãn và chúng Bồ Tát trong đại hội mà nói mười đại tam muội, cho họ được khéo nhập và thành tựu viên mãn hạnh nguyện của Phổ Hiền.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0212b24–0212c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Ph?t x?c nh?n l?i Ph? Nh?n, r?ng Ph? Hi?n B? T?t c? v? s? c?ng ??c thanh t?nh, trang nghi?m kh?ng g? s?nh. Ph?t b?o Ph? Hi?n n?n v? ch?ng h?i n?i m??i ??i tam mu?i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -329,6 +337,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đây là mười: một là phổ quang đại tam muội, hai là diệu quang đại tam muội, ba là thứ đệ biến vãng chư Phật quốc độ đại tam muội, bốn là thanh tịnh thâm tâm hành đại tam muội, năm là tri quá khứ trang nghiêm tạng đại tam muội, sáu là trí quang minh tạng đại tam muội, bảy là nhiễu tri nhứt thiết thế giới Phật trang nghiêm đại tam muội, tám là chúng sanh sai biệt thân đại tam muội, chín là pháp giới tự tại đại tam muội, mười là vô ngại luân đại tam muội. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0212c05–0213a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> M??i ??i tam mu?i n?y khi?n B? T?t qu? kh? ?? ???c xu?t ly, hi?n t?i ?ang ???c xu?t ly, v? lai s? ???c xu?t ly. ?? l? ph? quang minh, di?u quang minh v? t?m ??i tam mu?i kh?c.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

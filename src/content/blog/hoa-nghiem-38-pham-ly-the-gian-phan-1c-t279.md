@@ -34,6 +34,7 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <p class="viet">Ở trong mỗi niệm nhập diệt tận định sạch hết tất cả hữu lậu, mà chẳng chứng thiệt tế, cũng chẳng hết thiện căn hữu lậu. Dầu biết tất cả pháp vô lậu, mà biết lậu tận cũng biết lậu diệt. Dầu biết Phật pháp tức thế gian pháp, thế gian pháp tức Phật pháp, mà chẳng ở trong Phật pháp phân biệt thế gian pháp, chẳng ở trong thế gian pháp phân biệt Phật pháp. Tất cả pháp đều nhập pháp giới vì vô sở nhập. Biết tất cả pháp đều không hai vì không biến đổi. Ðây là pháp bất tư nghì thứ mười của đại Bồ Tát. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0285b05–0285b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t bi?t t?t c? ph?p v? t??ng l? t??ng, t??ng l? v? t??ng, v? ph?n bi?t l? ph?n bi?t. Th?y ???c t?nh kh?ng m? kh?ng ph? h?y t??ng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -54,6 +55,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Xảo mật ngữ ở chỗ thấy tất cả chúng sanh bình đẳng Niết Bàn vì không biến đổi mà chẳng bỏ đại nguyện, vì tất cả trí nguyện chưa được viên mãn làm cho viên mãn.<br>Xảo mật ngữ ở chỗ dầu biết tất cả pháp tỏ ngộ chẳng do người khác mà chẳng rời bỏ các bực thiện tri thức, đối với Như Lai càng thêm tôn kính, cùng thiện tri thức hòa hiệp không hai. Nơi những thiện căn thời tu tập gieo trồng hồi hướng an trụ. Ðồng một sở tác, đồng một thể tánh, đồng một xuất ly, đồng một thành tựu. <em>(… còn 13 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0285b29–0285c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? l?i kh?o m?t, nh? th?y ch?ng sanh b?nh ??ng Ni?t B?n kh?ng bi?n ??i m? v?n kh?ng b? ??i nguy?n.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -77,6 +79,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát có mười pháp nhập tam muội:<br>Nơi tất cả thế giới nhập tam muội.<br>Nơi thân tất cả chúng sanh nhập tam muội.<br>Nơi tất cả pháp nhập tam muội.<br>Thấy tất cả Phật nhập tam muội.<br>Trụ tất cả kiếp nhập tam muội.<br>Từ tam muội khởi hiện bất tư nghì thân nhập tam muội. <em>(… còn 10 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0285c16–0286a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i ph?p nh?p tam mu?i: nh?p tam mu?i n?i t?t c? th? gi?i, n?i th?n t?t c? ch?ng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -120,6 +123,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Môn giải thoát một thân đầy khắp tất cả pháp giới. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0286a05–0286a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? c?c m?n gi?i tho?t, nh? th? hi?n v? l??ng s?c t??ng n?i t?t c? th? gi?i.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -144,6 +148,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí minh thiện xảo biết nghiệp báo của tất cả chúng sanh. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0286a20–0286b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? c?c th?n th?ng ph??ng ti?n tr?, nh? th? hi?n v? s? th?n bi?n h?a.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -164,6 +169,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí minh duyên khởi thiện xảo biết tất cả chúng sanh, sanh vốn không sanh vì tỏ thấu thọ sanh bất khả đắc. Mà biết nhơn, biết duyên, biết sự, biết cảnh giới, biết hạnh, biết sanh, biết diệt, biết ngôn thuyết, biết mê hoặc, biết lìa mê hoặc, biết điên đảo, biết lìa điên đảo, biết tạp nhiễm, biết thanh tịnh, biết sanh tử, biết Niết Bàn, biết khả đắc, biết bất khả đắc, biết chấp trước, biết không chấp trước, biết trụ, biết động, biết đi, biết về, biết khởi, biết chẳng khởi, biết hư mất, biết xuất ly, biết thành thục, biết các căn, biết điều phục, tùy theo sở nghi mà nhiều cách giáo hóa, chưa từng quên mất công hạnh bồ tát. Vì Bồ Tát chỉ vì lợi ích chúng sanh nên phát tâm vô thượng bồ đề không bỏ sót việc làm vì chúng sanh. Thế nên Bồ Tát thường giáo hóa chúng sanh thân không mỏi nhọc, chẳng trái tất cả chỗ làm của thế gian. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0286b03–0286c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? c?c tr? minh thi?n x?o, nh? ph? ho?i kh?p t?m nhi?m tr??c.</p>
 
 ### Đoạn 7/14 · quyển 54 · văn xuôi
 
@@ -178,6 +184,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giáo hóa chúng sanh là viên lâm của Bồ Tát, vì không mỏi nhọc. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0286c10–0287a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? c?c gi?i tho?t nh? v? bi?n tr? gi?i tho?t, ph?t kh?i h?nh B? T?t v?o b?c Ph?t v? ph?n bi?t.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -205,6 +212,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Sanh thế giới tạp nhiễm là cung điện của Bồ Tát, vì khiến tất cả chúng sanh dứt phiền não. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287a03–0287a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> M??i nghi?p ??o l?nh c?ng ph??c ??c tr? tu? l? cung ?i?n c?a B? T?t ?? gi?o h?a ch?ng sanh c?i d?c. M?i cung ?i?n t??ng ?ng v?i m?t c?nh gi?i gi?o h?a.</p>
 
 ### Đoạn 9/14 · quyển 54 · văn xuôi
 
@@ -220,6 +228,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thích đà la ni, vì thọ trì pháp chẳng quên, dạy lại cho chúng sanh. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287a18–0287a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i ?i?u vui th?ch, nh? th?ch ch?nh ni?m v? t?m kh?ng t?n lo?n, th?ch tr? tu?.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -250,6 +259,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Sát độ trang nghiêm, vì đem tất cả cõi làm một cõi. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287a29–0287b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i th? trang nghi?m, nh? l?c trang nghi?m v? kh?ng th? h? ho?i, v? ?y trang nghi?m.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -279,6 +289,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tâm bất động: cầu tất cả Phật pháp không thôi nghỉ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287b11–0287b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> An tr? ph?p n?y th? ???c ph?p trang nghi?m v? th??ng c?a Nh? Lai. Ti?p theo l? m??i t?m b?t ??ng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -321,6 +332,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chẳng bỏ tâm thâm đại gần gũi tất cả thiện tri thức. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287b24–0287c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> T?m b?t ??ng nh? khi nghe c?c ph?p h?nh B? T?t th? tin nh?n kh?ng h?y b?ng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -348,6 +360,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí huệ quán sát biết rõ nghĩa môn của tất cả pháp. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287c05–0287c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t kh?ng b? t?m th?m s?u r?ng l?n, th?nh t?u tr?n v?n h?nh nguy?n B? T?t, gom g?p t?t c? Ph?t ph?p.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -370,6 +383,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu chư Bồ Tát an trụ trong đó thời được trí huệ quán sát vô thượng của Như Lai.<br>Chư Phật tử! Ðại Bồ Tát có mười thuyết pháp:<br>Nói tất cả pháp đều từ duyên khởi.<br>Nói tất cả pháp thảy đều như huyễn.<br>Nói tất cả pháp không chống trái.<br>Nói tất cả pháp không biên tế.<br>Nói tất cả pháp không y chỉ. <em>(… còn 8 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287c15–0287c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> An tr? ph?p n?y th? ???c tr? tu? qu?n s?t v? th??ng c?a Nh? Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
