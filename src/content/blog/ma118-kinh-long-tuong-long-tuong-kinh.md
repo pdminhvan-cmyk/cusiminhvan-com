@@ -145,6 +145,129 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Trưởng Lão Tăng Kệ:** [Thag 15.2 - Tôn giả Udāyī](/blog/thag15-2-udayi/): bài kệ tán dương đức Phật là bậc Long Tượng, SuttaCentral ghi tương đương với kinh này.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, ở tại Đông viên, giảng đường Lộc mẫu.</p>
+<p class="viet">Bấy giờ vào lúc xế trưa, Đức Thế Tôn từ chỗ tĩnh tọa đứng dậy, bước ra khỏi tịnh thất và nói:</p>
+<p class="viet">“Ô-đà-di, Ta và ngươi hãy đi đến Đông hà để tắm.”</p>
+<p class="viet">Tôn giả Ô-đà-di đáp:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Khi ấy, Đức Thế Tôn cùng với Tôn giả Ô-đà-di đi đến Đông hà, cởi bỏ y phục trên bờ sông rồi xuống nước tắm. Tắm xong, lên bờ lau mình và mặc y phục vào.</p>
+<p class="viet">Bấy giờ vua Ba-tư-nặc có một con voi chúa tên là Niệm, đang lội ngang qua Đông hà với tất cả các loại kỹ nhạc được tấu lên. Dân chúng trông thấy nói rằng:</p>
+<p class="viet">“Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?”</p>
+<p class="viet">Tôn giả Ô-đà-di chắp tay hướng về Đức Phật bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con voi thân hình to lớn cho nên dân chúng trông thấy nói rằng: ‘Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?’</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Đúng vậy, Ô-đà-di! Đúng vậy, Ô-đà-di, con voi có thân hình to lớn nên dân chúng trông thấy nói rằng: ‘Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?’</p>
+<p class="viet">“Này Ô-đà-di, ngựa, lạc đà, trâu, lừa, rắn, người, cây cối... nếu có thân hình to lớn, này Ô-đà-di, dân chúng trông thấy cũng nói rằng: ‘Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?’</p>
+<p class="viet">“Ô-đà-di, nếu Trời, Ma, Phạm, Sa-môn, Bà-la-môn (hay bất cứ ai) từ người cho đến trời ở trên đời này mà không làm hại bằng thân, miệng, ý, Ta nói vị ấy chính là rồng.</p>
+<p class="viet">“Ô-đà-di, Như Lai ở trong thế gian này bao gồm Trời, Ma, Phạm, Sa-môn, Bà-la-môn (hay bất cứ ai) từ người cho đến trời đều không dùng thân, miệng, ý để làm hại, cho nên Ta được gọi là Rồng.”</p>
+<p class="viet">Khi ấy, Tôn giả Ô-đà-di chắp tay hướng về Đức Phật mà bạch:</p>
+<p class="viet">“Bạch Thế Tôn, mong Đức Thế Tôn gia trì cho con thêm uy lực. Mong Đức Thiện Thệ gia trì cho con thêm uy lực, để con được ở trước Phật, bằng bài tụng liên hệ đến Rồng mà tán thán Đức Thế Tôn.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Tùy ý ngươi muốn.”</p>
+<p class="viet">Khi ấy Tôn giả Ô-đà-di ở trước Đức Phật, dùng bài tụng liên hệ đến rồng tán thán Đức Thế Tôn rằng:</p>
+<p class="viet">Chánh giác sanh nhân gian,</p>
+<p class="viet">Tự chế ngự, đắc định.</p>
+<p class="viet">Phạm hạnh bước vững vàng,</p>
+<p class="viet">Bình an, tâm ý tĩnh.</p>
+<p class="viet">Nhân loại đều xưng tôn;</p>
+<p class="viet">Vượt ngoài tất cả pháp.</p>
+<p class="viet">Chư Thiên đều kính ngưỡng;</p>
+<p class="viet">Chí Chân, Bậc Vô Trước.</p>
+<p class="viet">Từ rừng, bỏ rừng đi;</p>
+<p class="viet">Siêu việt toàn kết sử;</p>
+<p class="viet">Xả dục, sống vô dục,</p>
+<p class="viet">Vàng ròng trong khối đá.</p>
+<p class="viet">Mặt trời trên hư không,</p>
+<p class="viet">Tối thượng giữa loài rồng,</p>
+<p class="viet">Vang lừng danh Chánh Giác,</p>
+<p class="viet">Hy-mã điệp muôn trùng.</p>
+<p class="viet">Tuyệt đối không não hại,</p>
+<p class="viet">Đại long, thật Đại long!</p>
+<p class="viet">Chắc thật, đây tối thượng,</p>
+<p class="viet">Rồng thiêng giữa loài rồng!</p>
+<p class="viet">Ôn nhuần và vô hại,</p>
+<p class="viet">Hai chân, Rồng là đây.</p>
+<p class="viet">Khổ hạnh và phạm hạnh,</p>
+<p class="viet">Là bước đi của Rồng.</p>
+<p class="viet">Rồng thiêng, tay là tín;</p>
+<p class="viet">Hai đức, xả là ngà;</p>
+<p class="viet">Tuệ: đầu, và niệm: cổ;</p>
+<p class="viet">Phân biệt pháp, tư duy;</p>
+<p class="viet">Bụng lớn, chứa muôn pháp;</p>
+<p class="viet">Độc cư: đôi cánh tay;</p>
+<p class="viet">Rồng tu quán hơi thở;</p>
+<p class="viet">Nội tĩnh, tâm tinh chuyên;</p>
+<p class="viet">Chánh định, đi hay đứng;</p>
+<p class="viet">Nằm thiền, ngồi cũng thiền;</p>
+<p class="viet">Định ý, hằng định ý;</p>
+<p class="viet">Là pháp thường của Rồng.</p>
+<p class="viet">Thọ thực nhà thanh tịnh;</p>
+<p class="viet">Nhà bất tịnh không ăn;</p>
+<p class="viet">Ác bất tịnh, không thọ,</p>
+<p class="viet">Quay đi như Sư tử.</p>
+<p class="viet">Sở đắc những cúng dường,</p>
+<p class="viet">Từ tâm nên nạp thọ.</p>
+<p class="viet">Rồng ăn, do tín thí;</p>
+<p class="viet">Vừa đủ, không đắm say.</p>
+<p class="viet">Đoạn trừ mọi kết sử,</p>
+<p class="viet">Giải thoát mọi đường dây.</p>
+<p class="viet">Tâm không, không trói buộc,</p>
+<p class="viet">Vạn nẻo bước du hành.</p>
+<p class="viet">Chẳng khác loài sen trắng,</p>
+<p class="viet">Nước sanh, nước nuôi lớn;</p>
+<p class="viet">Bùn lầy không nhiễm trước;</p>
+<p class="viet">Tuyệt sắc, hương ngào ngạt.</p>
+<p class="viet">Cũng vậy, Tối Thượng Giác,</p>
+<p class="viet">Sanh thành trong thế gian;</p>
+<p class="viet">Tịnh diệu, dục không vương,</p>
+<p class="viet">Như hoa không nhiễm nước.</p>
+<p class="viet">Ví như ngọn lửa hừng;</p>
+<p class="viet">Bớt củi, ngọn tắt dần.</p>
+<p class="viet">Củi hết rồi lửa tắt;</p>
+<p class="viet">Như vậy lửa diệt tàn.</p>
+<p class="viet">Kẻ trí nói dụ này,</p>
+<p class="viet">Nghĩa ấy mong thấu triệt;</p>
+<p class="viet">Là điều Rồng sở tri,</p>
+<p class="viet">Rồng tụng, Rồng sở thuyết.</p>
+<p class="viet">Triệt đoạn dâm dục, sân,</p>
+<p class="viet">Trừ si, vô lậu tịnh;</p>
+<p class="viet">Rồng xả bỏ hậu thân,</p>
+<p class="viet">Đó là Rồng diệt tận.</p>
+<p class="viet">Phật thuyết như vậy. Tôn giả Ô-đà-di sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 118</div><div class="kinh-body">
+<p class="han">118. （一一八）龍象經  我聞如是： 一時，佛遊舍衛國，在東園鹿子  母堂。</p>
+<p class="han">爾時，世尊則於晡時從宴坐起，堂上  來下，告曰：「烏陀夷！共汝往至東河澡浴。」</p>
+<p class="han">尊  者烏陀夷白曰：「唯然。」 於是，世尊將尊者烏陀  夷往至東河，脫衣岸上，便入水浴，浴已還  出，拭體著衣。</p>
+<p class="han">爾時，波斯匿王有龍象，名曰  念，作一切妓樂，歷度東河。眾人見已，便  作是說：「是龍中龍，為大龍王，為是誰耶？」</p>
+<p class="han">尊者烏陀夷叉手向佛，白曰：「世尊！象受大  身，眾人見已，便作是說：『是龍中龍，為大龍王，  為是誰耶？』」</p>
+<p class="han">世尊告曰：「如是。烏陀夷！如是。  烏陀夷！象受大身，眾人見已，便作是說：『是  龍中龍，為大龍王，為是誰耶？』烏陀夷！馬、駱  駝、牛、驢、胸行、人、樹，生大形，烏陀夷！眾人見  已，便作是說：『是龍中龍，為大龍王，為是誰  耶？』烏陀夷！若有世間，天及魔、梵、沙門、梵志，  從人至天，不以身、口、意害者，我說彼是龍。  烏陀夷！如來於世間，天及魔、梵、沙門、梵志，從  人至天，不以身、口、意害，是故我名龍。」</p>
+<p class="han">於是，  尊者烏陀夷叉手向佛，白曰：「世尊！唯願世尊  加我威力，善逝加我威力，令我在佛前，以  龍相應頌頌讚世尊。」</p>
+<p class="han">世尊告曰：「隨汝所欲。」  於是，尊者烏陀夷在於佛前，以龍相應頌  讚世尊曰：</p>
+<p class="han">「正覺生人間，　　自御得正定， 修習行梵跡，　　息意能自樂。 人之所敬重，　　越超一切法，</p>
+<p class="han">亦為天所敬，　　無著至真人。 越度一切結，　　於林離林去， 捨欲樂無欲，　　如石出真金。</p>
+<p class="han">普聞正盡覺，　　如日昇虛空， 一切龍中高，　　如眾山有嶽。 稱說名大龍，　　而無所傷害，</p>
+<p class="han">一切龍中龍，　　真諦無上龍。 溫潤無有害，　　此二是龍足， 苦行及梵行，　　是謂龍所行。</p>
+<p class="han">大龍信為手，　　二功德為牙， 念項智慧頭，　　思惟分別法。 受持諸法腹，　　樂遠離雙臂，</p>
+<p class="han">住善息出入，　　內心至善定。 龍行止俱定，　　坐定臥亦定， 龍一切時定，　　是謂龍常法。</p>
+<p class="han">無穢家受食，　　有穢則不受， 得惡不淨食，　　捨之如師子。 所得供養者，　　為他慈愍受，</p>
+<p class="han">龍食他信施，　　存命無所著。 斷除大小結，　　解脫一切縛， 隨彼所遊行，　　心無有繫著。</p>
+<p class="han">猶如白蓮花，　　水生水長養， 泥水不能著，　　妙香愛樂色。 如是最上覺，　　世生行世間，</p>
+<p class="han">不為欲所染，　　如華水不著。 猶如然火熾，　　不益薪則止， 無薪火不傳，　　此火 謂 之滅。</p>
+<p class="han">慧者說此喻，　　欲令解其義， 是龍之所知，　　龍中龍所說。 遠離淫欲恚，　　斷癡得無漏，</p>
+<p class="han">龍捨離其身，　　此龍謂之滅。」  佛說如是。尊者烏陀夷聞佛所說，歡喜奉  行。</p>
+<p class="han">龍象經第二竟 （七百三十字）  ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Niết-bàn](/tra-cuu/niet-ban/) · [Chánh định](/tra-cuu/chanh-dinh/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Giải thoát](/tra-cuu/giai-thoat/)

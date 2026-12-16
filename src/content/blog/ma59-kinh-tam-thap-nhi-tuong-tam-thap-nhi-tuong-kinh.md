@@ -107,6 +107,78 @@ Kinh kết bằng việc nhắc lại hai đường của bậc Đại nhân th�
 | Tướng đầu | 足安平立 | *suppatiṭṭhitapādo* (1.2.4) |
 | Nghiệp đời trước | không nói | giải thích từng tướng, có kệ |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ các Tỳ-kheo sau khi ăn trưa xong, tụ tập ngồi tại giảng đường, cùng luận bàn như sau:</p>
+<p class="viet">“Này Chư Hiền, kỳ diệu thay, hy hữu thay! Bậc Đại nhân thành tựu ba mươi hai tướng thì chắc chắn có hai trường hợp, chân thật, không hư dối. Nếu ở tại gia, chắc chắn vị ấy làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân, chỉnh trị thiên hạ, tự do tự tại, là Pháp vương hành động theo chánh pháp, thành tựu bảy báu. Bảy báu ấy là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Vị ấy có đủ một ngàn con trai dung mạo đẹp đẽ, dõng mãnh, không sợ, nhiếp phục được địch quân. Vị ấy thống lãnh toàn thể cõi đất này cho đến biển cả; không dùng đao gậy mà dùng pháp trị hóa khiến cho an lạc. Nếu vị ấy cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, học đạo, chắc chắn chứng đắc quả Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tiếng tăm vang dội, mười phương đều nghe.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn đang ở chỗ nhàn tĩnh, với thiên nhĩ thanh tịnh, vượt xa người thường, Ngài nghe các Tỳ-kheo, sau bữa ăn trưa tụ tập ngồi tại giảng đường, cùng bàn luận về sự kiện này: “Này Chư Hiền, kỳ diệu thay, hy hữu thay! Bậc Đại nhân thành tựu ba mươi hai tướng thì chắc chắn có hai trường hợp, chân thật, không hư dối. Nếu ở tại gia, chắc chắn vị ấy làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân, chỉnh trị thiên hạ, tự do tự tại, là Pháp vương hành động theo chánh pháp, thành tựu bảy báu. Bảy báu ấy là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Vị ấy có đủ một ngàn con trai dung mạo đẹp đẽ, dõng mãnh, không sợ, nhiếp phục được địch quân. Vị ấy thống lãnh toàn thể cõi đất này cho đến biển cả; không dùng đao gậy mà dùng pháp giáo hóa khiến cho an lạc. Nếu vị ấy cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, học đạo, chắc chắn chứng đắc quả Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tiếng tăm vang dội, mười phương đều nghe.”</p>
+<p class="viet">Đức Thế Tôn sau khi nghe như vậy xong, vào lúc xế trưa, Ngài từ chỗ nghỉ ngơi đứng dậy, đi đến giảng đường, trải tọa mà ngồi trước chúng Tỳ-kheo. Ngài hỏi các Tỳ-kheo:</p>
+<p class="viet">“Hôm nay, các ngươi tụ họp tại giảng đường cùng nhau bàn luận việc gì?”</p>
+<p class="viet">Bấy giờ các Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Đức Thế Tôn, hôm nay tụ tập tại giảng đường, chúng con cùng nhau bàn luận thế này: ‘Này Chư Hiền, kỳ diệu thay, hy hữu thay! Bậc Đại nhân thành tựu ba mươi hai tướng thì chắc chắn có hai trường hợp, chân thật, không hư dối. Nếu ở tại gia, chắc chắn vị ấy làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân, chỉnh trị thiên hạ, tự do tự tại, là Pháp vương hành động theo chánh pháp, thành tựu bảy báu. Bảy báu ấy là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Vị ấy có đủ một ngàn con trai dung mạo đẹp đẽ, dõng mãnh, không sợ, nhiếp phục được địch quân. Vị ấy thống lãnh toàn thể cõi đất này cho đến biển cả; không dùng đao gậy mà dùng pháp trị hóa khiến cho an lạc. Nếu vị ấy cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, học đạo, chắc chắn chứng đắc quả Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tiếng tăm vang dội, mười phương đều nghe’. Bạch Đức Thế Tôn, chúng con cùng nhau bàn luận việc như vậy, nên tụ tập ngồi tại giảng đường.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn dạy:</p>
+<p class="viet">“Này các Tỳ-kheo, các ngươi muốn Như Lai nói về ba mươi hai tướng không? Bậc Đại nhân mà thành tựu ba mươi hai tướng thì chắc chắn có hai trường hợp, chân thật, không hư dối. Nếu ở tại gia, chắc chắn vị ấy làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân, chỉnh trị thiên hạ, tự do tự tại, là Pháp vương hành động theo chánh pháp, thành tựu bảy báu. Bảy báu ấy là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Vị ấy có đủ một ngàn con trai dung mạo đẹp đẽ, dõng mãnh, không sợ, nhiếp phục được địch quân. Vị ấy thống lãnh toàn thể cõi đất này cho đến biển cả; không dùng đao gậy mà dùng pháp giáo hóa khiến cho an lạc. Nếu vị ấy cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, học đạo, chắc chắn chứng đắc quả Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tiếng tăm vang dội, mười phương đều nghe.”</p>
+<p class="viet">Sau khi nghe xong, các Tỳ-kheo bạch:</p>
+<p class="viet">“Bạch Thế Tôn, nay quả là đúng lúc. Bạch Thiện Thệ, nay quả là đúng lúc. Nếu Thế Tôn nói cho các Tỳ-kheo về ba mươi hai tướng, sau khi nghe xong, các Tỳ-kheo sẽ khéo ghi nhớ.”</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này các Tỳ-kheo, hãy lắng nghe, hãy lắng nghe, khéo suy nghĩ, ghi nhớ! Ta sẽ giảng giải, phân biệt rộng rãi cho các ngươi rõ.”</p>
+<p class="viet">Bấy giờ các Tỳ-kheo vâng lời, lắng nghe Thế Tôn dạy.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Bậc Đại nhân có lòng bàn chân bằng phẳng. Đó là tướng của Đại nhân.</p>
+<p class="viet">“Lại nữa, lòng bàn chân của Đại nhân có hình bánh xe. Bánh xe có đầy đủ ngàn căm. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, ngón chân của Đại nhân thon dài. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, mu bàn chân Đại nhân thì ngay ngắn. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, ở phía sau hai bên mắt cá của gót chân Đại nhân thì đầy đặn bằng phẳng. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, hai mắt cá nơi bàn chân thì nhô cao và đầy. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, lông trên thân thể của Đại nhân mọc hướng lên. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, ở chân tay Đại nhân có màng lưới giống như của chim nhạn chúa. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, chân tay Đại nhân rất đẹp, mềm mại, xòe ra như hoa đâu-la. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, da thịt của Đại nhân mịn màng, bụi nước không dính được. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, từng sợi lông trên thân của Đại nhân, từng sợi lông một mọc ở lỗ chân lông, màu xanh lóng lánh như màu của ốc, xoay tròn về hướng phải. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, bắp đùi như bắp đùi của nai chúa. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, âm mã tàng của Đại nhân giống như của ngựa chúa tốt. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, thân hình Đại nhân cân xứng đẹp đẽ, giống như cây ni-câu-loại, trên dưới tương xứng hoàn toàn. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, thân thể của Đại nhân không gù còng. Thân không còng nghĩa là đứng thẳng mà duỗi tay, sờ tận đầu gối. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, thân của Đại nhân màu hoàng kim giống như vàng ròng tía. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, thân của Đại nhân có bảy chỗ đầy đặn. Bảy chỗ đầy đặn là hai bàn tay, hai bàn chân, hai vai và cổ. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, thân của Đại nhân phần trên lớn giống như thân sư tử. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, quai hàm của Đại nhân như sư tử. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, xương sống thẳng bằng. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, trên hai vai liên tiếp qua cổ đầy đặn bằng phẳng. Đó là tướng của bậc Đại nhân,</p>
+<p class="viet">“Lại nữa, Đại nhân có bốn mươi cái răng. Răng đều đầy đặn, không khuyết lở, trắng, trong, láng bậc nhất. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, tiếng nói đáng ưa như tiếng trời Phạm thiên, âm thanh như tiếng chim ca-lăng-tần già. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, Đại nhân có lưỡi rộng dài. Lưỡi rộng dài là lưỡi khi lè ra trùm khắp cả mặt. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, mí mắt của Đại nhân rộng như của trâu chúa. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, mắt Đại nhân màu xanh biếc. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, đỉnh đầu Đại nhân có nhục kế tròn cân đối, tóc xoáy ốc về hướng phải. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Lại nữa, giữa hai lông mày của Đại nhân có sợi lông trắng mọc xoáy tròn về hướng phải. Đó là tướng của bậc Đại nhân.</p>
+<p class="viet">“Này các Tỳ-kheo, Đại nhân thành tựu ba mươi hai tướng này, chắc chắn có hai trường hợp, chân thật không hư dối. Nếu ở tại gia thì chắc chắn vị ấy làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân, chỉnh trị thiên hạ, tự do tự tại, là Pháp vương hành động theo chánh pháp, thành tựu bảy báu. Bảy báu ấy là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Vị ấy có đủ một ngàn con trai dung mạo đẹp đẽ, dõng mãnh, không sợ, nhiếp phục được địch quân. Vị ấy thống lãnh toàn thể cõi đất này cho đến biển cả; không dùng đao gậy mà dùng pháp giáo hóa khiến cho an lạc. Nếu vị ấy cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, học đạo, chắc chắn chứng đắc quả Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tiếng tăm vang dội, mười phương đều nghe.”</p>
+<p class="viet">Đức Phật thuyết như vậy, sau khi các Tỳ-kheo ấy nghe xong, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 59</div><div class="kinh-body">
+<p class="han">59. （五九）三十二相經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，諸比丘於中食後集坐講堂，共  論此事：「諸賢！甚奇！甚特！大人成就三十  二相，必有二處真諦不虛。若在家者，必為  轉輪王，聰明智慧，有四種軍，整御天下，由  己自在；如法法王成就七寶，彼七寶者，輪  寶、象寶、馬寶、珠寶、女寶、居士寶、主兵臣寶，是  為七，千子具足，顏貌端正，勇猛無畏，能伏  他眾，彼必統領此一切地乃至大海，不以刀  杖，以法教令，令得安 樂 。若剃除鬚髮，著袈  裟衣，至信、捨家、無家、學道者，必得如來、無所  著、等正覺，名稱流布，周聞十方。」</p>
+<p class="han">爾時，世尊在  於燕坐，以淨天耳出過於人，聞諸比丘於  中食後集坐講堂，共論此事：「諸賢！甚奇！甚  特！大人成就三十二相，必有二處真諦不虛。  若在家者，必為轉輪王，聰明智慧，有四種  軍，整御天下，由己自在；如法法王成就七  寶，彼七寶者，輪寶、象寶、馬寶、珠寶、女寶、居士  寶、主兵臣寶，是為七，千子具足，顏貌端正，勇  猛無畏，能伏他眾，彼必統領此一切地乃至  大海，不以刀杖，以法教令，令得安樂。若剃  除鬚髮，著袈裟衣，至信、捨家、無家、學道者，必  得如來、無所著、等正覺，名稱流布，周聞十方。」</p>
+<p class="han">世尊聞已，則於晡時從燕坐起，往詣講堂  比丘眾前敷座而坐，問諸比丘：「汝等今日共  論何事集坐講堂？」</p>
+<p class="han">時，諸比丘白曰：「世尊！我  等今日集坐講堂共論此事：『諸賢！甚奇！甚  特！大人成就三十二相，必有 二 處真諦不虛。  若在家者，必為轉輪王，聰明智慧，有四種  軍，整御天下，由己自在；如法法王成就七  寶，彼七寶者，輪寶、象寶、馬寶、珠寶、女寶、居士  寶、主兵臣寶，是為七，千子具足，顏貌端正，勇  猛無畏，能伏他眾，彼必統領此一切地乃至  大海，不以刀杖，以法教令，令得安樂。若  剃除鬚髮，著袈裟衣，至信、捨家、無家、學道  者，必得如來、無所著、等正覺，名稱流布，周聞  十方。』世尊！我等共論如此事故集坐講堂。」</p>
+<p class="han">於是，世尊告曰：「比丘！汝等欲得從如來聞  三十二相耶？謂大人所成，必有二處真諦  不虛。若在家者，必為轉輪王，聰明智慧，有  四種軍，整御天下，由己自在；如法法王成  就七寶，彼七寶者，輪寶、象寶、馬寶、珠寶、女寶、  居士寶、主兵臣寶，是為七，千子具足，顏貌  端正，勇猛無畏，能伏他眾，彼必統領此一切  地乃至大海，不以刀杖，以法教令，令得安  樂。若剃除鬚髮，著袈裟衣，至信、捨家、無家、  學道者，必得如來、無所著、等正覺，名稱流布，  周聞十方。」</p>
+<p class="han">時，諸比丘聞已，白曰：「世尊！今正  是時。善逝！今正是時。若世尊為諸比丘說  三十二相者，諸比丘聞已當善受持。」</p>
+<p class="han">世尊告  曰：「諸比丘！諦聽，諦聽！善思念之，吾當為汝  廣分別說。」時，諸比丘受教而聽。</p>
+<p class="han">佛言：「大人足  安平立，是謂大人大人之相。復次，大人足下  生輪，輪有千輻，一切具足，是謂大人大人  之相。復次，大人足指纖長，是謂大人大人之  相。復次，大人足周正直，是謂大人大人之相。  復次，大人足跟踝後兩邊平滿，是謂大人大  人之相。復次，大人足兩踝 傭 ，是謂大人大人  之相。復次，大人身毛上向，是謂大人大人之  相。復次，大人手足網縵，猶如鴈王，是謂大人  大人之相。復次，大人手足極妙柔弱軟敷，猶  兜羅華，是謂大人大人之相。復次，大人肌皮  軟細，塵水不著，是謂大人大人之相。</p>
+<p class="han">「復次，大  人一一毛，一一毛者，身一孔一毛生，色若  紺青，如螺右旋，是謂大人大人之相。復次，  大人鹿 ［蹲－酋＋（十／田／ㄙ）］ 腸，猶如鹿王，是謂大人大人之  相。復次，大人陰馬藏，猶良馬王，是謂大人大  人之相。復次，大人身形圓好，猶如尼拘  類樹，上下圓相稱，是謂大人大人之相。復次，  大人身不阿曲，身不曲者，平立申手以摩  其膝，是謂大人大人之相。復次，大人身黃金  色，如紫磨金，是謂大人大人之相。復次，大人  身七處滿，七處滿者，兩手、兩足、兩肩及頸，是  謂大人大人之相。復次，大人其上身大，猶如  師子，是謂大人大人之相。復次，大人師子頰  車，是謂大人大人之相。</p>
+<p class="han">「復次，大人脊背平直，  是謂大人大人之相。復次，大人兩肩上連，通  頸平滿，是謂大人大人之相。復次，大人四十  齒牙、平齒、不踈齒、白齒、通味第一味，是謂大  人大人之相。復次，大人梵音可愛，其聲猶如  加羅毘伽，是謂大人大人之相。復次，大人廣  長舌，廣長舌者，舌從口出遍覆其面，是謂  大人大人之相。復次，大人承淚處滿，猶如牛  王，是謂大人大人之相。復次，大人眼色  紺青，是謂大人大人之相。復次，大人頂有肉  髻，團圓相稱，髮螺右旋，是謂大人大人之  相。復次，大人眉間生毛，潔白右縈，是謂大  人大人之相。</p>
+<p class="han">「諸比丘！大人成就此三十二  相，必有二處真諦不虛。若在家者，必為轉  輪王，聰明智慧，有四種軍，整御天下，由己  自在；如法法王成就七寶，彼七寶者，輪寶、象  寶、馬寶、珠寶、女寶、居士寶、主兵臣寶，是為  七，千子具足，顏貌端正，勇猛無畏，能伏他  眾，彼必統領此一切地乃至大海，不以刀  杖，以法教令，令得安樂。若剃除 鬚髮 ，著袈  裟衣，至信、捨家、無家、學道者，必得如來、無所  著、等正覺，名稱流布，周聞十方。」</p>
+<p class="han">佛說如是。  彼諸比丘聞佛所說，歡喜奉行。  三十二相經第二竟 （千六百八字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Như Lai](/tra-cuu/nhu-lai/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)

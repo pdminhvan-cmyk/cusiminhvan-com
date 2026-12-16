@@ -121,6 +121,73 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA119 tương đương AN3.67 ([suttacentral.net/an3.67](https://suttacentral.net/an3.67)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Ở đây có ba thuyết xứ, chứ không phải bốn hay năm. Nếu Tỳ-kheo sau khi thấy, nhân sự thấy đó mà nói lên một vấn đề rằng: ‘Tôi thấy, nghe, hiểu, biết’, Tỳ-kheo nói mà nói rằng: ‘Đây là điều tôi biết’.</p>
+<p class="viet">“Những gì là ba? Tỳ-kheo nhân quá khứ mà nói một vấn đề như vầy: ‘Trong thời quá khứ có’. Tỳ-kheo nhân vị lai mà nói một vấn đề như vầy: ‘Trong thời vị lai có’. Tỳ-kheo nhân hiện tại mà nói một vấn đề như vầy: ‘Trong thời hiện tại có’.</p>
+<p class="viet">“Đó gọi là ba thuyết xứ chứ không phải bốn hay năm. Nếu Tỳ-kheo sau khi thấy, nhân sự thấy đó mà nói một vấn đề rằng: ‘Tôi thấy, nghe, hiểu biết’. Tỳ-kheo nói một vấn đề rằng: ‘Đây là điều tôi biết’. Do điều được thuyết, khéo tập được nghĩa, do không thuyết, không khéo tập được nghĩa.</p>
+<p class="viet">“Hiền Thánh đệ tử với hai tai nhất tâm nghe pháp. Vị ấy sau khi với hai tai nhất tâm nghe pháp, đoạn một pháp, tu một pháp, tự thân tác chứng một pháp. Vị ấy sau khi đã đoạn được một pháp, tu một pháp, tự thân chứng đắc một pháp rồi, liền được chánh định. Hiền Thánh đệ tử sau khi đã được chánh định, liền đoạn trừ hết tất cả dâm, nộ, si. Như vậy là Hiền Thánh đệ tử chứng đắc tâm giải thoát, giải thoát rồi liền biết mình đã giải thoát, biết đúng như thật rằng: ‘Sự sanh của ta đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
+<p class="viet">“Do điều được nói nên có bốn trường hợp để quan sát người, rằng Hiền giả này có thể cùng nói, hoặc không thể cùng nói. Nếu Hiền giả này với câu hỏi khẳng định mà không trả lời khẳng định, với câu hỏi phân biệt mà không trả lời phân biệt, với câu hỏi phản vấn mà không trả lời phản vấn, với câu hỏi xả trí vấn mà không trả lời xả trí. Như vậy, không thể cùng nói, cũng không thể cùng thảo luận với Hiền giả này.</p>
+<p class="viet">“Nếu Hiền giả này với câu hỏi khẳng định mà trả lời khẳng định, với câu hỏi phân biệt mà trả lời phân biệt, với câu hỏi phản vấn mà trả lời phản vấn, với câu hỏi xả trí vấn mà trả lời xả trí. Như vậy, ó thể cùng nói, cũng có thể cùng thảo luận với Hiền giả này.</p>
+<p class="viet">“Lại nữa, do điều được nói nên lại có bốn trường hợp để quan sát người, rằng có thể cùng nói, hoặc không thể cùng nói với Hiền giả này. Nếu Hiền giả này không an trụ trên xứ phi xứ, không an trụ trên sở tri, không an trụ trên thuyết dụ, không an trụ trên đạo tích; như vậy thì không thể cùng nói, cũng không thể cùng thảo luận với Hiền giả này.</p>
+<p class="viet">“Nếu Hiền giả này an trụ trên xứ phi xứ, an trụ trên sở tri, an trụ trên thuyết dụ, an trụ trên đạo tích; như vậy thì có thể cùng nói, cũng có thể cùng thảo luận với Hiền giả này.</p>
+<p class="viet">“Do điều được nói, với lời nói trầm tĩnh, xả bỏ sở kiến của mình, xả bỏ ý kết oán, xả bỏ tham dục, xả bỏ sân nhuế, xả bỏ si ám, xả bỏ kiêu mạn, xả bỏ bất ngữ, xả bỏ tật đố, không háo thắng, không ép người, không chấp chặt khuyết điểm, nói nghĩa nói pháp. Sau khi nói nghĩa nói pháp, khuyên dạy, rồi lại khuyên dạy cho bỏ, tự mình hoan hỷ, khiến người kia cùng hoan hỷ. Thuyết nghĩa như vậy, thuyết sự như vậy, là Thánh thuyết nghĩa, là Thánh thuyết sự; nghĩa là đã cứu cánh tận diệt hết lậu.”</p>
+<p class="viet">Rồi thì, Đức Thế Tôn nói bài tụng rằng:</p>
+<p class="viet">Luận tranh và luận nghị,</p>
+<p class="viet">Ý tạp, lòng cống cao;</p>
+<p class="viet">Nghịch Thánh, chê Thánh đức,</p>
+<p class="viet">Mong cầu khuyết điểm nhau,</p>
+<p class="viet">Khai thác lỗi bất cẩn,</p>
+<p class="viet">Khăng khăng khuất phục người,</p>
+<p class="viet">Đối địch đều háo thắng;</p>
+<p class="viet">Thánh không nói như vậy.</p>
+<p class="viet">Nếu mong thành luận nghị,</p>
+<p class="viet">Người trí biết tùy thời,</p>
+<p class="viet">Có pháp và có nghĩa,</p>
+<p class="viet">Chư Thánh luận như vậy.</p>
+<p class="viet">Người trí nói như vậy.</p>
+<p class="viet">Không cãi, không cống cao,</p>
+<p class="viet">Ý không biết nhàm đủ,</p>
+<p class="viet">Không kết, không oán thù;</p>
+<p class="viet">Tùy thuận, không điên đảo;</p>
+<p class="viet">Mỗi lời hợp chánh tri.</p>
+<p class="viet">Khéo nói thì có thể</p>
+<p class="viet">Trọn không lời xấu xa;</p>
+<p class="viet">Không luận vì luận tranh,</p>
+<p class="viet">Không tùy người thách đố;</p>
+<p class="viet">Biết xứ và thuyết xứ,</p>
+<p class="viet">Là điều được luận bàn.</p>
+<p class="viet">Đây là lời Thánh nhân;</p>
+<p class="viet">Người trí, hai mục đích,</p>
+<p class="viet">Cho đời này bình an,</p>
+<p class="viet">Cho đời sau khoái lạc.</p>
+<p class="viet">Nên biết người thông đạt,</p>
+<p class="viet">Thuyết phi đảo, phi thường.</p>
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 119</div><div class="kinh-body">
+<p class="han">119. （一一九）說處經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，世尊告諸比丘：「此有三說處，無  四無五。若比丘見已，因彼故說而說我見、  聞、識、知，比丘說而說是我所知。云何為三？  比丘，因過去世說，而說如是過去世時有；  比丘！因未來世說，而說如是未來世時有；  比丘！因現在世說，而說如是現在世時有；  是謂三說處，無四無五。若比丘見已，因  彼故說而說我見、聞、識、知，比丘說而說是我  所知，因所說善習得義，因不說不善習  得義。</p>
+<p class="han">「賢聖弟子兩耳一心聽法，彼兩耳一心  聽法已，斷一法、修一法、一法作證，彼斷一  法、修一法、一法作證已，便得正定。賢聖弟子  心得正定已，便斷一切婬、怒、癡，賢聖弟子  如是得心解脫。解脫已便知解脫，我生已  盡，梵行已立，所作已辦，不更受有，知如真。  因其所說有四處，當以觀人，此賢者可共  說、不可共說？若使此賢者一向論、不一向  答者，分別論、不分別答者，詰論、不詰答者，  止論、不止答者，如是此賢者不得共說，亦  不得共論。若使此賢者一向論、使一向答  者，分別論、分別答者，詰論、詰答者，止論、止答  者，如是此賢者得共說，亦得共論。</p>
+<p class="han">「復次，因  其所說，更有四處，當以觀人，此賢者可共  說、不可共說？若使此賢者於處、非處不住  者，所知不住者，說喻不住者，道跡不住者，  如是此賢者不可共說，亦不可共論。若此  賢者於處、非處住者，所知住者，說喻住者，道  跡住者，如是此賢者可得共說，亦可得共  論。因所說時止息口行，捨已所見，捨怨結  意，捨欲、捨恚、捨癡、捨慢、捨不語、捨慳嫉、  不求勝、不伏他，莫取所失，說義說法。  說義說法已，教復教止，自歡喜、令彼歡喜，  如是說義，如是說事，是聖說義，是聖說事，  謂至竟漏盡。」</p>
+<p class="han">於是，世尊說此頌曰：  「若有諍論議，　　雜意懷貢高， 非聖毀呰德，　　各各相求便。</p>
+<p class="han">但求他過失，　　意欲降伏彼， 更互而求勝，　　聖不如是說。 若欲得論議，　　慧者當知時，</p>
+<p class="han">有法亦有義，　　諸聖論如是。 慧者如是說，　　無諍無貢高， 意無有厭足，　　無結無有漏。</p>
+<p class="han">隨順不顛倒，　　正知而為說， 善說則然可，　　自終不說惡。 不以諍論議，　　亦不受他諍，</p>
+<p class="han">知處及說處，　　是彼之所論。 如是聖人說，　　慧者俱得義， 為現法得樂，　　亦為後世安。</p>
+<p class="han">當知聰達者，　　非倒非常說。」  佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">說處經第三竟 （七百二十三字）  ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Chánh ngữ](/tra-cuu/chanh-ngu/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Chánh định](/tra-cuu/chanh-dinh/)

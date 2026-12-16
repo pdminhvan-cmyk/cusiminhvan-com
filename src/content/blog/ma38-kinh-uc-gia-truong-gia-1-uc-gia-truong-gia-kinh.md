@@ -109,6 +109,108 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 | Số vợ | các phụ nữ, người vợ cả <span class="han">大夫人</span> <span class="hanviet-inline">(đại phu nhân)</span> | bốn người vợ trẻ (5.1), vợ cả *jeṭṭhā pajāpati* (5.6) |
 | Gả vợ | tay trái cầm tay vợ, tay phải bưng bình nước vàng | tay trái cầm tay vợ, tay phải cầm bình nước (5.8) |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-xá-li, trong Đại lâm.</p>
+<p class="viet">Bấy giờ Trưởng giả Úc-già, chỉ có một số phụ nữ theo hầu hạ và ông đang ở trước các phụ nữ ấy, từ Tì-xá-li ra đi, đến khoảng giữa Đại lâm và Tì-xá-li, chỉ để hoan lạc với các kỹ nữ, như vị quốc vương.</p>
+<p class="viet">Rồi thì, Trưởng giả Úc-già, uống rượu say túy lúy, bỏ các phụ nữ kia ở lại đó, đi vào trong Đại lâm. Đang lúc Trưởng giả Úc-già say rượu lúy túy, từ đàng xa trông thấy Đức Thế Tôn ở giữa rừng cây, đoan chánh đẹp đẽ như vầng trăng giữa đám sao, ánh sáng chói lọi rực rỡ, ánh sáng như tòa núi vàng, đầy đủ tướng tốt, oai thần nguy nga, các căn tịch tĩnh, không bị ngăn che, thành tựu sự điều ngự, tâm vắng lặng tịch mặc. Trưởng giả thấy Đức Phật rồi, lập tức tỉnh rượu. Sau khi tỉnh rượu, Trưởng giả Úc-già liền đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, như thông lệ của chư Phật, trước hết nói về pháp theo thuận tự cho người nghe hoan hỷ; tức là nói về thí, về giới, nói pháp sanh thiên, chê bai dục là tai hoạn, sanh tử là cấu uế, khen ngợi vô dục là vi diệu, đạo phẩm thanh tịnh trong trắng. Sau khi Đức Thế Tôn nói những pháp ấy cho ông rồi, ngài biết ông có tâm hoan hỷ, tâm cụ túc, tâm nhu nhuyến, tâm nhẫn nại, tâm thăng tấn, tâm chuyên nhất, tâm không nghi, tâm không bị che lấp, có khả năng, có sức mạnh, có thể kham thọ Chánh pháp, bấy giờ, như pháp thường của chư Phật, Ngài nói về pháp yếu chân chánh, Đức Thế Tôn thuyết cho ông nghe về Khổ, Tập, Diệt, Đạo.</p>
+<p class="viet">Lúc ấy Trưởng giả Úc-già, ngay trên chỗ ngồi, thấy được bốn Thánh đế: Khổ, Tập, Diệt, Đạo. Cũng như vải trắng dễ nhuộm thành màu. Trưởng giả Úc-già, cũng giống như vậy, ngay nơi chỗ ngồi thấy được bốn Thánh đế, là Khổ, Tập, Diệt, Đạo. Tức thì, Trưởng giả Úc-già thấy pháp và đắc pháp, giác ngộ pháp bạch tịnh, đoạn trừ nghi, vượt qua hoặc, không còn tôn sùng ai khác, không còn theo ai khác, không còn do dự, đã trụ nơi quả chứng, được vô sở úy đối với giáo pháp của Thế Tôn, liền rời chỗ ngồi đứng dậy, đảnh lễ và thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con nay tự thân xin quy y Phật, Pháp và Chúng Tỳ-kheo, cúi mong Đức Thế Tôn chấp nhận cho con làm Ưu-bà-tắc; bắt đầu từ hôm nay trọn đời, xin tự quy y cho đến mạng chung. Bạch Thế Tôn, từ ngày hôm nay, con xin theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới.”</p>
+<p class="viet">Sau khi Trưởng giả Úc-già xin theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, cúi đầu đảnh lễ dưới chân Phật nhiễu quanh ba vòng rồi ra đi.</p>
+<p class="viet">Ông liền trở về nhà, triệu tập các người vợ lại nói rằng:</p>
+<p class="viet">“Các ngươi biết không? Ta đã theo Đức Thế Tôn trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới. Các ngươi nếu còn muốn được sống ở nơi đây thì có thể ở và làm việc bố thí tạo phước. Nếu không muốn ở, ai về nhà nấy. Nếu các ngươi muốn có chồng thì ta sẽ gả chồng cho.”</p>
+<p class="viet">Bấy giờ người vợ cả thưa Trưởng giả Úc-già rằng:</p>
+<p class="viet">“Nếu tôn ông đã theo Đức Phật, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, thì nên đem tôi gả cho người đàn ông kia.”</p>
+<p class="viet">Trưởng giả Úc-già liền gọi người đàn ông kia đến, tay trái cầm tay người vợ cả, tay phải bưng chậu nước bằng vàng, bảo người kia rằng:</p>
+<p class="viet">“Nay tôi đem người vợ cả này cho ông làm vợ.”</p>
+<p class="viet">Người ấy nghe rồi, liền vì quá sợ hãi, nên lông trong thân đều dựng đứng, thưa Trưởng giả Úc-già rằng:</p>
+<p class="viet">“Thưa Trưởng giả, ngài muốn giết tôi chăng? Ngài muốn giết tôi chăng?”</p>
+<p class="viet">Trưởng giả trả lời rằng:</p>
+<p class="viet">“Tôi không giết ông đâu. Vì tôi đã theo Phật trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, do đó tôi sẽ đem người vợ cả này cho ông làm vợ.</p>
+<p class="viet">Trưởng giả Úc-già khi đã cho người vợ cả này và ngay trong khi đó, hoàn toàn không có lòng hối tiếc.</p>
+<p class="viet">Bấy giờ, với vô lượng trăm ngàn đại chúng vây quanh, Đức Thế Tôn ở trong đó tán thán khen ngợi Trưởng giả Úc-già rằng Trưởng giả Úc-già có tám pháp vị tằng hữu.</p>
+<p class="viet">Rồi thì, có một vị Tỳ-kheo, khi đêm đã qua, vào lúc hừng sáng, khoác y ôm bát, đi đến nhà Trưởng giả Úc-già.</p>
+<p class="viet">Trưởng giả Úc-già từ đàng xa trông thấy Tỳ-kheo đi đến, liền từ chỗ ngồi đứng dậy, trịch vai sửa áo, chắp tay hướng về Tỳ-kheo mà thưa rằng:</p>
+<p class="viet">“Kính chào Tôn giả. Tôn giả đã từ lâu không đến đây. Mời ngồi nơi giường này.”</p>
+<p class="viet">Bấy giờ Tỳ-kheo ngồi xuống giường ấy. Trưởng giả Úc-già đảnh lễ dưới chân Tỳ-kheo rồi ngồi sang một bên. Tỳ-kheo bảo rằng:</p>
+<p class="viet">“Này Trưởng giả. Ông có điều thiệân lợi, có công đức lớn. Vì sao vậy? Đức Thế Tôn, với vô lượng trăm ngàn đại chúng vây quanh, ở trong đó tán thán khen ngợi Trưởng giả Úc-già rằng Trưởng giả Úc-già có tám pháp vị tằng hữu. Này trưởng giả, ông có những pháp gì?”</p>
+<p class="viet">Trưởng giả Úc-già trả lời Tỳ-kheo rằng:</p>
+<p class="viet">“Đức Thế Tôn không hề nói sai, nhưng con không biết Đức Thế Tôn vì lẽ gì nói như vậy. Nhưng mong Tôn giả nghe cho, về những pháp gì mà con có.</p>
+<p class="viet">“Một thời Phật trú tại Tì-xá-li, trong Đại lâm. Bấy giờ con chỉ có một số phụ nữ theo hầu hạ và đang ở trước các phụ nữ ấy, từ Tì-xá-li ra đi. Con đi đến khoảng giữa Đại lâm và Tì-xá-li, chỉ để hoan lạc với các kỹ nữ, như vị quốc vương. Rồi thì, thưa Tôn giả, con lúc bấy giờ uống rượu say lúy túy, bỏ các phụ nữ kia ở lại đó, tự mình đi vào trong Đại lâm. Thưa Tôn giả, con đang lúc say rượu lúy túy, từ đàng xa trông thấy Đức Thế Tôn ở giữa rừng cây, đoan chánh đẹp đẽ như vầng trăng giữa đám sao, ánh sáng chói lọi rực rỡ, ánh sáng như tòa núi vàng, đầy đủ tướng tốt, oai thần nguy nga, các căn tịch tĩnh, không bị ngăn che, thành tựu sự điều ngự, tâm vắng lặng tịch mặc. Con thấy Đức Phật rồi, lập tức tỉnh rượu. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, sau khi tỉnh rượu, con liền đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên. Bấy giờ Đức Thế Tôn thuyết pháp cho con, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiên thuyết pháp cho con, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, như thông lệ của chư Phật, trước hết nói về pháp thuận tự cho người nghe hoan hỷ; tức là nói về thí, về giới, nói pháp sanh thiên, chê bai dục là tai hoạn, sanh tử là cấu uế, khen ngợi vô dục là vi diệu, đạo phẩm thanh tịnh trong trắng. Sau khi Đức Thế Tôn nói những pháp ấy cho con rồi, Phật biết con có tâm hoan hỷ, tâm cụ túc, tâm nhu nhuyến, tâm nhẫn nại, tâm thăng tấn, tâm chuyên nhất, tâm không nghi, tâm không bị che lấp, có khả năng, có sức mạnh, có thể kham thọ Chánh pháp, rồi như thông lệ của chư Phật, ngài nói về pháp yếu chân chánh, Đức Thế Tôn thuyết cho con nghe về Khổ, Tập, Diệt, Đạo. Lúc ấy con, ngay trên chỗ ngồi, thấy được bốn Thánh đế, là Khổ, Tập, Diệt, Đạo. Cũng như vải trắng dễ nhuộm thành màu, con cũng giống như vậy, ngay nơi chỗ ngồi thấy được bốn Thánh đế, là Khổ, Tập, Diệt, Đạo. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, con thấy pháp, giác ngộ pháp, đắc pháp bạch tịnh, đoạn trừ nghi, vượt qua hoặc, không còn tôn sùng người khác, không còn theo người khác, không còn do dự, đã trụ nơi quả chứng, được vô sở úy đối với giáo pháp của Đức Thế Tôn. Bạch Tôn giả, lúc ấy, con liền từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ dưới chân Phật thưa rằng: ‘Bạch Thế Tôn, hôm nay con tự thân xin quy y Phật, quy y Pháp và Chúng Tỳ-kheo, mong Đức Thế Tôn nhận con là Ưu-bà-tắc, bắt đầu từ hôm nay cho đến trọn đời, xin’ tự thân quy y cho đến khi mạng chung. Bạch Thế Tôn, từ nay con xin theo Đức Thế Tôn trọn đời, lấy phạm hạnh làm đầu, thọ trì năm giới’. Bạch Tôn giả, từ khi con theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, chưa từng biết mình đã phạm giới. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, bấy giờ sau khi con theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới rồi, cúi đầu nhiễu quanh Phật ba vòng rồi ra về. Trở về nhà, con liền tập trung các phụ nữ, rồi nói rằng:</p>
+<p class="viet">“—Các ngươi biết không? Ta đã theo Đức Thế Tôn trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới. Các ngươi nếu còn muốn được sống ở nơi đây thì có thể ở và làm việc bố thí tạo phước. Nếu không muốn ở, ai về nhà nấy. Nếu các ngươi muốn có chồng thì ta sẽ gả chồng cho.</p>
+<p class="viet">“Bấy giờ người vợ cả thưa với con rằng:</p>
+<p class="viet">“—Nếu tôn ông đã theo Đức Phật, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, thì nên đem tôi gả cho người đàn ông kia.</p>
+<p class="viet">“Con bấy giờ gọi người đàn ông kia đến, tay trái cầm tay người vợ cả, tay phải bưng chậu nước bằng vàng, bảo người kia rằng:</p>
+<p class="viet">“—Nay tôi đem người vợ cả này cho ông làm vợ.</p>
+<p class="viet">“Người ấy nghe rồi, liền vì quá sợ hãi, nên lông trong thân đều dựng đứng, thưa với con rằng:</p>
+<p class="viet">“—Thưa Trưởng giả, ngài muốn giết tôi chăng? Ngài muốn giết tôi chăng?”</p>
+<p class="viet">“Con nói với người ấy rằng:</p>
+<p class="viet">“—Tôi không giết ông đâu. Vì tôi đã theo Phật trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, do đó ta sẽ đem người vợ cả này cho ông làm vợ.</p>
+<p class="viet">“Thưa Tôn giả, con đã cho người vợ cả này, và ngay trong khi cho đó hoàn toàn không có lòng hối tiếc.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con đến chúng viên, nếu trước hết mà gặp một vị Tỳ-kheo nào, con liền đảnh lễ. Nếu vị Tỳ-kheo ấy kinh hành, thì con cũng kinh hành. Nếu vị ấy ngồi, con cũng ngồi theo một bên, ngồi rồi nghe pháp. Vị Tôn giả ấy thuyết pháp cho con nghe; con cũng thuyết pháp cho vị Tôn giả ấy nghe. Vị Tôn giả ấy vấn sự con, con cũng vấn sự vị Tôn giả ấy. Vị Tôn giả ấy trả lời câu hỏi của con, con cũng trả lời vị Tôn giả ấy. Con nhớ chưa từng có lần nào con khinh mạn các vị Tỳ-kheo Thượng tôn Trưởng lão, trung hay hạ. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con ở giữa chúng Tỳ-kheo, hành sự bố thí, bấy giờ có Chư Thiên trụ giữa hư không bảo con rằng: ‘Này Trưởng giả, đây là vị A-la-hán, đây là vị Hướng A-la-hán, đây là vị A-na-hàm, đây là vị Hướng A-na-hàm, đây là vị Tư-đà-hàm, đây là vị Hướng Tư-đà-hàm, đây là vị Tu-đà-hoàn, đây là vị Hướng Tu-đà-hoàn. Vị này tinh tấn, vị này không tinh tấn’. Bạch Tôn giả, khi con cúng thí cho đại chúng Tỳ-kheo, con nhớ chưa từng có ý phân biệt. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con hành sự bố thí ở trong chúng Tỳ-kheo, có Chư Thiên trên hư không bảo con rằng: ‘Này Trưởng giả, có Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng’. Bạch Tôn giả, con không do vi trời kia mà có tín, không do vị trời kia mà dục lạc, không nghe theo vị kia, nhưng con tự có tịnh trí để biết Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, Đức Phật có nói về năm hạ phần kết, tức tham dục, sân nhuế, thân kiến, giới thủ, và nghi. Con thấy năm kết sử ấy, hoàn toàn không có một kiết sử nào còn trói buộc con thác sanh vào bào thai, trở lại thế gian này. Bạch Tôn giả con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">Trưởng giả liền thưa với thầy Tỳ-kheo rằng:</p>
+<p class="viet">“Mong Tôn giả ở lại đây thọ thực. Tỳ-kheo im lặng nhận lời. Sau khi biết Tỳ-kheo đã im lặng nhận lời, Trưởng giả Úc-già liền từ chỗ ngồi đứng dậy, tự mình múc nước rửa tay, rồi đem tất cả rất nhiều món ăn cứng và mềm rất mỹ, diệu tinh khiết, ngon lành, tự tay hầu sớt, để cho Tỳ-kheo ăn được no đủ. Ăn xong, dọn cất đồ đạc và dùng nước rồi, lấy một giường nhỏ ngồi riêng để nghe pháp.</p>
+<p class="viet">Thầy Tỳ-kheo thuyết pháp cho Trưởng giả, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, Tỳ-kheo liền từ chỗ ngồi đứng dậy mà đi. Đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên, rồi đem trình bày đầy đủ lại cuộc thảo luận giữa thầy và Trưởng giả Úc-già lên Đức Phật.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các thầy Tỳ-kheo rằng:</p>
+<p class="viet">“Ta vì lẽ ấy mà khen ngợi tán thán Trưởng giả Úc-già có tám pháp vị tằng hữu.”</p>
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 38</div><div class="kinh-body">
+<p class="han">38. （三八）郁伽長者經  我聞如是： 一時，佛遊鞞舍離，住大林中。  爾時，郁伽長者唯婦女侍從，在諸女前從鞞  舍離出，於鞞舍離大林中間唯作女妓，娛  樂如王。於是郁伽長者飲酒大醉，捨諸婦  女，至大林中，郁伽長者飲酒大醉，遙見世  尊在林樹間，端正姝好，猶星中月，光耀暐  曄，晃若金山，相好具足，威神巍巍，諸根寂定，  無有蔽礙，成就調御，息心靜默。彼見佛已，即  時醉醒，郁伽長者醉既醒已，便往詣佛，稽首  禮足，却坐一面。</p>
+<p class="han">爾時，世尊為彼說法，勸發渴  仰，成就歡喜，無量方便為彼說法，勸發渴仰，  成就歡喜已。如諸佛法先說端正法，聞者  歡悅，謂說施、說戒、說生天法，毀呰欲為災  患，生死為穢，稱歎無欲為妙，道品白淨。世  尊為彼說如是法已，佛知彼有歡喜心、具  足心、柔軟心、堪耐心、勝上心、一向心、無疑心、  無蓋心，有能、有力堪受正法，謂如諸佛  說正法要。世尊即為彼說苦、習、滅、道，彼時  郁伽長者即於坐中見四聖諦苦、習、滅、道，  猶如白素，易染為色，郁伽長者亦復如是，  即於坐中見四聖諦苦、習、滅、道。</p>
+<p class="han">於是，郁伽  長者已見法得法，覺白淨法，斷疑度惑，更  無餘尊，不復從他，無有猶豫，已住果證，  於世尊法得無所畏，即從坐起，為佛作禮，  白曰：「世尊！我今自歸於佛、法及比丘眾，唯願  世尊受我為優婆塞，從今日始，終身自歸，  乃至命盡。世尊！我從今日，從世尊自盡形  壽，梵行為首，受持五戒。」</p>
+<p class="han">郁伽長者從世尊  自盡形壽，梵行為首，受持五戒已，稽首佛  足，繞三匝而去。還歸其家，即集諸婦人，集  已，語曰：「汝等知不？我從世尊自盡形壽，梵  行為首，受持五戒，汝等欲得住於此者，  便可住此，行施作福，若不欲住者，各自還  歸，若汝欲得嫁者，我當嫁汝。」</p>
+<p class="han">於是，最大夫  人白郁伽長者：「若尊從佛自盡形壽，梵行  為首，受持五戒者，便可以我與彼某甲。」</p>
+<p class="han">郁  伽長者即為呼彼人，以左手執大夫人臂，  右手執金澡罐，語彼人曰：「我今以大夫人  與汝作婦。」</p>
+<p class="han">彼人聞已，便大恐怖，身毛皆竪，白  郁伽長者：「長者！欲殺我耶？欲殺我耶？」</p>
+<p class="han">長  者答曰： 「我 不殺汝，然我從佛自盡形壽，梵行  為首，受持五戒。是故我以最大夫人與汝  作婦耳。」郁伽長者已與大夫人，當與、與時  都無悔心。</p>
+<p class="han">是時，世尊無量百千大眾圍繞，於  中咨嗟稱歎郁伽長者，郁伽長者有八未曾  有法。</p>
+<p class="han">於是，有一比丘過夜平旦，著衣持鉢，  往詣郁伽長者家，郁伽長者遙見比丘來，即  從坐起，偏袒著衣，叉手向比丘白曰：「尊者  善來！尊者久不來此，願坐此床。」彼時，比丘  即坐其床，郁伽長者禮比丘足，却坐一面。</p>
+<p class="han">比丘告曰：「長者！汝有善利，有大功德。所以  者何？謂世尊為汝無量百千大眾圍繞，於  中咨嗟稱歎，郁伽長者有八未曾有法。長  者！汝有何法？」</p>
+<p class="han">郁伽長者答比丘曰：「尊者！世  尊初不說異，然我不知世尊為何因說？但  尊者聽，謂我有法。一時，世尊遊鞞舍離，住  大林中。尊者！我於爾時唯婦女侍從，我最在  前出鞞舍離，於鞞舍離大林中間唯作女  妓，娛樂如王。尊者！我於爾時飲酒大醉，捨  諸婦女，至大林中。尊者！我時大醉，遙見世  尊在林樹間，端正姝好，猶星中月，光耀暐  曄，晃若金山，相好具足，威神巍巍，諸根寂定，  無有蔽礙，成就調御，息心靜默，我見佛已，  即時醉醒。尊者！我有是法。」</p>
+<p class="han">比丘歎曰：「長者！  若有是法，甚奇！甚特！」 「尊者！我不但有是法，  復次，尊者！我醉醒已，便往詣佛，稽首禮足，却  坐一面。世尊為我說法，勸發渴仰，成就歡喜，  無量方便為我說法，勸發渴仰，成就歡喜已。  如諸佛法先說端正法，聞者歡悅，謂說施、  說戒、說生天法，毀呰欲為災患，生死為穢，  稱歎無欲為妙，道品白淨。世尊為我說如  是法已，佛知我有歡喜心、具足心、柔軟心、堪  耐心、勝上心、一向心、無疑心、無蓋心，有能、有  力堪受正法。謂如諸佛說正法要，世尊即  為我說苦、習、滅、道。我爾時即於坐中見四  聖諦苦、習、滅、道，猶如白素，易染為色，尊者！  我亦如是，即於坐中見四聖諦苦、習、滅、道，  尊者！我有是法。」</p>
+<p class="han">比丘歎曰：「長者！若有是法，  甚奇！甚特！」 「尊者！我不但有是法。復次，尊者！  我見法得法，覺白淨法，斷疑度惑，更無餘  尊，不復從他，無有猶豫，已住果證，於世  尊法得無所畏。尊者！我爾時即從坐起，稽  首佛足：『世尊！我今自歸於佛、法及比丘眾，唯  願世尊受我為優婆塞，從今 日 始，終身自  歸，乃至命盡。世尊！我從今日，從世尊自盡  形壽，梵行為首，受持五戒。』尊者！若我從世  尊自盡形壽，梵行為首，受持五戒，未曾知  己犯戒。尊者！我有是法。」</p>
+<p class="han">比丘歎曰：「長者！若  有是法，甚奇！甚特！」 「尊者！我不但有是法。復  次，尊者！我爾時從世尊自盡形壽，梵行為  首，受持五戒已，稽首佛足，繞三匝而去，還歸  其家，集諸婦女，集已，語曰：『汝等知不？我從  世尊自盡形壽，梵行為首，受持五戒，汝等  欲得住於此者，便可住此，行施作福，若  不欲住者，各自還歸，若汝欲得嫁者，我當  嫁汝。』於是，最大夫人來白我曰：『若尊從佛  自盡形壽，梵行為首，受持五戒者，便可以  我與彼某甲。』尊者！我爾時即為呼彼人，以  左手執大夫人臂，右手執金澡罐，語彼  人曰：『我今以大夫人與汝作婦。』彼人聞已，  便大恐怖，身毛皆竪，而白我曰：『長者欲殺  我耶？長者欲殺我耶？』尊者！我語彼曰：『不欲  殺汝，然我從佛自盡形壽，梵行為首，受持  五戒。是故我以最大夫人與汝作婦耳。』尊  者！我已與大夫人，當與、與時都無悔心。尊  者！我有是法。」</p>
+<p class="han">比丘歎曰：「長者！若有是法，甚  奇！甚特！」 「尊者！我不但有是法。復次，尊者！我  詣眾園時，若初見一比丘，便為作禮，若彼  比丘經行者，我亦隨經行，若彼坐者，我亦於一  面坐，坐已聽法。彼尊為我說法，我亦為  彼尊說法，彼尊問我事，我亦問彼尊事，彼  尊答我事，我亦答彼尊事。尊者！我未曾憶  輕慢上中下長老上尊比丘。尊者！我有是  法。」</p>
+<p class="han">比丘歎曰：「長者！若有是法，甚奇！甚特！」 「尊  者！我不但有是法。復次，尊者！我在比丘眾  行布施時，天住虛空而告我曰：『長者！此是  阿羅訶，此是向阿羅訶，此是阿那含，此是向  阿那含，此是斯陀含，此是向斯陀含，此是須  陀洹，此是向須陀洹，此精進，此不精進。』尊者！  我施比丘眾時，未曾憶有分別意。尊者！我  有是法。」</p>
+<p class="han">比丘歎曰：「長者！若有是法，甚奇！甚  特！」 「尊者！我不但有是法。復次，尊者！我在比  丘眾行布施時，有天住虛空中而告我  曰：『長者！有如來、無所著、等正覺、世尊善說法，  如來聖眾善趣向。』尊者！我不從彼天信，不  從彼欲樂，不從彼所聞，但我自有淨智，知  有如來、無所著、等正覺、世尊善說法，如來聖  眾善趣向。尊者！我有是法。」</p>
+<p class="han">比丘歎曰：「長者！  若有是法，甚奇！甚特！」 「尊者！我不但有是法。  復次，尊者！謂佛所說五下分結，貪欲、瞋恚、身  見、戒取、疑、我見此五，無一不盡令縛我還  此世間，入於胎中。尊者！我有是法。」</p>
+<p class="han">比丘歎  曰：「長者！若有是法，甚奇！甚特！」 郁伽長者白  比丘曰：「願尊在此食。」</p>
+<p class="han">比丘為郁伽長者故，  默然受請。郁伽長者知彼比丘默然受已，  即從坐起，自行澡水，以極淨美種種豐饒食  噉含消，自手斟酌，令得飽滿，食訖收器，行  澡水竟，持一小床，別坐聽法。比丘為長者  說法，勸發渴仰，成就歡喜，無量方便為彼說  法，勸發渴仰，成就歡喜已，從坐起去，往詣佛  所，稽首禮足，却坐一面，謂與郁伽長者本  所共論，盡向佛廣說。</p>
+<p class="han">於是，世尊告諸比  丘：「我以是故，咨嗟稱歎郁伽長者有八  未曾有法。」</p>
+<p class="han">佛說如是。彼諸比丘聞佛所說，  歡喜奉行。 郁伽長者經第七竟 （二千三百二十九字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

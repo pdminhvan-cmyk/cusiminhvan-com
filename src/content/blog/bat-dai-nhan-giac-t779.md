@@ -101,6 +101,57 @@ Tên "đại nhân giác" có gốc rõ trong AN 8.30: tám suy niệm của b�
 - **Tám tư duy của bậc đại nhân**: AN 8.30 (Anuruddha), Đức Phật xác nhận tám điều suy niệm của bậc đại nhân (*aṭṭha mahāpurisavitakkā*): ít muốn, biết đủ, sống viễn ly, tinh tấn, chánh niệm, định, tuệ, không hý luận. Tên gọi và nhiều điều trùng với kinh này.
 - **Lửa cháy**: SN 35.28 (Ādittapariyāya), mắt, tai… đều đang cháy bởi lửa tham, sân, si.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T17 no. 779</div><div class="kinh-body">
+<p class="han">佛說八大人覺經
+
+後漢安息國三藏安世高譯
+為佛弟子，常於晝夜，至心誦念，八大人覺：</p>
+<p class="han">第一覺悟：世間無常，國土危脆；四大苦空，五
+陰無我；生滅變異，虛偽無主；心是惡源，形為
+罪藪。如是觀察，漸離生死。</p>
+<p class="han">第二覺知：多欲為苦，生死疲勞，從貪欲起；少
+欲無為，身心自在。</p>
+<p class="han">第三覺知：心無厭足，唯得多求，增長罪惡；菩
+薩不爾，常念知足，安貧守道，唯慧是業。</p>
+<p class="han">第四覺知：懈怠墜落；常行精進，破煩惱惡，摧
+伏四魔，出陰界獄。</p>
+<p class="han">第五覺悟：愚癡生死。菩薩常念，廣學多聞，增
+長智慧，成就辯才，教化一切，悉以大樂。</p>
+<p class="han">第六覺知：貧苦多怨，橫結惡緣。菩薩布施，等
+念冤親，不念舊惡，不憎惡人。</p>
+<p class="han">第七覺悟：五欲過患。雖為俗人，不染世樂；常念
+三衣，瓦鉢法器；志願出家，守道清白；梵行高
+遠，慈悲一切。</p>
+<p class="han">第八覺知：生死熾然，苦惱無量。發大乘心，普
+濟一切；願代眾生，受無量苦；令諸眾生，畢竟
+大樂。</p>
+<p class="han">如此八事，乃是諸佛菩薩大人之所覺悟。精
+進行道，慈悲修慧，乘法身船，至涅槃岸；復還
+生死，度脫眾生。以前八事，開導一切，令諸眾
+生，覺生死苦，捨離五欲，修心聖道。</p>
+<p class="han">若佛弟子，
+
+誦此八事，於念念中，滅無量罪；進趣菩提，速
+登正覺；永斷生死，常住快樂。</p>
+<p class="han">佛說
+經
+後漢安息國三藏安世高譯
+心是
+唯
+唯
+冤
+常
+瓦
+佛說</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Vô thường](/tra-cuu/vo-thuong/)

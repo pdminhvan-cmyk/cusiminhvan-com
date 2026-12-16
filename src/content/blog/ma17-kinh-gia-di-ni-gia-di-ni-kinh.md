@@ -123,6 +123,55 @@ Kinh nói rõ cái gì chìm, cái gì nổi. Thân bốn đại tan rã, quạ 
 
 Bản Hán xem Già-di-ni là tên riêng của một vị trời con; bản Pāḷi dùng *gāmaṇi* như danh xưng thôn trưởng. Tương tự, kinh tương đương của [MA20](/blog/ma20-kinh-ba-la-lao-ba-la-lao-kinh/) là SN42.13 có người hỏi là thôn trưởng Pāṭaliya (sn42.13:1.2), còn bản Hán gọi là Ba-la-lao Già-di-ni.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Na-lan-đà, ở xóm Tường, rừng Nại.</p>
+<p class="viet">Bấy giờ A-tư-la thiên có người con là Già-di-ni, sắc tướng uy nghi, chói sáng rực rỡ, lúc đêm gần về sáng, đi đến nơi Đức Phật, cúi lạy dưới chân Phật rồi ngồi sang một bên.</p>
+<p class="viet">Già-di-ni, con trời A-tư-la bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, các người Bà-la-môn tự cao, thờ chừng ấy trời. Họ cho rằng, nếu có chúng sanh nào mạng chung, họ có thể làm cho tự do qua lại các thiện xứ, sanh lên cõi trời. Thế Tôn là Pháp chủ, mong Thế Tôn làm cho chúng sanh khi mạng chung đi đến thiện xứ, sanh lên cõi trời”.</p>
+<p class="viet">Thế Tôn bảo rằng:</p>
+<p class="viet">“Này Già-di-ni, nay Ta hỏi ông, tùy theo sự hiểu biết mà trả lời. Này Già-di-ni, ý ông nghĩ thế nào? Nếu ở trong thôn ấp, hoặc có kẻ nam, người nữ biếng nhác, không tinh tấn, lại hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện, là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến. Người ấy khi mạng chung, nếu có số đông người đến, thảy đều chắp tay hướng về người đó kêu gọi, van lơn, nói như thế này: ‘Các người, nam hoặc nữ, biếng nhác, không siêng năng, lại hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm nói dối, cho đến tà kiến. Mong các người nhân việc này, duyên việc này, khi thân hoại mạng chung tất đi đến thiện xứ, sanh lên cõi trời’. Như vậy, này Già-di-ni, những người nam hay nữ biếng nhác kia, không siêng năng, lại hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến; có thể nào vì được số đông người đều đến chắp tay hướng về chúng mà kêu gọi, van lơn, nhân việc ấy, duyên việc ấy mà lúc thân hoại mạng chung lại được đi đến thiện xứ, sanh lên cõi trời không?”</p>
+<p class="viet">Già-di-ni thưa rằng:</p>
+<p class="viet">“Không thể được, bạch Thế Tôn”.</p>
+<p class="viet">Phật khen rằng:</p>
+<p class="viet">“Lành thay, Già-di-ni, vì sao thế? Những người nam hay nữ kia, biếng nhác, không siêng năng, lại thực hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến. Nếu được số đông người đến chắp tay hướng về chúng, mà kêu gọi, van lơn, nhân việc ấy, duyên việc ấy khi thân hoại mạng chung lại được đi đến thiện xứ sanh lên cõi trời. Việc đó không thể có.</p>
+<p class="viet">“Này Già-di-ni, cũng như cách thôn không bao xa, có vực nước sâu, nơi đó có một người ôm tảng đá lớn và nặng ném vào trong nước. Nếu có số đông người đến đều chắp tay hướng về tảng đá mà kêu gọi van lơn, nói như thế này: ‘Mong tảng đá nổi lên, mong tảng đá nổi lên’. Này Già-di-ni, ông nghĩ thế nào? Tảng đá lớn nặng ấy có thể nào vì được số đông người đến đều chắp tay hướng về nó và kêu gọi van lơn, nhân việc đó, duyên việc đó mà sẽ nổi lên không?”</p>
+<p class="viet">Già-di-ni trả lời rằng:</p>
+<p class="viet">“Không thể được, bạch Thế Tôn!”</p>
+<p class="viet">“Cũng vậy, này Già-di-ni, những người nam hay nữ kia biếng nhác, không tinh tấn, lại thực hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến, nếu được số đông người đều đến chắp tay hướng về chúng mà kêu gọi, van lơn, nhân việc đó, duyên việc đó mà lúc thân hoại mạng chung, được đi đến thiện xứ, sanh lên cõi trời; điều đó không thể có được.</p>
+<p class="viet">“Vì sao thế? Bởi vì mười loại nghiệp đạo bất thiện này vốn đen, có quả báo đen, tự nhiên đi thẳng xuống, chắc chắn đi đến ác xứ.</p>
+<p class="viet">“Này Già-di-ni, ông nghĩ thế nào? Nếu như trong thôn ấp hoặc có người nam hay nữ, tinh tấn siêng tu, lại thực hành diệu pháp thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, xa lìa lấy của không cho, tà dâm, nói dối, cho đến xa lìa tà kiến, được chánh kiến. Người ấy khi mạng chung nếu có số đông người đến đều chắp tay hướng về người đó mà kêu gọi van lơn, nói như thế này: ‘Này các người, nam hoặc nữ, các người đã tinh tấn siêng tu, lại thực hành diệu pháp, thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến tà kiến cũng đều xa lìa, đoạn trừ tà kiến, được chánh kiến. Các người nhân việc đó, duyên việc đó mà khi thân hoại mạng chung, hãy đi đến ác xứ, sanh vào địa ngục’. Này Già-di-ni, ông nghĩ thế nào? Các người nam nữ kia, tinh tấn siêng tu lại thực hành diệu pháp, thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến tà kiến, đoạn trừ tà kiến, được chánh kiến. Có thể nào vì bị số đông người đến chắp tay hướng về người đó mà ca ngợi cầu xin, nhân việc đó, duyên việc đó, mà khi thân hoại mạng chung sẽ đi đến ác xứ, sanh vào địa ngục không?”</p>
+<p class="viet">Già-di-ni trả lời rằng:</p>
+<p class="viet">“Không thể được, bạch Thế Tôn!”</p>
+<p class="viet">Thế Tôn khen rằng.</p>
+<p class="viet">“Lành thay, Già-di-ni! Vì sao vậy? Này Già-di-ni, những người nam hay nữ kia siêng năng tinh tấn, lại thực hành diệu pháp, thành tựu mười nghiệp thiện đạo là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến tà kiến đều xa lìa, được chánh kiến. Nếu được số đông người đến chắp tay hướng về người đó mà kêu gọi van lơn, nhân việc đó, duyên việc đó mà khi thân hoại mạng chung sẽ đi đến ác xứ, sanh vào địa ngục. Điều này không thể có. Vì sao vậy? Này Già-di-ni, bởi vì mười nghiệp đạo thiện là trắng, có quả báo trắng, tự nhiên thăng lên, chắc chắn đến thiện xứ.</p>
+<p class="viet">“Này Già-di-ni, cũng như cách thôn không xa có vực nước sâu, nơi đó có người đem hủ dầu ném vào nước; hủ bị vỡ, sành cặn chìm xuống, dầu bơ nổi lên trên. Cũng vậy, này Già-di-ni, những người nam hay nữ kia tinh tấn siêng tu, lại thực hành diệu pháp, thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến xa lìa tà kiến, đoạn trừ tà kiến, được chánh kiến. Người ấy khi mạng chung, thân thể là sắc thô nặng, thuộc về bốn đại, do cha mẹ sanh, nuôi lớn bằng cơm áo, chống dựa khi ngồi nằm, chăm sóc bằng tắm gội, là pháp phá hoại, là pháp diệt tận, là pháp ly tán. Sau khi mạng chung, hoặc chim quạ rỉa mổ, hoặc hùm sói ăn, hoặc bị đốt, hoặc bị chôn. Tất cả trở thành cát bụi. Tâm ý thức của người ấy thường được huân tập bởi tín, tinh tấn, đa văn, bố thí, trí tuệ. Người ấy, nhân việc ấy, duyên việc ấy mà tự nhiên thăng lên cao, sanh đến thiện xứ.</p>
+<p class="viet">“Này Già-di-ni, người ấy đối với việc sát sanh, đã xa lìa việc giết, đoạn trừ việc giết. Đó là con đường vườn hoa, con đường thăng tấn, con đường thiện xứ.</p>
+<p class="viet">“Này Già-di-ni, cũng vậy đối với sự lấy của không cho, tà dâm, nói dối, cho đến tà kiến, xa lìa tà kiến, được chánh kiến. Đó là con đường vườn hoa, con đường thăng tấn, con đường thiện xứ.</p>
+<p class="viet">“Này Già-di-ni, lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ. Thế nào là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ? Đó là Thánh đạo tám chi. Từ chánh kiến cho đến chánh định; đó là tám. Này Già-di-ni, đó là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ”.</p>
+<p class="viet">Đức Phật thuyết như vậy. Già-di-ni và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 17</div><div class="kinh-body">
+<p class="han">āṇ（一七）伽彌尼經  我聞如是： 一時，佛遊那難陀園，在墻村捺  林。 爾時，阿私羅天有子名伽彌尼，色像巍巍，  光耀煒曄，夜將向旦，往詣佛所，稽首佛足，  却住一面。</p>
+<p class="han">阿私羅天子伽彌尼白曰：「世尊！梵  志自高，事若干天，若眾生命終者，彼能令自  在往來善處，生於天上，世尊為法主，唯願  世尊使眾生命終得至善處，生於天中。」</p>
+<p class="han">世  尊告曰：「伽彌尼！我今問汝，隨所解答。伽彌  尼！於意云何？若村邑中或有男女，懈不精  進，而行惡法，成就十種不善業道，殺生、不  與取、邪婬、妄言，乃至邪見，彼命終時，若眾人  來，各叉手向稱歎求索，作如是語：『汝等男  女，懈不精進，而行惡法，成就十種不善業  道，殺生、不與取、邪婬、妄言，乃至邪見，汝等因  此緣此，身壞命終，必至善處，乃生天上。』如  是，伽彌尼！彼男女等，懈不精進，而行惡法，  成就十種不善業道，殺生、不與取、邪婬、妄言，  乃至邪見，寧為眾人各叉手向稱歎求索，  因此緣此，身壞命終，得至善處，生天上  耶？」</p>
+<p class="han">伽彌尼答曰：「不也。世尊！」 世尊歎曰：「善哉！伽  彌尼！所以者何？彼男女等，懈不精進，而行  惡法，成就十種不善業道，殺生、不與取、邪婬、  妄言，乃至邪見，若為眾人各叉手向稱歎求  索，因此緣此，身壞命終，得至善處，乃生天  上者，是處不然。伽彌尼！猶去村不遠有深  水淵，於彼有人以大重石擲著水中，若眾  人來，各叉手向稱歎求索，作如是語：『願石浮  出。』伽彌尼！於意云何？此大重石寧為眾人  各叉手向稱歎求索，因此緣此，而當出耶？」</p>
+<p class="han">伽彌尼答曰：「不也。世尊！」 「如是。伽彌尼！彼男女  等，懈不精進，而行惡法，成就十種不善業  道，殺生、不與取、邪婬、妄言，乃至邪見，若為眾  人各叉手向稱歎求索，因此緣此，身壞命終，  得至善處，生天上者，是處不然。所以者  何？謂此十種不善業道，黑有黑報，自然趣下，  必至惡處。</p>
+<p class="han">「伽彌尼！於意云何？若村邑中或  有男女，精進勤修，而行妙法，成十善業道，  離殺、斷殺、不與取、邪婬、妄言，乃至離邪見，  斷邪見，得正見，彼命終時，若眾人來，各叉  手向稱歎求索，作如是語：『汝男女等，精進  勤修，而行妙法，成十善業道，離殺、斷殺、不  與取、邪婬、妄言，乃至離邪見，斷邪見，得正  見，汝等因此緣此，身壞命終，當至惡處，生  地獄中。』伽彌尼！於意云何？彼男女等，精進  勤修，而行妙法，成十善業道，離殺、斷殺、不  與取、邪婬、妄言，乃至離邪見，斷邪見，得正  見，寧為眾人各叉手向稱歎求索，因此緣  此，身壞命終，得至惡處，生地獄中耶？」</p>
+<p class="han">伽彌尼答曰：「不也。世尊！」世尊歎曰：「善哉！伽彌尼！所以者何？伽彌尼！彼男女等，精進勤修，而行妙法，成十善業道，離殺、斷殺、不與取、邪婬、妄言，乃至離邪見，斷邪見，得正見，若為眾人各叉手向稱歎求索，因此緣此，身壞命終，得生惡處，生地獄中者，是處不然。所以者何？伽彌尼！謂此十善業道，白有白報，自然昇上，必至善處。伽彌尼！猶去村不遠有深水淵，於彼有人以酥油瓶投水而破，滓瓦沈下，酥油浮上。如是，伽彌尼！彼男女等，精進勤修，而行妙法，成十善業道，離殺、斷殺、不與取，邪婬、妾言乃至離邪見，斷邪見，得正見。</p>
+<p class="han">彼命終時，謂身麤色四大之種從父母生，衣食長養，坐臥按摩，澡浴強忍，是破壞法，是滅盡法，離散之法；彼命終後，或烏鳥啄，或虎狼食，或燒或埋，盡為粉塵，彼心、意、識常為信所熏，為精進、多聞、布施、智慧所熏，彼因此緣此，自然昇上，生於善處。伽彌尼！彼殺生者，離殺、斷殺，園觀之道、昇進之道、善處之道。伽彌尼！不與取、邪婬、妄言，乃至邪見者，離邪見，得正見，園觀之道、昇進之道、善處之道。伽彌尼！復有園觀之道、昇進之道、善處之道。伽彌尼！云何復有園觀之道、昇進之道、善處之道？謂八支聖道，正見乃至正定，是為八。</p>
+<p class="han">伽彌尼！是謂復有園觀之道、昇進之道、善處之道。」</p>
+<p class="han">佛說如是。伽彌尼及諸比丘，聞佛所說，歡  喜奉行。  伽彌尼經第七竟 （千二百一十三字）</p>
+<p class="han">中阿含經卷第三 （一萬二百四十七字） ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

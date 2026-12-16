@@ -100,6 +100,33 @@ Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy nh
 | Pháp tự nhiên | <span class="han">但法自然</span> <span class="hanviet-inline">(đãn pháp tự nhiên)</span> | *dhammatā esā* (1.3) |
 | Câu kết | <span class="han">度此岸，得至彼岸</span> <span class="hanviet-inline">(độ (đạc) thử ngạn, đắc chí bỉ ngạn)</span> | *apārā pāraṁ gamanāya* (11.2) |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn nói rằng:</p>
+<p class="viet">“Này A-nan, người giữ giới không nên nghĩ rằng: ‘Mong sao tôi không có sự hối hận’. Này A-nan, bởi vì pháp tánh vốn vậy: ai giữ giới, người ấy được sự không hối hận.</p>
+<p class="viet">“Này A-nan, người đã được sự không hối hận, không nên nghĩ rằng: ‘Mong sao tôi được hân hoan. Này A-nan, bởi vì pháp tánh vốn như vậy, ai không hối hận người ấy được hân hoan.</p>
+<p class="viet">“Này A-nan, người đã được sự hân hoan không nên nghĩ rằng: ‘Mong sao tôi được hỷ’. Này A-nan, bởi vì pháp tánh vốn vậy, ai có hân hoan, người ấy được hỷ.</p>
+<p class="viet">“Này A-nan, người đã có hỷ không nên nghĩ rằng: ‘Mong sao tôi được an chỉ’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai có hỷ, người ấy được an chỉ.</p>
+<p class="viet">“Này A-nan, người đã được an chỉ không nên nghĩ rằng: ‘Mong sao tôi có lạc’. Này A-nan, bởi vì pháp tánh vốn vậy, ai đã có an chỉ, người ấy được cảm thọ lạc.</p>
+<p class="viet">“Này A-nan, người đã có lạc không nên nghĩ rằng: ‘Mong sao tôi có định’. Này A-nan, bởi vì pháp tánh vốn vậy, ai có lạc, người ấy có định.</p>
+<p class="viet">“Này A-nan, người đã có định không nên nghĩ rằng: ‘Mong sao tôi thấy như thật, biết như chân’. Này A-nan, bởi vì pháp tánh vốn vậy, ai có định, người ấy thấy như thật, biết như chân.</p>
+<p class="viet">“Này A-nan, người thấy như thật, biết như chân không nên nghĩ rằng: ‘Mong sao tôi có sự yếm ly’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai thấy như thật, biết như chân, người ấy có sự yếm ly.</p>
+<p class="viet">“Này A-nan, người đã có sự yếm ly không nên nghĩ rằng: ‘Mong sao tôi được vô dục’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai có sự yếm ly người ấy được vô dục.</p>
+<p class="viet">“Này A-nan, người đã vô dục không nên nghĩ rằng: ‘Mong sao tôi được giải thoát’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai đã vô dục người ấy được giải thoát hết thảy dâm, nộ, si.</p>
+<p class="viet">“Này A-nan, đấy là nhân trì giới mà được không hối hận, nhân không hối hận mà được hân hoan, nhân hân hoan mà được hỷ, nhân hỷ mà được chỉ, nhân chỉ mà được lạc, nhân lạc mà được định.</p>
+<p class="viet">“Này A-nan, Đa văn Thánh đệ tử nhân định mà có tri kiến như thật, nhân có tri kiến như thật mà có yếm ly, nhân có yếm ly mà được vô dục, nhân vô dục mà được giải thoát, nhân giải thoát mà có giải thoát tri kiến, biết đúng như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
+<p class="viet">“Này A-nan, đó chính là các pháp hỗ trợ lẫn nhau, làm nhân cho nhau. Như vậy, giới này đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia.</p>
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả A-nan](/tra-cuu/ananda/)

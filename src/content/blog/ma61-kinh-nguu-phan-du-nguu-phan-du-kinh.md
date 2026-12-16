@@ -114,6 +114,88 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 | Kinh thành đứng đầu | 拘舍惒堤 | *kusāvatī* (3.2) |
 | Phần kết | hỏi đáp năm uẩn, tỳ-kheo chứng A-la-hán | các hành vô thường, đủ để nhàm chán (4.11–4.15) |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ có một vị Tỳ-kheo ở chỗ nhàn tĩnh, ngồi tư duy, suy nghĩ như vầy: “Có sắc nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn chăng? Có thọ, tưởng, hành, thức nào thường trú, bất biến, chỉ có lạc, tồn tại vĩnh viễn chăng?”</p>
+<p class="viet">Vào lúc xế chiều, vị Tỳ-kheo ấy từ chỗ ngồi yên tĩnh đứng dậy, đi đến chỗ Phật, cúi đầu đảnh lễ rồi ngồi qua một bên và bạch:</p>
+<p class="viet">“Bạch Đức Thế Tôn, hôm nay ở chỗ nhàn tĩnh, con ngồi tư duy, suy nghĩ như vầy: ‘Có sắc nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn chăng? Có thọ, tưởng, hành, thức nào thường trú, bất biến, chỉ có lạc, tồn tại vĩnh viễn chăng?’”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Không có một sắc nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn; không có thọ, tưởng, hành, thức nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn dùng móng tay khơi ít phân bò, bảo Tỳ-kheo:</p>
+<p class="viet">“Này Tỳ-kheo, nay ngươi có thấy Ta dùng móng tay khơi chút ít phân bò chăng?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, con có thấy.”</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">“Này Tỳ-kheo, cũng vậy, không có một tí sắc nào thường trụ, bất biến, chỉ toàn có lạc, tồn tại vĩnh viễn; cũng như vậy, không có một tí giác, tưởng, hành, thức nào thường trụ, bất biến, chỉ toàn có lạc, tồn tại vĩnh viễn. Vì sao?</p>
+<p class="viet">“Này Tỳ-kheo, nhớ lại xưa kia, trong một thời gian dài, Ta thường làm phúc. Sau một thời gian dài làm phúc ấy, Ta thọ quả báo an lạc. Vào thuở xưa đó, Ta tu hành về từ tâm trong bảy năm; trải qua bảy kiếp thành hoại vẫn không trở lại thế gian này. Vào thời kiếp hoại, Ta sanh vào cõi trời Hoảng dục. Vào thời kiếp thành, Ta sanh vào trong cung điện trống không của Phạm thiên, ở trong cõi Phạm kia, làm Đại Phạm thiên. Qua một ngàn lần tái sanh vào những nơi khác, Ta làm Thiên vương trời Tự tại; ba mươi sáu lần tái sinh làm Thiên đế Thích, rồi lại vô lượng lần tái sinh làm Sát-lị Đảnh Sanh vương.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn thớt voi lớn được phủ những đồ cưỡi rất đẹp; dùng các báu bạch châu lạc trang sức, phủ lên voi chúa đầu đàn Vu-sa-hạ.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn con ngựa được phủ lên các thứ đồ cưỡi đẹp. Dùng các báu vàng, bạc, dao lạc để trang sức cho ngựa đầu đàn là ngựa Mao.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn cỗ xe, trang sức bằng bốn cánh, dùng da vằn quý báu đủ màu của các thú như sư tử, cọp, beo, dệt thành đủ loại màu sắc xen lẫn trang sức cho cỗ xe dẫn đầu chạy rất nhanh chóng tên là xe Nhạc thanh.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn thành lớn, giàu có cùng cực, dân chúng đông đúc, lấy vương thành Câu-xá-hòa-đề làm đầu.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn ngôi lầu; có bốn loại lầu báu, làm bằng vàng, bạc, lưu ly và thủy tinh; đứng đầu là Chánh pháp điện.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn ngự tòa; bốn loại tòa báu, bằng vàng, bạc, lưu ly và thủy tinh; trải lên bằng các thứ nệm, chiếu dệt bằng lông năm sắc, phủ lên bằng những gấm, the, sa trun, lụa là; có chăn nệm lót, hai đầu để gối, trải thảm quý bằng da sơn dương.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn chiếc áo song y, áo sơ-ma, áo gấm, áo lụa, áo kiếp bối, áo da sơn dương.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn người nữ, thân thể nõn nà, sạch sẽ, sáng sủa, sắc đẹp hơn người, không thua Chư Thiên, tư dung đoan chánh, ai nhìn cũng sinh ưa thích, trang điểm bằng các thứ vật báu, anh lạc; tất cả đều thuộc dòng Sát-lị. Ngoài ra, những người thuộc dòng khác thì nhiều vô số.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn món ăn, ngày đêm thường dọn ra cho Ta ăn.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn món ăn kia, có một món hết sức ngon, sạch sẽ, có vô lượng mùi vị, là món Ta thường ăn.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn người nữ kia có một người thuộc dòng Sát-lị, đoan chánh đẹp đẽ khác thường, hầu hạ Ta.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn song y kia có một chiếc áo song y, hoặc là áo sơ-ma, hoặc áo gấm, hoặc áo lụa, hoặc áo kiếp-bối, hoặc áo da sơn dương quý là Ta thường mặc.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn ngự tòa kia, có một ngự tòa làm bằng vàng, hoặc bạc, hoặc lưu ly, hoặc thủy tinh; đồ trải lên thì dùng những tấm nệm, những chiếc chiếu dệt bằng lông năm sắc; đồ phủ lên thì dùng gấm, the, sa trun, lụa là, có chăn nệm lót, hai đầu để gối, có trải thảm quý bằng da sơn dương, là Ta thường nằm.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn lầu quán kia, có một lầu quán làm bằng vàng, hoặc bạc, hoặc lưu ly, hoặc thủy tinh, tên là Chánh pháp điện, là nơi Ta thường ở.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn thành lớn kia, có một thành giàu có cùng cực, dân chúng đông đúc, gọi là thành Câu-xá-hòa-đề là chỗ ta thường ở.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn cỗ xe kia, có một cỗ được dùng da đủ màu của các thú như sư tử, cọp, beo dệt thành, màu sắc xen kẽ để trang hoàng, chạy rất nhanh chóng, tên là xe Nhạc thanh, Ta thường ngồi lên, đi đến các lầu quán để ngắm nhìn các vườn tược.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn con ngựa kia có một con màu xanh biếc, đầu như chim, gọi là ngựa Mao, là Ta thường cưỡi, đi đến các lầu quán để ngắm các vườn tược.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn thớt voi lớn kia, có một thớt toàn thân trắng toát, bảy chi thảy đều ngay thẳng, gọi là voi chúa Vu-sa-hạ, là Ta thường cưỡi đi đến các lầu quán để ngắm các vườn tược.</p>
+<p class="viet">“Này Tỳ-kheo, bấy giờ Ta nghĩ rằng: ‘Đó là nghiệp quả gì, là nghiệp báo gì, mà ngày nay Ta có đại như ý túc, đại oai đức, đại phước hựu, đại oai thần?’</p>
+<p class="viet">“Này Tỳ-kheo, Ta lại nghĩ: ‘Đó là ba nghiệp quả, là ba nghiệp báo, khiến Ta ngày nay có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần: một là bố thí, hai là điều phục, ba là thủ hộ’.</p>
+<p class="viet">“Này Tỳ-kheo, ngươi hãy quán sát rằng, tất cả những gì sở hữu đều phải tiêu diệt, cả đến như ý túc cũng phải mất. Này Tỳ-kheo, ngươi nghĩ thế nào? Sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Vô thường là khổ hay không phải khổ?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là khổ và biến dịch.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu là pháp vô thường, khổ, biến dịch, thì Đa văn Thánh đệ tử có nên cho rằng: ‘Cái này là ta, cái này là sở hữu của ta; ta là sở hữu của cái kia’ chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, không.”</p>
+<p class="viet">“Vậy thì, này Tỳ-kheo, ngươi nên học như vầy: ‘Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc trong, hoặc ngoài, hoặc thô hoặc tế, hoặc đẹp, hoặc xấu, hoặc gần hoặc xa; tất cả những cái ấy chẳng phải là ta, chẳng phải là sở hữu của ta, ta phải là sở hữu của cái kia’. Hãy dùng trí tuệ quán sát, biết đúng như thật. ‘Những gì là thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc trong, hoặc ngoài, hoặc thô, hoặc tế, hoặc đẹp, hoặc xấu, hoặc xa, hoặc gần; tất cả những cái ấy chẳng phải là ta, chẳng phải là sở hữu của ta, ta phải là sở hữu của cái kia’. Hãy dùng trí tuệ quán sát, biết đúng như thật.</p>
+<p class="viet">“Này Tỳ-kheo, nếu Đa văn Thánh đệ tử quán như thế thì liền nhàm chán sắc, nhàm chán thọ, tưởng, hành, thức. Do nhàm chán mà vô dục; do vô dục nên giải thoát; sau khi giải thoát thì biết là giải thoát, biết đúng như thật rằng: Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.”</p>
+<p class="viet">Sau khi, nghe Phật dạy như vậy xong, Tỳ-kheo ấy khéo ghi nhận, khéo ghi nhớ, rời chỗ ngồi đứng dậy, lễ chân Phật, đi quanh ba vòng rồi lui.</p>
+<p class="viet">Tỳ-kheo ấy sau khi thọ nhận lời giáo hóa của Đức Phật, liền sống một mình, viễn ly, tâm không buông lung, tu hành tinh tấn. Vị ấy đã sống một mình, viễn ly, tâm không buông lung, tu hành tinh tấn, đạt đến mục đích mà vì đó thiện nam tử đã cạo bỏ râu tóc, mặc áo ca-sa, từ bỏ gia đình, sống không gia đình, xuất gia học đạo; đó là chỉ cầu vô thượng phạm hạnh, ngay trong đời hiện tại, tự biết, tự ngộ, tự thân chứng, thành tựu an trú, biết đúng như thật rằng: “Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.” Như vậy, Tỳ-kheo ấy, sau khi đã biết pháp, cho đến chứng đắc A-la-hán.</p>
+<p class="viet">Phật thuyết giảng như vậy. Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 61</div><div class="kinh-body">
+<p class="han">61. （六一）牛糞喻經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，有一比丘在安靜處，燕坐思惟而  作是念：「頗復有色常住不變，而一向樂，恒久  存耶？頗有覺、想、行、識常住不變，而一向樂，恒  久存耶？」</p>
+<p class="han">彼一比丘則於晡時從燕坐起，往  詣佛所，稽首作禮，却坐一面，白曰：「世尊！我  今在安靜處燕坐思惟而作是念：『頗復有  色常住不變，而一向樂，恒久存耶？頗有覺、想、  行、識常住不變，而一向樂，恒久存耶？』」</p>
+<p class="han">佛告比  丘：「無有一色常住不變，而一向樂，恒久存者，  無有覺、想、行、識常住不變，而一向樂，恒久存  者。」</p>
+<p class="han">於是，世尊以手指爪抄少牛糞，告曰：「比  丘！汝今見我以手指爪抄少牛糞耶？」</p>
+<p class="han">比丘  白曰：「見也。世尊！」 佛復告曰比丘：「如是，無有  少色常住不變，而一向樂，恒久存也。如是，無  有少覺、想、行、識常住不變，而一向樂，恒久存  也。所以者何？比丘！我憶昔時長夜作福，長  作福已，長受樂報。比丘！我在昔時七年行  慈，七反成敗，不來此世，世敗壞時，生晃昱  天，世成立時，來下生空梵宮殿中，於彼梵  中作大梵天，餘處千反，作自在天王，三十  六反，作天帝釋，復無量反，作剎利頂生王。</p>
+<p class="han">「比  丘！我作剎利頂生王時，有八萬四千大象，  被好乘具，眾寶校飾，白珠珞覆，于娑賀象  王為首。比丘！我作剎利頂生王時，有八萬  四千馬，被好乘具，眾寶莊飾，金銀珓珞，  ［馬＊毛］ 馬王為首。比丘！我作剎利頂生王時，有  八萬四千車，四種校飾，莊以眾好、師子、虎豹  斑文之皮，織成雜色，種種莊飾，極利疾名  樂聲車為首。比丘！我作剎利頂生王時，  有八萬四千大城，極大富樂，多有人民，拘  舍惒堤王城為首。比丘！我作剎利頂生王  時，有八萬四千樓，四種寶樓，金、銀、琉璃及水  精，正法殿為首。</p>
+<p class="han">「比丘！我作剎利頂生王  時，有八萬四千御座，四種寶座，金、銀、琉璃及  水精，敷以氍氀、毾 ［毯－炎＋登］ ，覆以錦綺羅縠，有襯  體被，兩頭安枕，加陵伽波惒邏、波遮悉多羅  那。比丘！我作剎利頂生王時，有八萬四千  雙衣，初摩衣、錦衣、繒衣、劫貝衣、加陵伽波惒  邏衣。比丘！我作剎利頂生王時，有 八 萬四千  女，身體光澤，晈潔明淨，美色過人，小不及  天，姿容端正，覩者歡悅，眾寶瓔珞嚴飾具足，  盡剎利種女，餘族無量。比丘！我作剎利頂生  王時，有八萬四千種食， 晝 夜常供，為我故  設，欲令我食。</p>
+<p class="han">「比丘！彼八萬四千種食中，有  一種食，極美淨潔，無量種味，是我常所食。  比丘！彼八萬四千女中，有一剎利女，最端正  姝好，常奉侍我。比丘！彼八萬四千雙衣中，  有一雙衣，或初摩衣、或錦衣、或繒衣、或劫貝  衣、或加陵伽波惒邏衣，是我常所著。比丘！彼  八萬四千御座中，有一御座，或金、或銀、或琉  璃、或水精，敷以氍氀、毾 ［毯－炎＋登］ ，覆以錦綺羅縠，  有襯體被，兩頭安枕，加陵伽波惒邏、波遮悉  多羅那，是我常所臥。比丘！彼八萬四千樓觀  中，有一樓觀，或金、或銀、或琉璃、或水精，名正  法殿，是我常所住。</p>
+<p class="han">「比丘！彼八萬四千大城中，  而有一城，極大富樂，多有人民，名拘舍惒  堤，是我常所居。比丘！彼八萬四千車中，而  有一車，莊以眾好、師子、虎豹斑文之皮，織  成雜色，種種莊飾，極利疾名樂聲車，是我常  所載，至觀望園觀。比丘！彼八萬四千馬中，  而有一馬，體紺青色，頭像如烏，名 ［馬＊毛］ 馬王，  是我常所騎，至觀望園觀。比丘！彼八萬四千  大象中，而有一象，舉體極白，七支盡正，名于  娑賀象王，是我常所乘，至觀望園觀。</p>
+<p class="han">「比丘！  我作此念：『是何業果，為何業報，令我今日  有大如意足，有大威德，有大福祐，有大威  神？』比丘！我復作此念：『是三業果，為三業報，  令我今日有大如意足，有大威德，有大福  祐，有大威神。一者布施，二者調御，三者守護。』  比丘！汝觀彼一切所有盡滅，如意足亦失。比  丘！於意云何？色為有常，為無常耶？」</p>
+<p class="han">答曰：  「無常也。世尊！」 復問曰：「若無常者，是苦，非苦耶？」  答曰：「苦、變易也。世尊！」</p>
+<p class="han">復問曰：「若無常、苦、變易  法者，是多聞聖弟子頗受是我，是我所，我是  彼所耶？」</p>
+<p class="han">答曰：「不也。世尊！」 復問曰：「比丘！於意  云何？覺、想、行、識為有常，為無常耶？」</p>
+<p class="han">答曰：「無  常也。世尊！」 復問曰：「若無常者，是苦，非苦耶？」 答  曰：「苦、變易也。世尊！」</p>
+<p class="han">復問曰：「若無常、苦、變易法  者，是多聞聖弟子頗受是我，是我所，我是彼  所耶？」</p>
+<p class="han">答曰：「不也。世尊！」 「是故，比丘！汝應如是  學。若有色，或過去、或未來、或現在，或內、或外，  或麤、或細，或好、或惡，或近、或遠，彼一切非我，  非我所，我非彼所，當以慧觀知如真。若  有覺、想、行、識，或過去、或未來、或現在，或內、或  外，或麤、或細，或好、或惡，或近、或遠，彼一切非  我，非我所，我非彼所，當以慧觀知如真。  比丘！若多聞聖弟子如是觀者，彼便厭色，  厭覺、想、行、識，厭已便無欲，無欲已便解脫，  解脫已便知解脫，生已盡，梵行已立，所作已  辦，不更受有，知如真。」</p>
+<p class="han">於是，彼比丘聞佛所  說，善受善持，即從坐起，稽首佛足，繞三匝  而去。</p>
+<p class="han">彼比丘受佛化已，獨住遠離，心無放  逸，修行精勤，彼獨住遠離，心無放逸，修行  精勤已，族姓子所為，剃除鬚髮，著袈裟衣，  至信、捨家、無家、學道者，唯無上梵行訖，於現  法中自知自覺，自作證成就遊，生已盡，梵行  已立，所作已辦，不更受有，知如真。如是彼  比丘知法已，乃至得阿羅訶。</p>
+<p class="han">佛說如是。彼  諸比丘聞佛所說，歡喜奉行。  牛糞喻經第四竟 （千六百三十三字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Như Lai](/tra-cuu/nhu-lai/) · [Thiên đế Thích](/tra-cuu/sakka/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)

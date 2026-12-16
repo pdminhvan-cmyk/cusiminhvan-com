@@ -171,6 +171,94 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** /api/parallels không ghi kinh tương đương nào cho MA159. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ có Bà-la-môn A-già-la-ha-na, sau bữa cơm trưa, ung dung đi đến chỗ Đức Phật, chào hỏi rồi ngồi qua một bên và nói:</p>
+<p class="viet">“Thưa Cù-đàm, tôi có điều muốn hỏi, mong Ngài cho phép, tôi mới dám trình bày.”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Ông muốn hỏi gì tùy ý.”</p>
+<p class="viet">Bà-la-môn liền hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, kinh điển của Bà-la-môn nương vào đâu mà tồn tại?”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Kinh điển của Bà-la-môn nương vào con người mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, con người nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Con người nương vào lúa gạo mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, lúa gạo nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Lúa gạo nương vào đất mà tồn tại.”</p>
+<p class="viet">Bà-la-môn lại hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, đất nương vào đâu mà tồn tại?”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Đất nương vào nước mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, nước nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Nước nương vào gió mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, gió nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Gió nương vào hư không mà tồn tại?”</p>
+<p class="viet">“Thưa Cù-đàm, hư không nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Hư không không có nương tựa, nhưng nhân mặt trời, mặt trăng mà có hư không.”</p>
+<p class="viet">“Thưa Cù-đàm, mặt trời và mặt trăng nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Mặt trời, mặt trăng nương vào Tứ thiên vương mà tồn tại.”</p>
+<p class="viet">Bà-la-môn lại hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, Tứ thiên vương nương vào đâu mà tồn tại?”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Tứ Thiên vương nương vào Tam thập tam thiên mà tồn tại?”</p>
+<p class="viet">“Thưa Cù-đàm, Tam thập tam thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Tam thập tam thiên nương vào Diệm-ma thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Diệm-ma thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Diệm-ma thiên nương vào Đâu-suất-đà thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Đâu-suất-đà thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Đâu-suất-đà thiên nương vào Hóa lạc thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Hóa lạc thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Hóa lạc thiên nương vào Tha hóa lạc thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Tha hóa lạc thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Tha hóa lạc thiên nương vào Phạm thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Phạm thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Phạm thiên nương vào Đại phạm mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Đại phạm nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Đại phạm nương vào nhẫn nhục, ôn hòa mà tồn tại.”</p>
+<p class="viet">Bà-la-môn lại hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, nhẫn nhục, ôn hòa nương vào đâu mà tồn tại?”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Nhẫn nhục, ôn hòa nương vào Niết-bàn mà tồn tại.”</p>
+<p class="viet">Bà-la-môn lại hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, Niết-bàn nương vào đâu mà tồn tại?”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Ý muốn của Bà-la-môn nương vào những sự kiện không cùng nên ông nay đã hỏi Ta về sự không có giới hạn, nhưng Niết-bàn không nương vào đâu cả. Niết-bàn là tịch diệt, Niết-bàn là tối thượng. Này Bà-la-môn, vì mục đích này mà nhiều người theo ta mà tu hành Phạm hạnh.”</p>
+<p class="viet">Bà-la-môn thưa:</p>
+<p class="viet">“Bạch Đức Thế Tôn, con đã biết. Bạch Thiện Thệ, con đã rõ. Bạch Đức Thế Tôn, con nay xin đem mình quy y Phật, Pháp và chúng Tỳ-kheo. Mong Đức Thế Tôn nhận con làm Ưu-bà-tắc từ nay và suốt đời, con nguyện đem mình quy y cho đến lúc mạng chung.”</p>
+<p class="viet">Đức Phật thuyết như vậy, Bà-la-môn A-già-la-ha-na sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 159</div><div class="kinh-body">
+<p class="han">159. （一五九）阿伽羅訶那經  我聞如是： 一時，佛遊舍衛國，在勝林給孤獨  園。</p>
+<p class="han">爾時，阿伽羅訶那梵志中後彷徉，往詣佛  所，共相問訊，却坐一面，白曰：「瞿曇！欲有所  問，聽乃敢陳？」</p>
+<p class="han">世尊告曰：「恣汝所問。」 梵志即  便問曰：「瞿曇！梵志經典何所依住？」</p>
+<p class="han">世尊答  曰：「梵志經典依於人住。」 梵志即復問曰：「瞿  曇！人何所依住？」</p>
+<p class="han">世尊答曰：「人依稻麥住。」 梵  志即復問曰：「瞿曇！稻麥何所依住？」 世尊答曰：  「稻麥依地住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！地何所  依住？」 世尊答曰：「地依水住。」 梵志即復問曰：  「瞿曇！水何所依住？」</p>
+<p class="han">世尊答曰：「水依風住。」 梵  志即復問曰：「瞿曇！風何所依住？」 世尊答曰：  「風依空住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！空何所依  住？」 世尊答曰：「空無所依，但因日月，故有虛  空。」</p>
+<p class="han">梵志即復問曰：「瞿曇！日月何所依住？」 世  尊答曰：「日月依於四 王天 住。」</p>
+<p class="han">梵志即復問  曰：「瞿曇！四王天何所依住？」 世尊答曰：「四王  天依三十三天住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！三  十三天何所依住？」 世尊答曰：「三十三天依 ［火＊僉］  摩天住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！ ［火＊僉］ 摩天何所  依住？」 世尊答曰：「 ［火＊僉］ 摩天依兜瑟哆天住。」</p>
+<p class="han">梵  志即復問曰：「瞿曇！兜瑟哆天何所依住？」 世尊  答曰：「兜瑟哆天依化樂天住。」</p>
+<p class="han">梵志即復問曰：  「瞿曇！化樂天何所依住？」 世尊答曰：「化樂天  依他化樂天住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！他  化樂天何所依住？」 世尊答曰：「他化樂天依梵  世住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！梵世何所依住？」  世尊答曰：「梵世依於大梵住。」</p>
+<p class="han">梵志即復問  曰：「瞿曇！大梵何所依住？」 世尊答曰：「大梵依  於忍辱溫良住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！忍辱溫  良何所依住？」 世尊答曰：「忍辱溫良依涅槃  住。」</p>
+<p class="han">梵志即復問曰：「瞿曇！涅槃何所依住？」 世  尊告曰：「梵志意欲依無窮事，汝今從我受  問無邊，然涅槃者無所依住，但涅槃滅訖，涅  槃為最。梵志！以此義故，從我行梵行。」</p>
+<p class="han">梵志  白曰：「世尊！我已知。善逝！我已解。世尊！我今  自歸於佛、法及比丘眾，唯願世尊受我為  優婆塞，從今日始，終身自歸，乃至命盡。」</p>
+<p class="han">佛  說如是。阿伽羅訶那梵志聞佛所說，歡喜  奉行。  阿伽羅訶那經第八竟 （六百三十四字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Niết-bàn](/tra-cuu/niet-ban/) · [Nhẫn nhục](/tra-cuu/nhan-nhuc/) · [Phạm thiên](/tra-cuu/pham-thien/) · [Tam bảo](/tra-cuu/tam-bao/)

@@ -55,6 +55,28 @@ Chứng Đạo Ca của Thiền sư Vĩnh Gia Huyền Giác (665–713) là bài
 
 Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng ngộ theo tinh thần Thiền tông Tào Khê: tự tánh vốn thanh tịnh, không cần trừ vọng cầu chân. Bản dịch thơ Trúc Thiên giữ nhịp bảy chữ nên có chỗ diễn ý; khi cần độ chính xác, hãy đối chiếu từng chữ với nguyên văn Hán.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
+<p class="han">永嘉證道歌唐慎水沙門玄覺撰君不見，絕學無為閒道人，不除妄想不求真；</p>
+<p class="han">無明實性即佛性，幻化空身即法身。法身覺了無一物，本源自性天真佛；</p>
+<p class="han">五陰浮雲空去來，三毒水泡虛出沒。證實相、無人法，剎那滅却阿鼻業；</p>
+<p class="han">若將妄語誑眾生，自招拔舌塵沙劫。頓覺了、如來禪，六度萬行體中圓；</p>
+<p class="han">夢裏明明有六趣，覺後空空無大千。無罪福、無損益，寂滅性中莫問覓；</p>
+<p class="han">比來塵鏡未曾磨，今日分明須剖析。誰無念、誰無生，若實無生無不生；</p>
+<p class="han">喚取機關木人問，求佛施功早晚成。放四大、莫把捉，寂滅性中隨飲啄；</p>
+<p class="han">諸行無常一切空，即是如來大圓覺。決定說、表真僧，有人不肯任情徵；</p>
+<p class="han">直截根源佛所印，摘葉尋枝我不能。摩尼珠、人不識，如來藏裏親收得；</p>
+<p class="han">六般神用空不空，一顆圓光色非色。淨五眼、得五力，唯證乃知難可測；</p>
+<p class="han">鏡裏看形見不難，水中捉月爭拈得。常獨行、常獨步，達者同遊涅槃路；</p>
+<p class="han">調古神清風自高，貌顇骨剛人不顧。窮釋子、口稱貧，實是身貧道不貧；</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)

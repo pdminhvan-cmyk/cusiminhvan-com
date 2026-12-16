@@ -90,6 +90,22 @@ Chiều thuận đi ngược lại: không hay quên, có chánh trí thì tu t�
 | Bậc cuối | giải thoát, Niết-bàn | *vimuttiñāṇadassana* (1.7) |
 | Ví dụ cái cây | không có | có (1.8) |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
+<p class="viet">“Các Tỳ-kheo nào không chánh niệm, không chánh trí thì chánh niệm bị tổn hại. Nếu không chánh niệm, chánh trí thì bị tổn hại là việc thủ hộ các căn, thủ hộ giới, không hối hận, hân hoan, hỷ, chỉ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Nếu không giải thoát thì làm tổn hại Niết-bàn.</p>
+<p class="viet">“Nếu Tỳ-kheo nào không thường mất chánh niệm chánh trí thì thường xuyên có chánh niệm chánh trí. Nếu có chánh niệm chánh trí thì thường thủ hộ các căn, giữ giới, không hối hận, hân hoan, hỷ, chỉ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Nếu đã giải thoát liền chứng đắc Niết-bàn.</p>
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

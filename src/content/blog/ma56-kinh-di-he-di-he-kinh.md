@@ -132,6 +132,67 @@ Phần sau lặp lại từng pháp và nói rõ: ai đã có pháp thứ nhất
 | Bốn pháp tu tiếp | 惡露、慈、息出息入、無常想 | *asubhā, mettā, ānāpānassati, aniccasaññā* (19.2) |
 | Vô thường đến vô ngã | 得無常想者，必得無我想 | *aniccasaññino ... anattasaññā saṇṭhāti* (19.3) |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Ma-kiệt-đà, trong một cái hang trong rừng Mãng nại, thôn Xà-đấu.</p>
+<p class="viet">Bấy giờ Tôn giả Di-hê làm thị giả Phật.</p>
+<p class="viet">Vào buổi sáng sớm, Tôn giả Di-hê mang y cầm bát vào thôn Xà-đấu khất thực. Khất thực xong, Tôn giả Di-hê đến bờ sông Kim-tì, thấy một khu đất bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Thấy xong, Tôn giả hoan hỷ, thầm nghĩ: “Khu đất này bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Nếu thiện gia nam tử nào muốn tu pháp đoạn trừ thì nên ở chỗ này. Ta cũng có điều phải đoạn trừ, có nên ở chỗ yên tĩnh này để tu pháp đoạn trừ chăng?”</p>
+<p class="viet">Liền đó, sau khi ăn xong, Di-hê thu xếp y bát, rửa tay chân, vắt ni-sư-đàn lên vai, đi đến chỗ Đức Phật, đảnh lễ dưới chân Phật, rồi ngồi sang một bên mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, sáng sớm hôm nay con mang y cầm bát vào thôn Xà-đấu khất thực. Khất thực xong, con đến bờ sông Kim-tì, thấy một khu đất bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Thấy xong, con hoan hỷ, thầm nghĩ: ‘Khu đất này bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Nếu thiện gia nam tử nào muốn tu pháp đoạn trừ thì nên ở chỗ này. Ta cũng có điều phải đoạn trừ, có nên ở chỗ yên tĩnh này để tu pháp đoạn trừ chăng?’ Bạch Thế Tôn, nay con muốn đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Di-hê, ngươi nay có biết chăng? Ta một mình không có ai, không có thị giả. Ngươi có thể ở lại ít lâu, đợi có Tỳ-kheo khác đến làm thị giả cho Ta rồi ngươi có thể đến chỗ yên tĩnh khu rừng xoài kia mà học pháp đoạn trừ”.</p>
+<p class="viet">Tôn giả Di-hê lặp lại ba lần bạch:</p>
+<p class="viet">“Bạch Thế Tôn, nay con muốn đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
+<p class="viet">Đức Thế Tôn cũng ba lần nói rằng:</p>
+<p class="viet">“Này Di-hê, ngươi nay có biết chăng? Ta một mình không có ai, không có thị giả. Ngươi có thể ở lại ít lâu, đợi có Tỳ-kheo khác đến làm thị giả cho Ta rồi ngươi có thể đến chỗ yên tĩnh khu rừng xoài kia mà học pháp đoạn trừ”.</p>
+<p class="viet">Di-hê lại bạch rằng:</p>
+<p class="viet">“Thế Tôn không có việc cần làm, không có phận sự cần hoàn tất, không có điều gì cần phải quán sát Con còn có những bổn phận, những điều phải làm, những điều phải quán sát. Bạch Thế Tôn, con đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Di-hê, ngươi mong cầu sự đoạn trừ, Ta có gì để nói thêm nữa? Di-hê, ngươi cứ đi, làm theo những gì mà ngươi muốn”.</p>
+<p class="viet">Bấy giờ Di-hê sau khi nghe lời Đức Phật dạy, khéo lãnh thọ, khéo ghi nhớ và khéo tụng tập. Tôn giả liền đảnh lễ sát chân Đức Phật, đi quanh ba vòng, rồi đi.</p>
+<p class="viet">Sau khi đến rừng xoài, vào rừng, Tôn giả đi đến một gốc cây, trải ni-sư-đàn mà ngồi kết già. Tôn giả Di-hê sống trong rừng xoài, sanh khởi lên ba tâm niệm ác bất thiện là tâm niệm dục, tâm niệm nhuế và tâm niệm hại. Do đó, Tôn giả liền nghĩ đến Đức Thế Tôn.</p>
+<p class="viet">Bấy giờ vào lúc xế chiều, Tôn giả từ chỗ tĩnh tọa đứng dậy, đến trước Đức Thế Tôn, đảnh lễ chân Ngài, ngồi sang một bên và bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đến rừng xoài kia, ngồi ở chỗ yên tĩnh, liền sanh khởi ba tâm niệm ác bất thiện là tâm niệm dục, tâm niệm nhuế và tâm niệm hại. Do đó, con liền nghĩ đến Thế Tôn”.</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Di-hê, tâm giải thoát chưa thuần thục mà muốn cho thuần thục, có năm pháp để tu tập. Những gì là năm?</p>
+<p class="viet">“Di-hê, Tỳ-kheo tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ nhất.</p>
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo phải tu tập cấm giới, thủ hộ Biệt giải thoát, lại phải khéo thâu nhiếp oai nghi lễ tiết, thấy tội lỗi nhỏ nhặt cũng thường sanh lòng lo sợ, thọ trì học giới. Này Di-hê, với tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ hai.</p>
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo nên nói điều đáng nói, phù hợp nghĩa của bậc Thánh, khiến tâm nhu nhuyến, làm cho tâm không bị che lấp, tức là nói về giới, nói về định, nói về tuệ, nói về giải thoát, nói về giải thoát tri kiến, nói về sự tổn giảm lần lần, nói về việc không ưa tụ họp, nói về thiểu dục, nói về tri túc, nói về pháp đoạn trừ, nói về vô dục, nói về pháp diệt, nói về tĩnh tọa, nói về duyên khởi. Có được những điều được nói như vậy của Sa-môn, được trọn đủ, dễ được chứ không khó. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ ba.</p>
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo thường tu hành tinh tấn, đoạn trừ pháp ác bất thiện, tu các pháp thiện, hằng tự sách tấn, chuyên nhất kiên cố; vì mục đích tìm cầu gốc rễ thiện mà không xả bỏ phương tiện. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ tư.</p>
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo tu hành về trí tuệ, quán sát sự hưng thịnh và suy vi của các pháp; chứng trí như vậy, bằng Thánh tuệ minh đạt, phân biệt thấu hiểu, mà chân chánh diệt tận khổ đau. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ năm.</p>
+<p class="viet">“Vị ấy khi đã có năm pháp tu tập như vậy rồi, lại phải tu bốn pháp khác nữa. Những gì là bốn? Tu ố lộ để đoạn trừ dục. Tu từ để đoạn trừ sân nhuế. Tu sổ tức để đoạn trừ tâm niệm tán loạn. Tu vô thường để đoạn trừ ngã mạn.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết vị ấy chắc chắn tu tập cấm giới, thủ hộ Biệt giải thoát, lại khéo thâu nhiếp các oai nghi, lễ tiết, thấy tội nhỏ cũng sanh lòng lo sợ, thọ trì học giới.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết, vị ấy nói điều đáng nói, đúng theo nghĩa của bậc Thánh, khiến tâm nhu nhuyến, làm cho tâm chẳng bị ngăn che, tức là nói về giới, nói về định, nói về tuệ, nói về giải thoát, nói về giải thoát tri kiến, nói về sự tổn giảm dần dần, nói về việc không ưa tụ họp, nói về thiểu dục, nói về tri túc, nói về pháp đoạn, nói về pháp diệt, nói về vô dục, nói về tĩnh tọa, nói về duyên khởi. Có được những điều được nói như vậy của Sa-môn, được trọn đủ, dễ được chứ không khó.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết rằng, vị ấy chắc chắn thường tu hành tinh tấn, đoạn các pháp ác bất thiện, thường khởi tâm chuyên nhất kiên cố, vì mục đích tìm cầu gốc rễ thiện mà không xả bỏ phương tiện.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết rằng, vị ấy chắc chắn tu hành về trí tuệ, quán sát sự hưng thịnh và suy vi của các pháp; chứng trí như vậy, bằng Thánh tuệ minh đạt, phân biệt thấu hiểu, mà chân chánh diệt tận khổ đau.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết rằng, vị ấy chắc chắn tu ố lộ để đoạn trừ dục. Tu từ để đoạn trừ sân nhuế. Tu sổ tức để đoạn trừ tâm niệm tán loạn. Tu vô thường để đoạn trừ ngã mạn.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào đắc vô thường tưởng, chắc chắn đắc vô ngã tưởng.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào đắc vô ngã tưởng thì ngay trong đời hiện tại đoạn hết thảy ngã mạn, chứng đắc tịch tĩnh, diệt tận, vô vi, Niết-bàn”.</p>
+<p class="viet">Phật thuyết như vậy. Tôn giả Di-hê và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 56</div><div class="kinh-body">
+<p class="han">56. （五六）彌醯經  我聞如是： 一時，佛遊摩竭陀國，在闍鬪村  莽 ［木＊奈］ 林窟。</p>
+<p class="han">爾時，尊者彌醯為奉侍者。於是，  尊者彌醯過夜平旦，著衣持鉢，入闍鬪村而  行乞食。乞食已竟，往至金鞞河邊，見地平  正，名好 ［木＊奈］ 林，金鞞河水極妙可樂，清泉徐  流，冷暖和適，見已歡喜，便作是念：「此地平正，  名好 ［木＊奈］ 林，金鞞河水極妙可樂，清泉徐流，冷  暖和適，若族姓子欲學斷者，當於此處，我  亦有所斷，寧可在此靜處學斷耶？」</p>
+<p class="han">於是，彌  醯食訖，中後舉衣鉢已，澡洗手足，以尼師  檀著於肩上，往詣佛所，稽首禮足，却住  一面，白曰：「世尊！我今平旦著衣持鉢，入闍  鬪村而行乞食。乞食已竟，往至金鞞河邊，  見地平正，名好 ［木＊奈］ 林，金鞞河水極妙可樂，  清泉徐流，冷暖和適，我見喜已，便作是念：『此  地平正，名好 ［木＊奈］ 林，金鞞河水極妙可樂，清泉  徐流，冷暖和適，若族姓子欲學斷者，當於  此處，我亦有所斷，寧可在此靜處學斷耶？』  世尊！我今欲往至彼 ［木＊奈］ 林靜處學斷。」</p>
+<p class="han">爾時，  世尊告曰：「彌醯！汝今知不？我獨無人，無有  侍者，汝可小住，須比丘來為吾侍者，汝便  可去，至彼 ［木＊奈］ 林靜處而學。」</p>
+<p class="han">尊者彌醯乃至  再三白曰：「世尊！我今欲往至彼 ［木＊奈］ 林靜處  學斷。」</p>
+<p class="han">世尊亦復再三告曰：「彌醯！汝今知不？我  獨無人，無有侍者，汝可小住，須比丘來為  吾侍者，汝便可去，至彼 ［木＊奈］ 林靜處而學。」</p>
+<p class="han">彌  醯復白曰：「世尊無為無作，亦無所觀。世尊！  我有為有作而有所觀。世尊！我至彼 ［木＊奈］ 林靜  處學斷。」</p>
+<p class="han">世尊告曰：「彌醯！汝欲求斷者，我復  何言？彌醯！汝去，隨意所欲。」於是，尊者彌醯聞  佛所說，善受善持而善誦習，即禮佛足，繞三  匝而去，詣彼 ［木＊奈］ 林。入林中已，至一樹下，敷  尼師檀，結加趺坐。</p>
+<p class="han">尊者彌醯住 ［木＊奈］ 林中便  生三惡不善之念，欲念、恚念及與害念，彼由  此故便念世尊。於是，彌醯則於晡時從  燕坐起，往詣佛所，稽首禮足，却住一面，  白曰：「世尊！我至 ［木＊奈］ 林，於靜處坐便生三惡  不善之念，欲念、恚念及與害念，我由此故便  念世尊。」</p>
+<p class="han">世尊告曰：「彌醯！心解脫未熟，欲令  熟者有五習法。云何為五？彌醯！比丘者自善  知識與善知識俱，善知識共和合。彌醯！心  解脫未熟，欲令熟者，是謂第一習法。復次，彌  醯！比丘者，修習禁戒，守護從解脫，又復善攝  威儀禮節，見纖芥罪，常懷畏怖，受持學戒。  彌醯！心解脫未熟，欲令熟者，是謂第二習  法。復次，彌醯！比丘者，謂所可說聖有義，令  心柔軟，使心無蓋，謂說戒、說定、說慧、說解  脫、說解脫知見、說漸損、說不樂聚會、說少  欲、說知足、說斷、說無欲、說滅、說燕坐、說  緣起，得如是比沙門所說，具得易，不難得。  彌醯！心解脫未熟，欲令熟者，是謂第三習  法。復次，彌醯！比丘者，常行精進，斷惡不善，  修諸善法，恒自起意，專一堅固，為諸善本，不  捨方便。彌醯！心解脫未熟，欲令熟者，是謂  第四習法。復次，彌醯！比丘者，修行智慧，觀  興衰法，得如是智，聖慧明達，分別曉了，以正  盡苦。彌醯！心解脫未熟，欲令熟者，是謂第  五習法。</p>
+<p class="han">「彼有此五習法已，復修四法。云何  為四？修惡露，令斷欲；修慈，令斷恚；修息  出息入，令斷亂念；修無常想，令斷我慢。  彌醯！若比丘自善知識與善知識俱，善知識  共和合，當知必修習禁戒，守護從解脫，又  復善攝威儀禮節，見纖芥罪，常懷畏怖，受  持學戒。彌醯！若比丘自善知識與善知識俱，  善知識共和合，當知必得所可說聖有義，  令心柔軟，使心無蓋，謂說戒、說定、說慧、  說解脫、說解脫知見、說漸損、說不樂聚會、  說少欲、說知足、說斷、說無欲、說滅、說燕  坐、說緣起，得如是比沙門所說，具得易，不  難得。</p>
+<p class="han">「彌醯！若比丘自善知識與善知識俱，  善知識共和合，當知必行精進，斷惡不善，  修諸善法，恒自起意，專一堅固，為諸善本，  不捨方便。彌醯！若比丘自善知識與善知  識俱，善知識共和合，當知必行智慧，觀興  衰法，得如此智，聖慧明達，分別曉了，以正  盡苦。彌醯！若比丘自善知識與善知識俱，  善知識共和合，當知必修惡露，令斷欲；  修慈，令斷恚；修息出息入，令斷亂念；修  無常想，令斷我慢。彌醯！若比丘得無常想  者，必得無我想。彌醯！若比丘得無我想者，  便於現法斷一切我慢，得息、滅、盡、無為、涅  槃。」</p>
+<p class="han">佛說如是。尊者彌醯及諸比丘，聞佛所說，  歡喜奉行。  彌醯經第十五竟 （千三百二十三字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

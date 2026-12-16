@@ -122,6 +122,84 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** /api/parallels ghi AN 4.186 và T82 (bản Hán dịch riêng). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng, vườn Cấp cô độc.</p>
+<p class="viet">Bấy giờ, có một Tỳ-kheo sống cô độc tại một nơi an tĩnh, thiền tọa tư duy, tâm khởi ý niệm: “Cái gì dẫn thế gian đi? Bởi cái gì bị nhiễm trước? Cái gì sanh khởi mà tự tại?”</p>
+<p class="viet">Khi ấy, vào lúc xế chiều, Tỳ-kheo ấy từ thiền tọa dậy, đi đến chỗ Phật, cúi đầu đảnh lễ chân Phật rồi ngồi xuống một bên, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, hôm nay con một mình ở một nơi yên tĩnh, thiền tọa tư duy, tâm khởi ý niệm ‘Cái gì dẫn thế gian đi? Bởi cái gì bị nhiễm trước? Cái gì sanh khởi mà tự tại?’”</p>
+<p class="viet">Đức Thế Tôn nghe xong, khen ngợi:</p>
+<p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đường hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Cái gì dẫn thế gian đi? Bởi cái gì bị nhiễm trước? Cái gì sanh khởi mà tự tại?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
+<p class="viet">Thầy Tỳ-kheo ấy đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Này Tỳ-kheo, tâm dẫn thế gian đi, tâm làm nhiễm trước, tâm sanh khởi tự tại. Này Tỳ-kheo, chính nó dẫn thế gian đi, chính nó làm nhiễm trước và cũng chính nó khởi tự tại. Này Tỳ-kheo, đa văn Thánh đệ tử không để tâm dẫn đi, không để tâm nhiễm trước, không để tâm tự tại. Này Tỳ-kheo, đa văn Thánh đệ tử không vâng theo sự tự tại của tâm, mà tâm tùy theo tự tại của đa văn Thánh đệ tử.”</p>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành rồi lại hỏi tiếp:</p>
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo đa văn; được nói là Tỳ-kheo đa văn. Bạch Thế Tôn, thế nào gọi là Tỳ-kheo đa văn? Thế nào để được tuyên bố là Tỳ-kheo đa văn?”</p>
+<p class="viet">Đức Thế Tôn nghe xong, khen ngợi:</p>
+<p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đuờng hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Bạch Thế Tôn, Tỳ-kheo đa văn; được nói là Tỳ-kheo đa văn, bạch Thế Tôn, thế nào gọi là Tỳ-kheo đa văn? Thế nào để được tuyên bố là Tỳ-kheo đa văn?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Này Tỳ-kheo, những gì được Ta thuyết giảng rất nhiều, là chánh kinh, ca vịnh, ký thuyết, kệ-tha, nhân duyên, soạn lục, bản khởi, thử thuyết, sanh xứ, quảng giải, vị tằng hữu pháp và thuyết nghĩa. Này Tỳ-kheo, nếu có thiện nam tử chỉ nghe Ta nói bốn câu kệ mà biết nghĩa, biết pháp, thực hành pháp tùy pháp, thuận theo phạm hạnh, thì này Tỳ-kheo, nói Tỳ-kheo đa văn là chỉ nói như vậy chứ không hơn nữa. Này Tỳ-kheo, như vậy là Tỳ-kheo đa văn. Như Lai tuyên bố như vậy là Tỳ-kheo đa văn.”</p>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành rồi lại hỏi tiếp:</p>
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo đa văn có trí tuệ minh đạt, nói là Tỳ-kheo đa văn có trí tuệ minh đạt. Bạch Thế Tôn, thế nào Tỳ-kheo đa văn có trí tuệ minh đạt? Thế nào để được tuyên bố là Tỳ-kheo đa văn có trí tuệ minh đạt?”</p>
+<p class="viet">Đức Thế Tôn nghe xong khen ngợi:</p>
+<p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đuờng hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Bạch Thế Tôn, Tỳ-kheo đa văn có trí tuệ minh đạt, nói là Tỳ-kheo đa văn có trí tuệ minh đạt. Bạch Thế Tôn, thế nào Tỳ-kheo đa văn có trí tuệ minh đạt? Thế nào để được tuyên bố là Tỳ-kheo đa văn có trí tuệ minh đạt?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Này Tỳ-kheo, Tỳ-kheo nghe rằng ‘Đây là Khổ’, tức thì với trí tuệ mà chân chánh thấy khổ như thật; nghe Khổ tập, Khổ diệt, Khổ diệt đạo, tức thì với trí tuệ mà chân chánh thấy Khổ diệt đạo như thật. Này Tỳ-kheo, như vậy là đa văn Tỳ-kheo có trí tuệ minh đạt. Như Lai tuyên bố như vậy là đa văn Tỳ-kheo có trí tuệ minh đạt.”</p>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành rồi lại hỏi tiếp:</p>
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ, nói là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ. Bạch Thế Tôn, thế nào là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ? Thế nào để được tuyên bố là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ?”</p>
+<p class="viet">Đức Thế Tôn nghe xong, khen ngợi:</p>
+<p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đuờng hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Bạch Thế Tôn, Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ, nói là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ. Bạch Thế Tôn, thế nào là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ? Thế nào để được tuyên bố là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Nếu Tỳ-kheo không có tâm niệm gây tự hại, không có tâm niệm gây hại người, cũng không có tâm niệm gây hại cả hai. Tỳ-kheo chỉ có tâm niệm làm lợi ích cho tự thân và lợi ích cho người, lợi ích cho mọi người, thương xót thế gian, mong muốn cho trời, người được lợi ích và phước lành, được an ổn khoái lạc. Này Tỳ-kheo, như vậy là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ, Như Lai tuyên bố như vậy là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ.”</p>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<p class="viet">Khi ấy, Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, khéo thọ lãnh, khéo ghi nhớ, khéo tụng tập, rồi từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ chân Phật, nhiễu quanh ba vòng rồi lui ra.</p>
+<p class="viet">Lúc bấy giờ Tỳ-kheo ấy lãnh thọ lời dạy của Đức Thế Tôn, sống cô độc nơi yên tĩnh xa vắng, tâm không phóng dật, tu hành tinh cần. Tỳ-kheo ấy khi sống cô độc ở nơi xa vắng, tâm không phóng dật, tu hành tinh cần để đạt đến mục đích mà một thiện nam tử cạo bỏ râu tóc, khoác áo cà-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo, là duy chỉ mong thành tựu phạm hạnh vô thượng, ngay trong đời hiện tại này tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa.’ Vị Tôn giả ấy đã biết pháp rồi, liền chứng quả A-la-hán.</p>
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 172</div><div class="kinh-body">
+<p class="han">172. （一七二）心經 心品第三 （有十經） （第四分別誦） 中阿含經卷第四十五</p>
+<p class="han">東晉罽賓三藏瞿曇僧伽提婆譯   心、浮、受法二　　行禪、說、獵師 五枝財物主　　瞿曇彌、多界</p>
+<p class="han">我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。 爾時，有一比丘獨安靖處宴坐思惟，心  作是念：「誰將世間去？誰為染著？誰起自  在？」彼時，比丘則於晡時從宴坐起，往詣佛  所，稽首禮足，却坐一面，白曰：「世尊！我今獨安  靖處宴坐思惟，心作是念：『誰將世間去？誰  為染著？誰起自在？』」</p>
+<p class="han">世尊聞已，歎曰：「善哉！善  哉！比丘！謂有賢道而有賢觀，極妙辯才，有  善思惟。『誰將世間去？誰為染著？誰起自在？』  比丘！所問為如是耶？」</p>
+<p class="han">比丘答曰：「如是。世  尊！」 世尊告曰：「比丘！心將世間去，心為染  著，心起自在。比丘！彼將世間去，彼為染  著，彼起自在。比丘！多聞聖弟子非心將去，  非心染著，非心自在。比丘！多聞聖弟子不  隨心自在，而心隨多聞聖弟子。」</p>
+<p class="han">比丘白曰：  「善哉！善哉！唯然。世尊！」彼時，比丘聞佛所說，歡  喜奉行。</p>
+<p class="han">問曰：「世尊！多聞比丘，說多聞比丘。  世尊！云何多聞比丘？云何施設多聞比丘？」</p>
+<p class="han">世  尊聞已，歎曰：「善哉！善哉！比丘！謂有賢道而  有賢觀，極妙辯才，有善思惟。『世尊！多聞比  丘，說多聞比丘。世尊！云何多聞比丘？云何  施設多聞比丘？』比丘！所問為如是耶？」</p>
+<p class="han">比丘  答曰：「如是。世尊！」 世尊告曰：「比丘！我所說甚  多，謂正經、歌詠、記說、偈他、因緣、撰錄、本起、此  說、生處、廣解、未曾有法及說義。比丘！若有族  姓子，我所說四句偈，知義知法，趣法向  法，趣順梵行。比丘！說多聞比丘無復過是。  比丘！如是多聞比丘，如來如是施設多聞  比丘。」</p>
+<p class="han">比丘白曰：「善哉！善哉！唯然。世尊！」彼時，比  丘聞佛所說，歡喜奉行。</p>
+<p class="han">問曰：「世尊！多聞比丘明達智慧，說多聞比  丘明達智慧。世尊！云何多聞比丘明達智慧？  云何施設多聞比丘明達智慧？」</p>
+<p class="han">世尊聞已，歎  曰：「善哉！善哉！比丘！謂有賢道而有賢觀，極  妙辯才，有善思惟。『世尊！多聞比丘明達智慧，  說多聞比丘明達智慧。世尊！云何多聞比丘  明達智慧？云何施設多聞比丘明達智慧？』比  丘！所問為如是耶？」</p>
+<p class="han">比丘答曰：「如是。世尊！」 世  尊告曰：「比丘！若比丘聞此苦，復以慧正見  苦如真者，聞苦習、苦滅、苦滅道，復以慧正  見苦滅道如真者，比丘！如是多聞比丘明  達智慧，如來如是施設多聞比丘明達智慧。」</p>
+<p class="han">比丘白曰：「善哉！善哉！唯然。世尊！」彼時，比丘聞  佛所說，歡喜奉行。</p>
+<p class="han">問曰：「世尊！聰明比丘 黠  慧廣慧，說聰明比丘 黠 慧廣慧。世尊！云何聰  明比丘 黠 慧廣慧？云何施設聰明比丘 黠 慧  廣慧？」</p>
+<p class="han">世尊聞已，歎曰：「善哉！善哉！比丘，謂有  賢道而有賢觀，極妙辯才，有善思惟。『世尊！  云何聰明比丘 黠 慧廣慧？云何施設聰明比  丘 黠 慧廣慧？』比丘！所問為如是耶？」</p>
+<p class="han">比丘答  曰：「如是。世尊！」 世尊告曰：「若比丘不念自害，  不念害他，亦不念俱害，比丘但念自饒  益及饒益他，饒益多人，愍傷世間，為天、為  人求義及饒益，求安隱快樂。比丘！如是聰  明比丘 黠 慧廣慧，如是如來施設聰明比  丘 黠 慧廣慧。」</p>
+<p class="han">比丘白曰：「善哉！善哉！唯然。世尊！」  彼時，比丘聞佛所說，善受善持，善誦習已，即  從坐起，稽首佛足，繞三匝而還。</p>
+<p class="han">彼時，比丘  聞世尊教，在遠離獨住，心無放逸，修行精  勤。彼在遠離獨住，心無放逸，修行精勤已，  族姓子所為，剃除鬚髮，著袈裟衣，至信、捨  家、無家、學道者，唯無上梵行訖，於現法中自  知自覺，自作證成就遊，生已盡，梵行已立，所  作已 辦 ，不更受有，知如真。彼尊者知法已，  乃至得阿羅訶。</p>
+<p class="han">佛說如是。彼諸比丘聞佛  所說，歡喜奉行。  心經第一竟 （千五十四字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Tâm](/tra-cuu/tam-citta/) · [Đa văn](/tra-cuu/da-van/) · [A-la-hán](/tra-cuu/a-la-han/) · [Bất phóng dật](/tra-cuu/bat-phong-dat/)

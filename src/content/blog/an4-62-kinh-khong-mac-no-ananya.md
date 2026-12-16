@@ -85,6 +85,47 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 - Chưa ghi nhận kinh Hán tương đương đã đăng trên trang.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
+<p class="viet">Rồi gia chủ Anàthapindika đi đến Thế Tôn, sau khi đến, ngồi xuống một bên. Thế Tôn nói với gia chủ Anàthapindika đang ngồi một bên:</p>
+<p class="viet">—Có bốn loại an lạc này, ngày Gia chủ, người tại gia thọ hưởng các dục thâu hoạch được, tùy thời gian, tùy thời cơ khởi lên cho vị ấy. Thế nào là bốn? Lạc sở hữu, lạc thọ dụng, lạc không mắc nợ, lạc không phạm tội.</p>
+<p class="viet">Và này Gia chủ, thế nào là lạc sở hữu?</p>
+<p class="viet">Ở đây, này Gia chủ, tài sản của người thiện nam tử, thâu hoạch được do nỗ lực tinh tấn, tích lũy được do sức mạnh cánh tay, do mồ hôi đổ ra đúng pháp, thâu hoạch đúng pháp. Vị ấy suy nghĩ: “Ta có tài sản, thâu hoạch được do nỗ lực tinh tấn, tích lũy được do sức mạnh cánh tay… thâu hoạch đúng pháp.” Nghĩ vậy, vị ấy được lạc, được hỷ. Này Gia chủ, đây gọi là lạc sở hữu.</p>
+<p class="viet">Và này, thế nào là lạc tài sản?</p>
+<p class="viet">Ở đây, này Gia chủ, thiện nam tử thọ hưởng những tài sản thâu hoạch được do nỗ lực tinh tấn, tích lũy được… thâu hoạch đúng pháp và làm các việc phước đức. Vị ấy nghĩ rằng: “Ta thọ hưởng những tài sản thâu hoạch được do nỗ lực tinh tấn… thâu hoạch đúng pháp và ta làm các phước đức.” Nghĩ vậy vị ấy được lạc, được hỷ. Này Gia chủ, đây gọi là lạc tài sản.</p>
+<p class="viet">Và này Gia chủ, thế nào là lạc không mắc nợ? Ở đây, này Gia chủ, vị thiện gia nam tử không có mắc nợ ai một điều gì, ít hay nhiều. Vị ấy nghĩ rằng: “Ta không có mắc nợ ai một điều gì, ít hay nhiều.” Nghĩ vậy, vị ấy được lạc, được hỷ. Này Gia chủ, đây gọi là lạc không mắc nợ.</p>
+<p class="viet">Và này Gia chủ, thế nào là lạc không phạm tội?</p>
+<p class="viet">Ở đây, này Gia chủ, vị Thánh đệ tử thành tựu thân hành không phạm tội, thành tựu khẩu hành không phạm tội, thành tựu ý hành không phạm tội. Vị ấy nghĩ rằng: “Ta thành tựu thân hành không phạm tội, khẩu hành không phạm tội, ý hành không phạm tội”. Nghĩ vậy, vị ấy được lạc, được hỷ. Này Gia chủ, đây gọi là lạc không phạm tội.</p>
+<p class="viet">Có bốn loại lạc này, này Gia chủ, người tại gia thọ hưởng các dục thâu hoạch được, tùy thời gian, tùy thời cơ, khởi lên cho vị ấy.</p>
+<p class="viet">Ðược lạc không mắc nợ,</p>
+<p class="viet">Nhớ đến lạc sở hữu,</p>
+<p class="viet">Người hưởng lạc tài sản,</p>
+<p class="viet">Với tuệ, thấy như thị,</p>
+<p class="viet">Do thấy, vị ấy biết,</p>
+<p class="viet">Sáng suốt cả hai phần,</p>
+<p class="viet">Lạc vậy chỉ bằng được,</p>
+<p class="viet">Bằng một phần mười sáu,</p>
+<p class="viet">Lạc không có phạm tội.</p>
+<p class="viet">Bộ kinh nầy được Hòa thượng Thích Minh Châu dịch từ tạng Pali sang Việt ngữ năm 1976–1977, và được Viện Phật Học Vạn Hạnh, Sài Gòn, ấn hành năm 1980–1981. Trong chương trình phiên dịch và ấn hành Ðại tạng kinh Việt Nam, bộ kinh được hiệu đính thành 4 tập và tái bản năm 1996, qua số thứ tự 21, 22, 23, và 24.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Pāli - SuttaCentral (Mahāsaṅgīti), AN 4.62</div><div class="kinh-body">
+<p class="pali">Atha kho anāthapiṇḍiko gahapati yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho anāthapiṇḍikaṁ gahapatiṁ bhagavā etadavoca:</p>
+<p class="pali">“Cattārimāni, gahapati, sukhāni adhigamanīyāni gihinā kāmabhoginā kālena kālaṁ samayena samayaṁ upādāya. Katamāni cattāri? Atthisukhaṁ, bhogasukhaṁ, ānaṇyasukhaṁ, anavajjasukhaṁ.</p>
+<p class="pali">Katamañca, gahapati, atthisukhaṁ? Idha, gahapati, kulaputtassa bhogā honti uṭṭhānavīriyādhigatā bāhābalaparicitā sedāvakkhittā dhammikā dhammaladdhā. So ‘bhogā me atthi uṭṭhānavīriyādhigatā bāhābalaparicitā sedāvakkhittā dhammikā dhammaladdhā’ti adhigacchati sukhaṁ, adhigacchati somanassaṁ. Idaṁ vuccati, gahapati, atthisukhaṁ.</p>
+<p class="pali">Katamañca, gahapati, bhogasukhaṁ? Idha, gahapati, kulaputto uṭṭhānavīriyādhigatehi bhogehi bāhābalaparicitehi sedāvakkhittehi dhammikehi dhammaladdhehi paribhuñjati puññāni ca karoti. So ‘uṭṭhānavīriyādhigatehi bhogehi bāhābalaparicitehi sedāvakkhittehi dhammikehi dhammaladdhehi paribhuñjāmi puññāni ca karomī’ti adhigacchati sukhaṁ, adhigacchati somanassaṁ. Idaṁ vuccati, gahapati, bhogasukhaṁ.</p>
+<p class="pali">Katamañca, gahapati, ānaṇyasukhaṁ? Idha, gahapati, kulaputto na kassaci kiñci dhāreti appaṁ vā bahuṁ vā. So ‘na kassaci kiñci dhāremi appaṁ vā bahuṁ vā’ti adhigacchati sukhaṁ, adhigacchati somanassaṁ. Idaṁ vuccati, gahapati, ānaṇyasukhaṁ.</p>
+<p class="pali">Katamañca, gahapati, anavajjasukhaṁ? Idha, gahapati, ariyasāvako anavajjena kāyakammena samannāgato hoti, anavajjena vacīkammena samannāgato hoti, anavajjena manokammena samannāgato hoti. So ‘anavajjenamhi kāyakammena samannāgato, anavajjena vacīkammena samannāgato, anavajjena manokammena samannāgato’ti adhigacchati sukhaṁ, adhigacchati somanassaṁ. Idaṁ vuccati, gahapati, anavajjasukhaṁ. Imāni kho, gahapati, cattāri sukhāni adhigamanīyāni gihinā kāmabhoginā kālena kālaṁ samayena samayaṁ upādāyāti.</p>
+<p class="pali">Ānaṇyasukhaṁ ñatvāna, Atho atthisukhaṁ paraṁ; Bhuñjaṁ bhogasukhaṁ macco, Tato paññā vipassati.</p>
+<p class="pali">Vipassamāno jānāti, ubho bhoge sumedhaso; Anavajjasukhassetaṁ, kalaṁ nāgghati soḷasin”ti. Dutiyaṁ.</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Anāthapiṇḍika](/tra-cuu/anathapindika/), [Tam nghiệp](/tra-cuu/tam-nghiep/), [Chánh mạng](/tra-cuu/chanh-mang/)

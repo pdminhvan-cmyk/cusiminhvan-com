@@ -105,6 +105,61 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Phật Thuyết Như Vậy:** [Iti 112 - Kinh Thế Giới](/blog/iti112-kinh-the-gioi/): SuttaCentral xếp làm kinh tương đương; Như Lai giác ngộ thế giới, thế giới tập khởi, đoạn diệt và con đường.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Như Lai đã tự mình giác ngộ về thế gian và cũng nói lại cho người khác. Như Lai biết thế gian. Như Lai tự giác ngộ về sự tập khởi của thế gian và cũng nói lại cho người khác. Như Lai đoạn trừ thế gian tập. Như Lai tự giác ngộ sự diệt tận của thế gian và cũng nói cho người khác. Như Lai chứng ngộ thế gian diệt. Như Lai tự giác ngộ đạo tích của thế gian và cũng nói cho người khác. Như Lai tu thế gian đạo tích.</p>
+<p class="viet">“Nếu có tất cả những gì cần đuợc hiểu biết một cách toàn diện, tất cả những gì điều đó Như Lai đã biết, thấy, giác, ngộ, chứng đắc. Vì sao vậy? Như Lai từ đêm chứng ngộ Vô thượng Chánh đẳng Chánh giác cho đến ngày hôm nay vào lúc ban đêm sẽ đi vào tịch diệt trong Vô dư Niết-bàn giới; trong khoảng thời gian giữa đó, nếu những gì được nói ra, được ứng đối từ chính miệng của Như Lai, tất cả những điều ấy đều là chắc thật, không hư vọng, không ra ngoài sự Như, cũng không phải là điên đảo. Đó là sự chắc thật, là sự chân thật.</p>
+<p class="viet">“Nếu nói về sư tử như thế nào, thì hãy nói về Như Lai cũng như vậy. Vì sao vậy? Như Lai ở giữa đại chúng nếu có giảng thuyết thì đó chính là tiếng rống của Sư tử.</p>
+<p class="viet">“Đối với tất cả thế gian, Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ trời đến người, Như Lai là Phạm Hữu. Như Lai là Bậc Chí Lãnh vì không phiền cũng không nhiệt. Như Lai là Bậc Chân Thật không hư vọng.”</p>
+<p class="viet">Bấy giờ Thế Tôn liền nói bài kệ:</p>
+<p class="viet">Biết tất cả thế gian;</p>
+<p class="viet">Ra khỏi mọi thế gian;</p>
+<p class="viet">Thuyết tất cả thế gian;</p>
+<p class="viet">Trọn thế gian như thật</p>
+<p class="viet">Đấng Tối Tôn Đại Hùng</p>
+<p class="viet">Giải thoát mọi triền phược,</p>
+<p class="viet">Diệt tận hết thảy nghiệp,</p>
+<p class="viet">Sanh tử đều giải thoát.</p>
+<p class="viet">Là trời cũng là người,</p>
+<p class="viet">Thảy đều quy mạng Phật.</p>
+<p class="viet">Cúi đầu lễ Như Lai,</p>
+<p class="viet">Đại dương sâu vô cực.</p>
+<p class="viet">Chư Thiên, thần Hương âm,</p>
+<p class="viet">Kính lạy Đấng Đã Biết.</p>
+<p class="viet">Chúng sanh trong tử sanh,</p>
+<p class="viet">Đều cúi đầu quy phục,</p>
+<p class="viet">Cúi đầu lễ Trí sĩ;</p>
+<p class="viet">Quy mạng Đấng Thượng Nhân;</p>
+<p class="viet">Không trần lụy, vô ưu,</p>
+<p class="viet">Vô ngại, các giải thoát;</p>
+<p class="viet">Vì vậy, thường vui thiền,</p>
+<p class="viet">Sống viễn ly tịch tịnh.</p>
+<p class="viet">Hãy tự mình đốt đèn,</p>
+<p class="viet">Vì Như Lai khó gặp.</p>
+<p class="viet">Không gặp thời Như Lai,</p>
+<p class="viet">Đời sống trong địa ngục.</p>
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 137</div><div class="kinh-body">
+<p class="han">137. （一三七）世間經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，世尊告諸比丘：「如來自覺世間，  亦為他說，如來知世間。如來自覺世間習，  亦為他說，如來斷世間習。如來自覺世間  滅，亦為他說，如來世間滅作證。如來自覺  世間道跡，亦為他說，如來修世間道跡。若  有一切盡普正，有彼一切如來知見覺得。所  以者何？如來從昔夜覺無上正盡之覺，至  于今日夜，於無餘涅槃界，當取滅訖。於其  中間，若如來口有所言說，有所應對者，彼  一切是真諦，不虛不離於如，亦非顛倒，真  諦審實，若說師子者，當如說如來。所以者  何？如來在眾有所講說，謂師子吼，一切世  間，天及魔、梵、沙門、梵志，從人至天，如來是梵  有，如來至冷有，無煩亦無熱，真諦不虛有。」  於是，世尊說此頌曰：</p>
+<p class="han">「知一切世間，　　出一切世間， 說一切世間，　　一切世如真。 彼最上尊雄，　　能解一切縛，</p>
+<p class="han">得盡一切業，　　生死悉解脫。 是天亦是人，　　若有歸命佛， 稽首禮如來，　　甚深極大海。</p>
+<p class="han">知已亦修敬，　　諸天香音神， 彼亦稽首禮，　　謂隨於死者。 稽首禮智士，　　歸命人之上，</p>
+<p class="han">無憂離塵安，　　無礙諸解脫。 是故當樂禪，　　住遠離極定， 當自作燈明，　　無我必失時。</p>
+<p class="han">失時有憂慼，　　謂墮地獄中。」  佛說如是。彼諸比丘聞佛所說，歡喜奉  行。</p>
+<p class="han">世間經第二十一竟 （三百九十六字）  ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Như Lai](/tra-cuu/nhu-lai/) · [Sư tử hống](/tra-cuu/su-tu-hong/) · [Niết-bàn](/tra-cuu/niet-ban/)

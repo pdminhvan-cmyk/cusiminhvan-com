@@ -50,6 +50,25 @@ Phẩm thứ năm là phẩm ngắn nhất của Đàn Kinh, định nghĩa lạ
 
 - **Kinh liên quan:** [Lục Tổ Đàn Kinh, phẩm 4 Định Tuệ](/blog/luc-to-dan-kinh-04-dinh-tue-t2008/); [Lục Tổ Đàn Kinh, phẩm 2 Bát-nhã](/blog/luc-to-dan-kinh-02-bat-nha-t2008/).
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn phẩm 5: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 5</div><div class="kinh-body">
+<p class="viet">PHẨM THỨ NĂM: TỌA THIỀN</p>
+<p class="viet">Tổ dạy chúng: Pháp môn Tọa Thiền này vốn không chấp nơi tâm, cũng không chấp nơi tịnh, cũng chẳng phải chẳng động. Nếu nói chấp tâm, tâm vốn là vọng, biết tâm như huyễn nên không có chỗ chấp vậy. Nếu nói chấp tịnh, tánh người vốn là tịnh, bởi vì vọng niệm che đậy chân như, chỉ không có vọng tưởng thì tánh tự thanh tịnh. Khởi tâm chấp tịnh trở lại sanh ra cái tịnh vọng. Vọng không có chỗ nơi, chấp ấy là vọng; tịnh không hình tướng trở lại lập tướng tịnh, nói là công phu, người khởi kiến giải này là chướng tự bản tánh trở lại bị tịnh trói.</p>
+<p class="viet">Này Thiện tri thức, nếu người tu hạnh bất động, chỉ khi thấy tất cả người, không thấy việc phải quấy, tốt xấu, lỗi lầm của người tức là tự tánh bất động. Này Thiện tri thức, người mê thân tuy bất động, mở miệng liền nói việc phải quấy, hay dở, tốt xấu của người là cùng đạo đã trái nhau, chấp tâm, chấp tịnh tức là chướng đạo.</p>
+<p class="viet">Tổ dạy chúng: Này Thiện tri thức, sao gọi là Tọa Thiền? Trong pháp môn này không chướng không ngại, ngoài đối với tất cả cảnh giới thiện ác, tâm niệm chẳng khởi gọi là tọa, trong thấy tự tánh chẳng động gọi là thiền.</p>
+<p class="viet">Này Thiện tri thức, sao gọi là Thiền định? Ngoài lìa tướng là thiền, trong chẳng loạn là định. Ngoài nếu chấp tướng, trong tâm tức loạn; ngoài nếu lìa tướng tâm tức chẳng loạn, bản tánh tự tịnh tự định, chỉ vì thấy cảnh, suy nghĩ cảnh tức là loạn; nếu thấy các cảnh mà tâm chẳng loạn ấy là chân định vậy. Này Thiện tri thức, ngoài lìa tướng tức là thiền, trong chẳng loạn tức là định, ngoài thiền trong định, ấy gọi là Thiền định. Kinh Bồ-tát Giới nói: Bản tánh của ta vốn tự thanh tịnh. Này Thiện tri thức, trong mỗi niệm tự thấy được bản tánh thanh tịnh, tự tu, tự hành, tự thành Phật đạo.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2008, Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, phẩm 5</div><div class="kinh-body">
+<p class="han">師示眾云：「此門坐禪，元不著心，亦不著淨，亦不是不動。若言著心，心元是妄，知心如幻，故無所著也。若言著淨，人性本淨，由妄念故，蓋覆真如。但無妄想，性自清淨；起心著淨，却生淨妄。妄無處所，著者是妄。淨無形相，却立淨相，言是工夫。作此見者，障自本性，却被淨縛。善知識！若修不動者，但見一切人時，不見人之是非善惡過患，即是自性不動。善知識！迷人身雖不動！開口便說他人是非長短好惡，與道違背。若著心著淨，即障道也。」師示眾云：「善知識！何名坐禪？此法門中，無障無礙，外於一切善惡境界，心念不起，名為坐；內見自性不動，名為禪。</p>
+<p class="han">善知識！何名禪定？外離相為禪，內不亂為定。外若著相，內心即亂；外若離相，心即不亂。本性自淨自定，只為見境，思境即亂。若見諸境心不亂者，是真定也。善知識！外離相即禪，內不亂即定。外禪內定，是為禪定。《菩薩戒經》云：『我本元自性清淨。』善知識！於念念中，自見本性清淨，自修自行，自成佛道。」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Thiền](/tra-cuu/thien-jhana/), [Chỉ quán](/tra-cuu/chi-quan/), [Chánh niệm](/tra-cuu/chanh-niem/)

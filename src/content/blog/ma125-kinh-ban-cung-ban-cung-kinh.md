@@ -112,6 +112,126 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA125 tương đương AN6.45 ([suttacentral.net/an6.45](https://suttacentral.net/an6.45)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Ở đời, người có tham dục mà lại bần cùng, phải chăng là sự bất hạnh lớn?”</p>
+<p class="viet">Các Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu một người có tham dục, lại bần cùng, lại mang nợ tài vật của người khác. Ở đời, người mang nợ tài vật của người khác, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các thầy Tỳ-kheo:</p>
+<p class="viet">“Nếu một người có tham dục, mang nợ tài vật của người khác mà không trả đúng hạn được, cứ hẹn rày, hẹn mai. Ở đời, cứ khất nợ mãi, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu một người có tham dục, cứ khất nợ mãi không trả được, chủ nợ đến đòi, Ở đời bị chủ nợ đòi, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các thầy Tỳ-kheo:</p>
+<p class="viet">“Nếu chủ nợ đến đòi, mà người có tham dục kia không thể trả được, chủ nợ cứ đến đòi mãi. Ở đời bị chủ nợ đòi mãi, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các thầy Tỳ-kheo:</p>
+<p class="viet">“Nếu chủ nợ cứ đòi mãi, nhưng kẻ tham dục kia vẫn không thể trả được, liền bị chủ nợ bắt trói lại. Ở đời bị chủ nợ bắt trói lại, phải chăng là đại bất hạnh”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">“Đó là, ở đời, người có tham dục lại bần cùng là đại bất hạnh. Ở đời, người có tham dục vay nợ tài vật của người khác là đại bất hạnh. Ở đời, người có tham dục vay nợ tài vật của người khác mà khất mãi là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ đòi nợ là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ đòi mãi là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ bắt trói là đại bất hạnh. Cũng vậy, nếu ai đối với Thánh pháp mà không tin ở thiện pháp, không giữ cấm giới, không nghe nhiều, không bố thí, không trí tuệ; đối với thiện pháp, dù có nhiều kim ngân, lưu ly, thủy tinh, ma ni, bạch kha, loa bích, san hô, hổ phách, mã não, đại môi xa cừ, bích ngọc, xích thạch, tuyền châu, nhưng người ấy vẫn là kẻ nghèo nàn cô thế. Như vậy, trong Thánh pháp của Ta, gọi đó là sự bần cùng, bất thiện.</p>
+<p class="viet">“Kẻ ấy thân làm việc ác, miệng nói ác và ý nghĩ ác, như thế trong Thánh pháp của Ta gọi là sự vay nợ bất thiện.</p>
+<p class="viet">“Kẻ ấy muốn che giấu việc làm ác của thân, không tự tỏ bày, không muốn nói ra, không thích bị quở trách, không ưa theo điều phải. Muốn che giấu lời nói ác, ý nghĩ ác, không tự tỏ bày, không muốn nói ra, không thích bị khiển trách, không ưa theo điều phải, như thế trong Thánh pháp của Ta gọi là sự khất nợ bất thiện.</p>
+<p class="viet">“Kẻ ấy hoặc sống trong thôn ấp hay ở ngoài thôn ấp, các đồng phạm hạnh thấy được bèn nói như thế này: ‘Này Chư Hiền, người này làm như thế, hành vi như thế, ác như thế, bất tịnh như thế. Đó là cái gai của thôn ấp’. Kẻ ấy liền bào chữa, ‘Này Chư Hiền, tôi không làm như vậy, không có hành vi như vậy, không ác như vậy, không bất tịnh như vậy, cũng không phải là cái gai của thôn ấp’. Như thế, trong Thánh pháp của Ta gọi là sự đòi nợ bất thiện.</p>
+<p class="viet">“Kẻ ấy hoặc ở rừng vắng, hoặc ở núi non, dưới gốc cây, hoặc ở chỗ vắng vẻ, nhưng vẫn niệm tưởng ba việc bất thiện: dục, nhuế, hại. Như thế trong Thánh pháp của Ta gọi là sự không ngớt đòi nợ bất thiện.</p>
+<p class="viet">“Kẻ ấy thân đã làm việc ác, miệng đã nói lời ác và ý đã nghĩ điều ác. Do đó, kẻ ấy khi thân hoại mạng chung nhất định sanh vào chỗ ác, sanh trong địa ngục. Như thế, trong Thánh pháp của Ta gọi là sự trói buộc của bất thiện.</p>
+<p class="viet">“Ta không thấy có sự trói buộc nào đau khổ bằng, nặng nề bằng, tàn khốc bằng, khó yêu nổi bằng sự trói buộc trong địa ngục, ngạ quỷ, súc sanh. Ba sự trói buộc đau khổ này chỉ có bậc Tỳ-kheo A-la-hán lậu tận mới biến tri và diệt tận, nhổ phăng cội rễ, vĩnh viễn không còn tái sanh.”</p>
+<p class="viet">Rồi Đức Thế Tôn nói tụng rằng:</p>
+<p class="viet">Kẻ nghèo khổ ở đời</p>
+<p class="viet">Vay nợ của người khác;</p>
+<p class="viet">Đã vay tiền của rồi,</p>
+<p class="viet">Mắc nợ người là khổ.</p>
+<p class="viet">Chủ nợ đến đòi nợ,</p>
+<p class="viet">Nhân đấy bắt trói lại;</p>
+<p class="viet">Bị trói thật khổ thay,</p>
+<p class="viet">Thế gian vẫn lạc dục.</p>
+<p class="viet">Trong Thánh pháp cũng vậy;</p>
+<p class="viet">Nếu không có chánh tín,</p>
+<p class="viet">Không tàm và không quý,</p>
+<p class="viet">Làm ác, không thiện hành.</p>
+<p class="viet">Thân làm điều bất thiện,</p>
+<p class="viet">Miệng ý chẳng kém gì,</p>
+<p class="viet">Che giấu không nói ra,</p>
+<p class="viet">Không ưa lời dạy phải,</p>
+<p class="viet">Giả sử có tu hành,</p>
+<p class="viet">Tâm niệm cho là khổ,</p>
+<p class="viet">Hoặc thôn hay chỗ vắng,</p>
+<p class="viet">Nhân đó sanh hối hận.</p>
+<p class="viet">Các việc thân, miệng gây,</p>
+<p class="viet">Và những điều ý nghĩ,</p>
+<p class="viet">Ác nghiệp cứ tăng dần,</p>
+<p class="viet">Quen làm lại làm nữa,</p>
+<p class="viet">Tạo ác mãi không thôi.</p>
+<p class="viet">Làm nhiều bất thiện rồi,</p>
+<p class="viet">Thọ sanh đã đến lúc,</p>
+<p class="viet">Tất bị trói địa ngục.</p>
+<p class="viet">Buộc ràng quá khổ này,</p>
+<p class="viet">Bậc Đại Hùng đã thoát.</p>
+<p class="viet">Đúng pháp thu tiền tài,</p>
+<p class="viet">Không nợ nần, an ổn.</p>
+<p class="viet">Bố thí được hoan hỷ</p>
+<p class="viet">Cả hai đều có lợi;</p>
+<p class="viet">Các Cư sĩ theo đây,</p>
+<p class="viet">Do trí, phước tăng mãi.</p>
+<p class="viet">Trong Thánh pháp cũng vậy,</p>
+<p class="viet">Nếu có thành tín vững,</p>
+<p class="viet">Đầy đủ đức tàm quý,</p>
+<p class="viet">Rộng rãi không keo kiệt,</p>
+<p class="viet">Dứt lìa năm triền cái,</p>
+<p class="viet">Thường ưa hành tinh tấn,</p>
+<p class="viet">Thành tựu các thiền định,</p>
+<p class="viet">Chuyên nhất, tâm tĩnh lạc.</p>
+<p class="viet">Niềm vui phi vật chất,</p>
+<p class="viet">Cũng như nước tắm trong;</p>
+<p class="viet">Bất động tâm giải thoát,</p>
+<p class="viet">Trừ sạch các hữu kết.</p>
+<p class="viet">Không bệnh là Niết-bàn;</p>
+<p class="viet">Đó là đèn vô thượng,</p>
+<p class="viet">Vô ưu, vô nhiễm lạc,</p>
+<p class="viet">Gọi là không di động.</p>
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 125</div><div class="kinh-body">
+<p class="han">125. （一二五）貧窮經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，世尊告諸比丘：「世有欲人貧窮，為  大苦耶？」 諸比丘白曰：「爾也。世尊！」</p>
+<p class="han">世尊復告  諸比丘曰：「若有欲人貧窮舉貸他家財物，世  中舉貸他家財物，為大苦耶？」</p>
+<p class="han">諸比丘白曰：  「爾也。世尊！」 世尊復告諸比丘曰：「若有欲人  舉貸財物，不得時還，白曰：『長息。』世中長息，  為大苦耶？」</p>
+<p class="han">諸比丘白曰：「爾也。世尊！」 世尊復  告諸比丘曰：「若有欲人長息不還，財主責  索，世中財主責索，為大苦耶？」</p>
+<p class="han">諸比丘白曰：  「爾也。世尊！」 世尊復告諸比丘曰：「若有欲人財  主責索，不能得償，財主數往至彼求索，  世中財主數往至彼求索，為大苦耶？」</p>
+<p class="han">諸比丘  白曰：「爾也。世尊！」 世尊復告諸比丘曰：「若有  欲人，財主數往至彼求索，彼故不還，便為  財主之所收縛，世中為財主收縛，為大苦  耶？」</p>
+<p class="han">諸比丘白曰：「爾也。世尊！」 「是為世中有欲人  貧窮是大苦，世中有欲人舉貸財物是大苦，  世中有欲人舉貸長息是大苦，世中有欲人  財主責索是大苦，世中有欲人財主數往至  彼求索是大苦，世中有欲人為財主收縛是  大苦。如是若有於此聖法之中，無信於善  法，無禁戒、無博聞、無布施、無智慧於善  法，彼雖多有金、銀、琉璃、水精、摩尼、白珂、螺璧、  珊瑚、琥珀、碼碯、瑇 瑁 、硨渠、碧玉、赤石、琁  珠，然彼故貧窮，無有力勢，是我聖法中說  不善貧窮也。</p>
+<p class="han">「彼身惡行，口、意惡行，是我聖法  中說不善舉貸也。彼欲覆藏身之惡行，不  自發露，不欲道說，不欲令人訶責，不  順求，欲覆藏口、意惡行，不自發露，不欲  道說，不欲令人訶責，不順求，是我聖法  中說不善長息也。彼或行村邑及村邑外，  諸梵行者見已，便作是說：『諸賢！此人如是作、  如是行、如是惡、如是不淨，是村邑刺。』彼作  是說：『諸賢！我不如是作、不如是行、不如  是惡、不如是不淨，亦非村邑刺，是我聖法  中說不善責索也。』</p>
+<p class="han">「彼或在無事處，或在山  林樹下，或在空閑居，念三不善念：欲念、恚  念、害念，是我聖法中說不善數往求索也。  彼作身惡行，口、意惡行，彼作身惡行，口、意惡  行已，因此緣此，身壞命終，必至惡處，生地  獄中，是我聖法中說不善收縛也。我不見  縛更有如是苦、如是重、如是麤、如是不可  樂，如地獄、畜生、餓鬼縛也。此三苦縛，漏盡  阿羅訶比丘已知滅盡，拔其根本，永無來  生。」</p>
+<p class="han">於是，世尊說此頌曰：  「世間貧窮苦，　　舉貸他錢財， 舉貸錢財已，　　他責為苦惱。</p>
+<p class="han">財主往求索，　　因此收繫縛， 此縛甚重苦，　　世間樂於欲。 於聖法亦然，　　若無有正信，</p>
+<p class="han">無慙及無愧，　　作惡不善行。 身作不善行，　　口意俱亦然， 覆藏不欲說，　　不樂正教訶。</p>
+<p class="han">若有數數行，　　意念則為苦， 或村或靜處，　　因是必有悔。 身口習諸行，　　及意之所念，</p>
+<p class="han">惡業轉增多，　　數數作復作。 彼惡業無慧，　　多作不善已， 隨所生畢訖，　　必往地獄縛。</p>
+<p class="han">此縛最甚苦，　　雄猛之所離， 如法得財利，　　不負得安隱。 施與得歡喜，　　二俱皆獲利，</p>
+<p class="han">如是諸居士，　　因施福增多。 如是聖法中，　　若有好誠信， 具足成慙愧，　　庶幾無慳貪。</p>
+<p class="han">已捨離五蓋，　　常樂行精進， 成就諸禪定，　　滿具常棄樂。 已得無食樂，　　猶如水浴淨，</p>
+<p class="han">不動心解脫，　　一切有結盡。 無病為涅槃，　　謂之無上燈， 無憂無塵安，　　是說不移動。」</p>
+<p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。  貧窮經第九竟 （一千一十字）</p>
+<p class="han">中阿含經卷第二十九 （八千八百三字） ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Tam nghiệp](/tra-cuu/tam-nghiep/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Bố thí](/tra-cuu/bo-thi/) · [Niết-bàn](/tra-cuu/niet-ban/)

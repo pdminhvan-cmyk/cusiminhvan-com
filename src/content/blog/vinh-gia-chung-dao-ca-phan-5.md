@@ -55,6 +55,28 @@ Chứng Đạo Ca của Thiền sư Vĩnh Gia Huyền Giác (665–713) là bài
 
 Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng ngộ theo tinh thần Thiền tông Tào Khê: tự tánh vốn thanh tịnh, không cần trừ vọng cầu chân. Bản dịch thơ Trúc Thiên giữ nhịp bảy chữ nên có chỗ diễn ý; khi cần độ chính xác, hãy đối chiếu từng chữ với nguyên văn Hán.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
+<p class="han">心是根、法是塵，兩種猶如鏡上痕；痕垢盡除光始現，心法雙忘性即真。</p>
+<p class="han">嗟末法、惡時世，眾生福薄難調制；去聖遠兮邪見深，魔強法弱多恐害，</p>
+<p class="han">聞說如來頓教門，恨不滅除令瓦碎。作在心、殃在身，不須冤訴更尤人；</p>
+<p class="han">欲得不招無間業，莫謗如來正法輪。旃檀林、無雜樹，欝密森沈師子住；</p>
+<p class="han">境靜林間獨自遊，走獸飛禽皆遠去。師子兒、眾隨後，三歲便能大哮吼；</p>
+<p class="han">若是野干逐法王，百年妖怪虛開口。圓頓教、勿人情，有疑不決直須爭；</p>
+<p class="han">不是山僧逞人我，修行恐落斷常坑。非不非、是不是，差之毫釐失千里；</p>
+<p class="han">是則龍女頓成佛，非則善星生陷墜。吾早年來積學問，亦曾討疏尋經論；</p>
+<p class="han">分別名相不知休，入海算沙徒自困。却被如來苦訶責，數他珍寶有何益；</p>
+<p class="han">從來蹭蹬覺虛行，多年枉作風塵客。種性邪、錯知解，不達如來圓頓制；</p>
+<p class="han">二乘精進勿道心，外道聰明無智慧。亦愚癡、亦小騃，空拳指上生實解；</p>
+<p class="han">執指為月枉施功，根境法中虛揑怪。不見一法即如來，方得名為觀自在。</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)

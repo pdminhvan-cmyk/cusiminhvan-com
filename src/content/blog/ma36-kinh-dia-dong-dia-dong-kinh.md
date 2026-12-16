@@ -112,6 +112,54 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 
 - **Phật Tự Thuyết:** [Ud 6.1 - Kinh Xả Bỏ Thọ Hành](/blog/ud6-1-kinh-xa-bo-tho-hanh/): bản Pāli kể việc Đức Phật xả bỏ thọ hành tại điện Cāpāla ở Vesālī và đại địa chấn động (Pāli: [UD 6.1](https://suttacentral.net/ud6.1)).
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Kim cang, thành Viết-địa.</p>
+<p class="viet">Bấy giờ cõi đất kia bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.</p>
+<p class="viet">Lúc đó, Tôn giả A-nan thấy cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ. A-nan thấy rồi sợ hãi, toàn thân lông dựng đứng; đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, đứng sang một bên, rồi thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, hôm nay cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo A-nan rằng:</p>
+<p class="viet">“Thật vậy, A-nan, nay đất bị chấn động mạnh. Thật vậy, A-nan, khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<p class="viet">A-nan bạch rằng:</p>
+<p class="viet">“Thế Tôn, có mấy nguyên nhân cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ?”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Này A-nan, có ba nguyên nhân khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ. Những gì là ba?</p>
+<p class="viet">“Này A-nan, cõi đất này y chỉ trên nước; nước y chỉ trên gió; gió y vào hư không. A-nan, có khi trong hư không nổi lên gió lớn. Gió nổi lên thì nước bị khuấy động. Nước bị khuấy động thì xảy ra động đất. Đó là nguyên nhân thứ nhất khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.</p>
+<p class="viet">“Lại nữa, A-nan, Tỳ-kheo có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, tâm tự tại như ý túc. Vị ấy khởi lên ý tưởng nhỏ đối với đất, khởi ý tưởng vô lượng tưởng đối với nước. Do nguyên nhân ấy nên đất tùy theo sở dục, tùy theo ý tưởng của vị ấy mà bị xoáy rồi lại xoáy, chấn động rồi lại chấn động. Vị trời theo hộ vệ vị Tỳ-kheo ấy cũng lại như vậy, có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, tâm tự tại như ý túc. Vị ấy khởi lên ý tưởng nhỏ đối với đất, khởi ý tưởng vô lượng tưởng đối với nước. Do nguyên nhân ấy nên đất tùy theo sở dục, tùy theo ý tưởng của vị ấy mà bị xoáy rồi lại xoáy, chấn động rồi lại chấn động. Đó là nguyên nhân thứ hai, khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.</p>
+<p class="viet">“Lại nữa, A-nan, còn không đầy ba tháng nữa, Như Lai sẽ nhập Niết-bàn. Do cớ ấy khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ. Đó là nguyên nhân thứ ba khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<p class="viet">Bấy giờ, sau khi nghe xong, Tôn giả A-nan buồn rầu khóc lóc, nước mắt đầm đìa, chắp tay hướng về Phật mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, thật là kỳ diệu, thật là hy hữu! Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có nhiều pháp vị tằng hữu. Vì sao thế? Vì không bao lâu nữa, sau ba tháng, Như Lai sẽ nhập Niết-bàn; bấy giờ khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<p class="viet">Thế Tôn nói với Tôn giả A-nan rằng:</p>
+<p class="viet">“Thật vậy, A-nan! Thật vậy, A-nan! Thật là kỳ diệu, thật là hy hữu, Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có nhiều pháp vị tằng hữu. Vì sao thế? Vì không bao lâu nữa, sau ba tháng, Như Lai sẽ nhập Niết-bàn; bấy giờ khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<p class="viet">“Lại nữa, này A-nan, Ta đi đến vô lượng trăm ngàn chúng Sát-lị, cùng đàm luận khiến cho họ hài lòng. Sau khi cùng ngồi xuống ổn định, giống như sắc tướng của họ, sắc tướng Ta cũng vậy; giống như âm thanh của họ, âm thanh của Ta cũng như vậy; giống như oai nghi lễ tiết của họ, oai nghi lễ tiết của Ta cũng như vậy. Nếu họ có hỏi về ý nghĩa gì, Ta sẽ trả lời họ về ý nghĩa ấy. Lại nữa, Ta thuyết pháp cho họ, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện, khuyến phát, khát ngưỡng, thành tựu hoan hỷ cho họ rồi, Ta biến mất khỏi nơi ấy. Khi Ta biến mất rồi, họ không biết Ta là ai, là người hay phi nhân. Này A-nan, như vậy thật là kỳ diệu, thật là hy hữu, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có được pháp vị tằng hữu. Cũng như vậy, đối với các chúng Bà-la-môn, Sa-môn và cư sĩ.</p>
+<p class="viet">“Này A-nan, Ta đi đến vô lượng trăm ngàn thiên chúng trời Tứ vương, cùng đàm luận khiến cho họ hài lòng. Sau khi cùng ngồi xuống ổn định, giống như sắc tướng của họ, sắc tướng Ta cũng vậy; giống như âm thanh của họ, âm thanh của Ta cũng như vậy; giống như oai nghi lễ tiết của họ, oai nghi lễ tiết của Ta cũng như vậy. Nếu họ có hỏi về ý nghĩa gì, Ta sẽ trả lời họ về ý nghĩa ấy. Lại nữa, Ta thuyết pháp cho họ, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện, khuyến phát, khát ngưỡng, thành tựu hoan hỷ cho họ rồi, Ta biến mất khỏi nơi ấy. Khi Ta biến mất rồi, họ không biết Ta là ai, là người hay phi nhân. Này A-nan, như vậy thật là kỳ diệu, thật là hy hữu, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có được pháp vị tằng hữu. Cũng vậy, đối với thiên chúng Tam Thập Tam Thiên, Diệm-ma thiên, Đâu-suất-đà thiên, Hóa lạc thiên, Tha hóa lạc thiên, Phạm thân thiên, Phạm-phú-lâu thiên, Thiểu quang thiên, Vô lượng quang thiên, Hoảng dục thiên, Thiểu tịnh thiên, Vô lượng tịnh thiên, Biến tịnh thiên, Vô quái ngại thiên, Thọ phước thiên, Quả thật thiên, Vô phiền thiên, Vô nhiệt thiên, Thiện kiến thiên, và Thiện hiện thiên.</p>
+<p class="viet">“Này A-nan, Ta đến ngồi giữa vô lượng trăm ngàn thiên chúng trời Sắc cứu cánh, cùng đàm luận khiến cho họ hài lòng. Sau khi cùng ngồi xuống ổn định, giống như sắc tướng của họ, sắc tướng Ta cũng vậy; giống như âm thanh của họ, âm thanh của Ta cũng như vậy; giống như oai nghi lễ tiết của họ, oai nghi lễ tiết của Ta cũng như vậy. Nếu họ có hỏi về ý nghĩa gì, Ta sẽ trả lời họ về ý nghĩa ấy. Lại nữa, Ta thuyết pháp cho họ, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện, khuyến phát, khát ngưỡng, thành tựu hoan hỷ cho họ rồi, Ta biến mất khỏi nơi ấy. Khi Ta biến mất rồi, họ không biết Ta là ai, là người hay phi nhân. Này A-nan, như vậy thật là kỳ diệu, thật là hy hữu, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có được pháp vị tằng hữu.”</p>
+<p class="viet">Đức Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 36</div><div class="kinh-body">
+<p class="han">36. （三六）地動經 中阿含經卷第九   東晉罽賓三藏瞿曇僧伽提婆譯</p>
+<p class="han">我聞如是： 一時，佛遊金剛國，城名曰地。 爾  時，彼地大動，地大動時，四面大風起，四方彗  星出，屋舍牆壁皆崩壞盡。於是，尊者阿難見  地大動，地大動時，四面大風起，四方彗星出，  屋舍牆壁皆崩壞盡。</p>
+<p class="han">尊者阿難見已恐怖，舉  身毛竪，往詣佛所，稽首禮足，却住一面，白  曰：「世尊！今地大動，地大動時，四面大風起，四  方彗星出，屋舍牆壁皆崩壞盡。」</p>
+<p class="han">於是，世尊語  尊者阿難曰：「如是，阿難！今地大動。如是，阿  難！地大動時，四面大風起，四方彗星出，屋舍  牆壁皆崩壞盡。」</p>
+<p class="han">尊者阿難白曰：「世尊！有幾因  緣令地大動，地大動時，四面大風起，四方彗  星出，屋舍牆壁皆崩壞盡？」</p>
+<p class="han">世尊答曰：「阿難！  有三因緣令地大動，地大動時，四面大風  起，四方彗星出，屋舍牆壁皆崩壞盡。云何為  三？阿難！此地止水上，水止風上，風依於空。  阿難！有時空中大風起，風起則水擾，水擾則  地動，是謂第一因緣令地大動，地大動時，  四面大風起，四方彗星出，屋舍牆壁 皆 崩壞盡。</p>
+<p class="han">「復次，阿難！比丘有大如意足，有大威德，有  大福祐，有大威神，心自在如意足。彼於地  作小想，於水作無量想，彼因是故，此地隨  所欲、隨其意，擾復擾，震復震。護比丘天亦  復如是，有大如意足，有大威德，有大福祐，  有大威神，心自在如意足。彼於地作小想，  於水作無量想，彼因是故，此地隨所欲、隨  其意，擾復擾，震復震，是謂第二因緣令地  大動，地大動時，四面大風起，四方彗星出，屋  舍牆壁皆崩壞盡。</p>
+<p class="han">「復次，阿難！若如來不久過  三月已當般涅槃，由是之故，令地大動，地  大動時，四面大風起，四方彗星出，屋舍牆壁  皆崩壞盡，是謂第三因緣令地大動，地大動  時，四面大風起，四方彗星出，屋舍牆壁皆崩  壞盡。」</p>
+<p class="han">於是，尊者阿難聞是語已，悲泣涕零，  叉手向佛，白曰：「世尊！甚奇！甚特！如來、無所著、  等正覺成就功德，得未曾有法。所以者何？  謂如來不久過三月已當般涅槃，是時令  地大動，地大動時，四面大風起，四方彗星出，  屋舍牆壁皆崩壞盡。」</p>
+<p class="han">世尊語尊者阿難曰：「如  是，阿難！如是，阿難！甚奇！甚特！如來、無所著、  等正覺成就功德，得未曾有法。所以者何？  謂如來不久過三月已當般涅槃，是時令  地大動，地大動時，四面大風起，四方彗星出，  屋舍牆壁皆崩壞盡。</p>
+<p class="han">「復次，阿難！我往詣無量  百千剎利眾，共坐談論，令可彼意，共坐定  已，如彼色像，我色像亦然；如彼音聲，我音  聲亦然；如彼威儀禮節，我威儀禮節亦然；若  彼問義，我答彼義。復次，我為彼說法，勸發  渴仰，成就歡喜，無量方便為彼說法，勸發渴  仰，成就歡喜已，即彼處沒，我既沒已，彼不知  誰，為人，為非人？阿難！如是甚奇！甚特！如來、  無所著、等正覺成就功德，得未曾有法。如  是梵志眾、居士眾、沙門眾。</p>
+<p class="han">「阿難！我往詣無量  百千四王天眾，共坐談論，令可彼意，共坐定  已，如彼色像，我色像亦然；如彼音聲，我音  聲亦然；如彼威儀禮節，我威儀禮節亦然；若  彼問義，我答彼義。復次，我為彼說法，勸發  渴仰，成就歡喜，無量方便為彼說法，勸發渴  仰，成就歡喜已，即彼處沒，我既沒已，彼不知  誰，為天，為異天？阿難！如是甚奇！甚特！如來、  無所著、等正覺成就功德，得未曾有法。如  是三十三天、 ［火＊僉］ 摩天、兜率哆天、化樂天、他化樂  天、梵身天、梵富樓天、少光天、無量光天、晃昱  天、少淨天、無量淨天、遍淨天、無罣礙天、受福天、  果實天、無煩天、無熱天、善見天、善現天。</p>
+<p class="han">「阿  難！我往詣無量百千色究竟天眾，共坐談論，  令可彼意，共坐定已，如彼色像，我色像亦  然；如彼音聲，我音聲亦然；如彼威儀禮節，  我威儀禮節亦然；若彼問義，我答彼義。復次，  我為彼說法，勸發渴仰，成就歡喜，無量方便  為彼說法，勸發渴仰，成就歡喜已，即彼處沒，  我既沒已，彼不知誰，為天，為異天？阿難！  如是甚奇！甚特！如來、無所著、等正覺成就功  德，得未曾有法。」</p>
+<p class="han">佛說如是。尊者阿難及諸  比丘，聞佛所說，歡喜奉行。  地動經第五竟 （一千二百三十三字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả A-nan](/tra-cuu/ananda/)

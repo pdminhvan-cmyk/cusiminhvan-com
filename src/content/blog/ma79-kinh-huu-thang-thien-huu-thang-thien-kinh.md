@@ -318,6 +318,156 @@ Một lưu ý về **tên nhân vật**: vị Tỷ-kheo đặt các câu hỏi t
 | Chướng ngại nêu ở loài "trong sạch" | **hai**: thụy miên, trạo hối | **ba**: thêm thân thô nặng (*kāyaduṭṭhulla*) |
 | Kết kinh | Tôn giả xác nhận tự chứng + câu tín thọ "hoan hỷ phụng hành" | khép ở lời Kaccāna khen gia chủ đã đoạn nghi |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Tiên Dư Tài Chủ bảo một người sứ:</p>
+<p class="viet">“Ngươi hãy đến chỗ Đức Phật, thay ta cúi đầu đảnh lễ dưới chân Đức Thế Tôn và thưa hỏi Ngài: Thánh thể có khang cường, an vui, không bệnh, đi đứng dễ dàng, khí lực bình thường chăng? Hãy nói như vầy: ‘Tiên Dư Tài Chủ cúi lạy dưới chân Phật, thưa hỏi Thế Tôn: Thánh thể có khang cường, an vui, không bệnh, đi đứng dễ dàng, khí lực bình thường chăng?’ Ngươi đã thay ta thăm hỏi Phật rồi, hãy đến chỗ Tôn giả A-na-luật-đà, cũng thay mặt ta cúi lạy dưới chân Tôn giả, rồi thăm hỏi rằng: ‘Tiên Dư Tài Chủ cúi lạy dưới chân Tôn giả A-na-luật-đà và thưa hỏi Tôn giả: Thánh thể có khang kiện, an vui, không bệnh, đi đứng dễ dàng, thoải mái, nhẹ nhàng, khí lực bình thường chăng? Tiên Dư Tài Chủ cung thỉnh Tôn giả A-na-luật-đà, tất cả bốn vị, ngày mai cùng đến thọ thực’. Nếu ngài nhận lời, thưa thêm rằng: ‘Bạch Tôn giả, Tiên Dư Tài Chủ nhiều công việc, nhiều bổn phận, làm các việc cho vua, giải quyết việc thần tá. Cúi xin Tôn giả vì lòng thương xót, cùng tất cả bốn vị nữa, ngày mai đến nhà Tiên Dư Tài Chủ’.”</p>
+<p class="viet">Lúc ấy người sứ nghe lời Tiên Dư Tài Chủ dạy xong, đi đến chỗ Phật, cúi lạy dưới chân Ngài, đứng qua một bên mà bạch rằng:</p>
+<p class="viet">“Bạch Đức Thế Tôn, Tiên Dư Tài Chủ cúi lạy dưới chân Phật, thăm hỏi Thế Tôn: Thánh thể có khang kiện, an vui, không bệnh, đi đứng thoải mái nhẹ nhàng, khí lực bình thường chăng?”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo người sứ:</p>
+<p class="viet">“Mong rằng Tiên Dư Tài Chủ an ổn, khoái lạc. Mong rằng trời, người, A-tu-la, Càn-thát-bà, La-sát và tất cả loài khác an ổn khoái lạc.</p>
+<p class="viet">Khi ấy, người sứ nghe lời Phật dạy, khéo ghi nhớ, cúi lạy dưới chân Phật, nhiễu quanh ba vòng rồi lui ra. Đi đến chỗ Tôn giả A-na-luật-đà cúi lạy dưới chân, ngồi qua một bên và bạch rằng:</p>
+<p class="viet">“Bạch Tôn giả A-na-luật-đà, Tiên Dư Tài Chủ cúi lạy dưới chân ngài, thăm hỏi Tôn giả: Thánh thể có khang kiện, an vui, không bệnh, đi đứng thoải mái nhẹ nhàng, khí lực bình thường chăng? Tiên Dư Tài Chủ cung thỉnh Tôn giả cùng bốn vị ngày mai cùng đến thọ thực”.</p>
+<p class="viet">Lúc ấy, cách Tôn giả A-na-luật-đà không xa, Tôn giả Chân Ca-chiên-diên đang ngồi nghỉ. Tôn giả A-na-luật-đà liền nói:</p>
+<p class="viet">“Hiền giả Chân Ca-chiên-diên, tôi đã nói ngày mai chúng ta đến Xá-vệ để khất thực chính là vậy. Hôm nay Tiên Dư Tài Chủ sai người thỉnh chúng ta bốn người cùng thọ thực ngày mai”.</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên lập tức bạch rằng:</p>
+<p class="viet">“Mong Tôn giả A-na-luật-đà vì người ấy mà nhận lời mời. Ngày mai chúng ta ra khỏi khu rừng này để vào thành Xá-vệ khất thực.”</p>
+<p class="viet">Tôn giả A-na-luật-đà vì người ấy mà im lặng nhận lời. Lúc đó người sứ biết Tôn giả im lặng nhận lời, liền thưa thêm rằng:</p>
+<p class="viet">“Tiên Dư Tài Chủ bạch Tôn giả rằng: ‘Tiên Dư Tài Chủ có nhiều công việc, nhiều bổn phận, làm các việc cho vua, giải quyết việc thần tá. Mong Tôn giả vì thương xót, tất cả bốn vị, ngày mai đến sớm nhà Tiên Dư Tài Chủ.’”</p>
+<p class="viet">Tôn giả A-na-luật-đà bảo người sứ rằng:</p>
+<p class="viet">“Ông cứ trở về, tôi tự biết thời”.</p>
+<p class="viet">Lúc ấy, người sứ liền từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ, nhiễu ba vòng rồi lui ra.</p>
+<p class="viet">Đêm tàn, trời sáng, Tôn giả A-na-luật-đà mang y cầm bát và tất cả bốn vị cùng đến nhà Tiên Dư Tài Chủ. Bấy giờ Tiên Dư Tài Chủ với thể nữ vây quanh, đứng ở giữa cửa, chờ Tôn giả A-na-luật-đà.</p>
+<p class="viet">Tiên Dư Tài Chủ thấy Tôn giả A-na-luật-đà từ xa đi đến. Sau khi thấy, Tiên Dư Tài Chủ chắp tay hướng về Tôn giả A-na-luật-đà tán thán:</p>
+<p class="viet">“Kính chào Tôn giả A-na-luật-đà, đã lâu rồi ngài không đến đây”.</p>
+<p class="viet">Với lòng tôn kính, Tiên Dư Tài Chủ dìu Tôn giả A-na-luật-đà vào trong nhà, mời ngồi trên giường tốt đẹp đã bày sẵn. Tôn giả liền ngồi trên giường ấy, Tiên Dư Tài Chủ cúi lạy dưới chân Tôn giả A-na-luật-đà, ngồi qua một bên mà bạch rằng:</p>
+<p class="viet">“Kính bạch Tôn giả A-na-luật-đà, con có điều muốn hỏi, xin ngài nghe cho”.</p>
+<p class="viet">Tôn giả bảo:</p>
+<p class="viet">“Tài Chủ, tùy theo ông hỏi. Nghe rồi tôi sẽ suy nghĩ”.</p>
+<p class="viet">Tiên Dư Tài Chủ hỏi Tôn giả A-na-luật-đà rằng:</p>
+<p class="viet">“Có Sa-môn, Bà-la-môn đi đến chỗ con, bảo con: ‘Tài Chủ, ông nên tu đại tâm giải thoát.’ Bạch Tôn giả, lại có Sa-môn, Bà-la-môn đến chỗ con, bảo con: ‘Tài Chủ, ông nên tu vô lượng tâm giải thoát.’ Bạch Tôn giả, đại tâm giải thoát và vô lượng tâm giải thoát, hai giải thoát này khác văn khác nghĩa, hay một nghĩa nhưng khác văn?”</p>
+<p class="viet">Tôn giả A-na-luật-đà bảo:</p>
+<p class="viet">“Tài Chủ, ông hỏi điều này trước, vậy ông hãy tự trả lời trước, rồi tôi sẽ trả lời sau”.</p>
+<p class="viet">Tài Chủ thưa:</p>
+<p class="viet">“Bạch Tôn giả, đại tâm giải thoát và vô lượng tâm giải thoát này đồng nghĩa nhưng khác văn”.</p>
+<p class="viet">Tiên Dư Tài Chủ không thể trả lời việc này.</p>
+<p class="viet">Tôn giả A-na-luật-đà bảo rằng:</p>
+<p class="viet">“Tài chủ, hãy lắng nghe. Tôi sẽ nói cho ông nghe về đại tâm giải thoát và vô lượng tâm giải thoát.</p>
+<p class="viet">“Thế nào là đại tâm giải thoát? Có Sa-môn, Bà-la-môn ở trong rừmg vắng hoặc đến gốc cây, chỗ yên tịnh, y trên một gốc cây, ý cởi mở, đại tâm giải thoát biến mãn, thành tựu an trụ, chỉ với giới hạn bằng chừng đó, tâm giải thoát không vượt hơn chỗ đó. Nếu không y trên một cây, thì hãy y trên hai, hay ba gốc cây, ý cởi mở, đại tâm giải thoát biến mãn, thành tựu an trụ, với giới hạn bằng chừng đó, tâm giải thoát không vượt hơn chỗ đó. Nếu không y trên hai, hay ba gốc cây thì hoặc y trên một khu rừng. Nếu không y trên một khu rừng thì hoặc y trên hai, ba khu rừng. Nếu không y trên hai, ba khu rừng, nên y trên một thôn. Nếu không y trên một thôn thì nên y trên hai, ba thôn. Nếu không y trên hai, ba thôn thì hoặc y trên một nước. Nếu không y trên một nước, thì nên y trên hai, ba nước. Nếu không y trên hai, ba nước thì hoặc y vào đại địa, cho đến đại hải, ý cởi mở, đại tâm giải thoát biến mãn, thành tựu an trú, với giới hạn bằng đó, tâm giải thoát không vượt hơn chỗ đó. Đó là đại tâm giải thoát.</p>
+<p class="viet">“Tài Chủ, thế nào là vô lượng tâm giải thoát? Nếu có Sa-môn, Bà-la-môn nào ở trong rừng vắng, hoặc đến gốc cây, chỗ yên tịnh trống trải, tâm đi đôi với từ, biến mãn một phương, thành tựu và an trú. Như vậy, hai, ba, bốn phương, trên dưới cùng khắp nơi, tâm đi đôi với từ, không kết không oán, không giận không tranh, rất rộng, rất lớn, vô lượng, khéo tu tập, biến mãn tất cả thế gian. Cũng như vậy, tâm đi đôi với hỷ, bi, xả, không kết không oán, không giận không tranh, rất rộng, rất lớn, vô lượng, khéo tu tập, biến mãn tất cả thế gian. Đó là vô lượng tâm giải thoát”.</p>
+<p class="viet">Tôn giả hỏi:</p>
+<p class="viet">“Tài Chủ, đại tâm giải thoát và vô lượng tâm giải thoát, hai giải thoát này khác nghĩa, khác văn, hay đồng nghĩa đồng văn?”</p>
+<p class="viet">Tiên Dư Tài Chủ bạch rằng:</p>
+<p class="viet">“Từ chỗ tôi nghe Tôn giả thì tôi hiểu được nghĩa ấy. Hai giải thoát ấy, nghĩa đã khác nhau mà văn cũng khác”.</p>
+<p class="viet">Tôn giả A-na-luật-đà bảo rằng:</p>
+<p class="viet">“Tài Chủ, có ba loài trời: Quang thiên, Tịnh quang thiên và Biến tịnh thiên. Trong đó, Chư Thiên trong cõi Quang thiên sanh tại một chỗ, không nghĩ rằng: ‘Đây là sở hữu của ta, kia là sở hữu của ta’. Nhưng Quang thiên kia tùy chỗ họ đến nơi nào thì liền vui say nơi đó.</p>
+<p class="viet">“Tài Chủ, ví như con ruồi ở nơi miếng thịt, không nghĩ rằng: ‘Đây là sở hữu của ta, kia là sở hữu của ta’, nhưng con ruồi tùy theo miếng thịt ở đâu mà vui say chỗ đó. Cũng vậy, Chư Thiên cõi Quang thiên không nghĩ rằng: ‘Đây là sở hữu của ta, kia là sở hữu của ta’, nhưng Quang thiên tùy chỗ họ đến nơi nào thì liền vui say trong đó.</p>
+<p class="viet">“Có thời, Chư Thiên cõi Quang thiên họp lại một chỗ, tuy thân có khác nhau nhưng ánh sáng không khác.</p>
+<p class="viet">“Tài Chủ, ví như có người thắp vô số cây đèn, đặt ở trong một cái nhà; các cây đèn kia tuy khác nhau nhưng ánh sáng của các cây đèn thì không khác. Cũng vậy, Chư Thiên cõi Quang thiên họp lại một chỗ, tuy thân có khác nhau, nhưng ánh sáng không khác.</p>
+<p class="viet">“Có lúc Quang thiên kia đều tự tản mác; lúc họ tự tản mác thì thân của họ đã khác nhau mà ánh sáng cũng khác.</p>
+<p class="viet">“Tài Chủ, ví như có người từ trong một cái nhà đem ra nhiều cây đèn, phân chia đặt các nơi trong nhà. Những cây đèn đó đã khác mà ánh sáng cũng khác. Cũng vậy, Quang thiên kia có khi tự tản mác; lúc họ tản mác thì thân của họ đã khác mà ánh sáng cũng khác”.</p>
+<p class="viet">Lúc ấy, Tôn giả Chân Ca-chiên-diên bạch rằng:</p>
+<p class="viet">“Bạch Tôn giả A-na-luật-đà, các vị Quang thiên sanh ở một chỗ, có thể biết có sự hơn, bằng, vi diệu và không vi diệu chăng?”</p>
+<p class="viet">Tôn giả A-na-luật-đà đáp rằng:</p>
+<p class="viet">“Hiền giả Ca-chiên-diên, có thể nói Quang thiên kia sanh ở một chỗ, mà biết có sự hơn, bằng, vi diệu và không vi diệu”.</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên lại hỏi:</p>
+<p class="viet">“Tôn giả A-na-luật-đà, Quang thiên kia sanh tại một chỗ, do nhân gì, duyên gì mà biết được có sự hơn, bằng, vi diệu và không vi diệu?”</p>
+<p class="viet">Tôn giả A-na-luật-đà đáp:</p>
+<p class="viet">“Hiền giả Chân Ca-chiên-diên, có Sa-môn, Bà-la-môn ở trong rừng vắng, hoặc đến gốc cây, chỗ an tịnh, trống vắng, y trên một gốc cây, ý cởi mở, suy tưởng về ánh sáng, thành tựu an trụ. Tâm suy tưởng về ánh sáng cực thịnh, với giới hạn bằng chừng đó, tâm giải thoát không vượt hơn chỗ đó. Nếu không y trên một cây, thì hoặc y trên hai, ba cây, cởi mở, suy tưởng về ánh sáng, tâm suy tưởng ánh sáng cực thịnh, với giới hạn bằng chừng đó, tâm giải thoát không vượt hơn chỗ đó. Này Hiền giả Chân Ca-chiên-diên, hai tâm giải thoát này, giải thoát nào là trên, là hơn, là vi diệu, là tối cao?”</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên đáp:</p>
+<p class="viet">“Tôn giả A-na-luật-đà, nếu có Sa-môn, Bà-la-môn không y trên một cây, mà y trên hai, ba cây, ý cởi mở, suy tưởng về ánh sáng, thành tựu và an trú. Tâm suy tưởng về ánh sáng cực thịnh, với giới hạn bằng chừng đó, tâm giải thoát không vượt hơn chỗ đó. Tôn giả A-na-luật-đà, trong hai loại giải thoát, giải thoát này là trên, là hơn, là vi diệu, là tối cao”.</p>
+<p class="viet">Tôn giả A-na-luật-đà lại nói:</p>
+<p class="viet">“Hiền giả Chân Ca-chiên-diên, nếu không y trên hai, ba cây thì hoặc y trên một rừng. Nếu không y trên một rừng thì hoặc y trên hai, ba rừng. Nếu không y trên hai, ba rừng thì hoặc y trên một thôn. Nếu không y trên một thôn, thì hoặc y trên hai, ba thôn. Nếu không y trên hai, ba thôn, thì hoặc y trên một nước. Nếu không y trên một nước thì hoặc y trên hai, ba nước. Nếu không y trên hai, ba nước thì hoặc y trên một đại địa này, cho đến đại hải, ý cởi mở, suy tưởng về ánh sáng. Tâm suy tưởng ánh sáng cực thịnh, với giới hạn bằng chừng đó, tâm giải thoát không vượt hơn chỗ đó. Hiền giả Chân Ca-chiên-diên, trong hai giải thoát đó, giải thoát nào là hơn, là trên, là vi diệu, là tối cao?”</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên đáp:</p>
+<p class="viet">“Tôn giả A-na-luật-đà, nếu có Sa-môn, Bà-la-môn không y trên hai, ba cây thì hoặc y trên một rừng. Nếu không y trên một rừng thì hoặc y trên hai, ba rừng. Nếu không y trên hai, ba rừng thì hoặc y trên một thôn. Nếu không y trên một thôn, thì hoặc y trên hai, ba thôn. Nếu không y trên hai, ba thôn, thì hoặc y trên một nước. Nếu không y trên một nước thì hoặc y trên hai, ba nước. Nếu không y trên hai, ba nước thì hoặc y trên một đại địa này, cho đến đại hải, ý cởi mở, suy tưởng về ánh sáng. Tâm suy tưởng ánh sáng cực thịnh, với giới hạn bằng chừng đó, tâm giải thoát không vượt hơn chỗ đó. Tôn giả A-na-luật-đà, trong hai loại giải thoát, giải thoát này là trên, là hơn, là vi diệu, là tối Thắng Lâm”.</p>
+<p class="viet">Tôn giả A-na-luật-đà bảo rằng:</p>
+<p class="viet">“Này Chân Ca-chiên-diên, do nhân ấy, duyên ấy, Quang thiên kia sanh ở một chỗ mà biết có hơn, có bằng, có vi diệu và không vi diệu. Vì sao? Vì do tâm người có hơn, có bằng, nên sự tu có tinh, có thô. Do sự tu có tinh, có thô nên người chứng đắc có hơn, có bằng. Này Hiền giả Chân Ca-chiên-diên, Đức Thế Tôn cũng nói như vậy, con người có hơn, có bằng nhau”.</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên lại hỏi:</p>
+<p class="viet">“Tôn giả A-na-luật-đà, Tịnh quang thiên kia sanh một chỗ có thể biết có sự hơn, bằng, vi diệu và không vi diệu chăng?”</p>
+<p class="viet">Tôn giả A-na-luật-đà đáp:</p>
+<p class="viet">“Này Hiền giả, có thể nói, Tịnh quang thiên kia sanh tại một chỗ mà biết có sự hơn, bằng, vi diệu và không vi diệu”.</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên lại hỏi:</p>
+<p class="viet">“Tôn giả A-na-luật-đà, Tịnh quang thiên kia sanh tại một chỗ, vì nhân gì, duyên gì mà biết có sự hơn, bằng, vi diệu và không vi diệu?”</p>
+<p class="viet">Tôn giả A-na-luật-đà đáp:</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, có Sa-môn, Bà-la-môn ở trong rừng vắng, hoặc đến dưới gốc cây, chỗ an tịnh không nhàn, ý cởi mở, Tịnh quang thiên biến mãn, thành tựu an trú; vị ấy định này không tu, không tập, không phát triển, không cực kỳ thành tựu. Vị ấy sau đó, khi thân hoại mạng chung, sanh lên Tịnh quang thiên, sanh rồi không được cực kỳ tĩnh chỉ, không được cực kỳ tịch tịnh, cũng không sống trọn tuổi thọ.</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, ví như hoa sen màu xanh, vàng, đỏ, trắng, sanh ra và lớn lên đều ở dưới đáy nước. Khi ấy, rễ, cọng, lá, hoa, tất cả đều bị thấm nước, ngập nước, không gì là không bị thấm nước. Này Hiền giả Chân Ca-chiên-diên, cũng như vậy, có Sa-môn, Bà-la-môn ở chỗ vô sự, hoặc đến dưới gốc cây, nơi an tĩnh không nhàn, ý cởi mở, Tịnh quang thiên biến mãn thành tựu an trụ; vị ấy định này không tu, không tập, không làm rộng lớn, không cực kỳ thành tựu. Vị ấy thân hoại mạng chung, sanh lên Tịnh quang thiên, sanh rồi không cực kỳ tĩnh chỉ, không cực kỳ tịch tịnh, cũng không sống trọn tuổi thọ.</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, lại có Sa-môn, Bà-la-môn, ý cởi mở, Tịnh quang thiên biến mãn, thành tựu an trụ; vị ấy định này nhiều lần tu, nhiều lần tập, nhiều lần làm rộng lớn, cực kỳ thành tựu. Vị ấy thân hoại mạng chung, sanh lên Tịnh quang thiên. Sau khi sanh, được cực kỳ tĩnh chỉ, cực kỳ tịch tịnh, cũng được sống trọn tuổi thọ.</p>
+<p class="viet">“Này Hiền giả Ca-chiên-diên, ví như hoa sen xanh, vàng, đỏ, trắng sanh dưới nước, lớn dưới nước, vượt lên trên nước, nước không thể thấm ngập được. Hiền giả Ca-chiên-diên, cũng như vậy, nếu lại có Sa-môn, Bà-la-môn ở chỗ vô sự, hoặc đến dưới gốc cây, nơi an tĩnh không nhàn, ý cởi mở, Tịnh quang thiên biến mãn, thành tựu an trụ; vị ấy định này nhiều lần tu, nhiều lần tập, nhiều lần làm rộng lớn, cực kỳ thành tựu. Vị ấy khi thân hoại mạng chung, sanh lên Tịnh quang thiên. Sanh lên rồi, được cực kỳ tĩnh chỉ, cực kỳ tịch tịnh, và cũng được sống trọn tuổi thọ.</p>
+<p class="viet">“Này Hiền giả Ca-chiên-diên, do nhân ấy, duyên ấy, Chư Thiên cõi Tịnh quang thiên, sanh ở một chỗ, biết có sự hơn, bằng, vi diệu và không vi diệu. Vì sao? Bởi do tâm người có hơn, có bằng, nên sự tu có tinh, có thô. Do sự tu có tinh, có thô nên người chứng đắc có hơn, có bằng. Này Hiền giả Ca-chiên-diên, Đức Thế Tôn cũng nói như vậy, con người có hơn, có bằng nhau”.</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên lại hỏi:</p>
+<p class="viet">“Tôn giả A-na-luật-đà, Biến tịnh quang thiên kia, sanh ở một chỗ, biết có sự hơn, bằng, vi diệu và không vi diệu chăng?”</p>
+<p class="viet">Tôn giả A-na-luật-đà đáp:</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, có thể nói Biến tịnh quang thiên kia sanh ở một chỗ, mà biết có sự hơn, bằng, vi diệu và không vi diệu”.</p>
+<p class="viet">Tôn giả Chân Ca-chiên-diên lại hỏi:</p>
+<p class="viet">“Tôn giả A-na-luật-đà, Biến tịnh quang thiên kia, sanh tại một chỗ, do nhân gì, duyên gì mà biết có sự hơn, bằng, vi diệu và không vi diệu?”</p>
+<p class="viet">Tôn giả A-na-luật-đà đáp:</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, có Sa-môn, Bà-la-môn ở trong rừng vắng, hoặc đến dưới gốc cây, chỗ an tịnh không nhàn, ý cởi mở, Biến tịnh quang thiên biến mãn, thành tựu an trú. Vị ấy không cực kỳ đình chỉ được thụy miên, không chấm dứt trạo hối một cách khéo léo. Sau đó, khi thân hoại mạng chung, sanh lên Biến tịnh quang thiên. Vị ấy sanh rồi, ánh sáng không cực kỳ minh tịnh.</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, ví như đèn cháy là nhờ nơi dầu và tim đèn. Nếu dầu có cặn, tim lại không sạch, do đó ánh sáng của đèn phát ra không sáng tỏ. Này Hiền giả Ca-chiên-diên, cũng vậy, có Sa-môn, Bà-la-môn nào ở trong rừng vắng, hoặc đến dưới gốc cây, chỗ an tĩnh không nhàn, ý cởi mở, Biến tịnh quang thiên biến mãn, thành tựu an trụ. Vị ấy không cực kỳ đình chỉ được thụy miên, không chấm dứt khéo léo trạo hối. Khi thân hoại mạng chung, sanh lên Biến tịnh quang thiên. Vị ấy sanh rồi, ánh sáng không cực kỳ minh tịnh.</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, lại có Sa-môn, Bà-la-môn ở trong rừng vắng, hoặc đến dưới gốc cây, chỗ an tĩnh không nhàn, ý cởi mở, Biến tịnh quang thiên biến mãn, thành tựu an trụ. Vị ấy cực kỳ đình chỉ được thụy miên, chấm dứt khéo léo trạo hối. Khi thân hoại mạng chung sanh lên Biến tịnh quang thiên. Vị ấy sanh rồi, ánh sáng cực kỳ minh tịnh.</p>
+<p class="viet">“Này Hiền giả Ca-chiên-diên, cũng như vậy, đèn do dầu và do tim. Nếu dầu rất sạch và tim rất sạch, nhờ đó ánh sáng phát ra rất trong sáng. Cũng vậy, nếu có Sa-môn, Bà-la-môn ở chỗ nhàn tịnh, vô sự, đến dưới gốc cây, ý cởi mở, Biến tịnh quang thiên biến mãn, thành tựu an trụ. Vị ấy cực kỳ đình chỉ được thụy miên, chấm dứt khéo léo được trạo hối. Khi thân hoại mạng chung, sanh lên Biến tịnh quang thiên. Vị ấy sanh rồi, ánh sáng cực kỳ minh tịnh.</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, do nhân ấy, duyên ấy, Chư Thiên cõi Biến tịnh quang thiên sanh ở một chỗ mà biết có hơn, bằng, vi diệu và không vi diệu. Vì sao? Bởi do tâm người có hơn, có bằng nên sự tu có tinh có thô. Do sự tu có tinh, có thô, nên khi người chứng đắc có hơn, có bằng. Này Hiền giả Chân Ca-chiên-diên, Đức Thế Tôn cũng nói như vậy, loài người có hơn, có bằng nhau”.</p>
+<p class="viet">Bấy giờ Tôn giả Chân Ca-chiên-diên khen Tiên Dư Tài Chủ:</p>
+<p class="viet">“Lành thay! Lành thay! Tài Chủ, ông đã làm cho chúng tôi được nhiều lợi ích. Vì sao? Vì trước hết ông hỏi Tôn giả A-na-luật-đà về việc cõi trời thù Thắng Lâm. Chúng tôi chưa từng nghe Tôn giả A-na-luật-đà nói về nghĩa như vậy. Tức là, cõi trời kia, có cõi trời kia, cõi trời kia như vậy”.</p>
+<p class="viet">Lúc ấy, Tôn giả A-na-luật-đà bảo rằng:</p>
+<p class="viet">“Này Hiền giả Chân Ca-chiên-diên, có nhiều cõi trời kia, mà mặt trời và mặt trăng này có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần như vậy nhưng ánh sáng này không kịp ánh sáng kia. Các vị kia cùng tôi tụ họp, cùng hỏi han, cùng có những điều luận thuyết, có những điều để đối đáp, nhưng tôi không như vầy, rằng: “Cõi trời kia, có cõi trời kia, cõi trời kia như vậy”.</p>
+<p class="viet">Khi đó Tiên Dư Tài Chủ biết Tôn giả A-na-luật-đà đã nói xong, liền từ chỗ ngồi đứng dậy, tự tay đi lấy nước rửa, dùng các thức ăn hết sức trong sạch, tốt tươi, đầy dẫy các loại nhai, loại nuốt, tự tay săn sóc thức ăn, rót nước, liền cho ăn uống no đủ.</p>
+<p class="viet">Ăn xong, dọn dẹp đồ dùng, rửa nước, rồi Tài Chủ lấy một cái ghế nhỏ, ngồi một bên nghe pháp. Tiên Dư Tài Chủ ngồi xong, Tôn giả A-na-luật-đà thuyết pháp cho Tài chủ nghe, khuyến phát khát ngưỡng, thành tựu hoan hỷ. Dùng vô lượng phương tiện thuyết pháp cho Tài chủ nghe, khuyến phát khát ngưỡng, thành tựu hoan hỷ, rồi Tôn giả từ chỗ ngồi đứng dậy ra về.</p>
+<p class="viet">Tôn giả A-na-luật-đà thuyết như vậy. Tiên Dư Tài Chủ và các Tỳ-kheo sau khi nghe xong, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 79</div><div class="kinh-body">
+<p class="han">79. （七九）有勝天經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">於是，仙餘財主告一使人：「汝往詣佛，  為我稽首，禮世尊足，問訊世尊聖體康強，  安快無病，起居輕便，氣力如常耶？作如是  語：『仙餘財主稽首佛足，問訊世尊聖體康  強，安快無病，起居輕便，氣力如常耶？』汝既為  我問訊佛已，往詣尊者阿那律陀所，為我  稽首禮彼足已，問訊尊者聖體康強，安快無  病，起居輕便，氣力如常不？作如是語：『仙餘  財主稽首尊者阿那律陀足，問訊尊者聖體  康強，安快無病，起居輕便，氣力如常不？仙餘  財主請尊者阿那律陀四人俱，供明日食。』  若受請者，復作是語：『尊者阿那律陀！仙餘財  主多事多為，為王眾事斷理臣佐，唯願  尊者阿那律陀為慈愍故，與四人俱，明日  早來至仙餘財主家。』」</p>
+<p class="han">於是，使人受仙餘財主  教已，往詣佛所，稽首佛足，却住一面，白  曰：「世尊！仙餘財主稽首佛足，問訊世尊聖  體康強，安快無病，起居輕便，氣力如常耶？」</p>
+<p class="han">爾  時，世尊告使人曰：「令仙餘財主安隱快樂，  令天及人、阿修羅、揵塔和、羅剎及餘種種身安  隱快樂。」</p>
+<p class="han">於是，使人聞佛所說，善受善持，稽  首佛足，繞三匝而去，往詣尊者阿那律陀所，  稽首禮足，却坐一面，白曰：「尊者阿那律陀！  仙餘財主稽首尊者阿那律陀足，問訊尊者  聖體康強，安快無病，起居輕便，氣力如常不？  仙餘財主請尊者阿那律陀四人俱，供明  日食。」</p>
+<p class="han">是時，尊者真迦旃延去尊者阿那律陀  不遠而燕坐也。於是，尊者阿那律陀告曰：「賢  者迦旃延！我向所道，明日我等為乞食故，  入舍衛國，正謂此也。今仙餘財主遣人請  我等四人，供明日食。」</p>
+<p class="han">尊者真迦旃延即時  白曰：「願尊者阿那律陀為彼人故，默然受  請。我等明日出此闇林，為乞食故，入舍衛  國。」尊者阿那律陀為彼人故，默然而受。</p>
+<p class="han">於  是，使人知尊者阿那律陀默然受已，尋復白  曰：「仙餘財主白尊者阿那律陀！仙餘財主多  事多為，為王眾事斷理臣佐，願尊者阿那  律陀為慈愍故，與四人俱，明日早來，至仙  餘財主家。」</p>
+<p class="han">尊者阿那律陀告使人曰：「汝便還  去，我自知時。」於是，使人即從坐起，稽首作  禮，繞三匝而去。</p>
+<p class="han">於是，尊者阿那律陀過夜平  旦，著衣持鉢，四人共俱，往詣仙餘財主家。  爾時，仙餘財主婇女圍遶，住中門下，待尊者  阿那律陀。仙餘財主遙見尊者阿那律陀來，  見已，叉手向尊者阿那律陀，讚曰：「善來尊者  阿那律陀！尊者阿那律陀久不來此。」於是，  仙餘財主敬心扶抱尊者阿那律陀，將入家  中，為敷好床，請使令坐。</p>
+<p class="han">尊者阿那律陀即  坐其床，仙餘財主稽首尊者阿那律陀足，却  坐一面，坐已，白曰：「尊者阿那律陀！欲有所  問，唯願見聽。」</p>
+<p class="han">尊者阿那律陀告曰：「財主！隨  汝所問，聞已當思。」 仙餘財主便問尊者阿那  律陀：「或有沙門、梵志來至我所，語我：『財主！  汝當修大心解脫。』尊者阿那律陀！復有沙  門、梵志來至我所，語我：『財主！汝當修無  量心解脫。』尊者阿那律陀！大心解脫、無量心  解脫，此二解脫，為文異義異耶？為一義文  異耶？」</p>
+<p class="han">尊者阿那律陀告曰：「財主！汝前問此  事，汝先自答，我當後答。」 仙餘財主白曰：「尊  者阿那律陀！大心解脫、無量心解脫，此二解  脫一義文異，仙餘財主不能答此事。」</p>
+<p class="han">尊者  阿那律陀告曰：「財主！當聽我為汝說大心  解脫、無量心解脫。大心解脫者，若有沙門、梵  志在無事處，或至樹下空安靜處，依一樹  意解大心解脫遍滿成就遊，彼齊限是心解  脫不過是。若不依一樹者，當依二三樹，  意解大心解脫遍滿成就遊，彼齊限是心解  脫不過是。若不依二三樹者，當依一林，  若不依一林者，當依二三林，若不依二  三林者，當依一村，若不依一村者，當依  二三村，若不依二三村者，當依一國，若不  依一國者，當依二三國，若不依二三國者，  當依此大地乃至大海。意解大心解脫遍滿  成就遊，彼齊限是心解脫不過是，是謂大  心解脫。</p>
+<p class="han">「財主！云何無量心解脫？若有沙門、梵  志在無事處，或至樹下空安靜處，心與慈  俱，遍滿一方成就遊，如是二三四方、四維上  下，普周一切，心與慈俱，無結無怨，無恚無諍，  極廣甚大，無量善修遍滿一切世間成就  遊；如是悲、喜心與捨俱，無結無怨，無恚無諍，  極廣甚大，無量善修遍滿一切世間成就遊，  是謂無量心解脫。財主！大心解脫，無量心解  脫，此二解脫為義異文異，為一義文異耶？」</p>
+<p class="han">仙餘財主白尊者阿那律陀曰：「如我從尊  者聞，則解其義，此二解脫義既異文亦異。」</p>
+<p class="han">尊  者阿那律陀告曰：「財主！有三種天，光天、淨光  天、遍淨光天。於中光天者，彼生在一處，不  作是念：『此我所有，彼我所有。』但光天隨其所  往，即樂彼中。財主！猶如蠅在肉段，不作  是念：『此我所有，彼我所有。』但蠅隨肉段去，即  樂彼中。如是彼光天不作是念：『此我所有，  彼我所有。』但光天隨其所往，即樂彼中。有  時光天集在一處，雖身有異而光不異。財  主！猶如有人然無量燈，著一室中，彼燈雖  異而光不異。如是彼光天集在一處，雖身  有異而光不異。有時光天各自散去，彼各  散去時，其身既異，光明亦異。財主！猶如有人  從一室中出眾多燈，分著諸室，彼燈即異，  光明亦異。如是彼光天各自散去，彼各散去  時，其身既異，光明亦異。」</p>
+<p class="han">於是，尊者真迦旃延  白曰：「尊者阿那律陀！彼光天生在一處，可  知有勝如、妙不妙耶？」</p>
+<p class="han">尊者阿那律陀答曰：「賢  者迦旃延！可說彼光天生在一處，知有  勝如、妙與不妙。」</p>
+<p class="han">尊者真迦旃延復問曰：「尊者  阿那律陀！彼光天生在一處，何因何緣知有  勝如、妙與不妙耶？」</p>
+<p class="han">尊者阿那律陀答曰：「賢者  迦旃延。若有沙門、梵志在無事處，或至樹  下空安靜處，依一樹，意解作光明想成就  遊，心作光明想極盛，彼齊限是心解脫不  過是。若不依一樹者，或依二三樹，意解作  光明想成就遊，心作光明想極盛，彼齊  限是心解脫不過是。賢者迦旃延！此二心  解脫，何解脫為上、為勝、為妙、為最耶？」</p>
+<p class="han">尊者  真迦旃延答曰：「尊者阿那律陀！若有沙門、  梵志不依一樹者，或依二三樹，意解作  光明想成就遊，心作光明想極盛，彼齊限  是心解脫不過是。尊者阿那律陀！二解脫  中，此解脫為上、為勝、為妙、為最。」</p>
+<p class="han">尊者阿那  律陀復問曰：「賢者迦旃延！若不依二三樹  者，或依一林，若不依一林者，或依二三  林，若不依二三林者，或依一村，若不依  一村者，或依二三村，若不依二三村者，或  依一國，若不依一國者，或依二三國，若  不依二三國者，或依此大地乃至大海。意  解作光明想成就遊，心作光明想極盛，彼  齊限是心解脫不過是。賢者迦旃延！此二  解脫，何解脫為上、為勝、為妙、為最？」</p>
+<p class="han">尊者真  迦旃延答曰：「尊者阿那律陀！若有沙門、梵  志不依二三樹者，或依一林，若不依一  林者，或依二三林，若不依二三林者，或  依一村，若不依一村者，或依二三村，若不  依二三村者，或依一國，若不依一國者，或  依二三國，若不依二三國者，或依此大地  乃至大海。意解作光明想成就遊，心作光  明想極盛，彼齊限是心解脫不過是。尊者  阿那律陀！二解脫中此解脫為上、為勝、為妙、  為最。」</p>
+<p class="han">尊者阿那律陀告曰：「迦旃延！因是緣  是，彼光天生在一處，知有勝如、妙與不妙。  所以者何？因人心勝如故，修便有精麤，因  修有精麤故，得人則有勝如。賢者迦旃延！  世尊亦如是說，人有勝如。」</p>
+<p class="han">尊者真迦旃延  復問曰：「尊者阿那律陀！彼淨光天生在一處，  可知有勝如、妙與不妙耶？」</p>
+<p class="han">尊者阿那律陀  答曰：「賢者迦旃延！可說彼淨光天生在一  處，知有勝如、妙與不妙。」</p>
+<p class="han">尊者真迦旃延復  問曰：「尊者阿那律陀！彼淨光天生在一處，何  因何緣，知有勝如、妙與不妙耶？」</p>
+<p class="han">尊者阿那律  陀答曰：「賢者迦旃延！若有沙門、梵志在無  事處，或至樹下空安靜處，意解淨光天遍  滿成就遊，彼此定不修、不習、不廣，不極成  就。彼於後時，身壞命終，生淨光天中。彼生  已，不得極止息，不得極寂靜，亦不得盡  壽訖。賢者迦旃延！猶青蓮華，紅、赤、白蓮，水  生水長，在水底時，爾時根、莖、葉、華，彼一切水  漬水澆，水所潤，無處不漬。賢者迦旃延！若  有沙門、梵志在無事處，或至樹下空安靜  處，意解淨光天遍滿成就遊，彼此定不修、  不習、不廣，不極成就，彼身壞命終，生淨光  天中。彼生已，不得極止息，不得極寂靜，  亦不得盡壽訖。</p>
+<p class="han">「賢者迦旃延！復有沙門、梵  志意解淨光天遍滿成就遊，彼此定數修、  數習、數廣，極成就，彼身壞命終，生淨光天中。  彼生已，得極止息，得極寂靜，亦得壽盡訖。  賢者迦旃延！猶青蓮華，紅、赤、白蓮，水生水長，  出水上住，水所不漬。賢者迦旃延！如是  復有沙門、梵志在無事處，或至樹下空安  靜處，意解淨光天遍滿成就遊，彼此定數  修、數習、數廣，極成就，彼身壞命終，生淨光天  中。彼生已，得極止息，得極寂靜，亦得壽盡  訖。</p>
+<p class="han">「賢者迦旃延！因是緣是，彼淨光天生在  一處，知有勝如、妙與不妙。所以者何？因人  心勝如故，修便有精麤，因修有精麤故，得  人則有勝如。賢者迦旃延！世尊亦如是說，  人有勝如。」</p>
+<p class="han">尊者真迦旃延復問曰：「尊者阿  那律陀！彼遍淨光天生在一處，可知有勝如、  妙與不妙耶？」</p>
+<p class="han">尊者阿那律陀答曰：「賢者迦旃  延！可說彼遍淨光天生在一處，知有勝如、  妙與不妙。」</p>
+<p class="han">尊者真迦旃延復問曰：「尊者阿  那律陀！彼遍淨光天生在一處，何因何緣知  有勝如、妙與不妙耶？」</p>
+<p class="han">尊者阿那律陀答曰：  「賢者迦旃延！若有沙門、梵志在無事處，  或至樹下空安靜處，意解遍淨光天遍滿  成就遊。彼不極止睡眠，不善息調悔，彼於  後時身壞命終，生遍淨光天中。彼生已，光  不極淨。賢者迦旃延！譬如燃燈，因緣油  炷，若油有滓，炷復不淨，因是燈光生不明  淨。賢者迦旃延！如是若有沙門、梵志在  無事處，或至樹下空安靜處，意解遍淨光  天遍滿成就遊，彼不極止睡眠，不善息調  悔，彼身壞命終，生遍淨光天中。彼生已，光  不極淨。</p>
+<p class="han">「賢者迦旃延！復有沙門、梵志在  無事處，或至樹下空安靜處，意解遍淨光  天遍滿成就遊。彼極止睡眠，善息調悔，彼  身壞命終，生遍淨光天中。彼生已，光極明淨。  賢者迦旃延！譬如然燈，因緣油炷，若油  無滓，炷復極淨，因是燈光生極明淨。</p>
+<p class="han">「賢者  迦旃延！如是復有沙門、梵志在無事處，或  至樹下空安靜處，意解遍淨光天遍滿成就  遊。彼極止睡眠，善息調悔，彼身壞命終，生  遍淨光天中。彼生已，光極明淨。</p>
+<p class="han">「賢者迦旃延！  因是緣是，彼遍淨光天生在一處，知有勝  如、妙與不妙。所以者何？因人心勝如故，修便  有精麤，因修有精麤故，得人則有勝如。  賢者迦旃延！世尊亦如是說，人有勝如。」</p>
+<p class="han">於是，尊者真迦旃延歎仙餘財主曰：「善哉！  善哉！財主！汝為我等多所饒益。所以者何？  初問尊者阿那律陀有勝天，我等未曾從  尊者阿那律陀聞如是義，是謂彼天、有彼  天、如是彼天。」</p>
+<p class="han">於是，尊者阿那律陀告曰：「賢  者迦旃延！多有彼天，謂此日月如是有大  如意足，有大威德，有大福祐，有大威神，以  光不及光，彼與我集，共相慰勞，有所論說，  有所答對，然我不如是說，是謂彼天、有彼  天、如是彼天。」</p>
+<p class="han">爾時，仙餘財主知彼尊者所  說已訖，即從坐起，自行澡水，以極淨美  種種豐饒食噉含消，手自斟酌，令得飽滿。食  訖舉器，行澡水已，取一小床，別坐聽法。仙  餘財主坐已，尊者阿那律陀而為說法，勸發  渴仰，成就歡喜，無量方便為彼說法，勸發渴  仰，成就歡喜已，從坐起去。</p>
+<p class="han">尊者阿那律陀  所說如是。仙餘財主及諸比丘，聞尊者阿那  律陀所說，歡喜奉行。</p>
+<p class="han">有勝天經第八竟 （二千五百九十九字）  ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả A-na-luật-đà (Anuruddha)](/tra-cuu/anuruddha/) · [Đức Phật](/tra-cuu/duc-phat/)

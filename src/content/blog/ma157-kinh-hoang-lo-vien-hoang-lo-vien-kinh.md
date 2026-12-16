@@ -130,6 +130,65 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** /api/parallels ghi MA157 tương đương [AN8.11](https://suttacentral.net/an8.11), [T75](https://suttacentral.net/t75). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-lan-nhã, trú trong vườn Hoàng lô.</p>
+<p class="viet">Bấy giờ Bà-la-môn Tì-lan-nhã tuổi cao tác lớn, tuổi thọ gần dứt, mạng sống gần tàn, tuổi đã một trăm hai mươi, chống gậy mà đi. Vào buổi xế trưa, Bà-la-môn ấy thong dong đi đến chỗ Đức Phật, chào hỏi nhau rồi, chống gậy đứng trước Đức Phật và nói:</p>
+<p class="viet">“Này Cù-đàm, ta nghe Sa-môn Cù-đàm lúc thiếu thời, tuổi còn quá trẻ, vừa mới xuất gia học đạo, thế mà nếu có danh đức Sa-môn Bà-la-môn nào đích thân đi đến, vẫn không kính lễ, cũng không tôn trọng, cũng không đứng dậy, không mời các vị ấy ngồi. Này Cù-đàm, việc ấy quả không thể được.”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Này Bà-la-môn, Ta chưa từng thấy chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn nào từ loài Người cho đến Trời đi đến, khiến Như Lai kính lễ, tôn trọng, đứng dậy, mời các vị ấy ngồi. Này Bà-la-môn, nếu có ai đến mà muốn Như Lai kính lễ, tôn trọng, đứng dậy, mời ngồi, thì đầu của vị ấy chắc chắn vỡ thành bảy mảnh.”</p>
+<p class="viet">Bà-la-môn lại nói:</p>
+<p class="viet">“Cù-đàm vô vị.”</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Bà-la-môn, có sự kiện khiến Ta vô vị, nhưng không phải như lời ông nói. Nếu có vị của sắc, vị của tiếng, vị của hương, vị của xúc, thì những thứ ấy đã bị Như Lai đoạn trừ, dứt sạch, nhổ tận gốc rễ, không bao giờ sanh lại nữa. Đó là kiện khiến Ta vô vị, nhưng không như lời ông nói.”</p>
+<p class="viet">Bà-la-môn lại nói:</p>
+<p class="viet">“Cù-đàm không biết sợ.”</p>
+<p class="viet">Đức Thế tôn đáp:</p>
+<p class="viet">“Này Bà-la-môn, có sự kiện khiến Ta không sợ hãi, nhưng không như lời ông nói. Nếu có sợ hãi sắc, thanh, hương, vị, xúc, thì Như Lai đã đoạn trừ, dứt sạch, nhổ tận gốc rễ, không bao giờ sanh lại nữa. Đó là sự kiện khiến Như Lai không sợ hãi, nhưng không như lời ông nói.”</p>
+<p class="viet">Bà-la-môn lại nói:</p>
+<p class="viet">“Cù-đàm không nhập thai.”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Có sự kiện khiến Ta không đầu thai, nhưng không như lời ông nói. Nếu có Sa-môn, Bà-la-môn đối với sự mang thai trong tương lai mà đã đoạn trừ, dứt sạch, nhổ tận gốc rễ, không bao giờ sanh lại nữa, Ta nói rằng vị ấy không đầu thai. Như Lai đối với sự mang thai trong tương lai đã vĩnh viễn đoạn trừ, tuyệt diệt, nhổ tận gốc rễ, không bao giờ sanh lại nữa, cho nên Ta không đầu thai. Đó là sự kiện Ta không đầu thai, nhưng không như lời ông nói.</p>
+<p class="viet">“Này Bà-la-môn, Ta ở trong chúng sanh này đến từ vô minh, say đắm vô minh, bị vô minh che lấp, bị phủ kín trong vỏ trứng vô minh, thì Ta là người trước tiên quán pháp; đối với chúng sanh ấy, Ta là bậc nhất.</p>
+<p class="viet">“Cũng như gà mái sanh trứng, mười hoặc mười hai trứng, luôn luôn nghĩ nhớ, luôn luôn ấp ủ, luôn luôn sưởi ấm, luôn luôn bảo bọc. Một thời gian sau, giả sử gà mái buông trôi; gà con ở bên trong, hoặc dùng mỏ mổ, hoặc dùng móng chân mà chọi, phá vỡ trứng chui ra an ổn; đối với các gà con khác, nó là bậc nhất. Ta cũng như thế, Ta ở trong chúng sanh này, đến từ vô minh, say đắm vô minh, bị vô minh che lấp, bị bọc kín trong vỏ trứng vô minh. Ta là người trước tiên quán pháp; đối với chúng sanh ấy Ta là bậc nhất.</p>
+<p class="viet">“Này Bà-la-môn, Ta ôm cỏ khô đi đến cây Giác thọ, rãi cỏ xuống gốc cây, trải ni-sư-đàn lên mà ngồi kiết già, quyết ngồi ngay ngắn, thề cho đến khi dứt sạch các lậu mới thôi. Rồi Ta ngồi ngay ngắn cho đến khi dứt sạch các lậu. Sau khi ngồi ngay ngắn, Ta ly dục, ly pháp ác, bất thiện, có tầm có tứ, có hỷ lạc do ly dục sanh, đạt được Thiền thứ nhất, thành tựu an trú; nghĩa là lúc bấy giờ Ta chứng đắc tâm tăng thượng thứ nhất, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên đến Niết-bàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, sau khi Ta tầm tứ dứt sạch, bên trong tịch tĩnh, nhất tâm, không tầm không tứ, có hỷ lạc do định sanh, đạt được Thiền thứ hai, thành tựu an trú; nghĩa là lúc bấy giờ Ta chứng đắc tâm tăng thượng thứ hai, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên Niết-bàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta ly hỷ, ly dục, xả vô cầu, an trú chánh niệm, chánh trí mà thân cảm giác lạc, điều mà bậc Thánh nói là Thánh xả, có niệm, an trụ lạc, đạt được Thiền thứ ba, thành tựu an trú; nghĩa là lúc bấy giờ chứng đắc tâm tăng thượng thứ ba, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên Niết-bàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta diệt lạc, diệt khổ, hỷ và ưu vốn có cũng đã diệt, không khổ không lạc, xả niệm thanh tịnh, đạt được Thiền thứ tư, thành tựu an trú; nghĩa là lúc bấy giờ Ta chứng đắc tâm tăng thượng thứ tư, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên Niết-bàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta đã đạt được định tâm thanh tịnh như thế, không uế, không phiền nhiệt, nhu nhuyến, khéo an trú, đạt đến tâm bất động, học Túc mạng trí thông và chứng đắc, nhớ vô lượng đời trước mà Ta đã trải qua, có hành động và có dung mạo thế nào. Nghĩa là Ta nhớ lại một đời, trăm đời, ngàn đời, kiếp thành, kiếp hoại, vô lượng kiếp thành và hoại, chúng sanh kia tên như thế, thuở xưa trải qua đó. Ta từng sanh ở đó, họ như thế, tên như thế, sanh như thế, ăn uống như thế, tồn tại lâu dài như thế, chấm dứt tuổi thọ như thế, chết nơi này sanh nơi kia, chết chỗ kia sanh chỗ này; Ta sanh nơi này, họ như thế, tên như thế, sanh như thế, ăn uống như thế, thọ khổ và lạc như thế, trường thọ như thế, tồn tại lâu dài như thế, chấm dứt mạng sống như thế. Bấy giờ là lúc vào khoảng đầu, chứng đắc minh đạt thứ nhất này, nhờ trước kia không phóng dật, sống an lạc trong đời sống viễn ly, tu hành tinh tấn, nên vô trí diệt, mà trí pháp sanh, mê ám tiêu tan mà minh thành tựu, vô minh hoại diệt mà minh phát sanh. Đó là Ta đắc minh đạt Túc mạng trí.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta đã đạt được định tâm thanh tịnh như thế, không ô uế, không phiền nhiệt, nhu nhuyến, khéo an trú, đạt đến tâm bất động, học Sanh tử trí thông và tác chứng. Ta bằng thiên nhãn thanh tịnh vượt lên người thường, tháy chúng sanh này khi chết, khi sanh, sắc tốt sắc xấu, đẹp hay không đẹp, qua lại chỗ thiện và chỗ bất thiện tùy theo nghiệp mà chúng sanh này đã làm; Ta thấy điều đó một cách như thực. Nếu chúng sanh này thành tựu ác hành bởi thân, miệng, ý, phỉ báng Thánh nhân, thành tựu tà kiến, thành tựu nghiệp tà kiến, nó do nhân duyên này khi thân hoại mạng chung tất đến cõi dữ, sanh trong địa ngục. Nếu chúng sanh này thành tựu diệu hành bởi thân, miệng, ý, không phỉ báng Thánh nhân. thành tựu chánh kiến, có nghiệp chánh kiến. Nó do nhân duyên này khi thân hoại mạng chung tất đi lên cõi lành, sanh lên trên trời. Như vậy Ta bấy giờ lúc nửa đêm đạt được minh đạt thứ hai này, do trước kia không buông lung, sống an lạc trong đời sống viễn ly, tu hành tinh tấn, nên vô trí diệt, mà trí pháp sanh, mê ám tiêu tan mà minh thành tựu, vô minh hoại diệt mà minh phát sanh. Đó là Ta đắc minh đạt Sanh tử trí thông.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta đã đạt được định tâm thanh tịnh như thế, không ô uế, không phiền nhiệt, nhu nhuyến, khéo an trú, đạt đến tâm bất động, học Lậu tận thông và chứng đắc. Ta biết như thật rằng: ‘Đây là Khổ,’ biết như thật rằng ‘đây là Khổ tập, Khổ diệt, Khổ diệt đạo’; biết như thật rằng: ‘Đây là lậu’, biết như thật rằng ‘đây là lậu tập, lậu diệt, lậu diệt đạo.’ Ta biết như thế, Ta thấy như thế, tâm giải thoát khỏi dục lậu, tâm giải thoát khỏi hữu lậu và vô minh lậu. Sau khi giải thoát liền biết mình đã giải thoát, biết như thật rằng: ‘Sự sanh đã dứt, Phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.’ Bấy giờ là vào lúc cuối đêm, Ta chứng đắc minh đạt trí thứ ba này, nhờ không phóng dật, sống an lạc trong đời sống viễn ly, tu hành tinh tấn, nên vô trí diệt, trí phát sanh, mê ám tiêu tan, minh thành tựu, vô minh hoại diệt, minh phát sanh. Đó là Ta chứng đắc minh đạt Lậu tận trí.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, nếu có ai với sự thuyết giảng chân chánh mà thuyết bất si pháp, đối với chúng sanh sanh ra trong thế gian, ở giữa tất cả chúng sanh, vị ấy là tối thắng, không bị khổ lạc phủ kín, nên biết rằng vị thuyết giảng chân chánh ấy chính là Ta. Vì sao? Vì Ta thuyết bất si pháp, đối với chúng sanh sanh trong thế gian, ở giữa tất cả chúng sanh ấy, Ta là tối thắng, không bị khổ lạc phủ kín.”</p>
+<p class="viet">Nghe vậy, Bà-la-môn xứ Tỳ-lan-nhã liền bỏ gậy xuống, cúi đầu đảnh lễ sát chân Phật và bạch Thế Tôn:</p>
+<p class="viet">“Thế Tôn là bậc nhất, Thế Tôn thật vĩ đại, Thế Tôn tối thượng, Thế Tôn cao tột, Thế Tôn chánh đẳng, Thế Tôn không có ai bằng, Thế Tôn không có một ai so sánh, Thế Tôn không chướng ngại, Thế Tôn là bậc không gây chướng ngại! Bạch Thế Tôn, con nay nguyện đem mình quy y Phật, Pháp và Chúng Tỳ-kheo. Mong Đức Thế Tôn nhận con làm Ưu-bà-tắc bắt đầu từ hôm nay cho đến trọn đời, con nguyện đem mình quy y cho đến lúc mạng chung.”</p>
+<p class="viet">Đức Phật thuyết như vậy, Bà-la-môn xứ Tỳ-lan-nhã và các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 157</div><div class="kinh-body">
+<p class="han">157. （一五七）黃蘆園經 中阿含經卷第四十   東晉罽賓三藏瞿曇僧伽提婆譯</p>
+<p class="han">我聞如是： 一時，佛遊鞞蘭若，在黃蘆園  中。 爾時，鞞蘭若梵志年耆宿老，壽將欲過，命  埀至盡，年百二十，拄杖而行。中後彷徉，往  詣佛所，共相問訊，當在佛前倚杖而立，白  曰：「瞿曇！我聞沙門瞿曇年幼極少，新出家學。  若有名德沙門梵志親自來詣，而不禮敬，  亦不尊重，不從坐起，不請令坐。瞿曇！此  事大為不可。」</p>
+<p class="han">世尊告曰：「梵志！我初不見天  及魔、梵、沙門、梵志，從人至天，謂自來詣，能令  如來禮敬尊重，而從坐起，請令坐者。梵志！  若有來詣，欲令如來禮敬尊重，而從坐起，  請令坐者，彼人必當頭破七分。」</p>
+<p class="han">梵志復白：  「瞿曇無味。」 世尊告 曰 ：「梵志！有事令我無味，  然不如汝言。若有色味、聲味、香味、觸味者，  彼如來斷智絕滅拔根終不復生，是謂有事  令我無味，然不如汝言。」</p>
+<p class="han">梵志復白：「瞿曇  無恐怖。」 世尊告曰：「梵志！有事令我無恐怖，  然不如汝言。若有色恐怖，聲、香、味、觸恐怖  者，彼如來斷智絕滅拔根終不復生，是謂  有事令我無恐怖，然不如汝言。」</p>
+<p class="han">梵志復白：  「瞿曇不入胎。」 世尊告曰：「梵志！有事令我不  入胎，然不如汝言。若有沙門、梵志當來胎  床，斷智絕滅拔根終不復生者，我說彼不  入胎，如來當來胎床，斷智絕滅拔根終不  復生，是故令我不入胎。是謂有事令我不  入胎，然不如汝言。</p>
+<p class="han">「梵志！我於此眾生無明  來，無明樂，無明覆，無明卵之所裹，我先觀  法，我於眾生為最第一。猶鷄生卵，或十或  十二，隨時念，隨時覆，隨時暖，隨時擁護。  彼於其後，鷄設放逸，於中有鷄子，或以口  嘴，或以足爪，啄破其卵，安隱自出，彼於  鷄子為最第一。我亦如是，於此眾生無明  來，無明樂、無明覆，無明卵之所裹，我先觀  法，我於眾生為最第一。</p>
+<p class="han">「梵志！我持蒿草  往詣覺樹，布草樹下，敷尼師檀，結加趺  坐，不破正坐，要至漏盡，我不破正坐，要  至漏盡。我正坐已，離欲、離惡不善之法，有  覺、有觀，離生喜、樂，逮初禪成就遊，是謂  我爾時獲第一增上心，即於現法得安樂  居，易不難得，樂住無怖，安隱快樂，令昇  涅槃。</p>
+<p class="han">「復次，梵志！我覺、觀已息，內靜、一心，無  覺、無觀，定生喜、樂，逮第二禪成就遊，是謂  我爾時獲第二增上心，即於現法得安樂  居，易不難得，樂住無怖，安隱快樂，令昇  涅槃。</p>
+<p class="han">「復次，梵志！我離於喜欲捨無求遊，正  念正智而身覺樂，謂聖所說，聖所捨、念、樂住、  空，逮第三禪成就遊，是謂我爾時獲第三  增上心，即於現法得安樂居，易不難得，  樂住無怖，安隱快樂，令昇涅槃。復次，梵志！  我樂滅、苦滅，喜、憂本已滅，不苦不樂、捨、念、清  淨，逮第四禪成就遊，是謂我爾時獲第四增  上心，即於現法得安樂居，易不難得，樂  住無怖，安隱快樂，令昇涅槃。</p>
+<p class="han">「復次，梵志！我  已得如是定心清淨，無穢無煩，柔軟善住，得  不動心，覺憶宿命智通作證。我有行有  相貌，憶本無量昔所經歷，謂一生、二生、百  生、千生、成劫、敗劫、無量成敗劫，彼眾生名某，  彼昔更歷，我曾生彼，如是姓、如是字、如是  生、如是飲食、如是受苦樂、如是長壽、如  是久住、如是壽訖，此死生彼，彼死生此，我  生在此，如是姓、如是字、如是生、如是飲  食、如是受苦樂、如是長壽、如是久住、如是  壽訖，是謂我爾時初夜得此第一明達。以  本無放逸，樂住遠離，修行精懃，謂無智滅而  智生，闇壞而明成，無明滅而明生，謂憶宿命  智作證明達。</p>
+<p class="han">「復次，梵志！我已得如是定心清  淨，無穢無煩，柔軟善住，得不動心，學於生  死智通作證，我以清淨天眼出過於人，見  此眾生死時生時，好色惡色，妙與不妙，往來  善處及不善處，隨此眾生之所作業，見其  如真。若此眾生成就身惡 行 ，口、意惡行，誹謗聖  人，邪見，成就邪見業，彼因緣此，身壞命終，  必至惡處，生地獄中。若此眾生成就身妙  行，口、意妙行，不誹謗聖人，正見，成就正見  業，彼因緣此，身壞命終，必昇善處，上生天  中。是謂我爾時中夜得此第二明達。以本  無放逸，樂住遠離，修行精勤，謂無智滅而  智生，闇壞而明成，無明滅而明生，謂生死智  作證明達。</p>
+<p class="han">「復次，梵志！我已得如是定心清淨，  無穢無煩，柔軟善住，得不動心，學於漏盡智  通作證，我知此苦如真，知此苦習、知此苦  滅，知此苦滅道如真。知此漏如真，知此漏  習、知此漏滅，知此漏滅道如真。我如是知、  如是見，欲漏心解脫，有漏、無明漏心解脫，解  脫已，便知解脫，生已盡，梵行已立，所作已辦，  不更受有，知如真。是謂我爾時後夜得此  第三明達。以本無放逸，樂住遠離，修行精  勤，謂無智滅而智生，闇壞而明成，無明滅而  明生，謂漏盡智作證明達。</p>
+<p class="han">「復次，梵志！若有正  說而說不癡法，眾生生世，一切眾生最勝，  不為苦樂所覆，當知正說者即是我也。所  以者何？我說不癡法，眾生生世，一切眾生  最勝，不為苦樂所覆。」</p>
+<p class="han">於是，鞞蘭若梵志即  便捨杖，稽首佛足，白世尊曰：「世尊為第  一，世尊為大，世尊為最，世尊為勝，世尊為  等，世尊為不等，世尊無與等等，世尊無障，  世尊無障人。世尊！我今自歸於佛、法及比丘  眾，唯願世尊受我為優婆塞，從今日始，終  身自歸，乃至命盡。」</p>
+<p class="han">佛說如是。鞞蘭若梵志及  諸比丘，聞佛所說，歡喜奉行。  黃蘆園經第六竟 （千六百二字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Vô minh](/tra-cuu/vo-minh/) · [Tứ thiền](/tra-cuu/tu-thien/) · [Tam minh](/tra-cuu/tam-minh/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Giải thoát](/tra-cuu/giai-thoat/)

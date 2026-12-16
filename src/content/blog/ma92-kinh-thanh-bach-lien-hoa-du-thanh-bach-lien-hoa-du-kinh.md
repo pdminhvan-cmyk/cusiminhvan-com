@@ -97,6 +97,45 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** /api/parallels không ghi kinh tương đương cho MA92. Không có kinh Trung Bộ (MN), không có kinh Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cáp Cô Độc.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các thầy Tỳ-kheo:</p>
+<p class="viet">“Hoặc có pháp do nơi thân mà diệt trừ, không do nơi miệng mà diệt trừ. Hoặc có pháp do nơi miệng mà diệt trừ, không do nơi thân mà diệt trừ. Hoặc có pháp không do nơi thân và miệng diệt trừ nhưng do tuệ kiến để diệt trừ.</p>
+<p class="viet">“Thế nào là pháp do nơi thân mà diệt trừ, không do nơi miệng diệt trừ? Tỳ-kheo có thân hành bất thiện sung mãn, thọ trì đầy đủ, dễ dính trước nơi thân, các Tỳ-kheo thấy vậy khiển trách Tỳ-kheo ấy rằng: ‘Hiền giả, thân hành bất thiện sung mãn, thọ trì đầy đủ, sao lại dính trước nơi thân? Hiền giả, nên bỏ thân hành bất thiện, tu tập thân hành thiện’. Thời gian sau, vị Tỳ-kheo ấy bỏ thân hành bất thiện, tu tập thân hành thiện. Đó gọi là pháp do nơi thân mà diệt trừ, không do nơi miệng mà diệt trừ.</p>
+<p class="viet">“Thế nào là pháp do nơi miệng mà diệt trừ, không do nơi thân diệt trừ? Tỳ-kheo khẩu hành bất thiện sung mãn, thọ trì đầy đủ và dính trước nơi miệng. Các Tỳ-kheo thấy vậy quở trách Tỳ-kheo ấy rằng: ‘Hiền giả, khẩu hành bất thiện sung mãn, thọ trì đầy đủ, sao lại dính trước nơi miệng? Hiền giả, nên bỏ khẩu hành bất thiện, tu tập khẩu hành thiện’. Thời gian sau, vị Tỳ-kheo ấy bỏ khẩu hành bất thiện, tu tập khẩu hành thiện. Đó gọi là pháp do nơi miệng mà diệt trừ, không do nơi thân diệt trừ.</p>
+<p class="viet">“Thế nào là pháp không do nơi thân, miệng mà diệt trừ, nhưng chỉ do tuệ kiến để diệt trừ? Tham lam không do thân, miệng diệt trừ, chỉ do tuệ kiến mà diệt trừ. Cũng như thế, tranh tụng, nhuế, hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua siểm, vô tàm, vô quý, ác dục, ác kiến không do nơi thân, miệng diệt trừ, chỉ do tuệ kiến mà diệt trừ. Đó gọi là pháp không do nơi thân, miệng mà diệt trừ, chỉ do tuệ kiến mà diệt trừ.</p>
+<p class="viet">“Như Lai có khi quán sát; quán sát tâm của người khác, biết người này không tu thân, tu giới, tu tâm, tu tuệ như vậy. Nếu như người này tu thân, tu giới, tu tâm, tu tuệ thì diệt trừ được tham lam. Vì sao? Vì người này sanh tâm ác tham mà trụ. Cũng như vậy, tranh tụng, nhuế, hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua nịnh, vô tàm, vô quý, ác dục, ác kiến; nếu người ấy tu tập thì diệt trừ được ác dục, ác kiến. Vì sao? Vì người này sanh tâm ác dục, ác kiến mà trụ.</p>
+<p class="viet">“Như Lai cũng biết người này tu thân, tu giới, tu tâm, tu tuệ như vậy. Nếu như người này tu thân, tu giới, tu tâm, tu tuệ thì diệt trừ được tham lam. Lý do vì sao? Vì nơi người này tâm không sanh nơi ác tham mà trụ. Cũng như vậy, tranh tụng, nhuế hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua nịnh, vô tàm, vô quý, diệt được ác dục, ác kiến. Vì sao? Vì nơi người này tâm không sanh ác dục, ác kiến mà trụ.</p>
+<p class="viet">“Giống như hoa sen xanh, hồng, đỏ, trắng sanh từ trong nước, lớn lên trong nước, vượt lên khỏi mặt nước, không bị dính nước. Cũng như thế, Như Lai sanh từ trong thế gian, lớn lên trong thế gian, tu hành vượt trên thế gian, không đắm trước pháp thế gian. Vì sao? Vì Như Lai, Vô Sở Trước, Đẳng Chánh Giác, vượt khỏi tất cả thế gian”.</p>
+<p class="viet">Bấy giờ, Tôn giả A-nan đứng cầm quạt hầu Phật, chắp tay hướng về Phật bạch rằng:</p>
+<p class="viet">“Bạch Đức Thế Tôn, kinh này tên là gì, và thọ trì như thế nào?”</p>
+<p class="viet">Lúc ấy Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“A-nan, kinh này tên là ‘Thanh Bạch Liên Hoa Dụ’. Ngươi hãy như vậy thọ trì đọc tụng”.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Các ngươi hãy cùng nhau thọ trì đọc tụng, gìn giữ kinh Thanh Bạch Liên Hoa Dụ này. Lý do vì sao?—Vì kinh ‘Thanh Bạch Liên Hoa Dụ’ này là như pháp, có nghĩa, là căn bản phạm hạnh, đưa đến trí thông, đưa đến giác ngộ và cũng đưa đến Niết-bàn. Nếu thiện nam tử cạo bỏ râu tóc, mặc áo ca-sa, chí tín xuất gia, từ bỏ gia đình, sống không gia đình, xuất gia học đạo thì nên hãy khéo thọ trì, đáng tụng đọc kinh ‘Thanh Bạch Liên Hoa Dụ’ này”.</p>
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 92</div><div class="kinh-body">
+<p class="han">92. （九二）青白蓮華喻經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，世尊告諸比丘：「或有法從身滅，  不從口滅；或有法從口滅，不從身滅；或有  法不從身口滅，但以慧見滅。</p>
+<p class="han">「云何法從  身滅，不從口滅？比丘者，有不善身行充滿，  具足受持著身，諸比丘見已，訶彼比丘：『賢  者！不善身行充滿，具足受持，何為著身？賢  者！可捨不善身行，修習善身行。』彼於後  時，捨不善身行，修習善身行，是謂法從身  滅，不從口滅。</p>
+<p class="han">「云何法從口滅，不從身滅？比  丘者，不善口行充滿，具足受持著口，諸比丘  見已呵彼比丘：『賢者！不善口行充滿，具足受  持，何為著口？賢者！可捨不善口行，修習  善口行。』彼於後時，捨不善口行，修習善口  行，是謂法從口滅，不從身滅。</p>
+<p class="han">「云何法不從  身口滅，但以慧見滅？增伺不從身口滅，  但以慧見滅，如是諍訟、恚恨、瞋纏、不語結、  慳、嫉、欺誑、諛諂、無慙、無愧，惡欲、惡見，不從身  口滅，但以慧見滅。是謂法不從身口滅，  但以慧見滅。</p>
+<p class="han">「如來或有觀，觀他人心，知  此人不如是修身、修戒、修心、修慧，如修身，修  戒、修心、修慧，得滅增伺。所以者何？以此人  心生惡增伺而住，如是諍訟、恚恨、瞋纏、不  語結、慳、嫉、欺誑、諛諂、無慙、無愧，得滅惡欲、惡  見。所以者何？以此人心生惡欲、惡見而住。  知此人如是修身、修戒、修心、修慧，如修身，修  戒、修心、修慧，得滅增伺。所以者何？以此人  心不生惡增伺而住，如是諍訟、恚恨、瞋纏、  不語結、慳、嫉、欺誑、諛諂、無慙、無愧，得滅惡欲、  惡見。所以者何？以此人心不生惡欲、惡見  而住。猶如青蓮華，紅、赤、白蓮花，水生水長，出  水上，不著水。如是，如來世間生、世間長，出  世間行，不著世間法。所以者何？如來、無所  著、等正覺，出一切世間。」</p>
+<p class="han">爾時，尊者阿難執拂  侍佛。於是，尊者阿難叉手向佛，白曰：「世尊！  此經當名何？云何受持？」</p>
+<p class="han">於是，世尊告曰：「阿  難！此經名為『青白蓮華喻』，汝當如是善受  持誦。」</p>
+<p class="han">爾時，世尊告諸比丘：「汝等當共受此  青白蓮花喻經，誦習守持。所以者何？此青白  蓮華喻經，如法有義，是梵行本，致通、致覺，  亦致涅槃。若族姓子，剃除鬚髮，著袈裟衣，  至信、捨家、無家、學道者，應當受此青白蓮華  喻經，善諷誦持。」</p>
+<p class="han">佛說如是。尊者阿難及諸比  丘。聞佛所說，歡喜奉行。  青白蓮華喻經第六竟 （七百三字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Niết-bàn](/tra-cuu/niet-ban/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)

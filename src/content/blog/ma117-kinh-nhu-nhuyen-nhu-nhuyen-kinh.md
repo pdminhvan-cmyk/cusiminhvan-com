@@ -126,6 +126,69 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA117 tương đương AN3.39 ([suttacentral.net/an3.39](https://suttacentral.net/an3.39)), AN5.57 ([suttacentral.net/an5.57](https://suttacentral.net/an5.57)) và EA22.8. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Chính Ta ngày trước ra đi xuất gia học đạo là ra đi từ chỗ ưu du, từ chỗ thong dong nhàn nhã, từ đời sống cực kỳ êm dịu. Khi Ta còn ở nhà, Phụ vương Duyệt-đầu-đàn tạo cho Ta đủ thứ cung điện; cung điện để ở vào mùa Xuân, cung điện để ở vào mùa Hạ, cung điện để ở vào mùa Đông.</p>
+<p class="viet">“Bởi Ta thích du ngoạn nên cách điện không xa, người lại tạo không biết bao nhiêu là ao sen: ao hoa sen xanh, ao hoa sen hồng, ao hoa sen đỏ, ao hoa sen trắng. Trong các ao đó trồng đủ các loại hoa dưới nước: hoa sen xanh, hoa sen hồng, hoa sen đỏ và hoa sen trắng. Nước luôn luôn đầy, hoa luôn luôn trổ, mà những người sai dịch chăm sóc không thông suốt được hết.</p>
+<p class="viet">“Bởi Ta thích du ngoạn nên trên bờ ao trồng các loại hoa: hoa tu-ma-na, hoa bà-sư, hoa chiêm-bặc, hoa tu-kiền-đề, hoa ma-đầu-kiền-đề, hoa a-đề-mưu-đa, hoa ba-la-đầu.</p>
+<p class="viet">“Bởi Ta thích du ngoạn nên người sai bốn người tắm rửa cho Ta. Tắm rửa cho Ta rồi lại xoa hương chiên-đàn đỏ vào khắp thân Ta. Xoa hương vào thân Ta rồi lại khoác vào mình Ta chiếc áo lụa thật mới. Trên, dưới, trong, ngoài đều mới mẻ. Suốt ngày đêm luôn luôn cầm lọng che cho Ta, không để cho Thái tử đêm phải nhiễm sương, ngày bị nắng háp.</p>
+<p class="viet">“Như nhà dân thường được ăn đại mạch thô, cơm gạo tẻ, cháo đậu, gừng, cho đó là đồ ăn bậc nhất, nhưng người sai dịch thấp nhất của Phụ vương Duyệt-đầu-đàn của Ta lại cho như vậy là rất dở, chỉ ăn nếp trắng và hào soạn mới cho là đồ ăn bậc nhất.</p>
+<p class="viet">“Lại nữa, nếu có cầm thú nơi đồng ruộng, loại cầm thú ngon nhất như đề-đế-la-hòa-tra, kiếp-tân-xà-la, hề-mễ-hà, lê-nê-xa, thi-la-mễ. Các loại cầm thú nơi đồng ruộng, loại cầm thú ngon nhất như vậy Ta thường được ăn.</p>
+<p class="viet">“Ta nhớ khi xưa, lúc còn ở với Phụ vương Duyệt-đầu-đàn, suốt bốn tháng hạ, mỗi khi lên trên chánh điện đều không có người nam; chỉ toàn là kỹ nữ để cùng vui chơi, không hề trở xuống.</p>
+<p class="viet">“Rồi khi Ta muốn đến công viên, tức thì có ba mươi danh kỵ thượng thặng được tuyển chọn với những hàng đại thuẫn đi dẫn đường hộ tống trước sau, không kể những tiểu tiết khác.</p>
+<p class="viet">“Ta có như ý túc đó và sự êm dịu cực kỳ này.</p>
+<p class="viet">“Ta còn nhớ thủa xưa, lúc Ta thăm ruộng, khi người làm ruộng nghỉ ngơi trên đám ruộng, Ta đi đến dưới gốc cây Diêm-phù ngồi kiết già, ly dục, ly pháp ác bất thiện, có tầm, có tứ, hỷ lạc do viễn ly sanh, chứng đắc được Sơ thiền, thành tựu và an trụ. Ta nghĩ rằng: ‘Phàm phu ngu si không đa văn, tự có sẵn tật bệnh, không thoát khỏi tật bệnh, nhưng thấy người tật bệnh thì ghê tởm, khinh bỉ, không yêu, không thích, mà không tự quán sát mình’.</p>
+<p class="viet">“Rồi Ta lại nghĩ: ‘Ta tự có sẵn tật bệnh, không thoát khỏi tật bệnh. Nếu Ta thấy người tật bệnh mà ghê tởm, khinh bỉ, không yêu, không thích, Ta không nên như vậy, vì Ta cũng có trường hợp này’. Quán sát như vậy rồi, tâm cống cao phát khởi do không có tật bệnh liền tự tiêu diệt.</p>
+<p class="viet">“Ta lại nghĩ rằng: ‘Phàm phu ngu si không đa văn, tự có sẵn sự già, không thoát khỏi sự già, nhưng thấy người già cả thì ghê tởm, khinh bỉ, không yêu, không thích, mà không tự quán sát mình’.</p>
+<p class="viet">“Rồi Ta lại nghĩ: ‘Ta tự có sẵn sự già, không thoát khỏi sự già. Nếu Ta thấy người già cả mà ghê tởm, khinh bỉ, không yêu, không thích, Ta không nên như vậy, vì Ta cũng có trường hợp này’. Quán sát như vậy rồi, tâm cống cao phát khởi do chưa đến tuổi già liền tự tiêu diệt.</p>
+<p class="viet">“Phàm phu ngu si không đa văn, vì chưa bị tật bệnh nên tâm tự cao, tự phụ, rồi do tham dục mà sanh si ám, không tu tập phạm hạnh. Phàm phu ngu si không đa văn vì còn trẻ trung nên tự cao tự phụ, không tu tập phạm hạnh, rồi tham dục mà sanh si ám. Phàm phu ngu si không đa văn vì còn thọ mạng nên tự cao tự phụ, phóng dật, rồi do tham dục mà sanh si ám, không tu tập phạm hạnh.”</p>
+<p class="viet">Khi ấy, Đức Thế Tôn liền nói bài kệ:</p>
+<p class="viet">Tuổi già, tật bệnh,</p>
+<p class="viet">Và sự tử vong,</p>
+<p class="viet">Là pháp có sẵn,</p>
+<p class="viet">Người ngu khinh nhờn.</p>
+<p class="viet">Nếu ta miệt thị</p>
+<p class="viet">Tưởng mình không vướng;</p>
+<p class="viet">Thật chẳng hợp lý;</p>
+<p class="viet">Vì đó sự thường.</p>
+<p class="viet">Ai hành như thế,</p>
+<p class="viet">Biết pháp ly sanh.</p>
+<p class="viet">Không bệnh, còn trẻ,</p>
+<p class="viet">Tưởng thọ, kiêu căng;</p>
+<p class="viet">Đoạn trừ kiêu ngạo,</p>
+<p class="viet">Vô dục bình an.</p>
+<p class="viet">Ai hiểu như vậy</p>
+<p class="viet">Nơi dục sợ gì!</p>
+<p class="viet">Được vô hữu tưởng</p>
+<p class="viet">Tịnh tu phạm hạnh.</p>
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 117</div><div class="kinh-body">
+<p class="han">117. （一一七）柔軟經 大品第一 （有二十五經） （第三一日誦名念） （有二品合有二十五經）</p>
+<p class="han">中阿含經卷第二十九   東晉罽賓三藏瞿曇僧伽提婆譯   柔軟、龍象、處　　無常、請、瞻波</p>
+<p class="han">二十億、八難　　貧窮、欲、福田 優婆塞、怨家　　教曇彌、降魔 賴吒、優婆離　　釋問、及善生</p>
+<p class="han">商人、世間、福　　息止、至邊、喻   我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，世尊告諸比丘：「自我昔日出家學  道，為從優遊、從容閑樂、極柔輭來，我在父  王悅頭檀家時，為我造作種種宮殿，春殿、  夏殿及以冬殿，為我好遊戲故。去殿不遠，  復造種種若干華池，青蓮華池、紅蓮華池、赤  蓮華池、白蓮華池。於彼池中殖種種水華、  青蓮華、紅蓮華、赤蓮華、白蓮華，常水常華，  使人守護，不通一切，為我好遊戲故。於  其池岸殖種種陸華，修摩那華、婆師華、瞻  蔔華、修揵提華、摩頭揵提華、阿提牟多華、波羅  頭華，為我好遊戲故。而使四人沐浴於  我，沐浴我已，赤旃檀香用塗我身，香塗身  已，著新繒衣，上下、內外、表裏皆新，晝夜常以  繖蓋覆我，莫令太子夜為露所沾，晝為日  所炙。如常他家麁 ［麩－夫＋廣］ 、麥飯、豆羹、薑菜，為第  一食，如是我父悅頭檀家最下使人，粳粮餚  饌為第一食。</p>
+<p class="han">「復次，若有野田禽獸，最美禽  獸，提帝邏惒吒、劫賓闍邏、奚米何犁泥奢  施羅米，如是野田禽獸，最美禽獸，常為我設  如是之食。</p>
+<p class="han">「我憶昔時父悅頭檀家，於夏四  月昇正殿上，無有男子，唯有女妓而自娛  樂，初不來下，我欲出至園觀之時，三十名  騎，簡選上乘，鹵簿前後，侍從導引，況復其餘？  我有是如意足，此最柔軟。</p>
+<p class="han">「我復憶昔時看田  作人止息田上，往詣閻浮樹下，結跏趺坐，  離欲、離惡不善之法，有覺、有觀，離生喜、樂，  得初禪成就遊。我作是念：『不多聞愚癡凡  夫自有病法，不離於病，見他人病，憎惡薄  賤、不愛不喜，不自觀己。』我復作是念：『我自  有病法，不離於病，若我見他病而憎惡薄  賤，不愛不喜者，我不宜然，我亦有是法故。』  如是觀已，因不病起貢高者，即便自滅。我  復作是念：『不多聞愚癡凡夫自有老法，不  離於老，見他人老，憎惡薄賤，不愛不喜，不  自觀己。』</p>
+<p class="han">「我復作是念：『我自有老法，不離於  老，若我見他老而憎惡薄賤、不愛不喜者，我  不宜然，我亦有是法故。』如是觀已，若因  壽起貢高者，即便自滅。不多聞愚癡凡夫  為不病貢高豪貴放逸，因欲生癡，不行梵  行。不多聞愚癡凡夫為少壯貢高豪貴放  逸，因欲生癡，不行梵行。不多聞愚癡凡夫  為壽貢高豪貴放逸，因欲生癡，不行梵行。」</p>
+<p class="han">於是，世尊即說頌曰：  「病法老法，　　及死亡法， 如法自有，　　凡夫見惡。</p>
+<p class="han">若我憎惡，　　不度此法， 我不宜然，　　亦有是法。 彼如是行，　　知法離生，</p>
+<p class="han">無病少壯，　　為壽貢高。 斷諸貢高，　　見無欲安， 彼如是覺，　　無怖於欲，</p>
+<p class="han">得無有想，　　行淨梵行。」  佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
+<p class="han">柔軟經第一竟 （七百九十一字）  ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Kiêu mạn](/tra-cuu/kieu-man/) · [Sơ thiền](/tra-cuu/so-thien/) · [Vô thường](/tra-cuu/vo-thuong/)

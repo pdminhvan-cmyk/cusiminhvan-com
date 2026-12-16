@@ -70,6 +70,37 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 - **Bản Hán tương đương:** Tạp A-hàm SA 1307; Tăng Nhất A-hàm EA 43.1 (gần).
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
+<p class="viet">Một thời, Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Rồi Thiên tử Rohitassa sau khi đêm gần mãn, với dung sắc thù thắng chiếu sáng toàn vùng Jetavana, đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi đứng một bên. Ðứng một bên, thiên tử Rohitassa bạch Thế Tôn:</p>
+<p class="viet">—Tại chỗ nào, bạch Thế Tôn, không bị sanh, không bị già, không bị chết, không có từ bỏ (đời này), không có sanh khởi (đời khác), chúng con có thể đi đến để thấy, để biết, để đạt đến chỗ tận cùng của thế giới không?</p>
+<p class="viet">—Này Hiền giả, tại chỗ nào không bị sanh, không bị già, không bị chết, không có từ bỏ (đời này), không có sanh khởi (đời khác), Ta tuyên bố rằng không có thể đi đến để thấy, để biết, để đạt đến chỗ tận cùng của thế giới.</p>
+<p class="viet">—Thật vi diệu thay, bạch Thế Tôn; thật hy hữu thay, bạch Thế Tôn; thật là khéo nói, bạch Thế Tôn, lời nói này của Thế Tôn: “Tại chỗ nào không bị sanh, không bị già, không bị chết, không có từ bỏ (đời này), không có sanh khởi (đời khác), Ta tuyên bố rằng không có thể đi đến để thấy, để biết, để đạt đến chỗ tận cùng của thế giới”. Thuở xưa, bạch Thế Tôn, con là vị ẩn sĩ tên là Rohitassa, con của Bhoja, có thần thông, đi được trên hư không. Tốc độ của con là như thế này, bạch Thế Tôn; ví dụ như một người bắn cung kiên cường, có huấn luyện, khéo tay, thuần thục, với một mũi tên nhẹ có thể dễ dàng bắn xuyên qua bóng một cây ta-la. Bước chân của con là như vậy, như từ khoảng cách từ biển Ðông qua biển Tây. Với con, bạch Thế Tôn, thành tựu được với tốc độ như vậy, với bước chân như vậy, con khởi lên ý muốn như sau: “Với bước chân đi, ta sẽ đạt đến chỗ tận cùng của thế giới”. Bạch Thế Tôn, trừ khi ăn uống nhai nếm, trừ khi đi đại tiện, tiểu tiện, trừ khi ngủ để lấy lại sức, dầu thọ đến 100 tuổi, dầu đã sống một trăm tuổi, dầu đi đến 100 năm, cũng không có thể đạt được tận cùng của thế giới, nhưng giữa đường con đã chết. Thật vi diệu thay, bạch Thế Tôn; thật hy hữu thay, bạch Thế Tôn; thật là khéo nói, bạch Thế Tôn, lời nói này của Thế Tôn: “Tại chỗ nào không bị sanh, không bị già, không bị chết, không có từ bỏ (đời này), không có sanh khởi (đời khác), Ta tuyên bố rằng không có thể đi đến để thấy, để biết, để đạt đến chỗ tận cùng của thế giới”.</p>
+<p class="viet">—Này Hiền giả, Ta tuyên bố rằng: “Tại chỗ nào không bị sanh, không bị già, không bị chết, không có từ bỏ (đời này), không có sanh khởi (đời khác), không có thể đi đến để thấy, để biết, để đạt đến chỗ tận cùng của thế giới”. Nhưng này Hiền giả, trong cái thân dài độ mấy tấc này, với những tưởng, những tư duy của nó, Ta tuyên bố về thế giới, về thế giới tập khởi, về thế giới đoạn diệt, về con đường đưa đến thế giới đoạn diệt.</p>
+<p class="viet">Với đi, không bao giờ,</p>
+<p class="viet">Ðạt tận cùng thế giới.</p>
+<p class="viet">Nếu không, không đạt được,</p>
+<p class="viet">Chỗ tận cùng thế giới,</p>
+<p class="viet">Thời không có giải thoát,</p>
+<p class="viet">Ra khỏi ngoài khổ đau.</p>
+<p class="viet">Do vậy, bậc có trí,</p>
+<p class="viet">Hiểu biết rõ thế giới,</p>
+<p class="viet">Ði tận cùng thế giới,</p>
+<p class="viet">Với Phạm hạnh thành tựu,</p>
+<p class="viet">Bậc đạt được an tịnh,</p>
+<p class="viet">Biết tận cùng thế giới,</p>
+<p class="viet">Không mong cầu đời này,</p>
+<p class="viet">Không mong cầu đời sau.</p>
+<p class="viet">Bộ kinh nầy được Hòa thượng Thích Minh Châu dịch từ tạng Pali sang Việt ngữ năm 1976–1977, và được Viện Phật Học Vạn Hạnh, Sài Gòn, ấn hành năm 1980–1981. Trong chương trình phiên dịch và ấn hành Ðại tạng kinh Việt Nam, bộ kinh được hiệu đính thành 4 tập và tái bản năm 1996, qua số thứ tự 21, 22, 23, và 24.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala.</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tứ diệu đế](/tra-cuu/tu-dieu-de/), [Khổ](/tra-cuu/kho/), [Niết-bàn](/tra-cuu/niet-ban/), [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)

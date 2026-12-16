@@ -133,6 +133,79 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** /api/parallels không ghi kinh tương đương nào cho MA147. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
+<p class="viet">Bấy giờ, Bà-la-môn Sanh Văn, sau giữa trưa thong dong tản bộ đi đến chỗ Phật, chào hỏi xong, ngồi xuống một bên, bạch rằng:</p>
+<p class="viet">“Cù-đàm, tôi có điều muốn hỏi, Ngài nghe cho mới dám trình bày.”</p>
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Bà-la-môn, muốn hỏi gì xin cứ hỏi.”</p>
+<p class="viet">Bà-la-môn Sanh Văn bèn hỏi:</p>
+<p class="viet">“Đệ tử của Sa-môn Cù-đàm, hoặc có người tại gia, hoặc có người xuất gia học đạo, nhưng vì mục đích gì mà bác văn, tụng tập?”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Đệ tử của Ta, hoặc tại gia hay xuất gia học đạo mà bác văn, tụng tập là muốn tự điều phục, muốn tự tịch tịnh, tự tìm cầu cứu cánh tịch diệt. Này Bà-la-môn, đệ tử của Ta tại gia hay xuất gia học đạo vì mục đích này mà bác văn tụng tập.”</p>
+<p class="viet">Bà-la-môn Sanh Văn lại hỏi:</p>
+<p class="viet">“Này Cù-đàm, bác văn tụng tập có sự sai biệt chăng? Bác văn tụng tập có công đức chăng?”</p>
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Bà-la-môn, bác văn tụng tập có sự sai biệt, bác văn tụng tập cũng có công đức.”</p>
+<p class="viet">Bà-la-môn Sanh Văn hỏi:</p>
+<p class="viet">“Cù-đàm, bác văn tụng tập có sự sai biệt gì? Có công đức gì?”</p>
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Bà-la-môn, đa văn Thánh đệ tử ban ngày làm các công nghiệp cốt để mưu cầu lợi ích, nhưng công nghiệp của họ thất bại, không thành. Khi những công nghiệp của họ thất bại không thành, họ không ưu sầu, phiền muộn, khóc than; không vật mình, áo não; cũng không phát cuồng. Này Bà-la-môn, nếu đa văn Thánh đệ tử ban ngày làm các công nghiệp mà những công nghiệp ấy thất bại không thành; dù những công nghiệp ấy đã thất bại không thành, họ vẫn không ưu sầu phiền muộn, khóc than; không vật mình áo não; cũng không phát si phát cuồng, này Bà-la-môn, đó là bác văn tụng tập có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có những gì yêu thương mà bị đổi thay, tán thất, không còn sum họp, cách biệt chia lìa, nhưng vẫn không ưu sầu phiền muộn, khóc than; không vật mình áo não, cũng không phát si phát cuồng. Này Bà-la-môn, nếu đa văn Thánh đệ tử có những gì yêu thương mà bị đổi thay, tán thất, không còn sum họp, cách biệt, chia lìa, nhưng vẫn không ưu sầu, phiền muộn, khóc than; không vật mình áo não, cũng không phát si phát cuồng, này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử biết rằng những tài vật sở hữu này thảy đều vô thường, nên nghĩ đến sự xuất gia học đạo. Này Bà-la-môn, nếu đa văn Thánh đệ tử biết rằng những tài vật sở hữu thảy đều vô thường nên nghĩ đến sự xuất gia học đạo, này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử sau khi biết rằng tài vật sở hữu thảy đều vô thường, bèn cạo bỏ râu tóc, chí tín, lìa bỏ gia đình, sống không gia đình, học đạo. Này Bà-la-môn, nếu đa văn Thánh đệ tử sau khi biết rằng những sở hữu tài vật thảy đều vô thường, bèn cạo bỏ râu tóc, khoác áo ca-sa, chí tín lìa bỏ gia đình sống không gia đình học đạo, này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có thể nhẫn nại đói khát, lạnh nóng, muỗi mòng, chí rận, gió nắng bức bách, tiếng dữ, gậy hèo cũng có thể nhẫn; thân thể gặp các thứ bệnh tật rất đau đớn đến gần như tuyệt mạng và những điều không khả lạc thảy đều có thể nhẫn nại. Này Bà-la-môn, nếu đa văn Thánh đệ tử có thể kham nhẫn đói khát, lạnh nóng, muỗi mòng, chí rận, gió nắng bức bách, tiếng dữ, gậy hèo cũng có thể nhẫn; thân thể gặp các bệnh tật rất đau đớn đến gần như tuyệt mạng và những điều không khả lạc thảy đều có thể nhẫn nại, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử nhẫn nại những điều không hoan lạc. Khi những điều không hoan lạc đã sanh, trong lòng không hề bị vướng bận. Này Bà-la-môn, nếu đa văn Thánh đệ tử nhẫn nại những điều không hoan lạc; những điều không hoan lạc đã sanh, trong tâm không hề bị vướng bận, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử nhẫn nại sự sợ hãi. Khi sự sợ hãi phát sanh, trong tâm không hề bị vướng bận. Này Bà-la-môn, nếu đa văn Thánh đệ tử nhẫn nại sự sợ hãi, khi sự sợ hãi phát sanh, trong tâm không hề vướng bận, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử khi sanh khởi ba niệm ác bất thiện là: niệm dục, niệm nhuế và niệm hại, với ba niệm ác bất thiện này, trong tâm không hề bị dính trước. Này Bà-la-môn, nếu đa văn Thánh đệ tử phát sanh ba niệm ác bất thiện, niệm dục, niệm nhuế và niệm hại, với ba niệm ác bất thiện này mà trong tâm không hề bị dính trước, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử ly dục, ly ác bất thiện pháp, cho đến chứng đắc Tứ thiền, thành tựu an trụ. Này Bà-la-môn, nếu đa văn Thánh đệ tử ly dục, ly ác bất thiện pháp, cho đến chứng đắc Tứ thiền, thành tựu an trụ, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử mà ba kết sử đã đoạn tận, chứng đắc Tu-đà-hoàn, không đọa pháp ác, quyết định đi đến chánh giác, tối đa bảy lần tái sanh; sau khi bảy lần qua lại nhân gian thiên thượng rồi đoạn tận khổ biên. Này Bà-la-môn, nếu đa văn Thánh đệ tử ba kết sử đã đoạn tận, chứng đắc Tu-đà-hoàn, không đọa pháp ác, quyết định đi đến chánh giác, tối đa bảy lần tái sanh; sau khi bảy lần qua lại nhân gian và thiên thượng rồi đoạn tận khổ biên, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử ba kết sử đã đoạn tận, dâm, nộ và si đã mỏng, chứng đắc Nhất lai, chỉ một lần qua lại thiên thượng và nhân gian rồi đạt đến khổ biên. Này Bà-la-môn, nếu đa văn Thánh đệ tử ba kết sử đã đoạn tận, dâm, và nộ si đã mỏng, chứng đắc Nhất lai, chỉ một lần qua lại thiên thượng và nhân gian rồi đạt đến khổ biên, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử năm hạ phần kết đã đoạn tận, sanh vào nơi kia mà Bát-niết-bàn, chứng đắc pháp bất thối, không trở lại thế gian này. Này Bà-la-môn, nếu đa văn Thánh đệ tử năm hạ phần kết đã đoạn tận, sanh vào nơi kia mà Bát-niết-bàn, chứng đắc pháp bất thối, không trở lại thế gian này, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có tịch tịnh giải thoát, ly sắc, chứng vô sắc, với định như thế mà thân tác chứng, thành tựu an trụ, do tuệ quán mà vĩnh viễn đoạn trừ các lậu. Này Bà-la-môn, nếu đa văn Thánh đệ tử có tịch tịnh giải thoát, ly sắc, chứng vô sắc, với định như thế mà thân tác chứng, thành tựu an trụ, do tuệ quán mà vĩnh viễn đoạn trừ các lậu, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, đa văn Thánh đệ tử với các như ý túc là thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, các lậu đã đoạn tận, chứng đắc vô lậu, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại mà tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa’. Này Bà-la-môn, đa văn Thánh đệ tử này với các như ý túc là thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, các lậu đã đoạn tận, chứng đắc vô lậu, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại mà tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa’, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.”</p>
+<p class="viet">Bà-la-môn Sanh Văn lại hỏi:</p>
+<p class="viet">“Bạch Thế Tôn, bác văn tụng tập có sự sai biệt này, có công đức này. Còn có sự sai biệt nào, còn có công đức nào tối thượng, tối diệu, tối thắng nữa chăng?”</p>
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Bà-la-môn, bác văn tụng tập này có sự sai biệt này và với công đức này không còn có sự sai biệt, không còn có công đức nào tối thượng, tối diệu, tối thắng nữa.”</p>
+<p class="viet">Bà-la-môn Sanh Văn bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đã hiểu. Bạch Thiện Thệ, con đã rõ. Bạch Thế Tôn, con nay tự quy y Phật, Pháp và Tỳ-kheo Tăng. Cúi mong Thế Tôn nhận con làm Ưu-bà-tắc, kể từ hôm nay trọn đời quy y cho đến tận mạng.”</p>
+<p class="viet">Phật thuyết như vậy. Bà-la-môn Sanh Văn sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 147</div><div class="kinh-body">
+<p class="han">147. （一四七）聞德經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，生聞梵志中後彷徉，往詣佛所，共  相問訊，却坐一面，白曰：「瞿曇！我欲有所問，  聽乃敢陳。」</p>
+<p class="han">世尊告曰：「梵志！恣汝所問。」 生聞梵  志即便問曰：「沙門瞿曇弟子或有在家，或有  出家學道，以何義故博聞誦習耶？」</p>
+<p class="han">世尊答曰：  「梵志！我弟子或有在家，或出家學道，所以  博聞誦習，欲自調御，欲自息止，自求滅訖。  梵志！我弟子或有在家，或出家學道，以此  義故博聞誦習。」</p>
+<p class="han">生聞梵志復問曰：「瞿曇！博聞  誦習有差別耶？博聞誦習有功德耶？」</p>
+<p class="han">世尊  答曰：「梵志，博聞誦習而有差別，博聞誦習則  有功德。」 生聞梵志復問曰：「瞿曇！博聞誦習  有何差別，有何德耶？」</p>
+<p class="han">世尊答曰：「梵志！多  聞聖弟子晝日作業，欲得其利，彼所作業敗  壞不成，彼所作業敗壞不成已，然不憂慼、  愁煩、啼哭，不椎身懊惱，亦不癡狂。梵志！  若多聞聖弟子晝日作業，欲得其利，彼所作  業敗壞不成，彼所作業敗壞不成已，然不  憂慼、愁煩、啼哭，不椎身懊惱，亦不癡狂  者，梵志！是謂博聞誦習而有差別，有此功  德。</p>
+<p class="han">「復次，梵志！多聞聖弟子所有愛念，異無散  解，不復相應，與別離已，然不憂慼、愁煩、啼  哭，不椎身懊惱，亦不癡狂。梵志！若多聞  聖弟子所有愛念，異無散解，不復相應，與別  離已，然不憂慼、愁煩、啼哭，不椎身懊惱，亦  不癡狂者，梵志！是謂博聞誦習而有差別，  有此功德。</p>
+<p class="han">「復次，梵志！多聞聖弟子知所有財  物皆悉無常，念出家學道。梵志！若多聞聖弟  子知所有財物皆悉無常，念出家學道者，  梵志！是謂博聞誦習而有差別，有此功德。  復次，梵志！多聞聖弟子知所有財物皆悉無  常已，剃除鬚髮，著袈裟衣，至信、捨家、無家、  學道。梵志，若多聞聖弟子知所有財物皆悉  無常已，剃除鬚髮，著袈裟衣，至信、捨家、無  家、學道者，梵志！是謂博聞誦習而有差別，  有此功德。</p>
+<p class="han">「復次，梵志！多聞聖弟子能忍飢渴、  寒熱、蚊虻、蠅蚤，風日所逼、惡聲捶杖亦能忍  之，身遇諸疾，極為苦痛，至命欲絕，諸不  可樂皆能堪耐。梵志！若多聞聖弟子能忍飢  渴、寒熱、蚊虻、蠅蚤，風日所逼、惡聲捶杖亦能  忍之，身遇諸疾，極為苦痛，至命欲絕，諸  不可樂皆能堪耐者，梵志！是謂博聞誦習而  有差別，有此功德。</p>
+<p class="han">「復次，梵志！多聞聖弟子  堪耐不樂，生不樂已，心終不著。梵志！若多  聞聖弟子堪耐不樂，生不樂已，心終不著  者，梵志！是謂博聞誦習而有差別，有此功  德。</p>
+<p class="han">「復次，梵志！多聞聖弟子堪耐恐怖，生恐  怖已，心終不著。梵志！若多聞聖弟子堪耐  恐怖，生恐怖已，心終不著，梵志！是謂博聞  誦習而有差別，有此功德。</p>
+<p class="han">「復次，梵志！多聞  聖弟子若生三惡不善之念，欲念、恚念及害  念，為此三惡不善念已，心終不著。梵志！  若多聞聖弟子若生三惡不善之念，欲念、恚  念及害念，為此三惡不善念已，心終不著  者，梵志！是謂博聞誦習而有差別，有此功  德。</p>
+<p class="han">「復次，梵志！多聞聖弟子離欲、離惡不善之  法，至得第四禪成就遊。梵志！若多聞聖弟子  離欲、離惡不善之法，至得第四禪成就遊  者，梵志！是謂博聞誦習而有差別，有此功  德。</p>
+<p class="han">「復次，梵志！多聞聖弟子三結已盡，得須陀  洹，不墮惡法，定趣正覺，極受七有，天上、人  間七往來已，則得苦邊。梵志！若多聞聖弟子  三結已盡，得須陀洹，不墮惡法，定趣正覺，  極受七有，天上、人間七往來已，則得苦邊  者，梵志！是謂博聞誦習而有差別，有此功  德。</p>
+<p class="han">「復次，梵志！多聞聖弟子三結已盡，婬、怒、  癡薄，得一往來，天上、人間一往來已，則得苦  邊。梵志！若多聞聖弟子三結已盡，婬、怒、癡薄，  得一往來，天上人間一往來已，則得苦邊者，  梵志！是謂博聞誦習而有差別，有此功德。</p>
+<p class="han">「復次，梵志！多聞聖弟子五下分結盡，生彼  間已，便般涅槃，得不退法，不還此世。梵志！  若多聞聖弟子五下分結盡，生彼間已，便般  涅槃，得不退法，不還此世者，梵志！是謂  博聞誦習而有差別，有此功德。</p>
+<p class="han">「復次，梵志！多  聞聖弟子有息解脫，離色得無色如其像  定，身作證成就遊，慧觀斷漏而知漏。梵志！  若多聞聖弟子有息解脫，離色得無色如  其像定，身作證成就遊，慧觀斷漏而知漏者，  梵志！是謂博聞誦習而有差別，有此功德。</p>
+<p class="han">「復次，梵志！多聞聖弟子如意足、天耳、他心智、  宿命智、生死智，諸漏已盡，得無漏，心解脫、  慧解脫，於現法中自知自覺，自作證成就  遊，生已盡，梵行已立，所作已辦，不更受有，  知如真。梵志！若多聞聖弟子如意足、天耳、他  心智、宿命智、生死智，諸漏已盡，得無漏，心  解脫、慧解脫，於現法中自知自覺，自作證  成就遊，生已盡，梵行已立，所作已辦，不更受  有，知如真者，梵志！是謂博聞誦習而有差  別，有此功德。」</p>
+<p class="han">生聞梵志復問世尊：「此博聞  誦習有此差別，有此功德，頗更有差別，更  有功德，最上、最妙、最勝耶？」</p>
+<p class="han">世尊答曰：「梵志！  此博聞誦習有此差別，有此功德，更無差  別，更無功德，最上、最妙、最勝者。」</p>
+<p class="han">生聞梵志白  曰：「世尊！我已知。善逝！我已解。世尊！我今自  歸於佛、法及比丘眾，唯願世尊受我為優  婆塞，從今日始，終身自歸，乃至命盡。」</p>
+<p class="han">佛說  如是。生聞梵志聞佛所說，歡喜奉行。  聞德經第六竟 （一千六百九字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Đa văn](/tra-cuu/da-van/) · [Nhẫn nhục](/tra-cuu/nhan-nhuc/) · [Tứ thiền](/tra-cuu/tu-thien/) · [Kiết sử](/tra-cuu/kiet-su/) · [Nhất lai](/tra-cuu/nhat-lai/)

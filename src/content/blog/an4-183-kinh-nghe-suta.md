@@ -56,6 +56,33 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 - Chưa ghi nhận kinh Hán tương đương đã đăng trên trang.
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
+<p class="viet">Một thời, Thế Tôn trú ở Ràjagaha (Vương Xá) tại Veluvana (Trúc Lâm), chỗ nuôi dưỡng các con sóc. Rồi Bà-la-môn Vassakàra, vị đại thần nước Magadha đi đến Thế Tôn, sau khi đến, nói lên với Thế Tôn những lời chào đón thăm hỏi. Sau khi nói lên với Thế Tôn những lời chào đón thăm hỏi thân hữu, Bà-la-môn Vassakàra, vị đại thần nước Magadha bạch Thế Tôn:</p>
+<p class="viet">—Thưa Tôn giả Gotama, tôi nói như sau, thấy như sau: “Khi người nào nói lên điều mình thấy: “Tôi thấy như vậy”. Do vậy, người ấy không có lỗi gì. Khi người nào nói lên điều mình nghe: “Tôi nghe như vậy”. Do vậy, người ấy không có lỗi gì. Khi người nào nói lên điều mình cảm giác: “Tôi cảm giác như vậy”. Do vậy, người ấy không có lỗi gì. Khi người nào nói lên điều mình thức tri: “Tôi thức tri như vậy”. Do vậy, người ấy không có lỗi gì”.</p>
+<p class="viet">—Này Bà-la-môn, Ta không nói rằng: “Tất cả điều được thấy cần phải nói ra”. Này Bà-la-môn, Ta không nói rằng: “Tất cả điều được thấy không nên nói ra”. Này Bà-la-môn, Ta không nói rằng: “Tất cả điều được nghe nên nói ra”. Này Bà-la-môn, Ta không nói rằng: “Tất cả điều được nghe không nên nói ra”. Này Bà-la-môn, Ta không nói rằng: “Tất cả điều được cảm giác nên nói ra”. Ta không nói rằng: “Tất cả điều được cảm giác không nên nói ra”. Ta không nói rằng: “Tất cả điều được thức tri nên nói ra”. Ta không nói rằng: “Tất cả điều được thức tri không nên nói ra”.</p>
+<p class="viet">Này Bà-la-môn, phàm nói lên điều thấy gì, các pháp bất thiện tăng trưởng, các pháp thiện tổn giảm, Ta nói rằng điều thấy như vậy không nên nói ra. Và này Bà-la-môn, phàm nói lên điều thấy gì, các pháp bất thiện tổn giảm, các pháp thiện tăng trưởng, Ta nói rằng điều thấy như vậy nên nói ra. Này Bà-la-môn, phàm nói ra điều nghe gì … phàm nói ra điều cảm giác gì … phàm nói ra điều thức tri gì … các pháp bất thiện tăng trưởng, các pháp thiện tổn giảm, Ta nói rằng điều thức tri như vậy không nên nói ra. Và này Bà-la-môn, phàm nói ra điều thức tri gì, các pháp bất thiện tổn giảm, các pháp thiện tăng trưởng, Ta nói rằng điều thức tri như vậy nên nói ra.</p>
+<p class="viet">Rồi Bà-la-môn Vassakàra, vị đại thần xứ Magadha, hoan hỷ, tín thọ lời Thế Tôn nói, từ chỗ ngồi đứng dậy rồi ra đi.</p>
+<p class="viet">Bộ kinh nầy được Hòa thượng Thích Minh Châu dịch từ tạng Pali sang Việt ngữ năm 1976–1977, và được Viện Phật Học Vạn Hạnh, Sài Gòn, ấn hành năm 1980–1981. Trong chương trình phiên dịch và ấn hành Ðại tạng kinh Việt Nam, bộ kinh được hiệu đính thành 4 tập và tái bản năm 1996, qua số thứ tự 21, 22, 23, và 24.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Pāli - SuttaCentral (Mahāsaṅgīti), AN 4.183</div><div class="kinh-body">
+<p class="pali">Ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Atha kho vassakāro brāhmaṇo magadhamahāmatto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho vassakāro brāhmaṇo magadhamahāmatto bhagavantaṁ etadavoca:</p>
+<p class="pali">“Ahañhi, bho gotama, evaṁvādī evaṁdiṭṭhi: ‘yo koci diṭṭhaṁ bhāsati— evaṁ me diṭṭhanti, natthi tato doso; yo koci sutaṁ bhāsati— evaṁ me sutanti, natthi tato doso; yo koci mutaṁ bhāsati— evaṁ me mutanti, natthi tato doso; yo koci viññātaṁ bhāsati— evaṁ me viññātanti, natthi tato doso’”ti.</p>
+<p class="pali">“Nāhaṁ, brāhmaṇa, sabbaṁ diṭṭhaṁ bhāsitabbanti vadāmi; na panāhaṁ, brāhmaṇa, sabbaṁ diṭṭhaṁ na bhāsitabbanti vadāmi; nāhaṁ, brāhmaṇa, sabbaṁ sutaṁ bhāsitabbanti vadāmi; na panāhaṁ, brāhmaṇa, sabbaṁ sutaṁ na bhāsitabbanti vadāmi; nāhaṁ, brāhmaṇa, sabbaṁ mutaṁ bhāsitabbanti vadāmi; na panāhaṁ, brāhmaṇa, sabbaṁ mutaṁ na bhāsitabbanti vadāmi; nāhaṁ, brāhmaṇa, sabbaṁ viññātaṁ bhāsitabbanti vadāmi; na panāhaṁ, brāhmaṇa, sabbaṁ viññātaṁ na bhāsitabbanti vadāmi.</p>
+<p class="pali">Yañhi, brāhmaṇa, diṭṭhaṁ bhāsato akusalā dhammā abhivaḍḍhanti, kusalā dhammā parihāyanti, evarūpaṁ diṭṭhaṁ na bhāsitabbanti vadāmi. Yañca khvassa, brāhmaṇa, diṭṭhaṁ abhāsato kusalā dhammā parihāyanti, akusalā dhammā abhivaḍḍhanti, evarūpaṁ diṭṭhaṁ bhāsitabbanti vadāmi.</p>
+<p class="pali">Yañhi, brāhmaṇa, sutaṁ bhāsato akusalā dhammā abhivaḍḍhanti, kusalā dhammā parihāyanti, evarūpaṁ sutaṁ na bhāsitabbanti vadāmi. Yañca khvassa, brāhmaṇa, sutaṁ abhāsato kusalā dhammā parihāyanti, akusalā dhammā abhivaḍḍhanti, evarūpaṁ sutaṁ bhāsitabbanti vadāmi.</p>
+<p class="pali">Yañhi, brāhmaṇa, mutaṁ bhāsato akusalā dhammā abhivaḍḍhanti, kusalā dhammā parihāyanti, evarūpaṁ mutaṁ na bhāsitabbanti vadāmi. Yañca khvassa, brāhmaṇa, mutaṁ abhāsato kusalā dhammā parihāyanti, akusalā dhammā abhivaḍḍhanti, evarūpaṁ mutaṁ bhāsitabbanti vadāmi.</p>
+<p class="pali">Yañhi, brāhmaṇa, viññātaṁ bhāsato akusalā dhammā abhivaḍḍhanti, kusalā dhammā parihāyanti, evarūpaṁ viññātaṁ na bhāsitabbanti vadāmi. Yañca khvassa, brāhmaṇa, viññātaṁ abhāsato kusalā dhammā parihāyanti, akusalā dhammā abhivaḍḍhanti, evarūpaṁ viññātaṁ bhāsitabbanti vadāmī”ti.</p>
+<p class="pali">Atha kho vassakāro brāhmaṇo magadhamahāmatto bhagavato bhāsitaṁ abhinanditvā anumoditvā uṭṭhāyāsanā pakkāmīti. Tatiyaṁ.</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Chánh ngữ](/tra-cuu/chanh-ngu/), [Vassakāra](/tra-cuu/vassakara/), [Lưỡng thiệt](/tra-cuu/luong-thiet/)

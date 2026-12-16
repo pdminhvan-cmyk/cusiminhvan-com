@@ -109,6 +109,83 @@ Bản Hán ghi rõ <span class="han">第四禪</span> <span class="hanviet-inlin
 | Người đến nhà | một Tỳ-kheo | Tôn giả A-nan |
 | Điều cuối Úc-già kể | đoạn năm hạ phần kết | chứng <span class="han">第四禪</span> <span class="hanviet-inline">(đệ tứ thiền)</span> |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời sau khi Phật nhập Niết-bàn không bao lâu, có một số đông Tỳ-kheo Thượng tôn Trưởng lão trú tại Tì-xá-li, ở bên dòng sông Di hầu, tại ngôi lầu cao.</p>
+<p class="viet">Bấy giờ Trưởng giả Úc-già tổ chức đại bố thí như sau: Đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom Tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn. Ông tổ chức đại bố thí như vậy.</p>
+<p class="viet">Trên biển lại còn có một chiếc tàu buồm lớn chở đầy hàng hóa trở về, giá trị đến trăm ngàn, vừa bị chìm mất.</p>
+<p class="viet">Số đông Tỳ-kheo Thượng tôn Trưởng lão nghe Trưởng giả Úc-già tổ chức đại bố thí như sau: Đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn.</p>
+<p class="viet">Các vị ấy nghe rồi bàn luận với nhau rằng:</p>
+<p class="viet">“Này Chư Hiền, vị nào có thể đến nói với với Trưởng giả Úc-già rằng: Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết?”</p>
+<p class="viet">Rồi các vị ấy nghĩ như vầy: “Tôn giả A-nan là thị giả của Phật, nhận được sự chỉ giáo của Đức Thế Tôn; được Phật và các vị đồng phạm hạnh có trí khen ngợi. Tôn giả A-nan có thể đến nói với Trưởng giả Úc-già rằng: ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết’.”</p>
+<p class="viet">“—Này Chư Hiền, chúng ta nên cùng nhau đến Tôn giả A-nan trình bày sự việc như thế.” Bấy giờ số đông Tỳ-kheo Thượng tôn Trưởng lão đi đến chỗ Tôn giả A-nan, cùng nhau chào hỏi, rồi ngồi sang một bên thưa rằng:</p>
+<p class="viet">“Thưa Hiền giả A-nan, ngài có biết không? Trưởng giả Úc-già tổ chức đại bố thí như sau: đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom Tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn. Ông tổ chức đại bố thí như vậy. Trên biển lại còn có một chiếc tàu buồm lớn chở đầy hàng hóa trở về, giá trị đến trăm ngàn, vừa bị chìm mất. Chúng tôi cùng bàn luận với nhau như thế này: vị nào có thể đến nói với với Trưởng giả Úc-già rằng ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết’? Lại nghĩ như vầy: Tôn giả A-nan là thị giả của Phật, nhận được sự chỉ giáo của Đức Thế Tôn; được Phật và các vị đồng phạm hạnh có trí khen ngợi. Tôn giả A-nan có thể đến nói với Trưởng giả Úc-già rằng ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết’. Này Hiền giả A-nan, ngài có thể đến bảo với Trưởng giả Úc-già rằng ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết Trưởng giả’.”</p>
+<p class="viet">Tôn giả A-nan thưa với các Tỳ-kheo thượng tôn trưởng lão rằng:</p>
+<p class="viet">“Thưa các Tôn giả, Trưởng giả Úc-già tính tình nghiêm nghị; nếu tôi tự tiện nói thì biết đâu làm Trưởng giả không vui. Thưa các ngài, tôi đại diện cho ai để nói đây?”</p>
+<p class="viet">Các Tỳ-kheo thượng tôn trưởng lão trả lời rằng:</p>
+<p class="viet">“Hiền giả nên xưng là chúng Tỳ-kheo bảo như vậy. Sau khi ngài xưng là chúng Tỳ-kheo bảo vậy, ông ấy sẽ không còn nói gì nữa.”</p>
+<p class="viet">Tôn giả A-nan liền im lặng nhận lời các vị Tỳ-kheo thượng tôn trưởng lão. Bấy giờ các Tỳ-kheo thượng tôn trưởng lão biết Tôn giả A-nan im lặng nhận lời rồi, liền từ chỗ ngồi đứng dậy đi quanh Tôn giả A-nan rồi ai về chỗ ấy. Sau khi đêm qua vào lúc hừng sáng, Tôn giả A-nan khoác y, cầm bát đi đến nhà Trưởng giả Úc-già. Trưởng giả Úc-già thấy Tôn giả A-nan từ xa đi lại, liền từ chỗ ngồi đứng dậy, trịch vai sửa áo chắp tay hướng về Tôn giả A-nan thưa rằng:</p>
+<p class="viet">“Kính chào Tôn giả A-nan, Tôn giả từ lâu không đến đây. Mời ngồi lên giường này.”</p>
+<p class="viet">Tôn giả A-nan liền ngồi lên giường ấy. Trưởng giả Úc-già đảnh lễ dưới chân Tôn giả A-nan, rồi ngồi sang một bên. Tôn giả A-nan bảo rằng:</p>
+<p class="viet">“Trưởng giả có biết không? Trưởng giả đã tổ chức đại bố thí như sau: đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn. Trưởng giả tổ chức đại bố thí như vậy. Trên biển lại còn có một chiếc tàu buồm lớn chở đầy hàng hóa trở về, giá trị đến trăm ngàn, vừa bị chìm mất. Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết.”</p>
+<p class="viet">Trưởng giả thưa rằng:</p>
+<p class="viet">“Bạch Tôn giả A-nan, đây là lời nói của ai vậy?”</p>
+<p class="viet">Tôn giả A-nan đáp rằng:</p>
+<p class="viet">“Này Trưởng giả, tôi truyền lại lời của Chúng Tỳ-kheo.”</p>
+<p class="viet">Trưởng giả thưa rằng:</p>
+<p class="viet">“Nếu Tôn giả A-nan truyền lại lời của chúng Tỳ-kheo, thì không có gì phải luận. Còn nếu tự mình nói như vậy thì có thể làm cho con rất không được vừa lòng. Bạch Tôn giả A-nan, nếu con có thí xả như thế, có huệ thí như thế, dù tất cả tài vật đều khô cạn, cũng chỉ làm cho con mãn nguyện thôi. Giống như ý nguyện của Chuyển luân vương vậy.”</p>
+<p class="viet">Tôn giả A-nan hỏi rằng:</p>
+<p class="viet">“Này Trưởng giả, thế nào là ý nguyện của Chuyển luân vương?”</p>
+<p class="viet">Trưởng giả đáp:</p>
+<p class="viet">“Bạch Tôn giả A-nan, người nghèo trong thôn nghĩ như vầy: ‘Mong sao ta trở nên giàu nhất trong thôn’. Đó là ý nguyện của người ấy. Người giàu trong thôn nghĩ như vầy: ‘Mong sao ta trở nên giàu nhất trong ấp’. Đó là ý nguyện của người đó. Người giàu trong ấp suy nghĩ như vầy: ‘Mong sao ta giàu nhất trong thành’. Đó là ý nguyện của người ấy. Người giàu trong thành nghĩ như vầy: ‘Mong sao ta làm được chức tông chánh trong thành’. Đó là ý nguyện của người ấy. Vị tông chánh trong thành nghĩ như vầy: ‘Mong sao ta làm được quan quốc tướng. Đó là ý nguyện của người ấy. Quan quốc tướng suy nghĩ như vầy: ‘Mong sao ta làm được vị tiểu vương’. Đó là ý nguyện của người ấy. Vị tiểu vương suy nghĩ như vầy: ‘Mong sao ta làm được Chuyển luân vương’. Đó là ý nguyện của người ấy. Vị Chuyển luân vương suy nghĩ như vầy: ‘Mong sao ta làm được điều mà một thiện nam tử có thể làm, cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo để thành tựu phạm hạnh vô thượng, tự tri, tự giác, tự tác chứng, thành tựu và an trụ, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’. Đó là ý nguyện Chuyển luân vương.</p>
+<p class="viet">“Bạch Tôn giả A-nan, nếu con có thí xả như thế, có huệ thí như thế, dù cho tất cả tài vật đều khô cạn, cũng chỉ làm cho con mãn nguyện thôi, như thế là ý nguyện của vị Chuyển luân vương. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả A-nan, khi con đến chúng viên, nếu trước hết mà gặp một vị Tỳ-kheo nào, con liền đảnh lễ. Nếu vị Tỳ-kheo ấy kinh hành, thì con cũng kinh hành. Nếu vị ấy ngồi, con cũng ngồi theo một bên, ngồi rồi nghe pháp. Vị Tôn giả ấy thuyết pháp cho con nghe; con cũng thuyết pháp cho vị Tôn giả ấy nghe. Vị Tôn giả ấy vấn sự con, con cũng vấn sự vị Tôn giả ấy. Vị Tôn giả ấy trả lời câu hỏi của con, con cũng trả lời vị Tôn giả ấy. Con nhớ chưa từng có lần nào con khinh mạn các vị Tỳ-kheo Thượng tôn Trưởng lão, trung hay hạ. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả A-nan, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả A-nan, khi con ở giữa chúng Tỳ-kheo, hành sự bố thí, bấy giờ có Chư Thiên trụ giữa hư không bảo con rằng: ‘Này Trưởng giả, đây là vị A-la-hán, đây là vị Hướng A-la-hán, đây là vị A-na-hàm, đây là vị Hướng A-na-hàm, đây là vị Tư-đà-hàm, đây là vị Hướng Tư-đà-hàm, đây là vị Tu-đà-hoàn, đây là vị Hướng Tu-đà-hoàn. Vị này tinh tấn, vị này không tinh tấn’. Bạch Tôn giả, khi con cúng thí cho đại chúng Tỳ-kheo, con nhớ chưa từng có ý phân biệt. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả A-nan, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con hành sự bố thí ở trong chúng Tỳ-kheo, có Chư Thiên trên hư không bảo con rằng: ‘Này Trưởng giả, có Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng’. Bạch Tôn giả, con không do vi trời kia mà có tín, không do vị trời kia mà dục lạc, không nghe theo vị kia, nhưng con tự có tịnh trí để biết Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả A-nan, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả A-nan, con ly dục, ly ác bất thiện pháp, v.v..., cho đến, thành tựu và an trụ. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu ông có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">Rồi thì, Trưởng giả Úc-già liền thưa với Tôn giả A-nan rằng:</p>
+<p class="viet">“Tôn giả A-nan, mời ở lại đây thọ thực.”</p>
+<p class="viet">Tôn giả A-nan im lặng nhận lời mời của Trưởng giả Úc-già. Sau khi biết Tôn giả A-nan đã im lặng nhận lời, Trưởng giả Úc-già liền từ chỗ ngồi đứng dậy, tự mình múc nước rửa tay, rồi đem tất cả rất nhiều món ăn cứng và mềm rất mỹ diệu tinh khiết, ngon lành, tự tay hầu sớt, để cho Tôn giả ăn được no đủ. Ăn xong, dọn cất đồ đạc và dùng nước rồi, lấy một giường nhỏ ngồi riêng để nghe pháp.</p>
+<p class="viet">Tôn giả A-nan thuyết pháp cho Trưởng giả, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiẹân thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, Tôn giả liền từ chỗ ngồi đứng dậy mà đi.</p>
+<p class="viet">Tôn giả A-nan thuyết pháp như vậy. Trưởng giả Úc-già sau khi nghe Tôn giả A-nan thuyết pháp, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 39</div><div class="kinh-body">
+<p class="han">39. （三九）郁伽長者經  我聞如是： 一時，佛般涅槃後不久，眾多上尊  長老比丘遊鞞舍離，在獼猴水邊高樓臺  觀。</p>
+<p class="han">爾時，郁伽長者施設如是大施，謂與遠  來客食，與行人、病人、瞻病者食，常設粥食，  常設飯食，供給守僧園人，常請二十眾食，  五日都請比丘眾食，施設如是大施；復於  海中有一舶船，載滿貨還，價直百千，一時  沒失。眾多上尊長老比丘聞郁伽長者施設  如是大施，謂與遠來客食，與行人、病人、瞻  病者食，常設粥食，常設飯食，供給守僧園  人，常請二十眾食，五日都請比丘眾食，聞  已共作是議：「諸賢！誰能往語郁伽長者：『長者  可止！勿復布施。長者後自當知。』彼作是  念：『尊者阿難是佛侍者，受世尊教，佛所稱  譽及諸智梵行人，尊者阿難欲往語郁伽  長者：「長者可止！勿復布施，長者後自當知。」』  諸賢！我等共往詣尊者阿難所，說如此事。」</p>
+<p class="han">於是，眾多上尊長老比丘往詣尊者阿難所，  共相問訊，却坐一面，語曰：「賢者阿難知不？郁  伽長者施設如是大施，謂與遠來客食，與  行人、病人、瞻病者食，常設粥食，常設飯食，  供給守僧園人，常請二十眾食，五日都請  比丘眾食，施設如是大施；復於海中有一  舶船，載滿貨還，價直百千，一時沒失。我等共  作是議，誰能往語郁伽長者而作是語：『長  者可止！勿復布施，長者後自當知。』復作是  念：『尊者阿難是佛侍者，受世尊教，佛所稱  譽及諸智梵行人，尊者阿難能往語郁伽長  者：「長者可止！勿復布施，長者後自當知。」』賢  者阿難可往詣郁伽長者而語彼曰：『長者  可止！勿復布施，長者後自當知。』」</p>
+<p class="han">尊者阿難  白諸長老上尊比丘曰：「諸尊！郁伽長者其性  嚴整，若我自為語者，儻能致大不喜。諸尊！  我為誰語？」</p>
+<p class="han">諸長老上尊比丘答曰：「賢者！稱  比丘眾語，稱比丘眾語已，彼無所言。」尊者  阿難便默然受諸長老上尊比丘命。於是，諸  長老上尊比丘知尊者阿難默然許已，即從  坐起，繞尊者阿難，各自還去。</p>
+<p class="han">尊者阿難過  夜平旦，著衣持鉢，往詣郁伽長者家。郁伽  長者遙見尊者阿難來，即從坐起，偏袒著  衣，叉手向尊者阿難，白曰：「善來！尊者阿難！  尊者阿難久不來此，願坐此床。」尊者阿難即  坐其床，郁伽長者禮尊者阿難足，却坐一  面。</p>
+<p class="han">尊者阿難告曰：「長者知不？長者施設如是  大施，與遠來客食，與行人、病人、瞻病者食，  常設粥食，常設飯食，供給守僧園人，常請  二十眾食，五日都請比丘眾食，施設如是  大施；復於海中有一舶船，載滿貨還，價直  百千，一時沒失。長者可止！勿復布施，長者  後自當知。」</p>
+<p class="han">長者白曰：「尊者阿難！為是誰語？」  尊者阿難答曰：「長者！我宣比丘眾語。」</p>
+<p class="han">長者白  曰：「若尊者阿難宣比丘眾語者，無所復論，  若自語者，或能致大不喜。尊者阿難！若我如  是捨與，如是惠施，一切財物皆悉竭盡，但使  我願滿，如轉輪王願。」</p>
+<p class="han">尊者阿難問曰：「長者云  何轉輪王願？」 長者答曰：「尊者阿難！村中貧人  作是念：『令我於村中最富！』即是彼願。村中  富人作是念：『令我於邑中最富！』即是彼願。  邑中富人作是念：『令我於城中最富！』即是  彼願。城中富人作是念：『令我於城中作宗  正！』即是彼願。城中宗正作是念：『令我作國  相！』即是彼願。國相作是念：『令我作小王！』即  是彼願。小王作是念：『令我作轉輪王！』即是  彼願。轉輪王作是念：『令我如族姓子所為，  剃除鬚髮，著袈裟衣，至信、捨家、無家、學道  者，謂無上梵行訖，令我於現法中自知自覺，  自作證成就遊，生已盡，梵行已立，所作已 辦 ，  不更受有，知如真。』即是彼願。尊者阿難！若  我如是捨與，如是惠施，一切財物皆悉竭盡，但  使我願滿，如轉輪王願。尊者阿難！我有是  法。」</p>
+<p class="han">尊者阿難歎曰：「長者！若有是法，甚奇！甚  持！」 「復次，尊者阿難！我不但有是法。尊者阿  難！我詣僧園時，若初見一比丘，便為作禮，  若彼比丘經行者，我亦隨經行，若彼坐者，我  亦於一面坐，坐已聽法，彼尊為我說法，我亦  為彼尊說法，彼尊 問 我事，我亦問彼尊事，  彼尊答我事，我亦答彼尊事。尊者阿難！我  未曾憶輕慢上中下長老上尊比丘。尊者阿  難！我有是法。」</p>
+<p class="han">尊者阿難歎曰：「長者！若有是  法，甚奇，甚持。」 「復次，尊者阿難！我不但有是  法。尊者阿難！我在比丘眾行布施時，天住  虛空而告我曰：『長者！此是阿羅訶，此是向阿  羅訶，此是阿那含，此是向阿那含，此是斯陀  含，此是向斯陀含，此是須陀洹，此是向須陀  洹，此是精進，此不精進。』尊者阿難！我施比  丘眾時未曾憶有分別意。尊者阿難！我有  是法。」</p>
+<p class="han">尊者阿難歎曰：「長者！若有是法，甚 奇 ！  甚特！」 「復次，尊者阿難！我不但有是法。尊者  阿難！我在比丘眾行布施時，天住虛空  而告我曰：『長者！有如來、無所著、等正覺、世尊  善說法，如來聖眾善趣向。』我不從彼天信，  不從彼欲樂，不從彼所聞，但我自有淨智，  知有如來、無所著、等正覺、世尊善說法，如來  聖眾善趣向。尊者阿難！我有是法。」</p>
+<p class="han">尊者阿難  歎曰：「長者！若有是法，甚奇！甚特！」 「復次，尊者  阿難！我不但有是法，尊者阿難！我離欲、離  惡不善之法，至得第四禪成就遊。尊者阿  難！我有是法。」</p>
+<p class="han">尊者阿難歎曰：「長者！若有是  法，甚奇！甚特！」 於是，郁伽長者白曰：「尊者阿  難！願在此食。」</p>
+<p class="han">尊者阿難為郁伽長者故，默  然受請。郁伽長者知尊者阿難默然受已，  即從坐起，自行澡水，以極淨美種種豐饒食  噉含消，自手斟酌，令得飽滿，食訖收器，行  澡水已，取一小床，別坐聽法。尊者阿難為  彼說法，勸發渴仰，成就歡喜，無量方便為彼  說法，勸發渴仰，成就歡喜已，從坐起去。</p>
+<p class="han">尊者  阿難所說如是。郁伽長者聞尊者阿難所說，  歡喜奉行。 郁伽長者經第八竟 （一千七百四十八字）</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả A-nan](/tra-cuu/ananda/)

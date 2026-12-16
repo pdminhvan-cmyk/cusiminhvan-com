@@ -96,6 +96,26 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 | Bậc đầu | tàm quý | *hirottappa* (1.1) |
 | Các lớp cây | vỏ ngoài, vỏ trong, thân, cán, lõi, đốt, cành, lá, hoa, quả | *papaṭikā*, *taco*, *pheggu*, *sāra* (1.8) |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Tôn giả Xá-lợi-phất nói với các Tỳ-kheo rằng:</p>
+<p class="viet">“Này các Hiền giả, nếu Tỳ-kheo nào không tàm không quý thì làm tổn hại ái và kỉnh. Không có ái kỉnh thì làm hại tín. Không có tín thì làm tổn hại chánh tư duy. Không có chánh tư duy thì làm tổn hại chánh niệm, chánh trí. Không có chánh niệm, chánh trí thì làm tổn hại thủ hộ các căn, thủ hộ giới, không hối hận, hân hoan, hỷ, an chỉ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Không thoát thì làm tổn hại Niết-bàn.</p>
+<p class="viet">“Này Chư Hiền, cũng như cây nào mà lớp vỏ ngoài tổn hại thì lớp vỏ trong cũng hư. Vỏ trong hư, nên thân, lõi, nhánh, cành, hoa, lá chắc chắn thảy đều tàn rụi.</p>
+<p class="viet">“Chư Hiền nên biết, Tỳ-kheo cũng như vậy. Nếu không tàm không quý thì làm tổn hại ái và kỉnh. Không có ái kỉnh thì làm hại tín. Không có tín thì làm tổn hại chánh tư duy. Không có chánh tư duy thì làm tổn hại chánh niệm, chánh trí. Không có chánh niệm, chánh trí thì làm tổn hại thủ hộ các căn, thủ hộ giới, không hối hận, hân hoan, hỷ, an chỉ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Không thoát thì làm tổn hại Niết-bàn.</p>
+<p class="viet">“Này Chư Hiền, Tỳ-kheo biết tàm biết quý thì thường có ái và kỉnh. Có ái và kỉnh thì thường có tín. Có tín thì thường có chánh tư duy. Có chánh tư duy thì có chánh niệm, chánh trí. Có chánh niệm, chánh trí thì thường thủ hộ giữ các căn, thủ hộ giới, không hối hận, hân hoan, hỷ, an chỉ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Nếu đã giải thoát liền được Niết-bàn.</p>
+<p class="viet">“Này Chư Hiền, giống như cây nào mà vỏ ngoài không bị hư tổn thì vỏ trong không bị hư hại. Vỏ trong không hư, nên thân, lõi, cành, nhánh, hoa, lá chắc chắn thảy đều thành tựu.</p>
+<p class="viet">“Chư Hiền nên biết, Tỳ-kheo cũng như vậy. Nên biết tàm biết quý thì thường có ái và kỉnh. Có ái kỉnh thì thường có tín. Có tín thì thường có chánh tư duy. Có chánh tư duy thì thường có chánh niệm, chánh trí. Có chánh niệm, chánh trí thì thường thủ hộ các căn, thủ hộ giới, không hối hận, hân hoan, hỷ, an chỉ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Nếu đã giải thoát liền đắc Niết-bàn.</p>
+<p class="viet">Tôn giả Xá-lợi-phất thuyết như vậy. Các Tỳ-kheo sau khi nghe Tôn giả Xá-lợi-phất thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) · [Đức Phật](/tra-cuu/duc-phat/)

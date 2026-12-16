@@ -132,6 +132,84 @@ Rồi Xá-lợi-phất nói tiếp các ví dụ, mỗi ví dụ khép bằng c�
 | Cây chổi | có | không có |
 | Kết | nhận sám hối, chớ để đầu vỡ bảy mảnh | *sattadhā muddhā phalatī* (14.2) |
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ trong rừng Thắng Lâm Lâm Lâm vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Thế Tôn cùng với đại chúng Tỳ-kheo an cư mùa mưa tại nước Xá-vệ. Tôn giả Xá-lợi-phất cũng an cư mùa mưa tại nước Xá-vệ. Lúc ấy Tôn giả Xá-lợi-phất an cư mùa mưa tại nước Xá-vệ xong, đã trải qua ba tháng, sau khi vá sửa các y rồi, liền xếp y ôm bát đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật, lui qua một bên rồi thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con an cư mùa mưa ở nước Xá-vệ vừa xong. Bạch Thế Tôn, bây giờ con muốn trú trong nhân gian”.</p>
+<p class="viet">Đức Phật nói rằng:</p>
+<p class="viet">“Này Xá-lợi-phất, ngươi hãy đi đến nơi nào theo ý muốn. Những người nào chưa được hóa độ hãy khiến cho được hóa độ. Những người nào chưa được giải thoát hãy khiến cho họ được giải thoát. Những người nào chưa chứng Niết-bàn hãy cho chứng đắc Niết-bàn. Này Xá-lợi-phất, ngươi hãy đi đến nơi nào theo ý muốn”.</p>
+<p class="viet">Rồi thì, Tôn giả Xá-lợi-phất sau khi nghe những lời Phật nói, ghi nhớ kỹ, liền từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ dưới chân Phật, đi quanh ba vòng, rồi lui ra, trở về phòng riêng, dọn dẹp giường ghế, xếp y, ôm bát, ra đi trú trong nhân gian.</p>
+<p class="viet">Sau khi Tôn giả Xá-lợi-phất ra đi chẳng bao lâu, có một đồng phạm hạnh ở trước Đức Phật phạm vào pháp tương vi, vị ấy bạch Thế Tôn:</p>
+<p class="viet">“Hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con rồi đi trú trong nhân gian”.</p>
+<p class="viet">Đức Thế Tôn nghe rồi, bảo một vị Tỳ-kheo rằng:</p>
+<p class="viet">‘Ngươi hãy tìm đến chỗ Xá-lợi-phất, bảo với Xá-lợi-phất rằng: ‘Đức Thế Tôn gọi thầy rằng, sau khi thầy đi không bao lâu có một đồng phạm hạnh ở trước Ta phạm pháp tương vi, nói thế này: Bạch Thế Tôn, hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con, rồi đi trú trong nhân gian.’”</p>
+<p class="viet">Thế Tôn nghe xong, liền bảo một Tỳ-kheo:</p>
+<p class="viet">“Ngươi hãy đi đến Xá-lợi-phất nói rằng Thế Tôn cho gọi Thầy.”</p>
+<p class="viet">Vị Tỳ-kheo kia vâng lời Đức Phật dậy, rời chỗ ngồi đứùng dậy, đảnh lễ Đức Phật rồi ra đi. Bấy giờ Tôn giả A-nan đứng sau Đức Thế Tôn, đang cầm quạt hầu Đức Phật.</p>
+<p class="viet">Sau khi vị Tỳ-kheo kia đi chẳng bao lâu, Tôn giả A-nan liền cầm chìa khóa cửa, đi đến khắp các phòng, gặp các vị Tỳ-kheo nào cũng nói như thế này:</p>
+<p class="viet">“Lành thay, Chư Tôn, hãy kíp đến giảng đường. Vì hôm nay Tôn giả Xá-lợi-phất sẽ đứng trước Đức Phật mà rống tiếng sư tử. Những gì mà Tôn giả Xá-lợi-phất nói ra đều sâu xa, tịch tĩnh ở trong tịch tĩnh, vi diệu ở trong vi diệu. Những lời như vậy sau khi các vị và tôi nghe được rồi, nên khéo tụng tập, nên khéo ghi nhớ”.</p>
+<p class="viet">Các Tỳ-kheo nghe Tôn giả A-nan nói như vậy, tất cả đều đến giảng đường.</p>
+<p class="viet">Bấy giờ vị Tỳ-kheo kia đến chỗ Tôn giả Xá-lợi-phất thưa rằng:</p>
+<p class="viet">“Đức Thế Tôn gọi Thầy, bảo rằng, sau khi Thầy đi không bao lâu có một đồng phạm hạnh ở trước Đức Thế Tôn, phạm pháp tương vi, nói thế này: ‘Bạch Thế Tôn, hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con, rồi đi trú trong nhân gian.’”</p>
+<p class="viet">Tôn giả Xá-lợi-phất sau khi nghe như vậy, liền rời chỗ ngồi đứng dậy, đi đến chỗ Đức Phật, cúi đầu đảnh lễ rồi lui sang mọât bên. Đức Phật liền bảo rằng:</p>
+<p class="viet">“Này Xá-lợi-phất, sau khi ngươi đi không bao lâu, có một đồng phạm hạnh ở trước Ta, phạm pháp tương vi, nói thế này: ‘Bạch Thế Tôn hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con, rồi đi trú trong nhân gian.’ Này Xá-lợi-phất, có thật sau khi khinh mạn một đồng phạm hạnh rồi ngươi đi trú trong nhân gian chăng?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nếu người nào không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, vì sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, như một con trâu gãy sừng, rất nhường nhịn, hiền lành, dễ sai khiến, dễ chế ngự. Nó từ thôn này đi đến thôn khác, từ xóm này đi đến xóm khác; những nơi nó đi qua, không có gì bị xâm phạm. Bạch Thế Tôn, con cũng vậy. Tâm con như con trâu gãy sừng, không kết, không oán, không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, như con của một người Chiên-đà-la bị chặt hai tay, tâm ý rất thấp hèn. Nó từ thôn này đi đến thôn khác, từ xóm này đi đến xóm khác, những nơi nó đi ngang qua không có gì bị xâm phạm. Bạch Thế Tôn con cũng như thế. Tâm con như con của mọât người Chiên-đà-la bị chặt hai tay, không kết, không oán, không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như mặt đất dung nạp tất cả đồ sạch, đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Đất không phải vì thế mà khởi sự thương ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như mặt đất kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như dòng nước rửa sạch tất cả các đồ sạch, đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Nước ấy không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như nước kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như ngọn lửa đốt cháy tất cả các đồ sạch, đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Lửa không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như lửa kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như ngọn gió thổi bay đi đồ sạch đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Gió cũng không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như gió kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như cây chổi quét sạch đồ bẩn, đồ sạch, đại tiện, tiểu tiện, nước mũi, nước miếng. Chổi vẫn không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như cây chổi kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như cái giẻ lau, chùi lau tất cả các đồ bẩn đồ sạch, đại tiện tiểu tiện, nước mũi nước miếng, cái giẻ lau cũng không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như cái gỉ lau kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như cái bình đựng dầu mỡ nứt nẻ nhiều chỗ. Người ta đựng đầy mỡ rồi để nó dưới ánh mặt trời. Nó chảy rỉ khắp, thắm ướt tất cả. Nếu người có mắt đứng bất cứ nơi nào, sẽ thấy bình mỡ ấy, nứt nẻ nhiều chỗ, đựng đầy mỡ rồi được để dưới ánh mặt trời, chảy rỉ khắp, thắm ướt tất cả. Bạch Thế Tôn, con cũng như thế. Con thường quán sát thân này có chín lỗ, đồ bất tịnh chảy rỉ khắp, thấm ướt khắp. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như một người ưa thích tuổi thiếu niên của mình, tắm gội sạch sẽ, xông thân thể bằng hương thoa, mặc áo trắng, đeo vòng ngọc để trang sức; cạo râu, sửa tóc, đầu đội tràng hoa. Bấy giờ nếu đem ba xác chết mà quấn quanh nơi cổ họng; xác rắn chết, xác người chết, xác chó chết, máu ứ bầm xanh, sình trướng to lên, rất thối tha, rửa nát, nước nhớp chảy tràn. Người ấy sẽ ôm lòng hổ thẹn, rất ghét đồ bẩn uế đó. Bạch Thế Tôn, con cũng như thế; con luôn luôn quán sát những chỗ thối tha không sạch sẽ trong thân này, trong tâm hằng hổ thẹn, rất ghét vật cấu uế đó. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?”</p>
+<p class="viet">Lúc bấy giờ vị Tỳ-kheo kia liền từ chỗ ngồi đứng dậy, cúi đầu lễ sát chân Phật bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con xin sám hối. Bạch Thiện Thệ, con xin sám hối. Con như ngu, như si, như người bất định, như người bất thiện. Vì sao thế? Vì con đã đem lời dối trá để vu khống Tỳ-kheo Xá-lợi-phất, là đồng phạm hạnh thanh tịnh. Bạch Thế Tôn, con nay xin sám hối tội lỗi, cúi mong Thế Tôn chấp nhận cho. Sau khi con đã phát lồ rồi, sẽ không còn tạo tội nữa”.</p>
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“Quả thật vậy, này Tỳ-kheo! Ngươi thật như ngu, như si, như người bất định, như người bất thiện. Vì sao thế? Vì ngươi đã đem lời dối trá hoàn toàn không chân thật để vu khống Tỳ-kheo Xá-lợi-phất phạm hạnh thanh tịnh. Ngươi có thể sám hối tội lỗi, đã phát lồ rồi sau này sẽ không còn tạo tội nữa. Nếu có người nào sám hối tội lỗi đã phát lồ rồi, sau này không còn tạo tội nữa, như thế sẽ được trưởng thành trong Thánh pháp luật mà chẳng bị suy giảm”.</p>
+<p class="viet">Thế rồi Đức Thế Tôn bảo Tôn giả Xá-lợi-phất rằng:</p>
+<p class="viet">“Ngươi nên sẵn sàng nhận sự sám hối tội lỗi của người ngu si kia, chớ để Tỳ-kheo ấy lập tức ở trước ngươi mà đầu bị vỡ thành bảy mảnh”.</p>
+<p class="viet">Tôn giả Xá-lợi-phất vì thương xót Tỳ-kheo kia nên liền nhận sự sám hối tội lỗi.</p>
+<p class="viet">Đức Phật thuyết như vậy. Tôn giả Xá-lợi-phất và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 24</div><div class="kinh-body">
+<p class="han">24. “” ā（二四）師子吼經  我聞如是： 一時，佛遊舍衛國，在勝林給孤  獨園。</p>
+<p class="han">爾時，世尊與大比丘眾俱，於舍衛國  而受夏坐，尊者舍梨子亦遊舍衛國而受  夏坐。於是，尊者舍梨子舍衛國受夏坐訖，  過三月已，補治衣竟，攝衣持鉢，往詣佛  所，稽首禮足，却坐一面，白曰：「世尊！我於舍  衛國受夏坐訖。世尊！我欲遊行人間。」</p>
+<p class="han">世  尊告曰：「舍梨子！汝去，隨所欲，諸未度者當  令得度，諸未脫者當令得脫，諸未般涅槃  者令得般涅槃。舍梨子！汝去，隨所欲。」</p>
+<p class="han">於是，  尊者舍梨子聞佛所說，善受善持，即從坐  起，稽首佛足，繞三匝而去，還至己房，收舉  床座，攝衣持鉢，即便出去遊行人間。</p>
+<p class="han">尊者  舍梨子去後不久，有一梵行在於佛前犯  相違法，白世尊曰：「今日尊者舍梨子輕慢  我已，遊行人間。」</p>
+<p class="han">世尊聞已，告一比丘：「汝往  舍梨子所，語舍梨子：『世尊呼汝。汝去不久，  有一梵行在於我前犯相違法，而作是語：  「世尊！今日尊者舍梨子輕慢我已，遊行人  間。」』」</p>
+<p class="han">一比丘受教已，即從坐起，禮佛而去。於  是，尊者阿難住世尊後執拂侍佛。</p>
+<p class="han">一比丘  去後不久，尊者阿難即持戶鑰，遍至諸房，  見諸比丘便作是語：「善哉！諸尊！速詣講堂，  今尊者舍梨子當在佛前而師子吼，若尊  者舍梨子所說甚深，息中之息，妙中之妙，  如是說者，諸尊及我得聞此已，當善誦習，  當善受持。」彼時，諸比丘聞尊者阿難語已，  悉詣講堂。</p>
+<p class="han">爾時，一比丘往詣尊者舍梨子所，  白曰：「世尊呼汝。汝去不久，有一梵行在於  我前犯相違法，而作是語：『世尊！今日尊者  舍梨子輕慢我已，遊行人間。』」</p>
+<p class="han">於是，尊者舍  梨子聞已，即從坐起，便還詣佛，稽首禮足，  却坐一面。佛便告曰：「舍梨子！汝去不久，有  一梵行在於我前犯相違法，而作是語：『世  尊！今日尊者舍梨子輕慢我已，遊行人間。』  舍梨子！汝實輕慢一梵行已而遊人間耶？」</p>
+<p class="han">尊者舍梨子白曰：「世尊！若無身身念者，  彼便輕慢於一梵行而遊人間。世尊！我善  有身身念，我當云何輕慢一梵行而遊人  間？世尊！猶截角牛，至忍溫良，善調善御，  從村至村，從巷至巷，所遊行處，無所侵  犯。世尊！我亦如是，心如截角牛，無結  無怨，無恚無諍，極廣甚大，無量善修，遍  滿一切世間成就遊。世尊！若無身身念  者，彼便輕慢於一梵行而遊人間。世尊！我  善有身身念，我當云何輕慢一梵行而遊  人間？</p>
+<p class="han">「世尊！猶旃陀羅子而截兩手，其意至  下，從村至村，從邑至邑，所遊行處，無所  侵犯。世尊！我亦如是，心如截手旃陀羅  子，無結無怨，無恚無諍，極廣甚大，無量  善修，遍滿一切世間成就遊。世尊！若無  身身念者，彼便輕慢於一梵行而遊人間。  世尊！我善有身身念，我當云何輕慢一  梵行而遊人間？</p>
+<p class="han">「世尊！猶若如地，淨與不  淨，大便、小便、涕、唾悉受，地不以此而有  憎愛，不羞不慙，亦不愧恥。世尊！我亦如是，  心如彼地，無結無怨，無恚無諍，極廣甚大，  無量善修，遍滿一切世間成就遊。世尊！若  無身身念者，彼便輕慢於一梵行而遊人  間。世尊！我善有身身念，我當云何輕慢一  梵行而遊人間？</p>
+<p class="han">「世尊！猶若如水，淨與不淨，  大便、小便、涕、唾悉洗，水不以此而有憎愛，  不羞不慙，亦不愧恥。世尊！我亦如是，心  如彼水，無結無怨，無恚無諍，極廣甚大，無  量善修，遍滿一切世間成就遊。世尊！若無  身身念者，彼便輕慢於一梵行而遊人間。  世尊！我善有身身念，我當云何輕慢一梵  行而遊人間？</p>
+<p class="han">「世尊！猶若如火，淨與不淨，大  便、小便、涕、唾悉燒，火不以此而有憎愛，不  羞不慙，亦不愧恥。世尊！我亦如是，心如彼  火，無結無怨，無恚無諍，極廣甚大，無量善  修，遍滿一切 世間 成就遊。世尊！若無身身念  者，彼便輕慢於一梵行而遊人間。世尊！我  善有身身念，我當云何輕慢一梵行而遊  人間？</p>
+<p class="han">「世尊！猶若如風，淨與不淨，大便、小便、涕、  唾悉吹，風不以此而有憎愛，不羞不慙，亦  不愧耻。世尊！我亦如是，心如彼風，無結無  怨，無恚無諍，極廣甚大，無量善修，遍滿一  切世間成就遊。世尊！若無身身念者，彼便  輕慢於一梵行而遊人間。世尊！我善有身  身念，我當云何輕慢一梵行而遊人間？</p>
+<p class="han">「世  尊！猶如掃 箒 ，淨與不淨，大便、小便、涕、唾悉  掃， 箒 不以此而有憎愛，不羞不慙，亦不  愧耻。世尊！我亦如是，心如掃 箒 ，無結無怨，  無恚無諍，極廣甚大，無量善修，遍滿 一 切世  間成就遊。世尊！若無身身念者，彼便輕慢  於一梵行而遊人間。世尊！我善有身身念，我  當云何輕慢一梵行而遊人間？</p>
+<p class="han">「世尊！猶晡  旃尼，淨與不淨，大便、小便、涕、唾悉拭，晡旃  尼不以此故而有憎愛，不羞不慙，亦不愧  耻。世尊！我亦如是，心如晡旃尼，無結無怨，  無恚無諍，極廣 甚 大，無量善修，遍滿一切世  間成就遊。世尊！若無身身念者，彼便輕慢  於一梵行而遊人間。世尊！我善有身身念，  我當云何輕慢一梵行而遊人間？</p>
+<p class="han">「世尊！猶  如膏瓶處處裂破，盛滿膏已而著日中，漏  遍漏津遍津。若有目人，來住一面，見此膏瓶  處處裂破，盛滿膏已而著日中，漏遍漏津  遍津。世尊！我亦如是，常觀此身九孔不淨，  漏遍漏津遍津。世尊！若無身身念者，彼便  輕慢於一梵行而遊人間。世尊！我善有身  身念，我當云何輕慢一梵行而遊人間？</p>
+<p class="han">「世  尊！猶如有一自喜年少，沐浴澡洗，熏以塗  香，著白淨衣，瓔珞自嚴，剃鬚治髮，頭冠華  鬘，若以三屍，死蛇、死狗及以死人，青瘀膖脹，  極臭爛壞，不淨流漫，繫著咽頸，彼懷羞慙，極  惡穢之。世尊！我亦如是，常觀此身臭處不  淨，心懷羞慙，極惡穢之。世尊！若無身身念  者，彼便輕慢於一梵行而遊人間。世尊！我善  有身身念，我當云何輕慢一梵行而遊人  間？」</p>
+<p class="han">於是，彼比丘即從坐起，稽首佛足，白  世尊曰：「悔過，世尊！自首，善逝！如愚如癡，如  不定，如不善。所以者何？謂我以虛妄言誣  謗清淨梵行舍梨子比丘。世尊！我今悔過，願  為受之，見已發露，後不更作。」</p>
+<p class="han">世尊告曰：「如  是。比丘！汝實如愚如癡，如不定，如不善。所  以者何？謂汝以虛妄言空無真實，誣謗清  淨梵行舍梨子比丘。汝能悔過，見已發露，後  不更作。若有悔過，見已發露，後不更作者，  如是長養於聖法、律則不衰退。」</p>
+<p class="han">於是，佛告  尊者舍梨子：「汝速受彼癡人悔過，莫令彼  比丘即於汝前頭破七分。」</p>
+<p class="han">尊者舍梨子即為  哀愍彼比丘故，便受悔過。 佛說如是。尊者  舍 梨 子及諸比丘，聞佛所說，歡喜奉行。</p>
+<p class="han">師子吼經第四竟 （千九百七十七字）  ā中阿含經 ) āā–398 ṁ僧伽提婆) ṅṣō</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) · [Tôn giả A-nan](/tra-cuu/ananda/)
