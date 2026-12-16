@@ -68,11 +68,104 @@ Phép quán đi qua từng đối tượng và hỏi một câu đơn giản. N�
 
 Đoạn kết khuyên học [mười trí lực của Như Lai](/tra-cuu/nhu-lai/), khởi tâm đại từ bi, không bỏ chúng sanh, làm việc thiện mà không cầu quả báo. Câu cuối là một trong những câu được nhắc nhiều nhất của Hoa Nghiêm: lúc sơ phát tâm liền được vô thượng bồ-đề. Theo cách đọc của truyền thống Hoa Nghiêm, đây là cách nói **nhân và quả không tách rời**: hạt giống giác ngộ đã chứa trọn hướng đi của nó. Câu này không có nghĩa là phát tâm một lần thì xong việc; chính phẩm này vừa đòi hỏi quán sát và tu tập không thôi dứt.
 
+
+<!-- VIETLAI:START -->
+## Đi theo kinh: từng đoạn, đúng thứ tự
+
+Phần này đi lần lượt qua **toàn bộ 2 đoạn kinh** mà bài phụ trách (quyển 17, CBETA T10 no. 279, 0088b02–0089a03), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+
+### Đoạn 1/2 · quyển 17 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">大方廣佛華嚴經卷第十七</span></p>
+<p class="viet">16. PHẨM PHẠM HẠNH THỨ MƯỜI SÁU</p>
+<p class="viet">(Hán Bộ Phần Ðầu Quyển 17)</p>
+<p class="viet">Lúc bấy giờ Chánh Niệm Thiên Tử bạch Pháp Huệ Bồ Tát rằng: Thưa Phật tử! Trong tất cả thế giới, chư Bồ Tát y theo giáo pháp của Như Lai nhuộm y xuất gia, thế nào mà được phạm hạnh thanh tịnh, từ địa vị Bồ Tát đến đạo vô thượng bồ đề?"</p>
+<p class="viet">Pháp Huệ Bồ Tát nói: "Nầy Phật tử! Ðại Bồ Tát lúc tu phạm hạnh, nên dùng mười pháp làm cảnh sở duyên để tác ý quan sát.</p>
+<p class="viet">Ðây là mười pháp: thân, thân nghiệp, ngữ, ngữ nghiệp, ý, ý nghiệp, Phật, Pháp, Tăng và giới. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0088b02–0088c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Ðây là mười pháp:
+2. thân
+3. thân nghiệp
+4. ngữ
+5. ngữ nghiệp
+6. ý
+7. ý nghiệp
+8. Phật
+9. Pháp
+10. Tăng và giới.
+
+### Đoạn 2/2 · quyển 17 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「復應修習十種法。</span></p>
+<p class="viet">Nếu Bồ Tát nào được tương ứng với quán hạnh như vậy, ở trong các pháp chẳng sanh hai kiến giải, tất cả Phật pháp mau được hiện tiền. Lúc sơ phát tâm liền được a nậu đa la tam miệu tam bồ đề. Biết tất cả pháp tức là tâm tự tánh, thành tựu huệ thân giác ngộ chẳng do người khác.</p>
+<p class="viet">17. PHẨM SƠ PHÁT TÂM CÔNG ÐỨC THỨ MƯỜI BẢY</p>
+<p class="viet">(Hán Bộ Phần Sau Quyển 17)</p>
+<p class="viet">Lúc bấy giờ, Thiên Ðế Thích bạch Pháp Huệ Bồ Tát rằng:</p>
+<p class="viet">Thưa Phật tử! Bồ Tát sơ phát bồ đề tâm được bao nhiêu công đức? <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0088c21–0089a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+<!-- VIETLAI:END -->
+
 ## Ý nghĩa
 
 - **Hình thức không thay được nội tâm.** Y áo, nghi lễ, giới đàn là phương tiện quý, nhưng sự trong sạch nằm ở tâm không chấp.
 - **Quán sát bằng câu hỏi.** Hỏi cái này có phải là nó không là một phương pháp tu tập rõ ràng, có thể áp dụng cho bất cứ điều gì ta đang bám chặt.
 - **Không chấp cả điều tốt.** Ngay cả Phật, Pháp, Tăng cũng không được biến thành một đối tượng sở hữu.
+
+
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 17)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<p class="viet">16. PHẨM PHẠM HẠNH THỨ MƯỜI SÁU</p>
+<p class="viet">(Hán Bộ Phần Ðầu Quyển 17)</p>
+<p class="viet">Lúc bấy giờ Chánh Niệm Thiên Tử bạch Pháp Huệ Bồ Tát rằng: Thưa Phật tử! Trong tất cả thế giới, chư Bồ Tát y theo giáo pháp của Như Lai nhuộm y xuất gia, thế nào mà được phạm hạnh thanh tịnh, từ địa vị Bồ Tát đến đạo vô thượng bồ đề?"</p>
+<p class="viet">Pháp Huệ Bồ Tát nói: "Nầy Phật tử! Ðại Bồ Tát lúc tu phạm hạnh, nên dùng mười pháp làm cảnh sở duyên để tác ý quan sát.</p>
+<p class="viet">Ðây là mười pháp: thân, thân nghiệp, ngữ, ngữ nghiệp, ý, ý nghiệp, Phật, Pháp, Tăng và giới.</p>
+<p class="viet">Nên quan sát như vầy: Thân là phạm hạnh ư? Nhẫn đến giới là phạm hạnh ư?</p>
+<p class="viet">Nếu thân là phạm hạnh, phải biết phạm hạnh thời là chẳng phải thiện, là phi pháp, là lộn đục, là hôi xấu, là bất tịnh, là đáng nhàm, là trái nghịch, là tạp nhiễm, là tử thi, là nhóm trùng.</p>
+<p class="viet">Nếu thân nghiệp là phạm hạnh, thời phạm hạnh là hành, trụ, tọa, ngọa, là ngó bên nầy bên kia, là co, duỗi, cúi, ngước.</p>
+<p class="viet">Nếu ngữ ngôn là phạm hạnh, thời phạm hạnh là âm thinh, gió thở, là môi, lưỡi, cuống họng, là thổ nạp, ngăn buông, là cao thấp, trong đục.</p>
+<p class="viet">Nếu ngữ nghiệp là phạm hạnh, thời phạm hạnh là thưa chào hỏi thăm, là nói lược nói rộng, là nói dụ nói thẳng, là lời khen lời chê, là lời an lập, lời tùy tục, lời hiển liễu.</p>
+<p class="viet">Nếu ý là phạm hạnh, thời phạm hạnh là giác, là quán, là phân biệt, ức niệm, tư duy, là ảo thuật, là ngủ mơ.</p>
+<p class="viet">Nếu ý nghiệp là phạm hạnh, thời phạm hạnh là tư tưởng lạnh nóng đói khát, khổ vui, lo mừng.</p>
+<p class="viet">Nếu Phật là phạm hạnh, thời sắc là Phật? hay thọ, tưởng, hành, thức là Phật? Tướng hảo hay thần thông là Phật? Nghiệp hạnh hay quả báo là Phật?</p>
+<p class="viet">Nếu pháp là phạm hạnh, thời tịch diệt hay Niết Bàn là pháp? Bất sanh hay bất khởi là pháp? Bất khả thuyết hay vô phân biệt, vô sở hành, bất hiệp tập, bất tùy thuận, vô sở đắc là pháp?</p>
+<p class="viet">Nếu Tăng là phạm hạnh, thời Dự Lưu Hướng hay Dự Lưu Quả la Tăng? Nhứt Lai Hướng hay Nhứt Lai Quả là Tăng? Bất Hoàn Hướng hay Bất Hoàn Quả, Vô Sanh Hướng hay Vô Sanh Quả là Tăng? Tam minh hay lục thông là Tăng?</p>
+<p class="viet">Nếu giới là phạm hạnh, thời đàn tràng là giới, hay hỏi thanh tịnh là giới? Dạy oai nghi hay tam yết ma là giới? Hoà Thượng hay A Xà Lê là giới? Thế phát là giới, hay đắp y ca sa, hay khất thực, hay chánh mạng là giới?</p>
+<p class="viet">Quan sát như vậy, nơi thân không sở thủ, nơi tu không sở trước, nơi pháp không sở trụ, quá khứ đã diệt, vị lai chưa đến, hiện tại không tịch, không người tác nghiệp, không kẻ thọ báo, đời nầy chẳng dời động, đời kia chẳng cải đổi. Như vậy, trong đây pháp nào gọi là phạm hạnh? Phạm hạnh từ chỗ nào đến? Là sở hữu của ai? Thể là gì? Do ai làm? Là có? Là không? Là Sắc? Là phi sắc? Là thọ? Là phi thọ? Là tướng? Là phi tướng? Là hành? Là phi hành? Là thức? Là phi thức?</p>
+<p class="viet">Quan sát như vậy, vì pháp phạm hạnh bất khả đắc, vì pháp tam thế đều không tịch, vì ý không thủ trước, vì tâm không chướng ngại, vì sở hành vô nhị, vì phương tiện tự tại, vì thọ pháp vô tướng, vì quán pháp vô tướng, vì biết Phật pháp bình đẳng, vì đủ tất cả Phật pháp. Như đây gọi là phạm hạnh thanh tịnh.</p>
+<p class="viet">Lại phải tu tập mười pháp, chính là mười trí lực của Như Lai. Phải quan sát mỗi trí lực. Trong mỗi trí lực có vô lượng nghĩa đều phải hạn hỏi. Sau khi nghe phải khởi tâm đại từ bi, quan sát chúng sanh mà chẳng bỏ lìa, tư duy các pháp không có thôi dứt, thật hành nghiệp vô thượng không cần quả báo, rõ biết cảnh giới như ảo mộng, như bóng vang, như biến hóa.</p>
+<p class="viet">Nếu Bồ Tát nào được tương ứng với quán hạnh như vậy, ở trong các pháp chẳng sanh hai kiến giải, tất cả Phật pháp mau được hiện tiền. Lúc sơ phát tâm liền được a nậu đa la tam miệu tam bồ đề. Biết tất cả pháp tức là tâm tự tánh, thành tựu huệ thân giác ngộ chẳng do người khác.</p>
+<p class="viet">17. PHẨM SƠ PHÁT TÂM CÔNG ÐỨC THỨ MƯỜI BẢY</p>
+<p class="viet">(Hán Bộ Phần Sau Quyển 17)</p>
+<p class="viet">Lúc bấy giờ, Thiên Ðế Thích bạch Pháp Huệ Bồ Tát rằng:</p>
+<p class="viet">Thưa Phật tử! Bồ Tát sơ phát bồ đề tâm được bao nhiêu công đức?</p>
+<p class="viet">Pháp Huệ Bồ Tát nói:</p>
+<p class="viet">Nghĩa đó rất sâu, khó nói, khó biết, khó phân biệt, khó tin hiểu, khó chứng, khó làm, khó thông đạt, khó tư duy, khó đạt lượng, khó thu nhập.</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
+<p class="han">大方廣佛華嚴經卷第十七</p>
+<p class="han">于闐國三[＊]藏實叉難陀[＊]奉制譯</p>
+<p class="han">梵行品第十六</p>
+<p class="han">爾時，正念天子白法慧菩薩言：「佛子！一切世界諸菩薩眾，依如來教，染衣出家。云何而得梵行清淨，從菩薩位逮於無上菩提之道？」</p>
+<p class="han">法慧菩薩言：</p>
+<p class="han">「佛子！菩薩摩訶薩修梵行時，應以十法而為所緣，作意觀察。所謂：身、身業、語、語業、意、意業、佛、法、僧、戒。應如是觀：為身是梵行耶？乃至戒是梵行耶？若身是梵行者，當知梵行則為非善、則為非法、則為渾濁、則為臭惡、則為不淨、則為可厭、則為違逆、則為雜染、則為死屍、則為蟲聚。若身業是梵行者，梵行則是行住坐臥、左右顧視、屈伸俯仰。若語是梵行者，梵行則是音聲風息、唇舌喉吻、吐納抑縱、高低清濁。若語業是梵行者，梵行則是起居問訊、略說、廣說、諭說、直說、讚說、毀說、安立說、隨俗說、顯了說。若意是梵行者，梵行則應是覺、是觀、是分別、是種種分別、是憶念、是種種憶念、是思惟、是種種思惟、是幻術、是眠夢。若意業是梵行者，當知梵行則是思想、寒熱、飢渴、苦樂、憂喜。若佛是梵行者，為色是佛耶？受是佛耶？想是佛耶？行是佛耶？識是佛耶？為相是佛耶？好是佛耶？神通是佛耶？業行是佛耶？果報是佛耶？若法是梵行者，為寂滅是法耶？涅槃是法耶？不生是法耶？不起是法耶？不可說是法耶？無分別是法耶？無所行是法耶？不合集是法耶？若僧是梵行者，為預流向是僧耶？預流果是僧耶？一來向是僧耶？一來果是僧耶？不還向是僧耶？不還果是僧耶？阿羅漢向是僧耶？阿羅漢果是僧耶？三明是僧耶？六通是僧耶？若戒是梵行者，為壇場是戒耶？問清淨是戒耶？教威儀是戒耶？三說羯磨是戒耶？和尚是戒耶？阿闍梨是戒耶？鬀髮是戒耶？著袈裟衣是戒耶？乞食是戒耶？正命是戒耶？如是觀已，於身無所取，於修無所著，於法無所住；過去已滅，未來未至，現在空寂；無作業者，無受報者；此世不移動，彼世不改變。此中何法名為梵行？梵行從何處來？誰之所有？體為是誰？由誰而作？為是有，為是無？為是色，為非色？為是受，為非受？為是想，為非想？為是行，為非行？為是識，為非識？如是觀察，梵行法不可得故，三世法皆空寂故，意無取著故，心無障礙故，所行無二故，方便自在故，受無相法故，觀無相法故，知佛法平等故，具一切佛法故，如是名為清淨梵行。</p>
+<p class="han">「復應修習十種法。何者為十？所謂：處非處智、過現未來業報智、諸禪解脫三昧智、諸根勝劣智、種種解智、種種界智、一切至處道智、天眼無礙智、宿命無礙智、永斷習氣智。於如來十力，一一觀察；一一力中，有無量義，悉應諮問。聞已，應起大慈悲心，觀察眾生而不捨離；思惟諸法，無有休息；行無上業，不求果報；了知境界如幻如夢，如影如響，亦如變化。若諸菩薩能與如是觀行相應，於諸法中不生二解，一切佛法疾得現前，初發心時即得阿耨多羅三藐三菩提，知一切法即心自性，成就慧身，不由他悟。」</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
 
 ## Đọc tiếp
 

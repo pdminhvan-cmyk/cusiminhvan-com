@@ -97,12 +97,330 @@ Lời nói thật không phải bùa chú. Kinh muốn nói: người giữ lờ
 
 Các vị ở phần này là thầy giáo, đứa trẻ đi học, một ưu-bà-di, mấy vị trưởng giả và một bà-la-môn. Không ai là tu sĩ xuất gia. Hoa Nghiêm cho thấy thiện tri thức có thể là bất cứ ai, ở bất cứ nghề nào.
 
+
+<!-- VIETLAI:START -->
+## Đi theo kinh: từng đoạn, đúng thứ tự
+
+Phần này đi lần lượt qua **toàn bộ 20 đoạn kinh** mà bài phụ trách (quyển 76, 77, CBETA T10 no. 279, 0417a10–0419c13), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+
+### Đoạn 1/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">爾時，善財童子白摩耶夫人言：</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417a10–0417a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 2/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417a28–0417b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 3/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417b07–0417b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 4/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">天女答言：</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417b19–0417c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 5/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417c12–0417c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 6/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417c22–0418a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 7/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">爾時，善財即至其所，頭頂禮敬，於一面立，白言：</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0418a03–0418c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 8/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0418c02–0418c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 9/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0418c18–0419a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 10/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419a07–0419a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 11/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">長者答言：</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419a16–0419a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 12/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">妙月答言：</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419a29–0419b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 13/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">長者答言：</span></p>
+<p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419b11–0419b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 14/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">婆羅門答言：</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419b24–0419c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 15/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">時，善財童子於法尊重，禮婆羅門足，遶無數匝，戀仰而去。</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419c05–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 16/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">耀【大】，曜【宮】</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 17/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">兵【大】，其【宮】</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 18/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">上聲【大】，音上聲【宋】【元】【宮】【聖】</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 19/20 · quyển 76 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">善男子【大】，〔－〕【聖乙】</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 20/20 · quyển 77 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">大方廣佛華嚴經卷第七十七</span></p>
+<p class="viet">Nội dung Kinh này đang cập nhật. Xin quý vị vui lòng quay lại xem sau.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419c10–0419c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgptqpt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+<!-- VIETLAI:END -->
+
 ## Ý nghĩa
 
 - **Học gì cũng là cửa.** Một chữ cái được đọc với tâm tỉnh thức cũng mở ra trí tuệ.
 - **Thầy có thể nhỏ tuổi hơn mình.** Thiện Tài học từ một đồng tử.
 - **Lời nói giữ người không lùi.** Sống đúng lời mình nói là nền của mọi hạnh khác.
 - **Đạo ở giữa đời.** Thầy giáo, thương nhân, cư sĩ đều có thể là thiện tri thức.
+
+
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 76, 77)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<p class="viet">Tải về dạng file RTF</p>
+<p class="viet">Nội dung Kinh này đang cập nhật. Xin quý vị vui lòng quay lại xem sau.</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgptqpt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
+<p class="han">爾時，善財童子白摩耶夫人言：「大聖得此解脫，經今幾時？」答言：</p>
+<p class="han">「善男子！乃往古世，過不可思議非最後身菩薩神通道眼所知劫數，爾時有劫名：淨光，世界名：須彌德，雖有諸山五趣雜居，然其國土眾寶所成，清淨莊嚴無諸穢惡。有千億四天下，有一四天下，名：師子幢，於中有八十億王城。有一王城，名：自在幢；有轉輪王，名：大威德。彼王城北，有一道場，名：滿月光明；其道場神，名曰：慈德。時，有菩薩，名：離垢幢，坐於道場，將成正覺。有一惡魔，名：金色光，與其眷屬無量眾俱，至菩薩所。彼大威德轉輪聖王已得菩薩神通自在，化作兵眾，其數倍多，圍遶道場；諸魔惶怖，悉自奔散；故彼菩薩得成阿耨多羅三藐三菩提。時，道場神見是事已，歡喜無量，便於彼王而生子想，頂禮佛足，作是願言：『此轉輪王，在在生處，乃至成佛，願我常得與其為母。』作是願已，於此道場，復曾供養十那由他佛。</p>
+<p class="han">「善男子！於汝意云何，彼道場神豈異人乎？我身是也。轉輪王者，今世尊毘盧遮那是。我從於彼發願已來，此佛世尊，於十方剎一切諸趣，處處受生，種諸善根，修菩薩行，教化成就一切眾生，乃至示現住最後身，念念普於一切世界，示現菩薩受生神變，常為我子，我常為母。善男子！過去、現在十方世界無量諸佛將成佛時，皆於𪗇中放大光明，來照我身及我所住宮殿屋宅；彼最後生，我悉為母。</p>
+<p class="han">「善男子！我唯知此菩薩大願智幻解脫門。如諸菩薩摩訶薩，具大悲藏，教化眾生常無厭足，以自在力，一一毛孔示現無量諸佛神變；我今云何能知能說彼功德行？</p>
+<p class="han">「善男子！於此世界三十三天，有王名：正念，其王有女名：天主光。汝詣彼問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">時，善財童子敬受其教，頭面作禮，遶無數匝，戀慕瞻仰，却行而退。</p>
+<p class="han">遂往天宮，見彼天女，禮足圍遶，合掌前住，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">天女答言：</p>
+<p class="han">「善男子！我得菩薩解脫，名：無礙念清淨莊嚴。善男子！我以此解脫力，憶念過去，有最勝劫，名：青蓮華。我於彼劫中，供養恒河沙數諸佛如來。彼諸如來，從初出家，我皆瞻奉，守護供養，造僧伽藍，營辦什物。又，彼諸佛從為菩薩住母胎時，誕生之時，行七步時，大師子吼時，住童子位在宮中時，向菩提樹成正覺時，轉正法輪現佛神變教化調伏眾生之時；如是一切諸所作事，從初發心乃至法盡，我皆明憶，無有遺餘，常現在前，念持不忘。又，憶過去劫，名：善地，我於彼供養十恒河沙數諸佛如來；又，過去劫名為：妙德，我於彼供養一佛世界微塵數諸佛如來；又，劫名：無所得，我於彼供養八十四億百千那由他諸佛如來；又，劫名：善光，我於彼供養閻浮提微塵數諸佛如來；又，劫名：無量光，我於彼供養二十恒河沙數諸佛如來；又，劫名：最勝德，我於彼供養一恒河沙數諸佛如來；又，劫名：善悲，我於彼供養八十恒河沙數諸佛如來；又，劫名：勝遊，我於彼供養六十恒河沙數諸佛如來；又，劫名：妙月，我於彼供養七十恒河沙數諸佛如來。</p>
+<p class="han">「善男子！如是憶念恒河沙劫，我常不捨諸佛如來、應、正等覺，從彼一切諸如來所，聞此無礙念清淨莊嚴菩薩解脫，受持修行恒不忘失。如是，先劫所有如來，從初菩薩，乃至法盡，一切所作，我以淨嚴解脫之力，皆隨憶念，明了現前，持而順行，曾無懈廢。</p>
+<p class="han">「善男子！我唯知此無礙念清淨解脫。如諸菩薩摩訶薩，出生死夜朗然明徹，永離癡冥未嘗惛寐，心無諸蓋、身行輕安，於諸法性清淨覺了，成就十力開悟群生；而我云何能知能說彼功德行？</p>
+<p class="han">「善男子！迦毘羅城有童子師，名曰：遍友。汝詣彼問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">時，善財童子以聞法故，歡喜踊躍，不思議善根自然增廣；頂禮其足，遶無數匝，辭退而去。</p>
+<p class="han">從天宮下，漸向彼城。至遍友所，禮足圍遶，合掌恭敬，於一面立，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">遍友答言：「善男子！此有童子，名：善知眾藝，學菩薩字智。汝可問之，當為汝說。」</p>
+<p class="han">爾時，善財即至其所，頭頂禮敬，於一面立，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">時，彼童子告善財言：</p>
+<p class="han">「善男子！我得菩薩解脫，名：善知眾藝。我恒唱持此之字母：唱阿字時，入般若波羅蜜門，名：以菩薩威力入無差別境界；唱多字時，入般若波羅蜜門，名：無邊差別門；唱波字時，入般若波羅蜜門，名：普照法界；唱者字時，入般若波羅蜜門，名：普輪斷差別；唱那字時，入般若波羅蜜門，名：得無依無上；唱邏字時，入般若波羅蜜門，名：離依止無垢；唱柂輕呼字時，入般若波羅蜜門，名：不退轉方便；唱婆蒲我切字時，入般若波羅蜜門，名：金剛場；唱荼徒解切字時，入般若波羅蜜門，名曰：普輪；唱沙史我切字時，入般若波羅蜜門，名為：海藏；唱縛房可切字時，入般若波羅蜜門，名：普生安住；唱哆都我切字時，入般若波羅蜜門，名：圓滿光；唱也以可切字時，入般若波羅蜜門，名：差別積聚；唱瑟吒字時，入般若波羅蜜門，名：普光明息煩惱；唱迦字時，入般若波羅蜜門，名：無差別雲；唱娑蘇我切字時，入般若波羅蜜門，名：降霔大雨；唱麼字時，入般若波羅蜜門，名：大流湍激眾峯齊峙；唱伽上聲輕呼字時，入般若波羅蜜門，名：普安立；唱他他可切字時，入般若波羅蜜門，名：真如平等藏；唱社字時，入般若波羅蜜門，名：入世間海清淨；唱鎖字時，入般若波羅蜜門，名：念一切佛莊嚴；唱柂字時，入般若波羅蜜門，名：觀察揀擇一切法聚；唱奢尸苛切字時，入般若波羅蜜門，名：隨順一切佛教輪光明；唱佉字時，入般若波羅蜜門，名：修因地智慧藏；唱叉楚我切字時，入般若波羅蜜門，名：息諸業海藏；唱娑蘇紇切多上聲呼字時，入般若波羅蜜門，名：蠲諸惑障開淨光明；唱壤字時，入般若波羅蜜門，名：作世間智慧門；唱曷攞多上聲字時，入般若波羅蜜門，名：生死境界智慧輪；唱婆蒲我切字時，入般若波羅蜜門，名：一切智宮殿圓滿莊嚴；唱車上聲呼字時，入般若波羅蜜門，名：修行方便藏各別圓滿；唱娑蘇紇切麼字時，入般若波羅蜜門，名：隨十方現見諸佛；唱訶婆二字皆上聲呼字時，入般若波羅蜜門，名：觀察一切無緣眾生方便攝受令出生無礙力；唱縒七可切字時，入般若波羅蜜門，名：修行趣入一切功德海；唱伽上聲呼字時，入般若波羅蜜門，名：持一切法雲堅固海藏；唱吒字時，入般若波羅蜜門，名：隨願普見十方諸佛；唱拏嬭可切字時，入般若波羅蜜門，名：觀察字輪有無盡諸億字；唱娑蘇紇切頗字時，入般若波羅蜜門，名：化眾生究竟處；唱娑同前音迦字時，入般若波羅蜜門，名：廣大藏無礙辯光明輪遍照；唱也夷舸切娑蘇舸切字時，入般若波羅蜜門，名：宣說一切佛法境界；唱室者字時，入般若波羅蜜門，名：於一切眾生界法雷遍吼；唱侘恥加切字時，入般若波羅蜜門，名：以無我法開曉眾生；唱陀字時，入般若波羅蜜門，名：一切法輪差別藏。善男子！我唱如是字母時，此四十二般若波羅蜜門為首，入無量無數般若波羅蜜門。</p>
+<p class="han">「善男子！我唯知此善知眾藝菩薩解脫。如諸菩薩摩訶薩，能於一切世、出世間善巧之法，以智通達到於彼岸；殊方異藝，咸綜無遺；文字、算數，蘊其深解；醫方、呪術，善療眾病；有諸眾生，鬼魅所持，怨憎呪詛，惡星變怪，死屍奔逐，癲癇、羸瘦，種種諸疾，咸能救之，使得痊愈；又善別知金玉、珠貝、珊瑚、瑠璃、摩尼、硨磲、雞薩羅等一切寶藏，出生之處，品類不同，價直多少；村營鄉邑、大小都城、宮殿苑園、巖泉藪澤，凡是一切人眾所居，菩薩咸能隨方攝護；又善觀察天文地理、人相吉凶、鳥獸音聲、雲霞氣候、年穀豐儉、國土安危，如是世間所有技藝，莫不該練，盡其源本；又能分別出世之法，正名辨義，觀察體相，隨順修行，智入其中，無疑、無礙、無愚暗、無頑鈍、無憂惱、無沈沒、無不現證。而我云何能知能說彼功德行？</p>
+<p class="han">「善男子！此摩竭提國，有一聚落，彼中有城，名：婆呾那；有優婆夷，號曰：賢勝。汝詣彼問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">時，善財童子頭面敬禮知藝之足，遶無數匝，戀仰辭去。</p>
+<p class="han">向聚落城，至賢勝所，禮足圍遶，合掌恭敬，於一面立，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">賢勝答言：</p>
+<p class="han">「善男子！我得菩薩解脫，名：無依處道場；既自開解，復為人說。又得無盡三昧，非彼三昧法有盡、無盡，以能出生一切智性眼無盡故，又能出生一切智性耳無盡故，又能出生一切智性鼻無盡故，又能出生一切智性舌無盡故，又能出生一切智性身無盡故，又能出生一切智性意無盡故，又能出生一切智性功德波濤無盡故，又能出生一切智性智慧光明無盡故，又能出生一切智性速疾神通無盡故。</p>
+<p class="han">「善男子！我唯知此無依處道場解脫。如諸菩薩摩訶薩一切無著功德行，而我云何盡能知說？</p>
+<p class="han">「善男子！南方有城，名為：沃田；彼有長者，名：堅固解脫。汝可往問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">爾時，善財禮賢勝足，遶無數匝，戀慕瞻仰，辭退南行。</p>
+<p class="han">到於彼城，詣長者所，禮足圍遶，合掌恭敬，於一面立，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">長者答言：</p>
+<p class="han">「善男子！我得菩薩解脫，名：無著念清淨莊嚴。我自得是解脫已來，於十方佛所勤求正法無有休息。</p>
+<p class="han">「善男子！我唯知此無著念淨莊嚴解脫。如諸菩薩摩訶薩，獲無所畏大師子吼，安住廣大福智之聚；而我云何能知能說彼功德行？</p>
+<p class="han">「善男子！即此城中，有一長者，名為：妙月；其長者宅，常有光明。汝詣彼問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">時，善財童子禮堅固足，遶無數匝，辭退而行。</p>
+<p class="han">向妙月所，禮足圍遶，合掌恭敬，於一面立，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">妙月答言：</p>
+<p class="han">「善男子！我得菩薩解脫，名：淨智光明。</p>
+<p class="han">「善男子！我唯知此智光解脫。如諸菩薩摩訶薩證得無量解脫法門，而我云何能知能說彼功德行？</p>
+<p class="han">「善男子！於此南方，有城名：出生；彼有長者，名：無勝軍。汝詣彼問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">是時，善財禮妙月足，遶無數匝，戀仰辭去。</p>
+<p class="han">漸向彼城，至長者所，禮足圍遶，合掌恭敬，於一面立，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">長者答言：</p>
+<p class="han">「善男子！我得菩薩解脫，名：無盡相。我以證此菩薩解脫，見無量佛，得無盡藏。</p>
+<p class="han">「善男子！我唯知此無盡相解脫。如諸菩薩摩訶薩得無限智無礙辯才，而我云何能知能說彼功德行？</p>
+<p class="han">「善男子！於此城南，有一聚落，名之為：法；彼聚落中，有婆羅門，名：最寂靜。汝詣彼問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">時，善財童子禮無勝軍足，遶無數匝，戀仰辭去。</p>
+<p class="han">漸次南行，詣彼聚落，見最寂靜，禮足圍遶，合掌恭敬，於一面立，白言：「聖者！我已先發阿耨多羅三藐三菩提心，而未知菩薩云何學菩薩行？云何修菩薩道？我聞聖者善能誘誨，願為我說！」</p>
+<p class="han">婆羅門答言：</p>
+<p class="han">「善男子！我得菩薩解脫，名：誠願語；過去、現在、未來菩薩，以是語故，乃至於阿耨多羅三藐三菩提，無有退轉，無已退、無現退、無當退。</p>
+<p class="han">「善男子！我以住於誠願語故，隨意所作，莫不成滿。善男子！我唯知此誠語解脫。如諸菩薩摩訶薩，與誠願語，行止無違，言必以誠，未曾虛妄，無量功德因之出生；而我云何能知能說？</p>
+<p class="han">「善男子！於此南方，有城名：妙意華門；彼有童子，名曰：德生；復有童女，名為：有德。汝詣彼問：菩薩云何學菩薩行、修菩薩道？」</p>
+<p class="han">時，善財童子於法尊重，禮婆羅門足，遶無數匝，戀仰而去。</p>
+<p class="han">大方廣佛華嚴經卷第七十六</p>
+<p class="han">𪗇</p>
+<p class="han">大方廣佛華嚴經卷第七十六【大】，（大方廣佛華嚴經入法界品第三十九之十七，七十六）二十一字【聖乙】</p>
+<p class="han">第【大】，〔－〕【聖】</p>
+<p class="han">于闐國三藏實叉難陀奉制譯【大】，新譯【聖】，〔－〕【聖乙】</p>
+<p class="han">三藏【大】，三藏沙門【宋】【元】【明】，三藏法師【宮】</p>
+<p class="han">奉制【大】，〔－〕【宋】【元】【明】【宮】</p>
+<p class="han">（入法…七）十一字【大】，〔－〕【聖乙】</p>
+<p class="han">（無起…言）百十六字【大】，〔－〕【聖乙】</p>
+<p class="han">（應淨…法）四十二字【大】，〔－〕【聖乙】</p>
+<p class="han">辦【大】＊，辯【聖】＊</p>
+<p class="han">耀【大】，曜【宮】</p>
+<p class="han">（法應…成佛(p.414,a29)）四百五十八字【大】，〔－〕【聖乙】</p>
+<p class="han">實【大】，貴【明】</p>
+<p class="han">（得淨…故）九十九字【大】，〔－〕【聖乙】</p>
+<p class="han">（知諸…識(p.414,c05)）二百五十九字【大】，〔－〕【聖乙】</p>
+<p class="han">視【大】，觀【宮】</p>
+<p class="han">涌【大】，踊【宋】【聖】</p>
+<p class="han">（金剛…網）百二十八字【大】，〔－〕【聖乙】</p>
+<p class="han">臺【大】，喜【宮】</p>
+<p class="han">納【大】，網【聖】</p>
+<p class="han">瓔珞【大】＊，纓絡【聖】＊</p>
+<p class="han">（隨心…故）四百八十八字【大】，〔－〕【聖乙】</p>
+<p class="han">想【大】，患【宮】</p>
+<p class="han">身【大】，一【宮】</p>
+<p class="han">（修習…薩）三百二十八字【大】，〔－〕【聖乙】</p>
+<p class="han">之【大】，法【宮】</p>
+<p class="han">（一一…飾(p.416,a29)）五百八十二字【大】，〔－〕【聖乙】</p>
+<p class="han">破【大】，遶【宮】</p>
+<p class="han">（法幢…界）七百五十九字【大】，〔－〕【聖乙】</p>
+<p class="han">炬【大】，明【明】</p>
+<p class="han">薝【大】，瞻【明】</p>
+<p class="han">（當成…界）十七字【大】，〔－〕【聖乙】</p>
+<p class="han">兵【大】，其【宮】</p>
+<p class="han">𪗇【大】，臍【宮】，齊【聖】</p>
+<p class="han">（我唯…德行）六十字【大】，〔－〕【聖乙】</p>
+<p class="han">善男子【大】，〔－〕【聖乙】</p>
+<p class="han">辯【CB】【宋】【元】【明】【宮】，辨【大】</p>
+<p class="han">（又過…來）百六十九字【大】，〔－〕【聖乙】</p>
+<p class="han">（如是…懈廢）四十四字【大】，〔－〕【聖乙】</p>
+<p class="han">（善男…群生）六十一字【大】，〔－〕【聖乙】</p>
+<p class="han">（唱波…藏）八百十一字【大】，〔－〕【聖乙】</p>
+<p class="han">柂【大】，施【聖乙】</p>
+<p class="han">輕呼【大】，音輕呼【宋】【元】【宮】【聖】</p>
+<p class="han">蒲【大】，音蒲【宋】【元】【宮】【聖】</p>
+<p class="han">切【大】＊，反【宮】【聖】＊</p>
+<p class="han">徒【大】，音徒【宋】【元】【聖】</p>
+<p class="han">史【大】，音史【宋】【元】【聖】</p>
+<p class="han">房【大】，音房【宋】【元】【聖】</p>
+<p class="han">都【大】，音都【宋】【元】【聖】</p>
+<p class="han">以【大】，音以【宋】【元】【聖】</p>
+<p class="han">蘇【大】，音蘇【宋】【元】【聖】</p>
+<p class="han">霔【CB】【麗-CB】【宋】【元】【明】【宮】【聖】，霪【大】(cf.K08n0080_p0912c09)</p>
+<p class="han">上聲【大】，音上聲【宋】【元】【宮】【聖】</p>
+<p class="han">他可【大】，音他可【宋】【元】【聖】</p>
+<p class="han">切【大】，反【宋】【宮】【聖】</p>
+<p class="han">揀【大】，簡【宋】【元】【明】【宮】</p>
+<p class="han">尸苛【大】，音尸苛【宋】【元】【宮】【聖】</p>
+<p class="han">切【大】＊，反【宮】＊</p>
+<p class="han">上聲【大】，音上聲【宮】</p>
+<p class="han">呼【大】＊，〔－〕【宮】【聖】＊</p>
+<p class="han">上聲【大】，上聲呼【宋】【元】【明】，音上聲【宮】</p>
+<p class="han">切【大】＊，反【宮】【聖】＊</p>
+<p class="han">二字皆上聲呼【大】，訶婆字並上聲呼之【聖】，訶婆二字皆上聲呼【宋】【元】【明】，二字並上聲呼【宮】</p>
+<p class="han">波【大】，婆【宮】</p>
+<p class="han">舸【大】，可【宮】</p>
+<p class="han">（善知…此）五百六十一字【大】，〔－〕【聖乙】</p>
+<p class="han">技【大】，伎【宮】</p>
+<p class="han">該【大】，揀【聖】</p>
+<p class="han">辨【大】，辯【宮】</p>
+<p class="han">沃【大】，沷【聖】</p>
+<p class="han">（我唯…德行）四十七字【大】，〔－〕【聖乙】</p>
+<p class="han">善男子【大】，〔－〕【聖乙】</p>
+<p class="han">（善男…行）三十八字【大】，〔－〕【聖乙】</p>
+<p class="han">（我以…行(p.419,b16)）五十五字【大】，〔－〕【聖乙】</p>
+<p class="han">（無已…說(p.419,c02)）七十八字【大】，〔－〕【聖乙】</p>
+<p class="han">（大方…六）十二字【大】，〔－〕【聖乙】</p>
+<p class="han">竟【CB】【麗-CB】，究【大】(cf.K08n0080_p0907b22)帳【CB】【麗-CB】【磧-CB】，張【大】(cf.K08n0080_p0908c06;Q08_p0247b12)我【CB】【麗-CB】，餓【大】(cf.K08n0080_p0912c22)癇【CB】【麗-CB】，癎【大】(cf.K08n0080_p0913a24)呾【CB】【麗-CB】，咀【大】(cf.K08n0080_p0913b12;T09n0278_p0766b17)</p>
+<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han">大方廣佛華嚴經卷第七十七</p>
+<p class="han">于闐國三藏實叉難陀奉制譯</p>
+<p class="han">入法界品第三十九之十八</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgptqpt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
 
 ## Đọc tiếp
 

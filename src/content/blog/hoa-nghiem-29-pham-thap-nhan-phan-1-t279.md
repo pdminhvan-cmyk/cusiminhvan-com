@@ -66,11 +66,45 @@ Bóng mặt trăng trong nước không phải là nước, cũng không tách r
 
 **Ghi chú bản dịch:** câu kế tiếp trong bản Việt nguồn có chữ "hẳng" (chẳng) là lỗi in; chúng tôi chỉ trích phần đầu.
 
+
+<!-- VIETLAI:START -->
+## Đi theo kinh: từng đoạn, đúng thứ tự
+
+Phần này đi lần lượt qua **toàn bộ 1 đoạn kinh** mà bài phụ trách (quyển 44, CBETA T10 no. 279, 0232b05–0232b06), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+
+### Đoạn 1/1 · quyển 44 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">十忍品第二十九</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0232b05–0232b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+<!-- VIETLAI:END -->
+
 ## Ý nghĩa
 
 - **Nhẫn là an nhiên với thực tại.** Không chỉ là chịu đựng.
 - **Như huyễn không phải là không có.** Ảo ảnh nắng là hiện tượng do duyên.
 - **Hiện diện mà không bị cuốn.** Bóng trong sông không bị trôi.
+
+
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 44)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
+<p class="han">十忍品第二十九</p>
+<p class="han">爾時，普賢菩薩告諸菩薩言：</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
 
 ## Đọc tiếp
 

@@ -1,7 +1,7 @@
 ---
-title: "Kinh Thắng Man phần 2: Mười đại thọ và nhiếp thọ chánh pháp (T353)"
-seoTitle: "Kinh Thắng Man phần 2: Mười đại thọ và nhiếp thọ chánh pháp"
-description: "Thắng Man phát mười đại thọ: giữ giới, không khinh mạn, không sân, không đố kỵ, không bỏn xẻn, không giữ của cho mình, không bỏ người khổ."
+title: "Kinh Thắng Man phần 2: Tám đại thọ đầu và nhiếp thọ chánh pháp (T353)"
+seoTitle: "Kinh Thắng Man phần 2: Tám đại thọ đầu và nhiếp thọ chánh pháp"
+description: "Tám trong mười đại thọ của Thắng Man (bản Việt lược thọ 9-10): giữ giới, không khinh mạn, không sân, không đố kỵ, không bỏn xẻn, không giữ của cho mình, không bỏ người khổ."
 pubDate: 2026-11-26T15:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
