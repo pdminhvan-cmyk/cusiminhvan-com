@@ -328,7 +328,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như mười phương cõi<br>Tất cả những địa chủng<br>Tự tánh vốn không có<br>Không chỗ nào chẳng khắp.<br>Thân Phật cũng như vậy<br>Cùng khắp các thế giới<br>Những sắc tướng sai khác<br>Không dừng, không chỗ đến.<br>Chỉ do vì các nghiệp<br>Nói tên là chúng sanh<br>Cũng chẳng lìa chúng sanh<br>Mà có được các nghiệp. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0102a11–0102a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ví như địa chủng khắp mười phương, tự tánh vốn không mà không đâu chẳng có. Thân Phật cũng vậy, cùng khắp các thế giới, sắc tướng sai khác mà không đến, không đi; chỉ do nghiệp mà nói có tên gọi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ví như địa chủng khắp mười phương, tự tánh vốn không mà không đâu chẳng có; thân Phật cũng vậy, cùng khắp các thế giới, hiện sắc tướng sai khác mà không trụ, không đến. Chỉ do các nghiệp mà gọi là chúng sanh. Thân chẳng phải Phật, Phật chẳng phải thân, chỉ lấy pháp làm thân.</p>
 
 ### Đoạn 15/16 · quyển 19 · kệ tụng, 41 câu
 

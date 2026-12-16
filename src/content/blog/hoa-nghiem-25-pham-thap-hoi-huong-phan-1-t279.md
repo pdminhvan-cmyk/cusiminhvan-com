@@ -82,7 +82,7 @@ Phần này đi lần lượt qua **toàn bộ 20 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật liền ban cho Kim Cang Tràng Bồ Tát vô lượng trí huệ cùng vô ngại biện, ban cho thiện phương tiện phân biệt cú nghĩa, ban cho pháp quang minh vô ngại, ban cho thân Như Lai bình đẳng, ban cho vô lượng âm thinh thanh tịnh sai biệ, ban cho Bồ Tát bất tư nghì thiện quán sát tam muội, ban cho thiện căn hồi hướng trí kiên cố, ban cho quan sát Nhứt thiết pháp thành tựu xảo phương tiện, ban cho biện tài ở tất cả chỗ, thuyết tất cả pháp vô đoạn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0124a24–0124b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật khuyên Kim Cang Tràng Bồ Tát thừa thần lực Phật diễn nói mười hồi hướng của chư Bồ Tát. Hồi hướng là đem căn lành mình đã tu hướng về cho chúng sanh, về Phật đạo và về thật tế.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật khuyên Kim Cang Tràng Bồ Tát thừa thần lực Phật diễn nói mười hồi hướng của chư Bồ Tát, để được Phật hộ niệm, an trụ nhà Phật, thêm lớn công đức xuất thế. Rồi chư Phật ban cho Ngài trí tuệ vô lượng, biện tài vô ngại, pháp quang minh và tam muội khéo quán sát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -254,7 +254,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát thầy chúng sanh như vậy nên khởi tâm đại bi, tâm lợi ích, muốn làm cho chúng sanh đều được giải thoát nên đem tất cả thiện căn hồi hướng, dùng tâm quảng đại hồi hướng, như chỗ tu hành của tam thế Bồ Tát hồi hướng, như lời dạy trong kinh Ðại Hồi Hướng mà hồi hướng. Nguyện các chúng sanh đều khắp được thanh tịnh, rốt ráo thành tựu Nhứt thiết chủng trí. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0125b27–0126a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_023" target="_blank" rel="noopener">CBETA T0279_023</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh bị lưới ái quấn, lòng si che, ở cõi hữu lậu, vào làng khổ não và làm theo nghiệp ma. Bồ Tát thấy vậy khởi đại bi, nguyện đem căn lành hồi hướng để giải thoát họ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh bị lưới ái quấn, lọng si che, đắm cõi hữu lậu, vào lồng củi khổ não, làm theo nghiệp ma. Bồ Tát thấy vậy khởi đại bi, đem tất cả căn lành hồi hướng, nguyện thà một mình chịu mọi khổ trong các ác đạo để chuộc cho chúng sanh được giải thoát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -470,7 +470,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Dùng vô số châu báu, hoa, tràng hoa, y phục, lọng, tràng phan, đồ trang nghiêm vô số lượng thoa, hương bột, hương hòa trộn, hương đốt, đồ trán đất, vô số sự hầu hạ, thâm tín, mến ưa, tâm thanh tịnh, tôn trọng, ca ngợi, lễ kính, vô số bửu tòa, hoa tòa, hương tòa, man tòa, chiên đàn tòa, y tòa, Kim Cang toà, ma ni tòa, bửu tăng tòa, bửu sắc tòa, vô số chỗ kinh hành trải hoa, trải báu, trải hương, trải tràng hoa, trải y phục, trải lụa màu, vô số chỗ kinh hành trồng cây bửu đa la, lan can báu, lưới linh báu giăng che, vô số cung điện báu, cung điện hoa, cung điện tràng hoa, cung điện hương, cung điện chiên đàn, cung điện diệu hương tạng, cung điện Kim Cang, cung điện ma ni, tất cả đều qúy đẹp hơn ở cõi trời, vô số cây báu, cây hương, cây bửu y, cây âm nhạc, cây diệu âm thinh, cây đồ trang nghiêm, cây hàng lụa báu, cây vòng báu, vô số cây hoa hương tràng phan lọng trang nghiêm che mát các cung điện, lại có vô số mái hiên trang nghiêm, vô số cửa chính cửa song trang nghiêm, vô số lâu các trang nghiêm, vô số hình bán nguyệt trang nghiêm, vô số màn trang nghiêm, vô số lưới vàng giăng che, vô số hương thơm tỏa khắp nơi, vô số thảm báu trải đất, tôn kính cúng dường tất cả Chư Phật trải qua vô lượng vô số bất khả thuyết bất khả thuyết kiếp, cúng dường luôn không thối chuyển không thôi nghỉ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0127c16–0128a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Gom góp căn lành rồi, Bồ Tát dùng để tu hạnh Bồ Tát, trong mỗi niệm thấy vô lượng Phật và phụng thờ cúng dường. Căn lành nhỏ được hồi hướng mà càng tăng trưởng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Gom góp căn lành rồi, Bồ Tát dùng để tu hạnh Bồ Tát, trong mỗi niệm thấy vô lượng Phật và phụng thờ cúng dường. Ngài dâng vô số châu báu, hoa, hương, bửu tòa, cung điện, cây báu, trải bất khả thuyết kiếp cúng dường không thoái chuyển, không thôi nghỉ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

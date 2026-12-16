@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà thực niệm? Vị ngũ dục nhân duyên sanh niệm. Vân hà vô thực niệm? Vị Tỳ-kheo ly dục, ly ác bất thiện pháp, hữu giác hữu quán, ly sanh hỷ lạc, sơ thiền cụ túc trú, thị danh vô thực niệm. Vân hà vô thực vô thực niệm? Vị Tỳ-kheo hữu giác hữu quán tức, nội tịnh nhất tâm, vô giác vô quán, định sanh hỷ lạc, đệ nhị thiền cụ túc trú, thị danh vô thực vô thực niệm.</p>
 <p class="viet">“Thế nào là niệm có thực vị? Niệm sanh ra do năm dục làm nhân duyên.</p>
 <p class="viet">“Thế nào là niệm không thực vị? Tỳ-kheo ly dục, ly pháp ác bất thiện; có giác, có quán, có hỷ lạc do viễn ly sanh, thành tựu và an trụ Sơ thiền. Đó gọi là niệm không thực vị.</p>
-<p class="viet">“Thế nào là niệm vừa không thực vị vừa có thực vị?ø Tỳ-kheo có giác, có quán, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh, thành tựu và trụ Nhị thiền. Đó gọi là niệm vừa không thực vị vừa có thực vị.</p>
+<p class="viet">“Thế nào là niệm vừa không thực vị vừa có thực vị? Tỳ-kheo có giác, có quán, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh, thành tựu và trụ Nhị thiền. Đó gọi là niệm vừa không thực vị vừa có thực vị.</p>
 <span class="kinh-cite">SA 483 - T99 0123a28–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 

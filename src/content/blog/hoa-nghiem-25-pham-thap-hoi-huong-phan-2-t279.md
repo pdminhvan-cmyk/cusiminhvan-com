@@ -113,7 +113,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện đem thiện căn của tôi vun trồng hiện nay làm cho sự vui của Chư Phật càng thêm. Những là sự vui nơi an trụ bất tư nghì của Phật, sự nơi tam muội vô tỷ của Chư Phật, sự vui đại từ bi vô hạn lượng, sự vui giải thoát của tất cả Chư Phật, sự vui đại thần thông ngằn mé, sự vui đại tự tại rất mực tôn trọng, sự vui vô lượng lực rốt ráo rộng lớn, sự vui tịch tịnh lìa những tri giác, sự vui thường chánh định trụ nơi vô ngại trụ, sự vui thật hành hạnh vô nhị không đổi khác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0129b01–0129b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát được an lạc rồi lại phát tâm hồi hướng về chư Phật, nguyện đem căn lành hiện tu làm tăng thêm sự an vui của chư Phật. Đây là tâm hồi hướng bình đẳng như chư Phật ba đời đã làm.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát được an lạc rồi lại phát tâm hồi hướng về chư Phật, nguyện đem căn lành hiện tu làm tăng thêm sự an vui của chư Phật. Hồi hướng Phật xong, Ngài lại hồi hướng cho Bồ Tát: ai chưa viên mãn thì được viên mãn, tâm chưa thanh tịnh thì được thanh tịnh, chưa đủ ba la mật thì được đầy đủ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -154,7 +154,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì muốn lợi ích tất cả chúng sanh, mà Bồ Tát an trụ vô lượng đại nguyện Bồ Ðề, nhiếp thủ vô số thiện căn rộng lớn, siêng thật hành những đều lành, cứu độ khắp tất cả mọi loài, xa tất cả kiêu mạn phóng dật, quyết định đến bực Nhứt thiết trí, trọn chẳng để tâm đến những đạo khác, thường quán sát Chư Phật Bồ Ðề, bỏ hẳn tất cả những pháp tạp nhiễm, tu hành tất cả chỗ sở học của Bồ Tát, nơi đạo Nhứt thiết trí, không bị chướng ngại, trụ nơi trí địa, ưa thích tụng tập, dùng vô lượng trí huệ họp những thiện căn, tâm chẳng luyến thích tất cả thế gian, cũng chẳng nhiễm trước nơi công hạnh của mình thật hành, chuyên tâm thọ trì giáo pháp của Chư Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0129c10–0130a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dù ở nơi đáng lo sợ cũng chưa từng tạm bỏ tâm nhứt thiết trí. Khi mặc áo, ăn uống, dùng thuốc, mọi việc thường ngày đều được hồi hướng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dù ở nhà tạo lập sự nghiệp cũng chưa từng tạm bỏ tâm nhứt thiết trí. Khi mặc áo, ăn uống, dùng thuốc, tắm rửa, đi đứng nằm ngồi, ngủ hay thức, lòng Ngài luôn hướng về đạo vô thượng giác, chuyên niệm tư duy không lúc nào rời.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -17,7 +17,7 @@ index: false
 
 ## Bối cảnh
 
-Thư mục Quảng Đức ghi năm 1981-82, c? b?n ghi tập II năm 1980.
+Thư mục Quảng Đức ghi năm 1981-82, có bản ghi tập II năm 1980.
 
 ## Lời tựa tập II
 

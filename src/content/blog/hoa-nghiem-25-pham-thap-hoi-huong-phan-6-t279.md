@@ -305,7 +305,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Do tự suy nghĩ như vậy nên căn lành thêm lớn, trọn không thối chuyển. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0157a27–0157b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng năng lực tâm đại bồ đề, chí nguyện thanh tịnh mà tu các căn lành, và nghĩ rằng các căn lành ấy phải được đem chung cho tất cả chúng sanh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng năng lực tâm đại bồ đề, chí nguyện thanh tịnh mà tu các căn lành, và nghĩ rằng căn lành ấy đều do tâm bồ đề nhóm họp, phát khởi và thêm lớn, đều vì thương xót chúng sanh, vì cầu nhứt thiết chủng trí. Nghĩ như vậy nên căn lành thêm lớn, không thoái chuyển.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -635,7 +635,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lúc hồi hướng như vậy được nghiệp bình đẳng, báo bình đẳng, thân bình đẳng, phương tiện bình đẳng, nguyện bình đẳng, tất cả chúng sanh bình đẳng, tất cả cỏi bình đẳng, tất cả hạnh bình đẳng, tất cả trí bình đẳng, tam thế Phật bình đẳng, được phụng thờ tất cả Phật, được cúng dường tất cả Bồ Tát, được gieo trồng tất cả căn lành, viên mãn tất cả nguyện lớn, giáo hóa tất cả chúng sanh, rõ biết tất cả nghiệp, thờ cúng tất cả thiện tri thức, vào tất cả đạo tràng, thông đạt tất cả chánh giáo, thành tựu viên mãn tất cả pháp lành. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0160a13–0160b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_029" target="_blank" rel="noopener">CBETA T0279_029</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stskscq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Hồi hướng như vậy, Bồ Tát được nghiệp bình đẳng, quả báo bình đẳng, thân bình đẳng, phương tiện bình đẳng, nguyện bình đẳng. Bình đẳng là đặc điểm của hồi hướng thứ bảy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hồi hướng như vậy, Bồ Tát không chấp trong, ngoài, năng duyên, sở duyên, nhân hay quả, không bị năm uẩn trói buộc. Nhờ vậy được nghiệp bình đẳng, quả báo bình đẳng, thân bình đẳng, phương tiện bình đẳng và nguyện bình đẳng.</p>
 
 <!-- VIETLAI:END -->
 

@@ -185,7 +185,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Danh Xưng Như Lai khắp mười phương<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện Ma ni này<br>Vì thế chỗ này rất cát tường.<br>Bửu Vương Như Lai đèn thế gian<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện thanh tịnh này<br>Vì thế chỗ này rất cát tường.<br>Hỷ Mục Như Lai thấy vô ngại <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0099c02–0099c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiên Vương kể tên mười đức Như Lai thời quá khứ như Danh Xưng Như Lai, Bửu Vương Như Lai, các Ngài đều từng vào điện Ma Ni này. Vì vậy chỗ này rất cát tường. Kệ cho thấy Phật hiện tại đến đây là nối tiếp chư Phật xưa, nơi Phật ngự trở thành chỗ tối thắng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiên Vương kể tên các đức Như Lai thời quá khứ như Danh Xưng, Bửu Vương, Hỷ Mục, Nhiên Đăng Như Lai, mỗi vị đều từng vào cung điện này, nên chỗ này rất cát tường. Khắp mười phương, các Dạ Ma Thiên Vương đều tán thán như vậy; khi Phật ngồi kiết già, điện Ma Ni bỗng rộng lớn chứa được cả thiên chúng.</p>
 
 <!-- VIETLAI:END -->
 

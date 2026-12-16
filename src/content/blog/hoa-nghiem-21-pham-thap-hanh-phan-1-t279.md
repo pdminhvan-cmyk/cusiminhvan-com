@@ -80,7 +80,7 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <p class="viet">Sở thủ chẳng thể lấy<br>Sở kiến chẳng thể thấy<br>Sở văn chẳng thể nghe<br>Nhứt tâm bất tư nghị.<br>Hữu lượng và vô lượng<br>Cả hai chẳng thể lấy<br>Nếu có ai muốn lấy<br>Rốt ráo chẳng thể được.<br>Chẳng nên nói mà nói<br>Ðây là tự khi dối<br>Việc mình chẳng thành tựu<br>Chẳng khiến chúng vui mừng.<br>Có người muốn khen Phật <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0102b24–0102c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phần kệ cuối của phẩm trước: cái được lấy không thể lấy, cái được thấy không thể thấy, cái được nghe không thể nghe, nhất tâm thật bất tư nghì. Hữu lượng hay vô lượng đều không thể nắm bắt, ai muốn nắm bắt thì rốt ráo không được.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn mở đầu còn nối phần kệ cuối của Trí Lâm Bồ Tát: cái được thấy, được nghe đều không thể nắm bắt, Phật thật không có pháp để nói, chỉ tùy tâm chúng sanh mà cho là Phật nói pháp. Rồi phẩm Thập Hạnh bắt đầu: Công Đức Lâm Bồ Tát thừa thần lực Phật nhập tam muội Thiện Tư Duy; chư Phật mười phương đồng hiệu Công Đức Lâm hiện ra khen ngợi, gia hộ để Ngài diễn nói mười hạnh của Bồ Tát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -687,7 +687,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc bấy giờ, do thần-lực của đức Phật, mười phương đều có phật-sát vi-trần-số thế-giới chấn-động sáu cách. Khắp nơi, trời rưới thiên-hoa, thiên-hương, thiên-tràng-hoa, thiên-y, thiên-bửu, thiên-trang-nghiêm-cụ, tấu thiên-nhạc, phóng thiên-quang-minh, diễn thông thần-biến. Thập phương thế-giới đều như vậy cả.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0108b27–0108c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trụ hạnh Chơn Thiệt rồi, ai gần gũi Bồ Tát cũng được khai ngộ, hoan hỷ thanh tịnh. Mười hạnh đến đây trọn vẹn, từ bố thí đến chân thật, tương ứng với mười ba la mật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trụ hạnh Chơn Thiệt rồi, ai gần gũi Bồ Tát cũng được tỏ ngộ, hoan hỷ, thanh tịnh. Nói xong mười hạnh, do thần lực Phật, mười phương thế giới chấn động sáu cách, trời rưới hoa, hương, y, báu và trổi thiên nhạc cúng dường.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

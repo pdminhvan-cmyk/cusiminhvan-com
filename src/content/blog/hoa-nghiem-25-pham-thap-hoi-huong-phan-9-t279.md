@@ -246,7 +246,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn hồi hướng như vầy: <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0171c27–0172a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nguyện nhờ căn lành này được phước đức, trí tuệ, sắc lực, vô úy bình đẳng với chư Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nguyện nhờ căn lành này được phước đức, trí tuệ, lực, vô úy, thanh tịnh, tự tại, chánh giác, thuyết pháp và thần thông đều bình đẳng, viên mãn; và mình được thế nào thì nguyện tất cả chúng sanh cũng đồng được như vậy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

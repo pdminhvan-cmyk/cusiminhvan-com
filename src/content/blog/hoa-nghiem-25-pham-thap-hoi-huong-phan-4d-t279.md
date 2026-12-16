@@ -33,7 +33,7 @@ Phần này đi lần lượt qua **toàn bộ 13 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thấy có người đến xin, thịt và tủy nơi thân thể mình, liền hoan hỷ dịu dàng bảo người xin rằng: Thịt và tủy nơi thân tôi đây tùy ý Ngài lấy dùng, như Nhiêu Ích Bồ Tát, Nhứt Thiết Thí Vương Bồ Tát và vô lượng Bồ Tát khác. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0146c11–0147a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí máu, Bồ Tát dùng tâm đại thừa, tâm thanh tịnh, quảng đại, vui thích, hoan hỷ. Sự xả thân không đi kèm khổ não mà đi kèm niềm vui của người thí.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí máu, Bồ Tát dùng tâm đại thừa, tâm thanh tịnh, quảng đại, vui thích, hoan hỷ mà hồi hướng. Có người xin thịt và tủy, Ngài hoan hỷ dịu dàng bảo cứ tùy ý lấy dùng, như Nhiêu Ích Bồ Tát, Nhứt Thiết Thí Vương Bồ Tát đã làm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -160,7 +160,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thấy có người cầm dao bén xin da nơi thân mình, thời rất hoan hỷ xem như là có trọng ân đối với mình. Bồ Tát liền tiếp rước mời ngồi tòa cao, rồi đem thân dâng nạp cho người xin làm vừa ý họ với lòng kính mến, như Thanh Tịnh Tạng Bồ Tát, Kim Hiếp Lộc Vương Bồ Tát và vô lượng Bồ Tát khác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0148a06–0148a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí xương, Bồ Tát hồi hướng để chúng sanh được nhứt thiết trí bền chắc không hoại.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí xương, Bồ Tát hồi hướng để chúng sanh được nhứt thiết trí vĩnh viễn thanh tịnh. Có người cầm dao xin da, Ngài hoan hỷ xem như người có ân lớn, mời ngồi tòa cao rồi dâng thân cho họ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -191,7 +191,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh đều được móng tướng đồng đỏ như Phật. Nguyện tất cả chúng sanh được móng bóng láng trang nghiêm xinh đẹp chói sáng đệ nhứt. Nguyện tất cả chúng sanh được móng Nhứt thiết trí toàn vẹn tướng đại nhơn, không nhiễm trước thế gian, không gì sánh bằng. Nguyện tất cả chúng sanh được móng diệu trang nghiêm chói sáng tất cả thế gian. Nguyện tất cả chúng sanh được móng bất hoại thanh tịnh không kém khuyết. Nguyện tất cả chúng sanh được móng đủ tướng phương tiện vào tất cả Phật pháp, trí huệ rộng lớn thảy đều thanh tịnh. Nguyện tất cả chúng sanh được móng thiện sanh, đầy đủ nghiệp quả tịnh diệu của Bồ Tát. Nguyện tất cả chúng sanh được móng Nhứt thiết trí đại Ðạo Sư, phóng tạng quang minh vô lượng sắc vi diệu. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0148b17–0148c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí ngón tay, Bồ Tát hồi hướng để chúng sanh được tâm thanh tịnh. Kinh lần lượt đi qua từng phần thân để chỉ rõ không có gì Bồ Tát giữ lại.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí ngón tay ngón chân, Bồ Tát hồi hướng để chúng sanh được tâm thanh tịnh. Khi thỉnh cầu chánh pháp, Ngài vui lòng dâng cả móng liền thịt cho người thí pháp, và nguyện chúng sanh được móng tay đỏ đẹp như tướng Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -292,7 +292,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát làm đại Quốc Vương được tự tại, ban chỉ dụ trừ bỏ nghiệp sát sanh. Cấm dứt sự giết thịt trong toàn thể quốc nội. Những sanh vật không chân, hai chân, bốn chân, nhiều chân, tất cả đều ban cho sự vô úy. Không lòng khi đoạt, rộng tu tất cả hạnh Bồ Tát, nhơn từ che chở mọi loài, chẳng xâm não, phát tâm làm an ổn chúng sanh, lập quán trí rất thích đối với Chư Phật, thường tự an trụ nơi ba Tụ tịnh giới và cũng làm cho chúng sanh an trụ như vậy. Ðại Bồ Tát khiến các chúng sanh trụ nơi Ngũ giới, dứt hẳn nghiệp sát sanh. Ðem thiện căn này hồi hướng như vầy: <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0149b16–0149c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát làm vị Quốc Vương tự tại, ban lệnh cấm sát sanh, dứt việc giết hại trong cả nước. Quyền lực thế gian được dùng để che chở sự sống.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát làm vị Quốc Vương tự tại, ban lệnh cấm sát sanh, dứt việc giết hại trong cả nước, ban vô úy cho mọi loài. Ngài tự an trụ trong ba tụ tịnh giới, khiến chúng sanh giữ năm giới, rồi hồi hướng cho họ được thọ mạng không cùng tận.</p>
 
 ### Đoạn 12/13 · quyển 27 · văn xuôi
 
@@ -302,7 +302,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Bồ Tát đem thiện căn này hồi hướng như vầy: <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0149c10–0150a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát thấy có chúng sanh vì lòng tàn nhẫn làm tổn hại người và thú vật nên phải chịu thân hình thiếu khuyết. Ngài khởi lòng thương xót, dùng phương tiện cứu giúp và hồi hướng cho họ được thân tướng đầy đủ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát thấy có chúng sanh vì lòng tàn nhẫn làm hại người và thú vật nên phải chịu thân nam căn thiếu khuyết. Ngài thương xót, khiến dân cõi Diêm Phù Đề bỏ nghiệp sát hại, đem tài vật bố thí và dạy chánh pháp, rồi hồi hướng cho chúng sanh được thân trượng phu đầy đủ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -329,7 +329,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Làm cho mọi loài chúng sanh được nghe danh hiệu của Phật mà rời bỏ tất cả ngã mạn hí luận.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0150a13–0150a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy Như Lai xuất thế thuyết pháp, Bồ Tát lớn tiếng báo cho tất cả chúng sanh biết, khiến họ đến gặp Phật nghe pháp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy Như Lai xuất thế thuyết pháp, Bồ Tát lớn tiếng báo khắp chúng sanh: Như Lai xuất thế! Như Lai xuất thế! khiến mọi loài được nghe danh hiệu Phật mà rời bỏ ngã mạn và hí luận.</p>
 
 <!-- VIETLAI:END -->
 

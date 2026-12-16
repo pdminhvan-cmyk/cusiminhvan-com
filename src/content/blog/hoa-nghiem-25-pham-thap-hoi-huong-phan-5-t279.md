@@ -60,7 +60,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Nơi Ðức Phật, chúng sanh được nghe danh hiệu của Chư Phật, nên rồi lại được gặp gỡ vô số Chư Phật khác, do đây sự tu tập các căn lành càng lớn thêm. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0150a20–0150b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát muốn chúng sanh mau được thấy Phật, niệm Phật, gần Phật, quán sát và ca ngợi Phật. Mỗi việc bố thí ấy cũng đều nhằm đưa người đến gần Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dìu dắt chúng sanh mau được thấy Phật, niệm Phật, quán sát và ca ngợi Phật, lại nói cho họ biết gặp Phật rất khó, ngàn vạn ức kiếp mới có một lần. Nhờ vậy chúng sanh thấy Phật sanh lòng tin thanh tịnh, rồi được gặp thêm vô số Phật khác, căn lành càng lớn.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -351,7 +351,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát làm lợi ích chúng sanh như vậy, muốn chính thân mình là ngôi tháp đệ nhứt cho tất cả chúng sanh đều có lòng hoan hỷ, muốn có lòng bình đẳng với tất cả thế gian, muốn làm ao nước mát mẻ cho chúng sanh, muốn ban cho chúng sanh tất cả sự an lạc, muốn làm đại thí chủ của chúng sanh. Bồ Tát có trí huệ tự tại rõ biết công hạnh của Bồ Tát phải làm nên phát nguyện lớn trang nghiêm như vậy hướng đến Nhứt thiết trí mong thành bực trí huệ phước điền vô thượng. Bồ Tát nhớ tưởng khắp cả chúng sanh thường theo gìn giử họ. Do đây tự thân của Bồ Tát được trọn vẹn mọi lợi ích, trí huệ sáng suốt soi khắp thế gian, tâm bố thí rộng lớn thường sốt sắng luôn và thường thích quan sát cảnh giới của Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0153a21–0153b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trên nền tâm bố thí ấy, Bồ Tát quyết chí cầu thân Như Lai và xem thân mình như thuốc vì tất cả chúng sanh. Vì vậy Ngài sẵn sàng bố thí cả vợ con, người thân.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trọn nên tâm bố thí như vậy, Bồ Tát quyết chí cầu thân Như Lai, xem thân mình là thuộc về tất cả, không riêng tự tại. Ngài đem thân nhiếp khắp chúng sanh, như hòn đảo châu báu cấp cho ai còn thiếu, muốn thân mình là ngôi tháp bậc nhất và ao nước mát cho chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -412,7 +412,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lúc tu hành những căn lành như vậy, đối với chúng sanh ác không hề nhàm bỏ. Dầu cho tất cả chúng sanh khắp thế gian đều không biết ơn, Bồ Tát không hề có một niệm hờn ghét, cũng không mảy may cầu báo đáp, mà chỉ muốn trừ diệt vô lượng sự khổ não cho họ. Ðối với thế gian, lòng Bồ Tát như hư không, chẳng chút nhiễm trước. Bồ Tát quan sát tướng chơn thật của các pháp, phát thệ nguyện lớn cứu khổ chúng sanh, trọn chẳng nhàm bỏ chí nguyện Ðại thừa, dứt tất cả kiến chấp, tu tập các hạnh nguyện bình đẳng của Bồ Tát. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0153c16–0154a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi tu căn lành, Bồ Tát đối với chúng sanh ác cũng không nhàm bỏ. Dù tất cả chúng sanh khắp nơi đều ác, Ngài vẫn không thoái tâm hồi hướng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi tu căn lành, Bồ Tát đối với chúng sanh ác cũng không nhàm bỏ. Dù cả thế gian đều không biết ơn, Ngài không một niệm hờn ghét, không cầu báo đáp, chỉ muốn diệt khổ cho họ; lòng đối với thế gian như hư không, không nhiễm trước.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -491,7 +491,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát bố thí tất cả vật dụng không chút hối tiếc, chẳng mong đền đáp, chẳng cầu quả báo, không hề mong được sự giàu vui ở đời, rời tâm vọng tưởng, khéo suy gẫm chánh pháp, chỉ vì muốn lợi ích tất cả chúng sanh, xét kỹ thật tánh của tất cả Pháp, tùy theo mọi loài chúng sanh sai khác, chỗ cần chỗ muốn đều khác nhau mà sắm sửa vô lượng vật dụng, tất cả đều bền chắc tốt đẹp, rồi thật hành hạnh bố thí vô biên, bố thí tất cả, bố thí trong thân ngoài của. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0154b27–0154c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát bố thí mọi vật dụng mà không hối tiếc, không mong đền đáp, không cầu quả báo, không mong được khen ngợi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát bố thí mọi vật dụng mà không hối tiếc, không mong đền đáp, không cầu quả báo, không mong giàu vui ở đời, chỉ vì lợi ích chúng sanh; tùy chỗ cần của mỗi loài mà sắm đủ vật dụng tốt đẹp để bố thí.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

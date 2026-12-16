@@ -48,7 +48,7 @@ Phần này đi lần lượt qua **toàn bộ 12 đoạn kinh** mà bài phụ 
 <p class="viet">Nguyện tất cả chúng sanh dùng minh châu trí huệ cột trên đảnh đầu mình, tất cả thế gian không ai thấy đến được. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0143b11–0143c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nguyện chúng sanh trên hết mọi tư tưởng, được trí bậc nhất đến bờ kia, dùng báu trí vi diệu nhiếp khắp mọi loài.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nguyện chúng sanh tròn đủ đảnh tướng, được trí bậc nhất đến bờ kia, dùng báu trí vi diệu nhiếp khắp mọi loài; đội mão trí tuệ làm Pháp Vương tự tại, kham nhận sự lễ kính của thế gian.</p>
 
 ### Đoạn 3/12 · quyển 26 · văn xuôi
 
@@ -121,7 +121,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc tay cầm dao bén lóc trọn da đầu, liền với búi tóc cung kính trao cho kẻ đến xin, đại Bồ Tát không lòng động loạn, chỉ chánh niệm tam thế Chư Phật, lòng hoan hỷ thêm lớn chí nguyện, khéo hiểu các pháp chẳng thấy đau khổ, rõ biết sự khổ vốn vô tướng vô sanh, khổ vui thay nhau không có thường trụ, thật hành hạnh đại xả đồng với tam thế Bồ Tát, phát tín nguyện sâu cầu Nhứt thiết trí không thối chuyển, chẳng do sức thiện tri thức khác dạy trao. Ðem thiện căn này hồi hướng như vầy: <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0144a24–0144c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát bố thí đầu cho người xin, như Bửu Kế Vương Bồ Tát và vô lượng Bồ Tát khác đã làm. Ngài nguyện chúng sanh được đảnh tướng của Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát bố thí cả búi tóc liền với da đầu cho người xin, như Bửu Kế Vương Bồ Tát và vô lượng Bồ Tát khác. Khi tự cầm dao lóc da đầu trao cho người, Ngài không động loạn, chỉ chánh niệm chư Phật ba đời, biết khổ vốn vô tướng vô sanh, rồi đem căn lành ấy hồi hướng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -145,7 +145,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh được mắt tối thắng dìu dắt tất cả mọi loài. Nguyện tất cả chúng sanh được mắt vô ngại mở kho trí huệ rộng lớn. Nguyện tất cả chúng sanh được nhục nhãn thanh tịnh quang minh soi suốt không gì che được. Nguyện tất cả chúng sanh được thiên nhãn thanh tịnh trọn thấy nghiệp quả của tất cả chúng sanh. Nguyện tất cả chúng sanh được pháp nhãn thanh tịnh, có thể tùy thuận vào cảnh giới Như Lai. Nguyện tất cả chúng sanh được huệ nhãn lìa bỏ tất cả sự phân biệt chấp trước. Nguyện tất cả chúng sanh viên mãn Phật nhãn đều có thể giác ngộ tất cả các pháp. Nguyện tất cả chúng sanh thành tựu phổ nhãn cùng tận các cảnh giới không bị chướng ngại. Nguyện tất cả chúng sanh thành tựu mắt thanh tịnh không mê mờ, rõ chúng sanh giới rỗng không vô sở hữu. Nguyện tất cả chúng sanh đầy đủ mắt thanh tịnh vô ngại trọn vẹn mười trí lực. Ðây là đại Bồ Tát lúc bố thí tròng mắt đem thiện căn hồi hướng khiến tất cả chúng sanh được mắt thanh tịnh Nhứt thiết trí. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0144c04–0145a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí tròng mắt, Bồ Tát thương mến người xin, vì họ lập hội bố thí và tăng thêm pháp lạc. Ngài nguyện chúng sanh được mắt thanh tịnh thấy tất cả.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí tròng mắt, Bồ Tát thương mến người xin, vì họ lập hội bố thí, thêm lớn pháp lực, dứt dục nhiễm mà tu hạnh bồ đề. Ngài nguyện chúng sanh được mắt tối thắng, mắt vô ngại, nhục nhãn, thiên nhãn và pháp nhãn thanh tịnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -262,7 +262,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh được lưỡi cùng khắp, có thể tuyên nói các lời, các pháp. nguyện tất cả chúng sanh được lưỡi trùm cả mặt, lời nói trọn chơn thiệt, không hai lời. Nguyện tất cả chúng sanh được lưỡi trùm khắp tất cả Phật độ, thị hiện thần thông tự tại của Phật. Nguyện tất cả chúng sanh được lưỡi mền mỏng, luôn hưởng vị ngon lành thanh tịnh. Nguyện tất cả chúng sanh được lưỡi biện tài, dứt được tất cả lưới nghi thế gian. Nguyện tất cả chúng sanh được lưỡi sáng chói, có thể phóng vô lượng quang minh. Nguyện tất cả chúng sanh được lưỡi quyết định, biện nói các pháp không cùng tận. Nguyện tất cả chúng sanh được lưỡi điều phục khắp cả, có thể khéo khai thị tất cả bí yếu, lời nói ra khiến người tin nhận. Nguyện tất cả chúng sanh được lưỡi thông đạt khắp cả, khéo vào tất cả biển ngôn ngữ. Nguyện tất cả chúng sanh được lưỡi khéo nói tất cả những pháp môn, nơi trí ngôn ngữ, đều đến bỉ ngạn. Ðây là đại Bồ Tát lúc bố thí cái lưỡi đem thiện căn hồi hướng, khiến chúng sanh đều được viên mãn trí vô ngại. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0145c04–0145c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát mời người xin ngồi trên tòa sư tử, với lòng thanh tịnh hiền hòa an vui, không chấp lấy thân, không chấp lấy lời. Người thí đặt người xin vào chỗ tôn quý, cho thấy bố thí là sự cung kính chứ không phải ban ơn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát mời người xin ngồi trên tòa sư tử, lòng thanh tịnh hiền hòa an vui, không chấp thân, quỳ gối le lưỡi mà nói thân này nay thuộc về Ngài, xin tùy ý cắt lấy. Ngài nguyện chúng sanh được lưỡi rộng dài, nói lời chân thật, trùm khắp cõi Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -330,7 +330,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ở trong các loài, lúc bố thí máu nơi thân, đại Bồ Tát khởi tâm thành tựu Nhứt thiết trí, khởi tâm hân ngưỡng đại Bồ đề, khởi tâm thích tu hạnh Bồ Tát, khởi tâm chẳng chấp lấy khổ thọ, khởi tâm thích thấy người xin, khởi tâm chẳng hiềm người đến xin, khởi tâm xu hướng Bồ Tát đạo, khởi tâm gìn giữ hạnh xả của tất cả Bồ Tát, khởi tâm làm thêm rộng hạnh bố thí lành của Bồ Tát, khởi tâm bất thối chuyển, tâm chẳng thôi nghỉ, tâm không luyến nơi mình. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0146b20–0146c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát cắt rách thân lấy máu bố thí cho chúng sanh. Mỗi phần thân thể được xả đều kèm lời hồi hướng về nhứt thiết trí.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát hủy thân lấy máu bố thí cho chúng sanh, như Pháp Nghiệp Bồ Tát, Thiện Ý Vương Bồ Tát. Khi ấy Ngài khởi tâm thành tựu nhứt thiết trí, tâm ưa thấy người xin, tâm không chấp khổ thọ, tâm không luyến tiếc thân mình.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

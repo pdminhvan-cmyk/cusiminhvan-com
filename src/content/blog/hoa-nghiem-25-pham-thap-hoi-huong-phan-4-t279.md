@@ -58,7 +58,7 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 <p class="viet">Kim Cang Tràng Bồ Tát thừa oai lực của Ðức Phật quán sát khắp mười phương nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0134c27–0135a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_025" target="_blank" rel="noopener">CBETA T0279_025</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stpcsdd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tiếp phần mười kho vô tận của hồi hướng thứ năm: kho biện tài quyết định nơi Phật pháp bình đẳng khiến chúng sanh hiểu rõ, kho thập lực vô úy, và các kho khác. Mỗi kho đều phát sanh từ căn lành được hồi hướng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tiếp phần mười kho vô tận của hồi hướng thứ năm: kho biện tài quyết định, vì diễn nói Phật pháp bình đẳng khiến chúng sanh đều hiểu rõ; kho thập lực vô úy, vì đầy đủ hạnh Bồ Tát. Rồi Kim Cang Tràng Bồ Tát thừa oai lực Phật quán sát mười phương mà nói kệ.</p>
 
 ### Đoạn 2/18 · quyển 25 · văn xuôi
 
@@ -165,7 +165,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát thường đem các thứ hoa thơm đẹp cúng dường Chư Phật hiện tại, và cúng dường điện tháp thờ Phật, cũng cúng dường người thuyết pháp, Tỳ kheo Tăng, chư Bồ Tát, các thiện trí thức, hành Thanh Văn, Ðộc Giác, cha mẹ, Sư Trưởng, nhẫn đến kẻ nghèo cùng côi cút. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0136b20–0136c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_025" target="_blank" rel="noopener">CBETA T0279_025</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stpcsdd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí y phục, Bồ Tát nguyện chúng sanh có áo tàm quý che thân, lìa tà đạo. Áo vật chất được chuyển thành ý nghĩa của sự hổ thẹn và giữ gìn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí y phục, Bồ Tát nguyện chúng sanh được áo tàm quý che thân, lìa tà đạo ác pháp, được sự vui bậc nhất của Phật. Bồ Tát cũng đem hoa thơm cúng dường chư Phật, tháp Phật, Tăng, thầy, cha mẹ cho đến người nghèo, nguyện chúng sanh được hoa tam muội của Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -190,7 +190,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc bố thí các thứ hương, đại Bồ Tát hồi hướng như vầy:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0136c11–0136c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_025" target="_blank" rel="noopener">CBETA T0279_025</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stpcsdd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí tràng hoa, Bồ Tát nguyện chúng sanh ai thấy cũng ưa thích, kính mến. Vẻ đẹp bên ngoài được hướng về sự trang nghiêm của công đức.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí tràng hoa, Bồ Tát nguyện chúng sanh ai thấy cũng ưa thích, kính mến, trừ ưu phiền, được hoan hỷ lìa ác, thường gần gũi chư Phật và được nhứt thiết trí.</p>
 
 ### Đoạn 11/18 · quyển 25 · văn xuôi
 
@@ -348,7 +348,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện cho tất cả chúng sanh đều biết cúng dường phước điền vô thượng, tin chắc rằng cúng Phật được vô lượng quả báo. Nguyện tất cả chúng sanh nhứt tâm hướng đến Phật, thường gặp vô lượng phước điền thanh tịnh. Nguyện tất cả chúng sanh không lẫn tiếc đối với Như Lai, thành tựu trọn vẹn lòng đại xả. Nguyện tất cả chúng sanh ở chỗ Chư Phật, tu hành hạnh bố thí rời tâm Nhị thừa, đến được Nhứt thiết chủng trí vô ngại giải thoát của Như Lai. Nguyện tất cả chúng sanh chỗ Chư Phật thật hành vô tận thí vào vô lượng công đức trí huệ của Phật. Nguyện tất cả chúng sanh nhập thắng trí của Phật được thành bực trí vương thanh tịnh vô thượng. Nguyện tất cả chúng sanh được thần thông vô ngại của Phật, muốn đến nơi nào đều tự tại cả. Nguyện tất cả chúng sanh thậm nhập Ðại thừa được vô lượng trí an trụ bất động. Nguyện tất cả chúng sanh đều có thể xuất sanh pháp Nhứt thiết trí làm phước điền vô thượng của hàng Nhơn, Thiên. Nguyện tất cả chúng sanh ở chỗ Chư Phật không có tâm hiểm hận, siêng vun trồng căn lành thích cầu Phật trí. Nguyện tất cả chúng sanh nhiệm vận có thể qua đến tất cả Phật độ, trong một sát na đi khắp pháp giới mà không mỏi nhọc. Nguyện tất cả chúng sanh được Bồ Tát tự tại thần thông, phân thân khắp pháp giới thân cận cúng dường tất cả Phật. Nguyện tất cả chúng sanh được thân vô tỷ đến khắp mười phương vẫn không mỏi nhàm. Nguyện tất cả chúng sanh được thân quảng đại phi hành mau chóng, chỗ đến tùy ý trọn không lười trễ. Nguyện tất cả chúng sanh được oai lực tự tại rốt ráo của Chư Phật, trong một sát na hiện Phật thần thông biến hóa khắp hư không giới. Nguyện tất cả chúng sanh tu hạnh an lạc tùy thuận tất cả Bồ Tát đạo. Nguyện tất cả chúng sanh được mau chóng thật hành rốt ráo Thập lực trí huệ thần thông. Nguyện tất cả chúng sanh bình đẳng vào khắp pháp giới. Nguyện tất cả chúng sanh không thối chuyển hạnh Phổ Hiền đến bờ kia thành Nhứt thiết trí. Nguyện tất cả chúng sanh lên bực trí huệ vô tỷ tùy thuận pháp tánh thấy lý chơn thật. Ðây là lúc cúng dường xe cộ cho Chư Phật hoặc điện tháp thờ Phật, đại Bồ Tát đem thiện căn hồi hướng như vậy, vì muốn cho chúng sanh được Phật thừa rốt ráo giải thoát vô ngại.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0138a25–0139a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_025" target="_blank" rel="noopener">CBETA T0279_025</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stpcsdd_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát bố thí các loại xe báu bằng vàng bạc thất bảo, voi ngựa kéo, trang nghiêm châu ngọc. Món thí càng quý thì lời nguyện hồi hướng càng rộng lớn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát bố thí các loại xe báu bằng vàng bạc thất bảo, voi ngựa kéo, trang nghiêm châu ngọc, dâng lên chư Phật và tháp Phật. Ngài nguyện chúng sanh biết cúng dường ruộng phước vô thượng, nhứt tâm hướng về Phật, thành tựu tâm đại xả.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

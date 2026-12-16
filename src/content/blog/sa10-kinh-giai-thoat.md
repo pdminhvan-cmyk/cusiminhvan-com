@@ -1,6 +1,6 @@
 ---
 title: "SA10 - Kinh Giải Thoát (Tạp A-hàm 10, tương đương MN35)"
-description: "N?m u?n v? th??ng, v? th??ng l? kh?, kh? th? kh?ng ph?i ta ? th?y ??ng nh? v?y l? gi?i tho?t kh?i n?m u?n v? c? sinh, gi?, b?nh, ch?t."
+description: "Năm uẩn vô thường, vô thường là khổ, khổ thì không phải ta — thấy đúng như vậy là giải thoát khỏi năm uẩn và khỏi sinh, già, bệnh, chết."
 pubDate: 2026-12-14T00:00:00+07:00
 category: "kinh-dien"
 subcategory: "tap-a-ham"
